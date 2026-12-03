@@ -7,7 +7,7 @@ import { validateBook, loadBooks, mergeEnglish, verseKey } from '../scripts/cont
 
 process.env.OUT_DIR = mkdtempSync(join(tmpdir(), 'scripture-dist-'));
 const OUT = process.env.OUT_DIR;
-const { build, bookPath, chapterPath, chNo, isSingle } = await import('../scripts/build.mjs');
+const { build, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
 const { arTranslit } = await import('../scripts/ar-translit.mjs');
 const { grcTranslit } = await import('../scripts/grc-translit.mjs');
 const { startServer } = await import('../scripts/serve.mjs');
@@ -121,7 +121,11 @@ test('构建出每一章的页面、sitemap、CNAME，站内链接都指向存�
   const paths = build();
   for (const p of paths) assert.ok(existsSync(join(OUT, p, 'index.html')), `缺 ${p}`);
   const sitemap = readFileSync(join(OUT, 'sitemap.xml'), 'utf8');
-  for (const p of paths) assert.ok(sitemap.includes(`https://scripture.eden-tan.com${p}</loc>`), `sitemap 缺 ${p}`);
+  for (const p of paths) {
+    const self = readFileSync(join(OUT, p, 'index.html'), 'utf8').includes(`<link rel="canonical" href="https://scripture.eden-tan.com${p}">`);
+    // canonical 指向别页的（开经）不进 sitemap，其余每页都要在
+    assert.equal(sitemap.includes(`https://scripture.eden-tan.com${p}</loc>`), self, `${p} 的 sitemap 收录与 canonical 对不上`);
+  }
   assert.equal(readFileSync(join(OUT, 'CNAME'), 'utf8').trim(), 'scripture.eden-tan.com');
 
   for (const p of paths) {
@@ -397,4 +401,34 @@ test('字体：全站只引 MiSans（转写另用 Inter），样式里没有别�
   assert.ok(!/JetBrains|Noto\+Serif/.test(html), '页面不该再引 JetBrains Mono 或 Noto Serif');
   const css = readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8');
   assert.ok(!/JetBrains Mono'|Songti|Noto Serif/.test(css.replace(/\/\*[\s\S]*?\*\//g, '')), '样式里不该有 MiSans 以外的字体家族（转写用的 Inter 除外）');
+});
+
+test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 章名大经名小、顶部回目录；开经 canonical 指向目录页', () => {
+  build();
+  const html = (p) => readFileSync(join(OUT, p, 'index.html'), 'utf8');
+  const titleOf = (p) => html(p).match(/<title>([^<]+)<\/title>/)[1].replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  for (const b of loadBooks()) {
+    if (isSingle(b)) continue;
+    for (const lang of ['zh', 'en']) {
+      if (lang === 'en' && !b.en) continue;
+      b.chapters.forEach((ch, i) => {
+        const p = chapterPath(b, i, lang);
+        const t = titleOf(p);
+        assert.equal(t, chapterTitle(b, i, lang));
+        // 章名本身就很长（圣经各章的小标题）时只剩「章名 · 经名」，不再截章名
+        assert.ok(titleWidth(t) <= 60 || !/原文|& English|, Chapter/.test(t), `${p} title 太长又没缩到最短：${t}`);
+        assert.ok(html(p).includes(`<p class="whole-book"><a href="${bookPath(b, lang)}">`), `${p} 缺回目录链接`);
+        const canon = isOpening(b, i) ? bookPath(b, lang) : p;
+        assert.ok(html(p).includes(`<link rel="canonical" href="https://scripture.eden-tan.com${canon}">`), `${p} canonical 应指 ${canon}`);
+        if (isOpening(b, i)) assert.doesNotMatch(html(p), /hreflang="x-default"/, `${p} canonical 指别页时不写 hreflang`);
+      });
+    }
+  }
+  assert.equal(titleOf('/en/vimalakirti-sutra/2/'), 'Purifying the Buddha-Field — Vimalakirti Sutra, Chapter 1');
+  assert.ok(titleOf('/vimalakirti-sutra/2/').startsWith('佛国品 · 维摩诘经'));
+  assert.equal(titleOf('/en/vimalakirti-sutra/'), 'Vimalakirti Sutra: Full Text in Sanskrit & Plain English (12 Chapters)');
+  assert.match(html('/en/vimalakirti-sutra/2/'), /<h1>Chapter 1 · Purifying the Buddha-Field<span>The Vimalakirti Sutra<\/span><\/h1>/);
+  assert.ok(html('/en/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://scripture.eden-tan.com/en/vimalakirti-sutra/">'));
+  assert.ok(html('/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://scripture.eden-tan.com/vimalakirti-sutra/">'));
+  assert.doesNotMatch(readFileSync(join(OUT, 'sitemap.xml'), 'utf8'), /vimalakirti-sutra\/1\/</);
 });

@@ -876,3 +876,8 @@ main { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .pager a.next-card:hover, .num:hover { transform: none; scale: 1; }
 }
+
+/* 章节页顶部回目录（2026-12-03）：章节页答「这一章」，整部经交给目录页 */
+.whole-book { margin: 14px 0 0; font-size: 0.9rem; }
+.whole-book a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.whole-book a:hover { color: var(--fg); }

@@ -55,6 +55,7 @@ const T = {
     cols: '显示哪几栏',
     verseLabel: (n) => `第 ${n} 段`,
     chapters: (n) => `${n} 章`,
+    wholeBook: (name) => `读整部《${name}》 →`,
     verses: (n) => `${n} 段`,
     sep: ' · ',
     compareKicker: (o) => `${o} · 英文 · 中文`,
@@ -96,6 +97,7 @@ const T = {
     cols: 'Columns to show',
     verseLabel: (n) => `Passage ${n}`,
     chapters: (n) => `${n} chapters`,
+    wholeBook: (name) => `Read the whole ${name} →`,
     verses: (n) => `${n} passages`,
     sep: ' · ',
     compareKicker: (o) => `${o} · English · Chinese`,
@@ -134,6 +136,9 @@ export const bookPath = (b, lang = 'zh') => `${T[lang].prefix}/${b.slug}/`;
 export const chNo = (b, i) => b.chapters[i].no ?? i + 1;
 // 单章的书：只有一章、而且这一章不带章号。带章号的书是分批做的（古兰经、圣经各卷），哪怕现在只收了一章也照多章书排，网址以后不变。
 export const isSingle = (b) => b.chapters.length === 1 && b.chapters[0].no === undefined;
+// 「开经」章（法华、楞伽、维摩诘）只有经名和一句礼敬，太薄。canonical 指向目录页、不进 sitemap，页面照旧能打开（2026-12-03 用户定：
+// GSC「vimalakirti sutra」分散在目录页、开经、第 1 章三页）。
+export const isOpening = (b, i) => !isSingle(b) && b.chapters[i].title === '开经';
 export const chapterPath = (b, i, lang = 'zh') => (isSingle(b) ? bookPath(b, lang) : `${T[lang].prefix}/${b.slug}/${chNo(b, i)}/`);
 const homePath = (lang) => `${T[lang].prefix}/`;
 const verseCount = (b) => b.chapters.reduce((n, ch) => n + ch.verses.length, 0);
@@ -195,6 +200,29 @@ const summary = (b, lang) => (lang === 'en' ? b.en.summary : b.summary);
 const chTitle = (ch, lang) => (lang === 'en' ? ch.en : ch.title);
 // 只有个别章有旧译的书（古兰经只有开端章有王静斋译本）不写全书的 oldTranslator，这一章有就在这一章标
 const chapterTranslator = (b, ch) => b.oldTranslator ?? (origCode(b) === 'ar' ? ch?.verses.find((v) => v.old?.text)?.old.who : undefined);
+// 章节页 title 章名在前、经名在后（2026-12-03）：章节页答「这一章讲什么」，目录页答「这部经」，两种页不再抢同一个查询。
+// 章名去掉「Chapter N · 」前缀与中文版后面的梵文 / 巴利文转写；宽度按面板 SEO 的尺（汉字算 2），超过 60 就逐级缩短。
+const LATIN_TAIL = /\s*(?:·\s*)?[A-Za-z\u00C0-\u024F\u1E00-\u1EFF][A-Za-z\u00C0-\u024F\u1E00-\u1EFF'’ -]*$/;
+const chName = (ch, lang) => (lang === 'en' ? ch.en.replace(/^Chapter \d+\s*·\s*/, '') : ch.title.replace(LATIN_TAIL, '') || ch.title);
+export const titleWidth = (s) => [...s].reduce((n, c) => n + (/[⺀-鿿　-〿＀-￯]/.test(c) ? 2 : 1), 0);
+const fit60 = (cands) => cands.find((c) => titleWidth(c) <= 60) ?? cands[cands.length - 1];
+export function chapterTitle(b, i, lang) {
+  const ch = b.chapters[i];
+  const name = chName(ch, lang);
+  if (lang === 'en') {
+    const label = ch.en.match(/^(Chapter \d+)\s*·/)?.[1];
+    const book = enSearchName(b);
+    const head = label ? `${name} — ${book}, ${label}` : `${name} — ${book}`;
+    return fit60([`${head} (${orig(b, 'en')} & English)`, head, `${name} — ${book}`]);
+  }
+  const head = `${name} · ${b.title}`;
+  return fit60([`${head} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang, ch)}`, `${head} ${orig(b, 'zh')}原文 · 白话直译`, head]);
+}
+// 目录页英文 title：整部都收齐了的书写「Full Text … (N Chapters)」，专门接「<经名>」这类泛查询（章数不算开经）。
+// 只收完整的书：古兰经、圣经各卷是分批做的，写 Full Text 不实。以后别的经出现同样的分散再加进来。
+const FULL_TEXT_INDEX = new Set(['vimalakirti-sutra']);
+const realChapters = (b) => b.chapters.filter((_, i) => !isOpening(b, i)).length;
+
 function compareLabel(b, lang, ch) {
   if (lang === 'en') return `translated from the ${orig(b, 'en')}`;
   if (isHan(b)) return '文言原文对照';
@@ -253,10 +281,11 @@ function langToggle(lang, alt) {
 }
 
 /** alt: { zh, en } 这一页在两种语言里的路径；只有真正对应的页才写 hreflang。 */
-function layout({ lang, path, alt, exact = true, title: pageTitle, description, body, jsonLd, noindex = false, bodyData = '' }) {
+function layout({ lang, path, alt, exact = true, canonical, title: pageTitle, description, body, jsonLd, noindex = false, bodyData = '' }) {
   const t = T[lang];
-  const url = SITE + path;
-  const hreflang = exact
+  const url = SITE + (canonical ?? path);
+  // canonical 指向别页时不写 hreflang（hreflang 只该出现在被收录的那一页）
+  const hreflang = exact && !canonical
     ? `<link rel="alternate" hreflang="zh-Hans" href="${esc(SITE + alt.zh)}">\n<link rel="alternate" hreflang="en" href="${esc(SITE + alt.en)}">\n<link rel="alternate" hreflang="x-default" href="${esc(SITE + alt.zh)}">\n`
     : '';
   return `<!doctype html>
@@ -458,13 +487,13 @@ const toneVars = (b) => {
   const tone = coverTone(bookN(b));
   return `--cover-bg:${tone.bg};--cover-ink:${tone.ink};--cover-foil:${tone.foil}`;
 };
-function bookBanner(b, lang, { heading, sub = '', meta, compact = false }) {
+function bookBanner(b, lang, { heading, sub = '', meta, compact = false, small }) {
   const n = bookN(b);
   return `<section class="book-banner${compact ? ' compact' : ''}" data-pattern="${n % 5}">
   <img class="banner-scene" src="/covers/${b.slug}.svg" alt="" aria-hidden="true" width="380" height="380" decoding="async">
   <div class="banner-copy">
     <p class="banner-kicker">${esc(TRADITIONS[b.tradition][lang])}<span aria-hidden="true"> · No.${String(n + 1).padStart(2, '0')}</span></p>
-    <h1>${esc(heading)}<span lang="${origCode(b)}-Latn">${esc(saName(b, lang))}</span></h1>
+    <h1>${esc(heading)}${small ? `<span>${esc(small)}</span>` : `<span lang="${origCode(b)}-Latn">${esc(saName(b, lang))}</span>`}</h1>
     ${sub ? `<p class="banner-sub">${esc(sub)}</p>` : ''}
     <p class="banner-meta">${meta}</p>
   </div>
@@ -497,7 +526,9 @@ ${bookBanner(b, lang, { heading: title(b, lang), sub: summary(b, lang), meta: `$
     exact: hasEn(b),
     title:
       lang === 'en'
-        ? `${enSearchName(b)} (${saName(b, lang)}): ${orig(b, 'en')} with plain English translation`
+        ? FULL_TEXT_INDEX.has(b.slug)
+          ? `${enSearchName(b)}: Full Text in ${orig(b, 'en')} & Plain English (${realChapters(b)} Chapters)`
+          : `${enSearchName(b)} (${saName(b, lang)}): ${orig(b, 'en')} with plain English translation`
         : `${b.title} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang)} | ${b.sanskrit}`,
     description:
       lang === 'en'
@@ -632,7 +663,8 @@ function chapterPage(b, i, lang) {
   const single = isSingle(b);
   const prev = b.chapters[i - 1];
   const next = b.chapters[i + 1];
-  const heading = single ? title(b, lang) : `${title(b, lang)} · ${chTitle(ch, lang)}`;
+  // H1 章名大、经名小字（单章书照旧是经名 + 原文书名）
+  const heading = single ? title(b, lang) : chTitle(ch, lang);
   const hasOld = ch.verses.some((v) => v.old);
   const chWho = chapterTranslator(b, ch);
   const oldLabel = b.oldTranslator ? `${b.oldTranslator}古译` : chWho ? `${chWho}旧译` : '注';
@@ -666,8 +698,9 @@ function chapterPage(b, i, lang) {
   const body = `
 <div class="book-page" style="${toneVars(b)}">
 <nav class="crumbs" aria-label="breadcrumb"><a href="${homePath(lang)}">${t.home}</a> / ${single ? esc(title(b, lang)) : `<a href="${bookPath(b, lang)}">${esc(title(b, lang))}</a> / ${esc(chTitle(ch, lang))}`}</nav>
-${bookBanner(b, lang, { heading, sub, meta: `${t.verses(ch.verses.length)} · ${esc(compareLabel(b, lang, ch))}`, compact: true })}
-${storyHtml(ch, lang)}<div class="col-toggle" role="group" aria-label="${t.cols}">
+${bookBanner(b, lang, { heading, sub, meta: `${t.verses(ch.verses.length)} · ${esc(compareLabel(b, lang, ch))}`, compact: true, small: single ? undefined : title(b, lang) })}
+${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wholeBook(lang === 'en' ? enSearchName(b) : b.title))}</a></p>
+`}${storyHtml(ch, lang)}<div class="col-toggle" role="group" aria-label="${t.cols}">
   ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${guideBtn}
   <span class="read-count" aria-label="${t.position}" hidden></span>
   <span class="read-bar" aria-hidden="true"></span>
@@ -691,10 +724,12 @@ ${emblemPicture(b.slug, 'page-emblem', { size: 420 }).replace('loading="eager"',
     alt: chapterAlt(b, i),
     exact: hasEn(b),
     bodyData: ` data-book="${b.slug}" data-ch="${chNo(b, i) - 1}" data-verses="${ch.verses.length}"`,
-    title:
-      lang === 'en'
-        ? `${single ? `${enSearchName(b)} (${saName(b, lang)})` : `${enSearchName(b)} ${ch.en}`}: ${orig(b, 'en')} with plain English translation`
-        : `${heading} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang, ch)}`,
+    canonical: isOpening(b, i) ? bookPath(b, lang) : undefined,
+    title: single
+      ? lang === 'en'
+        ? `${enSearchName(b)} (${saName(b, lang)}): ${orig(b, 'en')} with plain English translation`
+        : `${heading} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang, ch)}`
+      : chapterTitle(b, i, lang),
     description: chapterDescription(b, i, lang),
     body,
     jsonLd: {
@@ -737,7 +772,7 @@ export function build() {
     for (const b of books) {
       if (lang === 'en' && !hasEn(b)) continue;
       if (!isSingle(b)) pages.push([bookPath(b, lang), bookIndexPage(b, lang)]);
-      b.chapters.forEach((_, i) => pages.push([chapterPath(b, i, lang), chapterPage(b, i, lang)]));
+      b.chapters.forEach((_, i) => pages.push([chapterPath(b, i, lang), chapterPage(b, i, lang), isOpening(b, i)]));
     }
   }
   for (const [path, html] of pages) write(join(path, 'index.html'), html);
@@ -760,6 +795,7 @@ export function build() {
   write(
     'sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages
+      .filter(([, , notInSitemap]) => !notInSitemap)
       .map(([p]) => `  <url><loc>${SITE}${p}</loc><lastmod>${lastmod}</lastmod></url>`)
       .join('\n')}\n</urlset>\n`,
   );
