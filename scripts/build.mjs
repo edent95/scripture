@@ -352,7 +352,7 @@ function bookCard(b, lang, n, pending = false) {
   const style = `aspect-ratio:${FEED_RATIOS[n % FEED_RATIOS.length]};--cover-bg:${tone.bg};--cover-ink:${tone.ink};--cover-foil:${tone.foil};--title-size:${titleSize(name, lang)}cqi`;
   return `<li><a class="feed-item" href="${bookPath(b, pending ? 'zh' : lang)}"${pending ? ' hreflang="zh-Hans"' : ''} ${progressAttrs(b)}>
       <div class="feed-art" data-layout="${n % 4}" data-pattern="${n % 5}" style="${style}">
-        <img class="feed-scene" src="/covers/${b.slug}.svg" alt="${esc(t.coverAlt(name))}"width="380" height="380" loading="lazy" decoding="async">
+        <img class="feed-scene" src="/covers/${b.slug}.svg" alt="${esc(t.coverAlt(name))}" width="380" height="380" loading="lazy" decoding="async">
         <div class="feed-copy">
           <span class="feed-no" aria-hidden="true">No.${String(n + 1).padStart(2, '0')}</span>
           <span class="feed-kicker">${esc(TRADITIONS[b.tradition][lang])}</span>
@@ -461,7 +461,7 @@ const toneVars = (b) => {
 function bookBanner(b, lang, { heading, sub = '', meta, compact = false }) {
   const n = bookN(b);
   return `<section class="book-banner${compact ? ' compact' : ''}" data-pattern="${n % 5}">
-  <img class="banner-scene" src="/covers/${b.slug}.svg" alt="" width="380" height="380" decoding="async">
+  <img class="banner-scene" src="/covers/${b.slug}.svg" alt="" aria-hidden="true" width="380" height="380" decoding="async">
   <div class="banner-copy">
     <p class="banner-kicker">${esc(TRADITIONS[b.tradition][lang])}<span aria-hidden="true"> · No.${String(n + 1).padStart(2, '0')}</span></p>
     <h1>${esc(heading)}<span lang="${origCode(b)}-Latn">${esc(saName(b, lang))}</span></h1>
