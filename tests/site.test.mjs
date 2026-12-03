@@ -351,6 +351,7 @@ test('SEO：首页 title 宽 ≤60、description 宽 ≤160(中文 1 字算 2),�
     assert.ok(width(desc) <= 160, `${p} description 宽 ${width(desc)}：${desc}`);
     assert.ok(html.includes('class="brand-mark" src="/favicon.svg" alt="" aria-hidden="true"'), `${p} 站标应是 alt="" 的装饰图`);
     for (const [img] of html.matchAll(/<img\b[^>]*>/g)) assert.match(img, /\balt="/, `${p} 有图片完全没写 alt：${img}`);
+    for (const [img] of html.matchAll(/<img\b[^>]*>/g)) assert.doesNotMatch(img, /"[a-z-]+=/, `${p} 图片属性之间少了空格(检查工具会读错 alt)：${img}`);
   }
 });
 
