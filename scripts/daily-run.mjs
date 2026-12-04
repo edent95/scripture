@@ -45,6 +45,8 @@ const mins = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 
 
 /** 主仓库目录（不论脚本是从主目录还是某个 worktree 里跑的） */
 function repoRoot() {
+  // 面板从 origin/main 取一份最新的脚本到它自己的目录再跑，这时用环境变量指仓库
+  if (process.env.SCRIPTURE_REPO) return process.env.SCRIPTURE_REPO;
   const common = sh('git', ['-C', HERE, 'rev-parse', '--path-format=absolute', '--git-common-dir']);
   return path.dirname(common);
 }
@@ -156,6 +158,7 @@ async function runOne({ wantId, night }) {
     fs.mkdirSync(path.dirname(logFile), { recursive: true });
     const code = await new Promise((resolve) => {
       const fd = fs.openSync(logFile, 'w');
+      // 先加载技能再干活：白话准则（plain-classics）、日志与 learned 的写法（starter-pack）
       const child = spawn(c.bin, ['-p', '--output-format', 'json', '--permission-mode', 'auto', prompt], {
         cwd: worktree, stdio: ['ignore', fd, fd], detached: true, env: c.env({ SCRIPTURE_DAILY: '1' }),
       });
@@ -215,7 +218,7 @@ async function tick() {
   const live = readJson(CURRENT, null);
   if (live && alive(live.pid)) lines.push(`正在做${live.item ? ` ${live.item}` : ''}（${live.startedAt.slice(11, 16)} UTC 开始）`);
   else if (inWindow() && !runs.some((r) => r.night === night)) {
-    const child = spawn(process.execPath, [fileURLToPath(import.meta.url), 'run', '--night', night], { detached: true, stdio: 'ignore', cwd: HERE });
+    const child = spawn(process.execPath, [fileURLToPath(import.meta.url), 'run', '--night', night], { detached: true, stdio: 'ignore', cwd: repoRoot(), env: { ...process.env, SCRIPTURE_REPO: repoRoot() } });
     child.unref();
     lines.push(`开始做今晚的一份（pid ${child.pid}）`);
   } else if (!lines.length) lines.push(inWindow() ? '今晚已经做过' : `不在夜里时段（${WINDOW.join('–')}）`);
@@ -231,7 +234,7 @@ async function main() {
     const root = repoRoot();
     const pf = await preflight(root, arg('--item'));
     if (!pf.item) { console.log(pf.skip || pf.fail); return; }
-    const brief = fs.readFileSync(path.join(HERE, '..', 'daily/brief.md'), 'utf8');
+    const brief = sh('git', ['-C', root, 'show', 'origin/main:daily/brief.md'], { maxBuffer: 8 << 20 });
     console.log(buildPrompt(brief, pf.item, '<worktree>', '<branch>'));
     return;
   }
