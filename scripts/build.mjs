@@ -193,6 +193,10 @@ const EN_SEARCH_NAME = {
   acts: 'Acts of the Apostles',
   romans: 'Romans (Letter to the Romans)',
 };
+// 章节页 title 里圣经章的写法：「John 14」，跟大家查经节的写法一致
+// 奥义书各篇本身就是一部书，章号是本站的排序，不是大家搜的词
+const NO_CH_KEY = new Set(['upanishads']);
+const BIBLE_REF = { mark: 'Mark', matthew: 'Matthew', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Romans' };
 export const enSearchName = (b) => EN_SEARCH_NAME[b.slug] ?? b.en.title.replace(/^The /, '');
 // 梵文书名里带的中文注（如「(小本)」）在英文版换成英文
 const saName = (b, lang) => (lang === 'en' ? b.sanskrit.replace('(小本)', ' (shorter)').replace('(大本)', ' (longer)') : b.sanskrit);
@@ -210,10 +214,16 @@ export function chapterTitle(b, i, lang) {
   const ch = b.chapters[i];
   const name = chName(ch, lang);
   if (lang === 'en') {
-    const label = ch.en.match(/^(Chapter \d+)\s*·/)?.[1];
-    const book = enSearchName(b);
-    const head = label ? `${name} — ${book}, ${label}` : `${name} — ${book}`;
-    return fit60([`${head} (${orig(b, 'en')} & English)`, head, `${name} — ${book}`]);
+    const n = ch.en.match(/^Chapter (\d+)\s*·/)?.[1];
+    // 章号是搜索词本身（「bhagavad gita chapter 2」「john 14 greek」），缩短时永远不删，只缩章名。
+    // 圣经各卷大家搜「John 14」，不搜「Gospel of John, Chapter 14」。
+    const book = enSearchName(b).replace(/\s*\(.*\)$/, '');
+    const key = !n || NO_CH_KEY.has(b.slug) ? book : BIBLE_REF[b.slug] ? `${BIBLE_REF[b.slug]} ${n}` : `${book} Chapter ${n}`;
+    // 太长先去掉括号里的转写、再截到分号前，最后才在词边界加省略号
+    const short = name.replace(/\s*\([^)]*\)/g, '').split(/;\s*/)[0];
+    const room = 60 - titleWidth(` — ${key}`);
+    const clipped = titleWidth(short) <= room ? short : `${short.slice(0, room - 1).replace(/[\s,]+\S*$/, '')}…`;
+    return fit60([`${name} — ${key} (${orig(b, 'en')} & English)`, `${name} — ${key}`, `${short} — ${key}`, `${short.split(/,\s*/)[0]} — ${key}`, `${clipped} — ${key}`]);
   }
   const head = `${name} · ${b.title}`;
   return fit60([`${head} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang, ch)}`, `${head} ${orig(b, 'zh')}原文 · 白话直译`, head]);

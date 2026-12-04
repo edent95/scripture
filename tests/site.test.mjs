@@ -416,7 +416,13 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
         const t = titleOf(p);
         assert.equal(t, chapterTitle(b, i, lang));
         // 章名本身就很长（圣经各章的小标题）时只剩「章名 · 经名」，不再截章名
-        assert.ok(titleWidth(t) <= 60 || !/原文|& English|, Chapter/.test(t), `${p} title 太长又没缩到最短：${t}`);
+        if (lang === 'zh') assert.ok(titleWidth(t) <= 60 || !/原文/.test(t), `${p} title 太长又没缩到最短：${t}`);
+        else {
+          // 英文章节页：宽 ≤60，章号永远在（搜的就是「bhagavad gita chapter 2」「john 14」）
+          assert.ok(titleWidth(t) <= 60, `${p} title 超过 60：${t}`);
+          const n = ch.en.match(/^Chapter (\d+)\s*·/)?.[1];
+          if (n && b.slug !== 'upanishads') assert.match(t, new RegExp(`(Chapter|Mark|Matthew|Luke|John|Acts|Romans) ${n}( |$)`), `${p} title 缺章号：${t}`);
+        }
         assert.ok(html(p).includes(`<p class="whole-book"><a href="${bookPath(b, lang)}">`), `${p} 缺回目录链接`);
         const canon = isOpening(b, i) ? bookPath(b, lang) : p;
         assert.ok(html(p).includes(`<link rel="canonical" href="https://scripture.eden-tan.com${canon}">`), `${p} canonical 应指 ${canon}`);
@@ -424,7 +430,7 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
       });
     }
   }
-  assert.equal(titleOf('/en/vimalakirti-sutra/2/'), 'Purifying the Buddha-Field — Vimalakirti Sutra, Chapter 1');
+  assert.equal(titleOf('/en/vimalakirti-sutra/2/'), 'Purifying the Buddha-Field — Vimalakirti Sutra Chapter 1');
   assert.ok(titleOf('/vimalakirti-sutra/2/').startsWith('佛国品 · 维摩诘经'));
   assert.equal(titleOf('/en/vimalakirti-sutra/'), 'Vimalakirti Sutra: Full Text in Sanskrit & Plain English (12 Chapters)');
   assert.match(html('/en/vimalakirti-sutra/2/'), /<h1>Chapter 1 · Purifying the Buddha-Field<span>The Vimalakirti Sutra<\/span><\/h1>/);
