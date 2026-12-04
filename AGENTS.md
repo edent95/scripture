@@ -63,6 +63,15 @@
 
 现在 `scripts/build.mjs` 只认 `zh` / `en` 两版（`T` 表、`hasEn`、`/en/` 写死在几处）。加第三种语言时先把这些抽成按语言循环（`T[lang]` + `translations/<lang>/`），再加内容。
 
+## 每天自动上新（2026-12-04 起）
+
+用户定：每天自动上一份经书，只做中国经典（文言）、佛经（梵文）、巴利文经；CI 过了就自动合并上线，不再逐份给用户看。
+
+- 书单是 `daily/queue.json`：从上往下取第一份 `todo`。一份 = 一晚做得完的量（短经一部，长经几章）。改顺序、加书、跳过都改这个文件。
+- 每晚的会话照 `daily/brief.md` 做（原文 → 古译 → 白话 → 英译 → 盲测 → `npm run check` → 把那一份标 `done` → 日志 → PR）。改每晚的做法就改这份说明。
+- `scripts/daily-run.mjs`：`plan` 看下一份、`run [--item <id>]` 现在做一份、`tick` 给面板定时任务（M4 上 `scripture-daily`，每 30 分钟调一次；01:30–05:00 之间每晚最多开一份，上一份的 PR 还没合并就不开）、`status` 看最近几次。只用 claude 订阅登录，不走 API 计费。状态在本机 `~/.local/state/scripture-daily/`。
+- 书库（面板 `client/public/books/local/`）只在 M4 上，所以只能在 M4 跑。
+
 ## 怎么跑
 
 ```bash
