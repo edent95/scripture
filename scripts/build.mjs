@@ -185,6 +185,7 @@ const EN_SEARCH_NAME = {
   'gateway-to-logic': 'Nyayapravesha',
   upanishads: 'Isha, Mandukya and Katha Upanishads',
   'tao-te-ching': 'Tao Te Ching (Dao De Jing)',
+  daxue: 'The Great Learning',
   quran: 'Quran',
   mark: 'Gospel of Mark',
   matthew: 'Gospel of Matthew',

@@ -34,6 +34,7 @@ export const EMBLEMS = {
   'samkhya-karika': ['hypo:5,2,3', 'epi:5,1,1.6', 7],
   upanishads: ['epi:3,1,2', 'hypo:9,4,4', 6], // 唵的三个音
   'tao-te-ching': ['hypo:9,4,5', 'epi:6,1,1.6', 6], // 九九八十一章
+  daxue: ['hypo:8,3,4', 'epi:4,1,2', 6], // 八条目;身、家、国、天下四层
   quran: ['hypo:8,3,5', 'epi:8,1,2', 6], // 八角星
   mark: ['epi:4,1,3', 'hypo:12,5,4', 6], // 四卷福音书;十二个门徒
   matthew: ['hypo:14,3,6', 'epi:7,2,2', 6], // 家谱三个十四代

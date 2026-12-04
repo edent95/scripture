@@ -8,7 +8,7 @@
 
 ## 结构
 
-- 内容来自个人面板书库的「梵文」（`sa-*.json`）、「巴利文」（`pi-*.json`）和「阿拉伯文」（`ar-*.json`）书架，现在 32 部，分六组：佛经（梵文）、巴利文经典、印度经典、中国经典、基督教经典（圣经）、伊斯兰经典（古兰经），书目见 README 和 `scripts/import-dashboard.mjs` 的 `BOOKS` 表。巴利文书的 `origLang` 是 `pi`（导入脚本按 `pi-` 前缀写入），页面上的「梵文」字样都会换成「巴利文」。阿拉伯文书是 `ar`：原文栏从右到左排、用 Amiri Quran 字体，「天城体」字样不出现。
+- 内容来自个人面板书库的「梵文」（`sa-*.json`）、「巴利文」（`pi-*.json`）和「阿拉伯文」（`ar-*.json`）书架，现在 33 部，分六组：佛经（梵文）、巴利文经典、印度经典、中国经典、基督教经典（圣经）、伊斯兰经典（古兰经），书目见 README 和 `scripts/import-dashboard.mjs` 的 `BOOKS` 表。巴利文书的 `origLang` 是 `pi`（导入脚本按 `pi-` 前缀写入），页面上的「梵文」字样都会换成「巴利文」。阿拉伯文书是 `ar`：原文栏从右到左排、用 Amiri Quran 字体，「天城体」字样不出现。
 - `content/<slug>.json` 是**生成物**：`node scripts/import-dashboard.mjs [面板书库目录]` 从 `personal-dashboard/client/public/books/local/sa-*.json` 转过来（面板那边是 p 白话直译 → old 古译对照 → sa 梵文 的 prose 格式）。改内容去面板那边改，再重新导入；不要手改 content/。新增一部书：
   1. 在面板书库写 `<id>.json`（`sa-` 梵文 / `pi-` 巴利文），原文与古译一律从 GRETIL、SuttaCentral、CBETA 抓取逐字照抄，`sa.tr` 填罗马转写、`sa.text` 留空，跑 `node scripts/iast-to-deva.mjs <文件>` 机械生成天城体（巴利文书每次全部重生成，`’` 当引号不当 avagraha）；
   2. `node scripts/check-dashboard-book.mjs <文件>` 校验；

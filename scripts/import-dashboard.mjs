@@ -55,6 +55,9 @@ const BOOKS = [
     { orig: { name: 'GRETIL（伊莎：Kāṇva 本；蛙氏：Samuels 录入；羯陀：据 Olivelle 1998 校本）', en: 'GRETIL (Īśā: Kāṇva recension; Māṇḍūkya: input by Samuels; Kaṭha: after Olivelle 1998)', url: GRETIL, license: NC } }],
   ['lzh-daodejing', 'tao-te-ching', 'chinese', '老子五千字，八十一章：讲「道」是什么，人怎样顺着它过日子、治理国家：不争、处下、少一点干预。',
     { orig: { name: '维基文库《道德經 (王弼本)》', en: 'Chinese Wikisource, Daodejing (Wang Bi edition)', url: 'https://zh.wikisource.org/wiki/道德經_(王弼本)', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
+  // 大学（2026-12-04，每日上新）：照《礼记》古本，不用朱熹《大学章句》的改序和补传。单章书。
+  ['lzh-daxue', 'daxue', 'chinese', '一千七百多字讲一条路：从弄清事物的道理、让念头真诚做起，修养好自己，再推到管好家、治好国、让天下太平。照《礼记》里的古本，不用朱熹改过的次序。',
+    { orig: { name: '维基文库《禮記·大學》（古本）', en: 'Chinese Wikisource, Book of Rites: The Great Learning (old text)', url: 'https://zh.wikisource.org/wiki/禮記/大學', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 登记顺序要和首页分组的顺序一致（基督教经典排在伊斯兰经典前面）：封面的颜色和版式按这里的序号轮流取，
   // 顺序和首页不一致时，首页上相邻的两本序号会差很多，可能撞色或撞版式（2026-11-27 加到第 30 本时撞过）。
   // 圣经分卷做：2026-11-26 第一卷是马可福音（先做第 1 章当样板，用户看过口气后做完 16 章），章号写在每章的 no 上。
