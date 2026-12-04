@@ -2,11 +2,16 @@
 
 你是 `scripts/daily-run.mjs` 在夜里起的无人值守会话。用户在睡觉，**没有人能回答你的问题**：照这份说明和仓库规矩自己判断，做完开 PR 就结束。用户 2026-12-04 定了：CI 过了就自动合并上线，所以质量门要你自己守住。
 
+## 先加载技能（用 Skill 工具，开工第一件事）
+
+- `plain-classics`：白话准则、导读四层、盲测的做法。
+- `starter-pack`：日志条目怎么写（rag-v1 五栏，`ripples` 与 `learned` 必填，`learned` 每条以去处标签开头）。
+
 ## 先读（不读不许动手）
 
 1. 仓库的 `AGENTS.md`：结构、各种原文（`sa` 梵文、`pi` 巴利文、`lzh` 文言）怎么加书、多语言规则、字体、日志。
 2. `docs/baihua-guideline.md`：白话准则。口径是**一个今天的普通人，读一遍，说得出这一段在讲什么**。
-3. 技能 `plain-classics`（`~/.claude/skills/plain-classics/SKILL.md` 与 `references/guideline.md`）。
+3. `plain-classics` 技能里的 `references/guideline.md`（`~/.claude/skills/plain-classics/`）。
 4. 同一种原文已经收过的一部书，当样板对照着做（文言看 `tao-te-ching`，巴利文看 `metta-sutta` / `satipatthana`，梵文看 `heart-sutra` / `middle-way-verses`）：面板书库 `~/Developer/Project/personal-dashboard/client/public/books/local/` 里的 `<id>.json`、本仓库 `content/` 和 `translations/en/` 里对应的文件。
 5. `grep -rn "<书名或原文语言>" logs/entries/` 看以前踩过的坑。
 
@@ -22,7 +27,7 @@
 7. **盲测**：用 Agent 工具起一个全新的子 agent，只给它这次的白话（不给原文、不给英文、不给这份说明），让它逐段复述「这一段在讲什么」，并列出读不懂、会读歧义的句子。照它报的改，改完再导入。盲测结果写进日志的 verified。
 8. 门禁：`npm run check` 全过。再起一次本机构建产物，看这一份的一章中文页、一章英文页的 HTML 里没有 `undefined`、`NaN`、别的语言的栏。
 9. 把 `daily/queue.json` 里这一份改成 `"status": "done"`，加 `"doneAt": "<今天>"`。
-10. 日志：`npm run log:append < entry.md`（格式见 `log.md` 顶部；`ripples` 和 `learned` 必填，`learned` 没有就写「无」）。
+10. 日志：照 `starter-pack` 技能和 `log.md` 顶部的格式写，`npm run log:append < entry.md`；`ripples` 和 `learned` 必填，`learned` 写这一晚学到、换个项目也用得上的（以 `[skill:plain-classics]` `[knowledge]` `[rule]` `[project]` 开头），没有就写「无」。
 
 ## 提交
 
