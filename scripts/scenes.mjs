@@ -1367,6 +1367,29 @@ function romans(P, A) {
   return { frame: { seeds: false }, body: ground + sheet + lines + seal + rod(top) + rod(bot) + thread + ring };
 }
 
+/** 大学:一棵树,根扎在地面以下(「物有本末」,根是本),树干长到焦点;焦点处一个金色的小圆(身),外面一圈圈向外推开的环(家、国、天下) —— 不画人 */
+function daxue(P, A) {
+  const crown = FY + RADII[1] + 4;
+  const trunk = `<path d="M-11 ${f(GY)}C-6 ${f(GY - 30)} -5 ${f(crown + 30)} -2 ${f(crown)}H2C5 ${f(crown + 30)} 6 ${f(GY - 30)} 11 ${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><path d="M0 ${f(GY - 4)}V${f(crown + 10)}" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const branch = (s, k) =>
+    `M${f(s * 2)} ${f(GY - 30 - k * 22)}C${f(s * (14 + k * 8))} ${f(GY - 44 - k * 22)} ${f(s * (30 + k * 12))} ${f(GY - 70 - k * 26)} ${f(s * (RADII[2] + 8 - k * 10))} ${f(FY + 6 - k * 4)}`;
+  const branches = [-1, 1].map((s) => [0, 1, 2].map((k) => `<path d="${branch(s, k)}" stroke="${k === 2 ? P.faint : P.ink}" stroke-width="${k === 2 ? 0.45 : 0.65 - k * 0.1}"/>`).join('')).join('');
+  // 根:地面以下几条向两边、向下伸开的线,金色(本)
+  const roots = range(7)
+    .map((i) => {
+      const s = (i - 3) / 3;
+      return `M0 ${f(GY)}C${f(s * 16)} ${f(GY + 18)} ${f(s * 52)} ${f(GY + 26 + Math.abs(s) * 8)} ${f(s * 96)} ${f(GY + 58 - Math.abs(s) * 14)}`;
+    })
+    .join('');
+  const ground = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.55"/><path d="${roots}" stroke="${P.foil}" stroke-width="0.7"/>`;
+  // 身 → 家 → 国 → 天下:同心环,动的时候一圈圈依次亮起
+  const rings = [1, 2, 3]
+    .map((k, i) => `<circle cx="0" cy="${f(FY)}" r="${f(RADII[k])}" stroke="${k === 1 ? P.ink : P.faint}" stroke-width="${k === 1 ? 0.6 : 0.45}" stroke-dasharray="${k === 1 ? 'none' : '2 4'}">${A ? `<animate attributeName="opacity" values="1;0.35;1" dur="4.8s" begin="${f(i * 1.6)}s" repeatCount="indefinite"/>` : ''}</circle>`)
+    .join('');
+  const self = `<circle cx="0" cy="${f(FY)}" r="${f(RADII[0])}" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><circle cx="0" cy="${f(FY)}" r="3" fill="${P.foil}" stroke="none"/>`;
+  return { frame: { seeds: false }, body: ground + branches + trunk + rings + self };
+}
+
 const SUBJECTS = {
   lotus,
   'heart-sutra': heart,
@@ -1394,6 +1417,7 @@ const SUBJECTS = {
   'samkhya-karika': samkhya,
   upanishads,
   'tao-te-ching': daodejing,
+  daxue,
   quran,
   mark,
   matthew,

@@ -1,0 +1,457 @@
+{
+ "slug": "daxue",
+ "title": "The Great Learning",
+ "summary": "About 1,700 characters on a single path: start by investigating things and making your intentions sincere, cultivate yourself, then carry it outward to your household, your state and the whole world. This follows the old text in the Book of Rites, not Zhu Xi's rearranged version.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《大学》原来是《礼记》（汉代编成的一部讲礼仪和做人道理的文集）里的一篇，一千七百多字。作者不明：传统上说是孔子的学生曾子或他的门人写的，这只是后人的说法，一般认为成书在战国到秦汉之间。宋代的朱熹把它从《礼记》里抽出来，和《论语》《孟子》《中庸》合称「四书」，从元代到清末都是科举考试的必读书。朱熹认为原文次序乱了，把它重新排成「经一章、传十章」，还自己补写了一段。本站照《礼记》里原来的样子（古本），不调次序，也不收朱熹补的那段。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "全篇是一位没留下名字的作者在讲道理，没有故事，也没有对话。中间引了很多别人的话：「诗云」是引《诗经》（古代的诗歌集）；「康诰曰」「大甲曰」「帝典曰」「秦誓曰」是引《尚书》（古代君王的文告和誓词）；「子曰」是孔子说；「曾子曰」是孔子的学生曾子说。引完以后，作者常用「此谓……」（这就是说……）把引文和自己要讲的道理接起来。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "书里的「家」「国」「天下」是周代的政治格局：天子统治天下，诸侯治理各自的国，卿大夫管着自己的家族和封地。所以「齐家」不只是今天说的管好一个小家庭，还包括管好一个大家族。这篇文章主要写给将来要治理国家的贵族子弟和读书人看，「君子」常常同时指有德行的人和在位的人。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "开头一段是一串环环相扣的条件：想做到甲，先做到乙；想做到乙，先做到丙……然后再从头到尾倒着说一遍。这是全篇的骨架：从弄清事物的道理、让念头真诚，一路推到修养自己、管好家、治好国、天下太平；后面大半篇就是一步一步解释这几层。书里有些字古今意思不同（「自谦」的谦是心里满足，「心广体胖」的胖是舒坦），白话已经照通行的读法写好，原字和别的读法写在那一段的「三语对照」里。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "明德",
+     "人本来就有的光明的德性。「明明德」就是让它显明出来。"
+    ],
+    [
+     "亲民",
+     "亲近、爱护百姓。朱熹读成「新民」，让百姓自新。"
+    ],
+    [
+     "至善",
+     "最好的地方。「止于至善」是做到最好并且守在那里。"
+    ],
+    [
+     "格物、致知",
+     "弄清事物的道理，把认识推到尽头。历来解释最多的两个词。"
+    ],
+    [
+     "诚意",
+     "让自己的念头真诚，不自己骗自己。"
+    ],
+    [
+     "慎独",
+     "一个人独处、没人看见的时候，也一样小心谨慎。"
+    ],
+    [
+     "修身、齐家、治国、平天下",
+     "修养好自己、管好家、治理好国家、让天下太平，一层推一层。"
+    ],
+    [
+     "君子、小人",
+     "君子是有德行（或在位）的人；小人多指没德行的人，有时只是指普通百姓。"
+    ],
+    [
+     "絜矩之道",
+     "拿自己的感受去推想别人：自己讨厌的待遇，不拿去对待别人。"
+    ],
+    [
+     "本、末",
+     "根本和枝末。书里德行是本，财富是末；修身是本，治国平天下是末。"
+    ]
+   ]
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "The Great Learning was originally one chapter of the Book of Rites, a collection on ritual and conduct compiled in the Han dynasty; it runs to about 1,700 characters. Its author is unknown. Tradition credits Confucius's disciple Master Zeng or his followers, but this is a later attribution; it is generally dated somewhere between the Warring States period and the early Han. In the Song dynasty Zhu Xi took it out of the Book of Rites and grouped it with the Analects, the Mencius and the Doctrine of the Mean as the Four Books, which were required reading for the civil service examinations from the Yuan dynasty to the end of the Qing. Zhu Xi believed the original order had been disturbed, rearranged it into one \"classic\" chapter and ten \"commentary\" chapters, and wrote a passage of his own to fill a gap. This site follows the old text as it stands in the Book of Rites, without his rearrangement or his added passage."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "The whole piece is one unnamed author laying out an argument; there is no story and no dialogue. Along the way he quotes many others. \"The Odes say\" quotes the Book of Odes, an ancient collection of poems. \"The Announcement to Kang\", \"Tai Jia\", \"Canon of the Emperor\" and \"Oath of Qin\" are chapters of the Book of Documents, a collection of ancient royal speeches and oaths. \"The Master\" is Confucius, and \"Master Zeng\" is his disciple. After a quotation the author often says \"this is what is meant by...\" to tie it to his own point."
+  },
+  {
+   "q": "The background",
+   "a": "The household, the state and the world in this text belong to the Zhou political order: the Son of Heaven ruled the world, feudal lords governed their states, and high officers ran their own clans and fiefs. So \"regulating the household\" means more than running a modern family; it includes managing a large clan. The piece was written mainly for young nobles and scholars who would one day govern, and \"noble person\" often means both a person of virtue and a person in office."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "The opening is a chain of conditions: to achieve A, first achieve B; to achieve B, first achieve C; and then the whole chain is run again in the other direction. That chain is the skeleton of the book: from investigating things and making the intention sincere, outward to cultivating oneself, regulating the household, ordering the state and bringing peace to the world. Most of the rest explains these steps one at a time. Some words have shifted in meaning since; the notes under a passage point these out where they matter."
+  },
+  {
+   "q": "Words you will meet",
+   "a": "These words come up again and again.",
+   "terms": [
+    [
+     "Bright virtue",
+     "The bright goodness a person already has. To \"make bright the bright virtue\" is to let it show."
+    ],
+    [
+     "Being close to the people",
+     "Caring for the people. Zhu Xi read it as \"renewing the people\"."
+    ],
+    [
+     "The utmost good",
+     "The best place to be. \"Resting in the utmost good\" means reaching it and staying there."
+    ],
+    [
+     "Investigating things, extending knowledge",
+     "Grasping the principles of things and taking understanding as far as it goes. The most debated phrase in the book."
+    ],
+    [
+     "Sincere intention",
+     "Thoughts that are genuine: not deceiving yourself."
+    ],
+    [
+     "Careful when alone",
+     "Being as careful when no one can see you as when others are watching."
+    ],
+    [
+     "Person, household, state, world",
+     "Cultivate yourself, regulate the household, order the state, bring peace to the world: each step rests on the one before."
+    ],
+    [
+     "Noble person, petty person",
+     "The noble person is someone of virtue, often also someone in office; the petty person is someone without virtue, or sometimes simply a commoner."
+    ],
+    [
+     "The measuring square",
+     "Using yourself as the ruler for others: do not treat others the way you hate to be treated."
+    ],
+    [
+     "Root and branch",
+     "What comes first and what follows from it. Virtue is the root and wealth the branch; cultivating oneself is the root and ordering the world the branch."
+    ]
+   ]
+  }
+ ],
+ "compare": [
+  "这部书的原文和白话都是中文，可是隔了两千多年，很多字还在用，意思已经变了。「德」不是今天说的「道德」，更接近一个人身上本来就有、能感动别人的好品质；英文译 virtue，取的是它「内在的力量、品德」这层旧义。「君子」原来指贵族、在位的人，后来才偏向「有德行的人」；英文 noble person 恰好两层都带着。原文默认说话对象是男子，英文因此多用 he，白话尽量不写性别。",
+  "「天下」字面是「天底下」，在书里指周天子名义上统治的整个世界，白话照写「天下」，英文写 the world。「家」「国」也和今天不同：「家」是卿大夫的家族和封地，「国」是诸侯的国，英文分别写 household 和 state。",
+  "几处历来读法不一的字，正文都取通行的一种，另一种写在那一段的「三语对照」里：开头「亲民」朱熹读作「新民」；「格物」有郑玄、朱熹、王阳明三种解释；「命也」的「命」郑玄说是「慢」。本站照《礼记》古本的次序，不用朱熹改过的次序，也不收他补写的「格物致知」传，所以和市面上常见的《四书》本《大学》排法不同。",
+  "原文极省，常常没有主语，一句话里也不说清因果。白话把补上去的字放进圆括号；英文为了贴着字面没有加括号，只补了英文语法上非补不可的 he、one、it。两版对着看，就知道哪些是原文、哪些是补的。原文还大量用对仗和排比（「欲治其国者，先齐其家」一连七句），白话和英文都尽量保留了这个节奏。"
+ ],
+ "compareEn": [
+  "The original and the plain Chinese are both Chinese, but two thousand years apart; many characters are still in use with changed meanings. 德 (dé) is not the modern word for \"morality\" but something closer to the good quality a person already has, with power to move others; \"virtue\" here carries that older sense of inner strength. 君子 (jūnzǐ) first meant a nobleman or someone in office and only later \"a person of virtue\"; \"noble person\" keeps both senses. The text assumes its reader is male, so the English often uses he; the plain Chinese avoids marking gender where it can.",
+  "天下 (tiānxià, literally \"under heaven\") means the whole world nominally ruled by the Zhou king; the English writes \"the world\". 家 (jiā) and 国 (guó) also differ from today: 家 is an officer's clan and fief, 国 a feudal lord's state, rendered \"household\" and \"state\".",
+  "Where a word has long been read in more than one way, the translation takes the most common reading and the note under that passage gives the other: 亲民 (qīn mín, \"being close to the people\"), which Zhu Xi read as \"renewing the people\"; 格物 (gé wù, \"investigating things\"), explained three different ways by Zheng Xuan, Zhu Xi and Wang Yangming; and 命 (mìng) in \"this is neglect\", which Zheng Xuan emended to 慢 (màn, \"neglect\"). The order follows the old text of the Book of Rites, not Zhu Xi's rearrangement, and his supplementary passage is not included, so the sequence differs from the familiar Four Books version.",
+  "The original is extremely terse, often without subjects and without saying how one clause follows from another. The plain Chinese puts what it supplies in parentheses; the English stays close to the wording with no parentheses, adding only the he, one or it that English grammar requires. Reading the two side by side shows what is the text and what was added. The original also relies heavily on parallel phrasing (\"wishing to order their states, they first...\" seven times in a row); both versions try to keep that rhythm."
+ ],
+ "chapters": [
+  {
+   "title": "The Great Learning",
+   "verses": [
+    {
+     "h": "cff7b35b",
+     "en": "The way of great learning lies in making bright the bright virtue, in being close to the people, and in resting in the utmost good.",
+     "cmp": [
+      {
+       "w": "亲民",
+       "note": "古本写「亲民」，白话照字面读作亲近百姓。程颐、朱熹认为「亲」应当作「新」，读成「新民」：让百姓自己革新，理由是后面引了「苟日新」「作新民」。两种读法到今天都有人用。",
+       "en": "The old text has 亲民 (qīn mín, \"being close to the people\"), and both versions follow it. Cheng Yi and Zhu Xi read 亲 as 新 (xīn, \"renew\"), giving \"renewing the people\", because the passage below quotes \"renew yourself day by day\" and \"rouse the people to renewal\". Both readings are still current."
+      }
+     ]
+    },
+    {
+     "h": "35d341d7",
+     "en": "Knowing where to rest, one has fixity; being fixed, one can be still; being still, one can be at peace; being at peace, one can deliberate; deliberating, one can attain."
+    },
+    {
+     "h": "d0c10f0d",
+     "en": "Things have roots and branches; affairs have ends and beginnings. To know what comes first and what comes after is to be near the Way."
+    },
+    {
+     "h": "923a6e8f",
+     "en": "Those of old who wished to make bright virtue bright throughout the world first ordered their states. Wishing to order their states, they first regulated their households. Wishing to regulate their households, they first cultivated their persons. Wishing to cultivate their persons, they first set their hearts right. Wishing to set their hearts right, they first made their intentions sincere. Wishing to make their intentions sincere, they first extended their knowledge. The extension of knowledge lies in the investigation of things.",
+     "cmp": [
+      {
+       "w": "致知在格物",
+       "note": "「格物」是这部书里解释最多的两个字。东汉郑玄把「格」读成「来」，意思是人知道什么是善，善事就会来；朱熹读成「至」，意思是走到事物跟前、弄清它的道理；明代王阳明读成「正」，意思是端正自己心里的念头。白话取朱熹以来最通行的一种。英文 investigation of things 也是照这一种译的。",
+       "en": "格物 (gé wù) is the most debated phrase in the book. Zheng Xuan (2nd century) read 格 as \"to come\": once one knows the good, good things come. Zhu Xi read it as \"to reach\": go up to things and grasp their principles. Wang Yangming read it as \"to set right\": correct the thoughts in one's own mind. Both the plain Chinese and the English \"investigation of things\" follow Zhu Xi's reading, the most widespread one."
+      }
+     ]
+    },
+    {
+     "h": "dc610a94",
+     "en": "When things are investigated, knowledge arrives; when knowledge arrives, intentions are sincere; when intentions are sincere, the heart is set right; when the heart is set right, the person is cultivated; when the person is cultivated, the household is regulated; when the household is regulated, the state is ordered; when the state is ordered, the world is at peace."
+    },
+    {
+     "h": "32691cc0",
+     "en": "From the Son of Heaven down to the common people, all alike take cultivating the person as the root. That the root be in disorder and the branches in order does not happen."
+    },
+    {
+     "h": "32d3813d",
+     "en": "To treat lightly what should be weighty, and weightily what should be light, and yet succeed: this has never been. This is called knowing the root; this is called the utmost of knowledge.",
+     "cmp": [
+      {
+       "w": "此谓知本，此谓知之至也",
+       "note": "程颐认为前一句「此谓知本」是重复抄进来的，后一句前面缺了一段；朱熹据此替「格物致知」补写了一段传文，并把全书的次序重新排过。本站照《礼记》里的古本，不补、不调次序。",
+       "en": "Cheng Yi thought the first sentence here was a stray repetition and that a passage was missing before the second; on that basis Zhu Xi wrote a supplementary commentary on \"investigating things and extending knowledge\" and rearranged the whole text. This site follows the old text in the Book of Rites, with nothing added or moved."
+      }
+     ]
+    },
+    {
+     "h": "66f9ddc4",
+     "en": "What is called making the intention sincere is not deceiving oneself: as one hates a foul smell, as one loves a lovely sight. This is called being content with oneself. Therefore the noble person is always careful when alone.",
+     "cmp": [
+      {
+       "w": "自谦",
+       "note": "这里的「谦」不是谦虚，古注读作「慊」（qiè），意思是满足、心安。英文 content with oneself 照这个读法。",
+       "en": "Here 谦 (qiān) does not mean \"modest\"; the old commentaries read it as 慊 (qiè, \"satisfied, at ease\"). The English \"content with oneself\" follows that reading."
+      }
+     ]
+    },
+    {
+     "h": "85cf2031",
+     "en": "The petty person, living idle, does what is not good and stops at nothing; on seeing a noble person he turns furtive, hides what is not good and displays what is good."
+    },
+    {
+     "h": "6dbc94d0",
+     "en": "Yet others see him as if they saw his lungs and liver; what good does it do? This is called: what is true within takes shape without. Therefore the noble person is always careful when alone."
+    },
+    {
+     "h": "458a4ae3",
+     "en": "Master Zeng said: \"Ten eyes watching, ten hands pointing: how stern it is!\""
+    },
+    {
+     "h": "45dfcb67",
+     "en": "Wealth adorns a house; virtue adorns the person. The heart broad, the body at ease. Therefore the noble person must make his intention sincere.",
+     "cmp": [
+      {
+       "w": "心广体胖",
+       "note": "「胖」古音读 pán，意思是安泰舒坦，不是今天说的肥胖。",
+       "en": "胖 here is read pán and means \"at ease\", not \"fat\" as in modern Chinese."
+      }
+     ]
+    },
+    {
+     "h": "8f8d0bda",
+     "en": "The Odes say: \"Look at that bend of the Qi, the green bamboo so lush. There is an accomplished noble man, as if cut, as if filed, as if carved, as if polished. How grave, how stern! How bright, how illustrious! There is an accomplished noble man; he can never be forgotten.\""
+    },
+    {
+     "h": "febd7689",
+     "en": "\"As if cut, as if filed\" speaks of learning. \"As if carved, as if polished\" speaks of cultivating oneself. \"How grave, how stern\" speaks of reverent caution. \"How bright, how illustrious\" speaks of awe-inspiring bearing. \"There is an accomplished noble man; he can never be forgotten\" says that his virtue was so abundant and his goodness so complete that the people could not forget him."
+    },
+    {
+     "h": "a39acf74",
+     "en": "The Odes say: \"Ah! The former kings are not forgotten!\" Noble people honor those they honored and hold dear those they held dear; small people enjoy what they made enjoyable and profit from what they made profitable. That is why, though they have passed from the world, they are not forgotten.",
+     "cmp": [
+      {
+       "w": "小人乐其乐而利其利",
+       "note": "这里的「小人」和前面不同，不是坏人，是和「君子」（在位的人）相对的平民百姓。",
+       "en": "小人 (xiǎo rén) here is not the \"petty person\" of the passage above but simply the common people, as opposed to the noble people in office."
+      }
+     ]
+    },
+    {
+     "h": "7664f739",
+     "en": "The \"Announcement to Kang\" says: \"He was able to make virtue bright.\" The \"Tai Jia\" says: \"He kept his eyes on Heaven's bright mandate.\" The \"Canon of the Emperor\" says: \"He was able to make lofty virtue bright.\" All of these are making oneself bright.",
+     "cmp": [
+      {
+       "w": "大甲",
+       "note": "原文写「大甲」，就是《尚书》的《太甲》篇；古时「大」「太」通用，白话写今天通行的「太甲」。",
+       "en": "The text writes 大甲 (dà jiǎ); this is the \"Tai Jia\" chapter of the Book of Documents, 大 (dà) and 太 (tài) being interchangeable in old writing."
+      }
+     ]
+    },
+    {
+     "h": "6e92b2f0",
+     "en": "The inscription on Tang's washbasin said: \"If one day you renew yourself, renew yourself day by day, and renew yourself again.\" The \"Announcement to Kang\" says: \"Rouse the people to renewal.\" The Odes say: \"Though Zhou is an old state, its mandate is new.\" Therefore the noble person in everything uses his utmost."
+    },
+    {
+     "h": "eeff51ed",
+     "en": "The Odes say: \"The royal domain, a thousand li, is where the people rest.\" The Odes say: \"Chirping, the oriole rests on a corner of the hill.\" The Master said: \"In resting, it knows where to rest. Can a human being be less than a bird?\""
+    },
+    {
+     "h": "0672a5b2",
+     "en": "The Odes say: \"Profound was King Wen; ah, ever bright, reverent in where he rested!\" As a ruler, rest in benevolence; as a minister, rest in reverence; as a child, rest in filial piety; as a father, rest in kindness; in dealing with the people of the state, rest in good faith."
+    },
+    {
+     "h": "50fe02d3",
+     "en": "The Master said: \"In hearing lawsuits I am like anyone else. What is needed is that there be no lawsuits!\" Those without truth cannot carry their words through, for the people's hearts are deeply in awe. This is called knowing the root."
+    },
+    {
+     "h": "17a4aac1",
+     "en": "What is meant by \"cultivating the person lies in setting the heart right\": if the person has anger, he cannot be right; if he has fear, he cannot be right; if he has fondness and delight, he cannot be right; if he has worry and care, he cannot be right.",
+     "cmp": [
+      {
+       "w": "身有所忿懥",
+       "note": "原文是「身」有怒气。程颐认为「身」应当作「心」，朱熹照改。白话照原文写「一个人」，意思上两种读法差别不大。",
+       "en": "The text says the 身 (shēn, \"person, body\") has anger. Cheng Yi held that 身 should be 心 (xīn, \"heart\"), and Zhu Xi changed it. The English keeps \"person\"; the sense hardly differs."
+      }
+     ]
+    },
+    {
+     "h": "c9ec33ef",
+     "en": "When the heart is not present, one looks but does not see, listens but does not hear, eats but does not know the taste. This is what is meant by \"cultivating the person lies in setting the heart right.\""
+    },
+    {
+     "h": "38fd81ef",
+     "en": "What is meant by \"regulating the household lies in cultivating the person\": people lean toward those they love and hold dear, lean against those they despise and hate, lean toward those they fear and revere, lean toward those they pity and grieve for, lean against those they slight and neglect.",
+     "cmp": [
+      {
+       "w": "譬焉",
+       "note": "「譬」朱熹读作「辟」（偏），意思是有所偏向，白话照这一种。郑玄读作「比方」：人到所亲爱的人那里，拿自己的心去比照他。",
+       "en": "Zhu Xi read 譬 (pì) as 辟 (pì, \"to lean, be partial\"), followed by both versions here. Zheng Xuan read it literally as \"to compare\": going to those one loves, one measures them by one's own heart."
+      }
+     ]
+    },
+    {
+     "h": "72bb15f9",
+     "en": "So those who love someone yet know his faults, and hate someone yet know his merits, are rare in the world. Hence the saying: \"No one knows the faults of his own son; no one knows how big his own sprouts are.\" This is what is meant by: if the person is not cultivated, one cannot regulate the household."
+    },
+    {
+     "h": "0ed31a67",
+     "en": "What is meant by \"to order the state one must first regulate the household\": no one who cannot teach his own household can teach others. Therefore the noble person, without leaving his household, completes his teaching in the state: filial piety is how one serves the ruler; brotherly respect is how one serves superiors; kindness is how one employs the multitude."
+    },
+    {
+     "h": "85671ab8",
+     "en": "The \"Announcement to Kang\" says: \"As if protecting an infant.\" If the heart sincerely seeks it, even if it misses the mark it will not be far off. No woman has ever learned to raise a child before she married."
+    },
+    {
+     "h": "6c6c44cf",
+     "en": "When one household is benevolent, the whole state rises to benevolence; when one household yields, the whole state rises to yielding; when one man is greedy and cruel, the whole state falls into disorder. Such is the trigger. This is called: one word ruins an affair; one man settles the state."
+    },
+    {
+     "h": "eff2938e",
+     "en": "Yao and Shun led the world with benevolence, and the people followed them; Jie and Zhou led the world with cruelty, and the people followed them. When what a ruler commands is contrary to what he himself loves, the people do not follow."
+    },
+    {
+     "h": "fb23f8d4",
+     "en": "Therefore the noble person first has it in himself and then asks it of others, first is free of it in himself and then faults it in others. That one should hold no reciprocity in oneself and yet be able to make others understand has never been. Thus ordering the state lies in regulating the household."
+    },
+    {
+     "h": "bc3830ea",
+     "en": "The Odes say: \"The peach tree, young and fair, its leaves so thick. This girl goes to her new home and is good to her household.\" Be good to your household, and then you can teach the people of the state. The Odes say: \"Good to elder brothers, good to younger brothers.\" Be good to elder and younger brothers, and then you can teach the people of the state."
+    },
+    {
+     "h": "9d05c989",
+     "en": "The Odes say: \"His bearing is without error; he sets right the four quarters.\" Only when as father, son, elder brother and younger brother he is worth imitating will the people imitate him. This is what is meant by: ordering the state lies in regulating the household."
+    },
+    {
+     "h": "44848b5d",
+     "en": "What is meant by \"bringing peace to the world lies in ordering the state\": when those above treat the old as old, the people rise to filial piety; when those above treat elders as elders, the people rise to brotherly respect; when those above care for orphans, the people do not turn away. Therefore the noble person has the way of the measuring square.",
+     "cmp": [
+      {
+       "w": "絜矩之道",
+       "note": "「絜」是量，「矩」是木匠画直角的曲尺。白话把这个比喻说成「拿自己的感受去推想别人」，下一段就是它的具体做法。英文 the way of the measuring square 照字面译，没有展开。",
+       "en": "絜 (xié) means \"to measure\" and 矩 (jǔ) is a carpenter's square. The plain Chinese spells the image out as \"using oneself as the ruler to measure others\"; the English keeps it literal. The next passage shows what it means in practice."
+      }
+     ]
+    },
+    {
+     "h": "dc2135e4",
+     "en": "What you hate in those above, do not use on those below; what you hate in those below, do not use in serving those above; what you hate in those ahead, do not use on those behind; what you hate in those behind, do not use in following those ahead; what you hate in those on your right, do not use on those on your left; what you hate in those on your left, do not use on those on your right. This is called the way of the measuring square."
+    },
+    {
+     "h": "51d7146d",
+     "en": "The Odes say: \"Joyful is the noble lord, father and mother of the people.\" To love what the people love and hate what the people hate: this is called being father and mother of the people."
+    },
+    {
+     "h": "64075944",
+     "en": "The Odes say: \"Lofty is the Southern Mountain, its rocks piled high. Majestic Grand Master Yin, the people all look to you.\" Those who hold a state cannot but be careful; if they are partial, they will be slain by the world.",
+     "cmp": [
+      {
+       "w": "僇",
+       "note": "「僇」通「戮」，白话取「杀掉」；也有注家读作「辱」，意思是被天下人羞辱。",
+       "en": "僇 (lù) is read as 戮 (lù, \"to slay\"), followed here; some commentators read it as \"to be disgraced by the world\"."
+      }
+     ]
+    },
+    {
+     "h": "94f3c2ef",
+     "en": "The Odes say: \"Before Yin lost its multitudes, it could stand beside the Lord on High. Take Yin as your mirror: the great mandate is not easy.\" This says: win the multitude and you win the state; lose the multitude and you lose the state."
+    },
+    {
+     "h": "43eebf50",
+     "en": "Therefore the noble person is first careful about virtue. Having virtue, he has people; having people, he has land; having land, he has wealth; having wealth, he has means."
+    },
+    {
+     "h": "90c66808",
+     "en": "Virtue is the root; wealth is the branch. Put the root outside and the branch inside, and you set yourself against the people and teach them to plunder. So when wealth is gathered, the people scatter; when wealth is scattered, the people gather."
+    },
+    {
+     "h": "c4396f80",
+     "en": "So words that go out against what is right come back against what is right; goods that come in against what is right go out against what is right."
+    },
+    {
+     "h": "2466b7b7",
+     "en": "The \"Announcement to Kang\" says: \"The mandate does not stay constant.\" This says: by goodness one gains it; without goodness one loses it."
+    },
+    {
+     "h": "697f913a",
+     "en": "The Book of Chu says: \"The state of Chu treasures nothing; it treasures only the good.\" Uncle Fan said: \"The exile treasures nothing; he treasures only love for his kin.\"",
+     "cmp": [
+      {
+       "w": "仁亲以为宝",
+       "note": "这是狐偃劝流亡中的晋文公（重耳）的话：父亲晋献公死了，别人劝他趁机回国夺位，狐偃说流亡的人该珍惜的是对父亲的仁爱，不是君位。这个背景出自《礼记·檀弓》，原文这里没有交代。",
+       "en": "Hu Yan said this to the exiled Chonger (later Duke Wen of Jin) when his father died and others urged him to go back and seize the throne: what an exile should treasure is love for his father, not the throne. The background comes from another chapter of the Book of Rites; the text here does not give it."
+      }
+     ]
+    },
+    {
+     "h": "5ca1e75d",
+     "en": "The \"Oath of Qin\" says: \"Suppose there were a single minister, honest and single-minded, with no other skill, but his heart generous, as if able to contain others. When others have skill, it is as if he had it himself; when others are accomplished and wise, his heart loves them more than his mouth can say. Truly able to contain them, he could protect my sons and grandsons, and the black-haired people would surely benefit! But when others have skill, to be jealous and hate them; when others are accomplished and wise, to thwart them so they cannot get through: truly unable to contain them, such a one could not protect my sons and grandsons, and the black-haired people, one must say, would be in danger!\"",
+     "cmp": [
+      {
+       "w": "一介臣",
+       "note": "维基文库录文这里标注「介」一作「个」（朱熹本作「个」），本站照录文用「介」，意思一样，都是「一个」。",
+       "en": "The Wikisource transcription notes that 介 (jiè) is written 个 (gè) in some texts, including Zhu Xi's; both mean \"a single\". This site keeps 介."
+      }
+     ]
+    },
+    {
+     "h": "3055d96f",
+     "en": "Only the benevolent person banishes such a man, driving him out to the barbarians of the four quarters and not letting him live with them in the central states. This is what is meant by: only the benevolent person is able to love others and able to hate others."
+    },
+    {
+     "h": "2557845c",
+     "en": "To see the worthy and not raise him up, to raise him and not put him first: this is neglect. To see the bad and not remove him, to remove him and not send him far away: this is a fault.",
+     "cmp": [
+      {
+       "w": "命也",
+       "note": "「命」字在这里读不通，郑玄说应当是「慢」（怠慢），白话和英文都照这一种。程颐说应当是「怠」，意思相近。",
+       "en": "命 (mìng, \"fate\") makes little sense here; Zheng Xuan said it should be 慢 (màn, \"neglect\"), which both versions follow. Cheng Yi proposed 怠 (dài, \"slack\"), with much the same meaning."
+      }
+     ]
+    },
+    {
+     "h": "86eeb2af",
+     "en": "To love what people hate and hate what people love is called going against human nature; disaster will surely reach his person. Therefore the noble person has a great way: he gains it by loyalty and good faith and loses it by arrogance and extravagance."
+    },
+    {
+     "h": "b7f6d08d",
+     "en": "Producing wealth has a great way: let those who produce it be many and those who eat it be few; let those who make it be quick and those who use it be slow; then wealth will always be sufficient."
+    },
+    {
+     "h": "effe6472",
+     "en": "The benevolent use wealth to raise up their persons; those without benevolence use their persons to raise up wealth."
+    },
+    {
+     "h": "9e33caaa",
+     "en": "There has never been a case where those above loved benevolence and those below did not love rightness; never a case where they loved rightness and the ruler's affairs were not carried through; never a case where the wealth in the storehouses was not the ruler's wealth."
+    },
+    {
+     "h": "9b79362f",
+     "en": "Meng Xianzi said: \"One who keeps a team of four horses does not look into chickens and pigs; a family that cuts ice does not keep cattle and sheep; a house of a hundred chariots does not keep a tax-gathering retainer. Rather than have a tax-gathering retainer, better to have a thieving one.\" This is what is meant by: a state does not take profit as profit; it takes rightness as profit."
+    },
+    {
+     "h": "a556446f",
+     "en": "One who heads a state and its households and devotes himself to wealth and spending must be led by petty people. He thinks them good; when petty people are set to run the state, calamity and harm arrive together, and even if there are good people, nothing can be done! This is what is meant by: a state does not take profit as profit; it takes rightness as profit.",
+     "cmp": [
+      {
+       "w": "彼为善之",
+       "note": "这四个字历来读不通，朱熹说这里有缺文或错字。白话取最常见的解释：君主还以为小人好。",
+       "en": "These four characters have never read smoothly; Zhu Xi thought words were missing or miscopied. Both versions take the most common reading: the ruler thinks the petty people are good."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
