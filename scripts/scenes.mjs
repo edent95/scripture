@@ -1390,6 +1390,32 @@ function daxue(P, A) {
   return { frame: { seeds: false }, body: ground + branches + trunk + rings + self };
 }
 
+/** 无我相经:水面上冒起五个水泡(色、受、想、行、识),一个个胀大、变形、散掉,没有一个停得住;
+ *  焦点是一个虚线的金色空环 —— 一圈圈找下来,中间没有一个做得了主的「我」。不画人 */
+function anattalakkhana(P, A) {
+  const water = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(5)
+    .map((i) => `<path d="M${f(-150 + i * 18)} ${f(GY + 10 + i * 9)}H${f(150 - i * 18)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.05)}"/>`)
+    .join('')}`;
+  // 五个泡:从水面一路排到焦点两侧,大小按构造圆
+  const spots = [[-92, GY - 18, 0], [-50, GY - 58, 1], [0, FY + RADII[2] + 40, 2], [50, GY - 58, 3], [92, GY - 18, 4]];
+  const bubbles = spots
+    .map(([x, y, k], i) => {
+      const r = 9 + (k % 3) * 3;
+      const ring = `<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/><path d="M${f(x - r * 0.45)} ${f(y - r * 0.35)}A${f(r * 0.6)} ${f(r * 0.6)} 0 0 1 ${f(x + r * 0.1)} ${f(y - r * 0.62)}" stroke="${P.faint}" stroke-width="0.5"/>`;
+      const anim = A
+        ? `<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 -26" dur="6.5s" begin="${f(i * 1.3)}s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.2;0.75;1" dur="6.5s" begin="${f(i * 1.3)}s" repeatCount="indefinite"/>`
+        : '';
+      const ripple = `<ellipse cx="${f(x)}" cy="${f(GY)}" rx="${f(r * 1.6)}" ry="2.2" stroke="${P.faint}" stroke-width="0.45"/>`;
+      return ripple + `<g${A ? ' opacity="0"' : ''}>${ring}${anim}</g>`;
+    })
+    .join('');
+  // 焦点:一圈圈往里找的虚线环,最里面是空的
+  const rings = [3, 2, 1]
+    .map((k, i) => `<circle cx="0" cy="${f(FY)}" r="${f(RADII[k] * 0.62)}" stroke="${k === 1 ? P.foil : P.faint}" stroke-width="${k === 1 ? 0.9 : 0.45}" stroke-dasharray="${k === 1 ? '3 3' : '2 5'}">${A ? `<animate attributeName="opacity" values="1;0.3;1" dur="5.2s" begin="${f(i * 1.7)}s" repeatCount="indefinite"/>` : ''}</circle>`)
+    .join('');
+  return { frame: { seeds: false }, body: water + bubbles + rings };
+}
+
 const SUBJECTS = {
   lotus,
   'heart-sutra': heart,
@@ -1412,6 +1438,7 @@ const SUBJECTS = {
   'metta-sutta': metta,
   'mangala-sutta': mangala,
   dhammacakka,
+  anattalakkhana,
   satipatthana,
   dhammapada,
   'samkhya-karika': samkhya,
