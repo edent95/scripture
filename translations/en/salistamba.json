@@ -1,0 +1,563 @@
+{
+  "slug": "salistamba",
+  "title": "The Rice Stalk Sutra",
+  "summary": "Looking at a rice stalk, the Buddha said: \"Whoever sees dependent arising sees the Dharma; whoever sees the Dharma sees the Buddha.\" Using rice growing from seed to grain, the bodhisattva Maitreya explains what dependent arising is: how a person comes about life after life through twelve links, though nothing passes over from one life to the next.",
+  "primer": [
+    {
+      "q": "这是一本什么书",
+      "a": "这是一部不长的大乘佛经（大乘是佛教的一大流派），原文是梵文，古印度的书面语。故事很简单：佛看着一根稻秆，说了一句「看见缘起，就看见法；看见法，就看见佛」，说完就不作声了。舍利弗去问弥勒菩萨这句话是什么意思，弥勒就借稻子从种子长成稻谷的过程，把「缘起」从头讲了一遍。成书年代不确定，一般认为是比较早的大乘经之一。一般认为它的梵文全本没有完整留下来，今天的梵文本主要是学者把别的梵文论著里引用的段落拼起来、再参照藏文译本整理出来的；本站用的是印度学者 Vaidya 1961 年出版的校订本。"
+    },
+    {
+      "q": "是谁在说话",
+      "a": "第 2 段是记经的人在叙述，第 3 段是舍利弗（佛的大弟子）提问。从第 4 段到第 49 段，几乎全是弥勒菩萨在回答舍利弗，中间的「尊者舍利弗」就是弥勒在称呼他。第 50 段收尾。经里的「世尊」「如来」「善逝」指的都是佛。弥勒在佛教里被认为是将来会成佛的那一位，这部经由他来讲，佛本人只说了开头那一句。"
+    },
+    {
+      "q": "这部经讲了哪几件事",
+      "a": "先回答舍利弗的三个问题：什么是缘起、什么是法、什么是佛，以及为什么看见缘起就看见了法和佛（第 4–9 段）。然后把缘起分成两种来讲：外在的，就是稻子怎样长出来（第 10–19 段）；内在的，就是一个人怎样一生又一生地来（第 20–45 段）。每一种都从两面看——靠什么原因、靠什么条件——再用五句话总结：不是常、不是断、不是搬过去、小的原因结出大的果、结出相像的东西。中间第 27–33 段一个一个解释十二个环节各是什么；第 40–42 段用镜子里的脸、水里的月亮、有柴才烧的火作比喻。最后说，真正看清缘起的人，不会再去追问「我过去是谁、将来会是谁」。"
+    },
+    {
+      "q": "读的时候会卡住的地方",
+      "a": "一是「谁也不会想」那一长串：种子不会想「是我让芽长出来的」，芽也不会想「我是种子长出来的」，土、水、阳光也都不会这样想。意思是：东西都是条件凑出来的，背后没有一个在做主的人，连种子自己也不是「主人」。二是「这样一路下去，一直到……」：原文把中间同样的话省掉了，只说头和尾。三是第 8 段和第 46 段那一长串「一直都在、不是生出来的、不是谁做的……」：说的是缘起这条规律本身一直如此、不由谁造，不是说某一棵芽不靠条件。四是投生：当时的印度人普遍相信人死后会再投生，这部经并不否认投生，但它说，从这一世到下一世，中间并没有一样东西（灵魂）搬过去，就像脸没有搬进镜子里，镜子里照样有脸。五是同一个词的几种解释：第 28、30、31 段是经文自己从几个角度给十二环下定义（是什么、取什么意思、另一种讲法），不是前后矛盾；十二环的先后是佛经讲因果的固定次序，比如「先有行才有识」，说的是这一生的作为引出下一生的意识，不是日常说的「先做事、后有意识」。"
+    },
+    {
+      "q": "常见的词",
+      "a": "这些词在经里反复出现，先认一下。",
+      "terms": [
+        [
+          "缘起",
+          "一样东西要靠别的条件才会出现；条件到齐它就出现，条件散了它就没了。这部经的主题。"
+        ],
+        [
+          "因、缘",
+          "因是直接变成结果的东西，像种子；缘是帮它变成的条件，像土、水、阳光。"
+        ],
+        [
+          "十二环",
+          "缘起在人身上的十二个环节：无明、行、识、名色、六处、触、受、爱、取、有、生、老死，前一环引出后一环。"
+        ],
+        [
+          "无明",
+          "不明白真相，比如把会变的东西当成不变的、把身心当成一个「我」。"
+        ],
+        [
+          "要素（界）",
+          "组成东西的基本成分：地（硬实）、水（聚合）、火（温暖）、风（流动）、空（空隙），外面再加季节，身上再加识。"
+        ],
+        [
+          "五蕴",
+          "佛教把一个人分成五类成分：身体（色）、感受（受）、认知（想）、意志（行）、意识（识）。"
+        ],
+        [
+          "业",
+          "人做的事、说的话、动的念头留下的力量，会带来以后的结果（果报）。"
+        ],
+        [
+          "法",
+          "这部经里主要指佛讲的真理和修行的路（八支圣道）；有时也泛指一切事物。"
+        ],
+        [
+          "菩萨",
+          "立志成佛、也要帮众生觉悟的修行人。"
+        ],
+        [
+          "如来、世尊、善逝",
+          "都是对佛的尊称。"
+        ]
+      ]
+    }
+  ],
+  "primerEn": [
+    {
+      "q": "What this text is",
+      "a": "This is a short Mahāyāna Buddhist sutra (Mahāyāna is one of the main branches of Buddhism) in Sanskrit, the classical written language of ancient India. The story is simple: looking at a rice stalk, the Buddha said, \"Whoever sees dependent arising sees the Dharma; whoever sees the Dharma sees the Buddha,\" and then fell silent. Śāriputra asks the bodhisattva Maitreya what this means, and Maitreya explains dependent arising from the beginning, using the way rice grows from seed to grain. Its date is uncertain; it is generally regarded as one of the earlier Mahāyāna sutras. The full Sanskrit text is generally thought not to have survived intact; the Sanskrit read today was pieced together by scholars mainly from passages quoted in other Sanskrit works, with help from the Tibetan translation. This site uses the edition published by the Indian scholar P. L. Vaidya in 1961."
+    },
+    {
+      "q": "Who is speaking",
+      "a": "Paragraph 2 is the narrator, and paragraph 3 is Śāriputra, a leading disciple of the Buddha, asking his question. From paragraph 4 to paragraph 49 almost everything is Maitreya answering him; \"Venerable Śāriputra\" in between is Maitreya addressing him. Paragraph 50 closes the sutra. \"The Blessed One,\" \"the Tathāgata\" and \"the Sugata\" all mean the Buddha. Buddhists regard Maitreya as the one who will become the next Buddha; here he does the explaining, and the Buddha himself speaks only the opening sentence."
+    },
+    {
+      "q": "What the sutra covers",
+      "a": "First it answers Śāriputra's three questions: what dependent arising is, what the Dharma is, what the Buddha is, and why seeing the first means seeing the other two (paragraphs 4–9). Then it treats dependent arising in two kinds: external, that is, how rice grows (paragraphs 10–19), and internal, that is, how a person comes about life after life (paragraphs 20–45). Each kind is looked at from two sides, its causes and its conditions, and summed up in five points: not permanence, not annihilation, not transmigration, a great fruit from a small cause, and a result resembling its cause. Paragraphs 27–33 explain the twelve links one by one; paragraphs 40–42 use the images of a face in a mirror, the moon in water, and a fire that burns only when there is fuel. At the end it says that someone who truly sees dependent arising no longer asks \"who was I in the past, who will I be in the future?\""
+    },
+    {
+      "q": "Where readers get stuck",
+      "a": "First, the long refrain of \"does not think\": the seed does not think \"I produce the sprout,\" the sprout does not think \"I am produced by the seed,\" and earth, water and warmth do not think so either. The point is that things come about from conditions coming together, with no one in charge behind them; not even the seed is the \"owner.\" Second, \"and so on up to\": the text leaves out the identical middle steps and gives only the first and last. Third, the long lists in paragraphs 8 and 46 (\"constant and enduring, unborn, not made…\"): these describe the law of dependent arising itself, which always holds and is made by no one, not any particular sprout, which of course depends on conditions. Fourth, rebirth: people in India at the time widely believed that one is born again after death. The sutra does not deny rebirth, but says that nothing, no soul, passes over from one life to the next, just as a face does not pass into a mirror although the mirror shows the face. Fifth, several definitions of the same word: paragraphs 28, 30 and 31 are the sutra itself defining the twelve links from different angles (what each is, what it means, another way of explaining it), not contradicting itself; and the order of the links is the fixed causal order of Buddhist teaching. \"Consciousness conditioned by formations,\" for instance, means that deeds in this life lead to consciousness in the next, not that one acts before being conscious."
+    },
+    {
+      "q": "Common words",
+      "a": "These words come up again and again; it helps to know them first.",
+      "terms": [
+        [
+          "Dependent arising",
+          "A thing appears only by relying on other conditions; when the conditions come together it appears, when they disperse it is gone. The subject of this sutra."
+        ],
+        [
+          "Cause and condition",
+          "A cause is what itself turns into the result, like a seed; a condition is what helps it do so, like soil, water and sunlight."
+        ],
+        [
+          "The twelve links",
+          "Dependent arising in a human life, in twelve steps: ignorance, formations, consciousness, name-and-form, the six sense bases, contact, feeling, craving, grasping, becoming, birth, aging and death; each leads to the next."
+        ],
+        [
+          "Ignorance",
+          "Not seeing how things really are, for example taking what changes as unchanging, or body and mind as a \"self.\""
+        ],
+        [
+          "Elements",
+          "The basic constituents of things: earth (solidity), water (cohesion), fire (warmth), wind (movement), space (hollowness); outside, season is added, and in the body, consciousness."
+        ],
+        [
+          "The five aggregates",
+          "The five kinds of things Buddhism divides a person into: body (form), feeling, perception, volition (formations) and consciousness."
+        ],
+        [
+          "Karma",
+          "The force left by what one does, says and thinks, which brings later results."
+        ],
+        [
+          "Dharma",
+          "In this sutra mainly the truth the Buddha taught and the path of practice (the noble eightfold path); sometimes simply any thing."
+        ],
+        [
+          "Bodhisattva",
+          "One who has vowed to become a Buddha and to help all beings awaken."
+        ],
+        [
+          "Tathāgata, Blessed One, Sugata",
+          "Titles of the Buddha."
+        ]
+      ]
+    }
+  ],
+  "compare": [
+    "这部经的关键词是 pratītyasamutpāda。白话写「缘起」，第一次出现时在括号里说成「一样东西要靠别的条件才会出现」；英文用通行的 dependent arising；不空本写「缘生」。另一组要分清的词是 hetu 和 pratyaya：白话写「原因（因）」「条件（缘）」，并借经文自己的例子说成「像种子」「像土和水」；英文 cause、condition；不空本写「系属因」「系属缘」。",
+    "梵文取自 GRETIL（DSBC 录入，Vaidya 1961 年校本），照底本逐字录入，包括校订者加的圆括号和几处明显的笔误（如 babhūvaṃ、savaṣāṃ、manajo、anattaraḥ），这些都没有改，相关的段落在「三语对照」里注明。只改了一类：底本有 17 处把长元音 ī 错录成了 ḥ（如 bḥjaṃ、karomḥti、pratḥtya），这是录入时的编码错误，梵文里不可能这样拼，已改回 ī（bījaṃ、karomīti、pratītya）。底本里标 Vaidya 页码的记号也去掉了。为了好读，原本很长的几段梵文按句子拆成了几段，拆开后首尾相接一字不差。",
+    "古译对照的是唐代不空（八世纪）译的《慈氏菩萨所说大乘缘生稻𦼮喻经》（CBETA T16n0710），它的段落和梵本最对得上。这部经在中文里还有其他几个古译本，较早的一部是东晋时期译者不详的《佛说稻芉经》（T16n0709），文字简略得多。不空本和梵本有几处明显的不同：没有十二环倒过来止息的那一半（第 5 段）；把梵本的「本性不会停歇」译成「自性寂静」，意思相反（第 8、46 段）；月亮的高度写四万由旬，梵本是四千（第 41 段）；结尾多了「哪怕一会儿观察缘生就能消掉重业」的功德话和一长串天龙八部的听众（第 49、50 段）；还有几处文字前后错置。这些都写在各段的古译注里，不判断谁对。",
+    "译文与背景说明是 AI 写的，没有经过梵文学者或僧人审阅。"
+  ],
+  "compareEn": [
+    "The key word is pratītyasamutpāda. The English uses the standard \"dependent arising\"; the plain Chinese uses the usual 缘起 (yuánqǐ) and explains it at first mention as \"a thing appears only by relying on other conditions\"; Amoghavajra's classical translation says 缘生 (yuánshēng, \"arising from conditions\"). The other pair to keep apart is hetu and pratyaya: \"cause\" and \"condition\" in English; in the plain Chinese 因 (yīn) and 缘 (yuán), glossed with the sutra's own examples, \"like the seed\" and \"like soil and water\"; in Amoghavajra 系属因 and 系属缘 (xìshǔ yīn / yuán, \"bound to cause / to condition\").",
+    "The Sanskrit is from GRETIL (DSBC input of Vaidya's 1961 edition) and is reproduced as found, including the editor's round brackets and several obvious slips (such as babhūvaṃ, savaṣāṃ, manajo, anattaraḥ), which are left unchanged and noted under the relevant paragraphs. Only one kind of error was corrected: in 17 places the base text has ḥ where the long vowel ī belongs (bḥjaṃ, karomḥti, pratḥtya and so on). This is an encoding error from data entry, not a possible Sanskrit spelling, and has been restored to ī (bījaṃ, karomīti, pratītya). Vaidya's page markers have been removed. For easier reading, a few very long paragraphs have been divided at sentence boundaries; joined back together they match the base text exactly.",
+    "The classical Chinese column is the translation by Amoghavajra (eighth century, Tang dynasty), Cishi pusa suoshuo dasheng yuansheng dao gan yu jing (CBETA T16n0710), whose paragraphs line up best with the Sanskrit. There are other old Chinese versions; an earlier one, Foshuo dao gan jing (T16n0709, translator unknown, Eastern Jin period), is much more condensed. Amoghavajra differs from the Sanskrit in several clear ways: it lacks the second half of the twelve links, their cessation in reverse order (paragraph 5); it renders \"of a nature that does not subside\" as \"tranquil by nature,\" the opposite sense (paragraphs 8 and 46); it puts the moon forty thousand yojanas up, where the Sanskrit has four thousand (paragraph 41); it adds at the end a passage on the merit of contemplating dependent arising even for a moment, and a long list of gods, dragons and other beings in the audience (paragraphs 49 and 50); and a few phrases are out of place. All of these are noted under the classical text of each paragraph, without judging which is right.",
+    "The translations and background notes were written by AI and have not been reviewed by a Sanskrit scholar or a Buddhist monastic."
+  ],
+  "chapters": [
+    {
+      "title": "The Rice Stalk Sutra",
+      "verses": [
+        {
+          "h": "cf1a0792",
+          "en": "The Rice Stalk Sutra",
+          "cmp": [
+            {
+              "w": "Śālistambasūtram",
+              "note": "śāli 是稻，stamba 是一丛、一根秆子。中文旧译有「稻芉」「稻𦼮」「稻秆」几种写法，本站用今天通行的「稻秆」。",
+              "en": "Śāli is rice, stamba a clump or stalk. Old Chinese titles write it 稻芉, 稻𦼮 or 稻秆 (dào gǎn, \"rice stalk\"); this site uses the modern spelling 稻秆."
+            }
+          ]
+        },
+        {
+          "h": "a330df3d",
+          "en": "Thus have I heard. At one time the Blessed One was staying at Rājagṛha, on the mountain Vulture Peak, together with a great community of monks, twelve and a half hundred monks, and with many bodhisattvas, great beings. Then the venerable Śāriputra went to the walking path of the bodhisattva, the great being Maitreya. Having approached, the two exchanged many kinds of friendly and courteous talk, and both sat down on a flat rock.",
+          "cmp": [
+            {
+              "w": "ardhatrayodaśabhir",
+              "note": "梵文说「十三减一半的百」，也就是一千二百五十，是佛经里常见的说法；白话和古译都直接写一千二百五十。",
+              "en": "The Sanskrit says \"thirteen-less-a-half hundred,\" i.e. 1,250, a stock number in the sutras. The plain Chinese and the classical translation simply write 1,250; the English keeps the Sanskrit idiom."
+            }
+          ]
+        },
+        {
+          "h": "0be8c1d6",
+          "en": "Then the venerable Śāriputra said this to the bodhisattva, the great being Maitreya: \"Maitreya, today, looking at a rice stalk, the Blessed One spoke this discourse to the monks: 'Monks, whoever sees dependent arising sees the Dharma. Whoever sees the Dharma sees the Buddha.' Having said this, the Blessed One fell silent. So, Maitreya, what is the meaning of the discourse spoken by the Sugata? What is dependent arising? What is the Dharma? What is the Buddha? How is it that seeing dependent arising one sees the Dharma? How is it that seeing the Dharma one sees the Buddha?\"",
+          "cmp": [
+            {
+              "w": "pratītyasamutpāda",
+              "note": "直译是「依靠（条件）而一起生起」。白话第一次出现时在括号里说成「一样东西要靠别的条件才会出现」，之后都写「缘起」；英文用通行的 dependent arising；不空本写「缘生」。",
+              "en": "Literally \"arising together in dependence (on conditions).\" The English uses the standard \"dependent arising.\" The plain Chinese uses the usual term 缘起 (yuánqǐ) and explains it once as \"a thing appears only by relying on other conditions\"; Amoghavajra's classical translation says 缘生 (yuánshēng, \"arising from conditions\")."
+            }
+          ]
+        },
+        {
+          "h": "71350463",
+          "en": "When this had been said, the bodhisattva, the great being Maitreya, said this to the venerable Śāradvatīputra: \"Venerable Śāriputra, as for what the Blessed One, the Lord of the Dharma, the All-knowing, said here, 'Monks, whoever sees dependent arising sees the Dharma; whoever sees the Dharma sees the Buddha,' what in this is called dependent arising? Dependent arising means this: when this is, that comes to be; from the arising of this, that arises. That is: with ignorance as condition, formations; with formations as condition, consciousness; with consciousness as condition, name-and-form; with name-and-form as condition, the six sense bases; with the six sense bases as condition, contact; with contact as condition, feeling; with feeling as condition, craving; with craving as condition, grasping; with grasping as condition, becoming; with becoming as condition, birth; with birth as condition, aging and death, sorrow, lamentation, pain, distress and despair come into being. Thus there is the arising of this whole great mass of suffering.",
+          "cmp": [
+            {
+              "w": "śāradvatīputra",
+              "note": "舍利弗的另一个名字（他母亲叫 Śāradvatī）。白话为免读者以为换了人，统一写「舍利弗」；英文照原文。",
+              "en": "Another name for Śāriputra (his mother was Śāradvatī). The plain Chinese writes 舍利弗 (Shèlìfú) throughout so readers do not think someone new has appeared; the English keeps the Sanskrit."
+            },
+            {
+              "w": "bhavaḥ",
+              "note": "「有」是十二环里最难懂的一环。照本经第 28 段的解释，它是「从取生出、会带来下一生的业」，所以白话括号写「推着人再活一生的力量」；英文用通行的 becoming。",
+              "en": "Bhava, \"becoming,\" is the hardest of the twelve links. Paragraph 28 of this sutra defines it as \"the karma born of grasping that produces renewed existence,\" so the plain Chinese glosses it as \"the force that pushes one into another life.\" The English keeps the usual \"becoming.\""
+            }
+          ]
+        },
+        {
+          "h": "196df760",
+          "en": "From the cessation of ignorance, the cessation of formations; from the cessation of formations, the cessation of consciousness; from the cessation of consciousness, the cessation of name-and-form; from the cessation of name-and-form, the cessation of the six sense bases; from the cessation of the six sense bases, the cessation of contact; from the cessation of contact, the cessation of feeling; from the cessation of feeling, the cessation of craving; from the cessation of craving, the cessation of grasping; from the cessation of grasping, the cessation of becoming; from the cessation of becoming, the cessation of birth; from the cessation of birth, aging and death, sorrow, lamentation, pain, distress and despair cease. Thus there is the cessation of this whole great mass of suffering. This is what the Blessed One called dependent arising."
+        },
+        {
+          "h": "019d0632",
+          "en": "\"What is the Dharma? The noble eightfold path, namely: right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration. This noble eightfold path spoken of by the Blessed One, taken together as one with the attainment of its fruit and nirvana, is the Dharma."
+        },
+        {
+          "h": "5010aeba",
+          "en": "\"Then what is the Buddha, the Blessed One? He who is called Buddha because he has awakened to all dharmas: with the eye of noble wisdom, endowed with the Dharma-body, he sees these dharmas of those in training and of those beyond training.",
+          "cmp": [
+            {
+              "w": "śaikṣāśaikṣa",
+              "note": "「有学」和「无学」：还在修学的圣者，和已经修完、不用再学的阿罗汉。白话写成「还在学的人、已经学成的人」；英文 in training / beyond training。",
+              "en": "Śaikṣa and aśaikṣa: noble disciples still in training, and arhats who have finished and have nothing more to learn. The English says \"in training / beyond training\"; the plain Chinese 还在学的人、已经学成的人 (hái zài xué de rén, yǐjīng xuéchéng de rén: \"those still learning, those who have finished learning\")."
+            }
+          ]
+        },
+        {
+          "h": "ab3044b1",
+          "en": "\"How then does one see dependent arising? Here the Blessed One has said: whoever sees this dependent arising as constant and enduring, without life-principle, devoid of life-principle, as it really is, undistorted, unborn, not become, not made, unconditioned, unobstructed, without support, auspicious, without fear, not to be taken away, imperishable, of a nature that does not subside, (sees the Dharma). And whoever sees the Dharma in this way as constant and enduring, without life-principle, devoid of life-principle, as it really is, undistorted, unborn, not become, not made, unconditioned, unobstructed, without support, auspicious, not to be taken away, imperishable, of a nature that does not subside, sees the Buddha whose body is the unsurpassed Dharma, through the application of right knowledge alone in the realization of the noble Dharma.",
+          "cmp": [
+            {
+              "w": "avyupaśamasvabhāvaṃ",
+              "note": "a-vyupaśama 是「不止息、不平息」。白话写「本性是不会停歇的」，英文 of a nature that does not subside。不空本译成「自性寂静」，意思相反；见古译注。",
+              "en": "A-vyupaśama is \"not subsiding, not coming to rest.\" The English says \"of a nature that does not subside,\" the plain Chinese 本性是不会停歇的 (běnxìng shì bú huì tíngxiē de, \"by nature never stops\"). Amoghavajra's classical translation has the opposite, 自性寂静 (zìxìng jìjìng, \"tranquil by nature\"); see the note under the classical text."
+            },
+            {
+              "w": "(sa dharmaṃ paśyati)",
+              "note": "「就是看见了法」这一句是梵本校订者补的（原文用圆括号标出），不补句子不完整。英文也照录括号。",
+              "en": "\"(Sees the Dharma)\" was supplied by the editor of the Sanskrit text, who marked it with round brackets; without it the sentence is incomplete. The English keeps the brackets."
+            }
+          ]
+        },
+        {
+          "h": "b743245d",
+          "en": "\"Why is it called dependent arising? It has causes and conditions; it is not without causes, not without conditions. Therefore it is called dependent arising. Here the Blessed One has stated the characteristic of dependent arising in brief: the result of this-conditionality. Whether Tathāgatas arise or do not arise, this nature of things simply stands, up to: this nature of things, the stability of things, the fixed order of things, conformity with dependent arising, suchness, undistorted suchness, unaltered suchness, reality, truth, the undistorted, the unperverted.",
+          "cmp": [
+            {
+              "w": "yāvad",
+              "note": "梵文 yāvat 是「一直到」，表示中间省掉了一串同类的词（这一串是佛经里讲「法则」的固定说法）。白话没有照译「一直到」，直接列出原文写出来的那些词。",
+              "en": "Sanskrit yāvat, \"up to,\" signals that a stock list has been abbreviated. The English keeps \"up to\"; the plain Chinese simply lists the words the text does give."
+            }
+          ]
+        },
+        {
+          "h": "f9ea9f9e",
+          "en": "\"Moreover, this dependent arising comes about through two things. Through which two? Through its connection with causes and its connection with conditions. And it should be seen as twofold: external and internal.",
+          "cmp": [
+            {
+              "w": "hetūpanibandha / pratyayopanibandha",
+              "note": "hetu（因）是直接变成结果的那个东西，pratyaya（缘）是帮它变成的外部条件。白话第一次出现给了「像种子」「像土和水」两个例子，正是这部经后面用的比方；英文照字面 connection with causes / with conditions。",
+              "en": "Hetu (cause) is what itself turns into the result; pratyaya (condition) is what helps it do so. The plain Chinese glosses them at first mention as \"like the seed\" and \"like soil and water,\" the sutra's own examples further on; the English stays literal."
+            }
+          ]
+        },
+        {
+          "h": "86ee54d9",
+          "en": "\"What is the connection with causes of external dependent arising? It is this: from the seed, the sprout; from the sprout, the leaf; from the leaf, the stem; from the stem, the stalk; from the stalk, the swelling; from the swelling, the ear-sheath; from the ear-sheath, the awn; from the awn, the flower; from the flower, the fruit. When there is no seed, there is no sprout, and so on up to: when there is no flower, there is no fruit. But when there is a seed, the sprout is produced, and so on up to: when there is a flower, the fruit is produced.",
+          "cmp": [
+            {
+              "w": "kāṇḍam … śūkāt",
+              "note": "这几个词是稻子生长各阶段的名字，梵文本身就不太好一一对上今天的植物学用语。白话按稻子的长法写成茎、秆子、鼓起的节、穗胎、谷芒；英文 stem, stalk, swelling, ear-sheath, awn；不空本只有枝、茎、干三步。",
+              "en": "These are names for stages in the growth of rice, and the Sanskrit words do not map neatly onto modern botany. The English gives stem, stalk, swelling, ear-sheath, awn; the plain Chinese follows how rice actually grows; Amoghavajra has only three steps, 枝、茎、干 (zhī, jīng, gàn: branch, stem, trunk)."
+            }
+          ]
+        },
+        {
+          "h": "142d0ef2",
+          "en": "Now the seed does not think, \"I produce the sprout.\" Nor does the sprout think, \"I am produced by the seed.\" And so on up to: the flower does not think, \"I produce the fruit.\" Nor does the fruit think, \"I am produced by the flower.\" And yet, when there is a seed, the sprout is produced and appears; and so on up to: when there is a flower, the fruit is produced and appears. This is how the connection with causes of external dependent arising should be seen."
+        },
+        {
+          "h": "1cf7a018",
+          "en": "\"How should the connection with conditions of external dependent arising be seen? As the coming together of six elements. The coming together of which six? The connection with conditions of external dependent arising should be seen as the coming together of the earth, water, fire, wind, space and season elements. Of these, the earth element performs the function of supporting the seed. The water element moistens the seed. The fire element ripens the seed. The wind element draws the seed out. The space element performs the function of not obstructing the seed. And season performs the function of transforming the seed.",
+          "cmp": [
+            {
+              "w": "ṣaṇṇāṃ dhātūnā samudāyāt",
+              "note": "底本这里写 dhātūnā（少了末尾的 ṃ），下一句又用 samavāyāt（凑在一起）而不是 samudāyāt；两词意思相近，白话、英文都写「凑在一起」。原文照底本录，不改。",
+              "en": "The base text has dhātūnā here (missing the final ṃ), and the next sentence uses samavāyāt (\"coming together\") instead of samudāyāt; the two are close in meaning and both are translated \"coming together.\" The Sanskrit is kept exactly as in the base text."
+            }
+          ]
+        },
+        {
+          "h": "90b4130a",
+          "en": "When these conditions are absent, the sprout is not produced from the seed. But when the external earth element is complete, and likewise the water, fire, wind, space and season elements are complete, then from the coming together of all of them, as the seed is ceasing, the sprout is produced."
+        },
+        {
+          "h": "1369007b",
+          "en": "Now the earth element does not think, \"I perform the function of supporting the seed.\" Likewise the water element does not think, \"I moisten the seed.\" The fire element does not think, \"I ripen the seed.\" The wind element does not think, \"I draw out the seed.\" The space element does not think, \"I perform the function of not obstructing the seed.\" Season does not think, \"I perform the function of transforming the seed.\" The seed does not think, \"I produce the seed (the sprout?).\" The sprout does not think, \"I am produced by these conditions.\" And yet, when these conditions are present, as the seed is ceasing, the sprout is produced; and so on up to: when there is a flower, the fruit is produced.",
+          "cmp": [
+            {
+              "w": "bījaṃ (aṅkuraṃ?)",
+              "note": "底本写「是我让种子长出来」，校订者在后面用括号加了「（芽？）」，认为应当是「芽」。白话照校订者的意思写「芽」；英文照录底本和括号。",
+              "en": "The base text reads \"I produce the seed,\" and the editor added \"(the sprout?)\" in brackets, suggesting \"sprout\" is meant. The English reproduces both; the plain Chinese follows the editor's suggestion and says 芽 (yá, \"sprout\")."
+            }
+          ]
+        },
+        {
+          "h": "1d76b604",
+          "en": "And that sprout is not made by itself, not made by another, not made by both, not made by God, not transformed by time, not produced from primal nature, (not dependent on a single cause,) nor arisen without a cause. Rather, from the coming together of the earth, water, fire, wind, space and season elements, as the seed is ceasing, the sprout is produced. This is how the connection with conditions of external dependent arising should be seen.",
+          "cmp": [
+            {
+              "w": "neśvarakṛto",
+              "note": "īśvara 是「主宰」，当时印度一些学派认为有一位创造、主宰世界的神。白话写「自在天（当时人信奉的造物主）」，沿用古译的叫法；英文写 God。prakṛti 是数论派说的「原初物质」，白话写「自性」，英文 primal nature。「不是只靠一个原因」一句底本用括号标出，是校订者补的。",
+              "en": "Īśvara, \"the Lord,\" is the creator god some Indian schools believed in; the English says \"God,\" the plain Chinese keeps the old term 自在天 (zìzài tiān) with a short gloss. Prakṛti is the \"primal matter\" of the Sāṃkhya school, \"primal nature\" here. \"(Not dependent on a single cause)\" is bracketed in the base text as an editorial supplement."
+            }
+          ]
+        },
+        {
+          "h": "19fccc62",
+          "en": "\"External dependent arising should be seen in five ways. In which five? Not as permanence, not as annihilation, not as transmigration, as the production of a great fruit from a small cause, and as a continuity resembling it. How is it not permanence? Because the sprout is one thing and the seed another; the sprout is not the very same as the seed. The sprout does not arise from a seed that has ceased, nor from one that has not ceased; rather, the seed ceases and just then the sprout arises. Therefore it is not permanence."
+        },
+        {
+          "h": "731dbb63",
+          "en": "How is it not annihilation? The sprout does not come forth from a seed that has already ceased, nor from one that has not ceased; rather, the seed ceases and at that very moment the sprout arises, like the rising and falling of the beam of a balance. Therefore it is not annihilation."
+        },
+        {
+          "h": "759105a4",
+          "en": "How is it not transmigration? The sprout is unlike the seed. Therefore it is not transmigration. How is it the production of a great fruit from a small cause? A small seed is sown, and it produces a great fruit. Therefore it is the production of a great fruit from a small cause. How is it a continuity resembling it? Whatever kind of seed is sown, that kind of fruit it produces. Therefore it is a continuity resembling it. This is how external dependent arising should be seen in five ways."
+        },
+        {
+          "h": "1291a4b6",
+          "en": "\"Likewise internal dependent arising too comes about through two things. Through which two? Through its connection with causes and its connection with conditions. What is the connection with causes of internal dependent arising? It is this: with ignorance as condition, formations, and so on up to: with birth as condition, aging and death. If there were no ignorance, formations would not be discerned; and so on up to: if there were no birth, aging and death would not be discerned. But when there is ignorance, formations are produced; and so on up to: when there is birth, aging and death are produced."
+        },
+        {
+          "h": "18c89160",
+          "en": "Now ignorance does not think, \"I produce formations.\" Nor do formations think, \"We are produced by ignorance.\" And so on up to: birth does not think, \"I produce aging and death.\" Nor does aging and death think, \"I am produced by birth.\" And yet, when there is ignorance, formations are produced and appear; and so on up to: when there is birth, aging and death are produced and appear. This is how the connection with causes of internal dependent arising should be seen."
+        },
+        {
+          "h": "31f148d7",
+          "en": "\"How should the connection with conditions of internal dependent arising be seen? As the coming together of six elements. The coming together of which six elements? The connection with conditions of internal dependent arising should be seen as the coming together of the earth, water, fire, wind, space and consciousness elements."
+        },
+        {
+          "h": "14ec452e",
+          "en": "Of these, what is the earth element of internal dependent arising? That which, by holding together, produces the solidity of the body is called the earth element. That which performs the function of cohesion of the body is called the water element. That which digests what the body has eaten, drunk and chewed is called the fire element. That which performs the function of breathing in and out for the body is called the wind element. That which produces the hollowness inside the body is called the space element. That which produces the sprout of name-and-form of the body, in the manner of a bundle of reeds, namely the mind-consciousness, with its outflows, joined with the five groups of sense-consciousness, is called the consciousness element.",
+          "cmp": [
+            {
+              "w": "naḍakalāpayogena",
+              "note": "「以一捆芦苇的方式」：几根芦苇靠在一起才站得住，单独一根就倒。这是佛经讲识和名色互相依靠的常用比喻。sāsrava（有漏）白话写「还带着烦恼」，英文 with its outflows。",
+              "en": "\"In the manner of a bundle of reeds\": reeds stand only by leaning on one another, and a single one falls; a standard image in the sutras for consciousness and name-and-form depending on each other. Sāsrava, \"with outflows,\" is rendered in the plain Chinese as \"still carrying the afflictions.\""
+            },
+            {
+              "w": "yaṃ kāyasya",
+              "note": "底本这几句的关系代词写法不统一（yaṃ / ya），照底本录，意思不受影响。",
+              "en": "The relative pronouns in these sentences are inconsistent in the base text (yaṃ / ya); they are kept as found and do not affect the meaning."
+            }
+          ]
+        },
+        {
+          "h": "647b864c",
+          "en": "When these conditions are absent, the body does not arise. But when the internal earth element is complete, and likewise the water, fire, wind, space and consciousness elements are complete, then from the coming together of all of them the body is produced."
+        },
+        {
+          "h": "ee7588d8",
+          "en": "Now the earth element does not think, \"I produce the solidity of the body by holding it together.\" The water element does not think, \"I perform the function of cohesion of the body.\" The fire element does not think, \"I digest what the body has eaten, drunk and chewed.\" The wind element does not think, \"I perform the function of breathing in and out for the body.\" The space element does not think, \"I produce the hollowness inside the body.\" The consciousness element does not think, \"I produce the name-and-form of the body.\" Nor does the body think, \"I am produced by these conditions.\" And yet, when these conditions are present, the body arises."
+        },
+        {
+          "h": "7645de54",
+          "en": "\"Now the earth element is not a self, not a being, not a soul, not a creature, not a human, not a man, not a woman, not a male, not neuter; it is not I, not mine, nor anyone else's. Likewise the water element, the fire element, the wind element, the space element and the consciousness element are not a self, not a being, not a soul, not a creature, not a human, not a man, not a woman, not a male, not neuter; they are not I, not mine, nor anyone else's.",
+          "cmp": [
+            {
+              "w": "manujo … mānavo",
+              "note": "两个词都是「人」，字面意思是「摩奴所生」「摩奴的后代」（摩奴是印度传说中人类的始祖）。白话写「人，也不是人的后代」并在括号里说明；英文写 human、man。底本第一次写成 manajo，第二次写 manujo，照录。",
+              "en": "Both words mean \"human,\" literally \"born of Manu\" and \"descendant of Manu,\" Manu being the legendary father of humankind. The English has \"human, man.\" The base text writes manajo the first time and manujo the second; both are kept as found."
+            }
+          ]
+        },
+        {
+          "h": "e2e9be09",
+          "en": "\"What is ignorance? It is the perception of these same six elements as one, as a lump, as permanent, as stable, as eternal, as pleasant, as a self, as a being, soul, creature, nourisher, person or individual, as a human or man, as \"I\" and \"mine\": this and other such various kinds of not-knowing are called ignorance. When there is ignorance thus, desire, hatred and delusion toward objects come about."
+        },
+        {
+          "h": "f32f99f8",
+          "en": "The desire, hatred and delusion toward objects are called formations (conditioned by ignorance). The cognizing of a thing is consciousness. The four formless aggregates arising together with consciousness, called the aggregates of grasping, are name. Form is the four great elements and the form derived from them. That name and that form, gathered into one, are name-and-form. The faculties dependent on name-and-form are the six sense bases. The meeting of three things is contact. The experiencing of contact is feeling. Clinging to feeling is craving. The expansion of craving is grasping. The karma born of grasping that produces renewed existence is becoming.",
+          "cmp": [
+            {
+              "w": "amī(avidyāpratyayāḥ)",
+              "note": "「（因无明而有的）」是梵本校订者用括号补的，白话、英文都照样放在括号里。",
+              "en": "\"(Conditioned by ignorance)\" is the editor's bracketed supplement in the Sanskrit; both the English and the plain Chinese keep it in brackets."
+            },
+            {
+              "w": "nāma",
+              "note": "「名」不是名字，指人身心里没有形体的那部分（感受、认知、意志、意识）。白话在这一段把「名」「色」分别说清，再说名色。",
+              "en": "Nāma, \"name,\" does not mean a name here but the formless side of a person: feeling, perception, volition and consciousness."
+            }
+          ]
+        },
+        {
+          "h": "1e986bc4",
+          "en": "The appearance of the aggregates caused by becoming is birth. The ripening of the aggregates of one who is born is aging. The destruction of the aggregates of one who has aged is death. The inner burning of one who is dying, confused and attached, is sorrow. The crying out that arises from sorrow is lamentation. The unpleasant experience joined with the five groups of sense-consciousness is pain. Mental suffering joined with attention is distress. And whatever other afflictions there are of this kind are called despair."
+        },
+        {
+          "h": "5366bc84",
+          "en": "\"Here, ignorance in the sense of great darkness; formations in the sense of forming; consciousness in the sense of making known; name-and-form in the sense of mutual support; the six sense bases in the sense of doors of entry; contact in the sense of touching; feeling in the sense of experiencing; craving in the sense of thirsting; grasping in the sense of grasping; becoming in the sense of producing renewed existence; birth in the sense of the appearance of the aggregates; aging in the sense of the ripening of the aggregates; death in the sense of destruction; sorrow in the sense of grieving; lamentation in the sense of verbal lament; pain in the sense of tormenting the body; distress in the sense of tormenting the mind; despair in the sense of secondary affliction."
+        },
+        {
+          "h": "848f6df7",
+          "en": "\"Further: non-understanding of reality, wrong understanding, not-knowing, is ignorance. When there is ignorance thus, three kinds of formations are produced: those leading to merit, those leading to demerit, and those leading to the imperturbable. Formations leading to merit have consciousness leading to merit; formations leading to demerit have consciousness leading to demerit; formations leading to the imperturbable have consciousness leading to the imperturbable. This is called consciousness conditioned by formations.",
+          "cmp": [
+            {
+              "w": "āneñjyopagāḥ",
+              "note": "āneñjya 是「不动」，佛教指无色界那种深层禅定的境界，在那里心不再动摇。白话括号写「深层禅定里那种不动的境界」；英文用通行的 imperturbable。",
+              "en": "Āneñjya, \"the imperturbable,\" refers to the deep meditative states of the formless realms, where the mind no longer wavers. The English uses the standard \"imperturbable.\""
+            }
+          ]
+        },
+        {
+          "h": "1f17e0e9",
+          "en": "The four formless aggregates arising together with consciousness are name-and-form; this is called name-and-form conditioned by consciousness. Through the growth of name-and-form, activities take place through the six doors of the sense bases; this is called the six sense bases conditioned by name-and-form. From the six sense bases come six groups of contact; this is called contact conditioned by the six sense bases. Whatever kind of contact there is, that kind of feeling comes about; this is called feeling conditioned by contact.",
+          "cmp": [
+            {
+              "w": "catvāro 'rūpiṇaḥ skandhā nāmarūpam",
+              "note": "这一句照字面只说「四蕴就是名色」，没有提到「色」（身体）。第 28 段讲过「名」和「色」合起来才是名色，这里是简略说法。白话、英文都照字面，不补。",
+              "en": "Literally this says only that \"the four formless aggregates are name-and-form,\" without mentioning form; paragraph 28 explained that name-and-form is name and form together, and this is a shorthand. Both translations keep it literal."
+            }
+          ]
+        },
+        {
+          "h": "07889a50",
+          "en": "Whoever especially relishes that feeling, delights in it, clings to it, and having clung remains in it: that is called craving conditioned by feeling. The longing, from relishing, delighting, clinging and remaining in clinging, that one may never be separated from forms that are dear and forms that are pleasant, so as never to let them go: this is called grasping conditioned by craving. Longing thus, one generates karma that produces renewed existence, by body, speech and mind: that is called becoming conditioned by grasping. The production of the five aggregates born of that karma is called birth conditioned by becoming. The destruction of the aggregates produced by birth, through their growth and ripening: this is called aging and death conditioned by birth."
+        },
+        {
+          "h": "b8ee1b44",
+          "en": "\"Thus this twelve-limbed dependent arising has its limbs as causes of one another and as conditions of one another. It is not permanent, not impermanent, not conditioned, not unconditioned, not without cause, not without condition, not an experiencer, not subject to exhaustion, not subject to destruction, not subject to cessation. Running on from beginningless time, uninterrupted, it rolls on like the current of a river.",
+          "cmp": [
+            {
+              "w": "na vedayitā",
+              "note": "vedayitā 是「感受者」，就是有一个「人」在那里受苦受乐。这一句是说：十二环本身不是一个在感受的「我」。白话写「它不是一个感受的人」，英文 not an experiencer。",
+              "en": "Vedayitā is \"one who feels,\" a someone who undergoes pleasure and pain. The point is that the twelve links themselves are not an experiencing self."
+            }
+          ]
+        },
+        {
+          "h": "389e2464",
+          "en": "\"Although this twelve-limbed dependent arising has its limbs as causes and conditions of one another, is not permanent, not impermanent, not conditioned, not unconditioned, not without cause, not without condition, not an experiencer, not subject to exhaustion, destruction or cessation, and rolls on from beginningless time, uninterrupted, like the current of a river, yet four of the limbs of this twelve-limbed dependent arising operate as causes for its coming together. Which four? Namely: ignorance, craving, karma and consciousness. Of these, consciousness is a cause by having the nature of a seed. Karma is a cause by having the nature of a field. Ignorance and craving are causes by having the nature of afflictions. Here karma and the afflictions generate the seed of consciousness. Karma does the work of a field for the seed of consciousness. Craving moistens the seed of consciousness. Ignorance scatters the seed of consciousness. When these conditions are absent, the seed of consciousness is not produced.",
+          "cmp": [
+            {
+              "w": "avakirati",
+              "note": "ava-kirati 是「撒下、撒上（土）」，把种子撒进地里、盖上。白话写「把识的种子撒进土里」；英文 scatters；不空本写「令种子开发」（让种子发起来），角度不同。",
+              "en": "Ava-kirati means \"to scatter, to strew over,\" as when sowing seed and covering it. The English says \"scatters\"; Amoghavajra has 令种子开发 (lìng zhǒngzi kāifā, \"makes the seed open up\"), a different angle."
+            }
+          ]
+        },
+        {
+          "h": "6dca8fbf",
+          "en": "Now karma does not think, \"I do the work of a field for the seed of consciousness.\" Nor does craving think, \"I moisten the seed of consciousness.\" Nor does ignorance think, \"I scatter the seed of consciousness.\" Nor does the seed of consciousness think, \"I am generated by these conditions.\""
+        },
+        {
+          "h": "4782609e",
+          "en": "And yet the seed of consciousness, established in the field of karma, moistened by the moisture of craving, well scattered by ignorance, grows. Here and there, at the linking-on in a place of rebirth, in the mother's womb, it produces the sprout of name-and-form. And that sprout of name-and-form is not made by itself, not made by another, not made by both, not made by God, not transformed by time, not produced from primal nature, not dependent on a single cause, nor arisen without a cause. Rather, from the union of mother and father and the coming together of the season, and from the coming together of other conditions, the seed of consciousness, pervaded by relish, here and there at the linking-on in a place of rebirth, in the mother's womb, produces the sprout of name-and-form, among things that are without owner, without \"mine,\" without possessor, like space, having the nature of the characteristic of illusion, because causes and conditions are not deficient.",
+          "cmp": [
+            {
+              "w": "upapattyāyatanapratisaṃdhau",
+              "note": "「在投生之处接上」：佛教用「结生」说一生结束时，识接到下一生的母胎里。白话写「接上一个投生的地方」。底本后面一次写成 pratisaṃghau，照录。",
+              "en": "\"At the linking-on in a place of rebirth\": Buddhist texts call the moment consciousness connects to a new womb \"linking-on\" (pratisaṃdhi). The base text writes pratisaṃghau the second time; it is kept as found."
+            },
+            {
+              "w": "mātāpitṛsaṃyogadṛtu",
+              "note": "「父母交合和时节」，时节指母亲正好能怀孕的时候。白话写「时机合适」。",
+              "en": "\"The union of mother and father, and the season,\" the season being the time when the mother can conceive. The plain Chinese says \"the timing is right.\""
+            }
+          ]
+        },
+        {
+          "h": "ef4cac25",
+          "en": "\"For example, eye-consciousness arises through five causes. Through which five? Namely: in dependence on the eye, and on visible form, light, space and attention born of these, eye-consciousness arises. Here the eye performs the function of support for eye-consciousness. Visible form performs the function of object for eye-consciousness. Light performs the function of illumination. Space performs the function of non-obstruction. Attention born of these performs the function of directing the mind. When these conditions are absent, eye-consciousness does not arise. But when the internal sense base of the eye is complete, and likewise visible form, light, space and attention are complete, then from the coming together of all of them eye-consciousness arises.",
+          "cmp": [
+            {
+              "w": "tajjamanasikāra",
+              "note": "「由此而起的注意」：眼睛、形色等条件到齐时，心随之转过去对着对象。白话写「把心转过去对着它」，英文 directing the mind；不空本写「审虑」。",
+              "en": "\"Attention born of these\": when eye, form and the rest are present, the mind turns toward the object. Amoghavajra renders its function as 审虑 (shěnlǜ, \"examining\")."
+            }
+          ]
+        },
+        {
+          "h": "816db8d8",
+          "en": "Now the eye does not think, \"I perform the function of support for eye-consciousness.\" Nor does visible form think, \"I perform the function of object for eye-consciousness.\" Nor does light think, \"I perform the function of illumination for eye-consciousness.\" Nor does space think, \"I perform the function of non-obstruction for eye-consciousness.\" Nor does attention born of these think, \"I perform the function of directing the mind for eye-consciousness.\" Nor does eye-consciousness think, \"I am generated by these conditions.\" And yet, when these conditions are present, eye-consciousness arises. The remaining faculties should be treated in the same way, as appropriate."
+        },
+        {
+          "h": "2f9664d5",
+          "en": "\"Here no thing whatsoever passes over from this world to the next world. And yet the result of karma is manifest, because causes and conditions are not deficient. For example, in a perfectly clean mirror the reflection of a face is seen. The face does not pass over into the mirror. And yet the face is manifest, because causes and conditions are not deficient. In the same way, no one passes away from this world, nor is reborn elsewhere. And yet the result of karma is manifest, because causes and conditions are not deficient."
+        },
+        {
+          "h": "3a199988",
+          "en": "For example, the disk of the moon travels forty hundred yojanas above. And yet its reflection is seen in a small vessel of water. The disk of the moon has not left its place and passed over into the small vessel of water. And yet the disk of the moon is manifest, because causes and conditions are not deficient. In the same way, no one passes away from this world, nor is reborn elsewhere. And yet the result of karma is manifest, because causes and conditions are not deficient."
+        },
+        {
+          "h": "ecd605ea",
+          "en": "\"For example, fire burns when its fuel is present as condition, and does not burn when fuel is lacking. Just so, the seed of consciousness generated by karma and afflictions, here and there, at the linking-on in a place of rebirth, in the mother's womb, produces the sprout of name-and-form, among things that are without owner, without \"mine,\" without possessor, like space, having the nature of the characteristic of illusion, because causes and conditions are not deficient. This is how the connection with conditions of internal dependent arising should be seen.",
+          "cmp": [
+            {
+              "w": "upādāna",
+              "note": "这里的 upādāna 是「燃料、柴」，和十二环里的「取」是同一个词（字面是「拿来用的东西」）。佛经常借这个双关：取像柴，柴一断，火就灭。白话、英文都译「柴 / fuel」。",
+              "en": "Upādāna here means \"fuel,\" the same word as \"grasping\" among the twelve links (literally \"what is taken up\"). The sutras often play on this: grasping is like fuel, and when the fuel runs out the fire goes out."
+            }
+          ]
+        },
+        {
+          "h": "d6359308",
+          "en": "\"Internal dependent arising should be seen in five ways. In which five? Not as permanence, not as annihilation, not as transmigration, as the production of a great fruit from a small cause, and as a continuity resembling it. How is it not permanence? Because the aggregates at the time of death are one thing and the aggregates belonging to rebirth another; the aggregates at death are not the very same as those belonging to rebirth. Rather, the aggregates at death cease, and at that very moment the aggregates belonging to rebirth appear. Therefore it is not permanence."
+        },
+        {
+          "h": "db9b3f0f",
+          "en": "How is it not annihilation? The aggregates belonging to rebirth do not appear when the aggregates at death have already ceased, nor when they have not ceased. Rather, the aggregates at death cease, and at that very moment the aggregates belonging to rebirth appear, like the rising and falling of the beam of a balance. Therefore it is not annihilation."
+        },
+        {
+          "h": "0d7a3629",
+          "en": "How is it not transmigration? Dissimilar classes of beings produce birth in a common birth. Therefore it is not transmigration. How is it the production of a great fruit from a small cause? A small deed is done, and a great fruit, a great result, is experienced. Therefore it is the production of a great fruit from a small cause. How is it a continuity resembling it? As the deed done is to be experienced, so is its result experienced. Therefore it is a continuity resembling it. This is how internal dependent arising should be seen in five ways.",
+          "cmp": [
+            {
+              "w": "visadṛśāḥ sattvanikāyāḥ sabhāgāyāṃ jātyāṃ",
+              "note": "这一句的梵文意思不很明确，字面是「不相似的众生类，在同分的出生中生出出生」。一般理解为：投生成的众生和原来那一个并不相同，所以不能说是同一个东西搬了过去。白话取这个大意，英文照字面。",
+              "en": "The Sanskrit here is not entirely clear; literally, \"dissimilar classes of beings produce birth in a common birth.\" It is generally taken to mean that the being reborn is not the same as the one before, so nothing can be said to have moved across. The English stays literal."
+            }
+          ]
+        },
+        {
+          "h": "70e1ce18",
+          "en": "\"Venerable Śāriputra, whoever sees this dependent arising, rightly taught by the Blessed One, thus, as it really is, with right wisdom, as constant and enduring, without life-principle, devoid of life-principle, as it really is, undistorted, unborn, not become, not made, unconditioned, unobstructed, without support, auspicious, without fear, not to be taken away, imperishable, of a nature that does not subside; and who looks on it as unreal, hollow, empty, without core, as a disease, a boil, a dart, a misfortune, impermanent, suffering, empty, not-self,",
+          "cmp": [
+            {
+              "w": "asataḥ tucchataḥ riktataḥ asārataḥ",
+              "note": "这四个词意思相近，都是「不实、空洞、虚、没有核心」。白话分别写出，不并成一个。",
+              "en": "These four words are near-synonyms: unreal, hollow, empty, without core. Both translations keep all four."
+            }
+          ]
+        },
+        {
+          "h": "a31034a9",
+          "en": "does not run back to the past, thinking, \"Did I exist in the past? How did I exist in the past?\" Nor does he run forward to the future, thinking, \"Will I exist in the future? Or will I not exist in the future? Who will I be in the future? How will I be in the future?\" Nor does he run to the present, thinking, \"What is this? How is this? Being whom, whom shall we become? These beings, where have they come from? Passing away from here, where will they go?\""
+        },
+        {
+          "h": "a14f97e1",
+          "en": "Whatever views there may be in the world, held separately by some ascetics and brahmins, such as those bound up with the doctrine of a self, those bound up with the doctrine of a being, those bound up with the doctrine of a soul, those bound up with the doctrine of a person, those bound up with the doctrine of auspicious rites and omens, and the openings and closings of the eyes: at that time they are abandoned by him, fully understood, cut off at the root, like a palm tree with its crown cut off, gone to non-appearance, not subject to arising or ceasing in the future.",
+          "cmp": [
+            {
+              "w": "unmiñjitāni nimiñjitāni",
+              "note": "字面是「睁眼的、闭眼的」，比喻一会儿这样想、一会儿那样想的摇摆。白话写「摇摆不定、时起时伏的看法」；英文照字面 the openings and closings of the eyes。",
+              "en": "Literally \"the openings and closings (of the eyes),\" a figure for views that waver back and forth. The English keeps the literal image."
+            }
+          ]
+        },
+        {
+          "h": "d55586f4",
+          "en": "\"Venerable Śāriputra, whoever, endowed with such acceptance of the Dharma, rightly understands dependent arising, to him the Tathāgata, the Arhat, the perfectly awakened one, accomplished in knowledge and conduct, the Sugata, knower of the world, unsurpassed guide of persons to be tamed, teacher of gods and humans, the Buddha, the Blessed One, gives the prediction of perfect awakening: 'You will become a perfectly awakened Buddha.'\" Thus spoke the bodhisattva, the great being Maitreya.",
+          "cmp": [
+            {
+              "w": "dharmakṣānti",
+              "note": "kṣānti 是「忍」，在这里不是忍耐痛苦，而是心能接受、安住在一个深刻的道理里而不动摇。白话写「安忍于真理的力量」并加括号说明；英文 acceptance of the Dharma。底本 anattaraḥ 是 anuttaraḥ（无上）的误写，照录。",
+              "en": "Kṣānti, \"patience,\" here means not enduring hardship but the mind's ability to accept and rest in a deep truth without wavering; hence \"acceptance of the Dharma.\" The base text's anattaraḥ is a slip for anuttaraḥ, \"unsurpassed,\" and is kept as found."
+            }
+          ]
+        },
+        {
+          "h": "cd0ba582",
+          "en": "Then the venerable Śāriputra, delighting in and rejoicing at what the bodhisattva, the great being Maitreya, had said, rose from his seat and departed. And those monks departed too."
+        },
+        {
+          "h": "a90d1a56",
+          "en": "Here ends the Mahāyāna sutra called The Noble Rice Stalk."
+        }
+      ]
+    }
+  ]
+}

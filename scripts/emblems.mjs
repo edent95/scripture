@@ -21,6 +21,7 @@ export const EMBLEMS = {
   'great-compassion-mantra': ['maurer:11,71', 'hypo:11,4,3', 6], // 千手:十一面
   'medicine-buddha': ['epi:12,1,3', 'hypo:12,5,4', 6], // 十二大愿
   bhadracari: ['rose:10,3', 'epi:5,2,2', 6],
+  salistamba: ['rose:6,1', 'hypo:12,5,3', 7], // 十二缘起、六界
   'middle-way-verses': ['maurer:2,39', 'hypo:9,2,3', 7],
   'thirty-verses': ['hypo:15,4,6', 'epi:5,1,2', 6],
   'twenty-verses': ['hypo:10,3,4', 'epi:5,2,1.4', 6],
