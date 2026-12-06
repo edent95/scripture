@@ -43,6 +43,9 @@ const BOOKS = [
     { orig: SC, old: cbeta('T04n0210') }],
   ['pi-dhammacakka', 'dhammacakka', 'theravada', '佛成道后第一次说法：不走纵欲和苦行两个极端，讲苦、苦的起源、苦的止息、止息之路四个真理，以及他怎样三层地看清它们。',
     { orig: SC, old: cbeta('T02n0109') }],
+  // 无我相经（2026-12-06，每日上新）：SN 22.59，佛对五比丘的第二次说法；古译对照《杂阿含经》第 34 经（SuttaCentral 列的平行经）。
+  ['pi-anattalakkhana', 'anattalakkhana', 'theravada', '佛对五位比丘的第二次说法：身体、感受、认知、意志活动、意识，没有一样由得了自己做主，都会变、靠不住，所以都不该当成「我」。五个人听完，心就解脱了。',
+    { orig: SC, old: cbeta('T02n0099（第 34 经）') }],
   ['pi-satipatthana', 'satipatthana', 'theravada', '讲正念最完整的一部经：时时看着自己的身体、感受、心和心里的种种现象，看清它们怎样生起、怎样消失，从而不再执取。',
     { orig: SC, old: cbeta('T01n0026（第 98 经）') }],
   ['pi-dhammapada', 'dhammapada', 'theravada', '423 首短偈，讲心怎样带出苦和乐、怎样不放逸、怎样对待怨恨和贪爱。一颂一个道理，是南传佛教最常背诵的经。',

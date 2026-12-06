@@ -176,6 +176,7 @@ const EN_SEARCH_NAME = {
   'mangala-sutta': 'Mangala Sutta',
   satipatthana: 'Mahasatipatthana Sutta',
   dhammacakka: 'Dhammacakkappavattana Sutta',
+  anattalakkhana: 'Anatta-lakkhana Sutta (Not-self)',
   'middle-way-verses': 'Mulamadhyamakakarika',
   buddhacarita: 'Buddhacarita',
   bhadracari: 'King of Prayers (Bhadracari)',

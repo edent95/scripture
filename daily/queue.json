@@ -2,7 +2,7 @@
   "_readme": "每天自动上新的书单（用户 2026-12-04 定：只做中国经典、佛经、巴利文经；CI 过了就自动上线）。scripts/daily-run.mjs 每晚从上往下取第一份 status=todo 的做，做完由那一晚的会话在同一个 PR 里把它改成 done 并写上日期。要改顺序、加书、跳过某份，直接改这个文件（skip 写 skipReason）。一份 = 一晚做得完的量：短经一部，长经几章。",
   "items": [
     { "id": "daxue", "status": "done", "doneAt": "2026-12-04", "lang": "lzh", "tradition": "chinese", "title": "大学", "slug": "daxue", "part": "全文", "source": "维基文库《禮記·大學》（古本，公有领域）", "note": "单章书。朱熹的改本和补传不收，照礼记古本。" },
-    { "id": "anattalakkhana", "status": "todo", "lang": "pi", "tradition": "theravada", "title": "无我相经", "slug": "anattalakkhana", "part": "SN 22.59 全文", "source": "SuttaCentral 巴利原文（Mahāsaṅgīti，CC0）", "old": "CBETA 里的对应汉译（按 SuttaCentral 的 parallels 找，杂阿含经）", "note": "佛对五比丘的第二次说法，接在已收的《转法轮经》后面。" },
+    { "id": "anattalakkhana", "status": "done", "doneAt": "2026-12-05", "lang": "pi", "tradition": "theravada", "title": "无我相经", "slug": "anattalakkhana", "part": "SN 22.59 全文", "source": "SuttaCentral 巴利原文（Mahāsaṅgīti，CC0）", "old": "CBETA 里的对应汉译（按 SuttaCentral 的 parallels 找，杂阿含经）", "note": "佛对五比丘的第二次说法，接在已收的《转法轮经》后面。" },
     { "id": "salistamba", "status": "todo", "lang": "sa", "tradition": "buddhism", "title": "稻秆经", "slug": "salistamba", "part": "全文", "source": "GRETIL（Śālistambasūtra）", "old": "CBETA T16n0710《佛说稻芊经》", "note": "用稻秧长成讲十二缘起。" },
     { "id": "zhongyong", "status": "todo", "lang": "lzh", "tradition": "chinese", "title": "中庸", "slug": "zhongyong", "part": "全文", "source": "维基文库《禮記·中庸》（公有领域）", "note": "按通行的 33 章分章，每章带章号。" },
     { "id": "adittapariyaya", "status": "todo", "lang": "pi", "tradition": "theravada", "title": "燃烧经", "slug": "adittapariyaya", "part": "SN 35.28 全文", "source": "SuttaCentral 巴利原文（CC0）", "old": "CBETA 对应汉译（按 SuttaCentral parallels）", "note": "「一切都在燃烧」。" },
