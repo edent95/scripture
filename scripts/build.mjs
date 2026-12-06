@@ -177,6 +177,7 @@ const EN_SEARCH_NAME = {
   satipatthana: 'Mahasatipatthana Sutta',
   dhammacakka: 'Dhammacakkappavattana Sutta',
   anattalakkhana: 'Anatta-lakkhana Sutta (Not-self)',
+  salistamba: 'Salistamba Sutra (Rice Stalk Sutra)',
   'middle-way-verses': 'Mulamadhyamakakarika',
   buddhacarita: 'Buddhacarita',
   bhadracari: 'King of Prayers (Bhadracari)',

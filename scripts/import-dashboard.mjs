@@ -27,6 +27,9 @@ const BOOKS = [
   ['sa-lotus', 'lotus-sutra', 'buddhism', '佛说：以前讲的几种修行路都是因材施教的方便，最后只有一条路，人人都能成佛。'],
   ['sa-vimala', 'vimalakirti-sutra', 'buddhism', '在家居士维摩诘「病了」，佛的大弟子都不敢去探病，因为都被他问倒过；文殊菩萨去了，两人谈「不二」。'],
   ['sa-lanka', 'lankavatara-sutra', 'buddhism', '佛在楞伽山为大慧菩萨讲：我们看到的世界，都是心自己显现出来的。早期禅宗拿它来印心。'],
+  // 稻秆经（2026-12-07，每日上新）：弥勒借稻子长成讲缘起；古译对照不空译《慈氏菩萨所说大乘缘生稻𦼮喻经》（T0710，段落和梵本最对得上）。
+  ['sa-salistamba', 'salistamba', 'buddhism', '佛看着一根稻秆说：「看见缘起，就看见法；看见法，就看见佛。」弥勒菩萨借稻子从种子长到结出稻谷作比喻，讲清什么是缘起：人怎样由十二个环节一生接一生地来，而中间并没有一样东西从这一世搬到下一世。',
+    { orig: { name: 'GRETIL（DSBC 录入，Vaidya 1961 校本）', en: 'GRETIL (DSBC transcription of Vaidya’s 1961 edition)', url: GRETIL, license: NC }, old: cbeta('T16n0710') }],
   ['sa-mmk', 'middle-way-verses', 'buddhism', '龙树用二十七品短偈，一样一样追问因缘、来去、自我、时间、如来、涅槃，指出什么都找不到独立不变的本质：依条件而有，就是空，也就是中道。',
     { orig: { name: 'GRETIL（Bachman 录入、Mahoney 修订，de Jong 1977 颂本）', en: 'GRETIL (input by Bachman, revised by Mahoney; de Jong 1977 verses)', url: GRETIL, license: NC }, old: cbeta('T30n1564') }],
   ['sa-trimsika', 'thirty-verses', 'buddhism', '世亲用三十首偈讲一件事：我们说的「我」和「世界」，都是识自己变现出来的；从阿赖耶识一路讲到怎样修到「转依」。',

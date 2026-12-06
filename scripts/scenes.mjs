@@ -1416,6 +1416,58 @@ function anattalakkhana(P, A) {
   return { frame: { seeds: false }, body: water + bubbles + rings };
 }
 
+/** 稻秆经:地下一粒种子(虚线金边,动的时候一明一暗 —— 种子消失的同时芽长出来),
+ *  一根稻秆从地面长到焦点,焦点一个金环是抽穗的那一节;稻穗从焦点往右垂下,十二粒谷子一粒接一粒出现(十二缘起,一环引出一环)。
+ *  两边四片长叶,地下几条根。不画人 */
+function salistamba(P, A) {
+  const seedY = GY + 26;
+  const soil = range(4)
+    .map((i) => `<path d="M${f(-150 + i * 22)} ${f(GY + 12 + i * 11)}H${f(150 - i * 22)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('');
+  const ground = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${soil}`;
+  const roots = range(5)
+    .map((i) => {
+      const s = (i - 2) / 2;
+      return `<path d="M0 ${f(seedY + 3)}C${f(s * 6)} ${f(seedY + 10)} ${f(s * 18)} ${f(seedY + 16)} ${f(s * 30)} ${f(seedY + 26 - Math.abs(s) * 6)}" stroke="${P.faint}" stroke-width="0.5"/>`;
+    })
+    .join('');
+  const seed = `<ellipse cx="0" cy="${f(seedY)}" rx="10" ry="6" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.85" stroke-dasharray="2.2 1.8">${A ? '<animate attributeName="opacity" values="1;0.25;1" dur="7s" repeatCount="indefinite"/>' : ''}</ellipse>`;
+  const top = FY;
+  const stalk = `<path d="M0 ${f(seedY - 4)}C2 ${f(GY - 34)} -4 ${f(top + 58)} 0 ${f(top)}" stroke="${P.ink}" stroke-width="0.95"/>`;
+  // 四片长叶,左右交替,越往上越短
+  const leaves = range(4)
+    .map((k) => {
+      const s = k % 2 ? 1 : -1;
+      const by = GY - 8 - k * 24;
+      const len = 104 - k * 16;
+      const tipX = s * len, tipY = by - 52 + k * 6;
+      return `<path d="M0 ${f(by)}C${f(s * len * 0.35)} ${f(by - 14)} ${f(s * len * 0.72)} ${f(by - 30)} ${f(tipX)} ${f(tipY)}C${f(s * len * 0.6)} ${f(by - 14)} ${f(s * len * 0.28)} ${f(by + 2)} 0 ${f(by + 9)}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.55"/>`;
+    })
+    .join('');
+  // 稻穗:从焦点往右上弯出再垂下的一条二次曲线,十二粒谷子顺着曲线排
+  const p0 = [0, top], p1 = [84, top - 52], p2 = [120, top + 66];
+  const at = (t) => [0, 1].map((j) => (1 - t) ** 2 * p0[j] + 2 * (1 - t) * t * p1[j] + t ** 2 * p2[j]);
+  const tan = (t) => [0, 1].map((j) => 2 * (1 - t) * (p1[j] - p0[j]) + 2 * t * (p2[j] - p1[j]));
+  const rachis = `<path d="M${f(p0[0])} ${f(p0[1])}Q${f(p1[0])} ${f(p1[1])} ${f(p2[0])} ${f(p2[1])}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  const grains = range(12)
+    .map((i) => {
+      const t = 0.16 + (i / 11) * 0.82;
+      const [x, y] = at(t);
+      const [dx, dy] = tan(t);
+      const ang = (Math.atan2(dy, dx) * 180) / Math.PI;
+      const side = i % 2 ? 1 : -1;
+      const ox = (-dy / Math.hypot(dx, dy)) * 7 * side, oy = (dx / Math.hypot(dx, dy)) * 7 * side;
+      const last = i === 11;
+      const g = `<ellipse cx="${f(x + ox)}" cy="${f(y + oy)}" rx="7" ry="3.2" transform="rotate(${f(ang + side * 28)} ${f(x + ox)} ${f(y + oy)})" fill="${last ? P.foil : P.paper}" stroke="${last ? P.foil : P.ink}" stroke-width="0.55"/>`;
+      return A
+        ? `<g opacity="0">${g}<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="9s" begin="${f(i * 0.45)}s" repeatCount="indefinite"/></g>`
+        : g;
+    })
+    .join('');
+  const node = `<circle cx="0" cy="${f(top)}" r="${f(RADII[0] * 0.5)}" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.9"/><circle cx="0" cy="${f(top)}" r="2.2" fill="${P.foil}" stroke="none"/>`;
+  return { frame: { seeds: false }, body: ground + roots + seed + leaves + stalk + rachis + grains + node };
+}
+
 const SUBJECTS = {
   lotus,
   'heart-sutra': heart,
@@ -1430,6 +1482,7 @@ const SUBJECTS = {
   'great-compassion-mantra': compassion,
   'medicine-buddha': medicine,
   bhadracari,
+  salistamba,
   'middle-way-verses': middleWay,
   'thirty-verses': thirtyVerses,
   'twenty-verses': twentyVerses,
