@@ -545,7 +545,9 @@ ${bookBanner(b, lang, { heading: title(b, lang), sub: summary(b, lang), meta: `$
         : `${b.title} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang)} | ${b.sanskrit}`,
     description:
       lang === 'en'
-        ? `${b.en.summary} ${b.chapters.length} chapters, each passage with ${scriptNote(b, 'en')}.`
+        ? FULL_TEXT_INDEX.has(b.slug)
+          ? `The complete ${enSearchName(b)}, all ${realChapters(b)} chapters in ${orig(b, 'en')} and plain English, passage by passage. ${b.en.summary}`
+          : `${b.en.summary} ${b.chapters.length} chapters, each passage with ${scriptNote(b, 'en')}.`
         : `${b.summary} 共 ${b.chapters.length} 章，每段${scriptNote(b, 'zh')}。`,
     body,
     jsonLd: {
