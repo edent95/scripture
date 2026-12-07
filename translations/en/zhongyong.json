@@ -1,0 +1,956 @@
+{
+ "slug": "zhongyong",
+ "title": "The Doctrine of the Mean",
+ "summary": "About 3,500 characters on the mean and on sincerity. The first half, mostly sayings of Confucius, is about doing things in due measure and holding to the right path in ordinary life; the second half says sincerity is the Way of Heaven, that people become sincere through study, inquiry, reflection, discernment and practice, and that the most sincere can stand alongside heaven and earth. The Book of Rites text in the standard 33 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《中庸》原来是《礼记》（汉代编成的一部讲礼仪和做人道理的文集）里的一篇，三千五百多字。传统上说作者是孔子的孙子子思；一般认为现在的文字里有一部分写定得更晚，到了秦汉之间（第二十八章说「车同轨，书同文」，像是秦统一以后的情形）。宋代的朱熹把它从《礼记》里抽出来，和《大学》《论语》《孟子》合称「四书」，分成三十三章，写了《中庸章句》，从元代到清末都是科举考试的必读书。本站的文字照《礼记》里的原文，分章照朱熹通行的三十三章（这部书朱熹没有调换次序），朱熹的注不收。"
+  },
+  {
+   "q": "书名是什么意思",
+   "a": "「中」是不偏不倚，不过头，也不欠缺，恰到好处。「庸」有两种通行的解释：朱熹说是「平常」，也就是在平常日子里长久守着；汉代的郑玄说是「用」，「中庸」就是把「中」用出来。合起来，大致是：在日常生活里做事恰如其分、守住正道。它不是今天说的「平庸」，也不是不分是非的「折中」「和稀泥」。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "全书是一位作者在讲道理，中间引了很多孔子的话。「子曰」是孔子说，「仲尼曰」也是孔子说（仲尼是孔子的字），孔子自称「丘」（他的名）。「诗云」「诗曰」是引《诗经》（古代的诗歌集）。照朱熹的分法：第一章是作者自己立下的总纲；第二到十一章引孔子的话来说明它；第十二章起又是作者的话，中间穿插孔子的话；第二十章是孔子回答鲁国国君哀公怎样治国；第二十一章以后多是作者自己讲「诚」，第三十章、第三十一章是赞美孔子。原文的引号按这个分法标；《礼记》录文的引号有几处标法不同，本站只动了引号，没改字。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "前半部（第二到二十章）多是孔子的短话，好读；中间第十七到十九章讲舜、周文王、周武王、周公的孝和祭祖的礼，要知道一点周代的礼制，白话已在括号里交代。后半部讲「诚」，句子常常一层推一层：「能怎样，就能怎样；能怎样，就能怎样……」，一直推到「和天地并列」，这是那个时代的说理方式，不用每一步都找出因果，看清它从哪里推到哪里就行。书里引的《诗经》，常常只借诗里的一个意思来引出后面的道理，诗原来的意思不一定是这个。"
+  },
+  {
+   "q": "前半讲中庸，后半讲诚，怎么连起来",
+   "a": "第一章说的「中」「和」，到第二章起叫「中庸」，说的是同一件事：心不偏，做事恰到好处。前半部讲这件事在日常里什么样子，所以从夫妻、家人讲起，第十七到十九章拿舜、文王、武王、周公的孝和祭祖做例子，说道就落在对待父母祖先这样的平常事上。第二十章孔子讲治国，最后说一切都靠「诚」，后半部就接着讲诚：人要做到恰到好处，先得里外真实、不自欺。「诚」这个字在书里用得越来越宽：先是人心里真诚，再是事物本身真实存在（「没有诚就没有万物」），最后是天地运行从不作假、从不停止。读到后半部，可以把它想成「真实、不间断」。"
+  },
+  {
+   "q": "书里的「天」和「上帝」",
+   "a": "「天」有时就是头顶的天空，有时是有意志的主宰：会把天性交给人，会把统治天下的权力（天命）交给有德的人，两层意思常常同时在。「上帝」是古代中国人对天上最高主宰的称呼，和后来基督教译名借用的「上帝」不是一回事。书里说最真诚的人能预知国家兴亡、有德的人一定长寿得位，都是当时人的看法，本站照原文译，不加评论。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "中庸",
+     "不偏不倚、恰到好处，并且在平常日子里长久守着。"
+    ],
+    [
+     "中、和",
+     "情绪还没发出来、心不偏向哪一边，叫中；发出来都恰到好处，叫和。"
+    ],
+    [
+     "性、道、教",
+     "性是上天给人的天性；道是顺着天性该走的路；教是把这条路教给人。"
+    ],
+    [
+     "诚",
+     "真实不虚，表里如一。书的后半部最核心的词：天本来就诚，人要努力做到诚。"
+    ],
+    [
+     "君子、小人",
+     "君子是有德行的人（有时也指在位的人）；小人是没德行、只顾自己的人。"
+    ],
+    [
+     "慎独",
+     "一个人独处、没人知道的时候，也一样谨慎。"
+    ],
+    [
+     "天命",
+     "上天的安排；有时指上天交给君王的统治权。"
+    ],
+    [
+     "达道、达德",
+     "达道是天下人都要走的五条路（君臣、父子、夫妻、兄弟、朋友）；达德是智、仁、勇三种德行。"
+    ],
+    [
+     "圣人",
+     "德行和智慧到了最高处的人，书里指尧、舜、文王、孔子这样的人。"
+    ],
+    [
+     "天子、诸侯、大夫、士",
+     "周代的等级：天子统治天下，诸侯治理一国，大夫是诸侯手下的大臣，士是最低一级的贵族。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "先读第一章，它是全书的纲；再读第二到十一章孔子的短话，看「中庸」在日常里是什么样子；然后读第二十章的后半到第二十二章，这是「诚」的部分最集中的地方；最后读第三十三章，看全书怎样收尾。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "The Zhongyong, usually called in English \"The Doctrine of the Mean,\" was originally one chapter of the Book of Rites, a collection on ritual and conduct compiled in the Han dynasty; it runs to some 3,500 characters. Tradition names Confucius's grandson Zisi as its author; it is generally thought that parts of the present text were set down later, around the Qin and Han (Chapter 28 says \"carts share the same axle width, writing shares the same script,\" which sounds like the empire after the Qin unification). In the Song dynasty Zhu Xi took it out of the Book of Rites, grouped it with the Great Learning, the Analects and the Mencius as the \"Four Books,\" divided it into 33 chapters and wrote a commentary; from the Yuan to the end of the Qing it was required reading for the civil service examinations. This site follows the Book of Rites text and Zhu Xi's standard 33-chapter division (he did not reorder this book); his commentary is not included."
+  },
+  {
+   "q": "What the title means",
+   "a": "Zhōng is being centered: not leaning either way, neither too much nor too little, just right. Yōng has two common explanations: Zhu Xi says \"ordinary, constant,\" keeping to it steadily in everyday life; the Han scholar Zheng Xuan says \"use,\" so that zhongyong is putting the center to use. Together the idea is roughly: doing things in due measure and holding to the right path in ordinary life. It does not mean \"mediocre,\" nor a compromise that splits every difference."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "An author sets out the argument and quotes Confucius often. \"The Master said\" and \"Zhongni said\" are both Confucius (Zhongni was his courtesy name), and he calls himself Qiu, his personal name. \"The Odes say\" quotes the Book of Odes, the ancient collection of songs. On Zhu Xi's reading, Chapter 1 is the author's own outline; Chapters 2 to 11 quote Confucius to explain it; from Chapter 12 the author speaks again with sayings of Confucius mixed in; Chapter 20 is Confucius answering Duke Ai of Lu about government; from Chapter 21 the author speaks mostly of sincerity, and Chapters 30 and 31 praise Confucius. The quotation marks follow that reading; where the Wikisource transcription of the Book of Rites marks them differently, only the quotation marks have been changed, not the text."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "The first half (Chapters 2 to 20) is mostly short sayings of Confucius and reads easily. Chapters 17 to 19 discuss the filial piety and ancestral rites of Shun, King Wen, King Wu and the Duke of Zhou, which assume some knowledge of Zhou ritual. The second half, on sincerity, often argues in chains: \"able to do this, one can do that; able to do that, one can do the next,\" all the way to \"forming a triad with heaven and earth.\" This was a way of reasoning in its time; it is enough to see where the chain starts and where it ends. The odes quoted are often borrowed for a single phrase that leads into the point, not for what the song originally meant."
+  },
+  {
+   "q": "How the mean and sincerity fit together",
+   "a": "The \"center\" and \"harmony\" of Chapter 1 and the \"mean\" from Chapter 2 on are the same thing: a mind that leans nowhere and actions in due measure. The first half shows what this looks like in daily life, starting from husband, wife and family; Chapters 17 to 19 take the filial piety and ancestral rites of Shun, King Wen, King Wu and the Duke of Zhou as examples of the Way in the ordinary business of honoring parents and ancestors. In Chapter 20 Confucius says everything in government rests on sincerity, and the second half takes this up: to act in due measure one must first be true inside and out. The word widens as the book goes on: first an honest heart, then the reality of things themselves (\"without sincerity there is nothing\"), finally the way heaven and earth run on without falsehood or pause. In the second half it helps to think of it as \"real and unceasing.\""
+  },
+  {
+   "q": "Heaven and the Lord on High",
+   "a": "Heaven is sometimes simply the sky and sometimes a ruling power with a will, which gives people their nature and gives the right to rule (the mandate) to the virtuous; often both senses are present. \"The Lord on High\" was the ancient Chinese name for the highest power in heaven, not the Christian God. The claims that the most sincere can foresee the rise and fall of states, and that great virtue is sure to bring rank and long life, were the views of the time; they are translated as they stand, without comment."
+  },
+  {
+   "q": "Common words",
+   "a": "These words come up again and again.",
+   "terms": [
+    [
+     "The mean (zhongyong)",
+     "Being centered and in due measure, and keeping to it steadily in ordinary life."
+    ],
+    [
+     "Center and harmony",
+     "Before feelings arise and the mind leans nowhere: the center. When they arise and all are in due measure: harmony."
+    ],
+    [
+     "Nature, the Way, teaching",
+     "Nature is what Heaven gives us; the Way is the path that follows it; teaching is passing that path on."
+    ],
+    [
+     "Sincerity (cheng)",
+     "Being real and true, the same inside and out. The key word of the second half: Heaven is sincere by nature; people must work to become sincere."
+    ],
+    [
+     "Gentleman, petty man",
+     "The gentleman is a person of virtue (sometimes a person in office); the petty man is one without virtue, out for himself."
+    ],
+    [
+     "Watchful when alone",
+     "Being as careful when alone and unknown as in company."
+    ],
+    [
+     "Mandate of Heaven",
+     "What Heaven decrees; sometimes the right to rule that Heaven gives a king."
+    ],
+    [
+     "The ways and virtues that run through the world",
+     "The five relationships (ruler and minister, father and son, husband and wife, elder and younger brother, friends), and the three virtues of wisdom, humaneness and courage."
+    ],
+    [
+     "Sage",
+     "One whose virtue and wisdom are complete: Yao, Shun, King Wen, Confucius."
+    ],
+    [
+     "Son of Heaven, lords, great officers, officers",
+     "The Zhou ranks: the Son of Heaven ruled the world, the lords ruled states, great officers served the lords, and officers were the lowest rank of the nobility."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Read Chapter 1, the outline of the whole; then the short sayings of Confucius in Chapters 2 to 11, which show what the mean looks like in daily life; then the second half of Chapter 20 through Chapter 22, the heart of the teaching on sincerity; and finally Chapter 33, to see how the book closes."
+  }
+ ],
+ "compare": [
+  "书名最难译。「中」英文多译 the mean 或 centrality，「庸」照朱熹是「平常、不变」，照郑玄是「用」；理雅各以来通行的英文书名 The Doctrine of the Mean 只译出了「中」，「庸」那一半丢了，the mean 又容易让人想到数学的平均数。本站英文正文写 the mean，导读里交代两种解释；白话第一次出现时在括号里写「不偏不倚、平常而长久地守着正道」，后面直接写「中庸」。",
+  "「诚」是后半部的核心。英文通行译 sincerity，今天的 sincere 多指「真心、不说假话」，比原文窄：原文的「诚」还指事物本身真实不虚、天地运行从不间断。白话写「真诚」，第一次出现时括号里写「真实不虚」；英文照通行写 sincerity，读的时候要把这层「真实」的意思加上去。",
+  "「君子」「小人」英文照通行译 gentleman、petty man。gentleman 在英文里带着阶层和礼貌的意思，原文的君子主要是德行，有时也指在位的人；小人也不是「坏人」，多指只顾自己的人，有时只是地位低的人。「天」英文译 Heaven，原文的天既是头顶的天空，也是有意志、会给人「命」的那个主宰，两种意思常常同时在。",
+  "底本是维基文库录的《礼记·中庸》，和朱熹《中庸章句》的文字几乎一样，差别只有几个字（如「譬」和「辟」、「廪」和「禀」、「然后行」和「而后行」）；朱熹认为有错的地方（第二章「小人之中庸」、第二十章重出的一句和多出的「子曰」）照《礼记》本录，在那一段的「三语对照」里写明。引号按朱熹的分章调整过，字没有改。白话和英文都是本站从文言直译的，没经过研究这部书的学者审读。"
+ ],
+ "compareEn": [
+  "The title is the hardest word. 中 (zhōng) is usually rendered \"the mean\" or \"centrality\"; 庸 (yōng) is \"ordinary, constant\" for Zhu Xi and \"use\" for Zheng Xuan. The usual English title since Legge, The Doctrine of the Mean, translates only the first half, and \"the mean\" can suggest an arithmetic average. The English here writes \"the mean\" and the primer explains both readings; the plain Chinese glosses 中庸 once in brackets as \"not leaning either way, keeping steadily to the right path in ordinary life\" and then simply writes 中庸.",
+  "诚 (chéng) is the key word of the second half. The usual English is \"sincerity,\" but today \"sincere\" mostly means heartfelt and honest, which is narrower than the original: 诚 also means that a thing is itself real and true, and that heaven and earth run on without a break. The plain Chinese writes 真诚 (zhēnchéng, \"sincere\") and glosses it once as 真实不虚 (\"real, not false\"); the English keeps \"sincerity,\" and the reader should add that sense of \"real\" to it.",
+  "君子 (jūnzǐ) and 小人 (xiǎorén) are rendered in the usual way as \"gentleman\" and \"petty man.\" \"Gentleman\" carries class and politeness in English, while the 君子 of the original is chiefly a matter of virtue, sometimes also of holding office; the 小人 is not a villain so much as someone out for himself, or sometimes simply a person of low rank. 天 (tiān) is \"Heaven\": both the sky overhead and a ruling power with a will that issues 命 (mìng, \"decrees\" or \"mandate\"), often both at once.",
+  "The base text is the Book of Rites version as transcribed on Chinese Wikisource. It differs from the text in Zhu Xi's commentary by only a few characters (譬 and 辟, 廪 and 禀, 然后行 and 而后行). Where Zhu Xi thought the text corrupt (the \"petty man's mean\" in Chapter 2, a repeated sentence and an extra \"The Master said\" in Chapter 20) this site keeps the Book of Rites reading and notes it in the comparison for that passage. Quotation marks follow Zhu Xi's chapter divisions; no character has been changed. The plain Chinese and the English are this site's own translations from the classical Chinese and have not been reviewed by a specialist in this text."
+ ],
+ "chapters": [
+  {
+   "title": "Chapter 1 · What Heaven decrees",
+   "intro": "The outline of the whole book, in the author's own voice. Three opening lines say that human nature is given by Heaven, that following it is the Way, and that teaching the Way is education. The Way cannot be left even for a moment, so one must be careful even when alone. Feelings not yet stirred are the \"center\"; stirred and in proper measure, they are \"harmony\"; carried to the utmost, these put heaven, earth and all things in their places.",
+   "verses": [
+    {
+     "h": "26bcadf8",
+     "en": "What Heaven decrees is called nature; following nature is called the Way; cultivating the Way is called teaching."
+    },
+    {
+     "h": "012fcdcf",
+     "en": "The Way cannot be left for a moment; what can be left is not the Way. Therefore the gentleman is cautious about what is not seen, and fearful about what is not heard.",
+     "cmp": [
+      {
+       "w": "其所不睹",
+       "note": "「其所不睹」「其所不闻」白话照通行的读法，理解成没人看见、没人听见的地方。朱熹读作「自己看不见、听不见的时候」：还没碰到什么事、心里也没起念头时，也一样保持敬畏。",
+       "en": "The plain Chinese takes 其所不睹 (qí suǒ bù dǔ) and 其所不闻 in the common way, as where one is not seen or heard by others. Zhu Xi reads them as what one oneself does not see or hear: even when nothing is happening and no thought has arisen, one stays reverent. The English keeps the ambiguity of the original."
+      }
+     ]
+    },
+    {
+     "h": "c8b06e99",
+     "en": "Nothing is more visible than the hidden, nothing more manifest than the minute; therefore the gentleman is watchful over himself when alone."
+    },
+    {
+     "h": "f4006127",
+     "en": "Before pleasure, anger, sorrow and joy arise, it is called the center; when they arise and all hit the proper measure, it is called harmony. The center is the great root of the world; harmony is the Way that runs through the world."
+    },
+    {
+     "h": "8c84b731",
+     "en": "Carry center and harmony to the utmost, and heaven and earth are set in their places, and the ten thousand things are nurtured."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · The gentleman keeps the mean",
+   "intro": "From here to Chapter 11 the author quotes Confucius to explain Chapter 1. This chapter sets the gentleman against the petty man: the gentleman finds the right measure at every moment; the petty man holds nothing back.",
+   "verses": [
+    {
+     "h": "5a953201",
+     "en": "Zhongni said: \"The gentleman keeps to the mean; the petty man goes against the mean."
+    },
+    {
+     "h": "e08a9c34",
+     "en": "The gentleman's mean is that, being a gentleman, he is centered at each moment; the petty man's mean is that, being a petty man, he fears nothing and holds back from nothing.\"",
+     "cmp": [
+      {
+       "w": "小人之中庸也",
+       "note": "《礼记》本写「小人之中庸」。三国时王肃的本子写「小人之反中庸」，程颐、朱熹认为应当照王肃本，意思是「小人之所以违反中庸」。白话照《礼记》本，把它读成小人自以为的中庸。",
+       "en": "The Book of Rites text has 小人之中庸 (xiǎorén zhī zhōngyōng, \"the petty man's mean\"). Wang Su's third-century text reads 小人之反中庸, \"the petty man's going against the mean,\" and Cheng Yi and Zhu Xi follow it. Both versions here keep the Book of Rites wording; the plain Chinese reads it as the mean the petty man imagines he has."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · The mean is the utmost",
+   "intro": "Confucius laments that the mean is the highest virtue, yet few people have managed it for a long time now.",
+   "verses": [
+    {
+     "h": "333bc531",
+     "en": "The Master said: \"The mean is surely the utmost! Few among the people have been able to keep it, for a long time now.\"",
+     "cmp": [
+      {
+       "w": "民鲜能久矣",
+       "note": "白话照朱熹的读法：一般人很少做得到，已经很久了。也有人读成「一般人很少能长久做到」。《论语·雍也》里这句话没有「能」字，写作「民鲜久矣」。",
+       "en": "This follows Zhu Xi: \"few have been able to, for a long time now.\" Some read it as \"few can keep it for long.\" The same saying in the Analects (6.29) has no 能 (néng, \"be able\"): 民鲜久矣."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Why the Way is not practiced",
+   "intro": "Confucius says the Way is neither practiced nor understood because the clever and capable overshoot it while the foolish and unworthy fall short. He ends with a comparison: everyone eats and drinks, but few really taste the flavor.",
+   "verses": [
+    {
+     "h": "f9634ce9",
+     "en": "The Master said: \"Why the Way is not practiced, I know: the knowing go past it, the foolish fall short of it."
+    },
+    {
+     "h": "34c3b4f5",
+     "en": "Why the Way is not understood, I know: the worthy go past it, the unworthy fall short of it."
+    },
+    {
+     "h": "b2dcceec",
+     "en": "There is no one who does not eat and drink, but few can know the flavor.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · The Way is not being practiced",
+   "intro": "A single line: Confucius sighs that the Way is, he fears, not being practiced.",
+   "verses": [
+    {
+     "h": "0db99d08",
+     "en": "The Master said: \"The Way, I fear, is not being practiced!\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · Shun's great wisdom",
+   "intro": "Confucius takes the ancient sage-king Shun as an example of real wisdom: he loved to ask, listened to plain talk around him, covered others' faults and praised their merits, saw both ends of every opinion, and used the most fitting one for the people.",
+   "verses": [
+    {
+     "h": "cc82c798",
+     "en": "The Master said: \"Shun was a man of great wisdom indeed! Shun loved to ask, and loved to look into plain words close at hand; he hid what was bad and made known what was good."
+    },
+    {
+     "h": "f7750519",
+     "en": "He took hold of the two ends and used the middle with the people. Was it not by this that he was Shun?\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · Everyone says \"I am wise\"",
+   "intro": "Confucius says everyone thinks himself wise, yet walks into traps without knowing how to avoid them, and having chosen the mean cannot keep it for even a month.",
+   "verses": [
+    {
+     "h": "3d7b6d32",
+     "en": "The Master said: \"Everyone says, 'I am wise,' yet when driven into nets, traps and pitfalls, none knows how to avoid them."
+    },
+    {
+     "h": "fc69cab9",
+     "en": "Everyone says, 'I am wise,' yet having chosen the mean, none can keep to it for a full month.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · What kind of man Hui was",
+   "intro": "A counterpart to the last chapter: Confucius praises his disciple Yan Hui, who held fast to every good thing he learned and never let it go.",
+   "verses": [
+    {
+     "h": "e8fc6691",
+     "en": "The Master said: \"This is the kind of man Hui was: he chose the mean, and when he gained one good thing, he clasped it to his breast and never lost it.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · The mean cannot be achieved",
+   "intro": "Confucius says people can manage hard things such as governing the world, refusing office or treading on blades, but the mean, ordinary as it looks, is the hardest of all.",
+   "verses": [
+    {
+     "h": "c6d6bd89",
+     "en": "The Master said: \"The world and its states can be set in balance; rank and salary can be declined; naked blades can be trodden on; the mean cannot be achieved.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · Zilu asks about strength",
+   "intro": "The disciple Zilu, known for his boldness, asks about strength. Confucius first names two kinds: the southern strength of patience and gentleness, and the northern strength of fearlessness in battle. Then he describes the gentleman's strength: in harmony but not drifting, standing in the center without leaning, unchanged whether the state is well or badly ruled.",
+   "verses": [
+    {
+     "h": "85f7a08a",
+     "en": "Zilu asked about strength. The Master said: \"The strength of the south? The strength of the north? Or your own strength?"
+    },
+    {
+     "h": "8e2672a0",
+     "en": "To teach with breadth and gentleness, and not to repay those who lack the Way: that is the strength of the south, and the gentleman abides in it. To lie down on weapons and armor and die without regret: that is the strength of the north, and the forceful abide in it."
+    },
+    {
+     "h": "a2b11ce8",
+     "en": "So the gentleman is in harmony but does not drift: how strong and upright! He stands in the center and does not lean: how strong and upright! When the state has the Way, he does not change from what he was in obscurity: how strong and upright! When the state lacks the Way, he does not change even to death: how strong and upright!\"",
+     "cmp": [
+      {
+       "w": "不变塞焉",
+       "note": "「塞」白话照朱熹读作没发达时（的操守）。郑玄读成「实」：国家有道时，不改变自己平素的为人。",
+       "en": "The plain Chinese follows Zhu Xi in taking 塞 (sè) as one's state before success, \"what he was in obscurity.\" Zheng Xuan reads it as 实 (shí, \"what one really is\"): he does not change his true self."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · Searching out the obscure",
+   "intro": "Confucius says there are two kinds of people he will not be: those who chase the obscure and strange for fame, and those who give up halfway. The gentleman relies on the mean and does not regret going unknown all his life; only a sage can do this. Zhu Xi takes this as the end of the sayings that explain Chapter 1.",
+   "verses": [
+    {
+     "h": "241fcdce",
+     "en": "The Master said: \"To search out the obscure and practice the strange, so that later ages have something to tell of: this I do not do.",
+     "cmp": [
+      {
+       "w": "素隐",
+       "note": "「素」字费解。朱熹根据《汉书》引作「索隐」，读成「索」：探求隐僻的道理，白话照这个读法。郑玄读成「傃」（向着）。",
+       "en": "The character 素 (sù) is obscure. Following a quotation in the History of the Han, Zhu Xi reads it as 索 (suǒ, \"to search out\"), and both versions here follow him. Zheng Xuan reads it as 傃 (sù, \"to turn toward\")."
+      }
+     ]
+    },
+    {
+     "h": "3fbab31b",
+     "en": "Some gentlemen follow the Way and give up halfway: I cannot stop."
+    },
+    {
+     "h": "160c6e13",
+     "en": "The gentleman relies on the mean; withdrawn from the world, unknown, he has no regret. Only a sage can do this.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · Wide-reaching and hidden",
+   "intro": "The author's own words. The gentleman's Way reaches everywhere yet is hard to see: ordinary men and women can know and do a little of it, while at its depths even a sage falls short. It begins with husband and wife and everyday life, and at its fullest is plain throughout heaven and earth.",
+   "verses": [
+    {
+     "h": "04b75c5b",
+     "en": "The Way of the gentleman is wide-reaching and hidden.",
+     "cmp": [
+      {
+       "w": "费而隐",
+       "note": "白话照朱熹的读法：「费」是用处广，「隐」是本身精微看不见。郑玄把「费」读成「拂」（违背），意思是道不通行时君子就隐居。",
+       "en": "This follows Zhu Xi: 费 (fèi) is wide-reaching use, 隐 (yǐn) the hiddenness of the Way itself. Zheng Xuan reads 费 as 拂 (fú, \"contrary\"): when the Way runs contrary to the times, the gentleman goes into hiding."
+      }
+     ]
+    },
+    {
+     "h": "f7188397",
+     "en": "Ordinary men and women, foolish as they are, can share in knowing it; yet at its utmost, even a sage has something he does not know. Ordinary men and women, unworthy as they are, can practice it; yet at its utmost, even a sage has something he cannot do."
+    },
+    {
+     "h": "25c57982",
+     "en": "Great as heaven and earth are, people still find fault with them. So when the gentleman speaks of the great, nothing in the world can hold it; when he speaks of the small, nothing in the world can split it."
+    },
+    {
+     "h": "79742d46",
+     "en": "The Odes say: \"The hawk flies up to heaven; the fish leap in the deep.\" This speaks of it being plain above and below."
+    },
+    {
+     "h": "39701186",
+     "en": "The Way of the gentleman begins with husband and wife; at its utmost, it is plain throughout heaven and earth."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13 · The Way is not far from people",
+   "intro": "Confucius says the Way is right beside us: the model for a new axe handle is the handle in one's hand, and people are governed by what is already in people. He speaks of loyalty and reciprocity, \"do not do to others what you would not want done to you,\" admits he has not yet managed his four duties to father, lord, elder brother and friends, and urges that words and deeds keep pace with each other.",
+   "verses": [
+    {
+     "h": "e641eef5",
+     "en": "The Master said: \"The Way is not far from people. If someone pursues a Way that takes him far from people, it cannot be taken as the Way."
+    },
+    {
+     "h": "8df97a29",
+     "en": "The Odes say: 'Hewing an axe handle, hewing an axe handle, the pattern is not far.' Holding an axe handle to hew an axe handle, one glances at it sideways and still thinks the pattern far. So the gentleman governs people by what is in people, and stops once they change."
+    },
+    {
+     "h": "d31f4707",
+     "en": "Loyalty and reciprocity are not far from the Way: what you would not want done to yourself, do not do to others."
+    },
+    {
+     "h": "b76ae160",
+     "en": "The gentleman's Way has four parts, and I, Qiu, have not managed one of them: to serve my father as I would ask a son to serve me, I have not managed; to serve my lord as I would ask a minister to serve me, I have not managed; to serve my elder brother as I would ask a younger brother to serve me, I have not managed; to be first to treat a friend as I would ask a friend to treat me, I have not managed."
+    },
+    {
+     "h": "0a196893",
+     "en": "Practicing everyday virtue, careful in everyday speech; where there is shortfall, not daring not to strive; where there is surplus, not daring to use it all up. Words looking to deeds, deeds looking to words: how could the gentleman not be earnest!\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 14 · Acting from where one stands",
+   "intro": "The author's words, ending with a saying of Confucius. Whatever his situation, rich or poor, among foreign peoples or in danger, the gentleman does what that situation calls for, wants nothing beyond it, and blames neither Heaven nor others. Confucius compares this to archery: when you miss, look for the cause in yourself.",
+   "verses": [
+    {
+     "h": "f8671642",
+     "en": "The gentleman acts according to the position he is in, and does not wish for what is outside it."
+    },
+    {
+     "h": "b44bd82e",
+     "en": "In wealth and honor, he acts as one in wealth and honor; in poverty and low station, as one in poverty and low station; among the Yi and Di peoples, as one among the Yi and Di; in trouble and hardship, as one in trouble and hardship. There is nowhere the gentleman enters where he is not at ease with himself."
+    },
+    {
+     "h": "6a3b8587",
+     "en": "In a high position he does not bully those below; in a low position he does not cling to those above. He corrects himself and asks nothing of others, and so has no resentment. Above, he does not resent Heaven; below, he does not blame people."
+    },
+    {
+     "h": "8f345632",
+     "en": "So the gentleman dwells in the plain and level and waits for what is decreed; the petty man walks in danger hoping for luck."
+    },
+    {
+     "h": "655ceebd",
+     "en": "The Master said: \"Archery has something like the gentleman about it: missing the center of the target, he turns back and seeks the cause in himself.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 15 · Traveling far starts from near",
+   "intro": "The gentleman's Way is like a long journey or a high climb: it starts from what is near and low, and nearest of all is the home. The author quotes an ode about a harmonious household, and Confucius remarks that the parents must then be content.",
+   "verses": [
+    {
+     "h": "57baa358",
+     "en": "The Way of the gentleman is like traveling far, which must start from near, and like climbing high, which must start from low."
+    },
+    {
+     "h": "60e86c97",
+     "en": "The Odes say: \"Wife and children in loving accord, like the playing of zither and lute; elder and younger brothers at one, in harmony and delight. Set your household in order, bring joy to your wife and children.\" The Master said: \"How content the parents must be!\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 16 · The power of ghosts and spirits",
+   "intro": "Confucius speaks of ghosts and spirits: unseen and unheard, yet within all things, and at a sacrifice they seem to be right beside you. The last line names the theme of the book's second half, sincerity: what is real cannot be hidden, however small.",
+   "verses": [
+    {
+     "h": "9157ef65",
+     "en": "The Master said: \"How abundant is the power of ghosts and spirits! Look and you do not see them; listen and you do not hear them; yet they are in the body of all things and leave nothing out."
+    },
+    {
+     "h": "d047b48e",
+     "en": "They cause the people of the world to fast and purify themselves and put on full dress to offer sacrifice; vast and flowing, they seem to be above, they seem to be on the left and the right."
+    },
+    {
+     "h": "b67c6820",
+     "en": "The Odes say: 'The coming of the spirits cannot be fathomed; how much less may they be neglected!' The hidden becoming manifest, the real not to be concealed: such is it!\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 17 · Shun's great filial piety",
+   "intro": "Confucius calls Shun greatly filial: he had virtue, rank, wealth, and sacrifices after death. From this he says great virtue is sure to win fitting rank, salary, fame and long life, just as Heaven nourishes what grows and lets fall what leans.",
+   "verses": [
+    {
+     "h": "17cfc048",
+     "en": "The Master said: \"Shun was greatly filial indeed! In virtue he was a sage; in honor he was the Son of Heaven; in wealth he possessed all within the four seas. The ancestral temple offered to him, and his sons and grandsons preserved him."
+    },
+    {
+     "h": "e54ef5ec",
+     "en": "So great virtue is sure to gain its position, sure to gain its salary, sure to gain its name, sure to gain its long life."
+    },
+    {
+     "h": "2de28bdc",
+     "en": "So when Heaven gives life to things, it is sure to deal with each according to its material: what is planted it nourishes, what leans it overturns."
+    },
+    {
+     "h": "a1afa7f3",
+     "en": "The Odes say: 'The admirable and joyful gentleman, his good virtue shining bright; he suits the people, he suits men, he receives his blessings from Heaven. It protects and helps and appoints him, and from Heaven extends it again.' So one of great virtue is sure to receive the mandate.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 18 · Free of care: King Wen",
+   "intro": "Confucius calls King Wen of Zhou a man without cares: his father King Ji laid the groundwork and his son King Wu went on to win the world. After King Wu, the Duke of Zhou fixed the ancestral rites and extended them to every rank: burial follows the rank of the dead, sacrifice the rank of the son who offers it; and three years' mourning for parents is the same from the Son of Heaven down to commoners.",
+   "verses": [
+    {
+     "h": "7050e208",
+     "en": "The Master said: \"Free of care: was it not King Wen alone! He had King Ji as his father and King Wu as his son; the father began it, the son carried it on."
+    },
+    {
+     "h": "8577c5e2",
+     "en": "King Wu continued the line of the Great King, King Ji and King Wen; once he put on armor, he had the world, and he did not lose his illustrious name in the world. In honor he was the Son of Heaven; in wealth he possessed all within the four seas. The ancestral temple offered to him, and his sons and grandsons preserved him.",
+     "cmp": [
+      {
+       "w": "壹戎衣",
+       "note": "白话照朱熹读作「一穿上战袍」。郑玄读成「殪戎殷」：消灭了大国殷（商朝）。两种读法说的是同一件事：武王灭商。",
+       "en": "This follows Zhu Xi: \"once he put on armor.\" Zheng Xuan reads 壹戎衣 (yī róng yī) as 殪戎殷, \"destroyed the great Yin,\" that is, the Shang. Both readings refer to King Wu's conquest of the Shang."
+      }
+     ]
+    },
+    {
+     "h": "7373be54",
+     "en": "King Wu received the mandate late in life; the Duke of Zhou completed the virtue of Wen and Wu, posthumously made kings of the Great King and King Ji, and above sacrificed to the earlier lords with the rites of the Son of Heaven."
+    },
+    {
+     "h": "d9109bd1",
+     "en": "These rites reached to the feudal lords and the great officers, and to the officers and common people. If the father was a great officer and the son an officer, the burial was as for a great officer and the sacrifice as for an officer. If the father was an officer and the son a great officer, the burial was as for an officer and the sacrifice as for a great officer."
+    },
+    {
+     "h": "7df7b6e2",
+     "en": "The one-year mourning reached up to the great officers; the three-year mourning reached up to the Son of Heaven. Mourning for father and mother is the same for noble and base alike.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 19 · The filial piety of King Wu and the Duke of Zhou",
+   "intro": "Confucius says King Wu and the Duke of Zhou showed filial piety all acknowledged: carrying on the aims and work of one's forebears. He explains the purpose of each arrangement at the ancestral sacrifice (ordering generations, distinguishing rank, including the lowly, seating by age), and ends by saying that whoever understands the sacrifices to Heaven, Earth and the ancestors could govern a state as easily as looking at his palm.",
+   "verses": [
+    {
+     "h": "47198f27",
+     "en": "The Master said: \"King Wu and the Duke of Zhou: theirs was filial piety acknowledged by all! Filial piety is being good at carrying on the aims of one's forebears and good at continuing their work."
+    },
+    {
+     "h": "a25ae0f6",
+     "en": "In spring and autumn they repaired their ancestral temple, set out the ancestral vessels, laid out the ancestors' robes, and offered the food of the season."
+    },
+    {
+     "h": "813b7b44",
+     "en": "The rites of the ancestral temple are for ordering the generations; ordering by rank is for distinguishing noble and base; ordering by duty is for distinguishing the worthy; in the round of toasts the lower toast the higher, so that it reaches the lowly; at the feast, seating by the color of the hair is for ordering by age."
+    },
+    {
+     "h": "38eeb001",
+     "en": "To stand in their place, perform their rites, play their music, revere those they honored, love those they held dear, serve the dead as one served the living, serve the departed as one served them when present: this is the height of filial piety."
+    },
+    {
+     "h": "d8180688",
+     "en": "The rites at the suburban altars are for serving the Lord on High; the rites of the ancestral temple are for sacrificing to one's forebears. One who understands the rites of the suburban altars and the meaning of the di and chang sacrifices could govern a state as easily as looking at his palm!\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 20 · Duke Ai asks about government",
+   "intro": "The longest chapter. Duke Ai of Lu asks about government, and Confucius begins from \"government depends on the right people,\" moves through self-cultivation, the five human relationships and the three virtues of wisdom, humaneness and courage, sets out nine standing rules for governing, and arrives at sincerity: being sincere is the way of Heaven, becoming sincere the way of man, by studying widely, asking closely, thinking carefully, distinguishing clearly and practicing earnestly. After the second \"The Master said,\" Confucius is still answering the duke.",
+   "verses": [
+    {
+     "h": "e80210a7",
+     "en": "Duke Ai asked about government. The Master said: \"The government of Wen and Wu is laid out on the boards and bamboo slips. When such men are present, such government flourishes; when such men are gone, such government ceases."
+    },
+    {
+     "h": "350b3535",
+     "en": "The way of man is quick to show in government; the way of earth is quick to show in trees. Government is like the reeds and rushes.",
+     "cmp": [
+      {
+       "w": "蒲卢",
+       "note": "白话照朱熹读作蒲苇，取它长得快。郑玄读成蜾蠃（一种土蜂，古人以为它把别的虫子养成自己的孩子），比喻政治教化能把百姓变好。",
+       "en": "This follows Zhu Xi in taking 蒲卢 (púlú) as reeds, which grow fast. Zheng Xuan reads it as a kind of wasp that the ancients believed raised other insects' young as its own, a figure for government transforming the people."
+      }
+     ]
+    },
+    {
+     "h": "b3dd6d1e",
+     "en": "So government depends on men; one obtains men by one's own person; one cultivates the person by the Way; one cultivates the Way by humaneness."
+    },
+    {
+     "h": "a40133ad",
+     "en": "Humaneness is being human, and loving one's kin is the greatest part of it; rightness is what is fitting, and honoring the worthy is the greatest part of it. The gradations in loving kin and the ranks in honoring the worthy are where ritual comes from.",
+     "cmp": [
+      {
+       "w": "仁者人也",
+       "note": "原文只说「仁就是人」。白话照郑玄的解释写成人和人相亲相爱；也有人理解成「仁是人之所以为人的地方」。英文照字面译。",
+       "en": "The original says only \"humaneness is being human.\" The plain Chinese follows Zheng Xuan, who explains it as people treating one another with mutual affection; others take it as \"what makes a human being human.\" The English keeps the bare wording."
+      }
+     ]
+    },
+    {
+     "h": "bca7437c",
+     "en": "When those in lower positions do not win the confidence of those above, the people cannot be governed.",
+     "cmp": [
+      {
+       "w": "在下位不获乎上",
+       "note": "这一句在下文又出现了一次。朱熹认为这里是抄重了，应当删去；《礼记》本两处都有，本站照录。",
+       "en": "This sentence appears again further on. Zhu Xi thought it was copied here by mistake and should be deleted; the Book of Rites text has it in both places, and so does this site."
+      }
+     ]
+    },
+    {
+     "h": "d12170aa",
+     "en": "So the gentleman cannot fail to cultivate his person; thinking to cultivate his person, he cannot fail to serve his kin; thinking to serve his kin, he cannot fail to know people; thinking to know people, he cannot fail to know Heaven."
+    },
+    {
+     "h": "b50454b7",
+     "en": "The ways that run through the world are five, and that by which they are practiced is three. They are: ruler and minister, father and son, husband and wife, elder and younger brother, and the dealings of friends; these five are the ways that run through the world. Wisdom, humaneness and courage, these three, are the virtues that run through the world; and that by which they are practiced is one.",
+     "cmp": [
+      {
+       "w": "所以行之者一也",
+       "note": "原文没说「一」是什么。朱熹认为指「诚」，下文讲九条常规时也说「所以行之者一也」，接着就讲诚。",
+       "en": "The original does not say what the \"one\" is. Zhu Xi takes it to be sincerity, 诚 (chéng); the same phrase recurs after the nine standing rules below, and the text then turns to sincerity."
+      }
+     ]
+    },
+    {
+     "h": "3e341b0a",
+     "en": "Some know it from birth, some know it by study, some know it after hardship; once they know it, it is one. Some practice it at ease, some practice it for benefit, some practice it by forcing themselves; once they succeed, it is one.\""
+    },
+    {
+     "h": "f09d60ab",
+     "en": "The Master said: \"Loving to learn is close to wisdom; practicing with effort is close to humaneness; knowing shame is close to courage. Knowing these three, one knows how to cultivate the person; knowing how to cultivate the person, one knows how to govern others; knowing how to govern others, one knows how to govern the world and its states.",
+     "cmp": [
+      {
+       "w": "子曰：「好学近乎知",
+       "note": "这里又起一个「子曰」。朱熹认为是多出来的字，这段仍接着上文回答哀公；《孔子家语》在这里多出哀公的一句追问。白话照录「子曰」，写成孔子接着说。",
+       "en": "A second \"The Master said\" begins here. Zhu Xi thought the words superfluous, the passage simply continuing the answer to Duke Ai; the School Sayings of Confucius has the duke ask a further question at this point. Both versions here keep the words."
+      }
+     ]
+    },
+    {
+     "h": "b2c8feb9",
+     "en": "For governing the world and its states there are nine standing rules: cultivating the person, honoring the worthy, loving kin, respecting the great ministers, being one in body with the body of officials, treating the common people as children, attracting the hundred crafts, being gentle to people from afar, and cherishing the feudal lords."
+    },
+    {
+     "h": "76d03cf6",
+     "en": "Cultivate the person and the Way is established; honor the worthy and there is no confusion; love kin and uncles and brothers do not resent; respect the great ministers and there is no bewilderment; be one with the body of officials and the officers repay courtesy heavily; treat the common people as children and the hundred clans are encouraged; attract the hundred crafts and wealth for use is sufficient; be gentle to people from afar and the four quarters turn to you; cherish the feudal lords and the world holds you in awe."
+    },
+    {
+     "h": "88a282c9",
+     "en": "Fasting and purity, full dress, making no move against ritual: this is how to cultivate the person. Sending away slanderers and keeping far from beauty, valuing goods lightly and virtue highly: this is how to encourage the worthy. Honoring their position, increasing their salary, sharing their likes and dislikes: this is how to encourage love of kin. Ample officials to be sent on errands: this is how to encourage the great ministers. Good faith and generous salary: this is how to encourage the officers. Employing them in season and taxing lightly: this is how to encourage the hundred clans. Daily inspection and monthly testing, rations matched to the work: this is how to encourage the hundred crafts. Seeing off those who go and welcoming those who come, praising the able and pitying the incapable: this is how to be gentle to people from afar. Restoring broken lines of succession, raising up fallen states, bringing order to disorder and support in danger, receiving court visits and missions in their time, giving generously and taking little: this is how to cherish the feudal lords."
+    },
+    {
+     "h": "08e29abe",
+     "en": "For governing the world and its states there are nine standing rules, and that by which they are practiced is one. In all affairs, preparation brings success and lack of it brings failure. If words are settled beforehand, one does not stumble; if affairs are settled beforehand, one is not hard pressed; if conduct is settled beforehand, one has no remorse; if the way is settled beforehand, one does not come to a dead end."
+    },
+    {
+     "h": "6ab6dad6",
+     "en": "If those in lower positions do not win the confidence of those above, the people cannot be governed. There is a way to win the confidence of those above: if one is not trusted by friends, one will not win the confidence of those above. There is a way to be trusted by friends: if one is not obedient to one's parents, one will not be trusted by friends. There is a way to be obedient to one's parents: if, turning back to oneself, one is not sincere, one will not be obedient to one's parents. There is a way to make oneself sincere: if one is not clear about the good, one will not be sincere in oneself."
+    },
+    {
+     "h": "6274b691",
+     "en": "Sincerity is the Way of Heaven; becoming sincere is the way of man. The sincere hits the mark without effort and attains without thought, and keeps to the Way at ease: this is the sage. Becoming sincere is choosing the good and holding fast to it."
+    },
+    {
+     "h": "a5a41e46",
+     "en": "Study it widely, inquire into it closely, think about it carefully, distinguish it clearly, practice it earnestly. There may be things one does not study; but what one studies, one does not set aside until one can do it. There may be things one does not ask; but what one asks, one does not set aside until one understands. There may be things one does not think over; but what one thinks over, one does not set aside until one grasps it. There may be things one does not distinguish; but what one distinguishes, one does not set aside until it is clear. There may be things one does not practice; but what one practices, one does not set aside until it is practiced earnestly."
+    },
+    {
+     "h": "e1f93dcb",
+     "en": "What others can do with one effort, one does with a hundred; what others can do with ten, one does with a thousand. One who can truly follow this way, though foolish, will surely become clear; though weak, will surely become strong.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 21 · From sincerity to understanding",
+   "intro": "From here on the author speaks of sincerity in his own voice, carrying on from Confucius' words in the last chapter. This chapter is a few lines: to be sincere and so understand is nature; to understand and so become sincere is teaching; the two paths meet.",
+   "verses": [
+    {
+     "h": "e92e1b7c",
+     "en": "From sincerity to understanding is called nature; from understanding to sincerity is called teaching. Where there is sincerity there is understanding; where there is understanding there is sincerity."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 22 · Only the most sincere",
+   "intro": "A chain of linked clauses: the most sincere person can fully realize his own nature, and from there that of others and of all things, until he helps heaven and earth bring things to life and stands with them as a third.",
+   "verses": [
+    {
+     "h": "28af3279",
+     "en": "Only the most sincere in the world can fully realize his own nature; able to fully realize his own nature, he can fully realize the nature of others; able to fully realize the nature of others, he can fully realize the nature of things; able to fully realize the nature of things, he can assist the transforming and nurturing of heaven and earth; able to assist the transforming and nurturing of heaven and earth, he can form a triad with heaven and earth."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 23 · Next, carrying one side to the utmost",
+   "intro": "The last chapter spoke of the person born most sincere; this one speaks of the next kind, who starts from one particular side. Being sincere in that, his sincerity shows itself step by step, moves people, changes them, and in the end can transform them too.",
+   "verses": [
+    {
+     "h": "acf7993c",
+     "en": "Next comes one who carries a single side to the utmost. In a single side there can be sincerity; sincerity takes shape, shape becomes evident, the evident becomes bright, brightness moves others, moving them changes them, change becomes transformation. Only the most sincere in the world can transform."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 24 · Utmost sincerity can know beforehand",
+   "intro": "The most sincere can know what is coming: the rise and fall of states shows in omens, in divination and in people's bearing, and he knows good and bad fortune before they arrive, so he is said to be like a spirit.",
+   "verses": [
+    {
+     "h": "379a715f",
+     "en": "The Way of utmost sincerity can know beforehand. When a state is about to rise, there are sure to be auspicious signs; when a state is about to fall, there are sure to be ill omens. They appear in the yarrow and the tortoise, and stir in the four limbs. When calamity or fortune is about to come, the good he is sure to know beforehand, and the bad he is sure to know beforehand. So utmost sincerity is like a spirit."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 25 · Sincerity completes itself",
+   "intro": "Sincerity completes itself; all things depend on it from beginning to end, and without it there is nothing. The sincere person completes not only himself but other things too: completing oneself is humaneness, completing things is wisdom, and joined together they are fitting whenever applied.",
+   "verses": [
+    {
+     "h": "d09aa442",
+     "en": "Sincerity is self-completing, and the Way is self-guiding. Sincerity is the end and beginning of things; without sincerity there is nothing. So the gentleman prizes becoming sincere."
+    },
+    {
+     "h": "30974274",
+     "en": "Sincerity is not only completing oneself; it is that by which things are completed. Completing oneself is humaneness; completing things is wisdom. These are virtues of the nature, the Way that joins outer and inner. So whenever it is applied, it is fitting."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 26 · Utmost sincerity never ceases",
+   "intro": "Utmost sincerity never ceases; never ceasing, it endures, and enduring it becomes broad, deep, high and bright, a match for heaven and earth. Heaven, earth, mountains and water serve as examples: close at hand only a speck of light, a pinch of soil, a stone, a ladle of water, yet grown to their fullest they carry, cover and nourish all things. Two odes end the chapter: Heaven never ceases, and neither did King Wen.",
+   "verses": [
+    {
+     "h": "ceb1e50c",
+     "en": "So utmost sincerity is without cease. Without cease, it endures; enduring, it shows its effects; showing its effects, it reaches far; reaching far, it becomes broad and deep; broad and deep, it becomes high and bright."
+    },
+    {
+     "h": "eb5d6aa6",
+     "en": "Broad and deep, it bears things up; high and bright, it covers things over; far-reaching and lasting, it completes things. Broad and deep, it matches earth; high and bright, it matches heaven; far-reaching and lasting, it is without bound."
+    },
+    {
+     "h": "44cc69b7",
+     "en": "Being so, it shines without showing itself, changes things without moving, and completes without acting."
+    },
+    {
+     "h": "ec6df0f8",
+     "en": "The Way of heaven and earth can be told in a single phrase: as a thing it is not two, and so its giving life to things is beyond measure."
+    },
+    {
+     "h": "c8d7d7e1",
+     "en": "The Way of heaven and earth: broad, deep, high, bright, far-reaching, lasting."
+    },
+    {
+     "h": "bdf35535",
+     "en": "Now heaven: here it is only so much bright light, but taken to its endlessness, the sun, moon, stars and constellations hang from it and the ten thousand things are covered by it. Now earth: here it is only a pinch of soil, but taken to its breadth and depth, it carries the Hua mountains without feeling the weight, holds the rivers and seas without leaking, and the ten thousand things are borne on it."
+    },
+    {
+     "h": "cc69c053",
+     "en": "Now a mountain: here it is only a fist-sized stone, but taken to its breadth and size, grass and trees grow on it, birds and beasts live on it, and treasures come forth from it. Now water: here it is only a ladleful, but taken to its unfathomable depth, great turtles, alligators, jiao dragons, dragons, fish and soft-shelled turtles live in it, and goods and wealth multiply from it."
+    },
+    {
+     "h": "e4f3b7b2",
+     "en": "The Odes say: \"The mandate of Heaven, oh, how deep and solemn, never ceasing!\" This says what makes heaven heaven. \"Oh, how illustrious, the purity of King Wen's virtue!\" This says what makes Wen \"Wen\": his purity too never ceases.",
+     "cmp": [
+      {
+       "w": "於乎不显",
+       "note": "「不显」在《诗经》里读作「丕显」，是「大大地显明」，不是「不显明」。白话照这个读法。",
+       "en": "In the Odes 不显 (bù xiǎn) is read as 丕显 (pī xiǎn), \"greatly illustrious,\" not \"not illustrious.\" Both versions follow that reading."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 27 · How great is the Way of the sage",
+   "intro": "The sage's Way is great enough to nourish all things and high enough to reach heaven, with its thousands of rites, but it needs a man of virtue to carry it out. So the gentleman honors his virtuous nature yet studies and asks, seeks the broad yet misses nothing fine, aims high yet keeps to the mean. Such a man is not arrogant above or rebellious below; when the state is well ruled his words raise it up, and when it is not, his silence keeps him safe.",
+   "verses": [
+    {
+     "h": "e516e765",
+     "en": "How great is the Way of the sage! Vast and flowing, it brings forth and nurtures the ten thousand things, towering up to heaven."
+    },
+    {
+     "h": "d6d74afc",
+     "en": "Ample and great indeed! Three hundred major rites, three thousand rules of conduct: they wait for the right man before they are carried out. So it is said: without the utmost virtue, the utmost Way does not take shape."
+    },
+    {
+     "h": "26002776",
+     "en": "So the gentleman honors the virtuous nature and follows the path of inquiry and study; he reaches to the broad and great and exhausts the fine and subtle; he goes to the height of the high and bright and follows the mean. He reviews the old and comes to know the new; he is genuine and generous and so values ritual."
+    },
+    {
+     "h": "1cfa530c",
+     "en": "So in a high position he is not arrogant, and in a low position he does not rebel. When the state has the Way, his words are enough to raise it up; when the state lacks the Way, his silence is enough to keep him safe. The Odes say: \"Clear-sighted and wise, he keeps himself safe.\" Is this not what it means?"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 28 · Foolish yet fond of his own judgment",
+   "intro": "Confucius says that the self-opinionated, those who seize authority, and those who insist on returning to ancient ways bring disaster on themselves; only the Son of Heaven may set the rites, and only with both the position and the virtue may one create rites and music. He himself studied the rites of Xia, Shang and Zhou, and follows Zhou because its rites are in use.",
+   "verses": [
+    {
+     "h": "288671f9",
+     "en": "The Master said: \"Foolish yet fond of using his own judgment, lowly yet fond of acting on his own authority, born in the present age yet turning back to the ways of antiquity: on such a man disaster will fall."
+    },
+    {
+     "h": "b6a8322b",
+     "en": "One who is not the Son of Heaven does not deliberate on ritual, does not set the standards, does not examine the script. Now in the world carts share the same axle width, writing shares the same script, conduct shares the same norms.",
+     "cmp": [
+      {
+       "w": "车同轨，书同文",
+       "note": "「车同轨，书同文」最像秦始皇统一天下以后的情形（孔子的时代各国车轨、文字并不统一），所以一般认为《中庸》至少有一部分是秦汉时写定的。也有人认为这只是说周朝的制度。",
+       "en": "\"Carts share the same axle width, writing shares the same script\" sounds most like the empire after the Qin unification of 221 BCE; in Confucius' time the states differed in both. So it is generally thought that at least part of the Zhongyong was set down in the Qin or Han. Others take it as describing the Zhou order."
+      }
+     ]
+    },
+    {
+     "h": "f8c980da",
+     "en": "Though one has the position, if one lacks the virtue, one dares not create ritual and music; though one has the virtue, if one lacks the position, one likewise dares not create ritual and music.\""
+    },
+    {
+     "h": "9d5d6aa0",
+     "en": "The Master said: \"I can speak of the rites of Xia, but Qi is not enough to bear them out. I have studied the rites of Yin, and Song preserves them. I have studied the rites of Zhou, which are in use today; I follow Zhou.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 29 · Three weighty matters",
+   "intro": "The author continues: if the ruler of the world gets the three weighty matters right (settling the rites, setting standards, fixing the script), he will make few mistakes. Rites from too long ago cannot be verified, and proposals from those below lack standing, so the people will not follow either. The gentleman's Way must be rooted in himself and stand the test of the people, the ancient kings, heaven and earth, the spirits and sages to come; that is why it can be the world's model for generations.",
+   "verses": [
+    {
+     "h": "013dd10d",
+     "en": "Ruling the world has three weighty matters; would one not then have few faults!"
+    },
+    {
+     "h": "f6a66010",
+     "en": "What comes from above, however good, cannot be verified; unverified, it is not trusted; not trusted, the people do not follow it. What comes from below, however good, is not honored; not honored, it is not trusted; not trusted, the people do not follow it.",
+     "cmp": [
+      {
+       "w": "上焉者",
+       "note": "「上焉者」「下焉者」白话照朱熹读：上指时代在前的夏、商的礼，下指在下位的圣人（如孔子）。郑玄读法不同，认为上指君主、下指臣子。英文照字面译作 above、below。",
+       "en": "The plain Chinese follows Zhu Xi: 上焉者 (shàng yān zhě, \"those above\") are the rites of earlier dynasties, Xia and Shang, and 下焉者 (\"those below\") are sages without rank, such as Confucius. Zheng Xuan reads them as ruler and minister. The English keeps \"above\" and \"below.\""
+      }
+     ]
+    },
+    {
+     "h": "471e8f03",
+     "en": "So the Way of the gentleman is rooted in his own person, verified among the common people, checked against the three kings without error, set up between heaven and earth without contradiction, put before the ghosts and spirits without doubt, and can wait a hundred generations for a sage without perplexity. Putting it before the ghosts and spirits without doubt is knowing Heaven; waiting a hundred generations for a sage without perplexity is knowing man."
+    },
+    {
+     "h": "d1996581",
+     "en": "So the gentleman's movements are for generations the way of the world, his actions for generations the law of the world, his words for generations the standard of the world. Those far off look up to him; those near do not tire of him."
+    },
+    {
+     "h": "7a802754",
+     "en": "The Odes say: \"There, none dislike him; here, none weary of him. Early and late, may he forever keep his praise.\" There has never been a gentleman who was not like this and yet won early praise in the world."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 30 · Zhongni carried on Yao and Shun",
+   "intro": "The author praises Confucius: he carried on Yao and Shun and King Wen and King Wu, and kept to the seasons above and the land below, like heaven and earth that bear and cover everything, like the seasons and the sun and moon taking turns. Heaven and earth are great because all things live side by side without harm, small virtues flowing like rivers and great virtue deeply transforming.",
+   "verses": [
+    {
+     "h": "dfea2033",
+     "en": "Zhongni carried on Yao and Shun as his forebears and took Wen and Wu as his model; above he followed the seasons of heaven, below he accorded with water and land."
+    },
+    {
+     "h": "fbbfbc3d",
+     "en": "He was like heaven and earth, which hold up and carry everything and cover and canopy everything; like the four seasons running in turn, like the sun and moon shining by turns."
+    },
+    {
+     "h": "b7221ae2",
+     "en": "The ten thousand things are nurtured together and do not harm one another; ways run side by side and do not conflict. The small virtues flow like rivers; the great virtue is deep and transforming. This is what makes heaven and earth great."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 31 · Only the supreme sage",
+   "intro": "A portrait of the supreme sage and his five qualities: keen and wise, broad and gentle, strong and resolute, grave and upright, ordered and discerning. His virtue is like a deep spring that wells up in its time; the people revere, trust and delight in him, his fame spreads everywhere, and every living person honors him, so he is said to match Heaven.",
+   "verses": [
+    {
+     "h": "3da601ea",
+     "en": "Only the supreme sage in the world can be quick of hearing, clear of sight, discerning and wise, enough to preside over others; broad, generous, warm and gentle, enough to embrace others; energetic, strong, firm and resolute, enough to hold fast; composed, grave, centered and upright, enough to command respect; refined, ordered, close and searching, enough to discern."
+    },
+    {
+     "h": "468ee70b",
+     "en": "Wide and broad, a deep spring, he brings it forth in its time. Wide and broad as heaven, a deep spring like the abyss. When he appears, none among the people fail to respect him; when he speaks, none fail to trust him; when he acts, none fail to be pleased."
+    },
+    {
+     "h": "50a70932",
+     "en": "So his fame overflows the central states and reaches the Man and Mo peoples. Wherever boats and carts reach, wherever human strength gets through, all that heaven covers, all that earth bears, all that sun and moon shine on, all on which frost and dew fall, all that have blood and breath, none fail to honor him and hold him dear. So it is said he matches Heaven."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 32 · Only the most sincere sets the world in order",
+   "intro": "A pair with the last chapter: the most sincere can set in order the world's human bonds, establish its root and understand how heaven and earth nourish all things, leaning on nothing else. His humaneness, depth and breadth can only be known by one who likewise reaches the virtue of Heaven.",
+   "verses": [
+    {
+     "h": "4512e426",
+     "en": "Only the most sincere in the world can set in order the great warp of the world, establish the great root of the world, and know the transforming and nurturing of heaven and earth. On what would he need to lean?"
+    },
+    {
+     "h": "ead59a6d",
+     "en": "How earnest his humaneness! How deep, deep as an abyss! How vast, vast as heaven! Unless one is truly quick of hearing, clear of sight, sage and wise, reaching to the virtue of Heaven, who could know him?"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 33 · A plain robe over brocade",
+   "intro": "The close of the book, with eight quotations from the Odes. The gentleman's Way looks dim but grows brighter day by day, beginning with what is near, small and unseen; without moving, speaking, rewarding or showing anger, he is revered, trusted, followed and held in awe. Teaching people by voice and face is the least of means; the highest is like Heaven nourishing all things \"without sound or smell,\" which returns to the Way of Chapter 1.",
+   "verses": [
+    {
+     "h": "94709fc6",
+     "en": "The Odes say, \"Over her brocade she wears a plain unlined robe,\" disliking that its pattern should be too conspicuous. So the Way of the gentleman is dim yet grows brighter day by day; the Way of the petty man is glaring yet fades day by day."
+    },
+    {
+     "h": "6f0e5401",
+     "en": "The Way of the gentleman: plain yet never tiresome, simple yet refined, warm yet ordered. Knowing that the far begins from the near, knowing where an influence comes from, knowing that the minute becomes manifest, one may enter into virtue."
+    },
+    {
+     "h": "79d79ef8",
+     "en": "The Odes say: \"Though it lies hidden at the bottom, it is still clearly seen.\" So the gentleman examines himself within and finds no fault, nothing to be ashamed of in his heart. Where the gentleman cannot be equaled is surely in what others do not see!"
+    },
+    {
+     "h": "c175f7a3",
+     "en": "The Odes say: \"Look at yourself in your own room: may you not be ashamed even before its darkest corner.\" So the gentleman is revered without moving, trusted without speaking."
+    },
+    {
+     "h": "3b4e4dcf",
+     "en": "The Odes say: \"Coming forward in silence, at that time there is no contention.\" So the gentleman does not reward and the people are encouraged, does not show anger and the people stand in more awe of him than of axes and halberds."
+    },
+    {
+     "h": "828a35dc",
+     "en": "The Odes say: \"Unseen, it is virtue alone that the hundred lords take as their pattern.\" So the gentleman is earnest and reverent, and the world is at peace.",
+     "cmp": [
+      {
+       "w": "不显惟德",
+       "note": "这两个字在《诗经》原诗里读作「丕显」（大大地显明），和第二十六章一样；这里朱熹按上下文借来说「深藏不露」，白话照朱熹的读法。",
+       "en": "In the original ode 不显 (bù xiǎn) means \"greatly illustrious,\" as in Chapter 26; here Zhu Xi takes it, from the context, as \"unseen,\" and both versions follow him."
+      }
+     ]
+    },
+    {
+     "h": "6a6cdb39",
+     "en": "The Odes say: \"I cherish your bright virtue, which needs no loud voice or stern face.\" The Master said: \"Voice and face are the least of means for transforming the people.\" The Odes say, \"Virtue is light as a hair,\" but a hair still has something to compare it to. \"The workings of high Heaven have neither sound nor smell\": that is the utmost!",
+     "cmp": [
+      {
+       "w": "子曰：「声色之于以化民，末也。」",
+       "note": "《礼记》的录文把「子曰」以下到全书结尾都标成孔子的话；本站照朱熹的读法，孔子的话只到「末也」，后面是作者接着引诗作结。字没有改，只改了引号。",
+       "en": "The Wikisource transcription of the Book of Rites marks everything from \"The Master said\" to the end as Confucius' words; this site follows Zhu Xi in ending his words at \"the least of means,\" with the author then closing on the odes. Only the quotation marks differ; no character is changed."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

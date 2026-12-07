@@ -188,6 +188,7 @@ const EN_SEARCH_NAME = {
   upanishads: 'Isha, Mandukya and Katha Upanishads',
   'tao-te-ching': 'Tao Te Ching (Dao De Jing)',
   daxue: 'The Great Learning',
+  zhongyong: 'The Doctrine of the Mean (Zhongyong)',
   quran: 'Quran',
   mark: 'Gospel of Mark',
   matthew: 'Gospel of Matthew',
