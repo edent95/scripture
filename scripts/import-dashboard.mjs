@@ -64,6 +64,9 @@ const BOOKS = [
   // 大学（2026-12-04，每日上新）：照《礼记》古本，不用朱熹《大学章句》的改序和补传。单章书。
   ['lzh-daxue', 'daxue', 'chinese', '一千七百多字讲一条路：从弄清事物的道理、让念头真诚做起，修养好自己，再推到管好家、治好国、让天下太平。照《礼记》里的古本，不用朱熹改过的次序。',
     { orig: { name: '维基文库《禮記·大學》（古本）', en: 'Chinese Wikisource, Book of Rites: The Great Learning (old text)', url: 'https://zh.wikisource.org/wiki/禮記/大學', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
+  // 中庸（2026-12-08，每日上新）：文字照《礼记》本，分章照朱熹《中庸章句》的 33 章（字序两本相同），朱注不收；引号按朱熹的分章调整过，字没改。
+  ['lzh-zhongyong', 'zhongyong', 'chinese', '三千多字讲「中庸」和「诚」：前半讲做人要恰到好处、在平常日子里守住正道，多是孔子的话；后半讲真诚是天的道，人要靠学问思辨行做到真诚，最后能和天地相配。照《礼记》里的原文，按通行的 33 章分章。',
+    { orig: { name: '维基文库《禮記·中庸》', en: 'Chinese Wikisource, Book of Rites: The Doctrine of the Mean', url: 'https://zh.wikisource.org/wiki/禮記/中庸', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 登记顺序要和首页分组的顺序一致（基督教经典排在伊斯兰经典前面）：封面的颜色和版式按这里的序号轮流取，
   // 顺序和首页不一致时，首页上相邻的两本序号会差很多，可能撞色或撞版式（2026-11-27 加到第 30 本时撞过）。
   // 圣经分卷做：2026-11-26 第一卷是马可福音（先做第 1 章当样板，用户看过口气后做完 16 章），章号写在每章的 no 上。

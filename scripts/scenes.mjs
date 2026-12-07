@@ -1468,6 +1468,28 @@ function salistamba(P, A) {
   return { frame: { seeds: false }, body: ground + roots + seed + leaves + stalk + rachis + grains + node };
 }
 
+/** 中庸:一杆秤横在焦点上,两头各挂一只一样大的秤盘;动的时候秤杆轻轻往两边晃,最后停在正中(不偏不倚)。
+ *  焦点一个金色小圆是支点(中);一根铅垂线从支点直落到水面。天上一道 V 字的鸢影、水面下几圈涟漪(「鸢飞戾天，鱼跃于渊」,道上下察)。不画人 */
+function zhongyong(P, A) {
+  const L = RADII[3] + 26; // 秤杆半长
+  const water = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 24)} ${f(GY + 12 + i * 10)}H${f(150 - i * 24)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  const ripples = [1, 2, 3]
+    .map((k, i) => `<ellipse cx="62" cy="${f(GY + 22)}" rx="${f(6 * k)}" ry="${f(1.6 * k)}" stroke="${P.faint}" stroke-width="0.45">${A ? `<animate attributeName="opacity" values="0;1;0" dur="4.2s" begin="${f(i * 1.4)}s" repeatCount="indefinite"/>` : ''}</ellipse>`)
+    .join('');
+  const kite = `<path d="M-74 ${f(FY - 92)}L-62 ${f(FY - 84)}L-50 ${f(FY - 92)}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  const plumb = `<path d="M0 ${f(FY)}V${f(GY)}" stroke="${P.faint}" stroke-width="0.45" stroke-dasharray="2 4"/><path d="M-4 ${f(GY - 8)}L0 ${f(GY)}L4 ${f(GY - 8)}Z" fill="${P.foil}" stroke="none"/>`;
+  const pan = (x) =>
+    `<path d="M${f(x)} ${f(FY)}L${f(x - 18)} ${f(FY + 46)}M${f(x)} ${f(FY)}L${f(x + 18)} ${f(FY + 46)}" stroke="${P.faint}" stroke-width="0.45"/><path d="M${f(x - 24)} ${f(FY + 46)}Q${f(x)} ${f(FY + 62)} ${f(x + 24)} ${f(FY + 46)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  const beam = `<path d="M${f(-L)} ${f(FY)}H${f(L)}" stroke="${P.ink}" stroke-width="0.9"/>${pan(-L + 6)}${pan(L - 6)}`;
+  const swing = A
+    ? `<animateTransform attributeName="transform" type="rotate" values="0 0 ${f(FY)};-5 0 ${f(FY)};3 0 ${f(FY)};-1.5 0 ${f(FY)};0 0 ${f(FY)};0 0 ${f(FY)}" keyTimes="0;0.15;0.32;0.48;0.62;1" dur="8s" repeatCount="indefinite"/>`
+    : '';
+  const pivot = `<path d="M0 ${f(FY - RADII[1])}V${f(FY)}" stroke="${P.ink}" stroke-width="0.6"/><circle cx="0" cy="${f(FY)}" r="${f(RADII[0] * 0.5)}" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><circle cx="0" cy="${f(FY)}" r="2.6" fill="${P.foil}" stroke="none"/>`;
+  return { frame: { seeds: false }, body: water + ripples + kite + plumb + `<g>${beam}${swing}</g>` + pivot };
+}
+
 const SUBJECTS = {
   lotus,
   'heart-sutra': heart,
@@ -1498,6 +1520,7 @@ const SUBJECTS = {
   upanishads,
   'tao-te-ching': daodejing,
   daxue,
+  zhongyong,
   quran,
   mark,
   matthew,
