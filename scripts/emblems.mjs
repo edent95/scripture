@@ -31,6 +31,7 @@ export const EMBLEMS = {
   'mangala-sutta': ['rose:9,2', 'hypo:9,2,2', 6],
   dhammacakka: ['hypo:8,1,4', 'epi:8,3,2', 6], // 法轮八辐
   anattalakkhana: ['hypo:5,2,4', 'epi:5,1,2', 6], // 五蕴
+  adittapariyaya: ['epi:6,5,4', 'hypo:12,1,3', 7], // 六根在燃烧
   satipatthana: ['rose:4,1', 'hypo:8,3,3', 7], // 四念处
   dhammapada: ['maurer:13,73', 'hypo:13,6,4', 6],
   'samkhya-karika': ['hypo:5,2,3', 'epi:5,1,1.6', 7],
