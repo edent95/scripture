@@ -1490,6 +1490,33 @@ function zhongyong(P, A) {
   return { frame: { seeds: false }, body: water + ripples + kite + plumb + `<g>${beam}${swing}</g>` + pivot };
 }
 
+/** 燃烧经:地面上一排六盏火苗(眼、耳、鼻、舌、身、心),一直在晃、在烧;
+ *  焦点是第七朵火,慢慢变小、熄掉,只剩一圈金色的环 —— 看清一切在燃烧、不再着迷,火就灭了。不画人 */
+function adittapariyaya(P, A) {
+  const ground = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 22)} ${f(GY + 12 + i * 11)}H${f(150 - i * 22)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  // 一朵火苗:底部圆、顶上尖,外焰一笔、内焰一笔
+  const flame = (h, w) =>
+    `<path d="M0 0C${f(-w)} 0 ${f(-w)} ${f(-h * 0.45)} ${f(-w * 0.35)} ${f(-h * 0.7)}C${f(-w * 0.1)} ${f(-h * 0.85)} 0 ${f(-h * 0.92)} 0 ${f(-h)}C0 ${f(-h * 0.92)} ${f(w * 0.1)} ${f(-h * 0.85)} ${f(w * 0.35)} ${f(-h * 0.7)}C${f(w)} ${f(-h * 0.45)} ${f(w)} 0 0 0Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>` +
+    `<path d="M0 ${f(-h * 0.08)}C${f(-w * 0.45)} ${f(-h * 0.08)} ${f(-w * 0.4)} ${f(-h * 0.4)} 0 ${f(-h * 0.6)}C${f(w * 0.4)} ${f(-h * 0.4)} ${f(w * 0.45)} ${f(-h * 0.08)} 0 ${f(-h * 0.08)}Z" stroke="${P.faint}" stroke-width="0.5"/>`;
+  const lamps = range(6)
+    .map((i) => {
+      const x = -125 + i * 50;
+      const h = 22 + (i % 3) * 5;
+      const flick = A
+        ? `<animateTransform attributeName="transform" type="scale" values="1 1;0.92 1.08;1.04 0.95;1 1" dur="${f(2.4 + i * 0.35)}s" repeatCount="indefinite"/>`
+        : '';
+      const dish = `<path d="M${f(x - 9)} ${f(GY - 4)}Q${f(x)} ${f(GY + 3)} ${f(x + 9)} ${f(GY - 4)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.55"/>`;
+      return `${dish}<g transform="translate(${f(x)} ${f(GY - 5)})"><g>${flame(h, 7)}${flick}</g></g>`;
+    })
+    .join('');
+  // 焦点:一朵大火慢慢缩小、熄掉,又重新来过;外面一圈虚线金环一直不动
+  const big = `<g transform="translate(0 ${f(FY + 26)})"><g>${flame(56, 17)}${A ? `<animateTransform attributeName="transform" type="scale" values="1;1;0.2;0.2;1" keyTimes="0;0.35;0.7;0.9;1" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.35;0.7;0.9;1" dur="11s" repeatCount="indefinite"/>` : ''}</g></g>`;
+  const ring = `<circle cx="0" cy="${f(FY)}" r="${f(RADII[2])}" stroke="${P.foil}" stroke-width="0.9" stroke-dasharray="3 3"/>`;
+  return { frame: { seeds: false }, body: ground + lamps + ring + big };
+}
+
 const SUBJECTS = {
   lotus,
   'heart-sutra': heart,
@@ -1514,6 +1541,7 @@ const SUBJECTS = {
   'mangala-sutta': mangala,
   dhammacakka,
   anattalakkhana,
+  adittapariyaya,
   satipatthana,
   dhammapada,
   'samkhya-karika': samkhya,
