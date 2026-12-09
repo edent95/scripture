@@ -190,6 +190,7 @@ const EN_SEARCH_NAME = {
   'tao-te-ching': 'Tao Te Ching (Dao De Jing)',
   daxue: 'The Great Learning',
   zhongyong: 'The Doctrine of the Mean (Zhongyong)',
+  zhuangzi: 'Zhuangzi: The Inner Chapters',
   quran: 'Quran',
   mark: 'Gospel of Mark',
   matthew: 'Gospel of Matthew',
