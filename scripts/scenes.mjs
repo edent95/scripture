@@ -1517,6 +1517,29 @@ function adittapariyaya(P, A) {
   return { frame: { seeds: false }, body: ground + lamps + ring + big };
 }
 
+/** 庄子·内篇:水面上一只蝴蝶停在焦点,翅膀慢慢开合(庄周梦蝶);高处一只大鸟张着垂天的长翅缓缓滑过(逍遥游的鹏),
+ *  水下几道倒影的虚线。不画人 */
+function zhuangzi(P, A) {
+  const sea = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 24)} ${f(GY + 12 + i * 10)}q8 -3 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  // 大鹏:一道很长的弧形双翼,翼尖细,慢慢从左往右漂一点
+  const W = RADII[4] * 1.2;
+  const peng = `<g transform="translate(0 ${f(FY - 96)})"><g><path d="M${f(-W)} 6Q${f(-W / 2)} -14 0 0Q${f(W / 2)} -14 ${f(W)} 6" stroke="${P.ink}" stroke-width="0.7"/><path d="M${f(-W * 0.8)} 4Q${f(-W / 2)} -8 0 2Q${f(W / 2)} -8 ${f(W * 0.8)} 4" stroke="${P.faint}" stroke-width="0.45"/><path d="M-4 1L0 6L4 1" stroke="${P.ink}" stroke-width="0.6"/>${A ? `<animateTransform attributeName="transform" type="translate" values="-14 0;14 -4;-14 0" dur="18s" repeatCount="indefinite"/>` : ''}</g></g>`;
+  // 蝴蝶:左右各一大一小两片翅,绕身体中线开合(scale x)
+  const wing = (sx) =>
+    `<path d="M0 0C${f(sx * 10)} -30 ${f(sx * 44)} -34 ${f(sx * 40)} -8C${f(sx * 38)} 4 ${f(sx * 16)} 4 0 0Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>` +
+    `<path d="M0 2C${f(sx * 20)} 4 ${f(sx * 34)} 14 ${f(sx * 24)} 30C${f(sx * 14)} 38 ${f(sx * 4)} 22 0 2Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>` +
+    `<circle cx="${f(sx * 26)}" cy="-14" r="4" stroke="${P.foil}" stroke-width="0.8"/>`;
+  const flap = A ? `<animateTransform attributeName="transform" type="scale" values="1 1;0.25 1;1 1;1 1" keyTimes="0;0.2;0.4;1" dur="5s" repeatCount="indefinite"/>` : '';
+  const body = `<path d="M0 -14V22" stroke="${P.ink}" stroke-width="1.1"/><path d="M0 -14Q-4 -24 -10 -28M0 -14Q4 -24 10 -28" stroke="${P.ink}" stroke-width="0.5"/>`;
+  const fly = `<g transform="translate(0 ${f(FY)})"><g>${wing(-1)}${wing(1)}${flap}</g>${body}</g>`;
+  // 倒影:水面下一只淡淡的虚线蝴蝶(梦与醒)
+  const mirror = `<g transform="translate(0 ${f(GY + 30)}) scale(0.5 -0.5)" stroke-dasharray="2 3" opacity="0.6"><path d="M0 0C-10 -30 -44 -34 -40 -8C-38 4 -16 4 0 0ZM0 0C10 -30 44 -34 40 -8C38 4 16 4 0 0Z" stroke="${P.faint}" stroke-width="0.8"/></g>`;
+  const ring = `<circle cx="0" cy="${f(FY)}" r="${f(RADII[3])}" stroke="${P.foil}" stroke-width="0.6" stroke-dasharray="2 4"/>`;
+  return { frame: { seeds: false }, body: sea + mirror + ring + peng + fly };
+}
+
 const SUBJECTS = {
   lotus,
   'heart-sutra': heart,
@@ -1549,6 +1572,7 @@ const SUBJECTS = {
   'tao-te-ching': daodejing,
   daxue,
   zhongyong,
+  zhuangzi,
   quran,
   mark,
   matthew,

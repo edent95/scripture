@@ -15,7 +15,7 @@ const { iastToDeva } = await import('../scripts/iast-to-deva.mjs');
 
 test('梵文、巴利文、文言、希腊文、阿拉伯文书架三十二部全部通过校验', () => {
   const books = loadBooks();
-  assert.equal(books.length, 37);
+  assert.equal(books.length, 38);
 });
 
 test('罗马转写转天城体：复合词连字符不断开、词间保留半音符、句读转成 । ॥', () => {

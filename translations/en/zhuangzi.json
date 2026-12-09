@@ -1,0 +1,673 @@
+{
+ "slug": "zhuangzi",
+ "title": "Zhuangzi: The Inner Chapters",
+ "summary": "Zhuangzi's parables and arguments about living free and easy: a giant bird and the small birds that laugh at it, a useless tree, a butterfly dream, and why \"this\" and \"that\", right and wrong, flip over when you change where you stand. Guo Xiang's edition; so far Chapters 1 and 2 of the seven Inner Chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《庄子》是战国时代庄周（约公元前四世纪，宋国蒙地人）和他的后学的文章合集，和《老子》并称「老庄」，是道家最重要的两部书。今天通行的本子是晋代郭象整理的三十三篇：内篇七篇、外篇十五篇、杂篇十一篇。一般认为内篇最接近庄子本人，外篇、杂篇多是后学写的。本站先收内篇七篇，分几次上：这一次是第一篇《逍遥游》和第二篇《齐物论》。原文照维基文库的郭象本录文，郭象的注、唐代成玄英的疏都不收。"
+  },
+  {
+   "q": "庄子在讲什么",
+   "a": "一句话：人怎样活得自在。他看到人被名声、利益、是非、生死这些东西捆住，整天紧张、争吵、害怕；他说大和小、对和错、有用和没用，都是站在某一个位置上看出来的，换个位置就翻过来了。能看到这一点、顺着自然走的人，就不再被这些东西牵着走。书里那些不吃五谷、乘云驾龙的「神人」，历来有人读成比喻，后来的道教也有人当成真实的修炼目标；本站照原文译，不替它下结论。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "大部分是寓言：说话的有庄子自己、他的朋友惠子，也有传说里或编出来的人物（南郭子綦、王倪、长梧子），连影子、蝴蝶、小鸟都会说话。尧、舜、孔子这些人也常被借来说话，说的不一定是他们本人的话。书里自己说，这本书「十句有九句是寓言」，就是借别人的口说话。每段的「我」「你」指当时说话的那个人，白话在不明显的地方补了括号。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是故事和议论交错：前一段在讲大鸟，下一段忽然讲做官的人，中间不交代，要自己把两段连起来（多半是用前面的故事打比方）。二是《齐物论》里一长串「这个」「那个」「对」「不对」和反问，越读越绕：庄子是故意这样写的，他在示范「换一个角度，对错就翻过来」。三是「我怎么知道……」这种问句，多半不是在问，而是在说「谁也没法确定」。四是很多名字本身就是编出来、带着意思的（鲲、鹏、冥灵、大椿、罔两），不必当真去查。"
+  },
+  {
+   "q": "惠子和当时的辩论",
+   "a": "惠子（惠施）是庄子的朋友，也是常和他抬杠的人，属于当时专门辩论名称和概念的「名家」，做过魏国的宰相。《齐物论》里的「坚白」「指不是指」「白马不是马」，都是名家（惠施、公孙龙）有名的辩题；「儒墨之是非」说的是当时最大的两家——儒家（孔子一派）和墨家（墨子一派）——互相攻击。庄子不站在哪一家，他说的是：这样争下去，永远分不出谁对。"
+  },
+  {
+   "q": "两篇看着矛盾的地方",
+   "a": "《逍遥游》说小麻雀理解不了大鹏、彭祖比起大椿太短命，听起来是大的比小的好；《齐物论》又说秋毫之末最大、泰山算小，夭折的孩子最长寿。一般的读法是：前一篇先让人看到自己的眼界有多小，后一篇再说「大」「小」本身也是比出来的，换个比法就倒过来。庄子常常这样先立一个说法、再把它推翻，读的时候不必急着找哪一句是定论。同样，「我怎么知道」「我说你在做梦，我也在做梦」这类话，也是在说连自己的话也不当成定论。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在这两篇里反复出现，先认一下。",
+   "terms": [
+    [
+     "逍遥",
+     "自由自在、无拘无束，不被什么东西牵着走。"
+    ],
+    [
+     "道",
+     "万物本来的样子和它们运行的道理；庄子说道「通为一」，本来没有界限。"
+    ],
+    [
+     "至人、神人、圣人",
+     "庄子说的三种最高境界的人：至人心里没有自己，神人不求功劳，圣人不求名声。"
+    ],
+    [
+     "是非、彼是",
+     "是非是对和错；彼是是「那个」和「这个」。古文的「是」同时有「这个」和「对」两个意思，庄子常拿这一点来绕。"
+    ],
+    [
+     "以明",
+     "放下成见，用明净的心去照见事物本来的样子。"
+    ],
+    [
+     "因是",
+     "顺着事物本来如此的样子，不去另立一个对错。"
+    ],
+    [
+     "成心",
+     "心里已经定了型的看法、成见。"
+    ],
+    [
+     "天籁",
+     "天吹出的声音：万物自己发出、没有谁在背后主使的声音。"
+    ],
+    [
+     "物化",
+     "万物之间的变化、转换，如庄周和蝴蝶。"
+    ],
+    [
+     "无用之用",
+     "看起来没用的东西，换个用法就有大用；或正因为没用才保全了自己（逍遥游结尾的大树）。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "先读《逍遥游》的开头（大鹏和小鸟）和最后两段（大葫芦、大树），这是最好读的故事；再读《齐物论》最后的「庄周梦蝶」和中间的「朝三暮四」。读顺了，再回去读《齐物论》前半那些论是非的段落，一段一段慢慢看。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "The Zhuangzi is a collection of writings by Zhuang Zhou (fourth century BCE, from Meng in the state of Song) and his later followers. Together with the Laozi it is one of the two most important Daoist books. The standard text is the 33 chapters arranged by Guo Xiang in the Jin dynasty: seven Inner Chapters, fifteen Outer and eleven Miscellaneous. The Inner Chapters are generally thought closest to Zhuangzi himself; the others are mostly by followers. This site is adding the seven Inner Chapters in stages; this first part has Chapter 1, Free and Easy Wandering, and Chapter 2, On Making All Things Equal. The text is Guo Xiang's edition as transcribed on Chinese Wikisource; Guo Xiang's commentary and Cheng Xuanying's subcommentary are not included."
+  },
+  {
+   "q": "What Zhuangzi is about",
+   "a": "In a word: how to live free and easy. He sees people bound by reputation, profit, right and wrong, life and death, always tense, quarreling and afraid. He says that big and small, right and wrong, useful and useless are all seen from some particular standpoint, and flip over when the standpoint changes. Whoever sees this and goes along with what is natural is no longer pulled around by these things. The \"spirit men\" who eat no grain and ride clouds and dragons have been read as metaphors by some, and by some later Daoists as real goals of practice; this site translates them as written and takes no side."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Most of it is parable. The speakers include Zhuangzi himself and his friend Huizi, legendary or invented figures (Ziqi of the South Wall, Wang Ni, Chang Wuzi), and even a shadow, a butterfly and small birds. Yao, Shun and Confucius are often borrowed as speakers too, and the words are not necessarily their own. The book itself says nine sayings in ten are \"lodged words\", spoken through someone else's mouth. \"I\" and \"you\" in each passage are whoever is speaking there."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, stories and arguments are mixed: one passage is about a giant bird and the next suddenly about officials, with no link given; the reader has to see that the story is a comparison. Second, On Making All Things Equal has long chains of \"this\", \"that\", \"right\", \"not right\" and questions that get more and more tangled. That is on purpose: Zhuangzi is showing how right and wrong flip when you change standpoint. Third, questions like \"how would I know?\" are usually not questions but a way of saying no one can be sure. Fourth, many names are invented and carry meaning (Kun, Peng, Mingling, the great Chun, the penumbra); there is no need to look them up as real."
+  },
+  {
+   "q": "Huizi and the debates of the time",
+   "a": "Huizi (Hui Shi) was Zhuangzi's friend and favorite sparring partner, one of the \"logicians\" who argued about names and concepts, and at one time chief minister of Wei. \"Hard and white\", \"a finger is not a finger\" and \"a white horse is not a horse\" in Chapter 2 are famous theses of the logicians Hui Shi and Gongsun Long. \"The rights and wrongs of the Confucians and Mohists\" refers to the two biggest schools of the day attacking each other. Zhuangzi takes neither side; his point is that arguing like this will never settle who is right."
+  },
+  {
+   "q": "Where the two chapters seem to contradict each other",
+   "a": "Chapter 1 says the quail cannot understand the Peng and that Pengzu is short-lived next to the great Chun tree, which sounds as if big is better than small. Chapter 2 says the tip of an autumn hair is the biggest thing and Mount Tai is small, and that a child who died young lived longest. The usual reading: the first chapter makes readers see how narrow their own view is, and the second says that big and small are themselves comparisons that flip when you compare differently. Zhuangzi often sets up a view and then knocks it down, so there is no need to look for the one final sentence. Lines like \"how would I know?\" and \"when I say you are dreaming, I am dreaming too\" likewise refuse to treat even his own words as final."
+  },
+  {
+   "q": "Common words",
+   "a": "These words come up again and again in these two chapters.",
+   "terms": [
+    [
+     "free and easy (xiaoyao)",
+     "Unbound, at ease, not pulled around by anything."
+    ],
+    [
+     "the Way (dao)",
+     "How things are and how they move; for Zhuangzi the Way \"connects them as one\" and has no boundaries."
+    ],
+    [
+     "perfect man, spirit man, sage",
+     "Zhuangzi's three highest kinds of people: the perfect man has no self, the spirit man seeks no merit, the sage seeks no name."
+    ],
+    [
+     "right and wrong, this and that (shifei, bishi)",
+     "Shi means both \"this\" and \"right\" in classical Chinese, and Zhuangzi plays on the double meaning."
+    ],
+    [
+     "clarity (yiming)",
+     "Dropping fixed views and letting things show themselves as they are."
+    ],
+    [
+     "going by what is so (yinshi)",
+     "Following things as they are, without setting up another right and wrong."
+    ],
+    [
+     "made-up mind (chengxin)",
+     "A view that has already set hard; prejudice."
+    ],
+    [
+     "piping of Heaven (tianlai)",
+     "The sounds things make by themselves, with no one behind them."
+    ],
+    [
+     "transformation of things (wuhua)",
+     "Things changing into one another, like Zhou and the butterfly."
+    ],
+    [
+     "the use of the useless",
+     "Something that seems useless has a great use if used differently, or survives because it is useless, like the tree at the end of Chapter 1."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Start with the opening of Chapter 1 (the Peng and the small birds) and its last two passages (the gourd and the tree), the easiest stories; then the butterfly dream at the end of Chapter 2 and \"three in the morning\" in its middle. Then go back to the first half of Chapter 2, the passages on right and wrong, one at a time."
+  }
+ ],
+ "compare": [
+  "书名和篇名的译法。「逍遥游」英文通行译 Free and Easy Wandering，本站照用。「齐物论」可以断成「齐物 / 论」（论怎样把万物看成齐一），也可以断成「齐 / 物论」（把各家的言论看成齐一），两种读法都有人主张；英文 On Making All Things Equal 取前一种，中文导读两层意思都交代。",
+  "「是」最难译。古文的「是」既是「这个」，又是「对」；《齐物论》里「彼是」「是非」两个词交替出现，庄子正是借这个双关在绕：说「这个」的人，就会觉得自己「对」。白话按上下文译成「这个」或「对」，英文也分写成 this 或 right，原文的双关在两种译文里都丢了一半。",
+  "鲲、鹏、冥灵、大椿、罔两这些名字，英文用拼音（Kun、Peng、Mingling）或意译（the penumbra），白话照原名并在第一次出现时补一句。「籁」原是一种竹管乐器，英文通行译 piping，白话写「声音」并保留「人籁、地籁、天籁」原词。",
+  "本站原文用维基文库的郭象本录文，繁转简用 OpenCC，之后手改了几个字：录文里的「鬭」「鼔」改成通行的「斗」「鼓」，OpenCC 把「鰌」转成扩展区的「䲡」，改成「鳅」；「枪榆枋」的「枪」（录文作「槍」，另一本作「搶」）照录。录文里带圆括号的字（如「（之德也，）」「（为是）」「（曰）」）是录文本来标出的可能多出来的字，照录。《齐物论》「化声之相待」几句的位置照录文，郭象注本原来排在「何谓和之以天倪」前面。",
+  "白话、英译、导读和这些对照注都是 AI 写的，没有经研究《庄子》的学者审阅。历来注家分歧大的句子，正文取通行的一种，另一种写在那一段的对照注里。"
+ ],
+ "compareEn": [
+  "Titles. 逍遥游 is translated with the usual Free and Easy Wandering. 齐物论 can be parsed as \"on making things equal\" (齐物 / 论) or as \"making the arguments equal\" (齐 / 物论); both readings have supporters. The English title takes the first; the Chinese guide mentions both.",
+  "The hardest word is 是 (shì). In classical Chinese it means both \"this\" and \"right\". On Making All Things Equal keeps switching between 彼是 (\"that and this\") and 是非 (\"right and wrong\"), and Zhuangzi is playing on the double meaning: whoever says \"this\" feels he is \"right\". Both translations have to choose \"this\" or \"right\" each time, so half the pun is lost in both.",
+  "Kun, Peng, Mingling and the like are given in pinyin, and 罔两 is translated as \"the penumbra\"; the Chinese keeps the original names with a short note the first time. 籁 (lài) was a bamboo pipe; the English uses the usual \"piping\", the Chinese says \"sound\" and keeps the three terms 人籁, 地籁, 天籁.",
+  "The original text is Guo Xiang's edition as transcribed on Chinese Wikisource, converted to simplified characters with OpenCC; a few characters were then fixed by hand (鬭 and 鼔 to the standard 斗 and 鼓; OpenCC's rare 䲡 back to 鳅). Words in parentheses in the original column, such as (之德也，), (为是), (曰), are marked that way in the transcription itself as possible additions and are kept. The lines beginning \"Changing voices depend on each other\" follow the transcription's order; in Guo Xiang's commentary edition they come before \"What is meant by harmonizing them with the boundaries of Heaven?\".",
+  "The Chinese and English translations, the guides and these notes were written by AI and have not been reviewed by a scholar of the Zhuangzi. Where commentators disagree widely, the text takes the most common reading and the other goes in that passage's note."
+ ],
+ "chapters": [
+  {
+   "title": "Chapter 1 · Free and Easy Wandering",
+   "intro": "The title means wandering free and easy. Zhuangzi begins with a huge fish that turns into a huge bird, the Peng, which flies ninety thousand li up and heads for the southern sea while a cicada and small birds laugh at it: knowing comes in small and great sizes. Song Rongzi and Liezi are admirable but still depend on something; the one who is truly free depends on nothing: \"the perfect man has no self, the spirit man has no merit, the sage has no name.\" Then come stories: Yao offers the world to the hermit Xu You, who refuses it; the spirit man of Gushe Mountain; and two arguments with his friend Huizi about a gourd and a tree that are \"useless\", where Zhuangzi says Huizi just does not know how to use them.",
+   "verses": [
+    {
+     "h": "7b548199",
+     "en": "In the northern darkness there is a fish whose name is Kun. The Kun is so big that no one knows how many thousand li it measures. It changes into a bird whose name is Peng. The back of the Peng measures who knows how many thousand li; when it rises up and flies, its wings are like clouds hanging from the sky."
+    },
+    {
+     "h": "77699f29",
+     "en": "When the sea is moving, this bird sets off for the southern darkness. The southern darkness is the Pool of Heaven.",
+     "cmp": [
+      {
+       "w": "海运",
+       "note": "「海运」一说是海上起了大风（海动必有大风，鹏才飞得起来），一说是鹏在海上飞行。白话取第一种。英文贴字面写 the sea is moving。",
+       "en": "海运 (hǎi yùn, \"sea moves\") is read either as the sea stirring with great winds, which the Peng needs to take off, or as the bird traveling over the sea. The Chinese takes the first; the English stays literal."
+      }
+     ]
+    },
+    {
+     "h": "fc02a5e4",
+     "en": "The Qi Xie is a record of marvels. It says: \"When the Peng journeys to the southern darkness, it beats the water for three thousand li, rides a whirlwind up ninety thousand li, and goes off for six months before it rests.\"",
+     "cmp": [
+      {
+       "w": "去以六月息者也",
+       "note": "这句有两种读法：「一去要飞六个月才歇下来」，或「乘着六月的大风（息：气息、风）离去」。白话取第一种，英文同。",
+       "en": "Two readings: \"goes off for six months before it rests\", or \"leaves on the great wind of the sixth month\" (息 xī as breath, wind). Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "d09c9111",
+     "en": "Shimmering haze like wild horses, dust, living things blowing each other about with their breath. The blue of the sky, is that its true color? Or is it that it is so far away and has no end? When the Peng looks down, it too sees just this and nothing more."
+    },
+    {
+     "h": "ca659926",
+     "en": "Besides, if water is not piled up deep enough, it has no strength to bear a big boat. Pour a cup of water into a hollow in the floor, and a mustard seed will be a boat on it; set the cup there and it sticks, because the water is shallow and the boat is big."
+    },
+    {
+     "h": "276dcf0c",
+     "en": "If wind is not piled up thick enough, it has no strength to bear great wings. So at ninety thousand li the wind is all below it, and only then can it ride the wind, with the blue sky on its back and nothing to block it; only then does it plan for the south."
+    },
+    {
+     "h": "a4bc9ab7",
+     "en": "The cicada and the little dove laugh at it, saying: \"We set off with a flurry and fly till we hit an elm or a sandalwood, and sometimes we don't make it and just drop to the ground. Why go up ninety thousand li to head south?\""
+    },
+    {
+     "h": "dff98f95",
+     "en": "If you go to the green fields nearby, you take three meals and come back with your belly still full; if you go a hundred li, you pound grain the night before; if you go a thousand li, you gather grain for three months. What do these two creatures know?"
+    },
+    {
+     "h": "ce6b2a05",
+     "en": "Small knowing does not reach great knowing; short years do not reach long years. How do we know it is so? The morning mushroom does not know the end and beginning of the month; the summer cicada does not know spring and autumn. These are short years."
+    },
+    {
+     "h": "d8442c3f",
+     "en": "South of Chu there is the Mingling tree, for which five hundred years is one spring and five hundred years one autumn; in high antiquity there was the great Chun tree, for which eight thousand years was one spring and eight thousand years one autumn. And yet Pengzu is famous today for living long, and everyone wants to match him. Is it not sad!"
+    },
+    {
+     "h": "a8f31430",
+     "en": "This is what Tang asked Ji about. In the barren north there is a dark sea, the Pool of Heaven. There is a fish in it, several thousand li across, and no one knows its length; its name is Kun. There is a bird whose name is Peng, with a back like Mount Tai and wings like clouds hanging from the sky. It rides a whirlwind twisting like a ram's horn up ninety thousand li, cuts through the clouds, bears the blue sky on its back, and then plans for the south, to go to the southern darkness."
+    },
+    {
+     "h": "769e036b",
+     "en": "The quail laughs at it, saying: \"Where does it think it is going? I leap and go up, and before I have gone a few yards I come down and flutter among the weeds. That is the best kind of flying too. Where does it think it is going?\" This is the difference between small and great."
+    },
+    {
+     "h": "684890eb",
+     "en": "So those whose knowledge is good for one office, whose conduct suits one village, whose virtue pleases one ruler and who win the trust of one state, see themselves in just the same way. And Song Rongzi smiles at them."
+    },
+    {
+     "h": "7788bff7",
+     "en": "If the whole world praised him he would not be spurred on; if the whole world blamed him he would not be discouraged. He fixed the line between inner and outer and saw the boundary between honor and disgrace, and that was all. He did not go chasing after the world. Even so, there was something he had not planted firmly."
+    },
+    {
+     "h": "d22f5df8",
+     "en": "Liezi rode the wind and traveled, lightly and well, and came back after fifteen days. He did not go chasing after good fortune. But though he was spared from walking, there was still something he depended on."
+    },
+    {
+     "h": "8ed92ba0",
+     "en": "But if one rides the truth of heaven and earth, harnesses the changes of the six energies, and wanders in the boundless, what would he depend on? So it is said: \"The perfect man has no self; the spirit man has no merit; the sage has no name.\""
+    },
+    {
+     "h": "74e64419",
+     "en": "Yao wanted to hand the world over to Xu You. He said: \"When the sun and moon have come out and the torches are still burning, isn't it hard for them to give light? When the seasonal rains have fallen and you are still watering the fields, isn't that wasted labor? If you, master, took your place, the world would be in order, and yet I am still filling the post; I see myself as lacking. Please let me hand you the world.\""
+    },
+    {
+     "h": "792692cb",
+     "en": "Xu You said: \"You govern the world and the world is already in order. If I took your place, would I be doing it for the name? A name is the guest of reality; shall I be a guest?"
+    },
+    {
+     "h": "32f0c376",
+     "en": "The wren nests in the deep forest, but uses no more than one branch; the mole drinks from the river, but takes no more than a bellyful. Go home and rest, my lord! I have no use for the world. Even if the cook does not tend his kitchen, the priest at the altar does not step over the sacrificial vessels to take his place.\""
+    },
+    {
+     "h": "911a9424",
+     "en": "Jian Wu asked Lian Shu: \"I heard Jie Yu talking: big and with nothing to hold it down, going off and never coming back. I was alarmed at his words, which went on without limit like the Milky Way, far apart from everything and not close to human feeling.\" Lian Shu said: \"What did his words say?\""
+    },
+    {
+     "h": "08d72627",
+     "en": "\"He said: 'On faraway Gushe Mountain there lives a spirit man, with skin like ice and snow, gentle and graceful like a young girl. He does not eat the five grains; he sucks the wind and drinks the dew, rides the clouds, drives flying dragons, and wanders beyond the four seas. His spirit is concentrated, so that things are free from sickness and the harvest ripens every year.' I thought this was mad and did not believe it.\""
+    },
+    {
+     "h": "5f30656e",
+     "en": "Lian Shu said: \"Yes. The blind have no share in the sight of patterns and colors; the deaf have no share in the sound of bells and drums. Is it only the body that is deaf and blind? Knowing has it too. These words are about someone like you.",
+     "cmp": [
+      {
+       "w": "犹时女也",
+       "note": "「时女」历来有几种解释：「是汝」（说的就是你），「处女」（像待嫁的少女），或「时」通「是」。白话照通行的「说的就是你」。",
+       "en": "犹时女也 is explained in several ways: \"it is you\" (时 as 是, 女 as 汝), or \"like a maiden waiting for her time\". Both versions take the common reading \"it is about someone like you\"."
+      }
+     ]
+    },
+    {
+     "h": "f8e57d99",
+     "en": "This man, with this virtue, would embrace the ten thousand things and make them one. The world longs for him to bring it to order, but why would he wear himself out making the world his business? Nothing can harm this man: floods that reach the sky do not drown him, droughts that melt metal and stone and scorch earth and hills do not make him hot. From his dust and leavings you could mold a Yao or a Shun. Why would he be willing to make things his business?\"",
+     "cmp": [
+      {
+       "w": "（之德也，）",
+       "note": "原文这三个字连括号都是维基文库录文本来的样子，标的是有的本子有、有的本子没有的字。本站照录，白话照有这三个字译（「那样的德行」）。",
+       "en": "The parentheses around 之德也 (\"this virtue\") are in the Wikisource transcription itself, marking words found in some editions and not others. They are kept as they are; both translations include them."
+      },
+      {
+       "w": "以为一世蕲乎乱",
+       "note": "「乱」在这里一般读作「治」（古书里乱有治理的意思），整句是世人盼着他来治理天下。也有人读作「世人求乱」，白话不取。",
+       "en": "Here 乱 (luàn, \"disorder\") is usually read in its old sense \"to put in order\", so the world longs for him to govern it. A reading \"the world seeks disorder\" also exists; neither version takes it."
+      }
+     ]
+    },
+    {
+     "h": "31bde1f4",
+     "en": "A man of Song took ceremonial caps to sell in Yue, but the people of Yue cut their hair short and tattoo their bodies, and had no use for them. Yao governed the people of the world and brought order to the lands within the seas; he went to see the four masters on faraway Gushe Mountain, north of the Fen River, and in a daze he forgot his world."
+    },
+    {
+     "h": "53869e54",
+     "en": "Huizi said to Zhuangzi: \"The King of Wei gave me the seeds of a big gourd. I planted them and they grew, and the fruit held five piculs. I filled it with water, but it was not strong enough to lift itself. I split it to make ladles, but they were so wide and flat that they would hold nothing. It is not that it wasn't hugely big, but because it was useless I smashed it.\""
+    },
+    {
+     "h": "3cd1938b",
+     "en": "Zhuangzi said: \"Master, you are really clumsy at using big things. There was a man of Song who was good at making a salve to keep hands from chapping, and for generations his family made a living bleaching silk floss in water. A stranger heard of it and offered a hundred pieces of gold for the recipe. The family gathered to discuss it and said: 'For generations we have bleached floss and never made more than a few pieces of gold. Now in one morning we can sell the skill for a hundred. Let us give it to him.'"
+    },
+    {
+     "h": "80733ab6",
+     "en": "The stranger got it and used it to win over the King of Wu. When Yue made trouble, the King of Wu put him in command. In winter he fought the men of Yue on the water and defeated them badly, and was given a fief carved from the land. The power to keep hands from chapping was the same; one man got a fief with it, another never got beyond bleaching floss. The use was different."
+    },
+    {
+     "h": "37dc2d9d",
+     "en": "Now you had a gourd that held five piculs. Why not think of making it into a great float and drifting on the rivers and lakes, instead of worrying that it was too wide and flat to hold anything? It seems, master, you still have a mind full of weeds!\""
+    },
+    {
+     "h": "fef66e1c",
+     "en": "Huizi said to Zhuangzi: \"I have a big tree that people call the ailanthus. Its trunk is so gnarled and knotted that no carpenter's line can be applied to it, and its small branches are so twisted and bent that no compass or square can be applied to them. It stands by the road and the carpenters do not look at it. Your words are big and useless, and everyone turns away from them.\""
+    },
+    {
+     "h": "2b07c287",
+     "en": "Zhuangzi said: \"Have you never seen the wildcat or the weasel? It crouches low and lies in wait for things that wander by; it leaps east and west, not shrinking from high or low, until it steps into a trap and dies in a net. Now the yak is as big as clouds hanging from the sky. It can certainly be big, but it cannot catch rats."
+    },
+    {
+     "h": "ec359ca2",
+     "en": "Now you have a big tree and worry that it is useless. Why not plant it in the land of nothing at all, in the wide and empty wilds, wander about doing nothing at its side, and lie down to sleep free and easy beneath it? It will not die young under an axe, and nothing will harm it. If there is no use for it, how can it come to grief?\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · On Making All Things Equal",
+   "intro": "The title is usually read as \"making things, and the arguments about them, equal\". Ziqi of the South Wall says he has \"lost himself\" and speaks of the piping of people, of the earth and of Heaven. Then: the human mind is worn out by feelings and by right and wrong; Confucians and Mohists each use their own \"right\" to deny the other; but \"this\" and \"that\", right and wrong, flip over when the standpoint changes, so it is better to drop fixed views and let things show themselves clearly. The second half is dialogues: Wang Ni answers \"how would I know?\" again and again; Chang Wuzi says life may be a great dream and that no argument can settle who is right; and it ends with the shadow and its penumbra, and Zhuang Zhou's butterfly dream.",
+   "verses": [
+    {
+     "h": "3574ca36",
+     "en": "Ziqi of the South Wall sat leaning on his armrest, looking up at the sky and breathing out slowly, vacant as though he had lost his partner. Yan Cheng Ziyou stood in attendance before him and said: \"What is this? Can the body really be made like dry wood, and the mind like dead ashes? The man leaning on the armrest now is not the one who leaned on it before.\""
+    },
+    {
+     "h": "32f30b51",
+     "en": "Ziqi said: \"Yan, isn't it good that you ask about it! Just now I lost myself; do you know it? You have heard the piping of people but not the piping of the earth; you have heard the piping of the earth but not the piping of Heaven!\""
+    },
+    {
+     "h": "0078996f",
+     "en": "Ziyou said: \"May I ask what you mean?\" Ziqi said: \"The great clod breathes out, and its name is wind. As long as it does not start, nothing happens; when it starts, ten thousand hollows howl. Have you never heard its long roar?"
+    },
+    {
+     "h": "f539234c",
+     "en": "The steep heights of the mountain forest, the hollows and holes in huge trees a hundred spans around, like noses, like mouths, like ears, like beam-sockets, like cups, like mortars, like ponds, like puddles.",
+     "cmp": [
+      {
+       "w": "畏隹",
+       "note": "「畏隹」一般读作「嵔崔」，山势高低起伏的样子；也有本子作「畏佳」。白话只写「山林高低起伏的地方」。",
+       "en": "畏隹 is usually read as 嵔崔, the rise and fall of steep ground; some editions have 畏佳. The English \"steep heights\" follows the usual reading."
+      }
+     ]
+    },
+    {
+     "h": "d6641cbe",
+     "en": "Rushing, whizzing, scolding, sucking, shouting, wailing, booming, moaning; the ones in front sing \"yu\" and the ones behind sing \"yong\". A gentle breeze makes a small harmony, a whirlwind makes a great harmony, and when the fierce wind passes, all the hollows are empty. Have you never seen the swaying and trembling that is left?\""
+    },
+    {
+     "h": "8fc34453",
+     "en": "Ziyou said: \"The piping of the earth is the hollows, and the piping of people is bamboo pipes. May I ask about the piping of Heaven?\" Ziqi said: \"It blows on ten thousand things differently and lets each be itself; each takes what it takes. Who is it that rouses them?\""
+    },
+    {
+     "h": "de73405c",
+     "en": "Great knowing is broad and easy; small knowing is cramped and fussy. Great words are blazing; small words are chattering."
+    },
+    {
+     "h": "1fef99dd",
+     "en": "Asleep, their souls mingle; awake, their bodies open. They tangle with everything they meet, and every day the mind is at war: some slow, some deep, some secretive."
+    },
+    {
+     "h": "db5a689a",
+     "en": "Small fears are anxious; great fears are numbing. They shoot out like a crossbow bolt, that is, they watch over right and wrong; they hold back as though bound by an oath, that is, they guard their victories. They wither like autumn and winter, which is to say they waste away day by day; once sunk in what they do, they cannot be made to return. They close up as though sealed, which is to say they are old and dried out; a mind near death cannot be made to turn back to the light.",
+     "cmp": [
+      {
+       "w": "其发若机栝，其司是非之谓也",
+       "note": "「司」有「伺」（盯着、窥伺）和「主管」两种读法。白话取「盯着别人的是非」。",
+       "en": "司 (sī) is read either as 伺 \"watch, spy on\" or as \"be in charge of\". Both versions take \"watch over right and wrong\"."
+      }
+     ]
+    },
+    {
+     "h": "c9a31989",
+     "en": "Joy, anger, grief, delight, worry, sighing, wavering, fear, frivolity, abandon, openness, posing: music from empty holes, mushrooms rising from steam, day and night they replace each other before us, and no one knows where they sprout from. Enough, enough! Morning and evening we have them; is this where they come from?"
+    },
+    {
+     "h": "d8ce78f8",
+     "en": "Without them there is no I; without me they have nothing to take hold of. This is close, but I do not know what makes it so."
+    },
+    {
+     "h": "dc478020",
+     "en": "It seems there is a true ruler, but I cannot find any sign of it. That it acts can be confirmed, yet I do not see its form; it has reality but no form."
+    },
+    {
+     "h": "506adc70",
+     "en": "The hundred bones, nine openings and six organs are all there and present; which one am I closer to? Do you like them all? Or do you have a favorite? If they are all alike, are they all servants? Are the servants unable to govern one another? Do they take turns as ruler and servant? Or is there a true lord among them?"
+    },
+    {
+     "h": "f3ca17a1",
+     "en": "Whether or not we find out what it really is, that neither adds to nor takes from its truth."
+    },
+    {
+     "h": "0dac0645",
+     "en": "Once we have received this finished form, we hold on to it, waiting for the end. Cutting against things and grinding against them, we race through life like a galloping horse and nothing can stop us. Is it not sad!"
+    },
+    {
+     "h": "31c9b5b1",
+     "en": "Toiling all our lives without seeing any results, worn out and exhausted without knowing where we are going: is this not grievous? People say it is not death, but what good is that? The body changes, and the mind goes along with it: can we not call it the greatest grief?"
+    },
+    {
+     "h": "7e706393",
+     "en": "Is human life really this muddled? Or am I the only one who is muddled, and there are others who are not?"
+    },
+    {
+     "h": "d07cfb15",
+     "en": "If we follow our made-up minds and take them as our teacher, who would be without a teacher? Why should it only be those who understand change and choose for themselves who have one? The fool has one too."
+    },
+    {
+     "h": "5d7ca3b4",
+     "en": "To have right and wrong before the mind is made up is like setting off for Yue today and arriving yesterday. It makes what is not into what is. If you make what is not into what is, even the divine Yu could not understand it; what can I alone do about it?"
+    },
+    {
+     "h": "f173f066",
+     "en": "Saying is not blowing; the sayer has something to say, but what he says is not yet settled. Has he really said something? Or has he never said anything? He thinks it is different from the chirping of fledglings, but is there a distinction, or is there none?"
+    },
+    {
+     "h": "b045fe5c",
+     "en": "How is the Way hidden, that there is true and false? How are words hidden, that there is right and wrong? Where can the Way go and not be there? Where can words be and not be acceptable?"
+    },
+    {
+     "h": "791d10a0",
+     "en": "The Way is hidden by small achievements; words are hidden by flowery show. So we have the rights and wrongs of the Confucians and the Mohists, each affirming what the other denies and denying what the other affirms. If you want to affirm what they deny and deny what they affirm, nothing is better than clarity."
+    },
+    {
+     "h": "bb992125",
+     "en": "There is nothing that is not \"that\"; there is nothing that is not \"this\". From \"that\" you do not see it; from knowing it yourself you know it. So it is said: \"That comes out of this, and this depends on that.\" \"This\" and \"that\" are born together, as the saying goes.",
+     "cmp": [
+      {
+       "w": "彼是，方生之说也",
+       "note": "「方生之说」是当时名家惠施的说法（「方生方死」），庄子借来说「这个」和「那个」同时生出。白话在括号里补了「名家说的」。",
+       "en": "方生之说 (\"born together\") echoes a thesis of the logician Hui Shi (\"as soon as born, dying\"); Zhuangzi borrows it. The Chinese adds a short note in brackets; the English stays literal."
+      }
+     ]
+    },
+    {
+     "h": "1c804d61",
+     "en": "Even so, as soon as there is life there is death, as soon as there is death there is life; as soon as it is acceptable it is unacceptable, as soon as it is unacceptable it is acceptable. Depending on right there is wrong, depending on wrong there is right. So the sage does not go this way but lights it up by Heaven; this too is going by what is so."
+    },
+    {
+     "h": "326a10d8",
+     "en": "\"This\" is also \"that\"; \"that\" is also \"this\". That one has its right and wrong; this one has its right and wrong. Is there really a \"that\" and a \"this\"? Or is there really no \"that\" and \"this\"? Where \"that\" and \"this\" do not find their opposite: this is called the pivot of the Way. Once the pivot is set in the center of the ring, it can respond endlessly. Right is one endlessness, and wrong is one endlessness. So it is said: \"Nothing is better than clarity.\""
+    },
+    {
+     "h": "77528237",
+     "en": "Using a finger to show that a finger is not a finger is not as good as using a non-finger to show that a finger is not a finger; using a horse to show that a horse is not a horse is not as good as using a non-horse to show that a horse is not a horse. Heaven and earth are one finger; the ten thousand things are one horse.",
+     "cmp": [
+      {
+       "w": "以指喻指之非指",
+       "note": "这里回应的是公孙龙等名家的「指物论」「白马论」。「指」可以是手指，也可以是「所指、概念」，历来解释很多；白话不替它下定义，只在前面用括号交代是在回应哪种辩论。英文照字面写 finger。",
+       "en": "This answers the logicians, Gongsun Long's \"On Pointing at Things\" and \"White Horse\". 指 (zhǐ) can be a finger or \"what is pointed to, a concept\"; readings vary widely. The Chinese only adds which debate it answers; the English keeps the literal \"finger\"."
+      }
+     ]
+    },
+    {
+     "h": "04b6dcb4",
+     "en": "Acceptable in being accepted, unacceptable in not being accepted. A way is made by walking it; things are so by being called so. Why so? So in being so. Why not so? Not so in not being so."
+    },
+    {
+     "h": "fcab9868",
+     "en": "Things certainly have what is so in them; things certainly have what is acceptable in them. There is nothing that is not so, nothing that is not acceptable. So, a stalk and a pillar, a leper and Xi Shi, the strange and the weird, the Way connects them and makes them one."
+    },
+    {
+     "h": "f4bf7ea7",
+     "en": "Their dividing is their completion; their completion is their ruin. No thing has completion or ruin; they are again connected and made one."
+    },
+    {
+     "h": "358d11a0",
+     "en": "Only the one who sees through knows to connect them as one, and so does not use his own views but lodges them in the ordinary. The ordinary is the useful; the useful is the connecting; the connecting is the getting; get there and you are nearly there. It is just going by what is so. Going by it without knowing it is so: this is called the Way."
+    },
+    {
+     "h": "6a2fc105",
+     "en": "To wear out your spirit trying to make things one, without knowing they are the same: this is called \"three in the morning\". What is \"three in the morning\"? A monkey keeper handing out chestnuts said: \"Three in the morning and four in the evening.\" The monkeys were all angry. He said: \"Then four in the morning and three in the evening.\" The monkeys were all pleased.",
+     "cmp": [
+      {
+       "w": "（曰）",
+       "note": "原文里的「（为是）」「（曰）」「（而）」「（焉）」等带括号的字都是录文本来的样子，标的是可能多出来的字。本站照录。",
+       "en": "Bracketed words in the original column here and in a few other places, such as (为是), (曰), (而), (焉), are in the Wikisource transcription itself and mark words that may be later additions. They are kept as they are."
+      }
+     ]
+    },
+    {
+     "h": "8af339bb",
+     "en": "Neither the name nor the substance had been reduced, yet joy and anger came into play; this too is going by what is so. So the sage harmonizes them with right and wrong and rests in the balance of Heaven. This is called walking two roads."
+    },
+    {
+     "h": "a9b0ba7b",
+     "en": "The people of old: their knowing reached somewhere. Where did it reach? Some thought there had never begun to be things: the furthest, the utmost, nothing can be added. Next were those who thought there were things, but there had never begun to be boundaries; next were those who thought there were boundaries, but there had never begun to be right and wrong."
+    },
+    {
+     "h": "6245e73a",
+     "en": "When right and wrong were displayed, the Way was diminished. What diminished the Way is what made love complete. Is there really completion and diminishing? Or is there really no completion and diminishing? There is completion and diminishing: Zhao Wen playing the zither. There is no completion and diminishing: Zhao Wen not playing the zither."
+    },
+    {
+     "h": "bd715fa9",
+     "en": "Zhao Wen playing the zither, Shi Kuang beating time with his staff, Huizi leaning on his plane tree: the knowing of these three men came close, and they were all at their height, so they kept at it to the end of their years."
+    },
+    {
+     "h": "796c300e",
+     "en": "Only because they loved it, they differed from others; loving it, they wanted to make it clear to others. But they tried to make clear what others did not need made clear, so one ended in the darkness of \"hard and white\", and his son ended with his father's strings, all his life without achievement. If this can be called achievement, then I too have achieved; if this cannot be called achievement, then neither things nor I have achieved anything. So the glare of confusion is what the sage despises. So he does not use his own views but lodges them in the ordinary: this is called clarity.",
+     "cmp": [
+      {
+       "w": "滑疑之耀，圣人之所图也",
+       "note": "「图」一般读作「鄙」（看不上），整句是让人迷乱的炫耀是圣人看不上的；也有人照字面读作「圣人所要谋求的」，意思几乎相反。白话取通行的第一种。",
+       "en": "图 (tú, \"plan, aim at\") is usually read as 鄙 \"to despise\", so the glare of confusion is what the sage despises. A literal reading, \"what the sage aims at\", gives nearly the opposite sense. Both versions take the usual reading."
+      }
+     ]
+    },
+    {
+     "h": "dd940faa",
+     "en": "Now here I am saying something. I do not know whether it is of a kind with \"this\" or not of a kind with \"this\". Of a kind or not of a kind, if they count together as a kind, then it is no different from \"that\"."
+    },
+    {
+     "h": "c860cfb0",
+     "en": "Even so, let me try to say it. There is a beginning; there is a not yet beginning to be a beginning; there is a not yet beginning to be a not yet beginning to be a beginning. There is being; there is nonbeing; there is a not yet beginning to be nonbeing; there is a not yet beginning to be a not yet beginning to be nonbeing."
+    },
+    {
+     "h": "22e59a8e",
+     "en": "Suddenly there is being and nonbeing, but I do not know, of being and nonbeing, which is really being and which is really nonbeing. Now I have already said something, but I do not know whether what I have said has really said something, or has really said nothing."
+    },
+    {
+     "h": "4edd816c",
+     "en": "There is nothing in the world bigger than the tip of an autumn hair, and Mount Tai is small; no one lives longer than a child who died young, and Pengzu died early. Heaven and earth were born together with me, and the ten thousand things are one with me."
+    },
+    {
+     "h": "598bb886",
+     "en": "Since we are already one, can there be anything to say? Since I have already called it one, can there be nothing said? The one and the saying make two; two and the one make three. Going on from here, even a clever reckoner could not get to the end, let alone an ordinary person. So if going from nonbeing to being we reach three, how much more going from being to being! Do not go anywhere; just go by what is so."
+    },
+    {
+     "h": "5287fcb3",
+     "en": "The Way has never had boundaries, and words have never had constancy; it is because of a \"this\" that there are borders. Let me tell you about the borders: there is left and right, order and right conduct, dividing and debating, competing and contending. These are called the eight powers.",
+     "cmp": [
+      {
+       "w": "有伦有义",
+       "note": "「伦」「义」有的本子读作「论」「议」（讨论、评议），和下一段「论而不议」对得上。白话照字面写「次序」「道理」。",
+       "en": "Some editors read 伦 义 (order, right conduct) as 论 议 (discussing, judging), which matches \"discusses but does not judge\" in the next passage. Both versions keep the literal words."
+      }
+     ]
+    },
+    {
+     "h": "66163979",
+     "en": "What lies beyond the six directions, the sage leaves there and does not discuss. What lies within the six directions, the sage discusses but does not judge. The Spring and Autumn annals, which order the ages and record the aims of the former kings, the sage judges but does not argue over."
+    },
+    {
+     "h": "4df7b910",
+     "en": "So in dividing there is something not divided; in arguing there is something not argued. Why? The sage keeps it in his heart; the crowd argues to show it off to each other. So it is said: \"In arguing there is something not seen.\""
+    },
+    {
+     "h": "b2068d04",
+     "en": "The great Way is not named; great argument is not spoken; great kindness is not kind; great honesty is not modest; great courage does not harm. A Way that is made clear is not the Way; words that argue do not reach; kindness that is fixed does not succeed; honesty that is pure is not trusted; courage that harms does not succeed. These five are round, but they come close to turning square."
+    },
+    {
+     "h": "38e7dbeb",
+     "en": "So knowing to stop at what one does not know is the furthest. Who knows the argument without words, the Way that is not a way? If anyone could know it, this is called the storehouse of Heaven. Pour into it and it is never full, ladle from it and it never runs dry, and no one knows where it comes from. This is called the shaded light."
+    },
+    {
+     "h": "b53dfe81",
+     "en": "So in the past Yao asked Shun: \"I want to attack Zong, Kuai and Xu'ao. Sitting on the throne facing south, I am not at ease. Why is that?\" Shun said: \"Those three rulers still live among the weeds and brush. Why not be at ease? Once ten suns came out together and lit up all things, and how much more a virtue that outshines the sun!\""
+    },
+    {
+     "h": "c20b07ef",
+     "en": "Nie Que asked Wang Ni: \"Do you know what all things agree is right?\" He said: \"How would I know that?\" \"Do you know what you do not know?\" He said: \"How would I know that?\" \"Then do things have no knowing?\" He said: \"How would I know that? Even so, let me try to say it. How do I know that what I call 'knowing' is not not knowing? How do I know that what I call 'not knowing' is not knowing?"
+    },
+    {
+     "h": "3cd80811",
+     "en": "And let me try asking you. If people sleep in the damp, their backs ache and they are half paralyzed; is it so for a loach? If they live in trees, they tremble with fear; is it so for a monkey? Of these three, which knows the right place to live? People eat grass-fed and grain-fed animals, deer eat grass, centipedes relish snakes, owls and crows love mice; of these four, which knows the right taste?"
+    },
+    {
+     "h": "80361c66",
+     "en": "Monkeys mate with monkeys, bucks with does, loaches swim with fish. Mao Qiang and Lady Li are what people call beautiful, but when fish see them they dive deep, when birds see them they fly high, when deer see them they run away. Of these four, which knows the right beauty in the world?"
+    },
+    {
+     "h": "1c4b5b11",
+     "en": "As I see it, the starting points of kindness and right conduct, the paths of right and wrong, are hopelessly tangled. How could I know how to tell them apart?\""
+    },
+    {
+     "h": "fc328016",
+     "en": "Nie Que said: \"If you do not know benefit and harm, then does the perfect man really not know benefit and harm?\" Wang Ni said: \"The perfect man is spirit-like! The great marshes may burn but they cannot make him hot; the Yellow River and the Han may freeze but they cannot make him cold; sudden thunder may split the mountains and wind shake the sea, but they cannot frighten him. Such a man rides the clouds, mounts the sun and moon, and wanders beyond the four seas. Death and life make no change in him, let alone the starting points of benefit and harm!\""
+    },
+    {
+     "h": "bce3c7fa",
+     "en": "Qu Quezi asked Chang Wuzi: \"I heard it from the Master: 'The sage does not work at affairs, does not go after benefit, does not avoid harm, does not delight in seeking, does not cling to the Way; without saying he says, and saying he does not say; and he wanders beyond the dust and dirt.' The Master thought these were reckless words, but I think they are the practice of the wondrous Way. What do you think?\""
+    },
+    {
+     "h": "9bc060fe",
+     "en": "Chang Wuzi said: \"This would have puzzled the Yellow Emperor, so how could Qiu understand it? And you are too quick to count: you see an egg and look for the rooster's crow, you see a pellet and look for roast owl."
+    },
+    {
+     "h": "a3c7b035",
+     "en": "Let me say some wild words to you, and you listen wildly. How about it? Beside the sun and moon, holding space and time under his arm, he makes them fit together, leaves the confusion as it is, and treats the lowly and the noble alike. The crowd toil and drudge; the sage is dull and simple, mixing ten thousand years into one purity. All things are so, and by this they enfold each other."
+    },
+    {
+     "h": "2838b129",
+     "en": "How do I know that loving life is not a delusion? How do I know that hating death is not like a child lost from home who does not know the way back?"
+    },
+    {
+     "h": "ba68557b",
+     "en": "Lady Li was the daughter of the border guard of Ai. When the state of Jin first took her, she wept until her robe was soaked; but when she came to the king's palace, shared his fine bed and ate grain-fed meat, she regretted her tears. How do I know that the dead do not regret that they ever longed for life?"
+    },
+    {
+     "h": "007e5444",
+     "en": "One who dreams of drinking wine weeps in the morning; one who dreams of weeping goes hunting in the morning. While dreaming he does not know it is a dream; in the dream he even interprets his dream; only after waking does he know it was a dream."
+    },
+    {
+     "h": "e1428b8c",
+     "en": "And there is a great awakening, after which we know this is a great dream. But fools think they are awake and are sure they know it. Rulers! Herdsmen! How narrow! Qiu and you are both dreaming, and when I say you are dreaming, I am dreaming too. These words are called a riddle. If after ten thousand generations we meet one great sage who knows their meaning, it will be as though we met him between morning and evening."
+    },
+    {
+     "h": "078131c3",
+     "en": "Suppose you and I argue. If you beat me and I do not beat you, are you really right and am I really wrong? If I beat you and you do not beat me, am I really right and are you really wrong? Is one of us right and one wrong? Are we both right, or both wrong?"
+    },
+    {
+     "h": "20d93660",
+     "en": "You and I cannot know, and others will surely be in the dark too. Whom shall I get to set it right? If I get someone who agrees with you, since he already agrees with you, how can he set it right?"
+    },
+    {
+     "h": "237e3280",
+     "en": "If I get someone who agrees with me, since he already agrees with me, how can he set it right? If I get someone who differs from both you and me, since he already differs from you and me, how can he set it right? If I get someone who agrees with both you and me, since he already agrees with you and me, how can he set it right? Then you and I and others all cannot know. Shall we wait for someone else?\""
+    },
+    {
+     "h": "71224e01",
+     "en": "\"What is meant by harmonizing them with the boundaries of Heaven?\" He said: \"Right and not right, so and not so. If right were really right, then the difference between right and not right would need no argument. If so were really so, then the difference between so and not so would need no argument.",
+     "cmp": [
+      {
+       "w": "「何谓和之以天倪？」",
+       "note": "有的本子把下一段开头「化声之相待……所以穷年也」排在这一问的前面（郭象注本原来的次序），后人认为错简才移到后面。本站照维基文库录文的次序。",
+       "en": "In Guo Xiang's commentary edition the lines \"Changing voices depend on each other ... live out your years\" come before this question; later editors moved them here, thinking the slips were out of order. This site follows the order of the Wikisource transcription."
+      }
+     ]
+    },
+    {
+     "h": "54a1ddcf",
+     "en": "Changing voices depend on each other, as though they did not depend on each other. Harmonize them with the boundaries of Heaven, follow them in their endless flow, and so live out your years. Forget the years, forget what is right, be roused in the limitless, and so lodge in the limitless.\""
+    },
+    {
+     "h": "9396f040",
+     "en": "The penumbra asked the shadow: \"A while ago you were walking, now you have stopped; a while ago you were sitting, now you have stood up. Why have you no fixed conduct of your own?\" The shadow said: \"Do I depend on something to be like this? Does what I depend on depend on something else to be like this? Do I depend on it as a snake on its scales or a cicada on its wings? How would I know why it is so? How would I know why it is not so?\""
+    },
+    {
+     "h": "d618fb50",
+     "en": "Once Zhuang Zhou dreamed he was a butterfly, a butterfly fluttering about, happy with himself and doing as he pleased. He did not know he was Zhou. Suddenly he woke up, and there he was, solidly Zhou."
+    },
+    {
+     "h": "ce055396",
+     "en": "He did not know whether he was Zhou who had dreamed he was a butterfly, or a butterfly dreaming he was Zhou. Between Zhou and a butterfly there must be a distinction. This is called the transformation of things.",
+     "cmp": [
+      {
+       "w": "物化",
+       "note": "「物化」字面是「物的变化」，指万物之间的转化：庄周和蝴蝶各是各的，又在梦与醒之间互相转换。英文译 transformation of things。",
+       "en": "物化 (wù huà) is literally \"things transform\": Zhou and the butterfly are distinct, yet one passes into the other between dreaming and waking."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
