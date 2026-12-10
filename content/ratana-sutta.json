@@ -1,0 +1,291 @@
+{
+ "slug": "ratana-sutta",
+ "order": 18,
+ "tradition": "theravada",
+ "origLang": "pi",
+ "title": "宝经",
+ "sanskrit": "Ratanasutta",
+ "summary": "对聚在这里的鬼神说：要善待人、守护人。接着一首一首说出佛、法、僧这三件宝的真实好处，每说一件就以这句真话祈愿：「愿大家平安。」南传佛教到今天还在念它求平安。",
+ "source": {
+  "orig": {
+   "name": "SuttaCentral（Mahāsaṅgīti）",
+   "en": "SuttaCentral (Mahāsaṅgīti)",
+   "url": "https://suttacentral.net/",
+   "license": "CC0"
+  }
+ },
+ "chapters": [
+  {
+   "title": "宝经 · Ratanasutta",
+   "verses": [
+    {
+     "zh": "聚集在这里的众生（这里指人眼看不见的鬼神），不管是住在地上的，还是住在空中的，愿你们个个心里欢喜，也请你们用心听我要说的话。",
+     "old": {
+      "notes": [
+       {
+        "w": "bhūtāni",
+        "note": "「众生、生灵」。bhūta 字面是「已经生成的东西」，可以指一切有生命的；这首经里对着说话、还说人们给它们献供品，注释传统解作人眼看不见的鬼神，本站照这个读法加括号。"
+       },
+       {
+        "w": "bhummāni vā yāni va antalikkhe",
+        "note": "「住在地上的，或住在空中的」：古印度人把神灵分成住在地上（树、山、房子里）和住在空中的两类，这里是说「所有的」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "यानीध भूतानि समागतानि, भुम्मानि वा यानि व अन्तलिक्खे; सब्बेव भूता सुमना भवन्तु, अथोपि सक्कच्च सुणन्तु भासितं.",
+      "tr": "Yānīdha bhūtāni samāgatāni, Bhummāni vā yāni va antalikkhe; Sabbeva bhūtā sumanā bhavantu, Athopi sakkacca suṇantu bhāsitaṁ."
+     }
+    },
+    {
+     "zh": "所以，众生们，你们都要好好听：要对人类怀着善意（慈心）。人们白天黑夜都给你们献上供品，所以你们要守护他们，一刻也不要松懈。",
+     "old": {
+      "notes": [
+       {
+        "w": "haranti ye baliṁ",
+        "note": "「献上供品的」。bali 是给神灵的供品、祭食，当时的人家常在门口、树下放一点食物供养神灵。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "तस्मा हि भूता निसामेथ सब्बे, मेत्तं करोथ मानुसिया पजाय; दिवा च रत्तो च हरन्ति ये बलिं, तस्मा हि ने रक्खथ अप्पमत्ता.",
+      "tr": "Tasmā hi bhūtā nisāmetha sabbe, Mettaṁ karotha mānusiyā pajāya; Divā ca ratto ca haranti ye baliṁ, Tasmā hi ne rakkhatha appamattā."
+     }
+    },
+    {
+     "zh": "不管是这个世界还是别的世界（死后去的世界）的什么财富，不管天上有什么上好的宝物，没有一样比得上如来（佛的称号）。佛这件宝的珍贵，就在这里。凭着这句真话（郑重说出的真话本身有力量），愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "Idampi buddhe ratanaṁ paṇītaṁ",
+        "note": "字面是「在佛之中，这也是上好的宝」：前面几句说的那件事，就是佛之所以是宝的地方。下面「法」「僧」两种说法同样。"
+       },
+       {
+        "w": "Etena saccena suvatthi hotu",
+        "note": "「凭这真话，愿有平安」。古印度相信，郑重说出一件千真万确的事，这句真话本身就有力量，可以带来平安，叫「真实语」（saccakiriyā）。每一首偈先说一件关于佛、法、僧的真事，再用这一句收尾。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "यं किञ्चि वित्तं इध वा हुरं वा, सग्गेसु वा यं रतनं पणीतं; न नो समं अत्थि तथागतेन, इदम्पि बुद्धे रतनं पणीतं; एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Yaṁ kiñci vittaṁ idha vā huraṁ vā, Saggesu vā yaṁ ratanaṁ paṇītaṁ; Na no samaṁ atthi tathāgatena, Idampi buddhe ratanaṁ paṇītaṁ; Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "释迦牟尼（释迦族出的圣人，指佛）在心专注不动的时候，亲身达到了一种上好的境地：（烦恼）灭尽、不再贪着、不死（不再投生，也就不再死）。没有什么能和这个法（佛证到、讲出来的真理）相比。法这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "khayaṁ virāgaṁ amataṁ",
+        "note": "三个词都是在说涅槃：khaya「灭尽」、virāga「离贪、不再贪着」、amata「不死」。原文没有说灭尽的是什么，注释解作贪、嗔、痴等烦恼。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "खयं विरागं अमतं पणीतं, यदज्झगा सक्यमुनी समाहितो; न तेन धम्मेन समत्थि किञ्चि, इदम्पि धम्मे रतनं पणीतं; एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Khayaṁ virāgaṁ amataṁ paṇītaṁ, Yadajjhagā sakyamunī samāhito; Na tena dhammena samatthi kiñci, Idampi dhamme ratanaṁ paṇītaṁ; Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "最好的佛称赞过一种清净的定（心专注的状态），人们叫它「无间」的定（一修成，觉悟的结果立刻就来）。没有什么定比得上这种定。法这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "ānantarika",
+        "note": "「无间」：中间没有间隔。注释说这种定一修成，觉悟的果立刻跟着来，所以叫无间定。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "यं बुद्धसेट्ठो परिवण्णयी सुचिं, समाधिमानन्तरिकञ्ञमाहु; समाधिना तेन समो न विज्जति, इदम्पि धम्मे रतनं पणीतं; एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Yaṁ buddhaseṭṭho parivaṇṇayī suciṁ, Samādhimānantarikaññamāhu; Samādhinā tena samo na vijjati, Idampi dhamme ratanaṁ paṇītaṁ; Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "有八种人，受到好人称赞，他们两两成对，共有四对（修行的四个阶段，每段分「正在走」和「已走到」）。他们是善逝（佛的称号）的弟子，值得人供养；供养给他们的东西，会带来很大的好结果（果报）。僧（佛的弟子团体）这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "aṭṭha puggalā, cattāri yugāni",
+        "note": "「八种人，四对」：佛教把觉悟分成四个阶段（入流、一来、不还、阿罗汉），每个阶段又分「正在这条路上的」和「已经证到果位的」两种人，合起来四对八种，旧译「四双八辈」。"
+       },
+       {
+        "w": "sataṁ pasatthā",
+        "note": "sataṁ 可以读成「善人的」（sant 的复数属格），也可以读成「一百」。本站照通行的读法写「受到好人称赞」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ये पुग्गला अट्ठ सतं पसत्था, चत्तारि एतानि युगानि होन्ति; ते दक्खिणेय्या सुगतस्स सावका, एतेसु दिन्नानि महप्फलानि; इदम्पि सङ्घे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Ye puggalā aṭṭha sataṁ pasatthā, Cattāri etāni yugāni honti; Te dakkhiṇeyyā sugatassa sāvakā, Etesu dinnāni mahapphalāni; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "在乔达摩（佛的姓）的教导里，有人用坚定的心好好用功，不再贪求享乐。他们得到了该得的，进入了不死的境地，白白得到了（不用拿钱财去换）熄灭（贪欲、怨恨、愚痴的火灭了）的清凉，正享受着它。僧这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "mudhā",
+        "note": "「白白地、不花代价地」：不用花钱买、不用交换就得到。"
+       },
+       {
+        "w": "nibbuti",
+        "note": "「熄灭、清凉」，和涅槃（nibbāna）同一个词根，指烦恼的火熄了。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ये सुप्पयुत्ता मनसा दळ्हेन, निक्कामिनो गोतमसासनम्हि; ते पत्तिपत्ता अमतं विगय्ह, लद्धा मुधा निब्बुतिं भुञ्जमाना; इदम्पि सङ्घे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Ye suppayuttā manasā daḷhena, Nikkāmino gotamasāsanamhi; Te pattipattā amataṁ vigayha, Laddhā mudhā nibbutiṁ bhuñjamānā; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "就像一根深深打进地里的城门石柱，四面来的风都吹不动它；谁亲眼看透了圣谛（佛讲的四条真理），我说，这个好人就像那根石柱。僧这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "indakhīla",
+        "note": "直译「因陀罗柱」：古印度城门口深埋进地里的大木桩或石柱，用来顶住城门，比喻稳固不动。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "यथिन्दखीलो पथविस्सितो सिया, चतुब्भि वातेहि असम्पकम्पियो; तथूपमं सप्पुरिसं वदामि, यो अरियसच्चानि अवेच्च पस्सति; इदम्पि सङ्घे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Yathindakhīlo pathavissito siyā, Catubbhi vātehi asampakampiyo; Tathūpamaṁ sappurisaṁ vadāmi, Yo ariyasaccāni avecca passati; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "那位智慧深的（佛）把圣谛讲得清清楚楚；谁把这些圣谛真正弄明白了，即使后来非常放逸（松懈、不用功），也最多再投生七次，不会有第八次。僧这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "bhavaṁ aṭṭhamaṁ",
+        "note": "「第八次生」。注释传统说，证到第一阶段（入流）的人，最多再投生七次就会解脱，所以不会有第八次。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ये अरियसच्चानि विभावयन्ति, गम्भीरपञ्ञेन सुदेसितानि; किञ्चापि ते होन्ति भुसं पमत्ता, न ते भवं अट्ठममादियन्ति; इदम्पि सङ्घे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Ye ariyasaccāni vibhāvayanti, Gambhīrapaññena sudesitāni; Kiñcāpi te honti bhusaṁ pamattā, Na te bhavaṁ aṭṭhamamādiyanti; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "这样的人一看清（真理），就同时丢掉了三样东西：把身心当成「我」的看法（身见）、（对佛和佛法的）怀疑，还有以为光靠守戒条、做仪式就能解脱的想法（戒禁取）。他也脱离了四种苦处（投生到地狱、畜生等受苦的地方），不可能再犯六种大罪（如杀父母）。僧这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "sakkāyadiṭṭhi, vicikicchā, sīlabbata",
+        "note": "旧译「身见、疑、戒禁取」，是佛教说的三种结（拴住人的绳子），看清真理的那一刻（入流）就断掉。"
+       },
+       {
+        "w": "chaccābhiṭhānāni",
+        "note": "「六种重罪」：注释列的是杀母、杀父、杀阿罗汉、让佛流血、分裂僧团、改信别的老师。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "सहावस्स दस्सनसम्पदाय, तयस्सु धम्मा जहिता भवन्ति; सक्कायदिट्ठी विचिकिच्छितञ्च, सीलब्बतं वापि यदत्थि किञ्चि. चतूहपायेहि च विप्पमुत्तो, छच्चाभिठानानि अभब्ब कातुं; इदम्पि सङ्घे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Sahāvassa dassanasampadāya, Tayassu dhammā jahitā bhavanti; Sakkāyadiṭṭhī vicikicchitañca, Sīlabbataṁ vāpi yadatthi kiñci. Catūhapāyehi ca vippamutto, Chaccābhiṭhānāni abhabba kātuṁ; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "这样的人即使还会用身体、言语或心做错事，也做不到把它瞒着不说（他会坦白认错）。（佛）说过：见过那个境地（涅槃，烦恼熄灭的安宁）的人，做不到隐瞒。僧这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "diṭṭhapada",
+        "note": "「见过那个地方的人」，注释解作见过涅槃的人。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "किञ्चापि सो कम्म करोति पापकं, कायेन वाचा उद चेतसा वा; अभब्ब सो तस्स पटिच्छदाय, अभब्बता दिट्ठपदस्स वुत्ता; इदम्पि सङ्घे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Kiñcāpi so kamma karoti pāpakaṁ, Kāyena vācā uda cetasā vā; Abhabba so tassa paṭicchadāya, Abhabbatā diṭṭhapadassa vuttā; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "就像热季（印度的春末夏初）的第一个月，林子里的树丛枝头开满了花；（佛）讲的最好的法也像这样，它通向涅槃，是为了（众生）最大的好处。佛这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "gimhānamāse paṭhamasmiṁ gimhe",
+        "note": "「热季的头一个月」：印度一年分热季、雨季、冷季，热季开头正是很多树开花的时候。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "वनप्पगुम्बे यथ फुस्सितग्गे, गिम्हानमासे पठमस्मिं गिम्हे; तथूपमं धम्मवरं अदेसयि, निब्बानगामिं परमं हिताय; इदम्पि बुद्धे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Vanappagumbe yatha phussitagge, Gimhānamāse paṭhamasmiṁ gimhe; Tathūpamaṁ dhammavaraṁ adesayi, Nibbānagāmiṁ paramaṁ hitāya; Idampi buddhe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "（佛是）最好的那一位，知道什么最好，把最好的给人，把最好的带来；没有谁比他更高，他讲了最好的法。佛这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "varo varaññū varado varāharo",
+        "note": "原文是一串文字游戏，四个词都带 vara「最好」：最好的、知道最好的、给予最好的、带来最好的。注释分别解作佛本人、知道涅槃、给人涅槃、带来通往涅槃的路。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "वरो वरञ्ञू वरदो वराहरो, अनुत्तरो धम्मवरं अदेसयि; इदम्पि बुद्धे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Varo varaññū varado varāharo, Anuttaro dhammavaraṁ adesayi; Idampi buddhe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "（修行到最后的人，）旧的业（过去的作为留下的力量）已经用完，新的不再生出来；他们的心对将来的生命不再贪恋。（再投生的）种子已经毁了，想要（再活下去）的念头不再长出来，这些有智慧的人就像（眼前）这盏灯一样熄灭了（不再投生）。僧这件宝的珍贵，就在这里。凭着这句真话，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "yathāyaṁ padīpo",
+        "note": "「就像这盏灯」。注释说佛说这首偈时，正好有一盏灯熄灭了。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "खीणं पुराणं नव नत्थि सम्भवं, विरत्तचित्तायतिके भवस्मिं; ते खीणबीजा अविरूळ्हिछन्दा, निब्बन्ति धीरा यथायं पदीपो; इदम्पि सङ्घे रतनं पणीतं, एतेन सच्चेन सुवत्थि होतु.",
+      "tr": "Khīṇaṁ purāṇaṁ nava natthi sambhavaṁ, Virattacittāyatike bhavasmiṁ; Te khīṇabījā avirūḷhichandā, Nibbanti dhīrā yathāyaṁ padīpo; Idampi saṅghe ratanaṁ paṇītaṁ, Etena saccena suvatthi hotu."
+     }
+    },
+    {
+     "zh": "聚集在这里的众生，不管是住在地上的，还是住在空中的，（我们一起）向佛致敬，他是如来，受天神和人敬奉，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "后三首",
+        "note": "注释传统说，第 15 到 17 段是天神之王帝释天（Sakka）接着说的，所以说「我们」。经文本身没有交代。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "यानीध भूतानि समागतानि, भुम्मानि वा यानि व अन्तलिक्खे; तथागतं देवमनुस्सपूजितं, बुद्धं नमस्साम सुवत्थि होतु.",
+      "tr": "Yānīdha bhūtāni samāgatāni, Bhummāni vā yāni va antalikkhe; Tathāgataṁ devamanussapūjitaṁ, Buddhaṁ namassāma suvatthi hotu."
+     }
+    },
+    {
+     "zh": "聚集在这里的众生，不管是住在地上的，还是住在空中的，（我们一起）向受天神和人敬奉的、如来的法致敬，愿（大家）平安。",
+     "old": {
+      "notes": [
+       {
+        "w": "tathāgataṁ",
+        "note": "tathāgata「如来」在这里是形容「法」「僧」的，字面是「如来的、这样来到的」。白话写「如来的法」「如来的僧」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "यानीध भूतानि समागतानि, भुम्मानि वा यानि व अन्तलिक्खे; तथागतं देवमनुस्सपूजितं, धम्मं नमस्साम सुवत्थि होतु.",
+      "tr": "Yānīdha bhūtāni samāgatāni, Bhummāni vā yāni va antalikkhe; Tathāgataṁ devamanussapūjitaṁ, Dhammaṁ namassāma suvatthi hotu."
+     }
+    },
+    {
+     "zh": "聚集在这里的众生，不管是住在地上的，还是住在空中的，（我们一起）向受天神和人敬奉的、如来的僧致敬，愿（大家）平安。",
+     "sa": {
+      "text": "यानीध भूतानि समागतानि, भुम्मानि वा यानि व अन्तलिक्खे; तथागतं देवमनुस्सपूजितं, सङ्घं नमस्साम सुवत्थि होतूति. रतनसुत्तं पठमं.",
+      "tr": "Yānīdha bhūtāni samāgatāni, Bhummāni vā yāni va antalikkhe; Tathāgataṁ devamanussapūjitaṁ, Saṅghaṁ namassāma suvatthi hotūti. Ratanasuttaṁ paṭhamaṁ."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -174,6 +174,7 @@ const EN_SEARCH_NAME = {
   'bhagavad-gita': 'Bhagavad Gita',
   'metta-sutta': 'Metta Sutta',
   'mangala-sutta': 'Mangala Sutta',
+  'ratana-sutta': 'Ratana Sutta (Jewel Discourse)',
   satipatthana: 'Mahasatipatthana Sutta',
   dhammacakka: 'Dhammacakkappavattana Sutta',
   anattalakkhana: 'Anatta-lakkhana Sutta (Not-self)',

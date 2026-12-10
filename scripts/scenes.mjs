@@ -1490,6 +1490,50 @@ function zhongyong(P, A) {
   return { frame: { seeds: false }, body: water + ripples + kite + plumb + `<g>${beam}${swing}</g>` + pivot };
 }
 
+/** 宝经:三颗切面宝石排成三角(佛、法、僧),轮流亮起;地上一根深埋的城门石柱(因陀罗柱),
+ *  四面的风一道道吹过,石柱不动 —— 「看透圣谛的人像城门石柱,四面的风吹不动」。不画人 */
+function ratana(P, A) {
+  const ground = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 22)} ${f(GY + 12 + i * 11)}H${f(150 - i * 22)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  // 一颗宝石:上面梯形冠部、下面三角亭部,加几条切面线
+  const gem = (w) => {
+    const t = w * 0.62, h1 = w * 0.42, h2 = w * 0.95;
+    return `<path d="M${f(-t)} ${f(-h1)}H${f(t)}L${f(w)} 0L0 ${f(h2)}L${f(-w)} 0Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.65"/>` +
+      `<path d="M${f(-w)} 0H${f(w)}M${f(-t)} ${f(-h1)}L${f(-t * 0.45)} 0L0 ${f(-h1)}L${f(t * 0.45)} 0L${f(t)} ${f(-h1)}M${f(-t * 0.45)} 0L0 ${f(h2)}L${f(t * 0.45)} 0" stroke="${P.faint}" stroke-width="0.45"/>`;
+  };
+  const R = RADII[3] * 0.62;
+  const gems = range(3)
+    .map((k) => {
+      const a = -Math.PI / 2 + (k * 2 * Math.PI) / 3;
+      const x = R * Math.cos(a), y = FY + R * Math.sin(a);
+      const lit = A
+        ? `<g opacity="0"><circle r="${f(RADII[1])}" stroke="${P.foil}" stroke-width="0.8"/>${glow(9, 0.05 + k * 0.3, 0.12 + k * 0.3, 0.3 + k * 0.3)}</g>`
+        : `<circle r="${f(RADII[1])}" stroke="${P.foil}" stroke-width="0.6" opacity="0.6"/>`;
+      return `<g transform="translate(${f(x)} ${f(y)})">${lit}${gem(15)}</g>`;
+    })
+    .join('');
+  const ring = `<circle cx="0" cy="${f(FY)}" r="${f(RADII[3])}" stroke="${P.foil}" stroke-width="0.9" stroke-dasharray="3 3"/><circle cx="0" cy="${f(FY)}" r="2.4" fill="${P.foil}" stroke="none"/>`;
+  // 城门石柱:立在地上,下半截埋进地里(虚线)
+  const px = 0, top = GY - 30;
+  const pillar = `<path d="M${f(px - 6)} ${f(GY)}V${f(top + 4)}Q${f(px)} ${f(top - 4)} ${f(px + 6)} ${f(top + 4)}V${f(GY)}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/>` +
+    `<path d="M${f(px - 6)} ${f(GY)}V${f(GY + 26)}H${f(px + 6)}V${f(GY)}" stroke="${P.faint}" stroke-width="0.5" stroke-dasharray="2 2"/>` +
+    range(5).map((i) => `<path d="M${f(px - 4)} ${f(top + 8 + i * 4.5)}H${f(px + 4)}" stroke="${P.faint}" stroke-width="0.3"/>`).join('');
+  // 风:左右各两道弧线,从柱边掠过
+  const wind = range(4)
+    .map((i) => {
+      const side = i % 2 ? 1 : -1;
+      const y = top + 6 + Math.floor(i / 2) * 12;
+      const d = `M${f(side * 150)} ${f(y)}Q${f(side * 60)} ${f(y - 6)} ${f(side * 14)} ${f(y + 2)}`;
+      const anim = A
+        ? `<animate attributeName="stroke-dashoffset" values="120;0" dur="${f(3 + i * 0.4)}s" repeatCount="indefinite"/>`
+        : '';
+      return `<path d="${d}" stroke="${P.ink}" stroke-width="0.5" stroke-dasharray="30 90" stroke-dashoffset="0">${anim}</path>`;
+    })
+    .join('');
+  return { frame: { seeds: false }, body: ground + wind + pillar + ring + gems };
+}
+
 /** 燃烧经:地面上一排六盏火苗(眼、耳、鼻、舌、身、心),一直在晃、在烧;
  *  焦点是第七朵火,慢慢变小、熄掉,只剩一圈金色的环 —— 看清一切在燃烧、不再着迷,火就灭了。不画人 */
 function adittapariyaya(P, A) {
@@ -1562,6 +1606,7 @@ const SUBJECTS = {
   buddhacarita,
   'metta-sutta': metta,
   'mangala-sutta': mangala,
+  'ratana-sutta': ratana,
   dhammacakka,
   anattalakkhana,
   adittapariyaya,
