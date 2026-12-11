@@ -1,0 +1,1097 @@
+{
+ "slug": "ephesians",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Praise for God’s Plan in Christ; a Prayer for the Readers",
+   "no": 1,
+   "intro": "After the greeting comes a long act of praise: before the world was made God chose people in Christ, redeemed them through his blood, and made known his plan to bring everything in heaven and on earth together under Christ. The writer then prays that his readers may grasp how great this hope and power are, the power that raised Christ above all things.",
+   "verses": [
+    {
+     "h": "13eda98c",
+     "en": "Paul, an apostle of Christ Jesus through the will of God, to the saints who are [in Ephesus] and faithful in Christ Jesus:",
+     "cmp": [
+      {
+       "w": "en Ephesōi",
+       "note": "「在以弗所」这几个字，底本用方括号括着，表示几份最早的抄本没有。所以不少学者认为这封信原来是写给一个地区的好几处教会传着读的，不专给以弗所一处。",
+       "en": "The edition this site follows puts \"in Ephesus\" in square brackets because several of the earliest manuscripts lack the words. Many scholars therefore think the letter was first meant to circulate among a number of churches in a region rather than for Ephesus alone."
+      }
+     ]
+    },
+    {
+     "h": "6855c7b4",
+     "en": "grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+     "h": "38b00a9e",
+     "en": "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavenly places in Christ,",
+     "cmp": [
+      {
+       "w": "Eulogētos ho theos",
+       "note": "第 3–14 节在原文里是一整句话，靠「在他里面」「照着」「好让」一环一环接下去。白话拆成了短句，节与节之间的连接照原文的次序。",
+       "en": "Verses 3–14 are a single sentence in the Greek, carried forward link by link with \"in whom,\" \"according to\" and \"to the end that.\" The Chinese breaks it into shorter sentences while keeping the order of the links."
+      },
+      {
+       "w": "en tois epouraniois",
+       "note": "字面是「在诸天界里」，这个说法在这封信里出现五次（1:3、1:20、2:6、3:10、6:12），指上帝和灵界势力所在的领域；白话都写「天上」。",
+       "en": "Literally \"in the heavenlies,\" a phrase used five times in this letter (1:3, 20; 2:6; 3:10; 6:12) for the realm where God and the spirit powers are; the Chinese writes simply \"in heaven.\""
+      }
+     ]
+    },
+    {
+     "h": "5b826aa6",
+     "en": "just as he chose us in him before the foundation of the world, that we should be holy and blameless before him in love,",
+     "cmp": [
+      {
+       "w": "en agapēi",
+       "note": "「在爱里」可以连着上文读（在爱里成为圣洁没有瑕疵），本站的底本是这样断的；也可以连着下一节读（他凭着爱预先定下我们），和合本是这样。",
+       "en": "\"In love\" can go with what precedes (holy and blameless in love), which is how the edition punctuates it, or with the next verse (in love he predestined us), which is how the Union Version takes it."
+      }
+     ]
+    },
+    {
+     "h": "ecf1cbcb",
+     "en": "having predestined us for adoption as sons through Jesus Christ to himself, according to the good pleasure of his will,",
+     "cmp": [
+      {
+       "w": "eis huiothesian",
+       "note": "huiothesia 是「收养为儿子」的意思。",
+       "en": "Huiothesia means \"adoption as a son.\""
+      }
+     ]
+    },
+    {
+     "h": "b3eb23dc",
+     "en": "to the praise of the glory of his grace, with which he graced us in the Beloved,"
+    },
+    {
+     "h": "37d2c10d",
+     "en": "in whom we have redemption through his blood, the forgiveness of trespasses, according to the riches of his grace,"
+    },
+    {
+     "h": "21ef7c38",
+     "en": "which he lavished on us in all wisdom and insight,"
+    },
+    {
+     "h": "5cf42055",
+     "en": "making known to us the mystery of his will, according to his good pleasure, which he purposed in him"
+    },
+    {
+     "h": "1ea725e5",
+     "en": "for an administration of the fullness of the times, to sum up all things in Christ, the things in the heavens and the things on the earth, in him,",
+     "cmp": [
+      {
+       "w": "anakephalaiōsasthai",
+       "note": "这个词的本义是「归结到一个要点」，像把一篇话总括成一句。和合本译「同归于一」。这一节最后的「在他里面」属于下一句，和合本并进了第 11 节。",
+       "en": "The word means at root \"to bring to a head, to sum up,\" as a speech is summed up in one point. The Union Version has tóng guī yú yī (\"together return to one\"). The closing \"in him\" belongs to the next clause; the Union Version carries it into verse 11."
+      }
+     ]
+    },
+    {
+     "h": "aec31de3",
+     "en": "in whom also we obtained an inheritance, having been predestined according to the purpose of him who works all things according to the counsel of his will,",
+     "cmp": [
+      {
+       "w": "eklērōthēmen",
+       "note": "这个词可以读成「我们得了产业」，和合本和白话是这样；也可以读成「我们被拣定作（上帝的）产业」。",
+       "en": "The word can be read \"we obtained an inheritance,\" as in the Union Version and the Chinese here, or \"we were made (God’s) inheritance, were chosen as his portion.\""
+      }
+     ]
+    },
+    {
+     "h": "baec24a0",
+     "en": "so that we who first hoped in Christ might be to the praise of his glory;"
+    },
+    {
+     "h": "8b03bb5b",
+     "en": "in whom you also, having heard the word of truth, the gospel of your salvation, in whom also having believed, you were sealed with the promised Holy Spirit,"
+    },
+    {
+     "h": "c835e2b3",
+     "en": "who is the pledge of our inheritance, until the redemption of the possession, to the praise of his glory."
+    },
+    {
+     "h": "44e43fee",
+     "en": "For this reason I also, having heard of your faith in the Lord Jesus and your love for all the saints,"
+    },
+    {
+     "h": "30453480",
+     "en": "do not cease giving thanks for you, making mention of you in my prayers,"
+    },
+    {
+     "h": "cce3e916",
+     "en": "that the God of our Lord Jesus Christ, the Father of glory, may give you a spirit of wisdom and of revelation in the knowledge of him,",
+     "cmp": [
+      {
+       "w": "pneuma sophias kai apokalypseōs",
+       "note": "这里的「灵」可以指上帝的灵（赐人智慧和启示的圣灵），和合本是这样理解的；也可以指人里面的一种心灵状态（有智慧、能领会启示的心）。",
+       "en": "\"Spirit\" here may be God’s Spirit, who gives wisdom and revelation, which is how the Union Version takes it, or a disposition of the human spirit, wise and open to what is revealed."
+      }
+     ]
+    },
+    {
+     "h": "e53588b2",
+     "en": "the eyes of your heart having been enlightened, so that you may know what is the hope of his calling, what are the riches of the glory of his inheritance in the saints,"
+    },
+    {
+     "h": "0984fd7f",
+     "en": "and what is the surpassing greatness of his power toward us who believe, according to the working of the might of his strength,"
+    },
+    {
+     "h": "fa28e814",
+     "en": "which he worked in Christ when he raised him from the dead and seated him at his right hand in the heavenly places,"
+    },
+    {
+     "h": "0323b4a3",
+     "en": "far above every rule and authority and power and dominion and every name that is named, not only in this age but also in the one to come;"
+    },
+    {
+     "h": "11209504",
+     "en": "and he put all things in subjection under his feet, and gave him as head over all things to the church,",
+     "cmp": [
+      {
+       "w": "panta hypetaxen hypo tous podas autou",
+       "note": "前半句用的是旧约《诗篇》8:6 的话。",
+       "en": "The first half uses the words of Psalm 8:6."
+      }
+     ]
+    },
+    {
+     "h": "4d4ac981",
+     "en": "which is his body, the fullness of him who fills all in all.",
+     "cmp": [
+      {
+       "w": "to plērōma tou ta panta en pasin plēroumenou",
+       "note": "这半句有几种读法：教会是「被基督充满的」，或教会「使基督得以完满」；最后一个词可以读成「充满（万有）的那一位」，也可以读成「正被充满的那一位」。白话照字面写「丰满」，取「充满一切者」；和合本译「那充满万有者所充满的」。",
+       "en": "This clause is read in several ways: the church is \"that which is filled by Christ,\" or \"that which completes Christ\"; and the last word can be \"him who fills (all things)\" or \"him who is being filled.\" The Chinese keeps \"fullness\" and takes \"him who fills all\"; the Union Version has \"that which is filled by the one who fills all things.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Saved by Grace; Gentiles and Jews Made One",
+   "no": 2,
+   "intro": "The writer says that \"you\" and \"we\" alike were once dead through trespasses, and that God in his love made us alive with Christ: salvation is by grace through faith, not from works. The Gentile readers were once outside Israel and without hope, but Christ by his death broke down the wall between the two peoples and made them one new humanity.",
+   "verses": [
+    {
+     "h": "d9e84df2",
+     "en": "And you, being dead in your trespasses and sins,"
+    },
+    {
+     "h": "e2b8cc72",
+     "en": "in which you once walked according to the age of this world, according to the ruler of the authority of the air, the spirit now at work in the sons of disobedience,",
+     "cmp": [
+      {
+       "w": "en tois huiois tēs apeitheias",
+       "note": "字面是「悖逆的儿子们」，是希伯来话的说法，意思是「不顺从（上帝）的人」。5:6 同。下一节「愤怒的儿女」也是这种说法。",
+       "en": "Literally \"the sons of disobedience,\" a Hebrew turn of phrase for \"people who disobey (God)\"; so also in 5:6. \"Children of wrath\" in the next verse is the same idiom."
+      }
+     ]
+    },
+    {
+     "h": "adba2c41",
+     "en": "among whom we also all once lived in the desires of our flesh, doing the wishes of the flesh and of the thoughts, and were by nature children of wrath, like the rest."
+    },
+    {
+     "h": "9e8ed561",
+     "en": "But God, being rich in mercy, because of his great love with which he loved us,"
+    },
+    {
+     "h": "f534deea",
+     "en": "even when we were dead in trespasses, made us alive together with Christ—by grace you have been saved—"
+    },
+    {
+     "h": "f767656a",
+     "en": "and raised us up with him and seated us with him in the heavenly places in Christ Jesus,"
+    },
+    {
+     "h": "5a21a7a3",
+     "en": "so that in the coming ages he might show the surpassing riches of his grace in kindness toward us in Christ Jesus."
+    },
+    {
+     "h": "d34dfee6",
+     "en": "For by grace you have been saved through faith; and this is not from yourselves, it is the gift of God;",
+     "cmp": [
+      {
+       "w": "kai touto",
+       "note": "「这」在原文是中性，和阴性的「信」「恩典」都不直接对应，多数人认为指的是前面整件事：靠恩典、借着信得救。",
+       "en": "\"This\" is neuter in the Greek and matches neither \"faith\" nor \"grace,\" both feminine; most take it to refer to the whole matter of being saved by grace through faith."
+      }
+     ]
+    },
+    {
+     "h": "46422ff3",
+     "en": "not from works, so that no one may boast."
+    },
+    {
+     "h": "c3242c31",
+     "en": "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand so that we should walk in them."
+    },
+    {
+     "h": "c8ee3b0d",
+     "en": "Therefore remember that once you, the Gentiles in the flesh, who are called “uncircumcision” by what is called “circumcision,” made in the flesh by hands,"
+    },
+    {
+     "h": "3dc7e330",
+     "en": "that you were at that time apart from Christ, alienated from the commonwealth of Israel and strangers to the covenants of the promise, having no hope and without God in the world."
+    },
+    {
+     "h": "8d3f6663",
+     "en": "But now in Christ Jesus you who once were far off have been brought near by the blood of Christ."
+    },
+    {
+     "h": "859a02d0",
+     "en": "For he himself is our peace, who made both one and broke down the dividing wall of the fence, the enmity, in his flesh,",
+     "cmp": [
+      {
+       "w": "tēn echthran en tēi sarki autou",
+       "note": "「敌意」在句子里可以作「拆毁」的宾语，和「隔开的墙」是一回事（他拆毁了那墙，就是敌意）；也可以连着下一节，作「废掉」的宾语，和「律法」是一回事。白话取后一种，和合本也是。「中间隔开的墙」可能暗指耶路撒冷圣殿里不许外族人越过的那道矮墙，也可能指把犹太人和外族人分开的律法。",
+       "en": "\"The enmity\" can be the object of \"broke down,\" in apposition to \"the dividing wall\" (he broke down the wall, that is, the enmity), or go with the next verse as the object of \"abolished,\" in apposition to \"the law.\" The Chinese takes the second, as does the Union Version. \"The dividing wall\" may allude to the barrier in the Jerusalem temple that Gentiles were forbidden to pass, or to the law that kept Jews and Gentiles apart."
+      }
+     ]
+    },
+    {
+     "h": "7798128d",
+     "en": "having abolished the law of commandments in ordinances, so that he might create in himself the two into one new man, making peace,"
+    },
+    {
+     "h": "a338ebb4",
+     "en": "and might reconcile both to God in one body through the cross, having killed the enmity by it.",
+     "cmp": [
+      {
+       "w": "en autōi",
+       "note": "可以读成「借着它（十字架）」，也可以读成「在他自己里面」。",
+       "en": "It can be read \"by it (the cross)\" or \"in himself.\""
+      }
+     ]
+    },
+    {
+     "h": "1e887627",
+     "en": "And he came and preached peace to you who were far off and peace to those who were near;",
+     "cmp": [
+      {
+       "w": "eirēnēn hymin tois makran",
+       "note": "用的是旧约《以赛亚书》57:19 的话（参看 52:7）。「在远处的」指外族人，「在近处的」指犹太人。",
+       "en": "The words are those of Isaiah 57:19 (compare 52:7). \"Those far off\" are Gentiles; \"those near\" are Jews."
+      }
+     ]
+    },
+    {
+     "h": "799933e4",
+     "en": "for through him we both have access in one Spirit to the Father."
+    },
+    {
+     "h": "8d4a6119",
+     "en": "So then you are no longer strangers and sojourners, but you are fellow citizens with the saints and members of God’s household,"
+    },
+    {
+     "h": "29b56bca",
+     "en": "built on the foundation of the apostles and prophets, Christ Jesus himself being the cornerstone,",
+     "cmp": [
+      {
+       "w": "akrogōniaiou",
+       "note": "这个词多数人理解成地基墙角的「房角石」，也有人理解成拱门或屋顶最上面那块「压顶石」。",
+       "en": "Most take the word as the \"cornerstone\" of the foundation; some take it as the \"capstone\" at the top of an arch or building."
+      }
+     ]
+    },
+    {
+     "h": "8ced869f",
+     "en": "in whom the whole building, being fitted together, grows into a holy temple in the Lord,"
+    },
+    {
+     "h": "c4b526d7",
+     "en": "in whom you also are being built together into a dwelling place of God in the Spirit."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · The Mystery of the Gentiles as Fellow Heirs; a Second Prayer",
+   "no": 3,
+   "intro": "About to pray, the writer breaks off to speak of his commission: God revealed to him a mystery hidden from earlier generations, that in Christ the Gentiles are fellow heirs and members of the same body, and he was given the grace of announcing it. He then resumes his prayer, that the readers be strengthened within and grasp the greatness of Christ’s love.",
+   "verses": [
+    {
+     "h": "42542683",
+     "en": "For this reason I, Paul, the prisoner of Christ Jesus on behalf of you Gentiles—"
+    },
+    {
+     "h": "3918c4f9",
+     "en": "if indeed you have heard of the stewardship of the grace of God that was given to me for you,"
+    },
+    {
+     "h": "5935ca5c",
+     "en": "that by revelation the mystery was made known to me, as I wrote before in brief,"
+    },
+    {
+     "h": "fbae6eb9",
+     "en": "by which, when you read, you can perceive my understanding in the mystery of Christ,"
+    },
+    {
+     "h": "ed081a45",
+     "en": "which in other generations was not made known to the sons of men as it has now been revealed to his holy apostles and prophets in the Spirit:"
+    },
+    {
+     "h": "6b84fc09",
+     "en": "that the Gentiles are fellow heirs and fellow members of the body and fellow partakers of the promise in Christ Jesus through the gospel,"
+    },
+    {
+     "h": "ff884f96",
+     "en": "of which I became a servant according to the gift of the grace of God that was given to me according to the working of his power."
+    },
+    {
+     "h": "dc05a1ba",
+     "en": "To me, the very least of all saints, this grace was given, to preach to the Gentiles the unsearchable riches of Christ,"
+    },
+    {
+     "h": "d5bb40e5",
+     "en": "and to bring to light for all what is the administration of the mystery hidden for ages in God, who created all things,"
+    },
+    {
+     "h": "d30af41c",
+     "en": "so that the manifold wisdom of God might now be made known through the church to the rulers and the authorities in the heavenly places,"
+    },
+    {
+     "h": "f0a53e2a",
+     "en": "according to the purpose of the ages, which he carried out in Christ Jesus our Lord,"
+    },
+    {
+     "h": "b9e0375e",
+     "en": "in whom we have boldness and access in confidence through the faith of him.",
+     "cmp": [
+      {
+       "w": "dia tēs pisteōs autou",
+       "note": "字面是「借着他的信」。和别处一样有两种读法：「人对基督的信」，或「基督自己的信实（忠心）」。白话取前一种，和合本也是（「因信耶稣」）；英文照字面留着。",
+       "en": "Literally \"through the faith of him.\" As elsewhere there are two readings: \"faith in Christ,\" or \"the faithfulness of Christ\" himself. The Chinese takes the first, as does the Union Version; the English keeps the literal phrase."
+      }
+     ]
+    },
+    {
+     "h": "46653523",
+     "en": "Therefore I ask you not to lose heart at my afflictions on your behalf, which are your glory.",
+     "cmp": [
+      {
+       "w": "aitoumai mē enkakein",
+       "note": "原文没有说谁不要灰心：多数人读成「我求你们不要灰心」，也可以读成「我求（上帝）使我不灰心」。",
+       "en": "The Greek does not say who is not to lose heart: most read \"I ask you not to lose heart,\" but it can also be \"I ask (God) that I may not lose heart.\""
+      }
+     ]
+    },
+    {
+     "h": "b733284c",
+     "en": "For this reason I bow my knees before the Father,"
+    },
+    {
+     "h": "61d36e82",
+     "en": "from whom every family in heaven and on earth is named,",
+     "cmp": [
+      {
+       "w": "patria",
+       "note": "「家族」（patria）和上一节的「父」（patēr）在希腊文里是同一个字根，这里是照着字音说的。",
+       "en": "\"Family\" (patria) and \"Father\" (patēr) in the previous verse share a root in Greek; the wording plays on the likeness."
+      }
+     ]
+    },
+    {
+     "h": "04b105d6",
+     "en": "that he may grant you, according to the riches of his glory, to be strengthened with power through his Spirit in the inner man,"
+    },
+    {
+     "h": "f49882dd",
+     "en": "that Christ may dwell in your hearts through faith in love; being rooted and grounded,",
+     "cmp": [
+      {
+       "w": "en agapēi",
+       "note": "「在爱里」可以连着前面读（基督在爱里住在你们心里），本站的底本是这样断的；也可以连着后面读（你们在爱里扎根立基），和合本是这样（「叫你们的爱心有根有基」）。",
+       "en": "\"In love\" can go with what precedes (that Christ may dwell in your hearts in love), which is how the edition punctuates it, or with what follows (rooted and grounded in love), which is how the Union Version takes it."
+      }
+     ]
+    },
+    {
+     "h": "55815a5d",
+     "en": "that you may be strong enough to grasp with all the saints what is the breadth and length and height and depth,"
+    },
+    {
+     "h": "3f0f5dca",
+     "en": "and to know the love of Christ that surpasses knowledge, so that you may be filled up to all the fullness of God."
+    },
+    {
+     "h": "fee5494a",
+     "en": "Now to him who is able to do beyond all things, far more abundantly than what we ask or think, according to the power that works in us,"
+    },
+    {
+     "h": "7fd9594f",
+     "en": "to him be the glory in the church and in Christ Jesus to all generations forever and ever. Amen."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · One Body; Putting Off the Old Self and Putting On the New",
+   "no": 4,
+   "intro": "The letter turns to exhortation. The readers are urged to live worthily of their calling and keep their unity: one body, one Spirit, one Lord, one God. Christ gave apostles, prophets, shepherds and teachers to build up his body until all reach maturity. They must no longer live as the Gentiles do but put off the old self and put on the new.",
+   "verses": [
+    {
+     "h": "bedf40bf",
+     "en": "I therefore, the prisoner in the Lord, urge you to walk in a manner worthy of the calling with which you were called,"
+    },
+    {
+     "h": "2c7f1031",
+     "en": "with all humility and gentleness, with patience, bearing with one another in love,"
+    },
+    {
+     "h": "2fbb0817",
+     "en": "being eager to keep the unity of the Spirit in the bond of peace:",
+     "cmp": [
+      {
+       "w": "tēn henotēta tou pneumatos",
+       "note": "字面是「灵的合一」。和合本译「圣灵所赐合而为一的心」。",
+       "en": "Literally \"the unity of the Spirit.\" The Union Version expands it to \"the heart of oneness given by the Holy Spirit.\""
+      }
+     ]
+    },
+    {
+     "h": "7c88984e",
+     "en": "one body and one Spirit, just as you were also called in one hope of your calling;"
+    },
+    {
+     "h": "4eab2732",
+     "en": "one Lord, one faith, one baptism;"
+    },
+    {
+     "h": "3e483e8e",
+     "en": "one God and Father of all, who is over all and through all and in all.",
+     "cmp": [
+      {
+       "w": "pantōn … pasin",
+       "note": "这几个「一切」在原文里可以是阳性（所有的人），也可以是中性（万有）。和合本取前一种，写「众人」；白话写「万有」。",
+       "en": "These forms of \"all\" can be masculine (all people) or neuter (all things) in the Greek. The Union Version takes the first, writing zhòngrén (\"all people\"); the Chinese here writes \"all things.\""
+      }
+     ]
+    },
+    {
+     "h": "a0eabcb7",
+     "en": "But to each one of us grace was given according to the measure of the gift of Christ."
+    },
+    {
+     "h": "e9f91c8a",
+     "en": "Therefore it says, “When he ascended on high he led captivity captive; he gave gifts to men.”",
+     "cmp": [
+      {
+       "w": "edōken domata tois anthrōpois",
+       "note": "引自旧约《诗篇》68:18。那里的希伯来文和古希腊文译本都是「你在人间受了礼物」，这里是「他把礼物赐给了人」。",
+       "en": "Quoted from Psalm 68:18. There both the Hebrew and the old Greek version read \"you received gifts among men\"; here it is \"he gave gifts to men.\""
+      }
+     ]
+    },
+    {
+     "h": "53bf0370",
+     "en": "Now this, “He ascended,” what is it except that he also descended into the lower parts of the earth?",
+     "cmp": [
+      {
+       "w": "eis ta katōtera merē tēs gēs",
+       "note": "字面是「地的较低的部分」。可以读成「地底下」（死人去的地方），和合本是这样；也可以读成「低处，也就是这地上」，指他降生到世上。",
+       "en": "Literally \"the lower parts of the earth.\" It can be read \"the regions under the earth\" (the place of the dead), as the Union Version has it, or \"the lower regions, that is, the earth,\" meaning his coming down into the world."
+      }
+     ]
+    },
+    {
+     "h": "37901408",
+     "en": "He who descended is himself also the one who ascended far above all the heavens, so that he might fill all things."
+    },
+    {
+     "h": "987fff14",
+     "en": "And he himself gave some as apostles, some as prophets, some as evangelists, some as shepherds and teachers,"
+    },
+    {
+     "h": "b43a698d",
+     "en": "for the equipping of the saints for the work of service, for the building up of the body of Christ,",
+     "cmp": [
+      {
+       "w": "pros ton katartismon tōn hagiōn eis ergon diakonias",
+       "note": "这三个短语的关系有两种读法：一是「装备圣徒，让圣徒去做服事的工作」，白话取这一种；二是三件事并列，都是前面那些人的事（成全圣徒、做服事的工作、建造身体），和合本的「各尽其职」可以两读。",
+       "en": "The three phrases can be related in two ways: \"to equip the saints so that the saints do the work of service,\" which the Chinese follows; or three parallel tasks all belonging to those named in verse 11 (perfecting the saints, doing the work of service, building the body)."
+      }
+     ]
+    },
+    {
+     "h": "20f651d1",
+     "en": "until we all arrive at the unity of the faith and of the knowledge of the Son of God, at a mature man, at the measure of the stature of the fullness of Christ,"
+    },
+    {
+     "h": "3e5aa42b",
+     "en": "so that we may no longer be children, tossed by waves and carried about by every wind of teaching, by the trickery of men, by craftiness in the scheming of deceit,"
+    },
+    {
+     "h": "dcc33aec",
+     "en": "but speaking the truth in love, we may grow up in all things into him who is the head, Christ,"
+    },
+    {
+     "h": "e531e2d1",
+     "en": "from whom the whole body, being fitted and held together through every supporting joint, according to the working in measure of each single part, makes the growth of the body for the building up of itself in love."
+    },
+    {
+     "h": "bdb99271",
+     "en": "This therefore I say and testify in the Lord, that you no longer walk as the Gentiles also walk, in the futility of their mind,"
+    },
+    {
+     "h": "8e99e86f",
+     "en": "being darkened in their understanding, alienated from the life of God because of the ignorance that is in them, because of the hardness of their heart,"
+    },
+    {
+     "h": "c571ce1c",
+     "en": "who, having become callous, gave themselves over to debauchery for the practice of every kind of impurity with greed."
+    },
+    {
+     "h": "76686f57",
+     "en": "But you did not learn Christ in this way,"
+    },
+    {
+     "h": "4e3ff05c",
+     "en": "if indeed you heard him and were taught in him, as truth is in Jesus,"
+    },
+    {
+     "h": "5007b49d",
+     "en": "that you put off, as regards your former way of life, the old man, who is being corrupted according to the desires of deceit,"
+    },
+    {
+     "h": "da80044a",
+     "en": "and be renewed in the spirit of your mind,"
+    },
+    {
+     "h": "731402a9",
+     "en": "and put on the new man, who was created according to God in righteousness and holiness of the truth.",
+     "cmp": [
+      {
+       "w": "en dikaiosynēi",
+       "note": "这封信里的 dikaiosynē（4:24、5:9、6:14）说的是人行事正直，和《罗马书》《加拉太书》里「在上帝面前算为对」的用法不同，所以白话写「公义」。",
+       "en": "Dikaiosynē in this letter (4:24; 5:9; 6:14) means upright conduct, not the status of being counted right before God as in Romans and Galatians, so the Chinese uses gōngyì (\"justice, uprightness\") rather than the bare yì."
+      }
+     ]
+    },
+    {
+     "h": "448927bd",
+     "en": "Therefore, putting away falsehood, speak truth each one with his neighbor, for we are members of one another.",
+     "cmp": [
+      {
+       "w": "laleite alētheian hekastos meta tou plēsion autou",
+       "note": "用的是旧约《撒迦利亚书》8:16 的话。",
+       "en": "The words are those of Zechariah 8:16."
+      }
+     ]
+    },
+    {
+     "h": "4551ecdd",
+     "en": "Be angry and do not sin; do not let the sun go down on your anger,",
+     "cmp": [
+      {
+       "w": "orgizesthe kai mē hamartanete",
+       "note": "前半句用的是旧约《诗篇》4:4（古希腊文译本的字句）。",
+       "en": "The first half uses Psalm 4:4 in the wording of the old Greek version."
+      }
+     ]
+    },
+    {
+     "h": "751d7572",
+     "en": "and do not give place to the devil."
+    },
+    {
+     "h": "e4600e13",
+     "en": "Let the one who steals steal no longer, but rather let him labor, working what is good with his own hands, so that he may have something to share with the one in need."
+    },
+    {
+     "h": "743b6997",
+     "en": "Let no rotten word come out of your mouth, but whatever is good for building up as the need requires, so that it may give grace to those who hear."
+    },
+    {
+     "h": "2b3d5f7d",
+     "en": "And do not grieve the Holy Spirit of God, in whom you were sealed for the day of redemption."
+    },
+    {
+     "h": "5d75acc3",
+     "en": "Let all bitterness and rage and anger and shouting and slander be put away from you, with all malice."
+    },
+    {
+     "h": "8501a5f0",
+     "en": "Be kind to one another, tenderhearted, forgiving each other, just as God in Christ also forgave you."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · Living as Children of Light; Wives and Husbands",
+   "no": 5,
+   "intro": "The exhortation continues: imitate God and live in love; sexual immorality, impurity and greed are not even to be named. Once darkness, the readers are now light and must live as children of light, not getting drunk but being filled with the Spirit and submitting to one another. From verse 22 come household duties, first wives and husbands, compared to Christ and the church.",
+   "verses": [
+    {
+     "h": "94bed26c",
+     "en": "Therefore be imitators of God, as beloved children,"
+    },
+    {
+     "h": "a8400c57",
+     "en": "and walk in love, just as Christ also loved us and gave himself up for us, an offering and a sacrifice to God for a fragrant aroma."
+    },
+    {
+     "h": "1dc55b36",
+     "en": "But sexual immorality and all impurity or greed, let it not even be named among you, as is fitting for saints,"
+    },
+    {
+     "h": "d205061e",
+     "en": "nor obscenity nor foolish talk nor coarse joking, which are not fitting, but rather thanksgiving."
+    },
+    {
+     "h": "e5c86b84",
+     "en": "For this you know with certainty, that no sexually immoral or impure or greedy person, who is an idolater, has any inheritance in the kingdom of Christ and God."
+    },
+    {
+     "h": "93c9a3d2",
+     "en": "Let no one deceive you with empty words, for because of these things the wrath of God comes upon the sons of disobedience."
+    },
+    {
+     "h": "bdcc31a2",
+     "en": "Therefore do not become partakers with them;"
+    },
+    {
+     "h": "12ace7e1",
+     "en": "for you were once darkness, but now you are light in the Lord; walk as children of light"
+    },
+    {
+     "h": "a2649617",
+     "en": "(for the fruit of the light is in all goodness and righteousness and truth),"
+    },
+    {
+     "h": "a1c2b483",
+     "en": "testing what is well-pleasing to the Lord;"
+    },
+    {
+     "h": "a4ab747d",
+     "en": "and do not take part in the unfruitful works of darkness, but rather even expose them,"
+    },
+    {
+     "h": "9f777f35",
+     "en": "for the things done by them in secret it is shameful even to speak of;"
+    },
+    {
+     "h": "10d686a3",
+     "en": "but all things, when exposed by the light, are made visible,"
+    },
+    {
+     "h": "7c9e72af",
+     "en": "for everything that is made visible is light. Therefore it says, “Awake, sleeper, and rise from the dead, and Christ will shine on you.”",
+     "cmp": [
+      {
+       "w": "Egeire, ho katheudōn",
+       "note": "这几句不见于旧约，出处不明；不少学者认为是当时信徒唱的一首诗歌里的话。",
+       "en": "These lines are not found in the Old Testament and their source is unknown; many scholars think they come from a hymn sung by believers at the time."
+      }
+     ]
+    },
+    {
+     "h": "dfe8c196",
+     "en": "Look carefully then how you walk, not as unwise but as wise,"
+    },
+    {
+     "h": "149a4c47",
+     "en": "redeeming the time, because the days are evil.",
+     "cmp": [
+      {
+       "w": "exagorazomenoi ton kairon",
+       "note": "字面是「把时机买回来」，意思是抓住每一个机会。和合本译「爱惜光阴」。",
+       "en": "Literally \"buying back the time,\" that is, making the most of every opportunity. The Union Version has àixī guāngyīn (\"treasure the time\")."
+      }
+     ]
+    },
+    {
+     "h": "5c84c9f4",
+     "en": "Therefore do not be foolish, but understand what the will of the Lord is."
+    },
+    {
+     "h": "dbcfa700",
+     "en": "And do not get drunk with wine, in which is dissipation, but be filled in the Spirit,",
+     "cmp": [
+      {
+       "w": "plērousthe en pneumati",
+       "note": "字面是「在灵里被充满」。多数人读成「被圣灵充满」，和合本也是；也可以读成「借着灵被充满」，或指人自己的灵。",
+       "en": "Literally \"be filled in spirit.\" Most read \"be filled with the (Holy) Spirit,\" as does the Union Version; it can also be \"be filled by means of the Spirit,\" or refer to the human spirit."
+      }
+     ]
+    },
+    {
+     "h": "67828366",
+     "en": "speaking to one another in psalms and hymns and spiritual songs, singing and making melody with your heart to the Lord,"
+    },
+    {
+     "h": "9d945597",
+     "en": "giving thanks always for all things in the name of our Lord Jesus Christ to God the Father,"
+    },
+    {
+     "h": "9678466d",
+     "en": "submitting to one another in the fear of Christ.",
+     "cmp": [
+      {
+       "w": "hypotassomenoi allēlois",
+       "note": "这一节在原文里是接着第 18 节「要被灵充满」的一连串分词的最后一个，同时又引出下面第 22 节起讲家里各人本分的一段。",
+       "en": "In the Greek this verse is the last of a string of participles depending on \"be filled in the Spirit\" in verse 18, and at the same time it introduces the household instructions that begin in verse 22."
+      }
+     ]
+    },
+    {
+     "h": "cb58ed5f",
+     "en": "Wives, to your own husbands as to the Lord,"
+    },
+    {
+     "h": "3a09460e",
+     "en": "for the husband is head of the wife as Christ also is head of the church, he himself being savior of the body."
+    },
+    {
+     "h": "0dc5b81e",
+     "en": "But as the church submits to Christ, so also wives to their husbands in everything."
+    },
+    {
+     "h": "dacb5fcd",
+     "en": "Husbands, love your wives, just as Christ also loved the church and gave himself up for her,"
+    },
+    {
+     "h": "cde85dfe",
+     "en": "so that he might sanctify her, having cleansed her by the washing of water in the word,",
+     "cmp": [
+      {
+       "w": "tōi loutrōi tou hydatos en rhēmati",
+       "note": "字面是「用水的洗，在话里」。「水的洗」多数人认为指洗礼；「话」指什么，说法不一（福音的话、洗礼时说的话）。白话照字面写。",
+       "en": "Literally \"by the washing of water in a word.\" Most take \"the washing of water\" as baptism; what \"word\" refers to is explained in more than one way (the gospel message, or words spoken at baptism). The translation keeps the wording."
+      }
+     ]
+    },
+    {
+     "h": "9885c736",
+     "en": "so that he might present the church to himself in glory, having no spot or wrinkle or any such thing, but that she might be holy and blameless."
+    },
+    {
+     "h": "54b46f75",
+     "en": "So husbands also ought to love their own wives as their own bodies. He who loves his own wife loves himself,"
+    },
+    {
+     "h": "fc28a485",
+     "en": "for no one ever hated his own flesh, but nourishes and cherishes it, just as Christ also does the church,"
+    },
+    {
+     "h": "ae173e4c",
+     "en": "because we are members of his body."
+    },
+    {
+     "h": "9965b308",
+     "en": "“For this reason a man will leave his father and mother and be joined to his wife, and the two will become one flesh.”",
+     "cmp": [
+      {
+       "w": "esontai hoi dyo eis sarka mian",
+       "note": "引自旧约《创世记》2:24。「一体」原文是「一个肉身」，和第 29 节的「肉身」是同一个词。",
+       "en": "Quoted from Genesis 2:24. \"One\" here is literally \"one flesh,\" the same word as \"flesh\" in verse 29."
+      }
+     ]
+    },
+    {
+     "h": "42b59113",
+     "en": "This mystery is great, but I am speaking with reference to Christ and the church."
+    },
+    {
+     "h": "14ee15c1",
+     "en": "Nevertheless, let each one of you also love his own wife as himself, and let the wife see that she fears her husband."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · Children and Fathers, Slaves and Masters; the Armor of God",
+   "no": 6,
+   "intro": "Household duties continue: children are to obey their parents, fathers not to provoke their children; slaves are to obey their masters as they would Christ, and masters not to threaten, since both have one Lord in heaven. Then the final charge: put on the full armor of God against the devil and the powers of evil, and pray always. A note about Tychicus and a blessing close the letter.",
+   "verses": [
+    {
+     "h": "f160a2e5",
+     "en": "Children, obey your parents in the Lord, for this is right."
+    },
+    {
+     "h": "5012c1e9",
+     "en": "“Honor your father and mother,” which is the first commandment with a promise,"
+    },
+    {
+     "h": "c2e33075",
+     "en": "“so that it may go well with you and you may live long on the earth.”",
+     "cmp": [
+      {
+       "w": "hina eu",
+       "note": "和合本把这一节和上一节合在一起译，文字放在上一节的对照栏，所以这里是空的。",
+       "en": "The Union Version translates this verse together with the previous one and its text is shown beside that verse, so nothing is shown here."
+      }
+     ]
+    },
+    {
+     "h": "55e48814",
+     "en": "And fathers, do not provoke your children to anger, but bring them up in the discipline and instruction of the Lord."
+    },
+    {
+     "h": "706faf65",
+     "en": "Slaves, obey your masters according to the flesh with fear and trembling, in singleness of your heart, as to Christ,",
+     "cmp": [
+      {
+       "w": "tois kata sarka kyriois",
+       "note": "字面是「按肉身说的主人」，和「主（基督）」相对，「主人」和「主」在原文是同一个词 kyrios。白话写「在世上的主人」。",
+       "en": "Literally \"masters according to the flesh,\" set against \"the Lord (Christ)\"; \"master\" and \"Lord\" are the same Greek word, kyrios. The Chinese says \"your masters in this world.\""
+      }
+     ]
+    },
+    {
+     "h": "3eb87881",
+     "en": "not with eye-service as people-pleasers, but as slaves of Christ doing the will of God, from the soul",
+     "cmp": [
+      {
+       "w": "ek psychēs",
+       "note": "「从心里」（字面是「出于魂」）可以连着前面读（从心里遵行上帝的旨意），和合本是这样；本站的底本把它断给下一节（从心里甘心服事）。",
+       "en": "\"From the soul\" can go with what precedes (doing the will of God from the heart), as in the Union Version; the edition this site follows punctuates it with the next verse (serving from the heart with goodwill)."
+      }
+     ]
+    },
+    {
+     "h": "288ffc5a",
+     "en": "serving with goodwill, as to the Lord and not to men,"
+    },
+    {
+     "h": "8188ce27",
+     "en": "knowing that whatever good each one does, this he will receive back from the Lord, whether slave or free."
+    },
+    {
+     "h": "e9b4e584",
+     "en": "And masters, do the same things to them, giving up threatening, knowing that both their Master and yours is in heaven, and there is no partiality with him."
+    },
+    {
+     "h": "9253649c",
+     "en": "Finally, be strengthened in the Lord and in the might of his strength."
+    },
+    {
+     "h": "78414973",
+     "en": "Put on the full armor of God, so that you may be able to stand against the schemes of the devil;"
+    },
+    {
+     "h": "7d23a3fe",
+     "en": "for our struggle is not against blood and flesh, but against the rulers, against the authorities, against the world rulers of this darkness, against the spiritual forces of evil in the heavenly places."
+    },
+    {
+     "h": "161e4708",
+     "en": "Therefore take up the full armor of God, so that you may be able to withstand in the evil day, and having done everything, to stand."
+    },
+    {
+     "h": "4a28e8fe",
+     "en": "Stand therefore, having girded your waist with truth, and having put on the breastplate of righteousness,",
+     "cmp": [
+      {
+       "w": "ton thōraka tēs dikaiosynēs",
+       "note": "第 14–17 节的几样装备用了旧约《以赛亚书》的话：11:5（腰带）、59:17（护胸甲和头盔）、52:7（报平安的人的脚）。",
+       "en": "The items in verses 14–17 draw on Isaiah: 11:5 (the belt), 59:17 (breastplate and helmet), 52:7 (the feet of the one who brings news of peace)."
+      }
+     ]
+    },
+    {
+     "h": "729b828a",
+     "en": "and having shod your feet with the readiness of the gospel of peace;",
+     "cmp": [
+      {
+       "w": "en hetoimasiai tou euangeliou tēs eirēnēs",
+       "note": "字面是「和平福音的预备」。可以读成「福音给人的预备（站稳的根基）」，也可以读成「随时去传福音的预备」。白话取前一种。",
+       "en": "Literally \"the readiness of the gospel of peace.\" It can be read as the readiness (or firm footing) that the gospel gives, or as readiness to go and announce the gospel. The Chinese takes the first."
+      }
+     ]
+    },
+    {
+     "h": "4da6ea9f",
+     "en": "in all things taking up the shield of faith, with which you will be able to quench all the flaming arrows of the evil one;"
+    },
+    {
+     "h": "bb6af539",
+     "en": "and take the helmet of salvation, and the sword of the Spirit, which is the word of God,"
+    },
+    {
+     "h": "07a85179",
+     "en": "through all prayer and petition, praying at every time in the Spirit, and to this end keeping alert with all perseverance and petition for all the saints,"
+    },
+    {
+     "h": "87644235",
+     "en": "and for me, that a word may be given to me in the opening of my mouth, to make known with boldness the mystery of the gospel,"
+    },
+    {
+     "h": "7f7fb9f5",
+     "en": "for which I am an ambassador in chains, that in it I may speak boldly, as I ought to speak."
+    },
+    {
+     "h": "2754b6bd",
+     "en": "Now so that you also may know my circumstances, what I am doing, Tychicus, the beloved brother and faithful servant in the Lord, will make everything known to you,"
+    },
+    {
+     "h": "8f49f548",
+     "en": "whom I have sent to you for this very purpose, that you may know how we are and that he may encourage your hearts."
+    },
+    {
+     "h": "11f7fba3",
+     "en": "Peace to the brothers, and love with faith, from God the Father and the Lord Jesus Christ."
+    },
+    {
+     "h": "ef582bd4",
+     "en": "Grace be with all who love our Lord Jesus Christ in incorruptibility.",
+     "cmp": [
+      {
+       "w": "en aphtharsiai",
+       "note": "字面是「在不朽坏里」。可以连着「爱」读（以永不衰败的爱去爱），和合本的「诚心爱」取这个方向；也可以连着「恩典」读（愿恩典与他们同在，永不朽坏）。白话取前一种。",
+       "en": "Literally \"in incorruptibility.\" It can go with \"love\" (who love with an undying love), the direction of the Union Version’s \"love sincerely,\" or with \"grace\" (grace be with them, unfading). The Chinese takes the first."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Letter to the Ephesians",
+ "summary": "A letter in Paul’s name about God’s plan to bring all things together in Christ: Jews and Gentiles made one people, one body, the church. Its first half is praise and prayer; its second half sets out how believers should live, including duties within the household. 6 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信，但不像《加拉太书》那样针对某一处教会出的某一件事，更像一篇写给许多教会读的讲论。前三章是称颂和祷告，讲上帝的计划：使万有都归在基督之下，使犹太人和外族人在基督里成为一个身体，就是教会。后三章是劝勉，讲信的人该怎样生活。用的是当时通行的希腊文，句子很长。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "信里自称保罗，并说自己正被囚禁；传统上认为是保罗在狱中写的（大约公元 60 年代初），不少学者认为是他的学生后来（大约公元 80 到 90 年代）用他的名义写的，理由是文笔和用词同保罗别的信有些不同。本站的导读里写「作者」或「保罗」，不作判断。收信人也不确定：开头「在以弗所」几个字，几份最早的抄本没有，所以不少人认为这封信原是在今土耳其西部一带的几处教会之间传着读的。以弗所是那一带最大的城，保罗在那里住过两三年（见《使徒行传》第 19 章）。信里的「你们」多半指外族人出身的信徒。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是句子长。第 1 章第 3–14 节在原文里是一句话，第 15–23 节又是一句。本站把它们拆短了，但一节仍对一节，所以有的节只是半句，要连着读。二是有些说法很抽象：「在基督里」「天上」「丰满」「奥秘」。本站照原文的结构译，在括号里给最短的说明。三是信里说的「执政的、掌权的」不是指人间的官，而是指当时人相信存在于天上的灵界势力。四是第 5 章 21 节到第 6 章 9 节讲妻子和丈夫、儿女和父亲、奴隶和主人，是按当时罗马社会的家庭来说的，历来争论很大；本站照原文译，不缓和、不加强，也不加评论。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "在基督里",
+     "信里出现几十次（连同「在他里面」「在主里」）。指人和基督连在一起、归属于他；本站照字面译，不改写。"
+    ],
+    [
+     "基督",
+     "希腊话，意思是「受膏的人」，就是上帝选立的那一位救主，在这封信里是耶稣的称号。"
+    ],
+    [
+     "恩典",
+     "上帝白白给的好意，不是人挣来的。"
+    ],
+    [
+     "奥秘",
+     "不是指神秘难懂的事，而是指上帝从前隐藏、现在才显明出来的计划。在这封信里，它的内容是外族人和犹太人在基督里同作继承人。"
+    ],
+    [
+     "教会",
+     "信耶稣的人聚成的群体。这封信里指的是所有信徒合成的整体，比作基督的身体、一座殿、基督的妻子。"
+    ],
+    [
+     "头、身体",
+     "信里说基督是头，教会是他的身体，信的人彼此是肢体。"
+    ],
+    [
+     "外族人",
+     "不是犹太人的人。信里也用「没受割礼的」「在远处的」来指他们。"
+    ],
+    [
+     "圣徒",
+     "属于上帝的人，指所有信徒，不是指特别圣洁的少数人。"
+    ],
+    [
+     "天上",
+     "原文是「诸天界」，指上帝、基督和灵界势力所在的领域。"
+    ],
+    [
+     "执政的、掌权的",
+     "指灵界的势力。信里说基督已经高过它们，信的人仍要抵挡其中邪恶的。"
+    ],
+    [
+     "灵、圣灵",
+     "上帝的灵。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信 6 章，分两半：第 1–3 章讲上帝在基督里做成了什么；第 4–6 章讲信的人因此该怎样活。想先读好懂的，从第 4 章读起，读到第 6 章「上帝的全副武装」那一段；再回头读第 2 章，那一章把全信的意思说得最清楚。第 1 章最难，可以放到最后。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a letter, but unlike Galatians it does not address one crisis in one church; it reads more like a discourse meant for many churches. The first three chapters are praise and prayer, setting out God’s plan: to bring all things together under Christ and to make Jews and Gentiles one body in him, the church. The last three are exhortation on how believers should live. It was written in the common Greek of the time, in very long sentences."
+  },
+  {
+   "q": "Who wrote it, and to whom",
+   "a": "The letter names Paul as its writer and says he is in prison. Tradition holds that Paul wrote it from prison (early 60s CE); many scholars think a follower wrote it later in his name (perhaps in the 80s or 90s), because its style and vocabulary differ somewhat from Paul’s other letters. The introductions on this site say \"the writer\" or \"Paul\" without deciding. The readers are uncertain too: the words \"in Ephesus\" at the start are missing from several of the earliest manuscripts, so many think the letter first circulated among several churches in what is now western Turkey. Ephesus was the chief city of that region, and Paul lived there for two or three years (see Acts 19). The \"you\" of the letter are mostly believers of Gentile birth."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, the sentences are long. Verses 3–14 of chapter 1 are one sentence in Greek, and verses 15–23 another. This site breaks them up but still keeps verse for verse, so some verses are only half a sentence and must be read on. Second, some expressions are abstract: \"in Christ,\" \"the heavenly places,\" \"fullness,\" \"mystery.\" They are translated as they stand, with the briefest gloss in parentheses. Third, \"the rulers and authorities\" are not human officials but spirit powers that people of the time believed to exist in the heavens. Fourth, 5:21–6:9, on wives and husbands, children and fathers, slaves and masters, speaks in terms of the Roman household of the day and has long been disputed; this site translates it as it stands, neither softened nor sharpened, and without comment."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "In Christ",
+     "Used dozens of times (with \"in him\" and \"in the Lord\"). It speaks of being joined to Christ and belonging to him; the translation keeps the phrase as it is."
+    ],
+    [
+     "Christ",
+     "Greek for \"anointed one,\" the deliverer chosen by God; in this letter a title for Jesus."
+    ],
+    [
+     "Grace",
+     "God’s freely given favor, not something earned."
+    ],
+    [
+     "Mystery",
+     "Not something puzzling, but a plan of God once hidden and now disclosed. In this letter its content is that Gentiles and Jews are fellow heirs in Christ."
+    ],
+    [
+     "Church",
+     "The community of those who believe in Jesus. In this letter it means all believers taken together, pictured as Christ’s body, a temple, and Christ’s wife."
+    ],
+    [
+     "Head, body",
+     "The letter says Christ is the head and the church his body, with believers as members of one another."
+    ],
+    [
+     "Gentiles",
+     "People who are not Jews. The letter also calls them \"the uncircumcision\" and \"those far off.\""
+    ],
+    [
+     "Saints",
+     "People who belong to God, meaning all believers, not a specially holy few."
+    ],
+    [
+     "The heavenly places",
+     "Literally \"the heavenlies\": the realm where God, Christ and the spirit powers are."
+    ],
+    [
+     "Rulers and authorities",
+     "Spirit powers. The letter says Christ is already above them, and that believers must still stand against the evil ones among them."
+    ],
+    [
+     "Spirit",
+     "The Spirit of God."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has 6 chapters in two halves: chapters 1–3, what God has done in Christ; chapters 4–6, how believers should therefore live. For the easiest way in, start at chapter 4 and read through to the \"armor of God\" passage in chapter 6; then go back to chapter 2, which states the letter’s message most clearly. Chapter 1 is the hardest and can be left for last."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。底本在 1:1 的「在以弗所」外面加了方括号，表示几份最早的抄本没有这几个字，原文、白话和英文都照样留着方括号。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。这封信的句子特别长（1:3–14 在原文里是一句话），白话拆成了短句，所以有的节读起来只是半句；抽象的说法（「在基督里」「丰满」「他的信」）照原文的结构译，有两种通行读法的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走；和合本的「外邦人」本站写「外族人」。",
+  "底本和和合本有几处分节、断句不同，本站都跟底本，并在那一节写明：1:4 末尾的「在爱里」和合本连到第 5 节；2:14 末尾的「敌意，在他的肉身里」和合本排在第 15 节；5:13 末句和合本的「因为一切能显明的就是光」在底本是第 14 节开头；6:2–3 和合本两节合译，文字都在第 3 节，第 2 节的对照栏是空的。和合本为了通顺补进去的话（2:1「他叫你们活过来」、3:1「替你们祈祷」、3:18「基督的爱」），白话没有补。5:22 底本没有「顺服」这个动词，是承上一节说的，白话把它放在括号里。",
+  "5:21–6:9 讲妻子和丈夫、儿女和父亲、奴隶和主人。这一段照原文译：原文是「奴隶」的地方写「奴隶」（和合本写「仆人」），原文是「敬畏」的地方写「敬畏」（和合本写「敬重」），不缓和、不加强，也不加评论。关于作者，本站只写通行的两种说法，不作判断。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents. The edition sets \"in Ephesus\" (1:1) in square brackets because several of the earliest manuscripts lack the words; the brackets are kept in the Greek, the Chinese and the English.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The sentences of this letter are unusually long (1:3–14 is a single sentence in Greek); the Chinese breaks them up, so some verses read as half a sentence. Abstract phrases (\"in Christ,\" \"fullness,\" \"the faith of him\") keep their structure, and where there are two common readings the translation follows one in the text and gives the other under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version.",
+  "In several places the edition and the Union Version divide verses or clauses differently; this site follows the edition and says so under the verse. \"In love\" at the end of 1:4 is attached to verse 5 in the Union Version; \"the enmity, in his flesh\" at the end of 2:14 stands in verse 15 there; the Union Version’s last clause of 5:13, \"for everything that is made visible is light,\" opens verse 14 in the edition; and the Union Version translates 6:2–3 together under verse 3, leaving nothing beside verse 2. Phrases the Union Version supplies for smoothness (2:1 \"he made you alive,\" 3:1 \"pray for you,\" 3:18 \"the love of Christ\") are not supplied in the Chinese here. In 5:22 the edition has no verb \"submit\"; it is carried over from the previous verse, and the Chinese puts it in parentheses.",
+  "The passage 5:21–6:9 concerns wives and husbands, children and fathers, slaves and masters. It is translated as it stands: \"slaves\" where the Greek says slaves (the Union Version says \"servants\"), \"fear\" where the Greek says fear (the Union Version says \"respect\"), neither softened nor sharpened, and without comment. On authorship this site reports the two common views and does not decide between them."
+ ]
+}

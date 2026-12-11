@@ -1,0 +1,2789 @@
+{
+ "slug": "1corinthians",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting; Factions; the Message of the Cross",
+   "no": 1,
+   "intro": "Paul and Sosthenes greet the church in Corinth and thank God for its gifts. Then the business: Paul has heard they are split into parties, each claiming Paul, Apollos or Cephas. Is Christ divided? he asks. What he preaches is Christ crucified, foolishness to the world yet God’s power and wisdom; and God chose mostly people of no standing, so that no one may boast.",
+   "verses": [
+    {
+     "h": "947ff33e",
+     "en": "Paul, called to be an apostle of Christ Jesus through the will of God, and Sosthenes the brother,"
+    },
+    {
+     "h": "16fbbe5f",
+     "en": "to the church of God that is in Corinth, to those sanctified in Christ Jesus, called to be saints, with all who call on the name of our Lord Jesus Christ in every place, theirs and ours:",
+     "cmp": [
+      {
+       "w": "en panti topō autōn kai hēmōn",
+       "note": "字面是「在每一个地方，他们的和我们的」。「他们的和我们的」可以接「主」（他是他们的主，也是我们的主），也可以接「地方」（他们那里和我们这里）。白话与和合本取前一种，英文照字面留着。",
+       "en": "Literally “in every place, theirs and ours.” The last words can go with “Lord” (their Lord and ours) or with “place” (their place and ours). The Chinese, like the Union Version, takes the first; the English leaves the wording as it stands."
+      }
+     ]
+    },
+    {
+     "h": "6855c7b4",
+     "en": "Grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+     "h": "a2da8afb",
+     "en": "I thank my God always for you, because of the grace of God that was given to you in Christ Jesus,"
+    },
+    {
+     "h": "ccf5d524",
+     "en": "that in everything you were made rich in him, in all speech and all knowledge,"
+    },
+    {
+     "h": "cb46c31a",
+     "en": "just as the testimony about Christ was confirmed among you,",
+     "cmp": [
+      {
+       "w": "to martyrion tou Christou",
+       "note": "字面是「基督的见证」，一般理解为「关于基督的见证」。和合本补成「我为基督作的见证」，「我」字原文没有。",
+       "en": "Literally “the testimony of Christ,” usually taken as the testimony about Christ. The Union Version expands it to “the testimony I bore to Christ”; “I” is not in the Greek."
+      }
+     ]
+    },
+    {
+     "h": "6dc7f2aa",
+     "en": "so that you lack no gift, as you wait for the revelation of our Lord Jesus Christ,"
+    },
+    {
+     "h": "baa01c73",
+     "en": "who will also confirm you to the end, blameless in the day of our Lord Jesus Christ."
+    },
+    {
+     "h": "7aefb84a",
+     "en": "God is faithful, through whom you were called into the fellowship of his Son, Jesus Christ our Lord.",
+     "cmp": [
+      {
+       "w": "eis koinōnian",
+       "note": "koinōnia 是「共有、合伙、相交」。可以读成「与他儿子相交」，也可以读成「在他儿子里一同有份」。和合本译「一同得分」。",
+       "en": "Koinōnia is “sharing, partnership, fellowship.” The phrase can mean fellowship with his Son or a common share in his Son. The Union Version has yītóng défèn (“share together”)."
+      }
+     ]
+    },
+    {
+     "h": "c6a67639",
+     "en": "Now I urge you, brothers, through the name of our Lord Jesus Christ, that you all say the same thing and that there be no divisions among you, but that you be knit together in the same mind and in the same judgment."
+    },
+    {
+     "h": "a11c97ba",
+     "en": "For it has been made clear to me about you, my brothers, by Chloe’s people, that there are quarrels among you."
+    },
+    {
+     "h": "9a42d1af",
+     "en": "What I mean is this, that each of you says, “I am of Paul,” “I am of Apollos,” “I am of Cephas,” “I am of Christ.”"
+    },
+    {
+     "h": "1f39d61a",
+     "en": "Is Christ divided? Was Paul crucified for you? Or were you baptized into the name of Paul?"
+    },
+    {
+     "h": "6e54dcdf",
+     "en": "I give thanks that I baptized none of you except Crispus and Gaius,"
+    },
+    {
+     "h": "cbf051a2",
+     "en": "so that no one may say that you were baptized into my name."
+    },
+    {
+     "h": "87d9c95f",
+     "en": "I did also baptize the household of Stephanas; beyond that, I do not know whether I baptized anyone else.",
+     "cmp": [
+      {
+       "w": "ton Stephana oikon",
+       "note": "这个人的希腊名字是 Stephanas，和《使徒行传》里被石头打死的司提反（Stephanos）不是同一个人；和合本两处都写「司提反」，白话跟和合本。",
+       "en": "The man is Stephanas, not the Stephen (Stephanos) who is stoned in Acts; the Union Version writes both names the same way, Sītífǎn, and the Chinese here follows it."
+      }
+     ]
+    },
+    {
+     "h": "f3772341",
+     "en": "For Christ did not send me to baptize but to proclaim the gospel, not in wisdom of speech, so that the cross of Christ would not be emptied."
+    },
+    {
+     "h": "3eb390bd",
+     "en": "For the word of the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God."
+    },
+    {
+     "h": "7218ad65",
+     "en": "For it is written, “I will destroy the wisdom of the wise, and the understanding of the understanding I will set aside.”",
+     "cmp": [
+      {
+       "w": "Apolō tēn sophian tōn sophōn",
+       "note": "引自旧约《以赛亚书》29:14。",
+       "en": "Quoted from Isaiah 29:14."
+      }
+     ]
+    },
+    {
+     "h": "1e437c93",
+     "en": "Where is the wise one? Where is the scribe? Where is the debater of this age? Has not God made foolish the wisdom of the world?"
+    },
+    {
+     "h": "4deb75ee",
+     "en": "For since, in the wisdom of God, the world through its wisdom did not know God, God was pleased through the foolishness of the proclamation to save those who believe."
+    },
+    {
+     "h": "2ddeb058",
+     "en": "For Jews ask for signs and Greeks seek wisdom,"
+    },
+    {
+     "h": "f6d4b604",
+     "en": "but we proclaim Christ crucified, a stumbling block to Jews and foolishness to Gentiles,"
+    },
+    {
+     "h": "794c97f5",
+     "en": "but to those who are called, both Jews and Greeks, Christ the power of God and the wisdom of God."
+    },
+    {
+     "h": "124d397a",
+     "en": "For the foolishness of God is wiser than humans, and the weakness of God is stronger than humans."
+    },
+    {
+     "h": "a836a927",
+     "en": "For consider your calling, brothers: not many were wise according to the flesh, not many powerful, not many of noble birth.",
+     "cmp": [
+      {
+       "w": "kata sarka",
+       "note": "字面是「按着肉体」，这里指照人的标准、照世人的眼光看。",
+       "en": "Literally “according to the flesh,” here meaning by human standards."
+      }
+     ]
+    },
+    {
+     "h": "036ae1bf",
+     "en": "But God chose the foolish things of the world to shame the wise, and God chose the weak things of the world to shame the strong,"
+    },
+    {
+     "h": "49aa5fd3",
+     "en": "and God chose the lowborn things of the world and the despised, the things that are not, to bring to nothing the things that are,",
+     "cmp": [
+      {
+       "w": "ta mē onta … ta onta",
+       "note": "字面是「那些不存在的」和「那些存在的」。白话写成「算不得什么的」「算得了什么的」，和合本译「那无有的」「那有的」。",
+       "en": "Literally “the things that are not” and “the things that are.” The Chinese puts it as those who count for nothing and those who count for something."
+      }
+     ]
+    },
+    {
+     "h": "0b8affea",
+     "en": "so that no flesh may boast before God."
+    },
+    {
+     "h": "765a86ff",
+     "en": "But from him you are in Christ Jesus, who became for us wisdom from God, and righteousness and sanctification and redemption,",
+     "cmp": [
+      {
+       "w": "sophia hēmin apo theou, dikaiosynē te kai hagiasmos kai apolytrōsis",
+       "note": "原文的排法是「成了我们从上帝来的智慧」，后面再接「义、圣洁、救赎」三样；可以读成四样并列（和合本这样译），也可以读成后三样是在说明这智慧是什么。",
+       "en": "The Greek says he “became for us wisdom from God” and then adds righteousness, sanctification and redemption. The four can be read as a list, as the Union Version does, or the last three as spelling out what that wisdom is."
+      }
+     ]
+    },
+    {
+     "h": "8951c9ac",
+     "en": "so that, as it is written, “Let the one who boasts boast in the Lord.”",
+     "cmp": [
+      {
+       "w": "Ho kauchōmenos en kyriō kauchasthō",
+       "note": "取自旧约《耶利米书》9:24 的意思，字句是缩写过的。",
+       "en": "A shortened form of Jeremiah 9:24."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Christ Crucified; God’s Hidden Wisdom",
+   "no": 2,
+   "intro": "Paul recalls his first visit to Corinth: he came without eloquence or learning and spoke only of Jesus Christ crucified, so that their faith would rest on God’s power. He does speak wisdom, he says, but it is God’s long-hidden wisdom, unknown to the rulers of this age. God has revealed it through the Spirit; the merely natural person does not accept it, while the spiritual person can examine it.",
+   "verses": [
+    {
+     "h": "ec9a71d8",
+     "en": "And I, when I came to you, brothers, did not come with superiority of speech or of wisdom, announcing to you the testimony of God.",
+     "cmp": [
+      {
+       "w": "to martyrion tou theou",
+       "note": "底本作「上帝的见证」，可以理解成关于上帝的见证，或上帝所作的见证。另一种抄本读法是「上帝的奥秘」。",
+       "en": "The edition reads “the testimony of God,” which may be testimony about God or testimony God gave. Other early manuscripts read “the mystery of God” (mystērion for martyrion), which the Union Version follows."
+      }
+     ]
+    },
+    {
+     "h": "5ed272a1",
+     "en": "For I decided to know nothing among you except Jesus Christ, and him crucified."
+    },
+    {
+     "h": "fcf6a442",
+     "en": "And I was with you in weakness and in fear and in much trembling,"
+    },
+    {
+     "h": "0f1b8fd2",
+     "en": "and my speech and my proclamation were not in persuasiveness of wisdom but in demonstration of Spirit and of power,",
+     "cmp": [
+      {
+       "w": "en peithoi sophias",
+       "note": "底本是「靠智慧的劝服」；许多抄本作「靠智慧的动听言语」，和合本的「智慧委婉的言语」跟的是那一种。",
+       "en": "The edition reads “in persuasiveness of wisdom”; many manuscripts read “in persuasive words of wisdom,” which lies behind the Union Version."
+      }
+     ]
+    },
+    {
+     "h": "fdd30ecf",
+     "en": "so that your faith might not be in the wisdom of humans but in the power of God."
+    },
+    {
+     "h": "3e04a03c",
+     "en": "Yet we do speak wisdom among the mature, but a wisdom not of this age nor of the rulers of this age, who are being brought to nothing;",
+     "cmp": [
+      {
+       "w": "en tois teleiois",
+       "note": "teleios 是「长成的、完全的」。白话和英文写「成熟的人」，和合本译「完全的人」。",
+       "en": "Teleios is “full-grown, complete.” The translations here say “the mature”; the Union Version has wánquán de rén (“the perfect”)."
+      }
+     ]
+    },
+    {
+     "h": "0fb3df95",
+     "en": "but we speak God’s wisdom in a mystery, the hidden wisdom, which God foreordained before the ages for our glory,"
+    },
+    {
+     "h": "2c1288cf",
+     "en": "which none of the rulers of this age has known; for if they had known it, they would not have crucified the Lord of glory.",
+     "cmp": [
+      {
+       "w": "tōn archontōn tou aiōnos toutou",
+       "note": "「这个世代的掌权者」通常理解为下令处死耶稣的人间掌权者；也有人读成在背后支配这个世代的灵界势力。和合本译「世上有权有位的人」。",
+       "en": "“The rulers of this age” are usually taken as the human authorities who had Jesus put to death; some read them as the spiritual powers behind this age. The Union Version says “those with power and rank in the world.”"
+      }
+     ]
+    },
+    {
+     "h": "f4cdaaf5",
+     "en": "But as it is written, “What eye has not seen and ear has not heard and has not come up into the human heart, what God has prepared for those who love him.”",
+     "cmp": [
+      {
+       "w": "kathōs gegraptai",
+       "note": "这句引文在旧约里找不到字句完全一样的出处，最接近的是《以赛亚书》64:4。原文是一句没说完的话，白话补成了完整的句子。",
+       "en": "No Old Testament passage has exactly these words; the nearest is Isaiah 64:4. The Greek is an unfinished sentence, which the Chinese rounds off."
+      }
+     ]
+    },
+    {
+     "h": "1795eb15",
+     "en": "For to us God revealed it through the Spirit; for the Spirit searches all things, even the depths of God."
+    },
+    {
+     "h": "15ba867e",
+     "en": "For who among humans knows the things of a human except the spirit of the human that is in him? So also no one has known the things of God except the Spirit of God."
+    },
+    {
+     "h": "7018411f",
+     "en": "Now we received not the spirit of the world but the Spirit that is from God, so that we may know the things freely given to us by God,"
+    },
+    {
+     "h": "b3c41f8a",
+     "en": "which we also speak, not in words taught by human wisdom but in words taught by the Spirit, interpreting spiritual things by spiritual things.",
+     "cmp": [
+      {
+       "w": "pneumatikois pneumatika synkrinontes",
+       "note": "这半句有三种通行读法：用属灵的话解释属灵的事；向属灵的人解释属灵的事；把属灵的事和属灵的事放在一起对照。白话与和合本取第一种。",
+       "en": "Three readings are common: explaining spiritual things in spiritual words; explaining spiritual things to spiritual people; comparing spiritual things with spiritual things. The Chinese, like the Union Version, takes the first; the English is left open."
+      }
+     ]
+    },
+    {
+     "h": "8d2c9036",
+     "en": "But a natural person does not accept the things of the Spirit of God, for they are foolishness to him, and he cannot know them, because they are examined spiritually.",
+     "cmp": [
+      {
+       "w": "psychikos anthrōpos",
+       "note": "psychikos 来自 psychē（生命、魂），指只有天然生命、没有上帝的灵的人，和下一节「属灵的人」相对。和合本译「属血气的人」，白话沿用并加了说明。",
+       "en": "Psychikos comes from psychē (“life, soul”): a person with natural life only, without God’s Spirit, set against the “spiritual” person of the next verse. The Chinese keeps the Union Version’s term shǔ xuèqì de (“of blood and breath”) and adds a gloss."
+      }
+     ]
+    },
+    {
+     "h": "af41e7bc",
+     "en": "But the spiritual person examines all things, yet he himself is examined by no one."
+    },
+    {
+     "h": "ad5e12bb",
+     "en": "For “who has known the mind of the Lord, that he will instruct him?” But we have the mind of Christ.",
+     "cmp": [
+      {
+       "w": "tis gar egnō noun kyriou",
+       "note": "引自旧约《以赛亚书》40:13（古希腊文译本）。",
+       "en": "Quoted from Isaiah 40:13 in the old Greek version."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Planting and Watering; the Foundation; God’s Temple",
+   "no": 3,
+   "intro": "Paul says the Corinthians are still infants, since they are jealous, quarrelsome and attached to one leader or another. He and Apollos are only servants: one planted, one watered, and God gave the growth. In a second picture Paul laid the foundation, Jesus Christ, and others build on it; fire will test each one’s work on the Day. They are God’s temple. So no one should boast in men.",
+   "verses": [
+    {
+     "h": "9e4d7f20",
+     "en": "And I, brothers, could not speak to you as to spiritual people but as to people of flesh, as to infants in Christ.",
+     "cmp": [
+      {
+       "w": "sarkinois … sarkikoi",
+       "note": "这里的「属肉体」原文是 sarkinos（肉做的），第 3 节是 sarkikos（有肉体那种性情的），两个词相近而不同；白话与和合本都写「属肉体」。",
+       "en": "“Of flesh” here is sarkinos (“made of flesh”); in verse 3 the word is sarkikos (“fleshly in character”). The Chinese, like the Union Version, uses one term, shǔ ròutǐ, for both."
+      }
+     ]
+    },
+    {
+     "h": "637971ee",
+     "en": "I gave you milk to drink, not solid food, for you were not yet able. Indeed, even now you are still not able,"
+    },
+    {
+     "h": "43c3596c",
+     "en": "for you are still fleshly. For where there is jealousy and strife among you, are you not fleshly and walking in a human way?"
+    },
+    {
+     "h": "58fd5004",
+     "en": "For when one says, “I am of Paul,” and another, “I am of Apollos,” are you not human beings?"
+    },
+    {
+     "h": "26bf4df1",
+     "en": "What then is Apollos? And what is Paul? Servants through whom you believed, and as the Lord gave to each."
+    },
+    {
+     "h": "213f18a0",
+     "en": "I planted, Apollos watered, but God was giving the growth;"
+    },
+    {
+     "h": "8e171585",
+     "en": "so that neither the one who plants is anything nor the one who waters, but God who gives the growth."
+    },
+    {
+     "h": "f5a56e68",
+     "en": "The one who plants and the one who waters are one, and each will receive his own wage according to his own labor."
+    },
+    {
+     "h": "5680bf8d",
+     "en": "For we are God’s fellow workers; you are God’s field, God’s building.",
+     "cmp": [
+      {
+       "w": "theou gar esmen synergoi",
+       "note": "字面是「上帝的同工」。可以读成「和上帝一同做工的人」（和合本这样译），也可以读成「同属上帝、一起做工的人」（指保罗和亚波罗）。",
+       "en": "Literally “God’s fellow workers.” This can mean people who work together with God, as the Union Version takes it, or fellow workers (Paul and Apollos) who belong to God."
+      }
+     ]
+    },
+    {
+     "h": "08869a2b",
+     "en": "According to the grace of God given to me, like a wise master builder I laid a foundation, and another builds on it. But let each one watch how he builds on it."
+    },
+    {
+     "h": "d1ee2d5c",
+     "en": "For no one can lay a foundation other than the one that is laid, which is Jesus Christ."
+    },
+    {
+     "h": "5b477af4",
+     "en": "Now if anyone builds on the foundation with gold, silver, precious stones, wood, hay, straw,"
+    },
+    {
+     "h": "3bade2c1",
+     "en": "each one’s work will become plain, for the Day will show it, because it is revealed in fire, and the fire itself will test what sort of work each one’s is."
+    },
+    {
+     "h": "3220f726",
+     "en": "If anyone’s work that he built on it remains, he will receive a wage;"
+    },
+    {
+     "h": "4a9996d5",
+     "en": "if anyone’s work is burned up, he will suffer loss, though he himself will be saved, but only as through fire."
+    },
+    {
+     "h": "0f4a77dc",
+     "en": "Do you not know that you are God’s temple and that the Spirit of God dwells in you?",
+     "cmp": [
+      {
+       "w": "naos theou este",
+       "note": "「你们」是复数，「殿」是单数：说的是他们这一群人合起来是上帝的殿。第 6 章第 19 节再用这个比方，那里说的是各人的身体。",
+       "en": "“You” is plural and “temple” singular: together they are God’s temple. The image returns at 6:19, where it is applied to the body."
+      }
+     ]
+    },
+    {
+     "h": "47116816",
+     "en": "If anyone destroys God’s temple, God will destroy him; for God’s temple is holy, and that is what you are."
+    },
+    {
+     "h": "233ddfc4",
+     "en": "Let no one deceive himself. If anyone among you thinks he is wise in this age, let him become a fool so that he may become wise."
+    },
+    {
+     "h": "e78257ec",
+     "en": "For the wisdom of this world is foolishness with God. For it is written, “He is the one who catches the wise in their craftiness”;",
+     "cmp": [
+      {
+       "w": "Ho drassomenos tous sophous",
+       "note": "引自旧约《约伯记》5:13。",
+       "en": "Quoted from Job 5:13."
+      }
+     ]
+    },
+    {
+     "h": "1ff64d26",
+     "en": "and again, “The Lord knows the reasonings of the wise, that they are futile.”",
+     "cmp": [
+      {
+       "w": "Kyrios ginōskei tous dialogismous tōn sophōn",
+       "note": "引自旧约《诗篇》94:11；那里原是「人的想法」，这里写「智慧人的想法」。",
+       "en": "Quoted from Psalm 94:11, which has “the thoughts of man”; here it is “of the wise.”"
+      }
+     ]
+    },
+    {
+     "h": "35d8096a",
+     "en": "So let no one boast in men. For all things are yours,"
+    },
+    {
+     "h": "70c8ef46",
+     "en": "whether Paul or Apollos or Cephas or the world or life or death or things present or things to come, all are yours,"
+    },
+    {
+     "h": "4017d669",
+     "en": "and you are Christ’s, and Christ is God’s."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Servants of Christ; the Apostles’ Hardships; a Father’s Warning",
+   "no": 4,
+   "intro": "Paul says he and his fellow workers are only Christ’s attendants and God’s stewards; the Lord examines him, so no one should judge before the time. With irony he tells the Corinthians they are already full and reigning, while the apostles go hungry, are beaten and insulted. Then he softens: he writes as a father warning his children. Timothy has been sent, and Paul will come soon.",
+   "verses": [
+    {
+     "h": "d9b29158",
+     "en": "Let a person regard us in this way, as attendants of Christ and stewards of the mysteries of God."
+    },
+    {
+     "h": "1aa6aa62",
+     "en": "Here, moreover, it is required of stewards that one be found faithful."
+    },
+    {
+     "h": "6a30bc8d",
+     "en": "But to me it is a very small thing that I should be examined by you or by a human day; indeed, I do not even examine myself.",
+     "cmp": [
+      {
+       "w": "hypo anthrōpinēs hēmeras",
+       "note": "字面是「被人的日子」，和「主的日子」相对，指人间的审判或法庭。动词 anakrinō（审查、盘问）就是第 2 章第 14–15 节译作「察验」的那个词。",
+       "en": "Literally “by a human day,” set against “the day of the Lord”: a human court or verdict. The verb anakrinō (“examine, question”) is the one used in 2:14–15."
+      }
+     ]
+    },
+    {
+     "h": "81c63f57",
+     "en": "For I am conscious of nothing against myself, yet I am not justified by this; the one who examines me is the Lord."
+    },
+    {
+     "h": "ce74b1fe",
+     "en": "So do not judge anything before the time, until the Lord comes, who will both bring to light the hidden things of darkness and make plain the purposes of hearts; and then each one’s praise will come from God."
+    },
+    {
+     "h": "9c3eac59",
+     "en": "Now these things, brothers, I have applied to myself and Apollos for your sake, so that in us you may learn the saying “Not beyond what is written,” so that none of you may be puffed up for the one against the other.",
+     "cmp": [
+      {
+       "w": "to Mē hyper ha gegraptai",
+       "note": "字面是「那句『不可越过所写的』」，像是在引一句现成的话。「所写的」指什么，历来说法不一，通常理解为圣经；和合本直接补成「不可过于圣经所记」。",
+       "en": "Literally “the ‘Not beyond what is written,’” apparently a known saying. What “what is written” refers to is debated; it is usually taken as scripture, and the Union Version supplies “the scriptures” outright."
+      }
+     ]
+    },
+    {
+     "h": "67de4546",
+     "en": "For who makes you different? And what do you have that you did not receive? And if you did receive it, why do you boast as though you had not received it?"
+    },
+    {
+     "h": "2325c219",
+     "en": "Already you are filled! Already you have become rich! Without us you have become kings! And would that you did reign, so that we also might reign with you."
+    },
+    {
+     "h": "838753e6",
+     "en": "For I think God has displayed us, the apostles, last of all, as men sentenced to death, because we have become a spectacle to the world, both to angels and to humans."
+    },
+    {
+     "h": "8b43fe86",
+     "en": "We are fools for Christ’s sake, but you are sensible in Christ; we are weak, but you are strong; you are honored, but we are dishonored."
+    },
+    {
+     "h": "5d196ee5",
+     "en": "To this present hour we are hungry and thirsty and poorly clothed and beaten and homeless,"
+    },
+    {
+     "h": "6940f45c",
+     "en": "and we toil, working with our own hands. Being reviled, we bless; being persecuted, we endure;"
+    },
+    {
+     "h": "7584844e",
+     "en": "being slandered, we answer kindly. We have become like the refuse of the world, the scum of all things, until now."
+    },
+    {
+     "h": "0bcc05f4",
+     "en": "I do not write these things to shame you, but to admonish you as my beloved children."
+    },
+    {
+     "h": "3290dd9b",
+     "en": "For though you have ten thousand guardians in Christ, yet you do not have many fathers; for in Christ Jesus I fathered you through the gospel.",
+     "cmp": [
+      {
+       "w": "paidagōgous",
+       "note": "paidagōgos 是当时富人家里负责接送、看管男孩的仆人，不是教书的老师。和合本译「师傅」。",
+       "en": "A paidagōgos was the household slave who escorted and supervised a boy, not his teacher. The Union Version has shīfu (“master, teacher”)."
+      }
+     ]
+    },
+    {
+     "h": "aee2720f",
+     "en": "I urge you, then, become imitators of me."
+    },
+    {
+     "h": "5f162ded",
+     "en": "For this reason I sent Timothy to you, who is my beloved and faithful child in the Lord, who will remind you of my ways in Christ Jesus, just as I teach everywhere in every church."
+    },
+    {
+     "h": "c6795eeb",
+     "en": "Now some have become puffed up, as though I were not coming to you."
+    },
+    {
+     "h": "4b091081",
+     "en": "But I will come to you soon, if the Lord wills, and I will find out not the talk of those who are puffed up but their power."
+    },
+    {
+     "h": "508fe689",
+     "en": "For the kingdom of God is not in talk but in power."
+    },
+    {
+     "h": "b72dce02",
+     "en": "What do you want? Shall I come to you with a rod, or in love and a spirit of gentleness?"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · Immorality in the Church; Clean Out the Old Leaven",
+   "no": 5,
+   "intro": "Paul has heard that a man in the church has his father’s wife, and that the church is proud. Though absent, he has already judged: when they assemble they are to hand the man over to Satan and remove him. A little leaven leavens the whole lump, so clean out the old. An earlier letter meant not the immoral of the world but any so-called brother who lives so.",
+   "verses": [
+    {
+     "h": "95d5b457",
+     "en": "It is actually reported that there is sexual immorality among you, and such immorality as is not even among the Gentiles, that someone has his father’s wife."
+    },
+    {
+     "h": "dbf1e56d",
+     "en": "And you are puffed up! Should you not rather have mourned, so that the one who did this deed would be removed from among you?"
+    },
+    {
+     "h": "25fc13f3",
+     "en": "For I, absent in body but present in spirit, have already judged, as though present, the one who has done this thing in this way:"
+    },
+    {
+     "h": "b5b500dc",
+     "en": "in the name of our Lord Jesus, when you are assembled, and my spirit, with the power of our Lord Jesus,",
+     "cmp": [
+      {
+       "w": "en tō onomati tou kyriou hēmōn Iēsou",
+       "note": "「奉我们主耶稣的名」在原文里可以接上一节的「判定」，可以接这一节的「聚集」，也可以接下一节的「交给」。白话接「聚集」；和合本的语序近于接「交给」。",
+       "en": "“In the name of our Lord Jesus” can go with “have judged” (verse 3), with “assembled” here, or with “hand over” (verse 5). The Chinese attaches it to the assembling; the English leaves the Greek order."
+      }
+     ]
+    },
+    {
+     "h": "c2debddd",
+     "en": "to hand over such a one to Satan for the destruction of the flesh, so that the spirit may be saved in the day of the Lord.",
+     "cmp": [
+      {
+       "w": "eis olethron tēs sarkos",
+       "note": "字面是「为了肉体的毁坏」。「肉体」在这里可以指身体（受苦，甚至死），也可以指人不顺从上帝的那一面；原文没有说明，白话照字面写。",
+       "en": "Literally “for the destruction of the flesh.” “Flesh” may mean the body (suffering, even death) or the side of a person that resists God; the Greek does not say, and the translations keep the phrase."
+      }
+     ]
+    },
+    {
+     "h": "93af92fd",
+     "en": "Your boasting is not good. Do you not know that a little leaven leavens the whole lump?"
+    },
+    {
+     "h": "3e786a8d",
+     "en": "Clean out the old leaven so that you may be a new lump, just as you are unleavened. For Christ, our Passover, has been sacrificed.",
+     "cmp": [
+      {
+       "w": "to pascha hēmōn",
+       "note": "字面是「我们的逾越节」，这里指逾越节宰杀的羔羊；犹太人过这个节之前要把家里的酵除净，吃无酵饼。「羔羊」两个字是白话与和合本补的。",
+       "en": "Literally “our Passover,” meaning the lamb killed at Passover; before the feast Jews clear all leaven from the house and eat unleavened bread. The Chinese, like the Union Version, adds “lamb.”"
+      }
+     ]
+    },
+    {
+     "h": "c32de484",
+     "en": "So let us keep the feast, not with old leaven, nor with the leaven of malice and wickedness, but with the unleavened bread of sincerity and truth."
+    },
+    {
+     "h": "6be538e4",
+     "en": "I wrote to you in the letter not to mix with sexually immoral people,",
+     "cmp": [
+      {
+       "w": "en tē epistolē",
+       "note": "「那封信」指保罗更早写给他们的一封信，没有传下来。",
+       "en": "“The letter” is an earlier letter of Paul to Corinth, which has not survived."
+      }
+     ]
+    },
+    {
+     "h": "69ec98f2",
+     "en": "not at all meaning the immoral of this world, or the greedy and swindlers, or idolaters, since then you would have to go out of the world."
+    },
+    {
+     "h": "f99ec14f",
+     "en": "But now I write to you not to mix with anyone called a brother if he is sexually immoral or greedy or an idolater or a reviler or a drunkard or a swindler, not even to eat with such a one.",
+     "cmp": [
+      {
+       "w": "nyn de egrapsa",
+       "note": "可以读成「但现在我写给你们」，也可以读成「其实我（那时）写的意思是」。",
+       "en": "Can be read “but now I write to you” or “but in fact what I wrote was.”"
+      }
+     ]
+    },
+    {
+     "h": "faee57ae",
+     "en": "For what have I to do with judging those outside? Is it not those inside that you judge?"
+    },
+    {
+     "h": "dd308e71",
+     "en": "And those outside God judges. “Remove the wicked one from among yourselves.”",
+     "cmp": [
+      {
+       "w": "exarate ton ponēron ex hymōn autōn",
+       "note": "引的是旧约《申命记》里反复出现的一句话（17:7 等处）。前半句「上帝审判」的动词，照重音的不同可以读成现在时或将来时（「将要审判」）。",
+       "en": "A phrase repeated in Deuteronomy (17:7 and elsewhere). In the first half, “judges” can also be accented as a future, “will judge.”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · Lawsuits among Brothers; the Body Is for the Lord",
+   "no": 6,
+   "intro": "Paul rebukes two things. First, believers take their disputes before unbelievers; the saints will judge the world, so can no one among them decide? Better to be wronged. Second, sexual immorality: to the claim “all things are permitted for me” he answers that the body is for the Lord, a member of Christ and a temple of the Holy Spirit, bought at a price. So flee immorality.",
+   "verses": [
+    {
+     "h": "b5d6f4cf",
+     "en": "Does any one of you, having a matter against another, dare to go to law before the unrighteous and not before the saints?"
+    },
+    {
+     "h": "6ca478bb",
+     "en": "Or do you not know that the saints will judge the world? And if the world is judged by you, are you unworthy of the smallest cases?"
+    },
+    {
+     "h": "b8f2011b",
+     "en": "Do you not know that we will judge angels, to say nothing of matters of this life?"
+    },
+    {
+     "h": "628dec49",
+     "en": "So if you have cases about matters of this life, do you seat as judges those who are of no account in the church?",
+     "cmp": [
+      {
+       "w": "toutous kathizete",
+       "note": "这个动词可以读成问句（「你们竟让……来审吗？」），也可以读成命令（「就让……来审吧」）。「教会所看不起的人」可以指教会外面的法官，也可以指教会里最不起眼的人。白话与和合本读成问句。",
+       "en": "The verb can be a question (“do you seat…?”) or a command (“seat…!”). “Those of no account in the church” may be the outside judges, or the least regarded members. The translations here, like the Union Version, read a question."
+      }
+     ]
+    },
+    {
+     "h": "7167a69d",
+     "en": "I say this to your shame. Is it so, that there is not one wise person among you who will be able to decide between his brothers,"
+    },
+    {
+     "h": "8e36bdb3",
+     "en": "but brother goes to law against brother, and that before unbelievers?"
+    },
+    {
+     "h": "2d201c77",
+     "en": "Indeed it is already a complete defeat for you that you have lawsuits with one another. Why not rather be wronged? Why not rather be defrauded?"
+    },
+    {
+     "h": "676048eb",
+     "en": "But you yourselves wrong and defraud, and that your brothers!"
+    },
+    {
+     "h": "f5a55d3e",
+     "en": "Or do you not know that the unrighteous will not inherit the kingdom of God? Do not be deceived: neither the sexually immoral, nor idolaters, nor adulterers, nor the soft, nor men who lie with males,",
+     "cmp": [
+      {
+       "w": "oute malakoi oute arsenokoitai",
+       "note": "malakoi 字面是「柔软的人」，在这里通常理解为在男人之间的性行为中处于被动一方的男人，也有人理解为泛指柔弱放纵的人。arsenokoitai 由「男性」和「床」两个词拼成，字面是「和男性同床的人」，在保罗以前的文献里没有见过，范围有多大，学者看法不一。和合本译「作娈童的、亲男色的」。白话照通行的理解写，不另加说明。",
+       "en": "Malakoi is literally “soft ones,” here usually understood as the passive partners in sex between males, by some more broadly as the self-indulgent. Arsenokoitai is a compound of “male” and “bed,” literally “those who bed males”; it is not attested before Paul and its exact range is debated. The English keeps both close to the literal sense; the Chinese follows the usual understanding."
+      }
+     ]
+    },
+    {
+     "h": "71c0f056",
+     "en": "nor thieves, nor the greedy, nor drunkards, nor revilers, nor swindlers will inherit the kingdom of God."
+    },
+    {
+     "h": "c31a92da",
+     "en": "And such were some of you. But you were washed, but you were sanctified, but you were justified in the name of the Lord Jesus and in the Spirit of our God."
+    },
+    {
+     "h": "b1b89b5c",
+     "en": "“All things are permitted for me,” but not all things are beneficial. “All things are permitted for me,” but I will not be mastered by anything.",
+     "cmp": [
+      {
+       "w": "Panta moi exestin",
+       "note": "原文没有引号。多数人认为「凡事我都可以做」和下一节的「食物是为肚子，肚子是为食物」是哥林多人自己的口号，保罗引出来再加以限定，所以白话和英文加了引号；和合本当作保罗自己的话，没有加。",
+       "en": "The Greek has no quotation marks. Most take “all things are permitted for me,” and “food for the stomach and the stomach for food” in the next verse, as slogans of the Corinthians that Paul quotes and then qualifies, hence the quotation marks here; the Union Version prints them as Paul’s own words."
+      }
+     ]
+    },
+    {
+     "h": "d57753ec",
+     "en": "“Food is for the stomach and the stomach for food,” but God will do away with both the one and the other. The body, however, is not for sexual immorality but for the Lord, and the Lord for the body."
+    },
+    {
+     "h": "575a3121",
+     "en": "And God both raised the Lord and will raise us up through his power."
+    },
+    {
+     "h": "358f67c6",
+     "en": "Do you not know that your bodies are members of Christ? Shall I then take the members of Christ and make them members of a prostitute? By no means!"
+    },
+    {
+     "h": "30f7dea9",
+     "en": "Or do you not know that the one who is joined to a prostitute is one body with her? For, it says, “The two will become one flesh.”",
+     "cmp": [
+      {
+       "w": "Esontai … hoi dyo eis sarka mian",
+       "note": "引自旧约《创世记》2:24，字面是「两个人要成为一个肉身」。",
+       "en": "Quoted from Genesis 2:24."
+      }
+     ]
+    },
+    {
+     "h": "213fdf2a",
+     "en": "But the one who is joined to the Lord is one spirit with him."
+    },
+    {
+     "h": "58787d63",
+     "en": "Flee sexual immorality. Every sin that a person commits is outside the body, but the one who commits sexual immorality sins against his own body."
+    },
+    {
+     "h": "60cc1278",
+     "en": "Or do you not know that your body is a temple of the Holy Spirit who is in you, whom you have from God? And you are not your own,"
+    },
+    {
+     "h": "c80ae104",
+     "en": "for you were bought with a price. So glorify God in your body."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · Marriage, Singleness and Remaining as You Were Called",
+   "no": 7,
+   "intro": "Paul begins answering what the Corinthians wrote about; this chapter is on marriage. Husband and wife owe each other their due; staying unmarried is good, but marry if you lack self-control. The married must not divorce, even from an unbelieving spouse willing to stay. His rule: remain as you were when called, whether circumcised or not, slave or free. On virgins he gives only his opinion: the time is short.",
+   "verses": [
+    {
+     "h": "668b3270",
+     "en": "Now concerning the things you wrote about: it is good for a man not to touch a woman.",
+     "cmp": [
+      {
+       "w": "kalon anthrōpō gynaikos mē haptesthai",
+       "note": "「不亲近女人」原文是「不碰女人」，指不同房。这半句可以读成保罗自己的话（和合本这样读，还补了「我说」），也可以读成他在引哥林多人信上的一句话，后面几节再加以限定；今天不少学者取后一种。白话和英文照原文写，不加引号。",
+       "en": "“Not to touch a woman” means not to have sexual relations. The clause can be read as Paul’s own statement, as the Union Version does (adding “I say”), or as a line quoted from the Corinthians’ letter which he then qualifies; many scholars today take the second view. The translations give the words as they stand, without quotation marks."
+      }
+     ]
+    },
+    {
+     "h": "e073cb63",
+     "en": "But because of sexual immoralities, let each man have his own wife and let each woman have her own husband."
+    },
+    {
+     "h": "1e61acfc",
+     "en": "Let the husband give to his wife what is owed, and likewise also the wife to her husband."
+    },
+    {
+     "h": "892ae00e",
+     "en": "The wife does not have authority over her own body, but the husband does; and likewise also the husband does not have authority over his own body, but the wife does."
+    },
+    {
+     "h": "a1667995",
+     "en": "Do not deprive one another, except perhaps by agreement for a time, so that you may devote yourselves to prayer and then be together again, so that Satan may not tempt you because of your lack of self-control."
+    },
+    {
+     "h": "2ecec2f2",
+     "en": "But I say this by way of concession, not of command."
+    },
+    {
+     "h": "bf15644a",
+     "en": "I wish that all people were as I myself am; but each has his own gift from God, one in this way and another in that."
+    },
+    {
+     "h": "53524112",
+     "en": "To the unmarried and the widows I say that it is good for them if they remain as I am;"
+    },
+    {
+     "h": "9f61353c",
+     "en": "but if they do not have self-control, let them marry, for it is better to marry than to burn."
+    },
+    {
+     "h": "88cd809b",
+     "en": "To the married I give this charge, not I but the Lord: a wife should not separate from her husband",
+     "cmp": [
+      {
+       "w": "ouk egō alla ho kyrios",
+       "note": "「不是我，是主」：指这一条有耶稣自己的话为依据（见《马可福音》10:2–12）。第 12 节的「是我说，不是主说」则指那里没有耶稣留下的话可引。",
+       "en": "“Not I but the Lord”: for this charge there is a saying of Jesus himself (see Mark 10:2–12). “I, not the Lord” in verse 12 means that no saying of Jesus covers that case."
+      }
+     ]
+    },
+    {
+     "h": "e3065543",
+     "en": "(but if she does separate, let her remain unmarried or be reconciled to her husband), and a husband should not divorce his wife."
+    },
+    {
+     "h": "efd53d24",
+     "en": "To the rest I say, I, not the Lord: if any brother has an unbelieving wife and she consents to live with him, let him not divorce her;"
+    },
+    {
+     "h": "29e694d6",
+     "en": "and if any woman has an unbelieving husband and he consents to live with her, let her not divorce her husband."
+    },
+    {
+     "h": "f96a6a4d",
+     "en": "For the unbelieving husband is made holy in the wife, and the unbelieving wife is made holy in the brother; otherwise your children would be unclean, but now they are holy."
+    },
+    {
+     "h": "736025ca",
+     "en": "But if the unbelieving one separates, let him separate; the brother or the sister is not enslaved in such cases. But God has called us in peace."
+    },
+    {
+     "h": "a20e7caf",
+     "en": "For how do you know, wife, whether you will save your husband? Or how do you know, husband, whether you will save your wife?",
+     "cmp": [
+      {
+       "w": "ti gar oidas … ei … sōseis",
+       "note": "字面是「你怎么知道你是否会救……」。可以读成劝人留下（说不定能救对方，和合本译「怎么知道不能救」），也可以读成不必勉强留住对方（谁知道救得了救不了）。白话照字面留着。",
+       "en": "Literally “how do you know whether you will save….” It can be read as a reason to stay (perhaps you will; so the Union Version, “how do you know you cannot save”) or as a reason not to cling to the marriage (you cannot be sure). The translations leave it open."
+      }
+     ]
+    },
+    {
+     "h": "8f588adf",
+     "en": "Only, as the Lord has apportioned to each, as God has called each, so let him walk. And so I direct in all the churches."
+    },
+    {
+     "h": "3e59b2a9",
+     "en": "Was anyone called having been circumcised? Let him not undo his circumcision. Has anyone been called in uncircumcision? Let him not be circumcised."
+    },
+    {
+     "h": "0a2621a7",
+     "en": "Circumcision is nothing and uncircumcision is nothing, but keeping the commandments of God."
+    },
+    {
+     "h": "8a07a375",
+     "en": "Let each remain in the calling in which he was called.",
+     "cmp": [
+      {
+       "w": "en tē klēsei hē eklēthē",
+       "note": "字面是「留在他蒙召的那个召里」。「召」在这里指蒙召时所处的境况；和合本译「身分」。",
+       "en": "Literally “remain in the calling in which he was called”; “calling” here is the situation a person was in when called. The Union Version has shēnfèn (“status”)."
+      }
+     ]
+    },
+    {
+     "h": "9658acdc",
+     "en": "Were you called as a slave? Do not let it trouble you; but if indeed you are able to become free, rather make use of it.",
+     "cmp": [
+      {
+       "w": "mallon chrēsai",
+       "note": "字面只有「宁可用上」，没有说用什么。可以读成「用上得自由的机会」（和合本、白话取这一种），也可以读成「宁可善用作奴隶的处境」，意思正相反。英文照字面，没有补。",
+       "en": "Literally just “rather make use,” with no object. It can mean “take the chance of freedom,” as the Chinese and the Union Version have it, or the opposite, “rather make use of your slavery.” The English supplies only “it.”"
+      }
+     ]
+    },
+    {
+     "h": "b97328f9",
+     "en": "For the one called in the Lord as a slave is the Lord’s freedman; likewise the one called as a free person is Christ’s slave."
+    },
+    {
+     "h": "6ca4eddf",
+     "en": "You were bought with a price; do not become slaves of humans."
+    },
+    {
+     "h": "ea36f720",
+     "en": "Each one, brothers, in whatever state he was called, in that let him remain with God."
+    },
+    {
+     "h": "66fe68f6",
+     "en": "Now concerning virgins I have no command of the Lord, but I give an opinion as one who has received mercy from the Lord to be trustworthy.",
+     "cmp": [
+      {
+       "w": "peri de tōn parthenōn",
+       "note": "parthenos 是没有结过婚的年轻女子；这里的复数也有人读成男女都包括（和合本译「童身的人」）。",
+       "en": "A parthenos is a young unmarried woman; some take the plural here to cover both sexes, as the Union Version does."
+      }
+     ]
+    },
+    {
+     "h": "695f2eaf",
+     "en": "I think, then, that this is good because of the present distress: that it is good for a person to remain as he is."
+    },
+    {
+     "h": "6853fc24",
+     "en": "Are you bound to a wife? Do not seek release. Are you released from a wife? Do not seek a wife."
+    },
+    {
+     "h": "ff2c82ef",
+     "en": "But if you do marry, you have not sinned; and if the virgin marries, she has not sinned. Yet such people will have trouble in the flesh, and I am sparing you."
+    },
+    {
+     "h": "c5f76d74",
+     "en": "But this I say, brothers: the time has been shortened, so that from now on those who have wives should be as though they had none,"
+    },
+    {
+     "h": "08dbf866",
+     "en": "and those who weep as though not weeping, and those who rejoice as though not rejoicing, and those who buy as though not possessing,"
+    },
+    {
+     "h": "772f3d7e",
+     "en": "and those who use the world as though not using it to the full; for the form of this world is passing away."
+    },
+    {
+     "h": "a875198d",
+     "en": "I want you to be free from anxieties. The unmarried man is anxious about the things of the Lord, how he may please the Lord;"
+    },
+    {
+     "h": "c840d9e0",
+     "en": "but the married man is anxious about the things of the world, how he may please his wife,"
+    },
+    {
+     "h": "3f30ee6d",
+     "en": "and he is divided. And the unmarried woman and the virgin are anxious about the things of the Lord, so that they may be holy both in body and in spirit; but the married woman is anxious about the things of the world, how she may please her husband."
+    },
+    {
+     "h": "708200c3",
+     "en": "I say this for your own benefit, not to throw a noose on you, but for what is seemly and for undistracted devotion to the Lord."
+    },
+    {
+     "h": "2a5c9c8d",
+     "en": "But if anyone thinks he is behaving improperly toward his virgin, if she is past her prime and so it has to be, let him do what he wishes; he does not sin; let them marry.",
+     "cmp": [
+      {
+       "w": "epi tēn parthenon autou … hyperakmos",
+       "note": "第 36–38 节历来有两种读法。一种读成男人和他的未婚妻：他可以娶她，也可以不娶。另一种读成父亲和他没出嫁的女儿：他可以把女儿嫁出去，也可以留着不嫁；和合本取这一种（「他的女儿」）。白话和英文取前一种。hyperakmos 可以指女方「过了年纪」，也可以指男方「情欲太盛」。",
+       "en": "Verses 36–38 have two long-standing readings. In one, a man and his betrothed: he may marry her or not. In the other, a father and his unmarried daughter: he may give her in marriage or keep her at home; the Union Version takes this view. The translations here take the first. Hyperakmos may mean that she is “past her prime” or that he is “over-passionate.”"
+      }
+     ]
+    },
+    {
+     "h": "557c27f4",
+     "en": "But the one who stands firm in his heart, having no necessity but having authority over his own will, and has decided this in his own heart, to keep his own virgin, will do well."
+    },
+    {
+     "h": "2b9fd467",
+     "en": "So then, both the one who marries his own virgin does well, and the one who does not marry will do better.",
+     "cmp": [
+      {
+       "w": "ho gamizōn",
+       "note": "gamizō 通常是「把（女儿）嫁出去」的意思，这是「父亲和女儿」那种读法的主要依据；取「未婚妻」读法的人认为它在这里就是「结婚」。",
+       "en": "Gamizō normally means “to give in marriage,” the main support for the father-and-daughter reading; those who read “betrothed” take it here simply as “marry.”"
+      }
+     ]
+    },
+    {
+     "h": "e6d09c32",
+     "en": "A wife is bound for as long as her husband lives; but if the husband falls asleep, she is free to be married to whom she wishes, only in the Lord.",
+     "cmp": [
+      {
+       "w": "monon en kyriō",
+       "note": "字面是「只是在主里」，通常理解为只可嫁给信主的人（和合本这样译）；也可以理解为她再嫁这件事要合乎主的意思。原文说丈夫「睡了」，是「死了」的委婉说法。",
+       "en": "Literally “only in the Lord,” usually taken to mean she may marry only a believer, as the Union Version puts it; it may also mean that she is to act as one who belongs to the Lord. “Falls asleep” is a gentle way of saying “dies.”"
+      }
+     ]
+    },
+    {
+     "h": "fc6c4ea4",
+     "en": "But she is more blessed if she remains as she is, in my opinion; and I think that I too have the Spirit of God."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · Food Offered to Idols; Knowledge and Love",
+   "no": 8,
+   "intro": "The Corinthians asked whether food offered to idols may be eaten. Paul grants their points: an idol is nothing, and there is one God. But knowledge puffs up, he says, while love builds up. Some, long used to idols, have a weak conscience; seeing a person of knowledge dining in an idol’s temple, they eat too and are ruined. So take care that your right does not trip others.",
+   "verses": [
+    {
+     "h": "a9c43d95",
+     "en": "Now concerning food offered to idols: we know that “we all have knowledge.” Knowledge puffs up, but love builds up.",
+     "cmp": [
+      {
+       "w": "oidamen hoti pantes gnōsin echomen",
+       "note": "原文没有引号。这里的「我们都有知识」和第 4 节的两句话，多数人认为是保罗在引哥林多人的说法，先同意再加以限定，所以白话和英文加了引号；和合本没有加。「祭过偶像的食物」主要是肉：当时市场上的肉、宴席上的肉，常是先在神庙里献过的。",
+       "en": "The Greek has no quotation marks. “We all have knowledge,” and the two statements in verse 4, are widely taken as the Corinthians’ own claims, which Paul grants and then qualifies; hence the quotation marks. “Food offered to idols” is mainly meat: much of the meat sold or served at banquets had first been offered in a temple."
+      }
+     ]
+    },
+    {
+     "h": "ee4e8b62",
+     "en": "If anyone thinks he has come to know something, he has not yet known as he ought to know;"
+    },
+    {
+     "h": "55a4731a",
+     "en": "but if anyone loves God, this one is known by him."
+    },
+    {
+     "h": "f2ede726",
+     "en": "So, concerning the eating of food offered to idols, we know that “an idol is nothing in the world” and that “there is no God but one.”",
+     "cmp": [
+      {
+       "w": "ouden eidōlon en kosmō",
+       "note": "字面是「世上没有偶像」或「偶像在世上是无有」，意思是偶像背后并没有真的神。和合本译「算不得甚么」，白话沿用。",
+       "en": "Literally “no idol in the world” or “an idol is nothing in the world”: there is no real god behind the image."
+      }
+     ]
+    },
+    {
+     "h": "94ca863a",
+     "en": "For even if there are so-called gods, whether in heaven or on earth, as indeed there are many gods and many lords,"
+    },
+    {
+     "h": "e4f5890f",
+     "en": "yet for us there is one God, the Father, from whom are all things and we for him, and one Lord, Jesus Christ, through whom are all things and we through him."
+    },
+    {
+     "h": "0c2fc72e",
+     "en": "But this knowledge is not in everyone. Some, through being accustomed to the idol until now, eat it as food offered to an idol, and their conscience, being weak, is defiled.",
+     "cmp": [
+      {
+       "w": "tē synētheia",
+       "note": "底本是「因为习惯」（synētheia）；另一些抄本作「因为良心」（syneidēsis）。和合本的「拜惯了」和底本一致。",
+       "en": "The edition reads “by custom” (synētheia); other manuscripts read “by conscience” (syneidēsis). The Union Version agrees with the edition here."
+      }
+     ]
+    },
+    {
+     "h": "29ef6899",
+     "en": "But food will not bring us before God; neither if we eat do we have more, nor if we do not eat do we have less.",
+     "cmp": [
+      {
+       "w": "ou parastēsei tō theō",
+       "note": "字面是「不会把我们带到上帝面前」，可以指不会使我们更亲近上帝（和合本译「叫神看中我们」），也可以指不会使我们到上帝面前受审。",
+       "en": "Literally “will not present us to God”: either it will not bring us nearer to God, or it will not bring us before God for judgment."
+      }
+     ]
+    },
+    {
+     "h": "d14c582b",
+     "en": "But watch out that this right of yours does not somehow become a stumbling block to the weak.",
+     "cmp": [
+      {
+       "w": "hē exousia hymōn hautē",
+       "note": "exousia 是「权利、权柄」，第 9 章里反复出现的就是这个词。和合本在这里译「自由」，在第 9 章译「权柄」；白话都写「权利」。",
+       "en": "Exousia is “right, authority,” the word that recurs throughout chapter 9. The Union Version renders it zìyóu (“freedom”) here and quánbǐng (“authority”) there; the Chinese here uses quánlì (“right”) for both."
+      }
+     ]
+    },
+    {
+     "h": "b7ca1558",
+     "en": "For if someone sees you, who have knowledge, reclining at table in an idol’s temple, will not his conscience, since he is weak, be built up to eat food offered to idols?",
+     "cmp": [
+      {
+       "w": "oikodomēthēsetai",
+       "note": "字面是「被造就」，和第 1 节「爱却造就人」是同一个词，这里是反着用。白话写「壮起胆来」，英文照字面。",
+       "en": "Literally “be built up,” the same verb as “love builds up” in verse 1, used here with irony. The Chinese says “be emboldened.”"
+      }
+     ]
+    },
+    {
+     "h": "441b65d9",
+     "en": "For the one who is weak is destroyed by your knowledge, the brother for whom Christ died."
+    },
+    {
+     "h": "8073e153",
+     "en": "And so, sinning against the brothers and wounding their conscience when it is weak, you sin against Christ."
+    },
+    {
+     "h": "2713e7fd",
+     "en": "Therefore, if food causes my brother to stumble, I will never eat meat again, so that I may not cause my brother to stumble."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · An Apostle’s Rights and Why Paul Does Not Use Them",
+   "no": 9,
+   "intro": "Paul offers himself as an example of having a right and not using it. As an apostle he may live from the gospel, travel with a wife and not work for his keep; soldiers, farmers and temple servants do so, and the Lord commanded it. Yet he uses none of it, lest he hinder the gospel. He becomes all things to all people, and disciplines himself like an athlete.",
+   "verses": [
+    {
+     "h": "24e705d8",
+     "en": "Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are you not my work in the Lord?"
+    },
+    {
+     "h": "a212b09b",
+     "en": "If to others I am not an apostle, yet at least I am to you; for you are the seal of my apostleship in the Lord."
+    },
+    {
+     "h": "f52674de",
+     "en": "My defense to those who examine me is this."
+    },
+    {
+     "h": "6d965796",
+     "en": "Do we not have the right to eat and drink?"
+    },
+    {
+     "h": "90135f39",
+     "en": "Do we not have the right to take along a sister as wife, as do the rest of the apostles and the brothers of the Lord and Cephas?"
+    },
+    {
+     "h": "5802eb61",
+     "en": "Or is it only I and Barnabas who have no right not to work?"
+    },
+    {
+     "h": "36c8e7a7",
+     "en": "Who ever serves as a soldier at his own expense? Who plants a vineyard and does not eat its fruit? Or who shepherds a flock and does not partake of the milk of the flock?"
+    },
+    {
+     "h": "c84b2333",
+     "en": "Am I saying these things from a merely human point of view, or does not the law also say these things?"
+    },
+    {
+     "h": "5dcfdea0",
+     "en": "For in the law of Moses it is written, “You shall not muzzle an ox while it is threshing.” Is it for oxen that God is concerned,",
+     "cmp": [
+      {
+       "w": "Ou kēmōseis boun aloōnta",
+       "note": "引自旧约《申命记》25:4。",
+       "en": "Quoted from Deuteronomy 25:4."
+      }
+     ]
+    },
+    {
+     "h": "345add2d",
+     "en": "or does he say it altogether for our sake? For it was written for our sake, because the plowman ought to plow in hope, and the thresher to thresh in hope of sharing."
+    },
+    {
+     "h": "7f8a88d1",
+     "en": "If we sowed spiritual things for you, is it a great matter if we reap fleshly things from you?",
+     "cmp": [
+      {
+       "w": "ta sarkika",
+       "note": "字面是「属肉体的东西」，这里没有贬义，指吃穿这类物质上的供给。",
+       "en": "Literally “fleshly things,” here without any bad sense: material support such as food and clothing."
+      }
+     ]
+    },
+    {
+     "h": "33ad00a0",
+     "en": "If others share this right over you, do not we still more? But we did not use this right; rather we endure all things, so that we may not put any obstacle in the way of the gospel of Christ."
+    },
+    {
+     "h": "0bc19340",
+     "en": "Do you not know that those who perform the temple services eat the things from the temple, and those who attend at the altar share in the altar?"
+    },
+    {
+     "h": "bd557c9a",
+     "en": "So also the Lord directed that those who proclaim the gospel should live from the gospel."
+    },
+    {
+     "h": "bd73b121",
+     "en": "But I have used none of these things. And I did not write these things so that it might be done so in my case; for it would be better for me to die than… no one will empty my boast.",
+     "cmp": [
+      {
+       "w": "kalon gar moi mallon apothanein ē",
+       "note": "原文这句话说到一半就断了，另起一句：「我宁可死，也不……我所夸口的，谁也不能使它落空。」和合本把两半接成了一句。",
+       "en": "The Greek sentence breaks off and starts again: “it would be better for me to die than… no one will empty my boast.” The Union Version smooths the two halves into one sentence."
+      }
+     ]
+    },
+    {
+     "h": "0abcf1dc",
+     "en": "For if I proclaim the gospel, I have nothing to boast of, for necessity is laid on me; for woe to me if I do not proclaim the gospel!"
+    },
+    {
+     "h": "3397e2cf",
+     "en": "For if I do this willingly, I have a wage; but if unwillingly, I have been entrusted with a stewardship."
+    },
+    {
+     "h": "6d5a1d1a",
+     "en": "What then is my wage? That in proclaiming the gospel I may offer the gospel free of charge, so as not to make full use of my right in the gospel."
+    },
+    {
+     "h": "e6f163d8",
+     "en": "For though I am free from all, I made myself a slave to all, so that I might gain the more."
+    },
+    {
+     "h": "c347e097",
+     "en": "And to the Jews I became as a Jew, so that I might gain Jews; to those under the law as one under the law, though not being myself under the law, so that I might gain those under the law;"
+    },
+    {
+     "h": "ca791a9b",
+     "en": "to those without law as one without law, though not being without the law of God but within the law of Christ, so that I might gain those without law.",
+     "cmp": [
+      {
+       "w": "mē ōn anomos theou all’ ennomos Christou",
+       "note": "原文是一组文字上的对应：anomos（没有律法的）、ennomos（在律法之内的）。字面是「不是对上帝没有律法，而是对基督在律法之内」。和合本把这半句挪到了节末。",
+       "en": "The Greek plays on anomos (“without law”) and ennomos (“within law”): literally “not lawless toward God but in-lawed to Christ.” The Union Version moves this clause to the end of the verse."
+      }
+     ]
+    },
+    {
+     "h": "3e765676",
+     "en": "To the weak I became weak, so that I might gain the weak. I have become all things to all people, so that by all means I might save some."
+    },
+    {
+     "h": "ed3bb9a8",
+     "en": "And I do all things for the sake of the gospel, so that I may become a fellow sharer in it.",
+     "cmp": [
+      {
+       "w": "synkoinōnos autou",
+       "note": "字面是「成为它的同伙、一同有份的人」：和别人一同分享福音带来的好处，或一同参与福音的工作，两种理解都有。",
+       "en": "Literally “a co-sharer of it”: sharing with others in the gospel’s benefits, or sharing in its work; both are held."
+      }
+     ]
+    },
+    {
+     "h": "0ee99e37",
+     "en": "Do you not know that those who run in a stadium all run, but one receives the prize? So run that you may obtain it."
+    },
+    {
+     "h": "b9d867ed",
+     "en": "And everyone who competes exercises self-control in all things; they do it to receive a perishable wreath, but we an imperishable."
+    },
+    {
+     "h": "ed8ccd7d",
+     "en": "So I run in this way, not as without aim; I box in this way, not as beating the air;"
+    },
+    {
+     "h": "fe405d30",
+     "en": "but I pummel my body and bring it into slavery, lest somehow, having preached to others, I myself should be disqualified.",
+     "cmp": [
+      {
+       "w": "hypōpiazō … adokimos",
+       "note": "hypōpiazō 字面是「打得眼眶发青」，接着上一节打拳的比方。adokimos 是「经不起检验、不合格」，和合本译「被弃绝」。",
+       "en": "Hypōpiazō is literally “to give a black eye,” continuing the boxing image. Adokimos is “failing the test, disqualified”; the Union Version has bèi qìjué (“rejected”)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · Warnings from Israel; the Lord’s Table and Idol Food",
+   "no": 10,
+   "intro": "Paul recalls the Israelites of the exodus: all of them received God’s favors, yet most fell in the wilderness, and this is a warning for us. He then says that the cup and the bread are a sharing in Christ, so one cannot also eat at the table of idols. On market meat and dinner invitations: eat, unless someone says it was sacrificed, for the other person’s conscience.",
+   "verses": [
+    {
+     "h": "3c9befd5",
+     "en": "For I do not want you to be unaware, brothers, that our fathers were all under the cloud and all passed through the sea,"
+    },
+    {
+     "h": "7d722158",
+     "en": "and all were baptized into Moses in the cloud and in the sea,"
+    },
+    {
+     "h": "0bc53ec7",
+     "en": "and all ate the same spiritual food,"
+    },
+    {
+     "h": "11c4dd26",
+     "en": "and all drank the same spiritual drink; for they drank from a spiritual rock that followed them, and the rock was Christ.",
+     "cmp": [
+      {
+       "w": "pneumatikēs akolouthousēs petras",
+       "note": "第 1–4 节说的是旧约《出埃及记》和《民数记》里的事：云柱引路、过红海、天降的吗哪、磐石出水。「跟着他们的磐石」旧约里没有这个说法，是保罗自己的讲法。",
+       "en": "Verses 1–4 refer to events in Exodus and Numbers: the pillar of cloud, the crossing of the sea, the manna, and water from the rock. A rock that \"followed them\" is not an Old Testament expression; it is Paul’s own way of putting it."
+      }
+     ]
+    },
+    {
+     "h": "02cea218",
+     "en": "But with most of them God was not pleased, for they were struck down in the wilderness."
+    },
+    {
+     "h": "b43e7bcd",
+     "en": "Now these things became examples for us, so that we would not be people who desire evil things, as they also desired.",
+     "cmp": [
+      {
+       "w": "typoi",
+       "note": "typos 本义是「印出来的样子」，可以读成「鉴戒、例子」，也可以读成「预先的样式（预表）」。白话与和合本取前一种。第 11 节的 typikōs 是同一个词根。",
+       "en": "Typos, literally \"an impression, a pattern,\" can be read as \"example, warning\" or as \"type, foreshadowing.\" The Chinese here and the Union Version take the first. Typikōs in verse 11 is from the same root."
+      }
+     ]
+    },
+    {
+     "h": "3c150547",
+     "en": "And do not become idolaters, as some of them were; as it is written, “The people sat down to eat and drink, and rose up to play.”",
+     "cmp": [
+      {
+       "w": "Ekathisen ho laos phagein kai pein",
+       "note": "引自旧约《出埃及记》32:6，说的是百姓拜金牛犊的事。",
+       "en": "Quoted from Exodus 32:6, the episode of the golden calf."
+      }
+     ]
+    },
+    {
+     "h": "7c554ee0",
+     "en": "And let us not commit sexual immorality, as some of them did, and twenty-three thousand fell in one day.",
+     "cmp": [
+      {
+       "w": "eikosi treis chiliades",
+       "note": "指旧约《民数记》第 25 章的事；那里（25:9）写的数目是两万四千。",
+       "en": "The reference is to Numbers 25; the figure given there (25:9) is twenty-four thousand."
+      }
+     ]
+    },
+    {
+     "h": "9d5e88bd",
+     "en": "And let us not put Christ to the test, as some of them did, and were destroyed by the snakes."
+    },
+    {
+     "h": "d9195b11",
+     "en": "And do not grumble, as some of them grumbled, and were destroyed by the destroyer."
+    },
+    {
+     "h": "aa80d59f",
+     "en": "Now these things happened to them as examples, and they were written for our warning, on whom the ends of the ages have come.",
+     "cmp": [
+      {
+       "w": "ta telē tōn aiōnōn",
+       "note": "字面是「各世代的终局」。和合本译成「我们这末世的人」。",
+       "en": "Literally \"the ends of the ages.\" The Union Version has wǒmen zhè mòshì de rén (\"we people of the last age\")."
+      }
+     ]
+    },
+    {
+     "h": "f1ae01ff",
+     "en": "So let the one who thinks he stands watch out that he does not fall."
+    },
+    {
+     "h": "76083683",
+     "en": "No testing has overtaken you except what is common to humans; and God is faithful, who will not let you be tested beyond what you are able, but with the testing will also make the way out, so that you are able to endure it.",
+     "cmp": [
+      {
+       "w": "peirasmos",
+       "note": "这个词既是「试探（引人犯罪）」，也是「试炼（受苦受考验）」，原文不分。白话与和合本写「试探」。",
+       "en": "The word covers both \"temptation\" (enticement to sin) and \"trial\" (hardship that tests); Greek does not distinguish them. The Chinese here and the Union Version write shìtàn (\"temptation\")."
+      }
+     ]
+    },
+    {
+     "h": "4e59f4bc",
+     "en": "Therefore, my beloved, flee from idolatry."
+    },
+    {
+     "h": "501a7ac2",
+     "en": "I speak as to sensible people; judge for yourselves what I say."
+    },
+    {
+     "h": "043a63aa",
+     "en": "The cup of blessing that we bless, is it not a sharing in the blood of Christ? The bread that we break, is it not a sharing in the body of Christ?",
+     "cmp": [
+      {
+       "w": "koinōnia",
+       "note": "koinōnia 是「共同有分、相交」。和合本译「同领」。第 18、20 节的「有分的人」（koinōnoi）是同一个词根。",
+       "en": "Koinōnia is \"sharing, participation, fellowship.\" The Union Version has tónglǐng (\"receive together\"). \"Sharers\" (koinōnoi) in verses 18 and 20 is from the same root."
+      }
+     ]
+    },
+    {
+     "h": "8667ddc4",
+     "en": "Because there is one bread, we who are many are one body, for we all partake of the one bread."
+    },
+    {
+     "h": "9a5ac341",
+     "en": "Look at Israel according to the flesh: are not those who eat the sacrifices sharers in the altar?"
+    },
+    {
+     "h": "10eded9d",
+     "en": "What then am I saying? That food sacrificed to idols is anything, or that an idol is anything?"
+    },
+    {
+     "h": "2e96b520",
+     "en": "No, but that what they sacrifice, they sacrifice to demons and not to God; and I do not want you to become sharers with demons."
+    },
+    {
+     "h": "f7113f5a",
+     "en": "You cannot drink the cup of the Lord and the cup of demons; you cannot partake of the table of the Lord and the table of demons."
+    },
+    {
+     "h": "cd7e7824",
+     "en": "Or are we provoking the Lord to jealousy? Are we stronger than he?"
+    },
+    {
+     "h": "69dc237c",
+     "en": "“All things are permitted,” but not all things are beneficial. “All things are permitted,” but not all things build up.",
+     "cmp": [
+      {
+       "w": "Panta exestin",
+       "note": "原文没有引号。多数人认为「凡事都可以做」是哥林多人自己的口号，保罗引来再加限定（6:12 也有这一句），所以白话和英文加了引号；也可以读成保罗自己的话。",
+       "en": "The Greek has no quotation marks. Most take \"All things are permitted\" as a slogan of the Corinthians that Paul quotes and then qualifies (it also appears at 6:12), so quotation marks are added here; it can also be read as Paul’s own statement."
+      }
+     ]
+    },
+    {
+     "h": "8c7b5ab1",
+     "en": "Let no one seek his own good, but that of the other."
+    },
+    {
+     "h": "6bd3b3f9",
+     "en": "Eat everything that is sold in the meat market, asking no questions on account of conscience,"
+    },
+    {
+     "h": "44a8fd91",
+     "en": "for “the earth is the Lord’s, and its fullness.”",
+     "cmp": [
+      {
+       "w": "tou kyriou gar hē gē",
+       "note": "引自旧约《诗篇》24:1。",
+       "en": "Quoted from Psalm 24:1."
+      }
+     ]
+    },
+    {
+     "h": "b5527016",
+     "en": "If one of the unbelievers invites you and you want to go, eat everything that is set before you, asking no questions on account of conscience."
+    },
+    {
+     "h": "0d428f1b",
+     "en": "But if someone says to you, “This was offered in sacrifice,” do not eat it, for the sake of that one who told you, and for conscience;"
+    },
+    {
+     "h": "9cb33624",
+     "en": "conscience, I mean, not one’s own but the other’s. For why is my freedom judged by another’s conscience?"
+    },
+    {
+     "h": "4dd3e48d",
+     "en": "If I partake with thankfulness, why am I slandered over that for which I give thanks?",
+     "cmp": [
+      {
+       "w": "chariti",
+       "note": "charis 这里可以读成「感恩」，也可以读成「（靠）恩典」。白话与和合本取前一种。",
+       "en": "Charis here can be read \"with thankfulness\" or \"by grace.\" The Chinese here and the Union Version take the first."
+      }
+     ]
+    },
+    {
+     "h": "2fc5f074",
+     "en": "So whether you eat or drink or whatever you do, do all to the glory of God."
+    },
+    {
+     "h": "27666f1d",
+     "en": "Give no cause for stumbling, whether to Jews or to Greeks or to the church of God,"
+    },
+    {
+     "h": "01941b5d",
+     "en": "just as I also please everyone in everything, not seeking my own benefit but that of the many, so that they may be saved."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · Head Coverings; the Lord’s Supper",
+   "no": 11,
+   "intro": "Paul first treats head coverings in prayer and prophecy: a man should not cover his head and a woman should, he says, arguing from the order of headship, from creation, and from nature, while adding that in the Lord neither is apart from the other. He then rebukes their divided Lord’s supper, repeats Jesus’ words over bread and cup, and tells them to examine themselves and wait for one another.",
+   "verses": [
+    {
+     "h": "694b621e",
+     "en": "Be imitators of me, just as I also am of Christ."
+    },
+    {
+     "h": "68a18ad4",
+     "en": "Now I praise you because you remember me in everything and hold fast the traditions just as I handed them on to you."
+    },
+    {
+     "h": "909b6f03",
+     "en": "But I want you to know that the head of every man is Christ, and the head of a woman is the man, and the head of Christ is God.",
+     "cmp": [
+      {
+       "w": "kephalē",
+       "note": "「头」在这里的比喻义有两种通行读法：一是「在上作主的」，一是「源头」（参看第 8、12 节「出于」）。白话照字面写「头」。另外，anēr 和 gynē 既是「男人、女人」，也是「丈夫、妻子」，这一段也可以读成讲夫妻。",
+       "en": "The figurative sense of \"head\" here is read in two common ways: \"one in authority over\" or \"source\" (compare \"from\" in verses 8 and 12). The translation keeps \"head.\" Also, anēr and gynē mean both \"man, woman\" and \"husband, wife,\" so the passage can also be read as about married couples."
+      }
+     ]
+    },
+    {
+     "h": "e2468b70",
+     "en": "Every man who prays or prophesies having something on his head dishonors his head.",
+     "cmp": [
+      {
+       "w": "kata kephalēs echōn",
+       "note": "字面是「有（东西）从头上垂下」。多数人读成蒙着头巾一类的东西；也有人读成「留着长发垂下来」（参看第 14–15 节）。白话取前一种。",
+       "en": "Literally \"having down from the head.\" Most read it as wearing a covering such as a veil; some read it as \"having long hair hanging down\" (compare verses 14–15). The translation takes the first."
+      }
+     ]
+    },
+    {
+     "h": "bb98d017",
+     "en": "But every woman who prays or prophesies with her head uncovered dishonors her head, for it is one and the same as the woman whose head is shaved."
+    },
+    {
+     "h": "6023b50e",
+     "en": "For if a woman does not cover herself, let her also have her hair cut off; but if it is shameful for a woman to have her hair cut off or to be shaved, let her cover herself."
+    },
+    {
+     "h": "e12f9578",
+     "en": "For a man ought not to cover his head, being the image and glory of God; but the woman is the glory of man."
+    },
+    {
+     "h": "d1f48810",
+     "en": "For man is not from woman, but woman from man;"
+    },
+    {
+     "h": "45d1bceb",
+     "en": "for indeed man was not created for the sake of the woman, but woman for the sake of the man."
+    },
+    {
+     "h": "049106b8",
+     "en": "For this reason the woman ought to have authority on her head, because of the angels.",
+     "cmp": [
+      {
+       "w": "exousian echein epi tēs kephalēs",
+       "note": "字面是「在头上有权柄」。一种读法是「头上有（服在）权柄（之下）的记号」，即蒙头，和合本是这样译的；另一种读法是「对自己的头有权柄」。「为了天使的缘故」指什么，历来说法不一。白话照字面写。",
+       "en": "Literally \"to have authority on the head.\" One reading is \"a sign of (being under) authority on her head,\" that is, a covering, as the Union Version has it; another is \"to have authority over her own head.\" What \"because of the angels\" refers to has been explained in several ways. The translation keeps the words as they stand."
+      }
+     ]
+    },
+    {
+     "h": "fc5a0ca7",
+     "en": "Nevertheless, neither is woman apart from man nor man apart from woman in the Lord;"
+    },
+    {
+     "h": "421494fc",
+     "en": "for just as the woman is from the man, so also the man is through the woman; and all things are from God."
+    },
+    {
+     "h": "5e49cf74",
+     "en": "Judge among yourselves: is it fitting for a woman to pray to God uncovered?"
+    },
+    {
+     "h": "d763eba8",
+     "en": "Does not nature itself teach you that if a man has long hair, it is a dishonor to him,"
+    },
+    {
+     "h": "89ea3523",
+     "en": "but if a woman has long hair, it is a glory to her? For the hair is given to her for a covering.",
+     "cmp": [
+      {
+       "w": "anti peribolaiou",
+       "note": "anti 可以是「当作」，也可以是「代替」；后一种读法是「头发是给她代替遮盖的」。白话与和合本取前一种。",
+       "en": "Anti can mean \"as, for\" or \"instead of\"; on the second reading, \"the hair is given to her in place of a covering.\" The Chinese here and the Union Version take the first."
+      }
+     ]
+    },
+    {
+     "h": "1487595f",
+     "en": "But if anyone is inclined to be contentious, we have no such custom, nor do the churches of God.",
+     "cmp": [
+      {
+       "w": "toiautēn synētheian",
+       "note": "「这样的习惯」指什么，有两种读法：指「爱争辩」的习惯，或指女人不蒙头祷告的做法。原文没有说明。",
+       "en": "\"Such a custom\" is read in two ways: the custom of being contentious, or the practice of women praying uncovered. The Greek does not say which."
+      }
+     ]
+    },
+    {
+     "h": "e1092740",
+     "en": "But in giving this instruction I do not praise you, because you come together not for the better but for the worse."
+    },
+    {
+     "h": "32f0bce4",
+     "en": "For first, when you come together in assembly, I hear that there are divisions among you, and in part I believe it."
+    },
+    {
+     "h": "fe8b948d",
+     "en": "For there must also be factions among you, so that those who are approved may become evident among you."
+    },
+    {
+     "h": "d795bc80",
+     "en": "So when you come together in one place, it is not to eat the Lord’s supper,"
+    },
+    {
+     "h": "6d7c2a8d",
+     "en": "for in eating, each one goes ahead with his own supper, and one is hungry and another is drunk."
+    },
+    {
+     "h": "b70adc40",
+     "en": "Do you not have houses to eat and drink in? Or do you despise the church of God and shame those who have nothing? What shall I say to you? Shall I praise you? In this I do not praise you."
+    },
+    {
+     "h": "f97ee44d",
+     "en": "For I received from the Lord what I also handed on to you, that the Lord Jesus, on the night when he was handed over, took bread,",
+     "cmp": [
+      {
+       "w": "paredideto",
+       "note": "paradidōmi 是「交出去」，可以指被犹大出卖，也可以指被（上帝）交出去受死。和合本译「被卖」。同一个动词在这一节前半句是「传给」。",
+       "en": "Paradidōmi is \"to hand over.\" It can refer to the betrayal by Judas or to being handed over (by God) to death. The Union Version has bèi mài (\"was betrayed, sold\"). The same verb earlier in the verse is \"handed on.\""
+      }
+     ]
+    },
+    {
+     "h": "0ae69f8c",
+     "en": "and having given thanks, he broke it and said, “This is my body, which is for you; do this in remembrance of me.”"
+    },
+    {
+     "h": "12bc3a4c",
+     "en": "In the same way also the cup, after supper, saying, “This cup is the new covenant in my blood; do this, as often as you drink it, in remembrance of me.”"
+    },
+    {
+     "h": "082cb9a4",
+     "en": "For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes."
+    },
+    {
+     "h": "95337db9",
+     "en": "So whoever eats the bread or drinks the cup of the Lord unworthily will be answerable for the body and the blood of the Lord.",
+     "cmp": [
+      {
+       "w": "anaxiōs",
+       "note": "这是副词，说的是吃喝的方式「不相称」，不是说吃的人「不配」。和合本译「不按理」。",
+       "en": "This is an adverb: it describes the manner of eating as \"unworthy,\" not the eater as unworthy. The Union Version has bú àn lǐ (\"not in the proper way\")."
+      }
+     ]
+    },
+    {
+     "h": "9947714a",
+     "en": "But let a person examine himself, and so eat of the bread and drink of the cup;"
+    },
+    {
+     "h": "d9628393",
+     "en": "for the one who eats and drinks, eats and drinks judgment on himself if he does not discern the body.",
+     "cmp": [
+      {
+       "w": "mē diakrinōn to sōma",
+       "note": "「身体」有两种通行读法：指饼所代表的基督的身体；或指教会这个「身体」（10:17，第 12 章），也就是不顾一同聚会的人。原文没有说明。",
+       "en": "\"The body\" is read in two common ways: the body of Christ that the bread stands for; or the church as \"body\" (10:17; chapter 12), that is, disregard for the others in the gathering. The Greek does not say which."
+      }
+     ]
+    },
+    {
+     "h": "2e80bd28",
+     "en": "Because of this many among you are weak and sick, and quite a few have fallen asleep."
+    },
+    {
+     "h": "606ad237",
+     "en": "But if we judged ourselves rightly, we would not be judged;"
+    },
+    {
+     "h": "a9bbaa7d",
+     "en": "but when we are judged by the Lord we are disciplined, so that we may not be condemned with the world."
+    },
+    {
+     "h": "7ac0291a",
+     "en": "So, my brothers, when you come together to eat, wait for one another.",
+     "cmp": [
+      {
+       "w": "ekdechesthe",
+       "note": "这个词通常是「等候」，也有人读成「接待」。白话与和合本取「等候」。",
+       "en": "The word usually means \"wait for\"; some read it as \"receive, welcome.\" The Chinese here and the Union Version take \"wait for.\""
+      }
+     ]
+    },
+    {
+     "h": "e64af523",
+     "en": "If anyone is hungry, let him eat at home, so that you do not come together for judgment. The rest I will set in order when I come."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · Many Gifts, One Spirit; One Body, Many Members",
+   "no": 12,
+   "intro": "Paul turns to spiritual things. Gifts differ, he says (healing, prophecy, tongues and others), but all come from the same Spirit, for the common good. He then pictures a body: one body, many members, none of which can say it does not belong or needs no other. Believers are Christ’s body, and God has set each in a place in the church.",
+   "verses": [
+    {
+     "h": "2e7a7497",
+     "en": "Now concerning spiritual things, brothers, I do not want you to be unaware.",
+     "cmp": [
+      {
+       "w": "tōn pneumatikōn",
+       "note": "这个词可以读成「属灵的事（恩赐）」，也可以读成「属灵的人」，原文的形式分不出来。白话取前一种。",
+       "en": "The word can be read \"spiritual things (gifts)\" or \"spiritual people\"; the Greek form does not decide. The translation takes the first."
+      }
+     ]
+    },
+    {
+     "h": "257c8d26",
+     "en": "You know that when you were Gentiles, you were led astray to the mute idols, however you were led."
+    },
+    {
+     "h": "b5102824",
+     "en": "Therefore I make known to you that no one speaking by the Spirit of God says, “Jesus is accursed,” and no one can say, “Jesus is Lord,” except by the Holy Spirit."
+    },
+    {
+     "h": "cbb30356",
+     "en": "Now there are varieties of gifts, but the same Spirit;"
+    },
+    {
+     "h": "69974d5f",
+     "en": "and there are varieties of services, and the same Lord;"
+    },
+    {
+     "h": "9a9391a9",
+     "en": "and there are varieties of workings, but the same God who works all things in all."
+    },
+    {
+     "h": "d4fc93bc",
+     "en": "But to each is given the manifestation of the Spirit for what is beneficial."
+    },
+    {
+     "h": "c5053267",
+     "en": "For to one is given through the Spirit a word of wisdom, and to another a word of knowledge according to the same Spirit,"
+    },
+    {
+     "h": "e5f3c25c",
+     "en": "to a different one faith by the same Spirit, and to another gifts of healings by the one Spirit,"
+    },
+    {
+     "h": "6854f0f0",
+     "en": "and to another workings of powers, to another prophecy, to another discernings of spirits, to a different one kinds of tongues, to another interpretation of tongues.",
+     "cmp": [
+      {
+       "w": "genē glōssōn",
+       "note": "glōssa 本义是「舌头」，也指「语言」。和合本译「方言」，本站沿用。它指的是说话的人自己和旁人都听不懂的话，还是没学过的别国语言，读法不一（参看 14:2 和《使徒行传》2:4–11），所以括号里两种都写了。英文照字面写 tongues。",
+       "en": "Glōssa is literally \"tongue\" and also \"language.\" The Union Version renders it fāngyán (\"regional speech\"), which this site keeps. Whether it means speech that neither speaker nor hearers understand, or foreign languages never learned, is read both ways (compare 14:2 and Acts 2:4–11), so the Chinese gloss in parentheses gives both. The English keeps \"tongues.\""
+      }
+     ]
+    },
+    {
+     "h": "ae970ced",
+     "en": "But all these the one and the same Spirit works, distributing to each individually as he wills."
+    },
+    {
+     "h": "10cf04ae",
+     "en": "For just as the body is one and has many members, and all the members of the body, though many, are one body, so also is Christ."
+    },
+    {
+     "h": "1af68fb4",
+     "en": "For in one Spirit we were all baptized into one body, whether Jews or Greeks, whether slaves or free, and we were all given one Spirit to drink.",
+     "cmp": [
+      {
+       "w": "en heni pneumati",
+       "note": "en 可以读成「在（一位灵）里」，也可以读成「借着、被（一位灵）」。和合本译「从一位圣灵受洗」。",
+       "en": "En can be read \"in (one Spirit)\" or \"by (one Spirit).\" The Union Version has cóng yí wèi Shènglíng shòuxǐ (\"baptized from one Holy Spirit\")."
+      }
+     ]
+    },
+    {
+     "h": "0127614b",
+     "en": "For the body also is not one member but many."
+    },
+    {
+     "h": "5bd2f8b2",
+     "en": "If the foot says, “Because I am not a hand, I am not of the body,” it is not for this reason not of the body."
+    },
+    {
+     "h": "b38bc634",
+     "en": "And if the ear says, “Because I am not an eye, I am not of the body,” it is not for this reason not of the body."
+    },
+    {
+     "h": "8eb20f59",
+     "en": "If the whole body were an eye, where would the hearing be? If the whole were hearing, where would the sense of smell be?"
+    },
+    {
+     "h": "ac3a2332",
+     "en": "But as it is, God placed the members, each one of them, in the body as he willed."
+    },
+    {
+     "h": "84ffcb3b",
+     "en": "And if all were one member, where would the body be?"
+    },
+    {
+     "h": "4acc8ab1",
+     "en": "But as it is, there are many members, yet one body."
+    },
+    {
+     "h": "3a2bbcb3",
+     "en": "And the eye cannot say to the hand, “I have no need of you,” or again the head to the feet, “I have no need of you.”"
+    },
+    {
+     "h": "4997bfb0",
+     "en": "On the contrary, much more, the members of the body that seem to be weaker are necessary,"
+    },
+    {
+     "h": "d447de9a",
+     "en": "and those parts of the body that we think less honorable, on these we bestow greater honor, and our unpresentable parts have greater modesty,"
+    },
+    {
+     "h": "a28c3dd3",
+     "en": "while our presentable parts have no need. But God blended the body together, giving greater honor to the part that lacks,"
+    },
+    {
+     "h": "fd3ef3e2",
+     "en": "so that there may be no division in the body, but that the members may have the same care for one another."
+    },
+    {
+     "h": "ef44876e",
+     "en": "And if one member suffers, all the members suffer with it; if a member is honored, all the members rejoice with it."
+    },
+    {
+     "h": "444f94c9",
+     "en": "Now you are the body of Christ, and members individually."
+    },
+    {
+     "h": "d833e2c7",
+     "en": "And God placed some in the church: first apostles, second prophets, third teachers, then powers, then gifts of healings, helps, administrations, kinds of tongues."
+    },
+    {
+     "h": "5a45303c",
+     "en": "Are all apostles? Are all prophets? Are all teachers? Are all workers of powers?"
+    },
+    {
+     "h": "7da61491",
+     "en": "Do all have gifts of healings? Do all speak in tongues? Do all interpret?"
+    },
+    {
+     "h": "bcf84576",
+     "en": "But be zealous for the greater gifts. And I show you a still more excellent way.",
+     "cmp": [
+      {
+       "w": "zēloute",
+       "note": "这个动词的形式既可以是命令「你们要热切追求」，也可以是陈述「你们正热切追求」。白话与和合本取命令。",
+       "en": "The verb form can be an imperative, \"be zealous for,\" or an indicative, \"you are zealous for.\" The Chinese here and the Union Version take it as an imperative."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13 · Without Love, Nothing",
+   "no": 13,
+   "intro": "Following the “way” announced at the end of chapter 12, Paul speaks of love. Tongues, prophecy, faith that moves mountains, giving everything away: without love they amount to nothing. He then says line by line what love is like: patient, kind, not envious, not boastful. Prophecy, tongues, and knowledge will pass away, but love does not fail; faith, hope, and love remain, and the greatest is love.",
+   "verses": [
+    {
+     "h": "e4a533fd",
+     "en": "If I speak in the tongues of humans and of angels, but do not have love, I have become sounding brass or a clanging cymbal.",
+     "cmp": [
+      {
+       "w": "tais glōssais tōn anthrōpōn",
+       "note": "「方言」原文是 glōssa（舌头、语言），和第 12、14 章是同一个词；这里字面是「人的和天使的舌头（语言）」。和合本前半译「方言」，后半译「话语」，原文只出现一次。",
+       "en": "\"Tongues\" is glōssa (\"tongue, language\"), the same word as in chapters 12 and 14; literally \"the tongues of humans and of angels.\" The Union Version uses two different words for the two halves, but the Greek noun occurs only once."
+      }
+     ]
+    },
+    {
+     "h": "38260ad9",
+     "en": "And if I have prophecy and know all mysteries and all knowledge, and if I have all faith so as to remove mountains, but do not have love, I am nothing."
+    },
+    {
+     "h": "7ea972bf",
+     "en": "And if I give away all my possessions as food, and if I hand over my body to be burned, but do not have love, I gain nothing.",
+     "cmp": [
+      {
+       "w": "hina kauthēsomai",
+       "note": "本站的底本是「好被焚烧」；几份最早的抄本是 kauchēsōmai，「好让我夸口」，两个词只差一个字母，不少现代校勘本取后一种。和合本同底本。",
+       "en": "The edition this site follows reads \"to be burned\"; several of the earliest manuscripts read kauchēsōmai, \"that I may boast,\" a difference of one letter, and many modern critical editions adopt that. The Union Version agrees with the edition used here."
+      }
+     ]
+    },
+    {
+     "h": "a691a740",
+     "en": "Love is patient, love is kind; love does not envy, does not boast, is not puffed up,"
+    },
+    {
+     "h": "d0f5d7f8",
+     "en": "does not behave improperly, does not seek its own, is not provoked, does not keep account of evil,"
+    },
+    {
+     "h": "29dbc13f",
+     "en": "does not rejoice at unrighteousness, but rejoices with the truth;"
+    },
+    {
+     "h": "de2fd5e0",
+     "en": "it bears all things, believes all things, hopes all things, endures all things.",
+     "cmp": [
+      {
+       "w": "panta stegei",
+       "note": "stegō 可以是「遮盖、包容」，也可以是「承受、忍受」。白话与和合本取前一种，英文取后一种。",
+       "en": "Stegō can mean \"cover, shelter\" or \"bear, put up with.\" The Chinese here and the Union Version take the first; the English takes the second."
+      }
+     ]
+    },
+    {
+     "h": "52a5ec64",
+     "en": "Love never fails. But if there are prophecies, they will be done away; if tongues, they will cease; if knowledge, it will be done away.",
+     "cmp": [
+      {
+       "w": "oudepote piptei",
+       "note": "字面是「永不倒下」。和合本译「永不止息」。",
+       "en": "Literally \"never falls.\" The Union Version has yǒng bù zhǐxī (\"never ceases\")."
+      }
+     ]
+    },
+    {
+     "h": "112c6103",
+     "en": "For we know in part and we prophesy in part;"
+    },
+    {
+     "h": "f524380e",
+     "en": "but when the complete comes, the partial will be done away."
+    },
+    {
+     "h": "077c335c",
+     "en": "When I was a child, I spoke as a child, I thought as a child, I reasoned as a child; when I became a man, I did away with the things of the child."
+    },
+    {
+     "h": "de7e0e51",
+     "en": "For now we see through a mirror, in a riddle, but then face to face; now I know in part, but then I shall know fully, just as I also was fully known.",
+     "cmp": [
+      {
+       "w": "diʼ esoptrou en ainigmati",
+       "note": "字面是「借着镜子，在谜里」。当时的镜子是磨光的铜片，照得不清楚。",
+       "en": "Literally \"through a mirror, in a riddle.\" Mirrors of the time were polished metal and gave an imperfect image."
+      }
+     ]
+    },
+    {
+     "h": "f76f41b5",
+     "en": "But now faith, hope, love remain, these three; and the greatest of these is love."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 14 · Prophecy and Tongues; Order in the Gathering",
+   "no": 14,
+   "intro": "Paul compares prophecy and tongues: no one understands a tongue, so it builds up only the speaker, while prophecy speaks to people and builds up the church, so prophecy is to be sought more. He then sets rules: two or three speak in tongues, in turn, with an interpreter; two or three prophets; women are to be silent in the churches. Everything in order.",
+   "verses": [
+    {
+     "h": "84f842b2",
+     "en": "Pursue love, and be zealous for spiritual things, but especially that you may prophesy."
+    },
+    {
+     "h": "937b4d0e",
+     "en": "For the one who speaks in a tongue speaks not to people but to God, for no one understands; but in the Spirit he speaks mysteries.",
+     "cmp": [
+      {
+       "w": "pneumati de lalei mystēria",
+       "note": "「在灵里」可以指上帝的灵，也可以指说话人自己的灵（参看第 14 节「我的灵」）。和合本取后一种，译「在心灵里」。「方言」原文是 glōssa，见 12:10 的注。",
+       "en": "\"In the spirit\" can mean God’s Spirit or the speaker’s own spirit (compare \"my spirit\" in verse 14). The Union Version takes the second. \"Tongue\" is glōssa; see the note at 12:10."
+      }
+     ]
+    },
+    {
+     "h": "6d0340a0",
+     "en": "But the one who prophesies speaks to people for building up and encouragement and consolation."
+    },
+    {
+     "h": "347088ce",
+     "en": "The one who speaks in a tongue builds up himself, but the one who prophesies builds up the church."
+    },
+    {
+     "h": "2dec8543",
+     "en": "Now I want you all to speak in tongues, but even more that you may prophesy; and greater is the one who prophesies than the one who speaks in tongues, unless he interprets, so that the church may receive building up."
+    },
+    {
+     "h": "988c3fcd",
+     "en": "But now, brothers, if I come to you speaking in tongues, what will I benefit you, unless I speak to you either in revelation or in knowledge or in prophecy or in teaching?"
+    },
+    {
+     "h": "4ed29d71",
+     "en": "Even lifeless things that give a sound, whether flute or harp, if they do not give a distinction in the notes, how will it be known what is being played on the flute or on the harp?"
+    },
+    {
+     "h": "273055f1",
+     "en": "For if the trumpet gives an unclear sound, who will prepare for battle?"
+    },
+    {
+     "h": "4d9cd9c1",
+     "en": "So also you, unless you give intelligible speech with the tongue, how will it be known what is being said? For you will be speaking into the air."
+    },
+    {
+     "h": "45bb7d02",
+     "en": "There are, it may be, so many kinds of languages in the world, and none is without meaning;"
+    },
+    {
+     "h": "3a38a701",
+     "en": "if then I do not know the meaning of the language, I will be a foreigner to the one speaking, and the one speaking a foreigner to me.",
+     "cmp": [
+      {
+       "w": "barbaros",
+       "note": "barbaros 是希腊人对不说希腊话的人的叫法，说的是听不懂对方的话。和合本译「化外之人」。第 10–11 节的「语言」原文是 phōnē，本义是「声音」。",
+       "en": "Barbaros was the Greek term for someone who did not speak Greek; the point is that the speech is not understood. The Union Version has huàwài zhī rén (\"a person from beyond civilization\"). \"Language\" in verses 10–11 is phōnē, literally \"sound, voice.\""
+      }
+     ]
+    },
+    {
+     "h": "b83a797b",
+     "en": "So also you, since you are zealous for spirits, seek that you may abound for the building up of the church.",
+     "cmp": [
+      {
+       "w": "zēlōtai este pneumatōn",
+       "note": "字面是「你们是热衷于（各样的）灵的人」，「灵」是复数。一般理解为灵所赐的各样表现，和合本译「属灵的恩赐」。",
+       "en": "Literally \"you are zealots of spirits,\" plural. It is usually understood as the various manifestations the Spirit gives; the Union Version has shǔlíng de ēncì (\"spiritual gifts\")."
+      }
+     ]
+    },
+    {
+     "h": "6278f9ab",
+     "en": "Therefore let the one who speaks in a tongue pray that he may interpret."
+    },
+    {
+     "h": "b751a2ed",
+     "en": "For if I pray in a tongue, my spirit prays, but my mind is unfruitful."
+    },
+    {
+     "h": "0a3f42b4",
+     "en": "What then? I will pray with the spirit, and I will pray with the mind also; I will sing with the spirit, and I will sing with the mind also."
+    },
+    {
+     "h": "472ea8e8",
+     "en": "Otherwise, if you bless with the spirit, how will the one who fills the place of the outsider say the “Amen” at your thanksgiving, since he does not know what you are saying?",
+     "cmp": [
+      {
+       "w": "ho anaplērōn ton topon tou idiōtou",
+       "note": "idiōtēs 是「没受过训练的人、外行人」。这里可以指聚会里听不懂方言的普通信徒，也可以指来旁听、还没有信的人（第 23–24 节把他和「不信的人」并列）。",
+       "en": "Idiōtēs is \"an untrained person, a layman.\" Here it can mean an ordinary believer in the gathering who does not understand the tongue, or an inquirer who is not yet a believer (verses 23–24 set him beside \"unbelievers\")."
+      }
+     ]
+    },
+    {
+     "h": "27056150",
+     "en": "For you give thanks well enough, but the other is not built up."
+    },
+    {
+     "h": "c6854245",
+     "en": "I thank God, I speak in tongues more than all of you;"
+    },
+    {
+     "h": "5b1b46a7",
+     "en": "but in church I would rather speak five words with my mind, so that I may instruct others also, than ten thousand words in a tongue."
+    },
+    {
+     "h": "d1da4cc9",
+     "en": "Brothers, do not be children in your thinking; rather, in evil be infants, but in your thinking be mature."
+    },
+    {
+     "h": "733a3942",
+     "en": "In the law it is written, “By people of other tongues and by the lips of others I will speak to this people, and not even so will they listen to me, says the Lord.”",
+     "cmp": [
+      {
+       "w": "En heteroglōssois",
+       "note": "引自旧约《以赛亚书》28:11–12，文字和现存的希伯来文本、古希腊文译本都不完全一样。那里说的是讲外国话的敌人。",
+       "en": "Quoted from Isaiah 28:11–12, in a wording that matches neither the Hebrew text nor the old Greek version exactly. The passage there speaks of foreign-speaking invaders."
+      }
+     ]
+    },
+    {
+     "h": "478d314d",
+     "en": "So then tongues are for a sign not to those who believe but to unbelievers, while prophecy is not for unbelievers but for those who believe."
+    },
+    {
+     "h": "601b5df4",
+     "en": "If therefore the whole church comes together in one place and all speak in tongues, and outsiders or unbelievers come in, will they not say that you are out of your minds?"
+    },
+    {
+     "h": "8b71f4cc",
+     "en": "But if all prophesy, and some unbeliever or outsider comes in, he is convicted by all, he is examined by all,"
+    },
+    {
+     "h": "100270ab",
+     "en": "the hidden things of his heart become manifest, and so, falling on his face, he will worship God, declaring, “God is really among you.”"
+    },
+    {
+     "h": "390382bb",
+     "en": "What then, brothers? When you come together, each one has a psalm, has a teaching, has a revelation, has a tongue, has an interpretation; let all things be done for building up."
+    },
+    {
+     "h": "2ac5d1d4",
+     "en": "If anyone speaks in a tongue, let it be two or at most three, and in turn, and let one interpret;"
+    },
+    {
+     "h": "f2ca8712",
+     "en": "but if there is no interpreter, let him be silent in church, and let him speak to himself and to God."
+    },
+    {
+     "h": "a90f161c",
+     "en": "And let two or three prophets speak, and let the others discern;"
+    },
+    {
+     "h": "4ed0e891",
+     "en": "but if a revelation comes to another who is sitting by, let the first be silent."
+    },
+    {
+     "h": "a5172511",
+     "en": "For you can all prophesy one by one, so that all may learn and all may be encouraged"
+    },
+    {
+     "h": "3992bee8",
+     "en": "(and the spirits of prophets are subject to prophets,"
+    },
+    {
+     "h": "5b31d000",
+     "en": "for God is not a God of disorder but of peace), as in all the churches of the saints.",
+     "cmp": [
+      {
+       "w": "hōs en pasais tais ekklēsiais tōn hagiōn",
+       "note": "「在圣徒的众教会里都是这样」这半句，本站的底本放在第 33 节末尾，接着上文；另一种通行的断法把它接到下文，读成「正如在圣徒的众教会里，妇女在教会里要闭口」，和合本是后一种，并把这半句编进第 34 节。",
+       "en": "The edition this site follows places \"as in all the churches of the saints\" at the end of verse 33, with what precedes. The other common punctuation joins it to what follows: \"As in all the churches of the saints, let the women be silent in the churches.\" The Union Version takes the second and prints the clause inside verse 34."
+      }
+     ]
+    },
+    {
+     "h": "99e82b29",
+     "en": "Let the women be silent in the churches, for it is not permitted to them to speak; but let them be in subjection, as the law also says.",
+     "cmp": [
+      {
+       "w": "Hai gynaikes en tais ekklēsiais sigatōsan",
+       "note": "gynē 既是「女人」也是「妻子」（第 35 节提到「自己的丈夫」）。少数抄本把第 34–35 节排在第 40 节后面。11:5 说到女人在聚会中祷告、说预言，这两处怎样合起来读，历来说法不一；白话照原文写。",
+       "en": "Gynē is both \"woman\" and \"wife\" (verse 35 mentions \"their own husbands\"). A few manuscripts place verses 34–35 after verse 40. At 11:5 women pray and prophesy in the gathering; how the two passages fit together has been explained in several ways. The translation gives the words as they stand."
+      }
+     ]
+    },
+    {
+     "h": "284aaaac",
+     "en": "And if they want to learn anything, let them ask their own husbands at home, for it is shameful for a woman to speak in church."
+    },
+    {
+     "h": "72fd3799",
+     "en": "Or did the word of God go out from you, or did it reach you alone?"
+    },
+    {
+     "h": "bf1ba707",
+     "en": "If anyone thinks he is a prophet or spiritual, let him recognize that the things I write to you are the Lord’s;"
+    },
+    {
+     "h": "8065c25e",
+     "en": "but if anyone does not recognize this, he is not recognized."
+    },
+    {
+     "h": "a91a2a69",
+     "en": "So then, my brothers, be zealous to prophesy, and do not forbid speaking in tongues;"
+    },
+    {
+     "h": "3060e3e2",
+     "en": "but let all things be done decently and in order."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 15 · Christ Raised, and the Resurrection of the Dead",
+   "no": 15,
+   "intro": "Paul restates his gospel: Christ died, was buried, was raised on the third day, and appeared to many. Some in Corinth say there is no resurrection of the dead; he answers that then Christ was not raised and faith is empty, but Christ has been raised. Asked what body the dead come with, he pictures a seed: sown perishable, raised imperishable, until death is swallowed up in victory.",
+   "verses": [
+    {
+     "h": "ccf5e752",
+     "en": "Now I make known to you, brothers, the gospel that I proclaimed to you, which you also received, in which you also stand,"
+    },
+    {
+     "h": "2a013b0d",
+     "en": "through which you are also being saved, if you hold fast to the word I proclaimed to you, unless you believed in vain."
+    },
+    {
+     "h": "298dc731",
+     "en": "For I handed on to you among the first things what I also received: that Christ died for our sins according to the scriptures,",
+     "cmp": [
+      {
+       "w": "en prōtois",
+       "note": "字面是「在头几样里」，可以读成时间上「首先」，也可以读成「最要紧的」。白话与和合本取前一种。",
+       "en": "Literally \"among the first things,\" which can be read as first in time or as \"of first importance.\" The Chinese here and the Union Version take the first."
+      }
+     ]
+    },
+    {
+     "h": "d70c4697",
+     "en": "and that he was buried, and that he has been raised on the third day according to the scriptures,"
+    },
+    {
+     "h": "eb2be898",
+     "en": "and that he appeared to Cephas, then to the twelve;"
+    },
+    {
+     "h": "35367958",
+     "en": "then he appeared to more than five hundred brothers at one time, of whom most remain until now, though some have fallen asleep;"
+    },
+    {
+     "h": "6448fadd",
+     "en": "then he appeared to James, then to all the apostles;"
+    },
+    {
+     "h": "a16390e1",
+     "en": "and last of all, as to one untimely born, he appeared to me also."
+    },
+    {
+     "h": "2e5f7d30",
+     "en": "For I am the least of the apostles, who am not fit to be called an apostle, because I persecuted the church of God;"
+    },
+    {
+     "h": "0cd05093",
+     "en": "but by the grace of God I am what I am, and his grace toward me did not prove empty; rather I labored more than all of them, yet not I, but the grace of God that is with me."
+    },
+    {
+     "h": "985d5e95",
+     "en": "Whether then it was I or they, so we proclaim and so you believed."
+    },
+    {
+     "h": "7543f221",
+     "en": "Now if Christ is proclaimed as raised from the dead, how do some among you say that there is no resurrection of the dead?"
+    },
+    {
+     "h": "7564b54e",
+     "en": "But if there is no resurrection of the dead, neither has Christ been raised;"
+    },
+    {
+     "h": "ca924c60",
+     "en": "and if Christ has not been raised, then our proclamation is empty, and your faith is empty;"
+    },
+    {
+     "h": "9c0ec82a",
+     "en": "and we are even found to be false witnesses of God, because we testified about God that he raised Christ, whom he did not raise if in fact the dead are not raised."
+    },
+    {
+     "h": "1a04bda7",
+     "en": "For if the dead are not raised, neither has Christ been raised;"
+    },
+    {
+     "h": "5666c131",
+     "en": "and if Christ has not been raised, your faith is futile; you are still in your sins."
+    },
+    {
+     "h": "51e4db0a",
+     "en": "Then also those who have fallen asleep in Christ have perished."
+    },
+    {
+     "h": "65e00a00",
+     "en": "If in this life only we have hoped in Christ, we are of all people most to be pitied.",
+     "cmp": [
+      {
+       "w": "monon",
+       "note": "「只」字在原文句末，可以连着「今生」读（只在今生有盼望），也可以连着整句读（我们不过是有盼望而已）。白话与和合本取前一种。",
+       "en": "\"Only\" stands at the end of the Greek clause and can go with \"in this life\" (hope in this life only) or with the whole clause (we have only hoped, nothing more). The Chinese here and the Union Version take the first."
+      }
+     ]
+    },
+    {
+     "h": "3043cd78",
+     "en": "But now Christ has been raised from the dead, the firstfruits of those who have fallen asleep."
+    },
+    {
+     "h": "80ed5f25",
+     "en": "For since through a man came death, through a man also came the resurrection of the dead;"
+    },
+    {
+     "h": "f7e5207a",
+     "en": "for as in Adam all die, so also in Christ all will be made alive.",
+     "cmp": [
+      {
+       "w": "pantes zōopoiēthēsontai",
+       "note": "后半句的「所有人」有两种读法：指一切人；或指一切「在基督里」的人（下一节说「那些属于基督的人」）。原文没有说明，白话照字面写。动词是「被赐生命、活过来」，和合本译「复活」。",
+       "en": "\"All\" in the second half is read in two ways: all human beings, or all who are \"in Christ\" (the next verse speaks of \"those who belong to Christ\"). The Greek does not say; the translation keeps the words as they stand. The verb is \"be made alive\"; the Union Version has fùhuó (\"rise again\")."
+      }
+     ]
+    },
+    {
+     "h": "f3a3fea7",
+     "en": "But each in his own order: Christ the firstfruits, then those who belong to Christ at his coming;"
+    },
+    {
+     "h": "5cec9f9d",
+     "en": "then the end, when he hands over the kingdom to the God and Father, when he has abolished every rule and every authority and power."
+    },
+    {
+     "h": "c38a1bfa",
+     "en": "For he must reign until he has put all the enemies under his feet.",
+     "cmp": [
+      {
+       "w": "achri hou thē",
+       "note": "「放」的主语原文只是「他」，可以指上帝（参看第 27–28 节），也可以指基督自己。白话在括号里补了「上帝」，和合本也这样读；英文照原文不点明。这句化用旧约《诗篇》110:1。",
+       "en": "The subject of \"has put\" is simply \"he\" in Greek: it can be God (compare verses 27–28) or Christ himself. The Chinese supplies \"God\" in parentheses, as the Union Version also reads; the English leaves it open. The wording echoes Psalm 110:1."
+      }
+     ]
+    },
+    {
+     "h": "86501a2e",
+     "en": "The last enemy to be abolished is death;"
+    },
+    {
+     "h": "670c242f",
+     "en": "for “he subjected all things under his feet.” But when it says that all things have been subjected, it is clear that this excludes the one who subjected all things to him.",
+     "cmp": [
+      {
+       "w": "panta gar hypetaxen",
+       "note": "引自旧约《诗篇》8:6。",
+       "en": "Quoted from Psalm 8:6."
+      }
+     ]
+    },
+    {
+     "h": "d401790a",
+     "en": "And when all things are subjected to him, then the Son himself also will be subjected to the one who subjected all things to him, so that God may be all in all."
+    },
+    {
+     "h": "75d0fac7",
+     "en": "Otherwise, what will those do who are baptized on behalf of the dead? If the dead are not raised at all, why are they baptized on behalf of them?",
+     "cmp": [
+      {
+       "w": "hoi baptizomenoi hyper tōn nekrōn",
+       "note": "「替死人受洗」指的是什么做法，新约别处没有提到，历来解释很多，没有定论。白话照字面写。",
+       "en": "What practice \"baptized on behalf of the dead\" refers to is not mentioned elsewhere in the New Testament; many explanations have been offered and none is settled. The translation keeps the words as they stand."
+      }
+     ]
+    },
+    {
+     "h": "504dfd16",
+     "en": "And why are we in danger every hour?"
+    },
+    {
+     "h": "6ba26018",
+     "en": "I die every day, I affirm it by my boasting in you, which I have in Christ Jesus our Lord."
+    },
+    {
+     "h": "66c3ccf3",
+     "en": "If in merely human terms I fought with wild beasts at Ephesus, what is the gain to me? If the dead are not raised, “let us eat and drink, for tomorrow we die.”",
+     "cmp": [
+      {
+       "w": "ethēriomachēsa",
+       "note": "「同野兽搏斗」可以是实指（在斗兽场里），也可以是比喻（同凶恶的敌人相斗），多数人读成比喻。引号里的话出自旧约《以赛亚书》22:13。",
+       "en": "\"Fought with wild beasts\" can be literal (in the arena) or a figure for fierce opponents; most read it as a figure. The quoted words are from Isaiah 22:13."
+      }
+     ]
+    },
+    {
+     "h": "33ec0040",
+     "en": "Do not be deceived: “Bad company corrupts good morals.”",
+     "cmp": [
+      {
+       "w": "phtheirousin ēthē chrēsta homiliai kakai",
+       "note": "这是当时流行的一句希腊诗，一般认为出自喜剧作家米南德，所以加了引号。",
+       "en": "This was a line of Greek verse in common use, usually attributed to the comic poet Menander; hence the quotation marks."
+      }
+     ]
+    },
+    {
+     "h": "2678a9ba",
+     "en": "Sober up rightly and do not sin; for some have no knowledge of God. I say this to your shame."
+    },
+    {
+     "h": "3f03866b",
+     "en": "But someone will say, “How are the dead raised? And with what kind of body do they come?”"
+    },
+    {
+     "h": "8f1fb012",
+     "en": "Foolish one! What you sow is not made alive unless it dies;"
+    },
+    {
+     "h": "3111ad43",
+     "en": "and what you sow, you do not sow the body that is to be, but a bare grain, perhaps of wheat or of some of the rest;"
+    },
+    {
+     "h": "c446d893",
+     "en": "but God gives it a body as he willed, and to each of the seeds its own body."
+    },
+    {
+     "h": "a340a533",
+     "en": "Not all flesh is the same flesh, but there is one of humans, another flesh of animals, another flesh of birds, and another of fish."
+    },
+    {
+     "h": "76b37828",
+     "en": "There are also heavenly bodies and earthly bodies; but the glory of the heavenly is one, and that of the earthly is another."
+    },
+    {
+     "h": "fd6b6e23",
+     "en": "There is one glory of the sun, and another glory of the moon, and another glory of the stars; for star differs from star in glory."
+    },
+    {
+     "h": "47f5cfa9",
+     "en": "So also is the resurrection of the dead. It is sown in corruption, it is raised in incorruption;"
+    },
+    {
+     "h": "ae73f869",
+     "en": "it is sown in dishonor, it is raised in glory; it is sown in weakness, it is raised in power;"
+    },
+    {
+     "h": "b19909ff",
+     "en": "it is sown a natural body, it is raised a spiritual body. If there is a natural body, there is also a spiritual one.",
+     "cmp": [
+      {
+       "w": "sōma psychikon",
+       "note": "psychikos 来自 psychē（气息、生命、魂），指靠天然的生命活着的；和 pneumatikos（属灵的）相对。和合本译「血气的」「灵性的」，英文写 natural 和 spiritual。第 45 节「活的生命」的「生命」就是 psychē。",
+       "en": "Psychikos comes from psychē (\"breath, life, soul\") and describes what lives by natural life, set against pneumatikos (\"spiritual\"). The Union Version has xuèqì de (\"of blood and breath\") and língxìng de (\"of spirit-nature\"). \"Living soul\" in verse 45 uses psychē itself."
+      }
+     ]
+    },
+    {
+     "h": "03115462",
+     "en": "So also it is written, “The first man, Adam, became a living soul”; the last Adam became a life-giving spirit.",
+     "cmp": [
+      {
+       "w": "eis psychēn zōsan",
+       "note": "引自旧约《创世记》2:7，「头一个」和「亚当」是保罗加的。「末后的亚当」指基督，这半句不是引文。",
+       "en": "Quoted from Genesis 2:7; \"first\" and \"Adam\" are Paul’s additions. \"The last Adam\" means Christ, and that half is not part of the quotation."
+      }
+     ]
+    },
+    {
+     "h": "4bb4d6d6",
+     "en": "But it is not the spiritual that is first, but the natural, then the spiritual."
+    },
+    {
+     "h": "cb05ed7d",
+     "en": "The first man was from the earth, made of dust; the second man is from heaven."
+    },
+    {
+     "h": "3526d50c",
+     "en": "As was the one of dust, so also are those who are of dust; and as is the heavenly one, so also are those who are heavenly;"
+    },
+    {
+     "h": "8d518539",
+     "en": "and just as we have borne the image of the one of dust, we shall also bear the image of the heavenly one.",
+     "cmp": [
+      {
+       "w": "phoresomen",
+       "note": "本站的底本是将来时「我们将要带着」；许多早期抄本是 phoresōmen，「让我们带着吧」，两个词只差一个字母。和合本同底本。",
+       "en": "The edition this site follows has the future, \"we shall bear\"; many early manuscripts read phoresōmen, \"let us bear,\" a difference of one letter. The Union Version agrees with the edition used here."
+      }
+     ]
+    },
+    {
+     "h": "efa5768f",
+     "en": "Now this I say, brothers, that flesh and blood cannot inherit the kingdom of God, nor does corruption inherit incorruption."
+    },
+    {
+     "h": "f11d6198",
+     "en": "Look, I tell you a mystery: we shall not all sleep, but we shall all be changed,"
+    },
+    {
+     "h": "ab37ac36",
+     "en": "in a moment, in the blink of an eye, at the last trumpet; for the trumpet will sound, and the dead will be raised incorruptible, and we shall be changed."
+    },
+    {
+     "h": "d91148d1",
+     "en": "For this corruptible must put on incorruption, and this mortal must put on immortality."
+    },
+    {
+     "h": "a1ea75a8",
+     "en": "And when this corruptible puts on incorruption and this mortal puts on immortality, then the word that is written will come to pass: “Death was swallowed up in victory.”",
+     "cmp": [
+      {
+       "w": "Katepothē ho thanatos eis nikos",
+       "note": "这一句引自旧约《以赛亚书》25:8，下一节引自《何西阿书》13:14，文字和现存的旧约文本都有出入。",
+       "en": "This line is quoted from Isaiah 25:8 and the next verse from Hosea 13:14, both in a wording that differs from the Old Testament texts as we have them."
+      }
+     ]
+    },
+    {
+     "h": "51da64c7",
+     "en": "“Where, O death, is your victory? Where, O death, is your sting?”"
+    },
+    {
+     "h": "2cf83a5b",
+     "en": "Now the sting of death is sin, and the power of sin is the law;"
+    },
+    {
+     "h": "19496904",
+     "en": "but thanks be to God, who gives us the victory through our Lord Jesus Christ."
+    },
+    {
+     "h": "08ababd9",
+     "en": "So then, my beloved brothers, be steadfast, immovable, always abounding in the work of the Lord, knowing that your labor is not empty in the Lord."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 16 · The Collection, Travel Plans, and Greetings",
+   "no": 16,
+   "intro": "The letter closes with practical matters. Paul tells the Corinthians to set money aside on the first day of each week, to be carried to Jerusalem, and says he will visit after passing through Macedonia, staying in Ephesus for now. He asks them to treat Timothy well, says Apollos is not coming yet, urges watchfulness and love, commends the household of Stephanas, and ends with greetings in his own hand.",
+   "verses": [
+    {
+     "h": "8dca7b0e",
+     "en": "Now concerning the collection for the saints: as I directed the churches of Galatia, so you also are to do."
+    },
+    {
+     "h": "ec3be6be",
+     "en": "On the first day of every week let each of you put something aside by himself, storing up whatever he may prosper in, so that there will be no collections when I come."
+    },
+    {
+     "h": "1c1ce28b",
+     "en": "And when I arrive, whomever you approve, these I will send with letters to carry your gift to Jerusalem;",
+     "cmp": [
+      {
+       "w": "diʼ epistolōn",
+       "note": "「凭着信」可以连着「我打发」读（保罗写介绍信让他们带着），也可以连着「你们认可」读（哥林多人写信举荐），和合本取后一种。白话和英文取前一种。",
+       "en": "\"By letters\" can go with \"I will send\" (Paul gives them letters of introduction) or with \"you approve\" (the Corinthians recommend them by letter), which the Union Version takes. The Chinese and English here take the first."
+      }
+     ]
+    },
+    {
+     "h": "58c35c64",
+     "en": "and if it is fitting for me to go also, they will go with me."
+    },
+    {
+     "h": "921d2242",
+     "en": "But I will come to you when I have passed through Macedonia, for I am passing through Macedonia,"
+    },
+    {
+     "h": "08ef79bf",
+     "en": "and perhaps I will stay with you, or even spend the winter, so that you may send me on my way wherever I go."
+    },
+    {
+     "h": "a24b7a0e",
+     "en": "For I do not want to see you now just in passing, for I hope to remain with you for some time, if the Lord permits."
+    },
+    {
+     "h": "b868c497",
+     "en": "But I will remain in Ephesus until Pentecost,"
+    },
+    {
+     "h": "f729cd5d",
+     "en": "for a door has opened to me, great and effective, and there are many adversaries."
+    },
+    {
+     "h": "f2a8c2f5",
+     "en": "Now if Timothy comes, see that he is with you without fear, for he does the work of the Lord, as I also do;"
+    },
+    {
+     "h": "eb948247",
+     "en": "so let no one despise him. But send him on his way in peace, so that he may come to me, for I am expecting him with the brothers."
+    },
+    {
+     "h": "5c7e5f82",
+     "en": "Now concerning Apollos the brother, I strongly urged him to come to you with the brothers; and it was not at all the will that he come now, but he will come when he has opportunity.",
+     "cmp": [
+      {
+       "w": "ouk ēn thelēma",
+       "note": "原文只说「不是意思（意愿）」，没有说是谁的。多数人读成亚波罗自己不愿意，和合本也这样译；也可以读成「不是（上帝的）旨意」。白话取前一种，英文照原文不点明。",
+       "en": "The Greek says only \"it was not the will,\" without saying whose. Most read it as Apollos’s own will, as the Union Version does; it can also be read as \"it was not (God’s) will.\" The Chinese takes the first; the English leaves it open."
+      }
+     ]
+    },
+    {
+     "h": "68e82ae7",
+     "en": "Be watchful, stand firm in the faith, act like men, be strong."
+    },
+    {
+     "h": "807572de",
+     "en": "Let all that you do be done in love."
+    },
+    {
+     "h": "2e9af611",
+     "en": "Now I urge you, brothers: you know the household of Stephanas, that it is the firstfruits of Achaia, and that they devoted themselves to service for the saints;",
+     "cmp": [
+      {
+       "w": "Stephana",
+       "note": "这个人原文叫 Stephanas，和《使徒行传》第 6–7 章的司提反（Stephanos）不是同一个名字，也不是同一个人；和合本两处都写「司提反」，白话的人名跟和合本。",
+       "en": "This man is Stephanas in Greek, a different name and a different person from Stephen (Stephanos) in Acts 6–7; the Union Version writes both as Sītífǎn, and the Chinese here follows its spelling of names."
+      }
+     ]
+    },
+    {
+     "h": "15993ef3",
+     "en": "that you also be subject to such people and to everyone who works together and labors."
+    },
+    {
+     "h": "512bd8a6",
+     "en": "And I rejoice at the coming of Stephanas and Fortunatus and Achaicus, because these have made up for your absence,",
+     "cmp": [
+      {
+       "w": "to hymeteron hysterēma",
+       "note": "字面是「你们的缺欠」。可以读成「你们不在我身边这个缺憾」，也可以读成「你们没能为我做到的」，和合本取后一种（「你们待我有不及之处」）。",
+       "en": "Literally \"your lack.\" It can be read \"the lack of you,\" that is, your absence, or \"what you failed to supply for me,\" which the Union Version takes."
+      }
+     ]
+    },
+    {
+     "h": "f1885ae2",
+     "en": "for they refreshed my spirit and yours. Recognize, then, such people."
+    },
+    {
+     "h": "0e88b450",
+     "en": "The churches of Asia greet you. Aquila and Prisca, together with the church in their house, greet you warmly in the Lord."
+    },
+    {
+     "h": "f4fe2120",
+     "en": "All the brothers greet you. Greet one another with a holy kiss."
+    },
+    {
+     "h": "d9f2e5e9",
+     "en": "The greeting is in my own hand, Paul’s."
+    },
+    {
+     "h": "49e9b9ad",
+     "en": "If anyone does not love the Lord, let him be accursed. Marana tha.",
+     "cmp": [
+      {
+       "w": "Marana tha",
+       "note": "这是亚兰话（耶稣和最早的门徒说的话），保罗没有翻译，直接用希腊字母写出来。断成 marana tha 是「我们的主啊，来吧」；断成 maran atha 是「我们的主来了」或「我们的主要来」。本站的底本取前一种。",
+       "en": "This is Aramaic, the language of Jesus and the first disciples, left untranslated and written in Greek letters. Divided as marana tha it means \"Our Lord, come!\"; divided as maran atha it means \"Our Lord has come\" or \"Our Lord is coming.\" The edition this site follows prints the first."
+      }
+     ]
+    },
+    {
+     "h": "bb64a6f3",
+     "en": "The grace of the Lord Jesus be with you."
+    },
+    {
+     "h": "f2f74fdb",
+     "en": "My love be with you all in Christ Jesus."
+    }
+   ]
+  }
+ ],
+ "title": "The First Letter to the Corinthians",
+ "summary": "Paul’s letter to the church he founded in the port city of Corinth, taking up its troubles one by one: rival parties, sexual immorality, lawsuits, marriage, food offered to idols, disorder at its gatherings, spiritual gifts and the resurrection of the dead. It contains the well-known chapter on love. 16 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信。写信的人是保罗，最早把对耶稣的信仰传到各地的人之一；收信的是哥林多城里信耶稣的人。哥林多在希腊南部，是罗马一个省的省会，也是港口大城，生意兴旺，各地来的人、各样的神庙都有。按《使徒行传》第 18 章，保罗大约在公元 50 年前后到那里住了一年半，这个教会是他建立的。几年以后（一般认为是公元 54 或 55 年），他在以弗所写了这封信。叫「前书」，是因为新约里还收了他写给同一个教会的另一封信；信里提到（第 5 章第 9 节）更早还有一封，没有传下来。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "从头到尾是保罗一个人在说话（开头的问安带上了同工所提尼），所以本站的译文整封信不加引号。「我」是保罗；「你们」是哥林多的信徒；「我们」有时指保罗和同他一起传道的人，有时把所有信的人都算在内，要看上下文。引号只用在三种地方：他引旧约的话；他替别人说出一句话；他引哥林多人自己的说法再加以限定（例如「凡事我都可以做」「我们都有知识」）。最后这一种原文并没有引号，是多数学者的判断，本站在那几节下面写明了。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "保罗离开以后，这个教会出了不少事。有人从哥林多来，告诉他那里分成了几派，各拥一位带领的人；有人和继母同居；信徒之间闹到外面的法庭上去。教会自己也写信来问了几件事。所以这封信不是一篇从头讲到尾的道理，而是一件一件地处理：分派（第 1–4 章），淫乱和打官司（第 5–6 章），婚姻（第 7 章），祭过偶像的食物（第 8–10 章），聚会时的规矩和主的晚餐（第 11 章），属灵的恩赐（第 12–14 章），死人复活（第 15 章），为耶路撒冷收捐款和他的行程（第 16 章）。信里每逢「说到……」开头，多半就是他转到来信问的下一件事。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是我们只听得到一边：哥林多人的来信没有留下来，他们问了什么、说了什么，只能从保罗的回答里推。二是保罗有时说反话，例如第 4 章「你们已经饱足了，已经富有了」，是在挖苦，不是夸奖。三是有些事要知道当时的情形才懂：市场上、宴席上的肉常是先在神庙里献过的，所以「能不能吃」是天天碰到的问题；当时有奴隶；女儿的婚事由父亲作主。四是保罗自己把话分了等级：第 7 章里他说明哪一句是「主的吩咐」，哪一句只是「我的意见」。五是有几段历来争论很大（第 6 章第 9 节的那串名单，第 7 章讲婚姻和奴隶，第 11 章讲女人蒙头，第 14 章讲女人在聚会中不出声），本站照原文译，不缓和、不加强，也不加评论。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "教会",
+     "信耶稣的人聚成的群体。当时没有教堂，信徒在某个人家里聚会；这个词指的是人，不是房子。"
+    ],
+    [
+     "圣徒",
+     "属于上帝的人，指所有信的人，不是指特别有德行的少数人。"
+    ],
+    [
+     "十字架",
+     "罗马人处死犯人的刑具。信里说「十字架的道理」，指耶稣被钉死这件事和它的意义；在当时的人看来，被钉十字架是最丢脸的死法。"
+    ],
+    [
+     "智慧",
+     "哥林多人看重口才和学问。保罗把「这个世代的智慧」和「上帝的智慧」对着说。"
+    ],
+    [
+     "属灵的",
+     "属于上帝的灵的，被上帝的灵带领的。和它相对的是「属肉体的」「属血气的」。"
+    ],
+    [
+     "肉体",
+     "有时就是指身体，有时指人靠自己、不顺从上帝的那一面，要看上下文。"
+    ],
+    [
+     "恩赐",
+     "上帝白白给的能力，各人不同。第 12–14 章专门讲这件事。"
+    ],
+    [
+     "偶像、祭过偶像的食物",
+     "偶像是人造的神像。祭过偶像的食物主要是先在神庙里献过、再拿来吃或拿去卖的肉。"
+    ],
+    [
+     "良心",
+     "人心里分辨对错的那一面。信里说有些人「良心软弱」，指他们心里过不去，以为吃了那肉就是拜了偶像。"
+    ],
+    [
+     "权利",
+     "有资格去做某件事。第 8–10 章反复讲：有权利，也可以为了别人不用。"
+    ],
+    [
+     "淫乱",
+     "不正当的性关系。"
+    ],
+    [
+     "弟兄们",
+     "一同信的人，男女都在内。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信 16 章。想先读最有名的，读第 13 章，那一章讲爱，常在婚礼上念；再读第 15 章，讲耶稣复活和死人复活，是新约里讲这件事最长的一段。想看保罗怎样处理一件具体的事，从第 8 章读到第 10 章（祭过偶像的食物）。第 1–4 章是全信的底子：他为什么说十字架在世人看来是愚蠢，却是上帝的智慧。第 7 章讲婚姻，今天读来隔得最远，可以放到后面。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a letter. Its writer is Paul, one of the first to carry faith in Jesus from place to place; its readers are the believers in Jesus in the city of Corinth. Corinth, in southern Greece, was the capital of a Roman province and a great port, busy with trade and full of people and temples from everywhere. According to Acts 18, Paul came there around 50 CE and stayed a year and a half; he founded this church. A few years later, usually dated to 54 or 55 CE, he wrote this letter from Ephesus. It is called the “first” because the New Testament also has another letter of his to the same church; the letter itself mentions (5:9) a still earlier one, which has not survived."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Paul speaks from beginning to end (the opening greeting includes his colleague Sosthenes), so this site’s translation puts no quotation marks around the letter. “I” is Paul; “you” are the believers in Corinth; “we” sometimes means Paul and those who preach with him and sometimes takes in all believers, as the context shows. Quotation marks appear in three kinds of places only: where he quotes the Old Testament, where he puts words in someone’s mouth, and where he cites the Corinthians’ own sayings and then qualifies them (for example “all things are permitted for me” and “we all have knowledge”). In this last case the Greek has no quotation marks; they reflect the judgment of most scholars, and the notes under those verses say so."
+  },
+  {
+   "q": "What had happened",
+   "a": "After Paul left, a good deal went wrong in this church. Visitors from Corinth told him it had split into parties, each attached to a leader; a man was living with his stepmother; believers were taking each other to the public courts. The church had also written to him with questions. So the letter is not one continuous argument but takes up one matter after another: the parties (chapters 1–4), sexual immorality and lawsuits (5–6), marriage (7), food offered to idols (8–10), conduct at their gatherings and the Lord’s supper (11), spiritual gifts (12–14), the resurrection of the dead (15), the collection for Jerusalem and his travel plans (16). Wherever a section opens with “Now concerning…,” he is usually turning to the next question from their letter."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, we hear only one side: the Corinthians’ letter is lost, and what they asked or claimed has to be inferred from Paul’s replies. Second, Paul is sometimes ironic; “already you are filled, already you have become rich” in chapter 4 is mockery, not praise. Third, some things need the setting: meat sold in the market or served at a banquet had often been offered in a temple first, so whether to eat it was an everyday question; there were slaves; a father decided his daughter’s marriage. Fourth, Paul himself grades his statements: in chapter 7 he says which is “the Lord’s charge” and which only “my opinion.” Fifth, several passages have long been fiercely disputed (the list in 6:9, chapter 7 on marriage and slaves, chapter 11 on women covering their heads, chapter 14 on women keeping silent in the assembly); this site translates them as they stand, neither softened nor sharpened, and without comment."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Church",
+     "The community of those who believe in Jesus. There were no church buildings; believers met in someone’s house. The word means the people, not a place."
+    ],
+    [
+     "Saints",
+     "Those who belong to God, meaning all believers, not a few of special virtue."
+    ],
+    [
+     "The cross",
+     "The Roman instrument for executing criminals. “The word of the cross” means the death of Jesus by crucifixion and what it signifies; at the time it was the most shameful of deaths."
+    ],
+    [
+     "Wisdom",
+     "The Corinthians prized eloquence and learning. Paul sets “the wisdom of this age” against “the wisdom of God.”"
+    ],
+    [
+     "Spiritual",
+     "Belonging to God’s Spirit, led by God’s Spirit. Its opposites are “fleshly” and “natural.”"
+    ],
+    [
+     "Flesh",
+     "Sometimes simply the body, sometimes the side of a person that relies on itself and does not submit to God; the context decides."
+    ],
+    [
+     "Gifts",
+     "Abilities freely given by God, different for each person. Chapters 12–14 are devoted to them."
+    ],
+    [
+     "Idols, food offered to idols",
+     "An idol is a man-made image of a god. Food offered to idols is chiefly meat first offered in a temple and then eaten or sold."
+    ],
+    [
+     "Conscience",
+     "The inner sense of right and wrong. Those with a “weak conscience” cannot eat such meat without feeling they have worshiped the idol."
+    ],
+    [
+     "Right",
+     "Being entitled to do something. Chapters 8–10 keep returning to this: one may have a right and, for others’ sake, not use it."
+    ],
+    [
+     "Sexual immorality",
+     "Illicit sexual relations."
+    ],
+    [
+     "Brothers",
+     "Fellow believers, women as well as men."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has 16 chapters. For the best-known passage, read chapter 13, on love, often read at weddings; then chapter 15, on the resurrection of Jesus and of the dead, the longest treatment of the subject in the New Testament. To watch Paul work through a practical question, read chapters 8–10 on food offered to idols. Chapters 1–4 lay the groundwork: why the cross looks like foolishness to the world and yet, he says, is the wisdom of God. Chapter 7, on marriage, is the most remote from a modern reader and can be left until later."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。信里抽象的说法（「十字架的道理」「在基督里」「属灵的」）照原文的结构译，没有改写成一句解释；有两种通行读法的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走；和合本的「外邦人」本站写「外族人」，「希利尼人」写「希腊人」。本站的底本与和合本依据的抄本读法不同的地方（例如第 2 章第 1 节底本是「上帝的见证」，和合本是「神的奥秘」；第 7 章第 34 节的断句），白话照底本译，差别写在那一节的和合本注里。",
+  "这是一封信，全篇是保罗一个人在说话，所以译文整篇不加引号。只有三种地方用引号：引旧约的话，替别人说出的话，以及保罗引哥林多人自己的说法（第 6 章第 12–13 节、第 8 章第 1 节和第 4 节等处）。最后这一种原文没有任何记号，是多数学者根据上下文作的判断；和合本把这些话都当作保罗自己的话。信里引旧约，白话照这封信的希腊文译，和旧约原处的字句常有出入，出处写在对照注里。",
+  "有几段历来有两种以上的读法，而且差别不小：第 7 章第 21 节奴隶「宁可用上」的是得自由的机会还是作奴隶的处境；第 7 章第 36–38 节说的是男人和未婚妻，还是父亲和女儿；第 6 章第 9 节两个希腊词的范围。本站正文各取了一种，另一种写在那一节下面，没有作判断。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. Abstract phrases in the letter (“the word of the cross,” “in Christ,” “spiritual”) keep their structure rather than being rewritten as explanations, and where there are two common readings the Chinese follows one in the text and gives the other under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version. Where the Greek edition used here and the manuscripts behind the Union Version differ (for example 2:1, “the testimony of God” in the edition and “the mystery of God” in the Union Version, or the punctuation of 7:34), the Chinese follows the edition and the difference is noted beside the Union Version text of that verse.",
+  "This is a letter, Paul speaking throughout, so the translation puts no quotation marks around it. They appear in three kinds of places only: quotations from the Old Testament, words put in someone’s mouth, and sayings of the Corinthians that Paul cites (6:12–13, 8:1 and 8:4, among others). In this last case the Greek gives no signal; the marks reflect the judgment most scholars draw from the context, whereas the Union Version prints these lines as Paul’s own. Old Testament quotations are translated from this letter’s Greek, so the wording often differs from the Old Testament passage itself, whose reference is given in the notes.",
+  "A few passages have long had more than one reading with a real difference in sense: in 7:21, whether the slave is to “make use of” the chance of freedom or of his slavery; in 7:36–38, whether Paul means a man and his betrothed or a father and his daughter; in 6:9, the range of two Greek words. In each case the text here follows one reading and gives the other under the verse, without deciding between them."
+ ]
+}

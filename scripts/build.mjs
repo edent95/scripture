@@ -200,11 +200,34 @@ const EN_SEARCH_NAME = {
   john: 'Gospel of John',
   acts: 'Acts of the Apostles',
   romans: 'Romans (Letter to the Romans)',
+  '1corinthians': '1 Corinthians (First Letter to the Corinthians)',
+  '2corinthians': '2 Corinthians (Second Letter to the Corinthians)',
+  'galatians': 'Galatians (Letter to the Galatians)',
+  'ephesians': 'Ephesians (Letter to the Ephesians)',
+  'philippians': 'Philippians (Letter to the Philippians)',
+  'colossians': 'Colossians (Letter to the Colossians)',
+  '1thessalonians': '1 Thessalonians',
+  '2thessalonians': '2 Thessalonians',
+  '1timothy': '1 Timothy',
+  '2timothy': '2 Timothy',
+  'titus': 'Titus (Letter to Titus)',
+  'philemon': 'Philemon (Letter to Philemon)',
+  'hebrews': 'Hebrews (Letter to the Hebrews)',
+  'james': 'James (Letter of James)',
+  '1peter': '1 Peter',
+  '2peter': '2 Peter',
+  '1john': '1 John',
+  '2john': '2 John',
+  '3john': '3 John',
+  'jude': 'Jude (Letter of Jude)',
+  'revelation': 'Revelation (Book of Revelation)',
 };
 // 章节页 title 里圣经章的写法：「John 14」，跟大家查经节的写法一致
 // 奥义书各篇本身就是一部书，章号是本站的排序，不是大家搜的词
 const NO_CH_KEY = new Set(['upanishads']);
-const BIBLE_REF = { mark: 'Mark', matthew: 'Matthew', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Romans' };
+const BIBLE_REF = { mark: 'Mark', matthew: 'Matthew', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Romans',
+  '1corinthians': '1 Corinthians', '2corinthians': '2 Corinthians', 'galatians': 'Galatians', 'ephesians': 'Ephesians', 'philippians': 'Philippians', 'colossians': 'Colossians', '1thessalonians': '1 Thessalonians', '2thessalonians': '2 Thessalonians', '1timothy': '1 Timothy', '2timothy': '2 Timothy', 'titus': 'Titus', 'philemon': 'Philemon', 'hebrews': 'Hebrews', 'james': 'James', '1peter': '1 Peter', '2peter': '2 Peter', '1john': '1 John', '2john': '2 John', '3john': '3 John', 'jude': 'Jude', 'revelation': 'Revelation',
+};
 export const enSearchName = (b) => EN_SEARCH_NAME[b.slug] ?? b.en.title.replace(/^The /, '');
 // 梵文书名里带的中文注（如「(小本)」）在英文版换成英文
 const saName = (b, lang) => (lang === 'en' ? b.sanskrit.replace('(小本)', ' (shorter)').replace('(大本)', ' (longer)') : b.sanskrit);

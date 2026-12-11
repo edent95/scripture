@@ -1,0 +1,461 @@
+{
+ "slug": "2thessalonians",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting; Thanks and Hope under Persecution",
+   "no": 1,
+   "intro": "The writers greet the church in Thessalonica, thank God that its faith and love are growing, and say they boast in other churches of its endurance under persecution. God is just, they go on: when the Lord Jesus is revealed from heaven he will repay those who afflict them and give the afflicted relief. They end by praying that God will count the readers worthy of his calling.",
+   "verses": [
+    {
+     "h": "539d165c",
+     "en": "Paul and Silvanus and Timothy, to the church of the Thessalonians in God our Father and the Lord Jesus Christ:",
+     "cmp": [
+      {
+       "w": "Silouanos",
+       "note": "原文是「西拉瓦诺」，一般认为是《使徒行传》里那位西拉的拉丁式名字。白话跟和合本写「西拉」，英文照原文的写法。",
+       "en": "The Greek has Silouanos (Silvanus), generally taken to be the Latin form of the name of the Silas of Acts. The Chinese follows the Union Version and writes Xīlā (Silas); the English keeps Silvanus."
+      }
+     ]
+    },
+    {
+     "h": "11526c35",
+     "en": "grace to you and peace from God the Father and the Lord Jesus Christ."
+    },
+    {
+     "h": "ca8214e0",
+     "en": "We ought to give thanks to God always for you, brothers, as is fitting, because your faith is growing abundantly and the love of each one of you all for one another is increasing,"
+    },
+    {
+     "h": "2036e3e3",
+     "en": "so that we ourselves boast of you in the churches of God for your endurance and faith in all your persecutions and the afflictions that you are bearing,"
+    },
+    {
+     "h": "43095aa6",
+     "en": "evidence of the righteous judgment of God, so that you may be counted worthy of the kingdom of God, for which you are also suffering,",
+     "cmp": [
+      {
+       "w": "endeigma",
+       "note": "「明证」前面原文没有「这是」，它指的是什么没有明说：可以指上一节说的他们在迫害中的忍耐和信，也可以指他们受迫害这件事本身。白话补了「这是」，没有定是哪一种。",
+       "en": "The Greek has no \"this is\" before \"evidence\" and does not say what the evidence is: it may be their endurance and faith under persecution (verse 4), or the persecution itself. The Chinese supplies \"this is\" without deciding."
+      }
+     ]
+    },
+    {
+     "h": "ebcbfa9c",
+     "en": "since indeed it is just in God’s sight to repay with affliction those who afflict you,"
+    },
+    {
+     "h": "20fad9e9",
+     "en": "and to give relief to you who are afflicted, along with us, at the revelation of the Lord Jesus from heaven with the angels of his power"
+    },
+    {
+     "h": "35ccc7b4",
+     "en": "in flaming fire, inflicting vengeance on those who do not know God and on those who do not obey the gospel of our Lord Jesus,"
+    },
+    {
+     "h": "c53b5c30",
+     "en": "who will pay the penalty of eternal destruction, away from the face of the Lord and from the glory of his strength,",
+     "cmp": [
+      {
+       "w": "apo prosōpou tou kyriou",
+       "note": "「离开」原文是一个介词，意思可以是「离开、隔绝于」，也可以是「从……而来」。前一种读法是毁灭就在于与主的面隔绝；后一种是毁灭从主的面和他的荣耀发出来。和合本、白话和英文取前一种。",
+       "en": "The preposition apo can mean \"away from, shut out from\" or \"coming from.\" On the first reading the destruction consists in being cut off from the Lord’s face; on the second it proceeds from the Lord’s face and glory. The Union Version, the Chinese and the English take the first."
+      }
+     ]
+    },
+    {
+     "h": "42b5173e",
+     "en": "when he comes to be glorified in his saints and to be marveled at in all who have believed, because our testimony to you was believed, on that day.",
+     "cmp": [
+      {
+       "w": "hoti episteuthē to martyrion hēmōn eph' hymas",
+       "note": "「因为我们向你们作的见证被信了」在原文里是插进来的一句，「在那一天」在全节最后。白话把「在那一天」挪到开头，并补了「你们也在其中」把插句接上。",
+       "en": "\"Because our testimony to you was believed\" is a parenthesis in the Greek, and \"on that day\" comes at the very end of the verse. The Chinese moves \"on that day\" to the front and adds \"you too are among them\" to connect the parenthesis."
+      }
+     ]
+    },
+    {
+     "h": "20930433",
+     "en": "To this end we also pray always for you, that our God may count you worthy of the calling and fulfill every good resolve and work of faith in power,"
+    },
+    {
+     "h": "6b1e9019",
+     "en": "so that the name of our Lord Jesus may be glorified in you, and you in him, according to the grace of our God and Lord Jesus Christ.",
+     "cmp": [
+      {
+       "w": "tou theou hēmōn kai kyriou Iēsou Christou",
+       "note": "原文「上帝」和「主」共用一个冠词，可以读成两位（「我们的上帝，和主耶稣基督」），也可以读成一位（「我们的上帝和主，耶稣基督」）。和合本和白话取前一种。",
+       "en": "In the Greek \"God\" and \"Lord\" share one article, so the phrase can be read of two (\"our God, and the Lord Jesus Christ\") or of one (\"our God and Lord, Jesus Christ\"). The Union Version and the Chinese take the first."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Before the Day of the Lord: the Man of Lawlessness",
+   "no": 2,
+   "intro": "Some say the day of the Lord has come; the writer tells his readers not to be alarmed. First the rebellion must come and the man of lawlessness be revealed, sitting in the temple of God and claiming to be God; something now restrains him; the Lord Jesus will destroy him at his coming. He thanks God for the readers and urges them to hold to what they were taught.",
+   "verses": [
+    {
+     "h": "d06bc04b",
+     "en": "Now we ask you, brothers, concerning the coming of our Lord Jesus Christ and our being gathered together to him,"
+    },
+    {
+     "h": "0e1a38a1",
+     "en": "not to be quickly shaken from your mind or alarmed, whether by a spirit or by a word or by a letter as if from us, to the effect that the day of the Lord has come.",
+     "cmp": [
+      {
+       "w": "hōs di' hēmōn",
+       "note": "字面是「好像借着我们」。可以只说书信（一封冒名的信），也可以管前面三样（灵、言语、书信都被说成出于我们）。和合本和白话取前一种。",
+       "en": "Literally \"as if through us.\" It may qualify only the letter (a letter falsely claiming to be ours) or all three (a spirit, a word or a letter attributed to us). The Union Version and the Chinese take the first."
+      }
+     ]
+    },
+    {
+     "h": "d9827210",
+     "en": "Let no one deceive you in any way; because unless the rebellion comes first and the man of lawlessness is revealed, the son of destruction,",
+     "cmp": [
+      {
+       "w": "ean mē elthē hē apostasia prōton",
+       "note": "原文这句话没有说完：「因为除非背叛的事先来到，那不法的人显露出来」，后半句「那日子就不会来」没有写出来，要读的人自己补。白话把补的意思放在括号里，英文照原文留着半句。",
+       "en": "The Greek sentence is unfinished: \"because unless the rebellion comes first and the man of lawlessness is revealed,\" with the conclusion (\"that day will not come\") left for the reader to supply. The Chinese puts the supplied sense in parentheses; the English leaves the sentence incomplete as it stands."
+      },
+      {
+       "w": "ho huios tēs apōleias",
+       "note": "「灭亡之子」是希伯来话的说法，意思是「注定灭亡的人」。原文没有说这个人是谁，白话和英文照字面写。",
+       "en": "\"Son of destruction\" is a Hebrew turn of phrase meaning \"one destined for destruction.\" The Greek does not say who this is; the translations keep the phrase as it stands."
+      }
+     ]
+    },
+    {
+     "h": "d96d9518",
+     "en": "who opposes and exalts himself over everything called god or object of worship, so that he takes his seat in the temple of God, proclaiming himself to be God."
+    },
+    {
+     "h": "c1451bda",
+     "en": "Do you not remember that when I was still with you I used to tell you these things?"
+    },
+    {
+     "h": "70e305f1",
+     "en": "And now you know what is restraining, so that he may be revealed in his own time.",
+     "cmp": [
+      {
+       "w": "to katechon",
+       "note": "这一节「那拦阻的」是中性的说法（一样东西、一股力量），下一节是阳性的说法（一位、一个人）。信里说读信的人知道那是什么，但没有写出来；白话和英文照原文写，不补。",
+       "en": "In this verse \"what restrains\" is neuter (a thing or force); in the next verse it is masculine (a person). The letter says its readers know what is meant but does not say; the translations leave it as it stands."
+      }
+     ]
+    },
+    {
+     "h": "abffff6e",
+     "en": "For the mystery of lawlessness is already at work; only he who now restrains will do so until he is out of the way."
+    },
+    {
+     "h": "fa6a6732",
+     "en": "And then the lawless one will be revealed, whom the Lord Jesus will slay with the breath of his mouth and bring to nothing by the appearance of his coming,"
+    },
+    {
+     "h": "f439b052",
+     "en": "whose coming is according to the working of Satan with all power and signs and wonders of falsehood",
+     "cmp": [
+      {
+       "w": "parousia",
+       "note": "说那不法的人「来到」，用的就是第 1 节和第 8 节说主耶稣「来临」的那个词。白话在这里写「来到」，说主耶稣的两处写「来临」；英文三处是同一个词。",
+       "en": "The \"coming\" of the lawless one is the same word used in verses 1 and 8 for the coming of the Lord Jesus. The English writes \"coming\" in all three places; the Chinese uses a slightly different word here."
+      }
+     ]
+    },
+    {
+     "h": "4c088d31",
+     "en": "and with every deception of unrighteousness for those who are perishing, because they did not receive the love of the truth so as to be saved."
+    },
+    {
+     "h": "a90315ce",
+     "en": "And for this reason God sends them a working of delusion, so that they believe the lie,"
+    },
+    {
+     "h": "318b9767",
+     "en": "so that all may be judged who did not believe the truth but took pleasure in unrighteousness."
+    },
+    {
+     "h": "ceb7dd73",
+     "en": "But we ought to give thanks to God always for you, brothers loved by the Lord, because God chose you as firstfruits for salvation through sanctification by the Spirit and belief in the truth,",
+     "cmp": [
+      {
+       "w": "en hagiasmō pneumatos",
+       "note": "字面是「在灵的圣化里」。「灵」一般理解为圣灵（圣灵使人成为圣洁），也可以理解为人的灵（人的灵被分别为圣）。白话和英文取前一种。",
+       "en": "Literally \"in sanctification of spirit.\" \"Spirit\" is usually taken as the Holy Spirit (who makes holy), but could be the human spirit (which is made holy). The Chinese and English take the first."
+      }
+     ]
+    },
+    {
+     "h": "921c7d92",
+     "en": "to which he called you through our gospel, for the obtaining of the glory of our Lord Jesus Christ."
+    },
+    {
+     "h": "3bfeac7e",
+     "en": "So then, brothers, stand firm and hold to the traditions that you were taught, whether by word or by our letter."
+    },
+    {
+     "h": "fffe0be4",
+     "en": "Now may our Lord Jesus Christ himself and God our Father, who loved us and gave us eternal comfort and good hope by grace,"
+    },
+    {
+     "h": "07440727",
+     "en": "comfort your hearts and strengthen them in every good work and word."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Those Who Will Not Work; a Greeting in His Own Hand",
+   "no": 3,
+   "intro": "The writers ask for prayer and say they trust their readers. Some believers are disorderly, not working but meddling. Recalling their own example of working night and day and eating no one’s bread for free, they order such people to work quietly; anyone who will not listen is to be avoided, yet warned as a brother. A blessing and a greeting in Paul’s own hand close the letter.",
+   "verses": [
+    {
+     "h": "e5052c11",
+     "en": "Finally, pray for us, brothers, that the word of the Lord may run and be glorified, just as it did among you,"
+    },
+    {
+     "h": "a4098783",
+     "en": "and that we may be rescued from perverse and evil men, for not all have faith."
+    },
+    {
+     "h": "1d5bad6e",
+     "en": "But the Lord is faithful, who will strengthen you and guard you from the evil one.",
+     "cmp": [
+      {
+       "w": "apo tou ponērou",
+       "note": "原文可以是阳性「那恶者」（指魔鬼），也可以是中性「恶」（泛指恶事）。和合本和白话取前一种。",
+       "en": "The Greek can be masculine, \"the evil one\" (the devil), or neuter, \"evil\" in general. The Union Version and the Chinese take the first."
+      }
+     ]
+    },
+    {
+     "h": "fa472e71",
+     "en": "And we have confidence in the Lord about you, that what we command you are doing and will do."
+    },
+    {
+     "h": "7a0c5c91",
+     "en": "And may the Lord direct your hearts into the love of God and into the endurance of Christ.",
+     "cmp": [
+      {
+       "w": "eis tēn agapēn tou theou kai eis tēn hypomonēn tou Christou",
+       "note": "「上帝的爱」可以是上帝对人的爱，也可以是人对上帝的爱；「基督的忍耐」可以是基督自己的那种忍耐，也可以是忍耐着等候基督。和合本译成「爱神并学基督的忍耐」；白话和英文留着原文的结构。",
+       "en": "\"The love of God\" may be God’s love for people or their love for God; \"the endurance of Christ\" may be the endurance Christ himself showed or patient waiting for Christ. The Union Version renders \"love God and learn the endurance of Christ\"; the Chinese and English keep the Greek structure."
+      }
+     ]
+    },
+    {
+     "h": "abf910de",
+     "en": "Now we command you, brothers, in the name of our Lord Jesus Christ, to keep away from every brother who walks in a disorderly way and not according to the tradition that they received from us.",
+     "cmp": [
+      {
+       "w": "ataktōs",
+       "note": "字面是「不在队列里、不守秩序」。从第 8–12 节看，这里说的是不肯做工、靠别人养活，所以有人直接译成「闲懒」。白话和英文照字面写。这一章用了三次（3:6、3:7、3:11）。",
+       "en": "Literally \"out of rank, in a disorderly way.\" Verses 8–12 show that the disorder in view is refusing to work and living off others, so some translate \"in idleness.\" The translations keep the literal sense. The word group occurs three times in this chapter (3:6, 3:7, 3:11)."
+      }
+     ]
+    },
+    {
+     "h": "69180386",
+     "en": "For you yourselves know how you ought to imitate us, because we were not disorderly among you,"
+    },
+    {
+     "h": "15a13244",
+     "en": "nor did we eat anyone’s bread without paying, but in labor and toil we worked night and day so as not to burden any of you;"
+    },
+    {
+     "h": "d2c30157",
+     "en": "not because we do not have the right, but to give ourselves to you as an example to imitate."
+    },
+    {
+     "h": "4b57f38b",
+     "en": "For even when we were with you, we used to give you this command: if anyone is not willing to work, let him not eat."
+    },
+    {
+     "h": "5cf8ddab",
+     "en": "For we hear that some among you walk in a disorderly way, not working at all but being busybodies.",
+     "cmp": [
+      {
+       "w": "mēden ergazomenous alla periergazomenous",
+       "note": "原文是一句俏皮话：「做工」和「管闲事」是同一个词根，后一个只多了一个前缀，意思是「该做的不做，不该管的到处管」。",
+       "en": "The Greek is a play on words: \"working\" and \"being busybodies\" share one root, the second adding only a prefix, as if to say \"not busy at work but busy with everyone else’s business.\""
+      }
+     ]
+    },
+    {
+     "h": "cf1a5bb5",
+     "en": "Such people we command and urge in the Lord Jesus Christ to work quietly and eat their own bread."
+    },
+    {
+     "h": "37f65e9b",
+     "en": "But you, brothers, do not grow weary in doing good."
+    },
+    {
+     "h": "861e3ba1",
+     "en": "If anyone does not obey our word through this letter, take note of that person, not to associate with him, so that he may be ashamed;"
+    },
+    {
+     "h": "04a189e0",
+     "en": "and do not regard him as an enemy, but admonish him as a brother."
+    },
+    {
+     "h": "d8f8c338",
+     "en": "Now may the Lord of peace himself give you peace at all times in every way. The Lord be with you all."
+    },
+    {
+     "h": "7b54d889",
+     "en": "The greeting is in my own hand, Paul’s, which is a sign in every letter; this is how I write."
+    },
+    {
+     "h": "f39780a6",
+     "en": "The grace of our Lord Jesus Christ be with you all."
+    }
+   ]
+  }
+ ],
+ "title": "The Second Letter to the Thessalonians",
+ "summary": "A short letter to the church in Thessalonica in the name of Paul. It encourages believers under persecution, tells them not to be alarmed by talk that the day of the Lord has already come, since the man of lawlessness must be revealed first, and orders those who refuse to work to earn their own bread. 3 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封短信，收信的是帖撒罗尼迦城里信耶稣的人，和《帖撒罗尼迦前书》是同一群人。信里自称是保罗写的，开头还署了西拉和提摩太，结尾有一句亲笔的问安。传统上认为是保罗在写完前书之后不久写的，约在公元 50 年出头；不少学者认为是后来的人用他的名义写的，那样年代要晚一些。信只有三章，用的是当时通行的希腊文。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "从头到尾是写信的人在说话，所以本站的译文整封信不加引号。信里多半说「我们」，就是开头署名的三个人；有两处说「我」（2:5、3:17）。「你们」是帖撒罗尼迦的信徒，「弟兄们」是对他们的称呼，男女都在内。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "从信里看得出三件事。一是那里的信徒还在受迫害（第 1 章）。二是有人说「主的日子已经到了」，有的还说这话出自保罗，信徒因此惊慌（第 2 章）。三是有些信徒不做工，靠别人养活，还到处管闲事（第 3 章）。这封信一件一件地回应。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "最难的是第 2 章 1–12 节。那里说主的日子以前必先有「背叛的事」，有「那不法的人」显露出来，现在又有「那拦阻的」拦着他。信里说收信的人当面听保罗讲过、知道是什么，所以没有写明；这几个说法指什么，历来没有定论。本站照原文译，不把它们解释成历史上的哪个人或哪件事。另外，第 1 章 3–10 节在原文里是一个很长的句子，白话拆成了几句。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "教会",
+     "信耶稣的人聚成的群体，不是指一座建筑。"
+    ],
+    [
+     "弟兄们",
+     "一同信的人，男女都在内。"
+    ],
+    [
+     "患难",
+     "信徒因为信而受到的排挤和迫害。"
+    ],
+    [
+     "来临",
+     "主耶稣再来。"
+    ],
+    [
+     "主的日子",
+     "主来审判的那一天。旧约的先知已经用这个说法。"
+    ],
+    [
+     "那不法的人",
+     "第 2 章说在主的日子以前要显露出来的一个人，信里又叫他「灭亡之子」。信里没有说他是谁。"
+    ],
+    [
+     "那拦阻的",
+     "第 2 章说现在拦着「那不法的人」的。原文一处说的是一样东西，一处说的是一个人；信里没有说是什么。"
+    ],
+    [
+     "传下来的教导",
+     "写信的人口头或写信传给信徒、要他们守住的教导。"
+    ],
+    [
+     "不守规矩",
+     "第 3 章里指不肯做工、靠别人养活。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信很短，可以一口气读完。第 1 章是问安和对受迫害的人的鼓励；第 2 章讲主的日子以前要发生的事，是全信最难、也最常被讨论的一段；第 3 章讲不肯做工的人，最好懂，其中「谁要是不肯做工，就不要吃饭」是常被引用的一句。没读过前书的，最好先读前书。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a short letter to the believers in Jesus in the city of Thessalonica, the same group addressed in 1 Thessalonians. It presents itself as written by Paul; the opening also names Silvanus and Timothy, and it closes with a greeting in his own hand. Traditionally it is held to have been written by Paul soon after the first letter, in the early 50s CE; many scholars think it was written later by someone else in his name. It has only three chapters, in the common Greek of the time."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "The writer speaks from beginning to end, so this site’s translation puts no quotation marks around the letter. Mostly it says “we,” the three named at the opening; twice it says “I” (2:5, 3:17). “You” is the Thessalonian believers, and “brothers” is how they are addressed, women as well as men."
+  },
+  {
+   "q": "The setting",
+   "a": "Three things can be seen from the letter itself. The believers there are still being persecuted (chapter 1). Some people are saying that “the day of the Lord has come,” some even claiming Paul as the source, and the believers are alarmed (chapter 2). And some believers are not working, living off others and meddling in other people’s affairs (chapter 3). The letter answers these one by one."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "The hardest part is 2:1–12. It says that before the day of the Lord “the rebellion” must come and “the man of lawlessness” be revealed, and that “what restrains” is now holding him back. The letter says its readers had heard Paul explain this in person and know what is meant, so it does not spell it out; what these expressions refer to has never been settled. This site translates them as they stand and does not identify them with any person or event in history. Also, 1:3–10 is one very long sentence in Greek, which the Chinese breaks into several."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Church",
+     "The community of those who believe in Jesus, not a building."
+    ],
+    [
+     "Brothers",
+     "Fellow believers, women as well as men."
+    ],
+    [
+     "Affliction",
+     "The hostility and persecution believers met because of their faith."
+    ],
+    [
+     "Coming",
+     "The return of the Lord Jesus."
+    ],
+    [
+     "The day of the Lord",
+     "The day when the Lord comes to judge. The Old Testament prophets already used the phrase."
+    ],
+    [
+     "The man of lawlessness",
+     "A figure who, chapter 2 says, will be revealed before the day of the Lord; the letter also calls him “the son of destruction.” It does not say who he is."
+    ],
+    [
+     "What restrains",
+     "What, according to chapter 2, now holds the man of lawlessness back. The Greek speaks once of a thing and once of a person; the letter does not say what it is."
+    ],
+    [
+     "Traditions",
+     "The teaching the writers handed on to the believers by word of mouth or by letter, which they are to hold on to."
+    ],
+    [
+     "Disorderly",
+     "In chapter 3, refusing to work and living off others."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter is short enough to read in one sitting. Chapter 1 is the greeting and encouragement for the persecuted; chapter 2, on what must happen before the day of the Lord, is the hardest and most discussed part; chapter 3, on those who will not work, is the easiest, and contains the often-quoted line “if anyone is not willing to work, let him not eat.” If you have not read the first letter, it is best to read that first."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。第 2 章「那不法的人」「灭亡之子」「那拦阻的」这些说法，白话照原文的字面译，没有解释成历史上的谁；原文可以读成两种意思的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走；和合本的「外邦人」本站写「外族人」。",
+  "这封信的底本和和合本有几处读法不同：2:3 底本是「不法的人」，和合本照另一些古抄本译成「大罪人」；2:13 底本是「作初熟的果子」，和合本是「从起初」；1:7–8 的分节也不一样（「在火焰中」底本在第 8 节开头）。这些都在那几节下面注明了。信的开头署名的第二个人，原文写的是「西拉瓦诺」，白话跟和合本写「西拉」。",
+  "这是一封信，全篇是写信的人在说话，所以译文整篇不加引号。关于作者，信里自称保罗；导读里只写了两种通行的看法，本站不作判断，章导读里一律说「写信的人」。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The expressions in chapter 2, \"the man of lawlessness,\" \"the son of destruction\" and \"what restrains,\" are translated literally and not identified with anyone in history; where the Greek can be read in two ways, the text follows one and the other is given under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version.",
+  "In a few places the Greek edition and the Union Version differ: at 2:3 the edition reads \"man of lawlessness\" where the Union Version follows other manuscripts with \"man of sin\"; at 2:13 the edition reads \"as firstfruits\" where the Union Version has \"from the beginning\"; and 1:7–8 are divided differently (\"in flaming fire\" opens verse 8 in the edition). These are noted under the verses concerned. The second name in the opening is Silouanos (Silvanus) in Greek; the plain Chinese follows the Union Version and writes Xīlā (Silas).",
+  "This is a letter, and the writer speaks throughout, so the translation uses no quotation marks around it. On authorship, the letter presents itself as Paul’s; the introduction gives the two common views without deciding between them, and the chapter introductions speak simply of \"the writer\" or \"the writers.\""
+ ]
+}

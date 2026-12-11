@@ -1,0 +1,1693 @@
+{
+ "slug": "2corinthians",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting; Comfort in Affliction; Why Paul Did Not Come",
+   "no": 1,
+   "intro": "Paul and Timothy greet the church in Corinth. Paul first blesses the God who comforts people in affliction, and tells how he nearly died in Asia and God rescued him. Then he explains his travel plans: he had meant to visit Corinth twice and did not come. This was not fickleness, he says, but to spare them. “We” mostly means Paul and his co-workers.",
+   "verses": [
+    {
+     "h": "96b5636a",
+     "en": "Paul, an apostle of Christ Jesus through the will of God, and Timothy the brother, to the church of God that is in Corinth, with all the saints who are in the whole of Achaia:"
+    },
+    {
+     "h": "6855c7b4",
+     "en": "grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+     "h": "9dc160df",
+     "en": "Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort,",
+     "cmp": [
+      {
+       "w": "ho theos kai patēr tou kyriou hēmōn",
+       "note": "字面是「我们主耶稣基督的上帝和父」，也可以断成「上帝，就是我们主耶稣基督的父」。和合本译「我们的主耶稣基督的父神」。「安慰」（paraklēsis）和它的动词在第 3 到 7 节出现十次，这个词也有「鼓励」的意思。",
+       "en": "Literally “the God and Father of our Lord Jesus Christ”; it can also be construed “God, who is the Father of our Lord Jesus Christ.” The word for “comfort” (paraklēsis) and its verb occur ten times in verses 3–7; it also means “encouragement.”"
+      }
+     ]
+    },
+    {
+     "h": "ea35c0ce",
+     "en": "who comforts us in all our affliction, so that we may be able to comfort those who are in any affliction through the comfort with which we ourselves are comforted by God."
+    },
+    {
+     "h": "8ad20bce",
+     "en": "For just as the sufferings of Christ overflow to us, so through Christ our comfort also overflows."
+    },
+    {
+     "h": "82a1bb36",
+     "en": "And if we are afflicted, it is for your comfort and salvation; if we are comforted, it is for your comfort, which is at work in the endurance of the same sufferings that we also suffer."
+    },
+    {
+     "h": "888e5812",
+     "en": "And our hope for you is firm, knowing that as you are sharers in the sufferings, so also in the comfort."
+    },
+    {
+     "h": "13f81a6c",
+     "en": "For we do not want you to be unaware, brothers, of our affliction that happened in Asia, that we were burdened beyond measure, beyond our strength, so that we despaired even of living."
+    },
+    {
+     "h": "9e0ba5cd",
+     "en": "Indeed, we ourselves had within ourselves the sentence of death, so that we would not trust in ourselves but in God who raises the dead,"
+    },
+    {
+     "h": "1db9e686",
+     "en": "who rescued us from so great a death, and will rescue us; on him we have set our hope that he will rescue us yet again,"
+    },
+    {
+     "h": "41bb3570",
+     "en": "as you also join in helping us by your prayer, so that thanks may be given by many persons on our behalf for the gift granted to us through many.",
+     "cmp": [
+      {
+       "w": "ek pollōn prosōpōn ... dia pollōn",
+       "note": "这一句原文很绕，字面是「好让从许多张脸，那借着许多人给我们的恩赐，得到为我们的感谢」。「借着许多人」可以连着「恩赐」读（因许多人的祷告而得的恩惠，白话取这一种），也可以连着「感谢」读（由许多人献上感谢）。",
+       "en": "The Greek is tangled: literally “so that from many faces the gift to us through many may be given thanks for on our behalf.” “Through many” can go with “the gift” (granted through the prayers of many, as in the Chinese) or with the thanksgiving (thanks given by many)."
+      }
+     ]
+    },
+    {
+     "h": "0b461402",
+     "en": "For our boast is this, the testimony of our conscience, that in the holiness and sincerity of God, not in fleshly wisdom but in the grace of God, we conducted ourselves in the world, and all the more toward you.",
+     "cmp": [
+      {
+       "w": "en hagiotēti",
+       "note": "本站的底本是「圣洁」（hagiotēti），和合本同；另有许多抄本是「单纯、坦率」（haplotēti），两个词写法相近。",
+       "en": "The edition followed here reads “holiness” (hagiotēti), as does the Union Version; many manuscripts read “simplicity, frankness” (haplotēti), a word that looks similar."
+      }
+     ]
+    },
+    {
+     "h": "d40c6307",
+     "en": "For we write nothing else to you than what you read and also understand, and I hope that you will understand to the end,"
+    },
+    {
+     "h": "92a77440",
+     "en": "just as you also understood us in part, that we are your boast just as you also are ours, in the day of our Lord Jesus."
+    },
+    {
+     "h": "1024996e",
+     "en": "And in this confidence I intended to come to you first, so that you might have a second grace,",
+     "cmp": [
+      {
+       "w": "deuteran charin",
+       "note": "字面是「第二次的恩惠」，指他计划来两次，他们就两次得益。有的抄本是「第二次的喜乐」（charan）。和合本译「再得益处」。",
+       "en": "Literally “a second grace,” meaning that with two visits planned they would benefit twice. Some manuscripts read “a second joy” (charan)."
+      }
+     ]
+    },
+    {
+     "h": "2a61ac41",
+     "en": "and to pass through you into Macedonia, and to come again from Macedonia to you, and to be sent on my way by you to Judea."
+    },
+    {
+     "h": "d7ce0ea4",
+     "en": "So when I intended this, did I act with lightness? Or the things I plan, do I plan according to the flesh, so that with me there should be the “Yes, yes” and the “No, no”?"
+    },
+    {
+     "h": "3a00929e",
+     "en": "But God is faithful, that our word to you is not “Yes” and “No.”"
+    },
+    {
+     "h": "b627e6f0",
+     "en": "For the Son of God, Jesus Christ, who was proclaimed among you through us, through me and Silvanus and Timothy, did not become “Yes” and “No,” but in him it has become “Yes.”",
+     "cmp": [
+      {
+       "w": "Silouanou",
+       "note": "原文写的是「西鲁瓦诺」（Silouanos），是「西拉」这个名字的拉丁化写法，一般认为就是《使徒行传》里和保罗同行的西拉。和合本直接写「西拉」，白话跟和合本。",
+       "en": "The Greek has Silouanos (Silvanus), the Latinized form of the name Silas, generally taken to be the Silas who travels with Paul in Acts. The Union Version writes Xīlā (“Silas”), and the Chinese follows it."
+      }
+     ]
+    },
+    {
+     "h": "58b0c67e",
+     "en": "For as many as are the promises of God, in him is the “Yes”; therefore also through him is the “Amen” to God for glory through us."
+    },
+    {
+     "h": "26a240ab",
+     "en": "Now the one who establishes us with you into Christ and anointed us is God,",
+     "cmp": [
+      {
+       "w": "chrisas",
+       "note": "「膏」是把油抹在人头上，表示选立他担任职分。这个词和「基督」（christos，受膏的人）同一个字根，原文在这里连着用。",
+       "en": "“Anointed” means oil poured on the head to appoint someone to an office. The word shares its root with “Christ” (christos, “anointed one”), and the Greek sets the two side by side here."
+      }
+     ]
+    },
+    {
+     "h": "85dad559",
+     "en": "who also sealed us and gave the down payment of the Spirit in our hearts."
+    },
+    {
+     "h": "47099ceb",
+     "en": "But I call on God as witness upon my soul, that it was to spare you that I did not come again to Corinth."
+    },
+    {
+     "h": "be8a54e9",
+     "en": "Not that we lord it over your faith, but we are fellow workers for your joy, for by faith you stand."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · The Letter Written in Tears; Forgive the Man; The Fragrance of Christ",
+   "no": 2,
+   "intro": "Paul goes on: he did not want to visit them again in sorrow, so he wrote a letter in tears instead. The man who caused the grief has been punished enough; forgive him and comfort him. He then tells how, not finding Titus in Troas, he had no rest and went on to Macedonia, and breaks into thanks to God, calling those who preach the fragrance of Christ.",
+   "verses": [
+    {
+     "h": "8fdaac98",
+     "en": "For I decided this for myself, not to come to you again in sorrow.",
+     "cmp": [
+      {
+       "w": "palin en lypēi",
+       "note": "「再」字说明他已经有过一次让双方都难过的探访。这次探访《使徒行传》没有记，一般叫它「痛苦的探访」。",
+       "en": "“Again” implies that there had already been one visit that brought grief on both sides. Acts does not record it; it is usually called the “painful visit.”"
+      }
+     ]
+    },
+    {
+     "h": "9873ab72",
+     "en": "For if I grieve you, then who is there to gladden me except the one grieved by me?"
+    },
+    {
+     "h": "a0bf07be",
+     "en": "And I wrote this very thing so that when I came I would not have sorrow from those who ought to make me rejoice, being confident about all of you that my joy is the joy of you all."
+    },
+    {
+     "h": "f927892c",
+     "en": "For out of much affliction and anguish of heart I wrote to you through many tears, not so that you would be grieved, but so that you would know the love that I have all the more for you.",
+     "cmp": [
+      {
+       "w": "egrapsa hymin",
+       "note": "这里说的那封流泪写的信，多数人认为没有留下来，是写在《哥林多前书》之后、这封信之前的另一封；也有人认为就是《哥林多前书》，或者保存在本书第 10 到 13 章里。",
+       "en": "Most think the tearful letter mentioned here is lost, written between 1 Corinthians and this letter; others identify it with 1 Corinthians, or think it survives in chapters 10–13 of this book."
+      }
+     ]
+    },
+    {
+     "h": "723aecb2",
+     "en": "But if anyone has caused grief, he has grieved not me, but in part, not to put it too heavily, all of you."
+    },
+    {
+     "h": "fa9c72eb",
+     "en": "Sufficient for such a person is this punishment by the majority,"
+    },
+    {
+     "h": "ded13d32",
+     "en": "so that on the contrary you should rather forgive and comfort him, lest such a person be swallowed up by excessive sorrow."
+    },
+    {
+     "h": "c8ce811c",
+     "en": "Therefore I urge you to confirm love toward him."
+    },
+    {
+     "h": "73ebf940",
+     "en": "For to this end also I wrote, that I might know your proven character, whether you are obedient in everything."
+    },
+    {
+     "h": "b623c2ad",
+     "en": "And whom you forgive anything, I also; for indeed what I have forgiven, if I have forgiven anything, is for your sake in the presence of Christ,",
+     "cmp": [
+      {
+       "w": "en prosōpōi Christou",
+       "note": "字面是「在基督的面前」，白话照这样译。也有人读成「代表基督」。",
+       "en": "Literally “in the face of Christ,” that is, in his presence, as translated. Some read it as “in the person of Christ,” acting for him."
+      }
+     ]
+    },
+    {
+     "h": "d3201b2b",
+     "en": "so that we may not be taken advantage of by Satan, for we are not ignorant of his designs."
+    },
+    {
+     "h": "5d8034e7",
+     "en": "Now when I came to Troas for the gospel of Christ, and a door had been opened for me in the Lord,"
+    },
+    {
+     "h": "00fc0585",
+     "en": "I had no rest in my spirit, because I did not find Titus my brother, but taking leave of them I went out to Macedonia."
+    },
+    {
+     "h": "40214734",
+     "en": "But thanks be to God, who always leads us in triumphal procession in Christ and makes manifest through us in every place the fragrance of the knowledge of him.",
+     "cmp": [
+      {
+       "w": "thriambeuonti hēmas",
+       "note": "这个动词说的是罗马将军打了胜仗之后进城游行。被带在行列里的通常是俘虏，所以这句可以读成「把我们当作俘虏带在他凯旋的行列里」；也有人读成「使我们得胜」，和合本取后一种。白话写「带着我们走在凯旋的行列中」，两种都容得下。游行时沿路焚香，下面「香气」的说法可能由此而来。",
+       "en": "The verb refers to a Roman general’s victory parade through the city. Those led in it were normally captives, so the clause can be read “leads us as captives in his triumphal procession”; others read “causes us to triumph,” which the Union Version follows. Incense was burned along the route, which may be where the “fragrance” that follows comes from."
+      }
+     ]
+    },
+    {
+     "h": "d9290ec5",
+     "en": "For we are an aroma of Christ to God among those who are being saved and among those who are perishing,"
+    },
+    {
+     "h": "3f4cd244",
+     "en": "to the one a fragrance from death to death, to the other a fragrance from life to life. And who is sufficient for these things?"
+    },
+    {
+     "h": "4f6345bf",
+     "en": "For we are not like the many, peddling the word of God, but as from sincerity, but as from God, before God, in Christ we speak."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · A Letter Written on Hearts; The Glory of the New Covenant",
+   "no": 3,
+   "intro": "Does Paul need letters of recommendation? He answers that the Corinthian believers are his letter, written on hearts by the Spirit of God. He then compares Moses: the law carved on stone came with glory, yet the brightness of Moses’ face was veiled and fading; the ministry of the Spirit has greater glory, and it remains. When someone turns to the Lord, the veil is removed.",
+   "verses": [
+    {
+     "h": "06cfe27f",
+     "en": "Are we beginning again to commend ourselves? Or do we need, as some do, letters of recommendation to you or from you?"
+    },
+    {
+     "h": "e40110d7",
+     "en": "You are our letter, written on our hearts, known and read by all people,",
+     "cmp": [
+      {
+       "w": "en tais kardiais hēmōn",
+       "note": "本站的底本是「写在我们心里」，和合本同；少数抄本是「写在你们心里」。",
+       "en": "The edition followed here reads “written on our hearts,” as does the Union Version; a few manuscripts read “on your hearts.”"
+      }
+     ]
+    },
+    {
+     "h": "ea54e869",
+     "en": "being shown to be a letter of Christ, ministered by us, written not with ink but with the Spirit of the living God, not on tablets of stone but on tablets of hearts of flesh.",
+     "cmp": [
+      {
+       "w": "en plaxin kardiais sarkinais",
+       "note": "字面是「在肉的心这样的版上」。「石版」指摩西领受的、刻着十条诫命的两块石版；「肉的心」是旧约《以西结书》36:26 的说法，和「石心」相对。这里的「肉」不带贬义。",
+       "en": "Literally “on tablets that are hearts of flesh.” The “tablets of stone” are the two tablets with the ten commandments that Moses received; “heart of flesh” echoes Ezekiel 36:26, where it is set against a “heart of stone.” “Flesh” carries no negative sense here."
+      }
+     ]
+    },
+    {
+     "h": "cdb1c1f2",
+     "en": "And such confidence we have through Christ toward God."
+    },
+    {
+     "h": "8762ee49",
+     "en": "Not that we are sufficient of ourselves to reckon anything as from ourselves, but our sufficiency is from God,"
+    },
+    {
+     "h": "d51d7039",
+     "en": "who also made us sufficient as servants of a new covenant, not of letter but of Spirit; for the letter kills, but the Spirit gives life.",
+     "cmp": [
+      {
+       "w": "ou grammatos alla pneumatos",
+       "note": "「字句」指写下来的律法条文，「灵」多数人理解成上帝的灵（和第 3、8、17 节一样），英文因此大写。另一种读法是「字面」和「精神」相对，和合本取这一种。",
+       "en": "“Letter” is the written code of the law; “Spirit” is taken by most as God’s Spirit, as in verses 3, 8 and 17. The other reading sets the “letter” of a text against its “spirit,” which the Union Version follows with jīngyì (“inner meaning”)."
+      }
+     ]
+    },
+    {
+     "h": "ef6b96d3",
+     "en": "But if the ministry of death, engraved in letters on stones, came in glory, so that the sons of Israel could not gaze at the face of Moses because of the glory of his face, which was being brought to an end,",
+     "cmp": [
+      {
+       "w": "tēn katargoumenēn",
+       "note": "这个动词在本章出现四次（第 7、11、13、14 节），意思是「被废去、被弄得不起作用」。和合本在这里译「渐渐退去」，白话写「正在消退」；第 11、13 节写「正在废去」。事情见旧约《出埃及记》34:29–35：摩西从西奈山下来，脸上发光，众人不敢靠近，他就用帕子蒙脸。",
+       "en": "This verb occurs four times in the chapter (verses 7, 11, 13, 14) and means “to be abolished, made ineffective.” Of the glow on a face it is rendered “fading” in the Chinese here. The story is in Exodus 34:29–35: Moses came down from Mount Sinai with his face shining, the people were afraid to come near, and he put a veil over his face."
+      }
+     ]
+    },
+    {
+     "h": "8b9e1407",
+     "en": "how will the ministry of the Spirit not be even more in glory?"
+    },
+    {
+     "h": "686a45f4",
+     "en": "For if there is glory in the ministry of condemnation, much more does the ministry of righteousness overflow in glory."
+    },
+    {
+     "h": "64f3e891",
+     "en": "For indeed what had been glorified has not been glorified in this respect, because of the glory that surpasses it."
+    },
+    {
+     "h": "90213c32",
+     "en": "For if what was being brought to an end came through glory, much more is what remains in glory."
+    },
+    {
+     "h": "d862fb77",
+     "en": "Having therefore such a hope, we use much boldness,"
+    },
+    {
+     "h": "98957d75",
+     "en": "and not as Moses used to put a veil over his face, so that the sons of Israel might not gaze at the end of what was being brought to an end.",
+     "cmp": [
+      {
+       "w": "eis to telos",
+       "note": "telos 可以是「结局、尽头」，也可以是「目的、所指向的」。前一种读法是说他们看不到那荣耀消退到尽头；后一种是说他们看不到那正在废去的东西所指向的目标。白话取前一种，和合本同。",
+       "en": "Telos can mean “end, termination” or “goal, aim.” On the first reading they could not see the glory fade to its end; on the second, they could not see the goal toward which the fading order pointed. The Chinese takes the first, as does the Union Version."
+      }
+     ]
+    },
+    {
+     "h": "fd60b0ec",
+     "en": "But their minds were hardened. For to this very day the same veil remains at the reading of the old covenant, not being unveiled, because in Christ it is brought to an end.",
+     "cmp": [
+      {
+       "w": "mē anakalyptomenon hoti en Christōi katargeitai",
+       "note": "这半句有两种断法：一是「帕子没有揭开，因为它在基督里才废去」（白话取这一种）；一是「没有向他们揭明：它（旧约）在基督里废去了」。「旧约」在这里是「旧的约」，指摩西传下的约和记着它的经书，不是今天说的《旧约圣经》全书。",
+       "en": "The clause can be divided two ways: “the veil is not lifted, because only in Christ is it done away with” (as in the Chinese), or “it not being revealed that in Christ it (the old covenant) is done away with.” “Old covenant” here means the covenant given through Moses and the writings that record it, not the whole Old Testament as a later collection."
+      }
+     ]
+    },
+    {
+     "h": "790e7f2d",
+     "en": "But to this day, whenever Moses is read, a veil lies upon their heart;"
+    },
+    {
+     "h": "28fcbc2b",
+     "en": "but whenever one turns to the Lord, the veil is taken away."
+    },
+    {
+     "h": "3291a22d",
+     "en": "Now the Lord is the Spirit, and where the Spirit of the Lord is, there is freedom."
+    },
+    {
+     "h": "6a33362b",
+     "en": "And we all, with unveiled face, beholding as in a mirror the glory of the Lord, are being transformed into the same image from glory to glory, just as from the Lord, the Spirit.",
+     "cmp": [
+      {
+       "w": "katoptrizomenoi",
+       "note": "这个动词可以是「从镜子里看」（白话取这一种），也可以是「像镜子一样照出来」。和合本两种都写进去了（「得以看见……好像从镜子里返照」）。句末 apo kyriou pneumatos 可以读成「从主，就是那灵」，也可以读成「从主的灵」，和合本取后一种。",
+       "en": "The verb can mean “behold as in a mirror” (as translated) or “reflect like a mirror.” The Union Version works in both. The closing phrase apo kyriou pneumatos can be read “from the Lord, the Spirit” or “from the Spirit of the Lord”; the Union Version takes the second."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Treasure in Clay Jars; We Do Not Lose Heart",
+   "no": 4,
+   "intro": "Having this ministry, Paul says, he does not lose heart and uses no underhanded methods; he sets the truth out plainly. Some cannot see the gospel’s light because their minds are blinded. He is a clay jar holding treasure: hard pressed yet not crushed, carrying the death of Jesus so that the life of Jesus may show. Present trouble is brief; what is unseen is eternal.",
+   "verses": [
+    {
+     "h": "cb682439",
+     "en": "Therefore, having this ministry, just as we received mercy, we do not lose heart,"
+    },
+    {
+     "h": "7c4c2538",
+     "en": "but we have renounced the hidden things of shame, not walking in craftiness nor falsifying the word of God, but by the open showing of the truth commending ourselves to every human conscience before God."
+    },
+    {
+     "h": "965e7e21",
+     "en": "And even if our gospel is veiled, it is veiled among those who are perishing,",
+     "cmp": [
+      {
+       "w": "kekalymmenon",
+       "note": "「被遮住」和上一章的「帕子」（kalymma）是同一个字根，接着上一章的话说。",
+       "en": "“Veiled” has the same root as the “veil” (kalymma) of the previous chapter and carries on from it."
+      }
+     ]
+    },
+    {
+     "h": "1a38b66f",
+     "en": "among whom the god of this age has blinded the minds of the unbelieving, so that they might not see the light of the gospel of the glory of Christ, who is the image of God."
+    },
+    {
+     "h": "fa98c4eb",
+     "en": "For we do not proclaim ourselves but Christ Jesus as Lord, and ourselves as your slaves for Jesus’ sake."
+    },
+    {
+     "h": "c3d71ab8",
+     "en": "For it is the God who said, “Out of darkness light shall shine,” who shone in our hearts for the light of the knowledge of the glory of God in the face of Christ.",
+     "cmp": [
+      {
+       "w": "Ek skotous phōs lampsei",
+       "note": "这一句不是照抄旧约哪一处，说的是《创世记》1:3 上帝说「要有光」的事，也有人认为带着《以赛亚书》9:2 的话。",
+       "en": "This is not a word-for-word quotation; it refers to God’s “Let there be light” in Genesis 1:3, and some also hear Isaiah 9:2 in it."
+      }
+     ]
+    },
+    {
+     "h": "e9fe3d35",
+     "en": "But we have this treasure in vessels of clay, so that the surpassing greatness of the power may be God’s and not from us."
+    },
+    {
+     "h": "f41e3db7",
+     "en": "In everything we are pressed but not crushed, perplexed but not driven to despair,",
+     "cmp": [
+      {
+       "w": "aporoumenoi all’ ouk exaporoumenoi",
+       "note": "原文是同一个词加不加前缀的文字游戏：「没有路走，却不是完全没有路走」。1:8 用过后一个词，说他们在亚西亚「连活下去的指望都没有了」。",
+       "en": "The Greek plays on one word with and without a prefix: “at a loss, but not utterly at a loss.” The second word was used in 1:8, where in Asia they “despaired even of living.”"
+      }
+     ]
+    },
+    {
+     "h": "24ed4df3",
+     "en": "persecuted but not abandoned, struck down but not destroyed,"
+    },
+    {
+     "h": "9733f187",
+     "en": "always carrying about in the body the dying of Jesus, so that the life of Jesus also may be made manifest in our body."
+    },
+    {
+     "h": "13100b9e",
+     "en": "For we who live are always being handed over to death for Jesus’ sake, so that the life of Jesus also may be made manifest in our mortal flesh."
+    },
+    {
+     "h": "840f8975",
+     "en": "So then death is at work in us, but life in you."
+    },
+    {
+     "h": "57c4d0e2",
+     "en": "And having the same spirit of faith, according to what is written, “I believed, therefore I spoke,” we also believe, therefore we also speak,",
+     "cmp": [
+      {
+       "w": "Episteusa, dio elalēsa",
+       "note": "引的是旧约《诗篇》116:10，字句照的是古希腊文译本（在那里是 115:1）。「信的灵」可以指上帝的灵，也可以指人里面那种信靠的心，英文小写。",
+       "en": "The quotation is Psalm 116:10 in the wording of the old Greek version (where it is 115:1). “Spirit of faith” may mean God’s Spirit or a believing disposition; the English leaves it in lower case. The Chinese moves the quotation to the front of the verse."
+      }
+     ]
+    },
+    {
+     "h": "a6fdb0b5",
+     "en": "knowing that the one who raised Jesus will raise us also with Jesus and will present us with you."
+    },
+    {
+     "h": "9bc53de0",
+     "en": "For all things are for your sake, so that grace, having increased through more and more people, may make thanksgiving overflow to the glory of God."
+    },
+    {
+     "h": "e8b23724",
+     "en": "Therefore we do not lose heart, but even if our outer person is wasting away, yet our inner person is being renewed day by day."
+    },
+    {
+     "h": "adcef2ff",
+     "en": "For our momentary lightness of affliction is producing for us, beyond all measure, an eternal weight of glory,",
+     "cmp": [
+      {
+       "w": "kath’ hyperbolēn eis hyperbolēn",
+       "note": "字面是「照着超越，到超越」，把同一个词叠起来说，意思是「远远超出一切衡量」。「重」和「荣耀」在希伯来文里是同一个字根，「荣耀的重量」对着前面「轻微的患难」。",
+       "en": "Literally “according to excess unto excess,” one word doubled to mean “far beyond all measure.” In Hebrew “weight” and “glory” share a root; the “weight of glory” answers the “lightness” of the affliction."
+      }
+     ]
+    },
+    {
+     "h": "29884db9",
+     "en": "as we look not at the things that are seen but at the things that are not seen; for the things that are seen are temporary, but the things that are not seen are eternal."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · The Earthly Tent; The Ministry of Reconciliation",
+   "no": 5,
+   "intro": "Paul compares the present body to a tent: when it is taken down there is a house from God, eternal in the heavens. So he aims to please the Lord, since all must appear before Christ’s judgment seat. Christ died for all, so that people no longer live for themselves; God reconciled the world to himself through Christ and entrusted Paul with that message.",
+   "verses": [
+    {
+     "h": "496adcb6",
+     "en": "For we know that if our earthly house of the tent is taken down, we have a building from God, a house not made with hands, eternal in the heavens."
+    },
+    {
+     "h": "a0789b39",
+     "en": "For indeed in this we groan, longing to put on over it our dwelling that is from heaven,",
+     "cmp": [
+      {
+       "w": "ependysasthai",
+       "note": "这个动词是「在已经穿着的衣服外面再套上一件」。第 2 到 4 节把「房屋」和「衣服」两个比方合在一起说：盼望的不是脱掉现在的身体，而是在它上面再穿上那新的。和合本只写「穿上」。",
+       "en": "The verb means to put a garment on over what one is already wearing. Verses 2–4 fuse the pictures of a house and of clothing: the hope is not to take off the present body but to put the new one on over it. The Union Version writes simply “put on.”"
+      }
+     ]
+    },
+    {
+     "h": "77c2b84a",
+     "en": "if indeed, having put it on, we will not be found naked.",
+     "cmp": [
+      {
+       "w": "endysamenoi",
+       "note": "本站的底本是「穿上了」，和合本同。另有抄本是「脱下了」（ekdysamenoi），那样这一句是「即使脱下了，我们也不会被看见是赤身的」。",
+       "en": "The edition followed here reads “having put it on,” as does the Union Version. Other manuscripts read “having taken it off” (ekdysamenoi), which gives “even when we have taken it off, we will not be found naked.”"
+      }
+     ]
+    },
+    {
+     "h": "5ab66f70",
+     "en": "For indeed we who are in the tent groan, being burdened, because we do not want to be unclothed but to be clothed over, so that what is mortal may be swallowed up by life."
+    },
+    {
+     "h": "e7a8f77d",
+     "en": "Now the one who prepared us for this very thing is God, who gave us the down payment of the Spirit."
+    },
+    {
+     "h": "a80d0464",
+     "en": "Therefore, being always confident and knowing that while we are at home in the body we are away from the Lord,"
+    },
+    {
+     "h": "36143cbe",
+     "en": "for we walk by faith, not by sight,"
+    },
+    {
+     "h": "d94bf445",
+     "en": "we are confident, and would rather be away from the body and at home with the Lord."
+    },
+    {
+     "h": "450dca4a",
+     "en": "Therefore we also make it our aim, whether at home or away, to be pleasing to him."
+    },
+    {
+     "h": "8ee52ccb",
+     "en": "For we must all be made manifest before the judgment seat of Christ, so that each one may receive back the things done through the body, according to what he did, whether good or bad."
+    },
+    {
+     "h": "87f6cb0a",
+     "en": "Knowing therefore the fear of the Lord, we persuade people, but to God we have been made manifest, and I hope to have been made manifest also in your consciences."
+    },
+    {
+     "h": "ab724bb5",
+     "en": "We are not commending ourselves to you again, but giving you an occasion of boasting on our behalf, so that you may have something for those who boast in appearance and not in heart."
+    },
+    {
+     "h": "7dc8a792",
+     "en": "For if we were out of our mind, it was for God; if we are of sound mind, it is for you."
+    },
+    {
+     "h": "c1cb980e",
+     "en": "For the love of Christ constrains us, having judged this, that one died for all, therefore all died;",
+     "cmp": [
+      {
+       "w": "hē agapē tou Christou synechei",
+       "note": "「基督的爱」多数人读成基督对人的爱，也可以读成人对基督的爱。动词 synechei 是「从四面围住、抓紧」，可以是「催逼、推动」，也可以是「约束、管住」。和合本译「激励」。",
+       "en": "“The love of Christ” is taken by most as Christ’s love for people; it can also be read as love for Christ. The verb synechei means to hem in or hold fast, and can be “urges on” or “holds in check.” The Union Version has jīlì (“spurs on”)."
+      }
+     ]
+    },
+    {
+     "h": "5369913c",
+     "en": "and he died for all, so that those who live might no longer live for themselves but for the one who for their sake died and was raised."
+    },
+    {
+     "h": "ea9c203f",
+     "en": "So then, from now on we know no one according to the flesh; even if we have known Christ according to the flesh, yet now we know him so no longer."
+    },
+    {
+     "h": "eefb211c",
+     "en": "So then, if anyone is in Christ, there is a new creation; the old things have passed away; look, new things have come.",
+     "cmp": [
+      {
+       "w": "kainē ktisis",
+       "note": "原文没有动词，字面是「如果有人在基督里：新的创造」。一种读法是说这个人成了新造的人，一种是说一个新的创造已经开始，这人在其中。白话写「就有新的创造」，英文同。",
+       "en": "The Greek has no verb: literally “if anyone in Christ: new creation.” One reading is that the person is a new creature; the other, that a new creation has begun and the person belongs to it. The Chinese and English take the second; the Union Version takes the first."
+      }
+     ]
+    },
+    {
+     "h": "cebb3417",
+     "en": "And all things are from God, who reconciled us to himself through Christ and gave us the ministry of reconciliation,"
+    },
+    {
+     "h": "c7c33cf6",
+     "en": "namely, that God was in Christ reconciling the world to himself, not counting their trespasses against them, and having placed in us the word of reconciliation.",
+     "cmp": [
+      {
+       "w": "theos ēn en Christōi kosmon katallassōn",
+       "note": "可以断成「上帝在基督里，使世人与自己和好」，也可以断成「上帝借着基督，一直在使世人与自己和好」。原文两种都通，白话的句子两种都读得出来。",
+       "en": "This can be divided “God was in Christ, reconciling the world to himself” or “God was, in Christ, reconciling the world to himself.” The Greek allows both, and both can be read out of the translations here."
+      }
+     ]
+    },
+    {
+     "h": "b7ef0505",
+     "en": "Therefore we are ambassadors on behalf of Christ, as though God were making his appeal through us; we beg on behalf of Christ: be reconciled to God."
+    },
+    {
+     "h": "9d312413",
+     "en": "The one who did not know sin he made to be sin on our behalf, so that we might become the righteousness of God in him.",
+     "cmp": [
+      {
+       "w": "hamartian epoiēsen",
+       "note": "字面是「使他成为罪」。有人照字面读，说他担了罪的地位；也有人读成「使他作了赎罪祭」，因为旧约的古希腊文译本里「罪」这个词也用来叫赎罪祭。「上帝的义」见《罗马书》1:17 的注，这里说的是人「成为」它，原文就是这样写的。",
+       "en": "Literally “made him sin.” Some take it as it stands, that he took the place of sin; others read “made him a sin offering,” since in the old Greek version of the Old Testament the word “sin” also names that offering. On “the righteousness of God” see the note at Romans 1:17; here people are said to “become” it, and that is how the Greek puts it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · The Marks of God’s Servants; Not Yoked with Unbelievers",
+   "no": 6,
+   "intro": "Paul urges them not to receive God’s grace in vain: now is the day of salvation. He lists how he has shown himself God’s servant, in beatings and imprisonments, in purity, patience and love, and asks the Corinthians to open their hearts in return. Then another matter: do not be yoked with unbelievers, for believers are the temple of God, as the scriptures he quotes say.",
+   "verses": [
+    {
+     "h": "4f69200e",
+     "en": "And working together, we also urge you not to receive the grace of God in vain."
+    },
+    {
+     "h": "7f262d29",
+     "en": "For he says, “At an acceptable time I listened to you, and in a day of salvation I helped you.” Look, now is the well-accepted time; look, now is the day of salvation.",
+     "cmp": [
+      {
+       "w": "Kairōi dektōi epēkousa sou",
+       "note": "引的是旧约《以赛亚书》49:8。",
+       "en": "The quotation is Isaiah 49:8."
+      }
+     ]
+    },
+    {
+     "h": "8611a488",
+     "en": "We give no cause for stumbling in anything, so that the ministry may not be faulted,"
+    },
+    {
+     "h": "60cb0c21",
+     "en": "but in everything commending ourselves as servants of God: in much endurance, in afflictions, in hardships, in distresses,"
+    },
+    {
+     "h": "a2f0f252",
+     "en": "in beatings, in imprisonments, in riots, in labors, in sleepless nights, in hungers,"
+    },
+    {
+     "h": "dcc5fecf",
+     "en": "in purity, in knowledge, in patience, in kindness, in the Holy Spirit, in love without pretense,"
+    },
+    {
+     "h": "0ccc4384",
+     "en": "in the word of truth, in the power of God; through the weapons of righteousness for the right hand and the left,"
+    },
+    {
+     "h": "89646d53",
+     "en": "through glory and dishonor, through ill repute and good repute; as deceivers and yet true,"
+    },
+    {
+     "h": "f9a18424",
+     "en": "as unknown and yet well known, as dying and look, we live, as disciplined and yet not put to death,"
+    },
+    {
+     "h": "ffcc09ce",
+     "en": "as sorrowful yet always rejoicing, as poor yet making many rich, as having nothing and yet possessing everything."
+    },
+    {
+     "h": "2ad0b088",
+     "en": "Our mouth is open to you, Corinthians; our heart has been made wide."
+    },
+    {
+     "h": "df470b30",
+     "en": "You are not cramped in us, but you are cramped in your own affections."
+    },
+    {
+     "h": "2800f9ec",
+     "en": "Now as the same return, I speak as to children, be made wide yourselves also."
+    },
+    {
+     "h": "64bba521",
+     "en": "Do not become unequally yoked with unbelievers. For what partnership have righteousness and lawlessness, or what fellowship has light with darkness?",
+     "cmp": [
+      {
+       "w": "heterozygountes",
+       "note": "字面是「套在不同类的轭下」，说的是把两种不同的牲口套在一起拉犁（旧约《申命记》22:10 禁止牛和驴一同耕地）。原文没有说指哪一种关系。和合本补了一句「你们和不信的原不相配」，原文没有。从 6:14 到 7:1 这一段话题突然转开，7:2 又接回 6:13，所以有学者认为它原是另一封信里的一段；抄本里这一段都在这里。",
+       "en": "Literally “yoked with a different kind,” the picture of two unlike animals harnessed to one plough (Deuteronomy 22:10 forbids ploughing with an ox and a donkey together). The Greek does not say which kind of tie is meant. The passage 6:14–7:1 turns abruptly to a new subject and 7:2 picks up from 6:13, so some scholars think it once belonged to another letter; in the manuscripts it always stands here."
+      }
+     ]
+    },
+    {
+     "h": "abd380d4",
+     "en": "And what harmony has Christ with Beliar, or what share has a believer with an unbeliever?",
+     "cmp": [
+      {
+       "w": "Beliar",
+       "note": "底本写的是「彼利亚」（Beliar），是「彼列」（Belial）的另一种写法。这是当时犹太人著作里对撒旦的叫法，原是希伯来文「无用、邪恶」的意思。新约只在这里出现。白话跟和合本写「彼列」。",
+       "en": "The edition reads Beliar, a variant of Belial, a name for Satan in Jewish writings of the period, from a Hebrew word meaning “worthlessness, wickedness.” It occurs only here in the New Testament. The Chinese follows the Union Version’s spelling of the name."
+      }
+     ]
+    },
+    {
+     "h": "34c1715f",
+     "en": "And what agreement has the temple of God with idols? For we are the temple of the living God, just as God said, “I will dwell in them and walk among them, and I will be their God, and they will be my people.”",
+     "cmp": [
+      {
+       "w": "Enoikēsō en autois",
+       "note": "第 16 到 18 节把旧约好几处的话连在一起引：《利未记》26:11–12、《以西结书》37:27（第 16 节），《以赛亚书》52:11、《以西结书》20:34（第 17 节），《撒母耳记下》7:14、《以赛亚书》43:6（第 18 节）。字句和原处有出入。",
+       "en": "Verses 16–18 string together several Old Testament passages: Leviticus 26:11–12 and Ezekiel 37:27 (verse 16); Isaiah 52:11 and Ezekiel 20:34 (verse 17); 2 Samuel 7:14 and Isaiah 43:6 (verse 18). The wording differs from the originals."
+      }
+     ]
+    },
+    {
+     "h": "aa756fec",
+     "en": "“Therefore come out from the midst of them and be separate, says the Lord, and touch no unclean thing; and I will receive you,"
+    },
+    {
+     "h": "abb32ec8",
+     "en": "and I will be a father to you, and you will be sons and daughters to me, says the Lord Almighty.”"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · The News Titus Brought; Sorrow as God Intends",
+   "no": 7,
+   "intro": "Paul rounds off the appeal and asks again for room in their hearts. He returns to the story left off in chapter 2: in Macedonia he had no rest until Titus came with news of their longing for him. The letter grieved them, but he does not regret it, for it was sorrow as God intends and led to repentance. Titus too was gladdened.",
+   "verses": [
+    {
+     "h": "1c78fe88",
+     "en": "Having therefore these promises, beloved, let us cleanse ourselves from every defilement of flesh and spirit, completing holiness in the fear of God."
+    },
+    {
+     "h": "92141f06",
+     "en": "Make room for us; we wronged no one, we corrupted no one, we took advantage of no one."
+    },
+    {
+     "h": "2ac2b0bb",
+     "en": "I do not say this to condemn you, for I have said before that you are in our hearts, to die together and to live together."
+    },
+    {
+     "h": "48832548",
+     "en": "Great is my boldness toward you, great is my boasting on your behalf; I am filled with comfort, I overflow with joy in all our affliction."
+    },
+    {
+     "h": "23b8805e",
+     "en": "For indeed when we came into Macedonia our flesh had no rest, but we were afflicted in everything: fightings without, fears within."
+    },
+    {
+     "h": "aae42939",
+     "en": "But the one who comforts the downcast, God, comforted us by the coming of Titus,"
+    },
+    {
+     "h": "0ce97413",
+     "en": "and not only by his coming, but also by the comfort with which he was comforted over you, as he reported to us your longing, your mourning, your zeal for me, so that I rejoiced still more."
+    },
+    {
+     "h": "26a3c57d",
+     "en": "For even if I grieved you with the letter, I do not regret it; even if I did regret it (I see that that letter grieved you, though only for an hour),"
+    },
+    {
+     "h": "9e4acb4a",
+     "en": "now I rejoice, not because you were grieved, but because you were grieved into repentance; for you were grieved as God intends, so that you suffered loss in nothing from us.",
+     "cmp": [
+      {
+       "w": "kata theon",
+       "note": "字面是「照着上帝」，和下一节「世界的忧愁」相对。白话译「照着上帝的意思」，和合本同。",
+       "en": "Literally “according to God,” set against “the sorrow of the world” in the next verse. The Chinese renders it “according to God’s intention,” as does the Union Version."
+      }
+     ]
+    },
+    {
+     "h": "7fbc4333",
+     "en": "For sorrow as God intends produces repentance leading to salvation, not to be regretted; but the sorrow of the world produces death.",
+     "cmp": [
+      {
+       "w": "ametamelēton",
+       "note": "「不会后悔的」可以说的是「悔改」，也可以说的是「得救」，原文两种都通。和合本取前一种（「没有后悔的懊悔」）。和合本这里的「懊悔」和第 8 节的「懊悔」在原文是两个词：第 8 节是「后悔」，这里是「悔改」。",
+       "en": "“Not to be regretted” may describe the repentance or the salvation; the Greek allows either. The Union Version takes the first. It also uses one Chinese word, àohuǐ, for two Greek words: “regret” in verse 8 and “repentance” here."
+      }
+     ]
+    },
+    {
+     "h": "d6823fc3",
+     "en": "For look, this very thing, being grieved as God intends, what earnestness it produced in you, what defense, what indignation, what fear, what longing, what zeal, what punishment! In everything you showed yourselves to be pure in the matter."
+    },
+    {
+     "h": "b7926563",
+     "en": "So then, even if I wrote to you, it was not for the sake of the one who did the wrong, nor for the sake of the one who was wronged, but so that your earnestness for us might be made manifest to you before God."
+    },
+    {
+     "h": "ccf446e0",
+     "en": "For this reason we have been comforted. And in addition to our comfort we rejoiced still much more at the joy of Titus, because his spirit has been refreshed by all of you."
+    },
+    {
+     "h": "182f0974",
+     "en": "For if I have boasted anything to him about you, I was not put to shame, but just as we spoke all things to you in truth, so also our boasting before Titus proved to be truth."
+    },
+    {
+     "h": "cd213dbb",
+     "en": "And his affection is all the greater toward you, as he remembers the obedience of you all, how with fear and trembling you received him."
+    },
+    {
+     "h": "30bea7b3",
+     "en": "I rejoice that in everything I have confidence in you."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · The Generosity of Macedonia; Completing the Collection",
+   "no": 8,
+   "intro": "The subject turns to the collection for the believers in Jerusalem. The churches of Macedonia, poor and afflicted, gave beyond their means. Paul urges the Corinthians to finish what they began last year, not as a command, pointing to Christ who became poor for their sake; the aim is equality. He then introduces Titus and two brothers sent to handle the money.",
+   "verses": [
+    {
+     "h": "b34df9f3",
+     "en": "Now we make known to you, brothers, the grace of God that has been given in the churches of Macedonia,",
+     "cmp": [
+      {
+       "w": "tēn charin tou theou",
+       "note": "charis（恩典）这个词在第 8、9 两章出现十次，意思随上下文变：上帝的恩典（8:1、8:9、9:8、9:14），捐款这件事本身（8:4、8:6、8:7、8:19，白话写「恩惠」「这件恩惠的事」），以及「感谢」（8:16、9:15）。原文是同一个词，保罗有意让它们连着。",
+       "en": "The word charis (“grace”) occurs ten times in chapters 8–9 with shifting senses: God’s grace (8:1, 8:9, 9:8, 9:14), the collection itself as an act of favor (8:4, 8:6, 8:7, 8:19), and “thanks” (8:16, 9:15). It is one word in Greek, and Paul lets the senses run together; the English keeps “grace” where it can."
+      }
+     ]
+    },
+    {
+     "h": "de447158",
+     "en": "that in a great testing of affliction the abundance of their joy and their deep poverty overflowed into the wealth of their generosity."
+    },
+    {
+     "h": "1bbcb0ad",
+     "en": "For according to their ability, I testify, and beyond their ability, of their own accord,"
+    },
+    {
+     "h": "47404813",
+     "en": "with much urging they begged of us the grace and the sharing in the service to the saints;",
+     "cmp": [
+      {
+       "w": "tēs diakonias tēs eis tous hagious",
+       "note": "「供给圣徒的服事」指保罗在各地外族人教会里为耶路撒冷贫穷的信徒收的捐款，见《哥林多前书》16:1–4、《罗马书》15:25–27。原文没有写「耶路撒冷」，白话放在括号里。",
+       "en": "“The service to the saints” is the collection Paul gathered among the Gentile churches for the poor believers in Jerusalem; see 1 Corinthians 16:1–4 and Romans 15:25–27. “Jerusalem” is not in the Greek; the Chinese supplies it in parentheses."
+      }
+     ]
+    },
+    {
+     "h": "93120296",
+     "en": "and not just as we hoped, but they gave themselves first to the Lord and to us through the will of God,"
+    },
+    {
+     "h": "c600c1c6",
+     "en": "so that we urged Titus that, just as he had previously begun, so he should also complete among you this grace as well."
+    },
+    {
+     "h": "9a30496d",
+     "en": "But just as you abound in everything, in faith and speech and knowledge and all earnestness and the love from us that is in you, see that you abound in this grace also."
+    },
+    {
+     "h": "90d545ba",
+     "en": "I do not say this as a command, but through the earnestness of others testing also the genuineness of your love."
+    },
+    {
+     "h": "fa678cb3",
+     "en": "For you know the grace of our Lord Jesus Christ, that for your sake he became poor, being rich, so that you by his poverty might become rich."
+    },
+    {
+     "h": "919c79d4",
+     "en": "And I give an opinion in this, for this is to your advantage, you who began beforehand, from last year, not only to do but also to desire;"
+    },
+    {
+     "h": "b1aae238",
+     "en": "but now complete the doing also, so that just as there was the readiness to desire, so there may be also the completing, out of what you have."
+    },
+    {
+     "h": "4a55f390",
+     "en": "For if the readiness is present, it is acceptable according to what one has, not according to what one does not have."
+    },
+    {
+     "h": "27f3e055",
+     "en": "For it is not that others should have relief and you affliction, but out of equality:"
+    },
+    {
+     "h": "e94a09a8",
+     "en": "at the present time your abundance for their lack, so that their abundance also may be for your lack, that there may be equality,"
+    },
+    {
+     "h": "a9a01a14",
+     "en": "as it is written, “The one who had much did not have too much, and the one who had little did not have too little.”",
+     "cmp": [
+      {
+       "w": "Ho to poly ouk epleonasen",
+       "note": "引的是旧约《出埃及记》16:18，说的是以色列人在旷野里每天捡吗哪（上帝降下的食物），各人捡的多少不同，量出来却都刚好够吃。",
+       "en": "The quotation is Exodus 16:18, about the Israelites gathering manna in the wilderness: each gathered a different amount, yet when measured everyone had just enough."
+      }
+     ]
+    },
+    {
+     "h": "8293214a",
+     "en": "But thanks be to God, who puts the same earnestness for you in the heart of Titus,"
+    },
+    {
+     "h": "7af8246c",
+     "en": "for he not only accepted the appeal, but being more earnest, he went out to you of his own accord."
+    },
+    {
+     "h": "80cdced3",
+     "en": "And we sent with him the brother whose praise in the gospel is through all the churches,",
+     "cmp": [
+      {
+       "w": "ton adelphon",
+       "note": "这位弟兄和第 22 节的另一位，信里都没有写名字，后人有各种猜测，都没有根据可以确定。",
+       "en": "Neither this brother nor the one in verse 22 is named in the letter; later guesses at their identity cannot be confirmed."
+      }
+     ]
+    },
+    {
+     "h": "b0831864",
+     "en": "and not only so, but he was also appointed by the churches as our travel companion with this grace that is being administered by us, for the glory of the Lord himself and our readiness,"
+    },
+    {
+     "h": "7f1edd60",
+     "en": "taking this precaution, that no one should fault us in this abundance that is being administered by us,"
+    },
+    {
+     "h": "312f14eb",
+     "en": "for we take thought for what is honorable not only before the Lord but also before people."
+    },
+    {
+     "h": "b343f089",
+     "en": "And we sent with them our brother whom we have often tested and found earnest in many things, and now much more earnest because of his great confidence in you."
+    },
+    {
+     "h": "c4060e15",
+     "en": "As for Titus, he is my partner and fellow worker for you; as for our brothers, they are messengers of the churches, the glory of Christ.",
+     "cmp": [
+      {
+       "w": "apostoloi ekklēsiōn",
+       "note": "「使者」在原文和「使徒」是同一个词（apostolos，被派出去的人）。这里指教会派出去办事的人，不是指保罗那样的使徒，和合本也译「使者」。",
+       "en": "“Messengers” is the same Greek word as “apostles” (apostolos, “one sent”). Here it means people sent by churches on an errand, not apostles in Paul’s sense; the Union Version likewise writes shǐzhě (“messengers”)."
+      }
+     ]
+    },
+    {
+     "h": "dd90944f",
+     "en": "Therefore show to them, before the face of the churches, the proof of your love and of our boasting about you."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · Giving Gladly",
+   "no": 9,
+   "intro": "Paul has boasted to the Macedonians that the Corinthians were ready long ago, so he sends the brothers ahead to have the gift prepared and spare everyone embarrassment. Then the reasoning: whoever sows sparingly reaps sparingly; each should give as he has decided, not under pressure, for God loves a cheerful giver. The gift meets real needs and leads many to thank God.",
+   "verses": [
+    {
+     "h": "7b2759fa",
+     "en": "For concerning the service to the saints, it is superfluous for me to write to you,"
+    },
+    {
+     "h": "9ab6282a",
+     "en": "for I know your readiness, of which I boast about you to the Macedonians, that Achaia has been prepared since last year, and your zeal stirred up most of them."
+    },
+    {
+     "h": "ccbc0dad",
+     "en": "But I sent the brothers so that our boasting about you might not be made empty in this matter, so that, just as I was saying, you may be prepared,"
+    },
+    {
+     "h": "690f36a0",
+     "en": "lest somehow, if Macedonians come with me and find you unprepared, we, not to say you, should be put to shame in this confidence.",
+     "cmp": [
+      {
+       "w": "en tēi hypostasei tautēi",
+       "note": "hypostasis 可以是「把握、确信」，也可以是「这件事、这个处境」。白话取前一种，和合本同（「我们所确信的」）。",
+       "en": "Hypostasis can mean “confidence, assurance” or “undertaking, situation.” The Chinese takes the first, as does the Union Version."
+      }
+     ]
+    },
+    {
+     "h": "98a512e1",
+     "en": "Therefore I considered it necessary to urge the brothers to go on ahead to you and arrange beforehand your previously promised blessing, that this may be ready in this way, as a blessing and not as an extortion.",
+     "cmp": [
+      {
+       "w": "hōs eulogian kai mē hōs pleonexian",
+       "note": "字面是「像祝福，不像贪心」。「祝福」指甘心给的厚礼；「贪心」可以指给的人舍不得（给得小气），也可以指收的人硬要（勒索来的）。白话写「勉强挤出来的」，两种都容得下。下一节的「慷慨」原文也是「祝福」这个词：「凭着祝福撒种的，也凭着祝福收」。",
+       "en": "Literally “as a blessing and not as greed.” “Blessing” is a generous gift freely given; “greed” may be the giver’s grudging or the collector’s extortion. In the next verse “bountifully” is the same word: “whoever sows on the basis of blessings will also reap on the basis of blessings.”"
+      }
+     ]
+    },
+    {
+     "h": "b579e264",
+     "en": "And this: the one who sows sparingly will also reap sparingly, and the one who sows bountifully will also reap bountifully."
+    },
+    {
+     "h": "8d689ef5",
+     "en": "Each one as he has decided beforehand in his heart, not out of sorrow or out of compulsion, for God loves a cheerful giver.",
+     "cmp": [
+      {
+       "w": "hilaron gar dotēn agapai ho theos",
+       "note": "末一句化用旧约《箴言》22:8 古希腊文译本里多出来的一句（希伯来文本没有）。",
+       "en": "The last clause adapts a line found in the old Greek version of Proverbs 22:8 that is not in the Hebrew text."
+      }
+     ]
+    },
+    {
+     "h": "60c76f54",
+     "en": "And God is able to make all grace abound to you, so that in everything, always, having all sufficiency, you may abound in every good work,"
+    },
+    {
+     "h": "b017b582",
+     "en": "(as it is written, “He scattered abroad, he gave to the poor; his righteousness remains forever.”",
+     "cmp": [
+      {
+       "w": "hē dikaiosynē autou",
+       "note": "引的是旧约《诗篇》112:9，那里说的是敬畏上帝、乐意周济人的人。「义」在这里和下一节不是《罗马书》里「被算为对」的意思，而是指行出来的善行，尤其是周济。底本把第 9、10 两节放在一对圆括号里，白话的括号专门用来标补的字，所以没有照录，英文保留。",
+       "en": "The quotation is Psalm 112:9, about the person who fears God and gives freely to the poor. “Righteousness” here and in the next verse is not the “being counted right” of Romans but right conduct, especially almsgiving. The edition sets verses 9–10 in parentheses; the English keeps them, while the Chinese, which reserves parentheses for supplied words, does not."
+      }
+     ]
+    },
+    {
+     "h": "91c07970",
+     "en": "And the one who supplies seed to the sower and bread for food will supply and multiply your seed and increase the fruits of your righteousness;)"
+    },
+    {
+     "h": "52d08c67",
+     "en": "being enriched in everything for all generosity, which produces through us thanksgiving to God;"
+    },
+    {
+     "h": "b429ad6c",
+     "en": "for the ministry of this service is not only filling up the needs of the saints, but is also overflowing through many thanksgivings to God;",
+     "cmp": [
+      {
+       "w": "hē diakonia tēs leitourgias tautēs",
+       "note": "leitourgia 原指公民出钱为城邦办的公益，也用来指圣殿里的事奉。这里用它叫这笔捐款。",
+       "en": "Leitourgia originally meant a public service paid for by a citizen, and was also used of service in the temple. Here it names the collection."
+      }
+     ]
+    },
+    {
+     "h": "93892ba0",
+     "en": "through the proof of this service they glorify God for the submission of your confession to the gospel of Christ and the generosity of your sharing with them and with all,"
+    },
+    {
+     "h": "fcf2b037",
+     "en": "and in their prayer for you they long for you because of the surpassing grace of God upon you."
+    },
+    {
+     "h": "2dc06aa1",
+     "en": "Thanks be to God for his indescribable gift!"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · Paul Defends His Authority",
+   "no": 10,
+   "intro": "The tone changes: Paul answers his critics in Corinth. Some say he is weak in person and forceful only in letters; he replies that his weapons are not of the flesh yet pull down strongholds, and he will act when present as he writes when absent. He does not compare himself with self-commenders and boasts only within the field God assigned him, which includes Corinth.",
+   "verses": [
+    {
+     "h": "dcbcb970",
+     "en": "Now I myself, Paul, appeal to you through the meekness and gentleness of Christ, I who face to face am humble among you, but when absent am bold toward you;",
+     "cmp": [
+      {
+       "w": "hos kata prosōpon men tapeinos",
+       "note": "「见面的时候低声下气，不在的时候胆大」是保罗学批评他的人的口气说的（见第 10 节）。原文没有「照有些人说」，白话放在括号里。从这一章到第 13 章口气突然变得严厉，所以不少学者认为这四章原是另一封信（有人认为就是 2:4 说的那封流泪写的信，有人认为是更晚的一封）；现存的抄本都把十三章连在一起。",
+       "en": "“Humble face to face, bold when absent” is Paul echoing his critics (see verse 10). From here to chapter 13 the tone turns sharply severe, and many scholars think these four chapters were once a separate letter (some say the tearful letter of 2:4, others a later one); all surviving manuscripts have the thirteen chapters together."
+      }
+     ]
+    },
+    {
+     "h": "c3036db5",
+     "en": "and I beg that when present I may not have to be bold with the confidence with which I reckon to dare against some who reckon us as walking according to the flesh."
+    },
+    {
+     "h": "24307024",
+     "en": "For though we walk in the flesh, we do not wage war according to the flesh,",
+     "cmp": [
+      {
+       "w": "en sarki ... ou kata sarka",
+       "note": "原文是同一个词「肉体」的两种用法：「在肉体里」是说活在人的身体里，是个普通的人；「照着肉体」是说照人自己的那一套行事。白话前一个写「肉身」，后一个写「肉体」。",
+       "en": "The Greek uses one word, “flesh,” two ways: “in the flesh” means living in a human body as an ordinary person; “according to the flesh” means acting by merely human standards. The Chinese uses two different words for the two."
+      }
+     ]
+    },
+    {
+     "h": "fe1c024a",
+     "en": "for the weapons of our warfare are not fleshly but powerful through God for the pulling down of strongholds; we pull down reasonings"
+    },
+    {
+     "h": "e9dedacf",
+     "en": "and every high thing raised up against the knowledge of God, and take every thought captive to the obedience of Christ,"
+    },
+    {
+     "h": "95ee8bcb",
+     "en": "and are ready to punish every disobedience, when your obedience is fulfilled."
+    },
+    {
+     "h": "38749537",
+     "en": "Look at what is before your face. If anyone is confident in himself that he is Christ’s, let him reckon this again within himself, that just as he is Christ’s, so also are we.",
+     "cmp": [
+      {
+       "w": "Ta kata prosōpon blepete",
+       "note": "这个动词可以是命令（「你们看看眼前的事吧」，白话取这一种），可以是陈述（「你们只看外表」），也可以是问句，和合本取问句（「你们是看眼前的么」）。",
+       "en": "The verb can be a command (“Look at what is in front of you,” as translated), a statement (“You look only at appearances”), or a question, which the Union Version takes."
+      }
+     ]
+    },
+    {
+     "h": "94a3c512",
+     "en": "For even if I boast somewhat more about our authority, which the Lord gave for building up and not for pulling you down, I will not be put to shame,"
+    },
+    {
+     "h": "ec428054",
+     "en": "that I may not seem as if to frighten you through the letters."
+    },
+    {
+     "h": "f45a8178",
+     "en": "Because, “The letters,” one says, “are weighty and strong, but the presence of the body is weak and the speech of no account.”"
+    },
+    {
+     "h": "a1da0b41",
+     "en": "Let such a person reckon this, that what we are in word through letters when absent, such we are also in deed when present."
+    },
+    {
+     "h": "ea7a2dea",
+     "en": "For we do not dare to class or compare ourselves with some of those who commend themselves; but they, measuring themselves by themselves and comparing themselves with themselves, do not understand."
+    },
+    {
+     "h": "b9027af2",
+     "en": "But we will not boast beyond measure, but according to the measure of the field that God apportioned to us as a measure, to reach even as far as you.",
+     "cmp": [
+      {
+       "w": "kata to metron tou kanonos",
+       "note": "kanōn 本是量东西的直尺，引申为「标准」，也指量出来、划定的一块地方。第 13 到 16 节白话都写「范围」，指上帝分派给保罗去传福音的地区；和合本译「界限」。",
+       "en": "Kanōn is a measuring rod, hence a “standard,” and also the area measured out. In verses 13–16 it is rendered “field”: the territory God assigned Paul for his preaching. The Union Version has jièxiàn (“boundary”)."
+      }
+     ]
+    },
+    {
+     "h": "9b6cbe64",
+     "en": "For we are not overextending ourselves, as though we did not reach to you, for we came even as far as you first with the gospel of Christ,"
+    },
+    {
+     "h": "9a1c0cb9",
+     "en": "not boasting beyond measure in the labors of others, but having hope that, as your faith grows, we may be enlarged among you according to our field, abundantly,"
+    },
+    {
+     "h": "aef96bd3",
+     "en": "so as to proclaim the gospel in the regions beyond you, not to boast in another’s field over things already done."
+    },
+    {
+     "h": "5276c9c8",
+     "en": "But let the one who boasts boast in the Lord.",
+     "cmp": [
+      {
+       "w": "Ho de kauchōmenos en kyriōi kauchasthō",
+       "note": "这一句出自旧约《耶利米书》9:24 的意思，保罗在《哥林多前书》1:31 引过同一句，那里写明了是经上的话。这里没有写「经上说」，白话没有加引号。",
+       "en": "This is drawn from Jeremiah 9:24. Paul quotes the same line in 1 Corinthians 1:31, where he marks it as scripture; here there is no formula, so the translations add no quotation marks."
+      }
+     ]
+    },
+    {
+     "h": "28dd6016",
+     "en": "For it is not the one who commends himself who is approved, but the one whom the Lord commends."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · A Fool’s Boast: What Paul Has Suffered",
+   "no": 11,
+   "intro": "Paul asks them to bear with a little foolishness. He fears they are being led astray, as Eve was by the serpent, by people preaching another Jesus. He is no less than those “super-apostles,” explains why he took no money, and calls those men false apostles. Since others boast, so will he: his descent matches theirs, his sufferings exceed theirs. In the end he boasts only of weakness.",
+   "verses": [
+    {
+     "h": "0395cead",
+     "en": "I wish you would bear with me in a little foolishness; but indeed you do bear with me.",
+     "cmp": [
+      {
+       "w": "alla kai anechesthe mou",
+       "note": "后半句的动词可以是陈述（「其实你们是容忍我的」，白话取这一种，和合本同），也可以是命令（「请你们务必容忍我」）。",
+       "en": "The verb in the second half can be a statement (“indeed you do bear with me,” as translated and as in the Union Version) or a command (“do bear with me”)."
+      }
+     ]
+    },
+    {
+     "h": "38aca406",
+     "en": "For I am jealous for you with a jealousy of God, for I betrothed you to one husband, to present a pure virgin to Christ."
+    },
+    {
+     "h": "a377d142",
+     "en": "But I fear lest somehow, as the serpent deceived Eve by his craftiness, your minds should be corrupted from the simplicity and the purity that is toward Christ."
+    },
+    {
+     "h": "a3239251",
+     "en": "For if the one who comes proclaims another Jesus whom we did not proclaim, or you receive a different spirit which you did not receive, or a different gospel which you did not accept, you bear with it well enough."
+    },
+    {
+     "h": "ed2c665a",
+     "en": "For I reckon that I am in nothing behind the super-apostles.",
+     "cmp": [
+      {
+       "w": "tōn hyperlian apostolōn",
+       "note": "「超等使徒」指谁有两种通行的看法：一是指到哥林多来、自称比保罗高明的那些人（就是第 13 节说的「假使徒」）；一是指耶路撒冷的彼得、雅各等领头的使徒，那些人是打着他们的旗号。白话照字面译，不判断。",
+       "en": "There are two common views of who the “super-apostles” are: the rivals who came to Corinth claiming to outrank Paul (the “false apostles” of verse 13), or the leading apostles in Jerusalem such as Peter and James, whose name those rivals invoked. The translation keeps the phrase and does not decide."
+      }
+     ]
+    },
+    {
+     "h": "769c6918",
+     "en": "But even if I am untrained in speech, yet I am not in knowledge; but in every way we have made this manifest to you in all things."
+    },
+    {
+     "h": "a8ac96f5",
+     "en": "Or did I commit a sin in humbling myself so that you might be exalted, because I proclaimed the gospel of God to you free of charge?"
+    },
+    {
+     "h": "de8d0923",
+     "en": "I robbed other churches, taking wages from them for service to you,"
+    },
+    {
+     "h": "2502b864",
+     "en": "and when I was present with you and in need, I was a burden to no one; for the brothers who came from Macedonia filled up my need, and in everything I kept myself from being a burden to you, and will keep myself."
+    },
+    {
+     "h": "3c6fc1b4",
+     "en": "As the truth of Christ is in me, this boasting will not be stopped for me in the regions of Achaia."
+    },
+    {
+     "h": "b92aacf3",
+     "en": "Why? Because I do not love you? God knows."
+    },
+    {
+     "h": "c40f34ca",
+     "en": "But what I do I will also go on doing, so that I may cut off the opportunity of those who want an opportunity, that in what they boast about they may be found just as we also are."
+    },
+    {
+     "h": "a71ca97e",
+     "en": "For such people are false apostles, deceitful workers, disguising themselves as apostles of Christ."
+    },
+    {
+     "h": "fa892d2d",
+     "en": "And no wonder, for Satan himself disguises himself as an angel of light."
+    },
+    {
+     "h": "164f45de",
+     "en": "It is no great thing, then, if his servants also disguise themselves as servants of righteousness, whose end will be according to their works."
+    },
+    {
+     "h": "1bc4b37d",
+     "en": "I say again, let no one think me to be a fool; but if you do, receive me even as a fool, so that I too may boast a little."
+    },
+    {
+     "h": "db5d02e9",
+     "en": "What I am saying I say not according to the Lord, but as in foolishness, in this confidence of boasting."
+    },
+    {
+     "h": "732881b0",
+     "en": "Since many boast according to the flesh, I too will boast."
+    },
+    {
+     "h": "b877038c",
+     "en": "For you gladly bear with fools, being wise yourselves."
+    },
+    {
+     "h": "41906aa1",
+     "en": "For you bear it if someone enslaves you, if someone devours you, if someone takes from you, if someone exalts himself, if someone strikes you in the face."
+    },
+    {
+     "h": "e1fd06cb",
+     "en": "I say it to my shame, that we have been weak. But in whatever anyone dares, I speak in foolishness, I dare also."
+    },
+    {
+     "h": "fdac9a44",
+     "en": "Are they Hebrews? So am I. Are they Israelites? So am I. Are they seed of Abraham? So am I."
+    },
+    {
+     "h": "09b37d15",
+     "en": "Are they servants of Christ? I speak as one out of his mind: I more so; in labors far more, in prisons far more, in beatings beyond measure, in deaths often."
+    },
+    {
+     "h": "7cbf6a25",
+     "en": "From the Jews five times I received forty lashes less one,",
+     "cmp": [
+      {
+       "w": "tesserakonta para mian",
+       "note": "「四十减一」是犹太会堂里的刑罚：律法规定鞭打不可超过四十下（旧约《申命记》25:3），为免数错超过，习惯只打三十九下。下一节的「棍打」是罗马官府的刑罚。这一段列的事，《使徒行传》只记了一小部分。",
+       "en": "“Forty less one” was a synagogue punishment: the law set a limit of forty lashes (Deuteronomy 25:3), and to avoid exceeding it by miscount thirty-nine were given. Beating with rods, in the next verse, was a Roman punishment. Acts records only a small part of what is listed here."
+      }
+     ]
+    },
+    {
+     "h": "31dd9b93",
+     "en": "three times I was beaten with rods, once I was stoned, three times I was shipwrecked, a night and a day I have spent in the deep;"
+    },
+    {
+     "h": "4c0662e3",
+     "en": "on journeys often, in dangers from rivers, dangers from robbers, dangers from my own people, dangers from Gentiles, dangers in the city, dangers in the wilderness, dangers at sea, dangers among false brothers;"
+    },
+    {
+     "h": "e385535f",
+     "en": "in labor and toil, in sleepless nights often, in hunger and thirst, in fastings often, in cold and nakedness."
+    },
+    {
+     "h": "d40bb555",
+     "en": "Apart from the other things, there is what presses on me daily, the anxiety for all the churches.",
+     "cmp": [
+      {
+       "w": "chōris tōn parektos",
+       "note": "可以读成「除了这些外面的事」（和合本），也可以读成「除了没有提到的那些事」。白话写「除了这些以外」。",
+       "en": "This can be read “apart from these outward things” (so the Union Version) or “apart from the things left unmentioned.” The translations leave it open."
+      }
+     ]
+    },
+    {
+     "h": "f8fd90d6",
+     "en": "Who is weak, and I am not weak? Who is made to stumble, and I do not burn?"
+    },
+    {
+     "h": "90f60367",
+     "en": "If it is necessary to boast, I will boast of the things that belong to my weakness."
+    },
+    {
+     "h": "9f03b2b9",
+     "en": "The God and Father of the Lord Jesus, he who is blessed forever, knows that I am not lying."
+    },
+    {
+     "h": "26a4ce7b",
+     "en": "In Damascus the ethnarch of Aretas the king was guarding the city of the Damascenes to seize me,"
+    },
+    {
+     "h": "4be0c180",
+     "en": "and through a window I was let down in a basket through the wall and escaped his hands."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · The Third Heaven; The Thorn; Power in Weakness",
+   "no": 12,
+   "intro": "Still boasting, Paul turns to visions: a man he knows was caught up to the third heaven. He boasts only of weakness. A thorn was given him in the flesh; three times he asked the Lord to remove it and was told, “My grace is enough for you.” They forced this boasting on him. He is coming a third time, wants none of their money, and fears finding strife.",
+   "verses": [
+    {
+     "h": "3503db57",
+     "en": "It is necessary to boast; it is not profitable, but I will come to visions and revelations of the Lord."
+    },
+    {
+     "h": "bf89f7d8",
+     "en": "I know a man in Christ who fourteen years ago (whether in the body I do not know, or out of the body I do not know, God knows) was caught up as far as the third heaven.",
+     "cmp": [
+      {
+       "w": "anthrōpon en Christōi",
+       "note": "历来一般认为这个人就是保罗自己，他用第三人称来说，是不愿意拿这件事夸口（见第 5 到 7 节）。原文没有明说，白话照原文写「一个人」。「第三层天」是当时把天分成几层的说法，这里和第 4 节的「乐园」指同一个地方。",
+       "en": "This man has generally been taken to be Paul himself, speaking in the third person because he does not want to boast of it (see verses 5–7). The Greek does not say so, and the translations keep “a man.” The “third heaven” reflects the idea of several heavens; here it is the same place as “Paradise” in verse 4."
+      }
+     ]
+    },
+    {
+     "h": "4345afd0",
+     "en": "And I know such a man (whether in the body or apart from the body I do not know, God knows),"
+    },
+    {
+     "h": "7d358c2f",
+     "en": "that he was caught up into Paradise and heard unspeakable words, which it is not permitted for a man to speak."
+    },
+    {
+     "h": "49d1dbf1",
+     "en": "On behalf of such a man I will boast, but on my own behalf I will not boast, except in weaknesses."
+    },
+    {
+     "h": "881f07f8",
+     "en": "For if I should want to boast, I will not be a fool, for I will be speaking truth; but I refrain, lest anyone reckon to me more than what he sees in me or hears from me,"
+    },
+    {
+     "h": "bd85a76f",
+     "en": "and by the surpassing greatness of the revelations. Therefore, so that I might not exalt myself, a thorn was given to me in the flesh, a messenger of Satan, to buffet me, so that I might not exalt myself.",
+     "cmp": [
+      {
+       "w": "skolops tēi sarki",
+       "note": "「刺」也可以是「尖木桩」。这根「肉身上的刺」是什么，信里没有说。历来的猜测有：身体上的病（眼疾、头痛、癫痫等）、反对他的人、心里的试探。都不能确定，白话照字面译。",
+       "en": "“Thorn” can also mean a pointed stake. What this “thorn in the flesh” was the letter does not say. Guesses include a physical illness (of the eyes, headaches, epilepsy), his opponents, or inward temptation. None can be confirmed, and the translations keep the image."
+      }
+     ]
+    },
+    {
+     "h": "363c8160",
+     "en": "Concerning this I appealed to the Lord three times that it might depart from me."
+    },
+    {
+     "h": "40686de1",
+     "en": "And he has said to me, “My grace is sufficient for you, for power is made complete in weakness.” Most gladly, therefore, I will rather boast in my weaknesses, so that the power of Christ may dwell upon me."
+    },
+    {
+     "h": "455b5b8b",
+     "en": "Therefore I am well content in weaknesses, in insults, in hardships, in persecutions and distresses, for Christ’s sake; for when I am weak, then I am strong."
+    },
+    {
+     "h": "83e6576d",
+     "en": "I have become a fool; you compelled me. For I ought to have been commended by you, for in nothing was I behind the super-apostles, even though I am nothing."
+    },
+    {
+     "h": "1acc0efd",
+     "en": "The signs of the apostle were worked among you in all endurance, by signs and wonders and deeds of power."
+    },
+    {
+     "h": "36cafb0f",
+     "en": "For what is there in which you were made less than the rest of the churches, except that I myself was not a burden to you? Forgive me this wrong."
+    },
+    {
+     "h": "6592a803",
+     "en": "Look, this third time I am ready to come to you, and I will not be a burden, for I seek not what is yours but you; for the children ought not to save up for the parents, but the parents for the children."
+    },
+    {
+     "h": "031a07ac",
+     "en": "And I will most gladly spend and be utterly spent for your souls. If I love you more, am I loved less?"
+    },
+    {
+     "h": "db4c455f",
+     "en": "But let it be so: I did not weigh you down; but being crafty, I took you by deceit."
+    },
+    {
+     "h": "cabb2ad5",
+     "en": "Did I take advantage of you through any of those whom I have sent to you?"
+    },
+    {
+     "h": "09b571d8",
+     "en": "I urged Titus and sent the brother with him. Did Titus take advantage of you? Did we not walk in the same spirit? Not in the same footsteps?"
+    },
+    {
+     "h": "72327bcc",
+     "en": "Have you been thinking all along that we are defending ourselves to you? Before God, in Christ, we speak; and all things, beloved, are for your building up."
+    },
+    {
+     "h": "86a6c891",
+     "en": "For I fear lest somehow, when I come, I find you not such as I wish, and I be found by you such as you do not wish; lest somehow there be strife, jealousy, outbursts of anger, rivalries, slanders, whisperings, conceits, disorders;"
+    },
+    {
+     "h": "9383fc99",
+     "en": "lest when I come again my God humble me before you, and I mourn for many of those who sinned before and did not repent of the uncleanness and sexual immorality and licentiousness that they practiced."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13 · Final Warnings; Greetings and Blessing",
+   "no": 13,
+   "intro": "Paul is about to come for the third time and will not spare those who have sinned, since they want proof that Christ speaks through him. He tells them to test themselves, whether they are in the faith, and prays that they do what is right; he writes severely so that he need not be severe in person. The letter closes with exhortations, greetings and a blessing.",
+   "verses": [
+    {
+     "h": "88bd262d",
+     "en": "This is the third time I am coming to you. “By the mouth of two witnesses or three every word shall be established.”",
+     "cmp": [
+      {
+       "w": "epi stomatos dyo martyrōn kai triōn",
+       "note": "引的是旧约《申命记》19:15 关于定案要有证人的规矩。原文没有写「经上说」，但字句是引用，白话加了引号，和合本没有加。",
+       "en": "The quotation is the rule about witnesses in Deuteronomy 19:15. There is no formula of citation, but the wording is a quotation, so the translations mark it; the Union Version does not."
+      }
+     ]
+    },
+    {
+     "h": "68562428",
+     "en": "I have said beforehand and I say beforehand, as when present the second time and now being absent, to those who sinned before and to all the rest, that if I come again I will not spare,"
+    },
+    {
+     "h": "6568e10c",
+     "en": "since you seek proof of the Christ who speaks in me, who is not weak toward you but is powerful among you."
+    },
+    {
+     "h": "0a1aad98",
+     "en": "For indeed he was crucified out of weakness, but he lives by the power of God. For indeed we are weak in him, but we will live with him by the power of God toward you."
+    },
+    {
+     "h": "9ea5616d",
+     "en": "Examine yourselves, whether you are in the faith; test yourselves. Or do you not recognize about yourselves that Jesus Christ is in you? Unless indeed you fail the test.",
+     "cmp": [
+      {
+       "w": "dokimēn ... dokimazete ... adokimoi",
+       "note": "第 3 到 7 节是一串同字根的词：他们要保罗拿出「凭据」（dokimē），保罗叫他们「考验」（dokimazete）自己，看是不是「经不起考验」（adokimos）、「经得起考验」（dokimos）。白话尽量用「考验」这一个词来译。",
+       "en": "Verses 3–7 run on one root: they want “proof” (dokimē) from Paul, he tells them to “test” (dokimazete) themselves and see whether they are “unapproved” (adokimos) or “approved” (dokimos). The translations try to keep “test” and “proof” visible throughout."
+      }
+     ]
+    },
+    {
+     "h": "9a1c80ca",
+     "en": "But I hope that you will know that we do not fail the test."
+    },
+    {
+     "h": "9c9c0e70",
+     "en": "Now we pray to God that you do nothing evil, not that we may appear approved, but that you may do what is good, though we may be as those who fail the test."
+    },
+    {
+     "h": "1f219855",
+     "en": "For we cannot do anything against the truth, but only for the truth."
+    },
+    {
+     "h": "d84e7fa2",
+     "en": "For we rejoice whenever we are weak and you are strong; this also we pray for, your being made complete."
+    },
+    {
+     "h": "b00eadb9",
+     "en": "For this reason I write these things while absent, so that when present I may not have to act severely, according to the authority that the Lord gave me for building up and not for pulling down."
+    },
+    {
+     "h": "fac473a4",
+     "en": "Finally, brothers, rejoice, be made complete, be encouraged, be of the same mind, live in peace, and the God of love and peace will be with you.",
+     "cmp": [
+      {
+       "w": "chairete ... parakaleisthe",
+       "note": "chairete 可以是「要喜乐」，也是当时道别的话（「再会」）。parakaleisthe 可以是「要受安慰」（和合本）、「要接受劝勉」（白话），也可以是「要彼此劝勉」。",
+       "en": "Chairete can mean “rejoice” and was also the ordinary word for “farewell.” Parakaleisthe can be “be comforted” (the Union Version), “accept exhortation” (the Chinese here), or “encourage one another.”"
+      }
+     ]
+    },
+    {
+     "h": "c97fc0df",
+     "en": "Greet one another with a holy kiss. All the saints greet you."
+    },
+    {
+     "h": "2e818006",
+     "en": "The grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit be with all of you.",
+     "cmp": [
+      {
+       "w": "hē koinōnia tou hagiou pneumatos",
+       "note": "可以读成「与圣灵相交、在圣灵里有份」，也可以读成「圣灵所带来的彼此相交」。原文两种都通，白话写「圣灵的相交」，照原文的结构。这一句把主耶稣基督、上帝、圣灵三者并列，后来教会聚会结束时常用它作祝福。",
+       "en": "This can be read “fellowship with the Holy Spirit, a share in the Spirit” or “the fellowship among believers that the Spirit creates.” The Greek allows both, and the translations keep its structure. The verse names the Lord Jesus Christ, God and the Holy Spirit side by side, and later became a common closing blessing in church services."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Second Letter to the Corinthians",
+ "summary": "Paul’s most personal letter, written to the church in Corinth after a painful breach and a reconciliation: he explains his absence, describes a ministry carried out in weakness, urges them to finish a collection for the poor in Jerusalem, and answers rivals who questioned his standing as an apostle. 13 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这不是故事，是一封信。写信的人是保罗，最早把对耶稣的信仰传到各地的人之一；收信的是哥林多城里信耶稣的人。哥林多是希腊南部的港口大城，那里的教会是保罗自己在公元 50 年前后建立的（见《使徒行传》第 18 章）。一般认为这封信写在公元 55 到 56 年，是保罗在马其顿（希腊北部）写的。新约里保罗写给哥林多人的信有两封，这是后一封；在他的信里，这一封说自己的事最多。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "从头到尾是保罗在说话，所以本站的译文整封信不加引号。信的开头写着他和同工提摩太一同具名。信里「我」和「我们」换来换去：「我们」多半指保罗和他的同工，有时其实就是保罗自己，有时把收信的人也算在内。「你们」是哥林多的信徒。引号只用在他引旧约的话、学别人说他的话的地方。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "保罗和这群人的关系在这封信之前闹僵过。从信里能拼出的经过大致是：他写了《哥林多前书》之后去过一次，双方都很难过（2:1）；回来后他流着泪写了一封很重的信（2:4，多数人认为这封信没有留下来），由提多带去。他一路等提多的回音，等到马其顿，提多带回好消息：多数人回心转意了（第 7 章）。这封信就是在这之后写的。同时，哥林多来了一些自称使徒的人，说保罗没有资格，见面时软弱、只会在信里厉害，还不肯像正经老师那样收学费。信的最后四章是回应这些人。另外，保罗正在各地教会为耶路撒冷贫穷的信徒收一笔捐款，第 8、9 两章讲这件事。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是信里的口气变得很快：前七章是和好之后的宽慰，第 8、9 章谈捐款，第 10 章起突然变得严厉，带着讥讽。因此不少学者认为，现在这封信是把保罗写给哥林多的两三封信合在了一起；也有学者认为本来就是一封，只是写的时候又听到了新消息。现存的抄本都是十三章连在一起的。二是保罗说了许多反话，特别是第 11、12 章：他说自己在「夸口」、在「说傻话」，是学对手的样子来驳对手，夸的却尽是自己受的苦和自己的软弱。三是第 2 章中间说到找不到提多，话头忽然岔开，到第 7 章才接回来；6:14 到 7:1 一段也像是插进来的。四是抽象的说法不少（「在基督里」「义的职事」「上帝的义」），白话照原文的结构译，每章第一次出现时括号里有一句说明。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "使徒",
+     "被派出去传福音的人。保罗说自己是基督所派的使徒；这封信后半就是在争他算不算。"
+    ],
+    [
+     "职事",
+     "服事的差事，指保罗受托去做的传福音的工作。原文和「仆人」「服事」是同一个字根。"
+    ],
+    [
+     "安慰",
+     "原文这个词也有「鼓励」「劝勉」的意思。第 1 章和第 7 章用得最多。"
+    ],
+    [
+     "患难、软弱",
+     "保罗在各处受的苦和他自己的不行。信里反复说，上帝的能力正是在这些里面显出来的。"
+    ],
+    [
+     "夸口",
+     "拿什么当作自己的凭靠和光彩。全信出现三十多次；保罗说只在主里夸口，只夸自己的软弱。"
+    ],
+    [
+     "推荐",
+     "当时出门办事的人常带着别人写的推荐信。保罗说他不需要这种信，也不自己推荐自己。"
+    ],
+    [
+     "荣耀",
+     "上帝的光辉和尊贵。第 3、4 章拿摩西脸上的光来比。"
+    ],
+    [
+     "肉体",
+     "有时就是指人的身体（本站写「肉身」），有时指人靠自己、不顺从上帝的那一面，或者只是「照人平常的眼光」。"
+    ],
+    [
+     "和好",
+     "本来有隔阂的双方恢复关系。第 5 章说上帝借着基督使世人与自己和好。"
+    ],
+    [
+     "圣徒",
+     "属于上帝的人，指所有信耶稣的人，不是指少数特别圣洁的人。第 8、9 章里指耶路撒冷的信徒。"
+    ],
+    [
+     "恩典",
+     "上帝白白给的好意。第 8、9 章里这个词也用来叫那笔捐款，本站那里写「恩惠」。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信 13 章，大致分三段：第 1–7 章，保罗解释自己为什么没有来，讲他这份职事是怎么回事，最后说到和好的喜乐；第 8–9 章，为耶路撒冷信徒收捐款；第 10–13 章，回应批评他的人。想先读最有名的段落，读第 4 章（瓦器里的宝贝）、第 5 章（与上帝和好）和第 12 章（肉身上的刺）。想先弄清来龙去脉，按 1:1–2:13、第 7 章、第 10–13 章的顺序读。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is not a story but a letter. Its writer is Paul, one of the first to carry faith in Jesus from place to place; its readers are the believers in Jesus in Corinth, a large port city in southern Greece, where Paul himself had founded the church around 50 CE (see Acts 18). The letter is generally dated to 55–56 CE and was written from Macedonia in northern Greece. The New Testament has two letters of Paul to the Corinthians, and this is the later one; of all his letters it says the most about himself."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Paul speaks from beginning to end, so this site’s translation puts no quotation marks around the letter. Its opening names his co-worker Timothy alongside him. \"I\" and \"we\" alternate: \"we\" mostly means Paul and his co-workers, sometimes really just Paul, and sometimes includes the readers. \"You\" are the believers in Corinth. Quotation marks appear only where he quotes the Old Testament or repeats what others say about him."
+  },
+  {
+   "q": "What had happened",
+   "a": "Before this letter Paul’s relations with this community had broken down. As far as the letter lets us piece it together: after writing 1 Corinthians he made a visit that was painful on both sides (2:1); afterward he wrote a severe letter in tears (2:4, which most think is lost) and sent it with Titus. He waited anxiously for Titus all the way to Macedonia, where Titus brought good news: most of them had come round (chapter 7). This letter was written after that. Meanwhile some people calling themselves apostles had arrived in Corinth, saying that Paul was unqualified, weak in person and bold only in letters, and that he would not even take a fee as a proper teacher would. The last four chapters answer them. Paul was also gathering money among his churches for the poor believers in Jerusalem; chapters 8 and 9 deal with that."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, the tone shifts quickly: the first seven chapters breathe relief after a reconciliation, chapters 8 and 9 discuss the collection, and from chapter 10 the letter turns severe and sarcastic. Many scholars therefore think the present letter combines two or three letters Paul wrote to Corinth; others think it was one letter all along, written as fresh news came in. All surviving manuscripts have the thirteen chapters together. Second, Paul uses a good deal of irony, especially in chapters 11 and 12: he says he is \"boasting\" and \"talking like a fool,\" imitating his rivals in order to answer them, yet what he boasts of is his sufferings and his weakness. Third, in the middle of chapter 2, as he tells of not finding Titus, he breaks off, and the story resumes only in chapter 7; the passage 6:14–7:1 also reads like an insertion. Fourth, there are many abstract phrases (\"in Christ,\" \"the ministry of righteousness,\" \"the righteousness of God\"); the translation keeps their structure."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Apostle",
+     "One sent out to proclaim the gospel. Paul calls himself an apostle sent by Christ; the second half of the letter is a dispute over whether he counts as one."
+    ],
+    [
+     "Ministry",
+     "A task of service, here the work of proclaiming the gospel entrusted to Paul. In Greek it shares a root with \"servant\" and \"serve.\""
+    ],
+    [
+     "Comfort",
+     "The Greek word also means \"encouragement\" and \"exhortation.\" It is most frequent in chapters 1 and 7."
+    ],
+    [
+     "Affliction, weakness",
+     "The hardships Paul met everywhere and his own inadequacy. The letter says repeatedly that God’s power shows itself precisely in these."
+    ],
+    [
+     "Boasting",
+     "What one takes as one’s ground of confidence and pride. The word occurs more than thirty times; Paul says he boasts only in the Lord and only of his weakness."
+    ],
+    [
+     "Commend",
+     "Travelers of the time often carried letters of recommendation written by others. Paul says he needs no such letter and does not commend himself."
+    ],
+    [
+     "Glory",
+     "The radiance and honor of God. Chapters 3 and 4 compare it with the brightness on the face of Moses."
+    ],
+    [
+     "Flesh",
+     "Sometimes simply the human body; sometimes the side of a person that relies on itself and does not submit to God, or just \"by ordinary human standards.\""
+    ],
+    [
+     "Reconciliation",
+     "The restoring of a relationship between parties who were estranged. Chapter 5 says God reconciled the world to himself through Christ."
+    ],
+    [
+     "Saints",
+     "People who belong to God, meaning all believers in Jesus, not a few especially holy ones. In chapters 8 and 9 it refers to the believers in Jerusalem."
+    ],
+    [
+     "Grace",
+     "God’s freely given favor. In chapters 8 and 9 the same word is also used for the collection."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has 13 chapters in roughly three parts: chapters 1–7, Paul explains why he did not come, describes what his ministry is, and ends with the joy of reconciliation; chapters 8–9, the collection for the believers in Jerusalem; chapters 10–13, his answer to his critics. For the best-known passages, read chapter 4 (treasure in clay jars), chapter 5 (reconciliation with God) and chapter 12 (the thorn in the flesh). To follow the course of events first, read 1:1–2:13, then chapter 7, then chapters 10–13."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。这封信里抽象的说法（「在基督里」「义的职事」「上帝的义」「新的创造」）白话照原文的结构译，没有把它们改写成一句解释；有两种通行读法的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名地名跟和合本走（1:19 原文写的是「西鲁瓦诺」，和合本写「西拉」，白话也写「西拉」），只有「撒旦」「大马士革」用今天的写法；和合本的「外邦人」本站写「外族人」。和合本把原文的「肉体」在不同地方译成「情欲」「血气」「外貌」，把「灵」译成「精意」（3:6），这些地方白话照原文写，并在那一节加了注。",
+  "这封信的结尾，本站依据的希腊文底本和和合本的分节不一样。底本的第 13 章只有 13 节；和合本把第 12 节的后半句「众圣徒都问你们安」另编成第 13 节，于是最后那句祝福成了第 14 节，全章 14 节。本站节号跟底本：第 12 节的对照栏放了和合本的第 12、13 两节，第 13 节（祝福）的对照栏是和合本的第 14 节，节号差一。别处底本与和合本读法不同的地方不多，都在各节下面注明了，例如 1:10「将来也要救」、4:6 只有「基督」、4:14 只有「耶稣」、5:17 没有「一切」、8:7「我们放在你们里面的爱」、12:7 的断句、12:9 没有「我的」。底本在 9:9–10 用了一对圆括号，白话的圆括号专门标补的字，所以那里没有照录，英文保留。",
+  "这是一封信，全篇是保罗在说话，所以译文整篇不加引号；他引旧约、学别人说他的话的地方才用引号。信里引旧约，白话照这封信的希腊文译，和旧约原处的字句常有出入，出处写在对照注里。信里口气前后变化很大，学者对它原来是一封信还是几封信合成的看法不一（见第 6:14、10:1 两节的注）；本站照现存抄本的次序排，不作判断。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The abstract phrases of this letter (\"in Christ,\" \"the ministry of righteousness,\" \"the righteousness of God,\" \"new creation\") keep their structure in the Chinese rather than being rewritten as explanations, and where there are two common readings it follows one in the text and gives the other under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God 神 (Shén); this site’s plain Chinese writes 上帝 (Shàngdì). Names follow the Union Version (at 1:19 the Greek has Silvanus, the Union Version writes Silas, and the Chinese follows it), except that Satan and Damascus are spelled as they are today. The Union Version renders the Greek word \"flesh\" variously as \"passions,\" \"blood and temper\" or \"outward appearance,\" and \"spirit\" at 3:6 as \"inner meaning\"; the plain Chinese keeps the Greek word in these places and adds a note.",
+  "At the end of the letter the Greek edition this site follows and the Union Version divide the verses differently. The edition’s chapter 13 has 13 verses; the Union Version makes the second half of verse 12, \"All the saints greet you,\" a separate verse 13, so that the closing blessing becomes verse 14 and the chapter has 14 verses. This site follows the edition’s numbering: Union Version verses 12 and 13 are both shown beside verse 12, and beside verse 13 (the blessing) stands Union Version verse 14, one number off. Elsewhere the edition and the Union Version seldom differ in reading, and each case is noted under its verse, for example 1:10 \"will rescue,\" 4:6 \"Christ\" alone, 4:14 \"Jesus\" alone, 5:17 without \"all things,\" 8:7 \"the love from us that is in you,\" the punctuation of 12:7, and 12:9 without \"my.\" The edition sets 9:9–10 in parentheses; the English keeps them, while the Chinese, which reserves parentheses for supplied words, does not.",
+  "This is a letter, Paul speaking throughout, so the translation puts no quotation marks around it; they appear only where he quotes the Old Testament or repeats what others say of him. Those quotations are translated from this letter’s Greek, so the wording often differs from the Old Testament passage itself, whose reference is given in the notes. The tone of the letter changes sharply from part to part, and scholars disagree whether it was originally one letter or several joined together (see the notes at 6:14 and 10:1); this site follows the order of the surviving manuscripts and does not judge."
+ ]
+}

@@ -1,0 +1,690 @@
+{
+ "slug": "2timothy",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting; Do Not Be Ashamed of the Gospel",
+   "no": 1,
+   "intro": "Paul greets Timothy, remembers him night and day, and recalls his tears and the faith of his grandmother and mother. He reminds Timothy to rekindle the gift he received, not to be ashamed of testifying to the Lord or of Paul the prisoner, and to guard the teaching he heard. He adds that everyone in Asia has turned away from him, except Onesiphorus, who sought him out in Rome.",
+   "verses": [
+    {
+     "h": "4e3cceb8",
+     "en": "Paul, an apostle of Christ Jesus through the will of God, according to the promise of the life that is in Christ Jesus,"
+    },
+    {
+     "h": "134107f0",
+     "en": "to Timothy, beloved child: grace, mercy, peace from God the Father and Christ Jesus our Lord."
+    },
+    {
+     "h": "ccc232fe",
+     "en": "I give thanks to God, whom I serve as my forefathers did, with a pure conscience, as I have unceasing remembrance of you in my petitions night and day,"
+    },
+    {
+     "h": "7dbbff9c",
+     "en": "longing to see you, remembering your tears, so that I may be filled with joy,"
+    },
+    {
+     "h": "37cf1ad6",
+     "en": "having been reminded of the faith without pretense that is in you, which dwelt first in your grandmother Lois and your mother Eunice, and I am persuaded is in you also."
+    },
+    {
+     "h": "d2a3405e",
+     "en": "For this reason I remind you to rekindle the gift of God that is in you through the laying on of my hands;",
+     "cmp": [
+      {
+       "w": "anazōpyrein",
+       "note": "字面是「把火重新拨旺」。",
+       "en": "Literally \"to fan the fire back into flame.\""
+      },
+      {
+       "w": "dia tēs epitheseōs tōn cheirōn mou",
+       "note": "这里说是借着保罗自己按手；《提摩太前书》4:14 说的是长老们一同按手。",
+       "en": "Here the gift comes through the laying on of Paul's own hands; 1 Timothy 4:14 speaks of the hands of the council of elders."
+      }
+     ]
+    },
+    {
+     "h": "95eb0d62",
+     "en": "for God did not give us a spirit of timidity but of power and love and self-discipline."
+    },
+    {
+     "h": "6e073616",
+     "en": "So do not be ashamed of the testimony of our Lord, nor of me his prisoner, but share in suffering for the gospel according to the power of God,",
+     "cmp": [
+      {
+       "w": "ton desmion autou",
+       "note": "字面是「他的囚犯」。保罗是被罗马人关押的，他却说自己是主的囚犯。",
+       "en": "Literally \"his prisoner.\" Paul is held by the Romans, yet calls himself the Lord's prisoner."
+      }
+     ]
+    },
+    {
+     "h": "37685857",
+     "en": "who saved us and called us with a holy calling, not according to our works but according to his own purpose and grace, which was given to us in Christ Jesus before times eternal,"
+    },
+    {
+     "h": "413cb08f",
+     "en": "but has now been made manifest through the appearing of our Savior Jesus Christ, who abolished death and brought life and incorruption to light through the gospel,",
+     "cmp": [
+      {
+       "w": "epiphaneias",
+       "note": "「显现」在这两封信里多半指基督将来再来（如 4:1、4:8），这里指的是他已经来过的那一次。",
+       "en": "\"Appearing\" in these letters usually means Christ's future coming (as in 4:1 and 4:8); here it refers to his coming that has already taken place."
+      }
+     ]
+    },
+    {
+     "h": "13373fde",
+     "en": "for which I was appointed a herald and an apostle and a teacher."
+    },
+    {
+     "h": "03edf528",
+     "en": "For this reason I also suffer these things; but I am not ashamed, for I know whom I have believed, and I am persuaded that he is able to guard my deposit until that day.",
+     "cmp": [
+      {
+       "w": "tēn parathēkēn mou",
+       "note": "字面是「我的寄存物」。可以读成「我交托给他的」（比如保罗自己的性命），白话与和合本取这一种；也可以读成「他交托给我的」（就是福音，和第 14 节同一个词）。",
+       "en": "Literally \"my deposit.\" It may be what Paul has entrusted to him (his own life, for instance), as the Chinese here and the Union Version take it, or what has been entrusted to Paul (the gospel; the same word is used in verse 14)."
+      }
+     ]
+    },
+    {
+     "h": "07abb6c1",
+     "en": "Hold the pattern of healthy words that you heard from me, in the faith and love that are in Christ Jesus.",
+     "cmp": [
+      {
+       "w": "hygiainontōn logōn",
+       "note": "字面是「健康的话」，和合本译「纯正话语」。这是这几封信特有的说法。",
+       "en": "Literally \"healthy words,\" a phrase characteristic of these letters. The Union Version has chúnzhèng huàyǔ (\"pure and correct words\")."
+      }
+     ]
+    },
+    {
+     "h": "8cc6b23e",
+     "en": "Guard the good deposit through the Holy Spirit who dwells in us."
+    },
+    {
+     "h": "8dfd55e5",
+     "en": "You know this, that all who are in Asia turned away from me, among whom are Phygelus and Hermogenes."
+    },
+    {
+     "h": "6273c693",
+     "en": "May the Lord grant mercy to the household of Onesiphorus, because he often refreshed me and was not ashamed of my chain,"
+    },
+    {
+     "h": "0c134964",
+     "en": "but when he was in Rome he searched for me earnestly and found me—"
+    },
+    {
+     "h": "caba46c3",
+     "en": "may the Lord grant him to find mercy from the Lord on that day—and how much service he rendered in Ephesus, you know better.",
+     "cmp": [
+      {
+       "w": "heurein eleos",
+       "note": "原文有个呼应：阿尼色弗「找到了」保罗，保罗愿他「找到」（得着）怜悯。这里和 4:19 都只说到他的「一家」，有人据此推测他这时已经去世，信里没有明说。",
+       "en": "The Greek has an echo: Onesiphorus \"found\" Paul, and Paul prays that he may \"find\" mercy. Here and in 4:19 only his \"household\" is mentioned, from which some infer that he had died; the letter does not say."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Suffering like a Soldier; a Worker Unashamed",
+   "no": 2,
+   "intro": "Paul tells Timothy to pass on what he has heard to reliable people and to accept hardship like a soldier, an athlete, a farmer. He himself is chained for the gospel, but God's word is not chained; he quotes a saying about dying and living with Christ. Then disputes: avoid fights about words, correct opponents gently. He names two men who say the resurrection has already happened.",
+   "verses": [
+    {
+     "h": "46d1e8d9",
+     "en": "You then, my child, be strengthened in the grace that is in Christ Jesus,"
+    },
+    {
+     "h": "bb5bfa25",
+     "en": "and what you heard from me through many witnesses, entrust these things to faithful people who will be able to teach others also.",
+     "cmp": [
+      {
+       "w": "dia pollōn martyrōn",
+       "note": "字面是「借着许多见证人」。可以理解成「当着许多见证人的面」（白话与和合本取这一种），也可以理解成「有许多见证人可以证实」。",
+       "en": "Literally \"through many witnesses.\" It may mean \"in the presence of many witnesses,\" as the Chinese here and the Union Version take it, or \"as many witnesses can confirm.\""
+      }
+     ]
+    },
+    {
+     "h": "8ace65a7",
+     "en": "Share in suffering as a good soldier of Christ Jesus."
+    },
+    {
+     "h": "738a9e91",
+     "en": "No one serving as a soldier gets entangled in the affairs of everyday life, so that he may please the one who enlisted him."
+    },
+    {
+     "h": "077cc1f1",
+     "en": "And also if anyone competes as an athlete, he is not crowned unless he competes according to the rules.",
+     "cmp": [
+      {
+       "w": "stephanoutai",
+       "note": "字面是「被戴上花冠」。当时运动会的优胜者得的是枝叶编的花冠；和合本译「冠冕」，白话跟着写。4:8「义的冠冕」是同一个词。",
+       "en": "Literally \"is wreathed.\" Winners at the games received a wreath of leaves. The Union Version has guānmiǎn (\"crown\"), which the Chinese here follows; \"the crown of righteousness\" in 4:8 uses the same word."
+      }
+     ]
+    },
+    {
+     "h": "19227199",
+     "en": "The farmer who labors ought to be the first to partake of the fruits."
+    },
+    {
+     "h": "c344034c",
+     "en": "Consider what I say, for the Lord will give you understanding in everything."
+    },
+    {
+     "h": "5b241947",
+     "en": "Remember Jesus Christ, raised from the dead, of the seed of David, according to my gospel,"
+    },
+    {
+     "h": "55e23b2e",
+     "en": "in which I suffer hardship to the point of chains, as a criminal; but the word of God is not chained."
+    },
+    {
+     "h": "38d2d007",
+     "en": "Therefore I endure all things for the sake of the chosen, so that they too may obtain the salvation that is in Christ Jesus with eternal glory."
+    },
+    {
+     "h": "70e81885",
+     "en": "The saying is trustworthy: for if we died with him, we shall also live with him;",
+     "cmp": [
+      {
+       "w": "ei gar synapethanomen …",
+       "note": "第 11 节后半到第 13 节是四个「若……就……」的对句，句式整齐，一般认为是引了当时信徒中流传的一段诗句。原文的动词只带「一同」的前缀，没有写「和他」；英文照通行的做法补了「和他」。",
+       "en": "From the second half of verse 11 to verse 13 there are four matching \"if … then\" lines, generally thought to be quoted from a hymn current among believers. The Greek verbs carry only the prefix \"with\" and do not say \"with him\"; the English supplies it, as is usual."
+      }
+     ]
+    },
+    {
+     "h": "14abb66c",
+     "en": "if we endure, we shall also reign with him; if we deny him, he also will deny us;"
+    },
+    {
+     "h": "b47ed6e0",
+     "en": "if we are faithless, he remains faithful; he cannot deny himself.",
+     "cmp": [
+      {
+       "w": "ei apistoumen",
+       "note": "这个动词可以是「不守信、不忠」，也可以是「不信」。白话与和合本（「失信」）取前一种；后一种读法是：我们纵然不信，他仍是可信的。",
+       "en": "The verb can mean \"are unfaithful\" or \"do not believe.\" The Chinese here and the Union Version, shīxìn (\"break faith\"), take the first; on the second it reads \"if we do not believe, he remains trustworthy.\""
+      }
+     ]
+    },
+    {
+     "h": "241a3f8b",
+     "en": "Remind them of these things, solemnly charging them before the Lord not to fight about words, which is good for nothing, to the ruin of those who hear."
+    },
+    {
+     "h": "21510208",
+     "en": "Be diligent to present yourself approved to God, a worker with nothing to be ashamed of, cutting straight the word of truth.",
+     "cmp": [
+      {
+       "w": "orthotomounta",
+       "note": "字面是「直直地切开」，像开一条笔直的路或切一块方正的石头，新约里只出现这一次。意思是把真理的话处理得正确。和合本译「按着正意分解」。",
+       "en": "Literally \"cutting straight,\" as one cuts a straight road or squares a stone; the word occurs only here in the New Testament. The sense is handling the word of truth correctly. The Union Version has ànzhe zhèngyì fēnjiě (\"explain according to the right meaning\")."
+      }
+     ]
+    },
+    {
+     "h": "27e17c41",
+     "en": "But avoid the profane empty talk, for they will advance further in ungodliness,"
+    },
+    {
+     "h": "ffe8d62b",
+     "en": "and their talk will spread like gangrene; among them are Hymenaeus and Philetus,"
+    },
+    {
+     "h": "0bda4cef",
+     "en": "who have missed the mark concerning the truth, saying that the resurrection has already happened, and they are overturning the faith of some."
+    },
+    {
+     "h": "951db851",
+     "en": "Nevertheless the firm foundation of God stands, having this seal: “The Lord knows those who are his,” and, “Let everyone who names the name of the Lord depart from unrighteousness.”",
+     "cmp": [
+      {
+       "w": "egnō kyrios tous ontas autou",
+       "note": "第一句引自旧约《民数记》16:5（照希腊文译本）。第二句在旧约里没有完全相同的原句，意思接近《民数记》16:26 和《以赛亚书》52:11。",
+       "en": "The first line quotes Numbers 16:5 in its Greek version. The second has no exact Old Testament source; it is close in sense to Numbers 16:26 and Isaiah 52:11."
+      }
+     ]
+    },
+    {
+     "h": "a5b3c1be",
+     "en": "Now in a great house there are not only vessels of gold and silver but also of wood and clay, and some for honor and some for dishonor."
+    },
+    {
+     "h": "c02fce54",
+     "en": "So if anyone cleanses himself from these, he will be a vessel for honor, made holy, useful to the master, prepared for every good work."
+    },
+    {
+     "h": "e57ced29",
+     "en": "Flee youthful desires, and pursue righteousness, faith, love, peace, with those who call on the Lord out of a pure heart."
+    },
+    {
+     "h": "b44069a6",
+     "en": "But refuse the foolish and uninstructed controversies, knowing that they breed quarrels;"
+    },
+    {
+     "h": "6f0aec85",
+     "en": "and a slave of the Lord must not quarrel, but be gentle toward all, able to teach, patient under wrong,"
+    },
+    {
+     "h": "b3fff222",
+     "en": "in gentleness instructing those who oppose, if perhaps God may grant them repentance leading to knowledge of the truth,"
+    },
+    {
+     "h": "09f843e8",
+     "en": "and they may come to their senses out of the snare of the devil, having been captured alive by him for that one's will.",
+     "cmp": [
+      {
+       "w": "ezōgrēmenoi hyp' autou eis to ekeinou thelēma",
+       "note": "字面是「被他活捉了，为了那一位的意思」。原文用了两个不同的代词，各指谁有三种读法：一、都指魔鬼，白话与和合本取这一种；二、被魔鬼捉去的人醒悟过来，去行「那一位」也就是上帝的意思；三、被「他」也就是主的奴仆捉回来，去行上帝的意思。",
+       "en": "Literally \"having been captured alive by him for that one's will.\" The Greek uses two different pronouns, and there are three readings of who is meant: (1) both are the devil, as the Chinese here and the Union Version take it; (2) those captured by the devil come to their senses to do the will of \"that one,\" God; (3) they are captured by \"him,\" the Lord's slave, to do the will of God."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · The Last Days; Continue in What You Learned",
+   "no": 3,
+   "intro": "Paul says the last days will be hard and lists people's faults: love of self and money, the form of godliness without its power. Such people worm into households and mislead women, like those who opposed Moses, but will not get far. Timothy has followed Paul's teaching and seen his persecutions; he is to continue in what he learned, since all scripture is useful.",
+   "verses": [
+    {
+     "h": "6aaaf79c",
+     "en": "But know this, that in the last days difficult times will come."
+    },
+    {
+     "h": "92fd514b",
+     "en": "For people will be lovers of self, lovers of money, boasters, arrogant, slanderers, disobedient to parents, ungrateful, unholy,"
+    },
+    {
+     "h": "7140cb74",
+     "en": "heartless, implacable, malicious accusers, without self-control, savage, not lovers of good,"
+    },
+    {
+     "h": "66343d11",
+     "en": "betrayers, reckless, puffed up, lovers of pleasure rather than lovers of God,"
+    },
+    {
+     "h": "6912e14f",
+     "en": "having a form of godliness but having denied its power; turn away from these also."
+    },
+    {
+     "h": "b38ba966",
+     "en": "For from these are those who creep into households and take captive little women loaded down with sins, led by various desires,",
+     "cmp": [
+      {
+       "w": "gynaikaria",
+       "note": "这是「女人」一词的指小形式，字面是「小女人」，带轻蔑的口气。和合本译「无知妇女」，白话写「软弱的妇女」，英文照字面。",
+       "en": "A diminutive of \"woman,\" literally \"little women,\" used with contempt. The Union Version has wúzhī fùnǚ (\"ignorant women\"); the Chinese here has \"weak women\"; the English is literal."
+      }
+     ]
+    },
+    {
+     "h": "6be5a93e",
+     "en": "always learning and never able to come to knowledge of the truth."
+    },
+    {
+     "h": "c2fc3da1",
+     "en": "And in the way that Jannes and Jambres opposed Moses, so these also oppose the truth, people corrupted in mind, failing the test concerning the faith.",
+     "cmp": [
+      {
+       "w": "Iannēs kai Iambrēs",
+       "note": "这两个名字旧约里没有。犹太人的传说用它们称呼《出埃及记》第 7 章里和摩西斗法的埃及术士。",
+       "en": "These two names do not occur in the Old Testament. Jewish tradition gave them to the Egyptian magicians who contended with Moses in Exodus 7."
+      }
+     ]
+    },
+    {
+     "h": "d001befe",
+     "en": "But they will not advance further, for their folly will be evident to all, as that of those two also came to be."
+    },
+    {
+     "h": "5672b14d",
+     "en": "But you have closely followed my teaching, conduct, purpose, faith, patience, love, endurance,"
+    },
+    {
+     "h": "7d58fbc8",
+     "en": "persecutions, sufferings, such as happened to me in Antioch, in Iconium, in Lystra; what persecutions I endured, and out of them all the Lord rescued me.",
+     "cmp": [
+      {
+       "w": "en Antiocheia, en Ikoniō, en Lystrois",
+       "note": "这三处的事见《使徒行传》第 13、14 章。这里的安提阿是彼西底的安提阿，不是叙利亚的那一座；路司得是提摩太的家乡。",
+       "en": "The events in these three towns are told in Acts 13–14. This Antioch is Pisidian Antioch, not the one in Syria; Lystra was Timothy's home town."
+      }
+     ]
+    },
+    {
+     "h": "1f82ef9f",
+     "en": "And indeed all who want to live godly in Christ Jesus will be persecuted."
+    },
+    {
+     "h": "b3b87c8d",
+     "en": "But evil people and impostors will advance from bad to worse, deceiving and being deceived."
+    },
+    {
+     "h": "cfa88849",
+     "en": "But you, remain in the things you learned and were assured of, knowing from whom you learned them,"
+    },
+    {
+     "h": "8ed98b83",
+     "en": "and that from infancy you have known the sacred writings, which are able to make you wise for salvation through the faith that is in Christ Jesus."
+    },
+    {
+     "h": "92fbaff6",
+     "en": "All scripture is God-breathed and useful for teaching, for reproof, for correction, for training in righteousness,",
+     "cmp": [
+      {
+       "w": "pasa graphē theopneustos kai ōphelimos",
+       "note": "原文没有「是」这个动词，有两种通行的读法。一、「全部经书都是上帝呼气而出的，并且有益」，白话、英文与和合本取这一种。二、「凡上帝呼气而出的经书，也都有益」。写信时说的「经书」指犹太人的经书，就是后来的旧约。",
+       "en": "The Greek has no verb \"is,\" and there are two common readings: (1) \"All scripture is God-breathed and useful,\" followed by the Chinese, the English and the Union Version; (2) \"Every God-breathed scripture is also useful.\" When the letter was written, \"scripture\" meant the Jewish scriptures, the later Old Testament."
+      },
+      {
+       "w": "theopneustos",
+       "note": "这个词由「上帝」和「吹气」合成，字面是「上帝呼出的」，新约里只出现这一次。和合本译「神所默示的」。",
+       "en": "A compound of \"God\" and \"breathe,\" literally \"breathed out by God,\" found only here in the New Testament. The Union Version has Shén suǒ mòshì de (\"silently revealed by God\")."
+      }
+     ]
+    },
+    {
+     "h": "b19c3f67",
+     "en": "so that the person of God may be complete, fully equipped for every good work."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Preach the Word; Paul's Last Words",
+   "no": 4,
+   "intro": "Paul charges Timothy to preach the word in season and out of season, because people will turn from healthy teaching to teachers who suit their wishes. Of himself he says his departure is at hand; he has fought the fight and finished the race. Then personal matters: come before winter, bring Mark, the cloak and the scrolls; who has left; no one stood by him at his first defense; greetings.",
+   "verses": [
+    {
+     "h": "dc6a2dca",
+     "en": "I solemnly charge you before God and Christ Jesus, who is going to judge the living and the dead, and by his appearing and his kingdom:"
+    },
+    {
+     "h": "d1224560",
+     "en": "preach the word; stand ready in season, out of season; reprove, rebuke, exhort, with all patience and teaching."
+    },
+    {
+     "h": "73c1f89c",
+     "en": "For there will be a time when they will not put up with the healthy teaching, but, having itching ears, will heap up teachers for themselves according to their own desires,"
+    },
+    {
+     "h": "31fb80b9",
+     "en": "and will turn their ears away from the truth and turn aside to the myths."
+    },
+    {
+     "h": "9bbe075b",
+     "en": "But you, be sober in all things, suffer hardship, do the work of an evangelist, fulfill your service."
+    },
+    {
+     "h": "93b861da",
+     "en": "For I am already being poured out as a drink offering, and the time of my departure has come.",
+     "cmp": [
+      {
+       "w": "spendomai",
+       "note": "字面是「我正被浇出去」，用的是献祭时把酒倒出来的那个动词；保罗用它说自己的死。和合本译「被浇奠」。",
+       "en": "Literally \"I am being poured out,\" the verb for pouring wine in sacrifice; Paul uses it of his own death. The Union Version has bèi jiāodiàn (\"poured out as a libation\")."
+      },
+      {
+       "w": "analyseōs",
+       "note": "字面是「解开」，像船解缆、军队拔营，是当时说「去世」的委婉说法。",
+       "en": "Literally \"loosing,\" as a ship casts off or an army breaks camp; a common euphemism for death."
+      }
+     ]
+    },
+    {
+     "h": "84ccdd18",
+     "en": "I have fought the good fight, I have finished the race, I have kept the faith.",
+     "cmp": [
+      {
+       "w": "ton kalon agōna ēgōnismai",
+       "note": "agōn 可以指打仗，也可以指运动场上的比赛；和下一句「跑完了路」连着读，也可以译成「那美好的比赛我已经比过了」。",
+       "en": "Agōn can mean a fight or an athletic contest; read with the next clause about the race, it may also be rendered \"I have competed in the good contest.\""
+      },
+      {
+       "w": "tēn pistin tetērēka",
+       "note": "可以读成「守住了所信的道」（和合本取这一种），也可以读成「守住了信约、没有失信」。白话照字面写「信」。",
+       "en": "This may mean \"I have kept the faith,\" the content believed, as the Union Version takes it, or \"I have kept faith,\" that is, stayed loyal. The Chinese keeps the bare word."
+      }
+     ]
+    },
+    {
+     "h": "62f0ba9b",
+     "en": "From now on there is laid up for me the crown of righteousness, which the Lord, the righteous judge, will award to me on that day, and not only to me but also to all who have loved his appearing."
+    },
+    {
+     "h": "adb54c4f",
+     "en": "Be diligent to come to me quickly;"
+    },
+    {
+     "h": "ee93ff42",
+     "en": "for Demas, having loved the present age, deserted me and went to Thessalonica, Crescens to Galatia, Titus to Dalmatia."
+    },
+    {
+     "h": "890a8d5a",
+     "en": "Luke alone is with me. Pick up Mark and bring him with you, for he is useful to me for service."
+    },
+    {
+     "h": "6e2554bc",
+     "en": "And Tychicus I have sent to Ephesus."
+    },
+    {
+     "h": "5d015ba9",
+     "en": "The cloak that I left in Troas with Carpus, bring when you come, and the scrolls, especially the parchments."
+    },
+    {
+     "h": "b35d9f68",
+     "en": "Alexander the coppersmith did me much harm—the Lord will repay him according to his works—"
+    },
+    {
+     "h": "8350cb3c",
+     "en": "against whom you also must be on guard, for he strongly opposed our words."
+    },
+    {
+     "h": "97dcbf72",
+     "en": "At my first defense no one came to my side, but all deserted me—may it not be counted against them—",
+     "cmp": [
+      {
+       "w": "en tē prōtē mou apologia",
+       "note": "「申辩」是在法庭上为自己辩护。「第一次」通常理解为这一次受审的头一场聆讯，也有人理解为更早的一次受审。",
+       "en": "\"Defense\" is a speech in one's own defense in court. \"First\" is usually taken as the preliminary hearing of the present trial; some take it as an earlier trial."
+      }
+     ]
+    },
+    {
+     "h": "3d552987",
+     "en": "but the Lord stood by me and strengthened me, so that through me the proclamation might be fully carried out and all the nations might hear; and I was rescued from the lion's mouth.",
+     "cmp": [
+      {
+       "w": "ek stomatos leontos",
+       "note": "「狮子的口」多半理解为比喻，指极大的危险（参《诗篇》22:21）；也有人认为指罗马皇帝，或指斗兽场里的狮子。信里没有说明。",
+       "en": "\"The lion's mouth\" is mostly taken as a figure for extreme danger (compare Psalm 22:21); some think it means the emperor, or the lions of the arena. The letter does not explain."
+      }
+     ]
+    },
+    {
+     "h": "d953d3e6",
+     "en": "The Lord will rescue me from every evil deed and will save me into his heavenly kingdom; to him be the glory to the ages of the ages. Amen."
+    },
+    {
+     "h": "e00e9f1d",
+     "en": "Greet Prisca and Aquila and the household of Onesiphorus.",
+     "cmp": [
+      {
+       "w": "Priskan",
+       "note": "原文写的是 Priska，《使徒行传》里用的是这个名字的小称 Priskilla，是同一个人；和合本这里也写「百基拉」，白话跟着写。她和丈夫亚居拉是保罗的老朋友，见《使徒行传》第 18 章。",
+       "en": "The Greek has Prisca; Acts uses the diminutive Priscilla for the same woman, and the Union Version writes the Acts form here too, which the Chinese follows. She and her husband Aquila were old friends of Paul; see Acts 18."
+      }
+     ]
+    },
+    {
+     "h": "bd930c0c",
+     "en": "Erastus remained in Corinth, and Trophimus I left in Miletus, sick."
+    },
+    {
+     "h": "6247e6c8",
+     "en": "Be diligent to come before winter. Eubulus greets you, and Pudens and Linus and Claudia and all the brothers."
+    },
+    {
+     "h": "39328ce9",
+     "en": "The Lord be with your spirit. Grace be with you.",
+     "cmp": [
+      {
+       "w": "meta tou pneumatos sou … meth' hymōn",
+       "note": "前一句的「你」是单数，说的是提摩太；后一句的「你们」是复数，是对读这封信的众人说的。",
+       "en": "The first \"your\" is singular, addressed to Timothy; the second \"you\" is plural, addressed to all who would hear the letter read."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Second Letter to Timothy",
+ "summary": "A letter in Paul’s name, written from prison in the expectation of death, to his younger co-worker Timothy: do not be ashamed, accept hardship, guard what you were taught and pass it on, keep clear of empty disputes, and come quickly, before winter. 4 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信，而且是一封很私人的信。信里写信的人自称保罗，正被关在牢里，觉得自己快要死了；收信的是他的学生提摩太。信里一面嘱咐提摩太守住所学的、接着传下去，一面交代自己的近况，催他赶快来见一面。它和《提摩太前书》《提多书》常合称「教牧书信」，但这一封讲教会制度的话很少，更像一个老师临终前留给学生的话。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "信里自称是保罗写的。保罗是最早把对耶稣的信仰传到各地的人之一（他的经历见《使徒行传》后半卷）。传统上认为这是保罗在罗马被处死以前、约公元 60 年代中期写的最后一封信；不少学者认为是保罗去世以后、约公元 1 世纪末，有人用他的名义写的，理由是用词和文风同保罗别的信不大一样；也有学者认为信里那些私人的细节出自保罗本人。本站的译文和导读照信里的说法写「保罗」。提摩太是路司得人（在今土耳其中南部），母亲友尼基和外祖母罗以都是信徒，他年轻时就跟着保罗传道。全信的「我」是写信的人，「你」是提摩太。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "照信里说的，保罗被锁链锁着关在罗马，已经受过一次审，当时没有人出面帮他。许多人离开了他，只有路加还在身边。他要提摩太在冬天以前赶来，带上马可，还有他留在特罗亚的斗篷和书卷。提摩太那边（一般认为还在以弗所）有人在教别的东西，比如说复活已经发生过了；信里要他躲开无谓的争辩，温和地纠正反对的人。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是人名很多，尤其是第 1 章末尾和第 4 章后半，都是保罗身边来来去去的人，不认识也不妨碍读下去。二是比方多：士兵、运动员、农夫、大户人家的器皿、奠酒、赛跑、冠冕，每个都只说一两句。三是有几处话说得很短，历来有不止一种读法（如 2:26、3:16），本站在正文里取一种，另一种写在那一节下面。四是「那日」「显现」这样的词，指的是基督将来再来、审判世人的日子。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "福音",
+     "好消息，指关于耶稣基督的信息。信里说保罗是为它坐牢的。"
+    ],
+    [
+     "以……为耻",
+     "第 1 章反复出现。当时跟一个被关押的犯人有牵连是丢脸、也有危险的事。"
+    ],
+    [
+     "所托付的",
+     "字面是「寄存的东西」，托人保管、要原样交还的财物；信里用来指交给提摩太的教导。"
+    ],
+    [
+     "健全的教导、健全的话",
+     "字面是「健康的」，指写信的人认为正确、对人有益的教导。"
+    ],
+    [
+     "显现",
+     "多半指基督将来再来；1:10 一处指他已经来过的那一次。"
+    ],
+    [
+     "那日",
+     "基督再来、审判世人的日子。"
+    ],
+    [
+     "敬虔",
+     "敬畏上帝，并且照这样去生活。"
+    ],
+    [
+     "经书",
+     "写信时指犹太人的经书，就是后来基督徒说的旧约。"
+    ],
+    [
+     "按手",
+     "把手放在人头上，表示委派他担任某项职分，或为他祷告。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信只有 4 章，可以一口气读完。想先读最有名的一段，看第 4 章第 6 到 8 节，保罗说自己「仗打过了，路跑完了」；接着把第 4 章读完，那里全是具体的人和事。第 1 章是问安和回忆，第 2 章是几个比方和对付争辩的办法，第 3 章讲末后的日子和经书的用处。先读过《提摩太前书》的话，两封信里重复的词和人名会更容易认。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "It is a letter, and a very personal one. The writer names himself as Paul; he is in prison and expects to die soon. The recipient is his pupil Timothy. The letter both charges Timothy to hold on to what he was taught and pass it on, and reports on Paul’s own situation, urging Timothy to come and see him quickly. With 1 Timothy and Titus it is often called one of the Pastoral Letters, but this one says little about church organization and reads more like a teacher’s last words to a student."
+  },
+  {
+   "q": "Who wrote it, and to whom",
+   "a": "The letter says it is from Paul, one of the first to carry faith in Jesus from place to place (his story is told in the second half of Acts). Tradition holds that it is Paul’s last letter, written in the mid-60s CE before he was put to death in Rome; many scholars think it was written in his name after his death, toward the end of the first century, because its vocabulary and style differ from Paul’s other letters; some scholars think the personal details come from Paul himself. This site’s translation and introductions say \"Paul,\" as the letter does. Timothy came from Lystra, in what is now south-central Turkey; his mother Eunice and grandmother Lois were believers, and he traveled with Paul from his youth. Throughout, \"I\" is the writer and \"you\" is Timothy."
+  },
+  {
+   "q": "The setting",
+   "a": "According to the letter, Paul is in chains in Rome and has already had one hearing, at which no one stood by him. Many have left him; only Luke is with him. He asks Timothy to come before winter and to bring Mark, along with the cloak and scrolls he left at Troas. Where Timothy is (usually thought to be Ephesus still), some are teaching other things, for example that the resurrection has already happened; Timothy is told to keep clear of pointless disputes and to correct opponents gently."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, there are many names, especially at the end of chapter 1 and in the second half of chapter 4: people coming and going around Paul. You can read on without knowing them. Second, there are many comparisons, each only a line or two: the soldier, the athlete, the farmer, the vessels of a great house, the drink offering, the race, the crown. Third, a few compressed sentences have long had more than one reading (2:26 and 3:16, for example); this site follows one in the text and gives the other under the verse. Fourth, words such as \"that day\" and \"appearing\" refer to the future day when Christ comes again and judges."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Gospel",
+     "Good news: the message about Jesus Christ. The letter says Paul is in prison for it."
+    ],
+    [
+     "Ashamed",
+     "Repeated through chapter 1. To be associated with a prisoner was then both a disgrace and a danger."
+    ],
+    [
+     "The deposit",
+     "Property left in someone’s keeping to be returned intact; in the letter, the teaching entrusted to Timothy."
+    ],
+    [
+     "Healthy teaching, healthy words",
+     "Literally \"healthy,\" often translated \"sound\": the teaching the writer holds to be right and good for people."
+    ],
+    [
+     "Appearing",
+     "Usually the future coming of Christ; in 1:10 it is his coming that has already happened."
+    ],
+    [
+     "That day",
+     "The day when Christ comes again and judges."
+    ],
+    [
+     "Godliness",
+     "Reverence for God and a life lived accordingly."
+    ],
+    [
+     "Scripture",
+     "When the letter was written, the Jewish scriptures, which Christians later called the Old Testament."
+    ],
+    [
+     "Laying on of hands",
+     "Placing hands on someone’s head to appoint that person to a role, or to pray for them."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has only 4 chapters and can be read at one sitting. For the best-known passage, read chapter 4, verses 6 to 8, where Paul says he has fought the fight and finished the race; then read the rest of chapter 4, which is all concrete people and events. Chapter 1 is greeting and memories, chapter 2 a set of comparisons and advice on handling disputes, chapter 3 the last days and the usefulness of scripture. If you have read 1 Timothy first, the words and names the two letters share will be easier to recognize."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。这是一封信，全篇是写信的人在说话，所以译文整篇不加引号，只有 2:19 引两句印记上的话时才用。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名、地名跟和合本走，生僻的地名第一次出现时括号里说明在哪里；和合本的「外邦人」本站写「外族人」。",
+  "这封信里底本与和合本没有整句的出入，差别在和合本补的字和挪动的次序上：1:7 原文是「灵」，和合本作「心」；2:3 的「和我」、2:11 的「与基督」、2:21 的「卑贱的事」是和合本补的；1:3–4 的「昼夜」原文在第 3 节。这些都在那一节注明了。",
+  "有几处原文可以有两种以上的读法，白话在正文里取了一种，其余的写在那一节下面，不作判断：1:12「我所交托给他的」；2:13「不守信」；2:26 被谁捉去、顺从谁的意思；3:16「全部经书都是上帝呼气而出的」；4:7「信我已经守住了」。信里的比方（奠酒、冠冕、狮子的口）照字面译，只在括号或注里说明当时指的是什么。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. This is a letter in which the writer speaks throughout, so the translation puts no quotation marks around it and uses them only at 2:19, for the two lines of the inscription. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God 神 (Shén); this site’s plain Chinese writes 上帝 (Shàngdì). Names of people and places follow the Union Version.",
+  "In this letter the Greek edition and the Union Version do not differ by whole sentences; the differences lie in words the Union Version supplies and in word order. At 1:7 the Greek has \"spirit\" where the Union Version has \"heart\"; \"with me\" in 2:3, \"with Christ\" in 2:11 and \"what is base\" in 2:21 are supplied by the Union Version; and \"night and day,\" which the Union Version places in 1:4, stands in 1:3 in the Greek. Each is noted under its verse.",
+  "In several places the Greek allows two or more readings. The translation follows one and gives the others under the verse without deciding between them: \"what I have entrusted to him\" in 1:12; \"faithless\" in 2:13; who has captured whom, and for whose will, in 2:26; \"All scripture is God-breathed\" in 3:16; \"I have kept the faith\" in 4:7. The letter’s figures (the drink offering, the crown, the lion’s mouth) are translated literally, with what they referred to explained only in parentheses or notes."
+ ]
+}

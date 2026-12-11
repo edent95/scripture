@@ -1,0 +1,2022 @@
+{
+ "slug": "hebrews",
+ "chapters": [
+  {
+   "title": "Chapter 1 · God Has Spoken by a Son, Greater than the Angels",
+   "no": 1,
+   "intro": "With no greeting, the book opens: God once spoke by the prophets and has now spoken by a Son, heir of all things, who made purification for sins and sat down at God’s right hand. The writer then quotes seven Old Testament passages to show one thing: the Son is greater than the angels, who are spirits sent to serve.",
+   "verses": [
+    {
+     "h": "e6ff2df6",
+     "en": "At many times and in many ways God spoke long ago to the fathers by the prophets;"
+    },
+    {
+     "h": "0b3cd34d",
+     "en": "in these last days he has spoken to us by a Son, whom he appointed heir of all things, through whom also he made the ages.",
+     "cmp": [
+      {
+       "w": "tous aiōnas",
+       "note": "字面是「诸世代」，这里指整个宇宙，连同它经历的时间。和合本译「诸世界」，白话跟着写；英文照字面写 ages。",
+       "en": "Literally “the ages,” here the whole universe together with its span of time. The Union Version says zhū shìjiè (“the worlds”) and the Chinese follows it; the English keeps “ages.”"
+      }
+     ]
+    },
+    {
+     "h": "c6ceee7d",
+     "en": "He is the radiance of his glory and the exact imprint of his being, and he bears all things by the word of his power. Having made purification for sins, he sat down at the right hand of the Majesty on high,",
+     "cmp": [
+      {
+       "w": "charaktēr tēs hypostaseōs",
+       "note": "charaktēr 是印章压出来的印记，和印章本身一模一样；hypostasis 是「实在、本体」。和合本译「本体的真像」。「坐在右边」是引《诗篇》110:1 的说法，第 13 节会整句引出来。",
+       "en": "Charaktēr is the mark a seal stamps, identical to the seal; hypostasis is “reality, being.” The Union Version has běntǐ de zhēnxiàng (“the true likeness of his being”). “Sat down at the right hand” echoes Psalm 110:1, quoted in full in verse 13."
+      }
+     ]
+    },
+    {
+     "h": "b9d82837",
+     "en": "having become as much superior to the angels as the name he has inherited is more excellent than theirs."
+    },
+    {
+     "h": "44abe7fc",
+     "en": "For to which of the angels did he ever say, “You are my Son; today I have begotten you”? And again, “I will be a father to him, and he will be a son to me”?",
+     "cmp": [
+      {
+       "w": "Huios mou ei sy",
+       "note": "前一句引《诗篇》2:7，后一句引《撒母耳记下》7:14。这一章的引文都照这卷书的希腊文译，和旧约原处的字句有出入。",
+       "en": "The first quotation is Psalm 2:7, the second 2 Samuel 7:14. The quotations in this chapter are translated from the Greek of this book and differ in wording from the Old Testament passages themselves."
+      }
+     ]
+    },
+    {
+     "h": "cfb2b55f",
+     "en": "And again, when he brings the firstborn into the world, he says, “And let all God’s angels worship him.”",
+     "cmp": [
+      {
+       "w": "hotan de palin eisagagē",
+       "note": "palin（再）可以只是「再引一句」，也可以连着动词读成「他再次把长子带进世界的时候」。白话和和合本取前一种。引的话见《申命记》32:43 的古希腊文译本，又见《诗篇》97:7。",
+       "en": "Palin (“again”) may simply introduce another quotation or go with the verb: “when he again brings the firstborn into the world.” The Chinese here and the Union Version take the first. The words quoted are found in the old Greek version of Deuteronomy 32:43; compare Psalm 97:7."
+      }
+     ]
+    },
+    {
+     "h": "5cf5a72e",
+     "en": "And of the angels he says, “He makes his angels winds, and his ministers a flame of fire.”",
+     "cmp": [
+      {
+       "w": "ho poiōn tous angelous autou pneumata",
+       "note": "引《诗篇》104:4，照古希腊文译本的次序：把天使变成风。和合本这里译成「以风为使者」，次序反过来，是照希伯来文的读法。pneumata 可以是「风」，也可以是「灵」。",
+       "en": "Psalm 104:4 in the order of the old Greek version: he makes his angels into winds. The Union Version turns it round, yǐ fēng wéi shǐzhě (“makes winds his messengers”), following the Hebrew. Pneumata can mean “winds” or “spirits.”"
+      }
+     ]
+    },
+    {
+     "h": "08cea0f4",
+     "en": "But of the Son, “Your throne, O God, is forever and ever, and the scepter of uprightness is the scepter of your kingdom.",
+     "cmp": [
+      {
+       "w": "ho thronos sou ho theos",
+       "note": "通行的读法是把 ho theos 当呼语：「上帝啊，你的宝座……」，就是称儿子为上帝。也可以读成「上帝是你的宝座，直到永远」。第 8–9 节引的是《诗篇》45:6–7。",
+       "en": "The usual reading takes ho theos as an address, “Your throne, O God,” so that the Son is called God. It can also be read “God is your throne forever.” Verses 8–9 quote Psalm 45:6–7."
+      }
+     ]
+    },
+    {
+     "h": "58546929",
+     "en": "You have loved righteousness and hated lawlessness; therefore God, your God, has anointed you with the oil of gladness beyond your companions.”"
+    },
+    {
+     "h": "e41d0cbc",
+     "en": "And, “You, Lord, in the beginning laid the foundation of the earth, and the heavens are the works of your hands;",
+     "cmp": [
+      {
+       "w": "Sy katʼ archas, kyrie",
+       "note": "第 10–12 节引《诗篇》102:25–27。那首诗原是对上帝说的，作者把它当作对儿子说的话。",
+       "en": "Verses 10–12 quote Psalm 102:25–27. The psalm addresses God; the writer takes it as spoken to the Son."
+      }
+     ]
+    },
+    {
+     "h": "bc06044c",
+     "en": "they will perish, but you remain; and they will all grow old like a garment,"
+    },
+    {
+     "h": "0c686768",
+     "en": "and like a cloak you will roll them up, like a garment, and they will be changed. But you are the same, and your years will not come to an end.”"
+    },
+    {
+     "h": "57c7bd66",
+     "en": "And to which of the angels has he ever said, “Sit at my right hand until I make your enemies a footstool for your feet”?",
+     "cmp": [
+      {
+       "w": "Kathou ek dexiōn mou",
+       "note": "引《诗篇》110:1。这首诗是全书用得最多的一处旧约：第 1 节讲「坐在右边」，第 4 节讲「照着麦基洗德的体系永远作祭司」，第 5–7 章会反复引它。",
+       "en": "Psalm 110:1. This psalm is the Old Testament text the book uses most: its first verse speaks of sitting at the right hand, its fourth of “a priest forever according to the order of Melchizedek,” quoted repeatedly in chapters 5–7."
+      }
+     ]
+    },
+    {
+     "h": "3d99a767",
+     "en": "Are they not all ministering spirits, sent out to serve for the sake of those who are going to inherit salvation?"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · So Great a Salvation; Jesus Made Like His Brothers",
+   "no": 2,
+   "intro": "First a warning: if the law delivered by angels could not be broken, the salvation the Lord himself announced must not be neglected. Then a psalm about all things being put under man’s feet: not yet seen, but Jesus is seen, made lower than the angels, dying, crowned with glory. He took flesh and blood to break the devil’s power, and so became a merciful, faithful high priest.",
+   "verses": [
+    {
+     "h": "a13147a3",
+     "en": "Therefore we must pay much closer attention to what we have heard, lest we drift away."
+    },
+    {
+     "h": "1544897f",
+     "en": "For if the word spoken through angels proved firm, and every transgression and disobedience received a just penalty,",
+     "cmp": [
+      {
+       "w": "ho diʼ angelōn lalētheis logos",
+       "note": "「借着天使传的话」指上帝在西奈山颁给摩西的律法。旧约没有明说天使在场，这是当时犹太人通行的说法，《使徒行传》7:53、《加拉太书》3:19 也这样说。",
+       "en": "“The word spoken through angels” is the law given to Moses at Sinai. The Old Testament does not say outright that angels were present; this was the common Jewish understanding of the time, found also in Acts 7:53 and Galatians 3:19."
+      }
+     ]
+    },
+    {
+     "h": "ee9e539e",
+     "en": "how shall we escape if we neglect so great a salvation? It was first spoken through the Lord and was confirmed to us by those who heard,",
+     "cmp": [
+      {
+       "w": "hypo tōn akousantōn eis hēmas ebebaiōthē",
+       "note": "作者把自己算在「听别人转述」的人里，不是亲耳听过耶稣的人。这是历来讨论这卷书作者是谁时常引的一句。",
+       "en": "The writer counts himself among those who received the message from others, not among those who heard Jesus himself. The sentence is often cited in discussions of who wrote the book."
+      }
+     ]
+    },
+    {
+     "h": "ff9271eb",
+     "en": "while God also bore witness with signs and wonders and various mighty works and distributions of the Holy Spirit according to his will."
+    },
+    {
+     "h": "67ded972",
+     "en": "For it was not to angels that he subjected the world to come, of which we are speaking."
+    },
+    {
+     "h": "4d3de2fc",
+     "en": "But someone has testified somewhere, saying, “What is man, that you remember him, or the son of man, that you care for him?",
+     "cmp": [
+      {
+       "w": "huios anthrōpou",
+       "note": "第 6–8 节引《诗篇》8:4–6。「人子」在这首诗里是「人」的另一种说法，和合本译「世人」；福音书里耶稣用这个词称呼自己。作者在第 9 节把这首诗用在耶稣身上。",
+       "en": "Verses 6–8 quote Psalm 8:4–6. “Son of man” in the psalm is another way of saying “man,” and the Union Version renders it shìrén (“humankind”); in the Gospels Jesus uses the phrase of himself. In verse 9 the writer applies the psalm to Jesus."
+      }
+     ]
+    },
+    {
+     "h": "7062358f",
+     "en": "You made him for a little while lower than the angels; you crowned him with glory and honor,",
+     "cmp": [
+      {
+       "w": "brachy ti",
+       "note": "可以是「一点点」（说程度），也可以是「一小段时间」（说时间）。和合本取前一种（「微小一点」）；白话和英文取后一种，因为第 9 节说的是耶稣一时降卑、随后得荣耀。",
+       "en": "The phrase can mean “a little” (degree) or “for a little while” (time). The Union Version takes the first; the Chinese and English here take the second, since verse 9 speaks of Jesus being brought low for a time and then crowned."
+      }
+     ]
+    },
+    {
+     "h": "5587c92c",
+     "en": "you put all things in subjection under his feet.” For in subjecting all things to him, he left nothing that is not subject to him. But now we do not yet see all things subjected to him."
+    },
+    {
+     "h": "6337976c",
+     "en": "But we see him who for a little while was made lower than the angels, Jesus, crowned with glory and honor because of the suffering of death, so that apart from God he might taste death for everyone.",
+     "cmp": [
+      {
+       "w": "chōris theou",
+       "note": "本站的底本读「离了上帝」，只有少数抄本和几位早期作者这样读；绝大多数抄本读「因着上帝的恩典」（chariti theou），两个词在希腊文里只差几个字母。和合本跟后一种。",
+       "en": "The edition this site follows reads “apart from God,” found in a few manuscripts and several early writers; the great majority read “by the grace of God” (chariti theou), which differs by only a few letters. The Union Version follows the latter."
+      }
+     ]
+    },
+    {
+     "h": "af05f87a",
+     "en": "For it was fitting for him, for whom are all things and through whom are all things, in bringing many sons to glory, to make the pioneer of their salvation perfect through sufferings.",
+     "cmp": [
+      {
+       "w": "ton archēgon … teleiōsai",
+       "note": "archēgos 是「带头开路的人、创始的人」，和合本译「元帅」。teleioō（使完全）在这卷书里反复出现，有「达到目标、成全」的意思；也用来说祭司就职。白话一律写「完全」。",
+       "en": "Archēgos is “one who leads the way, founder”; the Union Version has yuánshuài (“commander”). Teleioō (“make perfect”) recurs throughout the book with the sense of “bring to the goal, complete,” and is also used of installing a priest. The Chinese renders it wánquán (“complete, perfect”) throughout."
+      }
+     ]
+    },
+    {
+     "h": "1c1e6402",
+     "en": "For both he who sanctifies and those who are sanctified are all of one; for which reason he is not ashamed to call them brothers,",
+     "cmp": [
+      {
+       "w": "ex henos pantes",
+       "note": "字面是「都出于一」，没有说「一」是什么。可以指同一位父（上帝），也可以指同一个祖先（亚当或亚伯拉罕）。白话写「同一个源头」，两种都容得下。",
+       "en": "Literally “all of one,” without saying one what. It may mean one Father (God) or one ancestor (Adam or Abraham). The Chinese says tóng yí ge yuántóu (“one and the same source”), which leaves both open."
+      }
+     ]
+    },
+    {
+     "h": "63de4e1d",
+     "en": "saying, “I will declare your name to my brothers; in the midst of the assembly I will sing your praise.”",
+     "cmp": [
+      {
+       "w": "Apangelō to onoma sou",
+       "note": "引《诗篇》22:22；下一节的两句引《以赛亚书》8:17–18。作者把这三句都当作耶稣说的话。",
+       "en": "Psalm 22:22; the two sayings in the next verse are from Isaiah 8:17–18. The writer treats all three as spoken by Jesus."
+      }
+     ]
+    },
+    {
+     "h": "7b548142",
+     "en": "And again, “I will put my trust in him.” And again, “Here am I, and the children God has given me.”"
+    },
+    {
+     "h": "748c355a",
+     "en": "Since therefore the children share in blood and flesh, he himself likewise partook of the same, so that through death he might bring to nothing the one who has the power of death, that is, the devil,"
+    },
+    {
+     "h": "d209047d",
+     "en": "and set free those who through fear of death were held in slavery all their lives."
+    },
+    {
+     "h": "7cea8019",
+     "en": "For surely it is not angels that he takes hold of, but he takes hold of the seed of Abraham.",
+     "cmp": [
+      {
+       "w": "epilambanetai",
+       "note": "字面是「抓住、拉住」。多数人理解成「伸手帮助」，和合本译「救拔」；古时也有人读成「取了……的本性」，就是说他成为人而不是成为天使。",
+       "en": "Literally “takes hold of.” Most understand it as “reaches out to help,” and the Union Version has jiùbá (“rescues”); some older interpreters read it as “takes on the nature of,” that is, he became human and not an angel."
+      }
+     ]
+    },
+    {
+     "h": "b812c7f4",
+     "en": "Therefore he had to be made like his brothers in every respect, so that he might become a merciful and faithful high priest in things pertaining to God, to make atonement for the sins of the people.",
+     "cmp": [
+      {
+       "w": "eis to hilaskesthai tas hamartias",
+       "note": "hilaskomai 可以理解成「除掉罪、赎罪」，也可以理解成「平息（上帝对罪的）怒气」，和合本译「献上挽回祭」偏后一种。这是全书第一次称耶稣为大祭司。",
+       "en": "Hilaskomai can be taken as “remove, atone for sins” or as “turn aside (God’s) anger at sin”; the Union Version’s xiànshàng wǎnhuíjì (“offer a sacrifice of propitiation”) leans to the second. This is the first time the book calls Jesus high priest."
+      }
+     ]
+    },
+    {
+     "h": "64070b4d",
+     "en": "For because he himself has suffered when tempted, he is able to help those who are being tempted."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Greater than Moses; Do Not Harden Your Hearts",
+   "no": 3,
+   "intro": "The writer compares Jesus with Moses: Moses was a faithful servant in God’s house, but Christ is the Son set over it. He then quotes a psalm about the Israelites who left Egypt, tested God forty years in the wilderness, and were sworn out of his rest, and urges the readers to encourage one another while it is still “today” and not harden their hearts in unbelief.",
+   "verses": [
+    {
+     "h": "5f310a1a",
+     "en": "Therefore, holy brothers, sharers in a heavenly calling, consider the apostle and high priest of our confession, Jesus,",
+     "cmp": [
+      {
+       "w": "ton apostolon",
+       "note": "新约里只有这一处称耶稣为「使徒」，取的是这个词的本义：被（上帝）派来的人。和合本译「使者」。",
+       "en": "This is the only place in the New Testament where Jesus is called “apostle,” in the word’s root sense: one sent (by God). The Union Version has shǐzhě (“envoy”)."
+      }
+     ]
+    },
+    {
+     "h": "b9ead2e1",
+     "en": "who was faithful to him who appointed him, as Moses also was in his house."
+    },
+    {
+     "h": "9ff619c1",
+     "en": "For he has been counted worthy of more glory than Moses, just as the builder of a house has more honor than the house."
+    },
+    {
+     "h": "4ca82643",
+     "en": "For every house is built by someone, but the builder of all things is God."
+    },
+    {
+     "h": "7369f4b1",
+     "en": "Now Moses was faithful in all his house as a servant, as a testimony to the things that were to be spoken,",
+     "cmp": [
+      {
+       "w": "pistos en holō tō oikō autou",
+       "note": "这句话出自《民数记》12:7，那里上帝说摩西「在我全家是忠心的」。「家」既是房屋，也是一家人，指上帝的子民。",
+       "en": "The words come from Numbers 12:7, where God says Moses is “faithful in all my house.” “House” is both a building and a household, meaning God’s people."
+      }
+     ]
+    },
+    {
+     "h": "67c29a51",
+     "en": "but Christ as a Son over his house. And we are his house, if we hold fast the boldness and the boast of our hope."
+    },
+    {
+     "h": "0595d539",
+     "en": "Therefore, as the Holy Spirit says, “Today, if you hear his voice,",
+     "cmp": [
+      {
+       "w": "Sēmeron ean tēs phōnēs autou akousēte",
+       "note": "第 7–11 节引《诗篇》95:7–11。诗里说的事见《出埃及记》17 章和《民数记》14 章：以色列人出埃及后在旷野里埋怨、不信，那一代人没能进入上帝应许的迦南地。这段诗一直讲到第 4 章。",
+       "en": "Verses 7–11 quote Psalm 95:7–11. The events are told in Exodus 17 and Numbers 14: after leaving Egypt the Israelites complained and would not believe, and that generation did not enter Canaan, the land God had promised. The writer stays with this psalm through chapter 4."
+      }
+     ]
+    },
+    {
+     "h": "4148ecd3",
+     "en": "do not harden your hearts as in the rebellion, on the day of testing in the wilderness,"
+    },
+    {
+     "h": "e106d91e",
+     "en": "where your fathers tested me by trial and saw my works"
+    },
+    {
+     "h": "5fc992bb",
+     "en": "for forty years. Therefore I was provoked with this generation and said, ‘They always go astray in their heart; they have not known my ways.’"
+    },
+    {
+     "h": "523cf807",
+     "en": "As I swore in my wrath, ‘They shall not enter my rest.’”",
+     "cmp": [
+      {
+       "w": "Ei eiseleusontai",
+       "note": "字面是「他们若进入我的安息……」，是希伯来话起誓的说法，后半句不说出来，意思是「绝不能」。「安息」在诗里指迦南地；第 4 章里作者说它指的不止是那块地。",
+       "en": "Literally “If they shall enter my rest …,” a Hebrew oath formula whose second half is left unsaid; it means “they shall never.” In the psalm “rest” is the land of Canaan; in chapter 4 the writer argues it means more than that land."
+      }
+     ]
+    },
+    {
+     "h": "245a124d",
+     "en": "Take care, brothers, lest there be in any of you an evil heart of unbelief, in falling away from the living God."
+    },
+    {
+     "h": "d44b2b49",
+     "en": "But exhort one another every day, as long as it is called “Today,” so that none of you may be hardened by the deceitfulness of sin."
+    },
+    {
+     "h": "70897c3c",
+     "en": "For we have become sharers in Christ, if indeed we hold the beginning of our confidence firm to the end,",
+     "cmp": [
+      {
+       "w": "metochoi tou Christou … tēs hypostaseōs",
+       "note": "metochoi 可以读成「在基督里有份的人」，也可以读成「基督的同伴」。hypostasis 在 1:3 译「本体」，这里是「把握、信念」；和合本译「信心」。",
+       "en": "Metochoi can be read “sharers in Christ” or “partners of Christ.” Hypostasis, “being” in 1:3, here means “confidence, assurance”; the Union Version has xìnxīn (“faith”)."
+      }
+     ]
+    },
+    {
+     "h": "b2751f94",
+     "en": "while it is said, “Today, if you hear his voice, do not harden your hearts as in the rebellion.”"
+    },
+    {
+     "h": "620de174",
+     "en": "For who were those who heard and yet rebelled? Was it not all those who came out of Egypt through Moses?"
+    },
+    {
+     "h": "9227e126",
+     "en": "And with whom was he provoked for forty years? Was it not with those who sinned, whose bodies fell in the wilderness?"
+    },
+    {
+     "h": "7a2e2b63",
+     "en": "And to whom did he swear that they would not enter his rest, if not to those who disobeyed?"
+    },
+    {
+     "h": "7aca1d1d",
+     "en": "And we see that they were not able to enter because of unbelief."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · A Rest Still Remains; The Throne of Grace",
+   "no": 4,
+   "intro": "The argument from the psalm continues: the ancestors failed to enter God’s rest, yet long afterward, in David, God still says “today.” So the land Joshua led them into was not the true rest; a rest remains for God’s people, and they must strive to enter it. It ends with the high priest: Jesus was tempted in every way and can sympathize, so they may approach God boldly.",
+   "verses": [
+    {
+     "h": "93d69e63",
+     "en": "Let us fear, therefore, lest, while a promise of entering his rest remains, any of you should seem to have fallen short of it."
+    },
+    {
+     "h": "c76bf6b4",
+     "en": "For good news was proclaimed to us just as to them; but the word they heard did not benefit them, since they were not united by faith with those who listened.",
+     "cmp": [
+      {
+       "w": "mē synkekerasmenous tē pistei tois akousasin",
+       "note": "底本的读法是「他们没有凭着信和那些听从的人联合」；另一批抄本只差一个字母，读成「那话在听的人里面没有和信调和」，和合本跟的是后一种。",
+       "en": "The edition reads “they were not united by faith with those who listened”; another group of manuscripts, differing by one letter, reads “the word was not mixed with faith in those who heard,” which the Union Version follows."
+      }
+     ]
+    },
+    {
+     "h": "2b76bbdc",
+     "en": "For we who have believed enter that rest, as he has said, “As I swore in my wrath, ‘They shall not enter my rest,’” although his works were finished from the foundation of the world."
+    },
+    {
+     "h": "78998a8a",
+     "en": "For he has spoken somewhere of the seventh day in this way: “And God rested on the seventh day from all his works.”",
+     "cmp": [
+      {
+       "w": "Kai katepausen ho theos",
+       "note": "引《创世记》2:2。希腊文里「歇了」（katepausen）和「安息」（katapausis）是同一个词根，作者由此把诗里的「我的安息」和上帝造完天地后的歇息连在一起。",
+       "en": "Genesis 2:2. In Greek “rested” (katepausen) and “rest” (katapausis) share one root, which lets the writer link “my rest” in the psalm with God’s own rest after creation."
+      }
+     ]
+    },
+    {
+     "h": "26a12f56",
+     "en": "And again in this place, “They shall not enter my rest.”"
+    },
+    {
+     "h": "56d29528",
+     "en": "Since therefore it remains for some to enter it, and those who formerly had the good news proclaimed to them did not enter because of disobedience,"
+    },
+    {
+     "h": "0c8e88c5",
+     "en": "again he appoints a certain day, “Today,” saying through David so long afterward, as has been said before, “Today, if you hear his voice, do not harden your hearts.”"
+    },
+    {
+     "h": "772b6511",
+     "en": "For if Joshua had given them rest, he would not have spoken afterward of another day.",
+     "cmp": [
+      {
+       "w": "Iēsous",
+       "note": "希腊文里「约书亚」和「耶稣」是同一个名字（Iēsous）。这里指的是旧约里接替摩西的约书亚。",
+       "en": "In Greek “Joshua” and “Jesus” are the same name (Iēsous). Here it is the Joshua of the Old Testament, Moses’ successor."
+      }
+     ]
+    },
+    {
+     "h": "c72bac78",
+     "en": "So then, there remains a Sabbath rest for the people of God.",
+     "cmp": [
+      {
+       "w": "sabbatismos",
+       "note": "前面一直用 katapausis（安息），这里换了一个词 sabbatismos，字面是「守安息日」，新约里只出现这一次。",
+       "en": "After using katapausis (“rest”) throughout, the writer switches here to sabbatismos, literally “a Sabbath-keeping,” found only here in the New Testament."
+      }
+     ]
+    },
+    {
+     "h": "23db67d3",
+     "en": "For whoever has entered his rest has himself also rested from his works, as God did from his own."
+    },
+    {
+     "h": "b5c6097b",
+     "en": "Let us therefore strive to enter that rest, so that no one may fall by the same example of disobedience."
+    },
+    {
+     "h": "04f9da7d",
+     "en": "For the word of God is living and active, and sharper than any two-edged sword, piercing to the division of soul and spirit, of joints and marrow, and able to judge the thoughts and intentions of the heart."
+    },
+    {
+     "h": "b5758c07",
+     "en": "And no creature is hidden before him, but all things are naked and laid bare to the eyes of him to whom we must give account.",
+     "cmp": [
+      {
+       "w": "pros hon hēmin ho logos",
+       "note": "字面是「我们的话（账）是对着他的」。通行的读法是「我们要向他交账」；和合本读成「与我们有关系的主」。",
+       "en": "Literally “to whom is our word (account).” The usual reading is “to whom we must give account”; the Union Version reads it as yǔ wǒmen yǒu guānxì de Zhǔ (“the Lord with whom we have to do”)."
+      }
+     ]
+    },
+    {
+     "h": "93736978",
+     "en": "Since then we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold fast our confession."
+    },
+    {
+     "h": "a4a465b6",
+     "en": "For we do not have a high priest who is unable to sympathize with our weaknesses, but one who has been tempted in every respect as we are, yet without sin."
+    },
+    {
+     "h": "69eaba79",
+     "en": "Let us therefore approach the throne of grace with boldness, so that we may receive mercy and find grace for timely help."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · What a High Priest Is; Still Needing Milk",
+   "no": 5,
+   "intro": "The writer explains what a high priest is: chosen from among men, offering sacrifices to God for them, weak himself, and called by God. Christ too was appointed by God, a high priest in the order of Melchizedek, who prayed with tears and learned obedience through suffering. Here the writer breaks off to rebuke the readers: they ought to be teachers by now, yet still need milk like infants.",
+   "verses": [
+    {
+     "h": "1e279ae8",
+     "en": "For every high priest taken from among men is appointed on behalf of men in things pertaining to God, to offer both gifts and sacrifices for sins,"
+    },
+    {
+     "h": "e6f96c18",
+     "en": "being able to deal gently with the ignorant and wandering, since he himself also is beset with weakness,"
+    },
+    {
+     "h": "033871d2",
+     "en": "and because of it he is obliged to offer for sins, as for the people, so also for himself."
+    },
+    {
+     "h": "e6d35b63",
+     "en": "And no one takes this honor for himself, but only when called by God, just as Aaron also was."
+    },
+    {
+     "h": "fa351301",
+     "en": "So also Christ did not glorify himself to become high priest, but he who said to him, “You are my Son; today I have begotten you”;"
+    },
+    {
+     "h": "efd393c1",
+     "en": "as he says also in another place, “You are a priest forever, according to the order of Melchizedek.”",
+     "cmp": [
+      {
+       "w": "kata tēn taxin Melchisedek",
+       "note": "引《诗篇》110:4。taxis 是「次序、类别」，和合本译「等次」，白话跟着写：意思是他这个祭司属于麦基洗德那一类，不属于亚伦子孙世代相传的那一类。麦基洗德是谁，第 7 章细讲。",
+       "en": "Psalm 110:4. Taxis is “order, kind”; the Union Version has děngcì (“rank, order”), which the Chinese keeps. The point is that he is a priest of Melchizedek’s kind, not of the hereditary kind descended from Aaron. Chapter 7 explains who Melchizedek is."
+      }
+     ]
+    },
+    {
+     "h": "641fa33b",
+     "en": "In the days of his flesh, he offered up prayers and supplications with loud cries and tears to him who was able to save him from death, and he was heard because of his reverence.",
+     "cmp": [
+      {
+       "w": "eisakoustheis apo tēs eulabeias",
+       "note": "通行的读法是「因着他的敬畏蒙了垂听」。eulabeia 也可以是「惧怕」，于是有人读成「蒙了垂听，脱离了惧怕」。原文开头只是「他」，和合本补成「基督」，白话也补了。",
+       "en": "The usual reading is “heard because of his reverence.” Eulabeia can also mean “fear,” so some read “heard and delivered from his fear.” The Greek begins simply “who”; the Union Version and the Chinese here supply “Christ.”"
+      }
+     ]
+    },
+    {
+     "h": "7877b379",
+     "en": "Although he was a Son, he learned obedience from what he suffered,"
+    },
+    {
+     "h": "2aaf086c",
+     "en": "and having been made perfect, he became the source of eternal salvation to all who obey him,"
+    },
+    {
+     "h": "25b05cb1",
+     "en": "being designated by God a high priest according to the order of Melchizedek."
+    },
+    {
+     "h": "f5f0da4a",
+     "en": "About this we have much to say, and it is hard to explain, since you have become dull of hearing."
+    },
+    {
+     "h": "d6ef9c4b",
+     "en": "For though by this time you ought to be teachers, you need someone to teach you again the first elements of the oracles of God, and you have come to need milk, not solid food."
+    },
+    {
+     "h": "f191cdd2",
+     "en": "For everyone who lives on milk is unskilled in the word of righteousness, for he is an infant."
+    },
+    {
+     "h": "76253473",
+     "en": "But solid food is for the mature, for those who by practice have their faculties trained to distinguish good and evil.",
+     "cmp": [
+      {
+       "w": "teleiōn",
+       "note": "「成熟的人」和这卷书里的「完全」（teleioō）是同一个词根。和合本译「长大成人的」。",
+       "en": "“The mature” shares its root with the book’s word for “make perfect” (teleioō). The Union Version has zhǎngdà chéngrén de (“those who are grown up”)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · On to Maturity; Hope as an Anchor of the Soul",
+   "no": 6,
+   "intro": "The writer urges the readers to move beyond first lessons and says sternly that those who have tasted the gift and then fallen away cannot be renewed to repentance. Then, more gently, he is sure of better things in them and urges diligence. God’s promise to Abraham was backed by an oath; this hope is an anchor of the soul reaching behind the curtain, where Jesus has gone ahead.",
+   "verses": [
+    {
+     "h": "aa38e784",
+     "en": "Therefore, leaving the elementary word about Christ, let us be carried on to maturity, not laying again a foundation of repentance from dead works and of faith toward God,"
+    },
+    {
+     "h": "5dc7dc1b",
+     "en": "of teaching about washings and the laying on of hands, of the resurrection of the dead and eternal judgment.",
+     "cmp": [
+      {
+       "w": "baptismōn didachēn",
+       "note": "baptismōn 是复数，而且用的不是新约里平常说「洗礼」的那个词形，所以可以指各种洗礼（包括犹太人的洁净礼），也可以泛指「洗濯的规矩」。和合本译「各样洗礼」。",
+       "en": "Baptismōn is plural and not the usual New Testament form for “baptism,” so it may mean various baptisms (including Jewish rites of purification) or simply “washings.” The Union Version has gèyàng xǐlǐ (“various baptisms”)."
+      }
+     ]
+    },
+    {
+     "h": "04c525f7",
+     "en": "And this we will do, if God permits."
+    },
+    {
+     "h": "79b8fe71",
+     "en": "For it is impossible, in the case of those who have once been enlightened and have tasted the heavenly gift and have become sharers in the Holy Spirit",
+     "cmp": [
+      {
+       "w": "adynaton",
+       "note": "第 4–6 节在原文是一句话，「不可能」这个词在第 4 节开头；白话为了通顺放到了第 6 节。这一段历来争论很大（说的是谁，「不可能」到什么程度），本站照原文译，不加解释。",
+       "en": "Verses 4–6 are one sentence in Greek, and “impossible” stands at the head of verse 4; the Chinese moves it to verse 6 for the sake of word order. The passage has long been disputed (who is meant, and how absolute “impossible” is); it is translated here as it stands, without comment."
+      }
+     ]
+    },
+    {
+     "h": "b4e9370a",
+     "en": "and have tasted the good word of God and the powers of the age to come,"
+    },
+    {
+     "h": "4d974c18",
+     "en": "and then have fallen away, to renew them again to repentance, since they are crucifying the Son of God again for themselves and holding him up to open shame.",
+     "cmp": [
+      {
+       "w": "anastaurountas heautois",
+       "note": "这个分词可以读成原因（「因为他们把……再钉十字架」），也可以读成时间（「只要他们还在把……再钉十字架」）。白话和和合本取前一种。",
+       "en": "The participle may give the reason (“since they are crucifying … again”) or the time (“as long as they go on crucifying … again”). The Chinese here and the Union Version take the first."
+      }
+     ]
+    },
+    {
+     "h": "a07333bd",
+     "en": "For land that has drunk the rain that often comes upon it and brings forth vegetation useful to those for whose sake it is also tilled receives a blessing from God;"
+    },
+    {
+     "h": "425d05b2",
+     "en": "but if it bears thorns and thistles, it is worthless and near to being cursed, and its end is burning."
+    },
+    {
+     "h": "9f2c9026",
+     "en": "But, beloved, we are persuaded of better things concerning you, things that belong to salvation, even though we speak in this way."
+    },
+    {
+     "h": "77e60a10",
+     "en": "For God is not unjust so as to forget your work and the love you showed for his name in having served the saints and in still serving them."
+    },
+    {
+     "h": "8c054cc9",
+     "en": "And we desire each of you to show the same earnestness for the full assurance of hope to the end,"
+    },
+    {
+     "h": "49a2ec7c",
+     "en": "so that you may not become sluggish, but imitators of those who through faith and patience inherit the promises."
+    },
+    {
+     "h": "76fd1756",
+     "en": "For when God made a promise to Abraham, since he had no one greater by whom to swear, he swore by himself,"
+    },
+    {
+     "h": "9aacd396",
+     "en": "saying, “Surely blessing I will bless you, and multiplying I will multiply you.”",
+     "cmp": [
+      {
+       "w": "eulogōn eulogēsō se",
+       "note": "引《创世记》22:17，是亚伯拉罕愿意把儿子以撒献上之后上帝说的话。原文把动词叠着说（「赐福我要赐福」），是希伯来话加重语气的说法。",
+       "en": "Genesis 22:17, spoken by God after Abraham was willing to offer his son Isaac. The doubled verb (“blessing I will bless”) is a Hebrew way of adding emphasis."
+      }
+     ]
+    },
+    {
+     "h": "77f5c9ef",
+     "en": "And so, having patiently waited, he obtained the promise."
+    },
+    {
+     "h": "5f8a5904",
+     "en": "For men swear by one greater than themselves, and for them an oath for confirmation is the end of every dispute."
+    },
+    {
+     "h": "589c4840",
+     "en": "In the same way God, wanting to show more fully to the heirs of the promise the unchangeableness of his purpose, guaranteed it with an oath,"
+    },
+    {
+     "h": "2c3804ba",
+     "en": "so that through two unchangeable things, in which it is impossible for God to lie, we who have fled for refuge might have strong encouragement to take hold of the hope set before us,"
+    },
+    {
+     "h": "63b275d4",
+     "en": "which we have as an anchor of the soul, both sure and firm, and entering into the inner place behind the curtain,",
+     "cmp": [
+      {
+       "w": "eis to esōteron tou katapetasmatos",
+       "note": "「幔子里面」指会幕或圣殿最里面的一间，叫至圣所，只有大祭司一年进去一次（见第 9 章）。作者用它比天上上帝所在的地方。",
+       "en": "“Behind the curtain” is the innermost room of the tabernacle or temple, the Most Holy Place, which only the high priest entered, once a year (see chapter 9). The writer uses it as a picture of God’s presence in heaven."
+      }
+     ]
+    },
+    {
+     "h": "f3af45e1",
+     "en": "where Jesus has entered as a forerunner on our behalf, having become a high priest forever according to the order of Melchizedek."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · Melchizedek and a Priest of Another Order",
+   "no": 7,
+   "intro": "This chapter is about Melchizedek. In Genesis Abraham gave him a tenth of the spoils and was blessed by him, so the writer argues he is greater than Abraham and the later Levitical priests. If a psalm promises another priest of Melchizedek’s order, the Levitical priesthood and the law could not bring perfection. Jesus is priest by God’s oath, lives forever, and offered himself once for all.",
+   "verses": [
+    {
+     "h": "04cb6df5",
+     "en": "For this Melchizedek, king of Salem, priest of the Most High God, who met Abraham returning from the slaughter of the kings and blessed him,",
+     "cmp": [
+      {
+       "w": "ho Melchisedek, basileus Salēm",
+       "note": "这件事见《创世记》14:17–20，旧约讲到麦基洗德这个人的只有那几句，另外就是《诗篇》110:4 提到他的名字。撒冷一般认为就是后来的耶路撒冷。",
+       "en": "The story is in Genesis 14:17–20, the only account of Melchizedek in the Old Testament apart from the mention of his name in Psalm 110:4. Salem is generally taken to be the later Jerusalem."
+      }
+     ]
+    },
+    {
+     "h": "ed17f7d6",
+     "en": "to whom also Abraham apportioned a tenth of everything, is first, by translation of his name, king of righteousness, and then also king of Salem, that is, king of peace;"
+    },
+    {
+     "h": "3650f5be",
+     "en": "without father, without mother, without genealogy, having neither beginning of days nor end of life, but made like the Son of God, he remains a priest continually.",
+     "cmp": [
+      {
+       "w": "apatōr, amētōr, agenealogētos",
+       "note": "通行的理解是：《创世记》没有记他的父母、族谱、出生和死亡，作者就着经文的这种「不说」来立论。也有人照字面读，认为说的是一位超乎常人的人物。",
+       "en": "The usual understanding is that Genesis records no parents, genealogy, birth or death for him, and the writer argues from that silence. Others read the words literally, of a more than human figure."
+      }
+     ]
+    },
+    {
+     "h": "ce6fe7da",
+     "en": "See how great this man was, to whom Abraham the patriarch gave a tenth of the choicest spoils."
+    },
+    {
+     "h": "5b68ab5d",
+     "en": "And those of the sons of Levi who receive the priestly office have a commandment according to the law to take tithes from the people, that is, from their brothers, though these also have come from the loins of Abraham;"
+    },
+    {
+     "h": "940dd728",
+     "en": "but this man who does not trace his descent from them has taken a tithe from Abraham and has blessed him who had the promises."
+    },
+    {
+     "h": "46e1dc79",
+     "en": "And beyond all dispute, the lesser is blessed by the greater."
+    },
+    {
+     "h": "c7fe0396",
+     "en": "And here men who die receive tithes, but there one of whom it is testified that he lives."
+    },
+    {
+     "h": "afac16f1",
+     "en": "And, so to speak, through Abraham even Levi, who receives tithes, has paid tithes,"
+    },
+    {
+     "h": "d870d2c2",
+     "en": "for he was still in the loins of his father when Melchizedek met him."
+    },
+    {
+     "h": "b22ee04c",
+     "en": "Now if perfection had been through the Levitical priesthood, for under it the people received the law, what further need was there for another priest to arise according to the order of Melchizedek, and not be named according to the order of Aaron?"
+    },
+    {
+     "h": "eba93731",
+     "en": "For when the priesthood is changed, of necessity there comes a change of law as well."
+    },
+    {
+     "h": "5cece7de",
+     "en": "For he of whom these things are said belonged to another tribe, from which no one has served at the altar."
+    },
+    {
+     "h": "7bea9f3c",
+     "en": "For it is evident that our Lord has sprung from Judah, a tribe about which Moses said nothing concerning priests."
+    },
+    {
+     "h": "151b31ee",
+     "en": "And it is still more abundantly clear, if another priest arises according to the likeness of Melchizedek,"
+    },
+    {
+     "h": "5ce43fec",
+     "en": "who has become one not according to a law of fleshly commandment but according to the power of an indestructible life."
+    },
+    {
+     "h": "70dedbd2",
+     "en": "For it is testified, “You are a priest forever, according to the order of Melchizedek.”"
+    },
+    {
+     "h": "51564867",
+     "en": "For on the one hand a former commandment is set aside because of its weakness and uselessness"
+    },
+    {
+     "h": "2da6d752",
+     "en": "for the law made nothing perfect, and on the other a better hope is brought in, through which we draw near to God."
+    },
+    {
+     "h": "bd73216a",
+     "en": "And inasmuch as it was not without an oath (for those others have become priests without an oath,",
+     "cmp": [
+      {
+       "w": "hoi men gar chōris horkōmosias",
+       "note": "第 20 节后半到第 21 节在底本里是一句插进来的话，用括号括着；英文保留了这对括号，白话的括号只用来放补的字，所以没有加。底本把「别的人成为祭司都没有起誓」放在第 20 节，和合本放在第 21 节。",
+       "en": "From the middle of verse 20 through verse 21 the edition marks a parenthesis; the English keeps it, while the Chinese does not, because there parentheses are reserved for supplied words. The edition places “those others have become priests without an oath” in verse 20; the Union Version places it in verse 21."
+      }
+     ]
+    },
+    {
+     "h": "e43f4131",
+     "en": "but he with an oath, through the one who said to him, “The Lord has sworn and will not change his mind, ‘You are a priest forever’”),"
+    },
+    {
+     "h": "b80036ca",
+     "en": "by so much has Jesus become the guarantor of a better covenant.",
+     "cmp": [
+      {
+       "w": "engyos",
+       "note": "engyos 是「担保人」，替人作保、负责到底的人，新约里只出现这一次。和合本这里和 8:6 都译「中保」，但 8:6 是另一个词 mesitēs（中间人）。「约」这个词在这卷书里第一次出现。",
+       "en": "Engyos is a “guarantor,” one who stands surety, and occurs only here in the New Testament. The Union Version renders it zhōngbǎo (“mediator”), the same word it uses at 8:6, where the Greek is a different word, mesitēs. This is the first occurrence of “covenant” in the book."
+      }
+     ]
+    },
+    {
+     "h": "39b31c62",
+     "en": "And those who have become priests are many in number, because they are prevented by death from continuing,"
+    },
+    {
+     "h": "587fdb99",
+     "en": "but he, because he remains forever, holds his priesthood permanently.",
+     "cmp": [
+      {
+       "w": "aparabaton",
+       "note": "可以是「不改变的、永久的」，也可以是「不能转给别人的」。和合本译「长久不更换」。",
+       "en": "The word can mean “unchangeable, permanent” or “not passing to another.” The Union Version has chángjiǔ bù gēnghuàn (“lasting and not replaced”)."
+      }
+     ]
+    },
+    {
+     "h": "d93935dc",
+     "en": "Therefore he is able also to save to the uttermost those who draw near to God through him, since he always lives to intercede for them.",
+     "cmp": [
+      {
+       "w": "eis to panteles",
+       "note": "可以说程度（「完全地、到底」），也可以说时间（「永远」）。白话和和合本取前一种。",
+       "en": "The phrase may express degree (“completely, to the uttermost”) or time (“forever”). The Chinese here and the Union Version take the first."
+      }
+     ]
+    },
+    {
+     "h": "834b2641",
+     "en": "For such a high priest was indeed fitting for us: holy, innocent, undefiled, separated from sinners, and become higher than the heavens,"
+    },
+    {
+     "h": "d29a95ea",
+     "en": "who has no need, like those high priests, to offer sacrifices daily, first for his own sins and then for those of the people (for this he did once for all when he offered up himself)."
+    },
+    {
+     "h": "2bc4371c",
+     "en": "For the law appoints men who have weakness as high priests, but the word of the oath, which came after the law, appoints a Son, made perfect forever."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · A High Priest in Heaven; A New and Better Covenant",
+   "no": 8,
+   "intro": "The writer states his main point: our high priest sits at the right hand of God’s throne in heaven and serves in the true tent; priests on earth serve only a shadow of heavenly things. He mediates a better covenant. He then quotes Jeremiah at length: God will make a new covenant, write his laws on hearts, and remember sins no more. Calling it “new” makes the first one old.",
+   "verses": [
+    {
+     "h": "244d803c",
+     "en": "Now the main point in what is being said is this: we have such a high priest, who sat down at the right hand of the throne of the Majesty in the heavens,"
+    },
+    {
+     "h": "1374198d",
+     "en": "a minister of the holy places and of the true tent, which the Lord set up, not man.",
+     "cmp": [
+      {
+       "w": "tēs skēnēs tēs alēthinēs",
+       "note": "skēnē 就是「帐幕、帐篷」，和合本写「帐幕」，英文写 tent。白话用旧约里通行的叫法「会幕」：以色列人出埃及后在旷野里照上帝的吩咐造的那座可以拆装搬运的帐幕，后来的圣殿是照它的格局建的。",
+       "en": "Skēnē is simply “tent,” and the English says so. The Union Version has zhàngmù (“tent”); the Chinese here uses the customary Old Testament name huìmù (“tent of meeting,” the tabernacle): the portable tent the Israelites made in the wilderness at God’s command, on whose plan the later temple was built."
+      }
+     ]
+    },
+    {
+     "h": "f8995062",
+     "en": "For every high priest is appointed to offer both gifts and sacrifices; hence it is necessary for this one also to have something to offer."
+    },
+    {
+     "h": "5b72d321",
+     "en": "Now if he were on earth, he would not be a priest at all, since there are those who offer the gifts according to the law."
+    },
+    {
+     "h": "8f97e336",
+     "en": "(They serve a copy and shadow of the heavenly things, just as Moses was warned when he was about to complete the tent; for, “See,” he says, “that you make everything according to the pattern that was shown you on the mountain.”)",
+     "cmp": [
+      {
+       "w": "kata ton typon",
+       "note": "引《出埃及记》25:40。底本把这一节用括号括着，英文保留。",
+       "en": "Exodus 25:40. The edition puts this verse in parentheses, which the English keeps."
+      }
+     ]
+    },
+    {
+     "h": "511b7014",
+     "en": "But now he has obtained a ministry that is as much more excellent as the covenant he mediates is better, since it has been enacted on better promises."
+    },
+    {
+     "h": "08ad1a76",
+     "en": "For if that first covenant had been faultless, no place would have been sought for a second.",
+     "cmp": [
+      {
+       "w": "hē prōtē ekeinē",
+       "note": "「头一个约」指上帝在西奈山借着摩西和以色列人立的约，律法和献祭的制度都属于它。和合本写「前约」。",
+       "en": "“That first covenant” is the one God made with Israel through Moses at Sinai, to which the law and the system of sacrifices belong. The Union Version calls it qiányuē (“the former covenant”)."
+      }
+     ]
+    },
+    {
+     "h": "37420b89",
+     "en": "For finding fault with them he says, “Behold, days are coming, says the Lord, when I will establish a new covenant with the house of Israel and with the house of Judah,",
+     "cmp": [
+      {
+       "w": "memphomenos gar autous legei",
+       "note": "第 8–12 节引《耶利米书》31:31–34，是新约里最长的一段旧约引文。底本是「指责他们，说」；有些抄本这里是另一个格，可以读成「指责（那约），对他们说」。",
+       "en": "Verses 8–12 quote Jeremiah 31:31–34, the longest Old Testament quotation in the New Testament. The edition reads “finding fault with them he says”; some manuscripts have a different case that allows “finding fault (with it), he says to them.”"
+      }
+     ]
+    },
+    {
+     "h": "bff13a52",
+     "en": "not like the covenant that I made with their fathers on the day when I took them by the hand to lead them out of the land of Egypt; for they did not continue in my covenant, and I paid no heed to them, says the Lord."
+    },
+    {
+     "h": "fea6b2de",
+     "en": "For this is the covenant that I will make with the house of Israel after those days, says the Lord: I will put my laws into their mind and write them on their hearts, and I will be their God, and they shall be my people."
+    },
+    {
+     "h": "328bb152",
+     "en": "And they shall not teach, each one his fellow citizen and each one his brother, saying, ‘Know the Lord,’ for they shall all know me, from the least of them to the greatest."
+    },
+    {
+     "h": "9513dfe0",
+     "en": "For I will be merciful toward their iniquities, and their sins I will remember no more.”"
+    },
+    {
+     "h": "129b0557",
+     "en": "In speaking of “a new covenant,” he has made the first one old; and what is becoming old and aging is near to vanishing."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · The Earthly Tent and the Heavenly Sanctuary; Christ’s Own Blood",
+   "no": 9,
+   "intro": "The writer describes the earthly tent: an outer Holy Place and, behind the curtain, the Most Holy Place, entered only by the high priest, once a year, with blood. This shows, he says, that the way was not yet open. Christ entered the heavenly sanctuary once, with his own blood, and won eternal redemption. A covenant requires death and blood; his one offering is enough, and he will appear again.",
+   "verses": [
+    {
+     "h": "91b9c684",
+     "en": "Now even the first covenant had regulations for worship and the earthly holy place."
+    },
+    {
+     "h": "5e29d7c5",
+     "en": "For a tent was prepared, the first one, in which were the lampstand and the table and the presentation of the loaves; this is called the Holy Place.",
+     "cmp": [
+      {
+       "w": "skēnē … hē prōtē",
+       "note": "作者把会幕的前后两间各叫作一座「帐幕」（第 2、3、6、7 节），白话写成「头一间」「第二间」。会幕的样子见《出埃及记》25–26 章。",
+       "en": "The writer calls each of the two rooms of the tabernacle a “tent” (verses 2, 3, 6, 7); the Chinese says “the first room” and “the second room.” The tabernacle is described in Exodus 25–26."
+      }
+     ]
+    },
+    {
+     "h": "894ba1c1",
+     "en": "And behind the second curtain was a tent called the Most Holy Place,"
+    },
+    {
+     "h": "11952a17",
+     "en": "having a golden altar of incense and the ark of the covenant covered on all sides with gold, in which were a golden jar holding the manna, and Aaron’s rod that budded, and the tablets of the covenant;",
+     "cmp": [
+      {
+       "w": "chrysoun thymiatērion",
+       "note": "thymiatērion 可以是「香坛」，也可以是「香炉」，和合本取后一种。照《出埃及记》30:6，香坛放在幔子外面；作者把它算在至圣所名下，历来有不同的解释。「两块」是和合本补的，原文只说「约版」。",
+       "en": "Thymiatērion can be an “altar of incense” or a “censer”; the Union Version takes the second. According to Exodus 30:6 the incense altar stood outside the curtain; why the writer reckons it to the Most Holy Place has been explained in various ways. “Two” in the Union Version’s “two tablets” is supplied; the Greek says only “the tablets of the covenant.”"
+      }
+     ]
+    },
+    {
+     "h": "5e03ecc9",
+     "en": "and above it the cherubim of glory overshadowing the mercy seat. Of these things it is not possible now to speak in detail."
+    },
+    {
+     "h": "18a506ac",
+     "en": "Now these things having been thus prepared, the priests go continually into the first tent, performing the services of worship,"
+    },
+    {
+     "h": "4df005ad",
+     "en": "but into the second only the high priest goes, once a year, and not without blood, which he offers for himself and for the unintentional sins of the people.",
+     "cmp": [
+      {
+       "w": "hapax tou eniautou",
+       "note": "「一年一次」指赎罪日，犹太历七月初十，规矩见《利未记》16 章：大祭司带着牛和山羊的血进至圣所，洒在施恩座上，为自己和全体百姓赎罪。经文没有写出这个节日的名字，白话在括号里补了。",
+       "en": "“Once a year” is the Day of Atonement, the tenth day of the seventh month in the Jewish calendar, whose rite is laid down in Leviticus 16: the high priest takes the blood of a bull and a goat into the Most Holy Place and sprinkles it on the mercy seat for himself and the whole people. The text does not name the day; the Chinese supplies it in parentheses."
+      }
+     ]
+    },
+    {
+     "h": "ca16132c",
+     "en": "By this the Holy Spirit indicates that the way into the holy places has not yet been disclosed while the first tent still has standing,",
+     "cmp": [
+      {
+       "w": "tēn tōn hagiōn hodon",
+       "note": "ta hagia 字面是「圣的地方」。第 2 节指前一间；从这一节起（9:12、24、25，10:19，13:11）指的是最里面的那一间，或者它所代表的天上的圣所，和合本有几处直接译成「至圣所」。白话照原文写「圣所」。",
+       "en": "Ta hagia is literally “the holy places.” In verse 2 it is the outer room; from this verse on (9:12, 24, 25; 10:19; 13:11) it means the innermost room, or the heavenly sanctuary it stands for, and the Union Version sometimes renders it zhìshèngsuǒ (“Most Holy Place”). The Chinese keeps shèngsuǒ (“holy place”)."
+      }
+     ]
+    },
+    {
+     "h": "24cbc0dc",
+     "en": "which is a figure for the present time, according to which both gifts and sacrifices are offered that cannot perfect the worshiper as regards conscience,"
+    },
+    {
+     "h": "07282ec8",
+     "en": "being only, with foods and drinks and various washings, regulations of the flesh imposed until a time of setting right."
+    },
+    {
+     "h": "d6849a38",
+     "en": "But when Christ appeared as high priest of the good things that have come, through the greater and more perfect tent, not made with hands, that is, not of this creation,"
+    },
+    {
+     "h": "8cd502c2",
+     "en": "and not through the blood of goats and calves but through his own blood, he entered once for all into the holy places, having obtained eternal redemption.",
+     "cmp": [
+      {
+       "w": "ephapax",
+       "note": "ephapax 是「一次就成、不必再有第二次」，这卷书的关键词之一（7:27，9:12，10:10），和祭司「天天」「年年」献祭对着说。和合本译「只一次」。",
+       "en": "Ephapax means “once, with no need of a second time,” one of the book’s key words (7:27; 9:12; 10:10), set against the priests’ “daily” and “yearly” sacrifices. The Union Version has zhǐ yí cì (“only once”)."
+      }
+     ]
+    },
+    {
+     "h": "938da860",
+     "en": "For if the blood of goats and bulls and the ashes of a heifer sprinkling those who have been defiled sanctify for the cleansing of the flesh,"
+    },
+    {
+     "h": "e73c6789",
+     "en": "how much more will the blood of Christ, who through the eternal Spirit offered himself without blemish to God, cleanse our conscience from dead works to serve the living God!",
+     "cmp": [
+      {
+       "w": "dia pneumatos aiōniou",
+       "note": "「永远的灵」可以指圣灵，也可以指基督自己永存的灵（他的神性）。原文没有冠词，两种读法都通行。",
+       "en": "“The eternal Spirit” may be the Holy Spirit or Christ’s own eternal spirit (his divine nature). The Greek has no article, and both readings are common."
+      }
+     ]
+    },
+    {
+     "h": "418414ce",
+     "en": "And for this reason he is the mediator of a new covenant, so that, a death having taken place for redemption from the transgressions under the first covenant, those who are called may receive the promise of the eternal inheritance."
+    },
+    {
+     "h": "da6b75e6",
+     "en": "For where there is a will, the death of the one who made it must be established;",
+     "cmp": [
+      {
+       "w": "diathēkē",
+       "note": "希腊文 diathēkē 既是「约」，也是「遗嘱」。第 15 节说「约」，第 16–17 节多数人认为作者转用了「遗嘱」的意思（和合本译「遗命」），第 18 节又回到「约」。也有人主张这两节仍然是「约」：立约要用代替立约人的祭牲的死来确立。",
+       "en": "Greek diathēkē means both “covenant” and “will.” Verse 15 speaks of a covenant; in verses 16–17 most think the writer turns to the sense “will” (the Union Version has yímìng, “testament”); verse 18 returns to “covenant.” Some hold that it is still “covenant” in these two verses: a covenant is ratified by the death of the animals that represent the one making it."
+      }
+     ]
+    },
+    {
+     "h": "1fa39300",
+     "en": "for a will takes effect only at death, since it is never in force while the one who made it is alive."
+    },
+    {
+     "h": "8a0933ad",
+     "en": "Hence not even the first covenant was inaugurated without blood."
+    },
+    {
+     "h": "61e34049",
+     "en": "For when every commandment had been spoken by Moses to all the people according to the law, he took the blood of the calves, with water and scarlet wool and hyssop, and sprinkled both the book itself and all the people,"
+    },
+    {
+     "h": "24e1d898",
+     "en": "saying, “This is the blood of the covenant that God commanded for you.”",
+     "cmp": [
+      {
+       "w": "Touto to haima tēs diathēkēs",
+       "note": "引《出埃及记》24:8，是摩西在西奈山下立约时说的话。",
+       "en": "Exodus 24:8, Moses’ words when the covenant was made at the foot of Sinai."
+      }
+     ]
+    },
+    {
+     "h": "8f65374b",
+     "en": "And in the same way he sprinkled with the blood both the tent and all the vessels of the service."
+    },
+    {
+     "h": "db6512df",
+     "en": "Indeed, according to the law almost everything is cleansed with blood, and without the shedding of blood there is no forgiveness."
+    },
+    {
+     "h": "82ceaa0f",
+     "en": "It was necessary, then, for the copies of the things in the heavens to be cleansed with these, but the heavenly things themselves with better sacrifices than these."
+    },
+    {
+     "h": "85c385ff",
+     "en": "For Christ did not enter holy places made with hands, copies of the true ones, but heaven itself, now to appear before the face of God on our behalf;"
+    },
+    {
+     "h": "9356a0d4",
+     "en": "nor was it to offer himself many times, as the high priest enters the holy places year by year with blood not his own,"
+    },
+    {
+     "h": "10e7cee2",
+     "en": "for then he would have had to suffer many times since the foundation of the world. But now he has appeared once, at the consummation of the ages, to put away sin by the sacrifice of himself."
+    },
+    {
+     "h": "629f0958",
+     "en": "And just as it is appointed for men to die once, and after this comes judgment,"
+    },
+    {
+     "h": "669cf167",
+     "en": "so also Christ, having been offered once to bear the sins of many, will appear a second time, apart from sin, to those who eagerly await him, for salvation."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · One Offering for All Time; Do Not Shrink Back",
+   "no": 10,
+   "intro": "The argument is summed up: the law is only a shadow, and the yearly blood of bulls and goats cannot take away sins; Christ, doing God’s will, offered his body once and perfected his people for all time, so no further offering is needed. Then exhortation: draw near boldly, do not give up meeting together. Deliberate sin leaves only judgment; remember how you once endured, and do not shrink back.",
+   "verses": [
+    {
+     "h": "dbc6341d",
+     "en": "For since the law has a shadow of the good things to come, not the very image of the realities, it can never, by the same sacrifices that they offer continually year after year, make perfect those who draw near."
+    },
+    {
+     "h": "348ef308",
+     "en": "Otherwise, would they not have ceased to be offered, since the worshipers, once cleansed, would no longer have any consciousness of sins?"
+    },
+    {
+     "h": "47869a3f",
+     "en": "But in these sacrifices there is a reminder of sins year after year,"
+    },
+    {
+     "h": "a124455d",
+     "en": "for it is impossible for the blood of bulls and goats to take away sins."
+    },
+    {
+     "h": "fef8b55b",
+     "en": "Therefore, when he comes into the world, he says, “Sacrifice and offering you did not desire, but a body you prepared for me;",
+     "cmp": [
+      {
+       "w": "sōma de katērtisō moi",
+       "note": "第 5–7 节引《诗篇》40:6–8，照的是古希腊文译本。「你为我预备了身体」一句，希伯来文是「你开通了我的耳朵」。原文没有写出主语，「基督」是和合本和白话补的。",
+       "en": "Verses 5–7 quote Psalm 40:6–8 in the old Greek version. For “a body you prepared for me” the Hebrew has “you have opened my ears.” The Greek names no subject; “Christ” is supplied in the Union Version and in the Chinese here."
+      }
+     ]
+    },
+    {
+     "h": "7216b5be",
+     "en": "in whole burnt offerings and sin offerings you took no pleasure."
+    },
+    {
+     "h": "ed952ccb",
+     "en": "Then I said, ‘Behold, I have come, in the scroll of the book it is written of me, to do your will, O God.’”"
+    },
+    {
+     "h": "56f5b584",
+     "en": "When he says above, “Sacrifices and offerings and whole burnt offerings and sin offerings you did not desire nor take pleasure in,” which are offered according to the law,"
+    },
+    {
+     "h": "a1c55197",
+     "en": "then he has said, “Behold, I have come to do your will.” He takes away the first in order to establish the second."
+    },
+    {
+     "h": "2c7f37c1",
+     "en": "By that will we have been sanctified through the offering of the body of Jesus Christ once for all."
+    },
+    {
+     "h": "4ba52830",
+     "en": "And every priest stands daily ministering and offering many times the same sacrifices, which can never take away sins;"
+    },
+    {
+     "h": "db2c95f6",
+     "en": "But this one, having offered one sacrifice for sins for all time, sat down at the right hand of God,",
+     "cmp": [
+      {
+       "w": "eis to diēnekes",
+       "note": "「永远」可以连着前面读（「献了一个永远有效的祭」），也可以连着后面读（「就永远坐在上帝的右边」）。白话和和合本取前一种。「坐下」和上一节祭司「站着」对着说，又是《诗篇》110:1 的话。",
+       "en": "“For all time” can go with what precedes (“one sacrifice for all time”) or with what follows (“sat down forever at the right hand of God”). The Chinese here and the Union Version take the first. “Sat down” answers the priests’ “stands” in the previous verse and echoes Psalm 110:1 again."
+      }
+     ]
+    },
+    {
+     "h": "ad761b1f",
+     "en": "waiting from then on until his enemies are made a footstool for his feet."
+    },
+    {
+     "h": "20844014",
+     "en": "For by one offering he has perfected for all time those who are being sanctified."
+    },
+    {
+     "h": "80310f29",
+     "en": "And the Holy Spirit also bears witness to us; for after saying,"
+    },
+    {
+     "h": "a8628069",
+     "en": "“This is the covenant that I will make with them after those days, says the Lord: I will put my laws on their hearts, and write them on their mind,”",
+     "cmp": [
+      {
+       "w": "Hautē hē diathēkē",
+       "note": "第 16–17 节再引《耶利米书》31:33–34，第 8 章已经整段引过，这里字句略有不同。",
+       "en": "Verses 16–17 quote Jeremiah 31:33–34 again; the passage was quoted in full in chapter 8, and the wording here differs slightly."
+      }
+     ]
+    },
+    {
+     "h": "0ed56916",
+     "en": "“and their sins and their lawless deeds I will remember no more.”"
+    },
+    {
+     "h": "04b036d5",
+     "en": "Now where there is forgiveness of these, there is no longer any offering for sin."
+    },
+    {
+     "h": "ed72adb5",
+     "en": "Therefore, brothers, since we have boldness to enter the holy places by the blood of Jesus,"
+    },
+    {
+     "h": "42086b8e",
+     "en": "by the new and living way that he opened for us through the curtain, that is, his flesh,",
+     "cmp": [
+      {
+       "w": "toutʼ estin tēs sarkos autou",
+       "note": "「就是他的肉身」通行的读法是说明「幔子」，白话和和合本都这样译。也有人认为它说明的是「路」：这条路是借着他的肉身开的。",
+       "en": "“That is, his flesh” is usually taken to explain “the curtain,” as in the Chinese here and the Union Version. Some take it to explain “the way”: the way opened by means of his flesh."
+      }
+     ]
+    },
+    {
+     "h": "ff8ddbee",
+     "en": "and since we have a great priest over the house of God,"
+    },
+    {
+     "h": "738a30d6",
+     "en": "let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies washed with pure water."
+    },
+    {
+     "h": "4fedb846",
+     "en": "Let us hold fast the confession of our hope without wavering, for he who promised is faithful."
+    },
+    {
+     "h": "78d2ee12",
+     "en": "And let us consider one another, to stir up love and good works,"
+    },
+    {
+     "h": "8bea7b8c",
+     "en": "not forsaking our own gathering together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near."
+    },
+    {
+     "h": "657d77ca",
+     "en": "For if we go on sinning deliberately after receiving the knowledge of the truth, there no longer remains a sacrifice for sins,",
+     "cmp": [
+      {
+       "w": "hekousiōs gar hamartanontōn hēmōn",
+       "note": "第 26–31 节和 6:4–6 一样，是这卷书里历来争论很大的警告，本站照原文译，不缓和也不加强。「故意犯罪」的说法来自《民数记》15:30，那里说无心的过错可以献祭赎罪，存心违抗的不能。",
+       "en": "Verses 26–31, like 6:4–6, are among the book’s long-disputed warnings; they are translated as they stand, neither softened nor sharpened. “Sinning deliberately” goes back to Numbers 15:30, where unintentional sins can be atoned for by sacrifice but defiant ones cannot."
+      }
+     ]
+    },
+    {
+     "h": "c87ee6dd",
+     "en": "but a certain fearful expectation of judgment, and a fury of fire that is going to consume the adversaries."
+    },
+    {
+     "h": "537914be",
+     "en": "Anyone who has set aside the law of Moses dies without mercy on the testimony of two or three witnesses."
+    },
+    {
+     "h": "bcdd699b",
+     "en": "How much worse punishment, do you think, will he deserve who has trampled underfoot the Son of God, and has regarded as common the blood of the covenant by which he was sanctified, and has insulted the Spirit of grace?"
+    },
+    {
+     "h": "7fa87a22",
+     "en": "For we know him who said, “Vengeance is mine; I will repay,” and again, “The Lord will judge his people.”",
+     "cmp": [
+      {
+       "w": "Emoi ekdikēsis",
+       "note": "两句引《申命记》32:35–36。",
+       "en": "Both sayings are from Deuteronomy 32:35–36."
+      }
+     ]
+    },
+    {
+     "h": "25c82981",
+     "en": "It is a fearful thing to fall into the hands of the living God."
+    },
+    {
+     "h": "5f46d3dc",
+     "en": "But remember the former days, in which, after being enlightened, you endured a great struggle of sufferings,"
+    },
+    {
+     "h": "209a6191",
+     "en": "sometimes being made a public spectacle by reproaches and afflictions, and sometimes becoming partners of those who were so treated."
+    },
+    {
+     "h": "9e7a3aba",
+     "en": "For you sympathized with the prisoners, and you accepted with joy the plundering of your possessions, knowing that you yourselves have a better possession and a lasting one."
+    },
+    {
+     "h": "4a4d8aa9",
+     "en": "Therefore do not throw away your boldness, which has a great reward."
+    },
+    {
+     "h": "4c7b91f0",
+     "en": "For you have need of endurance, so that when you have done the will of God you may receive what was promised."
+    },
+    {
+     "h": "98c73d68",
+     "en": "For “yet a little while, and the one who is coming will come and will not delay;",
+     "cmp": [
+      {
+       "w": "ho erchomenos hēxei",
+       "note": "第 37–38 节引《哈巴谷书》2:3–4 的古希腊文译本，开头几个字来自《以赛亚书》26:20。「义人要因信而活」一句，《罗马书》1:17 和《加拉太书》3:11 也引过。",
+       "en": "Verses 37–38 quote Habakkuk 2:3–4 in the old Greek version, with opening words from Isaiah 26:20. “The righteous one will live by faith” is also quoted in Romans 1:17 and Galatians 3:11."
+      }
+     ]
+    },
+    {
+     "h": "8019c909",
+     "en": "but my righteous one will live by faith, and if he shrinks back, my soul has no pleasure in him.”"
+    },
+    {
+     "h": "d850ae25",
+     "en": "But we are not of those who shrink back to destruction, but of those who have faith to the preserving of the soul."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · By Faith: From Abel to the Prophets",
+   "no": 11,
+   "intro": "This chapter first says what faith is: assurance of things hoped for, proof of things unseen. Then it goes through the Old Testament one figure after another, Abel, Enoch, Noah, Abraham, Isaac, Jacob, Joseph, Moses, Rahab and many unnamed, each passage opening “By faith.” It ends: none of them received what was promised; they are to be made perfect only together with us.",
+   "verses": [
+    {
+     "h": "26d76720",
+     "en": "Now faith is the assurance of things hoped for, the proof of things not seen.",
+     "cmp": [
+      {
+       "w": "hypostasis … elenchos",
+       "note": "hypostasis 可以是人心里的「把握」，也可以是事情本身的「实质、实底」（1:3 译「本体」）；elenchos 可以是「确信」，也可以是「证据」。和合本译「实底」「确据」，偏向后一种。",
+       "en": "Hypostasis may be the inner “assurance” or the “substance, reality” of the things themselves (it is “being” in 1:3); elenchos may be “conviction” or “proof.” The Union Version’s shídǐ (“substance”) and quèjù (“sure evidence”) lean to the second sense."
+      }
+     ]
+    },
+    {
+     "h": "24c9fe39",
+     "en": "For by it the people of old received their commendation."
+    },
+    {
+     "h": "a909f81b",
+     "en": "By faith we understand that the ages were framed by the word of God, so that what is seen has not come into being from things that appear."
+    },
+    {
+     "h": "855d4130",
+     "en": "By faith Abel offered to God a better sacrifice than Cain, through which he was attested as righteous, God bearing witness over his gifts; and through it, though he died, he still speaks.",
+     "cmp": [
+      {
+       "w": "Pistei",
+       "note": "这一章提到的人和事都出自旧约：第 4–22 节见《创世记》，第 23–29 节见《出埃及记》，第 30–31 节见《约书亚记》，第 32 节以后见《士师记》到《但以理书》各卷。",
+       "en": "The people and events of this chapter all come from the Old Testament: verses 4–22 from Genesis, 23–29 from Exodus, 30–31 from Joshua, and from verse 32 on from Judges through Daniel."
+      }
+     ]
+    },
+    {
+     "h": "05695a25",
+     "en": "By faith Enoch was taken away so that he should not see death, and he was not found, because God had taken him; for before he was taken he was attested as having pleased God."
+    },
+    {
+     "h": "429eb8fd",
+     "en": "And without faith it is impossible to please him, for whoever draws near to God must believe that he exists and that he rewards those who seek him."
+    },
+    {
+     "h": "66896833",
+     "en": "By faith Noah, being warned about things not yet seen, in reverent fear built an ark for the saving of his household; through this he condemned the world and became an heir of the righteousness that is according to faith."
+    },
+    {
+     "h": "62d259cc",
+     "en": "By faith Abraham, when called, obeyed and went out to a place he was going to receive as an inheritance; and he went out not knowing where he was going."
+    },
+    {
+     "h": "9ea88e00",
+     "en": "By faith he sojourned in the land of promise as in a foreign land, living in tents with Isaac and Jacob, fellow heirs of the same promise;"
+    },
+    {
+     "h": "c1b3c066",
+     "en": "for he was looking forward to the city that has foundations, whose designer and builder is God."
+    },
+    {
+     "h": "19044b48",
+     "en": "By faith he also, together with Sarah herself, received power to beget offspring, even when past the age, since he considered him faithful who had promised.",
+     "cmp": [
+      {
+       "w": "kai autē Sarra",
+       "note": "这一节历来难解：「生育后代的能力」原文说的是男方播种，和撒拉作主语不合。底本把「撒拉自己」读成与格（「连同撒拉」），主语是亚伯拉罕；另一种读法以撒拉为主语：「连撒拉自己也得了怀孕的能力」，和合本就是这样译的。",
+       "en": "A long-standing difficulty: the phrase for “power to beget” properly describes the father’s part and fits Sarah awkwardly as subject. The edition reads “Sarah herself” as a dative (“together with Sarah”), with Abraham as subject; the other reading makes Sarah the subject, “even Sarah herself received power to conceive,” which is what the Union Version has."
+      }
+     ]
+    },
+    {
+     "h": "aa6cee9f",
+     "en": "Therefore from one man, and him as good as dead, were born descendants as many as the stars of heaven in number and as the innumerable sand by the seashore."
+    },
+    {
+     "h": "96305587",
+     "en": "These all died in faith, not having received the promises, but having seen them and greeted them from afar, and having confessed that they were strangers and sojourners on the earth."
+    },
+    {
+     "h": "ff865c35",
+     "en": "For those who say such things make it clear that they are seeking a homeland."
+    },
+    {
+     "h": "62b8a8f0",
+     "en": "And if they had been thinking of that land from which they went out, they would have had opportunity to return."
+    },
+    {
+     "h": "5337555d",
+     "en": "But as it is, they long for a better one, that is, a heavenly one. Therefore God is not ashamed of them, to be called their God, for he has prepared a city for them."
+    },
+    {
+     "h": "1add0354",
+     "en": "By faith Abraham, when tested, offered up Isaac; he who had received the promises was offering up his only son,"
+    },
+    {
+     "h": "276fd16a",
+     "en": "of whom it was said, “In Isaac shall your seed be called.”",
+     "cmp": [
+      {
+       "w": "En Isaak klēthēsetai soi sperma",
+       "note": "引《创世记》21:12。献以撒的事见《创世记》22 章：上帝吩咐亚伯拉罕把儿子献为祭，他举刀的时候被拦住，用一只公羊代替了。",
+       "en": "Genesis 21:12. The offering of Isaac is told in Genesis 22: God told Abraham to sacrifice his son, stopped him as he raised the knife, and a ram was offered instead."
+      }
+     ]
+    },
+    {
+     "h": "ced6c307",
+     "en": "He reckoned that God was able to raise even from the dead, from which, figuratively speaking, he did receive him back."
+    },
+    {
+     "h": "950e53ba",
+     "en": "By faith Isaac blessed Jacob and Esau, even concerning things to come."
+    },
+    {
+     "h": "e714c5ae",
+     "en": "By faith Jacob, when dying, blessed each of the sons of Joseph, and worshiped, leaning on the top of his staff.",
+     "cmp": [
+      {
+       "w": "epi to akron tēs rhabdou autou",
+       "note": "引《创世记》47:31 的古希腊文译本。希伯来文同一句读作「在床头上」，两个词的辅音字母相同。「神」字是和合本补的。",
+       "en": "From Genesis 47:31 in the old Greek version. The Hebrew of the same line is read “on the head of the bed”; the two words have the same consonants. The Union Version adds “God” as the object of “worshiped.”"
+      }
+     ]
+    },
+    {
+     "h": "bba7e469",
+     "en": "By faith Joseph, at his end, made mention of the exodus of the sons of Israel and gave instructions concerning his bones."
+    },
+    {
+     "h": "f9574c10",
+     "en": "By faith Moses, when he was born, was hidden for three months by his parents, because they saw that the child was beautiful, and they were not afraid of the king’s edict."
+    },
+    {
+     "h": "bbfc0c77",
+     "en": "By faith Moses, when he was grown, refused to be called the son of Pharaoh’s daughter,"
+    },
+    {
+     "h": "66baba7e",
+     "en": "choosing rather to be mistreated with the people of God than to have the fleeting enjoyment of sin;"
+    },
+    {
+     "h": "a24e287e",
+     "en": "he considered the reproach of Christ greater wealth than the treasures of Egypt, for he was looking ahead to the reward.",
+     "cmp": [
+      {
+       "w": "ton oneidismon tou Christou",
+       "note": "字面是「基督的羞辱」。可以读成「为基督受的羞辱」，也可以读成「基督所受的那种羞辱」；摩西比耶稣早一千多年，作者怎样把两者连起来，原文没有解释。",
+       "en": "Literally “the reproach of Christ.” It may be read “reproach borne for Christ” or “the kind of reproach Christ bore.” Moses lived more than a thousand years before Jesus; the text does not explain how the writer connects the two."
+      }
+     ]
+    },
+    {
+     "h": "b4b5f319",
+     "en": "By faith he left Egypt, not fearing the anger of the king, for he endured as seeing him who is invisible."
+    },
+    {
+     "h": "d7e2d15a",
+     "en": "By faith he kept the Passover and the sprinkling of the blood, so that the destroyer of the firstborn might not touch them."
+    },
+    {
+     "h": "19e82734",
+     "en": "By faith they crossed the Red Sea as through dry land; the Egyptians, when they attempted it, were swallowed up."
+    },
+    {
+     "h": "103b4002",
+     "en": "By faith the walls of Jericho fell after they had been encircled for seven days."
+    },
+    {
+     "h": "88edd222",
+     "en": "By faith Rahab the prostitute did not perish with those who were disobedient, having received the spies with peace."
+    },
+    {
+     "h": "941fea78",
+     "en": "And what more shall I say? For time would fail me to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets,"
+    },
+    {
+     "h": "8fb8107b",
+     "en": "who through faith conquered kingdoms, worked righteousness, obtained promises, shut the mouths of lions,"
+    },
+    {
+     "h": "87b6d371",
+     "en": "quenched the power of fire, escaped the edge of the sword, were made strong out of weakness, became mighty in war, put foreign armies to flight."
+    },
+    {
+     "h": "31f8d49a",
+     "en": "Women received back their dead by resurrection. Others were tortured, not accepting release, so that they might obtain a better resurrection;"
+    },
+    {
+     "h": "e23bdd4b",
+     "en": "and others experienced mockings and floggings, and even chains and imprisonment."
+    },
+    {
+     "h": "b825d37f",
+     "en": "They were stoned, they were sawn in two, they died by slaughter of the sword; they went about in sheepskins, in goatskins, destitute, afflicted, mistreated,"
+    },
+    {
+     "h": "586e0ace",
+     "en": "of whom the world was not worthy, wandering in deserts and mountains and caves and the holes of the earth."
+    },
+    {
+     "h": "9dedc9d0",
+     "en": "And all these, though commended through their faith, did not receive the promise,"
+    },
+    {
+     "h": "3266fa9c",
+     "en": "since God had provided something better for us, so that apart from us they should not be made perfect."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · Run with Endurance; Discipline; Two Mountains",
+   "no": 12,
+   "intro": "With so many witnesses around them, the writer pictures faith as a race: lay aside every weight and look to Jesus, who endured the cross. The readers’ suffering, he says, is a father’s discipline of his sons, for their good; Esau is a warning. Two mountains are then compared: the ancestors came to terrifying Sinai, the readers to the heavenly Jerusalem, so they must not refuse the one who speaks.",
+   "verses": [
+    {
+     "h": "39d4bddb",
+     "en": "Therefore, since we also have so great a cloud of witnesses surrounding us, let us lay aside every weight and the sin that so easily entangles, and let us run with endurance the race set before us,"
+    },
+    {
+     "h": "7a73006d",
+     "en": "looking to Jesus, the pioneer and perfecter of faith, who for the joy set before him endured a cross, despising the shame, and has sat down at the right hand of the throne of God.",
+     "cmp": [
+      {
+       "w": "anti tēs prokeimenēs autō charas",
+       "note": "anti 通行的读法是「为了」摆在前面的喜乐；也可以读成「舍弃了」本可以有的喜乐（anti 的本义是「代替」）。「开路人」和 2:10 的「元首」是同一个词 archēgos。",
+       "en": "Anti is usually read “for the sake of” the joy set before him; it can also be read “instead of” the joy he might have had (the word’s basic sense is “in place of”). “Pioneer” is archēgos, the same word as in 2:10."
+      }
+     ]
+    },
+    {
+     "h": "578232fa",
+     "en": "For consider him who endured such hostility from sinners against himself, so that you may not grow weary, fainting in your souls."
+    },
+    {
+     "h": "e24c88da",
+     "en": "You have not yet resisted to the point of blood in your struggle against sin."
+    },
+    {
+     "h": "38484874",
+     "en": "And you have forgotten the exhortation that addresses you as sons: “My son, do not make light of the Lord’s discipline, nor lose heart when you are reproved by him;",
+     "cmp": [
+      {
+       "w": "Huie mou",
+       "note": "第 5–6 节引《箴言》3:11–12。",
+       "en": "Verses 5–6 quote Proverbs 3:11–12."
+      }
+     ]
+    },
+    {
+     "h": "813d73b3",
+     "en": "for the Lord disciplines the one he loves, and scourges every son whom he receives.”"
+    },
+    {
+     "h": "b0f74223",
+     "en": "It is for discipline that you endure. God is treating you as sons; for what son is there whom a father does not discipline?"
+    },
+    {
+     "h": "0ad2dc0a",
+     "en": "But if you are without discipline, in which all have become sharers, then you are illegitimate children and not sons."
+    },
+    {
+     "h": "93895b84",
+     "en": "Furthermore, we had fathers of our flesh as discipliners, and we respected them; shall we not much more be subject to the Father of spirits and live?"
+    },
+    {
+     "h": "437b1fb4",
+     "en": "For they disciplined us for a few days as seemed best to them, but he for our benefit, that we may share his holiness."
+    },
+    {
+     "h": "2a08e6b9",
+     "en": "Now all discipline at the moment seems not to be a matter of joy but of grief; yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it."
+    },
+    {
+     "h": "3db44360",
+     "en": "Therefore straighten the drooping hands and the weakened knees,"
+    },
+    {
+     "h": "1cf2586d",
+     "en": "and make straight paths for your feet, so that what is lame may not be put out of joint but rather be healed."
+    },
+    {
+     "h": "cc9f87f1",
+     "en": "Pursue peace with everyone, and the holiness without which no one will see the Lord,"
+    },
+    {
+     "h": "73d627ec",
+     "en": "watching that no one falls short of the grace of God, that no root of bitterness springing up causes trouble, and through it many become defiled,"
+    },
+    {
+     "h": "c5314850",
+     "en": "that no one is sexually immoral or profane like Esau, who for a single meal sold his own birthright."
+    },
+    {
+     "h": "19cba2c9",
+     "en": "For you know that afterward, when he wanted to inherit the blessing, he was rejected, for he found no place for repentance, though he sought it with tears.",
+     "cmp": [
+      {
+       "w": "metanoias gar topon ouch heuren",
+       "note": "字面是「找不到悔改的地方」。可以指以扫自己已经无法回头，也可以指他无法使父亲改变主意，和合本取后一种（「使他父亲的心意回转」）。「苦苦寻求」的对象可以是祝福，也可以是悔改。事见《创世记》25 章、27 章。",
+       "en": "Literally “he found no place of repentance.” It may mean that Esau himself could no longer turn back, or that he could not get his father to change his mind; the Union Version takes the second. What he “sought with tears” may be the blessing or the repentance. The story is in Genesis 25 and 27."
+      }
+     ]
+    },
+    {
+     "h": "93c2f62a",
+     "en": "For you have not come to what can be touched, to a burning fire and darkness and gloom and storm,"
+    },
+    {
+     "h": "6b2a774f",
+     "en": "and the sound of a trumpet and a voice of words, whose hearers begged that no further word be spoken to them;"
+    },
+    {
+     "h": "26577199",
+     "en": "for they could not bear what was commanded: “If even a beast touches the mountain, it shall be stoned.”"
+    },
+    {
+     "h": "4129ff0c",
+     "en": "And so fearful was the sight that Moses said, “I am terrified and trembling.”"
+    },
+    {
+     "h": "71bcaf28",
+     "en": "But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem, and to myriads of angels in festal gathering,",
+     "cmp": [
+      {
+       "w": "panēgyrei",
+       "note": "panēgyris 是「节日的盛会」。底本的标点把它连着前面的天使；也可以连着下一节读成「有盛会，就是众长子的会」，和合本的「总会」就是这样来的。",
+       "en": "Panēgyris is “a festal gathering.” The edition’s punctuation joins it to the angels; it can also be joined to the next verse, “to the festal gathering and assembly of the firstborn,” which is the source of the Union Version’s zǒnghuì (“general assembly”)."
+      }
+     ]
+    },
+    {
+     "h": "d8d90f25",
+     "en": "and to the assembly of the firstborn who are enrolled in heaven, and to God the judge of all, and to the spirits of the righteous made perfect,"
+    },
+    {
+     "h": "a8d4c935",
+     "en": "and to Jesus, the mediator of a new covenant, and to the sprinkled blood that speaks better than Abel.",
+     "cmp": [
+      {
+       "w": "para ton Habel",
+       "note": "原文只说「比亚伯」，和合本补成「比亚伯的血」。《创世记》4:10 说亚伯的血从地里向上帝呼喊。",
+       "en": "The Greek says only “than Abel”; the Union Version fills it out as “than the blood of Abel.” In Genesis 4:10 Abel’s blood cries out to God from the ground."
+      }
+     ]
+    },
+    {
+     "h": "9f58e55b",
+     "en": "See that you do not refuse him who is speaking. For if they did not escape when they refused him who warned them on earth, much less shall we, if we turn away from him who warns from heaven."
+    },
+    {
+     "h": "11f74e25",
+     "en": "His voice then shook the earth, but now he has promised, saying, “Yet once more I will shake not only the earth but also the heaven.”",
+     "cmp": [
+      {
+       "w": "Eti hapax egō seisō",
+       "note": "引《哈该书》2:6。",
+       "en": "Haggai 2:6."
+      }
+     ]
+    },
+    {
+     "h": "fcb66b33",
+     "en": "Now this “yet once more” indicates the removal of the things that are shaken, as things that have been made, so that the things that are not shaken may remain."
+    },
+    {
+     "h": "c0eb5bbc",
+     "en": "Therefore, since we are receiving a kingdom that cannot be shaken, let us have gratitude, through which we may serve God acceptably, with reverence and awe;",
+     "cmp": [
+      {
+       "w": "echōmen charin",
+       "note": "charis 既是「恩典」也是「感谢」，所以这句可以读成「让我们感恩」，也可以读成「让我们持守恩典」。白话和和合本取前一种。",
+       "en": "Charis is both “grace” and “thanks,” so the phrase can be read “let us be thankful” or “let us hold on to grace.” The Chinese here and the Union Version take the first."
+      }
+     ]
+    },
+    {
+     "h": "318fea01",
+     "en": "for indeed our God is a consuming fire."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13 · Final Instructions; Outside the Camp; Blessing and Greetings",
+   "no": 13,
+   "intro": "The last chapter is a string of brief instructions: keep loving one another, welcome strangers, remember prisoners, honor marriage, do not love money, remember and obey your leaders. Sacrifice supplies one more picture: the sin offering was burned outside the camp, and Jesus suffered outside the gate, so go out to him there. It closes with a blessing, news of Timothy’s release, and greetings.",
+   "verses": [
+    {
+     "h": "4f116e06",
+     "en": "Let brotherly love continue."
+    },
+    {
+     "h": "edf4c479",
+     "en": "Do not forget hospitality, for through it some have entertained angels without knowing it."
+    },
+    {
+     "h": "582b7cba",
+     "en": "Remember the prisoners, as though imprisoned with them, and those who are mistreated, since you yourselves also are in the body."
+    },
+    {
+     "h": "c089df0b",
+     "en": "Let marriage be held in honor among all, and let the marriage bed be undefiled, for God will judge the sexually immoral and adulterers."
+    },
+    {
+     "h": "01670690",
+     "en": "Let your way of life be free from the love of money, being content with what you have; for he himself has said, “I will never leave you nor forsake you.”",
+     "cmp": [
+      {
+       "w": "Ou mē se anō",
+       "note": "引的话见《申命记》31:6、《约书亚记》1:5；下一节引《诗篇》118:6。",
+       "en": "The words are found in Deuteronomy 31:6 and Joshua 1:5; the next verse quotes Psalm 118:6."
+      }
+     ]
+    },
+    {
+     "h": "f299ae0b",
+     "en": "So that we can say with confidence, “The Lord is my helper; I will not fear. What will man do to me?”"
+    },
+    {
+     "h": "7d676cbb",
+     "en": "Remember your leaders, who spoke the word of God to you; considering the outcome of their way of life, imitate their faith."
+    },
+    {
+     "h": "373c86cf",
+     "en": "Jesus Christ is the same yesterday and today, and forever."
+    },
+    {
+     "h": "05cabaf4",
+     "en": "Do not be carried away by various and strange teachings; for it is good for the heart to be strengthened by grace, not by foods, which have not benefited those who walk in them."
+    },
+    {
+     "h": "25827162",
+     "en": "We have an altar from which those who serve the tent have no right to eat."
+    },
+    {
+     "h": "f8e685d6",
+     "en": "For the bodies of those animals whose blood is brought into the holy places by the high priest as an offering for sin are burned outside the camp.",
+     "cmp": [
+      {
+       "w": "exō tēs parembolēs",
+       "note": "这是赎罪日的规矩，见《利未记》16:27：赎罪祭的牛和山羊，血带进至圣所，身体不许吃，要搬到营外烧掉。「营」是以色列人在旷野里扎营的地方。",
+       "en": "This is the rule for the Day of Atonement in Leviticus 16:27: the blood of the bull and goat of the sin offering was taken into the Most Holy Place, and their bodies were not eaten but carried outside the camp and burned. “The camp” is Israel’s encampment in the wilderness."
+      }
+     ]
+    },
+    {
+     "h": "173d1aa2",
+     "en": "Therefore Jesus also suffered outside the gate, so that he might sanctify the people through his own blood."
+    },
+    {
+     "h": "247b2de8",
+     "en": "So then, let us go out to him outside the camp, bearing his reproach."
+    },
+    {
+     "h": "18eaef2c",
+     "en": "For here we have no lasting city, but we seek the one that is to come."
+    },
+    {
+     "h": "cc0e8b94",
+     "en": "Through him, then, let us continually offer up a sacrifice of praise to God, that is, the fruit of lips that confess his name."
+    },
+    {
+     "h": "86b8e9ca",
+     "en": "And do not forget doing good and sharing, for with such sacrifices God is well pleased."
+    },
+    {
+     "h": "d60e581d",
+     "en": "Obey your leaders and submit to them, for they keep watch over your souls as those who will give an account, so that they may do this with joy and not with groaning, for that would be of no advantage to you."
+    },
+    {
+     "h": "138daf0e",
+     "en": "Pray for us, for we are persuaded that we have a good conscience, desiring to conduct ourselves well in all things."
+    },
+    {
+     "h": "8c7a9362",
+     "en": "And I urge you all the more to do this, so that I may be restored to you sooner."
+    },
+    {
+     "h": "a3fc144c",
+     "en": "Now may the God of peace, who brought up from the dead the great shepherd of the sheep, by the blood of an eternal covenant, our Lord Jesus,"
+    },
+    {
+     "h": "7f37c74c",
+     "en": "equip you with every good thing to do his will, working in us what is pleasing in his sight through Jesus Christ, to whom be the glory forever. Amen."
+    },
+    {
+     "h": "1e9e2bcf",
+     "en": "Now I urge you, brothers, bear with this word of exhortation, for I have written to you briefly.",
+     "cmp": [
+      {
+       "w": "tou logou tēs paraklēseōs",
+       "note": "作者自己把这卷书叫作「劝勉的话」。《使徒行传》13:15 用同一个说法指会堂里读经之后的讲道，所以不少人认为这卷书原是一篇讲章，末尾加了几句书信的结语。",
+       "en": "The writer himself calls the work a “word of exhortation.” Acts 13:15 uses the same phrase for the address given in a synagogue after the readings, so many think the book was originally a sermon to which a letter’s closing lines were added."
+      }
+     ]
+    },
+    {
+     "h": "1a577de8",
+     "en": "Know that our brother Timothy has been released, with whom, if he comes soon, I will see you."
+    },
+    {
+     "h": "e2ca04c6",
+     "en": "Greet all your leaders and all the saints. Those from Italy greet you.",
+     "cmp": [
+      {
+       "w": "hoi apo tēs Italias",
+       "note": "可以读成「从意大利来的人」（写信的人在别处，身边有离开了意大利的人，托他向家乡问安），也可以读成「意大利的人」（信是从意大利写的）。全书只有这一句提到地点，这卷书写给哪里的人，至今没有定论。",
+       "en": "It can be read “those who have come from Italy” (the writer is elsewhere, with people away from Italy who send greetings home) or “those of Italy” (the letter is written from Italy). This is the only mention of a place in the book, and where its first readers lived remains unsettled."
+      }
+     ]
+    },
+    {
+     "h": "0212bbff",
+     "en": "Grace be with you all."
+    }
+   ]
+  }
+ ],
+ "title": "The Letter to the Hebrews",
+ "summary": "An unsigned early Christian sermon in letter form, arguing from the Old Testament that Jesus is God’s Son and a high priest greater than angels, Moses and the priests of Israel, whose single offering of himself replaces the old sacrifices, and urging its readers not to give up. 13 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "新约里的一卷，排在保罗的书信后面。它结尾像一封信，有问安和祝福，开头却没有署名也没有收信人，通篇更像一篇讲道；作者自己把它叫作「劝勉的话」（13:22）。它从头到尾在论证一件事：耶稣是上帝的儿子，也是一位大祭司，比天使、摩西和以色列历代的祭司都大；他把自己献上，一次就永远做成了旧约献祭制度做不到的事。论证中间不断停下来劝读者：不要放弃，要坚持到底。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "作者不详。古时有人认为是保罗，今天多数学者不这样看：文笔和保罗的信很不一样，作者还说自己是从别人那里听来的（2:3）。历来猜过巴拿巴、亚波罗等人，都没有定论。收信的人也不确定；书名「希伯来书」（意思是「写给希伯来人」，就是犹太人）是后人加的，因为书里几乎全在讲旧约和犹太人的献祭。从内容看，读者信耶稣已经有些年头，受过逼迫，有人开始灰心、不再聚会。写作年代一般认为在公元一世纪下半叶。"
+  },
+  {
+   "q": "当时的背景：献祭是怎么回事",
+   "a": "这卷书默认读者熟悉旧约里的敬拜制度，不知道就读不下去。照旧约的记载，以色列人出埃及以后，上帝在西奈山借着摩西和他们立约，颁下律法，又吩咐他们造一座可以搬运的帐幕，叫会幕。会幕分两间：前一间叫圣所，祭司天天进去；幔子后面的一间叫至圣所，放着约柜，被看作上帝临在的地方，只有大祭司一年进去一次，就是在赎罪日，带着牲畜的血为自己和全体百姓赎罪。祭司只能由利未支派里亚伦的后代担任，代代相传。后来耶路撒冷的圣殿就是照会幕的格局建的。这卷书说，这一整套都是「影子」，指向耶稣。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是它大量引旧约，而且引的是当时通行的古希腊文译本，字句和今天旧约里的常有出入；本站把引文放在「」里，出处写在那一节下面。作者常说「上帝说」「圣灵说」，不提是哪卷书。二是它的推论方式是古代犹太人解经的方式：抓住经文里的一个词（「今天」「安息」「新」「再有一次」）一层层往下推。三是麦基洗德：旧约里他只出现了几句话，作者却用了整整一章，读第 7 章前先看那一章的导读。四是有几段很重的警告（第 6 章 4–6 节、第 10 章 26–31 节、第 12 章 15–17 节），说背离的人不能再回头，历来怎么理解争论很大；本站照原文译，不缓和、不加强，也不加评论。五是「我们」多半是作者把自己和读者算在一起，偶尔指作者自己。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。正文里每章第一次出现时括号里有一句最短的说明。",
+   "terms": [
+    [
+     "祭司、大祭司",
+     "祭司是替百姓向上帝献祭的人；大祭司是祭司里地位最高的一位，只有他能进至圣所。这卷书说耶稣是大祭司，新约里只有这卷书这样说。"
+    ],
+    [
+     "会幕",
+     "以色列人在旷野里敬拜上帝的帐幕，可以拆开搬运。希腊文就是「帐幕」这个词，和合本写「帐幕」。作者说地上的会幕是照着天上的样式做的仿本。"
+    ],
+    [
+     "圣所、至圣所",
+     "会幕的前后两间。至圣所在幔子后面，是最里面、最神圣的一间。书里说的「圣所」常常就是指至圣所，或者它所代表的天上上帝的面前。"
+    ],
+    [
+     "幔子",
+     "隔开圣所和至圣所的帘子。"
+    ],
+    [
+     "赎罪日",
+     "一年一次，大祭司带着血进至圣所，为全体百姓赎罪的日子。书里没有写这个名字，只说「一年一次」。"
+    ],
+    [
+     "约、头一个约、新约",
+     "约是上帝和人立的约定。「头一个约」指上帝在西奈山借着摩西和以色列人立的约，律法和献祭都属于它；「新约」是先知耶利米预告的、上帝要另立的约。后来人们把圣经的两部分叫作旧约、新约，名字就从这里来。"
+    ],
+    [
+     "中保",
+     "在上帝和人中间的中间人。书里说耶稣是新约的中保。"
+    ],
+    [
+     "麦基洗德",
+     "《创世记》里的一位古人，是撒冷的王，又是上帝的祭司，亚伯拉罕受过他的祝福。《诗篇》110 篇说有一位要「照着麦基洗德的等次永远作祭司」，作者据此说耶稣是另一类祭司，不靠利未人的血统。"
+    ],
+    [
+     "完全",
+     "这卷书特有的说法，意思是达到目标、被成全。书里说律法和祭物不能使人「完全」，耶稣却能。"
+    ],
+    [
+     "成为圣洁",
+     "被分别出来归上帝，可以到他面前去。和合本写「成圣」。"
+    ],
+    [
+     "安息",
+     "第 3、4 章的关键词。原指上帝应许给以色列人的迦南地，也指上帝造完天地后的歇息；作者说还有一个安息留着，等上帝的子民进去。"
+    ],
+    [
+     "信",
+     "信靠。在这卷书里尤其指抓住还没有看见的应许不放手，第 11 章通篇讲它。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全书 13 章，论证的走向是：第 1–2 章说儿子比天使尊贵，却成了和人一样的人；第 3–4 章说他比摩西尊贵，并劝读者进入上帝的安息；第 5–7 章说他是照着麦基洗德等次的大祭司；第 8–10 章是全书的中心，讲新的约、天上的圣所和一次献上的祭；第 11–13 章转为劝勉。想先读好懂的，从第 11 章读起（一个个旧约人物「凭着信」做了什么），接着读第 12 章。想直接读中心论证，读第 8–10 章，读之前先看上面「献祭是怎么回事」那一条。第 7 章最绕，可以放到后面。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "A book of the New Testament, placed after the letters of Paul. It ends like a letter, with greetings and a blessing, but opens with no signature and no addressee, and reads throughout more like a sermon; the writer himself calls it a “word of exhortation” (13:22). From first to last it argues one thing: Jesus is the Son of God and also a high priest, greater than the angels, than Moses, and than all the priests of Israel; by offering himself once he accomplished for good what the Old Testament’s sacrifices could not. The argument keeps pausing to urge the readers not to give up but to hold on to the end."
+  },
+  {
+   "q": "Who wrote it, and to whom",
+   "a": "The author is unknown. In antiquity some held it to be Paul; most scholars today do not: the style is very unlike Paul’s letters, and the writer says he received the message from others (2:3). Barnabas, Apollos and others have been proposed, with no agreement. The first readers are uncertain too; the title “To the Hebrews” (that is, to Jews) was added later, because the book is almost wholly about the Old Testament and Jewish sacrifice. From its contents, the readers had believed in Jesus for some years, had suffered persecution, and some were losing heart and no longer meeting together. It is generally dated to the second half of the first century CE."
+  },
+  {
+   "q": "The setting: how sacrifice worked",
+   "a": "The book assumes readers who know the Old Testament system of worship, and cannot be followed without it. As the Old Testament tells it, after Israel left Egypt God made a covenant with them through Moses at Mount Sinai, gave the law, and told them to make a portable tent, the tabernacle. It had two rooms: the outer, called the Holy Place, which priests entered daily; and behind a curtain the Most Holy Place, which held the ark of the covenant and was regarded as the place of God’s presence. Only the high priest went in there, once a year, on the Day of Atonement, with the blood of animals, to atone for himself and the whole people. Priests could come only from the descendants of Aaron in the tribe of Levi, generation after generation. The later temple in Jerusalem was built on the tabernacle’s plan. This book says the whole arrangement was a “shadow” pointing to Jesus."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, it quotes the Old Testament heavily, and from the old Greek version then in use, whose wording often differs from the Old Testament as now read; this site marks the quotations and gives their sources under the verse. The writer often says “God says” or “the Holy Spirit says” without naming a book. Second, it reasons as ancient Jewish interpreters did: seizing on one word of a text (“today,” “rest,” “new,” “yet once more”) and drawing out its consequences step by step. Third, Melchizedek: he appears for only a few lines in the Old Testament, yet the writer gives him a whole chapter; read the introduction to chapter 7 first. Fourth, there are several severe warnings (6:4–6; 10:26–31; 12:15–17) saying that those who fall away cannot turn back, whose meaning has long been disputed; they are translated as they stand, neither softened nor sharpened, and without comment. Fifth, “we” is mostly the writer counting himself with the readers, and occasionally the writer alone."
+  },
+  {
+   "q": "Common terms",
+   "a": "These words recur throughout the book. In the Chinese text each is given a brief gloss in parentheses at its first appearance in a chapter.",
+   "terms": [
+    [
+     "Priest, high priest",
+     "A priest offers sacrifices to God on behalf of the people; the high priest is the chief of the priests and the only one who may enter the Most Holy Place. This book calls Jesus high priest, the only New Testament book to do so."
+    ],
+    [
+     "The tent (tabernacle)",
+     "The portable tent in which Israel worshiped God in the wilderness. The Greek word is simply “tent.” The writer says the earthly tent was a copy made after a heavenly pattern."
+    ],
+    [
+     "Holy Place, Most Holy Place",
+     "The outer and inner rooms of the tent. The Most Holy Place, behind the curtain, is the innermost and holiest. “The holy places” in this book often means that inner room, or the presence of God in heaven that it stands for."
+    ],
+    [
+     "The curtain",
+     "The hanging that separated the Holy Place from the Most Holy Place."
+    ],
+    [
+     "Day of Atonement",
+     "The one day in the year when the high priest entered the Most Holy Place with blood to atone for the whole people. The book never names it, saying only “once a year.”"
+    ],
+    [
+     "Covenant, first covenant, new covenant",
+     "A covenant is a binding agreement between God and people. The “first covenant” is the one God made with Israel through Moses at Sinai, to which the law and the sacrifices belong; the “new covenant” is the one the prophet Jeremiah said God would make. The names Old and New Testament for the two parts of the Bible come from here."
+    ],
+    [
+     "Mediator",
+     "One who stands between God and people. The book calls Jesus the mediator of the new covenant."
+    ],
+    [
+     "Melchizedek",
+     "A figure in Genesis, king of Salem and priest of God, who blessed Abraham. Psalm 110 speaks of one who is “a priest forever according to the order of Melchizedek,” and from this the writer argues that Jesus is a priest of another kind, not dependent on descent from Levi."
+    ],
+    [
+     "Perfect, made perfect",
+     "A characteristic expression of this book, meaning brought to the goal, completed. The law and its sacrifices, it says, could not make anyone “perfect”; Jesus can."
+    ],
+    [
+     "Sanctify",
+     "To set apart for God, so as to be able to come before him."
+    ],
+    [
+     "Rest",
+     "The key word of chapters 3 and 4. It first means the land of Canaan promised to Israel, and also God’s own rest after creation; the writer says a rest still remains for God’s people to enter."
+    ],
+    [
+     "Faith",
+     "Trust. In this book especially, holding fast to promises not yet seen; chapter 11 is devoted to it."
+    ]
+   ]
+  },
+  {
+   "q": "Where to begin",
+   "a": "The book has 13 chapters, and the argument runs like this: chapters 1–2, the Son is greater than the angels, yet became human like us; chapters 3–4, he is greater than Moses, with an appeal to enter God’s rest; chapters 5–7, he is a high priest in the order of Melchizedek; chapters 8–10, the center of the book, the new covenant, the heavenly sanctuary and the one offering; chapters 11–13 turn to exhortation. For an easier start, begin at chapter 11 (what one Old Testament figure after another did “by faith”) and go on to chapter 12. To go straight to the central argument, read chapters 8–10, after the note above on how sacrifice worked. Chapter 7 is the most intricate and can be left for later."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。这卷书全篇是作者一个人在说话，所以译文整篇不加引号，只有引旧约、引别人的话时才用「」。书里的专门说法（「完全」「成为圣洁」「照着麦基洗德的等次」「头一个约」）照原文的结构译，没有改写成一句解释；有两种通行读法的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走，只有「意大利」用今天的写法。",
+  "这卷书引旧约特别多，引的是当时通行的古希腊文译本，白话照这卷书的希腊文译，所以和旧约原处的字句常有出入（例如 10:5「你为我预备了身体」，希伯来文是「你开通了我的耳朵」；11:21「扶着杖头」，希伯来文是「在床头」），出处和差别写在那一节下面。希腊文的「帐幕」一词，白话在指以色列人敬拜的帐幕时写「会幕」，和合本写「帐幕」；「圣所」一词在第 9 章以后常指至圣所，白话照原文写「圣所」，和合本有几处直接写「至圣所」。",
+  "底本与和合本所依据的希腊文有几处不同，白话照底本译，并在那一节下面写明。较要紧的是：2:9 底本是「离了上帝」，和合本是「因着神的恩」；4:2 底本是「他们没有凭着信和听从的人联合」，和合本是「没有信心与所听见的道调和」；9:11 底本是「已经实现的美事」，和合本是「将来美事」；11:11 底本以亚伯拉罕为主语，和合本以撒拉为主语；11:37 底本没有「受试探」。另有两处节的分法不同：3:9–10 的「四十年」，底本在第 10 节开头，和合本在第 9 节末尾；7:20–21 中「别的祭司不是起誓立的」一句，底本在第 20 节，和合本在第 21 节。底本结尾没有「阿们」。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The writer speaks throughout, so the translation puts no quotation marks around the book; they appear only where the Old Testament or someone’s words are quoted. The book’s characteristic phrases (“made perfect,” “sanctified,” “according to the order of Melchizedek,” “the first covenant”) keep their Greek structure rather than being rewritten as explanations, and where there are two common readings the text follows one and gives the other under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version, except that Italy is written in its present-day form.",
+  "The book quotes the Old Testament more than most, and from the old Greek version then in use. The quotations are translated from this book’s Greek, so their wording often differs from the Old Testament passage itself (at 10:5, “a body you prepared for me,” where the Hebrew has “you have opened my ears”; at 11:21, “on the top of his staff,” where the Hebrew is read “on the head of the bed”); sources and differences are given under the verse. The Greek word “tent” is rendered in the Chinese by the customary name for Israel’s tent of worship, huìmù (“tent of meeting”), where the Union Version has zhàngmù (“tent”); the English says “tent.” “The holy places,” which from chapter 9 on usually means the innermost room, is kept as such in both the Chinese and the English, where the Union Version sometimes writes “Most Holy Place.”",
+  "In several places the edition differs from the Greek behind the Union Version; the translation follows the edition and says so under the verse. The more important are: 2:9, “apart from God” where the Union Version has “by the grace of God”; 4:2, “they were not united by faith with those who listened” where the Union Version has the word not being mixed with faith in the hearers; 9:11, “the good things that have come” where the Union Version has “the good things to come”; 11:11, where the edition makes Abraham the subject and the Union Version makes Sarah the subject; 11:37, where the edition lacks “they were tempted.” Two verse divisions differ: the “forty years” of 3:9–10 open verse 10 in the edition and close verse 9 in the Union Version; and in 7:20–21 the clause about the other priests being made without an oath stands in verse 20 in the edition and in verse 21 in the Union Version. The edition has no “Amen” at the end."
+ ]
+}

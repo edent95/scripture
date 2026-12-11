@@ -1,0 +1,457 @@
+{
+ "slug": "titus",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting; Appointing Elders; Rebuking False Teachers",
+   "no": 1,
+   "intro": "The writer, who names himself Paul, greets Titus and explains why he left him in Crete: to appoint elders in every city. He lists the character an elder or overseer must have, because many there are insubordinate and teach what they should not for money, especially those of the circumcision. He quotes a saying of the Cretans about themselves and tells Titus to rebuke them sharply. “You” is Titus.",
+   "verses": [
+    {
+     "h": "bed1cbb5",
+     "en": "Paul, a slave of God and an apostle of Jesus Christ, for the faith of God’s chosen ones and the knowledge of the truth that accords with godliness,",
+     "cmp": [
+      {
+       "w": "kata pistin",
+       "note": "介词的意思很宽：可以是「为了」上帝选民的信（使他们信），也可以是「照着、合乎」他们的信。和合本译「凭着」；白话和英文取「为了」。",
+       "en": "The preposition is broad: \"for\" the faith of God’s chosen (to bring it about), or \"in accordance with\" their faith. The Union Version has píngzhe (\"on the basis of\"); the Chinese and English take \"for.\""
+      }
+     ]
+    },
+    {
+     "h": "83f154db",
+     "en": "in hope of eternal life, which God, who does not lie, promised before times eternal,"
+    },
+    {
+     "h": "23445f9b",
+     "en": "and at the proper time revealed his word in the proclamation with which I was entrusted by the command of God our Savior,"
+    },
+    {
+     "h": "218cad0b",
+     "en": "to Titus, a true child according to a common faith: grace and peace from God the Father and Christ Jesus our Savior."
+    },
+    {
+     "h": "c55dd98c",
+     "en": "For this reason I left you in Crete, that you might set right what remained and appoint elders in every city, as I directed you:"
+    },
+    {
+     "h": "00f61345",
+     "en": "if anyone is blameless, the husband of one wife, having believing children who are not open to a charge of debauchery or insubordinate.",
+     "cmp": [
+      {
+       "w": "mias gynaikos anēr",
+       "note": "字面是「一个女人的男人」。历来有几种读法：不同时有两个妻子；妻子死后或离婚后不再娶；或泛指对妻子忠实。白话照字面写。",
+       "en": "Literally \"a man of one woman.\" It has been read as: not having two wives at once; not remarrying after a wife’s death or a divorce; or, more generally, faithful to his wife. The translations keep the literal wording."
+      },
+      {
+       "w": "tekna pista",
+       "note": "「信的」也可以读成「可靠的、忠实的」，那样是说儿女听话可靠，不一定指信耶稣。和合本译「信主的」，白话写「信的」。",
+       "en": "Pista can mean \"believing\" or \"faithful, trustworthy\"; on the second reading the children are reliable and obedient, not necessarily believers. The Union Version has \"who believe in the Lord\"; the Chinese says simply \"believing.\""
+      }
+     ]
+    },
+    {
+     "h": "20d861ff",
+     "en": "For the overseer must be blameless, as God’s steward, not self-willed, not quick-tempered, not given to wine, not violent, not greedy for shameful gain,",
+     "cmp": [
+      {
+       "w": "episkopon",
+       "note": "第 5 节说设立「长老」，这一节接着说「监督」必须怎样，中间用「因为」连着。一般认为这里两个词说的是同一批人；也有人认为监督是长老当中专门负责照管的一位。",
+       "en": "Verse 5 speaks of appointing \"elders\" and this verse goes on, with \"for,\" to say what \"the overseer\" must be. The two words are generally taken to refer to the same people here; others think the overseer is one among the elders with particular charge."
+      }
+     ]
+    },
+    {
+     "h": "eb5f05a7",
+     "en": "but hospitable, a lover of good, sensible, just, holy, self-controlled,"
+    },
+    {
+     "h": "399a819b",
+     "en": "holding fast to the trustworthy word in accordance with the teaching, so that he may be able both to exhort in sound teaching and to refute those who contradict.",
+     "cmp": [
+      {
+       "w": "tē didaskalia tē hygiainousē",
+       "note": "「健全的」原文是「健康的」，本来说身体没病。这封信用了五次（1:9、1:13、2:1、2:2、2:8），和合本译「纯正」或「纯全无疵」；白话一律写「健全」。",
+       "en": "\"Sound\" is literally \"healthy,\" a word for bodily health. This letter uses it five times (1:9, 1:13, 2:1, 2:2, 2:8); the Union Version has chúnzhèng (\"pure and correct\") or similar, and the Chinese here writes jiànquán (\"sound, healthy\") throughout."
+      }
+     ]
+    },
+    {
+     "h": "4809ede4",
+     "en": "For there are many who are insubordinate, empty talkers and deceivers, especially those of the circumcision,"
+    },
+    {
+     "h": "988a90f8",
+     "en": "who must be silenced, who are upsetting whole households by teaching what they ought not for the sake of shameful gain."
+    },
+    {
+     "h": "f16bca2f",
+     "en": "One of them, a prophet of their own, said, “Cretans are always liars, evil beasts, lazy bellies.”",
+     "cmp": [
+      {
+       "w": "gasteres argai",
+       "note": "字面是「懒惰的肚子」，说人只顾吃、不做事。和合本译「又馋又懒」，白话写「好吃懒做」，英文照字面。这句话在原文里是一行诗。",
+       "en": "Literally \"lazy bellies,\" people who only eat and do nothing. The Union Version has \"both greedy and lazy\" and the Chinese here is similar; the English keeps the literal phrase. In Greek the saying is a line of verse."
+      }
+     ]
+    },
+    {
+     "h": "394ce151",
+     "en": "This testimony is true. For this reason rebuke them sharply, so that they may be sound in the faith,"
+    },
+    {
+     "h": "04686dbe",
+     "en": "not paying attention to Jewish myths and commandments of men who turn away from the truth."
+    },
+    {
+     "h": "1cd55a14",
+     "en": "To the pure all things are pure; but to the defiled and unbelieving nothing is pure, but both their mind and their conscience are defiled."
+    },
+    {
+     "h": "f13a71cb",
+     "en": "They profess to know God, but by their works they deny him, being detestable and disobedient and unfit for any good work."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · How Each Group Should Live",
+   "no": 2,
+   "intro": "The writer tells Titus to speak what fits sound teaching and says in turn how older men, older women, younger women, younger men and slaves should behave, with Titus himself as a model. The reason: the grace of God has appeared, training people to renounce ungodliness and live sensibly, justly and godly while awaiting the appearing of Jesus Christ, who gave himself to redeem a people eager for good works.",
+   "verses": [
+    {
+     "h": "6787bc5c",
+     "en": "But as for you, speak what befits sound teaching."
+    },
+    {
+     "h": "af3366c9",
+     "en": "Older men are to be temperate, dignified, sensible, sound in faith, in love, in endurance."
+    },
+    {
+     "h": "2e7ebd3d",
+     "en": "Older women likewise are to be reverent in behavior, not slanderers nor enslaved to much wine, teachers of what is good,"
+    },
+    {
+     "h": "48d7c368",
+     "en": "so that they may train the young women to love their husbands, to love their children,"
+    },
+    {
+     "h": "150cadae",
+     "en": "to be sensible, pure, workers at home, good, submitting to their own husbands, so that the word of God may not be slandered."
+    },
+    {
+     "h": "f3937556",
+     "en": "Likewise urge the younger men to be sensible;"
+    },
+    {
+     "h": "f5a73194",
+     "en": "in all things showing yourself a model of good works, in your teaching integrity, dignity,",
+     "cmp": [
+      {
+       "w": "peri panta",
+       "note": "「凡事」在原文里夹在第 6 节和第 7 节中间，可以连着上一节读（「劝年轻的男人凡事头脑清醒」），也可以连着这一节读。和合本和白话取后一种。",
+       "en": "\"In all things\" stands between verses 6 and 7 in the Greek and can go with either: \"urge the younger men to be sensible in all things,\" or \"in all things showing yourself a model.\" The Union Version and the Chinese take the second."
+      }
+     ]
+    },
+    {
+     "h": "d9a54f57",
+     "en": "sound speech that cannot be condemned, so that the opponent may be put to shame, having nothing bad to say about us."
+    },
+    {
+     "h": "d6edac0e",
+     "en": "Slaves are to submit to their own masters in everything, to be pleasing, not talking back,",
+     "cmp": [
+      {
+       "w": "en pasin",
+       "note": "「在一切事上」可以连着「顺服」读（在一切事上顺服主人），也可以连着后面读（在一切事上讨主人喜欢）。和合本取后一种，白话和英文取前一种。",
+       "en": "\"In everything\" can go with \"submit\" (submit to their masters in everything) or with what follows (be pleasing in everything). The Union Version takes the second; the Chinese and English take the first."
+      }
+     ]
+    },
+    {
+     "h": "266194e1",
+     "en": "not pilfering, but showing all good faith, so that in everything they may adorn the teaching of God our Savior."
+    },
+    {
+     "h": "8f3e2697",
+     "en": "For the grace of God has appeared, bringing salvation to all people,",
+     "cmp": [
+      {
+       "w": "sōtērios pasin anthrōpois",
+       "note": "「给所有的人」可以连着「带来拯救」读（恩典是救所有人的），也可以连着「显明」读（恩典已经向所有的人显明）。和合本和白话取前一种。",
+       "en": "\"To all people\" can go with \"bringing salvation\" (grace that saves all) or with \"has appeared\" (grace has appeared to all). The Union Version and the Chinese take the first."
+      }
+     ]
+    },
+    {
+     "h": "9469a263",
+     "en": "training us so that, having renounced ungodliness and worldly desires, we may live sensibly and justly and godly in the present age,"
+    },
+    {
+     "h": "0552a9e9",
+     "en": "waiting for the blessed hope and appearing of the glory of our great God and Savior Jesus Christ,",
+     "cmp": [
+      {
+       "w": "tou megalou theou kai sōtēros hēmōn Iēsou Christou",
+       "note": "原文「伟大的上帝」和「救主」共用一个冠词，有两种读法：一位，就是「我们伟大的上帝和救主，耶稣基督」，那是直接称耶稣为上帝；或两位，就是「伟大的上帝，和我们的救主耶稣基督」。和合本取后一种。白话和英文照原文的次序写，没有加逗号把它断成哪一种。",
+       "en": "In the Greek \"the great God\" and \"Savior\" share one article, and there are two readings: one person, \"our great God and Savior, Jesus Christ,\" which calls Jesus God directly; or two, \"the great God, and our Savior Jesus Christ.\" The Union Version takes the second. The Chinese and English follow the Greek order without punctuation that would settle it."
+      }
+     ]
+    },
+    {
+     "h": "d72e7544",
+     "en": "who gave himself for us to redeem us from all lawlessness and to purify for himself a people of his own, zealous for good works."
+    },
+    {
+     "h": "3ec2605e",
+     "en": "Speak these things and exhort and rebuke with all authority. Let no one disregard you."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Submitting to Authorities; Devoted to Good Works",
+   "no": 3,
+   "intro": "Titus must remind believers to submit to rulers and authorities, slander no one and be gentle with all. The reason: we too were once foolish, and God saved us by his mercy, not because of anything we had done. So believers should devote themselves to good works; foolish controversies and quarrels about the law are to be avoided, and a divisive person dropped after two warnings. Personal notes and greetings follow.",
+   "verses": [
+    {
+     "h": "e9e31a1d",
+     "en": "Remind them to submit to rulers and authorities, to be obedient, to be ready for every good work,"
+    },
+    {
+     "h": "fd7332e3",
+     "en": "to slander no one, to be peaceable, gentle, showing all meekness toward all people."
+    },
+    {
+     "h": "942ba301",
+     "en": "For we ourselves were once foolish, disobedient, led astray, enslaved to various desires and pleasures, passing our days in malice and envy, hateful, hating one another."
+    },
+    {
+     "h": "2cfebf1c",
+     "en": "But when the kindness and love for mankind of God our Savior appeared,"
+    },
+    {
+     "h": "8e8cbaeb",
+     "en": "he saved us, not from works done in righteousness that we ourselves did, but according to his mercy, through the washing of rebirth and renewal of the Holy Spirit,",
+     "cmp": [
+      {
+       "w": "dia loutrou palingenesias kai anakainōseōs pneumatos hagiou",
+       "note": "字面是「借着重生和圣灵的更新的洗」。可以读成一件事（一次洗，它带来重生，也带来圣灵的更新），也可以读成两件事（重生的洗，和圣灵的更新）。「洗」不少人认为指受洗，也有人认为是比喻内心被洗净。和合本读成两件事，白话的写法两种都容得下。",
+       "en": "Literally \"through a washing of rebirth and renewal of the Holy Spirit.\" It can be one thing (a single washing that brings both rebirth and the Spirit’s renewal) or two (the washing of rebirth, and the renewal by the Holy Spirit). Many take \"washing\" to mean baptism; others take it as a figure for inner cleansing. The Union Version reads two things; the wording here allows either."
+      }
+     ]
+    },
+    {
+     "h": "8952b2f5",
+     "en": "whom he poured out on us richly through Jesus Christ our Savior,"
+    },
+    {
+     "h": "b14461d9",
+     "en": "so that, having been justified by his grace, we might become heirs according to the hope of eternal life.",
+     "cmp": [
+      {
+       "w": "klēronomoi … kat' elpida zōēs aiōniou",
+       "note": "可以读成「照着盼望，成为承受永生的人」（永生就是所承受的产业），也可以读成「照着对永生的盼望，成为承受产业的人」。和合本和白话取后一种。",
+       "en": "This can be read \"heirs of eternal life, according to hope\" (eternal life being the inheritance) or \"heirs, according to the hope of eternal life.\" The Union Version and the Chinese take the second."
+      }
+     ]
+    },
+    {
+     "h": "219b0caa",
+     "en": "The saying is trustworthy, and I want you to insist on these things, so that those who have believed God may be careful to devote themselves to good works. These things are good and profitable for people.",
+     "cmp": [
+      {
+       "w": "kalōn ergōn proistasthai",
+       "note": "字面是「站在好事的前头」，一般理解为「专心做好事、带头行善」；也可以读成「从事正当的职业」。和合本取后一种，白话和英文取前一种。第 14 节用了同样的说法。",
+       "en": "Literally \"to stand at the head of good works,\" usually understood as \"to devote oneself to, take the lead in, good works\"; it can also be read \"to engage in honorable occupations.\" The Union Version takes the second, the Chinese and English the first. Verse 14 uses the same phrase."
+      }
+     ]
+    },
+    {
+     "h": "729409d6",
+     "en": "But avoid foolish controversies and genealogies and strife and quarrels about the law, for they are unprofitable and futile."
+    },
+    {
+     "h": "21e48bce",
+     "en": "A divisive person, after a first and second warning, have nothing more to do with,"
+    },
+    {
+     "h": "f92fbac5",
+     "en": "knowing that such a person is perverted and is sinning, being self-condemned."
+    },
+    {
+     "h": "e29a64b1",
+     "en": "When I send Artemas to you, or Tychicus, do your best to come to me at Nicopolis, for I have decided to spend the winter there."
+    },
+    {
+     "h": "5c03e1a9",
+     "en": "Do your best to send Zenas the lawyer and Apollos on their way, so that they lack nothing.",
+     "cmp": [
+      {
+       "w": "ton nomikon",
+       "note": "「懂法律的」可以指精通犹太律法的人（福音书里的「律法专家」就是这个词），也可以指当时的法律顾问。和合本译「律师」。",
+       "en": "\"The lawyer\" may be an expert in the Jewish law (the same word as the \"lawyers\" of the Gospels) or a jurist in the ordinary civil sense. The Union Version has lǜshī (\"lawyer\")."
+      }
+     ]
+    },
+    {
+     "h": "00933ebd",
+     "en": "And let our people also learn to devote themselves to good works for pressing needs, so that they may not be unfruitful."
+    },
+    {
+     "h": "aecb6fe8",
+     "en": "All who are with me greet you. Greet those who love us in faith. Grace be with you all.",
+     "cmp": [
+      {
+       "w": "meta pantōn hymōn",
+       "note": "全信一直对提多一个人说「你」，最后一句祝福却是「你们所有人」，可见写信的人预期这封信也要念给克里特的信徒听。",
+       "en": "The letter addresses Titus alone as \"you\" (singular) throughout, but the final blessing is for \"you all\" (plural), which suggests the writer expected it to be read to the believers in Crete as well."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Letter to Titus",
+ "summary": "A short letter in the name of Paul to his co-worker Titus, who has been left on the island of Crete to put the churches in order. It tells him what kind of people to appoint as elders, how to deal with those who teach wrongly, and how each group of believers should live, grounding all of it in the grace of God that has appeared. 3 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封写给个人的短信。收信的人叫提多，是保罗的同工，不是犹太人；保罗别的信里几次提到他（《加拉太书》第 2 章、《哥林多后书》）。信里自称是保罗写的。传统上认为是保罗晚年写的，约在公元 60 年代；不少学者认为是后来的人用他的名义写的，约在第一世纪末。这封信和《提摩太前书》《提摩太后书》内容相近，都是教人怎样带领教会，后人把这三封合称「教牧书信」。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "从头到尾是写信的人在对提多说话，所以本站的译文整封信不加引号；只有 1:12 引了一句别人的话，用了引号。「我」是写信的人，「你」是提多，「他们」多半指克里特的信徒，有时指那些传错了的人。最后一句祝福说的是「你们所有人」。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "克里特是地中海上的一座大岛。信里说，写信的人把提多留在那里，要他把没办完的事办妥，在各城设立带领教会的人。那里的教会有两方面的麻烦：一是有人不服管束，为了钱教一些不该教的东西，其中不少是受过割礼的犹太人；二是信徒的日常生活需要有人教导。信的最后要提多在别人来接替之后，到尼哥波立去见写信的人。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是「长老」和「监督」：第 1 章先说设立长老，接着说监督必须怎样，一般认为在这里指的是同一批人。二是好几处是一长串品行的名目，读起来像清单。三是有几段今天读来很刺眼，本站照原文译，不缓和、不加强，也不加评论：1:12 引了一句说克里特人的话；2:3–5 讲妇女；2:9–10 讲奴隶要顺服主人（当时的社会有奴隶制）；3:1 讲顺服掌权的人。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "长老",
+     "教会里带头的年长者。"
+    ],
+    [
+     "监督",
+     "照管教会的人。在这封信里一般认为和长老是同一批人。"
+    ],
+    [
+     "健全的教导",
+     "「健全」原文是「健康」，指没有走样的教导。信里拿它和那些传错了的人的话对着说。"
+    ],
+    [
+     "敬虔",
+     "敬畏上帝，并且照这样生活。"
+    ],
+    [
+     "好事、好行为",
+     "这封信说了六次（1:16、2:7、2:14、3:1、3:8、3:14），要信的人热心去做。"
+    ],
+    [
+     "救主",
+     "拯救者。信里有时说「我们的救主上帝」，有时说「我们的救主耶稣基督」。"
+    ],
+    [
+     "恩典",
+     "上帝白白给的好意，不是人挣来的。"
+    ],
+    [
+     "头脑清醒",
+     "原文是一个词，也有「有节制、守本分」的意思。第 1、2 章对各样的人都提了这一条。"
+    ],
+    [
+     "割礼",
+     "割去包皮的仪式，是犹太人身份的记号。「受了割礼的人」指犹太人。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信很短，可以一口气读完。第 1 章讲设立什么样的人带领教会、怎样对待传错的人；第 2 章讲各样的人该怎样生活；第 3 章讲怎样对待外面的人和掌权的人，以及要躲开的争论。想先抓住全信的道理，读 2:11–14 和 3:3–7 这两段：前面那些吩咐的理由都在这里。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a short letter to an individual. Its recipient, Titus, was a co-worker of Paul and not a Jew; Paul mentions him several times in other letters (Galatians 2, 2 Corinthians). The letter presents itself as written by Paul. Traditionally it is held to come from late in Paul’s life, in the 60s CE; many scholars think it was written later by someone else in his name, toward the end of the first century. It is close in content to 1 and 2 Timothy, all three being about how to lead a church, and the three are known together as the Pastoral Letters."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "The writer speaks to Titus from beginning to end, so this site’s translation puts no quotation marks around the letter; only 1:12, which quotes someone else’s saying, has them. “I” is the writer, “you” is Titus, and “they” is mostly the believers in Crete, sometimes the people teaching wrongly. The final blessing is addressed to “you all.”"
+  },
+  {
+   "q": "The setting",
+   "a": "Crete is a large island in the Mediterranean. The letter says the writer left Titus there to finish what was unfinished and to appoint people to lead the church in every city. The churches there had two kinds of trouble: some people were insubordinate and taught what they should not for the sake of money, many of them circumcised Jews; and the believers needed teaching about everyday life. At the end Titus is told to join the writer at Nicopolis once a replacement arrives."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, “elders” and “overseer”: chapter 1 speaks of appointing elders and then of what the overseer must be, and the two are generally taken to be the same people here. Second, several passages are long strings of qualities that read like lists. Third, some passages are jarring today; this site translates them as they stand, neither softened nor sharpened, and without comment: 1:12 quotes a saying about Cretans; 2:3–5 is about women; 2:9–10 tells slaves to submit to their masters (slavery was part of that society); 3:1 is about submitting to those in power."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Elders",
+     "Older men who lead in the church."
+    ],
+    [
+     "Overseer",
+     "One who looks after the church. In this letter generally taken to be the same people as the elders."
+    ],
+    [
+     "Sound teaching",
+     "“Sound” is literally “healthy”: teaching that has not been distorted. The letter sets it against what the wrong teachers say."
+    ],
+    [
+     "Godliness",
+     "Reverence for God, and living accordingly."
+    ],
+    [
+     "Good works",
+     "Mentioned six times in this letter (1:16, 2:7, 2:14, 3:1, 3:8, 3:14); believers are to be eager for them."
+    ],
+    [
+     "Savior",
+     "One who saves. The letter says sometimes “God our Savior” and sometimes “Jesus Christ our Savior.”"
+    ],
+    [
+     "Grace",
+     "God’s freely given favor, not something earned."
+    ],
+    [
+     "Sensible",
+     "A single Greek word that also carries the sense of “self-controlled, moderate.” Chapters 1 and 2 ask it of every group."
+    ],
+    [
+     "Circumcision",
+     "The cutting away of the foreskin, the mark of being a Jew. “Those of the circumcision” are Jews."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter is short enough to read in one sitting. Chapter 1 is about what kind of people should lead the church and how to deal with those who teach wrongly; chapter 2, how each group should live; chapter 3, how to behave toward outsiders and those in power, and which disputes to avoid. To get hold of the reasoning first, read 2:11–14 and 3:3–7: the grounds for all the instructions are there."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。信里争论大的几处（1:12 关于克里特人的话、2:3–5 讲妇女、2:9–10 讲奴隶、3:1 讲顺服掌权的人）都照原文译，不缓和、不加强。原文可以读成两种意思的地方（如 2:13「我们伟大的上帝和救主耶稣基督」），正文取一种或照原文的次序写，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走；和合本的「外邦人」本站写「外族人」。",
+  "几个词的写法和和合本不同：和合本的「革哩底」，本站写今天通行的「克里特」；和合本的「仆人」（1:1、2:9），原文是「奴仆」「奴隶」，白话照原文；和合本的「纯正」「纯全无疵」，原文是「健康的」，白话一律写「健全」；和合本的「作正经事业」（3:8、3:14），白话照另一种更通行的读法写「专做好事」。「监督」后面括号里写的是「照管教会的人」，「长老」后面是「教会里带头的年长者」。",
+  "这是一封信，全篇是写信的人在对提多说话，所以译文整篇不加引号，只有 1:12 引别人的话用了引号。关于作者，信里自称保罗；导读里只写了两种通行的看法，本站不作判断，章导读里一律说「写信的人」。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The disputed passages (the saying about Cretans in 1:12, the instructions about women in 2:3–5 and slaves in 2:9–10, submission to authorities in 3:1) are translated as they stand, neither softened nor sharpened. Where the Greek can be read in two ways (for example \"our great God and Savior Jesus Christ\" in 2:13), the text follows one or keeps the Greek order, and the other is given under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version.",
+  "Several words are handled differently from the Union Version. Its Gélǐdǐ is written here with the modern Chinese name for Crete. Where it has púrén (\"servant\") at 1:1 and 2:9, the Greek means \"slave,\" and the plain Chinese says so. Where it has chúnzhèng (\"pure and correct\"), the Greek is \"healthy,\" rendered here throughout by one word for \"sound.\" At 3:8 and 3:14 it reads \"engage in honest occupations,\" where the plain Chinese follows the more common reading, \"devote themselves to good works.\" \"Overseer\" is glossed in the Chinese as \"one who looks after the church\" and \"elder\" as \"an older man who leads in the church.\"",
+  "This is a letter, and the writer speaks to Titus throughout, so the translation uses no quotation marks around it except for the saying quoted in 1:12. On authorship, the letter presents itself as Paul’s; the introduction gives the two common views without deciding between them, and the chapter introductions speak simply of \"the writer.\""
+ ]
+}

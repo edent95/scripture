@@ -1,0 +1,841 @@
+{
+ "slug": "philippians",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting; Thanks; Chains That Advance the Gospel",
+   "no": 1,
+   "intro": "Paul and Timothy greet the believers in Philippi. Paul gives thanks for their partnership in the gospel and prays for them. He then describes his situation: he is in chains, yet the gospel has advanced; he does not know whether he will live or die, and says dying to be with Christ is better but living is more needed for them. He urges them to stand firm together.",
+   "verses": [
+    {
+     "h": "573a95de",
+     "en": "Paul and Timothy, slaves of Christ Jesus, to all the saints in Christ Jesus who are in Philippi, with the overseers and deacons:",
+     "cmp": [
+      {
+       "w": "episkopois kai diakonois",
+       "note": "「监督」字面是「照看的人」，「执事」字面是「服事的人」。保罗的信里只有这一封在开头提到这两种人；他们当时具体管什么，信里没有说。",
+       "en": "\"Overseers\" is literally \"those who watch over,\" and \"deacons\" is literally \"those who serve.\" This is the only letter of Paul that names these two groups in its opening; the letter does not say what exactly they did at the time."
+      }
+     ]
+    },
+    {
+     "h": "6855c7b4",
+     "en": "grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+     "h": "e68372b5",
+     "en": "I thank my God at every remembrance of you,"
+    },
+    {
+     "h": "b492d1c7",
+     "en": "always in every prayer of mine for all of you making my prayer with joy,"
+    },
+    {
+     "h": "b89586cf",
+     "en": "because of your partnership in the gospel from the first day until now,",
+     "cmp": [
+      {
+       "w": "koinōnia",
+       "note": "字面是「共有、合伙」，指一同参与，也包括出钱支持（见 4:15）。和合本译「同心合意的兴旺福音」。",
+       "en": "Literally \"sharing, partnership\": taking part together, including support with money (see 4:15). The Union Version has tóngxīn héyì de xīngwàng fúyīn (\"with one heart making the gospel flourish\")."
+      }
+     ]
+    },
+    {
+     "h": "62610d07",
+     "en": "being confident of this very thing, that he who began a good work in you will complete it until the day of Christ Jesus."
+    },
+    {
+     "h": "0a87abb2",
+     "en": "It is right for me to think this about all of you, because I have you in my heart, all of you being partners with me in grace, both in my chains and in the defense and confirmation of the gospel.",
+     "cmp": [
+      {
+       "w": "dia to echein me en tē kardia hymas",
+       "note": "原文的「我」和「你们」都可以作主语，所以这一句也可以读成「因为你们把我放在心上」。和合本和本站都取「你们在我心里」。",
+       "en": "Either \"I\" or \"you\" can be the subject in the Greek, so the clause can also be read \"because you have me in your heart.\" The Union Version and the translations here take it as \"I have you in my heart.\""
+      }
+     ]
+    },
+    {
+     "h": "34bb5905",
+     "en": "For God is my witness, how I long for all of you with the affection of Christ Jesus.",
+     "cmp": [
+      {
+       "w": "en splanchnois",
+       "note": "字面是「在内脏里」。古人认为五脏六腑是感情所在的地方，所以这个词指深切的感情。",
+       "en": "Literally \"in the bowels.\" The inner organs were thought of as the seat of feeling, so the word means deep affection."
+      }
+     ]
+    },
+    {
+     "h": "7c194ce7",
+     "en": "And this I pray, that your love may abound still more and more in knowledge and all discernment,"
+    },
+    {
+     "h": "eb7e0348",
+     "en": "so that you may approve the things that matter, in order that you may be pure and blameless for the day of Christ,",
+     "cmp": [
+      {
+       "w": "ta diapheronta",
+       "note": "字面是「那些不一样的事」，可以指「更好的、要紧的事」，也可以指「有分别的事」。和合本取后一种，译「分别是非」。",
+       "en": "Literally \"the things that differ,\" which can mean \"the things that are better, that matter\" or \"the things that are different.\" The Union Version takes the second: fēnbié shìfēi (\"tell right from wrong\")."
+      }
+     ]
+    },
+    {
+     "h": "c62e3abe",
+     "en": "filled with the fruit of righteousness that comes through Jesus Christ, to the glory and praise of God."
+    },
+    {
+     "h": "5a7ef315",
+     "en": "Now I want you to know, brothers, that the things that happened to me have turned out rather for the advance of the gospel,"
+    },
+    {
+     "h": "6979f33a",
+     "en": "so that my chains have become known as being in Christ in the whole praetorium and to all the rest,",
+     "cmp": [
+      {
+       "w": "en holō tō praitōriō",
+       "note": "这是从拉丁文借来的词，可以指皇帝的禁卫军，也可以指各省长官的官邸（如《马可福音》15:16）。取哪一种，和保罗写这封信时关在哪座城有关，这一点没有定论。原文说捆锁「在基督里」显明出来，白话写成「为了基督」。",
+       "en": "A Latin loanword that can mean the emperor’s praetorian guard or a provincial governor’s residence (as in Mark 15:16). Which is meant depends on the city where Paul was held, which is not settled. The Greek says the chains became manifest \"in Christ\"; the Chinese words this as \"for the sake of Christ.\""
+      }
+     ]
+    },
+    {
+     "h": "1c107a82",
+     "en": "and most of the brothers, having become confident in the Lord by my chains, dare much more to speak the word without fear.",
+     "cmp": [
+      {
+       "w": "en kyriō",
+       "note": "「在主里」可以连着「弟兄」读（主里的弟兄），也可以连着「有了信心」读（在主里有了信心）。白话取前一种，英文取后一种。",
+       "en": "\"In the Lord\" can go with \"brothers\" (brothers in the Lord) or with \"confident\" (confident in the Lord). The Chinese takes the first, the English the second."
+      }
+     ]
+    },
+    {
+     "h": "b53f9fff",
+     "en": "Some indeed preach Christ even from envy and strife, but some also from good will."
+    },
+    {
+     "h": "d707e8f7",
+     "en": "The latter do it out of love, knowing that I am appointed for the defense of the gospel;"
+    },
+    {
+     "h": "0da4b1fd",
+     "en": "the former proclaim Christ out of selfish ambition, not sincerely, thinking to stir up affliction for my chains."
+    },
+    {
+     "h": "8ad3b365",
+     "en": "What then? Only that in every way, whether in pretense or in truth, Christ is proclaimed, and in this I rejoice. Yes, and I will rejoice,"
+    },
+    {
+     "h": "bd746cf7",
+     "en": "for I know that this will turn out for my deliverance through your prayer and the supply of the Spirit of Jesus Christ,",
+     "cmp": [
+      {
+       "w": "eis sōtērian",
+       "note": "这个词可以指从监里获释，也可以指最终在上帝面前得救。和合本译「得救」。「这事最后会使我得到拯救」这半句和旧约《约伯记》13:16 的古希腊文译本字句相同。",
+       "en": "The word can mean release from prison or final salvation before God. The Union Version has déjiù (\"be saved\"). The clause \"this will turn out for my deliverance\" matches the wording of Job 13:16 in the old Greek version."
+      }
+     ]
+    },
+    {
+     "h": "7d3b9dbf",
+     "en": "according to my eager expectation and hope that I will be put to shame in nothing, but that with all boldness, now as always, Christ will be magnified in my body, whether through life or through death."
+    },
+    {
+     "h": "680f1886",
+     "en": "For to me, to live is Christ and to die is gain."
+    },
+    {
+     "h": "6e6b220c",
+     "en": "But if it is to live in the flesh, this is fruit of labor for me; and what I shall choose I do not know.",
+     "cmp": [
+      {
+       "w": "kai ti hairēsomai ou gnōrizō",
+       "note": "这一节原文的句子没有说完就转了，底本用一个破折号断开。「我说不上来」的动词在别处多半是「使人知道」的意思，所以也可以读成「我不说」。",
+       "en": "The sentence breaks off and turns in the Greek, which the edition marks with a dash. The verb for \"I do not know\" usually means \"make known\" elsewhere, so it can also be read \"I do not say.\""
+      }
+     ]
+    },
+    {
+     "h": "362d4064",
+     "en": "I am hard pressed between the two, having the desire to depart and be with Christ, for that is far better;"
+    },
+    {
+     "h": "55157061",
+     "en": "but to remain in the flesh is more necessary for your sake."
+    },
+    {
+     "h": "82b99c01",
+     "en": "And being confident of this, I know that I will remain and continue with all of you for your progress and joy in the faith,"
+    },
+    {
+     "h": "3d912fce",
+     "en": "so that your boasting may abound in Christ Jesus in me through my coming to you again."
+    },
+    {
+     "h": "ed2e507c",
+     "en": "Only live as citizens in a manner worthy of the gospel of Christ, so that whether I come and see you or am absent, I may hear of your affairs, that you stand firm in one spirit, with one soul striving together for the faith of the gospel,",
+     "cmp": [
+      {
+       "w": "politeuesthe",
+       "note": "字面是「作公民过日子」。腓立比是罗马的殖民城，城里人以罗马公民的身份为荣；3:20 说「我们是天上的公民」，用的是同一个词根。白话只写「生活」。",
+       "en": "Literally \"live as citizens.\" Philippi was a Roman colony whose people prized their Roman citizenship; 3:20, \"our citizenship is in the heavens,\" uses the same root. The Chinese says only \"live.\""
+      },
+      {
+       "w": "en heni pneumati",
+       "note": "「同一个灵」可以指上帝的灵，也可以指大家同有的一个心志。和合本取后一种，译「同有一个心志」。",
+       "en": "\"One spirit\" may be God’s Spirit or a single shared spirit among them. The Union Version takes the second: tóng yǒu yí ge xīnzhì (\"having one mind\")."
+      }
+     ]
+    },
+    {
+     "h": "2b553919",
+     "en": "and not frightened in anything by the opponents, which is to them a sign of destruction, but of your salvation, and this from God;"
+    },
+    {
+     "h": "ac16d739",
+     "en": "because to you it has been granted on behalf of Christ, not only to believe in him but also to suffer for him,"
+    },
+    {
+     "h": "96b2fca0",
+     "en": "having the same struggle that you saw in me and now hear to be in me."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · One Mind; the Hymn of Christ Who Emptied Himself",
+   "no": 2,
+   "intro": "Paul urges them to be of one mind and humble, and cites a poem about Christ: he was in the form of God, yet emptied himself and was obedient to death on a cross, and so God highly exalted him. He tells them to do everything without grumbling and to shine like lights. He then plans to send Timothy and sends back Epaphroditus, who had been ill.",
+   "verses": [
+    {
+     "h": "7be930e8",
+     "en": "So if there is any encouragement in Christ, if any comfort of love, if any fellowship of the Spirit, if any affection and compassion,",
+     "cmp": [
+      {
+       "w": "koinōnia pneumatos",
+       "note": "字面是「灵的相通」。可以读成「在上帝的灵里彼此相通」，也可以读成「一同有份于上帝的灵」；和合本译「圣灵有甚么交通」。原文没有「圣」字。",
+       "en": "Literally \"fellowship of spirit.\" It can be read as \"fellowship with one another in God’s Spirit\" or as \"sharing in God’s Spirit\"; the Union Version has Shènglíng yǒu shénme jiāotōng (\"any fellowship of the Holy Spirit\"). The Greek has no word for \"holy.\""
+      }
+     ]
+    },
+    {
+     "h": "6db38cec",
+     "en": "make my joy full, that you think the same thing, having the same love, united in soul, thinking the one thing,"
+    },
+    {
+     "h": "c45c0d1f",
+     "en": "doing nothing from selfish ambition or from empty conceit, but in humility counting one another as better than yourselves,"
+    },
+    {
+     "h": "fb430bb8",
+     "en": "each of you looking not only to your own things, but each also to the things of others."
+    },
+    {
+     "h": "9e230ffb",
+     "en": "Have this mind among yourselves, which is also in Christ Jesus,",
+     "cmp": [
+      {
+       "w": "ho kai en Christō Iēsou",
+       "note": "原文后半句没有动词，字面是「这也在基督耶稣里」。通行的读法有两种：一种是「基督耶稣自己也有过这样的想法」，和合本取这种，译「以基督耶稣的心为心」；另一种是「这是你们在基督耶稣里、作为属于他的人该有的想法」。白话和英文照字面留着，两种都读得通。",
+       "en": "The second half has no verb in the Greek: literally \"which also in Christ Jesus.\" There are two common readings: \"the mind that Christ Jesus himself had,\" which the Union Version follows, and \"the mind that you have, or ought to have, as people who are in Christ Jesus.\" The Chinese and English keep the bare wording, which allows both."
+      }
+     ]
+    },
+    {
+     "h": "6bd66783",
+     "en": "who, existing in the form of God, did not consider being equal with God a thing to be grasped,",
+     "cmp": [
+      {
+       "w": "hos en morphē theou hyparchōn",
+       "note": "第 6 到 11 节句子短而对称，许多学者认为是保罗引的一首早期的诗或颂歌，也有人认为是他自己写的。它分两半：第 6–8 节的主语是基督，一步步往下（倒空自己、降卑、死）；第 9–11 节的主语是上帝，把他举起来。白话照原文的句子顺序译。「形状」原文 morphē，指一样东西显出来的样子，第 7 节「奴隶的形状」是同一个词；和合本两处都译「形像」。",
+       "en": "Verses 6 to 11 are short, balanced lines, and many scholars think Paul is quoting an early poem or hymn; others think he wrote it himself. It falls into two halves: in verses 6–8 the subject is Christ, who goes down step by step (emptied himself, humbled himself, death); in verses 9–11 the subject is God, who lifts him up. The translations keep the order of the Greek clauses. \"Form\" is morphē, the shape in which a thing shows itself; the same word is used for \"the form of a slave\" in verse 7."
+      },
+      {
+       "w": "harpagmon",
+       "note": "这个词很少见，历来有几种读法。一种是「已经有、可以抓住不放的东西」，意思是他没有抓着与上帝同等的地位不放；一种是「还没有、要去夺取的东西」，意思是他没有去夺取与上帝同等；还有一种读成「可以拿来为自己谋好处的东西」。和合本译「不以自己与神同等为强夺的」。白话和英文取第一种。",
+       "en": "A rare word with several readings: \"a thing already held, to be clung to,\" meaning he did not cling to equality with God; \"a thing not yet held, to be seized,\" meaning he did not grab at equality with God; or \"a thing to be used for one’s own advantage.\" The Union Version has bù yǐ zìjǐ yǔ Shén tóngděng wéi qiángduó de (\"did not regard his equality with God as something seized\"). The Chinese and English here take the first."
+      }
+     ]
+    },
+    {
+     "h": "99cb3772",
+     "en": "but emptied himself, taking the form of a slave, being born in the likeness of human beings; and being found in appearance as a man,",
+     "cmp": [
+      {
+       "w": "heauton ekenōsen",
+       "note": "字面是「把自己倒空」。原文没有说倒空了什么，后面两个分句（取了奴隶的形状、成了人的样子）说的是怎样倒空。和合本译「虚己」。「奴隶」原文 doulos，和 1:1 的「奴仆」是同一个词，和合本译「奴仆」。",
+       "en": "Literally \"emptied himself.\" The Greek does not say of what; the two clauses that follow (taking the form of a slave, being born in human likeness) say how. The Union Version has xūjǐ (\"made himself empty\"). \"Slave\" is doulos, the same word as in 1:1."
+      }
+     ]
+    },
+    {
+     "h": "87c41b03",
+     "en": "he humbled himself, becoming obedient to the point of death, even death on a cross."
+    },
+    {
+     "h": "1027c494",
+     "en": "Therefore God also highly exalted him and gave him the name that is above every name,"
+    },
+    {
+     "h": "b2faced9",
+     "en": "so that at the name of Jesus every knee should bow, of those in heaven and on earth and under the earth,",
+     "cmp": [
+      {
+       "w": "pan gony kampsē … pasa glōssa exomologēsētai",
+       "note": "「一切膝盖跪下」「一切舌头承认」这两句用的是旧约《以赛亚书》45:23 的话，那里是上帝说万膝要向他跪下。「因耶稣的名」字面是「在耶稣的名里」。",
+       "en": "\"Every knee should bow\" and \"every tongue confess\" use the words of Isaiah 45:23, where God says every knee shall bow to him. \"At the name of Jesus\" is literally \"in the name of Jesus.\""
+      }
+     ]
+    },
+    {
+     "h": "ccc62ebe",
+     "en": "and every tongue confess that Jesus Christ is Lord, to the glory of God the Father."
+    },
+    {
+     "h": "b1119ad5",
+     "en": "So then, my beloved, just as you have always obeyed, not as in my presence only but now much more in my absence, work out your own salvation with fear and trembling,"
+    },
+    {
+     "h": "0d21e1b8",
+     "en": "for it is God who works in you both to will and to work for his good pleasure."
+    },
+    {
+     "h": "ecd4f938",
+     "en": "Do all things without grumbling and disputing,"
+    },
+    {
+     "h": "0aee5a98",
+     "en": "so that you may become blameless and innocent, children of God without blemish in the midst of a crooked and perverse generation, among whom you shine as lights in the world,",
+     "cmp": [
+      {
+       "w": "phōstēres",
+       "note": "指天上发光的东西，就是日、月、星。「显出来」这个动词可以是陈述（你们正显出来），也可以是命令（你们要显出来）。「弯曲乖僻的世代」是旧约《申命记》32:5 里的说法。",
+       "en": "The word means the light-giving bodies in the sky: sun, moon and stars. The verb \"shine\" can be a statement (you shine) or a command (shine). \"A crooked and perverse generation\" is a phrase from Deuteronomy 32:5."
+      }
+     ]
+    },
+    {
+     "h": "0c74aab6",
+     "en": "holding fast the word of life, for a boast to me in the day of Christ, that I did not run in vain or labor in vain.",
+     "cmp": [
+      {
+       "w": "epechontes",
+       "note": "可以读成「持守」，也可以读成「拿出来给人」。和合本取后一种，译「将生命的道表明出来」。",
+       "en": "It can be read \"holding fast\" or \"holding out, offering.\" The Union Version takes the second: jiāng shēngmìng de dào biǎomíng chūlái (\"showing forth the word of life\")."
+      }
+     ]
+    },
+    {
+     "h": "5deb2bbc",
+     "en": "But even if I am poured out as a drink offering upon the sacrifice and service of your faith, I rejoice, and rejoice with all of you;"
+    },
+    {
+     "h": "7eca66ce",
+     "en": "and in the same way you also, rejoice and rejoice with me."
+    },
+    {
+     "h": "1e115fc6",
+     "en": "But I hope in the Lord Jesus to send Timothy to you soon, so that I also may be cheered when I know of your affairs."
+    },
+    {
+     "h": "6b96c486",
+     "en": "For I have no one like-minded who will genuinely care about your affairs;"
+    },
+    {
+     "h": "0b6e3d30",
+     "en": "for they all seek their own things, not those of Jesus Christ."
+    },
+    {
+     "h": "b5dda0a4",
+     "en": "But you know his proven worth, that as a child with a father he served as a slave with me for the gospel."
+    },
+    {
+     "h": "80f86e8d",
+     "en": "This one, then, I hope to send at once, as soon as I see how things go with me;"
+    },
+    {
+     "h": "61b2ffa3",
+     "en": "and I am confident in the Lord that I myself will also come soon."
+    },
+    {
+     "h": "e1b190e1",
+     "en": "But I considered it necessary to send to you Epaphroditus, my brother and fellow worker and fellow soldier, and your messenger and minister to my need,",
+     "cmp": [
+      {
+       "w": "apostolon",
+       "note": "和「使徒」是同一个词，这里用的是平常的意思：受差派的人、使者。和合本译「你们所差遣的」。",
+       "en": "The same word as \"apostle,\" here in its ordinary sense: one who is sent, a messenger. The Union Version has nǐmen suǒ chāiqiǎn de (\"the one you sent\")."
+      }
+     ]
+    },
+    {
+     "h": "1a5aa078",
+     "en": "since he was longing for all of you and was distressed because you heard that he was sick."
+    },
+    {
+     "h": "708fa3c6",
+     "en": "For indeed he was sick, near to death; but God had mercy on him, and not on him only but also on me, so that I would not have sorrow upon sorrow."
+    },
+    {
+     "h": "127d0201",
+     "en": "So I have sent him all the more eagerly, so that when you see him again you may rejoice and I may be less sorrowful."
+    },
+    {
+     "h": "06668bbc",
+     "en": "Receive him therefore in the Lord with all joy, and hold such people in honor,"
+    },
+    {
+     "h": "316e6676",
+     "en": "because for the work of Christ he came near to death, risking his life to fill up what was lacking in your service to me."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Gain Counted as Loss; Pressing On toward the Goal",
+   "no": 3,
+   "intro": "Paul warns them against those who insist on circumcision. He lists his own Jewish birth and record, and says that for Christ’s sake he counts it all as loss, wanting the righteousness that comes from God on the basis of faith, and to know Christ. He has not yet arrived but presses on like a runner. He tells them to imitate him, since our citizenship is in heaven.",
+   "verses": [
+    {
+     "h": "08a56b22",
+     "en": "Finally, my brothers, rejoice in the Lord. To write the same things to you is not troublesome for me, and for you it is safe.",
+     "cmp": [
+      {
+       "w": "to loipon",
+       "note": "可以读成「最后」，也可以读成「此外、还有」。信到这里并没有结束，后面还有两章；4:8 又用了一次这个词。和合本译「我还有话说」。「要喜乐」也是当时告别时说的话。",
+       "en": "It can be read \"finally\" or \"furthermore, as for the rest.\" The letter does not end here; two chapters follow, and 4:8 uses the word again. The Union Version has wǒ hái yǒu huà shuō (\"I have more to say\"). \"Rejoice\" was also a word said at parting."
+      }
+     ]
+    },
+    {
+     "h": "650c0161",
+     "en": "Watch out for the dogs, watch out for the evil workers, watch out for the mutilation.",
+     "cmp": [
+      {
+       "w": "tēn katatomēn",
+       "note": "字面是「切割、切断」，和下一节的「割礼」（peritomē）只差一个前缀，是有意的文字对比：保罗不肯把这些人要的割礼叫作割礼。「狗」是当时骂人的话。原文没有说这些人是谁，一般认为是主张外族信徒也要受割礼的人。",
+       "en": "Literally \"cutting, mutilation,\" differing from \"circumcision\" (peritomē) in the next verse only by its prefix: a deliberate play, since Paul will not call what these people demand circumcision. \"Dogs\" was a term of abuse. The Greek does not say who they are; they are generally taken to be people who held that Gentile believers must be circumcised."
+      }
+     ]
+    },
+    {
+     "h": "a0e9fb66",
+     "en": "For we are the circumcision, who serve by the Spirit of God and boast in Christ Jesus and put no confidence in the flesh,"
+    },
+    {
+     "h": "7ceee04a",
+     "en": "though I myself have confidence in the flesh also. If anyone else thinks he has confidence in the flesh, I more:"
+    },
+    {
+     "h": "7d72e3e9",
+     "en": "circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; as to the law, a Pharisee;"
+    },
+    {
+     "h": "b3a123a8",
+     "en": "as to zeal, persecuting the church; as to the righteousness that is in the law, having become blameless."
+    },
+    {
+     "h": "0636702a",
+     "en": "But whatever things were gains to me, these I have counted as loss because of Christ."
+    },
+    {
+     "h": "5d6e5ee1",
+     "en": "More than that, I even count all things to be loss because of the surpassing worth of the knowledge of Christ Jesus my Lord, for whose sake I have suffered the loss of all things, and I count them dung, so that I may gain Christ",
+     "cmp": [
+      {
+       "w": "skybala",
+       "note": "一个粗俗的词，指粪便，也指倒掉喂狗的残渣垃圾。第 7、8 节的「收益」「亏损」「得着」都是记账、做买卖的用语。",
+       "en": "A coarse word for excrement, also for scraps and refuse thrown out to dogs. \"Gains,\" \"loss\" and \"gain\" in verses 7 and 8 are the language of accounts and trade."
+      }
+     ]
+    },
+    {
+     "h": "13c7e713",
+     "en": "and be found in him, not having a righteousness of my own that is from the law, but that which is through faith in Christ, the righteousness from God on the basis of faith,",
+     "cmp": [
+      {
+       "w": "dia pisteōs Christou",
+       "note": "字面是「借着基督的信」。通行的读法有两种：「人对基督的信」，和合本、白话、英文都取这种；或「基督自己的信实、忠诚」。原文两种都可以。",
+       "en": "Literally \"through faith of Christ.\" There are two common readings: \"a person’s faith in Christ,\" followed by the Union Version and the translations here; or \"the faithfulness of Christ himself.\" The Greek allows both."
+      }
+     ]
+    },
+    {
+     "h": "ca06dbd8",
+     "en": "to know him and the power of his resurrection and the fellowship of his sufferings, being conformed to his death,"
+    },
+    {
+     "h": "27e88a6b",
+     "en": "if somehow I may attain to the resurrection from the dead."
+    },
+    {
+     "h": "578adbad",
+     "en": "Not that I have already obtained it or have already been made perfect, but I press on, if indeed I may lay hold of it, because I also was laid hold of by Christ.",
+     "cmp": [
+      {
+       "w": "eph' hō",
+       "note": "可以读成「因为」（因为我已经被基督抓住了），也可以读成「就是那个……的目的」（抓住基督抓住我所为的那个目的）。和合本取后一种，译「得着基督耶稣所以得着我的」。原文没有说要得到、要抓住的是什么。",
+       "en": "It can be read \"because\" (because Christ laid hold of me) or \"that for which\" (lay hold of that for which Christ laid hold of me). The Union Version takes the second. The Greek does not state the object of \"obtained\" and \"lay hold of.\""
+      }
+     ]
+    },
+    {
+     "h": "86233c90",
+     "en": "Brothers, I do not reckon myself to have laid hold of it; but one thing: forgetting the things behind and stretching forward to the things ahead,"
+    },
+    {
+     "h": "e8e85c7c",
+     "en": "I press on toward the goal for the prize of the upward call of God in Christ Jesus.",
+     "cmp": [
+      {
+       "w": "tēs anō klēseōs",
+       "note": "字面是「向上的呼召」。可以读成「召人往上面去」，也可以读成「从上面来的呼召」；和合本取后一种，译「从上面召我来得的」。这两节用的是赛跑的画面：目标是终点的标记，奖赏是给胜出的人的。",
+       "en": "Literally \"the upward call.\" It can be read \"the call to go upward\" or \"the call that comes from above\"; the Union Version takes the second. These two verses use the picture of a footrace: the goal is the mark at the finish, the prize is what the winner receives."
+      }
+     ]
+    },
+    {
+     "h": "c5e3df8a",
+     "en": "So let those of us who are mature think this way; and if in anything you think differently, God will reveal this also to you.",
+     "cmp": [
+      {
+       "w": "teleioi",
+       "note": "和第 12 节「已经完全了」是同一个词根，可以指「成熟、长成」，也可以指「完全」。和合本译「完全人」。",
+       "en": "From the same root as \"made perfect\" in verse 12; it can mean \"mature, full-grown\" or \"perfect.\" The Union Version has wánquán rén (\"perfect people\")."
+      }
+     ]
+    },
+    {
+     "h": "6ba2c9ab",
+     "en": "Only, to what we have attained, let us keep in step with the same."
+    },
+    {
+     "h": "66897b68",
+     "en": "Become fellow imitators of me, brothers, and watch those who walk in this way, just as you have us as a pattern."
+    },
+    {
+     "h": "cde54e29",
+     "en": "For many walk, of whom I often told you and now tell you even weeping, as the enemies of the cross of Christ,"
+    },
+    {
+     "h": "25ce0a30",
+     "en": "whose end is destruction, whose god is the belly and whose glory is in their shame, who set their minds on earthly things."
+    },
+    {
+     "h": "27b8b484",
+     "en": "For our citizenship is in the heavens, from which also we await a Savior, the Lord Jesus Christ,",
+     "cmp": [
+      {
+       "w": "to politeuma",
+       "note": "指一群公民所属的国、他们的国籍和户籍所在。和 1:27「作公民过日子」是同一个词根。原文说的是「我们的国籍在天上」，白话写成「我们是天上的公民」；和合本译「天上的国民」。",
+       "en": "The commonwealth to which a body of citizens belongs, the place where they are enrolled. It shares its root with \"live as citizens\" in 1:27. The Greek says \"our citizenship is in the heavens\"; the Chinese words it \"we are citizens of heaven.\""
+      }
+     ]
+    },
+    {
+     "h": "4a740f23",
+     "en": "who will transform the body of our humiliation to be conformed to the body of his glory, according to the working by which he is able even to subject all things to himself."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Rejoice Always; Contentment; Thanks for the Gift",
+   "no": 4,
+   "intro": "Paul urges two women to agree, and tells everyone to rejoice always, to be anxious about nothing, to make their requests known to God, and to think on what is true and honorable. He thanks the Philippians for the gift sent with Epaphroditus, says he has learned to be content in any circumstance, and calls the gift a sacrifice pleasing to God. Greetings and a blessing follow.",
+   "verses": [
+    {
+     "h": "b7a50dbd",
+     "en": "So then, my brothers, beloved and longed for, my joy and crown, stand firm in the Lord in this way, beloved."
+    },
+    {
+     "h": "57a4e2b8",
+     "en": "I urge Euodia and I urge Syntyche to think the same thing in the Lord."
+    },
+    {
+     "h": "819bdfd0",
+     "en": "Yes, I ask you also, true yokefellow, help these women, who struggled together with me in the gospel, along with Clement and the rest of my fellow workers, whose names are in the book of life.",
+     "cmp": [
+      {
+       "w": "gnēsie syzyge",
+       "note": "字面是「真正同负一轭的人」，就是同伴、搭档。保罗没有说这个人是谁。也有人认为 Syzygos 是一个人名，那样就是「名副其实的叙泽古」。和合本译「真实同负一轭的」。",
+       "en": "Literally \"genuine yokefellow,\" a partner or companion. Paul does not say who this is. Some take Syzygos as a personal name, in which case the phrase means \"Syzygus, rightly so named.\""
+      }
+     ]
+    },
+    {
+     "h": "1691a351",
+     "en": "Rejoice in the Lord always; again I will say, rejoice."
+    },
+    {
+     "h": "757d4dd9",
+     "en": "Let your gentleness be known to all people. The Lord is near.",
+     "cmp": [
+      {
+       "w": "ho kyrios engys",
+       "note": "「近」可以指时间（主快要来了），也可以指位置（主就在近旁）。和合本取前一种，译「主已经近了」。",
+       "en": "\"Near\" can be of time (the Lord is coming soon) or of place (the Lord is close by). The Union Version takes the first: Zhǔ yǐjīng jìn le (\"the Lord has drawn near\")."
+      }
+     ]
+    },
+    {
+     "h": "ecd8d094",
+     "en": "Be anxious about nothing, but in everything by prayer and petition with thanksgiving let your requests be made known to God."
+    },
+    {
+     "h": "189cb137",
+     "en": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+     "cmp": [
+      {
+       "w": "phrourēsei",
+       "note": "军队用的词，指派兵把守一座城。和合本译「保守」。「上帝的平安」和合本译「神所赐……的平安」，「所赐」是补的。",
+       "en": "A military word for garrisoning a city. The Union Version has bǎoshǒu (\"keep\"). For \"the peace of God\" the Union Version says \"the peace God gives,\" supplying \"gives.\""
+      }
+     ]
+    },
+    {
+     "h": "fd84de58",
+     "en": "Finally, brothers, whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is well spoken of, if there is any virtue and if there is any praise, think on these things."
+    },
+    {
+     "h": "6a668e6c",
+     "en": "The things you learned and received and heard and saw in me, practice these; and the God of peace will be with you."
+    },
+    {
+     "h": "ce051978",
+     "en": "But I rejoiced in the Lord greatly that now at last you have revived your concern for me; indeed you were concerned, but you lacked opportunity.",
+     "cmp": [
+      {
+       "w": "anethalete",
+       "note": "说的是草木重新抽芽开花。和合本译「如今又发生」，「发生」在这里是「萌发、长出来」的意思。",
+       "en": "The word is used of plants sprouting and blooming again. The Union Version has rújīn yòu fāshēng, where fāshēng means \"sprout, spring up.\""
+      }
+     ]
+    },
+    {
+     "h": "863de5b9",
+     "en": "Not that I speak from want, for I have learned to be content in whatever circumstances I am."
+    },
+    {
+     "h": "1d2ab3ab",
+     "en": "I know how to be brought low, and I know how to abound; in everything and in all things I have learned the secret, both to be filled and to hunger, both to abound and to be in want.",
+     "cmp": [
+      {
+       "w": "memyēmai",
+       "note": "当时的秘密宗教用这个词说一个人「被领进门、得知秘传」。保罗借来说自己学会了怎样过各样日子。",
+       "en": "The mystery religions of the time used this word for being \"initiated\" into their secrets. Paul borrows it for having learned how to live in every kind of circumstance."
+      }
+     ]
+    },
+    {
+     "h": "c94ea6d6",
+     "en": "I have strength for all things in him who strengthens me.",
+     "cmp": [
+      {
+       "w": "panta ischyō",
+       "note": "字面是「我对一切都有力量」。「一切」接着上一节说，指饱足、饥饿、富余、缺乏这些境况。和合本译「凡事都能作」。",
+       "en": "Literally \"I am strong for all things.\" \"All things\" follows from the previous verse: being filled, hungry, in plenty, in want. The Union Version has fánshì dōu néng zuò (\"can do everything\")."
+      }
+     ]
+    },
+    {
+     "h": "fc161104",
+     "en": "Nevertheless you did well to share with me in my affliction."
+    },
+    {
+     "h": "66675572",
+     "en": "And you yourselves also know, Philippians, that in the beginning of the gospel, when I left Macedonia, no church shared with me in the matter of giving and receiving except you alone;",
+     "cmp": [
+      {
+       "w": "eis logon doseōs kai lēmpseōs",
+       "note": "字面是「在付出和收取的账目上」，是做买卖记账的说法；第 17 节的「账上」、第 18 节的「全数收到」也是。和合本译「论到授受的事」。",
+       "en": "Literally \"for an account of giving and receiving,\" the language of business bookkeeping, as are \"your account\" in verse 17 and \"I have received in full\" in verse 18. The Union Version has lùndào shòushòu de shì (\"in the matter of giving and receiving\")."
+      }
+     ]
+    },
+    {
+     "h": "6359ffb9",
+     "en": "for even in Thessalonica you sent for my need both once and twice."
+    },
+    {
+     "h": "9123c8fc",
+     "en": "Not that I seek the gift, but I seek the fruit that increases to your account."
+    },
+    {
+     "h": "e0b6f54c",
+     "en": "But I have received everything in full and abound; I am filled, having received from Epaphroditus the things from you, a fragrant aroma, an acceptable sacrifice, pleasing to God."
+    },
+    {
+     "h": "541c366e",
+     "en": "And my God will fill every need of yours according to his riches in glory in Christ Jesus."
+    },
+    {
+     "h": "2ae5f277",
+     "en": "Now to our God and Father be the glory forever and ever. Amen."
+    },
+    {
+     "h": "804d80d6",
+     "en": "Greet every saint in Christ Jesus. The brothers who are with me greet you."
+    },
+    {
+     "h": "ebede95b",
+     "en": "All the saints greet you, especially those of Caesar’s household.",
+     "cmp": [
+      {
+       "w": "hoi ek tēs Kaisaros oikias",
+       "note": "「凯撒的家」指替皇帝办事的一大群人，多数是皇室的奴隶和获得自由的奴隶，各地都有，不一定是皇帝的亲属。和合本的「该撒」就是凯撒。",
+       "en": "\"Caesar’s household\" means the large body of people in the emperor’s service, mostly imperial slaves and freedmen, found in many places; it need not mean the emperor’s relatives."
+      }
+     ]
+    },
+    {
+     "h": "2c9bd2ca",
+     "en": "The grace of the Lord Jesus Christ be with your spirit."
+    }
+   ]
+  }
+ ],
+ "title": "The Letter to the Philippians",
+ "summary": "A short, warm letter Paul wrote from prison to the believers in Philippi: thanks for their gift and their partnership, news of his own situation, a call to humility built on a poem about Christ, and an account of what he gave up to know Christ. 4 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信，不是故事。写信的人是保罗，最早把对耶稣的信仰传到各地的人之一；收信的是腓立比城里信耶稣的人。腓立比在今天希腊的北部，当时是罗马的殖民城；按《使徒行传》第 16 章的记载，那里的教会是保罗在欧洲建立的第一个。信不长，口气亲近，「喜乐」这个词来回出现。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "开头署名的是保罗和提摩太，但通篇是保罗一个人在说话，用的是「我」，所以本站的译文整封信不加引号。「你们」是腓立比的信徒。第 2 章第 6 到 11 节是一段讲基督的诗，许多学者认为是保罗引的一首当时已经有的颂歌。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "保罗写信时被关着，还不知道审判的结果是放还是死（第 1 章）。腓立比的信徒托一个叫以巴弗提的人带了钱物来接济他；以巴弗提在保罗那里得了重病，好了以后保罗让他带着这封信回去（第 2 章末、第 4 章）。所以这封信一是道谢，二是报平安，三是趁机劝他们同心、提防一些人。保罗关在哪里，信里没有说：传统上认为是罗马，那样就写在公元 60 到 62 年前后；也有不少学者认为是以弗所或该撒利亚，那样就要早几年。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是第 2 章那首诗用词很浓：「上帝的形状」「倒空自己」「奴隶的形状」。本站照原文的结构译，几种读法写在那几节下面。二是第 3 章开头口气忽然变重，骂一些人是「狗」「乱割身体的人」，指的是主张外族信徒也要受割礼的人；保罗接着拿自己的犹太出身作例子。三是信里有不少做买卖的说法（收益、亏损、账上、全数收到），是保罗借来讲信仰和那份馈赠的。四是「在基督里」「在主里」出现很多次，本站照字面留着，没有改写。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "基督",
+     "希腊话，意思是「受膏的人」，就是上帝选立的那位救主。在这封信里是耶稣的称号。"
+    ],
+    [
+     "福音",
+     "好消息，指关于耶稣的消息，也指传这个消息的工作。"
+    ],
+    [
+     "圣徒",
+     "属于上帝的人。在保罗的信里就是指一般的信徒，不是特别圣洁的少数人。"
+    ],
+    [
+     "喜乐",
+     "欢喜。这封信里这个词和它的动词一共出现十几次，写信的人却正被关着。"
+    ],
+    [
+     "有份、相通、合伙",
+     "原文是同一个词根（koinōnia），意思是一同参与、共有。信里说腓立比人在福音上有份、在保罗的患难上有份，也指他们出钱接济。"
+    ],
+    [
+     "想法、心思",
+     "原文的动词（phroneō）在这封短信里出现十次，指一个人看事情、定方向的态度。「想法一致」「要有这样的想法」都是它。"
+    ],
+    [
+     "义",
+     "在上帝面前算为对。第 3 章把「出于律法的义」和「凭着信、从上帝来的义」对着说。"
+    ],
+    [
+     "割礼",
+     "割去包皮的仪式，是犹太人身份的记号。"
+    ],
+    [
+     "基督的日子",
+     "基督再来的那一天。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信只有 4 章，可以一口气从头读到尾。想先读最有名的一段，读第 2 章第 5 到 11 节；想读保罗讲自己，读第 3 章；第 4 章最好懂，「常常喜乐」「什么都不要忧虑」「学会知足」都在那里。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a letter, not a story. Its writer is Paul, one of the first to carry faith in Jesus from place to place; its readers are the believers in Jesus in the city of Philippi. Philippi lay in what is now northern Greece and was then a Roman colony; according to Acts 16, its church was the first that Paul founded in Europe. The letter is short and warm in tone, and the word \"joy\" keeps returning."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "The opening names Paul and Timothy, but Paul alone speaks throughout, saying \"I,\" so this site’s translation puts no quotation marks around the letter. \"You\" are the believers in Philippi. Chapter 2, verses 6 to 11, is a poem about Christ, which many scholars think Paul is quoting from a hymn already in use."
+  },
+  {
+   "q": "What was going on",
+   "a": "Paul was a prisoner when he wrote and did not yet know whether the verdict would be release or death (chapter 1). The Philippian believers had sent a man named Epaphroditus with money and supplies for him; Epaphroditus fell gravely ill while with Paul, and once he recovered Paul sent him home with this letter (end of chapter 2; chapter 4). So the letter gives thanks, gives news, and takes the chance to urge them to be of one mind and to beware of certain people. The letter does not say where Paul was held: the traditional view is Rome, which would date it to about 60 to 62 CE; a good number of scholars think of Ephesus or Caesarea, which would put it some years earlier."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, the poem in chapter 2 uses dense phrases: \"the form of God,\" \"emptied himself,\" \"the form of a slave.\" This site keeps the structure of the Greek and gives the main readings under those verses. Second, the tone turns sharp at the start of chapter 3, where some people are called \"dogs\" and \"the mutilation\"; these are people who held that Gentile believers must be circumcised, and Paul goes on to use his own Jewish background as an example. Third, the letter borrows a good deal of business language (gain, loss, account, received in full) to speak about faith and about the gift. Fourth, \"in Christ\" and \"in the Lord\" occur many times; they are kept as they stand and not rewritten."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Christ",
+     "A Greek word meaning \"anointed one,\" the savior chosen by God. In this letter it is a title of Jesus."
+    ],
+    [
+     "Gospel",
+     "Good news: the news about Jesus, and also the work of spreading it."
+    ],
+    [
+     "Saints",
+     "People who belong to God. In Paul’s letters this means ordinary believers, not a specially holy few."
+    ],
+    [
+     "Joy, rejoice",
+     "The noun and its verb occur more than a dozen times in this letter, whose writer is in prison."
+    ],
+    [
+     "Partnership, fellowship, sharing",
+     "One Greek root (koinōnia), meaning taking part together, having in common. The Philippians share in the gospel and in Paul’s affliction, and the word also covers their support with money."
+    ],
+    [
+     "Mind, think",
+     "One Greek verb (phroneō), used ten times in this short letter, for the attitude by which a person sees things and sets a course. \"Think the same thing\" and \"have this mind\" both translate it."
+    ],
+    [
+     "Righteousness",
+     "Being in the right before God. Chapter 3 sets \"a righteousness from the law\" against \"the righteousness from God on the basis of faith.\""
+    ],
+    [
+     "Circumcision",
+     "The rite of cutting away the foreskin, the mark of Jewish identity."
+    ],
+    [
+     "The day of Christ",
+     "The day when Christ comes again."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has only 4 chapters and can be read straight through at one sitting. For its best-known passage, read chapter 2, verses 5 to 11; for Paul speaking about himself, read chapter 3; chapter 4 is the easiest, with \"rejoice always,\" \"be anxious about nothing\" and \"I have learned to be content.\""
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号。有两种通行读法的地方，正文取一种，另一种写在那一节下面。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名地名跟和合本走，只有「凯撒」用今天的写法（和合本作「该撒」）。",
+  "第 2 章第 6 到 11 节那首诗，白话照原文的句子顺序和结构译：前半（第 6–8 节）基督是主语，后半（第 9–11 节）上帝是主语。其中几个词历来读法不一（「形状」「抓住不放的东西」「倒空自己」），正文各取一种，别的读法写在那一节下面，不作判断。底本的第 7 节比和合本多半句：「既被看出是人的模样」在底本属于第 7 节末尾，和合本放在第 8 节开头；本站节的分法跟底本。",
+  "这是一封信，通篇是保罗一个人在说话，所以译文整篇不加引号。原文的「奴仆、奴隶」是同一个词（doulos）：第 1 章第 1 节保罗的自称，本站和《罗马书》一样写「奴仆」；第 2 章第 7 节写「奴隶」。和合本前一处译「仆人」，后一处译「奴仆」。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The English stays close to the wording and adds no parentheses. Where there are two common readings, the text follows one and the other is given under that verse. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God 神 (Shén); this site’s plain Chinese writes 上帝 (Shàngdì). Names of people and places follow the Union Version, except that Caesar is written in today’s form.",
+  "The poem in chapter 2, verses 6 to 11, is translated in the order and structure of the Greek clauses: in the first half (verses 6–8) Christ is the subject, in the second (verses 9–11) God is. Several of its words have long been read in more than one way (\"form,\" \"a thing to be grasped,\" \"emptied himself\"); the text follows one reading in each case and gives the others under the verse without judging between them. The edition’s verse 7 is half a sentence longer than the Union Version’s: \"being found in appearance as a man\" ends verse 7 in the edition but opens verse 8 in the Union Version; this site follows the edition’s division.",
+  "This is a letter, Paul speaking throughout, so the translation puts no quotation marks around it. The Greek has one word, doulos, for \"slave\" or \"bond-servant.\" The Chinese renders Paul’s self-description in 1:1 as 奴仆 (núpú, \"bond-servant\"), as in Romans, and the word in 2:7 as 奴隶 (núlì, \"slave\"); the English has \"slave\" in both places."
+ ]
+}

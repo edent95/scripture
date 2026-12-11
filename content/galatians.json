@@ -1,0 +1,1834 @@
+{
+ "slug": "galatians",
+ "order": 40,
+ "tradition": "christianity",
+ "origLang": "grc",
+ "title": "加拉太书",
+ "sanskrit": "Pros Galatas",
+ "oldTranslator": "和合",
+ "summary": "保罗写给加拉太各教会的信，口气最急的一封。有人教导那里的外族信徒必须受割礼、守犹太人的律法，保罗写信反驳：人被上帝算为对是凭着信，不是靠行律法；信的人是自由的。共 6 章。",
+ "source": {
+  "orig": {
+   "name": "SBL Greek New Testament（SBLGNT 1.2，去掉校勘符号）",
+   "en": "SBL Greek New Testament (SBLGNT 1.2, text-critical sigla removed)",
+   "url": "https://sblgnt.com/",
+   "license": "CC BY 4.0，© 2010 Society of Biblical Literature 与 Logos Bible Software",
+   "licenseEn": "CC BY 4.0, © 2010 Society of Biblical Literature and Logos Bible Software"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 只有一个福音，保罗的福音从哪里来",
+   "no": 1,
+   "intro": "保罗问安之后没有照例感谢，直接责备：加拉太人这么快就转向「另一个福音」，谁传的和他传过的不一样，就该受咒诅。接着他讲自己的经历：他从前迫害教会，后来上帝把儿子启示给他；他的福音不是从人学来的，头几年也几乎没见过耶路撒冷的使徒。",
+   "verses": [
+    {
+     "zh": "保罗，使徒（被派出去传福音的人）。我作使徒不是出于人，也不是借着人，而是借着耶稣基督（上帝选立的那位救主），和使他从死人中复活的父上帝。",
+     "old": {
+      "who": "和合本",
+      "text": "作使徒的保罗、（不是由于人、也不是借着人、乃是借着耶稣基督、与叫他从死里复活的父神）"
+     },
+     "sa": {
+      "text": "Παῦλος ἀπόστολος, οὐκ ἀπʼ ἀνθρώπων οὐδὲ διʼ ἀνθρώπου ἀλλὰ διὰ Ἰησοῦ Χριστοῦ καὶ θεοῦ πατρὸς τοῦ ἐγείραντος αὐτὸν ἐκ νεκρῶν,",
+      "tr": "Paulos apostolos, ouk apʼ anthrōpōn oude diʼ anthrōpou alla dia Iēsou Christou kai theou patros tou egeirantos auton ek nekrōn,"
+     }
+    },
+    {
+     "zh": "我和所有同我在一起的弟兄（一同信的人），（写信）给加拉太（今土耳其中部的地区）的各教会（信耶稣的人聚成的群体）。",
+     "old": {
+      "who": "和合本",
+      "text": "和一切与我同在的众弟兄、写信给加拉太的各教会。"
+     },
+     "sa": {
+      "text": "καὶ οἱ σὺν ἐμοὶ πάντες ἀδελφοί, ταῖς ἐκκλησίαις τῆς Γαλατίας·",
+      "tr": "kai hoi syn emoi pantes adelphoi, tais ekklēsiais tēs Galatias;"
+     }
+    },
+    {
+     "zh": "愿恩典（上帝白白给的好意）和平安从父上帝和我们的主耶稣基督临到你们。",
+     "old": {
+      "who": "和合本",
+      "text": "愿恩惠平安、从父神与我们的主耶稣基督、归与你们。"
+     },
+     "sa": {
+      "text": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς καὶ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ,",
+      "tr": "charis hymin kai eirēnē apo theou patros kai kyriou hēmōn Iēsou Christou,"
+     }
+    },
+    {
+     "zh": "基督为我们的罪（违背上帝的事）献出了自己，为要照着我们的上帝和父的旨意，把我们从现今这邪恶的世代里救出来。",
+     "old": {
+      "who": "和合本",
+      "text": "基督照我们父神的旨意为我们的罪舍己、要救我们脱离这罪恶的世代．"
+     },
+     "sa": {
+      "text": "τοῦ δόντος ἑαυτὸν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν ὅπως ἐξέληται ἡμᾶς ἐκ τοῦ αἰῶνος τοῦ ἐνεστῶτος πονηροῦ κατὰ τὸ θέλημα τοῦ θεοῦ καὶ πατρὸς ἡμῶν,",
+      "tr": "tou dontos heauton hyper tōn hamartiōn hēmōn hopōs exelētai hēmas ek tou aiōnos tou enestōtos ponērou kata to thelēma tou theou kai patros hēmōn,"
+     }
+    },
+    {
+     "zh": "愿荣耀归给他，直到永永远远。阿们（意思是「诚心所愿」）。",
+     "old": {
+      "who": "和合本",
+      "text": "但愿荣耀归于神直到永永远远。阿们。"
+     },
+     "sa": {
+      "text": "ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν.",
+      "tr": "hōi hē doxa eis tous aiōnas tōn aiōnōn; amēn."
+     }
+    },
+    {
+     "zh": "我很惊讶，你们这么快就离开了那位凭着基督的恩典召你们的，转向另一个福音（好消息）。",
+     "old": {
+      "who": "和合本",
+      "text": "我希奇你们这么快离开那借着基督之恩召你们的、去从别的福音．"
+     },
+     "sa": {
+      "text": "Θαυμάζω ὅτι οὕτως ταχέως μετατίθεσθε ἀπὸ τοῦ καλέσαντος ὑμᾶς ἐν χάριτι Χριστοῦ εἰς ἕτερον εὐαγγέλιον,",
+      "tr": "Thaumazō hoti houtōs tacheōs metatithesthe apo tou kalesantos hymas en chariti Christou eis heteron euangelion,"
+     }
+    },
+    {
+     "zh": "其实并没有另一个福音，只是有些人在搅扰你们，想要改变基督的福音。",
+     "old": {
+      "who": "和合本",
+      "text": "那并不是福音、不过有些人搅扰你们、要把基督的福音更改了。"
+     },
+     "sa": {
+      "text": "ὃ οὐκ ἔστιν ἄλλο· εἰ μή τινές εἰσιν οἱ ταράσσοντες ὑμᾶς καὶ θέλοντες μεταστρέψαι τὸ εὐαγγέλιον τοῦ Χριστοῦ.",
+      "tr": "ho ouk estin allo; ei mē tines eisin hoi tarassontes hymas kai thelontes metastrepsai to euangelion tou Christou."
+     }
+    },
+    {
+     "zh": "但是，就算是我们，或是从天上来的天使（上帝的使者），向你们传的福音和我们已经传给你们的不一样，他就该受咒诅！",
+     "old": {
+      "who": "和合本",
+      "text": "但无论是我们、是天上来的使者、若传福音给你们、与我们所传给你们的不同、他就应当被咒诅。"
+     },
+     "sa": {
+      "text": "ἀλλὰ καὶ ἐὰν ἡμεῖς ἢ ἄγγελος ἐξ οὐρανοῦ εὐαγγελίζηται ὑμῖν παρʼ ὃ εὐηγγελισάμεθα ὑμῖν, ἀνάθεμα ἔστω.",
+      "tr": "alla kai ean hēmeis ē angelos ex ouranou euangelizētai hymin parʼ ho euēngelisametha hymin, anathema estō."
+     }
+    },
+    {
+     "zh": "我们从前说过，现在我再说一遍：谁向你们传的福音和你们已经领受的不一样，他就该受咒诅！",
+     "old": {
+      "who": "和合本",
+      "text": "我们已经说了、现在又说、若有人传福音给你们、与你们所领受的不同、他就应当被咒诅。"
+     },
+     "sa": {
+      "text": "ὡς προειρήκαμεν, καὶ ἄρτι πάλιν λέγω, εἴ τις ὑμᾶς εὐαγγελίζεται παρʼ ὃ παρελάβετε, ἀνάθεμα ἔστω.",
+      "tr": "hōs proeirēkamen, kai arti palin legō, ei tis hymas euangelizetai parʼ ho parelabete, anathema estō."
+     }
+    },
+    {
+     "zh": "我现在是要赢得人的认可，还是上帝的认可呢？难道我是想讨人喜欢吗？如果我还在讨人喜欢，我就不是基督的奴仆了。",
+     "old": {
+      "who": "和合本",
+      "text": "我现在是要得人的心呢、还是要得神的心呢．我岂是讨人的喜欢么．若仍旧讨人的喜欢、我就不是基督的仆人了。",
+      "notes": [
+       {
+        "w": "仆人",
+        "note": "原文是「奴仆」，指完全属于主人的人；和合本译「仆人」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ἄρτι γὰρ ἀνθρώπους πείθω ἢ τὸν θεόν; ἢ ζητῶ ἀνθρώποις ἀρέσκειν; εἰ ἔτι ἀνθρώποις ἤρεσκον, Χριστοῦ δοῦλος οὐκ ἂν ἤμην.",
+      "tr": "Arti gar anthrōpous peithō ē ton theon? ē zētō anthrōpois areskein? ei eti anthrōpois ēreskon, Christou doulos ouk an ēmēn."
+     }
+    },
+    {
+     "zh": "弟兄们，我要你们知道，我所传的福音不是照着人的意思来的。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、我告诉你们、我素来所传的福音、不是出于人的意思。"
+     },
+     "sa": {
+      "text": "Γνωρίζω γὰρ ὑμῖν, ἀδελφοί, τὸ εὐαγγέλιον τὸ εὐαγγελισθὲν ὑπʼ ἐμοῦ ὅτι οὐκ ἔστιν κατὰ ἄνθρωπον·",
+      "tr": "Gnōrizō gar hymin, adelphoi, to euangelion to euangelisthen hypʼ emou hoti ouk estin kata anthrōpon;"
+     }
+    },
+    {
+     "zh": "因为我不是从人那里领受的，也没有人教过我，而是借着耶稣基督的启示得来的。",
+     "old": {
+      "who": "和合本",
+      "text": "因为我不是从人领受的、也不是人教导我的、乃是从耶稣基督启示来的。"
+     },
+     "sa": {
+      "text": "οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρέλαβον αὐτό, οὔτε ἐδιδάχθην, ἀλλὰ διʼ ἀποκαλύψεως Ἰησοῦ Χριστοῦ.",
+      "tr": "oude gar egō para anthrōpou parelabon auto, oute edidachthēn, alla diʼ apokalypseōs Iēsou Christou."
+     }
+    },
+    {
+     "zh": "你们听说过我从前在犹太教里是怎样过的：我极力迫害上帝的教会，要毁灭它。",
+     "old": {
+      "who": "和合本",
+      "text": "你们听见我从前在犹太教中所行的事、怎样极力逼迫残害神的教会。"
+     },
+     "sa": {
+      "text": "Ἠκούσατε γὰρ τὴν ἐμὴν ἀναστροφήν ποτε ἐν τῷ Ἰουδαϊσμῷ, ὅτι καθʼ ὑπερβολὴν ἐδίωκον τὴν ἐκκλησίαν τοῦ θεοῦ καὶ ἐπόρθουν αὐτήν,",
+      "tr": "Ēkousate gar tēn emēn anastrophēn pote en tōi Ioudaïsmōi, hoti kathʼ hyperbolēn ediōkon tēn ekklēsian tou theou kai eporthoun autēn,"
+     }
+    },
+    {
+     "zh": "我在犹太教里比我本族许多同辈的人更有长进，对祖先传下来的规矩格外热心。",
+     "old": {
+      "who": "和合本",
+      "text": "我又在犹太教中、比我本国许多同岁的人更有长进、为我祖宗的遗传更加热心。"
+     },
+     "sa": {
+      "text": "καὶ προέκοπτον ἐν τῷ Ἰουδαϊσμῷ ὑπὲρ πολλοὺς συνηλικιώτας ἐν τῷ γένει μου, περισσοτέρως ζηλωτὴς ὑπάρχων τῶν πατρικῶν μου παραδόσεων.",
+      "tr": "kai proekopton en tōi Ioudaïsmōi hyper pollous synēlikiōtas en tōi genei mou, perissoterōs zēlōtēs hyparchōn tōn patrikōn mou paradoseōn."
+     }
+    },
+    {
+     "zh": "然而，那位从我母腹里就把我分别出来、又用他的恩典召了我的（上帝），乐意",
+     "old": {
+      "who": "和合本",
+      "text": "然而那把我从母腹里分别出来、又施恩召我的神、",
+      "notes": [
+       {
+        "w": "神",
+        "note": "本站的底本这里没有「神」字，只说「那位把我分别出来……的」；白话把「上帝」放在括号里。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὅτε δὲ εὐδόκησεν ὁ ἀφορίσας με ἐκ κοιλίας μητρός μου καὶ καλέσας διὰ τῆς χάριτος αὐτοῦ",
+      "tr": "hote de eudokēsen ho aphorisas me ek koilias mētros mou kai kalesas dia tēs charitos autou"
+     }
+    },
+    {
+     "zh": "把他的儿子启示在我里面，好让我在外族人（不是犹太人的人）当中传他。那时，我没有马上去和任何有血有肉的人商量，",
+     "old": {
+      "who": "和合本",
+      "text": "既然乐意将他儿子启示在我心里、叫我把他传在外邦人中、我就没有与属血气的人商量、"
+     },
+     "sa": {
+      "text": "ἀποκαλύψαι τὸν υἱὸν αὐτοῦ ἐν ἐμοὶ ἵνα εὐαγγελίζωμαι αὐτὸν ἐν τοῖς ἔθνεσιν, εὐθέως οὐ προσανεθέμην σαρκὶ καὶ αἵματι,",
+      "tr": "apokalypsai ton huion autou en emoi hina euangelizōmai auton en tois ethnesin, eutheōs ou prosanethemēn sarki kai haimati,"
+     }
+    },
+    {
+     "zh": "也没有上耶路撒冷去见那些比我先作使徒的人，而是去了亚拉伯（大马士革东南边的地区），后来又回到大马士革（叙利亚的一座大城）。",
+     "old": {
+      "who": "和合本",
+      "text": "也没有上耶路撒冷去、见那些比我先作使徒的．惟独往亚拉伯去．后又回到大马色。"
+     },
+     "sa": {
+      "text": "οὐδὲ ἀνῆλθον εἰς Ἱεροσόλυμα πρὸς τοὺς πρὸ ἐμοῦ ἀποστόλους, ἀλλὰ ἀπῆλθον εἰς Ἀραβίαν, καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν.",
+      "tr": "oude anēlthon eis Hierosolyma pros tous pro emou apostolous, alla apēlthon eis Arabian, kai palin hypestrepsa eis Damaskon."
+     }
+    },
+    {
+     "zh": "过了三年，我才上耶路撒冷去拜访矶法（就是彼得），在他那里住了十五天。",
+     "old": {
+      "who": "和合本",
+      "text": "过了三年、才上耶路撒冷去见矶法、和他同住了十五天。"
+     },
+     "sa": {
+      "text": "Ἔπειτα μετὰ ἔτη τρία ἀνῆλθον εἰς Ἱεροσόλυμα ἱστορῆσαι Κηφᾶν, καὶ ἐπέμεινα πρὸς αὐτὸν ἡμέρας δεκαπέντε·",
+      "tr": "Epeita meta etē tria anēlthon eis Hierosolyma historēsai Kēphan, kai epemeina pros auton hēmeras dekapente;"
+     }
+    },
+    {
+     "zh": "别的使徒我一个也没见，只见了主的兄弟雅各。",
+     "old": {
+      "who": "和合本",
+      "text": "至于别的使徒、除了主的兄弟雅各、我都没有看见。"
+     },
+     "sa": {
+      "text": "ἕτερον δὲ τῶν ἀποστόλων οὐκ εἶδον, εἰ μὴ Ἰάκωβον τὸν ἀδελφὸν τοῦ κυρίου.",
+      "tr": "heteron de tōn apostolōn ouk eidon, ei mē Iakōbon ton adelphon tou kyriou."
+     }
+    },
+    {
+     "zh": "我写给你们的这些话，我在上帝面前说，不是谎话。",
+     "old": {
+      "who": "和合本",
+      "text": "我写给你们的、不是谎话、这是我在神面前说的。"
+     },
+     "sa": {
+      "text": "ἃ δὲ γράφω ὑμῖν, ἰδοὺ ἐνώπιον τοῦ θεοῦ ὅτι οὐ ψεύδομαι.",
+      "tr": "ha de graphō hymin, idou enōpion tou theou hoti ou pseudomai."
+     }
+    },
+    {
+     "zh": "后来我到了叙利亚和基利家（今土耳其东南部）一带。",
+     "old": {
+      "who": "和合本",
+      "text": "以后我到了叙利亚和基利家境内。"
+     },
+     "sa": {
+      "text": "ἔπειτα ἦλθον εἰς τὰ κλίματα τῆς Συρίας καὶ τῆς Κιλικίας.",
+      "tr": "epeita ēlthon eis ta klimata tēs Syrias kai tēs Kilikias."
+     }
+    },
+    {
+     "zh": "犹太（耶路撒冷所在的地区）那些在基督里的教会，都没有见过我的面，",
+     "old": {
+      "who": "和合本",
+      "text": "那时、犹太信基督的各教会都没有见过我的面。"
+     },
+     "sa": {
+      "text": "ἤμην δὲ ἀγνοούμενος τῷ προσώπῳ ταῖς ἐκκλησίαις τῆς Ἰουδαίας ταῖς ἐν Χριστῷ,",
+      "tr": "ēmēn de agnooumenos tōi prosōpōi tais ekklēsiais tēs Ioudaias tais en Christōi,"
+     }
+    },
+    {
+     "zh": "只是听人说：「从前迫害我们的那个人，现在传他曾经要毁灭的那信（指对耶稣的信仰）了。」",
+     "old": {
+      "who": "和合本",
+      "text": "不过听说、那从前逼迫我们的、现在传扬他原先所残害的真道。"
+     },
+     "sa": {
+      "text": "μόνον δὲ ἀκούοντες ἦσαν ὅτι Ὁ διώκων ἡμᾶς ποτε νῦν εὐαγγελίζεται τὴν πίστιν ἥν ποτε ἐπόρθει,",
+      "tr": "monon de akouontes ēsan hoti Ho diōkōn hēmas pote nyn euangelizetai tēn pistin hēn pote eporthei,"
+     }
+    },
+    {
+     "zh": "他们就因为我而把荣耀归给上帝。",
+     "old": {
+      "who": "和合本",
+      "text": "他们就为我的缘故、归荣耀给神。"
+     },
+     "sa": {
+      "text": "καὶ ἐδόξαζον ἐν ἐμοὶ τὸν θεόν.",
+      "tr": "kai edoxazon en emoi ton theon."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 2 章 · 耶路撒冷的会面，在安提阿当面反对矶法",
+   "no": 2,
+   "intro": "保罗接着讲经历。十四年后他上耶路撒冷，带头的人没有要外族人提多受割礼，承认他是被派到外族人那里去的。后来矶法（彼得）在安提阿因为怕人，不再和外族人同桌吃饭，保罗当面反对他。由此说到全信的主张：人被称为义是凭着信，不是靠行律法。",
+   "verses": [
+    {
+     "zh": "过了十四年，我又上耶路撒冷去，和巴拿巴一起，也带上了提多。",
+     "old": {
+      "who": "和合本",
+      "text": "过了十四年、我同巴拿巴又上耶路撒冷去、并带着提多同去。"
+     },
+     "sa": {
+      "text": "Ἔπειτα διὰ δεκατεσσάρων ἐτῶν πάλιν ἀνέβην εἰς Ἱεροσόλυμα μετὰ Βαρναβᾶ συμπαραλαβὼν καὶ Τίτον·",
+      "tr": "Epeita dia dekatessarōn etōn palin anebēn eis Hierosolyma meta Barnaba symparalabōn kai Titon;"
+     }
+    },
+    {
+     "zh": "我是照着启示上去的。我把我在外族人（不是犹太人的人）当中所传的福音（好消息）向他们说明，不过是私下对那些有名望的人说的，免得我现在跑的、从前跑的都落了空。",
+     "old": {
+      "who": "和合本",
+      "text": "我是奉启示上去的、把我在外邦人中所传的福音、对弟兄们陈说．却是背地里对那有名望之人说的．惟恐我现在、或是从前、徒然奔跑。",
+      "notes": [
+       {
+        "w": "弟兄们",
+        "note": "原文只说「向他们」，「弟兄们」是和合本补的。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἀνέβην δὲ κατὰ ἀποκάλυψιν· καὶ ἀνεθέμην αὐτοῖς τὸ εὐαγγέλιον ὃ κηρύσσω ἐν τοῖς ἔθνεσιν, κατʼ ἰδίαν δὲ τοῖς δοκοῦσιν, μή πως εἰς κενὸν τρέχω ἢ ἔδραμον.",
+      "tr": "anebēn de kata apokalypsin; kai anethemēn autois to euangelion ho kēryssō en tois ethnesin, katʼ idian de tois dokousin, mē pōs eis kenon trechō ē edramon."
+     }
+    },
+    {
+     "zh": "但是，连和我同去的提多，虽然是希腊人（不是犹太人），也没有被勉强受割礼（割去包皮的仪式，犹太人的记号）。",
+     "old": {
+      "who": "和合本",
+      "text": "但与我同去的提多、虽是希利尼人、也没有勉强他受割礼．"
+     },
+     "sa": {
+      "text": "ἀλλʼ οὐδὲ Τίτος ὁ σὺν ἐμοί, Ἕλλην ὤν, ἠναγκάσθη περιτμηθῆναι·",
+      "tr": "allʼ oude Titos ho syn emoi, Hellēn ōn, ēnankasthē peritmēthēnai;"
+     }
+    },
+    {
+     "zh": "（这件事的起因）是有些偷偷被带进来的假弟兄，他们溜进来窥探我们在基督（上帝选立的那位救主）耶稣里所有的自由，为要使我们作奴隶。",
+     "old": {
+      "who": "和合本",
+      "text": "因为有偷着引进来的假弟兄、私下窥探我们在基督耶稣里的自由、要叫我们作奴仆．"
+     },
+     "sa": {
+      "text": "διὰ δὲ τοὺς παρεισάκτους ψευδαδέλφους, οἵτινες παρεισῆλθον κατασκοπῆσαι τὴν ἐλευθερίαν ἡμῶν ἣν ἔχομεν ἐν Χριστῷ Ἰησοῦ, ἵνα ἡμᾶς καταδουλώσουσιν—",
+      "tr": "dia de tous pareisaktous pseudadelphous, hoitines pareisēlthon kataskopēsai tēn eleutherian hēmōn hēn echomen en Christōi Iēsou, hina hēmas katadoulōsousin—"
+     }
+    },
+    {
+     "zh": "对这些人，我们一刻也没有让步屈从，为要使福音的真理一直留在你们那里。",
+     "old": {
+      "who": "和合本",
+      "text": "我们就是一刻的工夫、也没有容让顺服他们、为要叫福音的真理仍存在你们中间。"
+     },
+     "sa": {
+      "text": "οἷς οὐδὲ πρὸς ὥραν εἴξαμεν τῇ ὑποταγῇ, ἵνα ἡ ἀλήθεια τοῦ εὐαγγελίου διαμείνῃ πρὸς ὑμᾶς.",
+      "tr": "hois oude pros hōran eixamen tēi hypotagēi, hina hē alētheia tou euangeliou diameinēi pros hymas."
+     }
+    },
+    {
+     "zh": "至于那些被看为有名望的人，他们从前是怎样的人，对我都没有关系，上帝不看人的外表；那些有名望的人并没有给我加添什么。",
+     "old": {
+      "who": "和合本",
+      "text": "至于那些有名望的、不论他是何等人、都与我无干．神不以外貌取人．那些有名望的、并没有加增我甚么．"
+     },
+     "sa": {
+      "text": "ἀπὸ δὲ τῶν δοκούντων εἶναί τι— ὁποῖοί ποτε ἦσαν οὐδέν μοι διαφέρει· πρόσωπον θεὸς ἀνθρώπου οὐ λαμβάνει— ἐμοὶ γὰρ οἱ δοκοῦντες οὐδὲν προσανέθεντο,",
+      "tr": "apo de tōn dokountōn einai ti— hopoioi pote ēsan ouden moi diapherei; prosōpon theos anthrōpou ou lambanei— emoi gar hoi dokountes ouden prosanethento,"
+     }
+    },
+    {
+     "zh": "相反，他们看出，向没受割礼的人传福音的事托付了我，正像向受割礼的人传福音的事托付了彼得一样；",
+     "old": {
+      "who": "和合本",
+      "text": "反倒看见了主托我传福音给那未受割礼的人、正如托彼得传福音给那受割礼的人．",
+      "notes": [
+       {
+        "w": "主托我",
+        "note": "原文是被动的「我被托付了」，没有「主」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἀλλὰ τοὐναντίον ἰδόντες ὅτι πεπίστευμαι τὸ εὐαγγέλιον τῆς ἀκροβυστίας καθὼς Πέτρος τῆς περιτομῆς,",
+      "tr": "alla tounantion idontes hoti pepisteumai to euangelion tēs akrobystias kathōs Petros tēs peritomēs,"
+     }
+    },
+    {
+     "zh": "因为那位在彼得身上做工、使他作受割礼之人的使徒（被派出去传福音的人）的，也在我身上做工，使我到外族人那里去。",
+     "old": {
+      "who": "和合本",
+      "text": "（那感动彼得、叫他为受割礼之人作使徒的、也感动我、叫我为外邦人作使徒）"
+     },
+     "sa": {
+      "text": "ὁ γὰρ ἐνεργήσας Πέτρῳ εἰς ἀποστολὴν τῆς περιτομῆς ἐνήργησεν καὶ ἐμοὶ εἰς τὰ ἔθνη,",
+      "tr": "ho gar energēsas Petrōi eis apostolēn tēs peritomēs enērgēsen kai emoi eis ta ethnē,"
+     }
+    },
+    {
+     "zh": "雅各、矶法（就是彼得）、约翰这几位被看为柱石的人，认出了那赐给我的恩典（上帝白白给的好意），就向我和巴拿巴伸出右手，表示彼此是同伴：我们到外族人那里去，他们到受割礼的人那里去。",
+     "old": {
+      "who": "和合本",
+      "text": "又知道所赐给我的恩典、那称为教会柱石的雅各、矶法、约翰、就向我和巴拿巴用右手行相交之礼、叫我们往外邦人那里去、他们往受割礼的人那里去．",
+      "notes": [
+       {
+        "w": "教会",
+        "note": "「教会」两个字是和合本补的；原文只说「被看为柱石的」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "καὶ γνόντες τὴν χάριν τὴν δοθεῖσάν μοι, Ἰάκωβος καὶ Κηφᾶς καὶ Ἰωάννης, οἱ δοκοῦντες στῦλοι εἶναι, δεξιὰς ἔδωκαν ἐμοὶ καὶ Βαρναβᾷ κοινωνίας, ἵνα ἡμεῖς εἰς τὰ ἔθνη, αὐτοὶ δὲ εἰς τὴν περιτομήν·",
+      "tr": "kai gnontes tēn charin tēn dotheisan moi, Iakōbos kai Kēphas kai Iōannēs, hoi dokountes styloi einai, dexias edōkan emoi kai Barnabāi koinōnias, hina hēmeis eis ta ethnē, autoi de eis tēn peritomēn;"
+     }
+    },
+    {
+     "zh": "他们只要求我们记着穷人，这也正是我一向尽力去做的。",
+     "old": {
+      "who": "和合本",
+      "text": "只是愿意我们记念穷人．这也是我本来热心去行的。"
+     },
+     "sa": {
+      "text": "μόνον τῶν πτωχῶν ἵνα μνημονεύωμεν, ὃ καὶ ἐσπούδασα αὐτὸ τοῦτο ποιῆσαι.",
+      "tr": "monon tōn ptōchōn hina mnēmoneuōmen, ho kai espoudasa auto touto poiēsai."
+     }
+    },
+    {
+     "zh": "可是矶法到了安提阿（叙利亚的大城）的时候，我当面反对他，因为他明明有错。",
+     "old": {
+      "who": "和合本",
+      "text": "后来矶法到了安提阿、因他有可责之处、我就当面抵挡他。"
+     },
+     "sa": {
+      "text": "Ὅτε δὲ ἦλθεν Κηφᾶς εἰς Ἀντιόχειαν, κατὰ πρόσωπον αὐτῷ ἀντέστην, ὅτι κατεγνωσμένος ἦν·",
+      "tr": "Hote de ēlthen Kēphas eis Antiocheian, kata prosōpon autōi antestēn, hoti kategnōsmenos ēn;"
+     }
+    },
+    {
+     "zh": "从雅各那里来的几个人没到以前，他和外族人一同吃饭；他们来了以后，他就退缩，把自己（和外族人）隔开，因为怕那些主张受割礼的人。",
+     "old": {
+      "who": "和合本",
+      "text": "从雅各那里来的人、未到以先、他和外邦人一同吃饭．及至他们来到、他因怕奉割礼的人、就退去与外邦人隔开了。"
+     },
+     "sa": {
+      "text": "πρὸ τοῦ γὰρ ἐλθεῖν τινας ἀπὸ Ἰακώβου μετὰ τῶν ἐθνῶν συνήσθιεν· ὅτε δὲ ἦλθον, ὑπέστελλεν καὶ ἀφώριζεν ἑαυτόν, φοβούμενος τοὺς ἐκ περιτομῆς.",
+      "tr": "pro tou gar elthein tinas apo Iakōbou meta tōn ethnōn synēsthien; hote de ēlthon, hypestellen kai aphōrizen heauton, phoboumenos tous ek peritomēs."
+     }
+    },
+    {
+     "zh": "其余的犹太人也跟着他一同装假，连巴拿巴也被他们的装假带着走了。",
+     "old": {
+      "who": "和合本",
+      "text": "其余的犹太人、也都随着他装假．甚至连巴拿巴也随伙装假。"
+     },
+     "sa": {
+      "text": "καὶ συνυπεκρίθησαν αὐτῷ καὶ οἱ λοιποὶ Ἰουδαῖοι, ὥστε καὶ Βαρναβᾶς συναπήχθη αὐτῶν τῇ ὑποκρίσει.",
+      "tr": "kai synypekrithēsan autōi kai hoi loipoi Ioudaioi, hōste kai Barnabas synapēchthē autōn tēi hypokrisei."
+     }
+    },
+    {
+     "zh": "我一看见他们行得不正，不合福音的真理，就当着众人对矶法说：「你是犹太人，尚且照外族人的样子生活，不照犹太人的样子，怎么能勉强外族人照犹太人的样子生活呢？」",
+     "old": {
+      "who": "和合本",
+      "text": "但我一看见他们行的不正、与福音的真理不合、就在众人面前对矶法说、你既是犹太人、若随外邦人行事、不随犹太人行事、怎么还勉强外邦人随犹太人呢。"
+     },
+     "sa": {
+      "text": "ἀλλʼ ὅτε εἶδον ὅτι οὐκ ὀρθοποδοῦσιν πρὸς τὴν ἀλήθειαν τοῦ εὐαγγελίου, εἶπον τῷ Κηφᾷ ἔμπροσθεν πάντων· Εἰ σὺ Ἰουδαῖος ὑπάρχων ἐθνικῶς καὶ οὐκ Ἰουδαϊκῶς ζῇς, πῶς τὰ ἔθνη ἀναγκάζεις Ἰουδαΐζειν;",
+      "tr": "allʼ hote eidon hoti ouk orthopodousin pros tēn alētheian tou euangeliou, eipon tōi Kēphāi emprosthen pantōn; Ei sy Ioudaios hyparchōn ethnikōs kai ouk Ioudaïkōs zēis, pōs ta ethnē anankazeis Ioudaïzein?"
+     }
+    },
+    {
+     "zh": "我们生来是犹太人，不是出身外族的「罪人」；",
+     "old": {
+      "who": "和合本",
+      "text": "我们这生来的犹太人、不是外邦的罪人、"
+     },
+     "sa": {
+      "text": "Ἡμεῖς φύσει Ἰουδαῖοι καὶ οὐκ ἐξ ἐθνῶν ἁμαρτωλοί,",
+      "tr": "Hēmeis physei Ioudaioi kai ouk ex ethnōn hamartōloi,"
+     }
+    },
+    {
+     "zh": "可是我们知道，人被称为义（被上帝算为对）不是靠行律法（上帝通过摩西颁布的规矩），而是借着对耶稣基督的信（信靠）。所以连我们也信了基督耶稣，好让我们凭着对基督的信被称为义，不是靠行律法；因为靠行律法，没有一个有血肉的人能被称为义。",
+     "old": {
+      "who": "和合本",
+      "text": "既知道人称义、不是因行律法、乃是因信耶稣基督、连我们也信了基督耶稣、使我们因信基督称义、不因行律法称义．因为凡有血气的、没有一人因行律法称义。"
+     },
+     "sa": {
+      "text": "εἰδότες δὲ ὅτι οὐ δικαιοῦται ἄνθρωπος ἐξ ἔργων νόμου ἐὰν μὴ διὰ πίστεως Ἰησοῦ Χριστοῦ, καὶ ἡμεῖς εἰς Χριστὸν Ἰησοῦν ἐπιστεύσαμεν, ἵνα δικαιωθῶμεν ἐκ πίστεως Χριστοῦ καὶ οὐκ ἐξ ἔργων νόμου, ὅτι ἐξ ἔργων νόμου οὐ δικαιωθήσεται πᾶσα σάρξ.",
+      "tr": "eidotes de hoti ou dikaioutai anthrōpos ex ergōn nomou ean mē dia pisteōs Iēsou Christou, kai hēmeis eis Christon Iēsoun episteusamen, hina dikaiōthōmen ek pisteōs Christou kai ouk ex ergōn nomou, hoti ex ergōn nomou ou dikaiōthēsetai pasa sarx."
+     }
+    },
+    {
+     "zh": "如果我们寻求在基督里被称为义，自己却也被看出是罪人，那么基督是替罪（违背上帝的事）效劳的吗？绝对不是！",
+     "old": {
+      "who": "和合本",
+      "text": "我们若求在基督里称义、却仍旧是罪人、难道基督是叫人犯罪的么．断乎不是。"
+     },
+     "sa": {
+      "text": "εἰ δὲ ζητοῦντες δικαιωθῆναι ἐν Χριστῷ εὑρέθημεν καὶ αὐτοὶ ἁμαρτωλοί, ἆρα Χριστὸς ἁμαρτίας διάκονος; μὴ γένοιτο·",
+      "tr": "ei de zētountes dikaiōthēnai en Christōi heurethēmen kai autoi hamartōloi, ara Christos hamartias diakonos? mē genoito;"
+     }
+    },
+    {
+     "zh": "如果我把自己拆毁的东西重新建造起来，就证明我自己是违犯（律法）的人。",
+     "old": {
+      "who": "和合本",
+      "text": "我素来所拆毁的、若重新建造、这就证明自己是犯罪的人。"
+     },
+     "sa": {
+      "text": "εἰ γὰρ ἃ κατέλυσα ταῦτα πάλιν οἰκοδομῶ, παραβάτην ἐμαυτὸν συνιστάνω.",
+      "tr": "ei gar ha katelysa tauta palin oikodomō, parabatēn emauton synistanō."
+     }
+    },
+    {
+     "zh": "因为我借着律法向律法死了，好让我向上帝活着。我已经和基督一同钉在十字架（罗马人处死犯人的刑具）上；",
+     "old": {
+      "who": "和合本",
+      "text": "我因律法、就向律法死了、叫我可以向神活着。",
+      "notes": [
+       {
+        "w": "叫我可以向神活着",
+        "note": "底本的这一节后面还有「我已经和基督一同钉在十字架上」一句；和合本把这一句排在第 20 节开头。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἐγὼ γὰρ διὰ νόμου νόμῳ ἀπέθανον ἵνα θεῷ ζήσω· Χριστῷ συνεσταύρωμαι·",
+      "tr": "egō gar dia nomou nomōi apethanon hina theōi zēsō; Christōi synestaurōmai;"
+     }
+    },
+    {
+     "zh": "现在活着的不再是我，而是基督活在我里面。我如今在肉身里活着，是凭着对上帝的儿子的信而活；他爱我，为我献出了自己。",
+     "old": {
+      "who": "和合本",
+      "text": "我已经与基督同钉十字架．现在活着的、不再是我、乃是基督在我里面活着．并且我如今在肉身活着、是因信神的儿子而活、他是爱我、为我舍己。",
+      "notes": [
+       {
+        "w": "我已经与基督同钉十字架",
+        "note": "这一句在底本里属于第 19 节。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ζῶ δὲ οὐκέτι ἐγώ, ζῇ δὲ ἐν ἐμοὶ Χριστός· ὃ δὲ νῦν ζῶ ἐν σαρκί, ἐν πίστει ζῶ τῇ τοῦ υἱοῦ τοῦ θεοῦ τοῦ ἀγαπήσαντός με καὶ παραδόντος ἑαυτὸν ὑπὲρ ἐμοῦ.",
+      "tr": "zō de ouketi egō, zēi de en emoi Christos; ho de nyn zō en sarki, en pistei zō tēi tou huiou tou theou tou agapēsantos me kai paradontos heauton hyper emou."
+     }
+    },
+    {
+     "zh": "我不废掉上帝的恩典。如果义（在上帝面前算为对）是借着律法来的，基督就白白死了。",
+     "old": {
+      "who": "和合本",
+      "text": "我不废掉神的恩．义若是借着律法得的、基督就是徒然死了。"
+     },
+     "sa": {
+      "text": "οὐκ ἀθετῶ τὴν χάριν τοῦ θεοῦ· εἰ γὰρ διὰ νόμου δικαιοσύνη, ἄρα Χριστὸς δωρεὰν ἀπέθανεν.",
+      "tr": "ouk athetō tēn charin tou theou; ei gar dia nomou dikaiosynē, ara Christos dōrean apethanen."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 3 章 · 凭着信还是靠律法，亚伯拉罕的应许",
+   "no": 3,
+   "intro": "保罗先问加拉太人：你们领受灵，是靠行律法还是靠信？然后举亚伯拉罕：他信上帝就被算为义，凭着信的人才是他的子孙；靠行律法的反在咒诅之下，基督把人从这咒诅里赎出来。他又问律法是为什么有的，答：律法比应许晚四百三十年，废不掉应许，只是看管人直到基督来。",
+   "verses": [
+    {
+     "zh": "无知的加拉太人哪！谁迷惑了你们？耶稣基督（上帝选立的那位救主）被钉十字架（罗马人处死犯人的刑具），是明明白白展示在你们眼前的。",
+     "old": {
+      "who": "和合本",
+      "text": "无知的加拉太人哪、耶稣基督钉十字架、已经活画在你们眼前、谁又迷惑了你们呢。"
+     },
+     "sa": {
+      "text": "Ὦ ἀνόητοι Γαλάται, τίς ὑμᾶς ἐβάσκανεν, οἷς κατʼ ὀφθαλμοὺς Ἰησοῦς Χριστὸς προεγράφη ἐσταυρωμένος;",
+      "tr": "Ō anoētoi Galatai, tis hymas ebaskanen, hois katʼ ophthalmous Iēsous Christos proegraphē estaurōmenos?"
+     }
+    },
+    {
+     "zh": "我只想向你们问明这一件事：你们领受了（圣）灵（上帝的灵），是靠行律法（上帝通过摩西颁布的规矩），还是靠听了就信？",
+     "old": {
+      "who": "和合本",
+      "text": "我只要问你们这一件、你们受了圣灵、是因行律法呢、是因听信福音呢。"
+     },
+     "sa": {
+      "text": "τοῦτο μόνον θέλω μαθεῖν ἀφʼ ὑμῶν, ἐξ ἔργων νόμου τὸ πνεῦμα ἐλάβετε ἢ ἐξ ἀκοῆς πίστεως;",
+      "tr": "touto monon thelō mathein aphʼ hymōn, ex ergōn nomou to pneuma elabete ē ex akoēs pisteōs?"
+     }
+    },
+    {
+     "zh": "你们就这样无知吗？你们既然靠着灵开了头，现在倒要靠着肉体（这里指靠人自己去做）来完成吗？",
+     "old": {
+      "who": "和合本",
+      "text": "你们既靠圣灵入门、如今还靠肉身成全么．你们是这样的无知么。",
+      "notes": [
+       {
+        "w": "肉身",
+        "note": "原文 sarx 和别处译「肉体」的是同一个词。这里同时暗指割礼是在身体上行的。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "οὕτως ἀνόητοί ἐστε; ἐναρξάμενοι πνεύματι νῦν σαρκὶ ἐπιτελεῖσθε;",
+      "tr": "houtōs anoētoi este? enarxamenoi pneumati nyn sarki epiteleisthe?"
+     }
+    },
+    {
+     "zh": "你们经历了这么多，都是白费的吗？如果真的是白费的话。",
+     "old": {
+      "who": "和合本",
+      "text": "你们受苦如此之多、都是徒然的么．难道果真是徒然的么。"
+     },
+     "sa": {
+      "text": "τοσαῦτα ἐπάθετε εἰκῇ; εἴ γε καὶ εἰκῇ.",
+      "tr": "tosauta epathete eikēi? ei ge kai eikēi."
+     }
+    },
+    {
+     "zh": "那么，那位（上帝）把灵供给你们、又在你们当中行大能之事的，是因为你们行律法，还是因为你们听了就信呢？",
+     "old": {
+      "who": "和合本",
+      "text": "那赐给你们圣灵、又在你们中间行异能的、是因你们行律法呢、是因你们听信福音呢。"
+     },
+     "sa": {
+      "text": "ὁ οὖν ἐπιχορηγῶν ὑμῖν τὸ πνεῦμα καὶ ἐνεργῶν δυνάμεις ἐν ὑμῖν ἐξ ἔργων νόμου ἢ ἐξ ἀκοῆς πίστεως;",
+      "tr": "ho oun epichorēgōn hymin to pneuma kai energōn dynameis en hymin ex ergōn nomou ē ex akoēs pisteōs?"
+     }
+    },
+    {
+     "zh": "（是因为听了就信。）正如亚伯拉罕（犹太人的始祖）「信了上帝，这就给他算为义（在上帝面前算为对）」。",
+     "old": {
+      "who": "和合本",
+      "text": "正如『亚伯拉罕信神这就算为他的义。』"
+     },
+     "sa": {
+      "text": "καθὼς Ἀβραὰμ ἐπίστευσεν τῷ θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην.",
+      "tr": "kathōs Abraam episteusen tōi theōi, kai elogisthē autōi eis dikaiosynēn."
+     }
+    },
+    {
+     "zh": "所以你们要知道，那些出于信（信靠）的人，才是亚伯拉罕的子孙。",
+     "old": {
+      "who": "和合本",
+      "text": "所以你们要知道那以信为本的人、就是亚伯拉罕的子孙。"
+     },
+     "sa": {
+      "text": "Γινώσκετε ἄρα ὅτι οἱ ἐκ πίστεως, οὗτοι υἱοί εἰσιν Ἀβραάμ.",
+      "tr": "Ginōskete ara hoti hoi ek pisteōs, houtoi huioi eisin Abraam."
+     }
+    },
+    {
+     "zh": "圣经预先看见上帝要凭着信称外族人（不是犹太人的人）为义，就预先把福音（好消息）传给亚伯拉罕，说：「万国都要因你得福。」",
+     "old": {
+      "who": "和合本",
+      "text": "并且圣经既然豫先看明、神要叫外邦人因信称义、就早已传福音给亚伯拉罕、说、『万国都必因你得福。』"
+     },
+     "sa": {
+      "text": "προϊδοῦσα δὲ ἡ γραφὴ ὅτι ἐκ πίστεως δικαιοῖ τὰ ἔθνη ὁ θεὸς προευηγγελίσατο τῷ Ἀβραὰμ ὅτι Ἐνευλογηθήσονται ἐν σοὶ πάντα τὰ ἔθνη.",
+      "tr": "proïdousa de hē graphē hoti ek pisteōs dikaioi ta ethnē ho theos proeuēngelisato tōi Abraam hoti Eneulogēthēsontai en soi panta ta ethnē."
+     }
+    },
+    {
+     "zh": "这样，那些出于信的人，就和信的亚伯拉罕一同得福。",
+     "old": {
+      "who": "和合本",
+      "text": "可见那以信为本的人、和有信心的亚伯拉罕一同得福。"
+     },
+     "sa": {
+      "text": "ὥστε οἱ ἐκ πίστεως εὐλογοῦνται σὺν τῷ πιστῷ Ἀβραάμ.",
+      "tr": "hōste hoi ek pisteōs eulogountai syn tōi pistōi Abraam."
+     }
+    },
+    {
+     "zh": "凡是靠行律法的人，都在咒诅之下（因为没有人能全部做到），因为经上（旧约圣经里）写着：「凡不持守律法书上所写的一切、不去照着做的，都是受咒诅的。」",
+     "old": {
+      "who": "和合本",
+      "text": "凡以行律法为本的、都是被咒诅的．因为经上记着、『凡不常照律法书上所记一切之事去行的、就被咒诅。』"
+     },
+     "sa": {
+      "text": "Ὅσοι γὰρ ἐξ ἔργων νόμου εἰσὶν ὑπὸ κατάραν εἰσίν, γέγραπται γὰρ ὅτι Ἐπικατάρατος πᾶς ὃς οὐκ ἐμμένει πᾶσιν τοῖς γεγραμμένοις ἐν τῷ βιβλίῳ τοῦ νόμου τοῦ ποιῆσαι αὐτά.",
+      "tr": "Hosoi gar ex ergōn nomou eisin hypo kataran eisin, gegraptai gar hoti Epikataratos pas hos ouk emmenei pasin tois gegrammenois en tōi bibliōi tou nomou tou poiēsai auta."
+     }
+    },
+    {
+     "zh": "没有人能靠着律法在上帝面前被称为义（被上帝算为对），这是明显的，因为「义人要凭着信而活」。",
+     "old": {
+      "who": "和合本",
+      "text": "没有一个人靠着律法在神面前称义、这是明显的．因为经上说、『义人必因信得生。』",
+      "notes": [
+       {
+        "w": "经上说",
+        "note": "原文这里没有「经上说」，是直接引的。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὅτι δὲ ἐν νόμῳ οὐδεὶς δικαιοῦται παρὰ τῷ θεῷ δῆλον, ὅτι Ὁ δίκαιος ἐκ πίστεως ζήσεται,",
+      "tr": "hoti de en nomōi oudeis dikaioutai para tōi theōi dēlon, hoti Ho dikaios ek pisteōs zēsetai,"
+     }
+    },
+    {
+     "zh": "律法却不是出于信，而是说：「做这些事的人，要靠这些事而活。」",
+     "old": {
+      "who": "和合本",
+      "text": "律法原不本乎信、只说、『行这些事的、就必因此活着。』"
+     },
+     "sa": {
+      "text": "ὁ δὲ νόμος οὐκ ἔστιν ἐκ πίστεως, ἀλλʼ· Ὁ ποιήσας αὐτὰ ζήσεται ἐν αὐτοῖς.",
+      "tr": "ho de nomos ouk estin ek pisteōs, allʼ; Ho poiēsas auta zēsetai en autois."
+     }
+    },
+    {
+     "zh": "基督把我们从律法的咒诅中赎了出来，他替我们成了咒诅，因为经上写着：「凡挂在木头上的，都是受咒诅的。」（钉十字架就是挂在木头上。）",
+     "old": {
+      "who": "和合本",
+      "text": "基督既为我们受了咒诅、就赎出我们脱离律法的咒诅．因为经上记着、『凡挂在木头上都是被咒诅的。』"
+     },
+     "sa": {
+      "text": "Χριστὸς ἡμᾶς ἐξηγόρασεν ἐκ τῆς κατάρας τοῦ νόμου γενόμενος ὑπὲρ ἡμῶν κατάρα, ὅτι γέγραπται· Ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου,",
+      "tr": "Christos hēmas exēgorasen ek tēs kataras tou nomou genomenos hyper hēmōn katara, hoti gegraptai; Epikataratos pas ho kremamenos epi xylou,"
+     }
+    },
+    {
+     "zh": "这是为要使亚伯拉罕的福在基督耶稣里临到外族人，好让我们借着信领受所应许的灵。",
+     "old": {
+      "who": "和合本",
+      "text": "这便叫亚伯拉罕的福、因基督耶稣可以临到外邦人、使我们因信得着所应许的圣灵。"
+     },
+     "sa": {
+      "text": "ἵνα εἰς τὰ ἔθνη ἡ εὐλογία τοῦ Ἀβραὰμ γένηται ἐν Χριστῷ Ἰησοῦ, ἵνα τὴν ἐπαγγελίαν τοῦ πνεύματος λάβωμεν διὰ τῆς πίστεως.",
+      "tr": "hina eis ta ethnē hē eulogia tou Abraam genētai en Christōi Iēsou, hina tēn epangelian tou pneumatos labōmen dia tēs pisteōs."
+     }
+    },
+    {
+     "zh": "弟兄们（一同信的人），我照人间的事打个比方：就算是人立的约（这个词也指遗嘱），一经确定，也没有人能废掉或是往上加添。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、我且照着人的常话说、虽然是人的文约、若已经立定了、就没有能废弃或加增的。"
+     },
+     "sa": {
+      "text": "Ἀδελφοί, κατὰ ἄνθρωπον λέγω· ὅμως ἀνθρώπου κεκυρωμένην διαθήκην οὐδεὶς ἀθετεῖ ἢ ἐπιδιατάσσεται.",
+      "tr": "Adelphoi, kata anthrōpon legō; homōs anthrōpou kekyrōmenēn diathēkēn oudeis athetei ē epidiatassetai."
+     }
+    },
+    {
+     "zh": "那些应许是对亚伯拉罕和他的后裔说的。经上不是说「和众后裔」，好像指许多人，而是说「和你的后裔」（原文这个词是单数），指的是一个人，就是基督。",
+     "old": {
+      "who": "和合本",
+      "text": "所应许的原是向亚伯拉罕和他子孙说的．神并不是说众子孙、指着许多人、乃是说你那一个子孙、指着一个人、就是基督。"
+     },
+     "sa": {
+      "text": "τῷ δὲ Ἀβραὰμ ἐρρέθησαν αἱ ἐπαγγελίαι καὶ τῷ σπέρματι αὐτοῦ· οὐ λέγει· Καὶ τοῖς σπέρμασιν, ὡς ἐπὶ πολλῶν, ἀλλʼ ὡς ἐφʼ ἑνός· Καὶ τῷ σπέρματί σου, ὅς ἐστιν Χριστός.",
+      "tr": "tōi de Abraam errethēsan hai epangeliai kai tōi spermati autou; ou legei; Kai tois spermasin, hōs epi pollōn, allʼ hōs ephʼ henos; Kai tōi spermati sou, hos estin Christos."
+     }
+    },
+    {
+     "zh": "我的意思是：上帝预先确定了的约，那四百三十年以后（从上帝应许亚伯拉罕算起）才有的律法不能使它无效，以致把应许废掉。",
+     "old": {
+      "who": "和合本",
+      "text": "我是这么说、神豫先所立的约、不能被那四百三十年以后的律法废掉、叫应许归于虚空。"
+     },
+     "sa": {
+      "text": "τοῦτο δὲ λέγω· διαθήκην προκεκυρωμένην ὑπὸ τοῦ θεοῦ ὁ μετὰ τετρακόσια καὶ τριάκοντα ἔτη γεγονὼς νόμος οὐκ ἀκυροῖ, εἰς τὸ καταργῆσαι τὴν ἐπαγγελίαν.",
+      "tr": "touto de legō; diathēkēn prokekyrōmenēn hypo tou theou ho meta tetrakosia kai triakonta etē gegonōs nomos ouk akyroi, eis to katargēsai tēn epangelian."
+     }
+    },
+    {
+     "zh": "因为产业如果是出于律法，就不再是出于应许了；可是上帝是凭着应许把它恩赐给亚伯拉罕的。",
+     "old": {
+      "who": "和合本",
+      "text": "因为承受产业、若本乎律法、就不本乎应许．但神是凭着应许、把产业赐给亚伯拉罕。"
+     },
+     "sa": {
+      "text": "εἰ γὰρ ἐκ νόμου ἡ κληρονομία, οὐκέτι ἐξ ἐπαγγελίας· τῷ δὲ Ἀβραὰμ διʼ ἐπαγγελίας κεχάρισται ὁ θεός.",
+      "tr": "ei gar ek nomou hē klēronomia, ouketi ex epangelias; tōi de Abraam diʼ epangelias kecharistai ho theos."
+     }
+    },
+    {
+     "zh": "那么，律法是为什么有的呢？它是因为过犯才加上的，直到那得了应许的后裔来到；它是借着天使（上帝的使者）、经一位中间人（指摩西）的手颁布的。",
+     "old": {
+      "who": "和合本",
+      "text": "这样说来、律法是为甚么有的呢．原是为过犯添上的、等候那蒙应许的子孙来到．并且是藉天使经中保之手设立的。"
+     },
+     "sa": {
+      "text": "Τί οὖν ὁ νόμος; τῶν παραβάσεων χάριν προσετέθη, ἄχρις οὗ ἔλθῃ τὸ σπέρμα ᾧ ἐπήγγελται, διαταγεὶς διʼ ἀγγέλων ἐν χειρὶ μεσίτου·",
+      "tr": "Ti oun ho nomos? tōn parabaseōn charin prosetethē, achris hou elthēi to sperma hōi epēngeltai, diatageis diʼ angelōn en cheiri mesitou;"
+     }
+    },
+    {
+     "zh": "中间人不是只代表一方的，上帝却是一位。",
+     "old": {
+      "who": "和合本",
+      "text": "但中保本不是为一面作的．神却是一位。"
+     },
+     "sa": {
+      "text": "ὁ δὲ μεσίτης ἑνὸς οὐκ ἔστιν, ὁ δὲ θεὸς εἷς ἐστιν.",
+      "tr": "ho de mesitēs henos ouk estin, ho de theos heis estin."
+     }
+    },
+    {
+     "zh": "那么，律法是和上帝的应许作对吗？绝对不是！如果颁下的是一部能使人活的律法，义就真的出于律法了。",
+     "old": {
+      "who": "和合本",
+      "text": "这样、律法是与神的应许反对么．断乎不是．若曾传一个能叫人得生的律法、义就诚然本乎律法了。"
+     },
+     "sa": {
+      "text": "Ὁ οὖν νόμος κατὰ τῶν ἐπαγγελιῶν τοῦ θεοῦ; μὴ γένοιτο· εἰ γὰρ ἐδόθη νόμος ὁ δυνάμενος ζῳοποιῆσαι, ὄντως ἐκ νόμου ἂν ἦν ἡ δικαιοσύνη.",
+      "tr": "Ho oun nomos kata tōn epangeliōn tou theou? mē genoito; ei gar edothē nomos ho dynamenos zōiopoiēsai, ontōs ek nomou an ēn hē dikaiosynē."
+     }
+    },
+    {
+     "zh": "但是圣经把一切都关在罪（违背上帝的事）之下，好让那应许凭着对耶稣基督的信，赐给信的人。",
+     "old": {
+      "who": "和合本",
+      "text": "但圣经把众人都圈在罪里、使所应许的福因信耶稣基督、归给那信的人。",
+      "notes": [
+       {
+        "w": "众人",
+        "note": "原文是中性的「一切」，不只指人。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἀλλὰ συνέκλεισεν ἡ γραφὴ τὰ πάντα ὑπὸ ἁμαρτίαν ἵνα ἡ ἐπαγγελία ἐκ πίστεως Ἰησοῦ Χριστοῦ δοθῇ τοῖς πιστεύουσιν.",
+      "tr": "alla synekleisen hē graphē ta panta hypo hamartian hina hē epangelia ek pisteōs Iēsou Christou dothēi tois pisteuousin."
+     }
+    },
+    {
+     "zh": "这信还没来到以前，我们被看管在律法之下，被关着，直到那将要来的信显明出来。",
+     "old": {
+      "who": "和合本",
+      "text": "但这因信得救的理、还未来以先、我们被看守在律法之下、直圈到那将来的真道显明出来。",
+      "notes": [
+       {
+        "w": "因信得救的理",
+        "note": "原文只有「信」一个字；和合本在这里和第 25 节译成「因信得救的理」，这一节后半又译「真道」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Πρὸ τοῦ δὲ ἐλθεῖν τὴν πίστιν ὑπὸ νόμον ἐφρουρούμεθα συγκλειόμενοι εἰς τὴν μέλλουσαν πίστιν ἀποκαλυφθῆναι.",
+      "tr": "Pro tou de elthein tēn pistin hypo nomon ephrouroumetha synkleiomenoi eis tēn mellousan pistin apokalyphthēnai."
+     }
+    },
+    {
+     "zh": "这样，律法成了我们的管教人（看管孩子的家仆），直到基督来，好让我们凭着信被称为义。",
+     "old": {
+      "who": "和合本",
+      "text": "这样、律法是我们训蒙的师傅、引我们到基督那里、使我们因信称义。"
+     },
+     "sa": {
+      "text": "ὥστε ὁ νόμος παιδαγωγὸς ἡμῶν γέγονεν εἰς Χριστόν, ἵνα ἐκ πίστεως δικαιωθῶμεν·",
+      "tr": "hōste ho nomos paidagōgos hēmōn gegonen eis Christon, hina ek pisteōs dikaiōthōmen;"
+     }
+    },
+    {
+     "zh": "现在信已经来到，我们就不再在管教人手下了。",
+     "old": {
+      "who": "和合本",
+      "text": "但这因信得救的理、既然来到、我们从此就不在师傅的手下了。"
+     },
+     "sa": {
+      "text": "ἐλθούσης δὲ τῆς πίστεως οὐκέτι ὑπὸ παιδαγωγόν ἐσμεν.",
+      "tr": "elthousēs de tēs pisteōs ouketi hypo paidagōgon esmen."
+     }
+    },
+    {
+     "zh": "因为你们借着信，在基督耶稣里都是上帝的儿子。",
+     "old": {
+      "who": "和合本",
+      "text": "所以你们因信基督耶稣、都是神的儿子。"
+     },
+     "sa": {
+      "text": "πάντες γὰρ υἱοὶ θεοῦ ἐστε διὰ τῆς πίστεως ἐν Χριστῷ Ἰησοῦ.",
+      "tr": "pantes gar huioi theou este dia tēs pisteōs en Christōi Iēsou."
+     }
+    },
+    {
+     "zh": "你们凡是受洗（浸到水里的仪式）归入基督的，都穿上了基督。",
+     "old": {
+      "who": "和合本",
+      "text": "你们受洗归入基督的、都是披戴基督了。"
+     },
+     "sa": {
+      "text": "ὅσοι γὰρ εἰς Χριστὸν ἐβαπτίσθητε, Χριστὸν ἐνεδύσασθε·",
+      "tr": "hosoi gar eis Christon ebaptisthēte, Christon enedysasthe;"
+     }
+    },
+    {
+     "zh": "不再分犹太人、希腊人（这里泛指不是犹太人的人），不再分奴隶、自由人，不再分男的和女的，因为你们在基督耶稣里都成为一了。",
+     "old": {
+      "who": "和合本",
+      "text": "并不分犹太人、希利尼人、自主的、为奴的、或男或女．因为你们在基督耶稣、里都成为一了。"
+     },
+     "sa": {
+      "text": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ.",
+      "tr": "ouk eni Ioudaios oude Hellēn, ouk eni doulos oude eleutheros, ouk eni arsen kai thēly; pantes gar hymeis heis este en Christōi Iēsou."
+     }
+    },
+    {
+     "zh": "既然你们属于基督，你们就是亚伯拉罕的后裔，是照着应许作继承人的。",
+     "old": {
+      "who": "和合本",
+      "text": "你们既属乎基督、就是亚伯拉罕的后裔、是照着应许承受产业的了。"
+     },
+     "sa": {
+      "text": "εἰ δὲ ὑμεῖς Χριστοῦ, ἄρα τοῦ Ἀβραὰμ σπέρμα ἐστέ, κατʼ ἐπαγγελίαν κληρονόμοι.",
+      "tr": "ei de hymeis Christou, ara tou Abraam sperma este, katʼ epangelian klēronomoi."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 4 章 · 从奴隶到儿子，夏甲和撒拉的比方",
+   "no": 4,
+   "intro": "保罗打比方：继承人没成年时和奴隶差不多，到了时候上帝差儿子来，把律法之下的人赎出来作儿子。他问加拉太人为什么又回头守日子节期，并提起当初他生病时他们怎样接待他。最后用亚伯拉罕两个儿子的故事作比：婢女生的为奴，自由的妇人生的才继承产业。",
+   "verses": [
+    {
+     "zh": "我是说，继承人还是孩童的时候，虽然是全部家业的主人，却和奴隶没有什么分别，",
+     "old": {
+      "who": "和合本",
+      "text": "我说那承受产业的、虽然是全业的主人、但为孩童的时候、却与奴仆毫无分别．"
+     },
+     "sa": {
+      "text": "Λέγω δέ, ἐφʼ ὅσον χρόνον ὁ κληρονόμος νήπιός ἐστιν, οὐδὲν διαφέρει δούλου κύριος πάντων ὤν,",
+      "tr": "Legō de, ephʼ hoson chronon ho klēronomos nēpios estin, ouden diapherei doulou kyrios pantōn ōn,"
+     }
+    },
+    {
+     "zh": "而是在监护人和管家手下，直到父亲预先定好的日子。",
+     "old": {
+      "who": "和合本",
+      "text": "乃在师傅和管家的手下、直等他父亲豫定的时候来到。"
+     },
+     "sa": {
+      "text": "ἀλλὰ ὑπὸ ἐπιτρόπους ἐστὶ καὶ οἰκονόμους ἄχρι τῆς προθεσμίας τοῦ πατρός.",
+      "tr": "alla hypo epitropous esti kai oikonomous achri tēs prothesmias tou patros."
+     }
+    },
+    {
+     "zh": "我们也是这样：我们作孩童的时候，受世界上那些基本的东西（这个词指什么，历来有争议）奴役。",
+     "old": {
+      "who": "和合本",
+      "text": "我们为孩童的时候、受管于世俗小学之下、也是如此。"
+     },
+     "sa": {
+      "text": "οὕτως καὶ ἡμεῖς, ὅτε ἦμεν νήπιοι, ὑπὸ τὰ στοιχεῖα τοῦ κόσμου ἤμεθα δεδουλωμένοι·",
+      "tr": "houtōs kai hēmeis, hote ēmen nēpioi, hypo ta stoicheia tou kosmou ēmetha dedoulōmenoi;"
+     }
+    },
+    {
+     "zh": "等到时候满了，上帝就差遣他的儿子，由女人所生，生在律法（上帝通过摩西颁布的规矩）之下，",
+     "old": {
+      "who": "和合本",
+      "text": "及至时候满足、神就差遣他的儿子、为女子所生、且生在律法以下、"
+     },
+     "sa": {
+      "text": "ὅτε δὲ ἦλθεν τὸ πλήρωμα τοῦ χρόνου, ἐξαπέστειλεν ὁ θεὸς τὸν υἱὸν αὐτοῦ, γενόμενον ἐκ γυναικός, γενόμενον ὑπὸ νόμον,",
+      "tr": "hote de ēlthen to plērōma tou chronou, exapesteilen ho theos ton huion autou, genomenon ek gynaikos, genomenon hypo nomon,"
+     }
+    },
+    {
+     "zh": "为要把律法之下的人赎出来，好让我们得着儿子的名分。",
+     "old": {
+      "who": "和合本",
+      "text": "要把律法以下的人赎出来、叫我们得着儿子的名分。"
+     },
+     "sa": {
+      "text": "ἵνα τοὺς ὑπὸ νόμον ἐξαγοράσῃ, ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν.",
+      "tr": "hina tous hypo nomon exagorasēi, hina tēn huiothesian apolabōmen."
+     }
+    },
+    {
+     "zh": "因为你们是儿子，上帝就差遣他儿子的灵进入我们的心，呼叫：「阿爸，父！」",
+     "old": {
+      "who": "和合本",
+      "text": "你们既为儿子、神就差他儿子的灵、进入你们的心、呼叫阿爸、父。",
+      "notes": [
+       {
+        "w": "你们的心",
+        "note": "本站的底本是「我们的心」；和合本跟的抄本是「你们的心」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὅτι δέ ἐστε υἱοί, ἐξαπέστειλεν ὁ θεὸς τὸ πνεῦμα τοῦ υἱοῦ αὐτοῦ εἰς τὰς καρδίας ἡμῶν, κρᾶζον· Αββα ὁ πατήρ.",
+      "tr": "hoti de este huioi, exapesteilen ho theos to pneuma tou huiou autou eis tas kardias hēmōn, krazon; Abba ho patēr."
+     }
+    },
+    {
+     "zh": "这样，你不再是奴隶，而是儿子；既然是儿子，也就借着上帝成了继承人。",
+     "old": {
+      "who": "和合本",
+      "text": "可见、从此以后、你不是奴仆、乃是儿子了．既是儿子、就靠着神为后嗣。"
+     },
+     "sa": {
+      "text": "ὥστε οὐκέτι εἶ δοῦλος ἀλλὰ υἱός· εἰ δὲ υἱός, καὶ κληρονόμος διὰ θεοῦ.",
+      "tr": "hōste ouketi ei doulos alla huios; ei de huios, kai klēronomos dia theou."
+     }
+    },
+    {
+     "zh": "从前你们不认识上帝的时候，是给那些本来不是神的作奴隶；",
+     "old": {
+      "who": "和合本",
+      "text": "但从前你们不认识神的时候、是给那些本来不是神的作奴仆。"
+     },
+     "sa": {
+      "text": "Ἀλλὰ τότε μὲν οὐκ εἰδότες θεὸν ἐδουλεύσατε τοῖς φύσει μὴ οὖσι θεοῖς·",
+      "tr": "Alla tote men ouk eidotes theon edouleusate tois physei mē ousi theois;"
+     }
+    },
+    {
+     "zh": "现在你们认识了上帝，更可以说是被上帝认识了，怎么又转回那些软弱贫乏的基本东西，想要从头再给它们作奴隶呢？",
+     "old": {
+      "who": "和合本",
+      "text": "现在你们既然认识神、更可说是被神所认识的、怎么还要归回那懦弱无用的小学、情愿再给他作奴仆呢。"
+     },
+     "sa": {
+      "text": "νῦν δὲ γνόντες θεόν, μᾶλλον δὲ γνωσθέντες ὑπὸ θεοῦ, πῶς ἐπιστρέφετε πάλιν ἐπὶ τὰ ἀσθενῆ καὶ πτωχὰ στοιχεῖα, οἷς πάλιν ἄνωθεν δουλεύειν θέλετε;",
+      "tr": "nyn de gnontes theon, mallon de gnōsthentes hypo theou, pōs epistrephete palin epi ta asthenē kai ptōcha stoicheia, hois palin anōthen douleuein thelete?"
+     }
+    },
+    {
+     "zh": "你们守着日子、月份、节期、年份！",
+     "old": {
+      "who": "和合本",
+      "text": "你们谨守日子、月分、节期、年分。"
+     },
+     "sa": {
+      "text": "ἡμέρας παρατηρεῖσθε καὶ μῆνας καὶ καιροὺς καὶ ἐνιαυτούς.",
+      "tr": "hēmeras paratēreisthe kai mēnas kai kairous kai eniautous."
+     }
+    },
+    {
+     "zh": "我为你们担心，恐怕我在你们身上的辛劳是白费了。",
+     "old": {
+      "who": "和合本",
+      "text": "我为你们害怕．惟恐我在你们身上是枉费了工夫。"
+     },
+     "sa": {
+      "text": "φοβοῦμαι ὑμᾶς μή πως εἰκῇ κεκοπίακα εἰς ὑμᾶς.",
+      "tr": "phoboumai hymas mē pōs eikēi kekopiaka eis hymas."
+     }
+    },
+    {
+     "zh": "弟兄们（一同信的人），我求你们，要变得像我一样，因为我也变得像你们一样。你们一点没有亏待过我。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、我劝你们要像我一样、因为我也像你们一样．你们一点没有亏负我。"
+     },
+     "sa": {
+      "text": "Γίνεσθε ὡς ἐγώ, ὅτι κἀγὼ ὡς ὑμεῖς, ἀδελφοί, δέομαι ὑμῶν. οὐδέν με ἠδικήσατε·",
+      "tr": "Ginesthe hōs egō, hoti kagō hōs hymeis, adelphoi, deomai hymōn. ouden me ēdikēsate;"
+     }
+    },
+    {
+     "zh": "你们知道，我头一次向你们传福音（好消息），是因为身体有病。",
+     "old": {
+      "who": "和合本",
+      "text": "你们知道我头一次传福音给你们、是因为身体有疾病。"
+     },
+     "sa": {
+      "text": "οἴδατε δὲ ὅτι διʼ ἀσθένειαν τῆς σαρκὸς εὐηγγελισάμην ὑμῖν τὸ πρότερον,",
+      "tr": "oidate de hoti diʼ astheneian tēs sarkos euēngelisamēn hymin to proteron,"
+     }
+    },
+    {
+     "zh": "我身体的情况对你们是个试炼，你们却没有轻看，也没有厌弃，反而接待我像接待上帝的使者（天使），像接待基督（上帝选立的那位救主）耶稣。",
+     "old": {
+      "who": "和合本",
+      "text": "你们为我身体的缘故受试炼、没有轻看我、也没有厌弃我．反倒接待我、如同神的使者、如同基督耶稣。"
+     },
+     "sa": {
+      "text": "καὶ τὸν πειρασμὸν ὑμῶν ἐν τῇ σαρκί μου οὐκ ἐξουθενήσατε οὐδὲ ἐξεπτύσατε, ἀλλὰ ὡς ἄγγελον θεοῦ ἐδέξασθέ με, ὡς Χριστὸν Ἰησοῦν.",
+      "tr": "kai ton peirasmon hymōn en tēi sarki mou ouk exouthenēsate oude exeptysate, alla hōs angelon theou edexasthe me, hōs Christon Iēsoun."
+     }
+    },
+    {
+     "zh": "那么，你们当初的那份福气在哪里呢？我可以给你们作证：那时如果办得到，你们连自己的眼睛都会挖出来给我。",
+     "old": {
+      "who": "和合本",
+      "text": "你们当日所夸的福气在哪里呢．那时你们若能行、就是把自己的眼睛剜出来给我、也都情愿．这是我可以给你们作见证的。"
+     },
+     "sa": {
+      "text": "ποῦ οὖν ὁ μακαρισμὸς ὑμῶν; μαρτυρῶ γὰρ ὑμῖν ὅτι εἰ δυνατὸν τοὺς ὀφθαλμοὺς ὑμῶν ἐξορύξαντες ἐδώκατέ μοι.",
+      "tr": "pou oun ho makarismos hymōn? martyrō gar hymin hoti ei dynaton tous ophthalmous hymōn exoryxantes edōkate moi."
+     }
+    },
+    {
+     "zh": "那么，我对你们说真话，倒成了你们的仇敌吗？",
+     "old": {
+      "who": "和合本",
+      "text": "如今我将真理告诉你们、就成了你们的仇敌么。"
+     },
+     "sa": {
+      "text": "ὥστε ἐχθρὸς ὑμῶν γέγονα ἀληθεύων ὑμῖν;",
+      "tr": "hōste echthros hymōn gegona alētheuōn hymin?"
+     }
+    },
+    {
+     "zh": "那些人热心拉拢你们，不是出于好意；他们是想把你们隔在外面，好让你们热心去求他们。",
+     "old": {
+      "who": "和合本",
+      "text": "那些人热心待你们、却不是好意、是要离间你们、叫你们热心待他们。"
+     },
+     "sa": {
+      "text": "ζηλοῦσιν ὑμᾶς οὐ καλῶς, ἀλλὰ ἐκκλεῖσαι ὑμᾶς θέλουσιν, ἵνα αὐτοὺς ζηλοῦτε.",
+      "tr": "zēlousin hymas ou kalōs, alla ekkleisai hymas thelousin, hina autous zēloute."
+     }
+    },
+    {
+     "zh": "在好事上被人热心对待，什么时候都是好的，不只是我在你们那里的时候才这样。",
+     "old": {
+      "who": "和合本",
+      "text": "在善事上、常用热心待人、原是好的、却不单我与你们同在的时候才这样。"
+     },
+     "sa": {
+      "text": "καλὸν δὲ ζηλοῦσθαι ἐν καλῷ πάντοτε, καὶ μὴ μόνον ἐν τῷ παρεῖναί με πρὸς ὑμᾶς,",
+      "tr": "kalon de zēlousthai en kalōi pantote, kai mē monon en tōi pareinai me pros hymas,"
+     }
+    },
+    {
+     "zh": "我的孩子们，我为你们再受生产的阵痛，直到基督在你们里面成形。",
+     "old": {
+      "who": "和合本",
+      "text": "我小子阿、我为你们再受生产之苦、直等到基督成形在你们心里．"
+     },
+     "sa": {
+      "text": "τέκνα μου, οὓς πάλιν ὠδίνω μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν·",
+      "tr": "tekna mou, hous palin ōdinō mechris hou morphōthēi Christos en hymin;"
+     }
+    },
+    {
+     "zh": "我真想现在就在你们那里，换一种口气说话，因为我为你们的事不知道怎么办才好。",
+     "old": {
+      "who": "和合本",
+      "text": "我巴不得现今在你们那里、改换口气、因我为你们心里作难。"
+     },
+     "sa": {
+      "text": "ἤθελον δὲ παρεῖναι πρὸς ὑμᾶς ἄρτι, καὶ ἀλλάξαι τὴν φωνήν μου, ὅτι ἀποροῦμαι ἐν ὑμῖν.",
+      "tr": "ēthelon de pareinai pros hymas arti, kai allaxai tēn phōnēn mou, hoti aporoumai en hymin."
+     }
+    },
+    {
+     "zh": "你们这些想要在律法之下的人，告诉我，你们没有听过律法（这里指摩西的经书）怎么说吗？",
+     "old": {
+      "who": "和合本",
+      "text": "你们这愿意在律法以下的人、请告诉我、你们岂没有听见律法么。"
+     },
+     "sa": {
+      "text": "Λέγετέ μοι, οἱ ὑπὸ νόμον θέλοντες εἶναι, τὸν νόμον οὐκ ἀκούετε;",
+      "tr": "Legete moi, hoi hypo nomon thelontes einai, ton nomon ouk akouete?"
+     }
+    },
+    {
+     "zh": "经上（旧约圣经里）写着：亚伯拉罕（犹太人的始祖）有两个儿子，一个是婢女（名叫夏甲）生的，一个是自由的妇人（他的妻子撒拉）生的。",
+     "old": {
+      "who": "和合本",
+      "text": "因为律法上记着、亚伯拉罕有两个儿子、一个是使女生的、一个是自主之妇人生的。",
+      "notes": [
+       {
+        "w": "律法上记着",
+        "note": "原文只有「写着」，没有「律法上」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "γέγραπται γὰρ ὅτι Ἀβραὰμ δύο υἱοὺς ἔσχεν, ἕνα ἐκ τῆς παιδίσκης καὶ ἕνα ἐκ τῆς ἐλευθέρας·",
+      "tr": "gegraptai gar hoti Abraam dyo huious eschen, hena ek tēs paidiskēs kai hena ek tēs eleutheras;"
+     }
+    },
+    {
+     "zh": "婢女生的那个是照着肉体（这里指人平常生育的办法）生的，自由的妇人生的那个是凭着应许生的。",
+     "old": {
+      "who": "和合本",
+      "text": "然而那使女所生的、是按着血气生的．那自主之妇人所生的、是凭着应许生的。"
+     },
+     "sa": {
+      "text": "ἀλλʼ ὁ μὲν ἐκ τῆς παιδίσκης κατὰ σάρκα γεγέννηται, ὁ δὲ ἐκ τῆς ἐλευθέρας διʼ ἐπαγγελίας.",
+      "tr": "allʼ ho men ek tēs paidiskēs kata sarka gegennētai, ho de ek tēs eleutheras diʼ epangelias."
+     }
+    },
+    {
+     "zh": "这些事是个比方：这两个妇人就是两个约。一个约出于西奈山，生下的儿女是作奴隶的，这就是夏甲。",
+     "old": {
+      "who": "和合本",
+      "text": "这都是比方．那两个妇人、就是两约．一约是出于西乃山、生子为奴、乃是夏甲。"
+     },
+     "sa": {
+      "text": "ἅτινά ἐστιν ἀλληγορούμενα· αὗται γάρ εἰσιν δύο διαθῆκαι, μία μὲν ἀπὸ ὄρους Σινᾶ, εἰς δουλείαν γεννῶσα, ἥτις ἐστὶν Ἁγάρ,",
+      "tr": "hatina estin allēgoroumena; hautai gar eisin dyo diathēkai, mia men apo orous Sina, eis douleian gennōsa, hētis estin Hagar,"
+     }
+    },
+    {
+     "zh": "夏甲就是亚拉伯（西奈半岛一带的沙漠地区）的西奈山，对应现在的耶路撒冷，因为耶路撒冷和她的儿女都在作奴隶。",
+     "old": {
+      "who": "和合本",
+      "text": "这夏甲二字是指着亚拉伯的西乃山、与现在的耶路撒冷同类．因耶路撒冷和他的儿女都是为奴的。"
+     },
+     "sa": {
+      "text": "τὸ δὲ Ἁγὰρ Σινᾶ ὄρος ἐστὶν ἐν τῇ Ἀραβίᾳ, συστοιχεῖ δὲ τῇ νῦν Ἰερουσαλήμ, δουλεύει γὰρ μετὰ τῶν τέκνων αὐτῆς·",
+      "tr": "to de Hagar Sina oros estin en tēi Arabiāi, systoichei de tēi nyn Ierousalēm, douleuei gar meta tōn teknōn autēs;"
+     }
+    },
+    {
+     "zh": "那在上面的耶路撒冷却是自由的，她是我们的母亲。",
+     "old": {
+      "who": "和合本",
+      "text": "但那在上的耶路撒冷是自主的、他是我们的母。"
+     },
+     "sa": {
+      "text": "ἡ δὲ ἄνω Ἰερουσαλὴμ ἐλευθέρα ἐστίν, ἥτις ἐστὶν μήτηρ ἡμῶν·",
+      "tr": "hē de anō Ierousalēm eleuthera estin, hētis estin mētēr hēmōn;"
+     }
+    },
+    {
+     "zh": "因为经上写着：「不能生育、没有生养的女人哪，你要欢乐！没有受过阵痛的女人哪，你要放声呼喊！因为被撇下的女人，儿女比有丈夫的还多。」",
+     "old": {
+      "who": "和合本",
+      "text": "因为经上记着、『不怀孕不生养的、你要欢乐．未曾经过产难的、你要高声欢呼、因为没有丈夫的、比有丈夫的儿女更多。』"
+     },
+     "sa": {
+      "text": "γέγραπται γάρ· Εὐφράνθητι, στεῖρα ἡ οὐ τίκτουσα, ῥῆξον καὶ βόησον, ἡ οὐκ ὠδίνουσα· ὅτι πολλὰ τὰ τέκνα τῆς ἐρήμου μᾶλλον ἢ τῆς ἐχούσης τὸν ἄνδρα.",
+      "tr": "gegraptai gar; Euphranthēti, steira hē ou tiktousa, rhēxon kai boēson, hē ouk ōdinousa; hoti polla ta tekna tēs erēmou mallon ē tēs echousēs ton andra."
+     }
+    },
+    {
+     "zh": "弟兄们，你们像以撒（自由的妇人生的那个儿子）一样，是应许的儿女。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、我们是凭着应许作儿女、如同以撒一样。",
+      "notes": [
+       {
+        "w": "我们",
+        "note": "本站的底本是「你们」；和合本跟的抄本是「我们」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὑμεῖς δέ, ἀδελφοί, κατὰ Ἰσαὰκ ἐπαγγελίας τέκνα ἐστέ·",
+      "tr": "hymeis de, adelphoi, kata Isaak epangelias tekna este;"
+     }
+    },
+    {
+     "zh": "可是，当时那照着肉体生的迫害那照着灵（上帝的灵）生的，现在也是这样。",
+     "old": {
+      "who": "和合本",
+      "text": "当时那按着血气生的、逼迫了那按着圣灵生的．现在也是这样。"
+     },
+     "sa": {
+      "text": "ἀλλʼ ὥσπερ τότε ὁ κατὰ σάρκα γεννηθεὶς ἐδίωκε τὸν κατὰ πνεῦμα, οὕτως καὶ νῦν.",
+      "tr": "allʼ hōsper tote ho kata sarka gennētheis ediōke ton kata pneuma, houtōs kai nyn."
+     }
+    },
+    {
+     "zh": "然而经上怎么说呢？「把婢女和她的儿子赶出去！因为婢女的儿子绝不可以和自由的妇人的儿子一同继承产业。」",
+     "old": {
+      "who": "和合本",
+      "text": "然而经上是怎么说的呢．是说、『把使女和他儿子赶出去．因为使女的儿子、不可与自主妇人的儿子一同承受产业。』"
+     },
+     "sa": {
+      "text": "ἀλλὰ τί λέγει ἡ γραφή; Ἔκβαλε τὴν παιδίσκην καὶ τὸν υἱὸν αὐτῆς, οὐ γὰρ μὴ κληρονομήσει ὁ υἱὸς τῆς παιδίσκης μετὰ τοῦ υἱοῦ τῆς ἐλευθέρας.",
+      "tr": "alla ti legei hē graphē? Ekbale tēn paidiskēn kai ton huion autēs, ou gar mē klēronomēsei ho huios tēs paidiskēs meta tou huiou tēs eleutheras."
+     }
+    },
+    {
+     "zh": "所以，弟兄们，我们不是婢女的儿女，而是自由的妇人的儿女。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、这样看来、我们不是使女的儿女、乃是自主妇人的儿女了。"
+     },
+     "sa": {
+      "text": "διό, ἀδελφοί, οὐκ ἐσμὲν παιδίσκης τέκνα ἀλλὰ τῆς ἐλευθέρας.",
+      "tr": "dio, adelphoi, ouk esmen paidiskēs tekna alla tēs eleutheras."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 5 章 · 基督使人自由，靠着灵行事",
+   "no": 5,
+   "intro": "保罗下结论：基督释放了我们，不要再套上奴役的轭；谁受割礼，就有义务守全部律法，也就和基督断绝了。他对搅扰他们的人说了很重的话。接着说自由不是给肉体的机会，而要凭着爱彼此服事；他列出肉体的行为和灵的果子，劝他们靠着灵行事。",
+   "verses": [
+    {
+     "zh": "基督（上帝选立的那位救主）释放了我们，是要我们得自由。所以要站稳，不要再被奴役的轭（套在牲口脖子上的横木）套住。",
+     "old": {
+      "who": "和合本",
+      "text": "基督释放了我们、叫我们得以自由、所以要站立得稳、不要再被奴仆的轭挟制。"
+     },
+     "sa": {
+      "text": "τῇ ἐλευθερίᾳ ἡμᾶς Χριστὸς ἠλευθέρωσεν· στήκετε οὖν καὶ μὴ πάλιν ζυγῷ δουλείας ἐνέχεσθε.",
+      "tr": "tēi eleutheriāi hēmas Christos ēleutherōsen; stēkete oun kai mē palin zygōi douleias enechesthe."
+     }
+    },
+    {
+     "zh": "听着，我保罗告诉你们：你们如果受割礼（割去包皮的仪式，犹太人的记号），基督对你们就毫无益处了。",
+     "old": {
+      "who": "和合本",
+      "text": "我保罗告诉你们、若受割礼、基督就与你们无益了。"
+     },
+     "sa": {
+      "text": "Ἴδε ἐγὼ Παῦλος λέγω ὑμῖν ὅτι ἐὰν περιτέμνησθε Χριστὸς ὑμᾶς οὐδὲν ὠφελήσει.",
+      "tr": "Ide egō Paulos legō hymin hoti ean peritemnēsthe Christos hymas ouden ōphelēsei."
+     }
+    },
+    {
+     "zh": "我再向每一个受割礼的人郑重声明：他有义务遵行全部律法（上帝通过摩西颁布的规矩）。",
+     "old": {
+      "who": "和合本",
+      "text": "我再指着凡受割礼的人确实的说、他是欠着行全律法的债。"
+     },
+     "sa": {
+      "text": "μαρτύρομαι δὲ πάλιν παντὶ ἀνθρώπῳ περιτεμνομένῳ ὅτι ὀφειλέτης ἐστὶν ὅλον τὸν νόμον ποιῆσαι.",
+      "tr": "martyromai de palin panti anthrōpōi peritemnomenōi hoti opheiletēs estin holon ton nomon poiēsai."
+     }
+    },
+    {
+     "zh": "你们这些想靠律法被称为义（被上帝算为对）的人，已经和基督断绝了，从恩典（上帝白白给的好意）中掉出去了。",
+     "old": {
+      "who": "和合本",
+      "text": "你们这要靠律法称义的、是与基督隔绝、从恩典中坠落了。"
+     },
+     "sa": {
+      "text": "κατηργήθητε ἀπὸ Χριστοῦ οἵτινες ἐν νόμῳ δικαιοῦσθε, τῆς χάριτος ἐξεπέσατε.",
+      "tr": "katērgēthēte apo Christou hoitines en nomōi dikaiousthe, tēs charitos exepesate."
+     }
+    },
+    {
+     "zh": "至于我们，我们是靠着（圣）灵（上帝的灵），凭着信（信靠），热切等候所盼望的义（在上帝面前算为对）。",
+     "old": {
+      "who": "和合本",
+      "text": "我们靠着圣灵、凭着信心、等候所盼望的义。"
+     },
+     "sa": {
+      "text": "ἡμεῖς γὰρ πνεύματι ἐκ πίστεως ἐλπίδα δικαιοσύνης ἀπεκδεχόμεθα.",
+      "tr": "hēmeis gar pneumati ek pisteōs elpida dikaiosynēs apekdechometha."
+     }
+    },
+    {
+     "zh": "因为在基督耶稣里，受割礼不受割礼都不起作用，起作用的是借着爱表现出来的信。",
+     "old": {
+      "who": "和合本",
+      "text": "原来在基督耶稣里、受割礼不受割礼、全无功效．惟独使人生发仁爱的信心、才有功效。"
+     },
+     "sa": {
+      "text": "ἐν γὰρ Χριστῷ Ἰησοῦ οὔτε περιτομή τι ἰσχύει οὔτε ἀκροβυστία, ἀλλὰ πίστις διʼ ἀγάπης ἐνεργουμένη.",
+      "tr": "en gar Christōi Iēsou oute peritomē ti ischyei oute akrobystia, alla pistis diʼ agapēs energoumenē."
+     }
+    },
+    {
+     "zh": "你们本来跑得很好，是谁拦住了你们，使你们不顺从真理呢？",
+     "old": {
+      "who": "和合本",
+      "text": "你们向来跑得好．有谁拦阻你们、叫你们不顺从真理呢。"
+     },
+     "sa": {
+      "text": "Ἐτρέχετε καλῶς· τίς ὑμᾶς ἐνέκοψεν τῇ ἀληθείᾳ μὴ πείθεσθαι;",
+      "tr": "Etrechete kalōs; tis hymas enekopsen tēi alētheiāi mē peithesthai?"
+     }
+    },
+    {
+     "zh": "这种劝说不是出于那位召你们的。",
+     "old": {
+      "who": "和合本",
+      "text": "这样的劝导、不是出于那召你们的。"
+     },
+     "sa": {
+      "text": "ἡ πεισμονὴ οὐκ ἐκ τοῦ καλοῦντος ὑμᾶς.",
+      "tr": "hē peismonē ouk ek tou kalountos hymas."
+     }
+    },
+    {
+     "zh": "一点点酵（发面用的面引子）能使整团面都发起来。",
+     "old": {
+      "who": "和合本",
+      "text": "一点面酵能使全团都发起来。"
+     },
+     "sa": {
+      "text": "μικρὰ ζύμη ὅλον τὸ φύραμα ζυμοῖ.",
+      "tr": "mikra zymē holon to phyrama zymoi."
+     }
+    },
+    {
+     "zh": "我在主里对你们有信心，相信你们不会有别的想法。但那搅扰你们的人，不管他是谁，都要担当（他该受的）判决。",
+     "old": {
+      "who": "和合本",
+      "text": "我在主里很信你们必不怀别样的心．但搅扰你们的、无论是谁、必担当他的罪名。"
+     },
+     "sa": {
+      "text": "ἐγὼ πέποιθα εἰς ὑμᾶς ἐν κυρίῳ ὅτι οὐδὲν ἄλλο φρονήσετε· ὁ δὲ ταράσσων ὑμᾶς βαστάσει τὸ κρίμα, ὅστις ἐὰν ᾖ.",
+      "tr": "egō pepoitha eis hymas en kyriōi hoti ouden allo phronēsete; ho de tarassōn hymas bastasei to krima, hostis ean ēi."
+     }
+    },
+    {
+     "zh": "弟兄们（一同信的人），如果我还在宣讲割礼，为什么还受迫害呢？要是那样，十字架（罗马人处死犯人的刑具）这块绊脚石就被挪开了。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、我若仍旧传割礼、为甚么还受逼迫呢．若是这样、那十字架讨厌的地方就没有了。",
+      "notes": [
+       {
+        "w": "讨厌的地方",
+        "note": "原文 skandalon 是「绊脚石、使人跌倒的东西」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἐγὼ δέ, ἀδελφοί, εἰ περιτομὴν ἔτι κηρύσσω, τί ἔτι διώκομαι; ἄρα κατήργηται τὸ σκάνδαλον τοῦ σταυροῦ.",
+      "tr": "egō de, adelphoi, ei peritomēn eti kēryssō, ti eti diōkomai? ara katērgētai to skandalon tou staurou."
+     }
+    },
+    {
+     "zh": "那些扰乱你们的人，我真希望他们干脆把自己阉了！",
+     "old": {
+      "who": "和合本",
+      "text": "恨不得那搅乱你们的人、把自己割绝了。",
+      "notes": [
+       {
+        "w": "割绝",
+        "note": "原文 apokoptō 是「割掉」，这里指阉割，是接着割礼说的一句重话；和合本译得含蓄。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὄφελον καὶ ἀποκόψονται οἱ ἀναστατοῦντες ὑμᾶς.",
+      "tr": "ophelon kai apokopsontai hoi anastatountes hymas."
+     }
+    },
+    {
+     "zh": "弟兄们，你们蒙召是为了得自由；只是不要把这自由当作给肉体（人靠自己、不顺从上帝的那一面）的机会，而要借着爱彼此作奴仆。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、你们蒙召、是要得自由．只是不可将你们的自由当作放纵情欲的机会．总要用爱心互相服事。",
+      "notes": [
+       {
+        "w": "放纵情欲",
+        "note": "原文是「给肉体」。这一章的「肉体」（sarx），和合本多处译成「情欲」（第 13、17、19 节）。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ὑμεῖς γὰρ ἐπʼ ἐλευθερίᾳ ἐκλήθητε, ἀδελφοί· μόνον μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί, ἀλλὰ διὰ τῆς ἀγάπης δουλεύετε ἀλλήλοις·",
+      "tr": "Hymeis gar epʼ eleutheriāi eklēthēte, adelphoi; monon mē tēn eleutherian eis aphormēn tēi sarki, alla dia tēs agapēs douleuete allēlois;"
+     }
+    },
+    {
+     "zh": "因为全部律法在一句话里就成全了，就是「要爱你的邻人像爱自己一样」。",
+     "old": {
+      "who": "和合本",
+      "text": "因为全律法都包在爱人如己这一句话之内了。"
+     },
+     "sa": {
+      "text": "ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόγῳ πεπλήρωται, ἐν τῷ· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν.",
+      "tr": "ho gar pas nomos en heni logōi peplērōtai, en tōi; Agapēseis ton plēsion sou hōs seauton."
+     }
+    },
+    {
+     "zh": "可是你们如果互相撕咬、吞吃，要当心，免得被彼此消灭了。",
+     "old": {
+      "who": "和合本",
+      "text": "你们要谨慎．若相咬相吞、只怕要彼此消灭了。"
+     },
+     "sa": {
+      "text": "εἰ δὲ ἀλλήλους δάκνετε καὶ κατεσθίετε, βλέπετε μὴ ὑπʼ ἀλλήλων ἀναλωθῆτε.",
+      "tr": "ei de allēlous daknete kai katesthiete, blepete mē hypʼ allēlōn analōthēte."
+     }
+    },
+    {
+     "zh": "我是说：你们要靠着灵行事，就绝不会去满足肉体的欲望。",
+     "old": {
+      "who": "和合本",
+      "text": "我说、你们当顺着圣灵而行、就不放纵肉体的情欲了。"
+     },
+     "sa": {
+      "text": "Λέγω δέ, πνεύματι περιπατεῖτε καὶ ἐπιθυμίαν σαρκὸς οὐ μὴ τελέσητε.",
+      "tr": "Legō de, pneumati peripateite kai epithymian sarkos ou mē telesēte."
+     }
+    },
+    {
+     "zh": "因为肉体所想要的和灵相反，灵所想要的和肉体相反；这两样彼此作对，使你们不能做自己愿意做的事。",
+     "old": {
+      "who": "和合本",
+      "text": "因为情欲和圣灵相争、圣灵和情欲相争．这两个是彼此相敌、使你们不能作所愿意作的。"
+     },
+     "sa": {
+      "text": "ἡ γὰρ σὰρξ ἐπιθυμεῖ κατὰ τοῦ πνεύματος, τὸ δὲ πνεῦμα κατὰ τῆς σαρκός, ταῦτα γὰρ ἀλλήλοις ἀντίκειται, ἵνα μὴ ἃ ἐὰν θέλητε ταῦτα ποιῆτε.",
+      "tr": "hē gar sarx epithymei kata tou pneumatos, to de pneuma kata tēs sarkos, tauta gar allēlois antikeitai, hina mē ha ean thelēte tauta poiēte."
+     }
+    },
+    {
+     "zh": "但是你们如果被灵引导，就不在律法之下了。",
+     "old": {
+      "who": "和合本",
+      "text": "但你们若被圣灵引导、就不在律法以下。"
+     },
+     "sa": {
+      "text": "εἰ δὲ πνεύματι ἄγεσθε, οὐκ ἐστὲ ὑπὸ νόμον.",
+      "tr": "ei de pneumati agesthe, ouk este hypo nomon."
+     }
+    },
+    {
+     "zh": "肉体的行为是明显的，就是淫乱、污秽、放荡、",
+     "old": {
+      "who": "和合本",
+      "text": "情欲的事、都是显而易见的．就如奸淫、污秽、邪荡、"
+     },
+     "sa": {
+      "text": "φανερὰ δέ ἐστιν τὰ ἔργα τῆς σαρκός, ἅτινά ἐστιν πορνεία, ἀκαθαρσία, ἀσέλγεια,",
+      "tr": "phanera de estin ta erga tēs sarkos, hatina estin porneia, akatharsia, aselgeia,"
+     }
+    },
+    {
+     "zh": "拜偶像、行巫术、仇恨、争吵、嫉妒、暴怒、自私争胜、分裂、结派、",
+     "old": {
+      "who": "和合本",
+      "text": "拜偶像、邪术、仇恨、争竞、忌恨、恼怒、结党、纷争、异端、",
+      "notes": [
+       {
+        "w": "异端",
+        "note": "原文 hairesis 在这里指「派别、结派」，还没有后来「异端」的意思。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "εἰδωλολατρία, φαρμακεία, ἔχθραι, ἔρις, ζῆλος, θυμοί, ἐριθεῖαι, διχοστασίαι, αἱρέσεις,",
+      "tr": "eidōlolatria, pharmakeia, echthrai, eris, zēlos, thymoi, eritheiai, dichostasiai, haireseis,"
+     }
+    },
+    {
+     "zh": "妒忌、醉酒、狂欢作乐，以及类似的事。我预先告诉你们，正像我从前说过的：做这种事的人不能继承上帝的国（上帝亲自作王的国度）。",
+     "old": {
+      "who": "和合本",
+      "text": "嫉妒、醉酒、荒宴等类、我从前告诉你们、现在又告诉你们、行这样事的人、必不能承受神的国"
+     },
+     "sa": {
+      "text": "φθόνοι, μέθαι, κῶμοι, καὶ τὰ ὅμοια τούτοις, ἃ προλέγω ὑμῖν καθὼς προεῖπον ὅτι οἱ τὰ τοιαῦτα πράσσοντες βασιλείαν θεοῦ οὐ κληρονομήσουσιν.",
+      "tr": "phthonoi, methai, kōmoi, kai ta homoia toutois, ha prolegō hymin kathōs proeipon hoti hoi ta toiauta prassontes basileian theou ou klēronomēsousin."
+     }
+    },
+    {
+     "zh": "灵的果子却是爱、喜乐、平安、忍耐、恩慈、良善、信实、",
+     "old": {
+      "who": "和合本",
+      "text": "圣灵所结的果子、就是仁爱、喜乐、和平、忍耐、恩慈、良善、信实、"
+     },
+     "sa": {
+      "text": "Ὁ δὲ καρπὸς τοῦ πνεύματός ἐστιν ἀγάπη, χαρά, εἰρήνη, μακροθυμία, χρηστότης, ἀγαθωσύνη, πίστις,",
+      "tr": "Ho de karpos tou pneumatos estin agapē, chara, eirēnē, makrothymia, chrēstotēs, agathōsynē, pistis,"
+     }
+    },
+    {
+     "zh": "温柔、节制。这样的事，没有律法反对。",
+     "old": {
+      "who": "和合本",
+      "text": "温柔、节制．这样的事、没有律法禁止。"
+     },
+     "sa": {
+      "text": "πραΰτης, ἐγκράτεια· κατὰ τῶν τοιούτων οὐκ ἔστιν νόμος.",
+      "tr": "praÿtēs, enkrateia; kata tōn toioutōn ouk estin nomos."
+     }
+    },
+    {
+     "zh": "属于基督的人，已经把肉体连同它的激情和欲望钉在十字架上了。",
+     "old": {
+      "who": "和合本",
+      "text": "凡属基督耶稣的人、是已经把肉体、连肉体的邪情私欲、同钉在十字架上了。",
+      "notes": [
+       {
+        "w": "基督耶稣",
+        "note": "本站的底本这里只有「基督」，没有「耶稣」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "οἱ δὲ τοῦ Χριστοῦ τὴν σάρκα ἐσταύρωσαν σὺν τοῖς παθήμασιν καὶ ταῖς ἐπιθυμίαις.",
+      "tr": "hoi de tou Christou tēn sarka estaurōsan syn tois pathēmasin kai tais epithymiais."
+     }
+    },
+    {
+     "zh": "我们如果靠着灵活着，也就要靠着灵一步一步地走。",
+     "old": {
+      "who": "和合本",
+      "text": "我们若是靠圣灵得生、就当靠圣灵行事。"
+     },
+     "sa": {
+      "text": "εἰ ζῶμεν πνεύματι, πνεύματι καὶ στοιχῶμεν.",
+      "tr": "ei zōmen pneumati, pneumati kai stoichōmen."
+     }
+    },
+    {
+     "zh": "我们不要贪图虚荣，彼此挑衅，互相嫉妒。",
+     "old": {
+      "who": "和合本",
+      "text": "不要贪图虚名、彼此惹气、互相嫉妒。"
+     },
+     "sa": {
+      "text": "μὴ γινώμεθα κενόδοξοι, ἀλλήλους προκαλούμενοι, ἀλλήλοις φθονοῦντες.",
+      "tr": "mē ginōmetha kenodoxoi, allēlous prokaloumenoi, allēlois phthonountes."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 6 章 · 互相担当，只夸十字架",
+   "no": 6,
+   "intro": "保罗给几条日常的吩咐：有人犯了错，要温柔地挽回；互相担当重担，各人也察验自己；人种什么收什么，行善不要灰心。最后他亲手用大字写结语：那些勉强人受割礼的是为了体面、怕受迫害；他自己只夸基督的十字架，受不受割礼都不要紧，要紧的是新的创造。",
+   "verses": [
+    {
+     "zh": "弟兄们（一同信的人），如果有人不小心陷在某样过错里，你们属灵的人（跟着灵行事的人）要用温柔的灵把这人挽回过来；你自己也要留神，免得你也受引诱。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、若有人偶然被过犯所胜、你们属灵的人、就当用温柔的心、把他挽回过来．又当自己小心、恐怕也被引诱。"
+     },
+     "sa": {
+      "text": "Ἀδελφοί, ἐὰν καὶ προλημφθῇ ἄνθρωπος ἔν τινι παραπτώματι, ὑμεῖς οἱ πνευματικοὶ καταρτίζετε τὸν τοιοῦτον ἐν πνεύματι πραΰτητος, σκοπῶν σεαυτόν, μὴ καὶ σὺ πειρασθῇς.",
+      "tr": "Adelphoi, ean kai prolēmphthēi anthrōpos en tini paraptōmati, hymeis hoi pneumatikoi katartizete ton toiouton en pneumati praÿtētos, skopōn seauton, mē kai sy peirasthēis."
+     }
+    },
+    {
+     "zh": "你们要互相担当重担，这样就成全了基督（上帝选立的那位救主）的律法。",
+     "old": {
+      "who": "和合本",
+      "text": "你们各人的重担要互相担当、如此、就完全了基督的律法。"
+     },
+     "sa": {
+      "text": "ἀλλήλων τὰ βάρη βαστάζετε, καὶ οὕτως ἀναπληρώσετε τὸν νόμον τοῦ Χριστοῦ.",
+      "tr": "allēlōn ta barē bastazete, kai houtōs anaplērōsete ton nomon tou Christou."
+     }
+    },
+    {
+     "zh": "一个人本来什么也不是，却自以为了不起，就是自己骗自己。",
+     "old": {
+      "who": "和合本",
+      "text": "人若无有、自己还以为有、就是自欺了。"
+     },
+     "sa": {
+      "text": "εἰ γὰρ δοκεῖ τις εἶναί τι μηδὲν ὤν, φρεναπατᾷ ἑαυτόν·",
+      "tr": "ei gar dokei tis einai ti mēden ōn, phrenapatāi heauton;"
+     }
+    },
+    {
+     "zh": "各人要察验自己的行为，这样，他可夸的就只在自己身上，不在别人身上；",
+     "old": {
+      "who": "和合本",
+      "text": "各人应当察验自己的行为、这样、他所夸的就专在自己、不在别人了。"
+     },
+     "sa": {
+      "text": "τὸ δὲ ἔργον ἑαυτοῦ δοκιμαζέτω ἕκαστος, καὶ τότε εἰς ἑαυτὸν μόνον τὸ καύχημα ἕξει καὶ οὐκ εἰς τὸν ἕτερον,",
+      "tr": "to de ergon heautou dokimazetō hekastos, kai tote eis heauton monon to kauchēma hexei kai ouk eis ton heteron,"
+     }
+    },
+    {
+     "zh": "因为各人要担自己的担子。",
+     "old": {
+      "who": "和合本",
+      "text": "因为各人必担当自己的担子。"
+     },
+     "sa": {
+      "text": "ἕκαστος γὰρ τὸ ἴδιον φορτίον βαστάσει.",
+      "tr": "hekastos gar to idion phortion bastasei."
+     }
+    },
+    {
+     "zh": "在道（上帝的话）上受教的人，要把一切好东西和教导他的人分享。",
+     "old": {
+      "who": "和合本",
+      "text": "在道理上受教的、当把一切需用的供给施教的人。"
+     },
+     "sa": {
+      "text": "Κοινωνείτω δὲ ὁ κατηχούμενος τὸν λόγον τῷ κατηχοῦντι ἐν πᾶσιν ἀγαθοῖς.",
+      "tr": "Koinōneitō de ho katēchoumenos ton logon tōi katēchounti en pasin agathois."
+     }
+    },
+    {
+     "zh": "不要自欺，上帝是嘲弄不得的：人种的是什么，收的也是什么。",
+     "old": {
+      "who": "和合本",
+      "text": "不要自欺、神是轻慢不得的．人种的是甚么、收的也是甚么。"
+     },
+     "sa": {
+      "text": "μὴ πλανᾶσθε, θεὸς οὐ μυκτηρίζεται· ὃ γὰρ ἐὰν σπείρῃ ἄνθρωπος, τοῦτο καὶ θερίσει·",
+      "tr": "mē planasthe, theos ou myktērizetai; ho gar ean speirēi anthrōpos, touto kai therisei;"
+     }
+    },
+    {
+     "zh": "向自己的肉体（人靠自己、不顺从上帝的那一面）撒种的，要从肉体收败坏；向（圣）灵（上帝的灵）撒种的，要从灵收永生（永远的生命）。",
+     "old": {
+      "who": "和合本",
+      "text": "顺着情欲撒种的、必从情欲收败坏．顺着圣灵撒种的、必从圣灵收永生。",
+      "notes": [
+       {
+        "w": "顺着情欲",
+        "note": "原文是「向自己的肉体」；「肉体」和合本在这里译「情欲」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὅτι ὁ σπείρων εἰς τὴν σάρκα ἑαυτοῦ ἐκ τῆς σαρκὸς θερίσει φθοράν, ὁ δὲ σπείρων εἰς τὸ πνεῦμα ἐκ τοῦ πνεύματος θερίσει ζωὴν αἰώνιον.",
+      "tr": "hoti ho speirōn eis tēn sarka heautou ek tēs sarkos therisei phthoran, ho de speirōn eis to pneuma ek tou pneumatos therisei zōēn aiōnion."
+     }
+    },
+    {
+     "zh": "我们行善不要灰心；只要不松懈，到了时候就有收成。",
+     "old": {
+      "who": "和合本",
+      "text": "我们行善、不可丧志．若不灰心、到了时候、就要收成。"
+     },
+     "sa": {
+      "text": "τὸ δὲ καλὸν ποιοῦντες μὴ ἐγκακῶμεν, καιρῷ γὰρ ἰδίῳ θερίσομεν μὴ ἐκλυόμενοι.",
+      "tr": "to de kalon poiountes mē enkakōmen, kairōi gar idiōi therisomen mē eklyomenoi."
+     }
+    },
+    {
+     "zh": "所以，我们趁着有机会，要向所有的人行善，对信（信靠）的一家人更要这样。",
+     "old": {
+      "who": "和合本",
+      "text": "所以有了机会、就当向众人行善．向信徒一家的人更当这样。"
+     },
+     "sa": {
+      "text": "ἄρα οὖν ὡς καιρὸν ἔχομεν, ἐργαζώμεθα τὸ ἀγαθὸν πρὸς πάντας, μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως.",
+      "tr": "ara oun hōs kairon echomen, ergazōmetha to agathon pros pantas, malista de pros tous oikeious tēs pisteōs."
+     }
+    },
+    {
+     "zh": "你们看，我亲手给你们写的字有多大！",
+     "old": {
+      "who": "和合本",
+      "text": "请看我亲手写给你们的字、是何等的大呢。"
+     },
+     "sa": {
+      "text": "Ἴδετε πηλίκοις ὑμῖν γράμμασιν ἔγραψα τῇ ἐμῇ χειρί.",
+      "tr": "Idete pēlikois hymin grammasin egrapsa tēi emēi cheiri."
+     }
+    },
+    {
+     "zh": "那些想在肉体上图个体面的人，才勉强你们受割礼（割去包皮的仪式，犹太人的记号），只是为了不因基督的十字架（罗马人处死犯人的刑具）受迫害。",
+     "old": {
+      "who": "和合本",
+      "text": "凡希图外貌体面的人、都勉强你们受割礼．无非是怕自己为基督的十字架受逼迫。"
+     },
+     "sa": {
+      "text": "ὅσοι θέλουσιν εὐπροσωπῆσαι ἐν σαρκί, οὗτοι ἀναγκάζουσιν ὑμᾶς περιτέμνεσθαι, μόνον ἵνα τῷ σταυρῷ τοῦ Χριστοῦ μὴ διώκωνται·",
+      "tr": "hosoi thelousin euprosōpēsai en sarki, houtoi anankazousin hymas peritemnesthai, monon hina tōi staurōi tou Christou mē diōkōntai;"
+     }
+    },
+    {
+     "zh": "那些受割礼的人自己并不守律法（上帝通过摩西颁布的规矩），他们要你们受割礼，是为了拿你们的肉体夸口。",
+     "old": {
+      "who": "和合本",
+      "text": "他们那些受割礼的、连自己也不守律法．他们愿意你们受割礼、不过要借着你们的肉体夸口。"
+     },
+     "sa": {
+      "text": "οὐδὲ γὰρ οἱ περιτεμνόμενοι αὐτοὶ νόμον φυλάσσουσιν, ἀλλὰ θέλουσιν ὑμᾶς περιτέμνεσθαι ἵνα ἐν τῇ ὑμετέρᾳ σαρκὶ καυχήσωνται.",
+      "tr": "oude gar hoi peritemnomenoi autoi nomon phylassousin, alla thelousin hymas peritemnesthai hina en tēi hymeterāi sarki kauchēsōntai."
+     }
+    },
+    {
+     "zh": "至于我，我绝不夸别的，只夸我们的主耶稣基督的十字架；借着这十字架，世界对我来说已经钉在十字架上，我对世界来说也是这样。",
+     "old": {
+      "who": "和合本",
+      "text": "但我断不以别的夸口、只夸我们主耶稣基督的十字架．因这十字架、就我而论、世界已经钉在十字架上．就世界而论、我已经钉在十字架上。"
+     },
+     "sa": {
+      "text": "ἐμοὶ δὲ μὴ γένοιτο καυχᾶσθαι εἰ μὴ ἐν τῷ σταυρῷ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, διʼ οὗ ἐμοὶ κόσμος ἐσταύρωται κἀγὼ κόσμῳ.",
+      "tr": "emoi de mē genoito kauchasthai ei mē en tōi staurōi tou kyriou hēmōn Iēsou Christou, diʼ hou emoi kosmos estaurōtai kagō kosmōi."
+     }
+    },
+    {
+     "zh": "受割礼算不得什么，不受割礼也算不得什么，要紧的是新的创造。",
+     "old": {
+      "who": "和合本",
+      "text": "受割礼不受割礼、都无关紧要、要紧的就是作新造的人。",
+      "notes": [
+       {
+        "w": "作新造的人",
+        "note": "原文只有「新的创造」两个词，没有「作」和「人」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "οὔτε γὰρ περιτομή τί ἐστιν οὔτε ἀκροβυστία, ἀλλὰ καινὴ κτίσις.",
+      "tr": "oute gar peritomē ti estin oute akrobystia, alla kainē ktisis."
+     }
+    },
+    {
+     "zh": "凡照这个准则行事的人，愿平安和怜悯临到他们，也临到上帝的以色列（以色列是犹太人这个民族的名字）。",
+     "old": {
+      "who": "和合本",
+      "text": "凡照此理而行的、愿平安怜悯加给他们、和神的以色列民。"
+     },
+     "sa": {
+      "text": "καὶ ὅσοι τῷ κανόνι τούτῳ στοιχήσουσιν, εἰρήνη ἐπʼ αὐτοὺς καὶ ἔλεος, καὶ ἐπὶ τὸν Ἰσραὴλ τοῦ θεοῦ.",
+      "tr": "kai hosoi tōi kanoni toutōi stoichēsousin, eirēnē epʼ autous kai eleos, kai epi ton Israēl tou theou."
+     }
+    },
+    {
+     "zh": "从今以后，谁也不要再给我添麻烦，因为我身上带着耶稣的烙印。",
+     "old": {
+      "who": "和合本",
+      "text": "从今以后、人都不要搅扰我．因为我身上带着耶稣的印记。"
+     },
+     "sa": {
+      "text": "Τοῦ λοιποῦ κόπους μοι μηδεὶς παρεχέτω, ἐγὼ γὰρ τὰ στίγματα τοῦ Ἰησοῦ ἐν τῷ σώματί μου βαστάζω.",
+      "tr": "Tou loipou kopous moi mēdeis parechetō, egō gar ta stigmata tou Iēsou en tōi sōmati mou bastazō."
+     }
+    },
+    {
+     "zh": "弟兄们，愿我们的主耶稣基督的恩典（上帝白白给的好意）与你们的灵同在。阿们。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、愿我主耶稣基督的恩常在你们心里。阿们。"
+     },
+     "sa": {
+      "text": "Ἡ χάρις τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν, ἀδελφοί· ἀμήν.",
+      "tr": "Hē charis tou kyriou hēmōn Iēsou Christou meta tou pneumatos hymōn, adelphoi; amēn."
+     }
+    }
+   ]
+  }
+ ]
+}

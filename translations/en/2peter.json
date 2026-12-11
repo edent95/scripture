@@ -1,0 +1,579 @@
+{
+ "slug": "2peter",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Adding to Faith; Eyewitnesses and the Prophetic Word",
+   "no": 1,
+   "intro": "After the greeting the writer says God has given everything needed for life and godliness, so the readers must add to their faith virtue, knowledge, self-control, endurance, godliness and love. Soon to die, he writes to remind them. The Lord’s coming is no invented tale: on the holy mountain he saw his majesty and heard the voice from heaven, and the prophetic word is all the more sure.",
+   "verses": [
+    {
+     "h": "eaf64ded",
+     "en": "Simeon Peter, a slave and apostle of Jesus Christ, to those who have obtained a faith of equal standing with ours in the righteousness of our God and Savior Jesus Christ:",
+     "cmp": [
+      {
+       "w": "Symeōn",
+       "note": "底本写的是「西面」，是「西门」这个名字更贴近希伯来话的写法（新约里用它称彼得的另一处是《使徒行传》15:14）。白话的人名跟和合本写「西门」。",
+       "en": "The edition reads Symeōn, the more Semitic form of the name Simon (used of Peter elsewhere only in Acts 15:14). The Chinese follows the Union Version's usual spelling of the name; the English keeps \"Simeon.\""
+      },
+      {
+       "w": "tou theou hēmōn kai sōtēros Iēsou Christou",
+       "note": "原文「上帝」和「救主」共用一个冠词，通行的读法是两个称呼说的都是耶稣基督：「我们的上帝和救主，就是耶稣基督」；也可以读成两位：「我们的上帝，和救主耶稣基督」，和合本取后一种。白话照原文的词序，没有加字分开。",
+       "en": "\"God\" and \"Savior\" share one article, and the usual reading takes both as titles of Jesus Christ: \"our God and Savior, Jesus Christ.\" It can also be read as two: \"our God, and the Savior Jesus Christ,\" which the Union Version follows. The Chinese keeps the Greek word order without adding a word to separate them."
+      }
+     ]
+    },
+    {
+     "h": "9fedf518",
+     "en": "May grace and peace be multiplied to you in the knowledge of God and of Jesus our Lord."
+    },
+    {
+     "h": "64fb531a",
+     "en": "As his divine power has granted to us all things that pertain to life and godliness, through the knowledge of him who called us by his own glory and virtue,"
+    },
+    {
+     "h": "c389a45b",
+     "en": "through which he has granted to us the precious and very great promises, so that through these you may become sharers of the divine nature, having escaped the corruption that is in the world through desire.",
+     "cmp": [
+      {
+       "w": "theias koinōnoi physeōs",
+       "note": "字面是「神圣本性的同享者」。这是新约里只出现一次的说法，用的是当时希腊哲学里常见的词。和合本译「与神的性情有分」。",
+       "en": "Literally \"sharers of divine nature,\" a phrase found only here in the New Testament and worded in the vocabulary of Greek philosophy of the time."
+      }
+     ]
+    },
+    {
+     "h": "0e5a8874",
+     "en": "And for this very reason, applying all diligence, supply in your faith virtue, and in virtue knowledge,"
+    },
+    {
+     "h": "4d856197",
+     "en": "and in knowledge self-control, and in self-control endurance, and in endurance godliness,"
+    },
+    {
+     "h": "25dabf16",
+     "en": "and in godliness brotherly affection, and in brotherly affection love."
+    },
+    {
+     "h": "205795ef",
+     "en": "For if these things are yours and are increasing, they make you neither idle nor unfruitful in the knowledge of our Lord Jesus Christ."
+    },
+    {
+     "h": "db565fa9",
+     "en": "For the one who lacks these things is blind, being nearsighted, having forgotten the cleansing of his former sins."
+    },
+    {
+     "h": "8144c47e",
+     "en": "Therefore, brothers, be all the more diligent to make your calling and election sure, for in doing these things you will never stumble."
+    },
+    {
+     "h": "f84e63b7",
+     "en": "For in this way the entrance into the eternal kingdom of our Lord and Savior Jesus Christ will be richly supplied to you."
+    },
+    {
+     "h": "f91d028b",
+     "en": "Therefore I will always be ready to remind you of these things, though you know them and are established in the truth that is present with you."
+    },
+    {
+     "h": "e7770141",
+     "en": "And I think it right, as long as I am in this tent, to stir you up by way of reminder,"
+    },
+    {
+     "h": "7b582a29",
+     "en": "knowing that the putting off of my tent is soon, as indeed our Lord Jesus Christ made clear to me.",
+     "cmp": [
+      {
+       "w": "kathōs kai ho kyrios … edēlōsen moi",
+       "note": "耶稣预告彼得怎样死，见《约翰福音》21:18–19。",
+       "en": "Jesus foretells how Peter will die in John 21:18–19."
+      }
+     ]
+    },
+    {
+     "h": "263440b4",
+     "en": "And I will also be diligent so that after my departure you may be able at any time to recall these things.",
+     "cmp": [
+      {
+       "w": "meta tēn emēn exodon",
+       "note": "「离世」字面是「出去」（exodos），和旧约「出埃及」是同一个词；《路加福音》9:31 用它说耶稣的死。",
+       "en": "\"Departure\" is literally \"going out\" (exodos), the word for the Exodus from Egypt; Luke 9:31 uses it of the death of Jesus."
+      }
+     ]
+    },
+    {
+     "h": "8117f110",
+     "en": "For we did not follow cleverly devised myths when we made known to you the power and coming of our Lord Jesus Christ, but we had been eyewitnesses of his majesty.",
+     "cmp": [
+      {
+       "w": "dynamin kai parousian",
+       "note": "parousia 是「来到、在场」，在新约里通常指耶稣将来再来，白话在括号里注明；和合本译「降临」。",
+       "en": "Parousia means \"arrival, presence\" and in the New Testament usually refers to the future coming of Jesus, as the Chinese notes in parentheses."
+      }
+     ]
+    },
+    {
+     "h": "99d9b06c",
+     "en": "For when he received honor and glory from God the Father, and such a voice as this was borne to him by the Majestic Glory, \"This is my Son, my Beloved, in whom I am well pleased\"—",
+     "cmp": [
+      {
+       "w": "phōnēs enechtheisēs autō",
+       "note": "第 16–18 节说的是耶稣在山上改变形像的事，见《马太福音》17:1–5、《马可福音》9:2–7、《路加福音》9:28–35。这一节在原文里是一个没有说完的句子（底本在句末用了破折号），白话补成了完整的句子。「至大的荣耀」是对上帝的一种敬称。",
+       "en": "Verses 16–18 refer to the transfiguration of Jesus on the mountain (Matthew 17:1–5; Mark 9:2–7; Luke 9:28–35). In Greek this verse is an unfinished sentence (the edition ends it with a dash); the Chinese completes it. \"The Majestic Glory\" is a reverent way of referring to God."
+      }
+     ]
+    },
+    {
+     "h": "626a3419",
+     "en": "and this voice we ourselves heard borne from heaven, when we were with him on the holy mountain."
+    },
+    {
+     "h": "16f8ffc6",
+     "en": "And we have the prophetic word more sure, to which you do well to pay attention as to a lamp shining in a dark place, until the day dawns and the morning star rises in your hearts,",
+     "cmp": [
+      {
+       "w": "echomen bebaioteron ton prophētikon logon",
+       "note": "字面是「我们有更确实的先知的话」。可以理解成：先知的话因为山上所见的事而更加确实（白话）；也可以理解成：先知的话比亲眼所见的还要确实。和合本译「更确的预言」。",
+       "en": "Literally \"we have the prophetic word more sure.\" It can mean that the prophetic word is made more certain by what was seen on the mountain (so the Chinese), or that the prophetic word is something even more certain than that eyewitness experience."
+      }
+     ]
+    },
+    {
+     "h": "2b4c05c1",
+     "en": "knowing this first, that no prophecy of scripture comes from one's own interpretation,",
+     "cmp": [
+      {
+       "w": "idias epilyseōs ou ginetai",
+       "note": "字面是「不成为（或不出于）自己的解释」。通行的读法有两种：预言不是出于先知自己对事情的解说（白话，接下一节的「因为」）；或预言不可以由读的人随自己的意思解释，和合本取后一种（「没有可随私意解说的」）。",
+       "en": "Literally \"is not (or does not come) of one's own interpretation.\" Two readings are common: prophecy did not arise from the prophet's own explanation of things (so the Chinese, in line with the \"for\" of the next verse); or prophecy is not a matter for a reader's private interpretation, which the Union Version follows."
+      }
+     ]
+    },
+    {
+     "h": "7f7aab17",
+     "en": "for no prophecy was ever brought by the will of man, but men spoke from God as they were carried along by the Holy Spirit."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · False Teachers and Their End",
+   "no": 2,
+   "intro": "As there were once false prophets, the writer says, there will be false teachers who bring in destructive teachings, live loosely and love money. God did not spare the angels who sinned, the ancient world, or Sodom and Gomorrah, yet rescued Noah and Lot; so he knows how to punish and how to rescue. Such people, having known the right way and left it, end worse than they began.",
+   "verses": [
+    {
+     "h": "c44faf40",
+     "en": "But there were also false prophets among the people, just as there will also be false teachers among you, who will secretly bring in destructive sects, even denying the Master who bought them, bringing swift destruction upon themselves.",
+     "cmp": [
+      {
+       "w": "ton agorasanta autous despotēn",
+       "note": "「主人」是奴隶主人的那个词，「买」是买奴隶的说法，指基督付了代价把他们买来归自己。这一章从这里到第 18 节，和《犹大书》第 4–16 节的内容、次序、用词都很接近。",
+       "en": "\"Master\" is the word for a slave owner and \"bought\" is the language of purchasing a slave: Christ paid the price to make them his own. From here to verse 18 this chapter closely matches Jude 4–16 in content, order and wording."
+      }
+     ]
+    },
+    {
+     "h": "b34938ee",
+     "en": "And many will follow their acts of debauchery, and because of them the way of truth will be blasphemed."
+    },
+    {
+     "h": "7c8e334c",
+     "en": "And in greed they will exploit you with fabricated words; their judgment from long ago is not idle, and their destruction does not slumber."
+    },
+    {
+     "h": "f339b78a",
+     "en": "For if God did not spare angels when they sinned, but cast them into Tartarus and handed them over to chains of gloom, to be kept for judgment;",
+     "cmp": [
+      {
+       "w": "ei gar ho theos",
+       "note": "第 4–10 节在原文是一个长句：「上帝既然没有宽容……（第 4–8 节），主就知道……（第 9 节）」。白话拆开了，在第 9 节开头用括号补了「既然这样」。犯罪的天使，一般认为指《创世记》6:1–4 的事。",
+       "en": "In Greek verses 4–10 are one long sentence: \"if God did not spare … (4–8), then the Lord knows … (9).\" The Chinese breaks it up and supplies \"since this is so\" in parentheses at verse 9. The angels who sinned are generally linked with Genesis 6:1–4."
+      }
+     ]
+    },
+    {
+     "h": "242d1284",
+     "en": "and did not spare the ancient world, but preserved Noah, a herald of righteousness, with seven others, when he brought a flood upon the world of the ungodly;",
+     "cmp": [
+      {
+       "w": "ogdoon Nōe",
+       "note": "字面是「第八个，挪亚」，是希腊文「连他在内一共八个人」的说法；参看《彼得前书》3:20。",
+       "en": "Literally \"Noah, the eighth,\" a Greek idiom for \"Noah with seven others\"; compare 1 Peter 3:20."
+      }
+     ]
+    },
+    {
+     "h": "ca63146c",
+     "en": "and if he condemned the cities of Sodom and Gomorrah to destruction by reducing them to ashes, making them an example of what is coming to the ungodly;"
+    },
+    {
+     "h": "d4c4734e",
+     "en": "and rescued righteous Lot, who was worn down by the debauched conduct of the lawless"
+    },
+    {
+     "h": "3d35239b",
+     "en": "for that righteous man, living among them day after day, was tormenting his righteous soul over the lawless deeds that he saw and heard;"
+    },
+    {
+     "h": "76b86928",
+     "en": "then the Lord knows how to rescue the godly from trial, and to keep the unrighteous under punishment for the day of judgment,"
+    },
+    {
+     "h": "9d7c4a29",
+     "en": "and especially those who go after the flesh in the desire of defilement and despise lordship. Bold and self-willed, they do not tremble as they blaspheme the glorious ones,",
+     "cmp": [
+      {
+       "w": "doxas ou tremousin blasphēmountes",
+       "note": "doxai 字面是「荣耀（复数）」，多数人认为指天使一类的灵体（《犹大书》第 8 节同），和合本理解成人间「在尊位的」。前面的「主权」可以指主的权柄，也可以指一切权柄。",
+       "en": "Doxai is literally \"glories\"; most take it of angelic beings (as in Jude 8), while the Union Version takes it of human dignitaries. \"Lordship\" just before can mean the Lord's authority or authority in general."
+      }
+     ]
+    },
+    {
+     "h": "9c12a8b1",
+     "en": "whereas angels, though greater in strength and power, do not bring a blasphemous judgment against them."
+    },
+    {
+     "h": "292dbee2",
+     "en": "But these, like irrational animals, creatures of instinct born to be caught and destroyed, blaspheming in matters of which they are ignorant, will also be destroyed in their destruction,",
+     "cmp": [
+      {
+       "w": "en tē phthora autōn kai phtharēsontai",
+       "note": "字面是「在他们的毁灭（或败坏）里也要被毁灭」。「他们的」可以指那些牲畜（白话），也可以指这些人自己；和合本读成「正在败坏人的时候，自己必遭遇败坏」。",
+       "en": "Literally \"in their destruction (or corruption) they also will be destroyed.\" \"Their\" can refer to the animals (so the Chinese) or to these people themselves; the Union Version reads \"while corrupting others they will themselves meet corruption.\""
+      }
+     ]
+    },
+    {
+     "h": "ab571586",
+     "en": "suffering wrong as the wage of wrongdoing. They count it pleasure to revel in the daytime; they are spots and blemishes, reveling in their deceptions while they feast with you,",
+     "cmp": [
+      {
+       "w": "en tais apatais autōn",
+       "note": "本站的底本是「在他们的骗术里」；有些抄本是「在他们的爱筵里」（两个词在希腊文里只差两个字母），《犹大书》第 12 节用的是「爱筵」。",
+       "en": "The edition reads \"in their deceptions\"; some manuscripts read \"in their love feasts\" (the two Greek words differ by two letters), and Jude 12 has \"love feasts.\""
+      }
+     ]
+    },
+    {
+     "h": "d53be052",
+     "en": "having eyes full of an adulteress and unceasing from sin, enticing unsteady souls, having a heart trained in greed, children of a curse."
+    },
+    {
+     "h": "b7ba5394",
+     "en": "Forsaking the straight way they went astray, having followed the way of Balaam the son of Bosor, who loved the wage of wrongdoing"
+    },
+    {
+     "h": "4ec32563",
+     "en": "but was rebuked for his own transgression: a speechless donkey, speaking with a human voice, restrained the madness of the prophet.",
+     "cmp": [
+      {
+       "w": "hypozygion aphōnon",
+       "note": "巴兰和驴的事见旧约《民数记》第 22 章。",
+       "en": "The story of Balaam and the donkey is in Numbers 22."
+      }
+     ]
+    },
+    {
+     "h": "40ad2f22",
+     "en": "These are waterless springs and mists driven by a storm, for whom the gloom of darkness has been reserved."
+    },
+    {
+     "h": "75367fe1",
+     "en": "For, uttering swollen words of emptiness, they entice by desires of the flesh, by acts of debauchery, those who are barely escaping from those who live in error,"
+    },
+    {
+     "h": "f1e0007d",
+     "en": "promising them freedom while they themselves are slaves of corruption; for by whatever someone is overcome, to this he is enslaved."
+    },
+    {
+     "h": "89679f1d",
+     "en": "For if, after escaping the defilements of the world through the knowledge of the Lord and Savior Jesus Christ, they are again entangled in them and overcome, the last state has become worse for them than the first.",
+     "cmp": [
+      {
+       "w": "ta eschata cheirona tōn prōtōn",
+       "note": "这句话和《马太福音》12:45、《路加福音》11:26 里耶稣的话几乎一样。「他们」指假教师还是被他们引诱的人，读法不一。",
+       "en": "The sentence is almost the same as the saying of Jesus in Matthew 12:45 and Luke 11:26. Whether \"they\" are the false teachers or the people they entice is read both ways."
+      }
+     ]
+    },
+    {
+     "h": "2a7baf3f",
+     "en": "For it would have been better for them not to have known the way of righteousness than, having known it, to turn back from the holy commandment handed down to them."
+    },
+    {
+     "h": "3fcf5750",
+     "en": "What the true proverb says has happened to them: \"A dog returns to its own vomit,\" and, \"A sow, after washing, returns to wallowing in the mire.\"",
+     "cmp": [
+      {
+       "w": "kyōn epistrepsas epi to idion exerama",
+       "note": "前一句出自旧约《箴言》26:11；后一句不在旧约里，是当时流传的俗话。",
+       "en": "The first saying is from Proverbs 26:11; the second is not in the Old Testament and was a proverb current at the time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Why the Day of the Lord Has Not Yet Come",
+   "no": 3,
+   "intro": "Scoffers will ask where the promised coming is, since everything goes on as before. The answer: the former world perished by water and the present one is kept for fire; with the Lord a day is like a thousand years; he is not slow but patient, wanting all to repent. The day will come like a thief, so live holy lives and wait for new heavens and a new earth.",
+   "verses": [
+    {
+     "h": "5b03d698",
+     "en": "This is now, beloved, the second letter I am writing to you; in both of them I am stirring up your sincere mind by way of reminder,"
+    },
+    {
+     "h": "2407f54f",
+     "en": "that you should remember the words spoken beforehand by the holy prophets and the commandment of the Lord and Savior through your apostles,"
+    },
+    {
+     "h": "2e1d00d6",
+     "en": "knowing this first, that in the last days scoffers will come with scoffing, walking according to their own desires"
+    },
+    {
+     "h": "9432e465",
+     "en": "and saying, \"Where is the promise of his coming? For since the fathers fell asleep, all things continue as they were from the beginning of creation.\"",
+     "cmp": [
+      {
+       "w": "hoi pateres ekoimēthēsan",
+       "note": "「祖先们」可以指旧约里的列祖，也可以指头一代信耶稣的人；读成后一种，是一些学者把这封信的年代定得较晚的理由之一。",
+       "en": "\"The fathers\" can mean the Old Testament ancestors or the first generation of believers in Jesus; the second reading is one reason some scholars date the letter late."
+      }
+     ]
+    },
+    {
+     "h": "86d3e3ba",
+     "en": "For this escapes them, as they wish it to: that heavens existed long ago, and an earth formed out of water and through water, by the word of God,"
+    },
+    {
+     "h": "e1470162",
+     "en": "through which the world of that time perished, flooded with water;",
+     "cmp": [
+      {
+       "w": "di’ hōn",
+       "note": "「借着这些」是复数，指什么没有说明；通行的理解是指水和上帝的话，或指天和地（里的水）。和合本译「故此」。",
+       "en": "\"Through which\" is plural and its reference is not stated; it is usually taken as the water and the word of God, or as the heavens and the earth (with their waters)."
+      }
+     ]
+    },
+    {
+     "h": "3b9491d5",
+     "en": "but the present heavens and the earth by the same word have been stored up for fire, being kept for the day of judgment and destruction of the ungodly."
+    },
+    {
+     "h": "1f0c5dc7",
+     "en": "But do not let this one thing escape you, beloved, that with the Lord one day is like a thousand years, and a thousand years like one day.",
+     "cmp": [
+      {
+       "w": "mia hēmera para kyriō hōs chilia etē",
+       "note": "这句话化用旧约《诗篇》90:4：「在你看来，千年如已过的昨日。」",
+       "en": "The sentence adapts Psalm 90:4: \"a thousand years in your sight are like yesterday when it is past.\""
+      }
+     ]
+    },
+    {
+     "h": "5056f8bd",
+     "en": "The Lord is not slow about his promise, as some count slowness, but is patient toward you, not wishing that any should perish, but that all should come to repentance."
+    },
+    {
+     "h": "820e1f94",
+     "en": "But the day of the Lord will come like a thief, in which the heavens will pass away with a roar, and the elements will be dissolved, being burned up, and the earth and the works in it will be found.",
+     "cmp": [
+      {
+       "w": "heurethēsetai",
+       "note": "字面是「要被找到」，一般理解成：地和人在地上做的一切都要暴露在上帝面前受审判。这是较古的抄本的读法，意思不容易确定，所以抄本里另有「被烧尽」「不见了」等几种读法。",
+       "en": "Literally \"will be found,\" usually understood to mean that the earth and all that has been done on it will be laid bare before God for judgment. This is the reading of the older manuscripts; its sense is difficult, which is why other manuscripts read \"will be burned up,\" \"will disappear,\" and so on."
+      }
+     ]
+    },
+    {
+     "h": "56b604c6",
+     "en": "Since all these things are thus to be dissolved, what kind of people ought you to be in holy conduct and godliness,"
+    },
+    {
+     "h": "8353a70c",
+     "en": "waiting for and hastening the coming of the day of God, because of which the heavens will be set on fire and dissolved, and the elements will melt as they burn!",
+     "cmp": [
+      {
+       "w": "speudontas",
+       "note": "这个词可以是「催促、加快」（白话和英文），也可以是「热切地盼望」；和合本取后一种（「切切仰望」）。",
+       "en": "The word can mean \"hastening\" (so the Chinese and English here) or \"eagerly desiring,\" which the Union Version follows."
+      }
+     ]
+    },
+    {
+     "h": "43c909a4",
+     "en": "But according to his promise we wait for new heavens and a new earth, in which righteousness dwells.",
+     "cmp": [
+      {
+       "w": "kainous de ouranous kai gēn kainēn",
+       "note": "「新天新地」的应许见旧约《以赛亚书》65:17、66:22。",
+       "en": "The promise of new heavens and a new earth is in Isaiah 65:17 and 66:22."
+      }
+     ]
+    },
+    {
+     "h": "a8773237",
+     "en": "Therefore, beloved, since you are waiting for these things, be diligent to be found by him without spot and without blemish, in peace,"
+    },
+    {
+     "h": "851e9071",
+     "en": "and count the patience of our Lord as salvation, just as our beloved brother Paul also wrote to you according to the wisdom given to him,"
+    },
+    {
+     "h": "31f18ba9",
+     "en": "as also in all his letters, speaking in them of these things; in them are some things hard to understand, which the untaught and unsteady twist, as they do the other scriptures also, to their own destruction.",
+     "cmp": [
+      {
+       "w": "hōs kai tas loipas graphas",
+       "note": "字面是「像其余的经书一样」，等于把保罗的信和「经书」放在一起说。这是一些学者把这封信的年代定得较晚的理由之一。",
+       "en": "Literally \"as also the other scriptures,\" which in effect sets Paul's letters alongside \"the scriptures.\" This is one reason some scholars date the letter late."
+      }
+     ]
+    },
+    {
+     "h": "c62b86bf",
+     "en": "You therefore, beloved, knowing this beforehand, be on your guard, so that you are not carried away by the error of the lawless and fall from your own steadfastness;"
+    },
+    {
+     "h": "270712c1",
+     "en": "but grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and to the day of eternity. Amen."
+    }
+   ]
+  }
+ ],
+ "title": "The Second Letter of Peter",
+ "summary": "A short letter written as the farewell of the apostle Peter: it urges believers to grow in godly living, warns at length against false teachers, and answers those who mock the promise that the Lord will come. 3 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封短信，口气像临别的嘱咐：写信的人说自己不久要离世，趁还在的时候把要紧的话写下来，好让读的人以后随时想得起来。三章各讲一件事：第 1 章劝人在信上不断长进，并说明他所传的有什么凭据；第 2 章警告会有假教师出来；第 3 章回答「主怎么还没有来」这个疑问。用的是当时通行的希腊文，句子长，生僻的词多。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "信的开头自称「西门彼得，耶稣基督的奴仆和使徒」，信里也提到自己在山上亲眼见过耶稣的荣耀，并说这是写给同一批人的第二封信。传统上认为是使徒彼得晚年写的，约在公元 60 年代中。不过从古代起就有人对作者存疑；今天多数学者认为是后来的人用彼得的名义写的，年代在一世纪末到二世纪初，理由包括文笔和《彼得前书》差别很大、第 2 章和《犹大书》内容相近、信里把保罗的信和「经书」并提。收信人没有写明是哪里的人。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "最早的信徒相信耶稣很快会再来，审判世界。可是日子一年年过去，头一代人陆续去世，他还没有来，就有人讥笑这个应许，也有人教导说既然没有审判，怎样过日子都可以。这封信就是冲着这两件事写的：第 2 章说这样的教师一定有他们的结局，第 3 章说主没有迟延，是在耐心等人悔改。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是第 2 章几乎全是责备假教师的话，说得很重，而且一连用了好几个旧约的典故：犯罪的天使、挪亚和洪水、所多玛和蛾摩拉、罗得、巴兰和他的驴。本站在括号里和每节下面的注里交代了这些人是谁。这一章和新约里另一封短信《犹大书》的内容、次序都很接近，学者一般认为两者之间有文字上的关系。二是第 3 章说天地将来要被火销化，本站照字面译，不解释成别的意思。三是有几句原文的意思历来有两种读法（如 1:20、3:10、3:12），正文取一种，另一种写在那一节下面。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "认识",
+     "信里指对上帝和耶稣基督的认识，不只是知道有这回事，也包括照着去生活。全信以这个词开头，也以它结尾。"
+    ],
+    [
+     "敬虔",
+     "敬畏上帝、照他的心意生活。反面是「不敬虔」。"
+    ],
+    [
+     "应许",
+     "上帝答应要成就的事。这封信里特别指主要再来、要有新天新地。"
+    ],
+    [
+     "来临",
+     "指耶稣基督再来。"
+    ],
+    [
+     "主的日子",
+     "旧约先知的说法，指上帝来审判世界的日子。"
+    ],
+    [
+     "假教师",
+     "教导错误道理的人。信里说他们否认主、行为放荡、贪财。"
+    ],
+    [
+     "败坏、毁灭",
+     "原文是同根的词，既指道德上的败坏，也指最后的灭亡。"
+    ],
+    [
+     "提醒",
+     "写信的人说自己写信的目的，就是提醒读的人记住已经知道的事。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信只有 3 章，二十分钟可以读完，从头读就行。第 1 章和第 3 章比较好读；第 2 章典故多、话重，读的时候看一下每节下面的注。想先读最常被引用的话，看 1:5–7、1:20–21、3:8–9。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "It is a short letter in the tone of a farewell: the writer says he will soon die and is putting the essentials in writing so that his readers can recall them afterward. Each of the three chapters has one subject: chapter 1 urges steady growth in faith and says what the writer's message rests on; chapter 2 warns that false teachers will arise; chapter 3 answers the question why the Lord has not yet come. It is written in the common Greek of the time, in long sentences with many rare words."
+  },
+  {
+   "q": "Who wrote it, and to whom",
+   "a": "The opening names the writer as \"Simeon Peter, a slave and apostle of Jesus Christ\"; the letter also says he saw the glory of Jesus on the mountain and that this is his second letter to the same readers. Tradition holds that the apostle Peter wrote it late in his life, in the mid-60s CE. Doubts about its authorship go back to antiquity, and most scholars today think it was written later in Peter's name, between the end of the first century and the early second; reasons include a style very different from 1 Peter, the closeness of chapter 2 to the Letter of Jude, and the way Paul's letters are mentioned alongside \"the scriptures.\" The readers' location is not stated."
+  },
+  {
+   "q": "The setting",
+   "a": "The first believers expected Jesus to return soon and judge the world. But the years went by, the first generation was dying, and he had not come. Some mocked the promise, and some taught that since no judgment had come, it did not matter how one lived. The letter addresses both: chapter 2 says such teachers will surely meet their end, and chapter 3 says the Lord is not slow but is patiently waiting for people to repent."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, chapter 2 is almost entirely a denunciation of false teachers, in very strong language, with a run of Old Testament allusions: the angels who sinned, Noah and the flood, Sodom and Gomorrah, Lot, Balaam and his donkey. The parentheses and the notes under the verses say who these are. The chapter is very close in content and order to another short New Testament letter, Jude, and scholars generally hold that there is a literary relationship between the two. Second, chapter 3 says that the heavens and the earth will be dissolved by fire; this is translated literally and not explained as something else. Third, a few sentences have long been read in two ways (for example 1:20, 3:10, 3:12); the translation follows one and gives the other under the verse."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "knowledge",
+     "In the letter, knowing God and Jesus Christ: not only knowing about them but living accordingly. The letter opens and closes with the word."
+    ],
+    [
+     "godliness",
+     "Reverence for God and a life lived as he wants. Its opposite is \"ungodly.\""
+    ],
+    [
+     "promise",
+     "What God has said he will do; here especially the Lord's coming and the new heavens and new earth."
+    ],
+    [
+     "coming",
+     "The return of Jesus Christ."
+    ],
+    [
+     "the day of the Lord",
+     "A phrase from the Old Testament prophets for the day when God comes to judge the world."
+    ],
+    [
+     "false teachers",
+     "Those who teach what is wrong. The letter says they deny the Master, live loosely and love money."
+    ],
+    [
+     "corruption, destruction",
+     "Related words in Greek, used both of moral decay and of final ruin."
+    ],
+    [
+     "reminder",
+     "The writer says his purpose in writing is to remind the readers of what they already know."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has only 3 chapters and can be read in twenty minutes; start at the beginning. Chapters 1 and 3 are the easier ones; chapter 2 is dense with allusions and harsh words, so keep an eye on the notes under the verses. For the most quoted lines, see 1:5–7, 1:20–21 and 3:8–9."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。有两种通行读法的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走，只有 2:15 巴兰父亲的名字照底本写「波索」，和合本写的是旧约里的「比珥」。",
+  "这封信有几处底本与和合本所跟的抄本读法不同，白话都照底本，并在那一节下面写明：2:4 底本是「幽暗的锁链」，和合本是「黑暗坑」；2:11 底本没有「在主面前」；2:13 底本是「受了害，作为不义的工价」，和合本是「得了不义的工价」；3:10 底本是地和地上所做的一切「都要显露出来」，和合本是「都要烧尽了」。",
+  "原文的句子很长，第 2 章第 4–10 节是一整句，白话拆成了几句，在第 9 节开头用括号补了「既然这样」把前后接起来。第 2 章和《犹大书》第 4–16 节内容相近，本站两处各照自己的希腊文译，没有拿一处去迁就另一处。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. Where there are two common readings the translation follows one in the text and gives the other under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version, except that in 2:15 the name of Balaam’s father follows the Greek edition (Bosor), where the Union Version gives the Old Testament form (Beor).",
+  "In several places the Greek edition differs from the manuscripts behind the Union Version; the translations follow the edition and say so under the verse: in 2:4 the edition reads \"chains of gloom\" where the Union Version has \"pits of darkness\"; in 2:11 it lacks \"before the Lord\"; in 2:13 it reads \"suffering wrong as the wage of wrongdoing\" where the Union Version has \"receiving the wage of wrongdoing\"; and in 3:10 the earth and the works in it \"will be found\" where the Union Version has \"will be burned up.\"",
+  "The Greek sentences are very long; 2:4–10 is a single sentence, which the Chinese breaks into several, supplying \"since this is so\" in parentheses at the start of verse 9 to hold it together. Chapter 2 is close in content to Jude 4–16; each is translated here from its own Greek, and neither has been adjusted to fit the other."
+ ]
+}

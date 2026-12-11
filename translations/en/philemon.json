@@ -1,0 +1,279 @@
+{
+ "slug": "philemon",
+ "chapters": [
+  {
+   "title": "Chapter 1 · A Plea to a Master for His Slave Onesimus",
+   "no": 1,
+   "intro": "Paul greets Philemon and gives thanks for his love toward the believers. Then he comes to the point: Onesimus, Philemon’s slave, has been away from his master and has become a believer where Paul is imprisoned. Paul sends him back and, appealing out of love instead of commanding, asks Philemon to receive him no longer as a slave but as a beloved brother, and offers to repay whatever he owes.",
+   "verses": [
+    {
+     "h": "30d8fee2",
+     "en": "Paul, a prisoner of Christ Jesus, and Timothy the brother, to Philemon our beloved fellow worker,",
+     "cmp": [
+      {
+       "w": "desmios Christou Iēsou",
+       "note": "字面是「基督耶稣的囚犯」，可以理解成「为基督耶稣的缘故被囚的」，和合本和白话取这种；也可以理解成「属于基督耶稣的囚犯」。保罗别的信开头多半自称「使徒」，这一封没有。",
+       "en": "Literally \"a prisoner of Christ Jesus,\" which can mean \"imprisoned for the sake of Christ Jesus,\" as the Union Version and the Chinese take it, or \"a prisoner who belongs to Christ Jesus.\" In most of his other letters Paul opens by calling himself an apostle; here he does not."
+      }
+     ]
+    },
+    {
+     "h": "8192d1da",
+     "en": "and to Apphia the sister and to Archippus our fellow soldier, and to the church at your house:",
+     "cmp": [
+      {
+       "w": "tē kat' oikon sou ekklēsia",
+       "note": "「你家里」的「你」是单数，指腓利门；这封信从第 4 节到第 21 节都是对他一个人说的，只有第 3、22、25 节的「你们」是复数。当时信徒没有专门的会堂，在信徒家里聚会。亚腓亚常被认为是腓利门的妻子，信里没有说。",
+       "en": "\"Your\" is singular and means Philemon; from verse 4 to verse 21 the letter speaks to him alone, and only the \"you\" of verses 3, 22 and 25 is plural. Believers then had no buildings of their own and met in members’ homes. Apphia is often thought to be Philemon’s wife; the letter does not say."
+      }
+     ]
+    },
+    {
+     "h": "6855c7b4",
+     "en": "grace to you and peace from God our Father and the Lord Jesus Christ."
+    },
+    {
+     "h": "a09f649f",
+     "en": "I thank my God always, making mention of you in my prayers,"
+    },
+    {
+     "h": "b37c9298",
+     "en": "hearing of your love and the faith that you have toward the Lord Jesus and for all the saints,",
+     "cmp": [
+      {
+       "w": "tēn agapēn kai tēn pistin",
+       "note": "原文的顺序是「爱、信、对主耶稣、对所有圣徒」。可以照顺序读，也可以交叉着读成「对主耶稣的信、对所有圣徒的爱」。和合本把两样分开写：「你的爱心、并你向主耶稣和众圣徒的信心」。",
+       "en": "The Greek order is \"love, faith, toward the Lord Jesus, for all the saints.\" It can be read in that order or crosswise: \"faith toward the Lord Jesus and love for all the saints.\""
+      }
+     ]
+    },
+    {
+     "h": "004b1901",
+     "en": "that the sharing of your faith may become effective in the knowledge of every good thing that is in us for Christ.",
+     "cmp": [
+      {
+       "w": "hē koinōnia tēs pisteōs sou",
+       "note": "字面是「你的信的共有」，是全信最难的一句。「共有」可以指腓利门出于信而与人分享财物、接待信徒，也可以指他与别的信徒同有这信，或把信分给人。和合本译「你与人所同有的信心」。句末字面是「归向基督」。",
+       "en": "Literally \"the sharing of your faith,\" the hardest sentence in the letter. \"Sharing\" may be Philemon’s generosity and hospitality that spring from faith, or the faith he holds in common with other believers, or his passing on of the faith. The last words are literally \"unto Christ.\""
+      }
+     ]
+    },
+    {
+     "h": "91dd2a66",
+     "en": "For I had much joy and comfort in your love, because the hearts of the saints have been refreshed through you, brother."
+    },
+    {
+     "h": "03952096",
+     "en": "Therefore, though I have much boldness in Christ to command you what is fitting,"
+    },
+    {
+     "h": "1e5e2ed5",
+     "en": "for love’s sake I rather appeal, being such a one as Paul, an old man and now also a prisoner of Christ Jesus;",
+     "cmp": [
+      {
+       "w": "presbytēs",
+       "note": "意思是「老人」。有人认为这里应该读成只差一个字母的 presbeutēs，「使者」，那样就是「基督耶稣的使者，现在又是他的囚犯」。抄本都写作「老人」。",
+       "en": "The word means \"old man.\" Some think it should be read as presbeutēs, \"ambassador,\" which differs by one letter: \"an ambassador of Christ Jesus and now also his prisoner.\" The manuscripts all read \"old man.\""
+      }
+     ]
+    },
+    {
+     "h": "68220dbf",
+     "en": "I appeal to you for my child, whom I begot in my chains, Onesimus,"
+    },
+    {
+     "h": "00998f7c",
+     "en": "who once was useless to you but now is useful both to you and to me,",
+     "cmp": [
+      {
+       "w": "achrēston … euchrēston",
+       "note": "「阿尼西母」这个名字的意思是「有用的、有益的」，是当时奴隶常用的名字。保罗用「没有用处」「很有用处」和这个名字对着说。",
+       "en": "The name Onesimus means \"useful, profitable\" and was a common slave name. Paul plays on it with \"useless\" and \"useful.\""
+      }
+     ]
+    },
+    {
+     "h": "465b760a",
+     "en": "whom I have sent back to you, him, that is, my own heart,"
+    },
+    {
+     "h": "c639436e",
+     "en": "whom I wished to keep with me, so that on your behalf he might serve me in the chains of the gospel;"
+    },
+    {
+     "h": "114e6325",
+     "en": "but without your consent I did not want to do anything, so that your good deed might not be as of necessity but of free will."
+    },
+    {
+     "h": "74191e91",
+     "en": "For perhaps for this reason he was separated from you for a while, that you might have him back forever,",
+     "cmp": [
+      {
+       "w": "echōristhē",
+       "note": "字面是被动的「被分开了」，没有说是谁使他离开，也没有说他是怎样离开的。和合本译「离开你」。传统上认为他是逃走的，信里没有用「逃」字。",
+       "en": "Literally passive, \"was separated,\" without saying who caused it or how he left. Tradition holds that he ran away; the letter does not use that word."
+      }
+     ]
+    },
+    {
+     "h": "58720804",
+     "en": "no longer as a slave but more than a slave, a beloved brother, especially to me, but how much more to you, both in the flesh and in the Lord.",
+     "cmp": [
+      {
+       "w": "kai en sarki kai en kyriō",
+       "note": "「按肉身说」指平常人和人之间的关系，「在主里」指同是信主的人。和合本把这半句连到下一节。",
+       "en": "\"In the flesh\" means in ordinary human relations; \"in the Lord\" means as fellow believers. The Union Version attaches this phrase to the next verse."
+      }
+     ]
+    },
+    {
+     "h": "dcbb5d25",
+     "en": "If then you hold me as a partner, receive him as you would me."
+    },
+    {
+     "h": "8e9c1a15",
+     "en": "And if he has wronged you in anything or owes you anything, charge this to my account."
+    },
+    {
+     "h": "f9266d96",
+     "en": "I, Paul, have written with my own hand: I will repay. Not to mention to you that you owe me even your own self."
+    },
+    {
+     "h": "bb01ea58",
+     "en": "Yes, brother, may I have benefit from you in the Lord; refresh my heart in Christ.",
+     "cmp": [
+      {
+       "w": "onaimēn",
+       "note": "「得益处」这个动词和「阿尼西母」这个名字是同一个词根，多半是有意的。",
+       "en": "The verb \"have benefit\" comes from the same root as the name Onesimus, probably on purpose."
+      }
+     ]
+    },
+    {
+     "h": "9bff99c5",
+     "en": "Confident of your obedience, I have written to you, knowing that you will do even beyond what I say."
+    },
+    {
+     "h": "a48b0fba",
+     "en": "And at the same time prepare a guest room for me, for I hope that through your prayers I will be granted to you."
+    },
+    {
+     "h": "6e126dcc",
+     "en": "Epaphras, my fellow prisoner in Christ Jesus, greets you,"
+    },
+    {
+     "h": "d2122c86",
+     "en": "as do Mark, Aristarchus, Demas, Luke, my fellow workers."
+    },
+    {
+     "h": "3a3572db",
+     "en": "The grace of the Lord Jesus Christ be with your spirit."
+    }
+   ]
+  }
+ ],
+ "title": "The Letter to Philemon",
+ "summary": "The shortest of Paul’s letters, a personal note written from prison to a believer named Philemon, asking him to receive back his slave Onesimus no longer as a slave but as a beloved brother. 1 chapter.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封私人的短信，只有 25 节，是保罗的信里最短的一封。它不讲道理，只办一件事：替一个叫阿尼西母的奴隶，向他的主人腓利门求情。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "写信的人是保罗，最早把对耶稣的信仰传到各地的人之一，写信时被关着；开头和提摩太联名，但通篇是保罗一个人对腓利门说话，所以本站的译文整封信不加引号。信里的「你」几乎都是单数，指腓利门；他是信徒，家里有教会聚会，看来是因保罗信的耶稣。学者公认这封信是保罗自己写的。年代取决于他当时关在哪里：一般认为在公元 55 到 62 年之间。信里的人名和《歌罗西书》第 4 章的几乎一样，所以一般认为腓利门住在歌罗西一带，两封信是一起送去的。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "阿尼西母是腓利门的奴隶。他离开了主人，到了保罗被囚的地方，在那里成了信徒，保罗叫他「我在捆锁中生的孩子」。他是怎样离开的，信里没有说：传统上认为是逃走的，也有学者认为他是主动来请保罗调解。信里还暗示他可能让主人受了损失。按当时罗马的法律，奴隶是主人的财产，逃走的奴隶可以受重罚。保罗打发他带着这封信回去，请腓利门接纳他，「不再当作奴隶，而是高过奴隶，是亲爱的弟兄」，并说他欠的由保罗来还。保罗有没有要腓利门释放他，信里没有明说，历来读法不一。腓利门后来怎样做的，也没有记载。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这几个词在信里出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "奴隶",
+     "原文 doulos，指属于主人、没有人身自由的人。当时罗马社会里奴隶很多，是家里和田里干活的主要人手。"
+    ],
+    [
+     "弟兄、姊妹",
+     "信耶稣的人彼此的称呼。保罗叫腓利门「弟兄」，也要他把阿尼西母当作「弟兄」。"
+    ],
+    [
+     "圣徒",
+     "属于上帝的人，就是指一般的信徒。"
+    ],
+    [
+     "捆锁、被囚",
+     "保罗写信时被关着。他在这封短信里五次提到这件事。"
+    ],
+    [
+     "心、心肝",
+     "原文字面是「内脏」，古人认为那是感情所在的地方。信里用了三次。"
+    ],
+    [
+     "教会",
+     "信耶稣的人聚成的群体。当时没有专门的会堂，在信徒家里聚会。"
+    ]
+   ]
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a short personal letter of only 25 verses, the shortest of Paul’s letters. It does not argue a teaching; it does one thing: it pleads with a master, Philemon, on behalf of a slave named Onesimus."
+  },
+  {
+   "q": "Who wrote to whom",
+   "a": "The writer is Paul, one of the first to carry faith in Jesus from place to place, a prisoner as he writes. The opening names Timothy as well, but Paul alone speaks to Philemon throughout, so this site’s translation puts no quotation marks around the letter. Nearly every \"you\" is singular and means Philemon, a believer in whose house a church met and who apparently came to faith through Paul. Scholars agree that Paul himself wrote the letter. Its date depends on where he was held; it is generally placed between 55 and 62 CE. The people named are almost the same as in Colossians 4, so Philemon is generally thought to have lived in or near Colossae, and the two letters to have been sent together."
+  },
+  {
+   "q": "What was going on",
+   "a": "Onesimus was Philemon’s slave. He had left his master, come to the place where Paul was imprisoned, and become a believer there; Paul calls him \"my child, whom I begot in my chains.\" The letter does not say how he left: tradition holds that he ran away, and some scholars think he came on purpose to ask Paul to mediate. The letter also hints that he may have caused his master some loss. Under Roman law of the time a slave was the master’s property, and a runaway could be punished severely. Paul sends him back with this letter and asks Philemon to receive him \"no longer as a slave but more than a slave, a beloved brother,\" adding that he himself will repay whatever is owed. Whether Paul is asking Philemon to free him the letter does not say outright, and readers have long differed. Nor is it recorded what Philemon did."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words appear in the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Slave",
+     "Greek doulos: a person owned by a master, without personal freedom. Slaves were numerous in Roman society and did much of the work in households and fields."
+    ],
+    [
+     "Brother, sister",
+     "What believers in Jesus called one another. Paul calls Philemon \"brother\" and asks him to treat Onesimus as a \"brother\" too."
+    ],
+    [
+     "Saints",
+     "People who belong to God, meaning ordinary believers."
+    ],
+    [
+     "Chains, prisoner",
+     "Paul was in custody when he wrote, and mentions it five times in this short letter."
+    ],
+    [
+     "Heart",
+     "Literally \"bowels,\" the inner organs, thought of as the seat of feeling. The word is used three times."
+    ],
+    [
+     "Church",
+     "The community formed by believers in Jesus. They had no buildings of their own and met in members’ homes."
+    ]
+   ]
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号。有两种通行读法的地方，正文取一种，另一种写在那一节下面。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走。",
+  "原文的 doulos，和合本在这封信里译「奴仆」，本站写「奴隶」，英文写 slave。关于奴隶的话照原文译，不缓和、不加强，也不加评论；原文没有明说的事（阿尼西母怎样离开、保罗是否要腓利门释放他），译文也不替它说，只在导读和注里写明历来有哪些读法。",
+  "这是一封信，通篇是保罗一个人对腓利门说话，所以译文整篇不加引号。原文的「你」（单数，指腓利门）和「你们」（复数，指他家里的教会）分得很清楚，白话照着分。结尾第 25 节，底本没有和合本的「我们」和「阿们」，「你们的灵」和合本译成「你的心里」，都写在那一节下面。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The English stays close to the wording and adds no parentheses. Where there are two common readings, the text follows one and the other is given under that verse. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God 神 (Shén); this site’s plain Chinese writes 上帝 (Shàngdì). Names follow the Union Version.",
+  "In this letter the Union Version renders the Greek doulos as 奴仆 (núpú, \"bond-servant\"); the Chinese here writes 奴隶 (núlì, \"slave\") and the English \"slave.\" What the letter says about the slave is translated as it stands, neither softened nor sharpened, and without comment. Where the Greek leaves something unsaid (how Onesimus left, whether Paul is asking Philemon to free him), the translation does not say it either; the introduction and notes only record how it has been read.",
+  "This is a letter, Paul speaking to Philemon throughout, so the translation puts no quotation marks around it. The Greek keeps \"you\" singular (Philemon) and \"you\" plural (the church at his house) clearly apart, and the Chinese does the same. In the closing verse 25 the edition lacks the Union Version’s \"our\" and \"Amen,\" and where the Greek has \"with your spirit\" (plural) the Union Version has \"in your heart\" (singular); these are noted under that verse."
+ ]
+}

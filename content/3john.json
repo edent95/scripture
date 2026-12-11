@@ -1,0 +1,227 @@
+{
+ "slug": "3john",
+ "order": 56,
+ "tradition": "christianity",
+ "origLang": "grc",
+ "title": "约翰三书",
+ "sanskrit": "Iōannou G",
+ "oldTranslator": "和合",
+ "summary": "新约里最短的一卷，「长老」写给朋友该犹的便信：称赞他接待了路过的弟兄，说到丢特腓喜欢居首位、不肯接待，又为低米丢作保。共 1 章。",
+ "source": {
+  "orig": {
+   "name": "SBL Greek New Testament（SBLGNT 1.2，去掉校勘符号）",
+   "en": "SBL Greek New Testament (SBLGNT 1.2, text-critical sigla removed)",
+   "url": "https://sblgnt.com/",
+   "license": "CC BY 4.0，© 2010 Society of Biblical Literature 与 Logos Bible Software",
+   "licenseEn": "CC BY 4.0, © 2010 Society of Biblical Literature and Logos Bible Software"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 该犹接待弟兄，丢特腓不肯",
+   "no": 1,
+   "intro": "「长老」写信给他所爱的该犹。他先称赞该犹照真理行事，接待了路过的弟兄，虽然彼此本不相识，并请他继续供给他们上路。接着说到丢特腓：这人喜欢居首位，不接纳长老，不接待弟兄，还把愿意接待的人赶出教会。他劝该犹学善不学恶，又为低米丢作保，盼望不久见面。",
+   "verses": [
+    {
+     "zh": "我这作长老（教会里带头的人）的，写信给亲爱的该犹，就是我在真理（上帝那里的真实）里所爱的。",
+     "old": {
+      "who": "和合本",
+      "text": "作长老的写信给亲爱的该犹、就是我诚心所爱的。",
+      "notes": [
+       {
+        "w": "诚心所爱的",
+        "note": "原文是「在真理里所爱的」，也可以读成「真心所爱的」；和合本取后一种。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ὁ πρεσβύτερος Γαΐῳ τῷ ἀγαπητῷ, ὃν ἐγὼ ἀγαπῶ ἐν ἀληθείᾳ.",
+      "tr": "Ho presbyteros Gaïōi tōi agapētōi, hon egō agapō en alētheiāi."
+     }
+    },
+    {
+     "zh": "亲爱的，我祈求你事事顺利，身体健康，正像你的灵魂顺利一样。",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的兄弟阿、我愿你凡事兴盛、身体健壮、正如你的灵魂兴盛一样。",
+      "notes": [
+       {
+        "w": "亲爱的兄弟阿",
+        "note": "原文只有「亲爱的」，「兄弟」是和合本补的；第 5、11 节同。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ἀγαπητέ, περὶ πάντων εὔχομαί σε εὐοδοῦσθαι καὶ ὑγιαίνειν, καθὼς εὐοδοῦταί σου ἡ ψυχή.",
+      "tr": "Agapēte, peri pantōn euchomai se euodousthai kai hygiainein, kathōs euodoutai sou hē psychē."
+     }
+    },
+    {
+     "zh": "有弟兄们（一同信的人）来，为你守着真理作见证，说你怎样在真理里行走，我就非常欢喜。",
+     "old": {
+      "who": "和合本",
+      "text": "有弟兄来证明你心里存的真理、正如你按真理而行、我就甚喜乐。"
+     },
+     "sa": {
+      "text": "ἐχάρην γὰρ λίαν ἐρχομένων ἀδελφῶν καὶ μαρτυρούντων σου τῇ ἀληθείᾳ, καθὼς σὺ ἐν ἀληθείᾳ περιπατεῖς.",
+      "tr": "echarēn gar lian erchomenōn adelphōn kai martyrountōn sou tēi alētheiāi, kathōs sy en alētheiāi peripateis."
+     }
+    },
+    {
+     "zh": "听见我的孩子们在真理里行走，我没有比这更大的喜乐了。",
+     "old": {
+      "who": "和合本",
+      "text": "我听见我的儿女们按真理而行、我的喜乐就没有比这个大的。"
+     },
+     "sa": {
+      "text": "μειζοτέραν τούτων οὐκ ἔχω χαράν, ἵνα ἀκούω τὰ ἐμὰ τέκνα ἐν τῇ ἀληθείᾳ περιπατοῦντα.",
+      "tr": "meizoteran toutōn ouk echō charan, hina akouō ta ema tekna en tēi alētheiāi peripatounta."
+     }
+    },
+    {
+     "zh": "亲爱的，你为弟兄们做的一切，都做得忠心，何况他们还是外来的客人；",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的兄弟阿、凡你向作客旅之弟兄所行的、都是忠心的．"
+     },
+     "sa": {
+      "text": "Ἀγαπητέ, πιστὸν ποιεῖς ὃ ἐὰν ἐργάσῃ εἰς τοὺς ἀδελφοὺς καὶ τοῦτο ξένους,",
+      "tr": "Agapēte, piston poieis ho ean ergasēi eis tous adelphous kai touto xenous,"
+     }
+    },
+    {
+     "zh": "他们在教会（信耶稣的人聚成的群体）面前为你的爱作了见证。你最好再照上帝看为配得过的样子，送他们上路；",
+     "old": {
+      "who": "和合本",
+      "text": "他们在教会面前证明了你的爱．你若配得过神、帮助他们往前行、这就好了．"
+     },
+     "sa": {
+      "text": "οἳ ἐμαρτύρησάν σου τῇ ἀγάπῃ ἐνώπιον ἐκκλησίας, οὓς καλῶς ποιήσεις προπέμψας ἀξίως τοῦ θεοῦ·",
+      "tr": "hoi emartyrēsan sou tēi agapēi enōpion ekklēsias, hous kalōs poiēseis propempsas axiōs tou theou;"
+     }
+    },
+    {
+     "zh": "因为他们是为了那名出去的，没有从外族人（这里指不信的人）那里拿什么。",
+     "old": {
+      "who": "和合本",
+      "text": "因他们是为主的名出外、对于外邦人一无所取。",
+      "notes": [
+       {
+        "w": "主的名",
+        "note": "原文只是「那名」，「主」字是和合本补的。一般理解为耶稣的名。"
+       },
+       {
+        "w": "外邦人",
+        "note": "本站写「外族人」。这里用的是另一个词，指不信的人。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὑπὲρ γὰρ τοῦ ὀνόματος ἐξῆλθον μηδὲν λαμβάνοντες ἀπὸ τῶν ἐθνικῶν.",
+      "tr": "hyper gar tou onomatos exēlthon mēden lambanontes apo tōn ethnikōn."
+     }
+    },
+    {
+     "zh": "所以我们应该接待这样的人，好让我们成为同为真理做工的人。",
+     "old": {
+      "who": "和合本",
+      "text": "所以我们应该接待这样的人、叫我们与他们一同为真理作工。"
+     },
+     "sa": {
+      "text": "ἡμεῖς οὖν ὀφείλομεν ὑπολαμβάνειν τοὺς τοιούτους, ἵνα συνεργοὶ γινώμεθα τῇ ἀληθείᾳ.",
+      "tr": "hēmeis oun opheilomen hypolambanein tous toioutous, hina synergoi ginōmetha tēi alētheiāi."
+     }
+    },
+    {
+     "zh": "我给教会写过几句话，但他们当中那个喜欢居首位的丢特腓不接纳我们。",
+     "old": {
+      "who": "和合本",
+      "text": "我曾畧畧的写信给教会．但那在教会中好为首的丢特腓不接待我们。"
+     },
+     "sa": {
+      "text": "Ἔγραψά τι τῇ ἐκκλησίᾳ· ἀλλʼ ὁ φιλοπρωτεύων αὐτῶν Διοτρέφης οὐκ ἐπιδέχεται ἡμᾶς.",
+      "tr": "Egrapsa ti tēi ekklēsiāi; allʼ ho philoprōteuōn autōn Diotrephēs ouk epidechetai hēmas."
+     }
+    },
+    {
+     "zh": "所以我如果去，要提起他所做的事：他用恶毒的话乱说我们；这还不够，他自己不接待弟兄们，有人愿意接待，他也拦阻，还把他们赶出教会。",
+     "old": {
+      "who": "和合本",
+      "text": "所以我若去、必要题说他所行的事、就是他用恶言妄论我们．还不以此为足、他自己不接待弟兄、有人愿意接待、他也禁止、并且将接待弟兄的人赶出教会。"
+     },
+     "sa": {
+      "text": "διὰ τοῦτο, ἐὰν ἔλθω, ὑπομνήσω αὐτοῦ τὰ ἔργα ἃ ποιεῖ, λόγοις πονηροῖς φλυαρῶν ἡμᾶς, καὶ μὴ ἀρκούμενος ἐπὶ τούτοις οὔτε αὐτὸς ἐπιδέχεται τοὺς ἀδελφοὺς καὶ τοὺς βουλομένους κωλύει καὶ ἐκ τῆς ἐκκλησίας ἐκβάλλει.",
+      "tr": "dia touto, ean elthō, hypomnēsō autou ta erga ha poiei, logois ponērois phlyarōn hēmas, kai mē arkoumenos epi toutois oute autos epidechetai tous adelphous kai tous boulomenous kōlyei kai ek tēs ekklēsias ekballei."
+     }
+    },
+    {
+     "zh": "亲爱的，不要学恶，要学善。行善的出于上帝；作恶的没有见过上帝。",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的兄弟阿、不要效法恶、只要效法善。行善的属乎神．行恶的未曾见过神。"
+     },
+     "sa": {
+      "text": "Ἀγαπητέ, μὴ μιμοῦ τὸ κακὸν ἀλλὰ τὸ ἀγαθόν. ὁ ἀγαθοποιῶν ἐκ τοῦ θεοῦ ἐστιν· ὁ κακοποιῶν οὐχ ἑώρακεν τὸν θεόν.",
+      "tr": "Agapēte, mē mimou to kakon alla to agathon. ho agathopoiōn ek tou theou estin; ho kakopoiōn ouch heōraken ton theon."
+     }
+    },
+    {
+     "zh": "低米丢得到了众人的见证，也得到真理本身的见证；我们也为他作见证，你知道我们的见证是真的。",
+     "old": {
+      "who": "和合本",
+      "text": "低米丢行善、有众人给他作见证．又有真理给他作见证．就是我们也给他作见证．你也知道我们的见证是真的。",
+      "notes": [
+       {
+        "w": "低米丢行善",
+        "note": "「行善」是和合本补的；原文只说大家都为低米丢作见证。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Δημητρίῳ μεμαρτύρηται ὑπὸ πάντων καὶ ὑπὸ αὐτῆς τῆς ἀληθείας· καὶ ἡμεῖς δὲ μαρτυροῦμεν, καὶ οἶδας ὅτι ἡ μαρτυρία ἡμῶν ἀληθής ἐστιν.",
+      "tr": "Dēmētriōi memartyrētai hypo pantōn kai hypo autēs tēs alētheias; kai hēmeis de martyroumen, kai oidas hoti hē martyria hēmōn alēthēs estin."
+     }
+    },
+    {
+     "zh": "我原有许多话要写给你，却不愿意用墨和笔写给你；",
+     "old": {
+      "who": "和合本",
+      "text": "我原有许多事要写给你、却不愿意用笔墨写给你．"
+     },
+     "sa": {
+      "text": "Πολλὰ εἶχον γράψαι σοι, ἀλλʼ οὐ θέλω διὰ μέλανος καὶ καλάμου σοι γράφειν·",
+      "tr": "Polla eichon grapsai soi, allʼ ou thelō dia melanos kai kalamou soi graphein;"
+     }
+    },
+    {
+     "zh": "我盼望很快见到你，我们就当面谈。",
+     "old": {
+      "who": "和合本",
+      "text": "但盼望快快的见你、我们就当面谈论．"
+     },
+     "sa": {
+      "text": "ἐλπίζω δὲ εὐθέως σε ἰδεῖν, καὶ στόμα πρὸς στόμα λαλήσομεν.",
+      "tr": "elpizō de eutheōs se idein, kai stoma pros stoma lalēsomen."
+     }
+    },
+    {
+     "zh": "愿你平安。朋友们向你问安。请你按着名字一一向那里的朋友们问安。",
+     "old": {
+      "who": "和合本",
+      "text": "愿你平安。众位朋友都问你安。请你替我按着姓名问众位朋友安。"
+     },
+     "sa": {
+      "text": "Εἰρήνη σοι. ἀσπάζονταί σε οἱ φίλοι. ἀσπάζου τοὺς φίλους κατʼ ὄνομα.",
+      "tr": "Eirēnē soi. aspazontai se hoi philoi. aspazou tous philous katʼ onoma."
+     }
+    }
+   ]
+  }
+ ]
+}

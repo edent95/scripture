@@ -1,0 +1,920 @@
+{
+ "slug": "1timothy",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting; Other Teachings; Mercy Shown to Paul",
+   "no": 1,
+   "intro": "The writer names himself as the apostle Paul, greets Timothy, and tells him to stay in Ephesus and stop certain people from teaching other things and dwelling on myths and genealogies. The law, he says, is good and is meant for wrongdoers. He recalls that he once persecuted, yet was shown mercy as a pattern for later believers, then entrusts the charge to Timothy and names two men.",
+   "verses": [
+    {
+     "h": "2f4a002b",
+     "en": "Paul, an apostle of Christ Jesus by the command of God our Savior and of Christ Jesus our hope,"
+    },
+    {
+     "h": "6ee1fda7",
+     "en": "to Timothy, a true child in faith: grace, mercy, peace from God the Father and Christ Jesus our Lord.",
+     "cmp": [
+      {
+       "w": "gnēsiō teknō en pistei",
+       "note": "gnēsios 字面是「亲生的、合法所生的」。提摩太不是保罗的亲生儿子，这是说他在信上像亲生的孩子。和合本译「因信主作我真儿子」，「主」「我」两个字是它补的。",
+       "en": "Gnēsios is literally \"legitimately born, genuine.\" Timothy was not Paul's son by birth; the phrase calls him a true child in the sphere of faith. The Union Version has yīn xìn Zhǔ zuò wǒ zhēn érzi (\"my true son through believing in the Lord\"), supplying \"the Lord\" and \"my.\""
+      }
+     ]
+    },
+    {
+     "h": "c56b5a25",
+     "en": "Just as I urged you, when I was going to Macedonia, to stay on in Ephesus so that you might charge certain people not to teach differently"
+    },
+    {
+     "h": "29a1c186",
+     "en": "nor to pay attention to myths and endless genealogies, which produce speculations rather than God's stewardship that is in faith—",
+     "cmp": [
+      {
+       "w": "oikonomian theou",
+       "note": "oikonomia 原是「管家的事务」，这里可以指上帝的安排、计划，也可以指上帝交托的管家职分。和合本译「章程」。另外，从第 3 节「正如我曾劝你」开头的这一句，原文到这里断了，没有说完；白话把它译成了完整的句子。",
+       "en": "Oikonomia is \"household management\"; here it may mean God's plan or arrangement, or the stewardship God entrusts. The Union Version has zhāngchéng (\"regulations\"). The sentence that began in verse 3 with \"Just as I urged you\" breaks off here in the Greek and is never completed; the Chinese makes it a full sentence, the English leaves it broken."
+      }
+     ]
+    },
+    {
+     "h": "2bdfba92",
+     "en": "But the goal of the charge is love from a pure heart and a good conscience and a faith without pretense,"
+    },
+    {
+     "h": "30349aed",
+     "en": "from which some have strayed and turned aside to empty talk,"
+    },
+    {
+     "h": "8df7d1d9",
+     "en": "wanting to be teachers of the law, though they understand neither what they say nor the things about which they make confident assertions."
+    },
+    {
+     "h": "e955e6ee",
+     "en": "Now we know that the law is good, if one uses it lawfully,",
+     "cmp": [
+      {
+       "w": "nomos … nomimōs",
+       "note": "原文用了同一个词根：「律法」是好的，只要人「合乎法度地」用它。",
+       "en": "The Greek plays on one root: the law (nomos) is good if one uses it lawfully (nomimōs)."
+      }
+     ]
+    },
+    {
+     "h": "495777b8",
+     "en": "knowing this, that law is not laid down for a righteous person but for the lawless and insubordinate, for the ungodly and sinners, for the unholy and profane, for those who kill fathers and those who kill mothers, for murderers,"
+    },
+    {
+     "h": "6b980145",
+     "en": "the sexually immoral, males who lie with males, slave traders, liars, perjurers, and whatever else is contrary to the healthy teaching,",
+     "cmp": [
+      {
+       "w": "arsenokoitais",
+       "note": "这个词由「男性」和「床」两个词合成，字面是「和男性同床的人」，在保存下来的希腊文里最早见于保罗的书信（另见《哥林多前书》6:9）。它确切指哪一些行为，学者看法不一。和合本译「亲男色的」。",
+       "en": "A compound of \"male\" and \"bed,\" literally \"those who bed males,\" first attested in Paul's letters (also 1 Corinthians 6:9). Scholars differ on exactly which acts it covers. The Union Version has qīn nánsè de (\"those given to male beauty\")."
+      },
+      {
+       "w": "andrapodistais",
+       "note": "指把人抓去或拐去当奴隶卖的人。和合本译「抢人口」。",
+       "en": "Those who seize or kidnap people to sell as slaves. The Union Version has qiǎng rénkǒu (\"seizers of people\")."
+      },
+      {
+       "w": "tē hygiainousē didaskalia",
+       "note": "字面是「健康的教导」。这是这几封信特有的说法，和合本译「正道」，白话写「健全的教导」。",
+       "en": "Literally \"the healthy teaching,\" a phrase characteristic of these letters. The Union Version has zhèngdào (\"the right way\")."
+      }
+     ]
+    },
+    {
+     "h": "8c8f2862",
+     "en": "according to the gospel of the glory of the blessed God, with which I was entrusted.",
+     "cmp": [
+      {
+       "w": "to euangelion tēs doxēs",
+       "note": "字面是「荣耀的福音」，可以读成「荣耀的福音」，也可以读成「讲上帝荣耀的福音」。「有福的」（makarios）和合本译「可称颂」。",
+       "en": "Literally \"the gospel of the glory,\" which may be read \"the glorious gospel\" or \"the gospel that tells of God's glory.\" For makarios (\"blessed, happy\") the Union Version has kě chēngsòng (\"worthy of praise\")."
+      }
+     ]
+    },
+    {
+     "h": "50f92544",
+     "en": "I give thanks to him who strengthened me, Christ Jesus our Lord, because he considered me faithful, appointing me to service,"
+    },
+    {
+     "h": "b1e8db8d",
+     "en": "though I was formerly a blasphemer and a persecutor and a violent man; but I was shown mercy, because I acted ignorantly in unbelief,"
+    },
+    {
+     "h": "6176326c",
+     "en": "and the grace of our Lord overflowed all the more, with the faith and love that are in Christ Jesus."
+    },
+    {
+     "h": "5c4ccf45",
+     "en": "The saying is trustworthy and worthy of full acceptance, that Christ Jesus came into the world to save sinners, of whom I am the first.",
+     "cmp": [
+      {
+       "w": "pistos ho logos",
+       "note": "「这话是可信的」是这几封信里的固定说法，共出现五次（本信 1:15、3:1、4:9，《提摩太后书》2:11，《提多书》3:8），用来引出或确认一句当时信徒中流传的话。",
+       "en": "\"The saying is trustworthy\" is a set formula in these letters, occurring five times (here, 3:1 and 4:9; 2 Timothy 2:11; Titus 3:8), introducing or confirming a saying current among believers."
+      }
+     ]
+    },
+    {
+     "h": "988a69ca",
+     "en": "But for this reason I was shown mercy, so that in me, the first, Christ Jesus might display all his patience, as a pattern for those who were going to believe on him for eternal life."
+    },
+    {
+     "h": "61ba6e0e",
+     "en": "Now to the King of the ages, incorruptible, invisible, the only God, be honor and glory to the ages of the ages. Amen."
+    },
+    {
+     "h": "33d1c888",
+     "en": "This charge I entrust to you, child Timothy, according to the prophecies previously made about you, so that by them you may fight the good fight,"
+    },
+    {
+     "h": "273d2116",
+     "en": "holding faith and a good conscience, which some have thrust away and have suffered shipwreck concerning the faith,"
+    },
+    {
+     "h": "aa656cb3",
+     "en": "among whom are Hymenaeus and Alexander, whom I have handed over to Satan so that they may be taught not to blaspheme.",
+     "cmp": [
+      {
+       "w": "paredōka tō Satana",
+       "note": "字面是「交给撒旦」。同样的说法见《哥林多前书》5:5；一般理解为把人赶出教会，信里没有解释具体怎么做。",
+       "en": "Literally \"handed over to Satan.\" The same phrase occurs in 1 Corinthians 5:5; it is usually understood as putting someone out of the church, though the letter does not explain what was done."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Prayer for All; Men and Women",
+   "no": 2,
+   "intro": "Paul urges prayer for all people, kings and high officials included, because God wants everyone saved and there is one mediator between God and humans, Christ Jesus. He then turns to men and women: men are to pray without anger; women are to dress modestly and learn quietly, and he does not permit a woman to teach or have authority over a man, citing Adam and Eve.",
+   "verses": [
+    {
+     "h": "21865076",
+     "en": "I urge, then, first of all, that petitions, prayers, intercessions and thanksgivings be made for all people,"
+    },
+    {
+     "h": "c9a73a01",
+     "en": "for kings and all who are in high position, so that we may lead a tranquil and quiet life in all godliness and dignity."
+    },
+    {
+     "h": "0aed6db5",
+     "en": "This is good and acceptable before God our Savior,"
+    },
+    {
+     "h": "983f1399",
+     "en": "who wants all people to be saved and to come to the knowledge of the truth."
+    },
+    {
+     "h": "f3506ff2",
+     "en": "For there is one God, and one mediator between God and humans, a human, Christ Jesus,"
+    },
+    {
+     "h": "6bc9da8c",
+     "en": "who gave himself as a ransom for all, the testimony at its own times,",
+     "cmp": [
+      {
+       "w": "to martyrion kairois idiois",
+       "note": "字面只有几个词：「这见证，在自己的时候」，没有动词。白话读成「这是在合适的时候所作的见证」；和合本读成将来的事（「到了时候、这事必证明出来」）。",
+       "en": "Literally just \"the testimony, at its own times,\" with no verb. The Chinese here takes it as \"this was the testimony given at the proper time\"; the Union Version reads it as future: dàole shíhou, zhè shì bì zhèngmíng chūlái (\"when the time comes, this will be proved\")."
+      }
+     ]
+    },
+    {
+     "h": "37033739",
+     "en": "for which I was appointed a herald and an apostle—I am telling the truth, I am not lying—a teacher of the nations in faith and truth."
+    },
+    {
+     "h": "7a4112c9",
+     "en": "I want, then, the men to pray in every place, lifting up holy hands without anger and argument;"
+    },
+    {
+     "h": "9bd27d28",
+     "en": "likewise also that women adorn themselves in respectable clothing, with modesty and self-control, not with braided hair and gold or pearls or costly garments,"
+    },
+    {
+     "h": "fa16d335",
+     "en": "but, as is fitting for women who profess reverence for God, through good works."
+    },
+    {
+     "h": "14db8a86",
+     "en": "Let a woman learn in quietness, in all submission."
+    },
+    {
+     "h": "c55f58cf",
+     "en": "I do not permit a woman to teach, nor to have authority over a man, but to be in quietness.",
+     "cmp": [
+      {
+       "w": "authentein",
+       "note": "这个动词在新约里只出现这一次，意思有争论。一种读法是中性的「行使权柄、辖管」，白话和英文取这一种，和合本也是（「辖管」）；另一种读法带贬义，是「专横、夺权」，那么这句禁止的是女人压制男人，而不是一般地行使权柄。",
+       "en": "This verb occurs only here in the New Testament and its sense is disputed. One reading is the neutral \"exercise authority over,\" followed here and by the Union Version, xiáguǎn (\"have control over\"); the other is negative, \"domineer, usurp authority,\" in which case what is forbidden is a woman overbearing a man rather than exercising authority as such."
+      },
+      {
+       "w": "gynaiki … andros",
+       "note": "这两个词既是「女人」「男人」，也是「妻子」「丈夫」。另一种读法是：我不准妻子教导、辖管丈夫。",
+       "en": "The two nouns mean both \"woman / man\" and \"wife / husband.\" On the other reading: I do not permit a wife to teach or have authority over her husband."
+      },
+      {
+       "w": "en hēsychia",
+       "note": "第 11、12 节是同一个词，可以是「安静、不吵闹」，也可以是「沉默、不出声」。和合本译「沉静」。",
+       "en": "The same word appears in verses 11 and 12; it can mean \"quietness, calm\" or \"silence.\" The Union Version has chénjìng (\"quiet and calm\")."
+      }
+     ]
+    },
+    {
+     "h": "42aafc0c",
+     "en": "For Adam was formed first, then Eve;"
+    },
+    {
+     "h": "d61c39ba",
+     "en": "and Adam was not deceived, but the woman, being thoroughly deceived, came into transgression."
+    },
+    {
+     "h": "bba23208",
+     "en": "But she will be saved through the childbearing, if they remain in faith and love and holiness with self-control.",
+     "cmp": [
+      {
+       "w": "sōthēsetai de dia tēs teknogonias",
+       "note": "这一句历来有几种读法。一、女人借着生儿育女（尽母亲的本分）得救，白话取这一种。二、原文「生育」前有冠词，可以读成「那一次生育」，指基督由女人所生：女人借着那一次生育得救。三、「得救」指平安度过生产；和合本译「在生产上得救」，接近这一种。",
+       "en": "This sentence has several long-standing readings. (1) Women will be saved through bearing children, that is, in the role of motherhood; the Chinese here takes this. (2) The noun has the article, \"the childbearing,\" and may point to the birth of Christ from a woman: she will be saved through that birth. (3) \"Saved\" means brought safely through childbirth; the Union Version's zài shēngchǎn shàng déjiù (\"saved in childbirth\") is close to this."
+      },
+      {
+       "w": "sōthēsetai … meinōsin",
+       "note": "原文前半句的动词是单数（「她会得救」），后半句是复数（「她们持守」）。「她」可以指夏娃，也可以泛指女人；「她们」通常理解为女人们，也有人理解为她的儿女。",
+       "en": "The first verb is singular (\"she will be saved\") and the second plural (\"if they remain\"). \"She\" may be Eve or woman in general; \"they\" is usually taken as women, sometimes as her children."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · What Overseers and Deacons Must Be",
+   "no": 3,
+   "intro": "This chapter describes who may hold two roles in the church. An overseer must be above reproach, husband of one wife, no drinker or lover of money, a good manager of his household, not a recent convert, respected by outsiders. Deacons too must be dignified and tested first. Paul writes so that Timothy will know how to behave in God's household, and ends with a short hymn about Christ.",
+   "verses": [
+    {
+     "h": "5b178f78",
+     "en": "The saying is trustworthy: if anyone aspires to oversight, he desires a good work.",
+     "cmp": [
+      {
+       "w": "pistos ho logos",
+       "note": "「这话是可信的」通常读成引出后面这句话；也有人认为它是在确认前面 2:15 那一句，应当连到上一章末尾。",
+       "en": "\"The saying is trustworthy\" is usually taken as introducing what follows; some take it as confirming 2:15 and attach it to the end of the previous chapter."
+      },
+      {
+       "w": "episkopēs",
+       "note": "字面是「照看、监管」这件事；第 2 节的 episkopos 是做这件事的人，和合本译「监督」，后来的教会用这个词称主教。这封信里它和「长老」是不是同一种人，学者看法不一。",
+       "en": "Literally \"oversight\"; the episkopos of verse 2 is the person who does it. The Union Version has jiāndū (\"overseer\"); later church usage made the word \"bishop.\" Whether in this letter overseers and elders are the same people is debated."
+      }
+     ]
+    },
+    {
+     "h": "c377c238",
+     "en": "The overseer, then, must be above reproach, a husband of one wife, sober, self-controlled, respectable, hospitable, able to teach,",
+     "cmp": [
+      {
+       "w": "mias gynaikos andra",
+       "note": "字面是「一个女人的男人」。通行的读法有几种：不可同时有几个妻子；一生只结一次婚（丧偶或离婚后不再娶）；对妻子忠实。原文没有说明是哪一种。第 12 节对执事、5:9 对寡妇（「一个男人的女人」）用的是同样的说法。",
+       "en": "Literally \"a man of one woman.\" The common readings are: not having more than one wife at a time; married only once (not remarrying after a wife's death or a divorce); faithful to his wife. The Greek does not say which. The same phrase is used of deacons in verse 12 and, reversed (\"a woman of one man\"), of widows in 5:9."
+      }
+     ]
+    },
+    {
+     "h": "a73b9d39",
+     "en": "not given to wine, not violent, but gentle, not quarrelsome, not a lover of money,"
+    },
+    {
+     "h": "219ad07d",
+     "en": "managing his own household well, having children in submission with all dignity"
+    },
+    {
+     "h": "04020c59",
+     "en": "(but if someone does not know how to manage his own household, how will he take care of God's church?),",
+     "cmp": [
+      {
+       "w": "ei de tis …",
+       "note": "底本把这一节放在圆括号里，当作插进来的一句话；英文保留了括号。白话的圆括号只用来标本站补的字，所以这里没有加。",
+       "en": "The Greek edition sets this verse in parentheses as an aside, and the English keeps them. In the Chinese, parentheses are reserved for words this site has supplied, so none are used here."
+      }
+     ]
+    },
+    {
+     "h": "f595e1b3",
+     "en": "not a recent convert, so that he may not become puffed up and fall into the judgment of the devil.",
+     "cmp": [
+      {
+       "w": "krima … tou diabolou",
+       "note": "字面是「魔鬼的审判」。可以读成「魔鬼所受的那种审判」（白话与和合本取这一种），也可以读成「魔鬼加给人的控告」。",
+       "en": "Literally \"the judgment of the devil.\" It may mean the judgment the devil himself received (followed here and by the Union Version) or the condemnation the devil brings against a person."
+      },
+      {
+       "w": "neophyton",
+       "note": "字面是「新栽的」，指刚信不久的人。",
+       "en": "Literally \"newly planted,\" meaning someone who has only recently come to believe."
+      }
+     ]
+    },
+    {
+     "h": "53e75c16",
+     "en": "And he must also have a good testimony from those outside, so that he may not fall into disgrace and a snare of the devil."
+    },
+    {
+     "h": "bc37e8fb",
+     "en": "Deacons likewise must be dignified, not double-tongued, not devoted to much wine, not greedy for shameful gain,"
+    },
+    {
+     "h": "b956b55d",
+     "en": "holding the mystery of the faith in a pure conscience."
+    },
+    {
+     "h": "ca383666",
+     "en": "And let these also be tested first, then let them serve as deacons, being blameless."
+    },
+    {
+     "h": "41fd9f4a",
+     "en": "Women likewise must be dignified, not slanderers, sober, faithful in all things.",
+     "cmp": [
+      {
+       "w": "gynaikas",
+       "note": "这个词是「女人们」，也可以是「妻子们」。夹在讲执事的两段中间，有两种通行的读法：一是指作执事的妇女，白话与和合本取这一种；二是指执事的妻子：（他们的）妻子也一样，必须庄重。原文没有「他们的」，也没有「执事」。英文照字面写。",
+       "en": "The word means \"women\" or \"wives.\" Set between two passages on deacons, it has two common readings: women who serve as deacons (followed by the Chinese here and by the Union Version: nǚ zhíshì, \"women deacons\"), or the wives of deacons (\"their wives likewise must be dignified\"). The Greek has neither \"their\" nor \"deacons.\" The English leaves it literal."
+      }
+     ]
+    },
+    {
+     "h": "6aa3bb2c",
+     "en": "Let deacons be husbands of one wife, managing children and their own households well."
+    },
+    {
+     "h": "69e08518",
+     "en": "For those who have served well as deacons gain for themselves a good standing and much boldness in the faith that is in Christ Jesus."
+    },
+    {
+     "h": "10391514",
+     "en": "These things I write to you, hoping to come to you soon,"
+    },
+    {
+     "h": "8f4a19f9",
+     "en": "but if I am delayed, so that you may know how one ought to conduct oneself in the household of God, which is the church of the living God, a pillar and foundation of the truth."
+    },
+    {
+     "h": "fdf6315a",
+     "en": "And confessedly great is the mystery of godliness: He who was manifested in flesh, vindicated in spirit, seen by angels, proclaimed among nations, believed on in the world, taken up in glory.",
+     "cmp": [
+      {
+       "w": "hos ephanerōthē …",
+       "note": "从「他在肉身里显现」起是六个短句，句式整齐，一般认为是引了一段当时信徒唱诵的诗句。",
+       "en": "From \"He who was manifested in flesh\" there are six short, matching lines, generally thought to be quoted from a hymn or creed that believers recited."
+      },
+      {
+       "w": "edikaiōthē en pneumati",
+       "note": "字面是「在灵里被称为义」，意思是被证明是对的。「灵」可以指他自己的灵（和「肉身」相对），也可以指圣灵；和合本取后一种（「被圣灵称义」）。",
+       "en": "Literally \"was justified in spirit,\" that is, shown to be in the right. \"Spirit\" may be his own spirit, set against \"flesh,\" or the Holy Spirit; the Union Version takes the latter: bèi Shènglíng chēngyì (\"justified by the Holy Spirit\")."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Those Who Forbid Marriage and Foods; Charges to Timothy",
+   "no": 4,
+   "intro": "Paul says that in later times some will abandon the faith, forbidding marriage and demanding abstinence from certain foods; he answers that everything God made is good if received with thanks. Then come instructions for Timothy himself: refuse idle tales, train for godliness, let no one look down on his youth, give himself to public reading, exhortation and teaching, and not neglect the gift he was given.",
+   "verses": [
+    {
+     "h": "b91a4c65",
+     "en": "Now the Spirit expressly says that in later times some will depart from the faith, paying attention to deceiving spirits and teachings of demons,"
+    },
+    {
+     "h": "cda5da71",
+     "en": "through the hypocrisy of liars, who are seared in their own conscience,",
+     "cmp": [
+      {
+       "w": "kekaustēriasmenōn",
+       "note": "字面是「被烙铁烙过」。可以理解成良心被烙得麻木了（和合本「烙惯了」是这个意思），也可以理解成像奴隶或罪犯那样被烙上了记号。",
+       "en": "Literally \"branded with a hot iron.\" It may mean a conscience cauterized into numbness, as the Union Version takes it with lào guàn le (\"seared until used to it\"), or a conscience branded with a mark, as slaves and criminals were."
+      }
+     ]
+    },
+    {
+     "h": "b7f15882",
+     "en": "who forbid marrying and require abstaining from foods that God created to be received with thanksgiving by those who believe and know the truth."
+    },
+    {
+     "h": "94f95ac6",
+     "en": "For every creature of God is good, and nothing is to be rejected if it is received with thanksgiving,"
+    },
+    {
+     "h": "06479a10",
+     "en": "for it is made holy through the word of God and prayer."
+    },
+    {
+     "h": "661b790c",
+     "en": "In putting these things before the brothers you will be a good servant of Christ Jesus, nourished on the words of the faith and of the good teaching that you have followed."
+    },
+    {
+     "h": "19041f34",
+     "en": "But reject the profane and old-womanish myths. Train yourself rather for godliness;"
+    },
+    {
+     "h": "269eda72",
+     "en": "for bodily training is of a little benefit, but godliness is beneficial for all things, having the promise of the life that now is and of the one to come."
+    },
+    {
+     "h": "760ec5f4",
+     "en": "The saying is trustworthy and worthy of full acceptance.",
+     "cmp": [
+      {
+       "w": "pistos ho logos",
+       "note": "「这话」指哪一句，有两种读法：指上面第 8 节讲敬虔的那句，或指下面第 10 节。原文没有标明。",
+       "en": "Which saying is meant is read two ways: the sentence about godliness in verse 8 above, or verse 10 below. The Greek does not mark it."
+      }
+     ]
+    },
+    {
+     "h": "e2f4806b",
+     "en": "For to this end we labor and are reproached, because we have set our hope on the living God, who is the Savior of all people, especially of believers."
+    },
+    {
+     "h": "fc3e6e9b",
+     "en": "Command these things and teach them."
+    },
+    {
+     "h": "60fe909e",
+     "en": "Let no one look down on your youth, but become an example for the believers in speech, in conduct, in love, in faith, in purity."
+    },
+    {
+     "h": "11deee79",
+     "en": "Until I come, give attention to the reading, to the exhortation, to the teaching.",
+     "cmp": [
+      {
+       "w": "tē anagnōsei",
+       "note": "字面是「朗读」，指聚会时当众念经书。",
+       "en": "Literally \"the reading,\" meaning the reading aloud of scripture when believers meet."
+      }
+     ]
+    },
+    {
+     "h": "a82bef67",
+     "en": "Do not neglect the gift that is in you, which was given to you through prophecy with the laying on of the hands of the council of elders.",
+     "cmp": [
+      {
+       "w": "tou presbyteriou",
+       "note": "字面是「长老团」，指长老们这个整体。《提摩太后书》1:6 说这恩赐是借着保罗自己按手得的。",
+       "en": "Literally \"the presbytery,\" the elders as a body. 2 Timothy 1:6 says the gift came through the laying on of Paul's own hands."
+      }
+     ]
+    },
+    {
+     "h": "dc25ad5a",
+     "en": "Practice these things, be in them, so that your progress may be evident to all."
+    },
+    {
+     "h": "99b273d3",
+     "en": "Pay close attention to yourself and to the teaching; persist in them, for by doing this you will save both yourself and those who hear you."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · Old and Young, Widows, and Elders",
+   "no": 5,
+   "intro": "Timothy is told how to treat different people in the church: older and younger men and women like family. A long section concerns widows: those with children or grandchildren are supported by them; only those over sixty with a good record are enrolled; younger widows Paul wants to marry. Then elders: those who lead well deserve double honor, and an accusation needs two or three witnesses.",
+   "verses": [
+    {
+     "h": "d135aac2",
+     "en": "Do not rebuke an older man harshly, but exhort him as a father, younger men as brothers,",
+     "cmp": [
+      {
+       "w": "presbyterō",
+       "note": "这个词是「年长的人」，和第 17 节的「长老」是同一个词。这里和「年轻的」对着说，指的是年纪，不是职分。",
+       "en": "The word means \"older man\" and is the same as \"elder\" in verse 17. Here, set against \"younger,\" it refers to age, not office."
+      }
+     ]
+    },
+    {
+     "h": "76acc399",
+     "en": "older women as mothers, younger women as sisters, in all purity."
+    },
+    {
+     "h": "1638d154",
+     "en": "Honor widows who are truly widows.",
+     "cmp": [
+      {
+       "w": "tima",
+       "note": "「敬重」这个词也有「付给酬报、供养」的意思；下文讲的是教会出钱供养寡妇的事。",
+       "en": "The verb \"honor\" can also carry the sense of paying or supporting; what follows concerns the church's material support of widows."
+      }
+     ]
+    },
+    {
+     "h": "b801a17c",
+     "en": "But if any widow has children or grandchildren, let them first learn to show godliness toward their own household and to make a return to their parents, for this is acceptable before God."
+    },
+    {
+     "h": "6b8d61ba",
+     "en": "Now she who is truly a widow and left alone has set her hope on God and continues in petitions and prayers night and day;"
+    },
+    {
+     "h": "230f14f8",
+     "en": "but she who lives for pleasure is dead while she lives."
+    },
+    {
+     "h": "3c409e5c",
+     "en": "Command these things too, so that they may be above reproach."
+    },
+    {
+     "h": "28b0d1e6",
+     "en": "But if anyone does not provide for his own, and especially for those of his household, he has denied the faith and is worse than an unbeliever."
+    },
+    {
+     "h": "5eda903c",
+     "en": "Let a widow be enrolled if she is not less than sixty years old, a wife of one husband,"
+    },
+    {
+     "h": "04777411",
+     "en": "well attested for good works: if she has brought up children, if she has shown hospitality, if she has washed the feet of saints, if she has helped the afflicted, if she has devoted herself to every good work."
+    },
+    {
+     "h": "d9db9141",
+     "en": "But refuse younger widows; for when their desires draw them away from Christ, they want to marry,"
+    },
+    {
+     "h": "8703fcb5",
+     "en": "incurring judgment because they have set aside their first pledge.",
+     "cmp": [
+      {
+       "w": "tēn prōtēn pistin",
+       "note": "字面是「最初的信」。通行的读法是指她们登记时许下的不再嫁、专心服事的誓约，白话取这一种，和合本也是（「当初所许的愿」）；另一种读法是指她们起初的信仰。",
+       "en": "Literally \"the first faith.\" The usual reading is the pledge they made on enrollment to remain unmarried and devoted to service, followed here and by the Union Version, dāngchū suǒ xǔ de yuàn (\"the vow first made\"); the other reading is their original faith."
+      }
+     ]
+    },
+    {
+     "h": "a2c45edc",
+     "en": "And at the same time they also learn to be idle, going around from house to house, and not only idle but also gossips and busybodies, saying things they should not."
+    },
+    {
+     "h": "be7b792e",
+     "en": "So I want younger ones to marry, to bear children, to manage a household, to give the adversary no occasion for reviling;"
+    },
+    {
+     "h": "cf3e93bc",
+     "en": "for some have already turned aside after Satan."
+    },
+    {
+     "h": "8365eb27",
+     "en": "If any believing woman has widows, let her help them, and let the church not be burdened, so that it may help those who are truly widows."
+    },
+    {
+     "h": "7b7abbfa",
+     "en": "Let the elders who lead well be counted worthy of double honor, especially those who labor in word and teaching.",
+     "cmp": [
+      {
+       "w": "diplēs timēs",
+       "note": "timē 既是「尊敬」，也是「酬金、报酬」。下一节引的两句话都和工作得报酬有关，所以不少人认为这里说的包括钱物上的供给；和合本译「敬奉」，两层意思都带着。",
+       "en": "Timē means both \"honor\" and \"payment.\" The two sayings quoted in the next verse both concern being paid for work, so many take material support to be included here. The Union Version's jìngfèng (\"reverent provision\") carries both senses."
+      }
+     ]
+    },
+    {
+     "h": "b0fcd8b8",
+     "en": "For the scripture says, “You shall not muzzle an ox while it is threshing,” and, “The worker is worthy of his wages.”",
+     "cmp": [
+      {
+       "w": "legei gar hē graphē",
+       "note": "第一句引自旧约《申命记》25:4。第二句不在旧约里，字句和《路加福音》10:7 里耶稣的话相同。",
+       "en": "The first saying is from Deuteronomy 25:4. The second is not in the Old Testament; its wording matches the saying of Jesus in Luke 10:7."
+      }
+     ]
+    },
+    {
+     "h": "94672383",
+     "en": "Do not accept an accusation against an elder, except on the evidence of two or three witnesses."
+    },
+    {
+     "h": "e5e79482",
+     "en": "Those who are sinning, rebuke before all, so that the rest also may have fear."
+    },
+    {
+     "h": "cb8bf1d9",
+     "en": "I solemnly charge you before God and Christ Jesus and the chosen angels to keep these things without prejudgment, doing nothing out of partiality."
+    },
+    {
+     "h": "32527063",
+     "en": "Do not lay hands on anyone hastily, nor share in the sins of others; keep yourself pure."
+    },
+    {
+     "h": "ac924c39",
+     "en": "No longer drink only water, but use a little wine for the sake of your stomach and your frequent illnesses."
+    },
+    {
+     "h": "b50fb5a1",
+     "en": "The sins of some people are evident, going before them to judgment, but for some they also follow after;"
+    },
+    {
+     "h": "e97421a1",
+     "en": "likewise also the good works are evident, and those that are otherwise cannot be hidden."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · Slaves; the Love of Money; Final Charges",
+   "no": 6,
+   "intro": "Slaves are to honor their masters and serve believing masters all the better. Those who teach differently love disputes and treat godliness as a way to get rich. Godliness with contentment, he says, is the real gain; the love of money is a root of all evils. Timothy is to pursue righteousness, keep the command until Christ appears, instruct the rich, and guard what was entrusted to him.",
+   "verses": [
+    {
+     "h": "64aa95a8",
+     "en": "Let all who are under a yoke as slaves consider their own masters worthy of all honor, so that the name of God and the teaching may not be blasphemed."
+    },
+    {
+     "h": "d38951f0",
+     "en": "And let those who have believing masters not look down on them because they are brothers, but rather serve them all the more as slaves, because those who benefit from the good service are believers and beloved. Teach and urge these things.",
+     "cmp": [
+      {
+       "w": "hoi tēs euergesias antilambanomenoi",
+       "note": "字面是「得着（或：致力于）善行的人」。通行的读法是指主人，他们得到奴隶好好服侍的益处，白话取这一种；另一种读法是「那些致力于行善的（主人）」，说的是主人待奴隶的好处。",
+       "en": "Literally \"those who receive (or: devote themselves to) the good deed.\" The usual reading is the masters, who benefit from their slaves' good service, as here; the other reading is \"masters who devote themselves to doing good,\" referring to the masters' kindness toward their slaves."
+      }
+     ]
+    },
+    {
+     "h": "808a1ea9",
+     "en": "If anyone teaches differently and does not agree with healthy words, those of our Lord Jesus Christ, and with the teaching that accords with godliness,"
+    },
+    {
+     "h": "c633941e",
+     "en": "he is puffed up, understanding nothing, but is sick with a craving for controversies and fights about words, from which come envy, strife, slanders, evil suspicions,",
+     "cmp": [
+      {
+       "w": "nosōn",
+       "note": "字面是「害病」，和上一节「健康的话」正好相对。和合本译「专好」。",
+       "en": "Literally \"being sick,\" set against the \"healthy words\" of the previous verse. The Union Version has zhuān hào (\"given wholly to\")."
+      }
+     ]
+    },
+    {
+     "h": "22811bb9",
+     "en": "constant friction among people corrupted in mind and deprived of the truth, who suppose that godliness is a means of gain."
+    },
+    {
+     "h": "7b396782",
+     "en": "But godliness with contentment is great gain;"
+    },
+    {
+     "h": "15c5ba15",
+     "en": "for we brought nothing into the world, and neither can we carry anything out;",
+     "cmp": [
+      {
+       "w": "hoti",
+       "note": "底本两个半句之间有一个连接词 hoti（通常是「因为」），在这里意思不顺，有的抄本改成「显然」，有的没有这个词。白话和英文照通行的处理，当作「也」来译。",
+       "en": "The Greek edition joins the two halves with hoti (normally \"because\"), which is awkward here; some manuscripts read \"it is clear that\" and some omit the word. The translations follow the usual handling and render it \"and neither.\""
+      }
+     ]
+    },
+    {
+     "h": "9b8f594c",
+     "en": "but having food and covering, with these we shall be content."
+    },
+    {
+     "h": "0e95109a",
+     "en": "But those who want to be rich fall into temptation and a snare and many foolish and harmful desires, which plunge people into ruin and destruction."
+    },
+    {
+     "h": "0c1801c3",
+     "en": "For the love of money is a root of all evils; by reaching for it some have been led astray from the faith and have pierced themselves with many pains.",
+     "cmp": [
+      {
+       "w": "rhiza … pantōn tōn kakōn",
+       "note": "「根」前面没有冠词，可以读成「一切恶事的根」（白话与和合本「万恶之根」取这一种），也可以读成「各样恶事的一个根」。",
+       "en": "\"Root\" has no article. It may be read \"the root of all evils,\" as the Chinese here and the Union Version's wàn è zhī gēn (\"the root of ten thousand evils\") take it, or \"a root of all kinds of evils.\""
+      }
+     ]
+    },
+    {
+     "h": "85eaa1ab",
+     "en": "But you, O man of God, flee these things; pursue righteousness, godliness, faith, love, endurance, gentleness."
+    },
+    {
+     "h": "302d88e5",
+     "en": "Fight the good fight of the faith; take hold of the eternal life, to which you were called and confessed the good confession before many witnesses.",
+     "cmp": [
+      {
+       "w": "hōmologēsas tēn kalēn homologian",
+       "note": "字面是「承认了那美好的承认」，指当众说出自己所信的；一般认为说的是提摩太受洗或受委派的时候。和合本译「作了那美好的见证」。下一节说耶稣在彼拉多面前也作过同样的「承认」。",
+       "en": "Literally \"confessed the good confession,\" a public declaration of what one believes, usually thought to refer to Timothy's baptism or commissioning. The Union Version has zuòle nà měihǎo de jiànzhèng (\"bore that good witness\"). The next verse says Jesus made the same \"confession\" before Pilate."
+      }
+     ]
+    },
+    {
+     "h": "eab34e50",
+     "en": "I charge you before God, who gives life to all things, and Christ Jesus, who testified the good confession before Pontius Pilate,"
+    },
+    {
+     "h": "81bf1483",
+     "en": "to keep the commandment without spot, above reproach, until the appearing of our Lord Jesus Christ,"
+    },
+    {
+     "h": "5d56ac1d",
+     "en": "which at its own times he will show, the blessed and only Sovereign, the King of those who reign as kings and Lord of those who rule as lords,"
+    },
+    {
+     "h": "fea070f9",
+     "en": "who alone has immortality, dwelling in unapproachable light, whom no human has seen or can see; to him be honor and eternal might. Amen."
+    },
+    {
+     "h": "dd6b440d",
+     "en": "Command those who are rich in the present age not to be haughty, nor to set their hope on the uncertainty of riches, but on God, who richly provides us with all things for enjoyment,"
+    },
+    {
+     "h": "81c64f99",
+     "en": "to do good, to be rich in good works, to be generous, ready to share,"
+    },
+    {
+     "h": "cd1f0020",
+     "en": "storing up for themselves a good foundation for the future, so that they may take hold of the life that is truly life."
+    },
+    {
+     "h": "601eb9dc",
+     "en": "O Timothy, guard the deposit, turning away from the profane empty talk and contradictions of what is falsely called knowledge,",
+     "cmp": [
+      {
+       "w": "tēs pseudōnymou gnōseōs",
+       "note": "字面是「名不副实的知识」。gnōsis（知识）后来成了「诺斯替派」这个名称的来源，那一派主张人靠一种秘传的知识得救；这里指的是不是他们的前身，学者看法不一。和合本译「似是而非的学问」。",
+       "en": "Literally \"the falsely named knowledge.\" Gnōsis (\"knowledge\") later gave its name to the Gnostics, who held that people are saved by a secret knowledge; whether forerunners of that movement are meant here is debated. The Union Version has sì shì ér fēi de xuéwen (\"learning that seems right but is not\")."
+      },
+      {
+       "w": "tēn parathēkēn",
+       "note": "字面是「寄存的东西」，托人保管、要原样交还的财物；这里指交托给提摩太的教导。",
+       "en": "Literally \"the deposit,\" property left in someone's keeping to be returned intact; here, the teaching entrusted to Timothy."
+      }
+     ]
+    },
+    {
+     "h": "bb4bf618",
+     "en": "which some have professed and so have missed the mark concerning the faith. Grace be with you.",
+     "cmp": [
+      {
+       "w": "meth' hymōn",
+       "note": "「你们」是复数。信是写给提摩太一个人的，结尾的祝福却是对许多人说的；较晚的抄本有的改成单数「你」，末尾还加「阿们」。",
+       "en": "\"You\" is plural. The letter is addressed to Timothy alone, but the closing blessing speaks to many; some later manuscripts change it to the singular and add \"Amen.\""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The First Letter to Timothy",
+ "summary": "A letter in Paul’s name to his younger co-worker Timothy, left in charge at Ephesus: stop those who teach otherwise, order the church’s prayer and conduct, choose overseers and deacons of proven character, care rightly for widows and elders, and beware the love of money. 6 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信，不是故事。信里写信的人自称保罗，收信的是他的学生提摩太。内容不是讲一套道理，而是一条条交代提摩太怎样带领一个地方的教会：谁可以教导，聚会时怎样祷告，什么样的人可以作监督和执事，怎样对待寡妇、长老、奴隶和有钱人。新约里这样写给带领教会的个人的信有三封：《提摩太前书》《提摩太后书》《提多书》，常合称「教牧书信」。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "信里自称是保罗写的。保罗是最早把对耶稣的信仰传到各地的人之一（他的经历见《使徒行传》后半卷）。传统上认为这封信是保罗晚年、约公元 60 年代写给提摩太的；不少学者认为是保罗去世以后、约公元 1 世纪末，有人用他的名义写的，理由是这三封信的用词、文风和里面教会的组织情形，同保罗别的信不大一样。两种看法今天都有人主张。本站的译文和导读照信里的说法写「保罗」。提摩太是路司得人（在今土耳其中南部），母亲是犹太人，父亲是希腊人，年轻时就跟着保罗四处传道，保罗在别的信里也常提到他。全信的「我」是写信的人，「你」是提摩太。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "照信里说的，保罗去了马其顿，把提摩太留在以弗所（今土耳其西岸的大城）。那里的教会里有人在教别样的东西：纠缠编造的故事和没完没了的家谱，想作律法的教师，禁止嫁娶，叫人戒掉某些食物，还有人把敬虔当成发财的门路。信要提摩太制止这些人，并把教会里的秩序安排好。那时的教会没有专门的房子，信徒在各人家里聚会，所以信里把教会叫作「上帝的家」，也常拿管家来比管教会。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是它不像《罗马书》那样一步步论证，而是一条接一条的吩咐，中间夹着几段颂赞和几句当时流传的话（「这话是可信的」后面或前面的那一句）。二是三个职分的名称：监督、长老、执事。信里没有解释它们各管什么，监督和长老是不是同一种人，学者看法也不一。三是有几段历来争论很大：第 2 章后半讲女人不可教导、要顺服，第 6 章开头讲奴隶要尊敬主人。本站照原文译，不缓和、不加强，也不加评论；原文有两种通行读法的，正文取一种，另一种写在那一节下面。四是信里常用「健康的」和「害病」来形容教导，白话写成「健全的教导」。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "敬虔",
+     "敬畏上帝，并且照这样去生活。这个词在这封信里出现得特别多。"
+    ],
+    [
+     "健全的教导",
+     "字面是「健康的教导」，指写信的人认为正确、对人有益的教导，和「别样的教导」相对。"
+    ],
+    [
+     "监督",
+     "照管一个地方教会的人。希腊文是「照看的人」，后来教会里的「主教」一词由它而来。"
+    ],
+    [
+     "长老",
+     "教会里带头的年长者。这个词本来就是「年纪大的人」，第 5 章开头就是这个意思。"
+    ],
+    [
+     "执事",
+     "在教会里办事服侍的人。这个词平常的意思是「服事的人、仆人」，4:6 就是这样用的。"
+    ],
+    [
+     "信、信仰",
+     "希腊文是同一个词。指人对上帝的信靠时，本站写「信」；指所信的内容时，写「信仰」。"
+    ],
+    [
+     "按手",
+     "把手放在人头上，表示委派他担任某项职分，或为他祷告。"
+    ],
+    [
+     "奥秘",
+     "从前隐藏、如今上帝已经显明的事。"
+    ],
+    [
+     "显现",
+     "指基督将来再来。"
+    ],
+    [
+     "救主",
+     "拯救人的那一位。这封信里多半用来称上帝，也用来称基督耶稣。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信 6 章，不长，可以一口气读完。第 1 章是开头和保罗讲自己的经历；第 2、3 章讲聚会和教会里的职分；第 4 章是对提摩太本人的嘱咐，最容易读；第 5 章讲寡妇和长老；第 6 章讲奴隶、钱财和最后的嘱咐。想先读最有名的句子，看 6:6–10 讲知足和贪财的那一段。读完可以接着读《提摩太后书》，那一封更像一封私人的信。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "It is a letter, not a story. The writer names himself as Paul; the recipient is his pupil Timothy. It does not develop one argument but gives Timothy instruction after instruction on leading a local church: who may teach, how to pray when the church meets, what kind of people may be overseers and deacons, and how to treat widows, elders, slaves and the rich. The New Testament has three such letters to individual church leaders, 1 Timothy, 2 Timothy and Titus, often called the Pastoral Letters."
+  },
+  {
+   "q": "Who wrote it, and to whom",
+   "a": "The letter says it is from Paul, one of the first to carry faith in Jesus from place to place (his story is told in the second half of Acts). Tradition holds that Paul wrote it late in his life, in the 60s CE; many scholars think it was written in his name after his death, toward the end of the first century, because the vocabulary, the style and the church organization in these three letters differ from Paul’s other letters. Both views are held today. This site’s translation and introductions say \"Paul,\" as the letter does. Timothy came from Lystra, in what is now south-central Turkey; his mother was Jewish and his father Greek, and he traveled with Paul from his youth. Paul often mentions him in other letters. Throughout, \"I\" is the writer and \"you\" is Timothy."
+  },
+  {
+   "q": "The setting",
+   "a": "According to the letter, Paul has gone on to Macedonia and left Timothy in Ephesus, a large city on the west coast of what is now Turkey. Some in the church there are teaching other things: dwelling on myths and endless genealogies, wanting to be teachers of the law, forbidding marriage, demanding abstinence from certain foods, and treating godliness as a way to make money. Timothy is to stop them and put the church’s life in order. Churches then had no buildings of their own; believers met in homes, which is why the letter calls the church \"the household of God\" and compares leading it to managing a household."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, unlike Romans it does not argue step by step; it gives one instruction after another, with a few doxologies and some sayings current at the time (the sentence before or after \"The saying is trustworthy\"). Second, there are three titles, overseer, elder and deacon. The letter does not explain what each did, and scholars differ on whether overseers and elders are the same people. Third, some passages have long been fiercely disputed: the second half of chapter 2, on women not teaching and being submissive, and the opening of chapter 6, on slaves honoring their masters. This site translates them as they stand, neither softened nor sharpened, and without comment; where the Greek has two common readings, one is in the text and the other is given under the verse. Fourth, the letter often calls teaching \"healthy\" or \"sick\"; the English keeps \"healthy teaching.\""
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Godliness",
+     "Reverence for God and a life lived accordingly. The word is unusually frequent in this letter."
+    ],
+    [
+     "Healthy teaching",
+     "Literally \"healthy,\" often translated \"sound\": the teaching the writer holds to be right and good for people, as against \"teaching differently.\""
+    ],
+    [
+     "Overseer",
+     "One who looks after a local church. The Greek word, \"one who watches over,\" later became \"bishop.\""
+    ],
+    [
+     "Elder",
+     "A senior man who leads in the church. The word simply means \"older man,\" and has that sense at the start of chapter 5."
+    ],
+    [
+     "Deacon",
+     "One who serves and carries out tasks in the church. The ordinary meaning of the word is \"servant,\" as in 4:6."
+    ],
+    [
+     "Faith, the faith",
+     "One Greek word. It can mean a person’s trust in God or the content of what is believed."
+    ],
+    [
+     "Laying on of hands",
+     "Placing hands on someone’s head to appoint that person to a role, or to pray for them."
+    ],
+    [
+     "Mystery",
+     "Something once hidden that God has now made known."
+    ],
+    [
+     "Appearing",
+     "The future coming of Christ."
+    ],
+    [
+     "Savior",
+     "The one who saves. In this letter it is mostly a title for God, and also for Christ Jesus."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has 6 short chapters and can be read at one sitting. Chapter 1 is the opening and Paul’s account of himself; chapters 2 and 3 deal with worship and church roles; chapter 4, the easiest, is addressed to Timothy personally; chapter 5 covers widows and elders; chapter 6 covers slaves, money and the final charges. For the best-known lines, read 6:6–10 on contentment and the love of money. Afterward you can go on to 2 Timothy, which reads more like a personal letter."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。这是一封信，全篇是写信的人在说话，所以译文整篇不加引号，只有引经书的地方才用。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走；和合本的「外邦人」本站写「外族人」，「撒但」写「撒旦」。",
+  "这封信里底本与和合本有两处读法不同：3:16 那段诗句的开头，底本是「他」，和合本照较晚的抄本作「神在肉身显现」；4:10 底本是「受人辱骂」，和合本照另一些抄本作「努力」。白话都照底本译，并在那一节注明。另外，和合本把 6:15 开头的「显明」挪到了 6:16，白话照原文的次序。",
+  "有几处原文有两种以上通行的读法，白话在正文里取了一种，其余的写在那一节下面，不作判断：2:12「辖管」一词的意思，以及那一节说的是女人和男人还是妻子和丈夫；2:15「借着生儿育女得救」；3:2「只作一个女人的丈夫」；3:11 的「妇女」是作执事的妇女还是执事的妻子；5:12「起初的誓约」；5:17「加倍的敬奉」；6:2 得到好处的是谁。讲妇女和奴隶的几段照原文译，没有缓和，也没有加评论。三个职分的名称跟和合本写「监督」「长老」「执事」，每章第一次出现时括号里有一句说明。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. This is a letter in which the writer speaks throughout, so the translation puts no quotation marks around it and uses them only where scripture is quoted. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God 神 (Shén); this site’s plain Chinese writes 上帝 (Shàngdì). Names follow the Union Version.",
+  "In two places the Greek edition and the Union Version follow different readings. At 3:16 the hymn begins \"He who\" in the edition, while the Union Version follows later manuscripts with \"God was manifested in the flesh.\" At 4:10 the edition reads \"are reproached,\" while the Union Version follows other manuscripts with \"strive.\" The Chinese follows the edition in both and says so under the verse. The Union Version also moves the verb \"will show\" from the start of 6:15 into 6:16; the Chinese keeps the Greek order.",
+  "In several places the Greek has two or more common readings. The translation follows one and gives the others under the verse without deciding between them: the meaning of the verb \"have authority over\" in 2:12, and whether that verse speaks of woman and man or wife and husband; \"saved through the childbearing\" in 2:15; \"husband of one wife\" in 3:2; whether the \"women\" of 3:11 are women deacons or deacons’ wives; \"their first pledge\" in 5:12; \"double honor\" in 5:17; and who benefits in 6:2. The passages on women and on slaves are translated as they stand, neither softened nor commented on. The three titles are rendered \"overseer,\" \"elder\" and \"deacon\"; in the Chinese each carries a short gloss at its first appearance in a chapter."
+ ]
+}
