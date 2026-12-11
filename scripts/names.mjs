@@ -517,7 +517,62 @@ const QURAN = `
 穆萨|Musa|圣经的摩西 Moses
 易卜拉欣|Ibrahim|圣经的亚伯拉罕 Abraham
 法老|Fir‘awn|圣经的法老 Pharaoh
-阿德|‘Ad
+阿丹!|Adam|圣经的亚当 Adam
+努哈!|Nuh|圣经的挪亚 Noah
+伊斯玛仪|Isma‘il|圣经的以实玛利 Ishmael
+伊斯哈格|Ishaq|圣经的以撒 Isaac
+叶尔孤白|Ya‘qub|圣经的雅各 Jacob
+优素福|Yusuf|圣经的约瑟 Joseph
+哈伦!|Harun|圣经的亚伦 Aaron
+达五德|Dawud|圣经的大卫 David
+素莱曼|Sulayman|圣经的所罗门 Solomon
+安优卜|Ayyub|圣经的约伯 Job
+优努斯|Yunus|圣经的约拿 Jonah
+宰凯里雅|Zakariyya|圣经的撒迦利亚 Zechariah
+叶哈雅|Yahya|圣经的施洗约翰 John
+麦尔彦|Maryam|圣经的马利亚 Mary
+尔撒!|‘Isa|圣经的耶稣 Jesus
+鲁特!|Lut|圣经的罗得 Lot
+吉卜利勒|Jibril|圣经的加百列 Gabriel
+米卡勒|Mikal|圣经的米迦勒 Michael
+易勒雅斯|Ilyas|圣经的以利亚 Elijah
+艾勒叶赛尔|al-Yasa‘|圣经的以利沙 Elisha
+艾勒叶赛|al-Yasa‘|圣经的以利沙 Elisha
+塔鲁特|Talut|圣经的扫罗 Saul
+查鲁特|Jalut|圣经的歌利亚 Goliath
+戈伦!|Qarun|圣经的可拉 Korah
+麦德彦|Madyan|圣经的米甸 Midian
+赛伯邑|Saba’|圣经的示巴 Sheba
+欧宰尔|‘Uzayr|圣经的以斯拉 Ezra
+雅朱者|Ya’juj|圣经的歌革 Gog
+马朱者|Ma’juj|圣经的玛各 Magog
+易卜劣厮|Iblis
+穆罕默德|Muhammad
+呼德!|Hud
+撒立哈|Salih
+舒阿卜|Shu‘ayb
+鲁格曼|Luqman
+伊德里斯|Idris
+易德立斯|Idris
+助勒基福勒|Dhul-Kifl
+左勒盖尔奈英|Dhul-Qarnayn
+哈曼!|Haman
+撒米里|as-Samiri
+哈鲁特|Harut
+马鲁特|Marut
+仪姆兰|‘Imran
+阿宰尔|Azar
+宰德!|Zayd
+麦地那|Madinah
+麦加!|Makkah
+叶斯里卜|Yathrib
+白德尔|Badr
+伍侯德|Uhud
+侯奈因|Hunayn
+塔布克|Tabuk
+克尔白|Ka‘bah
+朱迪山|Mount Judi
+阿德!|‘Ad
 赛莫德|Thamud
 艾布·赖海卜|Abu Lahab
 古莱什|Quraysh
@@ -528,17 +583,25 @@ const QURAN = `
 图瓦|Tuwa
 `;
 
-// 英文版里对应的写法(核对用):古兰经英文版写的是 Moses、Abraham、Pharaoh
-const QURAN_EN = { Musa: 'Moses', Ibrahim: 'Abraham', 'Fir‘awn': 'Pharaoh', '‘Ad': 'Ad', '‘Illiyyun': 'Illiyyun' };
+// 英文版里对应的写法(核对用):古兰经英文版写的是 Moses、Abraham、Pharaoh 这些圣经里的通行名
+const QURAN_EN = {
+  Musa: 'Moses', Ibrahim: 'Abraham', 'Fir‘awn': 'Pharaoh', Nuh: 'Noah', 'Isma‘il': 'Ishmael', Ishaq: 'Isaac', 'Ya‘qub': 'Jacob', Yusuf: 'Joseph',
+  Harun: 'Aaron', Dawud: 'David', Sulayman: 'Solomon', Ayyub: 'Job', Yunus: 'Jonah', Zakariyya: 'Zechariah', Yahya: 'John', Maryam: 'Mary', '‘Isa': 'Jesus',
+  Lut: 'Lot', Jibril: 'Gabriel', Mikal: 'Michael', Ilyas: 'Elijah', 'al-Yasa‘': 'Elisha', Talut: 'Saul', Jalut: 'Goliath', Qarun: 'Korah', Madyan: 'Midian',
+  'Saba’': 'Sheba', '‘Uzayr': 'Ezra', 'Ya’juj': 'Gog', 'Ma’juj': 'Magog', Madinah: 'Medina', Makkah: 'Mecca', 'Ka‘bah': 'Kaaba', '‘Ad': 'Ad', '‘Illiyyun': 'Illiyyun',
+  'Shu‘ayb': 'Shu', '‘Imran': 'Imran', 'as-Samiri': 'Samiri',
+};
 
 function parse(src, enCheck = {}) {
   return src
     .trim()
     .split('\n')
     .map((line) => {
-      const [zh, en, note] = line.split('|');
+      // 中文名后面带「!」:不会撞平常词的两字名,英文版那一节没有对应的词(名字在补的括号里)也照标
+      const [zhRaw, en, note] = line.split('|');
       const ens = en.split('/');
-      return { zh, ens, note, check: ens.map((e) => enCheck[e] ?? e) };
+      const safe = zhRaw.endsWith('!');
+      return { zh: safe ? zhRaw.slice(0, -1) : zhRaw, ens, note, safe, check: ens.map((e) => enCheck[e] ?? e) };
     })
     .sort((a, b) => b.zh.length - a.zh.length);
 }
@@ -575,7 +638,7 @@ export function splitNames(book, zh, enText = '') {
         const n = (used[e.zh] = (used[e.zh] ?? -1) + 1);
         en = seq[Math.min(n, seq.length - 1)] ?? found[0];
       } else if (found.length === 1) en = found[0];
-      else if (e.ens.length === 1 && e.zh.length >= 3) en = e.ens[0];
+      else if (e.ens.length === 1 && (e.zh.length >= 3 || e.safe)) en = e.ens[0];
     }
     if (en) {
       if (plain) out.push(plain);
@@ -598,10 +661,12 @@ export function splitNames(book, zh, enText = '') {
 export function namesHtml(book, zh, enText, seen, esc) {
   const parts = splitNames(book, zh, enText);
   let html = '';
+  let depth = 0; // 现在是不是在一个圆括号里面
   for (let k = 0; k < parts.length; k++) {
     const p = parts[k];
     if (typeof p === 'string') {
       html += esc(p);
+      depth += (p.match(/（/g) ?? []).length - (p.match(/）/g) ?? []).length;
       continue;
     }
     const first = !seen.has(p.en);
@@ -614,13 +679,18 @@ export function namesHtml(book, zh, enText, seen, esc) {
     const gap = `${han(typeof prev === 'string' ? prev.at(-1) : prev) ? ' gl' : ''}${han(typeof next === 'string' ? next[0] : next) ? ' gr' : ''}`;
     const name = `<span class="nm-zh">${esc(p.zh)}</span><span class="nm-en${gap}" lang="en">${esc(p.en)}</span>`;
     if (!first) html += `<span class="nm">${name}</span>`;
+    // 名字本来就在一个括号里(你（穆罕默德）):不再套一层括号,英文直接跟在后面
+    else if (depth > 0) html += `<span class="nm">${name}<span class="nm-tip"> ${esc(p.en)}</span></span>`;
     else if (typeof next === 'string' && next.startsWith('（')) {
       // 原有的括号只是写了对应的圣经名字(穆萨（摩西）)时,用带英文的说明换掉它,不重复
+      // 原有的括号已经写了对应的圣经名字(穆萨（圣经里的摩西）、哈伦（摩西的哥哥亚伦）)时不重复:只在那个名字后面补上英文
       const close = next.indexOf('）');
-      const same = p.note && close > 0 && p.note.includes(next.slice(1, close));
-      html += same
-        ? `<span class="nm">${name}</span>（<span class="nm-tip">${esc(tip)}</span>${esc(next.slice(close))}`
+      const inner = close > 0 ? next.slice(1, close) : '';
+      const [, cn, enb] = /^圣经的(\S+) (.+)$/.exec(p.note ?? '') ?? [];
+      html += cn && inner.includes(cn)
+        ? `<span class="nm">${name}</span>（<span class="nm-tip">${esc(p.en)}，</span>${esc(inner.replace(cn, `${cn} ${enb}`))}${esc(next.slice(close))}`
         : `<span class="nm">${name}</span>（<span class="nm-tip">${esc(tip)}，</span>${esc(next.slice(1))}`;
+      depth += (next.match(/（/g) ?? []).length - (next.match(/）/g) ?? []).length;
       k += 1;
     } else html += `<span class="nm">${name}<span class="nm-tip">（${esc(tip)}）</span></span>`;
   }

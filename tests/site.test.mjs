@@ -457,6 +457,11 @@ test('人名、地名带英文：同名的人按英文版那一节挑，平常�
   assert.match(html, /（<span class="nm-tip">Peter，<\/span>门徒里带头的）/);
   const q = namesHtml({ tradition: 'islam' }, '穆萨的故事', 'the story of Moses', new Set(), esc);
   assert.match(q, /（Musa，圣经的摩西 Moses）/);
+  // 名字本来就在括号里：不叠两层括号
+  assert.match(namesHtml({ tradition: 'islam' }, '你（穆罕默德）的主', 'your Lord', new Set(), esc).replace(/<[^>]+>/g, ''), /你（穆罕默德Muhammad Muhammad）的主/);
+  // 白话的括号里已经写了圣经名字时，只在那个名字后面补英文，不重复
+  const q2 = namesHtml({ tradition: 'islam' }, '哈伦（摩西的哥哥亚伦）说', 'Aaron said', new Set(), esc);
+  assert.match(q2, /哈伦<\/span>.*（<span class="nm-tip">Harun，<\/span>摩西的哥哥亚伦 Aaron）/);
   assert.deepEqual(splitNames({ tradition: 'chinese' }, '约翰', 'John'), ['约翰']);
 
   build();
