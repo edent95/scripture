@@ -1,0 +1,2334 @@
+{
+ "slug": "daniel",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Daniel Is Taken to Babylon and Refuses the King's Food",
+   "no": 1,
+   "intro": "The king of Babylon besieges Jerusalem and takes young nobles of Judah to his palace for training, among them Daniel and three companions. Daniel will not eat the king's food; he and his friends eat vegetables instead, and after ten days they look better than the rest. In wisdom the four outdo every magician in the kingdom.",
+   "verses": [
+    {
+     "h": "10a46823",
+     "en": "In the third year of the reign of Jehoiakim king of Judah, Nebuchadnezzar king of Babylon came to Jerusalem and besieged it.",
+     "cmp": [
+      {
+       "w": "bishnat shalosh",
+       "note": "约雅敬第三年约在公元前 605 年。耶利米书用另一种算法，把尼布甲尼撒元年记在约雅敬第四年。",
+       "en": "The third year of Jehoiakim is about 605 BCE. The book of Jeremiah counts differently and puts the first year of Nebuchadnezzar in the fourth year of Jehoiakim."
+      }
+     ]
+    },
+    {
+     "h": "8ee75963",
+     "en": "The Lord gave Jehoiakim king of Judah into his hand, and some of the vessels of the house of God. He brought them to the land of Shinar, to the house of his god, and he brought the vessels into the treasure house of his god."
+    },
+    {
+     "h": "f45c47c1",
+     "en": "The king told Ashpenaz, the chief of his officials, to bring in some of the Israelites, of the royal seed and of the nobles,",
+     "cmp": [
+      {
+       "w": "sar hasarisim",
+       "note": "字面是「内侍的头」。这个词也泛指宫里的官员，不一定是阉人。白话沿用通行的「太监长」。",
+       "en": "Literally \"chief of the officials.\" The word can mean court officers in general, not necessarily eunuchs."
+      },
+      {
+       "w": "yisrael",
+       "note": "这里的「以色列人」指犹大国的人:犹大是以色列十二个支派中的一个,犹大国的人也称以色列人。",
+       "en": "\"Israelites\" here means the people of Judah; Judah was one of the twelve tribes of Israel, and its people are also called Israelites."
+      }
+     ]
+    },
+    {
+     "h": "66bfb51c",
+     "en": "young men in whom there was no blemish, good-looking, skilled in all wisdom, knowing knowledge, understanding learning, and with strength to stand in the king's palace; and to teach them the writing and the language of the Chaldeans.",
+     "cmp": [
+      {
+       "w": "kasdim",
+       "note": "「迦勒底人」在这里指一个民族，所以说他们的文字和语言。到第 2 章，同一个词又指王身边的一类学者。",
+       "en": "\"Chaldeans\" here means a people, hence their writing and language. In chapter 2 the same word names a class of scholars at the king's court."
+      }
+     ]
+    },
+    {
+     "h": "d0051445",
+     "en": "The king assigned them a daily portion from the king's food and from the wine he drank, and to rear them for three years, at the end of which they were to stand before the king."
+    },
+    {
+     "h": "8d5b6cab",
+     "en": "Among them, from the sons of Judah, were Daniel, Hananiah, Mishael and Azariah."
+    },
+    {
+     "h": "656134a6",
+     "en": "The chief of the officials gave them names: to Daniel he gave Belteshazzar, to Hananiah Shadrach, to Mishael Meshach, and to Azariah Abednego.",
+     "cmp": [
+      {
+       "w": "shemot",
+       "note": "四个原来的希伯来名字都有意思：但以理是「上帝是我的审判者」，哈拿尼雅是「耶和华施恩」，米沙利是「谁像上帝」，亚撒利雅是「耶和华帮助」。四个新名字是巴比伦的名字，学者对它们的意思看法不一，本站不下断语。",
+       "en": "The four Hebrew names have meanings: Daniel \"God is my judge,\" Hananiah \"the LORD has shown grace,\" Mishael \"who is what God is?\", Azariah \"the LORD has helped.\" The new names are Babylonian, and scholars differ on what they mean."
+      }
+     ]
+    },
+    {
+     "h": "1bce03d0",
+     "en": "Daniel set it on his heart that he would not defile himself with the king's food or with the wine he drank, and he asked the chief of the officials that he might not defile himself.",
+     "cmp": [
+      {
+       "w": "yitga'al",
+       "note": "原文只说「玷污」，没有说为什么，也没有说是食物的哪一点使人玷污（有人读成食物按律法不洁净，有人读成和拜神有关，有人读成这是在王的筵席上受恩）。本站照原文，不替它解释。",
+       "en": "The text says only \"defile,\" without saying why or what about the food would do it. Readers have taken it as food forbidden by the law, as food linked to the worship of other gods, or as the bond of eating at the king's table. This site follows the text and gives no reason."
+      }
+     ]
+    },
+    {
+     "h": "23a0c973",
+     "en": "God gave Daniel favor and compassion in the eyes of the chief of the officials."
+    },
+    {
+     "h": "df63361a",
+     "en": "The chief of the officials said to Daniel, \"I fear my lord the king, who has assigned your food and your drink. Why should he see your faces looking worse than the young men of your own age? You would make my head forfeit to the king.\""
+    },
+    {
+     "h": "63769bfb",
+     "en": "Daniel said to the steward whom the chief of the officials had appointed over Daniel, Hananiah, Mishael and Azariah,",
+     "cmp": [
+      {
+       "w": "meltsar",
+       "note": "一个官职名，意思不很确定，一般读成看管、供给饮食的人。",
+       "en": "A title of uncertain meaning, generally taken as an attendant or steward in charge of provisions."
+      }
+     ]
+    },
+    {
+     "h": "4eefdb79",
+     "en": "\"Please test your servants for ten days: let us be given vegetables to eat and water to drink.",
+     "cmp": [
+      {
+       "w": "zero'im",
+       "note": "字面是「种出来的东西」，指蔬菜，可能也包括豆类和谷类。",
+       "en": "Literally \"things sown\": vegetables, and possibly pulses and grain as well."
+      }
+     ]
+    },
+    {
+     "h": "daa42bed",
+     "en": "Then let our appearance and the appearance of the young men who eat the king's food be seen by you, and deal with your servants according to what you see.\""
+    },
+    {
+     "h": "1bebde7a",
+     "en": "He listened to them in this matter and tested them for ten days."
+    },
+    {
+     "h": "102995d2",
+     "en": "At the end of ten days their appearance was seen to be better, and they were fatter in flesh, than all the young men who ate the king's food."
+    },
+    {
+     "h": "6cc16ac8",
+     "en": "So the steward kept taking away their food and the wine they were to drink, and kept giving them vegetables."
+    },
+    {
+     "h": "ea3f7853",
+     "en": "As for these four young men, God gave them knowledge and skill in all writing and wisdom; and Daniel understood every vision and dream.",
+     "cmp": [
+      {
+       "w": "sefer vechokhmah",
+       "note": "「书」这个词也指文字、文书。和合本在这里加了一句小注，说「学问」原文作「智慧」。",
+       "en": "The word for \"book\" also means writing or document. The Chinese Union Version adds a small note that its \"learning\" is \"wisdom\" in the Hebrew."
+      }
+     ]
+    },
+    {
+     "h": "322eeadf",
+     "en": "At the end of the days that the king had said to bring them in, the chief of the officials brought them in before Nebuchadnezzar."
+    },
+    {
+     "h": "49945bfb",
+     "en": "The king spoke with them, and among them all none was found like Daniel, Hananiah, Mishael and Azariah; and they stood before the king."
+    },
+    {
+     "h": "140d7b88",
+     "en": "In every matter of wise understanding that the king asked of them, he found them ten times better than all the magicians and enchanters in all his kingdom."
+    },
+    {
+     "h": "0ff9537e",
+     "en": "And Daniel was there until the first year of King Cyrus.",
+     "cmp": [
+      {
+       "w": "shenat achat lekhoresh",
+       "note": "古列王元年约在公元前 538 年，就是巴比伦被波斯攻下之后的第一年。但以理书后面还有一处记着古列王第三年的事（第 10 章）。",
+       "en": "The first year of Cyrus is about 538 BCE, the first year after Persia took Babylon. A later passage of the book is dated to the third year of Cyrus (chapter 10)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · The King's Dream of the Great Statue",
+   "no": 2,
+   "intro": "Nebuchadnezzar has a dream and orders his wise men to tell both the dream and its meaning, on pain of death. Daniel asks God for the secret and is shown it: a great statue of gold, silver, bronze, iron and clay, struck down by a stone that becomes a mountain. The king bows to Daniel and raises him to high office.",
+   "verses": [
+    {
+     "h": "669c56d3",
+     "en": "In the second year of the reign of Nebuchadnezzar, Nebuchadnezzar dreamed dreams, and his spirit was troubled, and his sleep was gone from him.",
+     "cmp": [
+      {
+       "w": "shenat shtayim",
+       "note": "第 1 章说这几个年轻人要受三年的教养，这里却说是王在位第二年。两处怎么对得上，历来有几种说法（例如两处用的纪年算法不同），原文没有交代。",
+       "en": "Chapter 1 says the young men were to be trained for three years, yet here it is the king's second year. How the two fit together has been explained in several ways (for example, different ways of counting years); the text does not say."
+      },
+      {
+       "w": "nihyetah alav",
+       "note": "「睡不着了」字面是「他的睡眠从他身上过去了」，也有人读成「睡眠临到他身上」，就是他睡着了又被梦惊醒。",
+       "en": "Literally \"his sleep was over upon him.\" Some read it instead as \"his sleep came upon him,\" that is, he slept and was disturbed by the dream."
+      }
+     ]
+    },
+    {
+     "h": "a596add6",
+     "en": "The king commanded that the magicians, the enchanters, the sorcerers and the Chaldeans be called to tell the king his dreams. So they came and stood before the king."
+    },
+    {
+     "h": "7465e453",
+     "en": "The king said to them, \"I have had a dream, and my spirit is troubled to know the dream.\""
+    },
+    {
+     "h": "8dff4d18",
+     "en": "The Chaldeans spoke to the king in Aramaic, \"O king, live forever! Tell the dream to your servants, and we will declare the interpretation.\"",
+     "cmp": [
+      {
+       "w": "aramit",
+       "note": "原文在这个词之后换成亚兰文，写法和希伯来文相近，当时是通行各地的书面语和外交用语。书里的亚兰文从 2:4 后半句起，到第 7 章结尾为止，第 8 章起又回到希伯来文。",
+       "en": "From this word on the text switches to Aramaic, a language close to Hebrew that was then the common written and diplomatic language of the region. The Aramaic runs from the second half of 2:4 to the end of chapter 7; chapter 8 returns to Hebrew."
+      },
+      {
+       "w": "malka le'almin chayi",
+       "note": "「愿王万岁」是对王说话的客套话，字面是「愿王活到永远」。",
+       "en": "\"Live forever\" is the courtly greeting to a king."
+      }
+     ]
+    },
+    {
+     "h": "7833a172",
+     "en": "The king answered and said to the Chaldeans, \"The matter has gone from me. If you do not make known to me the dream and its interpretation, you shall be cut in pieces, and your houses shall be made a dunghill.",
+     "cmp": [
+      {
+       "w": "azda",
+       "note": "这个词有两种读法：一是「已经离开我了」，就是王把梦忘了（本站取这一种，也是传统读法）；二是「我的话是定了的」，就是王记得梦，要用这个办法试他们是不是真有本事。第 9 节的话两种读法都说得通。和合本在这里加了小注「或作我已定命」。",
+       "en": "The word has two readings: \"gone from me,\" meaning the king has forgotten the dream (taken here, and the traditional reading), or \"firmly decided,\" meaning the king remembers it and is testing them. Verse 9 fits either. The Chinese Union Version adds a small note \"or: I have decided.\""
+      }
+     ]
+    },
+    {
+     "h": "9618f1fb",
+     "en": "But if you show the dream and its interpretation, you shall receive from me gifts and rewards and great honor. Therefore show me the dream and its interpretation.\""
+    },
+    {
+     "h": "d6806083",
+     "en": "They answered a second time and said, \"Let the king tell the dream to his servants, and we will show its interpretation.\""
+    },
+    {
+     "h": "9d5adb6b",
+     "en": "The king answered and said, \"I know for certain that you are buying time, because you see that the matter has gone from me."
+    },
+    {
+     "h": "0aedbdc3",
+     "en": "If you do not make the dream known to me, there is but one sentence for you. You have agreed together to speak lying and corrupt words before me until the times change. Therefore tell me the dream, and I shall know that you can show me its interpretation.\""
+    },
+    {
+     "h": "dbd01565",
+     "en": "The Chaldeans answered the king and said, \"There is not a man on earth who can show the king's matter, for no great and powerful king has ever asked such a thing of any magician or enchanter or Chaldean."
+    },
+    {
+     "h": "733fe85c",
+     "en": "The thing the king asks is difficult, and there is no one else who can show it before the king, except the gods, whose dwelling is not with flesh.\"",
+     "cmp": [
+      {
+       "w": "elahin di medarhon im-bisra",
+       "note": "字面是「众神，他们的住处不在有血肉的人中间」。这是迦勒底人（异族人）的话，说的是他们所信的众神，不是以色列的上帝。",
+       "en": "Literally \"the gods whose dwelling is not with flesh.\" This is the Chaldeans speaking of their own gods, not the God of Israel."
+      }
+     ]
+    },
+    {
+     "h": "bfbf41d2",
+     "en": "Because of this the king was angry and very furious, and commanded that all the wise men of Babylon be destroyed."
+    },
+    {
+     "h": "9251fd59",
+     "en": "So the decree went out, and the wise men were about to be killed; and they sought Daniel and his companions to kill them."
+    },
+    {
+     "h": "d6970a30",
+     "en": "Then Daniel replied with counsel and discretion to Arioch, the captain of the king's guard, who had gone out to kill the wise men of Babylon."
+    },
+    {
+     "h": "517fbd9e",
+     "en": "He answered and said to Arioch, the king's officer, \"Why is the decree from the king so harsh?\" Then Arioch made the matter known to Daniel."
+    },
+    {
+     "h": "19935f2b",
+     "en": "So Daniel went in and asked the king to give him time, that he might show the king the interpretation."
+    },
+    {
+     "h": "f41504e5",
+     "en": "Then Daniel went to his house and made the matter known to Hananiah, Mishael and Azariah, his companions,"
+    },
+    {
+     "h": "c4e4ed9f",
+     "en": "that they might seek mercy from the God of heaven concerning this mystery, so that Daniel and his companions would not be destroyed with the rest of the wise men of Babylon."
+    },
+    {
+     "h": "c1657b22",
+     "en": "Then the mystery was revealed to Daniel in a vision of the night. Then Daniel blessed the God of heaven."
+    },
+    {
+     "h": "1419fa64",
+     "en": "Daniel answered and said, \"Blessed be the name of God from age to age, for wisdom and might are his."
+    },
+    {
+     "h": "764afff2",
+     "en": "He changes times and seasons; he removes kings and sets up kings; he gives wisdom to the wise and knowledge to those who have understanding."
+    },
+    {
+     "h": "0ed007f3",
+     "en": "He reveals the deep and hidden things; he knows what is in the darkness, and light dwells with him."
+    },
+    {
+     "h": "bd0b16d3",
+     "en": "To you, O God of my fathers, I give thanks and praise, for you have given me wisdom and might, and have now made known to me what we asked of you; for you have made known to us the king's matter.\""
+    },
+    {
+     "h": "f4aec06a",
+     "en": "Therefore Daniel went in to Arioch, whom the king had appointed to destroy the wise men of Babylon, and said to him, \"Do not destroy the wise men of Babylon; bring me in before the king, and I will show the king the interpretation.\""
+    },
+    {
+     "h": "6e352caa",
+     "en": "Then Arioch in haste brought Daniel in before the king and said thus to him, \"I have found a man among the exiles of Judah who will make known the interpretation to the king.\""
+    },
+    {
+     "h": "2b92ef39",
+     "en": "The king answered and said to Daniel, whose name was Belteshazzar, \"Are you able to make known to me the dream that I have seen and its interpretation?\""
+    },
+    {
+     "h": "2cd21dbb",
+     "en": "Daniel answered before the king and said, \"The mystery that the king asks, neither wise men, enchanters, magicians nor diviners can show to the king.",
+     "cmp": [
+      {
+       "w": "chakkimin",
+       "note": "第 12 节里「巴比伦的智者」是泛称，这里的「智者」却和法师、术士、占卦的并排，只是其中的一类。同一个词在书里两种用法都有。",
+       "en": "In verse 12 \"the wise men of Babylon\" is a general term; here \"wise men\" stands beside enchanters, magicians and diviners as one class among them. The same word is used both ways in the book."
+      }
+     ]
+    },
+    {
+     "h": "937502e8",
+     "en": "But there is a God in heaven who reveals mysteries, and he has made known to King Nebuchadnezzar what will be in the latter days. Your dream and the visions of your head upon your bed are these:",
+     "cmp": [
+      {
+       "w": "be'acharit yomayya",
+       "note": "字面是「在日子的末尾」。这个词在希伯来文圣经里有时指不远的将来，有时指很远的将来或终结的时候，要看上下文。这里本站译成「往后的日子」，不下判断。",
+       "en": "Literally \"in the end of days.\" In the Hebrew Bible the phrase can mean the nearer or the more distant future, or a final time, depending on context. Here it is rendered \"the days to come,\" with no judgment."
+      }
+     ]
+    },
+    {
+     "h": "95ae8e3a",
+     "en": "To you, O king, as you lay on your bed, thoughts came about what would be after this; and he who reveals mysteries has made known to you what will be."
+    },
+    {
+     "h": "02e21ace",
+     "en": "But as for me, this mystery has been revealed to me, not because of any wisdom that I have more than all the living, but in order that the interpretation may be made known to the king, and that you may know the thoughts of your heart."
+    },
+    {
+     "h": "0ce2b72d",
+     "en": "\"You, O king, were looking, and behold, a great statue. This statue, mighty and of exceeding brightness, stood before you, and its appearance was frightening.",
+     "cmp": [
+      {
+       "w": "tselem",
+       "note": "这个词指一座立像，原文没有说它是神像还是别的像。",
+       "en": "The word means a standing image; the text does not say whether it is an idol or some other kind of statue."
+      }
+     ]
+    },
+    {
+     "h": "0862c4c6",
+     "en": "The head of this statue was of fine gold, its chest and arms of silver, its belly and thighs of bronze,"
+    },
+    {
+     "h": "00e28ab0",
+     "en": "its legs of iron, its feet partly of iron and partly of clay."
+    },
+    {
+     "h": "fe7d6035",
+     "en": "You were looking until a stone was cut out, not by hands, and it struck the statue on its feet of iron and clay and broke them in pieces."
+    },
+    {
+     "h": "4c93b9a0",
+     "en": "Then the iron, the clay, the bronze, the silver and the gold were broken in pieces together and became like the chaff of the summer threshing floors; and the wind carried them away, so that not a trace of them could be found. But the stone that struck the statue became a great mountain and filled the whole earth."
+    },
+    {
+     "h": "09214f53",
+     "en": "This was the dream; now we will tell its interpretation before the king."
+    },
+    {
+     "h": "3e4bfe55",
+     "en": "You, O king, king of kings, to whom the God of heaven has given the kingdom, the power, the might and the glory,"
+    },
+    {
+     "h": "b63ad281",
+     "en": "and into whose hand he has given, wherever the sons of men dwell, the beasts of the field and the birds of the heavens, making you ruler over them all: you are the head of gold."
+    },
+    {
+     "h": "8e70815b",
+     "en": "After you shall arise another kingdom inferior to you, and yet a third kingdom, of bronze, which shall rule over all the earth."
+    },
+    {
+     "h": "657b2aa1",
+     "en": "And there shall be a fourth kingdom, strong as iron, because iron breaks in pieces and subdues all things; and like iron that crushes, it shall break and crush all these."
+    },
+    {
+     "h": "140840f3",
+     "en": "And as you saw the feet and toes, partly of potter's clay and partly of iron, it shall be a divided kingdom; but some of the firmness of iron shall be in it, just as you saw iron mixed with the miry clay."
+    },
+    {
+     "h": "56fb123e",
+     "en": "And as the toes of the feet were partly iron and partly clay, so the kingdom shall be partly strong and partly brittle."
+    },
+    {
+     "h": "2104ca11",
+     "en": "As you saw the iron mixed with the miry clay, so they will mix with one another in the seed of men, but they will not hold together, just as iron does not mix with clay.",
+     "cmp": [
+      {
+       "w": "bizra anasha",
+       "note": "字面是「靠人的种」。有人读成靠通婚结成联盟，有人读成不同的人群混杂在一起。原文没有说是哪一种，白话写成「靠人的后代」。",
+       "en": "Literally \"in the seed of men.\" Some read it as alliance by intermarriage, others as different peoples being mingled. The text does not say which; the plain Chinese keeps the wording close."
+      }
+     ]
+    },
+    {
+     "h": "3ce9c100",
+     "en": "And in the days of those kings the God of heaven will set up a kingdom that shall never be destroyed, nor shall its rule be left to another people. It shall break in pieces and bring to an end all these kingdoms, and it shall stand forever,"
+    },
+    {
+     "h": "2c6c9568",
+     "en": "just as you saw that a stone was cut from the mountain, not by hands, and that it broke in pieces the iron, the bronze, the clay, the silver and the gold. The great God has made known to the king what shall be after this. The dream is certain, and its interpretation sure.\""
+    },
+    {
+     "h": "35ce6f7a",
+     "en": "Then King Nebuchadnezzar fell on his face and paid homage to Daniel, and commanded that an offering and incense be presented to him.",
+     "cmp": [
+      {
+       "w": "segid",
+       "note": "「下拜」这个词在第 3 章里是拜金像的那个词。这里原文没有说王是把但以理当成神，还是只是极其敬重他。",
+       "en": "The verb \"paid homage\" is the same one used in chapter 3 for worshiping the golden statue. The text does not say whether the king takes Daniel for a god or only honors him very highly."
+      }
+     ]
+    },
+    {
+     "h": "fe0c6581",
+     "en": "The king answered Daniel and said, \"Truly your God is the God of gods and the Lord of kings and a revealer of mysteries, for you have been able to reveal this mystery.\""
+    },
+    {
+     "h": "3c5e0715",
+     "en": "Then the king gave Daniel high honors and many great gifts, and made him ruler over the whole province of Babylon and chief of the prefects over all the wise men of Babylon."
+    },
+    {
+     "h": "7815efbe",
+     "en": "Daniel made a request of the king, and he appointed Shadrach, Meshach and Abednego over the affairs of the province of Babylon; but Daniel was at the king's gate.",
+     "cmp": [
+      {
+       "w": "bitra malka",
+       "note": "「王的朝门」字面是「王的门口」。古代城门口是官员办公、审案的地方，所以一般读成留在朝廷里任职。",
+       "en": "Literally \"in the gate of the king.\" The city gate was where officials sat and cases were heard, so this is generally read as serving at the royal court."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · The Golden Statue and the Fiery Furnace",
+   "no": 3,
+   "intro": "Nebuchadnezzar sets up a golden statue and orders everyone to bow when the music sounds, on pain of the furnace. Shadrach, Meshach and Abednego refuse and are thrown into the heated furnace, yet they walk in the fire unharmed. The king blesses their God and promotes them. The chapter ends with the opening of the king's letter to the nations.",
+   "verses": [
+    {
+     "h": "315eaddd",
+     "en": "King Nebuchadnezzar made a statue of gold, sixty cubits high and six cubits wide, and set it up on the plain of Dura in the province of Babylon."
+    },
+    {
+     "h": "d684184b",
+     "en": "Then King Nebuchadnezzar sent to gather the satraps, the prefects, the governors, the counselors, the treasurers, the judges, the magistrates and all the officials of the provinces to come to the dedication of the statue that King Nebuchadnezzar had set up."
+    },
+    {
+     "h": "b9fe5c9e",
+     "en": "Then the satraps, the prefects, the governors, the counselors, the treasurers, the judges, the magistrates and all the officials of the provinces were gathered for the dedication of the statue that King Nebuchadnezzar had set up, and they stood before the statue that Nebuchadnezzar had set up.",
+     "cmp": [
+      {
+       "w": "achashdarpenayya",
+       "note": "这一串官名多是波斯话借来的词，每个词具体指哪一级官，学者的看法不完全一致，白话取通行的读法。",
+       "en": "Most of these titles are Persian loanwords, and scholars do not fully agree on which rank each names; the plain-Chinese takes the usual readings."
+      }
+     ]
+    },
+    {
+     "h": "a4b941a7",
+     "en": "Then the herald proclaimed aloud, \"To you it is commanded, O peoples, nations and languages:"
+    },
+    {
+     "h": "64b671b7",
+     "en": "when you hear the sound of the horn, pipe, lyre, trigon, harp, bagpipe and every kind of music, you are to fall down and worship the golden statue that King Nebuchadnezzar has set up.",
+     "cmp": [
+      {
+       "w": "qarna mashroqita qaitros",
+       "note": "这几样乐器的名字里有几个是希腊话借来的词，每一样具体是什么乐器，今天不能完全确定。白话和英文都取通行的译法，同一份名单每次出现都用同一个写法。",
+       "en": "Several of these instrument names are Greek loanwords, and exactly what each instrument was cannot now be settled. Both versions use the usual renderings, the same way each time the list recurs."
+      }
+     ]
+    },
+    {
+     "h": "a9ee9a4d",
+     "en": "Whoever does not fall down and worship shall immediately be thrown into a furnace of blazing fire.\""
+    },
+    {
+     "h": "0b3443be",
+     "en": "Therefore, as soon as all the peoples heard the sound of the horn, pipe, lyre, trigon, harp and every kind of music, all the peoples, nations and languages fell down and worshiped the golden statue that King Nebuchadnezzar had set up."
+    },
+    {
+     "h": "b3d44c82",
+     "en": "Therefore at that time certain Chaldeans came forward and accused the Jews.",
+     "cmp": [
+      {
+       "w": "akhalu qartseyhon",
+       "note": "字面是「吃了他们的碎块」，是恶意控告的习惯说法。",
+       "en": "Literally \"ate their pieces,\" an idiom for a malicious accusation."
+      }
+     ]
+    },
+    {
+     "h": "5744d4ce",
+     "en": "They declared to King Nebuchadnezzar, \"O king, live forever!"
+    },
+    {
+     "h": "7f6b5980",
+     "en": "You, O king, have made a decree that everyone who hears the sound of the horn, pipe, lyre, trigon, harp, bagpipe and every kind of music shall fall down and worship the golden statue,"
+    },
+    {
+     "h": "1c01cd8c",
+     "en": "and whoever does not fall down and worship shall be thrown into a furnace of blazing fire."
+    },
+    {
+     "h": "000b58dc",
+     "en": "There are certain Jews whom you have appointed over the affairs of the province of Babylon: Shadrach, Meshach and Abednego. These men, O king, pay no heed to you; they do not serve your god or worship the golden statue that you have set up.\""
+    },
+    {
+     "h": "113fe7d5",
+     "en": "Then Nebuchadnezzar in rage and fury commanded that Shadrach, Meshach and Abednego be brought. So these men were brought before the king."
+    },
+    {
+     "h": "c246bf26",
+     "en": "Nebuchadnezzar answered and said to them, \"Is it true, Shadrach, Meshach and Abednego, that you do not serve my god or worship the golden statue that I have set up?",
+     "cmp": [
+      {
+       "w": "hatsda",
+       "note": "这个词的意思不能肯定：一般读成「是故意的吗」，也有人读成「是真的吗」。",
+       "en": "The meaning of this word is uncertain: usually \"is it on purpose,\" but some read \"is it true.\""
+      }
+     ]
+    },
+    {
+     "h": "2d63d34d",
+     "en": "Now if you are ready, when you hear the sound of the horn, pipe, lyre, trigon, harp, bagpipe and every kind of music, to fall down and worship the statue that I have made...! But if you do not worship, you shall immediately be thrown into a furnace of blazing fire; and who is the god who will deliver you out of my hands?\""
+    },
+    {
+     "h": "008805c1",
+     "en": "Shadrach, Meshach and Abednego answered and said to the king, \"O Nebuchadnezzar, we have no need to answer you in this matter."
+    },
+    {
+     "h": "c9496cec",
+     "en": "If our God whom we serve is able to deliver us, he will deliver us from the furnace of blazing fire; and from your hand, O king, he will deliver us.",
+     "cmp": [
+      {
+       "w": "hen itay elahana",
+       "note": "开头两个词有两种读法：「如果我们的上帝能够救我们」（本站取这一种），或「要是有这回事，我们的上帝能够救我们」，就是照被扔进炉子这件事说。",
+       "en": "The opening words can be read \"If our God is able to deliver us\" (taken here), or \"If it comes to that, our God is able to deliver us,\" meaning if they are thrown in."
+      }
+     ]
+    },
+    {
+     "h": "a3a50259",
+     "en": "But if not, be it known to you, O king, that we will not serve your god or worship the golden statue that you have set up.\""
+    },
+    {
+     "h": "8b4864cd",
+     "en": "Then Nebuchadnezzar was filled with fury, and the look of his face was changed against Shadrach, Meshach and Abednego. He ordered that the furnace be heated seven times more than it was usually heated."
+    },
+    {
+     "h": "900a2a8d",
+     "en": "And he commanded some of the mighty men of his army to bind Shadrach, Meshach and Abednego and to throw them into the furnace of blazing fire."
+    },
+    {
+     "h": "ce72ac58",
+     "en": "Then these men were bound in their trousers, their tunics, their caps and their other garments, and were thrown into the furnace of blazing fire.",
+     "cmp": [
+      {
+       "w": "sarbal patash karbela",
+       "note": "这三样衣物的名字意思不很确定，有人读成裤子、内袍、帽子（本站取这个读法），有人读成外袍、内衣、头巾。",
+       "en": "The meanings of the three garment names are uncertain: trousers, tunics and caps (taken here), or mantles, tunics and turbans."
+      }
+     ]
+    },
+    {
+     "h": "2fb6088f",
+     "en": "Because the king's command was urgent and the furnace overheated, the flame of the fire killed those men who took up Shadrach, Meshach and Abednego."
+    },
+    {
+     "h": "765ff40e",
+     "en": "And these three men, Shadrach, Meshach and Abednego, fell bound into the furnace of blazing fire."
+    },
+    {
+     "h": "38519c95",
+     "en": "Then King Nebuchadnezzar was astonished and rose up in haste. He said to his ministers, \"Did we not cast three men bound into the fire?\" They answered the king, \"True, O king.\""
+    },
+    {
+     "h": "7f25268d",
+     "en": "He answered and said, \"But I see four men unbound, walking in the midst of the fire, and they are not hurt; and the appearance of the fourth is like a son of the gods.\"",
+     "cmp": [
+      {
+       "w": "bar elahin",
+       "note": "字面是「神明的儿子」。第 28 节王说，上帝差了他的使者救了这三个人。原文没有说这第四个是谁。",
+       "en": "Literally \"a son of the gods.\" In verse 28 the king says that God sent his angel and delivered the three men. The text does not say who the fourth is."
+      }
+     ]
+    },
+    {
+     "h": "cebb8220",
+     "en": "Then Nebuchadnezzar came near to the door of the furnace of blazing fire and declared, \"Shadrach, Meshach and Abednego, servants of the Most High God, come out and come here!\" Then Shadrach, Meshach and Abednego came out from the midst of the fire."
+    },
+    {
+     "h": "5c0eccb6",
+     "en": "And the satraps, the prefects, the governors and the king's ministers gathered and saw that the fire had no power over the bodies of these men; the hair of their heads was not singed, their trousers were not changed, and no smell of fire had come upon them."
+    },
+    {
+     "h": "0e2f7f63",
+     "en": "Nebuchadnezzar answered and said, \"Blessed be the God of Shadrach, Meshach and Abednego, who has sent his angel and delivered his servants, who trusted in him, and set aside the king's command, and yielded up their bodies rather than serve or worship any god except their own God."
+    },
+    {
+     "h": "0cc1a0c9",
+     "en": "Therefore I make a decree: any people, nation or language that speaks anything against the God of Shadrach, Meshach and Abednego shall be cut in pieces, and their houses shall be made a dunghill; for there is no other god who is able to deliver in this way.\""
+    },
+    {
+     "h": "1cc372d1",
+     "en": "Then the king promoted Shadrach, Meshach and Abednego in the province of Babylon."
+    },
+    {
+     "h": "669f0f72",
+     "en": "King Nebuchadnezzar to all peoples, nations and languages that dwell in all the earth: May your peace abound!",
+     "cmp": [
+      {
+       "w": "3:31–33",
+       "note": "这三节在希伯来文底本里是第 3 章的结尾，和合本把它们算作第 4 章的 1 到 3 节。所以底本第 4 章的节号都比和合本少三（底本 4:1 是和合本 4:4）。本站节号跟底本，对照栏的和合本已经挪到对应的位置。",
+       "en": "In the Hebrew text these three verses close chapter 3; the Chinese Union Version counts them as 4:1-3. So every verse number in chapter 4 here is three lower than in that version (4:1 here is 4:4 there). This site follows the Hebrew numbering, and the comparison column has been moved to match."
+      }
+     ]
+    },
+    {
+     "h": "f539a819",
+     "en": "It has seemed good to me to declare the signs and wonders that the Most High God has done for me."
+    },
+    {
+     "h": "6cdb6e72",
+     "en": "How great are his signs, and how mighty his wonders! His kingdom is an everlasting kingdom, and his dominion is from generation to generation."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · The King's Second Dream: the Tree That Reached the Sky",
+   "no": 4,
+   "intro": "Nebuchadnezzar tells his own story. He dreams of a tree reaching the sky that is cut down, leaving a stump. Daniel says the dream is about the king: he will be driven from people to live like a beast for seven times, until he knows that the Most High rules. It comes true; the king recovers his mind and praises God.",
+   "verses": [
+    {
+     "h": "c120ad20",
+     "en": "I, Nebuchadnezzar, was at ease in my house and flourishing in my palace.",
+     "cmp": [
+      {
+       "w": "4:1",
+       "note": "这一节是和合本的 4:4。底本把第 3 章最后三节（和合本的 4:1 到 4:3）算在第 3 章，所以这一章的节号都比和合本少三，一直到最后一节（底本 4:34，和合本 4:37）。",
+       "en": "This verse is 4:4 in the Chinese Union Version. The Hebrew text counts the last three verses of that version's chapter 4 opening (its 4:1-3) as the end of chapter 3, so every verse number in this chapter is three lower than there, through the last verse (here 4:34, there 4:37)."
+      }
+     ]
+    },
+    {
+     "h": "2c3fece5",
+     "en": "I saw a dream, and it made me afraid; as I lay on my bed, the thoughts and the visions of my head alarmed me."
+    },
+    {
+     "h": "ac17b6a1",
+     "en": "So I made a decree that all the wise men of Babylon be brought in before me, that they might make known to me the interpretation of the dream."
+    },
+    {
+     "h": "048ac08e",
+     "en": "Then the magicians, the enchanters, the Chaldeans and the diviners came in, and I told the dream before them, but they could not make known to me its interpretation."
+    },
+    {
+     "h": "1dfa8626",
+     "en": "At last Daniel came in before me, whose name is Belteshazzar after the name of my god, and in whom is the spirit of the holy gods; and I told the dream before him:",
+     "cmp": [
+      {
+       "w": "keshum elahi",
+       "note": "「伯提沙撒」这个名字里据说含有巴比伦神的名字，所以王说是「照我的神的名字」起的。「圣洁的神明」是复数；也有人读成单数的「圣洁的上帝」。",
+       "en": "The name Belteshazzar is said to contain the name of a Babylonian god, hence \"after the name of my god.\" \"Holy gods\" is plural; some read it as the singular \"the holy God.\""
+      }
+     ]
+    },
+    {
+     "h": "90d0b5c1",
+     "en": "\"O Belteshazzar, chief of the magicians, because I know that the spirit of the holy gods is in you and that no mystery is too difficult for you, tell me the visions of my dream that I have seen and their interpretation."
+    },
+    {
+     "h": "163c2de9",
+     "en": "The visions of my head as I lay on my bed were these: I was looking, and behold, a tree in the midst of the earth, and its height was great."
+    },
+    {
+     "h": "ea8ec8d2",
+     "en": "The tree grew and became strong, and its top reached to heaven, and it was visible to the end of the whole earth."
+    },
+    {
+     "h": "652ef15b",
+     "en": "Its leaves were beautiful and its fruit abundant, and in it was food for all. The beasts of the field found shade under it, the birds of the heavens lived in its branches, and all flesh was fed from it."
+    },
+    {
+     "h": "bd6581fc",
+     "en": "I was looking in the visions of my head as I lay on my bed, and behold, a watcher, a holy one, came down from heaven.",
+     "cmp": [
+      {
+       "w": "ir vekaddish",
+       "note": "「守望者」这个词在希伯来文圣经里只出现在这一章（第 10、14、20 节）。字面是「醒着的」，一般读成天上的使者。第 14 节里和「圣者们」并说。",
+       "en": "The word \"watcher\" appears in the Hebrew Bible only in this chapter (verses 10, 14, 20). Literally \"one who is awake,\" it is generally taken as a heavenly messenger. In verse 14 it is paired with \"holy ones.\""
+      }
+     ]
+    },
+    {
+     "h": "c8fd4ef7",
+     "en": "He cried aloud and said thus: 'Cut down the tree and chop off its branches, strip off its leaves and scatter its fruit; let the beasts flee from under it and the birds from its branches."
+    },
+    {
+     "h": "5ef69062",
+     "en": "But leave the stump of its roots in the earth, with a band of iron and bronze, in the tender grass of the field. Let him be wet with the dew of heaven, and let his portion be with the beasts in the grass of the earth."
+    },
+    {
+     "h": "fb861030",
+     "en": "Let his heart be changed from a man's, and let a beast's heart be given to him; and let seven times pass over him.",
+     "cmp": [
+      {
+       "w": "shivah iddanin",
+       "note": "字面是「七个时候」。每一个「时候」有多长，原文没有说：传统上多读成七年，也有读成七个季节或七个月的。从第 12 节起，原文里树的「它」和人的「他」分不开：树墩、铁链是树，露水、心、草却是在说一个人。白话从「让他被露水打湿」起写成「他」。",
+       "en": "Literally \"seven times.\" How long each \"time\" is, the text does not say: traditionally read as seven years, but also as seasons or months. From verse 12 on, the Aramaic does not separate \"it\" (the tree) from \"he\" (a man): the stump and band belong to the tree, but the dew, the heart and the grass speak of a person. The plain Chinese writes \"he\" from \"let him be wet with the dew.\""
+      }
+     ]
+    },
+    {
+     "h": "d4c657bc",
+     "en": "The sentence is by the decree of the watchers, the matter by the word of the holy ones, to the end that the living may know that the Most High rules the kingdom of men and gives it to whom he will, and sets over it the lowliest of men.'"
+    },
+    {
+     "h": "d122b7ec",
+     "en": "This is the dream that I, King Nebuchadnezzar, saw. And you, O Belteshazzar, tell its interpretation, because all the wise men of my kingdom are not able to make known to me the interpretation, but you are able, for the spirit of the holy gods is in you.\""
+    },
+    {
+     "h": "969b1b64",
+     "en": "Then Daniel, whose name was Belteshazzar, was appalled for a moment, and his thoughts alarmed him. The king answered and said, \"Belteshazzar, let not the dream or its interpretation alarm you.\" Belteshazzar answered and said, \"My lord, may the dream be for those who hate you and its interpretation for your enemies!",
+     "cmp": [
+      {
+       "w": "marai chelma lesanekha",
+       "note": "这是对王说话的客套话，字面是「愿这个梦归给恨你的人」，意思是愿坏事落在王的仇敌身上，不要落在王身上。另外，从这一节开始，告示里改用第三人称讲王和但以理，一直讲到第 30 节；第 31 节又回到「我」。",
+       "en": "This is a courtly formula: may the evil fall on the king's enemies, not on the king. Note also that from this verse the king's letter speaks of the king and Daniel in the third person, through verse 30; verse 31 returns to \"I.\""
+      }
+     ]
+    },
+    {
+     "h": "afb30e49",
+     "en": "The tree that you saw, which grew and became strong, whose top reached to heaven and which was visible to the whole earth,"
+    },
+    {
+     "h": "7acc3abd",
+     "en": "whose leaves were beautiful and its fruit abundant, and in which was food for all, under which the beasts of the field lived, and in whose branches the birds of the heavens dwelt,"
+    },
+    {
+     "h": "68d2213d",
+     "en": "it is you, O king, who have grown and become strong. Your greatness has grown and reaches to heaven, and your dominion to the end of the earth."
+    },
+    {
+     "h": "d8f281c4",
+     "en": "And whereas the king saw a watcher, a holy one, coming down from heaven and saying, 'Cut down the tree and destroy it, but leave the stump of its roots in the earth, with a band of iron and bronze, in the tender grass of the field; and let him be wet with the dew of heaven, and let his portion be with the beasts of the field, until seven times pass over him,'"
+    },
+    {
+     "h": "6c7dbad0",
+     "en": "this is the interpretation, O king: it is a decree of the Most High, which has come upon my lord the king."
+    },
+    {
+     "h": "cb711ebd",
+     "en": "You shall be driven from among men, and your dwelling shall be with the beasts of the field. You shall be fed grass like an ox, and you shall be wet with the dew of heaven; and seven times shall pass over you, until you know that the Most High rules the kingdom of men and gives it to whom he will."
+    },
+    {
+     "h": "7c759aff",
+     "en": "And as for the command to leave the stump of the tree's roots, your kingdom shall be sure for you from the time that you know that Heaven rules.",
+     "cmp": [
+      {
+       "w": "shamayya",
+       "note": "原文这里用「天」来指上帝，不直接写上帝的名。同一种说法后来在犹太人的书里很常见。",
+       "en": "The text says \"Heaven\" in place of naming God directly. The same manner of speaking later becomes common in Jewish writing."
+      }
+     ]
+    },
+    {
+     "h": "e462fa2a",
+     "en": "Therefore, O king, may my counsel be acceptable to you: break off your sins by righteousness and your iniquities by showing mercy to the poor; perhaps there may be a lengthening of your prosperity.\"",
+     "cmp": [
+      {
+       "w": "tsidqah peruq",
+       "note": "「公义」这个词在后来的用法里也指施舍给穷人；「除掉」字面是「折断、解开」。这一节劝王的是做什么，原文只有这两句。",
+       "en": "The word for \"righteousness\" is used in later writing also for giving to the poor; the verb translated \"break off\" literally means to break or loosen. These two clauses are all the text says about what the king is urged to do."
+      }
+     ]
+    },
+    {
+     "h": "201d6dde",
+     "en": "All this came upon King Nebuchadnezzar."
+    },
+    {
+     "h": "adb32cda",
+     "en": "At the end of twelve months he was walking on the royal palace of Babylon,",
+     "cmp": [
+      {
+       "w": "al heikhal malkhuta",
+       "note": "原文字面是「在王宫上面」，一般读成在宫殿的屋顶或平台上。和合本在这里加小注说「在」原文作「上」。",
+       "en": "Literally \"upon the royal palace,\" generally taken as on its roof or terrace. The Chinese Union Version adds a small note that its \"in\" is \"upon\" in the original."
+      }
+     ]
+    },
+    {
+     "h": "da3b59e7",
+     "en": "and the king said, \"Is not this great Babylon, which I have built by my mighty power as a royal residence and for the glory of my majesty?\""
+    },
+    {
+     "h": "b81d70de",
+     "en": "While the word was still in the king's mouth, a voice fell from heaven: \"O King Nebuchadnezzar, to you it is spoken: the kingdom has departed from you,"
+    },
+    {
+     "h": "c3821130",
+     "en": "and you shall be driven from among men, and your dwelling shall be with the beasts of the field. You shall be fed grass like an ox, and seven times shall pass over you, until you know that the Most High rules the kingdom of men and gives it to whom he will.\""
+    },
+    {
+     "h": "0a6974e0",
+     "en": "In that very hour the word was fulfilled against Nebuchadnezzar. He was driven from among men and ate grass like an ox, and his body was wet with the dew of heaven, until his hair grew like eagles' and his nails like birds'."
+    },
+    {
+     "h": "72e0353e",
+     "en": "At the end of the days I, Nebuchadnezzar, lifted my eyes to heaven, and my reason returned to me, and I blessed the Most High and praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom endures from generation to generation."
+    },
+    {
+     "h": "8015ce02",
+     "en": "All the inhabitants of the earth are accounted as nothing, and he does according to his will among the host of heaven and among the inhabitants of the earth; and none can stay his hand or say to him, \"What have you done?\""
+    },
+    {
+     "h": "b035b34c",
+     "en": "At that time my reason returned to me, and for the glory of my kingdom my majesty and splendor returned to me. My ministers and my lords sought me out, and I was established in my kingdom, and surpassing greatness was added to me."
+    },
+    {
+     "h": "584996ec",
+     "en": "Now I, Nebuchadnezzar, praise and exalt and honor the King of heaven, for all his works are truth and his ways are justice; and those who walk in pride he is able to bring low."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · The Writing on the Wall at Belshazzar's Feast",
+   "no": 5,
+   "intro": "King Belshazzar gives a great feast for a thousand nobles and drinks from the gold vessels taken from the temple in Jerusalem, praising other gods. A hand appears and writes on the wall, and no one can read it. At the queen's word Daniel is called; he reads and explains the writing: the king's reign is ended. That very night the king is killed.",
+   "verses": [
+    {
+     "h": "d77a215f",
+     "en": "King Belshazzar made a great feast for a thousand of his lords, and he drank wine before the thousand."
+    },
+    {
+     "h": "a93794d1",
+     "en": "Belshazzar, while tasting the wine, commanded that the vessels of gold and of silver that Nebuchadnezzar his father had taken out of the temple in Jerusalem be brought, that the king and his lords, his wives and his concubines might drink from them.",
+     "cmp": [
+      {
+       "w": "avuhi",
+       "note": "「父」这个词也可以指祖父或更早的祖先，「儿子」也可以指后代（第 11、13、18、22 节也是）。和合本在这里加了小注，说「父」或作「祖」。书里没有交代伯沙撒和尼布甲尼撒之间隔了几代。",
+       "en": "The word \"father\" can also mean grandfather or an earlier ancestor, and \"son\" a descendant (also in verses 11, 13, 18 and 22). The Chinese Union Version notes that \"father\" may be \"grandfather.\" The book does not say how many generations lie between Belshazzar and Nebuchadnezzar."
+      }
+     ]
+    },
+    {
+     "h": "a9efbd07",
+     "en": "Then they brought the vessels of gold that had been taken out of the temple, the house of God, in Jerusalem; and the king and his lords, his wives and his concubines drank from them."
+    },
+    {
+     "h": "a59c9bf1",
+     "en": "They drank wine and praised the gods of gold and silver, bronze, iron, wood and stone."
+    },
+    {
+     "h": "00c5ae56",
+     "en": "In that very hour the fingers of a human hand appeared and wrote on the plaster of the wall of the king's palace, opposite the lampstand; and the king saw the hand that wrote.",
+     "cmp": [
+      {
+       "w": "pas yeda",
+       "note": "「手」前面这个词的意思不能肯定，有人读成手掌，有人读成手背或手的一部分。和合本写成「指头」。",
+       "en": "The word before \"hand\" is uncertain: palm, back of the hand, or a part of it. The Chinese Union Version writes \"fingers.\""
+      }
+     ]
+    },
+    {
+     "h": "d0d5c15d",
+     "en": "Then the king's color changed, and his thoughts alarmed him; the joints of his loins were loosened, and his knees knocked together."
+    },
+    {
+     "h": "8bbf5633",
+     "en": "The king cried aloud to bring in the enchanters, the Chaldeans and the diviners. The king declared to the wise men of Babylon, \"Whoever reads this writing and shows me its interpretation shall be clothed in purple and have a chain of gold around his neck and shall rule as one of three in the kingdom.\"",
+     "cmp": [
+      {
+       "w": "talti bemalkhuta",
+       "note": "字面是「在国里作第三」。一般读成国里的第三位，也有人读成三个掌权的人之一。",
+       "en": "Literally \"third in the kingdom.\" Usually read as the third-ranking person; some read it as one of three rulers."
+      }
+     ]
+    },
+    {
+     "h": "6d051b88",
+     "en": "Then all the king's wise men came in, but they could not read the writing or make known its interpretation to the king."
+    },
+    {
+     "h": "ff040587",
+     "en": "Then King Belshazzar was greatly alarmed, and his color changed, and his lords were perplexed."
+    },
+    {
+     "h": "c147c41e",
+     "en": "The queen, because of the words of the king and his lords, came into the banqueting hall. The queen declared, \"O king, live forever! Let not your thoughts alarm you or your color change.",
+     "cmp": [
+      {
+       "w": "malketa",
+       "note": "和合本在这里加小注说「太后」或作「皇后」，就是这两种读法。",
+       "en": "The Chinese Union Version's small note gives the two readings, \"queen mother\" or \"queen.\""
+      }
+     ]
+    },
+    {
+     "h": "be86b580",
+     "en": "There is a man in your kingdom in whom is the spirit of the holy gods. In the days of your father light and understanding and wisdom like the wisdom of the gods were found in him, and King Nebuchadnezzar your father, your father the king, made him chief of the magicians, enchanters, Chaldeans and diviners,"
+    },
+    {
+     "h": "bcd37d31",
+     "en": "because an excellent spirit, knowledge and understanding to interpret dreams, explain riddles and solve problems were found in this Daniel, whom the king named Belteshazzar. Now let Daniel be called, and he will show the interpretation.\"",
+     "cmp": [
+      {
+       "w": "meshare qitrin",
+       "note": "字面是「解开结」，指解开难题。",
+       "en": "Literally \"loosening knots,\" meaning to solve hard problems."
+      }
+     ]
+    },
+    {
+     "h": "01fc3ad5",
+     "en": "Then Daniel was brought in before the king. The king answered and said to Daniel, \"Are you that Daniel, one of the exiles of Judah, whom the king my father brought from Judah?"
+    },
+    {
+     "h": "14c7b760",
+     "en": "I have heard of you that the spirit of the gods is in you, and that light and understanding and excellent wisdom are found in you."
+    },
+    {
+     "h": "e95ce4d5",
+     "en": "Now the wise men and the enchanters were brought in before me to read this writing and make known its interpretation to me, but they could not show the interpretation of the matter."
+    },
+    {
+     "h": "6190feae",
+     "en": "But I have heard that you can give interpretations and solve problems. Now if you can read the writing and make known to me its interpretation, you shall be clothed in purple and have a chain of gold around your neck and shall rule as one of three in the kingdom.\""
+    },
+    {
+     "h": "340429a4",
+     "en": "Then Daniel answered and said before the king, \"Let your gifts be for yourself, and give your rewards to another. Nevertheless I will read the writing to the king and make known to him the interpretation."
+    },
+    {
+     "h": "6d07934b",
+     "en": "O king, the Most High God gave Nebuchadnezzar your father the kingdom and greatness and glory and majesty."
+    },
+    {
+     "h": "6f7e9037",
+     "en": "And because of the greatness that he gave him, all peoples, nations and languages trembled and feared before him: whom he would, he killed, and whom he would, he struck, and whom he would, he raised up, and whom he would, he brought low."
+    },
+    {
+     "h": "3dab8d54",
+     "en": "But when his heart was lifted up and his spirit was hardened so that he dealt proudly, he was brought down from his royal throne, and his glory was taken from him."
+    },
+    {
+     "h": "a0e1ad9e",
+     "en": "He was driven from among the sons of men, and his heart was made like the beasts', and his dwelling was with the wild donkeys; he was fed grass like an ox, and his body was wet with the dew of heaven, until he knew that the Most High God rules the kingdom of men and sets over it whom he will."
+    },
+    {
+     "h": "67361135",
+     "en": "And you his son, O Belshazzar, have not humbled your heart, though you knew all this."
+    },
+    {
+     "h": "b4c0dfa9",
+     "en": "You have exalted yourself against the Lord of heaven. The vessels of his house have been brought in before you, and you and your lords, your wives and your concubines have drunk wine from them. You have praised the gods of silver and gold, of bronze, iron, wood and stone, which do not see or hear or know, but the God in whose hand is your breath, and whose are all your ways, you have not honored."
+    },
+    {
+     "h": "71497227",
+     "en": "Then from his presence the hand was sent, and this writing was inscribed."
+    },
+    {
+     "h": "14e3e148",
+     "en": "And this is the writing that was inscribed: Mene, Mene, Tekel, and Parsin.",
+     "cmp": [
+      {
+       "w": "mene mene tekel uparsin",
+       "note": "这四个词在当时是日常的词：「弥尼」是数过（也是一种重量，就是一弥那），「提客勒」是称过（也是重量的名字，就是舍客勒），「乌法珥新」是「和」加「分开」（也是一种重量，半弥那）。同一个词又可以听成「波斯人」，所以第 28 节说国归给玛代人和波斯人。下面三节的讲解就是对这几个词的拆解，原文的文字游戏中文和英文都无法完全保留。",
+       "en": "In daily speech these were ordinary words: mene, \"numbered\" (also a weight, the mina); tekel, \"weighed\" (also a weight, the shekel); and u-parsin, \"and divisions\" (also a half-mina). The same word can also sound like \"Persians,\" which is why verse 28 says the kingdom goes to the Medes and Persians. The next three verses explain the words one by one, and the wordplay cannot be fully kept in Chinese or English."
+      }
+     ]
+    },
+    {
+     "h": "5bfb1334",
+     "en": "This is the interpretation of the matter: Mene, God has numbered your kingdom and brought it to an end;"
+    },
+    {
+     "h": "57706bd0",
+     "en": "Tekel, you have been weighed in the balances and found wanting;"
+    },
+    {
+     "h": "2b30e709",
+     "en": "Peres, your kingdom is divided and given to the Medes and Persians.\"",
+     "cmp": [
+      {
+       "w": "peres",
+       "note": "这里的「毗勒斯」是第 25 节「乌法珥新」里「珥新」的单数。和合本在这一节加小注，说它和「乌法珥新」意思相同。",
+       "en": "\"Peres\" here is the singular of the \"parsin\" in verse 25. The Chinese Union Version's small note says it has the same sense as \"Parsin.\""
+      }
+     ]
+    },
+    {
+     "h": "30527d35",
+     "en": "Then Belshazzar commanded, and Daniel was clothed in purple and a chain of gold was put around his neck, and a proclamation was made about him that he should rule as one of three in the kingdom."
+    },
+    {
+     "h": "1f436c75",
+     "en": "That very night Belshazzar the Chaldean king was killed.",
+     "cmp": [
+      {
+       "w": "kasdaah",
+       "note": "这里「迦勒底」指巴比伦的王。第 2 章的迦勒底人是宫里的一类学者，第 1 章和第 3 章的迦勒底人是一个民族，这个词在书里有这几种用法。",
+       "en": "Here \"Chaldean\" describes the king of Babylon. In chapter 2 the Chaldeans are a class of court scholars, in chapters 1 and 3 a people; the word has these uses in the book."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · Daniel in the Lions' Den",
+   "no": 6,
+   "intro": "Darius sets up a hundred and twenty satraps, and Daniel stands out. His rivals can find no fault in him except in his religion, so they persuade the king to forbid prayer to anyone but the king for thirty days. Daniel keeps praying to his God and is thrown to the lions, but is found unharmed at dawn. The king orders all to fear Daniel's God.",
+   "verses": [
+    {
+     "h": "d23a8866",
+     "en": "And Darius the Mede received the kingdom, being about sixty-two years old.",
+     "cmp": [
+      {
+       "w": "6:1",
+       "note": "这一节是和合本的 5:31。底本把它放在第 6 章开头，所以这一章的节号都比和合本多一（底本 6:2 是和合本 6:1），一直到最后一节（底本 6:29，和合本 6:28）。本站节号跟底本，对照栏的和合本已经挪到对应的位置。",
+       "en": "This verse is 5:31 in the Chinese Union Version. The Hebrew text puts it at the start of chapter 6, so every verse number in this chapter is one higher than in that version (here 6:2 is there 6:1), through the last verse (here 6:29, there 6:28). This site follows the Hebrew numbering, and the comparison column has been moved to match."
+      },
+      {
+       "w": "daryavesh mada'ah",
+       "note": "「玛代人大利乌」是谁，历来有几种看法：有人认为是另一个名字下的某个已知的王，有人认为是一位只在这卷书里出现的官员。原文只这样称他，本站不下判断。",
+       "en": "Who \"Darius the Mede\" is has long been debated: some identify him with a known king under another name, others take him as an official known only from this book. The text calls him only this, and this site takes no side."
+      }
+     ]
+    },
+    {
+     "h": "4666d9cd",
+     "en": "It pleased Darius to set over the kingdom a hundred and twenty satraps, to be throughout the whole kingdom."
+    },
+    {
+     "h": "63f0d8ca",
+     "en": "And over them three presidents, of whom Daniel was one, to whom these satraps should give account, so that the king might suffer no loss."
+    },
+    {
+     "h": "345b0ed9",
+     "en": "Then this Daniel distinguished himself above the presidents and the satraps, because an excellent spirit was in him; and the king planned to set him over the whole kingdom."
+    },
+    {
+     "h": "a8e36c32",
+     "en": "Then the presidents and the satraps sought to find a ground of complaint against Daniel regarding the kingdom, but they could find no ground of complaint or fault, because he was faithful, and no negligence or fault was found in him."
+    },
+    {
+     "h": "ff707ed4",
+     "en": "Then these men said, \"We shall not find any ground of complaint against this Daniel unless we find it in connection with the law of his God.\"",
+     "cmp": [
+      {
+       "w": "dat elaheh",
+       "note": "这里「他的上帝的律法」用的「律法」，和第 9、13、16 节「玛代人和波斯人的律法」是同一个词。故事把这两部律法放在一起：一部是国家的，一部是但以理的上帝的。",
+       "en": "The word \"law\" here is the same as in verses 9, 13 and 16, \"the law of the Medes and Persians.\" The story sets the two laws side by side: the state's and that of Daniel's God."
+      }
+     ]
+    },
+    {
+     "h": "f1869345",
+     "en": "Then these presidents and satraps came by agreement to the king and said to him, \"O King Darius, live forever!"
+    },
+    {
+     "h": "80652daa",
+     "en": "All the presidents of the kingdom, the prefects and the satraps, the ministers and the governors, are agreed that the king should establish a royal statute and enforce an interdict, that whoever makes petition to any god or man for thirty days, except to you, O king, shall be thrown into the den of lions."
+    },
+    {
+     "h": "c7a1d532",
+     "en": "Now, O king, establish the interdict and sign the document, so that it cannot be changed, according to the law of the Medes and Persians, which cannot be revoked.\""
+    },
+    {
+     "h": "cc734b6a",
+     "en": "Therefore King Darius signed the document and the interdict."
+    },
+    {
+     "h": "83184c14",
+     "en": "When Daniel knew that the document was signed, he went to his house, where he had windows in his upper chamber open toward Jerusalem; and he got down on his knees three times a day and prayed and gave thanks before his God, as he had done previously.",
+     "cmp": [
+      {
+       "w": "kavvin petichan",
+       "note": "原文只说窗户朝着耶路撒冷开着，没有说原因。",
+       "en": "The text says only that the windows opened toward Jerusalem and gives no reason."
+      }
+     ]
+    },
+    {
+     "h": "7b2d9476",
+     "en": "Then these men came by agreement and found Daniel making petition and supplication before his God."
+    },
+    {
+     "h": "90b7c839",
+     "en": "Then they approached and said before the king concerning the king's interdict, \"Did you not sign an interdict that anyone who makes petition to any god or man within thirty days except to you, O king, shall be thrown into the den of lions?\" The king answered and said, \"The thing is certain, according to the law of the Medes and Persians, which cannot be revoked.\""
+    },
+    {
+     "h": "233f1237",
+     "en": "Then they answered and said before the king, \"Daniel, who is one of the exiles from Judah, pays no heed to you, O king, or to the interdict you have signed, but makes his petition three times a day.\""
+    },
+    {
+     "h": "1264084f",
+     "en": "Then the king, when he heard these words, was much distressed and set his mind to deliver Daniel; and he labored till the sun went down to rescue him."
+    },
+    {
+     "h": "2a668125",
+     "en": "Then these men came by agreement to the king and said to the king, \"Know, O king, that it is a law of the Medes and Persians that no interdict or statute that the king establishes can be changed.\""
+    },
+    {
+     "h": "c1ed8f30",
+     "en": "Then the king commanded, and Daniel was brought and cast into the den of lions. The king declared to Daniel, \"May your God, whom you serve continually, deliver you!\""
+    },
+    {
+     "h": "69188874",
+     "en": "And a stone was brought and laid on the mouth of the den, and the king sealed it with his own signet and with the signet of his lords, that nothing might be changed concerning Daniel."
+    },
+    {
+     "h": "a6cd5cd4",
+     "en": "Then the king went to his palace and spent the night fasting; no diversions were brought to him, and his sleep fled from him.",
+     "cmp": [
+      {
+       "w": "dachavan",
+       "note": "这个词的意思不能肯定：有人读成娱乐、消遣，有人读成乐器（和合本），有人读成妃嫔。",
+       "en": "The meaning of this word is uncertain: some read \"diversions\" or \"entertainments,\" some \"musical instruments\" (the Chinese Union Version), some \"concubines.\""
+      }
+     ]
+    },
+    {
+     "h": "c39960e4",
+     "en": "Then at the break of day the king arose and went in haste to the den of lions."
+    },
+    {
+     "h": "e1808f09",
+     "en": "When he came near to the den, he cried out in a tone of anguish to Daniel. The king declared to Daniel, \"O Daniel, servant of the living God, has your God, whom you serve continually, been able to deliver you from the lions?\""
+    },
+    {
+     "h": "ab026943",
+     "en": "Then Daniel spoke with the king, \"O king, live forever!"
+    },
+    {
+     "h": "39af9701",
+     "en": "My God sent his angel and shut the lions' mouths, and they have not harmed me, because I was found blameless before him; and also before you, O king, I have done no harm.\""
+    },
+    {
+     "h": "ddd34bb5",
+     "en": "Then the king was exceedingly glad and commanded that Daniel be taken up out of the den. So Daniel was taken up out of the den, and no kind of harm was found on him, because he had trusted in his God."
+    },
+    {
+     "h": "3bec96e0",
+     "en": "And the king commanded, and those men who had accused Daniel were brought and cast into the den of lions, they, their children and their wives; and before they reached the bottom of the den, the lions overpowered them and broke all their bones in pieces."
+    },
+    {
+     "h": "462782f2",
+     "en": "Then King Darius wrote to all peoples, nations and languages that dwell in all the earth: May your peace abound!"
+    },
+    {
+     "h": "0f5bde01",
+     "en": "I make a decree that in all the dominion of my kingdom people are to tremble and fear before the God of Daniel, for he is the living God, enduring forever; his kingdom shall never be destroyed, and his dominion shall be to the end."
+    },
+    {
+     "h": "584fa744",
+     "en": "He delivers and rescues; he works signs and wonders in heaven and on earth, he who has saved Daniel from the power of the lions.",
+     "cmp": [
+      {
+       "w": "yad aryavata",
+       "note": "字面是「狮子的手」。",
+       "en": "Literally \"the hand of the lions.\""
+      }
+     ]
+    },
+    {
+     "h": "6ad1647c",
+     "en": "So this Daniel prospered in the reign of Darius and in the reign of Cyrus the Persian."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · Daniel Sees Four Beasts and One Like a Son of Man",
+   "no": 7,
+   "intro": "In a night vision Daniel sees four beasts rise from the sea. Then a court sits, and one like a son of man is given an everlasting kingdom. Someone standing nearby explains the vision to him, and he stays deeply troubled.",
+   "verses": [
+    {
+     "h": "13b5c657",
+     "en": "In the first year of Belshazzar king of Babylon, Daniel saw a dream and visions of his head upon his bed. Then he wrote down the dream and told the sum of the matters.",
+     "cmp": [
+      {
+       "w": "aramit",
+       "note": "从这一节起，原文是亚兰文（和希伯来文近亲的另一种古代语言），一直写到第 28 节，也就是这一章的末尾。",
+       "en": "From here the text is in Aramaic, a related language, through verse 28, the end of the chapter."
+      }
+     ]
+    },
+    {
+     "h": "05bc0b0b",
+     "en": "Daniel answered and said, \"I was watching in my vision by night, and behold, the four winds of heaven were stirring up the great sea."
+    },
+    {
+     "h": "c1a19aac",
+     "en": "And four great beasts came up out of the sea, each different from the other."
+    },
+    {
+     "h": "6fded26b",
+     "en": "The first was like a lion, and it had the wings of an eagle. I kept watching until its wings were plucked off, and it was lifted from the ground and made to stand on two feet like a man, and a man's heart was given to it."
+    },
+    {
+     "h": "17dae409",
+     "en": "And behold, another beast, a second, like a bear. It was raised up on one side, and it had three ribs in its mouth between its teeth. And thus they said to it: 'Arise, eat much flesh!'",
+     "cmp": [
+      {
+       "w": "ilein",
+       "note": "「肋骨」这个词的意思不完全确定，有人读成「獠牙」；三根肋骨代表什么，原文没有说。「有人」原文是「他们」，没有说是谁。",
+       "en": "The word for \"ribs\" is not wholly certain, and some read it as tusks. The text does not say what the three stand for, and the \"they\" who speak to the beast are not identified."
+      }
+     ]
+    },
+    {
+     "h": "d184d175",
+     "en": "After this I kept watching, and behold, another, like a leopard, and it had on its back four wings of a bird. The beast had four heads, and dominion was given to it."
+    },
+    {
+     "h": "6a8efbb2",
+     "en": "After this I kept watching in the visions of the night, and behold, a fourth beast, dreadful and terrible and exceedingly strong. It had great teeth of iron; it devoured and crushed, and what was left it trampled with its feet. It was different from all the beasts before it, and it had ten horns."
+    },
+    {
+     "h": "43fe0cdc",
+     "en": "I considered the horns, and behold, another horn, a small one, came up among them; and three of the first horns were plucked up by the roots before it. And behold, in this horn were eyes like the eyes of a man, and a mouth speaking great things.",
+     "cmp": [
+      {
+       "w": "memallel rav·revan",
+       "note": "「说大话」字面是「说大的事」，可以指夸口，也可以指说了不得的话；这一章后面（第 11、20、25 节）又出现。",
+       "en": "Literally \"speaking great things.\" It can mean boasting or speaking arrogantly; it returns in verses 11, 20 and 25."
+      }
+     ]
+    },
+    {
+     "h": "3e887f2a",
+     "en": "I kept watching until thrones were set in place, and an Ancient of Days took his seat. His clothing was white as snow, and the hair of his head like pure wool; his throne was flames of fire, its wheels burning fire.",
+     "cmp": [
+      {
+       "w": "attiq yomin",
+       "note": "字面是「日子古老的」。原文没有说这是谁；「宝座」是复数，几个宝座是谁坐的，也没有说。",
+       "en": "Literally \"ancient of days.\" The text does not say who this is, nor for whom the other thrones, which are plural, were set."
+      }
+     ]
+    },
+    {
+     "h": "28f66f17",
+     "en": "A river of fire was flowing and coming out from before him. A thousand thousands served him, and ten thousand times ten thousand stood before him. The court sat, and books were opened."
+    },
+    {
+     "h": "d61f1cda",
+     "en": "Then I kept watching because of the sound of the great words that the horn was speaking; I kept watching until the beast was slain and its body destroyed and given over to the burning of fire."
+    },
+    {
+     "h": "37a2c9c6",
+     "en": "As for the rest of the beasts, their dominion was taken away, and a lengthening of life was given them for a season and a time."
+    },
+    {
+     "h": "30429800",
+     "en": "I kept watching in the visions of the night, and behold, with the clouds of heaven one like a son of man was coming; and he came to the Ancient of Days, and they brought him near before him.",
+     "cmp": [
+      {
+       "w": "bar enash",
+       "note": "字面是「人的儿子」，在亚兰文里就是「一个人」；「像人子的」是说这位的样子像人，和前面那些像狮子、像熊、像豹的兽相对。原文没有说他是谁。新约里有人引用了这个说法，例如马可福音第 14 章第 62 节。",
+       "en": "Literally \"son of man,\" which in Aramaic is an ordinary way to say \"a human being\"; \"one like a son of man\" sets a human-looking figure against the beasts that were like a lion, a bear and a leopard. The text does not say who he is. The New Testament quotes the phrase, for example in Mark 14:62."
+      }
+     ]
+    },
+    {
+     "h": "9fd2d020",
+     "en": "And to him was given dominion and glory and kingdom, that all peoples, nations and languages should serve him. His dominion is an everlasting dominion that shall not pass away, and his kingdom one that shall not be destroyed."
+    },
+    {
+     "h": "b421bc47",
+     "en": "As for me, Daniel, my spirit was troubled within me, and the visions of my head alarmed me.",
+     "cmp": [
+      {
+       "w": "nidneh",
+       "note": "「身体」字面是「鞘」，就是刀的套子，这是用来说身体的少见说法。",
+       "en": "Literally \"sheath,\" the scabbard of a sword, a rare way of saying \"body.\""
+      }
+     ]
+    },
+    {
+     "h": "a83318c2",
+     "en": "I approached one of those standing there and asked him the truth about all this. So he spoke to me and made known to me the interpretation of the matters:"
+    },
+    {
+     "h": "e2d2b422",
+     "en": "'These great beasts, which are four, are four kings who shall arise from the earth.",
+     "cmp": [
+      {
+       "w": "malkin",
+       "note": "「王」这个词在亚兰文里也可以指「王国」。下面第 23 节说第四只兽是「第四个王国」，这里说是「王」。",
+       "en": "The word for \"kings\" can also stand for kingdoms. Verse 23 calls the fourth beast a fourth kingdom, while here the beasts are kings."
+      }
+     ]
+    },
+    {
+     "h": "b72916d1",
+     "en": "But the holy ones of the Most High shall receive the kingdom and possess the kingdom forever, forever and ever.'",
+     "cmp": [
+      {
+       "w": "qaddishe elyonin",
+       "note": "「圣者」字面是「分别出来归给上帝的」。「至高者的圣者们」指谁，历来有几种读法；第 27 节说「至高者的圣者们的这个民」。这里不选边。",
+       "en": "Literally \"the holy ones,\" those set apart for God. Who they are has been read in several ways; verse 27 speaks of \"the people of the holy ones of the Most High.\" This translation takes no side."
+      }
+     ]
+    },
+    {
+     "h": "a5eefa08",
+     "en": "Then I wished to know the truth about the fourth beast, which was different from all the others, exceedingly terrible, with teeth of iron and claws of bronze, which devoured and crushed and trampled what was left with its feet;"
+    },
+    {
+     "h": "a7e67ab9",
+     "en": "and about the ten horns that were on its head, and the other horn that came up, before which three fell, the horn that had eyes and a mouth speaking great things, and whose appearance was greater than its companions."
+    },
+    {
+     "h": "c319df8f",
+     "en": "I kept watching, and that horn made war with the holy ones and prevailed over them,"
+    },
+    {
+     "h": "8136fd39",
+     "en": "until the Ancient of Days came, and judgment was given to the holy ones of the Most High, and the time came, and the holy ones possessed the kingdom.",
+     "cmp": [
+      {
+       "w": "dina yehav",
+       "note": "「审判归给他们」可以读成：判决对他们有利，替他们伸了冤；也可以读成：审判的权柄交给他们。字面只是「审判给了圣者们」。",
+       "en": "\"Judgment was given to the holy ones\" can be read as a verdict in their favor, a vindication, or as the authority to judge handed to them. The wording is only that judgment was given to them."
+      }
+     ]
+    },
+    {
+     "h": "01aa3bbe",
+     "en": "Thus he said: 'The fourth beast shall be a fourth kingdom on the earth, different from all the kingdoms, and it shall devour the whole earth and trample it down and crush it."
+    },
+    {
+     "h": "50d35e71",
+     "en": "As for the ten horns, out of that kingdom ten kings shall arise; and another shall arise after them, and he shall be different from the former ones, and he shall bring down three kings."
+    },
+    {
+     "h": "d8da23a5",
+     "en": "He shall speak words against the Most High and wear out the holy ones of the Most High, and he shall think to change times and law; and they shall be given into his hand for a time, times, and half a time.",
+     "cmp": [
+      {
+       "w": "iddan weiddanin ufelag iddan",
+       "note": "「时期」是一个没有说明长短的词。中间那个词是复数，一般读成「两个」，所以常见的读法是「一个、两个、半个」，合起来是三个半。原文没有算。",
+       "en": "\"Time\" is a word with no stated length. The middle word is plural, commonly read as two, giving one, two and a half, three and a half in all. The text does no counting."
+      }
+     ]
+    },
+    {
+     "h": "3aa83eed",
+     "en": "But the court shall sit, and they shall take away his dominion, to destroy it and wipe it out to the end."
+    },
+    {
+     "h": "f5c3b4f4",
+     "en": "And the kingdom and the dominion and the greatness of the kingdoms under all the heavens shall be given to the people of the holy ones of the Most High. His kingdom is an everlasting kingdom, and all dominions shall serve him and obey him.'\"",
+     "cmp": [
+      {
+       "w": "malkuteh",
+       "note": "「他的王国」「侍奉他、听从他」里的「他」，原文没有说是至高者，还是这个民；两种读法都有人采用。",
+       "en": "The \"his\" in \"his kingdom\" and \"serve him and obey him\" is not identified: it can refer to the Most High or to the people of the holy ones. Both readings are held."
+      }
+     ]
+    },
+    {
+     "h": "574b9a6c",
+     "en": "Here is the end of the matter. As for me, Daniel, my thoughts greatly alarmed me and my color changed; but I kept the matter in my heart."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · The Vision of the Ram, the Goat and the Little Horn",
+   "no": 8,
+   "intro": "Daniel sees a ram struck down by a goat, the goat's great horn broken, four horns growing in its place, and then a little horn that grows great and tramples the sanctuary. Gabriel explains the vision to him, and Daniel is left ill and still puzzled.",
+   "verses": [
+    {
+     "h": "9c72dc52",
+     "en": "In the third year of the reign of King Belshazzar a vision appeared to me, to me, Daniel, after the one that appeared to me at the first."
+    },
+    {
+     "h": "cd9ff0a5",
+     "en": "I saw in the vision; and when I saw, I was in Susa the citadel, which is in the province of Elam; and I saw in the vision, and I was by the Ulai canal.",
+     "cmp": [
+      {
+       "w": "habira",
+       "note": "「城堡」这个词也可以指王宫，或首都。有的读法说，但以理这时人真在书珊；有的说他只是在异象里到了那里。原文没有说。",
+       "en": "The word for \"citadel\" can also mean palace or capital. Some read that Daniel was truly in Susa; others that he was there only in the vision. The text does not say."
+      }
+     ]
+    },
+    {
+     "h": "130c7812",
+     "en": "I lifted my eyes and saw, and behold, a ram standing before the canal, and it had two horns; and the two horns were high, but one was higher than the other, and the higher came up last."
+    },
+    {
+     "h": "b0e6992e",
+     "en": "I saw the ram butting westward and northward and southward, and no beasts could stand before it, and there was none to rescue from its hand; and it did as it pleased and became great."
+    },
+    {
+     "h": "a59ba40a",
+     "en": "And as I was considering, behold, a he-goat came from the west across the face of the whole earth, and it did not touch the ground; and the goat had a conspicuous horn between its eyes."
+    },
+    {
+     "h": "e9cf47b6",
+     "en": "It came to the ram with the two horns, which I had seen standing before the canal, and ran at it in the fury of its power."
+    },
+    {
+     "h": "15b2fa3d",
+     "en": "I saw it come close to the ram, and it was enraged against it, and struck the ram and broke its two horns; and the ram had no power to stand before it. It threw it down to the ground and trampled it, and there was none to rescue the ram from its hand."
+    },
+    {
+     "h": "3dbb0938",
+     "en": "The he-goat grew exceedingly great; and when it was strong, the great horn was broken, and in its place there came up four conspicuous horns toward the four winds of heaven.",
+     "cmp": [
+      {
+       "w": "ruchot",
+       "note": "「方」字面是「风」。第 7 章第 2 节的「四股风」是同一个词。",
+       "en": "The word for \"directions\" is literally \"winds,\" the same word as in 7:2."
+      }
+     ]
+    },
+    {
+     "h": "26ab19d2",
+     "en": "Out of one of them came forth a horn, from small beginnings, and it grew exceedingly great toward the south and toward the east and toward the Beauty.",
+     "cmp": [
+      {
+       "w": "hatsevi",
+       "note": "「荣美之地」里原文只有「荣美」一词，没有「地」字。一般读成指某个地方，有人读成指别的东西。原文没有说是哪里。",
+       "en": "The Hebrew says only \"the Beauty\" or \"the Glory\"; the word for \"land\" is not there. It is commonly taken as a place, but the text does not say which."
+      }
+     ]
+    },
+    {
+     "h": "acc3edca",
+     "en": "It grew great, up to the host of heaven, and it cast some of the host and some of the stars down to the earth and trampled them."
+    },
+    {
+     "h": "80bd32c6",
+     "en": "It magnified itself even up to the prince of the host; and from him the continual offering was taken away, and the foundation of his sanctuary was thrown down."
+    },
+    {
+     "h": "a4e8d9f5",
+     "en": "And a host was given over, together with the continual offering, because of transgression; and it cast truth to the ground, and it acted and prospered.",
+     "cmp": [
+      {
+       "w": "tsava tinnaten",
+       "note": "这一节的希伯来文很难，各种读法不同：谁把军队交出去、交给谁，原文没有说；「因着过犯」可以指军队的过犯，也可以指别的过犯。",
+       "en": "The Hebrew of this verse is hard and read in several ways: it does not say who gives the host over, or to whom, and \"because of transgression\" may refer to the host's own or to some other transgression."
+      }
+     ]
+    },
+    {
+     "h": "f7489655",
+     "en": "Then I heard a holy one speaking, and another holy one said to the one who was speaking, \"How long is the vision, the continual offering and the transgression that makes desolate, the giving over of the sanctuary and the host to be trampled?\"",
+     "cmp": [
+      {
+       "w": "qadosh · palmoni",
+       "note": "「圣者」字面是「分别出来归给上帝的」；通行的读法是天上的使者，原文没有这样说。那位说话的，原文叫他「帕尔摩尼」，是「某某」「那位」一类的称呼，不是名字，意思也不确定。",
+       "en": "\"Holy one\" literally means one set apart for God; it is commonly read as an angel, though the text does not say so. The speaker is called palmoni, a word like \"a certain one\" or \"so-and-so,\" not clearly a name, and its meaning is uncertain."
+      }
+     ]
+    },
+    {
+     "h": "1455b9b1",
+     "en": "And he said to me, \"For two thousand three hundred evenings and mornings; then the sanctuary shall be set right.\"",
+     "cmp": [
+      {
+       "w": "erev voqer",
+       "note": "「晚上和早晨」是一个晚上加一个早晨：可以读成两千三百天，也可以读成两千三百次献祭（每天早晚各一次），合起来约一千一百五十天。两种读法都通行。这一句说「他对我说」，可是发问的是一位圣者对另一位圣者，答话也像是对那位发问的人说的；原文没有说是哪一位在答。",
+       "en": "\"Evening and morning\" is one evening plus one morning. It can be read as 2,300 days, or as 2,300 offerings (one each evening and morning), about 1,150 days in all; both readings are current. The words \"he said to me\" are puzzling, since the question was put by one holy one to another; the text does not say which of them answers."
+      }
+     ]
+    },
+    {
+     "h": "b9cfc429",
+     "en": "And when I, Daniel, had seen the vision, I sought to understand it; and behold, there stood before me one with the appearance of a man."
+    },
+    {
+     "h": "a3402063",
+     "en": "And I heard a human voice between the banks of the Ulai, and it called out and said, \"Gabriel, make this man understand the vision.\""
+    },
+    {
+     "h": "32a194c0",
+     "en": "So he came near where I stood, and when he came I was terrified and fell on my face. And he said to me, \"Understand, son of man, that the vision is for the time of the end.\"",
+     "cmp": [
+      {
+       "w": "ben adam",
+       "note": "「人子」字面是「人的儿子」，就是「人」。这里是称呼但以理，在以西结书里也常这样称呼先知。和第 7 章第 13 节「像人子的」的「人子」不是同一个词：那里是亚兰文，这里是希伯来文。",
+       "en": "\"Son of man\" is literally \"son of a human being,\" that is, a human. Here it is how Daniel is addressed, as the prophet Ezekiel often is. It is a different word from \"son of man\" in 7:13: that was Aramaic, this is Hebrew."
+      }
+     ]
+    },
+    {
+     "h": "90ebeb91",
+     "en": "While he was speaking with me I fell into a deep sleep with my face to the ground, and he touched me and made me stand upright where I had stood."
+    },
+    {
+     "h": "12a0f76f",
+     "en": "He said, \"Behold, I will make known to you what shall be at the latter end of the indignation, for it is for the appointed time of the end."
+    },
+    {
+     "h": "3e4df887",
+     "en": "The ram that you saw with the two horns, these are the kings of Media and Persia."
+    },
+    {
+     "h": "64991902",
+     "en": "And the shaggy he-goat is the king of Javan, and the great horn between its eyes is the first king."
+    },
+    {
+     "h": "0b89cab9",
+     "en": "As for the horn that was broken, and four stood up in its place, four kingdoms shall arise from that nation, but not with its power."
+    },
+    {
+     "h": "aa917fd9",
+     "en": "And at the latter end of their kingdom, when the transgressors have reached their full measure, a king shall arise, fierce of face and skilled in riddles.",
+     "cmp": [
+      {
+       "w": "chidot",
+       "note": "「诡谋」原文是「谜语」「隐晦的话」，可以指说话有两层意思，也可以指阴谋手段。和合本译「双关的诈语」。",
+       "en": "Literally \"riddles\" or dark sayings, which can mean speech with a double sense or scheming. The Chinese Union Version has shuāngguān de zhàyǔ (\"double-meaning deceitful words\")."
+      }
+     ]
+    },
+    {
+     "h": "300ffdb7",
+     "en": "His power shall be great, but not by his own power; and he shall destroy astonishingly, and prosper and act; he shall destroy the mighty and the people of the holy ones."
+    },
+    {
+     "h": "6fbe0ef2",
+     "en": "By his cunning he shall make deceit prosper in his hand, and in his heart he shall magnify himself, and in time of ease he shall destroy many; and he shall stand up against the prince of princes, and he shall be broken, but not by a hand."
+    },
+    {
+     "h": "69bce456",
+     "en": "The vision of the evenings and the mornings that has been told is true; but you, seal up the vision, for it is for many days to come.\""
+    },
+    {
+     "h": "a6208c8b",
+     "en": "And I, Daniel, was overcome and sick for some days; then I rose and went about the king's business. I was astonished at the vision, and there was none who understood."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · Daniel's Prayer and the Seventy Sevens",
+   "no": 9,
+   "intro": "Daniel reads that Jerusalem's ruin is to last seventy years, and he fasts and prays, confessing the people's sin and asking God to act. Gabriel comes and tells him that seventy sevens have been decreed for his people and his holy city.",
+   "verses": [
+    {
+     "h": "b635d99f",
+     "en": "In the first year of Darius son of Ahasuerus, of the seed of the Medes, who was made king over the kingdom of the Chaldeans,"
+    },
+    {
+     "h": "81e363d9",
+     "en": "in the first year of his reign, I, Daniel, understood from the books the number of the years that the word of the LORD came to Jeremiah the prophet, for the completing of the ruins of Jerusalem: seventy years."
+    },
+    {
+     "h": "fa4a86a7",
+     "en": "And I turned my face to the Lord God, to seek him by prayer and pleas for mercy, with fasting and sackcloth and ashes."
+    },
+    {
+     "h": "b76bbe9d",
+     "en": "I prayed to the LORD my God and made confession, and said, \"Ah, Lord, the great and awesome God, who keeps the covenant and the steadfast love with those who love him and keep his commandments:"
+    },
+    {
+     "h": "c144dab4",
+     "en": "We have sinned and done wrong and acted wickedly and rebelled, turning aside from your commandments and from your judgments."
+    },
+    {
+     "h": "ef34ca59",
+     "en": "We have not listened to your servants the prophets, who spoke in your name to our kings, our princes and our fathers, and to all the people of the land."
+    },
+    {
+     "h": "b7592f69",
+     "en": "To you, Lord, belongs righteousness, and to us shame of face, as at this day: to the men of Judah, to the inhabitants of Jerusalem, and to all Israel, those who are near and those who are far, in all the lands to which you have driven them, because of the treachery that they committed against you."
+    },
+    {
+     "h": "14d8b7ba",
+     "en": "O LORD, to us belongs shame of face, to our kings, to our princes and to our fathers, because we have sinned against you."
+    },
+    {
+     "h": "044dae82",
+     "en": "To the Lord our God belong compassion and forgiveness, for we have rebelled against him,"
+    },
+    {
+     "h": "0838dd4e",
+     "en": "and we have not obeyed the voice of the LORD our God by walking in his laws, which he set before us by the hand of his servants the prophets."
+    },
+    {
+     "h": "f0ad5203",
+     "en": "All Israel has transgressed your law and turned aside, refusing to obey your voice. So the curse and the oath that are written in the law of Moses the servant of God have been poured out upon us, because we have sinned against him.",
+     "cmp": [
+      {
+       "w": "ha·alah vehashvuah",
+       "note": "「咒诅和誓言」是连在一起说的一对词：写在摩西律法书里的、违约的人要受的惩罚，是用誓言立下的。",
+       "en": "\"The curse and the oath\" are a paired expression for the penalties written in the law of Moses, sworn as part of the covenant."
+      }
+     ]
+    },
+    {
+     "h": "2eaae2a2",
+     "en": "He has confirmed his words that he spoke against us and against our judges who judged us, by bringing upon us a great calamity; for under the whole heaven there has not been done anything like what has been done to Jerusalem."
+    },
+    {
+     "h": "305e35a8",
+     "en": "As it is written in the law of Moses, all this calamity has come upon us; yet we have not sought the favor of the LORD our God by turning from our iniquities and gaining insight into your truth.",
+     "cmp": [
+      {
+       "w": "hillinu et pnei",
+       "note": "字面是「使他的脸软下来」，就是求他息怒、施恩。",
+       "en": "Literally \"to soften his face,\" that is, to plead for his favor."
+      }
+     ]
+    },
+    {
+     "h": "e5bce947",
+     "en": "So the LORD kept watch over the calamity and brought it upon us, for the LORD our God is righteous in all that he has done, and we have not obeyed his voice."
+    },
+    {
+     "h": "cde21e1b",
+     "en": "And now, O Lord our God, who brought your people out of the land of Egypt with a mighty hand and made a name for yourself, as at this day, we have sinned, we have acted wickedly."
+    },
+    {
+     "h": "367013b7",
+     "en": "O Lord, according to all your righteous acts, let your anger and your wrath turn away from your city Jerusalem, your holy mountain; because for our sins and the iniquities of our fathers Jerusalem and your people have become a reproach to all who are around us."
+    },
+    {
+     "h": "2cece79c",
+     "en": "And now, our God, hear the prayer of your servant and his pleas, and let your face shine upon your desolate sanctuary, for the Lord's sake."
+    },
+    {
+     "h": "1ca0c7e0",
+     "en": "O my God, incline your ear and hear; open your eyes and see our desolations and the city that is called by your name. For we do not present our pleas before you because of our righteousness, but because of your great mercies."
+    },
+    {
+     "h": "7432489d",
+     "en": "O Lord, hear; O Lord, forgive; O Lord, pay attention and act; do not delay, for your own sake, O my God, because your name is called over your city and over your people.\""
+    },
+    {
+     "h": "992c1196",
+     "en": "While I was still speaking and praying and confessing my sin and the sin of my people Israel, and presenting my plea before the LORD my God for the holy mountain of my God,"
+    },
+    {
+     "h": "771fdbad",
+     "en": "while I was still speaking in prayer, the man Gabriel, whom I had seen in the vision at the first, came in swift flight and touched me at the time of the evening offering.",
+     "cmp": [
+      {
+       "w": "mu·af bi·af",
+       "note": "「飞得极快地」这两个词的意思不确定：字面是「被使飞、飞着」，也有人读成「疲乏地」。",
+       "en": "The two words, literally something like \"made to fly, in flying,\" are uncertain; some read \"in weariness.\""
+      }
+     ]
+    },
+    {
+     "h": "95f22bfc",
+     "en": "He made me understand, and spoke with me and said, \"Daniel, I have now come out to give you insight and understanding."
+    },
+    {
+     "h": "b347d3ae",
+     "en": "At the beginning of your pleas a word went out, and I have come to tell it, for you are greatly beloved. So consider the word and understand the vision."
+    },
+    {
+     "h": "6f25cf1a",
+     "en": "Seventy sevens are decreed for your people and for your holy city, to restrain the transgression, to put an end to sin, to atone for iniquity, to bring in everlasting righteousness, to seal vision and prophet, and to anoint a holy of holies.",
+     "cmp": [
+      {
+       "w": "shavuim shivim",
+       "note": "「七」是一个计数单位，复数就是「几个七」；原文没有说每个「七」是多久。常见的读法是每个「七」指七年，那是读法，不是原文写明的。",
+       "en": "\"Seven\" here is a unit of counting, and the plural means \"sevens\"; the text does not say how long each seven is. Reading each as seven years is common, but it is a reading, not something stated."
+      },
+      {
+       "w": "qodesh qodashim",
+       "note": "「至圣的」可以指一个地方（比如殿里最圣的地方），也可以指一个人，也可以指一件东西；原文没有说。「了结罪」那个词，写出来的是「封住」，传统的读法是「了结」，本站照读法译。",
+       "en": "\"Holy of holies\" can refer to a place (such as the most holy part of a sanctuary), a person, or an object; the text does not say. For \"put an end to sin,\" the written form says \"seal\" while the traditional reading says \"end\"; this translation follows the reading."
+      }
+     ]
+    },
+    {
+     "h": "33eb6f0d",
+     "en": "Know and understand: from the going out of the word to restore and to build Jerusalem until an anointed one, a prince, there shall be seven sevens. And for sixty-two sevens it shall be restored and built, with plaza and moat, but in a time of distress.",
+     "cmp": [
+      {
+       "w": "mashiach nagid",
+       "note": "「受膏者」在希伯来文圣经里用来称呼王和祭司。这里指谁，有好几种读法，原文没有写名字。",
+       "en": "\"Anointed one\" is used in the Hebrew Bible of kings and priests. Who is meant here is read in several ways; the text gives no name."
+      },
+      {
+       "w": "sheva · shishim ushnayim",
+       "note": "原文标点在「七个七」后面断开，本站照这个断；也有读法把「七个七」和「六十二个七」连起来读成一段（共六十九个七）。「壕沟」那个词也可以读成「定下的事」。",
+       "en": "The accent marks break the sentence after \"seven sevens,\" and this translation follows them; some read the seven and the sixty-two together as one stretch (sixty-nine sevens). The word for \"moat\" can also be read as \"decree.\""
+      }
+     ]
+    },
+    {
+     "h": "b70ce309",
+     "en": "And after the sixty-two sevens an anointed one shall be cut off and shall have nothing; and the people of a prince who is to come shall destroy the city and the sanctuary. Its end shall come with a flood, and to the end there shall be war; desolations are decreed.",
+     "cmp": [
+      {
+       "w": "ve·ein lo",
+       "note": "「却没有属于他的」字面是「没有给他的」或「他没有了」，缺的是什么，原文没有说。",
+       "en": "Literally \"and there is not to him\" or \"and he has not\"; the text does not say what is missing."
+      }
+     ]
+    },
+    {
+     "h": "7bc1b136",
+     "en": "And he shall make a covenant strong with many for one seven; and for half of the seven he shall put an end to sacrifice and offering; and on the wing of abominations comes one who makes desolate, until the decreed end is poured out on the one who makes desolate.\"",
+     "cmp": [
+      {
+       "w": "al kenaf shiqqutsim",
+       "note": "这一句的希伯来文很难，各种读法差得很远：「翅膀」可以指角落、顶端或边；「使人憎恶的东西」是复数；「使人荒凉的」可以指一个人，也可以指一件事。「他」指谁，从前一节的领袖到这里是否换了人，原文没有说。",
+       "en": "The Hebrew of this clause is very hard and read quite differently: \"wing\" may mean corner, edge or pinnacle; \"abominations\" is plural; \"one who makes desolate\" may be a person or an act. The text does not say who \"he\" is, or whether it is still the prince of the previous verse."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · The Vision by the River",
+   "no": 10,
+   "intro": "After mourning for three weeks, Daniel sees a man in linen beside the Tigris and loses all his strength. Someone touches him, raises him up, and says he has come to tell him what is written in a book of truth.",
+   "verses": [
+    {
+     "h": "700ca96d",
+     "en": "In the third year of Cyrus king of Persia a word was revealed to Daniel, who was called Belteshazzar. And the word was true, and it was of a great conflict. He understood the word, and had understanding in the vision.",
+     "cmp": [
+      {
+       "w": "tsava gadol",
+       "note": "「争战」这个词（原文是「军」）也可以指服役、艰难的差事，所以这句也可以读成「说的是极大的艰难」。",
+       "en": "The word for \"conflict\" (literally \"host\" or \"service\") can also mean hard service or hardship, so the clause can be read \"and it was of great hardship.\""
+      }
+     ]
+    },
+    {
+     "h": "bbf08a6b",
+     "en": "In those days I, Daniel, was mourning for three weeks of days."
+    },
+    {
+     "h": "d789f5d8",
+     "en": "I ate no delicacies, no meat or wine entered my mouth, and I did not anoint myself at all, until the three weeks were completed."
+    },
+    {
+     "h": "2db51c23",
+     "en": "On the twenty-fourth day of the first month, I was on the bank of the great river, that is, the Tigris."
+    },
+    {
+     "h": "aa188b91",
+     "en": "I lifted up my eyes and looked, and behold, a man clothed in linen, with a belt of fine gold from Uphaz around his waist.",
+     "cmp": [
+      {
+       "w": "uphaz",
+       "note": "「乌法」不知是哪里；有人认为是「俄斐」（出金子的地方）抄写时写错了。",
+       "en": "Uphaz is an unknown place; some think it is a copyist's slip for Ophir, a place known for gold."
+      }
+     ]
+    },
+    {
+     "h": "2061ae7d",
+     "en": "His body was like beryl, his face like the appearance of lightning, his eyes like flaming torches, his arms and legs like the gleam of burnished bronze, and the sound of his words like the sound of a multitude.",
+     "cmp": [
+      {
+       "w": "tarshish",
+       "note": "「水苍玉」原文是「他施」，是一种宝石的名字，具体是哪一种，不能确定；也是一个地名。",
+       "en": "The word is \"Tarshish,\" the name of a precious stone whose identity is uncertain; it is also a place name."
+      }
+     ]
+    },
+    {
+     "h": "21476e9e",
+     "en": "I, Daniel, alone saw the vision, for the men who were with me did not see it; but a great terror fell upon them, and they fled to hide themselves."
+    },
+    {
+     "h": "6e429b0c",
+     "en": "So I was left alone and saw this great vision, and no strength was left in me. My splendor was turned to ruin, and I retained no strength."
+    },
+    {
+     "h": "bfba12bd",
+     "en": "Then I heard the sound of his words; and when I heard the sound of his words, I fell into a deep sleep on my face, with my face to the ground."
+    },
+    {
+     "h": "18cd97d3",
+     "en": "And behold, a hand touched me and set me trembling on my knees and the palms of my hands."
+    },
+    {
+     "h": "4ebc69d6",
+     "en": "He said to me, \"Daniel, greatly beloved man, understand the words that I am speaking to you, and stand upright, for now I have been sent to you.\" And when he had spoken this word to me, I stood up trembling."
+    },
+    {
+     "h": "72996323",
+     "en": "Then he said to me, \"Fear not, Daniel, for from the first day that you set your heart to understand and to humble yourself before your God, your words have been heard, and I have come because of your words."
+    },
+    {
+     "h": "ce6247c2",
+     "en": "The prince of the kingdom of Persia stood against me twenty-one days; but behold, Michael, one of the chief princes, came to help me, and I was left there beside the kings of Persia.",
+     "cmp": [
+      {
+       "w": "sar",
+       "note": "「首领」（原文是「君」「王子」）在这里指的是什么，原文没有说，历来有几种读法。米迦勒也只称「首领里头的一位」，没有说他是谁。",
+       "en": "\"Prince\" is not explained here; it has been read in several ways. Michael is only \"one of the chief princes,\" with no further description."
+      }
+     ]
+    },
+    {
+     "h": "70ce56aa",
+     "en": "And I have come to make you understand what will happen to your people in the latter days, for the vision is for days yet to come.\""
+    },
+    {
+     "h": "c647afe4",
+     "en": "When he had spoken to me according to these words, I turned my face toward the ground and was mute."
+    },
+    {
+     "h": "866688e4",
+     "en": "And behold, one in the likeness of the sons of men touched my lips; then I opened my mouth and spoke, and said to the one standing before me, \"My lord, because of the vision my pains have come upon me, and I retain no strength.",
+     "cmp": [
+      {
+       "w": "kidmut bnei adam",
+       "note": "这一章里，这个人和那位「穿细麻衣的」是不是同一位，原文没有说。「他」在第 11 到 21 节里指谁，也没有点名。",
+       "en": "Whether this figure is the same as the man in linen of verse 5, the text does not say; nor does it name who \"he\" is in verses 11 to 21."
+      }
+     ]
+    },
+    {
+     "h": "c32ad33d",
+     "en": "How can this servant of my lord speak with my lord? For now no strength remains in me, and no breath is left in me.\""
+    },
+    {
+     "h": "8058c7c2",
+     "en": "Again one with the appearance of a man touched me and strengthened me."
+    },
+    {
+     "h": "1588ed39",
+     "en": "He said, \"O man greatly beloved, fear not; peace be with you; be strong and of good courage.\" And as he spoke with me, I was strengthened and said, \"Let my lord speak, for you have strengthened me.\""
+    },
+    {
+     "h": "8e75535f",
+     "en": "Then he said, \"Do you know why I have come to you? But now I shall return to fight against the prince of Persia; and when I go out, behold, the prince of Javan will come."
+    },
+    {
+     "h": "86d2db90",
+     "en": "But I will tell you what is inscribed in the writing of truth: there is none who holds fast with me against these except Michael, your prince."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · The Kings of the South and of the North",
+   "no": 11,
+   "intro": "The speaker goes on telling Daniel what is to come: more kings of Persia, then a long run of wars, marriages and betrayals between the king of the south and the king of the north, and a king who exalts himself and attacks the sanctuary. No names are given.",
+   "verses": [
+    {
+     "h": "492d25fc",
+     "en": "\"As for me, in the first year of Darius the Mede, I stood up to be a strength and a stronghold for him.",
+     "cmp": [
+      {
+       "w": "lo",
+       "note": "「他」是谁，原文没有说：可以指上一章说的米迦勒，也可以指大利乌。",
+       "en": "Who \"him\" is, the text does not say: it can mean Michael, of the previous chapter, or Darius."
+      }
+     ]
+    },
+    {
+     "h": "bb9e98b4",
+     "en": "And now I will tell you the truth: behold, three more kings shall arise in Persia, and the fourth shall be far richer than all of them; and when he has grown strong through his riches, he shall stir up everyone against the kingdom of Javan."
+    },
+    {
+     "h": "9d5e5577",
+     "en": "Then a mighty king shall arise, who shall rule with great dominion and do as he pleases."
+    },
+    {
+     "h": "99a1c7ef",
+     "en": "And as soon as he has arisen, his kingdom shall be broken and divided toward the four winds of heaven, but not to his posterity, nor with the dominion with which he ruled; for his kingdom shall be plucked up and go to others besides these."
+    },
+    {
+     "h": "82d4f6ee",
+     "en": "Then the king of the south shall grow strong; but one of his princes shall grow stronger than he and rule, and his rule shall be a great rule.",
+     "cmp": [
+      {
+       "w": "melekh hanegev · melekh hatsafon",
+       "note": "「南方的王」「北方的王」，这一章始终没有点名，也没有说是哪个国；原文只用方向。「南方」的那个词也是「南地」的「南」。",
+       "en": "\"The king of the south\" and \"the king of the north\" are never named in this chapter, nor is any country given. The Hebrew uses directions only."
+      }
+     ]
+    },
+    {
+     "h": "e63f9f9d",
+     "en": "After some years they shall make an alliance, and the daughter of the king of the south shall come to the king of the north to make an agreement; but she shall not retain the strength of her arm, and he shall not stand, nor his arm; but she shall be given up, and those who brought her, and the one who fathered her, and the one who supported her in those times.",
+     "cmp": [
+      {
+       "w": "vehayyoldah",
+       "note": "「生她的人」的写法，也可以读成「她生的（孩子）」。「他也站不住，他的手臂也站不住」里的「他」没有说是谁；「手臂」也可以读成「后代」。",
+       "en": "\"The one who fathered her\" can also be read \"the child she bore.\" The \"he\" who will not stand is not named, and \"his arm\" can also be read as \"his offspring.\""
+      }
+     ]
+    },
+    {
+     "h": "225cbc25",
+     "en": "And from a branch of her roots one shall arise in his place; he shall come against the army and enter the stronghold of the king of the north, and he shall deal with them and prevail."
+    },
+    {
+     "h": "248e23ea",
+     "en": "He shall also carry off to Egypt as plunder their gods with their molten images and their precious vessels of silver and gold; and for some years he shall refrain from the king of the north.",
+     "cmp": [
+      {
+       "w": "nesikheihem",
+       "note": "这个词可以指「铸成的像」，也可以指「奠祭」（把酒倒出来献上的祭）；和合本取了前一种。",
+       "en": "The word can mean \"molten images\" or \"drink offerings\"; the Chinese Union Version takes the first."
+      }
+     ]
+    },
+    {
+     "h": "7f4907f3",
+     "en": "Then he shall come into the realm of the king of the south, but shall return to his own land.",
+     "cmp": [
+      {
+       "w": "uva",
+       "note": "原文这一节和下面几节只写「他」，指谁要靠上下文推；这里和合本取「北方王」，这一章里本站括号里写出的人物，都是照这样推出来的。",
+       "en": "The Hebrew says only \"he\" here and in several verses below; who is meant must be inferred from the context. Where the Chinese puts a king in brackets, that is the inference, not something the Hebrew says."
+      }
+     ]
+    },
+    {
+     "h": "ca004b42",
+     "en": "His sons shall wage war and assemble a multitude of great forces, and one shall come on and overflow and pass through, and again shall wage war as far as his stronghold."
+    },
+    {
+     "h": "327de707",
+     "en": "Then the king of the south shall be enraged and shall go out and fight against him, against the king of the north; and he shall raise a great multitude, but the multitude shall be given into his hand.",
+     "cmp": [
+      {
+       "w": "vehemid hamon rav",
+       "note": "「他摆出一大群人」「交在他的手里」，这两个「他」原文没有说各是谁，可以读成南方王摆出、交在他自己手里，也可以读成北方王摆出、交在南方王手里。",
+       "en": "The two \"he\"s in \"he shall raise a great multitude\" and \"into his hand\" are not identified; the clause can be read as the king of the south raising it and holding it, or as the king of the north raising it and losing it to the south."
+      }
+     ]
+    },
+    {
+     "h": "4545ca4d",
+     "en": "And the multitude shall be lifted up, and his heart shall be exalted, and he shall cast down tens of thousands, but he shall not prevail."
+    },
+    {
+     "h": "6690575b",
+     "en": "For the king of the north shall again raise a multitude greater than the first; and after some years, at the end of the times, he shall come on with a great army and much equipment."
+    },
+    {
+     "h": "403cc215",
+     "en": "In those times many shall rise against the king of the south; and the violent among your own people shall lift themselves up in order to establish the vision, but they shall fall."
+    },
+    {
+     "h": "2663e6ef",
+     "en": "Then the king of the north shall come and throw up a siege mound and take a fortified city; and the forces of the south shall not stand, nor his chosen troops, for there shall be no strength to stand."
+    },
+    {
+     "h": "36a53eaa",
+     "en": "But the one who comes against him shall do as he pleases, and no one shall stand before him; and he shall stand in the Beautiful Land, with destruction in his hand.",
+     "cmp": [
+      {
+       "w": "erets hatsevi",
+       "note": "「荣美之地」，原文是「那荣美的地」，同第 8 章第 9 节的「荣美」；这一章里第 41、45 节还会出现。原文没有说是哪里。",
+       "en": "\"The land of the Beauty,\" the same word as in 8:9; it returns in verses 41 and 45. The text does not say where it is."
+      }
+     ]
+    },
+    {
+     "h": "3396c2f5",
+     "en": "He shall set his face to come with the strength of his whole kingdom, and upright ones with him, and he shall act; and he shall give him the daughter of women to destroy her, but she shall not stand, nor be his.",
+     "cmp": [
+      {
+       "w": "yesharim · bat hanashim",
+       "note": "这一节的希伯来文很难。「正直的人」也可以读成「协议」；「一个女子的女儿」字面是「女人们的女儿」；「毁坏她」的「她」，也可以读成「它」，指那个国。",
+       "en": "The Hebrew of this verse is hard. \"Upright ones\" can also be read \"agreements\"; \"a woman's daughter\" is literally \"the daughter of women\"; and \"destroy her\" can also be read \"destroy it,\" meaning the kingdom."
+      }
+     ]
+    },
+    {
+     "h": "36758f46",
+     "en": "Then he shall turn his face to the coastlands and capture many; but a commander shall put an end to his insolence, and without his insolence he shall turn it back upon him."
+    },
+    {
+     "h": "0d280787",
+     "en": "Then he shall turn his face back toward the strongholds of his own land, but he shall stumble and fall, and shall not be found."
+    },
+    {
+     "h": "f6c06d8b",
+     "en": "Then one shall arise in his place who will send an exactor of tribute through the glory of the kingdom; but within a few days he shall be broken, though not in anger nor in battle."
+    },
+    {
+     "h": "dc2ed9b3",
+     "en": "In his place shall arise a contemptible person to whom the honor of kingship has not been given; he shall come in without warning and seize the kingdom by smooth words."
+    },
+    {
+     "h": "66988817",
+     "en": "Armies like a flood shall be swept away before him and broken, and also the prince of the covenant."
+    },
+    {
+     "h": "1678e81e",
+     "en": "And from the time an alliance is made with him he shall act deceitfully, and he shall go up and become strong with a small people."
+    },
+    {
+     "h": "6319df73",
+     "en": "Without warning he shall come into the richest parts of the province, and he shall do what neither his fathers nor his fathers' fathers have done: he shall scatter plunder, spoil and goods among them; and he shall devise plans against strongholds, but only for a time."
+    },
+    {
+     "h": "03dd4d6b",
+     "en": "And he shall stir up his power and his courage against the king of the south with a great army; and the king of the south shall wage war with an exceedingly great and mighty army, but he shall not stand, for plots shall be devised against him."
+    },
+    {
+     "h": "b8570bfb",
+     "en": "Those who eat his food shall break him; his army shall be swept away, and many shall fall slain."
+    },
+    {
+     "h": "99cab6af",
+     "en": "As for the two kings, their hearts shall be bent on evil, and at one table they shall speak lies; but it shall not succeed, for the end is still to come at the appointed time."
+    },
+    {
+     "h": "f732c51a",
+     "en": "And he shall return to his land with great wealth, but his heart shall be against the holy covenant; and he shall act and return to his own land."
+    },
+    {
+     "h": "5d2d73c3",
+     "en": "At the appointed time he shall return and come into the south, but it shall not be this time as it was the first or the last."
+    },
+    {
+     "h": "22f7353f",
+     "en": "For ships of Kittim shall come against him, and he shall lose heart and turn back; and he shall be enraged against the holy covenant and shall act, and shall return, and shall pay heed to those who forsake the holy covenant.",
+     "cmp": [
+      {
+       "w": "tsiyim kittim",
+       "note": "「基提」原来是塞浦路斯岛上一座城的名字，后来泛指西边海上的地方。",
+       "en": "\"Kittim\" was first the name of a city on Cyprus and later came to mean lands across the sea to the west."
+      }
+     ]
+    },
+    {
+     "h": "6483b336",
+     "en": "Forces from him shall arise and profane the sanctuary, the fortress; and they shall take away the continual offering and set up the abomination that makes desolate."
+    },
+    {
+     "h": "093a8a51",
+     "en": "He shall seduce with smooth words those who act wickedly toward the covenant; but the people who know their God shall stand firm and act."
+    },
+    {
+     "h": "cac9e179",
+     "en": "And those among the people who have insight shall make many understand; yet they shall fall by sword and flame, by captivity and plunder, for some days."
+    },
+    {
+     "h": "10a4f113",
+     "en": "When they fall they shall receive a little help, and many shall join themselves to them with smooth words."
+    },
+    {
+     "h": "cd1fed53",
+     "en": "And some of those who have insight shall fall, to refine them, to purify them and to make them white, until the time of the end, for it is still to come at the appointed time."
+    },
+    {
+     "h": "47818771",
+     "en": "And the king shall do as he pleases; he shall exalt himself and magnify himself above every god, and shall speak astonishing things against the God of gods. He shall prosper until the indignation is accomplished, for what is decreed shall be done.",
+     "cmp": [
+      {
+       "w": "el elim",
+       "note": "「神中之神」在《申命记》第 10 章第 17 节、《诗篇》第 136 篇第 2 节里，是称呼以色列的上帝的话。",
+       "en": "\"God of gods\" is used of the God of Israel in Deuteronomy 10:17 and Psalm 136:2."
+      }
+     ]
+    },
+    {
+     "h": "655af7fd",
+     "en": "He shall pay no heed to the gods of his fathers, nor to the one desired by women, nor to any god, for he shall magnify himself above all.",
+     "cmp": [
+      {
+       "w": "chemdat nashim",
+       "note": "「女人所喜爱的」字面是「女人们的喜爱」，指一位神、一个人还是别的，原文没有说，历来有几种读法。",
+       "en": "\"The one desired by women\" is literally \"the desire of women\"; whether it means a god, a person or something else the text does not say, and it has been read in several ways."
+      }
+     ]
+    },
+    {
+     "h": "55788965",
+     "en": "Instead he shall honor the god of fortresses in its place; a god whom his fathers did not know he shall honor with gold and silver, with precious stones and with costly gifts."
+    },
+    {
+     "h": "94a7a04f",
+     "en": "He shall deal with the strongest fortresses with the help of a foreign god; those who acknowledge him he shall load with honor, and he shall make them rule over many and shall divide the land for a price."
+    },
+    {
+     "h": "072cc38b",
+     "en": "At the time of the end the king of the south shall engage him in battle, and the king of the north shall rush upon him like a whirlwind, with chariots and horsemen and many ships; and he shall come into the lands and overflow and pass through."
+    },
+    {
+     "h": "19f22c60",
+     "en": "He shall come into the Beautiful Land, and tens of thousands shall fall; but these shall escape his hand: Edom and Moab and the chief part of the Ammonites."
+    },
+    {
+     "h": "26ae0dd7",
+     "en": "He shall stretch out his hand against the countries, and the land of Egypt shall not escape."
+    },
+    {
+     "h": "e3cd62e4",
+     "en": "He shall become ruler of the treasures of gold and silver and all the precious things of Egypt; and the Libyans and the Cushites shall follow in his train."
+    },
+    {
+     "h": "01bdb18d",
+     "en": "But reports from the east and from the north shall alarm him, and he shall go out with great fury to destroy and to devote many to destruction."
+    },
+    {
+     "h": "94cc39e5",
+     "en": "He shall pitch his palatial tents between the seas and the glorious holy mountain; yet he shall come to his end, with no one to help him.",
+     "cmp": [
+      {
+       "w": "yamim · har tsevi qodesh",
+       "note": "「海」原文是复数「诸海」，可以读成一片海，也可以读成两片海；「荣美的圣山」是哪座山，原文没有说。",
+       "en": "\"Seas\" is plural in the Hebrew and can mean one sea or two; which mountain \"the glorious holy mountain\" is, the text does not say."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · Those Who Sleep in the Dust Shall Awake",
+   "no": 12,
+   "intro": "The speaker says there will be a time of unparalleled distress, and that many who sleep in the dust will awake. Daniel is told to seal up the words. He hears the answer to how long, does not understand, and is told to go and wait for the end.",
+   "verses": [
+    {
+     "h": "7d69652e",
+     "en": "\"At that time Michael shall stand up, the great prince who stands over the sons of your people. And there shall be a time of distress such as has never been since there was a nation until that time; but at that time your people shall be delivered, everyone who is found written in the book."
+    },
+    {
+     "h": "6c08e81e",
+     "en": "And many of those who sleep in the land of dust shall awake, these to everlasting life, and those to shame and everlasting contempt.",
+     "cmp": [
+      {
+       "w": "rabbim · yeshenei admat afar",
+       "note": "「许多」原文是「许多人」，不是「所有人」，也没有说是哪些人醒来。「睡在尘土之地的」是说死了埋在地里的人。",
+       "en": "The Hebrew says \"many,\" not \"all,\" and does not say which of them awake. \"Those who sleep in the land of dust\" means those who have died and lie in the ground."
+      }
+     ]
+    },
+    {
+     "h": "f1c19a2c",
+     "en": "And those who have insight shall shine like the brightness of the vault of heaven, and those who lead many to righteousness, like the stars forever and ever."
+    },
+    {
+     "h": "4317f088",
+     "en": "But you, Daniel, shut up the words and seal the book until the time of the end. Many shall run to and fro, and knowledge shall increase.\"",
+     "cmp": [
+      {
+       "w": "yeshotetu",
+       "note": "「四处来回地走」也可以读成「到处搜寻、仔细钻研」，和合本小注就写了这一种。",
+       "en": "\"Run to and fro\" can also be read \"search about, study closely,\" which is the reading given in the Chinese Union Version's margin note."
+      }
+     ]
+    },
+    {
+     "h": "736a2617",
+     "en": "Then I, Daniel, looked, and behold, two others stood, one on this bank of the river and one on that bank of the river."
+    },
+    {
+     "h": "c72c050e",
+     "en": "And one said to the man clothed in linen, who was above the waters of the river, \"How long shall it be until the end of these wonders?\""
+    },
+    {
+     "h": "27665ee2",
+     "en": "And I heard the man clothed in linen, who was above the waters of the river; he raised his right hand and his left hand toward heaven and swore by him who lives forever that it would be for a time, times, and a half; and that when the shattering of the power of the holy people comes to an end, all these things would be finished.",
+     "cmp": [
+      {
+       "w": "moed moadim vachetsi",
+       "note": "「定期」和第 7 章第 25 节的「时期」是两个不同的词，都没有说明长短；中间那个词是复数。这一句的数目，原文没有和别处的日数连起来算。",
+       "en": "\"Appointed time\" is a different word from the \"time\" of 7:25; neither states a length, and the middle word is plural. The text does not connect this expression to any of the day-counts elsewhere."
+      }
+     ]
+    },
+    {
+     "h": "3084cc2e",
+     "en": "I heard, but I did not understand. Then I said, \"My lord, what shall be the outcome of these things?\""
+    },
+    {
+     "h": "c68903ca",
+     "en": "He said, \"Go your way, Daniel, for the words are shut up and sealed until the time of the end."
+    },
+    {
+     "h": "150aba4c",
+     "en": "Many shall purify themselves and make themselves white and be refined, but the wicked shall act wickedly, and none of the wicked shall understand; but those who have insight shall understand."
+    },
+    {
+     "h": "270336ea",
+     "en": "And from the time that the continual offering is taken away and the abomination that makes desolate is set up, there shall be one thousand two hundred and ninety days.",
+     "cmp": [
+      {
+       "w": "elef matayim vetishim",
+       "note": "一千二百九十日和下一节的一千三百三十五日，是怎么算出来的，两个数字之间差在哪里，原文都没有说。",
+       "en": "How the 1,290 days and the 1,335 days of the next verse are reckoned, and what the difference between them marks, the text does not say."
+      }
+     ]
+    },
+    {
+     "h": "b5d6db19",
+     "en": "Blessed is he who waits and comes to the one thousand three hundred and thirty-five days."
+    },
+    {
+     "h": "758f1968",
+     "en": "But you, go on to the end; you shall rest, and shall stand in your allotted place at the end of the days.\""
+    }
+   ]
+  }
+ ],
+ "title": "The Book of Daniel",
+ "summary": "A book of the Hebrew Bible, which is both the Jewish scriptures and the Christian Old Testament: stories of Daniel and three companions, young men of Judah taken to Babylon, at the courts of its kings (a dream of a great statue, a fiery furnace, writing on a wall, a night in the lions' den), followed by visions Daniel sees (four beasts, a ram and a goat) and the words spoken to him about them. Part of the book is written in Aramaic. 12 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《但以理书》是希伯来文圣经里的一卷。这部圣经是犹太教的经书（犹太人叫它「塔纳赫」），也是基督教圣经的前一大半，基督徒叫它「旧约」。犹太教把这卷书放在「圣文集」里，基督教的旧约把它排在先知书里。全书 12 章，分成两半：前 6 章是故事，讲但以理和三个同伴，几个从犹大（以色列南部的国）被带到巴比伦的年轻人，在巴比伦和后来的王宫里遇到的事；后 6 章是但以理看见的几个异象，和有人向他讲解的话。"
+  },
+  {
+   "q": "谁写的，什么时候写的",
+   "a": "书里没有署作者的名字。传统上认为全书是但以理本人在公元前 6 世纪写的；不少学者认为，前半的故事早就在流传，全书现在的样子约在公元前 2 世纪中叶定型。两种说法本站都照录，不判断。"
+  },
+  {
+   "q": "是谁在说话，用什么文字写的",
+   "a": "前 6 章大多是一个讲故事的人在叙述，但以理在里面是被讲的人。第 3 章末到第 4 章是巴比伦王尼布甲尼撒写给各国的告示，他用「我」自己说话。第 7 章起，异象多是但以理用「我」讲的。这卷书用了两种文字：第 1 章到 2:4 前半、第 8 章到第 12 章是希伯来文，2:4 后半到第 7 章结尾是亚兰文（一种和希伯来文相近、当时通行各地的语言）。本站两种都直接从原文译。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是梦和异象。第 2 章的大像是金头、银胸、铜腹、铁腿、半铁半泥的脚，第 7 章是四个从海里上来的兽。本站照字面译；原文自己给了解释的（第 2 章说金头是尼布甲尼撒），照原文的解释；原文没有说明的，本站不替它说成历史上的哪几个国家。这些异象指什么，历来有几种读法，本站不选边。二是人物和年代：伯沙撒、玛代人大利乌是谁，和别的史料怎样对得上，学者有不同看法。三是节号：有两处底本和和合本的章节分法不同，译文照底本。四是第 3 章和第 6 章的故事结构相近：王下令，但以理他们不肯照做，被扔进险境，上帝救了他们，王称颂上帝。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "至高的上帝",
+     "书里常说「至高的上帝」「天上的上帝」，都是指以色列的上帝。外族的王也这样称呼他。"
+    ],
+    [
+     "迦勒底人",
+     "有三种用法：一个民族（第 1 章），巴比伦的人和王（第 5 章末），宫里的一类学者，专管占卜解梦（第 2 章起）。"
+    ],
+    [
+     "智者、术士、法师",
+     "巴比伦王宫里替王解梦、占卜、念咒的一群人。书里一再说他们做不到，只有但以理的上帝能显明。"
+    ],
+    [
+     "异象",
+     "人在梦里或醒着时看见的景象，不是平常能看到的东西。"
+    ],
+    [
+     "被掳",
+     "犹大国被巴比伦打败后，一批人被强行带到巴比伦去住，但以理是其中之一。"
+    ],
+    [
+     "奥秘",
+     "隐藏起来、人自己想不出来的事。书里说只有上帝能把它显明。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "从第 1 章顺着读。前 6 章每章是一个独立的故事：第 1 章不吃王的美食，第 2 章王的梦和大像，第 3 章金像和烈火的炉子，第 4 章顶天的大树，第 5 章墙上的字，第 6 章狮子坑。第 7 章起是但以理自己看见的异象，比前面的故事难读得多，建议读完前 6 章再读。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "Daniel is a book of the Hebrew Bible. That Bible is the scripture of Judaism (Jews call it the Tanakh) and also the first and larger part of the Christian Bible, which Christians call the Old Testament. Judaism places Daniel among the Writings; the Christian Old Testament places it among the prophetic books. It has 12 chapters in two halves. The first six are stories about Daniel and three companions, young men taken from Judah (the southern kingdom of Israel) to Babylon, and what happens to them at the courts of Babylon and the kings after it. The last six record visions Daniel sees and what is explained to him about them by those who speak with him."
+  },
+  {
+   "q": "Who wrote it, and when",
+   "a": "The book names no author. Tradition holds that Daniel himself wrote it in the 6th century BCE; many scholars hold that the stories of the first half circulated early and that the book took its present form around the middle of the 2nd century BCE. Both views are simply reported here."
+  },
+  {
+   "q": "Who is speaking, and in what language",
+   "a": "In the first six chapters a storyteller narrates, and Daniel is one of the people in the story. The end of chapter 3 and all of chapter 4 are a letter from Nebuchadnezzar, king of Babylon, to the nations, in which he speaks as \"I.\" From chapter 7 the visions are mostly told by Daniel as \"I.\" The book uses two languages: Hebrew in chapter 1 up to the middle of 2:4 and in chapters 8 to 12, and Aramaic (a language close to Hebrew and widely used at the time) from the middle of 2:4 to the end of chapter 7. This site translates both directly from the original."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, the dreams and visions. The great statue of chapter 2 has a head of gold, chest of silver, belly of bronze, legs of iron and feet of iron and clay; chapter 7 has four beasts rising from the sea. This site translates them literally; where the text itself gives an explanation (chapter 2 says the head of gold is Nebuchadnezzar), it follows that explanation, and where the text gives none, this site does not name which historical kingdoms are meant. What the visions point to has been read in several ways, and this site takes no side. Second, people and dates: who Belshazzar and Darius the Mede are, and how they fit other records, is debated among scholars. Third, verse numbering: in two places the Hebrew text divides chapters differently from the Chinese Union Version, and the translation follows the Hebrew. Fourth, chapters 3 and 6 share a pattern: the king gives an order, Daniel and his friends decline, they are thrown into danger, God rescues them, and the king praises God."
+  },
+  {
+   "q": "Words you will keep meeting",
+   "a": "These come up again and again.",
+   "terms": [
+    [
+     "Most High God",
+     "The book often says \"the Most High God\" or \"the God of heaven.\" Both mean the God of Israel, and foreign kings use the titles too."
+    ],
+    [
+     "Chaldeans",
+     "Used in three ways: a people (chapter 1), the people and king of Babylon (end of chapter 5), and a class of court scholars who handle divination and dreams (from chapter 2)."
+    ],
+    [
+     "Wise men, magicians, enchanters",
+     "The group at the Babylonian court who interpret dreams, divine and cast spells. The book says again and again that they cannot do it, and that only Daniel's God can reveal it."
+    ],
+    [
+     "Vision",
+     "Something seen in a dream or while awake that is not an ordinary sight."
+    ],
+    [
+     "Exile",
+     "After Babylon defeated Judah, a number of people were taken by force to live in Babylon; Daniel is one of them."
+    ],
+    [
+     "Mystery",
+     "A hidden thing that people cannot work out for themselves. The book says only God can reveal it."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Start at chapter 1 and read on. Each of the first six chapters is a story that stands by itself: chapter 1 the king's food, chapter 2 the king's dream and the great statue, chapter 3 the golden statue and the furnace, chapter 4 the tree that reaches the sky, chapter 5 the writing on the wall, chapter 6 the lions' den. From chapter 7 on come the visions Daniel himself sees, which are much harder to read than the stories; it is best to read the first six chapters first."
+  }
+ ],
+ "compare": [
+  "希伯来文原文用的是列宁格勒抄本（公元 1008 年前后抄成，现存最早的完整希伯来文圣经抄本）的电子版 Unicode/XML Leningrad Codex。页面上显示的是只带元音点的那一档：经文本身没有动，去掉的是吟诵用的重音号、排版用的分段记号和校注记号；抄本上写法和读法不同的八十来处，留的是读法。罗马转写是本站按一套简易规则机械生成的，接近今天的读法，不分元音长短，个别词的读音机械判断不出来。希伯来文从右往左写。",
+  "这一卷有一半是亚兰文，从 2:4 的后半句到第 7 章结尾，其余是希伯来文。亚兰文和希伯来文用同一套字母，也是从右往左写。白话和英文都直接从亚兰文原文译，不是从希伯来文转译。2:4 在引号外用一句括号说明原文在这里换了文字。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，把谁在说话写清楚。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号，两版对着看就知道哪些是补的。白话、英文和所有说明都是 AI 从希伯来文和亚兰文译写的，没有经过圣经学者、教会或犹太教学者审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」，指别的民族所拜的神写「神」。",
+  "这一卷有两处希伯来文底本与和合本的章节号不一样，本站节号跟底本，对照栏的和合本已经挪到对应的位置：底本的 3:31 到 3:33 是和合本的 4:1 到 4:3，所以底本第 4 章的节号都比和合本少三（底本 4:1 是和合本 4:4，4:34 是 4:37）；底本的 6:1 是和合本的 5:31，所以底本第 6 章的节号都比和合本多一（底本 6:2 是和合本 6:1，6:29 是 6:28）。",
+  "和合本有些词和原文的意思有出入，本站照原文译，并在那一节下面写明。例如 2:5 和 3:29 的「凌迟」，原文只说「剁成碎块」；3:25 的「神子」，原文是复数的「神明的儿子」，是外族的王说的话；4:5 起的「圣神的灵」，原文是复数的「圣洁的神明的灵」；5:10 的「太后」，原文只说「王后」；5:19 的「生杀」，原文是「杀」和「打」；6:28 的「狮子的口」，原文是「狮子的手」。梦里的「七期」，原文是「七个时候」，每一个时候多长原文没有说，本站写成「七段时间」。"
+ ],
+ "compareEn": [
+  "The Hebrew is the Leningrad Codex (copied about 1008 CE, the oldest complete manuscript of the Hebrew Bible) in its electronic edition, the Unicode/XML Leningrad Codex. The page shows the text with vowel points only: the wording is untouched; what is left out are the cantillation accents, the paragraph markers and the editors' note marks. In the eighty or so places where the manuscript's writing and its reading differ, the reading is kept. The romanization is generated mechanically by a simple set of rules close to modern pronunciation; it does not mark vowel length, and a few words cannot be resolved mechanically. Hebrew is written from right to left.",
+  "Half of this book is in Aramaic, from the second half of 2:4 to the end of chapter 7; the rest is Hebrew. Aramaic uses the same letters as Hebrew and is also written from right to left. In the Aramaic chapters both the Chinese and the English were translated directly from the Aramaic, not from Hebrew. A bracketed sentence outside the quotation marks at 2:4 says that the text changes language there.",
+  "The plain-Chinese version is written for readers who have never opened a Bible: everyday words, and it is made clear who is speaking. Words that are not in the original but are needed to follow it are always in round brackets; what is in brackets is the usual explanation, not scripture. The English stays close to the wording and adds no brackets, so comparing the two shows what was supplied. The Chinese, the English and all the notes were written by AI from the Hebrew and Aramaic and have not been reviewed by biblical scholars, a church or Jewish scholars.",
+  "The comparison column is the Chinese Union Version of 1919, taken from Wikisource and converted to simplified characters, with its original punctuation. Wikisource carries the edition that calls God Shén; the plain-Chinese column writes Shàngdì for the God of Israel and Shén for the gods of other peoples.",
+  "In two places the Hebrew text numbers chapters and verses differently from the Chinese Union Version. This site follows the Hebrew, and the comparison column has been moved to match: Hebrew 3:31-33 is 4:1-3 in that version, so every verse number in Hebrew chapter 4 is three lower (Hebrew 4:1 is 4:4 there, 4:34 is 4:37); Hebrew 6:1 is 5:31 there, so every verse number in Hebrew chapter 6 is one higher (Hebrew 6:2 is 6:1 there, 6:29 is 6:28).",
+  "In a few places the Union Version differs from the sense of the original. This site follows the original and says so under the verse: \"cut into pieces\" in 2:5 and 3:29 where the Union Version has the later-sounding word \"lingchi\"; \"son of the gods\" in 3:25 (plural \"gods,\" a foreign king speaking) where it has \"Son of God\"; the plural \"spirit of the holy gods\" from 4:5 where it has \"the spirit of the holy God\"; \"queen\" in 5:10 where it has \"queen mother\"; \"kill and strike\" in 5:19 where it has \"kill and keep alive\"; \"the hand of the lions\" in 6:28 where it has \"the mouth of the lions.\" In the king's dream \"seven times\" is literally \"seven times,\" and the text does not say how long each is; this site writes \"seven periods of time.\""
+ ]
+}

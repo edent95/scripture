@@ -1,0 +1,4280 @@
+{
+ "slug": "daniel",
+ "order": 49,
+ "tradition": "christianity",
+ "origLang": "he",
+ "title": "但以理书",
+ "sanskrit": "Daniyyel",
+ "oldTranslator": "和合",
+ "summary": "希伯来文圣经（犹太教的经书，也是基督教的旧约）里的一卷：犹大的年轻人但以理和三个同伴被带到巴比伦，在几位王的宫里做官，经过王的梦、金像和烈火的炉子、墙上的字、狮子坑；后半是但以理看见的几个异象。其中一半是亚兰文。共 12 章。",
+ "source": {
+  "orig": {
+   "name": "Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点，含亚兰文段落）",
+   "en": "Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only, with the Aramaic sections)",
+   "url": "https://tanach.us/",
+   "license": "底本声明可以不受限制地查看和复制",
+   "licenseEn": "the edition states it may be viewed and copied without restriction"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 但以理被带到巴比伦，不吃王的美食",
+   "no": 1,
+   "intro": "巴比伦王围了耶路撒冷，带走一批犹大的贵族少年到宫里受训，其中有但以理和三个同伴。但以理不肯吃王的美食，改吃蔬菜，十天后气色反而更好。四人的学问超过全国的术士。",
+   "verses": [
+    {
+     "zh": "犹大王约雅敬在位第三年，巴比伦（今伊拉克中南部的大国）的王尼布甲尼撒来到耶路撒冷，把城围住。",
+     "old": {
+      "who": "和合本",
+      "text": "犹大王约雅敬在位第三年、巴比伦王尼布甲尼撒来到耶路撒冷、将城围困。"
+     },
+     "sa": {
+      "text": "בִּשְׁנַת שָׁלוֹשׁ לְמַלְכוּת יְהוֹיָקִים מֶלֶךְ־יְהוּדָה בָּא נְבוּכַדְנֶאצַּר מֶלֶךְ־בָּבֶל יְרוּשָׁלִַם וַיָּצַר עָלֶיהָ׃",
+      "tr": "bishnat shalosh lemalkhut yehoyaqim melekh-yehuda ba nevukhadnetsar melekh-bavel yerushalim vayyatsar aleha."
+     }
+    },
+    {
+     "zh": "主把犹大王约雅敬交在他手里，也把上帝殿里的一部分器皿交在他手里。他把这些器皿带到示拿地（巴比伦一带的古名），放进他的神的庙里，收在他的神的库房里。",
+     "old": {
+      "who": "和合本",
+      "text": "主将犹大王约雅敬、并神殿中器皿的几分交付他手、他就把这器皿带到示拿地、收入他神的庙里、放在他神的库中。"
+     },
+     "sa": {
+      "text": "וַיִּתֵּן אֲדֹנָי בְּיָדוֹ אֶת־יְהוֹיָקִים מֶלֶךְ־יְהוּדָה וּמִקְצָת כְּלֵי בֵית־הָאֱלֹהִים וַיְבִיאֵם אֶרֶץ־שִׁנְעָר בֵּית אֱלֹהָיו וְאֶת־הַכֵּלִים הֵבִיא בֵּית אוֹצַר אֱלֹהָיו׃",
+      "tr": "vayyitten adonay beyado et-yehoyaqim melekh-yehuda umiqtsat kele vet-ha'elohim vayvi'em erets-shin'ar bet elohav ve'et-hakkelim hevi bet otsar elohav."
+     }
+    },
+    {
+     "zh": "王吩咐太监长（管王宫内侍的官）亚施毗拿，从以色列人里，从王室的后代里，从贵族里，带几个人进来。",
+     "old": {
+      "who": "和合本",
+      "text": "王吩咐太监长亚施毗拿、从以色列人的宗室和贵胄中、带进几个人来、"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לְאַשְׁפְּנַז רַב סָרִיסָיו לְהָבִיא מִבְּנֵי יִשְׂרָאֵל וּמִזֶּרַע הַמְּלוּכָה וּמִן־הַפַּרְתְּמִים׃",
+      "tr": "vayyomer hammelekh le'ashpenaz rav sarisav lehavi mibbene yisra'el umizzera' hammelukha umin-happartemim."
+     }
+    },
+    {
+     "zh": "要年轻人，身上没有任何残疾，相貌好看，各样学问都有悟性，有知识，明白各种见解，又有力气在王宫里侍立；并且要教他们迦勒底人（巴比伦地方的人）的文字和语言。",
+     "old": {
+      "who": "和合本",
+      "text": "就是年少没有残疾、相貌俊美、通达各样学问、知识聪明俱备、足能侍立在王宫里的、要教他们迦勒底的文字言语。"
+     },
+     "sa": {
+      "text": "יְלָדִים אֲשֶׁר אֵין־בָּהֶם כָּל־מוּם וְטוֹבֵי מַרְאֶה וּמַשְׂכִּילִים בְּכָל־חָכְמָה וְיֹדְעֵי דַעַת וּמְבִינֵי מַדָּע וַאֲשֶׁר כֹּחַ בָּהֶם לַעֲמֹד בְּהֵיכַל הַמֶּלֶךְ וּלֲלַמְּדָם סֵפֶר וּלְשׁוֹן כַּשְׂדִּים׃",
+      "tr": "yeladim asher en-bahem kol-mum vetove mar'e umaskilim bekhol-chokhma veyod'e da'at umevine madda' va'asher koach bahem la'amod behekhal hammelekh ulalammedam sefer uleshon kasdim."
+     }
+    },
+    {
+     "zh": "王定下每天供给他们一份：是王自己吃的美食和他自己喝的酒。要养他们三年，三年期满，他们就要在王面前侍立。",
+     "old": {
+      "who": "和合本",
+      "text": "王派定将自己所用的膳、和所饮的酒、每日赐他们一分、养他们三年．满了三年、好叫他们在王面前侍立。"
+     },
+     "sa": {
+      "text": "וַיְמַן לָהֶם הַמֶּלֶךְ דְּבַר־יוֹם בְּיוֹמוֹ מִפַּת־בַּג הַמֶּלֶךְ וּמִיֵּין מִשְׁתָּיו וּלְגַדְּלָם שָׁנִים שָׁלוֹשׁ וּמִקְצָתָם יַעַמְדוּ לִפְנֵי הַמֶּלֶךְ׃",
+      "tr": "vayman lahem hammelekh devar-yom beyomo mippat-bag hammelekh umiyyen mishtav ulegaddelam shanim shalosh umiqtsatam ya'amdu lifne hammelekh."
+     }
+    },
+    {
+     "zh": "他们当中有犹大人：但以理、哈拿尼雅、米沙利、亚撒利雅。",
+     "old": {
+      "who": "和合本",
+      "text": "他们中间有犹大族的人、但以理、哈拿尼雅、米沙利、亚撒利雅．"
+     },
+     "sa": {
+      "text": "וַיְהִי בָהֶם מִבְּנֵי יְהוּדָה דָּנִיֵּאל חֲנַנְיָה מִישָׁאֵל וַעֲזַרְיָה׃",
+      "tr": "vayhi vahem mibbene yehuda daniyyel chananya misha'el va'azarya."
+     }
+    },
+    {
+     "zh": "太监长给他们改了名字：称但以理为伯提沙撒，称哈拿尼雅为沙得拉，称米沙利为米煞，称亚撒利雅为亚伯尼歌。",
+     "old": {
+      "who": "和合本",
+      "text": "太监长给他们起名、称但以理为伯提沙撒、称哈拿尼雅为沙得拉、称米沙利为米煞、称亚撒利雅为亚伯尼歌。"
+     },
+     "sa": {
+      "text": "וַיָּשֶׂם לָהֶם שַׂר הַסָּרִיסִים שֵׁמוֹת וַיָּשֶׂם לְדָנִיֵּאל בֵּלְטְשַׁאצַּר וְלַחֲנַנְיָה שַׁדְרַךְ וּלְמִישָׁאֵל מֵישַׁךְ וְלַעֲזַרְיָה עֲבֵד נְגוֹ׃",
+      "tr": "vayyasem lahem sar hassarisim shemot vayyasem ledaniyyel belteshatsar velachananya shadrakh ulemisha'el meshakh vela'azarya aved nego."
+     }
+    },
+    {
+     "zh": "但以理心里定意，不用王的美食和王喝的酒玷污自己。他就向太监长求，不要让他玷污自己。",
+     "old": {
+      "who": "和合本",
+      "text": "但以理却立志、不以王的膳、和王所饮的酒、玷污自己、所以求太监长容他不玷污自己。"
+     },
+     "sa": {
+      "text": "וַיָּשֶׂם דָּנִיֵּאל עַל־לִבּוֹ אֲשֶׁר לֹא־יִתְגָּאַל בְּפַתְבַּג הַמֶּלֶךְ וּבְיֵין מִשְׁתָּיו וַיְבַקֵּשׁ מִשַּׂר הַסָּרִיסִים אֲשֶׁר לֹא יִתְגָּאָל׃",
+      "tr": "vayyasem daniyyel al-libbo asher lo-yitga'al befatbag hammelekh uveyen mishtav vayvaqqesh missar hassarisim asher lo yitga'al."
+     }
+    },
+    {
+     "zh": "上帝使但以理在太监长面前得到恩惠和怜悯。",
+     "old": {
+      "who": "和合本",
+      "text": "神使但以理在太监长眼前蒙恩惠、受怜悯．"
+     },
+     "sa": {
+      "text": "וַיִּתֵּן הָאֱלֹהִים אֶת־דָּנִיֵּאל לְחֶסֶד וּלְרַחֲמִים לִפְנֵי שַׂר הַסָּרִיסִים׃",
+      "tr": "vayyitten ha'elohim et-daniyyel lechesed ulerachamim lifne sar hassarisim."
+     }
+    },
+    {
+     "zh": "太监长对但以理说：「我怕我的主，王；他已经定下你们吃的喝的。如果他看见你们的脸色比和你们同岁的年轻人难看，你们就害我的头在王面前丢掉了。」",
+     "old": {
+      "who": "和合本",
+      "text": "太监长对但以理说、我惧怕我主我王、他已经派定你们的饮食．倘若他见你们的面貌、比你们同岁的少年人肌瘦、怎么好呢、这样、你们就使我的头在王那里难保。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר שַׂר הַסָּרִיסִים לְדָנִיֵּאל יָרֵא אֲנִי אֶת־אֲדֹנִי הַמֶּלֶךְ אֲשֶׁר מִנָּה אֶת־מַאֲכַלְכֶם וְאֶת־מִשְׁתֵּיכֶם אֲשֶׁר לָמָּה יִרְאֶה אֶת־פְּנֵיכֶם זֹעֲפִים מִן־הַיְלָדִים אֲשֶׁר כְּגִילְכֶם וְחִיַּבְתֶּם אֶת־רֹאשִׁי לַמֶּלֶךְ׃",
+      "tr": "vayyomer sar hassarisim ledaniyyel yare ani et-adoni hammelekh asher minna et-ma'akhalkhem ve'et-mishtekhem asher lamma yir'e et-penekhem zo'afim min-hayladim asher kegilkhem vechiyyavtem et-roshi lammelekh."
+     }
+    },
+    {
+     "zh": "但以理对那个管事的说，就是太监长派来看管但以理、哈拿尼雅、米沙利、亚撒利雅的人：",
+     "old": {
+      "who": "和合本",
+      "text": "但以理对太监长所派管理但以理、哈拿尼雅、米沙利、亚撒利雅的委办说、"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר דָּנִיֵּאל אֶל־הַמֶּלְצַר אֲשֶׁר מִנָּה שַׂר הַסָּרִיסִים עַל־דָּנִיֵּאל חֲנַנְיָה מִישָׁאֵל וַעֲזַרְיָה׃",
+      "tr": "vayyomer daniyyel el-hammeltsar asher minna sar hassarisim al-daniyyel chananya misha'el va'azarya."
+     }
+    },
+    {
+     "zh": "「请你试一试你的仆人们十天：给我们蔬菜吃，给我们水喝。",
+     "old": {
+      "who": "和合本",
+      "text": "求你试试仆人们十天、给我们素菜吃、白水喝、"
+     },
+     "sa": {
+      "text": "נַס־נָא אֶת־עֲבָדֶיךָ יָמִים עֲשָׂרָה וְיִתְּנוּ־לָנוּ מִן־הַזֵּרֹעִים וְנֹאכְלָה וּמַיִם וְנִשְׁתֶּה׃",
+      "tr": "nas-na et-avadekha yamim asara veyittenu-lanu min-hazzero'im venokhla umayim venishte."
+     }
+    },
+    {
+     "zh": "然后让你看看我们的样子，和吃王的美食的那些年轻人的样子；你看见什么样，就照什么样对待你的仆人们。」",
+     "old": {
+      "who": "和合本",
+      "text": "然后看看我们的面貌、和用王膳那少年人的面貌．就照你所看的待仆人罢。"
+     },
+     "sa": {
+      "text": "וְיֵרָאוּ לְפָנֶיךָ מַרְאֵינוּ וּמַרְאֵה הַיְלָדִים הָאֹכְלִים אֵת פַּתְבַּג הַמֶּלֶךְ וְכַאֲשֶׁר תִּרְאֵה עֲשֵׂה עִם־עֲבָדֶיךָ׃",
+      "tr": "veyera'u lefanekha mar'enu umar'e hayladim ha'okhlim et patbag hammelekh vekha'asher tir'e ase im-avadekha."
+     }
+    },
+    {
+     "zh": "他听了他们这话，就试了他们十天。",
+     "old": {
+      "who": "和合本",
+      "text": "委办便允准他们这件事、试看他们十天。"
+     },
+     "sa": {
+      "text": "וַיִּשְׁמַע לָהֶם לַדָּבָר הַזֶּה וַיְנַסֵּם יָמִים עֲשָׂרָה׃",
+      "tr": "vayyishma' lahem laddavar hazze vaynassem yamim asara."
+     }
+    },
+    {
+     "zh": "十天满了，他们的气色看着比所有吃王的美食的年轻人都好，身体也更结实。",
+     "old": {
+      "who": "和合本",
+      "text": "过了十天、见他们的面貌、比用王膳的一切少年人更加俊美肥胖．"
+     },
+     "sa": {
+      "text": "וּמִקְצָת יָמִים עֲשָׂרָה נִרְאָה מַרְאֵיהֶם טוֹב וּבְרִיאֵי בָּשָׂר מִן־כָּל־הַיְלָדִים הָאֹכְלִים אֵת פַּתְבַּג הַמֶּלֶךְ׃",
+      "tr": "umiqtsat yamim asara nir'a mar'ehem tov uveri'e basar min-kol-hayladim ha'okhlim et patbag hammelekh."
+     }
+    },
+    {
+     "zh": "于是管事的就一直把派给他们的美食和他们该喝的酒拿走，给他们吃蔬菜。",
+     "old": {
+      "who": "和合本",
+      "text": "于是委办撤去派他们用的膳、饮的酒、给他们素菜吃。"
+     },
+     "sa": {
+      "text": "וַיְהִי הַמֶּלְצַר נֹשֵׂא אֶת־פַּתְבָּגָם וְיֵין מִשְׁתֵּיהֶם וְנֹתֵן לָהֶם זֵרְעֹנִים׃",
+      "tr": "vayhi hammeltsar nose et-patbagam veyen mishtehem venoten lahem zer'onim."
+     }
+    },
+    {
+     "zh": "这四个年轻人，上帝赐给他们知识，和在各样书籍与学问上的悟性；但以理还能明白各样的异象（超出平常的景象）和梦。",
+     "old": {
+      "who": "和合本",
+      "text": "这四个少年人、神在各样文字学问上、（学问原文作智慧）赐给他们聪明知识．但以理又明白各样的异象和梦兆。"
+     },
+     "sa": {
+      "text": "וְהַיְלָדִים הָאֵלֶּה אַרְבַּעְתָּם נָתַן לָהֶם הָאֱלֹהִים מַדָּע וְהַשְׂכֵּל בְּכָל־סֵפֶר וְחָכְמָה וְדָנִיֵּאל הֵבִין בְּכָל־חָזוֹן וַחֲלֹמוֹת׃",
+      "tr": "vehayladim ha'elle arba'tam natan lahem ha'elohim madda' vehaskel bekhol-sefer vechokhma vedaniyyel hevin bekhol-chazon vachalomot."
+     }
+    },
+    {
+     "zh": "王定下要把他们带进来的日子满了，太监长就把他们带到尼布甲尼撒面前。",
+     "old": {
+      "who": "和合本",
+      "text": "尼布甲尼撒王豫定带进少年人来的日期满了、太监长就把他们带到王面前。"
+     },
+     "sa": {
+      "text": "וּלְמִקְצָת הַיָּמִים אֲשֶׁר־אָמַר הַמֶּלֶךְ לַהֲבִיאָם וַיְבִיאֵם שַׂר הַסָּרִיסִים לִפְנֵי נְבֻכַדְנֶצַּר׃",
+      "tr": "ulemiqtsat hayyamim asher-amar hammelekh lahavi'am vayvi'em sar hassarisim lifne nevukhadnetsar."
+     }
+    },
+    {
+     "zh": "王和他们谈话，他们所有人里没有一个比得上但以理、哈拿尼雅、米沙利、亚撒利雅；他们就留在王面前侍立。",
+     "old": {
+      "who": "和合本",
+      "text": "王与他们谈论、见少年人中、无一人能比但以理、哈拿尼雅、米沙利、亚撒利雅、所以留他们在王面前侍立。"
+     },
+     "sa": {
+      "text": "וַיְדַבֵּר אִתָּם הַמֶּלֶךְ וְלֹא נִמְצָא מִכֻּלָּם כְּדָנִיֵּאל חֲנַנְיָה מִישָׁאֵל וַעֲזַרְיָה וַיַּעַמְדוּ לִפְנֵי הַמֶּלֶךְ׃",
+      "tr": "vaydabber ittam hammelekh velo nimtsa mikkullam kedaniyyel chananya misha'el va'azarya vayya'amdu lifne hammelekh."
+     }
+    },
+    {
+     "zh": "凡是要有智慧和悟性才答得出的事，王向他们请教，发现他们比他全国所有的术士和法师（都是替王占卜、解梦、念咒的人）强十倍。",
+     "old": {
+      "who": "和合本",
+      "text": "王考问他们一切事、就见他们的智慧聪明、比通国的术士、和用法术的、胜过十倍。"
+     },
+     "sa": {
+      "text": "וְכֹל דְּבַר חָכְמַת בִּינָה אֲשֶׁר־בִּקֵּשׁ מֵהֶם הַמֶּלֶךְ וַיִּמְצָאֵם עֶשֶׂר יָדוֹת עַל כָּל־הַחַרְטֻמִּים הָאַשָּׁפִים אֲשֶׁר בְּכָל־מַלְכוּתוֹ׃",
+      "tr": "vekhol devar chokhmat bina asher-biqqesh mehem hammelekh vayyimtsa'em eser yadot al kol-hachartummim ha'ashafim asher bekhol-malkhuto."
+     }
+    },
+    {
+     "zh": "但以理一直在那里，直到古列（后来攻下巴比伦的波斯王）王元年。",
+     "old": {
+      "who": "和合本",
+      "text": "到古列王元年、但以理还在。"
+     },
+     "sa": {
+      "text": "וַיְהִי דָּנִיֵּאל עַד־שְׁנַת אַחַת לְכוֹרֶשׁ הַמֶּלֶךְ׃",
+      "tr": "vayhi daniyyel ad-shenat achat lekhoresh hammelekh."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 2 章 · 王的梦：金银铜铁的大像",
+   "no": 2,
+   "intro": "尼布甲尼撒做了一个梦，命令智者说出梦和讲解，否则全都处死。但以理求告上帝，得知了梦：一座金银铜铁泥做的大像，被一块石头打碎。王听了讲解，向但以理下拜，提升了他。",
+   "verses": [
+    {
+     "zh": "尼布甲尼撒在位第二年，他做了梦，心里不安，睡不着了。",
+     "old": {
+      "who": "和合本",
+      "text": "尼布甲尼撒在位第二年、他作了梦、心里烦乱、不能睡觉。"
+     },
+     "sa": {
+      "text": "וּבִשְׁנַת שְׁתַּיִם לְמַלְכוּת נְבֻכַדְנֶצַּר חָלַם נְבֻכַדְנֶצַּר חֲלֹמוֹת וַתִּתְפָּעֶם רוּחוֹ וּשְׁנָתוֹ נִהְיְתָה עָלָיו׃",
+      "tr": "uvishnat shetayim lemalkhut nevukhadnetsar chalam nevukhadnetsar chalomot vattitpa'em rucho ushenato nihyeta alav."
+     }
+    },
+    {
+     "zh": "王吩咐人把术士、法师、巫师和迦勒底人（这里指宫里的一类学者）召来，要他们把王的梦告诉王。他们就来，站在王面前。",
+     "old": {
+      "who": "和合本",
+      "text": "王吩咐人将术士、用法术的、行邪术的、和迦勒底人召来、要他们将王的梦告诉王．他们就来站在王前．"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לִקְרֹא לַחַרְטֻמִּים וְלָאַשָּׁפִים וְלַמְכַשְּׁפִים וְלַכַּשְׂדִּים לְהַגִּיד לַמֶּלֶךְ חֲלֹמֹתָיו וַיָּבֹאוּ וַיַּעַמְדוּ לִפְנֵי הַמֶּלֶךְ׃",
+      "tr": "vayyomer hammelekh liqro lachartummim vela'ashafim velamkhashefim velakkasdim lehaggid lammelekh chalomotav vayyavo'u vayya'amdu lifne hammelekh."
+     }
+    },
+    {
+     "zh": "王对他们说：「我做了一个梦，心里不安，想知道这个梦。」",
+     "old": {
+      "who": "和合本",
+      "text": "王对他们说、我作了一梦、心里烦乱、要知道这是甚么梦。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר לָהֶם הַמֶּלֶךְ חֲלוֹם חָלָמְתִּי וַתִּפָּעֶם רוּחִי לָדַעַת אֶת־הַחֲלוֹם׃",
+      "tr": "vayyomer lahem hammelekh chalom chalamti vattippa'em ruchi lada'at et-hachalom."
+     }
+    },
+    {
+     "zh": "迦勒底人用亚兰话对王说：「愿王万岁！请王把梦告诉你的仆人，我们就把讲解说出来。」（从这里起原文换成了亚兰文，一直到第 7 章结尾。）",
+     "old": {
+      "who": "和合本",
+      "text": "迦勒底人、用亚兰的言语对王说、愿王万岁、请将那梦告诉仆人、仆人就可以讲解。"
+     },
+     "sa": {
+      "text": "וַיְדַבְּרוּ הַכַּשְׂדִּים לַמֶּלֶךְ אֲרָמִית מַלְכָּא לְעָלְמִין חֱיִי אֱמַר חֶלְמָא לְעַבְדָךְ וּפִשְׁרָא נְחַוֵּא׃",
+      "tr": "vaydabberu hakkasdim lammelekh aramit malka le'almin cheyi emar chelma le'avdakh ufishra nechavve."
+     }
+    },
+    {
+     "zh": "王回答迦勒底人说：「这件事我已经记不起来了。你们要是不把梦和梦的讲解告诉我，就要被剁成碎块，你们的房子也要变成粪堆。",
+     "old": {
+      "who": "和合本",
+      "text": "王回答迦勒底人说、梦我已经忘了、（或作我已定命八节同）你们若不将梦和梦的讲解告诉我、就必被凌迟、你们的房屋必成为粪堆．",
+      "notes": [
+       {
+        "w": "凌迟",
+        "note": "原文只说「剁成碎块」，没有说是后来所说的那种刑法。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "עָנֵה מַלְכָּא וְאָמַר לְכַשְׂדָּאֵי מִלְּתָא מִנִּי אַזְדָּא הֵן לָא תְהוֹדְעוּנַּנִי חֶלְמָא וּפִשְׁרֵהּ הַדָּמִין תִּתְעַבְדוּן וּבָתֵּיכוֹן נְוָלִי יִתְּשָׂמוּן׃",
+      "tr": "ane malka ve'amar lekhasda'e milleta minni azda hen la tehod'unnani chelma ufishreh haddamin tit'avdun uvattekhon nevali yittesamun."
+     }
+    },
+    {
+     "zh": "你们要是把梦和讲解说出来，就要从我这里得到礼物、赏赐和极大的尊荣。所以你们要把梦和梦的讲解告诉我。」",
+     "old": {
+      "who": "和合本",
+      "text": "你们若将梦和梦的讲解告诉我、就必从我这里得赠品、和赏赐、并大尊荣。现在你们要将梦和梦的讲解告诉我。"
+     },
+     "sa": {
+      "text": "וְהֵן חֶלְמָא וּפִשְׁרֵהּ תְּהַחֲוֺן מַתְּנָן וּנְבִזְבָּה וִיקָר שַׂגִּיא תְּקַבְּלוּן מִן־קֳדָמָי לָהֵן חֶלְמָא וּפִשְׁרֵהּ הַחֲוֺנִי׃",
+      "tr": "vehen chelma ufishreh tehachavon mattenan unevizba viqar saggi teqabbelun min-qodamay lahen chelma ufishreh hachavoni."
+     }
+    },
+    {
+     "zh": "他们第二次回答说：「请王把梦告诉他的仆人们，我们就把讲解说出来。」",
+     "old": {
+      "who": "和合本",
+      "text": "他们第二次对王说、请王将梦告诉仆人、仆人就可以讲解。"
+     },
+     "sa": {
+      "text": "עֲנוֹ תִנְיָנוּת וְאָמְרִין מַלְכָּא חֶלְמָא יֵאמַר לְעַבְדוֹהִי וּפִשְׁרָה נְהַחֲוֵה׃",
+      "tr": "ano tinyanut ve'amrin malka chelma yemar le'avdohi ufishra nehachave."
+     }
+    },
+    {
+     "zh": "王回答说：「我清楚地知道，你们是在拖延时间，因为你们看出这件事我已经记不起来了。",
+     "old": {
+      "who": "和合本",
+      "text": "王回答说、我准知道你们是故意迟延、因为你们知道那梦我已经忘了．"
+     },
+     "sa": {
+      "text": "עָנֵה מַלְכָּא וְאָמַר מִן־יַצִּיב יָדַע אֲנָה דִּי עִדָּנָא אַנְתּוּן זָבְנִין כָּל־קֳבֵל דִּי חֲזֵיתוֹן דִּי אַזְדָּא מִנִּי מִלְּתָא׃",
+      "tr": "ane malka ve'amar min-yatsiv yada' ana di iddana antun zavnin kol-qovel di chazeton di azda minni milleta."
+     }
+    },
+    {
+     "zh": "你们要是不把梦告诉我，对你们就只有一个判决。因为你们已经串通好，要在我面前说假话、坏话，等着时势改变。所以你们要把梦告诉我，我才知道你们能把讲解告诉我。」",
+     "old": {
+      "who": "和合本",
+      "text": "你们若不将梦告诉我、只有一法待你们、因为你们豫备了谎言乱语向我说、要等候时势改变。现在你们要将梦告诉我、因我知道你们能将梦的讲解告诉我。"
+     },
+     "sa": {
+      "text": "דִּי הֵן־חֶלְמָא לָא תְהוֹדְעֻנַּנִי חֲדָה־הִיא דָתְכוֹן וּמִלָּה כִדְבָה וּשְׁחִיתָה הִזְדְמִנְתּוּן לְמֵאמַר קָדָמַי עַד דִּי עִדָּנָא יִשְׁתַּנֵּא לָהֵן חֶלְמָא אֱמַרוּ לִי וְאִנְדַּע דִּי פִשְׁרֵהּ תְּהַחֲוֻנַּנִי׃",
+      "tr": "di hen-chelma la tehod'unnani chada-hi datekhon umilla khidva ushechita hizdemintun lememar qadamay ad di iddana yishtanne lahen chelma emaru li ve'inda' di fishreh tehachavunnani."
+     }
+    },
+    {
+     "zh": "迦勒底人在王面前回答说：「世上没有一个人能把王问的事说出来；因为没有一个王，不论多大多有权势，向任何术士、法师或迦勒底人问过这样的事。",
+     "old": {
+      "who": "和合本",
+      "text": "迦勒底人在王面前回答说、世上没有人能将王所问的事说出来、因为没有君王、大臣、掌权的、向术士、或用法术的、或迦勒底人、问过这样的事．"
+     },
+     "sa": {
+      "text": "עֲנוֹ כַשְׂדָּאֵי קֳדָם־מַלְכָּא וְאָמְרִין לָא־אִיתַי אֲנָשׁ עַל־יַבֶּשְׁתָּא דִּי מִלַּת מַלְכָּא יוּכַל לְהַחֲוָיָה כָּל־קֳבֵל דִּי כָּל־מֶלֶךְ רַב וְשַׁלִּיט מִלָּה כִדְנָה לָא שְׁאֵל לְכָל־חַרְטֹּם וְאָשַׁף וְכַשְׂדָּי׃",
+      "tr": "ano khasda'e qodam-malka ve'amrin la-itay anash al-yabbeshta di millat malka yukhal lehachavaya kol-qovel di kol-melekh rav veshallit milla khidna la she'el lekhol-chartom ve'ashaf vekhasday."
+     }
+    },
+    {
+     "zh": "王问的事太难了，除了神明，没有别人能在王面前说出来；可是神明并不和人住在一起。」",
+     "old": {
+      "who": "和合本",
+      "text": "王所问的事甚难、除了不与世人同居的神明、没有人在王面前能说出来。"
+     },
+     "sa": {
+      "text": "וּמִלְּתָא דִי־מַלְכָּה שָׁאֵל יַקִּירָה וְאָחֳרָן לָא אִיתַי דִּי יְחַוִּנַּהּ קֳדָם מַלְכָּא לָהֵן אֱלָהִין דִּי מְדָרְהוֹן עִם־בִּשְׂרָא לָא אִיתוֹהִי׃",
+      "tr": "umilleta di-malka sha'el yaqqira ve'ochoran la itay di yechavvinnah qodam malka lahen elahin di medarhon im-bisra la itohi."
+     }
+    },
+    {
+     "zh": "因为这个，王气得大发烈怒，下令把巴比伦所有的智者（朝廷里有学问的人）都消灭。",
+     "old": {
+      "who": "和合本",
+      "text": "因此王气忿忿的大发烈怒、吩咐灭绝巴比伦所有的哲士．"
+     },
+     "sa": {
+      "text": "כָּל־קֳבֵל דְּנָה מַלְכָּא בְּנַס וּקְצַף שַׂגִּיא וַאֲמַר לְהוֹבָדָה לְכֹל חַכִּימֵי בָבֶל׃",
+      "tr": "kol-qovel dena malka benas uqetsaf saggi va'amar lehovada lekhol chakkime vavel."
+     }
+    },
+    {
+     "zh": "命令发出去了，智者们正要被杀；有人来找但以理和他的同伴，要杀他们。",
+     "old": {
+      "who": "和合本",
+      "text": "于是命令发出、哲士将要见杀、人就寻找但以理和他的同伴、要杀他们。"
+     },
+     "sa": {
+      "text": "וְדָתָא נֶפְקַת וְחַכִּימַיָּא מִתְקַטְּלִין וּבְעוֹ דָּנִיֵּאל וְחַבְרוֹהִי לְהִתְקְטָלָה׃",
+      "tr": "vedata nefqat vechakkimayya mitqattelin uve'o daniyyel vechavrohi lehitqetala."
+     }
+    },
+    {
+     "zh": "那时，王的护卫长亚略出来，要杀巴比伦的智者；但以理就用有分寸、有见识的话回答他。",
+     "old": {
+      "who": "和合本",
+      "text": "王的护卫长亚畧出来、要杀巴比伦的哲士、但以理就用婉言回答他、"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן דָּנִיֵּאל הֲתִיב עֵטָא וּטְעֵם לְאַרְיוֹךְ רַב־טַבָּחַיָּא דִּי מַלְכָּא דִּי נְפַק לְקַטָּלָה לְחַכִּימֵי בָּבֶל׃",
+      "tr": "bedayin daniyyel hativ eta ute'em le'aryokh rav-tabbachayya di malka di nefaq leqattala lechakkime bavel."
+     }
+    },
+    {
+     "zh": "他对王的护卫长亚略说：「王的命令为什么这样急？」亚略就把这件事的经过告诉了但以理。",
+     "old": {
+      "who": "和合本",
+      "text": "向王的护卫长亚畧说、王的命令为何这样紧急呢．亚畧就将情节告诉但以理。"
+     },
+     "sa": {
+      "text": "עָנֵה וְאָמַר לְאַרְיוֹךְ שַׁלִּיטָא דִי־מַלְכָּא עַל־מָה דָתָא מְהַחְצְפָה מִן־קֳדָם מַלְכָּא אֱדַיִן מִלְּתָא הוֹדַע אַרְיוֹךְ לְדָנִיֵּאל׃",
+      "tr": "ane ve'amar le'aryokh shallita di-malka al-ma data mehachtsefa min-qodam malka edayin milleta hoda' aryokh ledaniyyel."
+     }
+    },
+    {
+     "zh": "但以理就进去求王，请王给他一些时间，他好把讲解告诉王。",
+     "old": {
+      "who": "和合本",
+      "text": "但以理遂进去求王宽限、就可以将梦的讲解告诉王。"
+     },
+     "sa": {
+      "text": "וְדָנִיֵּאל עַל וּבְעָה מִן־מַלְכָּא דִּי זְמָן יִנְתֵּן־לֵהּ וּפִשְׁרָא לְהַחֲוָיָה לְמַלְכָּא׃",
+      "tr": "vedaniyyel al uve'a min-malka di zeman yinten-leh ufishra lehachavaya lemalka."
+     }
+    },
+    {
+     "zh": "然后但以理回到自己家里，把这件事告诉他的同伴哈拿尼雅、米沙利、亚撒利雅，",
+     "old": {
+      "who": "和合本",
+      "text": "但以理回到他的居所、将这事告诉他的同伴哈拿尼雅、米沙利、亚撒利雅、"
+     },
+     "sa": {
+      "text": "אֱדַיִן דָּנִיֵאל לְבַיְתֵהּ אֲזַל וְלַחֲנַנְיָה מִישָׁאֵל וַעֲזַרְיָה חַבְרוֹהִי מִלְּתָא הוֹדַע׃",
+      "tr": "edayin daniyel levayteh azal velachananya misha'el va'azarya chavrohi milleta hoda'."
+     }
+    },
+    {
+     "zh": "请他们向天上的上帝求怜悯，求他把这个奥秘（隐藏、人想不到的事）指明，免得但以理和他的同伴跟巴比伦其余的智者一起被灭。",
+     "old": {
+      "who": "和合本",
+      "text": "要他们祈求天上的神施怜悯、将这奥秘的事指明、免得但以理和他的同伴、与巴比伦其余的哲士、一同灭亡。"
+     },
+     "sa": {
+      "text": "וְרַחֲמִין לְמִבְעֵא מִן־קֳדָם אֱלָהּ שְׁמַיָּא עַל־רָזָה דְּנָה דִּי לָא יְהֹבְדוּן דָּנִיֵּאל וְחַבְרוֹהִי עִם־שְׁאָר חַכִּימֵי בָבֶל׃",
+      "tr": "verachamin lemiv'e min-qodam elah shemayya al-raza dena di la yehovedun daniyyel vechavrohi im-she'ar chakkime vavel."
+     }
+    },
+    {
+     "zh": "那时，这个奥秘在夜里的异象中向但以理显明了。但以理就称颂天上的上帝。",
+     "old": {
+      "who": "和合本",
+      "text": "这奥秘的事、就在夜间异象中、给但以理显明。但以理便称颂天上的神．"
+     },
+     "sa": {
+      "text": "אֱדַיִן לְדָנִיֵּאל בְּחֶזְוָא דִי־לֵילְיָא רָזָה גֲלִי אֱדַיִן דָּנִיֵּאל בָּרִךְ לֶאֱלָהּ שְׁמַיָּא׃",
+      "tr": "edayin ledaniyyel bechezva di-lelya raza gali edayin daniyyel barikh le'elah shemayya."
+     }
+    },
+    {
+     "zh": "但以理说：「上帝的名，从永远到永远，都是应当称颂的；因为智慧和能力都是他的。",
+     "old": {
+      "who": "和合本",
+      "text": "但以理说、神的名是应当称颂的、从亘古直到永远、因为智慧能力都属乎他．"
+     },
+     "sa": {
+      "text": "עָנֵה דָנִיֵּאל וְאָמַר לֶהֱוֵא שְׁמֵהּ דִּי־אֱלָּהָא מְבָרַךְ מִן־עָלְמָא וְעַד עָלְמָא דִּי חָכְמְתָא וּגְבוּרְתָא דִּי לֵהּ־הִיא׃",
+      "tr": "ane daniyyel ve'amar leheve shemeh di-ellaha mevarakh min-alma ve'ad alma di chokhmeta ugevurta di leh-hi."
+     }
+    },
+    {
+     "zh": "他改变时节和日期；他废掉王，也立起王；他把智慧赐给有智慧的人，把知识赐给有悟性的人。",
+     "old": {
+      "who": "和合本",
+      "text": "他改变时候、日期、废王、立王、将智慧赐与智慧人、将知识赐与聪明人．"
+     },
+     "sa": {
+      "text": "וְהוּא מְהַשְׁנֵא עִדָּנַיָּא וְזִמְנַיָּא מְהַעְדֵּה מַלְכִין וּמְהָקֵים מַלְכִין יָהֵב חָכְמְתָא לְחַכִּימִין וּמַנְדְּעָא לְיָדְעֵי בִינָה׃",
+      "tr": "vehu mehashne iddanayya vezimnayya meha'de malkhin umehaqem malkhin yahev chokhmeta lechakkimin umande'a leyad'e vina."
+     }
+    },
+    {
+     "zh": "他显明深奥隐秘的事；他知道黑暗里有什么，光明也和他同住。",
+     "old": {
+      "who": "和合本",
+      "text": "他显明深奥隐秘的事、知道暗中所有的、光明也与他同居。"
+     },
+     "sa": {
+      "text": "הוּא גָּלֵא עַמִּיקָתָא וּמְסַתְּרָתָא יָדַע מָה בַחֲשׁוֹכָא וּנְהוֹרָא עִמֵּהּ שְׁרֵא׃",
+      "tr": "hu gale ammiqata umesatterata yada' ma vachashokha unehora immeh shere."
+     }
+    },
+    {
+     "zh": "我祖先的上帝啊，我感谢你、赞美你，因为你把智慧和能力赐给了我；现在你又让我知道了我们向你求的，你把王的事告诉了我们。」",
+     "old": {
+      "who": "和合本",
+      "text": "我列祖的神阿、我感谢你、赞美你、因你将智慧才能赐给我．允准我们所求的、把王的事给我们指明。"
+     },
+     "sa": {
+      "text": "לָךְ אֱלָהּ אֲבָהָתִי מְהוֹדֵא וּמְשַׁבַּח אֲנָה דִּי חָכְמְתָא וּגְבוּרְתָא יְהַבְתְּ לִי וּכְעַן הוֹדַעְתַּנִי דִּי־בְעֵינָא מִנָּךְ דִּי־מִלַּת מַלְכָּא הוֹדַעְתֶּנָא׃",
+      "tr": "lakh elah avahati mehode umeshabbach ana di chokhmeta ugevurta yehavt li ukhe'an hoda'tani di-ve'ena minnakh di-millat malka hoda'tena."
+     }
+    },
+    {
+     "zh": "因为这个，但以理进去见亚略，就是王派去消灭巴比伦智者的那个人，对他说：「不要消灭巴比伦的智者；请带我到王面前，我要把讲解告诉王。」",
+     "old": {
+      "who": "和合本",
+      "text": "于是但以理进去见亚畧、就是王所派灭绝巴比伦哲士的、对他说、不要灭绝巴比伦的哲士、求你领我到王面前、我要将梦的讲解告诉王。"
+     },
+     "sa": {
+      "text": "כָּל־קֳבֵל דְּנָה דָּנִיֵּאל עַל עַל־אַרְיוֹךְ דִּי מַנִּי מַלְכָּא לְהוֹבָדָה לְחַכִּימֵי בָבֶל אֲזַל וְכֵן אֲמַר־לֵהּ לְחַכִּימֵי בָבֶל אַל־תְּהוֹבֵד הַעֵלְנִי קֳדָם מַלְכָּא וּפִשְׁרָא לְמַלְכָּא אֲחַוֵּא׃",
+      "tr": "kol-qovel dena daniyyel al al-aryokh di manni malka lehovada lechakkime vavel azal vekhen amar-leh lechakkime vavel al-tehoved ha'elni qodam malka ufishra lemalka achavve."
+     }
+    },
+    {
+     "zh": "亚略急急忙忙把但以理带到王面前，对王说：「我在被掳的犹大人里找到了一个人，他能把讲解告诉王。」",
+     "old": {
+      "who": "和合本",
+      "text": "亚畧就急忙将但以理领到王面前、对王说、我在被掳的犹大人中遇见一人、他能将梦的讲解告诉王。"
+     },
+     "sa": {
+      "text": "אֱדַיִן אַרְיוֹךְ בְּהִתְבְּהָלָה הַנְעֵל לְדָנִיֵּאל קֳדָם מַלְכָּא וְכֵן אֲמַר־לֵהּ דִּי־הַשְׁכַּחַת גְּבַר מִן־בְּנֵי גָלוּתָא דִּי יְהוּד דִּי פִשְׁרָא לְמַלְכָּא יְהוֹדַע׃",
+      "tr": "edayin aryokh behitbehala han'el ledaniyyel qodam malka vekhen amar-leh di-hashkachat gevar min-bene galuta di yehud di fishra lemalka yehoda'."
+     }
+    },
+    {
+     "zh": "王回答，对那个名叫伯提沙撒的但以理说：「你能把我看见的梦和它的讲解告诉我吗？」",
+     "old": {
+      "who": "和合本",
+      "text": "王问称为伯提沙撒的但以理说、你能将我所作的梦、和梦的讲解、告诉我么。"
+     },
+     "sa": {
+      "text": "עָנֵה מַלְכָּא וְאָמַר לְדָנִיֵּאל דִּי שְׁמֵהּ בֵּלְטְשַׁאצַּר הַאִיתָךְ כָּהֵל לְהוֹדָעֻתַנִי חֶלְמָא דִי־חֲזֵית וּפִשְׁרֵהּ׃",
+      "tr": "ane malka ve'amar ledaniyyel di shemeh belteshatsar ha'itakh kahel lehoda'utani chelma di-chazet ufishreh."
+     }
+    },
+    {
+     "zh": "但以理在王面前回答说：「王所问的奥秘，智者、法师、术士、占卦的，都没有办法告诉王。",
+     "old": {
+      "who": "和合本",
+      "text": "但以理在王面前回答说、王所问的那奥秘事、哲士、用法术的、术士、观兆的、都不能告诉王．"
+     },
+     "sa": {
+      "text": "עָנֵה דָנִיֵּאל קֳדָם מַלְכָּא וְאָמַר רָזָה דִּי־מַלְכָּא שָׁאֵל לָא חַכִּימִין אָשְׁפִין חַרְטֻמִּין גָּזְרִין יָכְלִין לְהַחֲוָיָה לְמַלְכָּא׃",
+      "tr": "ane daniyyel qodam malka ve'amar raza di-malka sha'el la chakkimin ashefin chartummin gazrin yakhlin lehachavaya lemalka."
+     }
+    },
+    {
+     "zh": "只有天上有一位上帝，能显明奥秘；他已经把往后的日子将有的事让尼布甲尼撒王知道了。你的梦和你躺在床上时脑中的异象是这样的：",
+     "old": {
+      "who": "和合本",
+      "text": "只有一位在天上的神、能显明奥秘的事他已将日后必有的事、指示尼布甲尼撒王．你的梦、和你在床上脑中的异象是这样。"
+     },
+     "sa": {
+      "text": "בְּרַם אִיתַי אֱלָהּ בִּשְׁמַיָּא גָּלֵא רָזִין וְהוֹדַע לְמַלְכָּא נְבוּכַדְנֶצַּר מָה דִּי לֶהֱוֵא בְּאַחֲרִית יוֹמַיָּא חֶלְמָךְ וְחֶזְוֵי רֵאשָׁךְ עַל־מִשְׁכְּבָךְ דְּנָה הוּא׃",
+      "tr": "beram itay elah bishmayya gale razin vehoda' lemalka nevukhadnetsar ma di leheve be'acharit yomayya chelmakh vechezve reshakh al-mishkevakh dena hu."
+     }
+    },
+    {
+     "zh": "王啊，你躺在床上的时候，心里想到以后会有什么事；那显明奥秘的，就把将有的事让你知道了。",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、你在床上想到后来的事、那显明奥秘事的主、把将来必有的事指示你．"
+     },
+     "sa": {
+      "text": "אַנְתְּה מַלְכָּא רַעְיוֹנָךְ עַל־מִשְׁכְּבָךְ סְלִקוּ מָה דִּי לֶהֱוֵא אַחֲרֵי דְנָה וְגָלֵא רָזַיָּא הוֹדְעָךְ מָה־דִי לֶהֱוֵא׃",
+      "tr": "ante malka ra'yonakh al-mishkevakh seliqu ma di leheve achare dena vegale razayya hod'akh ma-di leheve."
+     }
+    },
+    {
+     "zh": "至于我，这个奥秘显明给我，并不是因为我比所有活着的人更有智慧，而是为了把这个讲解让王知道，好让你明白你心里的念头。",
+     "old": {
+      "who": "和合本",
+      "text": "至于那奥秘的事显明给我、并非因我的智慧胜过一切活人、乃为使王知道梦的讲解、和心里的思念。"
+     },
+     "sa": {
+      "text": "וַאֲנָה לָא בְחָכְמָה דִּי־אִיתַי בִּי מִן־כָּל־חַיַּיָּא רָזָא דְנָה גֱּלִי לִי לָהֵן עַל־דִּבְרַת דִּי פִשְׁרָא לְמַלְכָּא יְהוֹדְעוּן וְרַעְיוֹנֵי לִבְבָךְ תִּנְדַּע׃",
+      "tr": "va'ana la vechokhma di-itay bi min-kol-chayyayya raza dena geli li lahen al-divrat di fishra lemalka yehod'un vera'yone livevakh tinda'."
+     }
+    },
+    {
+     "zh": "王啊，你一直看着，看见一座大像（人形的立像）。这座像高大，光彩极亮，立在你面前，样子可怕。",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、你梦见一个大像、这像甚高、极其光耀、站在你面前、形状甚是可怕．"
+     },
+     "sa": {
+      "text": "אַנְתְּה מַלְכָּא חָזֵה הֲוַיְתָ וַאֲלוּ צְלֵם חַד שַׂגִּיא צַלְמָא דִכֵּן רַב וְזִיוֵהּ יַתִּיר קָאֵם לְקָבְלָךְ וְרֵוֵהּ דְּחִיל׃",
+      "tr": "ante malka chaze havayta va'alu tselem chad saggi tsalma dikken rav veziveh yattir qa'em leqavlakh vereveh dechil."
+     }
+    },
+    {
+     "zh": "这座像，头是精金的，胸膛和两臂是银的，肚子和腰是铜的，",
+     "old": {
+      "who": "和合本",
+      "text": "这像的头是精金的、胸膛和膀臂是银的、肚腹和腰是铜的、"
+     },
+     "sa": {
+      "text": "הוּא צַלְמָא רֵאשֵׁהּ דִּי־דְהַב טָב חֲדוֹהִי וּדְרָעוֹהִי דִּי כְסַף מְעוֹהִי וְיַרְכָתֵהּ דִּי נְחָשׁ׃",
+      "tr": "hu tsalma resheh di-dehav tav chadohi udera'ohi di khesaf me'ohi veyarkhateh di nechash."
+     }
+    },
+    {
+     "zh": "腿是铁的，脚一部分是铁的，一部分是泥的。",
+     "old": {
+      "who": "和合本",
+      "text": "腿是铁的、脚是半铁半泥的．"
+     },
+     "sa": {
+      "text": "שָׁקוֹהִי דִּי פַרְזֶל רַגְלוֹהִי מִנְּהֵין דִּי פַרְזֶל וּמִנְּהֵין דִּי חֲסַף׃",
+      "tr": "shaqohi di farzel raglohi minnehen di farzel uminnehen di chasaf."
+     }
+    },
+    {
+     "zh": "你一直看着，直到有一块石头被凿下来，不是人手凿的，打在像的脚上，就是铁和泥做的脚上，把脚砸碎了。",
+     "old": {
+      "who": "和合本",
+      "text": "你观看、见有一块非人手凿出来的石头、打在这像半铁半泥的脚上、把脚砸碎、"
+     },
+     "sa": {
+      "text": "חָזֵה הֲוַיְתָ עַד דִּי הִתְגְּזֶרֶת אֶבֶן דִּי־לָא בִידַיִן וּמְחָת לְצַלְמָא עַל־רַגְלוֹהִי דִּי פַרְזְלָא וְחַסְפָּא וְהַדֵּקֶת הִמּוֹן׃",
+      "tr": "chaze havayta ad di hitgezeret even di-la vidayin umechat letsalma al-raglohi di farzela vechaspa vehaddeqet himmon."
+     }
+    },
+    {
+     "zh": "那时，铁、泥、铜、银、金一起被砸碎，成了夏天打谷场上的糠，风把它们吹走，再也找不到它们的地方。打碎像的那块石头，却变成一座大山，充满了全地。",
+     "old": {
+      "who": "和合本",
+      "text": "于是金、银、铜、铁、泥、都一同砸得粉碎、成如夏天禾塲上的糠粃、被风吹散、无处可寻．打碎这像的石头、变成一座大山、充满天下。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן דָּקוּ כַחֲדָה פַּרְזְלָא חַסְפָּא נְחָשָׁא כַּסְפָּא וְדַהֲבָא וַהֲווֹ כְּעוּר מִן־אִדְּרֵי־קַיִט וּנְשָׂא הִמּוֹן רוּחָא וְכָל־אֲתַר לָא־הִשְׁתֲּכַח לְהוֹן וְאַבְנָא דִּי־מְחָת לְצַלְמָא הֲוָת לְטוּר רַב וּמְלָת כָּל־אַרְעָא׃",
+      "tr": "bedayin daqu khachada parzela chaspa nechasha kaspa vedahava vahavvo ke'ur min-iddere-qayit unesa himmon rucha vekhol-atar la-hishtakhach lehon ve'avna di-mechat letsalma havat letur rav umelat kol-ar'a."
+     }
+    },
+    {
+     "zh": "这就是那个梦；现在我们要在王面前说出它的讲解。",
+     "old": {
+      "who": "和合本",
+      "text": "这就是那梦、我们在王面前要讲解那梦．"
+     },
+     "sa": {
+      "text": "דְּנָה חֶלְמָא וּפִשְׁרֵהּ נֵאמַר קֳדָם־מַלְכָּא׃",
+      "tr": "dena chelma ufishreh nemar qodam-malka."
+     }
+    },
+    {
+     "zh": "王啊，你是诸王之王，天上的上帝把国、权势、力量和尊荣都给了你；",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、你是诸王之王、天上的神已将国度、权柄、能力、尊荣、都赐给你．"
+     },
+     "sa": {
+      "text": "אַנְתְּה מַלְכָּא מֶלֶךְ מַלְכַיָּא דִּי אֱלָהּ שְׁמַיָּא מַלְכוּתָא חִסְנָא וְתָקְפָּא וִיקָרָא יְהַב־לָךְ׃",
+      "tr": "ante malka melekh malkhayya di elah shemayya malkhuta chisna vetaqpa viqara yehav-lakh."
+     }
+    },
+    {
+     "zh": "凡是世人居住的地方，田野的走兽和天空的飞鸟，他都交在你手里，使你统治它们全部。你就是那个金头。",
+     "old": {
+      "who": "和合本",
+      "text": "凡世人所住之地的走兽、并天空的飞鸟、他都交付你手、使你掌管这一切、你就是那金头．"
+     },
+     "sa": {
+      "text": "וּבְכָל־דִּי דָיְרִין בְּנֵי־אֲנָשָׁא חֵיוַת בָּרָא וְעוֹף־שְׁמַיָּא יְהַב בִּידָךְ וְהַשְׁלְטָךְ בְּכָלְּהוֹן אַנְתְּה־הוּא רֵאשָׁה דִּי דַהֲבָא׃",
+      "tr": "uvekhol-di dayerin bene-anasha chevat bara ve'of-shemayya yehav bidakh vehashletakh bekhallehon ante-hu resha di dahava."
+     }
+    },
+    {
+     "zh": "在你以后，会有另一个国兴起，不如你；又有第三个国，是铜的，要统治全地。",
+     "old": {
+      "who": "和合本",
+      "text": "在你以后必另兴一国、不及于你．又有第三国、就是铜的、必掌管天下．"
+     },
+     "sa": {
+      "text": "וּבָתְרָךְ תְּקוּם מַלְכוּ אָחֳרִי אֲרַע מִנָּךְ וּמַלְכוּ תְלִיתָאָה אָחֳרִי דִּי נְחָשָׁא דִּי תִשְׁלַט בְּכָל־אַרְעָא׃",
+      "tr": "uvatrakh tequm malkhu ochori ara' minnakh umalkhu telita'a ochori di nechasha di tishlat bekhol-ar'a."
+     }
+    },
+    {
+     "zh": "第四个国要强硬得像铁。铁能打碎、制服一切；这国像砸碎东西的铁，要把这一切都打碎、压碎。",
+     "old": {
+      "who": "和合本",
+      "text": "第四国、必坚壮如铁、铁能打碎尅制百物、又能压碎一切、那国也必打碎压制列国。"
+     },
+     "sa": {
+      "text": "וּמַלְכוּ רְבִיעָאָה תֶּהֱוֵא תַקִּיפָה כְּפַרְזְלָא כָּל־קֳבֵל דִּי פַרְזְלָא מְהַדֵּק וְחָשֵׁל כֹּלָּא וּכְפַרְזְלָא דִּי־מְרָעַע כָּל־אִלֵּין תַּדִּק וְתֵרֹעַ׃",
+      "tr": "umalkhu revi'a'a teheve taqqifa kefarzela kol-qovel di farzela mehaddeq vechashel kolla ukhefarzela di-mera'a' kol-illen taddiq veteroa'."
+     }
+    },
+    {
+     "zh": "你看见脚和脚趾，一部分是陶匠的泥，一部分是铁，那是一个分裂的国；但是它里面会有铁的坚固，因为你看见铁和软泥掺在一起。",
+     "old": {
+      "who": "和合本",
+      "text": "你既见像的脚和脚指头、一半是窰匠的泥、一半是铁、那国将来也必分开．你既见铁与泥搀杂、那国也必有铁的力量．"
+     },
+     "sa": {
+      "text": "וְדִי־חֲזַיְתָה רַגְלַיָּא וְאֶצְבְּעָתָא מִנְּהֵן חֲסַף דִּי־פֶחָר וּמִנְּהֵין פַּרְזֶל מַלְכוּ פְלִיגָה תֶּהֱוֵה וּמִן־נִצְבְּתָא דִי פַרְזְלָא לֶהֱוֵא־בַהּ כָּל־קֳבֵל דִּי חֲזַיְתָה פַּרְזְלָא מְעָרַב בַּחֲסַף טִינָא׃",
+      "tr": "vedi-chazayta raglayya ve'etsbe'ata minnehen chasaf di-fechar uminnehen parzel malkhu feliga teheve umin-nitsbeta di farzela leheve-vah kol-qovel di chazayta parzela me'arav bachasaf tina."
+     }
+    },
+    {
+     "zh": "脚趾一部分是铁，一部分是泥，那个国也是一部分坚强，一部分脆弱。",
+     "old": {
+      "who": "和合本",
+      "text": "那脚指头、既是半铁半泥、那国也必半强半弱．"
+     },
+     "sa": {
+      "text": "וְאֶצְבְּעָת רַגְלַיָּא מִנְּהֵין פַּרְזֶל וּמִנְּהֵין חֲסַף מִן־קְצָת מַלְכוּתָא תֶּהֱוֵה תַקִּיפָה וּמִנַּהּ תֶּהֱוֵה תְבִירָה׃",
+      "tr": "ve'etsbe'at raglayya minnehen parzel uminnehen chasaf min-qetsat malkhuta teheve taqqifa uminnah teheve tevira."
+     }
+    },
+    {
+     "zh": "你看见铁和软泥掺在一起，是说他们要靠人的后代混在一起，但是彼此粘不住，就像铁和泥混不到一起一样。",
+     "old": {
+      "who": "和合本",
+      "text": "你既见铁与泥搀杂、那国民也必与各种人搀杂、却不能彼此相合、正如铁与泥不能相合一样。"
+     },
+     "sa": {
+      "text": "וְדִי חֲזַיְתָ פַּרְזְלָא מְעָרַב בַּחֲסַף טִינָא מִתְעָרְבִין לֶהֱוֺן בִּזְרַע אֲנָשָׁא וְלָא־לֶהֱוֺן דָּבְקִין דְּנָה עִם־דְּנָה הֵא־כְדִי פַרְזְלָא לָא מִתְעָרַב עִם־חַסְפָּא׃",
+      "tr": "vedi chazayta parzela me'arav bachasaf tina mit'arvin lehevon bizra' anasha vela-lehevon davqin dena im-dena he-khedi farzela la mit'arav im-chaspa."
+     }
+    },
+    {
+     "zh": "在那些王在位的日子里，天上的上帝要立一个国，永远不会毁坏；这个国不会留给别的民族，它要打碎、灭尽那所有的国，自己却永远立住。",
+     "old": {
+      "who": "和合本",
+      "text": "当那列王在位的时候、天上的神必另立一国、永不败坏、也不归别国的人、却要打碎灭绝那一切国、这国必存到永远。"
+     },
+     "sa": {
+      "text": "וּבְיוֹמֵיהוֹן דִּי מַלְכַיָּא אִנּוּן יְקִים אֱלָהּ שְׁמַיָּא מַלְכוּ דִּי לְעָלְמִין לָא תִתְחַבַּל וּמַלְכוּתָה לְעַם אָחֳרָן לָא תִשְׁתְּבִק תַּדִּק וְתָסֵיף כָּל־אִלֵּין מַלְכְוָתָא וְהִיא תְּקוּם לְעָלְמַיָּא׃",
+      "tr": "uveyomehon di malkhayya innun yeqim elah shemayya malkhu di le'almin la titchabbal umalkhuta le'am ochoran la tishteviq taddiq vetasef kol-illen malkhevata vehi tequm le'almayya."
+     }
+    },
+    {
+     "zh": "你看见有一块石头，不是人手凿的，从山上凿下来，打碎了铁、铜、泥、银、金。伟大的上帝把往后将有的事让王知道了；这个梦是确实的，它的讲解是可信的。」",
+     "old": {
+      "who": "和合本",
+      "text": "你既看见非人手凿出来的一块石头、从山而出、打碎金、银、铜、铁、泥、那就是至大的神把后来必有的事给王指明．这梦准是这样、这讲解也是确实的。"
+     },
+     "sa": {
+      "text": "כָּל־קֳבֵל דִּי־חֲזַיְתָ דִּי מִטּוּרָא אִתְגְּזֶרֶת אֶבֶן דִּי־לָא בִידַיִן וְהַדֶּקֶת פַּרְזְלָא נְחָשָׁא חַסְפָּא כַּסְפָּא וְדַהֲבָא אֱלָהּ רַב הוֹדַע לְמַלְכָּא מָה דִּי לֶהֱוֵא אַחֲרֵי דְנָה וְיַצִּיב חֶלְמָא וּמְהֵימַן פִּשְׁרֵהּ׃",
+      "tr": "kol-qovel di-chazayta di mittura itgezeret even di-la vidayin vehaddeqet parzela nechasha chaspa kaspa vedahava elah rav hoda' lemalka ma di leheve achare dena veyatsiv chelma umeheman pishreh."
+     }
+    },
+    {
+     "zh": "那时，尼布甲尼撒王俯伏在地，向但以理下拜，吩咐人给他献上供物和香。",
+     "old": {
+      "who": "和合本",
+      "text": "当时尼布甲尼撒王、俯伏在地、向但以理下拜、并且吩咐人给他奉上供物和香品。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן מַלְכָּא נְבוּכַדְנֶצַּר נְפַל עַל־אַנְפּוֹהִי וּלְדָנִיֵּאל סְגִד וּמִנְחָה וְנִיחֹחִין אֲמַר לְנַסָּכָה לֵהּ׃",
+      "tr": "bedayin malka nevukhadnetsar nefal al-anpohi uledaniyyel segid umincha venichochin amar lenassakha leh."
+     }
+    },
+    {
+     "zh": "王对但以理说：「你们的上帝真是众神的上帝、众王的主，也是显明奥秘的；因为你能显明这个奥秘。」",
+     "old": {
+      "who": "和合本",
+      "text": "王对但以理说、你既能显明这奥秘的事、你们的神、诚然是万神之神、万王之主、又是显明奥秘事的。"
+     },
+     "sa": {
+      "text": "עָנֵה מַלְכָּא לְדָנִיֵּאל וְאָמַר מִן־קְשֹׁט דִּי אֱלָהֲכוֹן הוּא אֱלָהּ אֱלָהִין וּמָרֵא מַלְכִין וְגָלֵה רָזִין דִּי יְכֵלְתָּ לְמִגְלֵא רָזָה דְנָה׃",
+      "tr": "ane malka ledaniyyel ve'amar min-qeshot di elahakhon hu elah elahin umare malkhin vegale razin di yekhelta lemigle raza dena."
+     }
+    },
+    {
+     "zh": "于是王抬举但以理，赏给他许多贵重的礼物，叫他管理巴比伦全省，又立他为长官的长官，管着巴比伦所有的智者。",
+     "old": {
+      "who": "和合本",
+      "text": "于是王高抬但以理、赏赐他许多上等礼物、派他管理巴比伦全省、又立他为总理、掌管巴比伦的一切哲士。",
+      "notes": [
+       {
+        "w": "总理",
+        "note": "原文字面是「官长们的头」，没有「总理」这个官名。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "אֱדַיִן מַלְכָּא לְדָנִיֵּאל רַבִּי וּמַתְּנָן רַבְרְבָן שַׂגִּיאָן יְהַב־לֵהּ וְהַשְׁלְטֵהּ עַל כָּל־מְדִינַת בָּבֶל וְרַב־סִגְנִין עַל כָּל־חַכִּימֵי בָבֶל׃",
+      "tr": "edayin malka ledaniyyel rabbi umattenan ravrevan saggi'an yehav-leh vehashleteh al kol-medinat bavel verav-signin al kol-chakkime vavel."
+     }
+    },
+    {
+     "zh": "但以理向王请求，王就派沙得拉、米煞、亚伯尼歌管理巴比伦省的事务；但以理自己留在王的朝门。",
+     "old": {
+      "who": "和合本",
+      "text": "但以理求王、王就派沙得拉、米煞、亚伯尼歌、管理巴比伦省的事务、只是但以理常在朝中侍立。"
+     },
+     "sa": {
+      "text": "וְדָנִיֵּאל בְּעָא מִן־מַלְכָּא וּמַנִּי עַל עֲבִידְתָּא דִּי מְדִינַת בָּבֶל לְשַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ וְדָנִיֵּאל בִּתְרַע מַלְכָּא׃",
+      "tr": "vedaniyyel be'a min-malka umanni al avidta di medinat bavel leshadrakh meshakh va'aved nego vedaniyyel bitra' malka."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 3 章 · 金像与烈火的炉子",
+   "no": 3,
+   "intro": "尼布甲尼撒立了一座金像，下令听见乐声就拜，不拜的扔进火炉。沙得拉、米煞、亚伯尼歌不肯拜，被扔进烧热的炉子，却在火里走动，没有受伤。王称颂他们的上帝，又给他们升官。",
+   "verses": [
+    {
+     "zh": "尼布甲尼撒王造了一座金像，高六十肘（约 30 米），宽六肘（约 3 米），立在巴比伦省的杜拉平原上。",
+     "old": {
+      "who": "和合本",
+      "text": "尼布甲尼撒王造了一个金像、高六十肘、宽六肘、立在巴比伦省杜拉平原．"
+     },
+     "sa": {
+      "text": "נְבוּכַדְנֶצַּר מַלְכָּא עֲבַד צְלֵם דִּי־דְהַב רוּמֵהּ אַמִּין שִׁתִּין פְּתָיֵהּ אַמִּין שִׁת אֲקִימֵהּ בְּבִקְעַת דּוּרָא בִּמְדִינַת בָּבֶל׃",
+      "tr": "nevukhadnetsar malka avad tselem di-dehav rumeh ammin shittin petayeh ammin shit aqimeh beviq'at dura bimdinat bavel."
+     }
+    },
+    {
+     "zh": "尼布甲尼撒王派人把总督、长官、省长、顾问、司库、法官、审判官和各省所有的官员都召集来，要他们来参加尼布甲尼撒王所立的这座像的落成典礼。",
+     "old": {
+      "who": "和合本",
+      "text": "尼布甲尼撒王差人将总督、钦差、巡抚、臬司、藩司、谋士、法官、和各省的官员、都召了来、为尼布甲尼撒王所立的像、行开光之礼。"
+     },
+     "sa": {
+      "text": "וּנְבוּכַדְנֶצַּר מַלְכָּא שְׁלַח לְמִכְנַשׁ לַאֲחַשְׁדַּרְפְּנַיָּא סִגְנַיָּא וּפַחֲוָתָא אֲדַרְגָּזְרַיָּא גְדָבְרַיָּא דְּתָבְרַיָּא תִּפְתָּיֵא וְכֹל שִׁלְטֹנֵי מְדִינָתָא לְמֵתֵא לַחֲנֻכַּת צַלְמָא דִּי הֲקֵים נְבוּכַדְנֶצַּר מַלְכָּא׃",
+      "tr": "unevukhadnetsar malka shelach lemikhnash la'achashdarpenayya signayya ufachavata adargazrayya gedavrayya detavrayya tiftaye vekhol shiltone medinata lemete lachanukkat tsalma di haqem nevukhadnetsar malka."
+     }
+    },
+    {
+     "zh": "于是总督、长官、省长、顾问、司库、法官、审判官和各省所有的官员都聚集来了，参加尼布甲尼撒王所立的这座像的落成典礼，站在尼布甲尼撒所立的像前面。",
+     "old": {
+      "who": "和合本",
+      "text": "于是总督、钦差、巡抚、臬司、藩司、谋士、法官、和各省的官员、都聚集了来、要为尼布甲尼撒王所立的像、行开光之礼、就站在尼布甲尼撒所立的像前。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן מִתְכַּנְּשִׁין אֲחַשְׁדַּרְפְּנַיָּא סִגְנַיָּא וּפַחֲוָתָא אֲדַרְגָּזְרַיָּא גְדָבְרַיָּא דְּתָבְרַיָּא תִּפְתָּיֵא וְכֹל שִׁלְטֹנֵי מְדִינָתָא לַחֲנֻכַּת צַלְמָא דִּי הֲקֵים נְבוּכַדְנֶצַּר מַלְכָּא וְקָיְמִין לָקֳבֵל צַלְמָא דִּי הֲקֵים נְבוּכַדְנֶצַּר׃",
+      "tr": "bedayin mitkanneshin achashdarpenayya signayya ufachavata adargazrayya gedavrayya detavrayya tiftaye vekhol shiltone medinata lachanukkat tsalma di haqem nevukhadnetsar malka veqayemin loqovel tsalma di haqem nevukhadnetsar."
+     }
+    },
+    {
+     "zh": "传令官大声喊道：「各族的人民、各国的人、说各种语言的人哪，有命令给你们：",
+     "old": {
+      "who": "和合本",
+      "text": "那时传令的、大声呼叫说、各方、各国、各族的人哪（族原文作舌下同）、有令传与你们。"
+     },
+     "sa": {
+      "text": "וְכָרוֹזָא קָרֵא בְחָיִל לְכוֹן אָמְרִין עַמְמַיָּא אֻמַּיָּא וְלִשָּׁנַיָּא׃",
+      "tr": "vekharoza qare vechayil lekhon amerin amemayya ummayya velishanayya."
+     }
+    },
+    {
+     "zh": "你们一听见号角、笛子、弦琴、三角琴、大弦琴、双管笛和各种乐器的声音，就要俯伏敬拜尼布甲尼撒王所立的金像。",
+     "old": {
+      "who": "和合本",
+      "text": "你们一听见角、笛、琵琶、琴、瑟、笙、和各样乐器的声音、就当俯伏敬拜尼布甲尼撒王所立的金像．"
+     },
+     "sa": {
+      "text": "בְּעִדָּנָא דִּי־תִשְׁמְעוּן קָל קַרְנָא מַשְׁרוֹקִיתָא קַתְרוֹס סַבְּכָא פְּסַנְתֵּרִין סוּמְפֹּנְיָה וְכֹל זְנֵי זְמָרָא תִּפְּלוּן וְתִסְגְּדוּן לְצֶלֶם דַּהֲבָא דִּי הֲקֵים נְבוּכַדְנֶצַּר מַלְכָּא׃",
+      "tr": "be'iddana di-tishme'un qal qarna mashroqita qatros sabbekha pesanterin sumponya vekhol zene zemara tippelun vetisgedun letselem dahava di haqem nevukhadnetsar malka."
+     }
+    },
+    {
+     "zh": "凡是不俯伏敬拜的，就在那一刻被扔进烧着火的炉子里。」",
+     "old": {
+      "who": "和合本",
+      "text": "凡不俯伏敬拜的、必立时扔在烈火的窰中。"
+     },
+     "sa": {
+      "text": "וּמַן־דִּי־לָא יִפֵּל וְיִסְגֻּד בַּהּ־שַׁעֲתָא יִתְרְמֵא לְגוֹא־אַתּוּן נוּרָא יָקִדְתָּא׃",
+      "tr": "uman-di-la yippel veyisgud bah-sha'ata yitreme lego-attun nura yaqidta."
+     }
+    },
+    {
+     "zh": "因此，各族、各国、说各种语言的所有人，一听见号角、笛子、弦琴、三角琴、大弦琴和各种乐器的声音，就都俯伏敬拜尼布甲尼撒王所立的金像。",
+     "old": {
+      "who": "和合本",
+      "text": "因此各方、各国、各族的人民、一听见角、笛、琵琶、琴、瑟和各样乐器的声音、就都俯伏敬拜尼布甲尼撒王所立的金像。"
+     },
+     "sa": {
+      "text": "כָּל־קֳבֵל דְּנָה בֵּהּ־זִמְנָא כְּדִי שָׁמְעִין כָּל־עַמְמַיָּא קָל קַרְנָא מַשְׁרוֹקִיתָא קַתְרוֹס שַׂבְּכָא פְּסַנְטֵרִין וְכֹל זְנֵי זְמָרָא נָפְלִין כָּל־עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא סָגְדִין לְצֶלֶם דַּהֲבָא דִּי הֲקֵים נְבוּכַדְנֶצַּר מַלְכָּא׃",
+      "tr": "kol-qovel dena beh-zimna kedi shame'in kol-amemayya qal qarna mashroqita qatros sabbekha pesanterin vekhol zene zemara nafelin kol-amemayya umayya velishanayya sagedin letselem dahava di haqem nevukhadnetsar malka."
+     }
+    },
+    {
+     "zh": "那时，有几个迦勒底人上前来，控告犹大人。",
+     "old": {
+      "who": "和合本",
+      "text": "那时有几个迦勒底人、进前来控告犹大人．"
+     },
+     "sa": {
+      "text": "כָּל־קֳבֵל דְּנָה בֵּהּ־זִמְנָא קְרִבוּ גֻּבְרִין כַּשְׂדָּאִין וַאֲכַלוּ קַרְצֵיהוֹן דִּי יְהוּדָיֵא׃",
+      "tr": "kol-qovel dena beh-zimna qerivu guvrin kasda'in va'akhalu qartsehon di yehudaye."
+     }
+    },
+    {
+     "zh": "他们对尼布甲尼撒王说：「愿王万岁！",
+     "old": {
+      "who": "和合本",
+      "text": "他们对尼布甲尼撒王说、愿王万岁．"
+     },
+     "sa": {
+      "text": "עֲנוֹ וְאָמְרִין לִנְבוּכַדְנֶצַּר מַלְכָּא מַלְכָּא לְעָלְמִין חֱיִי׃",
+      "tr": "ano ve'amrin linvukhadnetsar malka malka le'almin cheyi."
+     }
+    },
+    {
+     "zh": "王啊，你下过命令：凡是听见号角、笛子、弦琴、三角琴、大弦琴、双管笛和各种乐器声音的人，都要俯伏敬拜金像；",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、你曾降旨说、凡听见角、笛、琵琶、琴、瑟、笙、和各样乐器声音的、都当俯伏敬拜金像。"
+     },
+     "sa": {
+      "text": "אַנְתְּ מַלְכָּא שָׂמְתָּ טְּעֵם דִּי כָל־אֱנָשׁ דִּי־יִשְׁמַע קָל קַרְנָא מַשְׁרֹקִיתָא קַתְרוֹס שַׂבְּכָא פְסַנְתֵּרִין וְסוּפֹּנְיָה וְכֹל זְנֵי זְמָרָא יִפֵּל וְיִסְגֻּד לְצֶלֶם דַּהֲבָא׃",
+      "tr": "ant malka samta te'em di khol-enash di-yishma' qal qarna mashroqita qatros sabbekha fesanterin vesupponya vekhol zene zemara yippel veyisgud letselem dahava."
+     }
+    },
+    {
+     "zh": "凡是不俯伏敬拜的，就要被扔进烧着火的炉子里。",
+     "old": {
+      "who": "和合本",
+      "text": "凡不俯伏敬拜的、必扔在烈火的窰中．"
+     },
+     "sa": {
+      "text": "וּמַן־דִּי־לָא יִפֵּל וְיִסְגֻּד יִתְרְמֵא לְגוֹא־אַתּוּן נוּרָא יָקִדְתָּא׃",
+      "tr": "uman-di-la yippel veyisgud yitreme lego-attun nura yaqidta."
+     }
+    },
+    {
+     "zh": "有几个犹大人，就是你派去管理巴比伦省事务的沙得拉、米煞、亚伯尼歌。王啊，这几个人不把你放在眼里，不事奉你的神，也不敬拜你所立的金像。」",
+     "old": {
+      "who": "和合本",
+      "text": "现在有几个犹大人、就是王所派管理巴比伦省事务的沙得拉、米煞、亚伯尼歌、王阿、这些人不理你、不事奉你的神、也不敬拜你所立的金像。"
+     },
+     "sa": {
+      "text": "אִיתַי גֻּבְרִין יְהוּדָאיִן דִּי־מַנִּיתָ יָתְהוֹן עַל־עֲבִידַת מְדִינַת בָּבֶל שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ גֻּבְרַיָּא אִלֵּךְ לָא־שָׂמוּ עֲלָךְ מַלְכָּא טְעֵם לֵאלָהָךְ לָא פָלְחִין וּלְצֶלֶם דַּהֲבָא דִּי הֲקֵימְתָּ לָא סָגְדִין׃",
+      "tr": "itay guvrin yehudayin di-mannita yathon al-avidat medinat bavel shadrakh meshakh va'aved nego guvrayya illekh la-samu alakh malka te'em lelahakh la falchin uletselem dahava di haqemta la sagdin."
+     }
+    },
+    {
+     "zh": "那时，尼布甲尼撒又怒又恨，吩咐人把沙得拉、米煞、亚伯尼歌带来。这几个人就被带到王面前。",
+     "old": {
+      "who": "和合本",
+      "text": "当时尼布甲尼撒冲冲大怒、吩咐人把沙得拉、米煞、亚伯尼歌带过来、他们就把那些人带到王面前。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן נְבוּכַדְנֶצַּר בִּרְגַז וַחֲמָה אֲמַר לְהַיְתָיָה לְשַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ בֵּאדַיִן גֻּבְרַיָּא אִלֵּךְ הֵיתָיוּ קֳדָם מַלְכָּא׃",
+      "tr": "bedayin nevukhadnetsar birgaz vachama amar lehaytaya leshadrakh meshakh va'aved nego bedayin guvrayya illekh hetayu qodam malka."
+     }
+    },
+    {
+     "zh": "尼布甲尼撒对他们说：「沙得拉、米煞、亚伯尼歌，你们不事奉我的神，也不敬拜我所立的金像，是故意的吗？",
+     "old": {
+      "who": "和合本",
+      "text": "尼布甲尼撒问他们说、沙得拉、米煞、亚伯尼歌、你们不事奉我的神、也不敬拜我所立的金像、是故意的么．"
+     },
+     "sa": {
+      "text": "עָנֵה נְבֻכַדְנֶצַּר וְאָמַר לְהוֹן הַצְדָּא שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ לֵאלָהַי לָא אִיתֵיכוֹן פָּלְחִין וּלְצֶלֶם דַּהֲבָא דִּי הֲקֵימֶת לָא סָגְדִין׃",
+      "tr": "ane nevukhadnetsar ve'amar lehon hatsda shadrakh meshakh va'aved nego lelahay la itekhon palechin uletselem dahava di haqemet la sagedin."
+     }
+    },
+    {
+     "zh": "现在，你们要是准备好了，一听见号角、笛子、弦琴、三角琴、大弦琴、双管笛和各种乐器的声音，就俯伏敬拜我造的像（那就好）；你们要是不敬拜，就在那一刻被扔进烧着火的炉子里。有哪一位神能把你们从我手里救出去呢？」",
+     "old": {
+      "who": "和合本",
+      "text": "你们再听见角、笛、琵琶、琴、瑟、笙、和各样乐器的声音、若俯伏敬拜我所造的像、却还可以、若不敬拜、必立时扔在烈火的窰中、有何神能救你们脱离我手呢。"
+     },
+     "sa": {
+      "text": "כְּעַן הֵן אִיתֵיכוֹן עֲתִידִין דִּי בְעִדָּנָא דִּי־תִשְׁמְעוּן קָל קַרְנָא מַשְׁרוֹקִיתָא קַתְרֹס שַׂבְּכָא פְּסַנְתֵּרִין וְסוּמְפֹּנְיָה וְכֹל זְנֵי זְמָרָא תִּפְּלוּן וְתִסְגְּדוּן לְצַלְמָא דִי־עַבְדֵת וְהֵן לָא תִסְגְּדוּן בַּהּ־שַׁעֲתָה תִתְרְמוֹן לְגוֹא־אַתּוּן נוּרָא יָקִדְתָּא וּמַן־הוּא אֱלָהּ דֵּי יְשֵׁיזְבִנְכוֹן מִן־יְדָי׃",
+      "tr": "ke'an hen itekhon atidin di ve'iddana di-tishme'un qal qarna mashroqita qatros sabbekha pesanterin vesumponya vekhol zene zemara tippelun vetisgedun letsalma di-avdet vehen la tisgedun bah-sha'ata titremon lego-attun nura yaqidta uman-hu elah de yeshezvinkhon min-yeday."
+     }
+    },
+    {
+     "zh": "沙得拉、米煞、亚伯尼歌回答王说：「尼布甲尼撒啊，这件事我们没有必要回答你。",
+     "old": {
+      "who": "和合本",
+      "text": "沙得拉、米煞、亚伯尼歌、对王说、尼布甲尼撒阿、这件事我们不必回答你．"
+     },
+     "sa": {
+      "text": "עֲנוֹ שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ וְאָמְרִין לְמַלְכָּא נְבוּכַדְנֶצַּר לָא־חַשְׁחִין אֲנַחְנָה עַל־דְּנָה פִּתְגָם לַהֲתָבוּתָךְ׃",
+      "tr": "ano shadrakh meshakh va'aved nego ve'amrin lemalka nevukhadnetsar la-chashchin anachna al-dena pitgam lahatavutakh."
+     }
+    },
+    {
+     "zh": "如果我们所事奉的上帝能够救我们，他就会把我们从烧着火的炉子里救出来；王啊，他也会把我们从你手里救出来。",
+     "old": {
+      "who": "和合本",
+      "text": "即便如此、我们所事奉的神、能将我们从烈火的窰中救出来．王阿、他也必救我们脱离你的手．",
+      "notes": [
+       {
+        "w": "即便如此",
+        "note": "原文开头是「如果有」，不是「即便如此」。这一句另有读法，见对照注。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "הֵן אִיתַי אֱלָהַנָא דִּי־אֲנַחְנָא פָלְחִין יָכִל לְשֵׁיזָבוּתַנָא מִן־אַתּוּן נוּרָא יָקִדְתָּא וּמִן־יְדָךְ מַלְכָּא יְשֵׁיזִב׃",
+      "tr": "hen itay elahana di-anachna falechin yakhil leshezavutana min-attun nura yaqidta umin-yedakh malka yesheziv."
+     }
+    },
+    {
+     "zh": "即使不是这样，王啊，你要知道，我们也不事奉你的神，也不敬拜你所立的金像。」",
+     "old": {
+      "who": "和合本",
+      "text": "即或不然、王阿、你当知道我们决不事奉你的神、也不敬拜你所立的金像。"
+     },
+     "sa": {
+      "text": "וְהֵן לָא יְדִיעַ לֶהֱוֵא־לָךְ מַלְכָּא דִּי לֵאלָהָךְ לָא־אִיתַנָא פָלְחִין וּלְצֶלֶם דַּהֲבָא דִּי הֲקֵימְתָּ לָא נִסְגֻּד׃",
+      "tr": "vehen la yedia' leheve-lakh malka di lelahakh la-itana falechin uletselem dahava di haqemta la nisgud."
+     }
+    },
+    {
+     "zh": "那时，尼布甲尼撒满腔怒火，对沙得拉、米煞、亚伯尼歌变了脸色，吩咐人把炉子烧热，比平常烧得热七倍。",
+     "old": {
+      "who": "和合本",
+      "text": "当时尼布甲尼撒怒气填胸、向沙得拉、米煞、亚伯尼歌、变了脸色、吩咐人把窰烧热、比寻常更加七倍．"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן נְבוּכַדְנֶצַּר הִתְמְלִי חֱמָא וּצְלֵם אַנְפּוֹהִי אֶשְׁתַּנִּי עַל־שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ עָנֵה וְאָמַר לְמֵזֵא לְאַתּוּנָא חַד־שִׁבְעָה עַל דִּי חֲזֵה לְמֵזְיֵהּ׃",
+      "tr": "bedayin nevukhadnetsar hitmeli chema utselem anpohi eshtanni al-shadrakh meshakh va'aved nego ane ve'amar lemeze le'attuna chad-shiv'a al di chaze lemezyeh."
+     }
+    },
+    {
+     "zh": "又吩咐他军队里几个最有力气的人，把沙得拉、米煞、亚伯尼歌捆起来，扔进烧着火的炉子里。",
+     "old": {
+      "who": "和合本",
+      "text": "又吩咐他军中的几个壮士、将沙得拉、米煞、亚伯尼歌捆起来、扔在烈火的窰中。"
+     },
+     "sa": {
+      "text": "וּלְגֻבְרִין גִּבָּרֵי־חַיִל דִּי בְחַיְלֵהּ אֲמַר לְכַפָּתָה לְשַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ לְמִרְמֵא לְאַתּוּן נוּרָא יָקִדְתָּא׃",
+      "tr": "uleguvrin gibbare-chayil di vechayleh amar lekhappata leshadrakh meshakh va'aved nego lemirme le'attun nura yaqidta."
+     }
+    },
+    {
+     "zh": "这三个人就穿着裤子、内袍、帽子和别的衣服，被捆着扔进了烧着火的炉子里。",
+     "old": {
+      "who": "和合本",
+      "text": "这三人穿着裤子、内袍、外衣、和别的衣服、被捆起来扔在烈火的窰中。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן גֻּבְרַיָּא אִלֵּךְ כְּפִתוּ בְּסַרְבָּלֵיהוֹן פַּטְּשֵׁיהוֹן וְכַרְבְּלָתְהוֹן וּלְבֻשֵׁיהוֹן וּרְמִיו לְגוֹא־אַתּוּן נוּרָא יָקִדְתָּא׃",
+      "tr": "bedayin guvrayya illekh kefitu besarbalehon patteshehon vekharbelathon ulevushehon uremiv lego-attun nura yaqidta."
+     }
+    },
+    {
+     "zh": "因为王的命令紧急，炉子又烧得极热，那些把沙得拉、米煞、亚伯尼歌拉上去的人，都被火焰烧死了。",
+     "old": {
+      "who": "和合本",
+      "text": "因为王命紧急、窰又甚热、那抬沙得拉、米煞、亚伯尼歌的人、都被火燄烧死。"
+     },
+     "sa": {
+      "text": "כָּל־קֳבֵל דְּנָה מִן־דִּי מִלַּת מַלְכָּא מַחְצְפָה וְאַתּוּנָא אֵזֵה יַתִּירָא גֻּבְרַיָּא אִלֵּךְ דִּי הַסִּקוּ לְשַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ קַטִּל הִמּוֹן שְׁבִיבָא דִּי נוּרָא׃",
+      "tr": "kol-qovel dena min-di millat malka machtsefa ve'attuna eze yattira guvrayya illekh di hassiqu leshadrakh meshakh va'aved nego qattil himmon sheviva di nura."
+     }
+    },
+    {
+     "zh": "沙得拉、米煞、亚伯尼歌这三个人，还捆着，就落进了烧着火的炉子里。",
+     "old": {
+      "who": "和合本",
+      "text": "沙得拉、米煞、亚伯尼歌、这三个人、都被捆着落在烈火的窰中。"
+     },
+     "sa": {
+      "text": "וְגֻבְרַיָּא אִלֵּךְ תְּלָתֵּהוֹן שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ נְפַלוּ לְגוֹא־אַתּוּן־נוּרָא יָקִדְתָּא מְכַפְּתִין׃",
+      "tr": "veguvrayya illekh telattehon shadrakh meshakh va'aved nego nefalu lego-attun-nura yaqidta mekhappetin."
+     }
+    },
+    {
+     "zh": "那时，尼布甲尼撒王惊奇起来，急忙站起，对他的大臣说：「我们不是把三个人捆起来扔进火里吗？」他们回答王说：「王啊，没错。」",
+     "old": {
+      "who": "和合本",
+      "text": "那时尼布甲尼撒王惊奇、急忙起来、对谋士说、我们捆起来扔在火里的不是三个人么．他们回答王说、王阿、是．"
+     },
+     "sa": {
+      "text": "אֱדַיִן נְבוּכַדְנֶצַּר מַלְכָּא תְּוַהּ וְקָם בְּהִתְבְּהָלָה עָנֵה וְאָמַר לְהַדָּבְרוֹהִי הֲלָא גֻבְרִין תְּלָתָא רְמֵינָא לְגוֹא־נוּרָא מְכַפְּתִין עָנַיִן וְאָמְרִין לְמַלְכָּא יַצִּיבָא מַלְכָּא׃",
+      "tr": "edayin nevukhadnetsar malka tevah veqam behitbehala ane ve'amar lehaddaverohi hala guvrin telata remena lego-nura mekhappetin anayin ve'amrin lemalka yatsiva malka."
+     }
+    },
+    {
+     "zh": "王说：「看哪，我看见四个人，没有捆着，在火中走来走去，也没有受伤；那第四个的样子，像是神明的儿子。」",
+     "old": {
+      "who": "和合本",
+      "text": "王说、看哪、我见有四个人、并没有捆绑、在火中游行、也没有受伤、那第四个的相貌、好像神子。",
+      "notes": [
+       {
+        "w": "神子",
+        "note": "原文是复数的「神明」，说这话的是外族的王。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "עָנֵה וְאָמַר הָא־אֲנָה חָזֵה גֻּבְרִין אַרְבְּעָה שְׁרַיִן מַהְלְכִין בְּגוֹא־נוּרָא וַחֲבָל לָא־אִיתַי בְּהוֹן וְרֵוֵהּ דִּי רְבִיעָאָה דָּמֵה לְבַר־אֱלָהִין׃",
+      "tr": "ane ve'amar ha-ana chaze guvrin arbe'a sherayin mahlekhin bego-nura vachaval la-itay behon vereveh di revi'a'a dame levar-elahin."
+     }
+    },
+    {
+     "zh": "于是尼布甲尼撒走近烧着火的炉子的门口，说：「至高的上帝的仆人沙得拉、米煞、亚伯尼歌，出来，到这里来！」沙得拉、米煞、亚伯尼歌就从火里出来了。",
+     "old": {
+      "who": "和合本",
+      "text": "于是尼布甲尼撒就近烈火窰门、说、至高神的仆人沙得拉、米煞、亚伯尼歌出来、上这里来罢．沙得拉、米煞、亚伯尼歌、就从火中出来了。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן קְרֵב נְבוּכַדְנֶצַּר לִתְרַע אַתּוּן נוּרָא יָקִדְתָּא עָנֵה וְאָמַר שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד־נְגוֹ עַבְדוֹהִי דִּי־אֱלָהָא עִלָּאָה פֻּקוּ וֶאֱתוֹ בֵּאדַיִן נָפְקִין שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ מִן־גּוֹא נוּרָא׃",
+      "tr": "bedayin qerev nevukhadnetsar litra' attun nura yaqidta ane ve'amar shadrakh meshakh va'aved-nego avdohi di-elaha illa'a puqu ve'eto bedayin nafeqin shadrakh meshakh va'aved nego min-go nura."
+     }
+    },
+    {
+     "zh": "总督、长官、省长和王的大臣都聚集来看这三个人：火对他们的身体没有力量，头发没有烧焦，裤子没有变样，身上连火的气味也没有。",
+     "old": {
+      "who": "和合本",
+      "text": "那些总督、钦差、巡抚、和王的谋士、一同聚集看这三个人、见火无力伤他们的身体、头发也没有烧焦、衣裳也没有变色、并没有火燎的气味。"
+     },
+     "sa": {
+      "text": "וּמִתְכַּנְּשִׁין אֲחַשְׁדַּרְפְּנַיָּא סִגְנַיָּא וּפַחֲוָתָא וְהַדָּבְרֵי מַלְכָּא חָזַיִן לְגֻבְרַיָּא אִלֵּךְ דִּי לָא־שְׁלֵט נוּרָא בְּגֶשְׁמְהוֹן וּשְׂעַר רֵאשְׁהוֹן לָא הִתְחָרַךְ וְסָרְבָּלֵיהוֹן לָא שְׁנוֹ וְרֵיחַ נוּר לָא עֲדָת בְּהוֹן׃",
+      "tr": "umitkanneshin achashdarpenayya signayya ufachavata vehaddavre malka chazayin leguvrayya illekh di la-shelet nura begeshmehon use'ar reshhon la hitcharakh vesarbalehon la sheno vereach nur la adat behon."
+     }
+    },
+    {
+     "zh": "尼布甲尼撒说：「沙得拉、米煞、亚伯尼歌的上帝是应当称颂的！他差了他的使者（天使），救了倚靠他的仆人；这几个人违背了王的命令，宁可把身体交出去，也不肯事奉、敬拜自己的上帝以外的任何神。",
+     "old": {
+      "who": "和合本",
+      "text": "尼布甲尼撒说、沙得拉、米煞、亚伯尼歌的神、是应当称颂的、他差遣使者救护倚靠他的仆人、他们不遵王命、舍去己身、在他们神以外不肯事奉敬拜别神．"
+     },
+     "sa": {
+      "text": "עָנֵה נְבוּכַדְנֶצַּר וְאָמַר בְּרִיךְ אֱלָהֲהוֹן דִּי־שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ דִּי־שְׁלַח מַלְאֲכֵהּ וְשֵׁיזִב לְעַבְדוֹהִי דִּי הִתְרְחִצוּ עֲלוֹהִי וּמִלַּת מַלְכָּא שַׁנִּיו וִיהַבוּ גֶשְׁמְהוֹן דִּי לָא־יִפְלְחוּן וְלָא־יִסְגְּדוּן לְכָל־אֱלָהּ לָהֵן לֵאלָהֲהוֹן׃",
+      "tr": "ane nevukhadnetsar ve'amar berikh elahahon di-shadrakh meshakh va'aved nego di-shelach mal'akheh vesheziv le'avdohi di hitrechitsu alohi umillat malka shanniv vihavu geshmehon di la-yiflechun vela-yisgedun lekhol-elah lahen lelahahon."
+     }
+    },
+    {
+     "zh": "现在我下令：无论是哪一族、哪一国、说哪一种语言的人，凡是说话轻慢沙得拉、米煞、亚伯尼歌的上帝的，就要被剁成碎块，他的房子也要变成粪堆；因为再没有别的神能这样救人。」",
+     "old": {
+      "who": "和合本",
+      "text": "现在我降旨、无论何方何国何族的人、谤讟沙得拉、米煞、亚伯尼歌之神的、必被凌迟、他的房屋必成粪堆、因为没有别神能这样施行拯救。",
+      "notes": [
+       {
+        "w": "凌迟",
+        "note": "原文只说「剁成碎块」，没有说是后来所说的那种刑法。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּמִנִּי שִׂים טְעֵם דִּי כָל־עַם אֻמָּה וְלִשָּׁן דִּי־יֵאמַר שָׁלוּ עַל אֱלָהֲהוֹן דִּי־שַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹא הַדָּמִין יִתְעֲבֵד וּבַיְתֵהּ נְוָלִי יִשְׁתַּוֵּה כָּל־קֳבֵל דִּי לָא אִיתַי אֱלָהּ אָחֳרָן דִּי־יִכֻּל לְהַצָּלָה כִּדְנָה׃",
+      "tr": "uminni sim te'em di khol-am umma velishan di-yemar shalu al elahahon di-shadrakh meshakh va'aved nego haddamin yit'aved uvayteh nevali yishtavve kol-qovel di la itay elah ochoran di-yikkul lehatsala kidna."
+     }
+    },
+    {
+     "zh": "那时，王让沙得拉、米煞、亚伯尼歌在巴比伦省得到高升。",
+     "old": {
+      "who": "和合本",
+      "text": "那时王在巴比伦省、高升了沙得拉、米煞、亚伯尼歌。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן מַלְכָּא הַצְלַח לְשַׁדְרַךְ מֵישַׁךְ וַעֲבֵד נְגוֹ בִּמְדִינַת בָּבֶל׃",
+      "tr": "bedayin malka hatslach leshadrakh meshakh va'aved nego bimdinat bavel."
+     }
+    },
+    {
+     "zh": "尼布甲尼撒王写给住在全地的各族、各国、说各种语言的人：愿你们的平安越来越多！（下面是王写给各国的告示，一直到第 4 章结束，他自己用第一人称说话。）",
+     "old": {
+      "who": "和合本",
+      "text": "尼布甲尼撒王、晓谕住在全地各方各国各族的人说、愿你们大享平安．"
+     },
+     "sa": {
+      "text": "נְבוּכַדְנֶצַּר מַלְכָּא לְכָל־עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן יִשְׂגֵּא׃",
+      "tr": "nevukhadnetsar malka lekhol-amemayya umayya velishanayya di-dayrin bekhol-ar'a shelamkhon yisge."
+     }
+    },
+    {
+     "zh": "至高的上帝向我显出的神迹奇事，我乐意把它们说出来。",
+     "old": {
+      "who": "和合本",
+      "text": "我乐意将至高的神向我所行的神迹奇事、宣扬出来．"
+     },
+     "sa": {
+      "text": "אָתַיָּא וְתִמְהַיָּא דִּי עֲבַד עִמִּי אֱלָהָא עִלָּאָה שְׁפַר קָדָמַי לְהַחֲוָיָה׃",
+      "tr": "atayya vetimhayya di avad immi elaha illa'a shefar qadamay lehachavaya."
+     }
+    },
+    {
+     "zh": "他的神迹多么大，他的奇事多么有力！他的国是永远的国，他的权柄世世代代长存。",
+     "old": {
+      "who": "和合本",
+      "text": "他的神迹何其大、他的奇事何其盛、他的国是永远的、他的权柄存到万代。"
+     },
+     "sa": {
+      "text": "אָתוֹהִי כְּמָה רַבְרְבִין וְתִמְהוֹהִי כְּמָה תַקִּיפִין מַלְכוּתֵהּ מַלְכוּת עָלַם וְשָׁלְטָנֵהּ עִם־דָּר וְדָר׃",
+      "tr": "atohi kema ravrevin vetimhohi kema taqqifin malkhuteh malkhut alam veshaltaneh im-dar vedar."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 4 章 · 王的另一个梦：顶天的大树",
+   "no": 4,
+   "intro": "尼布甲尼撒王自己讲：他梦见顶天的大树被砍倒，只留树墩。但以理说这是王的事：他要被赶出人群，像野兽一样过七段时间，直到承认至高者掌权。后来这些事真的临到了他，他恢复理智，称颂上帝。",
+   "verses": [
+    {
+     "zh": "我，尼布甲尼撒，安安稳稳地住在我的家里，在我的宫殿里兴旺。",
+     "old": {
+      "who": "和合本",
+      "text": "我尼布甲尼撒安居在宫中、平顺在殿内、"
+     },
+     "sa": {
+      "text": "אֲנָה נְבוּכַדְנֶצַּר שְׁלֵה הֲוֵית בְּבֵיתִי וְרַעְנַן בְּהֵיכְלִי׃",
+      "tr": "ana nevukhadnetsar shele havet beveti vera'nan behekhli."
+     }
+    },
+    {
+     "zh": "我做了一个梦，使我害怕；我躺在床上的思绪和脑中的异象，使我惊慌。",
+     "old": {
+      "who": "和合本",
+      "text": "我作了一梦、使我惧怕．我在床上的思念、并脑中的异象、使我惊惶．"
+     },
+     "sa": {
+      "text": "חֵלֶם חֲזֵית וִידַחֲלִנַּנִי וְהַרְהֹרִין עַל־מִשְׁכְּבִי וְחֶזְוֵי רֵאשִׁי יְבַהֲלֻנַּנִי׃",
+      "tr": "chelem chazet vidachalinnani veharhorin al-mishkevi vechezve reshi yevahalunnani."
+     }
+    },
+    {
+     "zh": "所以我下令，把巴比伦所有的智者都带到我面前，叫他们把梦的讲解告诉我。",
+     "old": {
+      "who": "和合本",
+      "text": "所以我降旨召巴比伦的一切哲士到我面前、叫他们把梦的讲解告诉我．"
+     },
+     "sa": {
+      "text": "וּמִנִּי שִׂים טְעֵם לְהַנְעָלָה קָדָמַי לְכֹל חַכִּימֵי בָבֶל דִּי־פְשַׁר חֶלְמָא יְהוֹדְעֻנַּנִי׃",
+      "tr": "uminni sim te'em lehan'ala qadamay lekhol chakkime vavel di-feshar chelma yehod'unnani."
+     }
+    },
+    {
+     "zh": "那时术士、法师、迦勒底人和占卦的都进来了；我把梦说给他们听，他们却没有办法把讲解告诉我。",
+     "old": {
+      "who": "和合本",
+      "text": "于是那些术士、用法术的、迦勒底人、观兆的、都进来、我将那梦告诉了他们、他们却不能把梦的讲解告诉我．"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן עָלִּין חַרְטֻמַיָּא אָשְׁפַיָּא כַּשְׂדָּאֵי וְגָזְרַיָּא וְחֶלְמָא אָמַר אֲנָה קֳדָמֵיהוֹן וּפִשְׁרֵהּ לָא־מְהוֹדְעִין לִי׃",
+      "tr": "bedayin allin chartumayya ashefayya kasda'e vegazrayya vechelma amar ana qodamehon ufishreh la-mehod'in li."
+     }
+    },
+    {
+     "zh": "最后，但以理来到我面前。他照我的神的名字叫伯提沙撒，圣洁的神明的灵在他里面。我对他说了这个梦：",
+     "old": {
+      "who": "和合本",
+      "text": "末后那照我神的名、称为伯提沙撒的但以理、来到我面前、他里头有圣神的灵、我将梦告诉他说、",
+      "notes": [
+       {
+        "w": "圣神的灵",
+        "note": "原文是复数的「神明」，说话的是外族的王，不是照以色列人的说法称「上帝」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְעַד אָחֳרֵין עַל קָדָמַי דָּנִיֵּאל דִּי־שְׁמֵהּ בֵּלְטְּשַׁאצַּר כְּשֻׁם אֱלָהִי וְדִי רוּחַ־אֱלָהִין קַדִּישִׁין בֵּהּ וְחֶלְמָא קָדָמוֹהִי אַמְרֵת׃",
+      "tr": "ve'ad ochoren al qadamay daniyyel di-shemeh belteshatsar keshum elahi vedi ruach-elahin qaddishin beh vechelma qadamohi amret."
+     }
+    },
+    {
+     "zh": "「术士的首领伯提沙撒啊，我知道圣洁的神明的灵在你里面，没有什么奥秘能难住你。请你把我梦中所见的异象和它的讲解告诉我。",
+     "old": {
+      "who": "和合本",
+      "text": "术士的领袖伯提沙撒阿、因我知道你里头有圣神的灵、甚么奥秘的事、都不能使你为难、现在要把我梦中所见的异象、和梦的讲解告诉我．",
+      "notes": [
+       {
+        "w": "圣神的灵",
+        "note": "原文是复数的「神明」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "בֵּלְטְשַׁאצַּר רַב חַרְטֻמַיָּא דִּי אֲנָה יִדְעֵת דִּי רוּחַ אֱלָהִין קַדִּישִׁין בָּךְ וְכָל־רָז לָא־אָנֵס לָךְ חֶזְוֵי חֶלְמִי דִי־חֲזֵית וּפִשְׁרֵהּ אֱמַר׃",
+      "tr": "belteshatsar rav chartumayya di ana yid'et di ruach elahin qaddishin bakh vekhol-raz la-anes lakh chezve chelmi di-chazet ufishreh emar."
+     }
+    },
+    {
+     "zh": "我在床上，脑中的异象是这样的：我一直看着，看见地中央有一棵树，非常高。",
+     "old": {
+      "who": "和合本",
+      "text": "我在床上脑中的异象是这样．我看见地当中有一棵树、极其高大、"
+     },
+     "sa": {
+      "text": "וְחֶזְוֵי רֵאשִׁי עַל־מִשְׁכְּבִי חָזֵה הֲוֵית וַאֲלוּ אִילָן בְּגוֹא אַרְעָא וְרוּמֵהּ שַׂגִּיא׃",
+      "tr": "vechezve reshi al-mishkevi chaze havet va'alu ilan bego ar'a verumeh saggi."
+     }
+    },
+    {
+     "zh": "这棵树长大了，也坚固了，高得顶到天，从地的尽头都看得见。",
+     "old": {
+      "who": "和合本",
+      "text": "那树渐长、而且坚固、高得顶天、从地极都能看见、"
+     },
+     "sa": {
+      "text": "רְבָה אִילָנָא וּתְקִף וְרוּמֵהּ יִמְטֵא לִשְׁמַיָּא וַחֲזוֹתֵהּ לְסוֹף כָּל־אַרְעָא׃",
+      "tr": "reva ilana uteqif verumeh yimte lishmayya vachazoteh lesof kol-ar'a."
+     }
+    },
+    {
+     "zh": "它的叶子美丽，果子很多，里面有给众生的食物；田野的走兽在它底下得荫凉，天上的飞鸟住在它的枝子上，凡有血肉的都从它得吃的。",
+     "old": {
+      "who": "和合本",
+      "text": "叶子华美、果子甚多、可作众生的食物、田野的走兽、卧在荫下、天空的飞鸟、宿在枝上、凡有血气的、都从这树得食．"
+     },
+     "sa": {
+      "text": "עָפְיֵהּ שַׁפִּיר וְאִנְבֵּהּ שַׂגִּיא וּמָזוֹן לְכֹלָּא־בֵהּ תְּחֹתוֹהִי תַּטְלֵל חֵיוַת בָּרָא וּבְעַנְפוֹהִי יְדוּרָן צִפֲּרֵי שְׁמַיָּא וּמִנֵּהּ יִתְּזִין כָּל־בִּשְׂרָא׃",
+      "tr": "afyeh shappir ve'inbeh saggi umazon lekholla-veh techotohi tatlel chevat bara uve'anfohi yeduran tsippare shemayya uminneh yittezin kol-bisra."
+     }
+    },
+    {
+     "zh": "我在床上，脑中的异象里一直看着，看见一位守望者（天上的使者），一位圣者，从天上下来。",
+     "old": {
+      "who": "和合本",
+      "text": "我在床上脑中的异象、见有一位守望的圣者、从天而降、"
+     },
+     "sa": {
+      "text": "חָזֵה הֲוֵית בְּחֶזְוֵי רֵאשִׁי עַל־מִשְׁכְּבִי וַאֲלוּ עִיר וְקַדִּישׁ מִן־שְׁמַיָּא נָחִת׃",
+      "tr": "chaze havet bechezve reshi al-mishkevi va'alu ir veqaddish min-shemayya nachit."
+     }
+    },
+    {
+     "zh": "他大声喊着这样说：『砍倒这棵树，削掉它的枝子，抖掉它的叶子，把它的果子撒开；让走兽离开它底下，让飞鸟离开它的枝子。",
+     "old": {
+      "who": "和合本",
+      "text": "大声呼叫说、伐倒这树、砍下枝子、摇掉叶子、抛散果子、使走兽离开树下、飞鸟躱开树枝、"
+     },
+     "sa": {
+      "text": "קָרֵא בְחַיִל וְכֵן אָמַר גֹּדּוּ אִילָנָא וְקַצִּצוּ עַנְפוֹהִי אַתַּרוּ עָפְיֵהּ וּבַדַּרוּ אִנְבֵּהּ תְּנֻד חֵיוְתָא מִן־תַּחְתּוֹהִי וְצִפְּרַיָּא מִן־עַנְפוֹהִי׃",
+      "tr": "qare vechayil vekhen amar goddu ilana veqatsitsu anfohi attaru afyeh uvaddaru inbeh tenud chevta min-tachtohi vetsipperayya min-anfohi."
+     }
+    },
+    {
+     "zh": "不过它的根和树墩要留在地里，用铁和铜的链子箍住，留在田野的嫩草中间。让他被天上的露水打湿，让他和走兽一起分得地上的草。",
+     "old": {
+      "who": "和合本",
+      "text": "树𣎴却要留在地内、用铁圈和铜圈箍住、在田野的青草中、让天露滴湿、使他与地上的兽一同吃草、"
+     },
+     "sa": {
+      "text": "בְּרַם עִקַּר שָׁרְשׁוֹהִי בְּאַרְעָא שְׁבֻקוּ וּבֶאֱסוּר דִּי־פַרְזֶל וּנְחָשׁ בְּדִתְאָא דִּי בָרָא וּבְטַל שְׁמַיָּא יִצְטַבַּע וְעִם־חֵיוְתָא חֲלָקֵהּ בַּעֲשַׂב אַרְעָא׃",
+      "tr": "beram iqqar sharshohi be'ar'a shevuqu uve'esur di-farzel unechash bedit'a di vara uvetal shemayya yitstabba' ve'im-chevta chalaqeh ba'asav ar'a."
+     }
+    },
+    {
+     "zh": "让他的心不再是人的心，给他一颗野兽的心；让七段时间从他身上过去。",
+     "old": {
+      "who": "和合本",
+      "text": "使他的心改变、不如人心、给他一个兽心、使他经过七期．（期或作年本章同）"
+     },
+     "sa": {
+      "text": "לִבְבֵהּ מִן־אֲנָשָׁא יְשַׁנּוֹן וּלְבַב חֵיוָה יִתְיְהִב לֵהּ וְשִׁבְעָה עִדָּנִין יַחְלְפוּן עֲלוֹהִי׃",
+      "tr": "liveveh min-anasha yeshannon ulevav cheva yityehiv leh veshiv'a iddanin yachlefun alohi."
+     }
+    },
+    {
+     "zh": "这个判决是守望者们的命令，这件事是圣者们的话，为的是让活着的人知道，至高者在人的国里掌权，他想把国交给谁，就交给谁，还能把最低下的人立在国上。』",
+     "old": {
+      "who": "和合本",
+      "text": "这是守望者所发的命、圣者所出的令、好叫世人知道、至高者在人的国中掌权、要将国赐与谁、就赐与谁．或立极卑微的人执掌国权．"
+     },
+     "sa": {
+      "text": "בִּגְזֵרַת עִירִין פִּתְגָמָא וּמֵאמַר קַדִּישִׁין שְׁאֵלְתָא עַד־דִּבְרַת דִּי יִנְדְּעוּן חַיַּיָּא דִּי־שַׁלִּיט עִלָּאָה בְּמַלְכוּת אֲנָשָׁא וּלְמַן־דִּי יִצְבֵּא יִתְּנִנַּהּ וּשְׁפַל אֲנָשִׁים יְקִים עֲלַהּ׃",
+      "tr": "bigzerat irin pitgama umemar qaddishin she'eleta ad-divrat di yinde'un chayyayya di-shallit illa'a bemalkhut anasha uleman-di yitsbe yitteninnah ushefal anashim yeqim alah."
+     }
+    },
+    {
+     "zh": "这就是我，尼布甲尼撒王，看见的梦。伯提沙撒啊，你要把讲解说出来；因为我国里所有的智者都没有办法把讲解告诉我，只有你能，因为圣洁的神明的灵在你里面。」",
+     "old": {
+      "who": "和合本",
+      "text": "这是我尼布甲尼撒王所作的梦、伯提沙撒阿、你要说明这梦的讲解、因为我国中的一切哲士、都不能将梦的讲解告诉我、惟独你能、因你里头有圣神的灵。",
+      "notes": [
+       {
+        "w": "圣神的灵",
+        "note": "原文是复数的「神明」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "דְּנָה חֶלְמָא חֲזֵית אֲנָה מַלְכָּא נְבוּכַדְנֶצַּר וְאַנְתְּ בֵּלְטְּשַׁאצַּר פִּשְׁרֵא אֱמַר כָּל־קֳבֵל דִּי כָּל־חַכִּימֵי מַלְכוּתִי לָא־יָכְלִין פִּשְׁרָא לְהוֹדָעֻתַנִי וְאַנְתְּ כָּהֵל דִּי רוּחַ־אֱלָהִין קַדִּישִׁין בָּךְ׃",
+      "tr": "dena chelma chazet ana malka nevukhadnetsar ve'ant belteshatsar pishre emar kol-qovel di kol-chakkime malkhuti la-yakhlin pishra lehoda'utani ve'ant kahel di ruach-elahin qaddishin bakh."
+     }
+    },
+    {
+     "zh": "那时，名叫伯提沙撒的但以理愣了片刻，心里的念头使他惊慌。王说：「伯提沙撒啊，不要因为这个梦和它的讲解惊慌。」伯提沙撒回答说：「我的主啊，但愿这个梦应在恨你的人身上，它的讲解应在你的仇敌身上！",
+     "old": {
+      "who": "和合本",
+      "text": "于是称为伯提沙撒的但以理、惊讶片时、心意惊惶。王说、伯提沙撒阿、不要因梦和梦的讲解惊惶。伯提沙撒回答说、我主阿、愿这梦归与恨恶你的人、讲解归与你的敌人。"
+     },
+     "sa": {
+      "text": "אֱדַיִן דָּנִיֵּאל דִּי־שְׁמֵהּ בֵּלְטְשַׁאצַּר אֶשְׁתּוֹמַם כְּשָׁעָה חֲדָה וְרַעְיֹנֹהִי יְבַהֲלֻנֵּהּ עָנֵה מַלְכָּא וְאָמַר בֵּלְטְּשַׁאצַּר חֶלְמָא וּפְשְׁרֵא אַל־יְבַהֲלָךְ עָנֵה בֵלְטְשַׁאצַּר וְאָמַר מָרִי חֶלְמָא לְשָׂנְאָךְ וּפִשְׁרֵהּ לְעָרָךְ׃",
+      "tr": "edayin daniyyel di-shemeh belteshatsar eshtomam kesha'a chada vera'yonohi yevahalunneh ane malka ve'amar belteshatsar chelma ufeshere al-yevahalakh ane velteshatsar ve'amar mari chelma lesane'akh ufishreh le'arakh."
+     }
+    },
+    {
+     "zh": "你所看见的那棵树，长大了，坚固了，高得顶到天，全地都看得见；",
+     "old": {
+      "who": "和合本",
+      "text": "你所见的树渐长、而且坚固、高得顶天、从地极都能看见、"
+     },
+     "sa": {
+      "text": "אִילָנָא דִּי חֲזַיְתָ דִּי רְבָה וּתְקִף וְרוּמֵהּ יִמְטֵא לִשְׁמַיָּא וַחֲזוֹתֵהּ לְכָל־אַרְעָא׃",
+      "tr": "ilana di chazayta di reva uteqif verumeh yimte lishmayya vachazoteh lekhol-ar'a."
+     }
+    },
+    {
+     "zh": "它的叶子美丽，果子很多，里面有给众生的食物，田野的走兽住在它底下，天上的飞鸟栖息在它的枝子上，",
+     "old": {
+      "who": "和合本",
+      "text": "叶子华美、果子甚多、可作众生的食物、田野的走兽、住在其下、天空的飞鸟、宿在枝上．"
+     },
+     "sa": {
+      "text": "וְעָפְיֵהּ שַׁפִּיר וְאִנְבֵּהּ שַׂגִּיא וּמָזוֹן לְכֹלָּא־בֵהּ תְּחֹתוֹהִי תְּדוּר חֵיוַת בָּרָא וּבְעַנְפוֹהִי יִשְׁכְּנָן צִפֲּרֵי שְׁמַיָּא׃",
+      "tr": "ve'afyeh shappir ve'inbeh saggi umazon lekholla-veh techotohi tedur chevat bara uve'anfohi yishkenan tsippare shemayya."
+     }
+    },
+    {
+     "zh": "王啊，那棵树就是你。你长大了，也坚固了；你的伟大不断增长，高到天上，你的统治一直到地的尽头。",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、这渐长又坚固的树就是你、你的威势渐长及天、你的权柄管到地极．"
+     },
+     "sa": {
+      "text": "אַנְתְּ־הוּא מַלְכָּא דִּי רְבַית וּתְקֵפְתְּ וּרְבוּתָךְ רְבָת וּמְטָת לִשְׁמַיָּא וְשָׁלְטָנָךְ לְסוֹף אַרְעָא׃",
+      "tr": "ant-hu malka di revayt uteqeft urevutakh revat umetat lishmayya veshaltanakh lesof ar'a."
+     }
+    },
+    {
+     "zh": "王看见一位守望者，一位圣者，从天上下来，说：『砍倒这棵树，毁掉它；不过它的根和树墩要留在地里，用铁和铜的链子箍住，留在田野的嫩草中间。让他被天上的露水打湿，让他和田野的走兽一起分得草，直到七段时间从他身上过去。』",
+     "old": {
+      "who": "和合本",
+      "text": "王既看见一位守望的圣者从天而降、说、将这树砍伐毁坏、树𣎴却要留在地内、用铁圈和铜圈箍住、在田野的青草中、让天露滴湿、使他与地上的兽一同吃草、直到经过七期。"
+     },
+     "sa": {
+      "text": "וְדִי חֲזָה מַלְכָּא עִיר וְקַדִּישׁ נָחִת מִן־שְׁמַיָּא וְאָמַר גֹּדּוּ אִילָנָא וְחַבְּלוּהִי בְּרַם עִקַּר שָׁרְשׁוֹהִי בְּאַרְעָא שְׁבֻקוּ וּבֶאֱסוּר דִּי־פַרְזֶל וּנְחָשׁ בְּדִתְאָא דִּי בָרָא וּבְטַל שְׁמַיָּא יִצְטַבַּע וְעִם־חֵיוַת בָּרָא חֲלָקֵהּ עַד דִּי־שִׁבְעָה עִדָּנִין יַחְלְפוּן עֲלוֹהִי׃",
+      "tr": "vedi chaza malka ir veqaddish nachit min-shemayya ve'amar goddu ilana vechabbeluhi beram iqqar sharshohi be'ar'a shevuqu uve'esur di-farzel unechash bedit'a di vara uvetal shemayya yitstabba' ve'im-chevat bara chalaqeh ad di-shiv'a iddanin yachlefun alohi."
+     }
+    },
+    {
+     "zh": "王啊，讲解是这样的：这是至高者的判决，临到了我的主，王。",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、讲解就是这样．临到我主我王的事、是出于至高者的命．"
+     },
+     "sa": {
+      "text": "דְּנָה פִשְׁרָא מַלְכָּא וּגְזֵרַת עִלָּאָה הִיא דִּי מְטָת עַל־מָרִי מַלְכָּא׃",
+      "tr": "dena fishra malka ugezerat illa'a hi di metat al-mari malka."
+     }
+    },
+    {
+     "zh": "你会被赶出人群，你的住处要和田野的走兽在一起；人要给你草吃，像给牛吃一样，你要被天上的露水打湿；七段时间要从你身上过去，直到你知道，至高者在人的国里掌权，他想把国交给谁，就交给谁。",
+     "old": {
+      "who": "和合本",
+      "text": "你必被赶出离开世人、与野地的兽同居、吃草如牛、被天露滴湿、且要经过七期。等你知道至高者在人的国中掌权、要将国赐与谁、就赐与谁．"
+     },
+     "sa": {
+      "text": "וְלָךְ טָרְדִין מִן־אֲנָשָׁא וְעִם־חֵיוַת בָּרָא לֶהֱוֵה מְדֹרָךְ וְעִשְׂבָּא כְתוֹרִין לָךְ יְטַעֲמוּן וּמִטַּל שְׁמַיָּא לָךְ מְצַבְּעִין וְשִׁבְעָה עִדָּנִין יַחְלְפוּן עֲלָיךְ עַד דִּי־תִנְדַּע דִּי־שַׁלִּיט עִלָּיָא בְּמַלְכוּת אֲנָשָׁא וּלְמַן־דִּי יִצְבֵּא יִתְּנִנַּהּ׃",
+      "tr": "velakh taredin min-anasha ve'im-chevat bara leheve medorakh ve'isba khetorin lakh yeta'amun umittal shemayya lakh metsabbe'in veshiv'a iddanin yachlefun alaykh ad di-tinda' di-shallit illaya bemalkhut anasha uleman-di yitsbe yitteninnah."
+     }
+    },
+    {
+     "zh": "至于守望者们吩咐留下树的根和树墩，意思是：等你知道是天在掌权的时候，你的国会给你留着。",
+     "old": {
+      "who": "和合本",
+      "text": "守望者既吩咐存留树𣎴、等你知道诸天掌权、以后你的国必定归你．"
+     },
+     "sa": {
+      "text": "וְדִי אֲמַרוּ לְמִשְׁבַּק עִקַּר שָׁרְשׁוֹהִי דִּי אִילָנָא מַלְכוּתָךְ לָךְ קַיָּמָה מִן־דִּי תִנְדַּע דִּי שַׁלִּטִן שְׁמַיָּא׃",
+      "tr": "vedi amaru lemishbaq iqqar sharshohi di ilana malkhutakh lakh qayyama min-di tinda' di shallitin shemayya."
+     }
+    },
+    {
+     "zh": "所以，王啊，愿我的劝告你觉得好：你要用公义除掉你的罪，用怜悯穷人除掉你的过错；也许你的平安可以延长。」",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、求你悦纳我的谏言、以施行公义断绝罪过、以怜悯穷人除掉罪孽、或者你的平安可以延长。"
+     },
+     "sa": {
+      "text": "לָהֵן מַלְכָּא מִלְכִּי יִשְׁפַּר עֲלָךְ וַחֲטָאָךְ בְּצִדְקָה פְרֻק וַעֲוָיָתָךְ בְּמִחַן עֲנָיִן הֵן תֶּהֱוֵא אַרְכָה לִשְׁלֵוְתָךְ׃",
+      "tr": "lahen malka milki yishpar alakh vachata'akh betsidqa feruq va'avayatakh bemichan anayin hen teheve arkha lishlevtakh."
+     }
+    },
+    {
+     "zh": "这一切都临到了尼布甲尼撒王。",
+     "old": {
+      "who": "和合本",
+      "text": "这事都临到尼布甲尼撒王。"
+     },
+     "sa": {
+      "text": "כֹּלָּא מְּטָא עַל־נְבוּכַדְנֶצַּר מַלְכָּא׃",
+      "tr": "kolla meta al-nevukhadnetsar malka."
+     }
+    },
+    {
+     "zh": "过了十二个月，他在巴比伦的王宫上面走着。",
+     "old": {
+      "who": "和合本",
+      "text": "过了十二个月、他游行在巴比伦王宫里、（原文作上）"
+     },
+     "sa": {
+      "text": "לִקְצָת יַרְחִין תְּרֵי־עֲשַׂר עַל־הֵיכַל מַלְכוּתָא דִּי בָבֶל מְהַלֵּךְ הֲוָה׃",
+      "tr": "liqtsat yarchin tere-asar al-hekhal malkhuta di vavel mehallekh hava."
+     }
+    },
+    {
+     "zh": "王开口说：「这不就是我用大力量建成的大巴比伦吗？我建它作王的住处，是为了显出我威严的荣耀！」",
+     "old": {
+      "who": "和合本",
+      "text": "他说、这大巴比伦不是我用大能大力建为京都、要显我威严的荣耀么。"
+     },
+     "sa": {
+      "text": "עָנֵה מַלְכָּא וְאָמַר הֲלָא דָא־הִיא בָּבֶל רַבְּתָא דִּי־אֲנָה בֱנַיְתַהּ לְבֵית מַלְכוּ בִּתְקָף חִסְנִי וְלִיקָר הַדְרִי׃",
+      "tr": "ane malka ve'amar hala da-hi bavel rabbeta di-ana venaytah levet malkhu bitqaf chisni veliqar hadri."
+     }
+    },
+    {
+     "zh": "话还在王的口中，就有声音从天上落下来：「尼布甲尼撒王啊，有话对你说：国已经离开你了！",
+     "old": {
+      "who": "和合本",
+      "text": "这话在王口中尚未说完、有声音从天降下、说、尼布甲尼撒王阿、有话对你说、你的国位离开你了．"
+     },
+     "sa": {
+      "text": "עוֹד מִלְּתָא בְּפֻם מַלְכָּא קָל מִן־שְׁמַיָּא נְפַל לָךְ אָמְרִין נְבוּכַדְנֶצַּר מַלְכָּא מַלְכוּתָה עֲדָת מִנָּךְ׃",
+      "tr": "od milleta befum malka qal min-shemayya nefal lakh amerin nevukhadnetsar malka malkhuta adat minnakh."
+     }
+    },
+    {
+     "zh": "你会被赶出人群，你的住处要和田野的走兽在一起；人要给你草吃，像给牛吃一样；七段时间要从你身上过去，直到你知道，至高者在人的国里掌权，他想把国交给谁，就交给谁。」",
+     "old": {
+      "who": "和合本",
+      "text": "你必被赶出离开世人、与野地的兽同居、吃草如牛、且要经过七期．等你知道至高者在人的国中掌权、要将国赐与谁、就赐与谁。"
+     },
+     "sa": {
+      "text": "וּמִן־אֲנָשָׁא לָךְ טָרְדִין וְעִם־חֵיוַת בָּרָא מְדֹרָךְ עִשְׂבָּא כְתוֹרִין לָךְ יְטַעֲמוּן וְשִׁבְעָה עִדָּנִין יַחְלְפוּן עֲלָךְ עַד דִּי־תִנְדַּע דִּי־שַׁלִּיט עִלָּיָא בְּמַלְכוּת אֲנָשָׁא וּלְמַן־דִּי יִצְבֵּא יִתְּנִנַּהּ׃",
+      "tr": "umin-anasha lakh taredin ve'im-chevat bara medorakh isba khetorin lakh yeta'amun veshiv'a iddanin yachlefun alakh ad di-tinda' di-shallit illaya bemalkhut anasha uleman-di yitsbe yitteninnah."
+     }
+    },
+    {
+     "zh": "就在那一刻，这话临到了尼布甲尼撒身上：他被赶出人群，吃草像牛，身体被天上的露水打湿，直到他的头发长得像鹰（的羽毛），指甲长得像鸟的爪子。",
+     "old": {
+      "who": "和合本",
+      "text": "当时这话就应验在尼布甲尼撒的身上、他被赶出离开世人、吃草如牛、身被天露滴湿、头发长长、好像鹰毛、指甲长长、如同鸟爪。"
+     },
+     "sa": {
+      "text": "בַּהּ־שַׁעֲתָא מִלְּתָא סָפַת עַל־נְבוּכַדְנֶצַּר וּמִן־אֲנָשָׁא טְרִיד וְעִשְׂבָּא כְתוֹרִין יֵאכֻל וּמִטַּל שְׁמַיָּא גִּשְׁמֵהּ יִצְטַבַּע עַד דִּי שַׂעְרֵהּ כְּנִשְׁרִין רְבָה וְטִפְרוֹהִי כְצִפְּרִין׃",
+      "tr": "bah-sha'ata milleta safat al-nevukhadnetsar umin-anasha terid ve'isba khetorin yekhul umittal shemayya gishmeh yitstabba' ad di sa'reh kenishrin reva vetifrohi khetsipperin."
+     }
+    },
+    {
+     "zh": "日子满了，我，尼布甲尼撒，抬眼望天，我的理智回到了我身上；我就称颂至高者，赞美、尊崇那永远活着的，他的统治是永远的统治，他的国世世代代长存。",
+     "old": {
+      "who": "和合本",
+      "text": "日子满足、我尼布甲尼撒举目望天、我的聪明复归于我、我便称颂至高者、赞美尊敬活到永远的神、他的权柄是永有的、他的国存到万代。"
+     },
+     "sa": {
+      "text": "וְלִקְצָת יוֹמַיָּה אֲנָה נְבוּכַדְנֶצַּר עַיְנַי לִשְׁמַיָּא נִטְלֵת וּמַנְדְּעִי עֲלַי יְתוּב וּלְעִלָּאָה בָּרְכֵת וּלְחַי עָלְמָא שַׁבְּחֵת וְהַדְּרֵת דִּי שָׁלְטָנֵהּ שָׁלְטָן עָלַם וּמַלְכוּתֵהּ עִם־דָּר וְדָר׃",
+      "tr": "veliqtsat yomayya ana nevukhadnetsar aynay lishmayya nitlet umande'i alay yetuv ule'illa'a barkhet ulechay alma shabbechet vehadderet di shaltaneh shaltan alam umalkhuteh im-dar vedar."
+     }
+    },
+    {
+     "zh": "地上所有的居民都算作虚无；他在天上的大军和地上的居民中，凭自己的意思行事。没有人能拦住他的手，或对他说：「你做了什么？」",
+     "old": {
+      "who": "和合本",
+      "text": "世上所有的居民、都算为虚无、在天上的万军、和世上的居民中、他都凭自己的意旨行事．无人能拦住他手、或问他说、你作甚么呢。"
+     },
+     "sa": {
+      "text": "וְכָל־דָּיְרֵי אַרְעָא כְּלָה חֲשִׁיבִין וּכְמִצְבְּיֵהּ עָבֵד בְּחֵיל שְׁמַיָּא וְדָיְרֵי אַרְעָא וְלָא אִיתַי דִּי־יְמַחֵא בִידֵהּ וְיֵאמַר לֵהּ מָה עֲבַדְתְּ׃",
+      "tr": "vekhol-dayre ar'a kela chashivin ukhemitsbeyeh aved bechel shemayya vedayre ar'a vela itay di-yemache videh veyemar leh ma avadt."
+     }
+    },
+    {
+     "zh": "那时我的理智回到了我身上，我国的尊荣、我的威严和光彩也回到了我身上；我的大臣和贵族来找我，我又在国位上稳固了，大大的权势加给了我。",
+     "old": {
+      "who": "和合本",
+      "text": "那时我的聪明复归于我、为我国的荣耀威严和光耀、也都复归于我、并且我的谋士和大臣、也来朝见我．我又得坚立在国位上、至大的权柄加增于我。"
+     },
+     "sa": {
+      "text": "בֵּהּ־זִמְנָא מַנְדְּעִי יְתוּב עֲלַי וְלִיקַר מַלְכוּתִי הַדְרִי וְזִוִי יְתוּב עֲלַי וְלִי הַדָּבְרַי וְרַבְרְבָנַי יְבַעוֹן וְעַל־מַלְכוּתִי הָתְקְנַת וּרְבוּ יַתִּירָה הוּסְפַת לִי׃",
+      "tr": "beh-zimna mande'i yetuv alay veliqar malkhuti hadri vezivi yetuv alay veli haddaveray veravrevanay yeva'on ve'al-malkhuti hatqenat urevu yattira husfat li."
+     }
+    },
+    {
+     "zh": "现在我，尼布甲尼撒，赞美、高举、尊崇天上的王，因为他所做的一切都是真实的，他的道路都是公平的；那些走路骄傲的人，他能使他们降为卑。",
+     "old": {
+      "who": "和合本",
+      "text": "现在我尼布甲尼撒赞美尊崇恭敬天上的王、因为他所作的全都诚实、他所行的也都公平．那行动骄傲的、他能降为卑。"
+     },
+     "sa": {
+      "text": "כְּעַן אֲנָה נְבוּכַדְנֶצַּר מְשַׁבַּח וּמְרוֹמֵם וּמְהַדַּר לְמֶלֶךְ שְׁמַיָּא דִּי כָל־מַעֲבָדוֹהִי קְשֹׁט וְאֹרְחָתֵהּ דִּין וְדִי מַהְלְכִין בְּגֵוָה יָכִל לְהַשְׁפָּלָה׃",
+      "tr": "ke'an ana nevukhadnetsar meshabbach umeromem umehaddar lemelekh shemayya di khol-ma'avadohi qeshot ve'orchateh din vedi mahlekhin begeva yakhil lehashpala."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 5 章 · 墙上的字：伯沙撒的宴席",
+   "no": 5,
+   "intro": "伯沙撒王大宴一千贵族，用耶路撒冷圣殿的金器皿喝酒，赞美别的神。忽然一只手在墙上写字，没人能读。王后推荐但以理，他读出字并讲解：王的国要结束。当夜，王被杀。",
+   "verses": [
+    {
+     "zh": "伯沙撒王为他的一千个贵族摆了一场大宴席，他在这一千人面前喝酒。",
+     "old": {
+      "who": "和合本",
+      "text": "伯沙撒王为他的一千大臣、设摆盛筵、与这一千人对面饮酒．"
+     },
+     "sa": {
+      "text": "בֵּלְשַׁאצַּר מַלְכָּא עֲבַד לְחֶם רַב לְרַבְרְבָנוֹהִי אֲלַף וְלָקֳבֵל אַלְפָּא חַמְרָא שָׁתֵה׃",
+      "tr": "belshatsar malka avad lechem rav leravrevanohi alaf veloqovel alpa chamra shate."
+     }
+    },
+    {
+     "zh": "伯沙撒喝着酒，就下令把他父亲尼布甲尼撒从耶路撒冷的殿里拿出来的金器皿和银器皿拿来，好让王和他的贵族、妻子们和妾用它们喝酒。",
+     "old": {
+      "who": "和合本",
+      "text": "伯沙撒欢饮之间、吩咐人将他父（父或作祖下同）尼布甲尼撒、从耶路撒冷殿中所掠的金银器皿拿来、王与大臣皇后妃嫔、好用这器皿饮酒．"
+     },
+     "sa": {
+      "text": "בֵּלְשַׁאצַּר אֲמַר בִּטְעֵם חַמְרָא לְהַיְתָיָה לְמָאנֵי דַּהֲבָא וְכַסְפָּא דִּי הַנְפֵּק נְבוּכַדְנֶצַּר אֲבוּהִי מִן־הֵיכְלָא דִּי בִירוּשְׁלֶם וְיִשְׁתּוֹן בְּהוֹן מַלְכָּא וְרַבְרְבָנוֹהִי שֵׁגְלָתֵהּ וּלְחֵנָתֵהּ׃",
+      "tr": "belshatsar amar bit'em chamra lehaytaya lemane dahava vekhaspa di hanpeq nevukhadnetsar avuhi min-hekhla di virushlem veyishton behon malka veravrevanohi sheglateh ulechenateh."
+     }
+    },
+    {
+     "zh": "于是他们把从耶路撒冷的殿，就是上帝的殿里拿出来的金器皿拿了来；王和他的贵族、妻子们和妾都用它们喝酒。",
+     "old": {
+      "who": "和合本",
+      "text": "于是他们把耶路撒冷神殿库房中所掠的金器皿拿来、王和大臣皇后妃嫔、就用这器皿饮酒。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן הַיְתִיו מָאנֵי דַהֲבָא דִּי הַנְפִּקוּ מִן־הֵיכְלָא דִּי־בֵית אֱלָהָא דִּי בִירוּשְׁלֶם וְאִשְׁתִּיו בְּהוֹן מַלְכָּא וְרַבְרְבָנוֹהִי שֵׁגְלָתֵהּ וּלְחֵנָתֵהּ׃",
+      "tr": "bedayin haytiv mane dahava di hanpiqu min-hekhla di-vet elaha di virushlem ve'ishtiv behon malka veravrevanohi sheglateh ulechenateh."
+     }
+    },
+    {
+     "zh": "他们喝着酒，又赞美金、银、铜、铁、木、石做的神。",
+     "old": {
+      "who": "和合本",
+      "text": "他们饮酒、赞美金银铜铁木石所造的神。"
+     },
+     "sa": {
+      "text": "אִשְׁתִּיו חַמְרָא וְשַׁבַּחוּ לֵאלָהֵי דַּהֲבָא וְכַסְפָּא נְחָשָׁא פַרְזְלָא אָעָא וְאַבְנָא׃",
+      "tr": "ishtiv chamra veshabbachu lelahe dahava vekhaspa nechasha farzela a'a ve'avna."
+     }
+    },
+    {
+     "zh": "就在那一刻，有人手的指头出现了，在王宫的灰泥墙上，对着灯台写字；王看见了那只写字的手。",
+     "old": {
+      "who": "和合本",
+      "text": "当时忽有人的指头显出、在王宫与灯台相对的粉墙上写字．王看见写字的指头、"
+     },
+     "sa": {
+      "text": "בַּהּ־שַׁעֲתָה נְפַקָה אֶצְבְּעָן דִּי יַד־אֱנָשׁ וְכָתְבָן לָקֳבֵל נֶבְרַשְׁתָּא עַל־גִּירָא דִּי־כְתַל הֵיכְלָא דִּי מַלְכָּא וּמַלְכָּא חָזֵה פַּס יְדָה דִּי כָתְבָה׃",
+      "tr": "bah-sha'ata nefaqa etsbe'an di yad-enash vekhatevan loqovel nevrashta al-gira di-khetal hekhla di malka umalka chaze pas yeda di khatva."
+     }
+    },
+    {
+     "zh": "王的脸色变了，心里的念头吓住了他，腰上的关节松了，两个膝盖互相碰撞。",
+     "old": {
+      "who": "和合本",
+      "text": "就变了脸色、心意惊惶、腰骨好像脱节、双膝彼此相碰、"
+     },
+     "sa": {
+      "text": "אֱדַיִן מַלְכָּא זִיוֺהִי שְׁנוֹהִי וְרַעיֹנֹהִי יְבַהֲלוּנֵּהּ וְקִטְרֵי חַרְצֵהּ מִשְׁתָּרַיִן וְאַרְכֻבָּתֵהּ דָּא לְדָא נָקְשָׁן׃",
+      "tr": "edayin malka zivohi shenohi vera'yonohi yevahalunneh veqitre chartseh mishtarayin ve'arkhubbateh da leda naqeshan."
+     }
+    },
+    {
+     "zh": "王大声喊，要人把法师、迦勒底人和占卦的带进来。王对巴比伦的智者说：「谁能读这些字，把它的讲解告诉我，就要穿紫袍，脖子上戴金链子，在国里掌权，位列第三。」",
+     "old": {
+      "who": "和合本",
+      "text": "大声吩咐将用法术的、和迦勒底人、并观兆的领进来、对巴比伦的哲士说、谁能读这文字、把讲解告诉我、他必身穿紫袍、项带金链、在我国中位列第三．"
+     },
+     "sa": {
+      "text": "קָרֵא מַלְכָּא בְּחַיִל לְהֶעָלָה לְאָשְׁפַיָּא כַּשְׂדָּאֵי וְגָזְרַיָּא עָנֵה מַלְכָּא וְאָמַר לְחַכִּימֵי בָבֶל דִּי כָל־אֱנָשׁ דִּי־יִקְרֵה כְּתָבָה דְנָה וּפִשְׁרֵהּ יְחַוִנַּנִי אַרְגְּוָנָא יִלְבַּשׁ וְהַמְנִיכָא דִי־דַהֲבָא עַל־צַוְּארֵהּ וְתַלְתִּי בְמַלְכוּתָא יִשְׁלַט׃",
+      "tr": "qare malka bechayil lehe'ala le'ashfayya kasda'e vegazrayya ane malka ve'amar lechakkime vavel di khol-enash di-yiqre ketava dena ufishreh yechavinnani argevana yilbash vehamnikha di-dahava al-tsavvereh vetalti vemalkhuta yishlat."
+     }
+    },
+    {
+     "zh": "于是王所有的智者都进来了，却没有办法读那些字，也没办法把讲解告诉王。",
+     "old": {
+      "who": "和合本",
+      "text": "于是王的一切哲士都进来、却不能读那文字、也不能把讲解告诉王。"
+     },
+     "sa": {
+      "text": "אֱדַיִן עָלִּין כֹּל חַכִּימֵי מַלְכָּא וְלָא־כָהֲלִין כְּתָבָא לְמִקְרֵא וּפִשְׁרֵהּ לְהוֹדָעָה לְמַלְכָּא׃",
+      "tr": "edayin allin kol chakkime malka vela-khahalin ketava lemiqre ufishreh lehoda'a lemalka."
+     }
+    },
+    {
+     "zh": "伯沙撒王就非常惊慌，脸色也变了，他的贵族们也都不知所措。",
+     "old": {
+      "who": "和合本",
+      "text": "伯沙撒王就甚惊惶、脸色改变、他的大臣也都惊奇。"
+     },
+     "sa": {
+      "text": "אֱדַיִן מַלְכָּא בֵלְשַׁאצַּר שַׂגִּיא מִתְבָּהַל וְזִיוֺהִי שָׁנַיִן עֲלוֹהִי וְרַבְרְבָנוֹהִי מִשְׁתַּבְּשִׁין׃",
+      "tr": "edayin malka velshatsar saggi mitbahal vezivohi shanayin alohi veravrevanohi mishtabbeshin."
+     }
+    },
+    {
+     "zh": "王后因为王和贵族们说的话，走进了宴会的屋子。王后说：「愿王万岁！不要让你的念头吓着你，也不要变了脸色。",
+     "old": {
+      "who": "和合本",
+      "text": "太后（或作皇后下同）因王和他大臣所说的话、就进入宴宫、说、愿王万岁。你心意不要惊惶、脸面不要变色．",
+      "notes": [
+       {
+        "w": "太后",
+        "note": "原文是「王后」，没有说是王的母亲还是妻子。历来两种读法都有：王的母亲（或祖母），或王的妻子。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "מַלְכְּתָא לָקֳבֵל מִלֵּי מַלְכָּא וְרַבְרְבָנוֹהִי לְבֵית מִשְׁתְּיָא עַלַּת עֲנָת מַלְכְּתָא וַאֲמֶרֶת מַלְכָּא לְעָלְמִין חֱיִי אַל־יְבַהֲלוּךְ רַעְיוֹנָךְ וְזִיוָךְּ אַל־יִשְׁתַּנּוֹ׃",
+      "tr": "malketa loqovel mille malka veravrevanohi levet mishteya allat anat malketa va'ameret malka le'almin cheyi al-yevahalukh ra'yonakh vezivakk al-yishtanno."
+     }
+    },
+    {
+     "zh": "在你的国里有一个人，圣洁的神明的灵在他里面；在你父亲的日子里，在他身上发现了光明、悟性，和像神明一样的智慧。你父亲尼布甲尼撒王，就是你的父亲王，立他作术士、法师、迦勒底人和占卦的首领。",
+     "old": {
+      "who": "和合本",
+      "text": "在你国中有一人、他里头有圣神的灵、你父在世的日子、这人心中光明、又有聪明智慧、好像神的智慧．你父尼布甲尼撒王、就是王的父、立他为术士、用法术的、和迦勒底人、并观兆的领袖．",
+      "notes": [
+       {
+        "w": "圣神的灵",
+        "note": "原文是复数的「神明」，说话的人不是照以色列人的说法称「上帝」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "אִיתַי גְּבַר בְּמַלְכוּתָךְ דִּי רוּחַ אֱלָהִין קַדִּישִׁין בֵּהּ וּבְיוֹמֵי אֲבוּךְ נַהִירוּ וְשָׂכְלְתָנוּ וְחָכְמָה כְּחָכְמַת־אֱלָהִין הִשְׁתְּכַחַת בֵּהּ וּמַלְכָּא נְבֻכַדְנֶצַּר אֲבוּךְ רַב חַרְטֻמִּין אָשְׁפִין כַּשְׂדָּאִין גָּזְרִין הֲקִימֵהּ אֲבוּךְ מַלְכָּא׃",
+      "tr": "itay gevar bemalkhutakh di ruach elahin qaddishin beh uveyome avukh nahiru vesakhletanu vechokhma kechokhmat-elahin hishtekhachat beh umalka nevukhadnetsar avukh rav chartummin ashefin kasda'in gazrin haqimeh avukh malka."
+     }
+    },
+    {
+     "zh": "因为在这个人，就是王起名叫伯提沙撒的但以理身上，发现了出众的灵、知识和悟性，能解梦、解谜语、解开难题。现在把但以理叫来，他会把讲解说出来。」",
+     "old": {
+      "who": "和合本",
+      "text": "在他里头有美好的灵性、又有知识聪明、能圆梦、释谜语、解疑惑、这人名叫但以理、尼布甲尼撒王又称他为伯提沙撒．现在可以召他来、他必解明这意思。"
+     },
+     "sa": {
+      "text": "כָּל־קֳבֵל דִּי רוּחַ יַתִּירָה וּמַנְדַּע וְשָׂכְלְתָנוּ מְפַשַּׁר חֶלְמִין וַאַחֲוָיַת אֲחִידָן וּמְשָׁרֵא קִטְרִין הִשְׁתְּכַחַת בֵּהּ בְּדָנִיֵּאל דִּי־מַלְכָּא שָׂם־שְׁמֵהּ בֵּלְטְשַׁאצַּר כְּעַן דָּנִיֵּאל יִתְקְרֵי וּפִשְׁרָה יְהַחֲוֵה׃",
+      "tr": "kol-qovel di ruach yattira umanda' vesakhletanu mefashar chelmin va'achavayat achidan umeshare qitrin hishtekhachat beh bedaniyyel di-malka sam-shemeh belteshatsar ke'an daniyyel yitqere ufishra yehachave."
+     }
+    },
+    {
+     "zh": "那时但以理被带到王面前。王对但以理说：「你就是那个从犹大被掳来的人里的但以理吗？就是我父王从犹大带来的那个人吗？",
+     "old": {
+      "who": "和合本",
+      "text": "但以理就被领到王前．王问但以理说、你是被掳之犹大人中的但以理么．就是我父王从犹大掳来的么．"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן דָּנִיֵּאל הֻעַל קֳדָם מַלְכָּא עָנֵה מַלְכָּא וְאָמַר לְדָנִיֵּאל אַנְתְּ־הוּא דָנִיֵּאל דִּי־מִן־בְּנֵי גָלוּתָא דִּי יְהוּד דִּי הַיְתִי מַלְכָּא אַבִי מִן־יְהוּד׃",
+      "tr": "bedayin daniyyel hu'al qodam malka ane malka ve'amar ledaniyyel ant-hu daniyyel di-min-bene galuta di yehud di hayti malka avi min-yehud."
+     }
+    },
+    {
+     "zh": "我听说神明的灵在你里面，你有光明、悟性和出众的智慧。",
+     "old": {
+      "who": "和合本",
+      "text": "我听说你里头有神的灵、心中光明、又有聪明和美好的智慧．"
+     },
+     "sa": {
+      "text": "וְשִׁמְעֵת עֲלָךְ דִּי רוּחַ אֱלָהִין בָּךְ וְנַהִירוּ וְשָׂכְלְתָנוּ וְחָכְמָה יַתִּירָה הִשְׁתְּכַחַת בָּךְ׃",
+      "tr": "veshim'et alakh di ruach elahin bakh venahiru vesakhletanu vechokhma yattira hishtekhachat bakh."
+     }
+    },
+    {
+     "zh": "现在，智者和法师被带到我面前，为的是读这些字，把讲解告诉我；可是他们没有办法把这件事的讲解说出来。",
+     "old": {
+      "who": "和合本",
+      "text": "现在哲士和用法术的、都领到我面前、为叫他们读这文字、把讲解告诉我、无奈他们都不能把讲解说出来．"
+     },
+     "sa": {
+      "text": "וּכְעַן הֻעַלּוּ קָדָמַי חַכִּימַיָּא אָשְׁפַיָּא דִּי־כְתָבָה דְנָה יִקְרוֹן וּפִשְׁרֵהּ לְהוֹדָעֻתַנִי וְלָא־כָהֲלִין פְּשַׁר־מִלְּתָא לְהַחֲוָיָה׃",
+      "tr": "ukhe'an hu'allu qadamay chakkimayya ashefayya di-khetava dena yiqron ufishreh lehoda'utani vela-khahalin peshar-milleta lehachavaya."
+     }
+    },
+    {
+     "zh": "我听说你能讲解、能解开难题。现在你若能读这些字，把讲解告诉我，就要穿紫袍，脖子上戴金链子，在国里掌权，位列第三。」",
+     "old": {
+      "who": "和合本",
+      "text": "我听说你善于讲解、能解疑惑．现在你若能读这文字、把讲解告诉我、就必身穿紫袍、项戴金链、在我国中位列第三。"
+     },
+     "sa": {
+      "text": "וַאֲנָה שִׁמְעֵת עֲלָךְ דִּי־תִיכּוּל פִּשְׁרִין לְמִפְשַׁר וְקִטְרִין לְמִשְׁרֵא כְּעַן הֵן תִּכוּל כְּתָבָא לְמִקְרֵא וּפִשְׁרֵהּ לְהוֹדָעֻתַנִי אַרְגְּוָנָא תִלְבַּשׁ וְהַמְנִיכָא דִי־דַהֲבָא עַל־צַוְּארָךְ וְתַלְתָּא בְמַלְכוּתָא תִּשְׁלַט׃",
+      "tr": "va'ana shim'et alakh di-tikul pishrin lemifshar veqitrin lemishre ke'an hen tikhul ketava lemiqre ufishreh lehoda'utani argevana tilbash vehamnikha di-dahava al-tsavverakh vetalta vemalkhuta tishlat."
+     }
+    },
+    {
+     "zh": "那时但以理在王面前回答说：「你的礼物你自己留着，你的赏赐给别人吧。不过我要给王读这些字，把讲解告诉他。",
+     "old": {
+      "who": "和合本",
+      "text": "但以理在王面前回答说、你的赠品可以归你自己．你的赏赐可以归给别人．我却要为王读这文字、把讲解告诉王。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן עָנֵה דָנִיֵּאל וְאָמַר קֳדָם מַלְכָּא מַתְּנָתָךְ לָךְ לֶהֶוְיָן וּנְבָזְבְּיָתָךְ לְאָחֳרָן הַב בְּרַם כְּתָבָא אֶקְרֵא לְמַלְכָּא וּפִשְׁרָא אֲהוֹדְעִנֵּהּ׃",
+      "tr": "bedayin ane daniyyel ve'amar qodam malka mattenatakh lakh lehevyan unevazbeyatakh le'ochoran hav beram ketava eqre lemalka ufishra ahod'inneh."
+     }
+    },
+    {
+     "zh": "王啊，至高的上帝把国、伟大、尊荣和威严给了你的父亲尼布甲尼撒。",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、至高的神曾将国位、大权、荣耀、威严、赐与你父尼布甲尼撒．"
+     },
+     "sa": {
+      "text": "אַנְתְּ מַלְכָּא אֱלָהָא עִלָּאָה מַלְכוּתָא וּרְבוּתָא וִיקָרָא וְהַדְרָה יְהַב לִנְבֻכַדְנֶצַּר אֲבוּךְ׃",
+      "tr": "ant malka elaha illa'a malkhuta urevuta viqara vehadra yehav linvukhadnetsar avukh."
+     }
+    },
+    {
+     "zh": "因为上帝给他的伟大，各族、各国、说各种语言的人都在他面前发抖害怕：他想杀谁就杀谁，想打谁就打谁，想抬高谁就抬高谁，想压低谁就压低谁。",
+     "old": {
+      "who": "和合本",
+      "text": "因神所赐他的大权、各方各国各族的人、都在他面前战兢恐惧、他可以随意生杀、随意升降．",
+      "notes": [
+       {
+        "w": "随意生杀",
+        "note": "原文说的是「杀」和「打」，不是「杀」和「留活」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּמִן־רְבוּתָא דִּי יְהַב־לֵהּ כֹּל עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא הֲווֹ זָיְעִין וְדָחֲלִין מִן־קֳדָמוֹהִי דִּי־הֲוָה צָבֵא הֲוָא קָטֵל וְדִי־הֲוָה צָבֵא הֲוָה מַחֵא וְדִי־הֲוָה צָבֵא הֲוָה מָרִים וְדִי־הֲוָה צָבֵא הֲוָה מַשְׁפִּיל׃",
+      "tr": "umin-revuta di yehav-leh kol amemayya umayya velishanayya havvo zay'in vedachalin min-qodamohi di-hava tsave hava qatel vedi-hava tsave hava mache vedi-hava tsave hava marim vedi-hava tsave hava mashpil."
+     }
+    },
+    {
+     "zh": "可是他心高气傲，灵变得刚硬，行事狂妄，就被从王位上撤下来，他的尊荣也被夺走了。",
+     "old": {
+      "who": "和合本",
+      "text": "但他心高气傲、灵也刚愎、甚至行事狂傲、就被革去王位、夺去荣耀．"
+     },
+     "sa": {
+      "text": "וּכְדִי רִם לִבְבֵהּ וְרוּחֵהּ תִּקְפַת לַהֲזָדָה הָנְחַת מִן־כָּרְסֵא מַלְכוּתֵהּ וִיקָרָה הֶעְדִּיו מִנֵּהּ׃",
+      "tr": "ukhedi rim liveveh verucheh tiqfat lahazada hanchat min-karse malkhuteh viqara he'div minneh."
+     }
+    },
+    {
+     "zh": "他被赶出人群，他的心变得和走兽一样，他住在野驴中间；人给他草吃，像给牛吃一样，他的身体被天上的露水打湿，直到他知道，至高的上帝在人的国里掌权，他想把谁立在国上，就立谁。",
+     "old": {
+      "who": "和合本",
+      "text": "他被赶出离开世人、他的心变如兽心、与野驴同居、吃草如牛、身被天露滴湿、等他知道至高的神在人的国中掌权、凭自己的意旨立人治国。"
+     },
+     "sa": {
+      "text": "וּמִן־בְּנֵי אֲנָשָׁא טְרִיד וְלִבְבֵהּ עִם־חֵיוְתָא שַׁוִּיְו וְעִם־עֲרָדַיָּא מְדוֹרֵהּ עִשְׂבָּא כְתוֹרִין יְטַעֲמוּנֵּהּ וּמִטַּל שְׁמַיָּא גִּשְׁמֵהּ יִצְטַבַּע עַד דִּי־יְדַע דִּי־שַׁלִּיט אֱלָהָא עִלָּאָה בְּמַלְכוּת אֲנָשָׁא וּלְמַן־דִּי יִצְבֵּה יְהָקֵים עֲלַהּ׃",
+      "tr": "umin-bene anasha terid veliveveh im-chevta shavviyv ve'im-aradayya medoreh isba khetorin yeta'amunneh umittal shemayya gishmeh yitstabba' ad di-yeda' di-shallit elaha illa'a bemalkhut anasha uleman-di yitsbe yehaqem alah."
+     }
+    },
+    {
+     "zh": "伯沙撒啊，你是他的儿子，你虽然知道这一切，你的心却没有谦卑下来。",
+     "old": {
+      "who": "和合本",
+      "text": "伯沙撒阿、你是他的儿子、（或作孙子）你虽知道这一切、你心仍不自卑、"
+     },
+     "sa": {
+      "text": "וְאַנְתְּ בְּרֵהּ בֵּלְשַׁאצַּר לָא הַשְׁפֵּלְתְּ לִבְבָךְ כָּל־קֳבֵל דִּי כָל־דְּנָה יְדַעְתָּ׃",
+      "tr": "ve'ant bereh belshatsar la hashpelt livevakh kol-qovel di khol-dena yeda'ta."
+     }
+    },
+    {
+     "zh": "你反而高抬自己，和天上的主作对：你让人把他殿里的器皿拿到你面前，你和你的贵族、妻子们和妾用它们喝酒；你又赞美金银铜铁木石做的神，那些神不看、不听、也不知道；至于那手里握着你的气息、掌管你一切道路的上帝，你却没有尊荣他。",
+     "old": {
+      "who": "和合本",
+      "text": "竟向天上的主自高、使人将他殿中的器皿拿到你面前、你和大臣皇后妃嫔用这器皿饮酒．你又赞美那不能看、不能听、无知无识金银铜铁木石所造的神、却没有将荣耀归与那手中有你气息、管理你一切行动的神．"
+     },
+     "sa": {
+      "text": "וְעַל מָרֵא־שְׁמַיָּא הִתְרוֹמַמְתָּ וּלְמָאנַיָּא דִי־בַיְתֵהּ הַיְתִיו קָדָמָךְ וְאַנְתְּ וְרַבְרְבָנָךְ שֵׁגְלָתָךְ וּלְחֵנָתָךְ חַמְרָא שָׁתַיִן בְּהוֹן וְלֵאלָהֵי כַסְפָּא־וְדַהֲבָא נְחָשָׁא פַרְזְלָא אָעָא וְאַבְנָא דִּי לָא־חָזַיִן וְלָא־שָׁמְעִין וְלָא יָדְעִין שַׁבַּחְתָּ וְלֵאלָהָא דִּי־נִשְׁמְתָךְ בִּידֵהּ וְכָל־אֹרְחָתָךְ לֵהּ לָא הַדַּרְתָּ׃",
+      "tr": "ve'al mare-shemayya hitromamta ulemanayya di-vayteh haytiv qadamakh ve'ant veravrevanakh shegelatakh ulechenatakh chamra shatayin behon velelahe khaspa-vedahava nechasha farzela a'a ve'avna di la-chazayin vela-sham'in vela yad'in shabbachta velelaha di-nishmetakh bideh vekhol-orchatakh leh la haddarta."
+     }
+    },
+    {
+     "zh": "所以从他那里差来了那只手，写下了这些字。",
+     "old": {
+      "who": "和合本",
+      "text": "因此从神那里显出指头来、写这文字。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן מִן־קֳדָמוֹהִי שְׁלִיַחַ פַּסָּא דִי־יְדָא וּכְתָבָא דְנָה רְשִׁים׃",
+      "tr": "bedayin min-qodamohi sheliyaach passa di-yeda ukhetava dena reshim."
+     }
+    },
+    {
+     "zh": "写下来的字是这样的：弥尼，弥尼，提客勒，乌法珥新。",
+     "old": {
+      "who": "和合本",
+      "text": "所写的文字是弥尼、弥尼、提客勒、乌法珥新．"
+     },
+     "sa": {
+      "text": "וּדְנָה כְתָבָא דִּי רְשִׁים מְנֵא מְנֵא תְּקֵל וּפַרְסִין׃",
+      "tr": "udena khetava di reshim mene mene teqel ufarsin."
+     }
+    },
+    {
+     "zh": "讲解是这样的：弥尼，是说上帝已经数算了你的国，把它到此结束。",
+     "old": {
+      "who": "和合本",
+      "text": "讲解是这样。弥尼、就是神已经数算你国的年日到此完毕．"
+     },
+     "sa": {
+      "text": "דְּנָה פְּשַׁר־מִלְּתָא מְנֵא מְנָה־אֱלָהָא מַלְכוּתָךְ וְהַשְׁלְמַהּ׃",
+      "tr": "dena peshar-milleta mene mena-elaha malkhutakh vehashlemah."
+     }
+    },
+    {
+     "zh": "提客勒，是说你被放在天平上称了，发现你不够分量。",
+     "old": {
+      "who": "和合本",
+      "text": "提客勒、就是你被称在天平里显出你的亏欠．"
+     },
+     "sa": {
+      "text": "תְּקֵל תְּקִילְתָּה בְמֹאזַנְיָא וְהִשְׁתְּכַחַתְּ חַסִּיר׃",
+      "tr": "teqel teqilta vemozanya vehishtekhachatt chassir."
+     }
+    },
+    {
+     "zh": "毗勒斯，是说你的国被分开，交给了玛代人和波斯人。」（玛代人和波斯人是在巴比伦东边的两个民族。）",
+     "old": {
+      "who": "和合本",
+      "text": "毗勒斯、（与乌法珥新同义）就是你的国分裂、归与玛代人和波斯人。"
+     },
+     "sa": {
+      "text": "פְּרֵס פְּרִיסַת מַלְכוּתָךְ וִיהִיבַת לְמָדַי וּפָרָס׃",
+      "tr": "peres perisat malkhutakh vihivat lemaday ufaras."
+     }
+    },
+    {
+     "zh": "伯沙撒就下令：人们给但以理穿上紫袍，把金链子戴在他脖子上，又向众人宣布，他在国里掌权，位列第三。",
+     "old": {
+      "who": "和合本",
+      "text": "伯沙撒下令、人就把紫袍给但以理穿上、把金链给他戴在颈项上、又传令使他在国中位列第三。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן אֲמַר בֵּלְשַׁאצַּר וְהַלְבִּישׁוּ לְדָנִיֵּאל אַרְגְּוָנָא וְהַמְנִיכָא דִי־דַהֲבָא עַל־צַוְּארֵהּ וְהַכְרִזוּ עֲלוֹהִי דִּי־לֶהֱוֵא שַׁלִּיט תַּלְתָּא בְּמַלְכוּתָא׃",
+      "tr": "bedayin amar belshatsar vehalbishu ledaniyyel argevana vehamnikha di-dahava al-tsavvereh vehakhrizu alohi di-leheve shallit talta bemalkhuta."
+     }
+    },
+    {
+     "zh": "就在那一夜，迦勒底王伯沙撒被杀了。",
+     "old": {
+      "who": "和合本",
+      "text": "当夜迦勒底王伯沙撒被杀．"
+     },
+     "sa": {
+      "text": "בֵּהּ בְּלֵילְיָא קְטִיל בֵּלְאשַׁצַּר מַלְכָּא כַשְׂדָּאָה׃",
+      "tr": "beh belelya qetil belshatsar malka khasda'a."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 6 章 · 但以理在狮子坑里",
+   "no": 6,
+   "intro": "同僚找不到但以理的错，就劝大利乌王立禁令：三十天内只许向王祈求。但以理照常每天向上帝祷告，被扔进狮子坑，上帝封住狮子的口，他没有受伤。王下令人人敬畏他的上帝。",
+   "verses": [
+    {
+     "zh": "玛代人大利乌，年纪六十二岁，接受了王国。",
+     "old": {
+      "who": "和合本",
+      "text": "玛代人大利乌、年六十二岁、取了迦勒底国。",
+      "notes": [
+       {
+        "w": "迦勒底国",
+        "note": "原文只说「王国」，没有说是哪一国。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְדָרְיָוֶשׁ מָדָיאָ קַבֵּל מַלְכוּתָא כְּבַר שְׁנִין שִׁתִּין וְתַרְתֵּין׃",
+      "tr": "vedaryavesh maday'a qabbel malkhuta kevar shenin shittin vetarten."
+     }
+    },
+    {
+     "zh": "大利乌觉得合适，就在全国设立了一百二十个总督，分管全国各处。",
+     "old": {
+      "who": "和合本",
+      "text": "大利乌随心所愿、立一百二十个总督、治理通国。"
+     },
+     "sa": {
+      "text": "שְׁפַר קֳדָם דָּרְיָוֶשׁ וַהֲקִים עַל־מַלְכוּתָא לַאֲחַשְׁדַּרְפְּנַיָּא מְאָה וְעֶשְׂרִין דִּי לֶהֱוֺן בְּכָל־מַלְכוּתָא׃",
+      "tr": "shefar qodam daryavesh vahaqim al-malkhuta la'achashdarpenayya me'a ve'esrin di lehevon bekhol-malkhuta."
+     }
+    },
+    {
+     "zh": "在他们上面又立了三个总长，但以理是其中一个；这些总督要向他们交代事务，免得王受损失。",
+     "old": {
+      "who": "和合本",
+      "text": "又在他们以上立总长三人、（但以理在其中）使总督在他们三人面前回复事务、免得王受亏损。"
+     },
+     "sa": {
+      "text": "וְעֵלָּא מִנְּהוֹן סָרְכִין תְּלָתָא דִּי דָנִיֵּאל חַד־מִנְּהוֹן דִּי־לֶהֱוֺן אֲחַשְׁדַּרְפְּנַיָּא אִלֵּין יָהֲבִין לְהוֹן טַעְמָא וּמַלְכָּא לָא־לֶהֱוֵא נָזִק׃",
+      "tr": "ve'ella minnehon sarkhin telata di daniyyel chad-minnehon di-lehevon achashdarpenayya illen yahavin lehon ta'ma umalka la-leheve naziq."
+     }
+    },
+    {
+     "zh": "那时，这个但以理在总长和总督当中越来越出众，因为他里面有出众的灵；王想立他管理全国。",
+     "old": {
+      "who": "和合本",
+      "text": "因这但以理有美好的灵性、所以显然超乎其余的总长和总督、王又想立他治理通国。"
+     },
+     "sa": {
+      "text": "אֱדַיִן דָּנִיֵּאל דְּנָה הֲוָא מִתְנַצַּח עַל־סָרְכַיָּא וַאֲחַשְׁדַּרְפְּנַיָּא כָּל־קֳבֵל דִּי רוּחַ יַתִּירָא בֵּהּ וּמַלְכָּא עֲשִׁית לַהֲקָמוּתֵהּ עַל־כָּל־מַלְכוּתָא׃",
+      "tr": "edayin daniyyel dena hava mitnatsach al-sarkhayya va'achashdarpenayya kol-qovel di ruach yattira beh umalka ashit lahaqamuteh al-kol-malkhuta."
+     }
+    },
+    {
+     "zh": "于是总长和总督就找机会，想从国务上找但以理的把柄；可是他们一点把柄、错处也找不到，因为他可靠，没有一点疏忽或错处在他身上被发现。",
+     "old": {
+      "who": "和合本",
+      "text": "那时总长和总督、寻找但以理误国的把柄、为要参他．只是找不着他的错误过失、因他忠心办事、毫无错误过失。"
+     },
+     "sa": {
+      "text": "אֱדַיִן סָרְכַיָּא וַאֲחַשְׁדַּרְפְּנַיָּא הֲווֹ בָעַיִן עִלָּה לְהַשְׁכָּחָה לְדָנִיֵּאל מִצַּד מַלְכוּתָא וְכָל־עִלָּה וּשְׁחִיתָה לָא־יָכְלִין לְהַשְׁכָּחָה כָּל־קֳבֵל דִּי־מְהֵימַן הוּא וְכָל־שָׁלוּ וּשְׁחִיתָה לָא הִשְׁתְּכַחַת עֲלוֹהִי׃",
+      "tr": "edayin sarekhayya va'achashdarpenayya havvo va'ayin illa lehashkacha ledaniyyel mitsad malkhuta vekhol-illa ushechita la-yakhlin lehashkacha kol-qovel di-meheman hu vekhol-shalu ushechita la hishtekhachat alohi."
+     }
+    },
+    {
+     "zh": "那些人就说：「我们找不到什么可以控告这个但以理的把柄，除非在他的上帝的律法上找到。」",
+     "old": {
+      "who": "和合本",
+      "text": "那些人便说、我们要找参这但以理的把柄、除非在他神的律法中就寻不着。"
+     },
+     "sa": {
+      "text": "אֱדַיִן גֻּבְרַיָּא אִלֵּךְ אָמְרִין דִּי לָא נְהַשְׁכַּח לְדָנִיֵּאל דְּנָה כָּל־עִלָּא לָהֵן הַשְׁכַּחְנָה עֲלוֹהִי בְּדָת אֱלָהֵהּ׃",
+      "tr": "edayin guvrayya illekh amerin di la nehashkach ledaniyyel dena kol-illa lahen hashkachna alohi bedat elaheh."
+     }
+    },
+    {
+     "zh": "于是这些总长和总督一起拥到王面前，对王这样说：「大利乌王，愿王万岁！",
+     "old": {
+      "who": "和合本",
+      "text": "于是总长和总督、纷纷聚集来见王、说、愿大利乌王万岁．"
+     },
+     "sa": {
+      "text": "אֱדַיִן סָרְכַיָּא וַאֲחַשְׁדַּרְפְּנַיָּא אִלֵּן הַרְגִּשׁוּ עַל־מַלְכָּא וְכֵן אָמְרִין לֵהּ דָּרְיָוֶשׁ מַלְכָּא לְעָלְמִין חֱיִי׃",
+      "tr": "edayin sarkhayya va'achashdarpenayya illen hargishu al-malka vekhen amrin leh daryavesh malka le'almin cheyi."
+     }
+    },
+    {
+     "zh": "国里所有的总长、长官、总督、大臣和省长都商量好了：请王立一条王的法令，颁布一条禁令：三十天内，无论是谁，向任何神或任何人祈求什么，只要不是向你，王啊，就要被扔进狮子坑。",
+     "old": {
+      "who": "和合本",
+      "text": "国中的总长、钦差、总督、谋士、和巡抚、彼此商议、要立一条坚定的禁令．（或作求王下旨要立一条云云）三十日内不拘何人、若在王以外或向神或向人求甚么、就必扔在狮子坑中．"
+     },
+     "sa": {
+      "text": "אִתְיָעַטוּ כֹּל סָרְכֵי מַלְכוּתָא סִגְנַיָּא וַאֲחַשְׁדַּרְפְּנַיָּא הַדָּבְרַיָּא וּפַחֲוָתָא לְקַיָּמָה קְיָם מַלְכָּא וּלְתַקָּפָה אֱסָר דִּי כָל־דִּי־יִבְעֵה בָעוּ מִן־כָּל־אֱלָהּ וֶאֱנָשׁ עַד־יוֹמִין תְּלָתִין לָהֵן מִנָּךְ מַלְכָּא יִתְרְמֵא לְגֹב אַרְיָוָתָא׃",
+      "tr": "itya'atu kol sarkhe malkhuta signayya va'achashdarpenayya haddaverayya ufachavata leqayyama qeyam malka uletaqqafa esar di khol-di-yiv'e va'u min-kol-elah ve'enash ad-yomin telatin lahen minnakh malka yitreme legov aryavata."
+     }
+    },
+    {
+     "zh": "王啊，现在请你立这条禁令，把它写下并签押，使它不能更改，照玛代人和波斯人的法律，不能废除。」",
+     "old": {
+      "who": "和合本",
+      "text": "王阿、现在求你立这禁令、加盖玉玺、使禁令决不更改、照玛代和波斯人的例、是不可更改的。"
+     },
+     "sa": {
+      "text": "כְּעַן מַלְכָּא תְּקִים אֱסָרָא וְתִרְשֻׁם כְּתָבָא דִּי לָא לְהַשְׁנָיָה כְּדָת־מָדַי וּפָרַס דִּי־לָא תֶעְדֵּא׃",
+      "tr": "ke'an malka teqim esara vetirshum ketava di la lehashnaya kedat-maday ufaras di-la te'de."
+     }
+    },
+    {
+     "zh": "因此大利乌王签押了这份文书和禁令。",
+     "old": {
+      "who": "和合本",
+      "text": "于是大利乌王立这禁令、加盖玉玺。"
+     },
+     "sa": {
+      "text": "כָּל־קֳבֵל דְּנָה מַלְכָּא דָּרְיָוֶשׁ רְשַׁם כְּתָבָא וֶאֱסָרָא׃",
+      "tr": "kol-qovel dena malka dareyavesh resham ketava ve'esara."
+     }
+    },
+    {
+     "zh": "但以理知道文书已经签押了，就回到自己家里。他楼上屋子的窗户朝着耶路撒冷开着；他每天三次，双膝跪下，在他的上帝面前祷告、称谢，就像他以前一直做的那样。",
+     "old": {
+      "who": "和合本",
+      "text": "但以理知道这禁令盖了玉玺、就到自己家里、（他楼上的窗户、开向耶路撒冷）一日三次、双膝跪在他神面前、祷告感谢、与素常一样。"
+     },
+     "sa": {
+      "text": "וְדָנִיֵּאל כְּדִי יְדַע דִּי־רְשִׁים כְּתָבָא עַל לְבַיְתֵהּ וְכַוִּין פְּתִיחָן לֵהּ בְּעִלִּיתֵהּ נֶגֶד יְרוּשְׁלֶם וְזִמְנִין תְּלָתָה בְיוֹמָא הוּא בָּרֵךְ עַל־בִּרְכוֹהִי וּמְצַלֵּא וּמוֹדֵא קֳדָם אֱלָהֵהּ כָּל־קֳבֵל דִּי־הֲוָא עָבֵד מִן־קַדְמַת דְּנָהּ׃",
+      "tr": "vedaniyyel kedi yeda' di-reshim ketava al levayteh vekhavvin petichan leh be'illiteh neged yerushlem vezimnin telata veyoma hu barekh al-birkhohi umetsalle umode qodam elaheh kol-qovel di-hava aved min-qadmat denah."
+     }
+    },
+    {
+     "zh": "那些人就拥到一起，看见但以理在他的上帝面前祈求、恳求。",
+     "old": {
+      "who": "和合本",
+      "text": "那些人就纷纷聚集、见但以理在他神面前祈祷恳求．"
+     },
+     "sa": {
+      "text": "אֱדַיִן גֻּבְרַיָּא אִלֵּךְ הַרְגִּשׁוּ וְהַשְׁכַּחוּ לְדָנִיֵּאל בָּעֵא וּמִתְחַנַּן קֳדָם אֱלָהֵהּ׃",
+      "tr": "edayin guvrayya illekh hargishu vehashkachu ledaniyyel ba'e umitchannan qodam elaheh."
+     }
+    },
+    {
+     "zh": "他们就走近，在王面前提到王的禁令：「你不是签押了一条禁令吗？说三十天内，无论是谁，向任何神或任何人祈求什么，只要不是向你，王啊，就要被扔进狮子坑？」王回答说：「这话是真的，照玛代人和波斯人的法律，不能废除。」",
+     "old": {
+      "who": "和合本",
+      "text": "他们便进到王前、题王的禁令、说、王阿、三十日内不拘何人、若在王以外或向神或向人求甚么．必被扔在狮子坑中、王不是在这禁令上盖了玉玺么。王回答说、实有这事、照玛代和波斯人的例、是不可更改的。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן קְרִיבוּ וְאָמְרִין קֳדָם־מַלְכָּא עַל־אֱסָר מַלְכָּא הֲלָא אֱסָר רְשַׁמְתָּ דִּי כָל־אֱנָשׁ דִּי־יִבְעֵה מִן־כָּל־אֱלָהּ וֶאֱנָשׁ עַד־יוֹמִין תְּלָתִין לָהֵן מִנָּךְ מַלְכָּא יִתְרְמֵא לְגוֹב אַרְיָותָא עָנֵה מַלְכָּא וְאָמַר יַצִּיבָא מִלְּתָא כְּדָת־מָדַי וּפָרַס דִּי־לָא תֶעְדֵּא׃",
+      "tr": "bedayin qerivu ve'amrin qodam-malka al-esar malka hala esar reshamta di khol-enash di-yiv'e min-kol-elah ve'enash ad-yomin telatin lahen minnakh malka yitreme legov aryavta ane malka ve'amar yatsiva milleta kedat-maday ufaras di-la te'de."
+     }
+    },
+    {
+     "zh": "他们这时回答王说：「王啊，那个但以理，就是从犹大被掳来的人里的一个，不把你放在眼里，也不理你签押的禁令；他每天三次做他的祈求。」",
+     "old": {
+      "who": "和合本",
+      "text": "他们对王说、王阿、那被掳之犹大人中的但以理不理你、也不遵你盖了玉玺的禁令、他竟一日三次祈祷。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן עֲנוֹ וְאָמְרִין קֳדָם מַלְכָּא דִּי דָנִיֵּאל דִּי מִן־בְּנֵי גָלוּתָא דִּי יְהוּד לָא־שָׂם עֲלָךְ מַלְכָּא טְעֵם וְעַל־אֱסָרָא דִּי רְשַׁמְתָּ וְזִמְנִין תְּלָתָה בְּיוֹמָא בָּעֵא בָּעוּתֵהּ׃",
+      "tr": "bedayin ano ve'amrin qodam malka di daniyyel di min-bene galuta di yehud la-sam alakh malka te'em ve'al-esara di reshamta vezimnin telata beyoma ba'e ba'uteh."
+     }
+    },
+    {
+     "zh": "王一听见这话，就非常烦恼，一心想救但以理，一直想办法救他，直到日落。",
+     "old": {
+      "who": "和合本",
+      "text": "王听见这话、就甚愁烦、一心要救但以理、筹划解救他、直到日落的时候。"
+     },
+     "sa": {
+      "text": "אֱדַיִן מַלְכָּא כְּדִי מִלְּתָא שְׁמַע שַׂגִּיא בְּאֵשׁ עֲלוֹהִי וְעַל דָּנִיֵּאל שָׂם בָּל לְשֵׁיזָבוּתֵהּ וְעַד מֶעָלֵי שִׁמְשָׁא הֲוָא מִשְׁתַּדַּר לְהַצָּלוּתֵהּ׃",
+      "tr": "edayin malka kedi milleta shema' saggi be'esh alohi ve'al daniyyel sam bal leshezavuteh ve'ad me'ale shimsha hava mishtaddar lehatsaluteh."
+     }
+    },
+    {
+     "zh": "那些人又拥到王面前，对王说：「王啊，你要知道，玛代人和波斯人的法律是：凡是王立的禁令和法令，都不能更改。」",
+     "old": {
+      "who": "和合本",
+      "text": "那些人就纷纷聚集来见王、说、王阿、当知道玛代人和波斯人有例、凡王所立的禁令、和律例、都不可更改。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן גֻּבְרַיָּא אִלֵּךְ הַרְגִּשׁוּ עַל־מַלְכָּא וְאָמְרִין לְמַלְכָּא דַּע מַלְכָּא דִּי־דָת לְמָדַי וּפָרַס דִּי־כָל־אֱסָר וּקְיָם דִּי־מַלְכָּא יְהָקֵים לָא לְהַשְׁנָיָה׃",
+      "tr": "bedayin guvrayya illekh hargishu al-malka ve'amrin lemalka da' malka di-dat lemaday ufaras di-khol-esar uqeyam di-malka yehaqem la lehashnaya."
+     }
+    },
+    {
+     "zh": "王就下令，人把但以理带来，扔进了狮子坑。王对但以理说：「你一直事奉的上帝，他会救你！」",
+     "old": {
+      "who": "和合本",
+      "text": "王下令、人就把但以理带来、扔在狮子坑中．王对但以理说、你所常事奉的神、他必救你。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן מַלְכָּא אֲמַר וְהַיְתִיו לְדָנִיֵּאל וּרְמוֹ לְגֻבָּא דִּי אַרְיָוָתָא עָנֵה מַלְכָּא וְאָמַר לְדָנִיֵּאל אֱלָהָךְ דִּי אַנְתְּ פָּלַח־לֵהּ בִּתְדִירָא הוּא יְשֵׁיזְבִנָּךְ׃",
+      "tr": "bedayin malka amar vehaytiv ledaniyyel uremo legubba di aryavata ane malka ve'amar ledaniyyel elahakh di ant palach-leh bitdira hu yeshezvinnakh."
+     }
+    },
+    {
+     "zh": "有人拿来一块石头，放在坑口上，王用自己的印和他的贵族们的印把它封住，使对但以理的处置不会改变。",
+     "old": {
+      "who": "和合本",
+      "text": "有人搬石头放在坑口、王用自己的玺、和大臣的印、封闭那坑、使惩办但以理的事、毫无更改。"
+     },
+     "sa": {
+      "text": "וְהֵיתָיִת אֶבֶן חֲדָה וְשֻׂמַת עַל־פֻּם גֻּבָּא וְחַתְמַהּ מַלְכָּא בְּעִזְקְתֵהּ וּבְעִזְקָת רַבְרְבָנוֹהִי דִּי לָא־תִשְׁנֵא צְבוּ בְּדָנִיֵּאל׃",
+      "tr": "vehetayit even chada vesumat al-pum gubba vechatmah malka be'izqeteh uve'izqat ravrevanohi di la-tishne tsevu bedaniyyel."
+     }
+    },
+    {
+     "zh": "王回到宫里，整夜禁食，没有人把娱乐的东西带到他面前；他也睡不着。",
+     "old": {
+      "who": "和合本",
+      "text": "王回宫、终夜禁食、无人拿乐器到他面前．并且睡不着觉。"
+     },
+     "sa": {
+      "text": "אֱדַיִן אֲזַל מַלְכָּא לְהֵיכְלֵהּ וּבָת טְוָת וְדַחֲוָן לָא־הַנְעֵל קָדָמוֹהִי וְשִׁנְתֵּהּ נַדַּת עֲלוֹהִי׃",
+      "tr": "edayin azal malka lehekhleh uvat tevat vedachavan la-han'el qadamohi veshinteh naddat alohi."
+     }
+    },
+    {
+     "zh": "天一亮，黎明时，王就起身，急急忙忙往狮子坑去。",
+     "old": {
+      "who": "和合本",
+      "text": "次日黎明、王就起来、急忙往狮子坑那里去、"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן מַלְכָּא בִּשְׁפַּרְפָּרָא יְקוּם בְּנָגְהָא וּבְהִתְבְּהָלָה לְגֻבָּא דִי־אַרְיָוָתָא אֲזַל׃",
+      "tr": "bedayin malka bishparpara yequm benagha uvehitbehala legubba di-aryavata azal."
+     }
+    },
+    {
+     "zh": "他走近坑口，用忧愁的声音喊但以理。王对但以理说：「但以理啊，活着的上帝的仆人，你一直事奉的上帝，能救你脱离狮子吗？」",
+     "old": {
+      "who": "和合本",
+      "text": "临近坑边、哀声呼叫但以理、对但以理说、永生神的仆人但以理阿、你所常事奉的神能救你脱离狮子么。"
+     },
+     "sa": {
+      "text": "וּכְמִקְרְבֵהּ לְגֻבָּא לְדָנִיֵּאל בְּקָל עֲצִיב זְעִק עָנֵה מַלְכָּא וְאָמַר לְדָנִיֵּאל דָּנִיֵּאל עֲבֵד אֱלָהָא חַיָּא אֱלָהָךְ דִּי אַנְתְּ פָּלַח־לֵהּ בִּתְדִירָא הַיְכִל לְשֵׁיזָבוּתָךְ מִן־אַרְיָוָתָא׃",
+      "tr": "ukhemiqreveh legubba ledaniyyel beqal atsiv ze'iq ane malka ve'amar ledaniyyel daniyyel aved elaha chayya elahakh di ant palach-leh bitdira haykhil leshezavutakh min-aryavata."
+     }
+    },
+    {
+     "zh": "但以理对王说话：「愿王万岁！",
+     "old": {
+      "who": "和合本",
+      "text": "但以理对王说、愿王万岁。"
+     },
+     "sa": {
+      "text": "אֱדַיִן דָּנִיֶּאל עִם־מַלְכָּא מַלִּל מַלְכָּא לְעָלְמִין חֱיִי׃",
+      "tr": "edayin daniyyel im-malka mallil malka le'almin cheyi."
+     }
+    },
+    {
+     "zh": "我的上帝差了他的使者，封住了狮子的口，它们没有伤害我；因为我在他面前被发现是清白的，王啊，我在你面前也没有做过什么坏事。」",
+     "old": {
+      "who": "和合本",
+      "text": "我的神差遣使者、封住狮子的口、叫狮子不伤我、因我在神面前无辜、我在王面前也没有行过亏损的事。"
+     },
+     "sa": {
+      "text": "אֱלָהִי שְׁלַח מַלְאֲכֵהּ וּסֲגַר פֻּם אַרְיָוָתָא וְלָא חַבְּלוּנִי כָּל־קֳבֵל דִּי קָדָמוֹהִי זָכוּ הִשְׁתְּכַחַת לִי וְאַף קָדָמָךְ מַלְכָּא חֲבוּלָה לָא עַבְדֵת׃",
+      "tr": "elahi shelach mal'akheh usagar pum aryavata vela chabbeluni kol-qovel di qadamohi zakhu hishtekhachat li ve'af qadamakh malka chavula la avdet."
+     }
+    },
+    {
+     "zh": "王就非常高兴，吩咐把但以理从坑里拉上来；于是但以理从坑里被拉上来，他身上一点伤也没有，因为他信靠他的上帝。",
+     "old": {
+      "who": "和合本",
+      "text": "王就甚喜乐、吩咐人将但以理从坑里系上来．于是但以理从坑里被系上来．身上毫无伤损、因为信靠他的神。"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן מַלְכָּא שַׂגִּיא טְאֵב עֲלוֹהִי וּלְדָנִיֵּאל אֲמַר לְהַנְסָקָה מִן־גֻּבָּא וְהֻסַּק דָּנִיֵּאל מִן־גֻּבָּא וְכָל־חֲבָל לָא־הִשְׁתְּכַח בֵּהּ דִּי הֵימִן בֵּאלָהֵהּ׃",
+      "tr": "bedayin malka saggi te'ev alohi uledaniyyel amar lehansaqa min-gubba vehussaq daniyyel min-gubba vekhol-chaval la-hishtekhach beh di hemin belaheh."
+     }
+    },
+    {
+     "zh": "王下令，人就把那些控告但以理的人，连他们的儿子和妻子，都带来扔进狮子坑；他们还没落到坑底，狮子就制伏了他们，把他们所有的骨头都压碎了。",
+     "old": {
+      "who": "和合本",
+      "text": "王下令、人就把那些控告但以理的人、连他们的妻子儿女都带来、扔在狮子坑中．他们还没有到坑底、狮子就抓住他们、（抓住原文作胜了）咬碎他们的骨头。"
+     },
+     "sa": {
+      "text": "וַאֲמַר מַלְכָּא וְהַיְתִיו גֻּבְרַיָּא אִלֵּךְ דִּי־אֲכַלוּ קַרְצוֹהִי דִּי דָנִיֵּאל וּלְגֹב אַרְיָוָתָא רְמוֹ אִנּוּן בְּנֵיהוֹן וּנְשֵׁיהוֹן וְלָא־מְטוֹ לְאַרְעִית גֻּבָּא עַד דִּי־שְׁלִטוּ בְהוֹן אַרְיָוָתָא וְכָל־גַּרְמֵיהוֹן הַדִּקוּ׃",
+      "tr": "va'amar malka vehaytiv guvrayya illekh di-akhalu qartsohi di daniyyel ulegov aryavata remo innun benehon uneshehon vela-meto le'ar'it gubba ad di-shelitu vehon aryavata vekhol-garmehon haddiqu."
+     }
+    },
+    {
+     "zh": "那时，大利乌王写信给住在全地的各族、各国、说各种语言的人：愿你们的平安越来越多！（下面是告示的话。）",
+     "old": {
+      "who": "和合本",
+      "text": "那时大利乌王传旨、晓谕住在全地、各方各国各族的人、说、愿你们大享平安．"
+     },
+     "sa": {
+      "text": "בֵּאדַיִן דָּרְיָוֶשׁ מַלְכָּא כְּתַב לְכָל־עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן יִשְׂגֵּא׃",
+      "tr": "bedayin daryavesh malka ketav lekhol-amemayya umayya velishanayya di-dayrin bekhol-ar'a shelamkhon yisge."
+     }
+    },
+    {
+     "zh": "我下令：在我国统治的每一处，人们都要在但以理的上帝面前发抖、敬畏；因为他是活着的上帝，永远长存；他的国永不毁坏，他的权柄直到尽头。",
+     "old": {
+      "who": "和合本",
+      "text": "现在我降旨晓谕我所统辖的全国人民、要在但以理的神面前、战兢恐惧、因为他是永远长存的活神、他的国永不败坏、他的权柄永存无极．"
+     },
+     "sa": {
+      "text": "מִן־קֳדָמַי שִׂים טְעֵם דִּי בְּכָל־שָׁלְטָן מַלְכוּתִי לֶהֱוֺן זָיְעִין וְדָחֲלִין מִן־קֳדָם אֱלָהֵהּ דִּי־דָנִיֵּאל דִּי־הוּא אֱלָהָא חַיָּא וְקַיָּם לְעָלְמִין וּמַלְכוּתֵהּ דִּי־לָא תִתְחַבַּל וְשָׁלְטָנֵהּ עַד־סוֹפָא׃",
+      "tr": "min-qodamay sim te'em di bekhol-shaltan malkhuti lehevon zay'in vedachalin min-qodam elaheh di-daniyyel di-hu elaha chayya veqayyam le'almin umalkhuteh di-la titchabbal veshaltaneh ad-sofa."
+     }
+    },
+    {
+     "zh": "他救人，搭救人，在天上地下行神迹奇事；他救了但以理脱离狮子的爪。",
+     "old": {
+      "who": "和合本",
+      "text": "他护庇人、搭救人、在天上地下施行神迹奇事、救了但以理脱离狮子的口。",
+      "notes": [
+       {
+        "w": "狮子的口",
+        "note": "原文是「狮子的手」，指狮子的爪子或力量。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "מְשֵׁיזִב וּמַצִּל וְעָבֵד אָתִין וְתִמְהִין בִּשְׁמַיָּא וּבְאַרְעָא דִּי שֵׁיזִיב לְדָנִיֵּאל מִן־יַד אַרְיָוָתָא׃",
+      "tr": "mesheziv umatsil ve'aved atin vetimhin bishmayya uve'ar'a di sheziv ledaniyyel min-yad aryavata."
+     }
+    },
+    {
+     "zh": "这个但以理，在大利乌王在位的时候，和波斯人古列在位的时候，都亨通。",
+     "old": {
+      "who": "和合本",
+      "text": "如此、这但以理当大利乌王在位的时候、和波斯王古列在位的时候、大享亨通。"
+     },
+     "sa": {
+      "text": "וְדָנִיֵּאל דְּנָה הַצְלַח בְּמַלְכוּת דָּרְיָוֶשׁ וּבְמַלְכוּת כּוֹרֶשׁ פָּרְסָאָה׃",
+      "tr": "vedaniyyel dena hatslach bemalkhut daryavesh uvemalkhut koresh parsa'a."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 7 章 · 但以理梦见四只兽和一位像人子的",
+   "no": 7,
+   "intro": "但以理在夜里的异象中，看见四只兽从海里上来。后来法庭坐定，一位像人子的得了永远的王权。有人把异象讲给他听，他仍很惊慌。",
+   "verses": [
+    {
+     "zh": "巴比伦王伯沙撒元年，但以理（被掳到巴比伦的以色列人）躺在床上，做了一个梦，脑子里见到许多异象（梦里看到的景象）。他就把这个梦写下来，说出这些话的要点。",
+     "old": {
+      "who": "和合本",
+      "text": "巴比伦王伯沙撒元年、但以理在床上作梦、见了脑中的异象、就记录这梦、述说其中的大意．"
+     },
+     "sa": {
+      "text": "בִּשְׁנַת חֲדָה לְבֵלְאשַׁצַּר מֶלֶךְ בָּבֶל דָּנִיֵּאל חֵלֶם חֲזָה וְחֶזְוֵי רֵאשֵׁהּ עַל־מִשְׁכְּבֵהּ בֵּאדַיִן חֶלְמָא כְתַב רֵאשׁ מִלִּין אֲמַר׃",
+      "tr": "bishnat chada levelshatsar melekh bavel daniyyel chelem chaza vechezve resheh al-mishkeveh bedayin chelma khetav resh millin amar."
+     }
+    },
+    {
+     "zh": "但以理开口说：「我在夜里的异象中观看，看哪，天上的四股风一起刮在大海上。",
+     "old": {
+      "who": "和合本",
+      "text": "但以理说、我夜里见异象、看见天的四风陡起、刮在大海之上。"
+     },
+     "sa": {
+      "text": "עָנֵה דָנִיֵּאל וְאָמַר חָזֵה הֲוֵית בְּחֶזְוִי עִם־לֵילְיָא וַאֲרוּ אַרְבַּע רוּחֵי שְׁמַיָּא מְגִיחָן לְיַמָּא רַבָּא׃",
+      "tr": "ane daniyyel ve'amar chaze havet bechezvi im-lelya va'aru arba' ruche shemayya megichan leyamma rabba."
+     }
+    },
+    {
+     "zh": "有四只大兽从海里上来，一只和一只不一样。",
+     "old": {
+      "who": "和合本",
+      "text": "有四个大兽从海中上来、形状各有不同、"
+     },
+     "sa": {
+      "text": "וְאַרְבַּע חֵיוָן רַבְרְבָן סָלְקָן מִן־יַמָּא שָׁנְיָן דָּא מִן־דָּא׃",
+      "tr": "ve'arba' chevan ravrevan salqan min-yamma shanyan da min-da."
+     }
+    },
+    {
+     "zh": "第一只像狮子，却有鹰的翅膀。我一直看着，直到它的翅膀被拔掉，它被从地上提起来，像人一样用两只脚站着，又得了一颗人的心。",
+     "old": {
+      "who": "和合本",
+      "text": "头一个像狮子、有鹰的翅膀、我正观看的时候、兽的翅膀被拔去、兽从地上得立起来、用两脚站立、像人一样、又得了人心。"
+     },
+     "sa": {
+      "text": "קַדְמָיְתָא כְאַרְיֵה וְגַפִּין דִּי־נְשַׁר לַהּ חָזֵה הֲוֵית עַד דִּי־מְּרִיטוּ גַפַּיהּ וּנְטִילַת מִן־אַרְעָא וְעַל־רַגְלַיִן כֶּאֱנָשׁ הֳקִימַת וּלְבַב אֱנָשׁ יְהִיב לַהּ׃",
+      "tr": "qadmayta khe'arye vegappin di-neshar lah chaze havet ad di-meritu gappayh unetilat min-ar'a ve'al-raglayin ke'enash hoqimat ulevav enash yehiv lah."
+     }
+    },
+    {
+     "zh": "看哪，又有另一只兽，是第二只，像熊。它一边高起来；它嘴里，在牙齿之间，叼着三根肋骨。有人这样对它说：『起来，吃很多肉！』",
+     "old": {
+      "who": "和合本",
+      "text": "又有一兽如熊、就是第二兽、旁跨而坐、口齿内啣着三根肋骨、有吩咐这兽的、说、起来吞吃多肉、",
+      "notes": [
+       {
+        "w": "旁跨而坐",
+        "note": "原文说它「一边被扶起来」，指身子偏向一边立起，没有说它是坐着。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַאֲרוּ חֵיוָה אָחֳרִי תִנְיָנָה דָּמְיָה לְדֹב וְלִשְׂטַר־חַד הֳקִמַת וּתְלָת עִלְעִין בְּפֻמַּהּ בֵּין שִׁנַּהּ וְכֵן אָמְרִין לַהּ קוּמִי אֲכֻלִי בְּשַׂר שַׂגִּיא׃",
+      "tr": "va'aru cheva ochori tinyana damya ledov velistar-chad hoqimat utelat il'in befummah ben shinnah vekhen amrin lah qumi akhuli besar saggi."
+     }
+    },
+    {
+     "zh": "这以后我又观看，看哪，另有一只像豹子，背上有鸟的四个翅膀。这只兽有四个头，又得了统治的权柄。",
+     "old": {
+      "who": "和合本",
+      "text": "此后、我观看、又有一兽如豹、背上有鸟的四个翅膀、这兽有四个头、又得了权柄。"
+     },
+     "sa": {
+      "text": "בָּאתַר דְּנָה חָזֵה הֲוֵית וַאֲרוּ אָחֳרִי כִּנְמַר וְלַהּ גַּפִּין אַרְבַּע דִּי־עוֹף עַל־גַּבַּהּ וְאַרְבְּעָה רֵאשִׁין לְחֵיוְתָא וְשָׁלְטָן יְהִיב לַהּ׃",
+      "tr": "batar dena chaze havet va'aru ochori kinmar velah gappin arba' di-of al-gabbah ve'arbe'a reshin lechevta veshaltan yehiv lah."
+     }
+    },
+    {
+     "zh": "这以后，我在夜里的异象中观看，看哪，有第四只兽，可怕，吓人，格外强壮。它有很大的铁牙，吃下去、嚼碎，剩下的用脚踩烂。它和以前所有的兽都不一样，头上有十只角。",
+     "old": {
+      "who": "和合本",
+      "text": "其后我在夜间的异象中观看、见第四兽甚是可怕、极其强壮、大有力量、有大铁牙、吞吃嚼碎、所剩下的用脚践踏、这兽与前三兽、大不相同、头有十角．"
+     },
+     "sa": {
+      "text": "בָּאתַר דְּנָה חָזֵה הֲוֵית בְּחֶזְוֵי לֵילְיָא וַאֲרוּ חֵיוָה רְבִיעָאָה דְּחִילָה וְאֵימְתָנִי וְתַקִּיפָא יַתִּירָא וְשִׁנַּיִן דִּי־פַרְזֶל לַהּ רַבְרְבָן אָכְלָה וּמַדֱּקָה וּשְׁאָרָא בְּרַגְלַהּ רָפְסָה וְהִיא מְשַׁנְּיָה מִן־כָּל־חֵיוָתָא דִּי קָדָמַיהּ וְקַרְנַיִן עֲשַׂר לַהּ׃",
+      "tr": "batar dena chaze havet bechezve lelya va'aru cheva revi'a'a dechila ve'emtani vetaqqifa yattira veshinnayin di-farzel lah ravrevan okhela umaddeqa ushe'ara beraglah rafsa vehi meshanneya min-kol-chevata di qadamayh veqarnayin asar lah."
+     }
+    },
+    {
+     "zh": "我细看这些角，看哪，另有一只小角从它们中间长出来；先前的角里有三只，在它面前被连根拔掉。看哪，这只角上有眼睛，像人的眼睛，还有一张嘴，说大话。",
+     "old": {
+      "who": "和合本",
+      "text": "我正观看这些角、见其中又长起一个小角、先前的角中、有三角在这角前、连根被他拔出来．这角有眼、像人的眼、有口说夸大的话。"
+     },
+     "sa": {
+      "text": "מִשְׂתַּכַּל הֲוֵית בְּקַרְנַיָּא וַאֲלוּ קֶרֶן אָחֳרִי זְעֵירָה סִלְקָת בֵּינֵיהֵן וּתְלָת מִן־קַרְנַיָּא קַדְמָיָתָא אֶתְעֲקַרָה מִן־קֳדָמַהּ וַאֲלוּ עַיְנִין כְּעַיְנֵי אֲנָשָׁא בְּקַרְנָא־דָא וּפֻם מְמַלִּל רַבְרְבָן׃",
+      "tr": "mistakkal havet beqarnayya va'alu qeren ochori ze'era silqat benehen utelat min-qarnayya qadmayata et'aqara min-qodamah va'alu aynin ke'ayne anasha beqarna-da ufum memallil ravrevan."
+     }
+    },
+    {
+     "zh": "我一直看着，直到有几个宝座摆好了，一位年岁极老的（原文字面是「日子古老的」）坐下。他的衣服像雪一样白，头发像干净的羊毛；他的宝座是火焰，宝座的轮子是烧着的火。",
+     "old": {
+      "who": "和合本",
+      "text": "我观看、见有宝座设立、上头坐着亘古常在者、他的衣服洁白如雪、头发如纯净的羊毛、宝座乃火燄、其轮乃烈火．",
+      "notes": [
+       {
+        "w": "亘古常在者",
+        "note": "原文字面是「日子古老的」，指一位年岁极老的。本站照字面译，不加解释。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "חָזֵה הֲוֵית עַד דִּי כָרְסָוָן רְמִיו וְעַתִּיק יוֹמִין יְתִב לְבוּשֵׁהּ כִּתְלַג חִוָּר וּשְׂעַר רֵאשֵׁהּ כַּעֲמַר נְקֵא כָּרְסְיֵהּ שְׁבִיבִין דִּי־נוּר גַּלְגִּלּוֹהִי נוּר דָּלִק׃",
+      "tr": "chaze havet ad di kharsavan remiv ve'attiq yomin yetiv levusheh kitlag chivvar use'ar resheh ka'amar neqe karseyeh shevivin di-nur galgillohi nur daliq."
+     }
+    },
+    {
+     "zh": "有一条火的河流出来，从他面前出去。服侍他的有千千，站在他面前的有万万。法庭坐定了，书卷也打开了。",
+     "old": {
+      "who": "和合本",
+      "text": "从他面前有火像河发出、事奉他的有千千、在他面前侍立的有万万．他坐着要行审判、案卷都展开了。",
+      "notes": [
+       {
+        "w": "他坐着要行审判",
+        "note": "原文是「审判坐下了」，不是说他坐下，而是说审判的法庭坐定、开了庭。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "נְהַר דִּי־נוּר נָגֵד וְנָפֵק מִן־קֳדָמוֹהִי אֶלֶף אַלְפִין יְשַׁמְּשׁוּנֵּהּ וְרִבּוֹ רִבְבָן קָדָמוֹהִי יְקוּמוּן דִּינָא יְתִב וְסִפְרִין פְּתִיחוּ׃",
+      "tr": "nehar di-nur naged venafeq min-qodamohi elef alfin yeshammeshunneh veribbo rivevan qadamohi yequmun dina yetiv vesifrin petichu."
+     }
+    },
+    {
+     "zh": "那时我继续看，是因为那只角说大话的声音；我一直看着，直到那只兽被杀，它的身体被毁掉，交给火去烧。",
+     "old": {
+      "who": "和合本",
+      "text": "那时我观看、见那兽因小角说夸大话的声音被杀、身体损坏、扔在火中焚烧。"
+     },
+     "sa": {
+      "text": "חָזֵה הֲוֵית בֵּאדַיִן מִן־קָל מִלַּיָּא רַבְרְבָתָא דִּי קַרְנָא מְמַלֱּלָה חָזֵה הֲוֵית עַד דִּי קְטִילַת חֵיוְתָא וְהוּבַד גִּשְׁמַהּ וִיהִיבַת לִיקֵדַת אֶשָּׁא׃",
+      "tr": "chaze havet bedayin min-qal millayya ravrevata di qarna memallela chaze havet ad di qetilat chevta vehuvad gishmah vihivat liqedat esha."
+     }
+    },
+    {
+     "zh": "其余的兽，权柄都被拿走了；它们的寿命还延长了一段，直到一个定好的时间和时节。",
+     "old": {
+      "who": "和合本",
+      "text": "其余的兽、权柄都被夺去、生命却仍存留、直到所定的时候和日期。"
+     },
+     "sa": {
+      "text": "וּשְׁאָר חֵיוָתָא הֶעְדִּיו שָׁלְטָנְהוֹן וְאַרְכָה בְחַיִּין יְהִיבַת לְהוֹן עַד־זְמַן וְעִדָּן׃",
+      "tr": "ushe'ar chevata he'div shaltanhon ve'arkha vechayyin yehivat lehon ad-zeman ve'iddan."
+     }
+    },
+    {
+     "zh": "我在夜里的异象中观看，看哪，有一位像人子的，跟着天上的云来了。他走到那位年岁极老的跟前，有人把他带到那位面前。",
+     "old": {
+      "who": "和合本",
+      "text": "我在夜间的异象中观看、见有一位像人子的、驾着天云而来、被领到亘古常在者面前、"
+     },
+     "sa": {
+      "text": "חָזֵה הֲוֵית בְּחֶזְוֵי לֵילְיָא וַאֲרוּ עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה וְעַד־עַתִּיק יוֹמַיָּא מְטָה וּקְדָמוֹהִי הַקְרְבוּהִי׃",
+      "tr": "chaze havet bechezve lelya va'aru im-anane shemayya kevar enash ate hava ve'ad-attiq yomayya meta uqedamohi haqrevuhi."
+     }
+    },
+    {
+     "zh": "有权柄、尊荣和王权赐给他，各民族、各国、各种语言的人都要侍奉他。他的权柄是永远的权柄，不会过去；他的王国不会被毁坏。",
+     "old": {
+      "who": "和合本",
+      "text": "得了权柄、荣耀、国度、使各方各国各族的人都事奉他．他的权柄是永远的、不能废去、他的国必不败坏。"
+     },
+     "sa": {
+      "text": "וְלֵה יְהִיב שָׁלְטָן וִיקָר וּמַלְכוּ וְכֹל עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא לֵהּ יִפְלְחוּן שָׁלְטָנֵהּ שָׁלְטָן עָלַם דִּי־לָא יֶעְדֵּה וּמַלְכוּתֵהּ דִּי־לָא תִתְחַבַּל׃",
+      "tr": "vele yehiv shaltan viqar umalkhu vekhol amemayya umayya velishanayya leh yiflechun shaltaneh shaltan alam di-la ye'de umalkhuteh di-la titchabbal."
+     }
+    },
+    {
+     "zh": "至于我但以理，我的灵在身体里面忧愁，我脑中的异象使我惊慌。",
+     "old": {
+      "who": "和合本",
+      "text": "至于我但以理、我的灵在我里面愁烦、我脑中的异象使我惊惶。"
+     },
+     "sa": {
+      "text": "אֶתְכְּרִיַּת רוּחִי אֲנָה דָנִיֵּאל בְּגוֹא נִדְנֶה וְחֶזְוֵי רֵאשִׁי יְבַהֲלֻנַּנִי׃",
+      "tr": "etkeriyyat ruchi ana daniyyel bego nidne vechezve reshi yevahalunnani."
+     }
+    },
+    {
+     "zh": "我走近站在旁边的一位，向他问这一切的实情。他对我说话，又把这些事的解释讲给我知道：",
+     "old": {
+      "who": "和合本",
+      "text": "我就近一位侍立者、问他这一切的真情．他就告诉我、将那事的讲解给我说明。"
+     },
+     "sa": {
+      "text": "קִרְבֵת עַל־חַד מִן־קָאֲמַיָּא וְיַצִּיבָא אֶבְעֵא־מִנֵּהּ עַל־כָּל־דְּנָה וַאֲמַר־לִי וּפְשַׁר מִלַּיָּא יְהוֹדְעִנַּנִי׃",
+      "tr": "qirvet al-chad min-qa'amayya veyatsiva ev'e-minneh al-kol-dena va'amar-li ufeshar millayya yehod'innani."
+     }
+    },
+    {
+     "zh": "『这些大兽，一共四只，就是有四个王要从地上兴起。",
+     "old": {
+      "who": "和合本",
+      "text": "这四个大兽就是四王将要在世上兴起．"
+     },
+     "sa": {
+      "text": "אִלֵּין חֵיוָתָא רַבְרְבָתָא דִּי אִנִּין אַרְבַּע אַרְבְּעָה מַלְכִין יְקוּמוּן מִן־אַרְעָא׃",
+      "tr": "illen chevata ravrevata di innin arba' arbe'a malkhin yequmun min-ar'a."
+     }
+    },
+    {
+     "zh": "但至高者的圣者们要接受王权，并且持有这王权，直到永远，直到永永远远。』",
+     "old": {
+      "who": "和合本",
+      "text": "然而至高者的圣民、必要得国享受、直到永永远远。",
+      "notes": [
+       {
+        "w": "圣民",
+        "note": "原文是「圣者们」，没有「民」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וִיקַבְּלוּן מַלְכוּתָא קַדִּישֵׁי עֶלְיוֹנִין וְיַחְסְנוּן מַלְכוּתָא עַד־עָלְמָא וְעַד עָלַם עָלְמַיָּא׃",
+      "tr": "viqabbelun malkhuta qaddishe elyonin veyachsenun malkhuta ad-alma ve'ad alam almayya."
+     }
+    },
+    {
+     "zh": "那时我想弄清楚第四只兽的实情：它和别的兽都不一样，格外可怕，牙是铁的，爪是铜的，吃下去、嚼碎，剩下的用脚踩烂；",
+     "old": {
+      "who": "和合本",
+      "text": "那时我愿知道第四兽的真情、他为何与那三兽的真情、大不相同、甚是可怕、有铁牙铜爪、吞吃嚼碎、所剩下的用脚践踏、"
+     },
+     "sa": {
+      "text": "אֱדַיִן צְבִית לְיַצָּבָא עַל־חֵיוְתָא רְבִיעָיְתָא דִּי־הֲוָת שָׁנְיָה מִן־כָּלְּהֵין דְּחִילָה יַתִּירָה שִׁנַּהּ דִּי פַרְזֶל וְטִפְרַיהּ דִּי־נְחָשׁ אָכְלָה מַדֲּקָה וּשְׁאָרָא בְּרַגְלַיהּ רָפְסָה׃",
+      "tr": "edayin tsevit leyatsava al-chevta revi'ayta di-havat shaneya min-kallehen dechila yattira shinnah di farzel vetifrayh di-nechash okhela maddaqa ushe'ara beraglayh rafesa."
+     }
+    },
+    {
+     "zh": "也想弄清楚它头上的那十只角，和后来长出来的另一只角，就是在它面前有三只掉下来的那一只，这只角有眼睛，有说大话的嘴，样子比它的同伴更大。",
+     "old": {
+      "who": "和合本",
+      "text": "头有十角、和那另长的一角、在这角前有三角被他打落、这角有眼、有说夸大话的口、形状强横、过于他的同类。"
+     },
+     "sa": {
+      "text": "וְעַל־קַרְנַיָּא עֲשַׂר דִּי בְרֵאשַׁהּ וְאָחֳרִי דִּי סִלְקַת וּנְפַלָה מִן־קֳדָמַהּ תְּלָת וְקַרְנָא דִכֵּן וְעַיְנִין לַהּ וְפֻם מְמַלִּל רַבְרְבָן וְחֶזְוַהּ רַב מִן־חַבְרָתַהּ׃",
+      "tr": "ve'al-qarnayya asar di vereshah ve'ochori di silqat unefala min-qodamah telat veqarna dikken ve'aynin lah vefum memallil ravrevan vechezvah rav min-chavratah."
+     }
+    },
+    {
+     "zh": "我看着，这只角与圣者们打仗，并且胜过了他们，",
+     "old": {
+      "who": "和合本",
+      "text": "我观看、见这角与圣民争战、胜了他们、"
+     },
+     "sa": {
+      "text": "חָזֵה הֲוֵית וְקַרְנָא דִכֵּן עָבְדָה קְרָב עִם־קַדִּישִׁין וְיָכְלָה לְהוֹן׃",
+      "tr": "chaze havet veqarna dikken avda qerav im-qaddishin veyakhla lehon."
+     }
+    },
+    {
+     "zh": "直到那位年岁极老的来了，审判归给了至高者的圣者们；时候到了，圣者们得了这王权。",
+     "old": {
+      "who": "和合本",
+      "text": "直到亘古常在者来给至高者的圣民伸寃、圣民得国的时候就到了。"
+     },
+     "sa": {
+      "text": "עַד דִּי־אֲתָה עַתִּיק יוֹמַיָּא וְדִינָא יְהִב לְקַדִּישֵׁי עֶלְיוֹנִין וְזִמְנָא מְטָה וּמַלְכוּתָא הֶחֱסִנוּ קַדִּישִׁין׃",
+      "tr": "ad di-ata attiq yomayya vedina yehiv leqaddishe elyonin vezimna meta umalkhuta hechesinu qaddishin."
+     }
+    },
+    {
+     "zh": "他这样说：『第四只兽，就是地上将有第四个王国；它和所有的王国都不一样，要吞吃全地，践踏它，粉碎它。",
+     "old": {
+      "who": "和合本",
+      "text": "那侍立者这样说、第四兽就是世上必有的第四国、与一切国大不相同、必吞吃全地、并且践踏嚼碎。"
+     },
+     "sa": {
+      "text": "כֵּן אֲמַר חֵיוְתָא רְבִיעָיְתָא מַלְכוּ רְבִיעָאָה תֶּהֱוֵא בְאַרְעָא דִּי תִשְׁנֵא מִן־כָּל־מַלְכְוָתָא וְתֵאכֻל כָּל־אַרְעָא וּתְדוּשִׁנַּהּ וְתַדְּקִנַּהּ׃",
+      "tr": "ken amar chevta revi'ayta malkhu revi'a'a teheve ve'ar'a di tishne min-kol-malkhevata vetekhul kol-ar'a utedushinnah vetaddeqinnah."
+     }
+    },
+    {
+     "zh": "至于那十只角，就是从这个王国里要兴起十个王；在他们以后，又有另一个王兴起，他和先前的不一样，他要制服三个王。",
+     "old": {
+      "who": "和合本",
+      "text": "至于那十角、就是从这国中必兴起的十王、后来又兴起一王、与先前的不同、他必制伏三王。"
+     },
+     "sa": {
+      "text": "וְקַרְנַיָּא עֲשַׂר מִנַּהּ מַלְכוּתָה עַשְׂרָה מַלְכִין יְקֻמוּן וְאָחֳרָן יְקוּם אַחֲרֵיהוֹן וְהוּא יִשְׁנֵא מִן־קַדְמָיֵא וּתְלָתָה מַלְכִין יְהַשְׁפִּל׃",
+      "tr": "veqarnayya asar minnah malkhuta asra malkhin yequmun ve'ochoran yequm acharehon vehu yishne min-qadmaye utelata malkhin yehashpil."
+     }
+    },
+    {
+     "zh": "他要说话反对至高者，要折磨至高者的圣者们，还想改变定好的时节和律法；圣者们要被交在他手里，直到一段时期、几段时期，再加半段时期。",
+     "old": {
+      "who": "和合本",
+      "text": "他必向至高者说夸大的话、必折磨至高者的圣民、必想改变节期、和律法．圣民必交付他手一载、二载、半载。",
+      "notes": [
+       {
+        "w": "一载、二载、半载",
+        "note": "原文是「一个时期、几个时期、半个时期」，没有说一个「时期」有多长，也没有说是「年」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּמִלִּין לְצַד עִלָּאָה יְמַלִּל וּלְקַדִּישֵׁי עֶלְיוֹנִּין יְבַלֵּא וְיִסְבַּר לְהַשְׁנָיָה זִמְנִין וְדָת וְיִתְיַהֲבוּן בִּידֵהּ עַד־עִדָּן וְעִדָּנִין וּפְלַג עִדָּן׃",
+      "tr": "umillin letsad illa'a yemallil uleqaddishe elyonnin yevalle veyisbar lehashnaya zimnin vedat veyityahavun bideh ad-iddan ve'iddanin ufelag iddan."
+     }
+    },
+    {
+     "zh": "但法庭要坐定，人要夺去他的权柄，把它毁灭、消灭，一直到底。",
+     "old": {
+      "who": "和合本",
+      "text": "然而审判者必坐着行审判、他的权柄必被夺去、毁坏、灭绝、一直到底。"
+     },
+     "sa": {
+      "text": "וְדִינָא יִתִּב וְשָׁלְטָנֵהּ יְהַעְדּוֹן לְהַשְׁמָדָה וּלְהוֹבָדָה עַד־סוֹפָא׃",
+      "tr": "vedina yittiv veshaltaneh yeha'don lehashmada ulehovada ad-sofa."
+     }
+    },
+    {
+     "zh": "王权、权柄，和天下所有王国的大权，要赐给至高者的圣者们这个民；他的王国是永远的王国，所有掌权的都要侍奉他、听从他。』」",
+     "old": {
+      "who": "和合本",
+      "text": "国度、权柄、和天下诸国的大权、必赐给至高者的圣民．他的国是永远的、一切掌权的都必事奉他、顺从他。"
+     },
+     "sa": {
+      "text": "וּמַלְכוּתָה וְשָׁלְטָנָא וּרְבוּתָא דִּי מַלְכְוָת תְּחוֹת כָּל־שְׁמַיָּא יְהִיבַת לְעַם קַדִּישֵׁי עֶלְיוֹנִין מַלְכוּתֵהּ מַלְכוּת עָלַם וְכֹל שָׁלְטָנַיָּא לֵהּ יִפְלְחוּן וְיִשְׁתַּמְּעוּן׃",
+      "tr": "umalkhuta veshaltana urevuta di malkhevat techot kol-shemayya yehivat le'am qaddishe elyonin malkhuteh malkhut alam vekhol shaltanayya leh yiflechun veyishtamme'un."
+     }
+    },
+    {
+     "zh": "这件事到此为止。至于我但以理，我的思绪使我很惊慌，脸色也变了；这件事我记在心里。",
+     "old": {
+      "who": "和合本",
+      "text": "那事至此完毕。至于我但以理、心中甚是惊惶、脸色也改变了、却将那事存记在心。"
+     },
+     "sa": {
+      "text": "עַד־כָּה סוֹפָא דִי־מִלְּתָא אֲנָה דָנִיֵּאל שַׂגִּיא רַעְיוֹנַי יְבַהֲלֻנַּנִי וְזִיוַי יִשְׁתַּנּוֹן עֲלַי וּמִלְּתָא בְּלִבִּי נִטְרֵת׃",
+      "tr": "ad-ka sofa di-milleta ana daniyyel saggi ra'yonay yevahalunnani vezivay yishtannon alay umilleta belibbi nitret."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 8 章 · 公绵羊、公山羊和小角的异象",
+   "no": 8,
+   "intro": "但以理见到异象：一只公山羊撞倒公绵羊，山羊的大角折断，长出四只角，又长出一只小角。加百列把异象的意思讲给他听。",
+   "verses": [
+    {
+     "zh": "伯沙撒王在位第三年，有一个异象显给我但以理看；这是在先前显给我的那个异象之后。（从这一节起，原文又回到希伯来文。）",
+     "old": {
+      "who": "和合本",
+      "text": "伯沙撒王在位第三年、有异象现与我但以理是在先前所见的异象之后。"
+     },
+     "sa": {
+      "text": "בִּשְׁנַת שָׁלוֹשׁ לְמַלְכוּת בֵּלְאשַׁצַּר הַמֶּלֶךְ חָזוֹן נִרְאָה אֵלַי אֲנִי דָנִיֵּאל אַחֲרֵי הַנִּרְאָה אֵלַי בַּתְּחִלָּה׃",
+      "tr": "bishnat shalosh lemalkhut belshatsar hammelekh chazon nir'a elay ani daniyyel achare hannir'a elay battechilla."
+     }
+    },
+    {
+     "zh": "我在异象中看见：我看见的时候，人在以拦省（今伊朗西南部）的书珊城堡；我在异象中又看见，自己正在乌莱河边。",
+     "old": {
+      "who": "和合本",
+      "text": "我见了异象的时候、我以为在以拦省、书珊城中．（城或作宫）我见异象又如在乌莱河边。"
+     },
+     "sa": {
+      "text": "וָאֶרְאֶה בֶּחָזוֹן וַיְהִי בִּרְאֹתִי וַאֲנִי בְּשׁוּשַׁן הַבִּירָה אֲשֶׁר בְּעֵילָם הַמְּדִינָה וָאֶרְאֶה בֶּחָזוֹן וַאֲנִי הָיִיתִי עַל־אוּבַל אוּלָי׃",
+      "tr": "va'er'e bechazon vayhi bir'oti va'ani beshushan habbira asher be'elam hammedina va'er'e bechazon va'ani hayiti al-uval ulay."
+     }
+    },
+    {
+     "zh": "我抬起眼睛观看，看哪，有一只公绵羊站在河边；它有两只角，两只角都高，一只比另一只高，那更高的是后长出来的。",
+     "old": {
+      "who": "和合本",
+      "text": "我举目观看、见有双角的公绵羊站在河边、两角都高、这角高过那角、更高的是后长的。"
+     },
+     "sa": {
+      "text": "וָאֶשָּׂא עֵינַי וָאֶרְאֶה וְהִנֵּה אַיִל אֶחָד עֹמֵד לִפְנֵי הָאֻבָל וְלוֹ קְרָנָיִם וְהַקְּרָנַיִם גְּבֹהוֹת וְהָאַחַת גְּבֹהָה מִן־הַשֵּׁנִית וְהַגְּבֹהָה עֹלָה בָּאַחֲרֹנָה׃",
+      "tr": "va'essa enay va'er'e vehinne ayil echad omed lifne ha'uval velo qeranayim vehaqqeranayim gevohot veha'achat gevoha min-hashenit vehaggevoha ola ba'acharona."
+     }
+    },
+    {
+     "zh": "我看见那只公绵羊向西、向北、向南抵撞；所有的野兽都站不住，挡不住它，也没有谁能从它手里救人；它随着自己的心意行事，不断变大。",
+     "old": {
+      "who": "和合本",
+      "text": "我见那公绵羊往西、往北、往南抵触、兽在他面前都站立不住、也没有能救护脱离他手的、但他任意而行、自高自大。"
+     },
+     "sa": {
+      "text": "רָאִיתִי אֶת־הָאַיִל מְנַגֵּחַ יָמָּה וְצָפוֹנָה וָנֶגְבָּה וְכָל־חַיּוֹת לֹא־יַעַמְדוּ לְפָנָיו וְאֵין מַצִּיל מִיָּדוֹ וְעָשָׂה כִרְצֹנוֹ וְהִגְדִּיל׃",
+      "tr": "ra'iti et-ha'ayil menaggeach yamma vetsafona vanegba vekhol-chayyot lo-ya'amdu lefanav ve'en matsil miyyado ve'asa khirtsono vehigdil."
+     }
+    },
+    {
+     "zh": "我正在思索的时候，看哪，有一只公山羊从西边来，走遍全地的表面，脚不沾地；这只山羊两眼之间有一只显眼的角。",
+     "old": {
+      "who": "和合本",
+      "text": "我正思想的时候、见有一只公山羊从西而来、遍行全地、脚不沾尘．这山羊两眼当中、有一非常的角。"
+     },
+     "sa": {
+      "text": "וַאֲנִי הָיִיתִי מֵבִין וְהִנֵּה צְפִיר־הָעִזִּים בָּא מִן־הַמַּעֲרָב עַל־פְּנֵי כָל־הָאָרֶץ וְאֵין נוֹגֵעַ בָּאָרֶץ וְהַצָּפִיר קֶרֶן חָזוּת בֵּין עֵינָיו׃",
+      "tr": "va'ani hayiti mevin vehinne tsefir-ha'izzim ba min-hamma'arav al-pene khol-ha'arets ve'en nogea' ba'arets vehatsafir qeren chazut ben enav."
+     }
+    },
+    {
+     "zh": "它来到我看见站在河边、有两只角的那只公绵羊跟前，怒气冲冲，使足了劲向它冲去。",
+     "old": {
+      "who": "和合本",
+      "text": "他往我所看见站在河边、有双角的公绵羊那里去、大发忿怒、向他直闯。"
+     },
+     "sa": {
+      "text": "וַיָּבֹא עַד־הָאַיִל בַּעַל הַקְּרָנַיִם אֲשֶׁר רָאִיתִי עֹמֵד לִפְנֵי הָאֻבָל וַיָּרָץ אֵלָיו בַּחֲמַת כֹּחוֹ׃",
+      "tr": "vayyavo ad-ha'ayil ba'al haqqeranayim asher ra'iti omed lifne ha'uval vayyarats elav bachamat kocho."
+     }
+    },
+    {
+     "zh": "我看见它靠近公绵羊，对它怒不可遏，撞倒公绵羊，折断它的两只角；公绵羊没有力气在它面前站住。公山羊把它摔在地上，用脚践踏；没有谁能救公绵羊脱离它的手。",
+     "old": {
+      "who": "和合本",
+      "text": "我见公山羊就近公绵羊、向他发烈怒、抵触他．折断他的两角、绵羊在他面前站立不住、他将绵羊触倒在地、用脚践踏、没有能救绵羊脱离他手的。"
+     },
+     "sa": {
+      "text": "וּרְאִיתִיו מַגִּיעַ אֵצֶל הָאַיְל וַיִּתְמַרְמַר אֵלָיו וַיַּךְ אֶת־הָאַיִל וַיְשַׁבֵּר אֶת־שְׁתֵּי קְרָנָיו וְלֹא־הָיָה כֹחַ בָּאַיִל לַעֲמֹד לְפָנָיו וַיַּשְׁלִיכֵהוּ אַרְצָה וַיִּרְמְסֵהוּ וְלֹא־הָיָה מַצִּיל לָאַיִל מִיָּדוֹ׃",
+      "tr": "ure'itiv maggia' etsel ha'ayl vayyitmarmar elav vayyakh et-ha'ayil vayshabber et-shete qeranav velo-haya khoach ba'ayil la'amod lefanav vayyashlikhehu artsa vayyirmesehu velo-haya matsil la'ayil miyyado."
+     }
+    },
+    {
+     "zh": "公山羊变得极其大；它正强盛的时候，那只大角折断了；在它下面长出四只显眼的角，朝着天的四方。",
+     "old": {
+      "who": "和合本",
+      "text": "这山羊极其自高自大、正强盛的时候、那大角折断了．又在角根上向天的四方、（方原文作风）长出四个非常的角来。"
+     },
+     "sa": {
+      "text": "וּצְפִיר הָעִזִּים הִגְדִּיל עַד־מְאֹד וּכְעָצְמוֹ נִשְׁבְּרָה הַקֶּרֶן הַגְּדוֹלָה וַתַּעֲלֶנָה חָזוּת אַרְבַּע תַּחְתֶּיהָ לְאַרְבַּע רוּחוֹת הַשָּׁמָיִם׃",
+      "tr": "utsefir ha'izzim higdil ad-me'od ukhe'atsmo nishbera haqqeren haggedola vatta'alena chazut arba' tachteha le'arba' ruchot hashamayim."
+     }
+    },
+    {
+     "zh": "那四只角里有一只，又长出一只角，起初很小，后来向南、向东，向荣美（之地），越长越大。",
+     "old": {
+      "who": "和合本",
+      "text": "四角之中、有一角长出一个小角、向南、向东、向荣美之地、渐渐成为强大。"
+     },
+     "sa": {
+      "text": "וּמִן־הָאַחַת מֵהֶם יָצָא קֶרֶן־אַחַת מִצְּעִירָה וַתִּגְדַּל־יֶתֶר אֶל־הַנֶּגֶב וְאֶל־הַמִּזְרָח וְאֶל־הַצֶּבִי׃",
+      "tr": "umin-ha'achat mehem yatsa qeren-achat mitse'ira vattigdal-yeter el-hannegev ve'el-hammizrach ve'el-hatsevi."
+     }
+    },
+    {
+     "zh": "它长大，大到碰着天上的军队；它把一些军队和星星扔落在地上，用脚践踏。",
+     "old": {
+      "who": "和合本",
+      "text": "他渐渐强大、高及天象、将些天象和星宿抛落在地、用脚践踏。",
+      "notes": [
+       {
+        "w": "天象",
+        "note": "原文是「军队」，和第 11、12、13 节的「军队」是同一个词。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַתִּגְדַּל עַד־צְבָא הַשָּׁמָיִם וַתַּפֵּל אַרְצָה מִן־הַצָּבָא וּמִן־הַכּוֹכָבִים וַתִּרְמְסֵם׃",
+      "tr": "vattigdal ad-tseva hashamayim vattappel artsa min-hatsava umin-hakkokhavim vattirmesem."
+     }
+    },
+    {
+     "zh": "它又自高自大，一直大到军队的统帅那里；常献的（指每天定时献上的祭）从统帅那里被夺走，他圣所（敬拜的地方）的根基也被抛倒。",
+     "old": {
+      "who": "和合本",
+      "text": "并且他自高自大、以为高及天象之君．除掉常献给君的燔祭、毁坏君的圣所。",
+      "notes": [
+       {
+        "w": "燔祭",
+        "note": "原文只有「常」字（那常献的），没有写「燔祭」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְעַד שַׂר־הַצָּבָא הִגְדִּיל וּמִמֶּנּוּ הוּרַם הַתָּמִיד וְהֻשְׁלַךְ מְכוֹן מִקְדָּשׁוֹ׃",
+      "tr": "ve'ad sar-hatsava higdil umimmennu huram hattamid vehushlakh mekhon miqdasho."
+     }
+    },
+    {
+     "zh": "有一支军队，因着过犯，连同那常献的被交了出去；它把真理抛在地上，它做了，也成功了。",
+     "old": {
+      "who": "和合本",
+      "text": "因罪过的缘故、有军旅和常献的燔祭交付他、他将真理抛在地上、任意而行、无不顺利。"
+     },
+     "sa": {
+      "text": "וְצָבָא תִּנָּתֵן עַל־הַתָּמִיד בְּפָשַׁע וְתַשְׁלֵךְ אֱמֶת אַרְצָה וְעָשְׂתָה וְהִצְלִיחָה׃",
+      "tr": "vetsava tinnaten al-hattamid befasha' vetashlekh emet artsa ve'asta vehitslicha."
+     }
+    },
+    {
+     "zh": "我听见一位圣者在说话；另有一位圣者对那位说话的说：「这个异象说的是那常献的、使人荒凉的过犯，和圣所与军队被交出去践踏，要到几时呢？」",
+     "old": {
+      "who": "和合本",
+      "text": "我听见有一位圣者说话、又有一位圣者问那说话的圣者、说、这除掉常献的燔祭、和施行毁坏的罪过、将圣所与军旅践踏的异象、（军旅或作以色列的军）要到几时才应验呢。"
+     },
+     "sa": {
+      "text": "וָאֶשְׁמְעָה אֶחָד־קָדוֹשׁ מְדַבֵּר וַיֹּאמֶר אֶחָד קָדוֹשׁ לַפַּלְמוֹנִי הַמְדַבֵּר עַד־מָתַי הֶחָזוֹן הַתָּמִיד וְהַפֶּשַׁע שֹׁמֵם תֵּת וְקֹדֶשׁ וְצָבָא מִרְמָס׃",
+      "tr": "va'eshme'a echad-qadosh medabber vayyomer echad qadosh lappalmoni hamdabber ad-matay hechazon hattamid vehappesha' shomem tet veqodesh vetsava mirmas."
+     }
+    },
+    {
+     "zh": "他对我说：「到两千三百个晚上和早晨，圣所就要得回公道。」",
+     "old": {
+      "who": "和合本",
+      "text": "他对我说、到二千三百日圣所就必洁净。",
+      "notes": [
+       {
+        "w": "洁净",
+        "note": "原文这个词的字面意思是「被证明为对」「恢复到正确的样子」，没有「洁净」这个字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֵלַי עַד עֶרֶב בֹּקֶר אַלְפַּיִם וּשְׁלֹשׁ מֵאוֹת וְנִצְדַּק קֹדֶשׁ׃",
+      "tr": "vayyomer elay ad erev boqer alpayim ushelosh me'ot venitsdaq qodesh."
+     }
+    },
+    {
+     "zh": "我但以理看见了这个异象，就想弄明白它；看哪，有一位形状像男子的站在我面前。",
+     "old": {
+      "who": "和合本",
+      "text": "我但以理见了这异象、愿意明白其中的意思、忽有一位形状像人的、站在我面前。"
+     },
+     "sa": {
+      "text": "וַיְהִי בִּרְאֹתִי אֲנִי דָנִיֵּאל אֶת־הֶחָזוֹן וָאֲבַקְשָׁה בִינָה וְהִנֵּה עֹמֵד לְנֶגְדִּי כְּמַרְאֵה־גָבֶר׃",
+      "tr": "vayhi bir'oti ani daniyyel et-hechazon va'avaqsha vina vehinne omed lenegdi kemar'e-gaver."
+     }
+    },
+    {
+     "zh": "我听见一个人的声音，从乌莱河两岸之间喊着说：「加百列，要使这个人明白这个异象。」",
+     "old": {
+      "who": "和合本",
+      "text": "我又听见乌莱河两岸中有人声呼叫说、加百列阿、要使此人明白这异象。"
+     },
+     "sa": {
+      "text": "וָאֶשְׁמַע קוֹל־אָדָם בֵּין אוּלָי וַיִּקְרָא וַיֹּאמַר גַּבְרִיאֵל הָבֵן לְהַלָּז אֶת־הַמַּרְאֶה׃",
+      "tr": "va'eshma' qol-adam ben ulay vayyiqra vayyomar gavri'el haven lehallaz et-hammar'e."
+     }
+    },
+    {
+     "zh": "他就来到我站的地方；他一来，我就害怕，扑倒在地，脸伏着。他对我说：「人子啊，你要明白，因为这个异象是关乎末期的。」",
+     "old": {
+      "who": "和合本",
+      "text": "他便来到我所站的地方．他一来、我就惊慌俯伏在地．他对我说、人子阿、你要明白、因为这是关乎末后的异象。"
+     },
+     "sa": {
+      "text": "וַיָּבֹא אֵצֶל עָמְדִי וּבְבֹאוֹ נִבְעַתִּי וָאֶפְּלָה עַל־פָּנָי וַיֹּאמֶר אֵלַי הָבֵן בֶּן־אָדָם כִּי לְעֶת־קֵץ הֶחָזוֹן׃",
+      "tr": "vayyavo etsel amdi uvevo'o niv'atti va'eppela al-panay vayyomer elay haven ben-adam ki le'et-qets hechazon."
+     }
+    },
+    {
+     "zh": "他和我说话的时候，我脸伏在地上，沉沉地睡着了。他摸了我，扶我站起来，站在我原来站的地方。",
+     "old": {
+      "who": "和合本",
+      "text": "他与我说话的时候、我面伏在地沉睡．他就摸我、扶我站起来、"
+     },
+     "sa": {
+      "text": "וּבְדַבְּרוֹ עִמִּי נִרְדַּמְתִּי עַל־פָּנַי אָרְצָה וַיִּגַּע־בִּי וַיַּעֲמִידֵנִי עַל־עָמְדִי׃",
+      "tr": "uvedabbero immi nirdamti al-panay artsa vayyigga'-bi vayya'amideni al-amdi."
+     }
+    },
+    {
+     "zh": "他说：「看哪，我要使你知道，愤怒的末了会发生什么，因为这是关乎指定的末期的。",
+     "old": {
+      "who": "和合本",
+      "text": "说我要指示你恼怒临完必有的事、因为这是关乎末后的定期。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הִנְנִי מוֹדִיעֲךָ אֵת אֲשֶׁר־יִהְיֶה בְּאַחֲרִית הַזָּעַם כִּי לְמוֹעֵד קֵץ׃",
+      "tr": "vayyomer hineni modi'akha et asher-yihye be'acharit hazza'am ki lemo'ed qets."
+     }
+    },
+    {
+     "zh": "你看见的那只有两只角的公绵羊，就是玛代和波斯（都在今伊朗一带）的诸王。",
+     "old": {
+      "who": "和合本",
+      "text": "你所看见双角的公绵羊、就是玛代和波斯王。"
+     },
+     "sa": {
+      "text": "הָאַיִל אֲשֶׁר־רָאִיתָ בַּעַל הַקְּרָנָיִם מַלְכֵי מָדַי וּפָרָס׃",
+      "tr": "ha'ayil asher-ra'ita ba'al haqqeranayim malkhe maday ufaras."
+     }
+    },
+    {
+     "zh": "那只长毛的公山羊，就是希腊（原文是「雅完」）的王；两眼之间的那只大角，就是第一个王。",
+     "old": {
+      "who": "和合本",
+      "text": "那公山羊、就是希腊王．（希腊原文作雅完下同）两眼当中的大角、就是头一王。"
+     },
+     "sa": {
+      "text": "וְהַצָּפִיר הַשָּׂעִיר מֶלֶךְ יָוָן וְהַקֶּרֶן הַגְּדוֹלָה אֲשֶׁר בֵּין־עֵינָיו הוּא הַמֶּלֶךְ הָרִאשׁוֹן׃",
+      "tr": "vehatsafir hassa'ir melekh yavan vehaqqeren haggedola asher ben-enav hu hammelekh harishon."
+     }
+    },
+    {
+     "zh": "那只折断的角，在它下面长出的四只角，就是四个王国要从那一国里兴起，但力量都不及那第一个王。",
+     "old": {
+      "who": "和合本",
+      "text": "至于那折断了的角、在其根上又长出四角、这四角就是四国、必从这国里兴起来、只是权势都不及他。"
+     },
+     "sa": {
+      "text": "וְהַנִּשְׁבֶּרֶת וַתַּעֲמֹדְנָה אַרְבַּע תַּחְתֶּיהָ אַרְבַּע מַלְכֻיוֹת מִגּוֹי יַעֲמֹדְנָה וְלֹא בְכֹחוֹ׃",
+      "tr": "vehannishberet vatta'amodna arba' tachteha arba' malkhuyot miggoy ya'amodna velo vekhocho."
+     }
+    },
+    {
+     "zh": "在这些王国的末期，到了犯过的人都犯满了的时候，要有一个脸面凶狠、精通诡谋的王兴起。",
+     "old": {
+      "who": "和合本",
+      "text": "这四国末时、犯法的人罪恶满盈、必有一王兴起、面貌凶恶、能用双关的诈语。"
+     },
+     "sa": {
+      "text": "וּבְאַחֲרִית מַלְכוּתָם כְּהָתֵם הַפֹּשְׁעִים יַעֲמֹד מֶלֶךְ עַז־פָּנִים וּמֵבִין חִידוֹת׃",
+      "tr": "uve'acharit malkhutam kehatem happosh'im ya'amod melekh az-panim umevin chidot."
+     }
+    },
+    {
+     "zh": "他的力量会变得强大，却不是靠他自己的力量；他要毁灭到令人吃惊的地步，做事顺利，随心而行；他要毁灭强大的人，和圣者们的民。",
+     "old": {
+      "who": "和合本",
+      "text": "他的权柄必大、却不是因自己的能力、他必行非常的毁灭、事情顺利、任意而行．又必毁灭有能力的和圣民。"
+     },
+     "sa": {
+      "text": "וְעָצַם כֹּחוֹ וְלֹא בְכֹחוֹ וְנִפְלָאוֹת יַשְׁחִית וְהִצְלִיחַ וְעָשָׂה וְהִשְׁחִית עֲצוּמִים וְעַם־קְדֹשִׁים׃",
+      "tr": "ve'atsam kocho velo vekhocho venifla'ot yashchit vehitsliach ve'asa vehishchit atsumim ve'am-qedoshim."
+     }
+    },
+    {
+     "zh": "他靠自己的聪明，使诡计在他手里成功；他心里自高自大，在人安稳无防的时候毁灭许多人；他还要站起来对抗众首领的首领，最后却不经人手就被折断。",
+     "old": {
+      "who": "和合本",
+      "text": "他用权术成就手中的诡计、心里自高自大、在人坦然无备的时候、毁灭多人．又要站起来攻击万君之君、至终却非因人手而灭亡。"
+     },
+     "sa": {
+      "text": "וְעַל־שִׂכְלוֹ וְהִצְלִיחַ מִרְמָה בְּיָדוֹ וּבִלְבָבוֹ יַגְדִּיל וּבְשַׁלְוָה יַשְׁחִית רַבִּים וְעַל שַׂר־שָׂרִים יַעֲמֹד וּבְאֶפֶס יָד יִשָּׁבֵר׃",
+      "tr": "ve'al-sikhlo vehitsliach mirma beyado uvilvavo yagdil uveshalva yashchit rabbim ve'al sar-sarim ya'amod uve'efes yad yishaver."
+     }
+    },
+    {
+     "zh": "那关于晚上和早晨的异象，所说的是真的；但你要把这个异象封起来，因为它是关乎许多日子以后的。」",
+     "old": {
+      "who": "和合本",
+      "text": "所说二千三百日的异象是真的、但你要将这异象封住、因为关乎后来许多的日子。"
+     },
+     "sa": {
+      "text": "וּמַרְאֵה הָעֶרֶב וְהַבֹּקֶר אֲשֶׁר נֶאֱמַר אֱמֶת הוּא וְאַתָּה סְתֹם הֶחָזוֹן כִּי לְיָמִים רַבִּים׃",
+      "tr": "umar'e ha'erev vehabboqer asher ne'emar emet hu ve'atta setom hechazon ki leyamim rabbim."
+     }
+    },
+    {
+     "zh": "我但以理软弱了，病了好几天；然后起来，办理王的事务。我对这个异象感到惊讶，却没有人明白。",
+     "old": {
+      "who": "和合本",
+      "text": "于是我但以理昏迷不醒、病了数日、然后起来办理王的事务．我因这异象惊奇、却无人能明白其中的意思。"
+     },
+     "sa": {
+      "text": "וַאֲנִי דָנִיֵּאל נִהְיֵיתִי וְנֶחֱלֵיתִי יָמִים וָאָקוּם וָאֶעֱשֶׂה אֶת־מְלֶאכֶת הַמֶּלֶךְ וָאֶשְׁתּוֹמֵם עַל־הַמַּרְאֶה וְאֵין מֵבִין׃",
+      "tr": "va'ani daniyyel nihyeti venecheleti yamim va'aqum va'e'ese et-melekhet hammelekh va'eshtomem al-hammar'e ve'en mevin."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 9 章 · 但以理的祷告和七十个七",
+   "no": 9,
+   "intro": "但以理读到耶路撒冷荒凉要满七十年，就禁食，替百姓认罪求恩。加百列来对他说：为他的百姓和圣城，已经定了七十个七。",
+   "verses": [
+    {
+     "zh": "亚哈随鲁的儿子大利乌，是玛代人的后裔，被立为迦勒底人的国（就是巴比伦）的王；这是他作王的第一年。",
+     "old": {
+      "who": "和合本",
+      "text": "玛代族、亚哈随鲁的儿子大利乌、立为迦勒底国的王元年、"
+     },
+     "sa": {
+      "text": "בִּשְׁנַת אַחַת לְדָרְיָוֶשׁ בֶּן־אֲחַשְׁוֵרוֹשׁ מִזֶּרַע מָדָי אֲשֶׁר הָמְלַךְ עַל מַלְכוּת כַּשְׂדִּים׃",
+      "tr": "bishnat achat ledaryavesh ben-achashverosh mizzera' maday asher hamlakh al malkhut kasdim."
+     }
+    },
+    {
+     "zh": "就在他作王的第一年，我但以理从书卷里弄明白了一个年数：耶和华（上帝的名字）的话临到先知（替上帝传话的人）耶利米，说耶路撒冷的废墟要满七十年。",
+     "old": {
+      "who": "和合本",
+      "text": "就是他在位第一年、我但以理从书上得知耶和华的话临到先知耶利米、论耶路撒冷荒凉的年数、七十年为满。"
+     },
+     "sa": {
+      "text": "בִּשְׁנַת אַחַת לְמָלְכוֹ אֲנִי דָּנִיֵּאל בִּינֹתִי בַּסְּפָרִים מִסְפַּר הַשָּׁנִים אֲשֶׁר הָיָה דְבַר־יְהוָה אֶל־יִרְמִיָה הַנָּבִיא לְמַלֹּאות לְחָרְבוֹת יְרוּשָׁלִַם שִׁבְעִים שָׁנָה׃",
+      "tr": "bishnat achat lemalkho ani daniyyel binoti bassefarim mispar hashanim asher haya devar-YHWH el-yirmiya hannavi lemallovt lecharvot yerushalim shiv'im shana."
+     }
+    },
+    {
+     "zh": "我就转脸向着主上帝，用禁食、麻布和炭灰（披上粗布、坐在灰里，是悲痛认罪的表示），祷告恳求。",
+     "old": {
+      "who": "和合本",
+      "text": "我便禁食、披麻蒙灰、定意向主神祈祷恳求。"
+     },
+     "sa": {
+      "text": "וָאֶתְּנָה אֶת־פָּנַי אֶל־אֲדֹנָי הָאֱלֹהִים לְבַקֵּשׁ תְּפִלָּה וְתַחֲנוּנִים בְּצוֹם וְשַׂק וָאֵפֶר׃",
+      "tr": "va'ettena et-panay el-adonay ha'elohim levaqqesh tefilla vetachanunim betsom vesaq va'efer."
+     }
+    },
+    {
+     "zh": "我向耶和华我的上帝祷告，认罪，说：「啊，主，大而可畏的上帝，向爱他、守他诫命的人守约（郑重立下的约定）、施慈爱（守约不变的爱）的上帝！",
+     "old": {
+      "who": "和合本",
+      "text": "我向耶和华我的神祈祷、认罪、说、主阿、大而可畏的神、向爱主守主诫命的人、守约施慈爱．"
+     },
+     "sa": {
+      "text": "וָאֶתְפַּלְלָה לַיהוָה אֱלֹהַי וָאֶתְוַדֶּה וָאֹמְרָה אָנָּא אֲדֹנָי הָאֵל הַגָּדוֹל וְהַנּוֹרָא שֹׁמֵר הַבְּרִית וְהַחֶסֶד לְאֹהֲבָיו וּלְשֹׁמְרֵי מִצְוֺתָיו׃",
+      "tr": "va'etpalela la-YHWH elohay va'etvadde va'omera anna adonay ha'el haggadol vehannora shomer habberit vehachesed le'ohavav uleshomre mitsvotav."
+     }
+    },
+    {
+     "zh": "我们犯了罪，作了孽，行了恶，反叛了，偏离了你的诫命和你的典章。",
+     "old": {
+      "who": "和合本",
+      "text": "我们犯罪作孽、行恶叛逆、偏离你的诫命典章．"
+     },
+     "sa": {
+      "text": "חָטָאנוּ וְעָוִינוּ הִרְשַׁעְנוּ וּמָרָדְנוּ וְסוֹר מִמִּצְוֺתֶךָ וּמִמִּשְׁפָּטֶיךָ׃",
+      "tr": "chatanu ve'avinu hirsha'nu umaradnu vesor mimmitsvotekha umimmishpatekha."
+     }
+    },
+    {
+     "zh": "我们没有听你的仆人，众先知，他们奉你的名对我们的君王、首领、祖先，和国中所有的百姓说的话。",
+     "old": {
+      "who": "和合本",
+      "text": "没有听从你仆人众先知、奉你名向我们君王、首领、列祖、和国中一切百姓所说的话。"
+     },
+     "sa": {
+      "text": "וְלֹא שָׁמַעְנוּ אֶל־עֲבָדֶיךָ הַנְּבִיאִים אֲשֶׁר דִּבְּרוּ בְּשִׁמְךָ אֶל־מְלָכֵינוּ שָׂרֵינוּ וַאֲבֹתֵינוּ וְאֶל כָּל־עַם הָאָרֶץ׃",
+      "tr": "velo shama'nu el-avadekha hannevi'im asher dibberu beshimkha el-melakhenu sarenu va'avotenu ve'el kol-am ha'arets."
+     }
+    },
+    {
+     "zh": "主啊，公义属于你，脸上蒙羞属于我们，像今天这样：属于犹大人、耶路撒冷的居民，和所有的以色列人，无论近的、远的，在你赶散他们去的各国之中，因为他们对你不忠，做了不忠的事。",
+     "old": {
+      "who": "和合本",
+      "text": "主阿、你是公义的、我们是脸上蒙羞的．因我们犹大人、和耶路撒冷的居民、并以色列众人、或在近处、或在远处、被你赶到各国的人、都得罪了你、正如今日一样。"
+     },
+     "sa": {
+      "text": "לְךָ אֲדֹנָי הַצְּדָקָה וְלָנוּ בֹּשֶׁת הַפָּנִים כַּיּוֹם הַזֶּה לְאִישׁ יְהוּדָה וּלְיוֹשְׁבֵי יְרוּשָׁלִַם וּלְכָל־יִשְׂרָאֵל הַקְּרֹבִים וְהָרְחֹקִים בְּכָל־הָאֲרָצוֹת אֲשֶׁר הִדַּחְתָּם שָׁם בְּמַעֲלָם אֲשֶׁר מָעֲלוּ־בָךְ׃",
+      "tr": "lekha adonay hatsedaqa velanu boshet happanim kayyom hazze le'ish yehuda uleyoshve yerushalam ulekhol-yisra'el haqqerovim veharchoqim bekhol-ha'aratsot asher hiddachtam sham bema'alam asher ma'alu-vakh."
+     }
+    },
+    {
+     "zh": "耶和华啊，羞愧属于我们，属于我们的君王、首领和祖先，因为我们得罪了你。",
+     "old": {
+      "who": "和合本",
+      "text": "主阿、我们和我们的君王、首领、列祖、因得罪了你、就都脸上蒙羞。"
+     },
+     "sa": {
+      "text": "יְהוָה לָנוּ בֹּשֶׁת הַפָּנִים לִמְלָכֵינוּ לְשָׂרֵינוּ וְלַאֲבֹתֵינוּ אֲשֶׁר חָטָאנוּ לָךְ׃",
+      "tr": "YHWH lanu boshet happanim limlakhenu lesarenu vela'avotenu asher chatanu lakh."
+     }
+    },
+    {
+     "zh": "怜悯和赦免属于主我们的上帝，因为我们反叛了他，",
+     "old": {
+      "who": "和合本",
+      "text": "主、我们的神、是怜悯饶恕人的、我们却违背了他、"
+     },
+     "sa": {
+      "text": "לַאדֹנָי אֱלֹהֵינוּ הָרַחֲמִים וְהַסְּלִחוֹת כִּי מָרַדְנוּ בּוֹ׃",
+      "tr": "ladonay elohenu harachamim vehasselichot ki maradnu bo."
+     }
+    },
+    {
+     "zh": "也没有听耶和华我们上帝的声音，没有照着他借着他的仆人众先知摆在我们面前的律法（上帝给以色列人的教导和规条）去行。",
+     "old": {
+      "who": "和合本",
+      "text": "也没有听从耶和华我们神的话、没有遵行他藉仆人众先知向我们所陈明的律法。"
+     },
+     "sa": {
+      "text": "וְלֹא שָׁמַעְנוּ בְּקוֹל יְהוָה אֱלֹהֵינוּ לָלֶכֶת בְּתוֹרֹתָיו אֲשֶׁר נָתַן לְפָנֵינוּ בְּיַד עֲבָדָיו הַנְּבִיאִים׃",
+      "tr": "velo shama'nu beqol YHWH elohenu lalekhet betorotav asher natan lefanenu beyad avadav hannevi'im."
+     }
+    },
+    {
+     "zh": "所有的以色列人都违犯了你的律法，偏离了，不肯听你的声音。所以咒诅和誓言倾倒在我们身上，就是上帝的仆人摩西的律法书里写着的，因为我们得罪了他。",
+     "old": {
+      "who": "和合本",
+      "text": "以色列众人都犯了你的律法、偏行、不听从你的话、因此、在你仆人摩西律法上所写的咒诅、和誓言、都倾在我们身上、因我们得罪了神。"
+     },
+     "sa": {
+      "text": "וְכָל־יִשְׂרָאֵל עָבְרוּ אֶת־תּוֹרָתֶךָ וְסוֹר לְבִלְתִּי שְׁמוֹעַ בְּקֹלֶךָ וַתִּתַּךְ עָלֵינוּ הָאָלָה וְהַשְּׁבֻעָה אֲשֶׁר כְּתוּבָה בְּתוֹרַת מֹשֶׁה עֶבֶד־הָאֱלֹהִים כִּי חָטָאנוּ לוֹ׃",
+      "tr": "vekhol-yisra'el averu et-toratekha vesor levilti shemoa' beqolekha vattittakh alenu ha'ala vehashevu'a asher ketuva betorat moshe eved-ha'elohim ki chatanu lo."
+     }
+    },
+    {
+     "zh": "他实现了他说过的话，就是他对我们、也对审判我们的那些官长说过的话，使一场大灾祸临到我们；普天之下，从来没有像在耶路撒冷发生的这样的事。",
+     "old": {
+      "who": "和合本",
+      "text": "他使大灾祸临到我们、成就了警戒我们和审判我们官长的话．原来在普天之下、未曾行过像在耶路撒冷所行的。"
+     },
+     "sa": {
+      "text": "וַיָּקֶם אֶת־דְּבָרוֹ אֲשֶׁר־דִּבֶּר עָלֵינוּ וְעַל שֹׁפְטֵינוּ אֲשֶׁר שְׁפָטוּנוּ לְהָבִיא עָלֵינוּ רָעָה גְדֹלָה אֲשֶׁר לֹא־נֶעֶשְׂתָה תַּחַת כָּל־הַשָּׁמַיִם כַּאֲשֶׁר נֶעֶשְׂתָה בִּירוּשָׁלִָם׃",
+      "tr": "vayyaqem et-devaro asher-dibber alenu ve'al shofetenu asher shefatunu lehavi alenu ra'a gedola asher lo-ne'esta tachat kol-hashamayim ka'asher ne'esta birushalim."
+     }
+    },
+    {
+     "zh": "正如摩西的律法书上写的，这一切灾祸都临到了我们身上；我们却没有去求耶和华我们的上帝施恩，使我们转离自己的罪孽，领悟你的真实。",
+     "old": {
+      "who": "和合本",
+      "text": "这一切灾祸临到我们身上、是照摩西律法上所写的、我们却没有求耶和华我们神的恩典、使我们回头离开罪孽、明白你的真理。"
+     },
+     "sa": {
+      "text": "כַּאֲשֶׁר כָּתוּב בְּתוֹרַת מֹשֶׁה אֵת כָּל־הָרָעָה הַזֹּאת בָּאָה עָלֵינוּ וְלֹא־חִלִּינוּ אֶת־פְּנֵי יְהוָה אֱלֹהֵינוּ לָשׁוּב מֵעֲוֺנֵנוּ וּלְהַשְׂכִּיל בַּאֲמִתֶּךָ׃",
+      "tr": "ka'asher katuv betorat moshe et kol-hara'a hazzot ba'a alenu velo-chillinu et-pene YHWH elohenu lashuv me'avonenu ulehaskil ba'amittekha."
+     }
+    },
+    {
+     "zh": "所以耶和华一直留意着这灾祸，就把它降在我们身上；因为耶和华我们的上帝所做的一切事都是公义的，我们却没有听他的声音。",
+     "old": {
+      "who": "和合本",
+      "text": "所以耶和华留意使这灾祸临到我们身上、因为耶和华我们的神在他所行的事上、都是公义．我们并没有听从他的话。"
+     },
+     "sa": {
+      "text": "וַיִּשְׁקֹד יְהוָה עַל־הָרָעָה וַיְבִיאֶהָ עָלֵינוּ כִּי־צַדִּיק יְהוָה אֱלֹהֵינוּ עַל־כָּל־מַעֲשָׂיו אֲשֶׁר עָשָׂה וְלֹא שָׁמַעְנוּ בְּקֹלוֹ׃",
+      "tr": "vayyishqod YHWH al-hara'a vayvi'eha alenu ki-tsaddiq YHWH elohenu al-kol-ma'asav asher asa velo shama'nu beqolo."
+     }
+    },
+    {
+     "zh": "现在，主我们的上帝啊，你曾用有力的手把你的百姓从埃及地领出来，使自己有了名声，直到今天；我们犯了罪，作了恶。",
+     "old": {
+      "who": "和合本",
+      "text": "主我们的神阿、你曾用大能的手领你的子民出埃及地、使自己得了名、正如今日一样．我们犯了罪、作了恶。"
+     },
+     "sa": {
+      "text": "וְעַתָּה אֲדֹנָי אֱלֹהֵינוּ אֲשֶׁר הוֹצֵאתָ אֶת־עַמְּךָ מֵאֶרֶץ מִצְרַיִם בְּיָד חֲזָקָה וַתַּעַשׂ־לְךָ שֵׁם כַּיּוֹם הַזֶּה חָטָאנוּ רָשָׁעְנוּ׃",
+      "tr": "ve'atta adonay elohenu asher hotseta et-ammekha me'erets mitsrayim beyad chazaqa vatta'as-lekha shem kayyom hazze chatanu rasha'enu."
+     }
+    },
+    {
+     "zh": "主啊，求你照着你一切公义的作为，使你的怒气和愤怒从你的城耶路撒冷、你的圣山转开；因为我们的罪和我们祖先的罪孽，耶路撒冷和你的百姓成了我们四围所有人的羞辱。",
+     "old": {
+      "who": "和合本",
+      "text": "主阿、求你按你的大仁大义、使你的怒气和忿怒转离你的城耶路撒冷、就是你的圣山．耶路撒冷和你的子民、因我们的罪恶和我们列祖的罪孽、被四围的人羞辱。",
+      "notes": [
+       {
+        "w": "大仁大义",
+        "note": "原文是「你一切公义的作为」，没有「仁」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "אֲדֹנָי כְּכָל־צִדְקֹתֶךָ יָשָׁב־נָא אַפְּךָ וַחֲמָתְךָ מֵעִירְךָ יְרוּשָׁלִַם הַר־קָדְשֶׁךָ כִּי בַחֲטָאֵינוּ וּבַעֲוֺנוֹת אֲבֹתֵינוּ יְרוּשָׁלִַם וְעַמְּךָ לְחֶרְפָּה לְכָל־סְבִיבֹתֵינוּ׃",
+      "tr": "adonay kekhol-tsidqotekha yashav-na appekha vachamatkha me'irkha yerushalim har-qodshekha ki vachata'enu uva'avonot avotenu yerushalim ve'ammekha lecherpa lekhol-sevivotenu."
+     }
+    },
+    {
+     "zh": "现在，我们的上帝啊，求你听你仆人的祷告和恳求，为了主的缘故，使你的脸光照你荒凉的圣所（敬拜你的地方）。",
+     "old": {
+      "who": "和合本",
+      "text": "我们的神阿、现在求你垂听仆人的祈祷恳求、为自己使脸光照你荒凉的圣所。",
+      "notes": [
+       {
+        "w": "为自己",
+        "note": "原文是「为了主的缘故」；这一句里的「主」是第三人称，字面不是「为你自己」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְעַתָּה שְׁמַע אֱלֹהֵינוּ אֶל־תְּפִלַּת עַבְדְּךָ וְאֶל־תַּחֲנוּנָיו וְהָאֵר פָּנֶיךָ עַל־מִקְדָּשְׁךָ הַשָּׁמֵם לְמַעַן אֲדֹנָי׃",
+      "tr": "ve'atta shema' elohenu el-tefillat avdekha ve'el-tachanunav veha'er panekha al-miqdashkha hashamem lema'an adonay."
+     }
+    },
+    {
+     "zh": "我的上帝啊，求你侧耳而听，睁眼而看，看我们荒凉的景象，和以你的名字称呼的城；我们把恳求摆在你面前，不是靠我们的义，而是靠你极大的怜悯。",
+     "old": {
+      "who": "和合本",
+      "text": "我的神阿、求你侧耳而听、睁眼而看、眷顾我们荒凉之地、和称为你名下的城．我们在你面前恳求、原不是因自己的义、乃因你的大怜悯。"
+     },
+     "sa": {
+      "text": "הַטֵּה אֱלֹהַי אָזְנְךָ וּשֲׁמָע פְּקַח עֵינֶיךָ וּרְאֵה שֹׁמְמֹתֵינוּ וְהָעִיר אֲשֶׁר־נִקְרָא שִׁמְךָ עָלֶיהָ כִּי לֹא עַל־צִדְקֹתֵינוּ אֲנַחְנוּ מַפִּילִים תַּחֲנוּנֵינוּ לְפָנֶיךָ כִּי עַל־רַחֲמֶיךָ הָרַבִּים׃",
+      "tr": "hatte elohay aznekha ushama' peqach enekha ure'e shomemotenu veha'ir asher-niqra shimkha aleha ki lo al-tsidqotenu anachnu mappilim tachanunenu lefanekha ki al-rachamekha harabbim."
+     }
+    },
+    {
+     "zh": "主啊，求你听！主啊，求你赦免！主啊，求你留意，并且去做，不要拖延！我的上帝啊，这是为了你自己；因为你的名字，是在你的城和你的百姓身上称呼的。」",
+     "old": {
+      "who": "和合本",
+      "text": "求主垂听、求主赦免、求主应允而行、为你自己不要迟延、我的神阿、因这城和这民、都是称为你名下的。"
+     },
+     "sa": {
+      "text": "אֲדֹנָי שְׁמָעָה אֲדֹנָי סְלָחָה אֲדֹנָי הַקֲשִׁיבָה וַעֲשֵׂה אַל־תְּאַחַר לְמַעֲנְךָ אֱלֹהַי כִּי־שִׁמְךָ נִקְרָא עַל־עִירְךָ וְעַל־עַמֶּךָ׃",
+      "tr": "adonay shema'a adonay selacha adonay haqashiva va'ase al-te'achar lema'ankha elohay ki-shimkha niqra al-irkha ve'al-ammekha."
+     }
+    },
+    {
+     "zh": "我还在说话、祷告，承认我的罪和我的百姓以色列的罪，在耶和华我的上帝面前，为我上帝的圣山把恳求摆上的时候，",
+     "old": {
+      "who": "和合本",
+      "text": "我说话、祷告、承认我的罪、和本国之民以色列的罪、为我神的圣山、在耶和华我神面前恳求．"
+     },
+     "sa": {
+      "text": "וְעוֹד אֲנִי מְדַבֵּר וּמִתְפַּלֵּל וּמִתְוַדֶּה חַטָּאתִי וְחַטַּאת עַמִּי יִשְׂרָאֵל וּמַפִּיל תְּחִנָּתִי לִפְנֵי יְהוָה אֱלֹהַי עַל הַר־קֹדֶשׁ אֱלֹהָי׃",
+      "tr": "ve'od ani medabber umitpallel umitvadde chattati vechattat ammi yisra'el umappil techinnati lifne YHWH elohay al har-qodesh elohay."
+     }
+    },
+    {
+     "zh": "我还在祷告中说话的时候，那个人加百列，就是我先前在异象里见过的，飞得极快地飞来，在晚上献素祭（用面粉做的祭）的时候挨近了我。",
+     "old": {
+      "who": "和合本",
+      "text": "我正祷告的时候、先前在异象中所见的那位加百列、奉命迅速飞来、约在献晚祭的时候、按手在我身上。",
+      "notes": [
+       {
+        "w": "按手",
+        "note": "原文只说他「碰到、挨近」我，没有「按手」的意思。"
+       },
+       {
+        "w": "晚祭",
+        "note": "原文是「晚上的素祭」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְעוֹד אֲנִי מְדַבֵּר בַּתְּפִלָּה וְהָאִישׁ גַּבְרִיאֵל אֲשֶׁר רָאִיתִי בֶחָזוֹן בַּתְּחִלָּה מֻעָף בִּיעָף נֹגֵעַ אֵלַי כְּעֵת מִנְחַת־עָרֶב׃",
+      "tr": "ve'od ani medabber battefilla veha'ish gavri'el asher ra'iti vechazon battechilla mu'af bi'af nogea' elay ke'et minchat-arev."
+     }
+    },
+    {
+     "zh": "他开导我，对我说话，说：「但以理啊，我现在出来，是要使你有悟性，使你明白。",
+     "old": {
+      "who": "和合本",
+      "text": "他指教我说、但以理阿、现在我出来要使你有智慧、有聪明。"
+     },
+     "sa": {
+      "text": "וַיָּבֶן וַיְדַבֵּר עִמִּי וַיֹּאמַר דָּנִיֵּאל עַתָּה יָצָאתִי לְהַשְׂכִּילְךָ בִינָה׃",
+      "tr": "vayyaven vaydabber immi vayyomar daniyyel atta yatsati lehaskilkha vina."
+     }
+    },
+    {
+     "zh": "你开始恳求的时候，就有话发出来了，我来是要告诉你，因为你是极被珍爱的；所以你要思考这件事，明白这个异象。",
+     "old": {
+      "who": "和合本",
+      "text": "你初恳求的时候、就发出命令、我来告诉你、因你大蒙眷爱．所以你要思想明白这以下的事、和异象。"
+     },
+     "sa": {
+      "text": "בִּתְחִלַּת תַּחֲנוּנֶיךָ יָצָא דָבָר וַאֲנִי בָּאתִי לְהַגִּיד כִּי חֲמוּדוֹת אָתָּה וּבִין בַּדָּבָר וְהָבֵן בַּמַּרְאֶה׃",
+      "tr": "bitchillat tachanunekha yatsa davar va'ani bati lehaggid ki chamudot atta uvin baddavar vehaven bammar'e."
+     }
+    },
+    {
+     "zh": "为了你的百姓和你的圣城，已经定了七十个七，要止住过犯，了结罪，遮盖罪孽，带来永远的公义，封住异象和先知，膏立至圣的。",
+     "old": {
+      "who": "和合本",
+      "text": "为你本国之民、和你圣城、已经定了七十个七、要止住罪过、除净罪恶、赎尽罪孽、引进（或作彰显）永义、封住异象和豫言、并膏至圣者。（者或作所）",
+      "notes": [
+       {
+        "w": "至圣者",
+        "note": "原文是「至圣的」，没有「者」字（和合本的小注也写「者或作所」）。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "שָׁבֻעִים שִׁבְעִים נֶחְתַּךְ עַל־עַמְּךָ וְעַל־עִיר קָדְשֶׁךָ לְכַלֵּא הַפֶּשַׁע וּלְהָתֵם חַטָּאת וּלְכַפֵּר עָוֺן וּלְהָבִיא צֶדֶק עֹלָמִים וְלַחְתֹּם חָזוֹן וְנָבִיא וְלִמְשֹׁחַ קֹדֶשׁ קָדָשִׁים׃",
+      "tr": "shavu'im shiv'im nechtakh al-ammekha ve'al-ir qodshekha lekhalle happesha' ulehatem chattat ulekhapper avon ulehavi tsedeq olamim velachtom chazon venavi velimshoach qodesh qadashim."
+     }
+    },
+    {
+     "zh": "你要知道，也要明白：从发出话来、要使耶路撒冷回来并重建，直到一位受膏者（被倒油在头上立出来的人），一位领袖，有七个七；还有六十二个七，街道和壕沟要回复、建好，是在艰难的时候。",
+     "old": {
+      "who": "和合本",
+      "text": "你当知道、当明白、从出令重新建造耶路撒冷、直到有受膏君的时候、必有七个七、和六十二个七．正在艰难的时候、耶路撒冷城连街带濠、都必重新建造。",
+      "notes": [
+       {
+        "w": "受膏君",
+        "note": "原文是「一位受膏者，一位领袖」，两个词并排。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְתֵדַע וְתַשְׂכֵּל מִן־מֹצָא דָבָר לְהָשִׁיב וְלִבְנוֹת יְרוּשָׁלִַם עַד־מָשִׁיחַ נָגִיד שָׁבֻעִים שִׁבְעָה וְשָׁבֻעִים שִׁשִּׁים וּשְׁנַיִם תָּשׁוּב וְנִבְנְתָה רְחוֹב וְחָרוּץ וּבְצוֹק הָעִתִּים׃",
+      "tr": "veteda' vetaskel min-motsa davar lehashiv velivnot yerushalam ad-mashiach nagid shavu'im shiv'a veshavu'im shishim ushenayim tashuv venivneta rechov vecharuts uvetsoq ha'ittim."
+     }
+    },
+    {
+     "zh": "过了那六十二个七，一位受膏者要被剪除，却没有属于他的；一位将要来的领袖的民，要毁坏这城和圣所；它的结局要像洪水一样，直到结局，有战争，所定下的是荒凉。",
+     "old": {
+      "who": "和合本",
+      "text": "过了六十二个七、那受膏者（那或作有）必被剪除、一无所有、必有一王的民来毁灭这城、和圣所．至终必如洪水冲没、必有争战．一直到底、荒凉的事已经定了。",
+      "notes": [
+       {
+        "w": "受膏者",
+        "note": "和合本小注「那或作有」；原文这一句结尾是「却没有他的」，没有说缺的是什么。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְאַחֲרֵי הַשָּׁבֻעִים שִׁשִּׁים וּשְׁנַיִם יִכָּרֵת מָשִׁיחַ וְאֵין לוֹ וְהָעִיר וְהַקֹּדֶשׁ יַשְׁחִית עַם נָגִיד הַבָּא וְקִצּוֹ בַשֶּׁטֶף וְעַד קֵץ מִלְחָמָה נֶחֱרֶצֶת שֹׁמֵמוֹת׃",
+      "tr": "ve'achare hashavu'im shishim ushenayim yikkaret mashiach ve'en lo veha'ir vehaqqodesh yashchit am nagid habba veqitso vashetef ve'ad qets milchama necheretset shomemot."
+     }
+    },
+    {
+     "zh": "他要使约对许多人变得坚固，一个七；到这一个七的一半，他要使祭和素祭停止。在使人憎恶的东西的翅膀上，有一个使人荒凉的；直到所定下的灭尽，倾倒在那使人荒凉的身上。」",
+     "old": {
+      "who": "和合本",
+      "text": "一七之内、他必与许多人坚定盟约、一七之半、他必使祭祀与供献止息．那行毁坏可憎的（或作使地荒凉的）如飞而来、并且有忿怒倾在那行毁坏的身上、（或作倾在那荒凉之地）直到所定的结局。"
+     },
+     "sa": {
+      "text": "וְהִגְבִּיר בְּרִית לָרַבִּים שָׁבוּעַ אֶחָד וַחֲצִי הַשָּׁבוּעַ יַשְׁבִּית זֶבַח וּמִנְחָה וְעַל כְּנַף שִׁקּוּצִים מְשֹׁמֵם וְעַד־כָּלָה וְנֶחֱרָצָה תִּתַּךְ עַל־שֹׁמֵם׃",
+      "tr": "vehigbir berit larabbim shavua' echad vachatsi hashavua' yashbit zevach umincha ve'al kenaf shiqqutsim meshomem ve'ad-kala venecheratsa tittakh al-shomem."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 10 章 · 河边的异象和那位说话的人",
+   "no": 10,
+   "intro": "但以理哀悼了三个七天，在底格里斯河边见到一位身穿细麻衣的人，吓得没了力气。有人使他站起来，说要告诉他写在真实的书上的事。",
+   "verses": [
+    {
+     "zh": "波斯（今伊朗一带）王古列第三年，有一件事显给但以理，就是那个名字叫伯提沙撒的人；这件事是真的，说的是大争战。但以理明白了这件事，在异象里有了领悟。",
+     "old": {
+      "who": "和合本",
+      "text": "波斯王古列第三年、有事显给称为伯提沙撒的但以理．这事是真的、是指着大争战、但以理通达这事、明白这异象。"
+     },
+     "sa": {
+      "text": "בִּשְׁנַת שָׁלוֹשׁ לְכוֹרֶשׁ מֶלֶךְ פָּרַס דָּבָר נִגְלָה לְדָנִיֵּאל אֲשֶׁר־נִקְרָא שְׁמוֹ בֵּלְטְשַׁאצַּר וֶאֱמֶת הַדָּבָר וְצָבָא גָדוֹל וּבִין אֶת־הַדָּבָר וּבִינָה לוֹ בַּמַּרְאֶה׃",
+      "tr": "bishnat shalosh lekhoresh melekh paras davar nigla ledaniyyel asher-niqra shemo belteshatsar ve'emet haddavar vetsava gadol uvin et-haddavar uvina lo bammar'e."
+     }
+    },
+    {
+     "zh": "那些日子里，我但以理哀悼了三个七天（二十一天）。",
+     "old": {
+      "who": "和合本",
+      "text": "当那时、我但以理悲伤了三个七日。"
+     },
+     "sa": {
+      "text": "בַּיָּמִים הָהֵם אֲנִי דָנִיֵּאל הָיִיתִי מִתְאַבֵּל שְׁלֹשָׁה שָׁבֻעִים יָמִים׃",
+      "tr": "bayyamim hahem ani daniyyel hayiti mit'abbel shelosha shavu'im yamim."
+     }
+    },
+    {
+     "zh": "美味的饼我没有吃，肉和酒没有进我的口，也没有用油抹身，直到三个七天满了。",
+     "old": {
+      "who": "和合本",
+      "text": "美味我没有吃、酒肉没有入我的口、也没有用油抹我的身、直到满了三个七日。"
+     },
+     "sa": {
+      "text": "לֶחֶם חֲמֻדוֹת לֹא אָכַלְתִּי וּבָשָׂר וָיַיִן לֹא־בָא אֶל־פִּי וְסוֹךְ לֹא־סָכְתִּי עַד־מְלֹאת שְׁלֹשֶׁת שָׁבֻעִים יָמִים׃",
+      "tr": "lechem chamudot lo akhalti uvasar vayayin lo-va el-pi vesokh lo-sakhti ad-melot sheloshet shavu'im yamim."
+     }
+    },
+    {
+     "zh": "正月（大约公历三四月）二十四日，我在那条大河边，就是底格里斯河（今伊拉克境内）。",
+     "old": {
+      "who": "和合本",
+      "text": "正月二十四日、我在希底结大河边、",
+      "notes": [
+       {
+        "w": "希底结",
+        "note": "原文是「底格里斯河」，和合本译作「希底结」；本站写今天通行的名字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּבְיוֹם עֶשְׂרִים וְאַרְבָּעָה לַחֹדֶשׁ הָרִאשׁוֹן וַאֲנִי הָיִיתִי עַל יַד הַנָּהָר הַגָּדוֹל הוּא חִדָּקֶל׃",
+      "tr": "uveyom esrim ve'arba'a lachodesh harishon va'ani hayiti al yad hannahar haggadol hu chiddaqel."
+     }
+    },
+    {
+     "zh": "我抬起眼睛观看，看哪，有一个人，穿着细麻布衣服，腰上束着乌法的精金带。",
+     "old": {
+      "who": "和合本",
+      "text": "举目观看、见有一人身穿细麻衣、腰束乌法精金带。"
+     },
+     "sa": {
+      "text": "וָאֶשָּׂא אֶת־עֵינַי וָאֵרֶא וְהִנֵּה אִישׁ־אֶחָד לָבוּשׁ בַּדִּים וּמָתְנָיו חֲגֻרִים בְּכֶתֶם אוּפָז׃",
+      "tr": "va'essa et-enay va'ere vehinne ish-echad lavush baddim umatnav chagurim bekhetem ufaz."
+     }
+    },
+    {
+     "zh": "他的身体像水苍玉（一种宝石），脸像闪电，眼睛像火把，手臂和脚像擦亮的铜发出的光，说话的声音像一大群人的声音。",
+     "old": {
+      "who": "和合本",
+      "text": "他身体如水苍玉、面貌如闪电、眼目如火把、手和脚如光明的铜、说话的声音如大众的声音。"
+     },
+     "sa": {
+      "text": "וּגְוִיָּתוֹ כְתַרְשִׁישׁ וּפָנָיו כְּמַרְאֵה בָרָק וְעֵינָיו כְּלַפִּידֵי אֵשׁ וּזְרֹעֹתָיו וּמַרְגְּלֹתָיו כְּעֵין נְחֹשֶׁת קָלָל וְקוֹל דְּבָרָיו כְּקוֹל הָמוֹן׃",
+      "tr": "ugeviyyato khetarshish ufanav kemar'e varaq ve'enav kelappide esh uzero'otav umargelotav ke'en nechoshet qalal veqol devarav keqol hamon."
+     }
+    },
+    {
+     "zh": "这个异象只有我但以理一个人看见；和我在一起的那些人没有看见，可是有极大的惊恐落在他们身上，他们就逃跑，躲藏起来。",
+     "old": {
+      "who": "和合本",
+      "text": "这异象、惟有我但以理一人看见、同着我的人没有看见、他们却大大战兢、逃跑隐藏、"
+     },
+     "sa": {
+      "text": "וְרָאִיתִי אֲנִי דָנִיֵּאל לְבַדִּי אֶת־הַמַּרְאָה וְהָאֲנָשִׁים אֲשֶׁר הָיוּ עִמִּי לֹא רָאוּ אֶת־הַמַּרְאָה אֲבָל חֲרָדָה גְדֹלָה נָפְלָה עֲלֵיהֶם וַיִּבְרְחוּ בְּהֵחָבֵא׃",
+      "tr": "vera'iti ani daniyyel levaddi et-hammar'a veha'anashim asher hayu immi lo ra'u et-hammar'a aval charada gedola nafla alehem vayyivrechu behechave."
+     }
+    },
+    {
+     "zh": "我独自留下，看着这个大异象，我身上没有力气了，脸上的光彩败坏了，我一点力气也留不住。",
+     "old": {
+      "who": "和合本",
+      "text": "只剩下我一人．我见了这大异象便浑身无力、面貌失色、毫无气力。"
+     },
+     "sa": {
+      "text": "וַאֲנִי נִשְׁאַרְתִּי לְבַדִּי וָאֶרְאֶה אֶת־הַמַּרְאָה הַגְּדֹלָה הַזֹּאת וְלֹא נִשְׁאַר־בִּי כֹּח וְהוֹדִי נֶהְפַּךְ עָלַי לְמַשְׁחִית וְלֹא עָצַרְתִּי כֹּחַ׃",
+      "tr": "va'ani nish'arti levaddi va'er'e et-hammar'a haggedola hazzot velo nish'ar-bi koch vehodi nehpakh alay lemashchit velo atsarti koach."
+     }
+    },
+    {
+     "zh": "我听见了他说话的声音；我一听见他说话的声音，就脸朝下沉沉地睡着了，脸伏在地上。",
+     "old": {
+      "who": "和合本",
+      "text": "我却听见他说话的声音、一听见就面伏在地沉睡了。"
+     },
+     "sa": {
+      "text": "וָאֶשְׁמַע אֶת־קוֹל דְּבָרָיו וּכְשָׁמְעִי אֶת־קוֹל דְּבָרָיו וַאֲנִי הָיִיתִי נִרְדָּם עַל־פָּנַי וּפָנַי אָרְצָה׃",
+      "tr": "va'eshma' et-qol devarav ukhesham'i et-qol devarav va'ani hayiti nirdam al-panay ufanay aretsa."
+     }
+    },
+    {
+     "zh": "看哪，有一只手碰到我，使我颤抖着跪起来，两膝和两手掌撑在地上。",
+     "old": {
+      "who": "和合本",
+      "text": "忽然有一手按在我身上、使我用膝和手掌、支持微起。",
+      "notes": [
+       {
+        "w": "一手按在我身上",
+        "note": "原文是「一只手碰到我」，没有「按」的意思。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְהִנֵּה־יָד נָגְעָה בִּי וַתְּנִיעֵנִי עַל־בִּרְכַּי וְכַפּוֹת יָדָי׃",
+      "tr": "vehinne-yad nag'a bi vatteni'eni al-birkay vekhappot yaday."
+     }
+    },
+    {
+     "zh": "他对我说：「但以理啊，你是极被珍爱的人，要明白我对你说的话，站起来，站在你站的地方；因为我现在是被差到你这里来的。」他对我说这话的时候，我就发着抖站了起来。",
+     "old": {
+      "who": "和合本",
+      "text": "他对我说、大蒙眷爱的但以理阿、要明白我与你所说的话、只管站起来、因为我现在奉差遣来到你这里．他对我说这话、我便战战兢兢的立起来。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֵלַי דָּנִיֵּאל אִישׁ־חֲמֻדוֹת הָבֵן בַּדְּבָרִים אֲשֶׁר אָנֹכִי דֹבֵר אֵלֶיךָ וַעֲמֹד עַל־עָמְדֶךָ כִּי עַתָּה שֻׁלַּחְתִּי אֵלֶיךָ וּבְדַבְּרוֹ עִמִּי אֶת־הַדָּבָר הַזֶּה עָמַדְתִּי מַרְעִיד׃",
+      "tr": "vayyomer elay daniyyel ish-chamudot haven baddevarim asher anokhi dover elekha va'amod al-amdekha ki atta shullachti elekha uvedabbero immi et-haddavar hazze amadti mar'id."
+     }
+    },
+    {
+     "zh": "他又对我说：「但以理啊，不要怕；因为从你头一天定心要明白、要在你的上帝面前谦卑自己起，你的话就被听见了，我是因你的话来的。",
+     "old": {
+      "who": "和合本",
+      "text": "他就说、但以理阿、不要惧怕、因为从你第一日专心求明白将来的事、又在你神面前刻苦己心、你的言语已蒙应允、我是因你的言语而来。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֵלַי אַל־תִּירָא דָנִיֵּאל כִּי מִן־הַיּוֹם הָרִאשׁוֹן אֲשֶׁר נָתַתָּ אֶת־לִבְּךָ לְהָבִין וּלְהִתְעַנּוֹת לִפְנֵי אֱלֹהֶיךָ נִשְׁמְעוּ דְבָרֶיךָ וַאֲנִי־בָאתִי בִּדְבָרֶיךָ׃",
+      "tr": "vayyomer elay al-tira daniyyel ki min-hayyom harishon asher natatta et-libbekha lehavin ulehit'annot lifne elohekha nishme'u devarekha va'ani-vati bidvarekha."
+     }
+    },
+    {
+     "zh": "可是波斯国的首领站在我面前拦阻了二十一天；看哪，首领里头的一位米迦勒来帮我，我就留在那里，在波斯的诸王旁边。",
+     "old": {
+      "who": "和合本",
+      "text": "但波斯国的魔君、拦阻我二十一日、忽然有大君（就是天使长二十一节同）中的一位米迦勒来帮助我、我就停留在波斯诸王那里。",
+      "notes": [
+       {
+        "w": "魔君",
+        "note": "原文是「首领」，没有「魔」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְשַׂר מַלְכוּת פָּרַס עֹמֵד לְנֶגְדִּי עֶשְׂרִים וְאֶחָד יוֹם וְהִנֵּה מִיכָאֵל אַחַד הַשָּׂרִים הָרִאשֹׁנִים בָּא לְעָזְרֵנִי וַאֲנִי נוֹתַרְתִּי שָׁם אֵצֶל מַלְכֵי פָרָס׃",
+      "tr": "vesar malkhut paras omed lenegdi esrim ve'echad yom vehinne mikha'el achad hassarim harishonim ba le'azreni va'ani notarti sham etsel malkhe faras."
+     }
+    },
+    {
+     "zh": "现在我来，是要使你明白，你的百姓日后会遭遇什么，因为这个异象还是关乎那些日子的。」",
+     "old": {
+      "who": "和合本",
+      "text": "现在我来要使你明白本国之民日后必遭遇的事、因为这异象关乎后来许多的日子。"
+     },
+     "sa": {
+      "text": "וּבָאתִי לַהֲבִינְךָ אֵת אֲשֶׁר־יִקְרָה לְעַמְּךָ בְּאַחֲרִית הַיָּמִים כִּי־עוֹד חָזוֹן לַיָּמִים׃",
+      "tr": "uvati lahavinkha et asher-yiqra le'ammekha be'acharit hayyamim ki-od chazon layyamim."
+     }
+    },
+    {
+     "zh": "他对我说这样的话的时候，我就把脸朝向地上，说不出话来。",
+     "old": {
+      "who": "和合本",
+      "text": "他向我这样说、我就脸面朝地、哑口无声。"
+     },
+     "sa": {
+      "text": "וּבְדַבְּרוֹ עִמִּי כַּדְּבָרִים הָאֵלֶּה נָתַתִּי פָנַי אַרְצָה וְנֶאֱלָמְתִּי׃",
+      "tr": "uvedabbero immi kaddevarim ha'elle natatti fanay artsa vene'elameti."
+     }
+    },
+    {
+     "zh": "看哪，有一位形状像人的，碰我的嘴唇；我就开口说话，对站在我面前的那位说：「我主啊，因为这个异象，剧痛都压在我身上，我没有力气了。",
+     "old": {
+      "who": "和合本",
+      "text": "不料、有一位像人的、摸我的嘴唇、我便开口向那站在我面前的说、我主阿、因见这异象我大大愁苦、毫无气力。"
+     },
+     "sa": {
+      "text": "וְהִנֵּה כִּדְמוּת בְּנֵי אָדָם נֹגֵעַ עַל־שְׂפָתָי וָאֶפְתַּח־פִּי וָאֲדַבְּרָה וָאֹמְרָה אֶל־הָעֹמֵד לְנֶגְדִּי אֲדֹנִי בַּמַּרְאָה נֶהֶפְכוּ צִירַי עָלַי וְלֹא עָצַרְתִּי כֹּחַ׃",
+      "tr": "vehinne kidmut bene adam nogea' al-sefatay va'eftach-pi va'adabbera va'omera el-ha'omed lenegdi adoni bammar'a nehefkhu tsiray alay velo atsarti koach."
+     }
+    },
+    {
+     "zh": "我主的这个仆人，怎能和我主这一位说话呢？从现在起，我身上没有力气留着，连气息也没有留下。」",
+     "old": {
+      "who": "和合本",
+      "text": "我主的仆人怎能与我主说话呢．我一见异象就浑身无力、毫无气息。"
+     },
+     "sa": {
+      "text": "וְהֵיךְ יוּכַל עֶבֶד אֲדֹנִי זֶה לְדַבֵּר עִם־אֲדֹנִי זֶה וַאֲנִי מֵעַתָּה לֹא־יַעֲמָד־בִּי כֹחַ וּנְשָׁמָה לֹא נִשְׁאֲרָה־בִי׃",
+      "tr": "vehekh yukhal eved adoni ze ledabber im-adoni ze va'ani me'atta lo-ya'amad-bi khoach uneshama lo nish'ara-vi."
+     }
+    },
+    {
+     "zh": "那位形状像人的又摸了我，使我有了力气。",
+     "old": {
+      "who": "和合本",
+      "text": "有一位形状像人的、又摸我使我有力量。"
+     },
+     "sa": {
+      "text": "וַיֹּסֶף וַיִּגַּע־בִּי כְּמַרְאֵה אָדָם וַיְחַזְּקֵנִי׃",
+      "tr": "vayyosef vayyigga'-bi kemar'e adam vaychazzeqeni."
+     }
+    },
+    {
+     "zh": "他说：「被珍爱的人啊，不要怕；愿你平安；要坚强，要坚强！」他对我说话的时候，我就有了力气，说：「我主请说，因为你使我有了力气。」",
+     "old": {
+      "who": "和合本",
+      "text": "他说、大蒙眷爱的人哪、不要惧怕、愿你平安、你总要坚强．他一向我说话、我便觉得有力量、说、我主请说、因你使我有力量。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אַל־תִּירָא אִישׁ־חֲמֻדוֹת שָׁלוֹם לָךְ חֲזַק וַחֲזָק וּבְדַבְּרוֹ עִמִּי הִתְחַזַּקְתִּי וָאֹמְרָהּ יְדַבֵּר אֲדֹנִי כִּי חִזַּקְתָּנִי׃",
+      "tr": "vayyomer al-tira ish-chamudot shalom lakh chazaq vachazaq uvedabbero immi hitchazzaqti va'omerah yedabber adoni ki chizzaqtani."
+     }
+    },
+    {
+     "zh": "他说：「你知道我为什么来你这里吗？现在我要回去，同波斯的首领作战；我出去以后，看哪，希腊（原文是「雅完」）的首领就要来了。",
+     "old": {
+      "who": "和合本",
+      "text": "他就说、你知道我为何来见你么、现在我要回去与波斯的魔君争战、我去后希腊（原文作雅完）的魔君必来。",
+      "notes": [
+       {
+        "w": "魔君",
+        "note": "原文是「首领」，没有「魔」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הֲיָדַעְתָּ לָמָּה־בָּאתִי אֵלֶיךָ וְעַתָּה אָשׁוּב לְהִלָּחֵם עִם־שַׂר פָּרָס וַאֲנִי יוֹצֵא וְהִנֵּה שַׂר־יָוָן בָּא׃",
+      "tr": "vayyomer hayada'ta lamma-bati elekha ve'atta ashuv lehillachem im-sar paras va'ani yotse vehinne sar-yavan ba."
+     }
+    },
+    {
+     "zh": "不过，我要把写在真实的书上的事告诉你；除了你们的首领米迦勒，没有一个人在这些事上与我一同坚守。",
+     "old": {
+      "who": "和合本",
+      "text": "但我要将那录在真确书上的事告诉你．除了你们的大君米迦勒之外、没有帮助我抵挡这两魔君的。",
+      "notes": [
+       {
+        "w": "大君",
+        "note": "原文是「你们的首领」，没有「大」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "אֲבָל אַגִּיד לְךָ אֶת־הָרָשׁוּם בִּכְתָב אֱמֶת וְאֵין אֶחָד מִתְחַזֵּק עִמִּי עַל־אֵלֶּה כִּי אִם־מִיכָאֵל שַׂרְכֶם׃",
+      "tr": "aval aggid lekha et-harashum bikhtav emet ve'en echad mitchazzeq immi al-elle ki im-mikha'el sarkhem."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 11 章 · 南方王和北方王的争战",
+   "no": 11,
+   "intro": "那位说话的人接着对但以理说下去：波斯还要有几个王，然后是南方王和北方王一次次争战、联姻、背信，最后有一个王自高自大，攻击圣所。",
+   "verses": [
+    {
+     "zh": "（那位向但以理说话的仍在说。）至于我，在玛代（今伊朗西北一带）人大利乌元年，我站起来，作他的扶助，作他的保障。",
+     "old": {
+      "who": "和合本",
+      "text": "又说、当玛代王大利乌元年、我曾起来扶助米迦勒、使他坚强。",
+      "notes": [
+       {
+        "w": "米迦勒",
+        "note": "这一节里没有写「米迦勒」，原文只说「他」，没有说是谁。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַאֲנִי בִּשְׁנַת אַחַת לְדָרְיָוֶשׁ הַמָּדִי עָמְדִי לְמַחֲזִיק וּלְמָעוֹז לוֹ׃",
+      "tr": "va'ani bishnat achat ledaryavesh hammadi amdi lemachaziq ulema'oz lo."
+     }
+    },
+    {
+     "zh": "现在，我要把真实的事告诉你：看哪，波斯（今伊朗一带）还要兴起三个王；第四个要比所有的都富得多；他靠着自己的财富强盛起来，就要激动所有的人去攻打希腊（原文是「雅完」）国。",
+     "old": {
+      "who": "和合本",
+      "text": "现在我将真事指示你、波斯还有三王兴起、第四王必富足远胜诸王、他因富足成为强盛、就必激动大众攻击希腊国。"
+     },
+     "sa": {
+      "text": "וְעַתָּה אֱמֶת אַגִּיד לָךְ הִנֵּה־עוֹד שְׁלֹשָׁה מְלָכִים עֹמְדִים לְפָרַס וְהָרְבִיעִי יַעֲשִׁיר עֹשֶׁר־גָּדוֹל מִכֹּל וּכְחֶזְקָתוֹ בְעָשְׁרוֹ יָעִיר הַכֹּל אֵת מַלְכוּת יָוָן׃",
+      "tr": "ve'atta emet aggid lakh hinne-od shelosha melakhim omdim lefaras veharevi'i ya'ashir osher-gadol mikkol ukhechezqato ve'ashro ya'ir hakkol et malkhut yavan."
+     }
+    },
+    {
+     "zh": "又有一个勇猛的王要兴起，掌很大的权，随自己的心意行事。",
+     "old": {
+      "who": "和合本",
+      "text": "必有一个勇敢的王兴起、执掌大权、随意而行。"
+     },
+     "sa": {
+      "text": "וְעָמַד מֶלֶךְ גִּבּוֹר וּמָשַׁל מִמְשָׁל רַב וְעָשָׂה כִּרְצוֹנוֹ׃",
+      "tr": "ve'amad melekh gibbor umashal mimshal rav ve'asa kirtsono."
+     }
+    },
+    {
+     "zh": "他兴起的时候，他的国就要破裂，被分向天的四方；却不归他的后代，也不像他先前掌权的那样；因为他的国要被连根拔出，归给另外的人，不在这些之内。",
+     "old": {
+      "who": "和合本",
+      "text": "他兴起的时候、他的国必破裂、向天的四方（方原文作风）分开、却不归他的后裔、治国的权势也都不及他、因为他的国必被拔出、归与他后裔之外的人。",
+      "notes": [
+       {
+        "w": "方",
+        "note": "原文是「风」，和第 7 章第 2 节、第 8 章第 8 节是同一个词。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּכְעָמְדוֹ תִּשָּׁבֵר מַלְכוּתוֹ וְתֵחָץ לְאַרְבַּע רוּחוֹת הַשָּׁמָיִם וְלֹא לְאַחֲרִיתוֹ וְלֹא כְמָשְׁלוֹ אֲשֶׁר מָשָׁל כִּי תִנָּתֵשׁ מַלְכוּתוֹ וְלַאֲחֵרִים מִלְּבַד־אֵלֶּה׃",
+      "tr": "ukhe'amdo tishaver malkhuto vetechats le'arba' ruchot hashamayim velo le'acharito velo khemashlo asher mashal ki tinnatesh malkhuto vela'acherim millevad-elle."
+     }
+    },
+    {
+     "zh": "南方的王要强盛起来；但他的首领里有一位要比他更强盛，掌权，他所掌的权极大。",
+     "old": {
+      "who": "和合本",
+      "text": "南方的王必强盛、他将帅中必有一个比他更强盛、执掌权柄、他的权柄甚大。"
+     },
+     "sa": {
+      "text": "וְיֶחֱזַק מֶלֶךְ־הַנֶּגֶב וּמִן־שָׂרָיו וְיֶחֱזַק עָלָיו וּמָשָׁל מִמְשָׁל רַב מֶמְשַׁלְתּוֹ׃",
+      "tr": "veyechezaq melekh-hannegev umin-sarav veyechezaq alav umashal mimshal rav memshalto."
+     }
+    },
+    {
+     "zh": "过了几年，他们要联合；南方王的女儿要到北方王那里去，订立协议；可是她手臂的力量保不住，他也站不住，他的手臂也站不住；她和带她来的人，生她的人，在那些时候扶持她的人，都要被交出去。",
+     "old": {
+      "who": "和合本",
+      "text": "过些年后、他们必互相连合．南方王的女儿、必就了北方王来立约、但这女子帮助之力、存立不住、王和他所倚靠之力、也不能存立．这女子和引导他来的、并生他的、以及当时扶助他的、都必交与死地。"
+     },
+     "sa": {
+      "text": "וּלְקֵץ שָׁנִים יִתְחַבָּרוּ וּבַת מֶלֶךְ־הַנֶּגֶב תָּבוֹא אֶל־מֶלֶךְ הַצָּפוֹן לַעֲשׂוֹת מֵישָׁרִים וְלֹא־תַעְצֹר כּוֹחַ הַזְּרוֹעַ וְלֹא יַעֲמֹד וּזְרֹעוֹ וְתִנָּתֵן הִיא וּמְבִיאֶיהָ וְהַיֹּלְדָהּ וּמַחֲזִקָהּ בָּעִתִּים׃",
+      "tr": "uleqets shanim yitchabbaru uvat melekh-hannegev tavo el-melekh hatsafon la'asot mesharim velo-ta'tsor koach hazzeroa' velo ya'amod uzero'o vetinnaten hi umevi'eha vehayyoldah umachaziqah ba'ittim."
+     }
+    },
+    {
+     "zh": "但她的根里有一根嫩枝要在他的位置上兴起；他要来到军队那里，进入北方王的堡垒，对他们下手，并且得胜。",
+     "old": {
+      "who": "和合本",
+      "text": "但这女子的本家、（本家原文作根）必另生一子（子原文作枝）继续王位、他必率领军队进入北方王的保障、攻击他们、而且得胜．"
+     },
+     "sa": {
+      "text": "וְעָמַד מִנֵּצֶר שָׁרָשֶׁיהָ כַּנּוֹ וְיָבֹא אֶל־הַחַיִל וְיָבֹא בְּמָעוֹז מֶלֶךְ הַצָּפוֹן וְעָשָׂה בָהֶם וְהֶחֱזִיק׃",
+      "tr": "ve'amad minnetser sharasheha kanno veyavo el-hachayil veyavo bema'oz melekh hatsafon ve'asa vahem vehecheziq."
+     }
+    },
+    {
+     "zh": "他还要把他们的神、铸成的像、和他们金银的宝器，当作掳物带到埃及；他有几年不去攻打北方王。",
+     "old": {
+      "who": "和合本",
+      "text": "并将他们的神像、和铸成的偶像、与金银的宝器掠到埃及去．数年之内、他不去攻击北方的王。"
+     },
+     "sa": {
+      "text": "וְגַם אֱלֹהֵיהֶם עִם־נְסִכֵיהֶם עִם־כְּלֵי חֶמְדָּתָם כֶּסֶף וְזָהָב בַּשְּׁבִי יָבִא מִצְרָיִם וְהוּא שָׁנִים יַעֲמֹד מִמֶּלֶךְ הַצָּפוֹן׃",
+      "tr": "vegam elohehem im-nesikhehem im-kele chemdatam kesef vezahav bashevi yavi mitsrayim vehu shanim ya'amod mimmelekh hatsafon."
+     }
+    },
+    {
+     "zh": "（北方王）要进入南方王的国，却又回到自己的土地。",
+     "old": {
+      "who": "和合本",
+      "text": "北方的王（原文作他）必入南方王的国、却要仍回本地。"
+     },
+     "sa": {
+      "text": "וּבָא בְּמַלְכוּת מֶלֶךְ הַנֶּגֶב וְשָׁב אֶל־אַדְמָתוֹ׃",
+      "tr": "uva bemalkhut melekh hannegev veshav el-admato."
+     }
+    },
+    {
+     "zh": "他（北方王）的儿子们要发动争战，聚集一大群军队；其中一个要来，像洪水一样泛滥过去，又回来，一直打到南方王的堡垒。",
+     "old": {
+      "who": "和合本",
+      "text": "北方王（原文作他）的二子必动干戈、招聚许多军兵、这军兵前去、如洪水泛滥、又必再去争战直到南方王的保障。"
+     },
+     "sa": {
+      "text": "וּבָנָיו יִתְגָּרוּ וְאָסְפוּ הֲמוֹן חֲיָלִים רַבִּים וּבָא בוֹא וְשָׁטַף וְעָבָר וְיָשֹׁב וְיִתְגָּרֶה עַד־מָעֻזּוֹ׃",
+      "tr": "uvanav yitgaru ve'asfu hamon chayalim rabbim uva vo veshataf ve'avar veyashov veyitgare ad-ma'uzzo."
+     }
+    },
+    {
+     "zh": "南方王勃然大怒，出来同他，就是同北方王作战；北方王摆出一大群人，那群人却交在他的手里。",
+     "old": {
+      "who": "和合本",
+      "text": "南方王必发烈怒、出来与北方王争战、摆列大军、北方王的军兵必交付他手。"
+     },
+     "sa": {
+      "text": "וְיִתְמַרְמַר מֶלֶךְ הַנֶּגֶב וְיָצָא וְנִלְחַם עִמּוֹ עִם־מֶלֶךְ הַצָּפוֹן וְהֶעֱמִיד הָמוֹן רָב וְנִתַּן הֶהָמוֹן בְּיָדוֹ׃",
+      "tr": "veyitmarmar melekh hannegev veyatsa venilcham immo im-melekh hatsafon vehe'emid hamon rav venittan hehamon beyado."
+     }
+    },
+    {
+     "zh": "那群人被抬高，他的心也高傲起来；他使成万成万的人倒下，却不能常胜。",
+     "old": {
+      "who": "和合本",
+      "text": "他的众军高傲、他的心也必自高、他虽使数万人仆倒、却不得常胜。"
+     },
+     "sa": {
+      "text": "וְנִשָּׂא הֶהָמוֹן וְרָם לְבָבוֹ וְהִפִּיל רִבֹּאוֹת וְלֹא יָעוֹז׃",
+      "tr": "venissa hehamon veram levavo vehippil ribbo'ot velo ya'oz."
+     }
+    },
+    {
+     "zh": "北方王又要回来，摆出比先前更大的一群军队；过了几年，到了定下的年数末了，他要带着极大的军队和许多军需来。",
+     "old": {
+      "who": "和合本",
+      "text": "北方王必回来摆列大军、比先前的更多、满了所定的年数、他必率领大军、带极多的军装来。"
+     },
+     "sa": {
+      "text": "וְשָׁב מֶלֶךְ הַצָּפוֹן וְהֶעֱמִיד הָמוֹן רַב מִן־הָרִאשׁוֹן וּלְקֵץ הָעִתִּים שָׁנִים יָבוֹא בוֹא בְּחַיִל גָּדוֹל וּבִרְכוּשׁ רָב׃",
+      "tr": "veshav melekh hatsafon vehe'emid hamon rav min-harishon uleqets ha'ittim shanim yavo vo bechayil gadol uvirkhush rav."
+     }
+    },
+    {
+     "zh": "在那些日子，有许多人要起来攻击南方王；你的百姓里强暴人的子孙，也要自己抬高，好使异象成立，却要跌倒。",
+     "old": {
+      "who": "和合本",
+      "text": "那时必有许多人起来攻击南方王、并且你本国的强暴人必兴起、要应验那异象、他们却要败亡。"
+     },
+     "sa": {
+      "text": "וּבָעִתִּים הָהֵם רַבִּים יַעַמְדוּ עַל־מֶלֶךְ הַנֶּגֶב וּבְנֵי פָּרִיצֵי עַמְּךָ יִנַּשְּׂאוּ לְהַעֲמִיד חָזוֹן וְנִכְשָׁלוּ׃",
+      "tr": "uva'ittim hahem rabbim ya'amdu al-melekh hannegev uvene paritse ammekha yinnasse'u leha'amid chazon venikhshalu."
+     }
+    },
+    {
+     "zh": "北方王要来，筑起土堆攻城，夺取有防御的城；南方的军队站不住，连他选出来的精兵也没有力量站住。",
+     "old": {
+      "who": "和合本",
+      "text": "北方王必来筑垒攻取坚固城．南方的军兵必站立不住、就是选择的精兵（精兵原文作民）也无力站住。"
+     },
+     "sa": {
+      "text": "וְיָבֹא מֶלֶךְ הַצָּפוֹן וְיִשְׁפֹּךְ סוֹלֲלָה וְלָכַד עִיר מִבְצָרוֹת וּזְרֹעוֹת הַנֶּגֶב לֹא יַעֲמֹדוּ וְעַם מִבְחָרָיו וְאֵין כֹּחַ לַעֲמֹד׃",
+      "tr": "veyavo melekh hatsafon veyishpokh solala velakhad ir mivtsarot uzero'ot hannegev lo ya'amodu ve'am mivcharav ve'en koach la'amod."
+     }
+    },
+    {
+     "zh": "那来攻击他的，要随自己的心意行事，没有谁在他面前站得住；他要站在荣美之地，毁灭都在他手里。",
+     "old": {
+      "who": "和合本",
+      "text": "来攻击他的、必任意而行、无人在北方王（原文作他）面前站立得住．他必站在那荣美之地、用手施行毁灭。"
+     },
+     "sa": {
+      "text": "וְיַעַשׂ הַבָּא אֵלָיו כִּרְצוֹנוֹ וְאֵין עוֹמֵד לְפָנָיו וְיַעֲמֹד בְּאֶרֶץ־הַצְּבִי וְכָלָה בְיָדוֹ׃",
+      "tr": "veya'as habba elav kirtsono ve'en omed lefanav veya'amod be'erets-hatsevi vekhala veyado."
+     }
+    },
+    {
+     "zh": "他（北方王）要定意带着他全国的力量来；有正直的人与他同在，他就去做；他要把一个女子的女儿交给他，为要毁坏她；她却站不住，也不归他。",
+     "old": {
+      "who": "和合本",
+      "text": "他必定意用全国之力而来、立公正的约、照约而行、将自己的女儿给南方王为妻、想要败坏他、（或作埃及）这计却不得成就、与自己毫无益处。"
+     },
+     "sa": {
+      "text": "וְיָשֵׂם פָּנָיו לָבוֹא בְּתֹקֶף כָּל־מַלְכוּתוֹ וִישָׁרִים עִמּוֹ וְעָשָׂה וּבַת הַנָּשִׁים יִתֶּן־לוֹ לְהַשְׁחִיתָהּ וְלֹא תַעֲמֹד וְלֹא־לוֹ תִהְיֶה׃",
+      "tr": "veyasem panav lavo betoqef kol-malkhuto visharim immo ve'asa uvat hannashim yitten-lo lehashchitah velo ta'amod velo-lo tihye."
+     }
+    },
+    {
+     "zh": "他要转脸向着沿海的地方，夺取许多；可是有一位统帅，要止住他对人的羞辱；不止这样，还要使他的羞辱归回他自己身上。",
+     "old": {
+      "who": "和合本",
+      "text": "其后他必转回夺取了许多海岛．但有一大帅、除掉他令人受的羞辱、并且使这羞辱归他本身。"
+     },
+     "sa": {
+      "text": "וְיָשֵׂם פָּנָיו לְאִיִּים וְלָכַד רַבִּים וְהִשְׁבִּית קָצִין חֶרְפָּתוֹ לוֹ בִּלְתִּי חֶרְפָּתוֹ יָשִׁיב לוֹ׃",
+      "tr": "veyasem panav le'iyyim velakhad rabbim vehishbit qatsin cherpato lo bilti cherpato yashiv lo."
+     }
+    },
+    {
+     "zh": "他要转脸向着自己国中的堡垒，却绊倒、跌倒，就找不到了。",
+     "old": {
+      "who": "和合本",
+      "text": "他就必转向本地的保障、却要绊跌仆倒、归于无有。"
+     },
+     "sa": {
+      "text": "וְיָשֵׁב פָּנָיו לְמָעוּזֵּי אַרְצוֹ וְנִכְשַׁל וְנָפַל וְלֹא יִמָּצֵא׃",
+      "tr": "veyashev panav lema'uzze artso venikhshal venafal velo yimmatse."
+     }
+    },
+    {
+     "zh": "在他的位上要兴起一个人，使征税的人走遍国中最荣耀的地方；几天之内他就被折断，不是因为愤怒，也不是在战争中。",
+     "old": {
+      "who": "和合本",
+      "text": "那时必有一人兴起接续他为王、使横征暴敛的人、通行国中的荣美地、这王不多日就必灭亡、却不因忿怒、也不因争战。"
+     },
+     "sa": {
+      "text": "וְעָמַד עַל־כַּנּוֹ מַעֲבִיר נוֹגֵשׂ הֶדֶר מַלְכוּת וּבְיָמִים אֲחָדִים יִשָּׁבֵר וְלֹא בְאַפַּיִם וְלֹא בְמִלְחָמָה׃",
+      "tr": "ve'amad al-kanno ma'avir noges heder malkhut uveyamim achadim yishaver velo ve'appayim velo vemilchama."
+     }
+    },
+    {
+     "zh": "在他的位上要兴起一个被人藐视的，国的威荣没有给他；他要在人安稳无防的时候来，用花言巧语夺得王权。",
+     "old": {
+      "who": "和合本",
+      "text": "必有一个卑鄙的人兴起接续为王、人未曾将国的尊荣给他、他却趁人坦然无备的时候、用谄媚的话得国。"
+     },
+     "sa": {
+      "text": "וְעָמַד עַל־כַּנּוֹ נִבְזֶה וְלֹא־נָתְנוּ עָלָיו הוֹד מַלְכוּת וּבָא בְשַׁלְוָה וְהֶחֱזִיק מַלְכוּת בַּחֲלַקְלַקּוֹת׃",
+      "tr": "ve'amad al-kanno nivze velo-natnu alav hod malkhut uva veshalva vehecheziq malkhut bachalaqlaqqot."
+     }
+    },
+    {
+     "zh": "洪水一样的军队要在他面前被冲走，被折断；约的领袖（约：郑重立下、不能反悔的约定）也是这样。",
+     "old": {
+      "who": "和合本",
+      "text": "必有无数的军兵势如洪水、在他面前冲没败坏．同盟的君也必如此。"
+     },
+     "sa": {
+      "text": "וּזְרֹעוֹת הַשֶּׁטֶף יִשָּׁטְפוּ מִלְּפָנָיו וְיִשָּׁבֵרוּ וְגַם נְגִיד בְּרִית׃",
+      "tr": "uzero'ot hashetef yishatfu millefanav veyishaveru vegam negid berit."
+     }
+    },
+    {
+     "zh": "自从有人与他联合，他就行诡诈；他要上来，靠着人数很少的一个民强盛起来。",
+     "old": {
+      "who": "和合本",
+      "text": "与那君结盟之后、他必行诡诈、因为他必上来以微小的军（原文作民）成为强盛。"
+     },
+     "sa": {
+      "text": "וּמִן־הִתְחַבְּרוּת אֵלָיו יַעֲשֶׂה מִרְמָה וְעָלָה וְעָצַם בִּמְעַט־גּוֹי׃",
+      "tr": "umin-hitchabberut elav ya'ase mirma ve'ala ve'atsam bim'at-goy."
+     }
+    },
+    {
+     "zh": "在人安稳无防的时候，他进入这一省最肥沃的地方，做他祖先和祖先的祖先都没有做过的事：把抢来的、夺来的、财物，分散给他们；他要对堡垒设计谋，但只到一个时候为止。",
+     "old": {
+      "who": "和合本",
+      "text": "趁人坦然无备的时候、他必来到国中极肥美之地、行他列祖和他列祖之祖所未曾行的、将掳物、掠物、和财宝、散给众人．又要设计攻打保障、然而这都是暂时的。"
+     },
+     "sa": {
+      "text": "בְּשַׁלְוָה וּבְמִשְׁמַנֵּי מְדִינָה יָבוֹא וְעָשָׂה אֲשֶׁר לֹא־עָשׂוּ אֲבֹתָיו וַאֲבוֹת אֲבֹתָיו בִּזָּה וְשָׁלָל וּרְכוּשׁ לָהֶם יִבְזוֹר וְעַל מִבְצָרִים יְחַשֵּׁב מַחְשְׁבֹתָיו וְעַד־עֵת׃",
+      "tr": "beshalva uvemishmanne medina yavo ve'asa asher lo-asu avotav va'avot avotav bizza veshalal urekhush lahem yivzor ve'al mivtsarim yechashev machshevotav ve'ad-et."
+     }
+    },
+    {
+     "zh": "他要鼓起自己的力量和胆量，带着大军攻击南方王；南方王也要带着极大又极强的军队出来作战，却站不住，因为有人设计谋反对他。",
+     "old": {
+      "who": "和合本",
+      "text": "他必奋勇向前、率领大军攻击南方王、南方王也必以极大极强的军兵与他争战、却站立不住、因为有人设计谋害南方王。"
+     },
+     "sa": {
+      "text": "וְיָעֵר כֹּחוֹ וּלְבָבוֹ עַל־מֶלֶךְ הַנֶּגֶב בְּחַיִל גָּדוֹל וּמֶלֶךְ הַנֶּגֶב יִתְגָּרֶה לַמִּלְחָמָה בְּחַיִל־גָּדוֹל וְעָצוּם עַד־מְאֹד וְלֹא יַעֲמֹד כִּי־יַחְשְׁבוּ עָלָיו מַחֲשָׁבוֹת׃",
+      "tr": "veya'er kocho ulevavo al-melekh hannegev bechayil gadol umelekh hannegev yitgare lammilchama bechayil-gadol ve'atsum ad-me'od velo ya'amod ki-yachshevu alav machashavot."
+     }
+    },
+    {
+     "zh": "吃他饭食的人要使他破败；他的军队要被冲走，倒下被杀的很多。",
+     "old": {
+      "who": "和合本",
+      "text": "吃王膳的、必败坏他、他的军队、必被冲没、而且被杀的甚多。"
+     },
+     "sa": {
+      "text": "וְאֹכְלֵי פַת־בָּגוֹ יִשְׁבְּרוּהוּ וְחֵילוֹ יִשְׁטוֹף וְנָפְלוּ חֲלָלִים רַבִּים׃",
+      "tr": "ve'okhle fat-bago yishberuhu vechelo yishtof venaflu chalalim rabbim."
+     }
+    },
+    {
+     "zh": "至于这两个王，他们心里都想着害人，坐在一张桌子上说谎话；都不成功，因为结局还要到定下的时候。",
+     "old": {
+      "who": "和合本",
+      "text": "至于这二王、他们心怀恶计、同席说谎、计谋却不成就、因为到了定期、事就了结。"
+     },
+     "sa": {
+      "text": "וּשְׁנֵיהֶם הַמְּלָכִים לְבָבָם לְמֵרָע וְעַל־שֻׁלְחָן אֶחָד כָּזָב יְדַבֵּרוּ וְלֹא תִצְלָח כִּי־עוֹד קֵץ לַמּוֹעֵד׃",
+      "tr": "ushenehem hammelakhim levavam lemera' ve'al-shulchan echad kazav yedabberu velo titslach ki-od qets lammo'ed."
+     }
+    },
+    {
+     "zh": "（北方王）要带着许多财物回自己的地；他的心反对圣约，他照着做了，回到自己的地。",
+     "old": {
+      "who": "和合本",
+      "text": "北方王（原文作他）必带许多财宝回往本国、他的心反对圣约、任意而行、回到本地。"
+     },
+     "sa": {
+      "text": "וְיָשֹׁב אַרְצוֹ בִּרְכוּשׁ גָּדוֹל וּלְבָבוֹ עַל־בְּרִית קֹדֶשׁ וְעָשָׂה וְשָׁב לְאַרְצוֹ׃",
+      "tr": "veyashov artso birkhush gadol ulevavo al-berit qodesh ve'asa veshav le'artso."
+     }
+    },
+    {
+     "zh": "到了定下的时候，他要回来，来到南方；但这一次不会像先前那一次，也不会像后来那一次。",
+     "old": {
+      "who": "和合本",
+      "text": "到了定期、他必返回、来到南方、后一次、却不如前一次、"
+     },
+     "sa": {
+      "text": "לַמּוֹעֵד יָשׁוּב וּבָא בַנֶּגֶב וְלֹא־תִהְיֶה כָרִאשֹׁנָה וְכָאַחֲרֹנָה׃",
+      "tr": "lammo'ed yashuv uva vannegev velo-tihye kharishona vekha'acharona."
+     }
+    },
+    {
+     "zh": "基提的船要来攻击他，他就丧胆而回；他要对圣约发怒，照着做了，又回去；他要回来，对那些丢弃圣约的人表示留意。",
+     "old": {
+      "who": "和合本",
+      "text": "因为基提战船、必来攻击他、他就丧胆而回、又要恼恨圣约、任意而行．他必回来联络背弃圣约的人。"
+     },
+     "sa": {
+      "text": "וּבָאוּ בוֹ צִיִּים כִּתִּים וְנִכְאָה וְשָׁב וְזָעַם עַל־בְּרִית־קוֹדֶשׁ וְעָשָׂה וְשָׁב וְיָבֵן עַל־עֹזְבֵי בְּרִית קֹדֶשׁ׃",
+      "tr": "uva'u vo tsiyyim kittim venikh'a veshav veza'am al-berit-qodesh ve'asa veshav veyaven al-ozve berit qodesh."
+     }
+    },
+    {
+     "zh": "有军队从他那里兴起，亵渎圣所，就是那堡垒；除掉那常献的（每天定时献上的祭），设立那使人荒凉的可憎之物。",
+     "old": {
+      "who": "和合本",
+      "text": "他必兴兵、这兵必亵渎圣地、就是保障、除掉常献的燔祭、设立那行毁坏可憎的。",
+      "notes": [
+       {
+        "w": "燔祭",
+        "note": "原文只有「常」字（那常献的），没有写「燔祭」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּזְרֹעִים מִמֶּנּוּ יַעֲמֹדוּ וְחִלְּלוּ הַמִּקְדָּשׁ הַמָּעוֹז וְהֵסִירוּ הַתָּמִיד וְנָתְנוּ הַשִּׁקּוּץ מְשׁוֹמֵם׃",
+      "tr": "uzero'im mimmennu ya'amodu vechillelu hammiqdash hamma'oz vehesiru hattamid venatnu hashiqquts meshomem."
+     }
+    },
+    {
+     "zh": "他要用花言巧语引诱那些对约行恶的人；但认识自己上帝的百姓要坚强行动。",
+     "old": {
+      "who": "和合本",
+      "text": "作恶违背圣约的人、他必用巧言勾引．惟独认识神的子民、必刚强行事。"
+     },
+     "sa": {
+      "text": "וּמַרְשִׁיעֵי בְרִית יַחֲנִיף בַּחֲלַקּוֹת וְעַם יֹדְעֵי אֱלֹהָיו יַחֲזִקוּ וְעָשׂוּ׃",
+      "tr": "umarshi'e verit yachanif bachalaqqot ve'am yod'e elohav yachaziqu ve'asu."
+     }
+    },
+    {
+     "zh": "百姓里有悟性的人要使许多人明白；他们却要倒在刀下、火里，被掳、被抢，好些日子。",
+     "old": {
+      "who": "和合本",
+      "text": "民间的智慧人、必训诲多人、然而他们多日必倒在刀下、或被火烧、或被掳掠抢夺。"
+     },
+     "sa": {
+      "text": "וּמַשְׂכִּילֵי עָם יָבִינוּ לָרַבִּים וְנִכְשְׁלוּ בְּחֶרֶב וּבְלֶהָבָה בִּשְׁבִי וּבְבִזָּה יָמִים׃",
+      "tr": "umaskile am yavinu larabbim venikhshelu becherev uvelehava bishvi uvevizza yamim."
+     }
+    },
+    {
+     "zh": "他们倒下的时候，要得到一点帮助；也有许多人用花言巧语跟他们混在一起。",
+     "old": {
+      "who": "和合本",
+      "text": "他们仆倒的时候、稍得扶助、却有许多人用谄媚的话亲近他们。"
+     },
+     "sa": {
+      "text": "וּבְהִכָּשְׁלָם יֵעָזְרוּ עֵזֶר מְעָט וְנִלְווּ עֲלֵיהֶם רַבִּים בַּחֲלַקְלַקּוֹת׃",
+      "tr": "uvehikkashlam ye'azru ezer me'at venilvu alehem rabbim bachalaqlaqqot."
+     }
+    },
+    {
+     "zh": "那些有悟性的人里有些要倒下，是为了炼他们，洗清他们，使他们洁白，直到末了的时候，因为这还要到定下的时候。",
+     "old": {
+      "who": "和合本",
+      "text": "智慧人中有些仆倒的、为要熬炼其余的人、使他们清净洁白、直到末了、因为到了定期、事就了结。"
+     },
+     "sa": {
+      "text": "וּמִן־הַמַּשְׂכִּילִים יִכָּשְׁלוּ לִצְרוֹף בָּהֶם וּלְבָרֵר וְלַלְבֵּן עַד־עֵת קֵץ כִּי־עוֹד לַמּוֹעֵד׃",
+      "tr": "umin-hammaskilim yikkashelu litsrof bahem ulevarer velalben ad-et qets ki-od lammo'ed."
+     }
+    },
+    {
+     "zh": "那王要随自己的心意行事，自高自大，高过一切神，又说惊人的话攻击神中之神；他要成功，直到愤怒满了，因为所定的必要成就。",
+     "old": {
+      "who": "和合本",
+      "text": "王必任意而行、自高自大、超过所有的神、又用奇异的话攻击万神之神．他必行事亨通、直到主的忿怒完毕、因为所定的事、必然成就。"
+     },
+     "sa": {
+      "text": "וְעָשָׂה כִרְצוֹנוֹ הַמֶּלֶךְ וְיִתְרוֹמֵם וְיִתְגַּדֵּל עַל־כָּל־אֵל וְעַל אֵל אֵלִים יְדַבֵּר נִפְלָאוֹת וְהִצְלִיחַ עַד־כָּלָה זַעַם כִּי נֶחֱרָצָה נֶעֱשָׂתָה׃",
+      "tr": "ve'asa khirtsono hammelekh veyitromem veyitgaddel al-kol-el ve'al el elim yedabber nifla'ot vehitsliach ad-kala za'am ki necheratsa ne'esata."
+     }
+    },
+    {
+     "zh": "他不顾他祖先的神，不顾女人所喜爱的，也不顾任何神，因为他要自己抬高，高过一切。",
+     "old": {
+      "who": "和合本",
+      "text": "他必不顾他列祖的神、也不顾妇女所羡慕的神、无论何神他都不顾、因为他必自大、高过一切。"
+     },
+     "sa": {
+      "text": "וְעַל־אֱלֹהֵי אֲבֹתָיו לֹא יָבִין וְעַל־חֶמְדַּת נָשִׁים וְעַל־כָּל־אֱלוֹהַּ לֹא יָבִין כִּי עַל־כֹּל יִתְגַּדָּל׃",
+      "tr": "ve'al-elohe avotav lo yavin ve'al-chemdat nashim ve'al-kol-eloah lo yavin ki al-kol yitgaddal."
+     }
+    },
+    {
+     "zh": "他却要尊崇堡垒的神，在它的原位上；他祖先不认识的一位神，他要用金、银、宝石和珍贵的东西来尊崇。",
+     "old": {
+      "who": "和合本",
+      "text": "他倒要敬拜保障的神、用金银宝石、和可爱之物、敬奉他列祖所不认识的神。"
+     },
+     "sa": {
+      "text": "וְלֶאֱלֹהַּ מָעֻזִּים עַל־כַּנּוֹ יְכַבֵּד וְלֶאֱלוֹהַּ אֲשֶׁר לֹא־יְדָעֻהוּ אֲבֹתָיו יְכַבֵּד בְּזָהָב וּבְכֶסֶף וּבְאֶבֶן יְקָרָה וּבַחֲמֻדוֹת׃",
+      "tr": "vele'eloah ma'uzzim al-kanno yekhabbed vele'eloah asher lo-yeda'uhu avotav yekhabbed bezahav uvekhesef uve'even yeqara uvachamudot."
+     }
+    },
+    {
+     "zh": "他要靠着一位外族的神，对最坚固的堡垒下手；凡是承认他的，他要加增他们的荣耀，使他们管辖许多人，并且为了报酬把地分给他们。",
+     "old": {
+      "who": "和合本",
+      "text": "他必靠外邦神的帮助、攻破最坚固的保障．凡承认他的、他必将荣耀加给他们、使他们管辖许多人、又为贿赂分地与他们。"
+     },
+     "sa": {
+      "text": "וְעָשָׂה לְמִבְצְרֵי מָעֻזִּים עִם־אֱלוֹהַּ נֵכָר אֲשֶׁר יַכִּיר יַרְבֶּה כָבוֹד וְהִמְשִׁילָם בָּרַבִּים וַאֲדָמָה יְחַלֵּק בִּמְחִיר׃",
+      "tr": "ve'asa lemivtsere ma'uzzim im-eloah nekhar asher yakkir yarbe khavod vehimshilam barabbim va'adama yechalleq bimchir."
+     }
+    },
+    {
+     "zh": "到末了的时候，南方王要与他交锋；北方王要用战车、马兵和许多船只，像暴风一样冲向他；他（北方王）要进入许多国家，像洪水一样漫过去。",
+     "old": {
+      "who": "和合本",
+      "text": "到末了、南方王要与他交战、北方王必用战车、马兵、和许多战船、势如暴风来攻击他、也必进入列国如洪水泛滥．"
+     },
+     "sa": {
+      "text": "וּבְעֵת קֵץ יִתְנַגַּח עִמּוֹ מֶלֶךְ הַנֶּגֶב וְיִשְׂתָּעֵר עָלָיו מֶלֶךְ הַצָּפוֹן בְּרֶכֶב וּבְפָרָשִׁים וּבָאֳנִיּוֹת רַבּוֹת וּבָא בַאֲרָצוֹת וְשָׁטַף וְעָבָר׃",
+      "tr": "uve'et qets yitnaggach immo melekh hannegev veyista'er alav melekh hatsafon berekhev uvefarashim uvo'oniyyot rabbot uva va'aratsot veshataf ve'avar."
+     }
+    },
+    {
+     "zh": "他也要进入荣美之地；许多要倒下；但这几个要从他手里逃脱：以东、摩押，和亚扪人的头一部分（这三处都在今约旦一带）。",
+     "old": {
+      "who": "和合本",
+      "text": "又必进入那荣美之地、有许多国就被倾覆、但以东人、摩押人、和一大半亚扪人、必脱离他的手。"
+     },
+     "sa": {
+      "text": "וּבָא בְּאֶרֶץ הַצְּבִי וְרַבּוֹת יִכָּשֵׁלוּ וְאֵלֶּה יִמָּלְטוּ מִיָּדוֹ אֱדוֹם וּמוֹאָב וְרֵאשִׁית בְּנֵי עַמּוֹן׃",
+      "tr": "uva be'erets hatsevi verabbot yikkashelu ve'elle yimmaltu miyyado edom umo'av vereshit bene ammon."
+     }
+    },
+    {
+     "zh": "他要伸手攻击各国；埃及地也不得逃脱。",
+     "old": {
+      "who": "和合本",
+      "text": "他必伸手攻击列国．埃及地也不得脱离。"
+     },
+     "sa": {
+      "text": "וְיִשְׁלַח יָדוֹ בַּאֲרָצוֹת וְאֶרֶץ מִצְרַיִם לֹא תִהְיֶה לִפְלֵיטָה׃",
+      "tr": "veyishlach yado ba'aratsot ve'erets mitsrayim lo tihye lifleta."
+     }
+    },
+    {
+     "zh": "他要掌管埃及金银的宝藏和一切珍宝；吕彼亚（埃及西边）人和古实（今苏丹、埃塞俄比亚一带）人都要跟在他后面。",
+     "old": {
+      "who": "和合本",
+      "text": "他必把持埃及的金银财宝、和各样的宝物．吕彼亚人、和古实人、都必跟从他。"
+     },
+     "sa": {
+      "text": "וּמָשַׁל בְּמִכְמַנֵּי הַזָּהָב וְהַכֶּסֶף וּבְכֹל חֲמֻדוֹת מִצְרָיִם וְלֻבִים וְכֻשִׁים בְּמִצְעָדָיו׃",
+      "tr": "umashal bemikhmanne hazzahav vehakkesef uvekhol chamudot mitsrayim veluvim vekhushim bemits'adav."
+     }
+    },
+    {
+     "zh": "可是东边和北边的消息要使他惊惶；他就大发烈怒出去，要毁灭、灭尽许多人。",
+     "old": {
+      "who": "和合本",
+      "text": "但从东方和北方必有消息扰乱他、他就大发烈怒出去、要将多人杀灭净尽。"
+     },
+     "sa": {
+      "text": "וּשְׁמֻעוֹת יְבַהֲלֻהוּ מִמִּזְרָח וּמִצָּפוֹן וְיָצָא בְּחֵמָא גְדֹלָה לְהַשְׁמִיד וּלְהַחֲרִים רַבִּים׃",
+      "tr": "ushemu'ot yevahaluhu mimmizrach umitsafon veyatsa bechema gedola lehashmid ulehacharim rabbim."
+     }
+    },
+    {
+     "zh": "他要在诸海与荣美的圣山之间，搭起他王宫的帐篷；然而他要走到他的结局，没有人帮他。",
+     "old": {
+      "who": "和合本",
+      "text": "他必在海和荣美的圣山中间、设立他如宫殿的帐幕．然而到了他的结局、必无人能帮助他。"
+     },
+     "sa": {
+      "text": "וְיִטַּע אָהֳלֶי אַפַּדְנוֹ בֵּין יַמִּים לְהַר־צְבִי־קֹדֶשׁ וּבָא עַד־קִצּוֹ וְאֵין עוֹזֵר לוֹ׃",
+      "tr": "veyitta' ohole appadno ben yammim lehar-tsevi-qodesh uva ad-qitso ve'en ozer lo."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 12 章 · 睡在尘土里的要醒来，话要封起来",
+   "no": 12,
+   "intro": "那位说话的人说，到那时有极大的患难，睡在尘土里的许多人要醒来。但以理被吩咐封住这些话；他不明白结局，只被叫去等候。",
+   "verses": [
+    {
+     "zh": "（那位向但以理说话的仍在说。）在那个时候，米迦勒，那位站在你百姓子孙那边的大首领，要站起来；那时有一段患难的时期，从有国家以来直到那个时候，从来没有过；到那个时候，你的百姓里，凡是被找到、名字写在书上的，都要得救。",
+     "old": {
+      "who": "和合本",
+      "text": "那时保佑你本国之民的天使长（原文作大君）米迦勒、必站起来．并且有大艰难、从有国以来直到此时、没有这样的．你本国的民中、凡名录在册上的、必得拯救。",
+      "notes": [
+       {
+        "w": "天使长",
+        "note": "原文是「大首领」，没有「天使」二字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּבָעֵת הַהִיא יַעֲמֹד מִיכָאֵל הַשַּׂר הַגָּדוֹל הָעֹמֵד עַל־בְּנֵי עַמֶּךָ וְהָיְתָה עֵת צָרָה אֲשֶׁר לֹא־נִהְיְתָה מִהְיוֹת גּוֹי עַד הָעֵת הַהִיא וּבָעֵת הַהִיא יִמָּלֵט עַמְּךָ כָּל־הַנִּמְצָא כָּתוּב בַּסֵּפֶר׃",
+      "tr": "uva'et hahi ya'amod mikha'el hassar haggadol ha'omed al-bene ammekha vehayta et tsara asher lo-nihyeta mihyot goy ad ha'et hahi uva'et hahi yimmalet ammekha kol-hannimtsa katuv bassefer."
+     }
+    },
+    {
+     "zh": "睡在尘土之地的，有许多要醒过来：这些人得永远的生命，那些人受羞辱，成为永远的憎恶。",
+     "old": {
+      "who": "和合本",
+      "text": "睡在尘埃中的、必有多人复醒．其中有得永生的、有受羞辱永远被憎恶的。"
+     },
+     "sa": {
+      "text": "וְרַבִּים מִיְּשֵׁנֵי אַדְמַת־עָפָר יָקִיצוּ אֵלֶּה לְחַיֵּי עוֹלָם וְאֵלֶּה לַחֲרָפוֹת לְדִרְאוֹן עוֹלָם׃",
+      "tr": "verabbim miyyeshene admat-afar yaqitsu elle lechayye olam ve'elle lacharafot ledir'on olam."
+     }
+    },
+    {
+     "zh": "有悟性的人要发光，像穹苍（天空）的光；使许多人成为公义的，要像星星，直到永永远远。",
+     "old": {
+      "who": "和合本",
+      "text": "智慧人必发光、如同天上的光．那使多人归义的、必发光如星、直到永永远远。"
+     },
+     "sa": {
+      "text": "וְהַמַּשְׂכִּלִים יַזְהִרוּ כְּזֹהַר הָרָקִיעַ וּמַצְדִּיקֵי הָרַבִּים כַּכּוֹכָבִים לְעוֹלָם וָעֶד׃",
+      "tr": "vehammaskilim yazhiru kezohar haraqia' umatsdiqe harabbim kakkokhavim le'olam va'ed."
+     }
+    },
+    {
+     "zh": "但你，但以理啊，要把这些话合起来，把这书卷封好，直到末了的时候；许多人要四处来回地走，知识就要增多。」",
+     "old": {
+      "who": "和合本",
+      "text": "但以理阿、你要隐藏这话、封闭这书．直到末时、必有多人来往奔跑、（或作切心研究）知识就必增长。"
+     },
+     "sa": {
+      "text": "וְאַתָּה דָנִיֵּאל סְתֹם הַדְּבָרִים וַחֲתֹם הַסֵּפֶר עַד־עֵת קֵץ יְשֹׁטְטוּ רַבִּים וְתִרְבֶּה הַדָּעַת׃",
+      "tr": "ve'atta daniyyel setom haddevarim vachatom hassefer ad-et qets yeshotetu rabbim vetirbe hadda'at."
+     }
+    },
+    {
+     "zh": "我但以理观看，看哪，另有两个人站着，一个在河这边的岸上，一个在河那边的岸上。",
+     "old": {
+      "who": "和合本",
+      "text": "我但以理观看、见另有两个人站立、一个在河这边、一个在河那边。"
+     },
+     "sa": {
+      "text": "וְרָאִיתִי אֲנִי דָנִיֵּאל וְהִנֵּה שְׁנַיִם אֲחֵרִים עֹמְדִים אֶחָד הֵנָּה לִשְׂפַת הַיְאֹר וְאֶחָד הֵנָּה לִשְׂפַת הַיְאֹר׃",
+      "tr": "vera'iti ani daniyyel vehinne shenayim acherim omdim echad henna lisfat hay'or ve'echad henna lisfat hay'or."
+     }
+    },
+    {
+     "zh": "其中一个对那穿细麻衣、站在河水上面的人说：「这些奇异的事，要到几时才算完？」",
+     "old": {
+      "who": "和合本",
+      "text": "有一个问那站在河水以上、穿细麻衣的、说、这奇异的事、到几时才应验呢。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר לָאִישׁ לְבוּשׁ הַבַּדִּים אֲשֶׁר מִמַּעַל לְמֵימֵי הַיְאֹר עַד־מָתַי קֵץ הַפְּלָאוֹת׃",
+      "tr": "vayyomer la'ish levush habbaddim asher mimma'al lememe hay'or ad-matay qets happela'ot."
+     }
+    },
+    {
+     "zh": "我听见那穿细麻衣、站在河水上面的人，他把右手和左手向天举起，指着活到永远的那一位起誓，说：「要到一个定期、几个定期，再加半个；等到打碎圣民（分别出来归给上帝的民）的力量的事完了，这一切就要完成。」",
+     "old": {
+      "who": "和合本",
+      "text": "我听见那站在河水以上、穿细麻衣的、向天举起左右手、指着活到永远的主起誓、说、要到一载、二载、半载、打破圣民权力的时候、这一切事就都应验了",
+      "notes": [
+       {
+        "w": "一载、二载、半载",
+        "note": "原文是「一个定期、几个定期、半个」，没有说是「年」。"
+       },
+       {
+        "w": "主",
+        "note": "原文只有「活到永远的」，没有「主」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וָאֶשְׁמַע אֶת־הָאִישׁ לְבוּשׁ הַבַּדִּים אֲשֶׁר מִמַּעַל לְמֵימֵי הַיְאֹר וַיָּרֶם יְמִינוֹ וּשְׂמֹאלוֹ אֶל־הַשָּׁמַיִם וַיִּשָּׁבַע בְּחֵי הָעוֹלָם כִּי לְמוֹעֵד מוֹעֲדִים וָחֵצִי וּכְכַלּוֹת נַפֵּץ יַד־עַם־קֹדֶשׁ תִּכְלֶינָה כָל־אֵלֶּה׃",
+      "tr": "va'eshma' et-ha'ish levush habbaddim asher mimma'al lememe hay'or vayyarem yemino usemolo el-hashamayim vayyishava' beche ha'olam ki lemo'ed mo'adim vachetsi ukhekhallot nappets yad-am-qodesh tikhlena khol-elle."
+     }
+    },
+    {
+     "zh": "我听见了，却不明白；我就说：「我主啊，这些事的末后是什么？」",
+     "old": {
+      "who": "和合本",
+      "text": "我听见这话、却不明白、就说、我主阿、这些事的结局是怎样呢。"
+     },
+     "sa": {
+      "text": "וַאֲנִי שָׁמַעְתִּי וְלֹא אָבִין וָאֹמְרָה אֲדֹנִי מָה אַחֲרִית אֵלֶּה׃",
+      "tr": "va'ani shama'ti velo avin va'omra adoni ma acharit elle."
+     }
+    },
+    {
+     "zh": "他说：「但以理啊，你去吧；因为这些话是合起来、封好的，直到末了的时候。",
+     "old": {
+      "who": "和合本",
+      "text": "他说、但以理阿、你只管去、因为这话已经隐藏封闭、直到末时。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר לֵךְ דָּנִיֵּאל כִּי־סְתֻמִים וַחֲתֻמִים הַדְּבָרִים עַד־עֵת קֵץ׃",
+      "tr": "vayyomer lekh daniyyel ki-setumim vachatumim haddevarim ad-et qets."
+     }
+    },
+    {
+     "zh": "许多人要洗净自己，使自己洁白，也受炼；恶人却要继续作恶，所有的恶人都不明白；有悟性的人才明白。",
+     "old": {
+      "who": "和合本",
+      "text": "必有许多人使自己清净洁白、且被熬炼．但恶人仍必行恶、一切恶人都不明白、惟独智慧人能明白。"
+     },
+     "sa": {
+      "text": "יִתְבָּרֲרוּ וְיִתְלַבְּנוּ וְיִצָּרְפוּ רַבִּים וְהִרְשִׁיעוּ רְשָׁעִים וְלֹא יָבִינוּ כָּל־רְשָׁעִים וְהַמַּשְׂכִּלִים יָבִינוּ׃",
+      "tr": "yitbararu veyitlabbenu veyitsarefu rabbim vehirshi'u resha'im velo yavinu kol-resha'im vehammaskilim yavinu."
+     }
+    },
+    {
+     "zh": "从那常献的被除掉，并设立那使人荒凉的可憎之物的时候算起，有一千二百九十日。",
+     "old": {
+      "who": "和合本",
+      "text": "从除掉常献的燔祭、并设立那行毁坏可憎之物的时候、必有一千二百九十日。",
+      "notes": [
+       {
+        "w": "燔祭",
+        "note": "原文只有「常」字（那常献的），没有写「燔祭」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּמֵעֵת הוּסַר הַתָּמִיד וְלָתֵת שִׁקּוּץ שֹׁמֵם יָמִים אֶלֶף מָאתַיִם וְתִשְׁעִים׃",
+      "tr": "ume'et husar hattamid velatet shiqquts shomem yamim elef matayim vetish'im."
+     }
+    },
+    {
+     "zh": "那等待、并且熬到一千三百三十五日的人，有福了。",
+     "old": {
+      "who": "和合本",
+      "text": "等到一千三百三十五日的、那人便为有福。"
+     },
+     "sa": {
+      "text": "אַשְׁרֵי הַמְחַכֶּה וְיַגִּיעַ לְיָמִים אֶלֶף שְׁלֹשׁ מֵאוֹת שְׁלֹשִׁים וַחֲמִשָּׁה׃",
+      "tr": "ashre hamchakke veyaggia' leyamim elef shelosh me'ot sheloshim vachamisha."
+     }
+    },
+    {
+     "zh": "你呢，你去等那末了；你要歇息，到了日子的末了，你要起来，得你那一份。」",
+     "old": {
+      "who": "和合本",
+      "text": "你且去等候结局、因为你必安歇．到了末期、你必起来、享受你的福分。",
+      "notes": [
+       {
+        "w": "福分",
+        "note": "原文是「签」，指抽签分到的一份，没有「福」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְאַתָּה לֵךְ לַקֵּץ וְתָנוּחַ וְתַעֲמֹד לְגֹרָלְךָ לְקֵץ הַיָּמִין׃",
+      "tr": "ve'atta lekh laqqets vetanuach veta'amod legoralkha leqets hayyamin."
+     }
+    }
+   ]
+  }
+ ]
+}
