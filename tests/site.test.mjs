@@ -482,7 +482,7 @@ test('故事版：只在有故事版的中文章节页出现，默认藏着；�
   assert.match(html, /故事版是改写，不是译文/);
   assert.equal(html.split('class="retell-scene"').length - 1, scenes.length);
   assert.equal(html.split('data-col="zh"').length - 1, mark.chapters[0].verses.length, '白话原样保留');
-  for (const p of ['mark/2/index.html', 'en/mark/1/index.html', 'heart-sutra/index.html']) assert.doesNotMatch(readFileSync(join(OUT, p), 'utf8'), /data-retell|class="retell/);
+  for (const p of ['romans/1/index.html', 'en/mark/1/index.html', 'heart-sutra/index.html']) assert.doesNotMatch(readFileSync(join(OUT, p), 'utf8'), /data-retell|class="retell/);
   // 编的台词会被拒绝
   const fake = { slug: 'fake-story', chapters: [{ no: 1, verses: [{ zh: '他说：「来，跟着我。」' }] }] };
   assert.equal(retellOf(fake, fake.chapters[0]), null);
