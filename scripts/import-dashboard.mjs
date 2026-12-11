@@ -80,9 +80,29 @@ const BOOKS = [
   // 顺序和首页不一致时，首页上相邻的两本序号会差很多，可能撞色或撞版式（2026-11-27 加到第 30 本时撞过）。
   // 圣经分卷做：2026-11-26 第一卷是马可福音（先做第 1 章当样板，用户看过口气后做完 16 章），章号写在每章的 no 上。
   // 原文是 SBLGNT（CC BY 4.0），只去掉校勘符号；对照栏是 1919 年的和合本（公有领域，维基文库录文，繁转简）。
-  // 旧约（2026-12-11 起）：第一卷《创世记》，先做第 1 章当样板。原文是列宁格勒抄本的电子版 UXLC（只带元音点的一档），
+  // 旧约（2026-12-11 起）：第一卷《创世记》，先做第 1 章当样板；2026-12-11 五经(创世记到申命记)187 章齐了。原文是列宁格勒抄本的电子版 UXLC（只带元音点的一档），
   // 对照栏同新约，是 1919 年的和合本。面板 id 用 he- 前缀，origLang 是 he（从右往左排，字体 Noto Serif Hebrew）。旧约各卷排在新约前面。
-  ['he-genesis', 'genesis', 'christianity', '希伯来文圣经的第一卷，这部圣经是犹太教的经书，也是基督教的旧约。讲世界和人是怎么来的，再讲亚伯拉罕一家四代的故事，以色列人就出自这一家。全书 50 章，现在先收第 1 章：上帝用六天造出天地万物。',
+  ['he-genesis', 'genesis', 'christianity', '希伯来文圣经的第一卷，这部圣经是犹太教的经书，也是基督教的旧约。讲世界和人是怎么来的，再讲亚伯拉罕一家四代的故事，以色列人就出自这一家。共 50 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-exodus', 'exodus', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）的第二卷：以色列人在埃及做苦工，摩西带他们离开埃及、过海、走进旷野，在西奈山和上帝立约，领受十条诫命和律法，又造了敬拜上帝的会幕。共 40 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-leviticus', 'leviticus', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）的第三卷。以色列人在西奈山下造好了会幕，耶和华借着摩西交代：各种祭怎么献，祭司怎么立，什么是洁净和不洁净，一年一次的赎罪日，以及百姓怎样过圣洁的生活。共 27 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-numbers', 'numbers', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）第四卷。以色列人在西奈山下数点人口、安排营地，然后起行穿过旷野；他们不肯进应许的地方，在旷野里走了约四十年，到新的一代站在约旦河东岸。书里故事、名单和律法条文交替出现。共 36 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-deuteronomy', 'deuteronomy', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）第五卷，摩西五经的最后一卷。以色列人就要过约旦河进迦南，摩西在河东对他们讲了几篇话：回想旷野四十年，重述十条诫命和各样律法，把守约的福和背约的祸摆在他们面前，然后在能望见那地的山上去世。共 34 章。',
     {
       orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
       old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
