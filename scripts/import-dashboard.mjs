@@ -221,8 +221,9 @@ const BOOKS = [
       old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
     }],
   // 古兰经分批做：2026-11-21 第一批是开端章 + 第 30 卷（第 78–114 章），章号写在每章的 no 上。
+  // 2026-12-11 补齐第 2–77 章（21 路并行译），114 章全了。
   // 原文是 Tanzil 的 Uthmani 本（逐字照抄，授权不许改动）；王静斋译本只有维基文库录了第一、二章，别的章没有可靠录文，先不放。
-  ['ar-quran', 'quran', 'islam', '伊斯兰教的经典，也叫可兰经，穆斯林相信是真主通过天使降给先知穆罕默德的话，共 114 章。这里先收每天礼拜都念的开端章，和最后一卷（第 78–114 章）：都是早期在麦加降下的短章，讲真主独一、末日清算、善待孤儿和穷人。',
+  ['ar-quran', 'quran', 'islam', '伊斯兰教的经典，也叫可兰经，穆斯林相信是真主通过天使降给先知穆罕默德的话，114 章全部收了。排在前面的长章讲规矩、讲从前各位先知的故事和穆罕默德当时的事；排在后面的短章多是早期在麦加降下的，讲真主独一、末日清算、善待孤儿和穷人。',
     {
       orig: { name: 'Tanzil Project（Uthmani 本 1.1）', en: 'Tanzil Project (Uthmani text 1.1)', url: 'https://tanzil.net/', license: 'CC BY 3.0，原样转载、不得改动', licenseEn: 'CC BY 3.0, verbatim copies only' },
       old: { name: '维基文库《古蘭經譯解》（王静斋 1946 年丙种本，只录了前两章）', url: 'https://zh.wikisource.org/wiki/古蘭經譯解', license: '公有领域', label: '旧译' },
