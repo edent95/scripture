@@ -783,7 +783,9 @@ function chapterPage(b, i, lang) {
   };
   // 人名、地名带英文(只有圣经、古兰经的中文版):默认每章第一次出现带括号里的英文,点「英文名」全部换成英文
   const seen = lang === 'zh' && hasNames(b) ? new Set() : null;
-  const namesBtn = seen ? '\n  <button type="button" class="names-toggle" data-names aria-pressed="false">英文名</button>' : '';
+  // 经文先排出来：这一章一个名字都没标到（如创世记第 1 章）就不放「英文名」按钮，免得点了没反应
+  const versesHtml = ch.verses.map((v, j) => verseHtml(v, j, lang, b, seen)).join('');
+  const namesBtn = seen && versesHtml.includes('class="nm') ? '\n  <button type="button" class="names-toggle" data-names aria-pressed="false">英文名</button>' : '';
   const scenes = lang === 'zh' ? retellOf(b, ch) : null;
   const retellBtn = scenes ? '\n  <button type="button" class="retell-toggle" data-retell aria-pressed="false">故事版</button>' : '';
   const order = lang === 'en' ? ['en', 'sa', 'zh', 'old'] : ['zh', 'en', 'old', 'sa'];
@@ -818,7 +820,7 @@ ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wh
   <span class="read-bar" aria-hidden="true"></span>
 </div>
 <div class="read-grid">${scenes ? retellHtml(b, ch, scenes) : ''}
-<ol class="verses">${ch.verses.map((v, j) => verseHtml(v, j, lang, b, seen)).join('')}
+<ol class="verses">${versesHtml}
 </ol>
 ${emblemPicture(b.slug, 'page-emblem', { size: 420 }).replace('loading="eager"', 'loading="lazy"')}
 </div>${single ? compareSection(b, lang) : ''}${sourceNote(b, lang, ch)}

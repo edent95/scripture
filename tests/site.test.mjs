@@ -482,6 +482,8 @@ test('人名、地名带英文：同名的人按英文版那一节挑，平常�
   assert.match(namesHtml(bible, '到了撒拉米，', 'they reached Salamis', new Set(), esc), /class="nm-en gl" lang="en">Salamis/);
   assert.doesNotMatch(readFileSync(join(OUT, 'en/mark/1/index.html'), 'utf8'), /data-names|class="nm/);
   assert.doesNotMatch(readFileSync(join(OUT, 'heart-sutra/index.html'), 'utf8'), /data-names|class="nm/);
+  // 一个名字都没有的章不放按钮
+  assert.doesNotMatch(readFileSync(join(OUT, 'genesis/1/index.html'), 'utf8'), /data-names|class="nm/);
 });
 
 test('故事版：只在有故事版的中文章节页出现，默认藏着；每一幕接着上一幕盖满整章，引号里的话必须出自那几节白话', async () => {
