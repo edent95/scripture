@@ -80,7 +80,7 @@ const BOOKS = [
   // 顺序和首页不一致时，首页上相邻的两本序号会差很多，可能撞色或撞版式（2026-11-27 加到第 30 本时撞过）。
   // 圣经分卷做：2026-11-26 第一卷是马可福音（先做第 1 章当样板，用户看过口气后做完 16 章），章号写在每章的 no 上。
   // 原文是 SBLGNT（CC BY 4.0），只去掉校勘符号；对照栏是 1919 年的和合本（公有领域，维基文库录文，繁转简）。
-  // 旧约（2026-12-11 起）：第一卷《创世记》，先做第 1 章当样板；2026-12-11 五经(创世记到申命记)187 章齐了;2026-12-12 历史书七卷(约书亚记到列王纪下,加路得记)齐了,小模型译 + 复审。原文是列宁格勒抄本的电子版 UXLC（只带元音点的一档），
+  // 旧约（2026-12-11 起）：第一卷《创世记》，先做第 1 章当样板；2026-12-11 五经(创世记到申命记)187 章齐了;2026-12-12 历史书七卷(约书亚记到列王纪下,加路得记)齐了,2026-12-12 历代志上下、以斯拉记、尼希米记、以斯帖记、但以理书、约拿书七卷齐了,小模型译 + 复审。原文是列宁格勒抄本的电子版 UXLC（只带元音点的一档），
   // 对照栏同新约，是 1919 年的和合本。面板 id 用 he- 前缀，origLang 是 he（从右往左排，字体 Noto Serif Hebrew）。旧约各卷排在新约前面。
   ['he-genesis', 'genesis', 'christianity', '希伯来文圣经的第一卷，这部圣经是犹太教的经书，也是基督教的旧约。讲世界和人是怎么来的，再讲亚伯拉罕一家四代的故事，以色列人就出自这一家。共 50 章。',
     {
@@ -138,6 +138,41 @@ const BOOKS = [
       old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
     }],
   ['he-2kings', '2kings', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里《列王纪》的下卷：先知以利亚升天、以利沙行了许多事，北方的以色列和南方的犹大一个王接一个王，北国被亚述灭亡，南国的耶路撒冷被巴比伦攻破，百姓被掳走。共 25 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-1chronicles', '1chronicles', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里《历代志》的上卷，把以色列的历史从头再讲一遍：前九章是从亚当数起的家谱，第 10 章起讲大卫作王、迎约柜、上帝对他的应许，以及他为建殿所做的准备。共 29 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-2chronicles', '2chronicles', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里《历代志》的下卷：所罗门求智慧、建造耶路撒冷的殿；王国分裂后犹大的诸王一个接一个，一直讲到耶路撒冷被巴比伦攻破、百姓被掳，最后波斯王古列下令让人回去。共 36 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-ezra', 'ezra', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里讲被掳的人回乡的一卷：波斯王古列下诏，第一批犹大人回到耶路撒冷重建上帝的殿，几经阻挠才修成；后来祭司以斯拉带第二批人回去，百姓立约，把娶来的外族女子送走。书里有一部分是亚兰文。共 10 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点，含亚兰文段落）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only, with the Aramaic sections)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-nehemiah', 'nehemiah', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里的一卷：波斯王的近臣尼希米被派回耶路撒冷，在敌人的威胁下用五十二天修好城墙，又当了省长，整顿城里的生活和敬拜。大半是尼希米用「我」讲自己的事。共 13 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-esther', 'esther', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里的一个短篇故事：波斯王亚哈随鲁废了王后瓦实提，犹大女子以斯帖被选作王后。大臣哈曼定下日子要杀光全国的犹大人，以斯帖冒险去见王，局势翻转。这卷书的希伯来文里没有出现上帝的名字。共 10 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-daniel', 'daniel', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里的一卷：犹大的年轻人但以理和三个同伴被带到巴比伦，在几位王的宫里做官，经过王的梦、金像和烈火的炉子、墙上的字、狮子坑；后半是但以理看见的几个异象。其中一半是亚兰文。共 12 章。',
+    {
+      orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点，含亚兰文段落）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only, with the Aramaic sections)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
+      old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
+    }],
+  ['he-jonah', 'jonah', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里的一卷短书：耶和华差约拿去尼尼微，约拿却坐船逃往相反的方向，在海上被扔下船，被大鱼吞了，三天后吐出来，才去尼尼微宣告。全城回头，上帝没有降灾，约拿发怒，上帝问了他一个问题。共 4 章。',
     {
       orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
       old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },

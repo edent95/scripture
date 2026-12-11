@@ -1,0 +1,1152 @@
+{
+ "slug": "esther",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Queen Vashti Refuses and Is Set Aside",
+   "no": 1,
+   "intro": "King Ahasuerus gives great banquets and sends for Queen Vashti to show her beauty to his guests. She refuses. Furious, he asks his advisers what to do, and on Memucan's advice she is barred from his presence and a decree goes out that every man should rule his own house.",
+   "verses": [
+    {
+     "h": "adbb422c",
+     "en": "It happened in the days of Ahasuerus, the Ahasuerus who reigned from India to Cush, over a hundred and twenty-seven provinces.",
+     "cmp": [
+      {
+       "w": "Hodu we-Kush",
+       "note": "「印度」原文是「何度」，指印度河一带；「古实」在埃及以南、尼罗河上游。这是说他的国从东头到南头。",
+       "en": "Hodu is the Indus region and Cush the land up the Nile south of Egypt; the phrase marks his realm from its eastern to its southern edge."
+      }
+     ]
+    },
+    {
+     "h": "803e40d6",
+     "en": "In those days, when King Ahasuerus sat on the throne of his kingdom, which was in Susa the citadel,"
+    },
+    {
+     "h": "2cbb678f",
+     "en": "in the third year of his reign he made a feast for all his officials and his servants. The army of Persia and Media, the nobles and the officials of the provinces were before him,"
+    },
+    {
+     "h": "072a597b",
+     "en": "when he showed the riches of the glory of his kingdom and the splendor of the honor of his greatness for many days, a hundred and eighty days."
+    },
+    {
+     "h": "26059f6c",
+     "en": "When these days were completed, the king made a feast for all the people who were found in Susa the citadel, from the greatest to the least, for seven days, in the court of the garden of the king's palace."
+    },
+    {
+     "h": "034ed487",
+     "en": "There were white, green and blue hangings, fastened with cords of fine linen and purple to silver rings on pillars of white stone; couches of gold and silver on a pavement of red stone, white stone, mother-of-pearl and black stone.",
+     "cmp": [
+      {
+       "w": "bahat, shesh, dar, soheret",
+       "note": "地面上四样石头的名字，学者对它们各指哪种石头拿不准，本站照一种通行的读法译。",
+       "en": "These are four names for kinds of stone or shell in the pavement. Scholars are unsure which stone each means; this translation follows one common reading."
+      },
+      {
+       "w": "karpas",
+       "note": "「绿色的」原文是「卡尔帕斯」，这个词在旧约里只出现在这里，和合本读成绿色；也有人读成棉布或细麻布。",
+       "en": "This word occurs only here in the Hebrew Bible. The Union Version reads it as a colour, green; some take it to be cotton or fine linen."
+      }
+     ]
+    },
+    {
+     "h": "f83828f6",
+     "en": "Drink was served in vessels of gold, the vessels differing one from another, and royal wine was plentiful, according to the hand of the king.",
+     "cmp": [
+      {
+       "w": "ke-yad ha-melech",
+       "note": "「合乎王的慷慨」原文是「照王的手」，意思是照王出手大方的样子。",
+       "en": "Literally \"according to the hand of the king,\" meaning as lavishly as the king gives."
+      }
+     ]
+    },
+    {
+     "h": "bb4049ba",
+     "en": "The drinking was according to the rule: no one was compelled, for so the king had laid down for every steward of his house, to do according to the wish of each man."
+    },
+    {
+     "h": "e709d86f",
+     "en": "Queen Vashti also made a feast for the women in the royal house that belonged to King Ahasuerus."
+    },
+    {
+     "h": "8309a0ab",
+     "en": "On the seventh day, when the king's heart was merry with wine, he said to Mehuman, Bizzetha, Harbona, Bigtha, Abagtha, Zethar and Carcas, the seven eunuchs who served in the presence of King Ahasuerus,",
+     "cmp": [
+      {
+       "w": "Mehuman",
+       "note": "这里的「米户幔」，和后面第 14、16 节的「米母干」，原文拼法略有不同，一般认为是同一个名字的两种写法，也可能是两个人。",
+       "en": "This name, Mehuman, is spelled slightly differently from Memucan in verses 14 and 16. It is usually taken as one name written two ways, though some take them as two men."
+      }
+     ]
+    },
+    {
+     "h": "d223b0cf",
+     "en": "to bring Queen Vashti before the king with the royal crown, to show the peoples and the officials her beauty, for she was good to look at."
+    },
+    {
+     "h": "a0263793",
+     "en": "But Queen Vashti refused to come at the word of the king that was by the hand of the eunuchs. The king was very angry, and his wrath burned in him."
+    },
+    {
+     "h": "be9258a5",
+     "en": "Then the king said to the wise men who knew the times, for such was the king's way before all who knew law and judgment,",
+     "cmp": [
+      {
+       "w": "ke-chen",
+       "note": "这一节和合本没有单独编号，它的意思并进了第 14 节里。「通晓时势」原文是「知道时候的人」，指懂得时势、会看机会的人。",
+       "en": "The Chinese Union Version has no separate verse here and carries its sense inside verse 14. \"Who knew the times\" is literally \"knowers of the times,\" men who read the moment."
+      }
+     ]
+    },
+    {
+     "h": "d48b064f",
+     "en": "and those next to him were Carshena, Shethar, Admatha, Tarshish, Meres, Marsena and Memucan, the seven officials of Persia and Media who saw the king's face and sat first in the kingdom."
+    },
+    {
+     "h": "9568ae43",
+     "en": "\"According to the law, what is to be done with Queen Vashti, because she did not do the command of King Ahasuerus by the hand of the eunuchs?\""
+    },
+    {
+     "h": "b51a4501",
+     "en": "Memucan said before the king and the officials, \"Queen Vashti has wronged not the king alone, but all the officials and all the peoples in all the provinces of King Ahasuerus."
+    },
+    {
+     "h": "7a147160",
+     "en": "For the word of the queen will go out to all the women, making their husbands despised in their eyes, when they say, 'King Ahasuerus said to bring Queen Vashti before him, and she did not come.'"
+    },
+    {
+     "h": "1983ac52",
+     "en": "This very day the noble women of Persia and Media who have heard the word of the queen will say the same to all the king's officials, and there will be contempt and wrath enough."
+    },
+    {
+     "h": "e6ceaaa4",
+     "en": "If it seems good to the king, let a royal word go out from him and be written in the laws of Persia and Media so that it cannot pass away: that Vashti shall not come before King Ahasuerus, and let the king give her royal position to another who is better than she."
+    },
+    {
+     "h": "593d079a",
+     "en": "When the king's decree that he makes is heard throughout all his kingdom, for it is great, all the women will give honor to their husbands, from the greatest to the least.\""
+    },
+    {
+     "h": "d5e77103",
+     "en": "The word was good in the eyes of the king and the officials, and the king did according to the word of Memucan."
+    },
+    {
+     "h": "46ced50f",
+     "en": "He sent letters to all the king's provinces, to each province in its own script and to each people in its own language, that every man should be ruler in his own house and speak the language of his own people.",
+     "cmp": [
+      {
+       "w": "u-meddaber kil-shon ammo",
+       "note": "最后半句「各按自己族的语言说话」，学者对它为什么放在这里有不同的看法；本站照字面译。",
+       "en": "The last clause, \"and speak the language of his own people,\" puzzles scholars as to why it is here. This translation keeps it literal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Esther Is Made Queen",
+   "no": 2,
+   "intro": "When the king's anger cools, his attendants propose a search for beautiful young women. Esther, the orphan raised by her Jewish cousin Mordecai, is taken to the palace and made queen, and she tells no one her people. Mordecai uncovers a plot against the king and reports it.",
+   "verses": [
+    {
+     "h": "1ffbe675",
+     "en": "After these things, when the wrath of King Ahasuerus had subsided, he remembered Vashti and what she had done and what had been decreed against her."
+    },
+    {
+     "h": "d80673f3",
+     "en": "The king's young men who served him said, \"Let beautiful young virgins be sought for the king."
+    },
+    {
+     "h": "1de612a1",
+     "en": "Let the king appoint officers in all the provinces of his kingdom, and let them gather every beautiful young virgin to Susa the citadel, to the women's house, into the hand of Hegai the king's eunuch, keeper of the women, and let their beauty treatments be given them."
+    },
+    {
+     "h": "2e0a54fd",
+     "en": "And the young woman who is good in the eyes of the king shall reign in place of Vashti.\" The word was good in the eyes of the king, and he did so."
+    },
+    {
+     "h": "38059c1d",
+     "en": "There was a Jewish man in Susa the citadel whose name was Mordecai, son of Jair, son of Shimei, son of Kish, a Benjaminite man.",
+     "cmp": [
+      {
+       "w": "Yemini",
+       "note": "「便雅悯人」是以色列十二个支派之一便雅悯支派的人。",
+       "en": "\"A Benjaminite\" is a man of the tribe of Benjamin, one of the twelve tribes of Israel."
+      }
+     ]
+    },
+    {
+     "h": "7fe3a1ff",
+     "en": "He had been carried away from Jerusalem with the captives who were carried away with Jeconiah king of Judah, whom Nebuchadnezzar king of Babylon had carried away.",
+     "cmp": [
+      {
+       "w": "asher huglah",
+       "note": "「他是被掳走的」，「他」可以指末底改，也可以指前一节最后提到的基士。末底改若是自己被掳的，到亚哈随鲁王时已经一百多岁，所以有人读成基士。本站取和合本的读法，指末底改。",
+       "en": "The relative clause \"who had been carried away\" can refer to Mordecai or to Kish, the last name in the previous verse. If Mordecai himself was taken in 597 BCE he would be very old under Ahasuerus, so some take it to mean Kish. This translation takes it as Mordecai, as the Union Version does."
+      },
+      {
+       "w": "Yekhonyah",
+       "note": "「耶哥尼雅」又叫约雅斤，是犹大国倒数第二位王，公元前 597 年被巴比伦王掳走。",
+       "en": "Jeconiah, also called Jehoiachin, was the last king of Judah but one, carried off by the king of Babylon in 597 BCE."
+      }
+     ]
+    },
+    {
+     "h": "89bdecb2",
+     "en": "He was bringing up Hadassah, that is Esther, his uncle's daughter, for she had neither father nor mother. The young woman was beautiful of form and good to look at, and when her father and her mother died, Mordecai took her as his own daughter.",
+     "cmp": [
+      {
+       "w": "Hadassah",
+       "note": "「哈大沙」在希伯来文里是「桃金娘」，一种香木。「以斯帖」常被认为是波斯语的「星」，有人认为和巴比伦女神的名字有关。本站只记两个名字，不判断。",
+       "en": "Hadassah means \"myrtle.\" Esther is often taken to be Persian for \"star,\" and some connect it with the name of a Babylonian goddess. This site records both names and decides nothing."
+      }
+     ]
+    },
+    {
+     "h": "60bcd695",
+     "en": "When the king's word and his decree were heard, and many young women were gathered to Susa the citadel into the hand of Hegai, Esther was also taken to the king's house, into the hand of Hegai, keeper of the women."
+    },
+    {
+     "h": "5a6ed65c",
+     "en": "The young woman was good in his eyes and she won his favor. He made haste to give her her beauty treatments and her portions, and the seven young women who were due to be given her from the king's house, and he moved her and her young women to the best place in the women's house."
+    },
+    {
+     "h": "19c24d36",
+     "en": "Esther had not told her people or her kindred, for Mordecai had commanded her not to tell."
+    },
+    {
+     "h": "7c493b5c",
+     "en": "Every day Mordecai walked back and forth before the court of the women's house to learn how Esther was and what would be done with her."
+    },
+    {
+     "h": "cd74efd1",
+     "en": "When the turn of each young woman came to go in to King Ahasuerus, after she had had twelve months according to the rule for women, for so the days of their beauty treatments were completed, six months with oil of myrrh and six months with spices and with the women's beauty treatments,"
+    },
+    {
+     "h": "c26e0f66",
+     "en": "and then the young woman would come to the king: whatever she asked for was given her to take with her from the women's house to the king's house."
+    },
+    {
+     "h": "568c2c5b",
+     "en": "In the evening she would go in, and in the morning she would return to the second women's house, into the hand of Shaashgaz the king's eunuch, keeper of the concubines. She would not come in to the king again unless the king delighted in her and she was called by name."
+    },
+    {
+     "h": "8f96d5b4",
+     "en": "When the turn came for Esther daughter of Abihail, the uncle of Mordecai, who had taken her as his own daughter, to go in to the king, she asked for nothing except what Hegai the king's eunuch, keeper of the women, said. And Esther won favor in the eyes of all who saw her."
+    },
+    {
+     "h": "ffffda70",
+     "en": "Esther was taken to King Ahasuerus in his royal house in the tenth month, which is the month of Tebeth, in the seventh year of his reign."
+    },
+    {
+     "h": "6e6ceeed",
+     "en": "The king loved Esther more than all the women, and she won favor and kindness before him more than all the virgins. He set the royal crown on her head and made her queen in place of Vashti."
+    },
+    {
+     "h": "5f7880e3",
+     "en": "Then the king made a great feast for all his officials and his servants, the feast of Esther. He granted a remission to the provinces and gave gifts according to the hand of the king.",
+     "cmp": [
+      {
+       "w": "hanachah",
+       "note": "「免了税」原文是「歇息」，通行的读法是免税，也有人读成给各省放假。",
+       "en": "The Hebrew word, \"rest,\" is usually read as a remission of taxes; some read it as a holiday for the provinces."
+      }
+     ]
+    },
+    {
+     "h": "617bc902",
+     "en": "When virgins were gathered a second time, Mordecai was sitting in the king's gate."
+    },
+    {
+     "h": "7d24671f",
+     "en": "Esther had not told her kindred or her people, as Mordecai had commanded her, for Esther did the word of Mordecai just as when she was in his care."
+    },
+    {
+     "h": "5dbbb23c",
+     "en": "In those days, while Mordecai was sitting in the king's gate, Bigthan and Teresh, two of the king's eunuchs from among the guards of the threshold, were angry and sought to lay a hand on King Ahasuerus."
+    },
+    {
+     "h": "98f0eab0",
+     "en": "The matter became known to Mordecai, and he told Queen Esther, and Esther told the king in the name of Mordecai."
+    },
+    {
+     "h": "2c2ed5c2",
+     "en": "The matter was investigated and found to be so, and both of them were hanged on a tree. And it was written in the book of the events of the days before the king."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Haman Fixes the Day to Destroy the Jews",
+   "no": 3,
+   "intro": "The king raises Haman above all his officials. Mordecai will not bow to him, and Haman resolves to destroy every Jew in the empire. He casts lots for a day, promises the king silver, receives the king's ring, and sends out a decree to kill all the Jews on the thirteenth of Adar.",
+   "verses": [
+    {
+     "h": "e20ecb3a",
+     "en": "After these things King Ahasuerus promoted Haman son of Hammedatha the Agagite and advanced him and set his seat above all the officials who were with him.",
+     "cmp": [
+      {
+       "w": "ha-Agagi",
+       "note": "「亚甲族」一般读成亚甲的后代。亚甲是亚玛力人的王（见撒母耳记上第 15 章），亚玛力人是以色列人的世仇。原文没有明说，书里也没有解释这个称呼。",
+       "en": "\"The Agagite\" is usually read as a descendant of Agag, king of the Amalekites (1 Samuel 15), the old enemies of Israel. The text does not say so itself."
+      }
+     ]
+    },
+    {
+     "h": "7efdbca0",
+     "en": "All the king's servants who were in the king's gate bowed down and prostrated themselves to Haman, for so the king had commanded concerning him. But Mordecai would not bow down or prostrate himself."
+    },
+    {
+     "h": "6054f355",
+     "en": "The king's servants who were in the king's gate said to Mordecai, \"Why do you transgress the king's commandment?\""
+    },
+    {
+     "h": "2d9632af",
+     "en": "When they spoke to him day after day and he would not listen to them, they told Haman, to see whether Mordecai's words would stand, for he had told them that he was a Jew.",
+     "cmp": [
+      {
+       "w": "divrei Mordekhai",
+       "note": "原文只说「末底改的话」，没有说是什么话；一般读成他告诉他们自己是犹大人，所以不肯下拜。",
+       "en": "The Hebrew says only \"the words of Mordecai\" without saying which; it is generally taken that he told them he was a Jew, which is why he would not bow."
+      }
+     ]
+    },
+    {
+     "h": "4660e8f7",
+     "en": "When Haman saw that Mordecai was not bowing down or prostrating himself to him, Haman was filled with fury."
+    },
+    {
+     "h": "dcffaacc",
+     "en": "But it was contemptible in his eyes to lay hands on Mordecai alone, for they had told him who the people of Mordecai were, and Haman sought to destroy all the Jews who were in all the kingdom of Ahasuerus, the people of Mordecai."
+    },
+    {
+     "h": "4fb2153a",
+     "en": "In the first month, which is the month of Nisan, in the twelfth year of King Ahasuerus, they cast Pur, that is the lot, before Haman, from day to day and from month to month, to the twelfth, which is the month of Adar.",
+     "cmp": [
+      {
+       "w": "Nisan",
+       "note": "尼散月是犹太历的正月，约在公历三、四月。",
+       "en": "Nisan is the first month of the Jewish calendar, about March to April."
+      },
+      {
+       "w": "Pur",
+       "note": "「普珥」是亚述巴比伦一带的话，意思是签。书的后面第 9 章 26 节会用这个词给犹太人的一个节日起名「普珥节」。这一节的最后半句「从一天到一天，从一个月到一个月，到十二月」，原文读起来不顺，各抄本有不同的读法，本站照底本字面译。",
+       "en": "\"Pur\" is a Mesopotamian word meaning lot; in 9:26 it gives its name to the festival of Purim. The last clause, \"from day to day and from month to month, to the twelfth,\" reads awkwardly in Hebrew and other ancient versions differ; this translation keeps the base text literally."
+      }
+     ]
+    },
+    {
+     "h": "cc87e49c",
+     "en": "Haman said to King Ahasuerus, \"There is a certain people scattered and dispersed among the peoples in all the provinces of your kingdom, and their laws are different from those of every people, and they do not keep the king's laws. So it is not worth it to the king to let them be."
+    },
+    {
+     "h": "a0eeaa40",
+     "en": "If it seems good to the king, let it be written to destroy them, and I will weigh out ten thousand talents of silver into the hands of those who do the work, to bring into the king's treasuries.\"",
+     "cmp": [
+      {
+       "w": "alafim kikkar kesef",
+       "note": "一万他连得银子是极大的数目。希罗多德记波斯帝国一年的收入约一万四千五百六十他连得，学者常拿这两个数字比较。书里没有说这笔钱后来有没有交。",
+       "en": "Ten thousand talents is an enormous sum. Herodotus gives the empire's yearly revenue as about 14,560 talents, and scholars often compare the two figures. The book does not say whether it was ever paid."
+      }
+     ]
+    },
+    {
+     "h": "20a8ad7e",
+     "en": "The king took his ring from his hand and gave it to Haman son of Hammedatha the Agagite, the enemy of the Jews."
+    },
+    {
+     "h": "349d02d2",
+     "en": "The king said to Haman, \"The silver is given to you, and the people also, to do with them as is good in your eyes.\""
+    },
+    {
+     "h": "e0e08fda",
+     "en": "The king's scribes were summoned on the thirteenth day of the first month, and it was written, according to all that Haman commanded, to the king's satraps and to the governors over each province and to the officials of each people, to each province in its own script and to each people in its own language. It was written in the name of King Ahasuerus and sealed with the king's ring."
+    },
+    {
+     "h": "525d6552",
+     "en": "Letters were sent by the hand of the runners to all the king's provinces, to destroy, to kill and to annihilate all the Jews, young and old, children and women, in one day, the thirteenth of the twelfth month, which is the month of Adar, and to plunder their goods."
+    },
+    {
+     "h": "516b2a64",
+     "en": "A copy of the writing was to be issued as a law in every province, made public to all the peoples, so that they would be ready for that day."
+    },
+    {
+     "h": "7eb27714",
+     "en": "The runners went out hurried by the king's word, and the law was issued in Susa the citadel. The king and Haman sat down to drink, but the city of Susa was in confusion."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Mordecai Asks Esther to Go to the King",
+   "no": 4,
+   "intro": "Haman has had the king order all the Jews killed on one day. Mordecai learns of the decree and mourns in the city; the Jews in every province mourn too. He sends word asking Esther to plead with the king. She answers that anyone who enters unsummoned may be put to death. After Mordecai replies, she asks the Jews to fast three days, and says she will go in.",
+   "verses": [
+    {
+     "h": "7629f24b",
+     "en": "When Mordecai learned all that had been done, Mordecai tore his clothes and put on sackcloth and ashes, and went out into the middle of the city, and cried out with a great and bitter cry."
+    },
+    {
+     "h": "18508c0c",
+     "en": "He came as far as the front of the king's gate, for none could enter the king's gate clothed in sackcloth."
+    },
+    {
+     "h": "1be84929",
+     "en": "In every province, wherever the king's word and his decree reached, there was great mourning among the Jews, with fasting and weeping and wailing; many lay on sackcloth and ashes."
+    },
+    {
+     "h": "59eef611",
+     "en": "Esther's young women and her eunuchs came and told her, and the queen was greatly distressed. She sent garments to clothe Mordecai and to take his sackcloth off him, but he would not accept them."
+    },
+    {
+     "h": "f3e8ce5f",
+     "en": "Then Esther called Hathach, one of the king's eunuchs whom he had appointed to attend her, and charged him to go to Mordecai to learn what this was and why."
+    },
+    {
+     "h": "ff3189a5",
+     "en": "So Hathach went out to Mordecai in the city square in front of the king's gate."
+    },
+    {
+     "h": "1c088bf3",
+     "en": "Mordecai told him all that had happened to him, and the exact sum of the silver that Haman had said he would weigh out to the king's treasuries for the destruction of the Jews."
+    },
+    {
+     "h": "84abcf64",
+     "en": "He also gave him a copy of the written law that had been issued in Susa for their destruction, to show to Esther and tell her, and to charge her to go in to the king to implore him and to plead before him for her people."
+    },
+    {
+     "h": "a27d861a",
+     "en": "Hathach came and told Esther the words of Mordecai."
+    },
+    {
+     "h": "89456bb4",
+     "en": "Then Esther spoke to Hathach and commanded him to say to Mordecai,"
+    },
+    {
+     "h": "3b68abeb",
+     "en": "\"All the king's servants and the people of the king's provinces know that for any man or woman who goes in to the king in the inner court without being called, there is one law: to be put to death, unless the king holds out to him the golden scepter, that he may live. And I have not been called to come in to the king these thirty days.\"",
+     "cmp": [
+      {
+       "w": "sharvit ha-zahav",
+       "note": "「金杖」是王的权杖。王伸出它，就表示准许来人活着、开口说话。",
+       "en": "The golden scepter is the king's staff of office; his holding it out means permission to live and to speak."
+      }
+     ]
+    },
+    {
+     "h": "41c584fa",
+     "en": "They told Mordecai the words of Esther."
+    },
+    {
+     "h": "2ef3b618",
+     "en": "Mordecai had them reply to Esther, \"Do not imagine in your soul that you will escape, in the king's house, any more than all the Jews."
+    },
+    {
+     "h": "ed1a27e8",
+     "en": "For if you keep silent at this time, relief and deliverance will arise for the Jews from another place, but you and your father's house will perish. And who knows whether you have not come to the royal position for a time such as this?\"",
+     "cmp": [
+      {
+       "w": "mi-makom acher",
+       "note": "「从别的地方」，原文没有说是哪里。后来有些犹太传统把「地方」读成对上帝的称呼，有些读者读成别的人或别的办法。本站照字面译，不选。",
+       "en": "\"From another place\" does not say where. Some later Jewish tradition reads \"the Place\" as a title for God; other readers take it as other people or other means. This translation stays literal and does not choose."
+      }
+     ]
+    },
+    {
+     "h": "607f662c",
+     "en": "Then Esther told them to reply to Mordecai,"
+    },
+    {
+     "h": "6868d7c9",
+     "en": "\"Go, gather all the Jews who are found in Susa, and fast for me, and do not eat or drink for three days, night or day. I and my young women will fast likewise. Then I will go in to the king, though it is not according to the law, and if I perish, I perish.\"",
+     "cmp": [
+      {
+       "w": "ka-asher avadti avadti",
+       "note": "「我若死，就死吧」原文是「像我灭亡了，我就灭亡了」，是认命、不再回头的说法。",
+       "en": "Literally \"as I have perished, I have perished,\" a way of accepting the outcome without turning back."
+      }
+     ]
+    },
+    {
+     "h": "1fdeb4c3",
+     "en": "Mordecai went away and did all that Esther had commanded him."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · Esther Invites the King and Haman to a Banquet",
+   "no": 5,
+   "intro": "On the third day Esther stands in the inner court without being called, and the king holds out his golden scepter. She asks only that he and Haman come to a banquet, and promises to state her request the next day. At home Haman, urged by his wife and friends, has a tree fifty cubits high made for hanging Mordecai.",
+   "verses": [
+    {
+     "h": "112af68f",
+     "en": "On the third day Esther put on royal robes and stood in the inner court of the king's house, opposite the king's house, while the king was sitting on his royal throne in the royal house, opposite the entrance of the house.",
+     "cmp": [
+      {
+       "w": "ba-yom ha-shlishi",
+       "note": "「第三天」是接着第 4 章 16 节说的「三天」禁食。这里照字面译，不替它算是第几天。",
+       "en": "\"The third day\" follows the three-day fast of 4:16. It is translated literally, without working out the count."
+      }
+     ]
+    },
+    {
+     "h": "658700ab",
+     "en": "When the king saw Queen Esther standing in the court, she won favor in his eyes, and the king held out to Esther the golden scepter that was in his hand. Esther came near and touched the top of the scepter."
+    },
+    {
+     "h": "2a33a36b",
+     "en": "The king said to her, \"What is it, Queen Esther? What is your request? Even to half the kingdom, it shall be given you.\"",
+     "cmp": [
+      {
+       "w": "ad chatsi ha-malchut",
+       "note": "「就是王国的一半」是一句表示大方的话，下面第 6 节和第 7 章第 2 节都会再出现，不一定当真分一半国。",
+       "en": "\"Even to half the kingdom\" is a phrase of generosity; it comes again in 5:6 and 7:2 and need not be taken as a literal offer."
+      }
+     ]
+    },
+    {
+     "h": "ecafe32a",
+     "en": "Esther said, \"If it seems good to the king, let the king and Haman come today to the feast that I have made for him.\""
+    },
+    {
+     "h": "0a1f4c7a",
+     "en": "The king said, \"Bring Haman quickly, so that we may do as Esther has said.\" So the king and Haman came to the feast that Esther had made."
+    },
+    {
+     "h": "1a177c9c",
+     "en": "At the feast of wine the king said to Esther, \"What is your petition? It shall be given you. And what is your request? Even to half the kingdom, it shall be done.\""
+    },
+    {
+     "h": "334b47b2",
+     "en": "Esther answered and said, \"My petition and my request is:"
+    },
+    {
+     "h": "44da5d84",
+     "en": "if I have found favor in the eyes of the king, and if it seems good to the king to grant my petition and to do my request, let the king and Haman come to the feast that I will make for them, and tomorrow I will do according to the word of the king.\"",
+     "cmp": [
+      {
+       "w": "ke-dvar ha-melech",
+       "note": "「照王的话做」，可以读成照王刚才问的话回答，也可以读成照王的吩咐办事；本站取前一种。",
+       "en": "\"According to the king's word\" can mean answering what the king has just asked, or doing what the king orders. This translation takes the first."
+      }
+     ]
+    },
+    {
+     "h": "f087aec4",
+     "en": "Haman went out that day joyful and glad of heart. But when Haman saw Mordecai in the king's gate, and he did not rise or stir for him, Haman was filled with fury against Mordecai."
+    },
+    {
+     "h": "5d756071",
+     "en": "Haman restrained himself and went to his house, and he sent and brought his friends and his wife Zeresh."
+    },
+    {
+     "h": "15890315",
+     "en": "Haman recounted to them the glory of his wealth and the multitude of his sons, and all the ways the king had promoted him and had advanced him above the officials and the king's servants."
+    },
+    {
+     "h": "77b5af8d",
+     "en": "Haman said, \"Even Queen Esther let no one come with the king to the feast she made but me, and tomorrow also I am invited by her together with the king."
+    },
+    {
+     "h": "bbb60d92",
+     "en": "Yet all this is worth nothing to me every time I see Mordecai the Jew sitting in the king's gate.\""
+    },
+    {
+     "h": "d5ad8500",
+     "en": "His wife Zeresh and all his friends said to him, \"Let a tree be made, fifty cubits high, and in the morning tell the king to have Mordecai hanged on it. Then go in merrily with the king to the feast.\" The word was good in Haman's eyes, and he had the tree made.",
+     "cmp": [
+      {
+       "w": "ets",
+       "note": "「木头」原文是「树、木」，没有说是架子，也没有说是怎样把人挂上去，是吊死还是钉在木桩上，学者有不同的看法。第 7 章的「木头」同一个词。",
+       "en": "\"Tree\" or \"wood\" is the Hebrew word; it does not say whether this was a gallows or a stake, hanging or impaling, and scholars differ. The same word is used in chapter 7."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · The King Honors Mordecai",
+   "no": 6,
+   "intro": "The king cannot sleep and has the annals read to him. He hears how Mordecai exposed the two eunuchs and learns he was never rewarded. Haman arrives that moment to ask for Mordecai's death, but the king asks him how to honor a man, and Haman must lead Mordecai through the city in the king's robe on the king's horse.",
+   "verses": [
+    {
+     "h": "5cdb9d77",
+     "en": "On that night the king's sleep fled, and he said to bring the book of records, the events of the days, and they were read before the king."
+    },
+    {
+     "h": "506d6dbc",
+     "en": "It was found written there that Mordecai had told about Bigthana and Teresh, two of the king's eunuchs from among the guards of the threshold, who had sought to lay a hand on King Ahasuerus.",
+     "cmp": [
+      {
+       "w": "Bigthana",
+       "note": "这里的「辟探」拼作「辟探拿」，比第 2 章 21 节多一个音，是同一个人。",
+       "en": "Here the name is spelled Bigthana, with a final vowel more than in 2:21; it is the same man."
+      }
+     ]
+    },
+    {
+     "h": "af3a626a",
+     "en": "The king said, \"What honor or distinction has been given to Mordecai for this?\" The king's young men who served him said, \"Nothing has been done for him.\""
+    },
+    {
+     "h": "e4db29d4",
+     "en": "The king said, \"Who is in the court?\" Now Haman had come into the outer court of the king's house to say to the king to hang Mordecai on the tree that he had prepared for him."
+    },
+    {
+     "h": "a1f85180",
+     "en": "The king's young men said to him, \"Look, Haman is standing in the court.\" The king said, \"Let him come in.\""
+    },
+    {
+     "h": "7a19760d",
+     "en": "Haman came in, and the king said to him, \"What should be done for the man whom the king delights to honor?\" And Haman said in his heart, \"Whom would the king delight to honor more than me?\""
+    },
+    {
+     "h": "7f2d9b17",
+     "en": "So Haman said to the king, \"For the man whom the king delights to honor,"
+    },
+    {
+     "h": "33d43e7c",
+     "en": "let them bring a royal robe that the king has worn, and a horse that the king has ridden, one on whose head a royal crown has been set,",
+     "cmp": [
+      {
+       "w": "asher nitan keter malchut",
+       "note": "「戴冠的」所指是马还是人，原文没有说清；本站取马，另一种读法是王想尊荣的那个人头上戴王冠。",
+       "en": "The Hebrew does not make clear whether the crown is on the horse or on the man; this translation takes the horse. The other reading puts the crown on the honored man."
+      }
+     ]
+    },
+    {
+     "h": "fdc8ac04",
+     "en": "and let the robe and the horse be given into the hand of one of the king's most noble officials, and let them clothe the man whom the king delights to honor and lead him on the horse through the square of the city, and proclaim before him: 'Thus it is done for the man whom the king delights to honor.'\""
+    },
+    {
+     "h": "b65e65a7",
+     "en": "The king said to Haman, \"Hurry, take the robe and the horse as you have said, and do so for Mordecai the Jew, who sits in the king's gate. Do not let anything fall of all that you have said.\""
+    },
+    {
+     "h": "c8e969f2",
+     "en": "So Haman took the robe and the horse and clothed Mordecai and led him on horseback through the square of the city, and proclaimed before him, \"Thus it is done for the man whom the king delights to honor.\""
+    },
+    {
+     "h": "221399eb",
+     "en": "Then Mordecai returned to the king's gate, but Haman hurried to his house, mourning and with his head covered.",
+     "cmp": [
+      {
+       "w": "chafuy rosh",
+       "note": "「蒙着头」是羞愧或悲痛的表示，原文没有说明哪一种，多半两样都有。",
+       "en": "Covering the head is a sign of shame or grief; the text does not say which, and it may be both."
+      }
+     ]
+    },
+    {
+     "h": "ffdc28fd",
+     "en": "Haman told his wife Zeresh and all his friends everything that had happened to him. His wise men and his wife Zeresh said to him, \"If Mordecai, before whom you have begun to fall, is of the seed of the Jews, you will not prevail against him, but will surely fall before him.\"",
+     "cmp": [
+      {
+       "w": "mi-zera ha-Yehudim",
+       "note": "「犹大人的后代」原文是「犹大人的种」。哈曼的妻子和朋友在这里承认末底改所属的民族会让他胜过哈曼，原文没有说为什么。",
+       "en": "Literally \"of the seed of the Jews.\" Haman's wife and friends say that Mordecai's people will prevail over him, and the text does not say why."
+      }
+     ]
+    },
+    {
+     "h": "1801496d",
+     "en": "While they were still speaking with him, the king's eunuchs arrived and hurried Haman to bring him to the feast that Esther had prepared."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · Esther Names Haman, and Haman Is Hanged",
+   "no": 7,
+   "intro": "At the second banquet Esther asks for her own life and her people's: they have been sold to be destroyed. She names Haman as the enemy. The king storms out; coming back, he finds Haman fallen on her couch, and Haman is hanged on the tree he had prepared for Mordecai.",
+   "verses": [
+    {
+     "h": "88294112",
+     "en": "So the king and Haman came to drink with Queen Esther."
+    },
+    {
+     "h": "442b0d12",
+     "en": "On the second day also, at the feast of wine, the king said to Esther, \"What is your petition, Queen Esther? It shall be given you. And what is your request? Even to half the kingdom, it shall be done.\""
+    },
+    {
+     "h": "6c3798b1",
+     "en": "Queen Esther answered and said, \"If I have found favor in your eyes, O king, and if it seems good to the king, let my life be given me as my petition, and my people as my request."
+    },
+    {
+     "h": "75c1ab59",
+     "en": "For we have been sold, I and my people, to be destroyed, to be killed and to be annihilated. If we had been sold merely as male and female slaves, I would have kept silent, for the adversary is not worth the king's loss.\"",
+     "cmp": [
+      {
+       "w": "ein ha-tsar shoveh",
+       "note": "最后这半句很难解，有两种通行的读法：敌人（哈曼）的所得抵不上王因此受的损失（王会少掉许多纳税的百姓）；或者我不愿为一件小事来打扰王。本站取前一种。",
+       "en": "This last clause is hard. Two readings are current: the adversary's gain is not worth the king's loss (he would lose many taxpaying subjects), or I would not trouble the king over a small matter. This translation takes the first."
+      }
+     ]
+    },
+    {
+     "h": "f6e84687",
+     "en": "King Ahasuerus said to Queen Esther, \"Who is he, and where is he, whose heart has filled him to do this?\""
+    },
+    {
+     "h": "6de25186",
+     "en": "Esther said, \"An adversary and enemy: this wicked Haman!\" Then Haman was terrified before the king and the queen."
+    },
+    {
+     "h": "bcb49898",
+     "en": "The king rose in his wrath from the feast of wine and went into the palace garden. But Haman stayed to plead for his life with Queen Esther, for he saw that harm had been determined against him by the king."
+    },
+    {
+     "h": "ba757401",
+     "en": "When the king returned from the palace garden to the house of the feast of wine, Haman had fallen on the couch where Esther was. The king said, \"Will he even subdue the queen with me in the house?\" As the word went out of the king's mouth, they covered Haman's face.",
+     "cmp": [
+      {
+       "w": "likbosh",
+       "note": "「制伏」这个词可以指用暴力占有一个女人，也可以只是说压制、制住她。哈曼其实是伏在她的榻上求命，王的话是怒中的说法。",
+       "en": "The verb means to subdue and can refer to forcing a woman; it can also mean simply to overpower. Haman is in fact begging at her couch, and the king speaks in anger."
+      },
+      {
+       "w": "u-fnei Haman chafu",
+       "note": "「蒙住了脸」一般读成他已被定了死罪的表示，原文只说「他们蒙住」，没说是谁蒙的。",
+       "en": "\"They covered Haman's face\" is usually taken as a sign that he was condemned; the text does not say who the \"they\" are."
+      }
+     ]
+    },
+    {
+     "h": "b707b41d",
+     "en": "Harbona, one of the eunuchs before the king, said, \"Look, the tree that Haman made for Mordecai, who spoke good for the king, is standing at Haman's house, fifty cubits high.\" The king said, \"Hang him on it.\""
+    },
+    {
+     "h": "fb7d0fc6",
+     "en": "So they hanged Haman on the tree that he had prepared for Mordecai, and the king's wrath subsided."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · A New Decree Lets the Jews Defend Themselves",
+   "no": 8,
+   "intro": "The king gives Haman's house to Esther and his ring to Mordecai. Esther weeps and begs him to undo Haman's letters, and the king lets Mordecai write a new decree: on the thirteenth of Adar the Jews may gather and destroy any force that attacks them. Susa rejoices.",
+   "verses": [
+    {
+     "h": "517617e7",
+     "en": "On that day King Ahasuerus gave to Queen Esther the house of Haman, the enemy of the Jews, and Mordecai came before the king, for Esther had told what he was to her."
+    },
+    {
+     "h": "082e9e98",
+     "en": "The king took off his ring, which he had taken back from Haman, and gave it to Mordecai. And Esther set Mordecai over the house of Haman."
+    },
+    {
+     "h": "5e2169a3",
+     "en": "Then Esther spoke again before the king and fell at his feet, weeping and pleading with him to turn aside the evil of Haman the Agagite and his plan that he had devised against the Jews."
+    },
+    {
+     "h": "fd13ad16",
+     "en": "The king held out the golden scepter to Esther, and Esther arose and stood before the king,"
+    },
+    {
+     "h": "2f7e30ef",
+     "en": "and said, \"If it seems good to the king, and if I have found favor before him, and if the thing seems right before the king and I am good in his eyes, let it be written to revoke the letters devised by Haman son of Hammedatha the Agagite, which he wrote to destroy the Jews who are in all the king's provinces."
+    },
+    {
+     "h": "22b1e5f2",
+     "en": "For how can I bear to see the evil that will find my people? And how can I bear to see the destruction of my kindred?\""
+    },
+    {
+     "h": "096a131b",
+     "en": "King Ahasuerus said to Queen Esther and to Mordecai the Jew, \"Look, I have given the house of Haman to Esther, and they have hanged him on the tree, because he laid his hand on the Jews."
+    },
+    {
+     "h": "d954872e",
+     "en": "Now you, write about the Jews as is good in your eyes, in the name of the king, and seal it with the king's ring, for a writing that is written in the name of the king and sealed with the king's ring cannot be revoked.\""
+    },
+    {
+     "h": "18459ed0",
+     "en": "The king's scribes were summoned at that time, in the third month, which is the month of Sivan, on the twenty-third day of it, and it was written, according to all that Mordecai commanded, to the Jews and to the satraps and the governors and the officials of the provinces from India to Cush, a hundred and twenty-seven provinces, to each province in its own script and to each people in its own language, and to the Jews in their own script and their own language."
+    },
+    {
+     "h": "1010a5cc",
+     "en": "He wrote in the name of King Ahasuerus and sealed it with the king's ring, and sent letters by the hand of runners on horses, riders of royal steeds bred from the royal stud,",
+     "cmp": [
+      {
+       "w": "ha-achashtranim bnei ha-rammachim",
+       "note": "这两个词是波斯语借词，意思是「王家的（快马）」和「马群里生的」，学者对确切意思拿不准；本站照这个读法译。",
+       "en": "These two words are Persian loanwords, taken to mean \"royal\" steeds and those \"bred from the stud\"; their exact sense is uncertain, and this translation follows that reading."
+      }
+     ]
+    },
+    {
+     "h": "0e0aace1",
+     "en": "that the king allowed the Jews who were in every city to assemble and to stand for their lives, to destroy, to kill and to annihilate any armed force of a people or province that attacked them, children and women, and to plunder their goods,",
+     "cmp": [
+      {
+       "w": "taf ve-nashim",
+       "note": "「连小孩和妇女」可以读成被杀的人包括攻击者的家属，也可以读成：就算攻击的人里有妇女和小孩，也可以自卫。原文的词和第 3 章 13 节哈曼那道命令里的一样，两边是对着写的。和合本把这一节并进了下一节（第 12 节）里，没有单独编号，也把「小孩和妇女」读成攻击者的「妻子儿女」。本站照字面译，不选。",
+       "en": "\"Children and women\" can be read as including the families of the attackers, or as covering any women and children among the attackers. The words are the same as in Haman's decree in 3:13, and the two are written to mirror each other. The Union Version has no separate verse here but folds it into the next, and reads \"children and women\" as the attackers' wives and children. This translation stays literal and does not choose."
+      }
+     ]
+    },
+    {
+     "h": "c8f64d29",
+     "en": "on one day in all the provinces of King Ahasuerus, on the thirteenth of the twelfth month, which is the month of Adar."
+    },
+    {
+     "h": "cf40a977",
+     "en": "A copy of the writing was to be issued as a law in every province, made public to all the peoples, so that the Jews would be ready for that day to take vengeance on their enemies."
+    },
+    {
+     "h": "46c8299a",
+     "en": "The runners, riding royal steeds, went out hurried and pressed by the king's word, and the law was issued in Susa the citadel."
+    },
+    {
+     "h": "5b6c76e6",
+     "en": "Mordecai went out from the presence of the king in royal robes of blue and white, with a great crown of gold and a mantle of fine linen and purple, and the city of Susa shouted and rejoiced."
+    },
+    {
+     "h": "2c1de4f7",
+     "en": "For the Jews there was light and gladness and joy and honor."
+    },
+    {
+     "h": "641f8453",
+     "en": "In every province and every city, wherever the king's word and his decree reached, there was gladness and joy for the Jews, a feast and a holiday. And many of the peoples of the land became Jews, for the fear of the Jews had fallen on them."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · The Thirteenth of Adar, and the Origin of Purim",
+   "no": 9,
+   "intro": "On the thirteenth of Adar the Jews assemble in every province and strike down those who attacked them: five hundred in Susa and Haman's ten sons, seventy-five thousand elsewhere, and three hundred more in Susa the next day. They take no plunder. Mordecai and Esther set the two days as the yearly festival of Purim.",
+   "verses": [
+    {
+     "h": "2db2a7e9",
+     "en": "In the twelfth month, which is the month of Adar, on the thirteenth day of it, when the king's word and his decree were to be carried out, on the day when the enemies of the Jews had hoped to gain mastery over them, it was turned about: the Jews themselves gained mastery over those who hated them."
+    },
+    {
+     "h": "0c1da5cf",
+     "en": "The Jews assembled in their cities in all the provinces of King Ahasuerus to lay a hand on those who sought their harm, and no one could stand before them, for the fear of them had fallen on all the peoples."
+    },
+    {
+     "h": "8d599e89",
+     "en": "All the officials of the provinces, the satraps and the governors, and those who did the king's work, supported the Jews, for the fear of Mordecai had fallen on them."
+    },
+    {
+     "h": "5219ce95",
+     "en": "For Mordecai was great in the king's house, and his fame went out through all the provinces, for the man Mordecai grew greater and greater."
+    },
+    {
+     "h": "686c62f5",
+     "en": "The Jews struck all their enemies with the stroke of the sword, with killing and destruction, and did as they pleased to those who hated them."
+    },
+    {
+     "h": "164c1e71",
+     "en": "In Susa the citadel the Jews killed and destroyed five hundred men,"
+    },
+    {
+     "h": "45ae8079",
+     "en": "and Parshandatha and Dalphon and Aspatha"
+    },
+    {
+     "h": "0c8ef453",
+     "en": "and Poratha and Adalia and Aridatha"
+    },
+    {
+     "h": "6fc7c2b4",
+     "en": "and Parmashta and Arisai and Aridai and Vaizatha,"
+    },
+    {
+     "h": "2ff46800",
+     "en": "the ten sons of Haman son of Hammedatha, the enemy of the Jews. They killed them, but they did not lay their hand on the plunder.",
+     "cmp": [
+      {
+       "w": "u-va-bizzah lo shalchu et yadam",
+       "note": "「没有伸手去夺财物」这句话在这一章里说了三次（第 10、15、16 节），呼应第 3 章 13 节和第 8 章 11 节命令里说可以夺财物。",
+       "en": "\"They did not lay their hand on the plunder\" is said three times in this chapter (verses 10, 15, 16), answering the permission to plunder in the decrees of 3:13 and 8:11."
+      },
+      {
+       "w": "we-et aseret bnei Haman",
+       "note": "哈曼的十个儿子是包括在五百人里面，还是五百人之外另有，原文没有说清；第 12 节王的话也是「五百人，还有十个儿子」。本站照字面写，不选。",
+       "en": "The Hebrew does not make clear whether Haman's ten sons are counted within the five hundred or are additional to them; the king's words in verse 12 read \"five hundred men, and the ten sons of Haman.\" This translation stays literal and does not choose."
+      }
+     ]
+    },
+    {
+     "h": "3618d019",
+     "en": "On that day the number of those killed in Susa the citadel was reported before the king."
+    },
+    {
+     "h": "60897e9f",
+     "en": "The king said to Queen Esther, \"In Susa the citadel the Jews have killed and destroyed five hundred men, and the ten sons of Haman. What have they done in the rest of the king's provinces? Now what is your petition? It shall be given you. And what further is your request? It shall be done.\""
+    },
+    {
+     "h": "0bfb8c40",
+     "en": "Esther said, \"If it seems good to the king, let it be granted also tomorrow to the Jews who are in Susa to do according to today's law, and let the ten sons of Haman be hanged on the tree.\""
+    },
+    {
+     "h": "52cf89b3",
+     "en": "The king commanded that it be done so. A law was issued in Susa, and they hanged the ten sons of Haman."
+    },
+    {
+     "h": "5d5624c0",
+     "en": "The Jews who were in Susa assembled also on the fourteenth day of the month of Adar and killed three hundred men in Susa, but they did not lay their hand on the plunder."
+    },
+    {
+     "h": "d7b6c2cf",
+     "en": "The rest of the Jews who were in the king's provinces assembled and stood for their lives and had rest from their enemies. They killed seventy-five thousand of those who hated them, but they did not lay their hand on the plunder."
+    },
+    {
+     "h": "e923dfed",
+     "en": "This was on the thirteenth day of the month of Adar, and on the fourteenth day of it they rested and made it a day of feasting and gladness."
+    },
+    {
+     "h": "f7337dfc",
+     "en": "But the Jews who were in Susa assembled on the thirteenth of it and on the fourteenth of it, and rested on the fifteenth of it, and made it a day of feasting and gladness."
+    },
+    {
+     "h": "46016091",
+     "en": "Therefore the Jews of the villages, who live in the unwalled towns, hold the fourteenth day of the month of Adar as a day of gladness and feasting and holiday, and of sending portions to one another.",
+     "cmp": [
+      {
+       "w": "mishlo'ach manot",
+       "note": "「送一份一份的食物」是后来普珥日的习俗，在犹太人里至今还守。",
+       "en": "Sending portions of food to one another is the Purim custom still kept today."
+      }
+     ]
+    },
+    {
+     "h": "a33e5bc6",
+     "en": "Mordecai wrote down these things and sent letters to all the Jews who were in all the provinces of King Ahasuerus, near and far,"
+    },
+    {
+     "h": "025e5de3",
+     "en": "to establish among them that they should keep the fourteenth day of the month of Adar and the fifteenth day of it, year by year,"
+    },
+    {
+     "h": "2d255f0a",
+     "en": "as the days on which the Jews had rest from their enemies, and the month that was turned for them from sorrow to gladness and from mourning to a holiday, to make them days of feasting and gladness and of sending portions to one another and gifts to the poor."
+    },
+    {
+     "h": "44126421",
+     "en": "So the Jews took upon themselves what they had begun to do and what Mordecai had written to them."
+    },
+    {
+     "h": "445a635d",
+     "en": "For Haman son of Hammedatha the Agagite, the enemy of all the Jews, had planned against the Jews to destroy them, and had cast Pur, that is the lot, to crush them and to destroy them,"
+    },
+    {
+     "h": "6a220462",
+     "en": "but when it came before the king, he said by letter that his evil plan that he had planned against the Jews should return on his own head, and they hanged him and his sons on the tree.",
+     "cmp": [
+      {
+       "w": "u-ve-vo'ah",
+       "note": "「这事到了王面前」原文是「她到了王面前」，可以指这件事，也可以指以斯帖；本站取前一种，和合本也是这样读。",
+       "en": "Literally \"when she came before the king.\" The \"she\" can be the matter or Esther; this translation takes it as the matter, as the Union Version does."
+      }
+     ]
+    },
+    {
+     "h": "8f66104b",
+     "en": "Therefore they called these days Purim, after the name Pur. Therefore, because of all the words of this letter, and what they had seen about it and what had come to them,",
+     "cmp": [
+      {
+       "w": "Purim",
+       "note": "「普珥日」就是希伯来文的「普珥」加上复数的结尾，意思是「诸签」。今天通常叫「普珥节」。",
+       "en": "\"Purim\" is the Hebrew word Pur with a plural ending, \"lots.\" It is the name of the festival still kept today."
+      }
+     ]
+    },
+    {
+     "h": "8141f96e",
+     "en": "the Jews established and took upon themselves and their descendants and all who joined them, and it shall not pass away, that they would keep these two days according to what was written and at their appointed time, year by year."
+    },
+    {
+     "h": "068af455",
+     "en": "These days are to be remembered and kept throughout every generation, every family, every province and every city, and these days of Purim shall not pass away from among the Jews, nor shall the memory of them cease from their descendants."
+    },
+    {
+     "h": "4d967246",
+     "en": "Queen Esther daughter of Abihail, and Mordecai the Jew, wrote with full authority to confirm this second letter about Purim."
+    },
+    {
+     "h": "d1a30c90",
+     "en": "Letters were sent to all the Jews, to the hundred and twenty-seven provinces of the kingdom of Ahasuerus, in words of peace and truth,",
+     "cmp": [
+      {
+       "w": "va-yishlach",
+       "note": "「他把信送出」原文只说「他」，没有点名；这里照上下文写末底改。",
+       "en": "The verb is simply \"he sent\" with no name; Mordecai is supplied from the context."
+      }
+     ]
+    },
+    {
+     "h": "474742c4",
+     "en": "to establish these days of Purim at their appointed times, as Mordecai the Jew and Queen Esther had established for them, and as they had established for themselves and their descendants, the matters of the fasts and their crying out.",
+     "cmp": [
+      {
+       "w": "divrei ha-tsomot ve-za'akatam",
+       "note": "最后半句「关于禁食和哀求的事」很难解：可以读成这两天本来是禁食和呼求的日子留下的记念，也可以读成他们为自己立定了禁食和哀求的规矩。本站照字面译。",
+       "en": "The last phrase, \"the matters of the fasts and their crying out,\" is hard: it may refer to the fasting and crying out of chapter 4 being remembered, or to fasts the Jews set for themselves. This translation stays literal."
+      }
+     ]
+    },
+    {
+     "h": "fd4ccfc4",
+     "en": "The command of Esther established these matters of Purim, and it was written in the book."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · Mordecai Is Second to the King",
+   "no": 10,
+   "intro": "The king lays tribute on the land and the islands of the sea. The book ends by saying that Mordecai became second to the king, great among the Jews and well liked by his kinsmen, seeking the good of his people and speaking peace to all their descendants. His deeds are said to be written in the annals of Media and Persia.",
+   "verses": [
+    {
+     "h": "ad16d669",
+     "en": "King Ahasuerus laid tribute on the land and on the islands of the sea.",
+     "cmp": [
+      {
+       "w": "iyyei ha-yam",
+       "note": "「海岛」原文是「海的岛屿」，也可指海岸地带，一般认为指靠地中海一带。",
+       "en": "Literally \"the islands of the sea,\" which can also mean coastlands; generally taken to mean the lands along the Mediterranean."
+      }
+     ]
+    },
+    {
+     "h": "d448e613",
+     "en": "And all the acts of his power and might, and the full account of the greatness of Mordecai to which the king advanced him, are they not written in the book of the annals of the kings of Media and Persia?"
+    },
+    {
+     "h": "36cc744c",
+     "en": "For Mordecai the Jew was second to King Ahasuerus, and great among the Jews and well liked by the multitude of his kinsmen, seeking the good of his people and speaking peace to all his descendants.",
+     "cmp": [
+      {
+       "w": "mishneh la-melech",
+       "note": "「王的副手」，原文只说「王的第二位」。同一个词在别处也用于约瑟（创世记第 41 章 43 节「次车」）这类人物。",
+       "en": "\"Second to the king\" is the Hebrew phrase as it stands; the same word is used in Genesis 41:43 of Joseph's \"second chariot.\""
+      },
+      {
+       "w": "le-chol zar'o",
+       "note": "「他所有的后代」可以指他的族人，也可以指他自己的子孙。",
+       "en": "\"All his descendants\" may mean his people as a whole or his own offspring."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Book of Esther",
+ "summary": "A short story in the Hebrew Bible, which is both the Jewish scriptures and the Christian Old Testament. Set at the Persian court, it tells how the Jewish orphan Esther becomes queen, how the official Haman fixes a day to destroy all the Jews of the empire, and how Esther and her cousin Mordecai turn it around. The Hebrew text never mentions God. 10 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《以斯帖记》是希伯来文圣经里的一个短篇故事。这部圣经是犹太教的经书（犹太人叫它「塔纳赫」），也是基督教圣经的前一大半，基督徒叫它「旧约」。故事发生在波斯帝国的宫廷里，王叫亚哈随鲁，一般认为就是薛西斯一世（约公元前 486 至 465 年在位）。一个叫以斯帖的犹大女子被选作王后，朝中大臣哈曼定下日子要杀光全国的犹大人，以斯帖和她的堂兄末底改想办法翻转了这件事。书里说的节日「普珥日」，犹太人每年还在过，过节时要朗读整卷书。全书 10 章。"
+  },
+  {
+   "q": "谁写的，什么时候写的",
+   "a": "书里没有署名。犹太传统（《塔木德》）认为是「大议会」的人写下的。第 9 章 20 节说末底改把这些事记下来，但那是指他写给各地犹大人的信，不一定是这卷书。不少学者认为这卷书写在波斯时代之后，约公元前 4 到 2 世纪；也有人认为更早。书里的波斯官名、宫廷规矩有不少写得很细，学者对它有多少是照历史写的，看法不一，本站只译原文，不选边。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "一个讲故事的人在叙述，他自己不出场。故事里的人物开口时用引号：王、哈曼、以斯帖、末底改，还有王身边的大臣和太监。书里没有先知，也没有谁说「上帝对我说」。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是全书没有出现上帝的名字，也没有「上帝」这个词。以斯帖要求大家禁食（第 4 章 16 节），也没有写向谁求。本站照原文译，没有补进去；有人读成上帝在暗中安排了一切，有人读成这是一个只讲人的故事，原文都没有说。二是波斯宫廷的细节：宴会一场接一场，官名、月份名都是外来的词，书里每一个名字第一次出现，本站会在括号里说一句。三是第 9 章：犹大人在亚达月十三日聚集，杀了攻击他们的人，书珊城五百人和哈曼的十个儿子（之后又把他们挂起来），各省七万五千人，第二天在书珊城又杀三百人；原文三次说他们没有夺财物。这一章本站照原文译，不缓和、不加强、不评论。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "亚哈随鲁",
+     "波斯王。一般认为就是薛西斯一世。书里说他统管从印度直到古实（今苏丹、埃塞俄比亚一带）的一百二十七个省。"
+    ],
+    [
+     "书珊城",
+     "波斯王的都城之一，在今伊朗西南部。故事大半发生在这里的王宫和王门口。"
+    ],
+    [
+     "犹大人",
+     "原指犹大国的人。犹大国被巴比伦灭了以后，一批批的人被带到外地，散居各处，「犹大人」就成了这些人的统称，后来写作「犹太人」。"
+    ],
+    [
+     "普珥",
+     "一个波斯一带的词，意思是「签」。哈曼用抽签定了杀犹大人的日子，所以后来纪念这件事的节日叫「普珥日」（希伯来文是「普珥」的复数）。"
+    ],
+    [
+     "太监",
+     "宫里被阉割的男侍臣，在王和后宫身边办事。书里有名字的好几个。"
+    ],
+    [
+     "月份",
+     "书里用的是巴比伦一带的月名：尼散月（正月，约公历三、四月）、西弯月（三月，约五、六月）、提别月（十月，约十二月到一月）、亚达月（十二月，约二、三月）。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "从第 1 章顺着读，故事是一路往下推的：第 1 章王后被废，第 2 章以斯帖入宫，第 3 章哈曼定下杀犹大人的日子，第 4 至 5 章以斯帖决定去见王，第 6 至 7 章局势翻转、哈曼被挂，第 8 至 9 章新的命令和亚达月十三日，第 10 章是收尾。想先看最紧张的一段，读第 4 章 14 到 16 节，再读第 7 章。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "Esther is a short story in the Hebrew Bible. That Bible is the scripture of Judaism (Jews call it the Tanakh) and also the first and larger part of the Christian Bible, which Christians call the Old Testament. The story is set at the court of the Persian empire, under a king called Ahasuerus, generally taken to be Xerxes I (reigned about 486 to 465 BCE). A Jewish young woman named Esther is chosen as queen; the high official Haman fixes a day on which all the Jews in the empire are to be killed; Esther and her cousin Mordecai turn it around. The festival in the book, Purim, is still kept by Jews every year, and the whole book is read aloud at it. 10 chapters."
+  },
+  {
+   "q": "Who wrote it, and when",
+   "a": "The book names no author. Jewish tradition (the Talmud) holds that the men of the Great Assembly wrote it. Chapter 9, verse 20 says Mordecai wrote down these things, but that refers to his letters to the Jews in the provinces, not necessarily to this book. Many scholars place it after the Persian period, around the 4th to 2nd century BCE; some date it earlier. The Persian titles and court customs are described in some detail, and scholars differ on how far the story follows history. This site only translates the text and takes no side."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "A narrator who never appears tells the story. Characters in quotation marks are the king, Haman, Esther, Mordecai, and the king's counselors and eunuchs. No prophet appears in the book, and no one says \"God told me.\""
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, the book never uses God's name, and never uses the word \"God\" at all. When Esther calls for a fast (4:16), it does not say to whom. This translation follows the Hebrew and adds nothing; some readers take it that God arranges everything behind the scenes, some that this is a story about people alone, and the text does not say. Second, Persian court detail: one feast follows another, and the titles and month names are foreign words; the first time each appears, this site puts a short note in brackets. Third, chapter 9: on the thirteenth of Adar the Jews assemble and kill those who attacked them, five hundred men in Susa and Haman's ten sons (who were also hanged), seventy-five thousand in the provinces, and the next day three hundred more in Susa; three times the text says they took no plunder. This chapter is translated as it stands, without softening, sharpening or comment."
+  },
+  {
+   "q": "Words you will keep meeting",
+   "a": "These come up again and again.",
+   "terms": [
+    [
+     "Ahasuerus",
+     "The Persian king, generally taken to be Xerxes I. The book says he ruled 127 provinces from India to Cush."
+    ],
+    [
+     "Susa",
+     "One of the Persian capitals, in what is now southwestern Iran. Most of the story takes place in its palace and at the king's gate."
+    ],
+    [
+     "Jew",
+     "Originally a person from the kingdom of Judah. After Judah fell to Babylon, people were taken away and scattered, and \"Jew\" became the name for all of them."
+    ],
+    [
+     "Pur",
+     "A Persian-area word meaning \"lot.\" Haman cast lots to fix the day, so the festival remembering these events is named Purim, the plural of Pur."
+    ],
+    [
+     "Eunuch",
+     "A castrated male attendant at court, serving the king and the women's quarters. Several are named in the book."
+    ],
+    [
+     "Months",
+     "The book uses Babylonian month names: Nisan (first month, about March to April), Sivan (third, about May to June), Tebeth (tenth, about December to January), Adar (twelfth, about February to March)."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Start at chapter 1 and read on; the story moves forward all the way: chapter 1 Vashti is set aside, chapter 2 Esther enters the palace, chapter 3 Haman fixes the day, chapters 4 and 5 Esther decides to go to the king, chapters 6 and 7 the reversal and Haman hanged, chapters 8 and 9 the new decree and the thirteenth of Adar, chapter 10 the close. To begin with the most tense stretch, read 4:14 to 16, then chapter 7."
+  }
+ ],
+ "compare": [
+  "希伯来文原文用的是列宁格勒抄本（公元 1008 年前后抄成，现存最早的完整希伯来文圣经抄本）的电子版 Unicode/XML Leningrad Codex。页面上显示的是只带元音点的那一档：经文本身没有动，去掉的是吟诵用的重音号、排版用的分段记号和校注记号。罗马转写是本站按一套简易规则机械生成的，接近今天的读法，不分元音长短，个别词的读音机械判断不出来。希伯来文从右往左写。这一卷用的是希伯来文本。天主教和东正教的圣经里，《以斯帖记》还有几段希腊文的增补，希伯来文里没有，本站不收。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，把谁在说话写清楚。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号，两版对着看就知道哪些是补的。白话、英文和所有说明都是 AI 从希伯来文译写的，没有经过圣经学者、教会或犹太教学者审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。这一卷的希伯来文里没有「上帝」这个词，也没有上帝的名字，所以本站的白话里也没有；和合本这一卷里同样没有。",
+  "和合本和这一卷的节号在两处不一样：希伯来文的第 1 章 13 节，和合本没有单独编号，把意思并进了第 14 节；第 8 章 11 节也是，并进了第 12 节。这两节的对照栏是空的，并在那一节的对照里写了说明。和合本有几个词和原文的意思有出入，本站照原文译，并在那一节下面写明：第 2 章 5 节的「曾孙」「孙子」，原文三代都是「儿子」；第 2 章 7 节的「后名以斯帖」，原文是「她就是以斯帖」；第 7 章 4 节的「万不能补足」；第 7 章 8 节的「凌辱」，原文是「制伏」；第 7 章 9 节的「木架」，原文是「木头」；第 8 章 1 节的「亲属」；第 9 章 10 节的「孙子」；第 10 章 3 节的「宰相」，原文是「王的第二位」。",
+  "有几处原文可以有两种通行的读法，本站取一种，另一种写在那一节的对照里：第 2 章 6 节被掳的是末底改还是基士，第 4 章 14 节的「从别的地方」，第 6 章 8 节王冠戴在马头还是人头，第 7 章 4 节「抵不上王的损害」，第 8 章 11 节「小孩和妇女」指谁，第 9 章 25 节「她到了王面前」，第 9 章 31 节「禁食和哀求的事」。"
+ ],
+ "compareEn": [
+  "The Hebrew is the Leningrad Codex (copied about 1008 CE, the oldest complete manuscript of the Hebrew Bible) in its electronic edition, the Unicode/XML Leningrad Codex. The page shows the text with vowel points only: the wording is untouched; what is left out are the cantillation accents, the paragraph markers and the editors' note marks. The romanization is generated mechanically by a simple set of rules close to modern pronunciation; it does not mark vowel length, and a few words cannot be resolved mechanically. Hebrew is written from right to left. This is the Hebrew text of Esther; the Catholic and Orthodox Bibles also carry several additions to Esther that exist only in Greek, and they are not included here.",
+  "The plain-Chinese version is written for readers who have never opened a Bible: everyday words, and it is made clear who is speaking. Words that are not in the Hebrew but are needed to follow it are always in round brackets; what is in brackets is the usual explanation, not scripture. The English stays close to the wording and adds no brackets, so comparing the two shows what was supplied. The Chinese, the English and all the notes were written by AI from the Hebrew and have not been reviewed by biblical scholars, a church or Jewish scholars.",
+  "The comparison column is the Chinese Union Version of 1919, taken from Wikisource and converted to simplified characters, with its original punctuation. Wikisource carries the edition that calls God Shén; the plain-Chinese column writes Shàngdì. The Hebrew of Esther contains neither the word \"God\" nor God's name, so the plain-Chinese and the English contain neither; the Union Version has none in this book either.",
+  "The verse numbering differs from the Union Version in two places: the Union Version has no separate verse for Hebrew 1:13, carrying its sense in verse 14, and likewise none for 8:11, carried in verse 12. The comparison column is blank for those two verses, with a note under each. In a few places the Union Version differs from the sense of the Hebrew. This site follows the Hebrew and says so under the verse: in 2:5 \"great-grandson\" and \"grandson\" where the Hebrew says \"son of\" three times; in 2:7 \"later named Esther\" where the Hebrew says \"that is Esther\"; in 7:4 \"can never make up\"; in 7:8 \"insult\" where the Hebrew says \"subdue\"; in 7:9 \"scaffold\" where the Hebrew says \"tree\"; in 8:1 \"relative\"; in 9:10 \"grandson\"; in 10:3 \"prime minister\" where the Hebrew says \"second to the king.\"",
+  "Several verses can be read in two current ways. This site takes one and gives the other under the verse: whether it is Mordecai or Kish who was carried away in 2:6; \"from another place\" in 4:14; whether the crown is on the horse's head or the man's in 6:8; \"is not worth the king's loss\" in 7:4; whom \"children and women\" refers to in 8:11; \"when she came before the king\" in 9:25; and \"the matters of the fasts and their crying out\" in 9:31."
+ ]
+}

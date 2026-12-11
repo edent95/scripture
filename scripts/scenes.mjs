@@ -2163,6 +2163,134 @@ function kings2(P, A) {
   return { frame: { seeds: false }, body: ntGround(P) + trail + `<g>${ntPulse(A, 2.4, 0.65)}${fires}</g>` + wheel + car + mantle };
 }
 
+/** 历代志上:一卷展开的卷轴,上面一行行短横线(名字),旁边一棵分出许多枝的树(1-9 章的家谱,从亚当数起) —— 不画人 */
+function chronicles1(P, A) {
+  const top = GY - 74, bot = GY - 8, x0 = -118, x1 = -20;
+  const roll = (x) => `<rect x="${x - 5}" y="${f(top - 4)}" width="10" height="${f(bot - top + 8)}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><ellipse cx="${x}" cy="${f(top - 4)}" rx="5" ry="2.2" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/><ellipse cx="${x}" cy="${f(bot + 4)}" rx="5" ry="2.2" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  const sheet = `<path d="M${x0} ${f(top)}H${x1}V${f(bot)}H${x0}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/>`;
+  const lens = [34, 52, 28, 60, 40, 48, 22, 56];
+  const lines = lens
+    .map((w, i) => {
+      const y = top + 9 + i * 7.4;
+      const st = i === 2 ? P.foil : P.ink;
+      return `<path d="M${x0 + 12} ${f(y)}h${w}" stroke="${st}" stroke-width="${i === 2 ? 0.95 : 0.55}"/><path d="M${x0 + 18 + w} ${f(y)}h${f(Math.min(20, x1 - x0 - 24 - w))}" stroke="${P.faint}" stroke-width="0.4" stroke-dasharray="2 2"/>`;
+    })
+    .join('');
+  const tips = [];
+  const branch = (x, y, len, ang, d) => {
+    const nx = x + len * Math.sin(ang), ny = y - len * Math.cos(ang);
+    const seg = `<path d="M${f(x)} ${f(y)}L${f(nx)} ${f(ny)}" stroke="${d < 3 ? P.ink : P.faint}" stroke-width="${f(Math.max(0.45, 1.1 - d * 0.22))}"/>`;
+    if (d === 4) { tips.push([nx, ny]); return seg; }
+    return seg + branch(nx, ny, len * 0.74, ang - 0.46, d + 1) + branch(nx, ny, len * 0.74, ang + 0.46, d + 1);
+  };
+  const tree = branch(72, GY, 40, 0, 0);
+  const nodes = tips.map(([x, y], i) => `<circle cx="${f(x)}" cy="${f(y)}" r="1.9" fill="${P.paper}" stroke="${i === 7 ? P.foil : P.ink}" stroke-width="${i === 7 ? 0.95 : 0.5}"/>`).join('');
+  const roots = `<path d="M62 ${f(GY)}Q72 ${f(GY - 4)} 82 ${f(GY)}" stroke="${P.ink}" stroke-width="0.7"/>`;
+  return { frame: { seeds: false }, body: ntGround(P) + roll(x0) + sheet + roll(x1) + lines + roots + tree + `<g>${ntPulse(A, 3.6, 0.5)}${nodes}</g>` };
+}
+
+/** 历代志下:一座殿的正面在右(3-4 章所罗门建殿:前廊、两根柱子),左边一只带两根长杠的箱子(5:7-10 把约柜抬进殿) —— 只画箱子和杠,不画人 */
+function chronicles2(P, A) {
+  const tl = 18, tr = 122, tt = GY - 60;
+  const temple = `<path d="M${tl} ${f(GY)}V${f(tt)}H${tr}V${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/><path d="M${tl - 8} ${f(tt)}L${(tl + tr) / 2} ${f(tt - 26)}L${tr + 8} ${f(tt)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/><path d="M${tl - 6} ${f(GY + 6)}H${tr + 6}M${tl - 12} ${f(GY + 12)}H${tr + 12}" stroke="${P.faint}" stroke-width="0.45"/><path d="M${tl} ${f(tt + 8)}H${tr}" stroke="${P.faint}" stroke-width="0.45"/>`;
+  const cols = [30, 52, 88, 110].map((x) => `<path d="M${x - 4} ${f(GY)}V${f(tt + 8)}M${x + 4} ${f(GY)}V${f(tt + 8)}" stroke="${P.ink}" stroke-width="0.6"/>`).join('');
+  const door = `<path d="M62 ${f(GY)}V${f(GY - 30)}A8 8 0 0 1 78 ${f(GY - 30)}V${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/><path d="M70 ${f(GY - 38)}V${f(GY)}" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const oc = `<circle cx="70" cy="${f(tt - 10)}" r="4" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  const by = GY - 28;
+  const bars = [GY - 15, GY - 9].map((y) => `<path d="M-132 ${f(y)}H-24" stroke="${P.ink}" stroke-width="1.1"/><path d="M-132 ${f(y)}H-24" stroke="${P.paper}" stroke-width="0.4"/>`).join('');
+  const ark = `<path d="M-108 ${f(by)}H-48V${f(GY - 4)}H-108Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/><path d="M-112 ${f(by)}H-44V${f(by - 7)}H-112Z" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><path d="M-100 ${f(by + 6)}H-56M-100 ${f(by + 12)}H-56" stroke="${P.faint}" stroke-width="0.45"/>${[-104, -52].map((x) => `<circle cx="${x}" cy="${f(GY - 12)}" r="2.2" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>`).join('')}`;
+  const ray = `<path d="M-78 ${f(by - 12)}V${f(by - 40)}M-92 ${f(by - 12)}L-100 ${f(by - 34)}M-64 ${f(by - 12)}L-56 ${f(by - 34)}" stroke="${P.foil}" stroke-width="0.8" stroke-dasharray="4 3">${ntFlow(A, -14, 2.4)}</path>`;
+  return { frame: { seeds: false }, body: ntGround(P) + temple + cols + door + oc + bars + ark + `<g>${ntPulse(A, 3.4, 0.5)}${ray}</g>` };
+}
+
+/** 以斯拉记:一排刚垒起的石头根基,还没有墙(3:10 工匠立殿根基),旁边一卷展开的书卷(7:6 以斯拉是通达摩西律法的文士) —— 不画人 */
+function ezra(P, A) {
+  const rows = [[GY - 14, [-132, -104, -70, -44, -8, 22, 56], 0], [GY - 28, [-118, -90, -52, -22, 14, 40], 1]];
+  const stones = rows
+    .map(([y, xs, r]) => xs.slice(0, -1).map((x, i) => {
+      const w = xs[i + 1] - x;
+      const lead = r === 1 && i === 2;
+      return `<rect x="${x}" y="${f(y)}" width="${w}" height="14" fill="${P.paper}" stroke="${lead ? P.foil : P.ink}" stroke-width="${lead ? 0.95 : 0.7}"/>`;
+    }).join(''))
+    .join('');
+  const tools = `<path d="M-138 ${f(GY - 14)}V${f(GY - 36)}M-142 ${f(GY - 14)}V${f(GY - 32)}" stroke="${P.faint}" stroke-width="0.45"/><path d="M-92 ${f(GY + 8)}H70" stroke="${P.faint}" stroke-width="0.4" stroke-dasharray="2 3"/>`;
+  const sx0 = 86, sx1 = 134, top = GY - 66, bot = GY - 2;
+  const roll = (x) => `<rect x="${x - 4}" y="${f(top - 3)}" width="8" height="${f(bot - top + 6)}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><ellipse cx="${x}" cy="${f(top - 3)}" rx="4" ry="1.8" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  const lines = range(7).map((i) => `<path d="M${sx0 + 8} ${f(top + 8 + i * 8)}h${i % 3 === 2 ? 22 : 32}" stroke="${i === 0 ? P.foil : P.ink}" stroke-width="${i === 0 ? 0.95 : 0.5}"/>`).join('');
+  const scroll = roll(sx0) + `<path d="M${sx0} ${f(top)}H${sx1}V${f(bot)}H${sx0}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/>` + lines + roll(sx1);
+  const up = `<path d="M-20 ${f(GY - 36)}V${f(GY - 56)}M-26 ${f(GY - 50)}L-20 ${f(GY - 58)}L-14 ${f(GY - 50)}" stroke="${P.foil}" stroke-width="0.7" stroke-dasharray="3 3">${ntFlow(A, -12, 2.4)}</path>`;
+  return { frame: { seeds: false }, body: ntGround(P) + tools + stones + `<g>${ntPulse(A, 3.8, 0.5)}${up}</g>` + scroll };
+}
+
+/** 尼希米记:一段修了一半的城墙,一边高一边低、中间有缺口(2:13 城墙拆毁、6:15 五十二天修成),墙边一道城门,墙头放着一把泥刀 —— 不画人 */
+function nehemiah(P, A) {
+  const h1 = GY - 78, h2 = GY - 44, h3 = GY - 24;
+  const wall = `<path d="M-134 ${f(GY)}V${f(h1)}H-44L-40 ${f(h2)}H-26L-20 ${f(GY - 10)}L-12 ${f(GY - 6)}L-6 ${f(h3)}H40V${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/>`;
+  const crenel = range(5).map((i) => `<rect x="${-134 + i * 18}" y="${f(h1 - 8)}" width="10" height="8" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/>`).join('');
+  const courses = range(5).map((i) => {
+    const y = h1 + 14 + i * 12;
+    const off = i % 2 ? 9 : 0;
+    return `<path d="M-134 ${f(y)}H-46" stroke="${P.faint}" stroke-width="0.45"/>${range(5).map((k) => `<path d="M${-122 + off + k * 18} ${f(y - 12)}V${f(y)}" stroke="${P.faint}" stroke-width="0.4"/>`).join('')}`;
+  }).join('');
+  const low = [GY - 14, GY - 4].map((y) => `<path d="M-6 ${f(y)}H40" stroke="${P.faint}" stroke-width="0.45"/>`).join('') + `<path d="M12 ${f(h3)}V${f(GY - 14)}M26 ${f(GY - 14)}V${f(GY - 4)}" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const rubble = `<path d="M-30 ${f(GY)}l6 -7l9 7z M-8 ${f(GY)}l7 -5l6 5z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.55"/><path d="M-24 ${f(GY - 7)}l5 -5l7 5" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const gx0 = 52, gx1 = 122, gt = GY - 62;
+  const gate = `<path d="M${gx0} ${f(GY)}V${f(gt)}H${gx1}V${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/>${range(4).map((i) => `<rect x="${gx0 + i * 18}" y="${f(gt - 7)}" width="10" height="7" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>`).join('')}<path d="M70 ${f(GY)}V${f(GY - 30)}A17 17 0 0 1 104 ${f(GY - 30)}V${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><path d="M87 ${f(GY - 47)}V${f(GY)}M70 ${f(GY - 20)}H104" stroke="${P.faint}" stroke-width="0.45"/><path d="M${gx0} ${f(GY - 50)}H${gx1}" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const trowel = `<g transform="translate(12 ${f(h3 - 3)}) rotate(-6)"><g>${A ? '<animateTransform attributeName="transform" type="rotate" values="0;-5;0" dur="4s" repeatCount="indefinite"/>' : ''}<path d="M-20 0L-4 -4.4V4.4Z" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><path d="M-4 0H10" stroke="${P.foil}" stroke-width="0.9"/><rect x="10" y="-2.4" width="12" height="4.8" rx="2" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.8"/></g></g>`;
+  return { frame: { seeds: false }, body: ntGround(P) + wall + crenel + courses + low + rubble + gate + trowel };
+}
+
+/** 以斯帖记:一枚带印面的戒指(3:12、8:8 用王的戒指盖印)和一支王杖(5:2 王向以斯帖伸出金杖)交叉放着 —— 不画人 */
+function esther(P, A) {
+  const cy = GY - 62, cx = -4;
+  const rod = `<path d="M-112 ${f(GY - 8)}L106 ${f(GY - 118)}" stroke="${P.ink}" stroke-width="2.4"/><path d="M-112 ${f(GY - 8)}L106 ${f(GY - 118)}" stroke="${P.paper}" stroke-width="1"/><path d="M-118 ${f(GY - 4)}L-104 ${f(GY - 12)}" stroke="${P.ink}" stroke-width="1.2"/><circle cx="108" cy="${f(GY - 119)}" r="7" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.85"/><circle cx="108" cy="${f(GY - 119)}" r="2.6" stroke="${P.ink}" stroke-width="0.5"/>${[0, 1, 2, 3, 4].map((i) => { const a = -0.46 + (i - 2) * 0.5; return `<path d="M${f(108 + 8 * Math.cos(a - 1.1))} ${f(GY - 119 + 8 * Math.sin(a - 1.1))}L${f(108 + 14 * Math.cos(a - 1.1))} ${f(GY - 119 + 14 * Math.sin(a - 1.1))}" stroke="${P.ink}" stroke-width="0.5"/>`; }).join('')}<path d="M-60 ${f(GY - 30)}L-52 ${f(GY - 34)}M-30 ${f(GY - 45)}L-22 ${f(GY - 49)}" stroke="${P.ink}" stroke-width="1.4"/>`;
+  const ring = `<path fill-rule="evenodd" d="M${cx + 30} ${f(cy)}A30 30 0 1 0 ${cx - 30} ${f(cy)}A30 30 0 1 0 ${cx + 30} ${f(cy)}ZM${cx + 22} ${f(cy)}A22 22 0 1 1 ${cx - 22} ${f(cy)}A22 22 0 1 1 ${cx + 22} ${f(cy)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/><circle cx="${cx}" cy="${f(cy)}" r="26" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const by = cy - 38;
+  const bezel = `<path d="M${cx - 15} ${f(by + 8)}L${cx - 9} ${f(by - 10)}H${cx + 9}L${cx + 15} ${f(by + 8)}Z" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><path d="M${cx - 9} ${f(by - 1)}H${cx + 9}M${cx} ${f(by - 10)}V${f(by + 8)}" stroke="${P.foil}" stroke-width="0.5"/><circle cx="${cx}" cy="${f(by - 1)}" r="3.4" stroke="${P.foil}" stroke-width="0.6"/>`;
+  const seal = `<g>${ntPulse(A, 3.2, 0.45)}<path d="M${cx - 38} ${f(by - 14)}L${cx - 26} ${f(by - 4)}M${cx + 38} ${f(by - 14)}L${cx + 26} ${f(by - 4)}M${cx} ${f(by - 22)}V${f(by - 14)}" stroke="${P.foil}" stroke-width="0.6"/></g>`;
+  return { frame: { seeds: false }, body: ntGround(P) + rod + ring + bezel + seal };
+}
+
+/** 但以理书:一面墙,墙上写着几个字母样的记号(5:5 墙上的字),墙前一座点着的灯台(5:5 在灯台对面的粉墙上) —— 不画人也不画手 */
+function daniel(P, A) {
+  const wt = GY - 124;
+  const wall = `<path d="M-104 ${f(GY)}V${f(wt)}H104V${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/>${range(6).map((i) => `<path d="M-104 ${f(wt + 16 + i * 17)}H104" stroke="${P.faint}" stroke-width="0.4"/>`).join('')}`;
+  const glyph = (x, k) => {
+    const y = wt + 18;
+    const g = [
+      `M${x - 7} ${f(y)}H${x + 7}M${x + 7} ${f(y)}V${f(y + 18)}M${x - 7} ${f(y + 8)}L${x} ${f(y + 18)}`,
+      `M${x - 7} ${f(y)}V${f(y + 18)}M${x - 7} ${f(y + 9)}H${x + 7}M${x + 7} ${f(y)}V${f(y + 9)}`,
+      `M${x - 7} ${f(y)}H${x + 7}L${x - 7} ${f(y + 18)}H${x + 7}`,
+      `M${x - 7} ${f(y + 18)}V${f(y)}H${x + 7}M${x + 7} ${f(y)}L${x} ${f(y + 18)}`,
+    ][k];
+    return `<path d="${g}" stroke="${P.foil}" stroke-width="0.95"/>`;
+  };
+  const glyphs = `<g>${ntPulse(A, 3.4, 0.4)}${[-54, -18, 18, 54].map((x, k) => glyph(x, k)).join('')}</g>`;
+  const top = GY - 54;
+  const arms = [1, 2, 3].flatMap((k) => [-1, 1].map((s) => {
+    const x = s * k * 16, ys = GY - 34 + k * 6 - 6;
+    return `<path d="M0 ${f(ys)}C${f(x * 0.9)} ${f(ys + 2)} ${f(x)} ${f(ys - 6)} ${f(x)} ${f(top)}" stroke="${P.ink}" stroke-width="0.8"/>`;
+  })).join('');
+  const lamps = [-48, -32, -16, 0, 16, 32, 48].map((x, i) => `<path d="M${x - 4} ${f(top)}h8l-2 4h-4z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/><g>${ntPulse(A, 1.8 + (i % 3) * 0.4, 0.6, i * 0.2)}${flame(P, x, top - 0.5, 15, P.ink, 0.6)}</g>`).join('');
+  const stand = `<path d="M-14 ${f(GY)}L-8 ${f(GY - 8)}H8L14 ${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><path d="M0 ${f(GY - 8)}V${f(top)}" stroke="${P.ink}" stroke-width="1.1"/><circle cx="0" cy="${f(GY - 24)}" r="2.6" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  return { frame: { seeds: false }, body: ntGround(P) + wall + glyphs + arms + stand + lamps };
+}
+
+/** 约拿书:浪上一艘倾斜的小船(1:4 海中起大风,船几乎破坏),水里露出一条大鱼的尾巴(1:17 上帝安排大鱼吞了约拿) —— 不画人 */
+function jonah(P, A) {
+  const wave = (y, amp, x0, x1, n, st, w) => {
+    const dx = (x1 - x0) / n;
+    return `<path d="M${x0} ${f(y)}${range(n).map((i) => `q${f(dx / 2)} ${f(i % 2 ? amp : -amp)} ${f(dx)} 0`).join('')}" stroke="${st}" stroke-width="${w}"/>`;
+  };
+  const sea = wave(GY + 2, 5, -150, 150, 10, P.ink, 0.6) + wave(GY + 16, 4, -150, 150, 10, P.faint, 0.45) + wave(GY + 30, 3, -130, 130, 8, P.faint, 0.4);
+  const boat = `<g transform="translate(-44 ${f(GY - 20)}) rotate(-18)"><g>${A ? '<animateTransform attributeName="transform" type="rotate" values="0;4;0;-3;0" dur="5s" repeatCount="indefinite"/>' : ''}<path d="M-40 0H40C34 14 20 22 0 22C-20 22 -34 14 -40 0Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/><path d="M-34 8H34" stroke="${P.faint}" stroke-width="0.45"/><path d="M-4 0V-56" stroke="${P.ink}" stroke-width="0.9"/><path d="M-2 -52L26 -14H-2Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/><path d="M-6 -50L-30 -22H-6Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/></g></g>`;
+  const crest = `<path d="M-84 ${f(GY - 4)}q-10 -14 -26 -10M-80 ${f(GY - 12)}q-8 -12 -22 -10" stroke="${P.foil}" stroke-width="0.6" stroke-dasharray="3 3">${ntFlow(A, -12, 2)}</path>`;
+  const tx = 82, ty = GY - 46;
+  const tail = `<g>${A ? '<animateTransform attributeName="transform" type="rotate" values="0 82 44.8;-4 82 44.8;0 82 44.8;3 82 44.8;0 82 44.8" dur="4.4s" repeatCount="indefinite"/>' : ''}<path d="M${tx - 8} ${f(GY + 2)}C${tx - 12} ${f(GY - 20)} ${tx - 4} ${f(ty + 14)} ${tx - 2} ${f(ty)}M${tx + 8} ${f(GY + 2)}C${tx + 12} ${f(GY - 20)} ${tx + 6} ${f(ty + 14)} ${tx + 2} ${f(ty)}" stroke="${P.ink}" stroke-width="0.9"/><path d="M${tx - 2} ${f(ty)}C${tx - 16} ${f(ty - 4)} ${tx - 28} ${f(ty - 14)} ${tx - 32} ${f(ty - 32)}C${tx - 20} ${f(ty - 26)} ${tx - 10} ${f(ty - 20)} ${tx} ${f(ty - 12)}C${tx + 10} ${f(ty - 20)} ${tx + 20} ${f(ty - 26)} ${tx + 32} ${f(ty - 32)}C${tx + 28} ${f(ty - 14)} ${tx + 16} ${f(ty - 4)} ${tx + 2} ${f(ty)}Z" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><path d="M${tx} ${f(ty - 2)}V${f(ty - 12)}" stroke="${P.foil}" stroke-width="0.5"/></g>`;
+  const ring = `<ellipse cx="${tx}" cy="${f(GY + 2)}" rx="24" ry="4" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/><ellipse cx="${tx}" cy="${f(GY + 2)}" rx="38" ry="7" stroke="${P.faint}" stroke-width="0.45"/>`;
+  return { frame: { seeds: false }, body: sea + ring + tail + boat + crest };
+}
+
 const SUBJECTS = {
   lotus,
   'heart-sutra': heart,
@@ -2210,6 +2338,13 @@ const SUBJECTS = {
   '2samuel': samuel2,
   '1kings': kings1,
   '2kings': kings2,
+  '1chronicles': chronicles1,
+  '2chronicles': chronicles2,
+  ezra,
+  nehemiah,
+  esther,
+  daniel,
+  jonah,
   mark,
   matthew,
   luke,

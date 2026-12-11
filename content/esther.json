@@ -1,0 +1,2106 @@
+{
+ "slug": "esther",
+ "order": 48,
+ "tradition": "christianity",
+ "origLang": "he",
+ "title": "以斯帖记",
+ "sanskrit": "Ester",
+ "oldTranslator": "和合",
+ "summary": "希伯来文圣经（犹太教的经书，也是基督教的旧约）里的一个短篇故事：波斯王亚哈随鲁废了王后瓦实提，犹大女子以斯帖被选作王后。大臣哈曼定下日子要杀光全国的犹大人，以斯帖冒险去见王，局势翻转。这卷书的希伯来文里没有出现上帝的名字。共 10 章。",
+ "source": {
+  "orig": {
+   "name": "Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）",
+   "en": "Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)",
+   "url": "https://tanach.us/",
+   "license": "底本声明可以不受限制地查看和复制",
+   "licenseEn": "the edition states it may be viewed and copied without restriction"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 王后瓦实提不肯来，被废了",
+   "no": 1,
+   "intro": "亚哈随鲁王大摆筵席，叫王后瓦实提到席上让人看她的美貌。她不肯来，王大怒，听了米母干的话废了她，又下令男人在家里作主。",
+   "verses": [
+    {
+     "zh": "事情发生在亚哈随鲁的日子。这位亚哈随鲁作王，从印度直到古实（今苏丹、埃塞俄比亚一带），统管一百二十七个省。",
+     "old": {
+      "who": "和合本",
+      "text": "亚哈随鲁作王、从印度直到古实统管一百二十七省．"
+     },
+     "sa": {
+      "text": "וַיְהִי בִּימֵי אֲחַשְׁוֵרוֹשׁ הוּא אֲחַשְׁוֵרוֹשׁ הַמֹּלֵךְ מֵהֹדּוּ וְעַד־כּוּשׁ שֶׁבַע וְעֶשְׂרִים וּמֵאָה מְדִינָה׃",
+      "tr": "vayhi bime achashverosh hu achashverosh hammolekh mehoddu ve'ad-kush sheva' ve'esrim ume'a medina."
+     }
+    },
+    {
+     "zh": "那些日子，亚哈随鲁王坐在他王国的宝座上，宝座在书珊城（波斯王的都城之一，在今伊朗西南部）的王宫里。",
+     "old": {
+      "who": "和合本",
+      "text": "亚哈随鲁王在书珊城的宫登基、"
+     },
+     "sa": {
+      "text": "בַּיָּמִים הָהֵם כְּשֶׁבֶת הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ עַל כִּסֵּא מַלְכוּתוֹ אֲשֶׁר בְּשׁוּשַׁן הַבִּירָה׃",
+      "tr": "bayyamim hahem keshevet hammelekh achashverosh al kisse malkhuto asher beshushan habbira."
+     }
+    },
+    {
+     "zh": "他作王第三年，为他所有的首领和臣仆摆筵席。波斯和玛代（波斯东北边的邻国）的军队、各省的贵族和首领，都在他面前。",
+     "old": {
+      "who": "和合本",
+      "text": "在位第三年、为他一切首领臣仆设摆筵席．有波斯和玛代的权贵、就是各省的贵胄与首领、在他面前．"
+     },
+     "sa": {
+      "text": "בִּשְׁנַת שָׁלוֹשׁ לְמָלְכוֹ עָשָׂה מִשְׁתֶּה לְכָל־שָׂרָיו וַעֲבָדָיו חֵיל פָּרַס וּמָדַי הַפַּרְתְּמִים וְשָׂרֵי הַמְּדִינוֹת לְפָנָיו׃",
+      "tr": "bishnat shalosh lemalkho asa mishte lekhol-sarav va'avadav chel paras umaday happartemim vesare hammedinot lefanav."
+     }
+    },
+    {
+     "zh": "王把他荣耀之国的财富，和他显赫威严的珍贵，给他们看了许多日子，一百八十天。",
+     "old": {
+      "who": "和合本",
+      "text": "他把他荣耀之国的丰富、和他美好威严的尊贵、给他们看了许多日、就是一百八十日。"
+     },
+     "sa": {
+      "text": "בְּהַרְאֹתוֹ אֶת־עֹשֶׁר כְּבוֹד מַלְכוּתוֹ וְאֶת־יְקָר תִּפְאֶרֶת גְּדוּלָּתוֹ יָמִים רַבִּים שְׁמוֹנִים וּמְאַת יוֹם׃",
+      "tr": "behar'oto et-osher kevod malkhuto ve'et-yeqar tif'eret gedullato yamim rabbim shemonim ume'at yom."
+     }
+    },
+    {
+     "zh": "这些日子满了以后，王又为所有住在书珊城的人，从大的到小的，在王宫花园的院子里摆筵席，七天。",
+     "old": {
+      "who": "和合本",
+      "text": "这日子满了、又为所有住书珊城的大小人民、在御园的院子里设摆筵席七日．"
+     },
+     "sa": {
+      "text": "וּבִמְלוֹאת הַיָּמִים הָאֵלֶּה עָשָׂה הַמֶּלֶךְ לְכָל־הָעָם הַנִּמְצְאִים בְּשׁוּשַׁן הַבִּירָה לְמִגָּדוֹל וְעַד־קָטָן מִשְׁתֶּה שִׁבְעַת יָמִים בַּחֲצַר גִּנַּת בִּיתַן הַמֶּלֶךְ׃",
+      "tr": "uvimlot hayyamim ha'elle asa hammelekh lekhol-ha'am hannimtse'im beshushan habbira lemiggadol ve'ad-qatan mishte shiv'at yamim bachatsar ginnat bitan hammelekh."
+     }
+    },
+    {
+     "zh": "那里有白色的、绿色的和蓝色的布幔，用细麻绳和紫色的绳子系在银环上，挂在白石柱子上；有金的和银的卧榻，摆在用红石、白石、珍珠母和黑石铺的地面上。",
+     "old": {
+      "who": "和合本",
+      "text": "有白色、绿色、蓝色的帐子、用细麻绳紫色绳从银环内系在白玉石柱上、有金银的床榻、摆在红白黄黑玉石铺的石地上．"
+     },
+     "sa": {
+      "text": "חוּר כַּרְפַּס וּתְכֵלֶת אָחוּז בְּחַבְלֵי־בוּץ וְאַרְגָּמָן עַל־גְּלִילֵי כֶסֶף וְעַמּוּדֵי שֵׁשׁ מִטּוֹת זָהָב וָכֶסֶף עַל רִצְפַת בַּהַט־וָשֵׁשׁ וְדַר וְסֹחָרֶת׃",
+      "tr": "chur karpas utekhelet achuz bechavle-vuts ve'argaman al-gelile khesef ve'ammude shesh mittot zahav vakhesef al ritsfat bahat-vashesh vedar vesocharet."
+     }
+    },
+    {
+     "zh": "人用金杯给人倒酒，杯子各不相同；王的酒很多，合乎王的慷慨。",
+     "old": {
+      "who": "和合本",
+      "text": "用金器皿赐酒、器皿各有不同、御酒甚多、足显王的厚意．"
+     },
+     "sa": {
+      "text": "וְהַשְׁקוֹת בִּכְלֵי זָהָב וְכֵלִים מִכֵּלִים שׁוֹנִים וְיֵין מַלְכוּת רָב כְּיַד הַמֶּלֶךְ׃",
+      "tr": "vehashqot bikhle zahav vekhelim mikkelim shonim veyen malkhut rav keyad hammelekh."
+     }
+    },
+    {
+     "zh": "喝酒照着规矩，没有人强逼，因为王吩咐过他家里所有的总管，要照每一个人自己的意思办。",
+     "old": {
+      "who": "和合本",
+      "text": "喝酒有例、不准勉强人、因王吩咐宫里的一切臣宰、让人各随己意。"
+     },
+     "sa": {
+      "text": "וְהַשְּׁתִיָּה כַדָּת אֵין אֹנֵס כִּי־כֵן יִסַּד הַמֶּלֶךְ עַל כָּל־רַב בֵּיתוֹ לַעֲשׂוֹת כִּרְצוֹן אִישׁ־וָאִישׁ׃",
+      "tr": "vehashetiyya khaddat en ones ki-khen yissad hammelekh al kol-rav beto la'asot kirtson ish-va'ish."
+     }
+    },
+    {
+     "zh": "王后瓦实提也为妇女摆筵席，在亚哈随鲁王的王宫里。",
+     "old": {
+      "who": "和合本",
+      "text": "王后瓦实提在亚哈随鲁王的宫内、也为妇女设摆筵席。"
+     },
+     "sa": {
+      "text": "גַּם וַשְׁתִּי הַמַּלְכָּה עָשְׂתָה מִשְׁתֵּה נָשִׁים בֵּית הַמַּלְכוּת אֲשֶׁר לַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ׃",
+      "tr": "gam vashti hammalka asta mishte nashim bet hammalkhut asher lammelekh achashverosh."
+     }
+    },
+    {
+     "zh": "第七天，王喝酒喝得心里高兴，就吩咐在王面前侍候的七个太监（宫里被阉割的男侍臣）：米户幔、比斯他、哈波拿、比革他、亚拔他、西达、甲迦，",
+     "old": {
+      "who": "和合本",
+      "text": "第七日、亚哈随鲁王饮酒心中快乐、就吩咐在他面前侍立的七个太监米户幔、比斯他、哈波拿、比革他、亚拔他、西达、甲迦、"
+     },
+     "sa": {
+      "text": "בַּיּוֹם הַשְּׁבִיעִי כְּטוֹב לֵב־הַמֶּלֶךְ בַּיָּיִן אָמַר לִמְהוּמָן בִּזְּתָא חַרְבוֹנָא בִּגְתָא וַאֲבַגְתָא זֵתַר וְכַרְכַּס שִׁבְעַת הַסָּרִיסִים הַמְשָׁרְתִים אֶת־פְּנֵי הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ׃",
+      "tr": "bayyom hashevi'i ketov lev-hammelekh bayyayin amar limhuman bizzeta charvona bigta va'avagta zetar vekharkas shiv'at hassarisim hamshartim et-pene hammelekh achashverosh."
+     }
+    },
+    {
+     "zh": "要他们把王后瓦实提戴着王后的冠冕带到王面前，让各族的人民和首领看她的美貌，因为她容貌很美。",
+     "old": {
+      "who": "和合本",
+      "text": "请王后瓦实提头戴王后的冠冕到王面前、使各等臣民看他的美貌、因为他容貌甚美．"
+     },
+     "sa": {
+      "text": "לְהָבִיא אֶת־וַשְׁתִּי הַמַּלְכָּה לִפְנֵי הַמֶּלֶךְ בְּכֶתֶר מַלְכוּת לְהַרְאוֹת הָעַמִּים וְהַשָּׂרִים אֶת־יָפְיָהּ כִּי־טוֹבַת מַרְאֶה הִיא׃",
+      "tr": "lehavi et-vashti hammalka lifne hammelekh bekheter malkhut lehar'ot ha'ammim vehassarim et-yafyah ki-tovat mar'e hi."
+     }
+    },
+    {
+     "zh": "王后瓦实提却不肯来，不照王借太监的口所传的话去做。王就非常生气，怒火在他心里烧起来。",
+     "old": {
+      "who": "和合本",
+      "text": "王后瓦实提却不肯遵太监所传的王命而来、所以王甚发怒、心如火烧。"
+     },
+     "sa": {
+      "text": "וַתְּמָאֵן הַמַּלְכָּה וַשְׁתִּי לָבוֹא בִּדְבַר הַמֶּלֶךְ אֲשֶׁר בְּיַד הַסָּרִיסִים וַיִּקְצֹף הַמֶּלֶךְ מְאֹד וַחֲמָתוֹ בָּעֲרָה בוֹ׃",
+      "tr": "vattema'en hammalka vashti lavo bidvar hammelekh asher beyad hassarisim vayyiqtsof hammelekh me'od vachamato ba'ara vo."
+     }
+    },
+    {
+     "zh": "王对那些通晓时势的智者说话，因为王的事向来这样，都摆在所有懂得法令和审判的人面前。",
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לַחֲכָמִים יֹדְעֵי הָעִתִּים כִּי־כֵן דְּבַר הַמֶּלֶךְ לִפְנֵי כָּל־יֹדְעֵי דָּת וָדִין׃",
+      "tr": "vayyomer hammelekh lachakhamim yod'e ha'ittim ki-khen devar hammelekh lifne kol-yod'e dat vadin."
+     }
+    },
+    {
+     "zh": "靠近王的有：甲示拿、示达、押玛他、他施斯、米力、玛西拿、米母干，是波斯和玛代的七个首领，能够见王的面，在国里坐头一等的位子。",
+     "old": {
+      "who": "和合本",
+      "text": "那时、在王左右常见王面、国中坐高位的、有波斯和玛代的七个大臣、就是甲示拿、示达、押玛他、他施斯、米力、玛西拿、米母干、都是达时务的明哲人．按王的常规、办事必先询问知例明法的人．王问他们说、"
+     },
+     "sa": {
+      "text": "וְהַקָּרֹב אֵלָיו כַּרְשְׁנָא שֵׁתָר אַדְמָתָא תַרְשִׁישׁ מֶרֶס מַרְסְנָא מְמוּכָן שִׁבְעַת שָׂרֵי פָּרַס וּמָדַי רֹאֵי פְּנֵי הַמֶּלֶךְ הַיֹּשְׁבִים רִאשֹׁנָה בַּמַּלְכוּת׃",
+      "tr": "vehaqqarov elav karshena shetar admata tarshish meres marsena memukhan shiv'at sare paras umaday ro'e pene hammelekh hayyoshvim rishona bammalkhut."
+     }
+    },
+    {
+     "zh": "（王问：）「王后瓦实提没有照亚哈随鲁王借太监传的命令去做，按法令，该怎样处置她？」",
+     "old": {
+      "who": "和合本",
+      "text": "王后瓦实提不遵太监所传的王命、照例应当怎样办理呢．"
+     },
+     "sa": {
+      "text": "כְּדָת מַה־לַּעֲשׂוֹת בַּמַּלְכָּה וַשְׁתִּי עַל אֲשֶׁר לֹא־עָשְׂתָה אֶת־מַאֲמַר הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ בְּיַד הַסָּרִיסִים׃",
+      "tr": "kedat ma-la'asot bammalka vashti al asher lo-asta et-ma'amar hammelekh achashverosh beyad hassarisim."
+     }
+    },
+    {
+     "zh": "米母干在王和众首领面前说：「王后瓦实提得罪的不只是王一个人，也得罪了所有的首领，和王各省所有的人民。",
+     "old": {
+      "who": "和合本",
+      "text": "米母干在王和众首领面前回答说、王后瓦实提、这事不但得罪王、并且有害于王各省的臣民．",
+      "notes": [
+       {
+        "w": "得罪",
+        "note": "原文的意思是「做了不对的事、对不起」，没有「得罪」那样专指冒犯王。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר מְמוּכָן לִפְנֵי הַמֶּלֶךְ וְהַשָּׂרִים לֹא עַל־הַמֶּלֶךְ לְבַדּוֹ עָוְתָה וַשְׁתִּי הַמַּלְכָּה כִּי עַל־כָּל־הַשָּׂרִים וְעַל־כָּל־הָעַמִּים אֲשֶׁר בְּכָל־מְדִינוֹת הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ׃",
+      "tr": "vayyomer memukhan lifne hammelekh vehassarim lo al-hammelekh levaddo avta vashti hammalka ki al-kol-hassarim ve'al-kol-ha'ammim asher bekhol-medinot hammelekh achashverosh."
+     }
+    },
+    {
+     "zh": "因为王后这件事会传到所有的妇女那里，使她们在自己眼中看轻自己的丈夫，她们会说：『亚哈随鲁王吩咐把王后瓦实提带到他面前，她却没有来。』",
+     "old": {
+      "who": "和合本",
+      "text": "因为王后这事必传到众妇人的耳中、说、亚哈随鲁王吩咐王后瓦实提到王面前、他却不来、他们就藐视自己的丈夫．"
+     },
+     "sa": {
+      "text": "כִּי־יֵצֵא דְבַר־הַמַּלְכָּה עַל־כָּל־הַנָּשִׁים לְהַבְזוֹת בַּעְלֵיהֶן בְּעֵינֵיהֶן בְּאָמְרָם הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ אָמַר לְהָבִיא אֶת־וַשְׁתִּי הַמַּלְכָּה לְפָנָיו וְלֹא־בָאָה׃",
+      "tr": "ki-yetse devar-hammalka al-kol-hannashim lehavzot ba'lehen be'enehen be'amram hammelekh achashverosh amar lehavi et-vashti hammalka lefanav velo-va'a."
+     }
+    },
+    {
+     "zh": "今天，波斯和玛代的夫人们一听见王后这件事，就会对王所有的首领也这样说。这样，轻看和愤怒就够多了。",
+     "old": {
+      "who": "和合本",
+      "text": "今日波斯和玛代的众夫人听见王后这事、必向王的大臣照样行．从此必大开藐视和忿怒之端。"
+     },
+     "sa": {
+      "text": "וְהַיּוֹם הַזֶּה תֹּאמַרְנָה שָׂרוֹת פָּרַס־וּמָדַי אֲשֶׁר שָׁמְעוּ אֶת־דְּבַר הַמַּלְכָּה לְכֹל שָׂרֵי הַמֶּלֶךְ וּכְדַי בִּזָּיוֹן וָקָצֶף׃",
+      "tr": "vehayyom hazze tomarna sarot paras-umaday asher shame'u et-devar hammalka lekhol sare hammelekh ukheday bizzayon vaqatsef."
+     }
+    },
+    {
+     "zh": "王若觉得好，就从王面前发出一道王命，写进波斯和玛代的法令里，不能废除：瓦实提不得再到亚哈随鲁王面前来；王也把她王后的位分给比她更好的人。",
+     "old": {
+      "who": "和合本",
+      "text": "王若以为美、就降旨写在波斯和玛代人的例中、永不更改、不准瓦实提再到王面前、将他王后的位分赐给比他还好的人．",
+      "notes": [
+       {
+        "w": "永不更改",
+        "note": "原文的意思是「不能废除、不能过去」；「永不更改」是和合本的说法，大意相同。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "אִם־עַל־הַמֶּלֶךְ טוֹב יֵצֵא דְבַר־מַלְכוּת מִלְּפָנָיו וְיִכָּתֵב בְּדָתֵי פָרַס־וּמָדַי וְלֹא יַעֲבוֹר אֲשֶׁר לֹא־תָבוֹא וַשְׁתִּי לִפְנֵי הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ וּמַלְכוּתָהּ יִתֵּן הַמֶּלֶךְ לִרְעוּתָהּ הַטּוֹבָה מִמֶּנָּה׃",
+      "tr": "im-al-hammelekh tov yetse devar-malkhut millefanav veyikkatev bedate faras-umaday velo ya'avor asher lo-tavo vashti lifne hammelekh achashverosh umalkhutah yitten hammelekh lir'utah hattova mimmenna."
+     }
+    },
+    {
+     "zh": "王所下的这道命令传遍他的全国，他的国很大，所有的妇女，从大到小，都会尊敬自己的丈夫。」",
+     "old": {
+      "who": "和合本",
+      "text": "所降的旨意传遍通国、（国度本来广大）所有的妇人、无论丈夫贵贱都必尊敬他。"
+     },
+     "sa": {
+      "text": "וְנִשְׁמַע פִּתְגָם הַמֶּלֶךְ אֲשֶׁר־יַעֲשֶׂה בְּכָל־מַלְכוּתוֹ כִּי רַבָּה הִיא וְכָל־הַנָּשִׁים יִתְּנוּ יְקָר לְבַעְלֵיהֶן לְמִגָּדוֹל וְעַד־קָטָן׃",
+      "tr": "venishma' pitgam hammelekh asher-ya'ase bekhol-malkhuto ki rabba hi vekhol-hannashim yittenu yeqar leva'lehen lemiggadol ve'ad-qatan."
+     }
+    },
+    {
+     "zh": "王和众首领都觉得这话好，王就照米母干的话做了。",
+     "old": {
+      "who": "和合本",
+      "text": "王和众首领都以米母干的话为美、王就照这话去行、"
+     },
+     "sa": {
+      "text": "וַיִּיטַב הַדָּבָר בְּעֵינֵי הַמֶּלֶךְ וְהַשָּׂרִים וַיַּעַשׂ הַמֶּלֶךְ כִּדְבַר מְמוּכָן׃",
+      "tr": "vayyitav haddavar be'ene hammelekh vehassarim vayya'as hammelekh kidvar memukhan."
+     }
+    },
+    {
+     "zh": "他把信送到王所有的省，每一省照它自己的文字，每一族照它自己的语言，要所有的男人在自己家里作主，各按自己族的语言说话。",
+     "old": {
+      "who": "和合本",
+      "text": "发诏书、用各省的文字、各族的方言、通知各省、使为丈夫的在家中作主、各说本地的方言。"
+     },
+     "sa": {
+      "text": "וַיִּשְׁלַח סְפָרִים אֶל־כָּל־מְדִינוֹת הַמֶּלֶךְ אֶל־מְדִינָה וּמְדִינָה כִּכְתָבָהּ וְאֶל־עַם וָעָם כִּלְשׁוֹנוֹ לִהְיוֹת כָּל־אִישׁ שֹׂרֵר בְּבֵיתוֹ וּמְדַבֵּר כִּלְשׁוֹן עַמּוֹ׃",
+      "tr": "vayyishlach sefarim el-kol-medinot hammelekh el-medina umedina kikhtavah ve'el-am va'am kilshono lihyot kol-ish sorer beveto umedabber kilshon ammo."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 2 章 · 以斯帖被选为王后",
+   "no": 2,
+   "intro": "王消了气，侍从建议为王选美。犹大人末底改抚养的孤女以斯帖被选进王宫，王立她作王后，她没说出自己的民族。末底改又发现有人要害王，报了上去。",
+   "verses": [
+    {
+     "zh": "这些事以后，亚哈随鲁王的怒气消了，他想起瓦实提，想起她所做的事，和对她所下的判决。",
+     "old": {
+      "who": "和合本",
+      "text": "这事以后、亚哈随鲁王的忿怒止息、就想念瓦实提和他所行的、并怎样降旨办他。"
+     },
+     "sa": {
+      "text": "אַחַר הַדְּבָרִים הָאֵלֶּה כְּשֹׁךְ חֲמַת הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ זָכַר אֶת־וַשְׁתִּי וְאֵת אֲשֶׁר־עָשָׂתָה וְאֵת אֲשֶׁר־נִגְזַר עָלֶיהָ׃",
+      "tr": "achar haddevarim ha'elle keshokh chamat hammelekh achashverosh zakhar et-vashti ve'et asher-asata ve'et asher-nigzar aleha."
+     }
+    },
+    {
+     "zh": "王的侍从们说：「请为王寻找容貌美丽的年轻处女。",
+     "old": {
+      "who": "和合本",
+      "text": "于是王的侍臣对王说、不如为王寻找美貌的处女．"
+     },
+     "sa": {
+      "text": "וַיֹּאמְרוּ נַעֲרֵי־הַמֶּלֶךְ מְשָׁרְתָיו יְבַקְשׁוּ לַמֶּלֶךְ נְעָרוֹת בְּתוּלוֹת טוֹבוֹת מַרְאֶה׃",
+      "tr": "vayyomru na'are-hammelekh meshartav yevaqshu lammelekh ne'arot betulot tovot mar'e."
+     }
+    },
+    {
+     "zh": "请王在王国所有的省里派官员，把所有容貌美丽的年轻处女聚集到书珊城的女院，交在掌管妇女的太监，就是王的太监希该手里，把给她们用的美容之物给她们。",
+     "old": {
+      "who": "和合本",
+      "text": "王可以派官在国中的各省招聚美貌的处女到书珊城（或作宫）的女院、交给掌管女子的太监希该、给他们当用的香品．",
+      "notes": [
+       {
+        "w": "香品",
+        "note": "原文是「美容之物」，指涂抹身体的油膏、香料一类，不是只有香。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְיַפְקֵד הַמֶּלֶךְ פְּקִידִים בְּכָל־מְדִינוֹת מַלְכוּתוֹ וְיִקְבְּצוּ אֶת־כָּל־נַעֲרָה־בְתוּלָה טוֹבַת מַרְאֶה אֶל־שׁוּשַׁן הַבִּירָה אֶל־בֵּית הַנָּשִׁים אֶל־יַד הֵגֶא סְרִיס הַמֶּלֶךְ שֹׁמֵר הַנָּשִׁים וְנָתוֹן תַּמְרוּקֵיהֶן׃",
+      "tr": "veyafqed hammelekh peqidim bekhol-medinot malkhuto veyiqbetsu et-kol-na'ara-vetula tovat mar'e el-shushan habbira el-bet hannashim el-yad hege seris hammelekh shomer hannashim venaton tamruqehen."
+     }
+    },
+    {
+     "zh": "那个让王看了满意的女子，就代替瓦实提作王后。」王觉得这话好，就这样做了。",
+     "old": {
+      "who": "和合本",
+      "text": "王所喜爱的女子、可以立为王后、代替瓦实提．王以这事为美、就如此行。"
+     },
+     "sa": {
+      "text": "וְהַנַּעֲרָה אֲשֶׁר תִּיטַב בְּעֵינֵי הַמֶּלֶךְ תִּמְלֹךְ תַּחַת וַשְׁתִּי וַיִּיטַב הַדָּבָר בְּעֵינֵי הַמֶּלֶךְ וַיַּעַשׂ כֵּן׃",
+      "tr": "vehanna'ara asher titav be'ene hammelekh timlokh tachat vashti vayyitav haddavar be'ene hammelekh vayya'as ken."
+     }
+    },
+    {
+     "zh": "书珊城里有一个犹大人（原指犹大国的人，后来泛指以色列人），名叫末底改。他是睚珥的儿子，睚珥是示每的儿子，示每是基士的儿子，是便雅悯人。",
+     "old": {
+      "who": "和合本",
+      "text": "书珊城有一个犹大人、名叫末底改、是便雅悯人基士的曾孙、示每的孙子、睚珥的儿子．",
+      "notes": [
+       {
+        "w": "曾孙",
+        "note": "原文三代都是「某某的儿子」；希伯来文的「儿子」可以指后代，所以不一定是父子相连。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "אִישׁ יְהוּדִי הָיָה בְּשׁוּשַׁן הַבִּירָה וּשְׁמוֹ מָרְדֳּכַי בֶּן יָאִיר בֶּן־שִׁמְעִי בֶּן־קִישׁ אִישׁ יְמִינִי׃",
+      "tr": "ish yehudi haya beshushan habbira ushemo mardokhay ben ya'ir ben-shim'i ben-qish ish yemini."
+     }
+    },
+    {
+     "zh": "他是从耶路撒冷被掳走的，是和犹大王耶哥尼雅一同被掳的那批人之一；这批人是巴比伦（在今伊拉克南部）王尼布甲尼撒掳走的。",
+     "old": {
+      "who": "和合本",
+      "text": "从前巴比伦王尼布甲尼撒将犹大王耶哥尼雅（又名约雅斤）和百姓从耶路撒冷掳去、末底改也在其内。"
+     },
+     "sa": {
+      "text": "אֲשֶׁר הָגְלָה מִירוּשָׁלַיִם עִם־הַגֹּלָה אֲשֶׁר הָגְלְתָה עִם יְכָנְיָה מֶלֶךְ־יְהוּדָה אֲשֶׁר הֶגְלָה נְבוּכַדְנֶאצַּר מֶלֶךְ בָּבֶל׃",
+      "tr": "asher hagla mirushalayim im-haggola asher hagleta im yekhanya melekh-yehuda asher hegla nevukhadnetsar melekh bavel."
+     }
+    },
+    {
+     "zh": "他抚养哈大沙，她就是以斯帖，是他叔叔的女儿，因为她没有父亲，也没有母亲。这女孩身材好看，容貌美丽。她的父亲母亲死了以后，末底改收她作自己的女儿。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改抚养他叔叔的女儿哈大沙、（后名以斯帖）、因为他没有父母．这女子又容貌俊美、他父母死了、末底改就收他为自己的女儿。",
+      "notes": [
+       {
+        "w": "后名以斯帖",
+        "note": "原文是「她就是以斯帖」，没有「后来改名」的意思，两个名字并列。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיְהִי אֹמֵן אֶת־הֲדַסָּה הִיא אֶסְתֵּר בַּת־דֹּדוֹ כִּי אֵין לָהּ אָב וָאֵם וְהַנַּעֲרָה יְפַת־תֹּאַר וְטוֹבַת מַרְאֶה וּבְמוֹת אָבִיהָ וְאִמָּהּ לְקָחָהּ מָרְדֳּכַי לוֹ לְבַת׃",
+      "tr": "vayhi omen et-hadassa hi ester bat-dodo ki en lah av va'em vehanna'ara yefat-to'ar vetovat mar'e uvemot aviha ve'immah leqachah mardokhay lo levat."
+     }
+    },
+    {
+     "zh": "王的谕旨和命令传出去，许多女孩被聚集到书珊城，交在希该手里。以斯帖也被带进王宫，交在掌管妇女的希该手里。",
+     "old": {
+      "who": "和合本",
+      "text": "王的谕旨传出、就招聚许多女子到书珊城、交给掌管女子的希该、以斯帖也送入王宫、交付希该．"
+     },
+     "sa": {
+      "text": "וַיְהִי בְּהִשָּׁמַע דְּבַר־הַמֶּלֶךְ וְדָתוֹ וּבְהִקָּבֵץ נְעָרוֹת רַבּוֹת אֶל־שׁוּשַׁן הַבִּירָה אֶל־יַד הֵגָי וַתִּלָּקַח אֶסְתֵּר אֶל־בֵּית הַמֶּלֶךְ אֶל־יַד הֵגַי שֹׁמֵר הַנָּשִׁים׃",
+      "tr": "vayhi behishama' devar-hammelekh vedato uvehiqqavets ne'arot rabbot el-shushan habbira el-yad hegay vattillaqach ester el-bet hammelekh el-yad hegay shomer hannashim."
+     }
+    },
+    {
+     "zh": "这女孩让希该满意，得了他的喜爱。他赶快把她的美容之物和她那一份食物给她，又从王宫里给她七个该给她的宫女，把她和她的宫女搬到女院里最好的地方。",
+     "old": {
+      "who": "和合本",
+      "text": "希该喜悦以斯帖、就恩待他、急忙给他需用的香品、和他所当得的分、又派所当得的七个宫女服事他、使他和他的宫女搬入女院上好的房屋。"
+     },
+     "sa": {
+      "text": "וַתִּיטַב הַנַּעֲרָה בְעֵינָיו וַתִּשָּׂא חֶסֶד לְפָנָיו וַיְבַהֵל אֶת־תַּמְרוּקֶיהָ וְאֶת־מָנוֹתֶהָ לָתֵת לָהּ וְאֵת שֶׁבַע הַנְּעָרוֹת הָרְאֻיוֹת לָתֶת־לָהּ מִבֵּית הַמֶּלֶךְ וַיְשַׁנֶּהָ וְאֶת־נַעֲרוֹתֶיהָ לְטוֹב בֵּית הַנָּשִׁים׃",
+      "tr": "vattitav hanna'ara ve'enav vattissa chesed lefanav vayvahel et-tamruqeha ve'et-manoteha latet lah ve'et sheva' hanne'arot har'uyot latet-lah mibbet hammelekh vayshanneha ve'et-na'aroteha letov bet hannashim."
+     }
+    },
+    {
+     "zh": "以斯帖没有说出她的民族和她的出身，因为末底改吩咐过她不要说。",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖未曾将籍贯宗族告诉人、因为末底改嘱咐他不可叫人知道。"
+     },
+     "sa": {
+      "text": "לֹא־הִגִּידָה אֶסְתֵּר אֶת־עַמָּהּ וְאֶת־מוֹלַדְתָּהּ כִּי מָרְדֳּכַי צִוָּה עָלֶיהָ אֲשֶׁר לֹא־תַגִּיד׃",
+      "tr": "lo-higgida ester et-ammah ve'et-moladtah ki mardokhay tsivva aleha asher lo-taggid."
+     }
+    },
+    {
+     "zh": "末底改天天在女院的院子前走来走去，要知道以斯帖平安不平安，她会遭遇什么。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改天天在女院前边行走、要知道以斯帖平安不平安、并后事如何。"
+     },
+     "sa": {
+      "text": "וּבְכָל־יוֹם וָיוֹם מָרְדֳּכַי מִתְהַלֵּךְ לִפְנֵי חֲצַר בֵּית־הַנָּשִׁים לָדַעַת אֶת־שְׁלוֹם אֶסְתֵּר וּמַה־יֵּעָשֶׂה בָּהּ׃",
+      "tr": "uvekhol-yom vayom mardokhay mithallekh lifne chatsar bet-hannashim lada'at et-shelom ester uma-ye'ase bah."
+     }
+    },
+    {
+     "zh": "每个女孩轮到进去见亚哈随鲁王的时候，都要先照妇女的规矩过满十二个月，因为她们美容的日子要这样才算满：六个月用没药（一种香料树脂）油，六个月用香料和妇女用的美容之物。",
+     "old": {
+      "who": "和合本",
+      "text": "众女子照例先洁净身体十二个月、六个月用没药油、六个月用香料和洁身之物、满了日期、然后挨次进去见亚哈随鲁王．"
+     },
+     "sa": {
+      "text": "וּבְהַגִּיעַ תֹּר נַעֲרָה וְנַעֲרָה לָבוֹא אֶל־הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ מִקֵּץ הֱיוֹת לָהּ כְּדָת הַנָּשִׁים שְׁנֵים עָשָׂר חֹדֶשׁ כִּי כֵּן יִמְלְאוּ יְמֵי מְרוּקֵיהֶן שִׁשָּׁה חֳדָשִׁים בְּשֶׁמֶן הַמֹּר וְשִׁשָּׁה חֳדָשִׁים בַּבְּשָׂמִים וּבְתַמְרוּקֵי הַנָּשִׁים׃",
+      "tr": "uvehaggia' tor na'ara vena'ara lavo el-hammelekh achashverosh miqqets heyot lah kedat hannashim shenem asar chodesh ki ken yimle'u yeme meruqehen shisha chodashim beshemen hammor veshisha chodashim babbesamim uvetamruqe hannashim."
+     }
+    },
+    {
+     "zh": "女孩就这样去见王：凡她说要的，都给她，让她从女院带到王宫。",
+     "old": {
+      "who": "和合本",
+      "text": "女子进去见王是这样、从女院到王宫的时候、凡他所要的、都必给他．"
+     },
+     "sa": {
+      "text": "וּבָזֶה הַנַּעֲרָה בָּאָה אֶל־הַמֶּלֶךְ אֵת כָּל־אֲשֶׁר תֹּאמַר יִנָּתֵן לָהּ לָבוֹא עִמָּהּ מִבֵּית הַנָּשִׁים עַד־בֵּית הַמֶּלֶךְ׃",
+      "tr": "uvaze hanna'ara ba'a el-hammelekh et kol-asher tomar yinnaten lah lavo immah mibbet hannashim ad-bet hammelekh."
+     }
+    },
+    {
+     "zh": "她晚上进去，早晨回来，到第二个女院，交在掌管妃嫔（王的妾）的太监，就是王的太监沙甲手里。除非王喜欢她，把她的名字叫出来，不然她不再去见王。",
+     "old": {
+      "who": "和合本",
+      "text": "晚上进去、次日回到女子第二院、交给掌管妃嫔的太监沙甲．除非王喜爱他、再题名召他、就不再进去见王。"
+     },
+     "sa": {
+      "text": "בָּעֶרֶב הִיא בָאָה וּבַבֹּקֶר הִיא שָׁבָה אֶל־בֵּית הַנָּשִׁים שֵׁנִי אֶל־יַד שַׁעֲשְׁגַז סְרִיס הַמֶּלֶךְ שֹׁמֵר הַפִּילַגְשִׁים לֹא־תָבוֹא עוֹד אֶל־הַמֶּלֶךְ כִּי אִם־חָפֵץ בָּהּ הַמֶּלֶךְ וְנִקְרְאָה בְשֵׁם׃",
+      "tr": "ba'erev hi va'a uvabboqer hi shava el-bet hannashim sheni el-yad sha'ashgaz seris hammelekh shomer happilagshim lo-tavo od el-hammelekh ki im-chafets bah hammelekh veniqre'a veshem."
+     }
+    },
+    {
+     "zh": "轮到末底改的叔叔亚比孩的女儿以斯帖，就是末底改收作自己女儿的那个，进去见王的时候，她除了掌管妇女的太监希该所说的，什么也没有要。凡看见以斯帖的人，都喜欢她。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改叔叔亚比孩的女儿、就是末底改收为自己女儿的以斯帖、按次序当进去见王的时候、除了掌管女子的太监希该所派定给他的、他别无所求．凡看见以斯帖的都喜悦他。"
+     },
+     "sa": {
+      "text": "וּבְהַגִּיעַ תֹּר־אֶסְתֵּר בַּת־אֲבִיחַיִל דֹּד מָרְדֳּכַי אֲשֶׁר לָקַח־לוֹ לְבַת לָבוֹא אֶל־הַמֶּלֶךְ לֹא בִקְשָׁה דָּבָר כִּי אִם אֶת־אֲשֶׁר יֹאמַר הֵגַי סְרִיס־הַמֶּלֶךְ שֹׁמֵר הַנָּשִׁים וַתְּהִי אֶסְתֵּר נֹשֵׂאת חֵן בְּעֵינֵי כָּל־רֹאֶיהָ׃",
+      "tr": "uvehaggia' tor-ester bat-avichayil dod mardokhay asher laqach-lo levat lavo el-hammelekh lo viqsha davar ki im et-asher yomar hegay seris-hammelekh shomer hannashim vattehi ester noset chen be'ene kol-ro'eha."
+     }
+    },
+    {
+     "zh": "以斯帖被带到亚哈随鲁王面前，进了他的王宫，是在他作王第七年的十月，就是提别月（犹太历的十月，约在公历十二月到一月）。",
+     "old": {
+      "who": "和合本",
+      "text": "亚哈随鲁王第七年十月、就是提别月、以斯帖被引入宫见王．"
+     },
+     "sa": {
+      "text": "וַתִּלָּקַח אֶסְתֵּר אֶל־הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ אֶל־בֵּית מַלְכוּתוֹ בַּחֹדֶשׁ הָעֲשִׂירִי הוּא־חֹדֶשׁ טֵבֵת בִּשְׁנַת־שֶׁבַע לְמַלְכוּתוֹ׃",
+      "tr": "vattillaqach ester el-hammelekh achashverosh el-bet malkhuto bachodesh ha'asiri hu-chodesh tevet bishnat-sheva' lemalkhuto."
+     }
+    },
+    {
+     "zh": "王爱以斯帖胜过所有的妇女，她在他面前得到的喜爱和恩惠，也胜过所有的处女。他把王后的冠冕戴在她头上，立她作王后，代替瓦实提。",
+     "old": {
+      "who": "和合本",
+      "text": "王爱以斯帖过于爱众女、他在王眼前蒙宠爱比众处女更甚．王就把王后的冠冕戴在他头上、立他为王后、代替瓦实提．"
+     },
+     "sa": {
+      "text": "וַיֶּאֱהַב הַמֶּלֶךְ אֶת־אֶסְתֵּר מִכָּל־הַנָּשִׁים וַתִּשָּׂא־חֵן וָחֶסֶד לְפָנָיו מִכָּל־הַבְּתוּלֹת וַיָּשֶׂם כֶּתֶר־מַלְכוּת בְּרֹאשָׁהּ וַיַּמְלִיכֶהָ תַּחַת וַשְׁתִּי׃",
+      "tr": "vayye'ehav hammelekh et-ester mikkol-hannashim vattissa-chen vachesed lefanav mikkol-habbetulot vayyasem keter-malkhut beroshah vayyamlikheha tachat vashti."
+     }
+    },
+    {
+     "zh": "王为所有的首领和臣仆摆大筵席，就是以斯帖的筵席；又给各省免了税，照王的慷慨赏赐礼物。",
+     "old": {
+      "who": "和合本",
+      "text": "王因以斯帖的缘故给众首领和臣仆设摆大筵席、又豁免各省的租税、并照王的厚意大颁赏赐。"
+     },
+     "sa": {
+      "text": "וַיַּעַשׂ הַמֶּלֶךְ מִשְׁתֶּה גָדוֹל לְכָל־שָׂרָיו וַעֲבָדָיו אֵת מִשְׁתֵּה אֶסְתֵּר וַהֲנָחָה לַמְּדִינוֹת עָשָׂה וַיִּתֵּן מַשְׂאֵת כְּיַד הַמֶּלֶךְ׃",
+      "tr": "vayya'as hammelekh mishte gadol lekhol-sarav va'avadav et mishte ester vahanacha lammedinot asa vayyitten mas'et keyad hammelekh."
+     }
+    },
+    {
+     "zh": "第二次聚集处女的时候，末底改坐在王的门口。",
+     "old": {
+      "who": "和合本",
+      "text": "第二次招聚处女的时候、末底改坐在朝门。",
+      "notes": [
+       {
+        "w": "朝门",
+        "note": "原文是「王的门」。古时城门口是办事、审理案件的地方，坐在王的门口，通常是说在王家任了职。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּבְהִקָּבֵץ בְּתוּלוֹת שֵׁנִית וּמָרְדֳּכַי יֹשֵׁב בְּשַׁעַר־הַמֶּלֶךְ׃",
+      "tr": "uvehiqqavets betulot shenit umardokhay yoshev besha'ar-hammelekh."
+     }
+    },
+    {
+     "zh": "以斯帖照末底改所吩咐她的，还没有说出她的出身和她的民族，因为以斯帖听末底改的话，像从前被他抚养的时候一样。",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖照着末底改所嘱咐的还没有将籍贯宗族告诉人．因为以斯帖遵末底改的命、如抚养他的时候一样。"
+     },
+     "sa": {
+      "text": "אֵין אֶסְתֵּר מַגֶּדֶת מוֹלַדְתָּהּ וְאֶת־עַמָּהּ כַּאֲשֶׁר צִוָּה עָלֶיהָ מָרְדֳּכָי וְאֶת־מַאֲמַר מָרְדֳּכַי אֶסְתֵּר עֹשָׂה כַּאֲשֶׁר הָיְתָה בְאָמְנָה אִתּוֹ׃",
+      "tr": "en ester maggedet moladtah ve'et-ammah ka'asher tsivva aleha mardokhay ve'et-ma'amar mardokhay ester osa ka'asher hayta ve'amna itto."
+     }
+    },
+    {
+     "zh": "那些日子，末底改坐在王的门口，王有两个守门的太监，辟探和提列，生气了，想要下手害亚哈随鲁王。",
+     "old": {
+      "who": "和合本",
+      "text": "当那时候、末底改坐在朝门、王的太监中有两个守门的辟探和提列恼恨亚哈随鲁王、想要下手害他．"
+     },
+     "sa": {
+      "text": "בַּיָּמִים הָהֵם וּמָרְדֳּכַי יֹשֵׁב בְּשַׁעַר־הַמֶּלֶךְ קָצַף בִּגְתָן וָתֶרֶשׁ שְׁנֵי־סָרִיסֵי הַמֶּלֶךְ מִשֹּׁמְרֵי הַסַּף וַיְבַקְשׁוּ לִשְׁלֹחַ יָד בַּמֶּלֶךְ אֲחַשְׁוֵרֹשׁ׃",
+      "tr": "bayyamim hahem umardokhay yoshev besha'ar-hammelekh qatsaf bigtan vateresh shene-sarise hammelekh mishomre hassaf vayvaqshu lishloach yad bammelekh achashverosh."
+     }
+    },
+    {
+     "zh": "这事被末底改知道了，他就告诉王后以斯帖，以斯帖就奉末底改的名对王说了。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改知道了、就告诉王后以斯帖．以斯帖奉末底改的名、报告于王．"
+     },
+     "sa": {
+      "text": "וַיִּוָּדַע הַדָּבָר לְמָרְדֳּכַי וַיַּגֵּד לְאֶסְתֵּר הַמַּלְכָּה וַתֹּאמֶר אֶסְתֵּר לַמֶּלֶךְ בְּשֵׁם מָרְדֳּכָי׃",
+      "tr": "vayyivvada' haddavar lemardokhay vayyagged le'ester hammalka vattomer ester lammelekh beshem mardokhay."
+     }
+    },
+    {
+     "zh": "这事被查问，查出来是真的，两个太监就被挂在木头上（古时处死的一种方法）。这事也写在王面前的《日志》里，那是宫里记每天大事的书。",
+     "old": {
+      "who": "和合本",
+      "text": "究察这事、果然是实、就把二人挂在木头上、将这事在王面前写于历史上。"
+     },
+     "sa": {
+      "text": "וַיְבֻקַּשׁ הַדָּבָר וַיִּמָּצֵא וַיִּתָּלוּ שְׁנֵיהֶם עַל־עֵץ וַיִּכָּתֵב בְּסֵפֶר דִּבְרֵי הַיָּמִים לִפְנֵי הַמֶּלֶךְ׃",
+      "tr": "vayvuqqash haddavar vayyimmatse vayyittalu shenehem al-ets vayyikkatev besefer divre hayyamim lifne hammelekh."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 3 章 · 哈曼定下灭绝犹大人的日子",
+   "no": 3,
+   "intro": "王抬举哈曼。末底改不肯向他下拜，哈曼就想灭绝全国的犹大人，掷签定了日子，向王许了银子，拿到王的戒指，发出命令，要在亚达月十三日杀尽犹大人。",
+   "verses": [
+    {
+     "zh": "这些事以后，亚哈随鲁王抬举哈米大他的儿子、亚甲族的哈曼，使他高升，把他的座位安在所有和王在一起的首领之上。",
+     "old": {
+      "who": "和合本",
+      "text": "这事以后、亚哈随鲁王抬举亚甲族哈米大他的儿子哈曼、使他高升、叫他的爵位超过与他同事的一切臣宰。"
+     },
+     "sa": {
+      "text": "אַחַר הַדְּבָרִים הָאֵלֶּה גִּדַּל הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ אֶת־הָמָן בֶּן־הַמְּדָתָא הָאֲגָגִי וַיְנַשְּׂאֵהוּ וַיָּשֶׂם אֶת־כִּסְאוֹ מֵעַל כָּל־הַשָּׂרִים אֲשֶׁר אִתּוֹ׃",
+      "tr": "achar haddevarim ha'elle giddal hammelekh achashverosh et-haman ben-hammedata ha'agagi vaynasse'ehu vayyasem et-kis'o me'al kol-hassarim asher itto."
+     }
+    },
+    {
+     "zh": "所有在王门口的王的臣仆，都向哈曼屈膝下拜，因为王这样吩咐了他们。末底改却不屈膝，不下拜。",
+     "old": {
+      "who": "和合本",
+      "text": "在朝门的一切臣仆、都跪拜哈曼、因为王如此吩咐．惟独末底改不跪不拜．",
+      "notes": [
+       {
+        "w": "跪拜",
+        "note": "原文是两个动作：「屈膝」和「俯伏在地」，是对地位高的人行的礼。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְכָל־עַבְדֵי הַמֶּלֶךְ אֲשֶׁר־בְּשַׁעַר הַמֶּלֶךְ כֹּרְעִים וּמִשְׁתַּחֲוִים לְהָמָן כִּי־כֵן צִוָּה־לוֹ הַמֶּלֶךְ וּמָרְדֳּכַי לֹא יִכְרַע וְלֹא יִשְׁתַּחֲוֶה׃",
+      "tr": "vekhol-avde hammelekh asher-besha'ar hammelekh kor'im umishtachavim lehaman ki-khen tsivva-lo hammelekh umardokhay lo yikhra' velo yishtachave."
+     }
+    },
+    {
+     "zh": "在王门口的臣仆对末底改说：「你为什么违背王的命令？」",
+     "old": {
+      "who": "和合本",
+      "text": "在朝门的臣仆问末底改说、你为何违背王的命令呢．"
+     },
+     "sa": {
+      "text": "וַיֹּאמְרוּ עַבְדֵי הַמֶּלֶךְ אֲשֶׁר־בְּשַׁעַר הַמֶּלֶךְ לְמָרְדֳּכָי מַדּוּעַ אַתָּה עוֹבֵר אֵת מִצְוַת הַמֶּלֶךְ׃",
+      "tr": "vayyomru avde hammelekh asher-besha'ar hammelekh lemardokhay maddua' atta over et mitsvat hammelekh."
+     }
+    },
+    {
+     "zh": "他们天天这样对他说，他还是不听他们。他们就告诉哈曼，要看末底改的话站得住站不住，因为他已经告诉他们他是犹大人。",
+     "old": {
+      "who": "和合本",
+      "text": "他们天天劝他、他还是不听、他们就告诉哈曼、要看末底改的事站得住站不住、因他已经告诉他们自己是犹大人．"
+     },
+     "sa": {
+      "text": "וַיְהִי כְּאָמְרָם אֵלָיו יוֹם וָיוֹם וְלֹא שָׁמַע אֲלֵיהֶם וַיַּגִּידוּ לְהָמָן לִרְאוֹת הֲיַעַמְדוּ דִּבְרֵי מָרְדֳּכַי כִּי־הִגִּיד לָהֶם אֲשֶׁר־הוּא יְהוּדִי׃",
+      "tr": "vayhi ke'amram elav yom vayom velo shama' alehem vayyaggidu lehaman lir'ot haya'amdu divre mardokhay ki-higgid lahem asher-hu yehudi."
+     }
+    },
+    {
+     "zh": "哈曼看见末底改不向他屈膝，也不下拜，就满心是怒气。",
+     "old": {
+      "who": "和合本",
+      "text": "哈曼见末底改不跪不拜、他就怒气填胸．"
+     },
+     "sa": {
+      "text": "וַיַּרְא הָמָן כִּי־אֵין מָרְדֳּכַי כֹּרֵעַ וּמִשְׁתַּחֲוֶה לוֹ וַיִּמָּלֵא הָמָן חֵמָה׃",
+      "tr": "vayyar haman ki-en mardokhay korea' umishtachave lo vayyimmale haman chema."
+     }
+    },
+    {
+     "zh": "他认为只对末底改一个人下手太小了。因为人们已经告诉他末底改是哪一族的人，哈曼就想把亚哈随鲁王全国所有的犹大人，就是末底改的同族，全都灭绝。",
+     "old": {
+      "who": "和合本",
+      "text": "他们已将末底改的本族告诉哈曼、他以为下手害末底改一人是小事、就要灭绝亚哈随鲁王通国所有的犹大人、就是末底改的本族。"
+     },
+     "sa": {
+      "text": "וַיִּבֶז בְּעֵינָיו לִשְׁלֹח יָד בְּמָרְדֳּכַי לְבַדּוֹ כִּי־הִגִּידוּ לוֹ אֶת־עַם מָרְדֳּכָי וַיְבַקֵּשׁ הָמָן לְהַשְׁמִיד אֶת־כָּל־הַיְּהוּדִים אֲשֶׁר בְּכָל־מַלְכוּת אֲחַשְׁוֵרוֹשׁ עַם מָרְדֳּכָי׃",
+      "tr": "vayyivez be'enav lishloch yad bemardokhay levaddo ki-higgidu lo et-am mardokhay vayvaqqesh haman lehashmid et-kol-hayyehudim asher bekhol-malkhut achashverosh am mardokhay."
+     }
+    },
+    {
+     "zh": "亚哈随鲁王十二年的正月，就是尼散月，有人在哈曼面前掷了普珥，就是签（抽签，是古时碰运气、决定事情的办法），一天一天、一个月一个月地掷，掷到十二月，就是亚达月。",
+     "old": {
+      "who": "和合本",
+      "text": "亚哈随鲁王十二年正月、就是尼散月、人在哈曼面前、按日日月月掣普珥、就是掣签、要定何月何日为吉、择定了十二月、就是亚达月。"
+     },
+     "sa": {
+      "text": "בַּחֹדֶשׁ הָרִאשׁוֹן הוּא־חֹדֶשׁ נִיסָן בִּשְׁנַת שְׁתֵּים עֶשְׂרֵה לַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ הִפִּיל פּוּר הוּא הַגּוֹרָל לִפְנֵי הָמָן מִיּוֹם לְיוֹם וּמֵחֹדֶשׁ לְחֹדֶשׁ שְׁנֵים־עָשָׂר הוּא־חֹדֶשׁ אֲדָר׃",
+      "tr": "bachodesh harishon hu-chodesh nisan bishnat shetem esre lammelekh achashverosh hippil pur hu haggoral lifne haman miyyom leyom umechodesh lechodesh shenem-asar hu-chodesh adar."
+     }
+    },
+    {
+     "zh": "哈曼对亚哈随鲁王说：「有一族人，散居在王国各省的各民族中间，他们的法令和所有民族的都不同，王的法令他们也不遵行。所以让他们留着，对王没有好处。",
+     "old": {
+      "who": "和合本",
+      "text": "哈曼对亚哈随鲁王说、有一种民、散居在王国各省的民中、他们的律例、与万民的律例不同、也不守王的律例、所以容留他们与王无益．",
+      "notes": [
+       {
+        "w": "律例",
+        "note": "原文是「法令」，和下半句王的「法令」是同一个词。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הָמָן לַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ יֶשְׁנוֹ עַם־אֶחָד מְפֻזָּר וּמְפֹרָד בֵּין הָעַמִּים בְּכֹל מְדִינוֹת מַלְכוּתֶךָ וְדָתֵיהֶם שֹׁנוֹת מִכָּל־עָם וְאֶת־דָּתֵי הַמֶּלֶךְ אֵינָם עֹשִׂים וְלַמֶּלֶךְ אֵין־שֹׁוֶה לְהַנִּיחָם׃",
+      "tr": "vayyomer haman lammelekh achashverosh yeshno am-echad mefuzzar umeforad ben ha'ammim bekhol medinot malkhutekha vedatehem shonot mikkol-am ve'et-date hammelekh enam osim velammelekh en-shove lehannicham."
+     }
+    },
+    {
+     "zh": "王若觉得好，请写下命令，把他们灭掉。我愿称出一万他连得（约三百四十吨）银子，交在办事的人手里，送进王的库房。」",
+     "old": {
+      "who": "和合本",
+      "text": "王若以为美、请下旨意灭绝他们．我就捐一万他连得银子、交给掌管国帑的人、纳入王的府库．"
+     },
+     "sa": {
+      "text": "אִם־עַל־הַמֶּלֶךְ טוֹב יִכָּתֵב לְאַבְּדָם וַעֲשֶׂרֶת אֲלָפִים כִּכַּר־כֶּסֶף אֶשְׁקוֹל עַל־יְדֵי עֹשֵׂי הַמְּלָאכָה לְהָבִיא אֶל־גִּנְזֵי הַמֶּלֶךְ׃",
+      "tr": "im-al-hammelekh tov yikkatev le'abbedam va'aseret alafim kikkar-kesef eshqol al-yede ose hammelakha lehavi el-ginze hammelekh."
+     }
+    },
+    {
+     "zh": "王就从自己手上摘下戒指（盖印用的戒指，印在文书上，就算是王亲自下令），给了犹大人的敌人、亚甲族哈米大他的儿子哈曼。",
+     "old": {
+      "who": "和合本",
+      "text": "于是王从自己手上摘下戒指、给犹大人的仇敌、亚甲族哈米大他的儿子哈曼．"
+     },
+     "sa": {
+      "text": "וַיָּסַר הַמֶּלֶךְ אֶת־טַבַּעְתּוֹ מֵעַל יָדוֹ וַיִּתְּנָהּ לְהָמָן בֶּן־הַמְּדָתָא הָאֲגָגִי צֹרֵר הַיְּהוּדִים׃",
+      "tr": "vayyasar hammelekh et-tabba'to me'al yado vayyittenah lehaman ben-hammedata ha'agagi tsorer hayyehudim."
+     }
+    },
+    {
+     "zh": "王对哈曼说：「银子给你了，那一族人也交给你，你觉得怎样好，就怎样待他们。」",
+     "old": {
+      "who": "和合本",
+      "text": "王对哈曼说、这银子仍赐给你、这民也交给你、你可以随意待他们。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לְהָמָן הַכֶּסֶף נָתוּן לָךְ וְהָעָם לַעֲשׂוֹת בּוֹ כַּטּוֹב בְּעֵינֶיךָ׃",
+      "tr": "vayyomer hammelekh lehaman hakkesef natun lakh veha'am la'asot bo kattov be'enekha."
+     }
+    },
+    {
+     "zh": "正月十三日，王的书记被召来，照着哈曼一切所吩咐的，写给王的总督（管几个省的长官）、各省的省长，和各族的首领，每一省照它的文字，每一族照它的语言。信是奉亚哈随鲁王的名写的，并用王的戒指盖了印。",
+     "old": {
+      "who": "和合本",
+      "text": "正月十三日就召了王的书记来、照着哈曼一切所吩咐的、用各省的文字、各族的方言、奉亚哈随鲁王的名写旨意、传与总督和各省的省长、并各族的首领、又用王的戒指盖印．"
+     },
+     "sa": {
+      "text": "וַיִּקָּרְאוּ סֹפְרֵי הַמֶּלֶךְ בַּחֹדֶשׁ הָרִאשׁוֹן בִּשְׁלוֹשָׁה עָשָׂר יוֹם בּוֹ וַיִּכָּתֵב כְּכָל־אֲשֶׁר־צִוָּה הָמָן אֶל אֲחַשְׁדַּרְפְּנֵי־הַמֶּלֶךְ וְאֶל־הַפַּחוֹת אֲשֶׁר עַל־מְדִינָה וּמְדִינָה וְאֶל־שָׂרֵי עַם וָעָם מְדִינָה וּמְדִינָה כִּכְתָבָהּ וְעַם וָעָם כִּלְשׁוֹנוֹ בְּשֵׁם הַמֶּלֶךְ אֲחַשְׁוֵרֹשׁ נִכְתָּב וְנֶחְתָּם בְּטַבַּעַת הַמֶּלֶךְ׃",
+      "tr": "vayyiqqar'u sofre hammelekh bachodesh harishon bishlosha asar yom bo vayyikkatev kekhol-asher-tsivva haman el achashdarpene-hammelekh ve'el-happachot asher al-medina umedina ve'el-sare am va'am medina umedina kikhtavah ve'am va'am kilshono beshem hammelekh achashverosh nikhtav venechtam betabba'at hammelekh."
+     }
+    },
+    {
+     "zh": "信由送信的人送到王所有的省，要在一天之内，就是十二月，亚达月（约在公历二、三月）十三日，把所有的犹大人，从少年到老人，连小孩和妇女，都毁灭、杀死、灭绝，他们的财物夺来作掠物。",
+     "old": {
+      "who": "和合本",
+      "text": "交给驿卒传到王的各省、吩咐将犹大人、无论老少妇女孩子、在一日之间、十二月、就是亚达月十三日、全然剪除、杀戮灭绝、并夺他们的财为掠物．",
+      "notes": [
+       {
+        "w": "全然剪除",
+        "note": "原文是三个动词：毁灭、杀死、灭绝。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְנִשְׁלוֹחַ סְפָרִים בְּיַד הָרָצִים אֶל־כָּל־מְדִינוֹת הַמֶּלֶךְ לְהַשְׁמִיד לַהֲרֹג וּלְאַבֵּד אֶת־כָּל־הַיְּהוּדִים מִנַּעַר וְעַד־זָקֵן טַף וְנָשִׁים בְּיוֹם אֶחָד בִּשְׁלוֹשָׁה עָשָׂר לְחֹדֶשׁ שְׁנֵים־עָשָׂר הוּא־חֹדֶשׁ אֲדָר וּשְׁלָלָם לָבוֹז׃",
+      "tr": "venishloach sefarim beyad haratsim el-kol-medinot hammelekh lehashmid laharog ule'abbed et-kol-hayyehudim minna'ar ve'ad-zaqen taf venashim beyom echad bishlosha asar lechodesh shenem-asar hu-chodesh adar ushelalam lavoz."
+     }
+    },
+    {
+     "zh": "这信的抄本要作为法令，在每一省颁布，向所有的民族公开，好叫他们预备好，等那一天。",
+     "old": {
+      "who": "和合本",
+      "text": "抄录这旨意、颁行各省、宣告各族、使他们豫备等候那日．"
+     },
+     "sa": {
+      "text": "פַּתְשֶׁגֶן הַכְּתָב לְהִנָּתֵן דָּת בְּכָל־מְדִינָה וּמְדִינָה גָּלוּי לְכָל־הָעַמִּים לִהְיוֹת עֲתִדִים לַיּוֹם הַזֶּה׃",
+      "tr": "patshegen hakketav lehinnaten dat bekhol-medina umedina galuy lekhol-ha'ammim lihyot atidim layyom hazze."
+     }
+    },
+    {
+     "zh": "送信的人奉王的命令急忙出去了，法令也在书珊城颁布了。王和哈曼坐下来喝酒，书珊城却乱成了一团。",
+     "old": {
+      "who": "和合本",
+      "text": "驿卒奉王命急忙起行、旨意也传遍书珊城。王同哈曼坐下饮酒．书珊城的民却都慌乱。"
+     },
+     "sa": {
+      "text": "הָרָצִים יָצְאוּ דְחוּפִים בִּדְבַר הַמֶּלֶךְ וְהַדָּת נִתְּנָה בְּשׁוּשַׁן הַבִּירָה וְהַמֶּלֶךְ וְהָמָן יָשְׁבוּ לִשְׁתּוֹת וְהָעִיר שׁוּשָׁן נָבוֹכָה׃",
+      "tr": "haratsim yats'u dechufim bidvar hammelekh vehaddat nittena beshushan habbira vehammelekh vehaman yashvu lishtot veha'ir shushan navokha."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 4 章 · 末底改请以斯帖去见王",
+   "no": 4,
+   "intro": "上一章，大臣哈曼骗王下令，要在一天之内杀光国内的犹大人。末底改（以斯帖的养父）知道了，披麻蒙灰哭号，托人叫以斯帖去求王。她说没被召见进去会被处死；末底改回话后，她请犹大人禁食三天，决定违例去见王。",
+   "verses": [
+    {
+     "zh": "末底改知道了所做的这一切，就撕裂衣服，穿上麻布，蒙上灰（这都是表示极大的悲痛），走到城中，大声痛哭，哭得很苦。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改知道所作的这一切事、就撕裂衣服、穿麻衣、蒙灰尘、在城中行走、痛哭哀号．",
+      "notes": [
+       {
+        "w": "麻衣",
+        "note": "原文是「麻布」，一种粗糙的麻织物。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּמָרְדֳּכַי יָדַע אֶת־כָּל־אֲשֶׁר נַעֲשָׂה וַיִּקְרַע מָרְדֳּכַי אֶת־בְּגָדָיו וַיִּלְבַּשׁ שַׂק וָאֵפֶר וַיֵּצֵא בְּתוֹךְ הָעִיר וַיִּזְעַק זְעָקָה גְדֹלָה וּמָרָה׃",
+      "tr": "umardokhay yada' et-kol-asher na'asa vayyiqra' mardokhay et-begadav vayyilbash saq va'efer vayyetse betokh ha'ir vayyiz'aq ze'aqa gedola umara."
+     }
+    },
+    {
+     "zh": "他走到王的门前就停住了，因为穿着麻布的人不能进王的门。",
+     "old": {
+      "who": "和合本",
+      "text": "到了朝门前停住脚步．因为穿麻衣的不可进朝门。"
+     },
+     "sa": {
+      "text": "וַיָּבוֹא עַד לִפְנֵי שַׁעַר־הַמֶּלֶךְ כִּי אֵין לָבוֹא אֶל־שַׁעַר הַמֶּלֶךְ בִּלְבוּשׁ שָׂק׃",
+      "tr": "vayyavo ad lifne sha'ar-hammelekh ki en lavo el-sha'ar hammelekh bilvush saq."
+     }
+    },
+    {
+     "zh": "在每一省，王的谕旨和法令传到的地方，犹大人都大大悲哀，禁食，哭泣，号哭；许多人铺着麻布和灰躺在地上。",
+     "old": {
+      "who": "和合本",
+      "text": "王的谕旨所到的各省各处、犹大人大大悲哀、禁食哭泣哀号．穿麻衣躺在灰中的甚多。"
+     },
+     "sa": {
+      "text": "וּבְכָל־מְדִינָה וּמְדִינָה מְקוֹם אֲשֶׁר דְּבַר־הַמֶּלֶךְ וְדָתוֹ מַגִּיעַ אֵבֶל גָּדוֹל לַיְּהוּדִים וְצוֹם וּבְכִי וּמִסְפֵּד שַׂק וָאֵפֶר יֻצַּע לָרַבִּים׃",
+      "tr": "uvekhol-medina umedina meqom asher devar-hammelekh vedato maggia' evel gadol layyehudim vetsom uvekhi umisped saq va'efer yutsa' larabbim."
+     }
+    },
+    {
+     "zh": "以斯帖的宫女和太监来告诉了她，王后就非常惊慌。她送衣服给末底改穿，要他脱下身上的麻布，他却不接受。",
+     "old": {
+      "who": "和合本",
+      "text": "王后以斯帖的宫女和太监来把这事告诉以斯帖、他甚是忧愁．就送衣服给末底改穿、要他脱下麻衣、他却不受。"
+     },
+     "sa": {
+      "text": "וַתָּבוֹאינָה נַעֲרוֹת אֶסְתֵּר וְסָרִיסֶיהָ וַיַּגִּידוּ לָהּ וַתִּתְחַלְחַל הַמַּלְכָּה מְאֹד וַתִּשְׁלַח בְּגָדִים לְהַלְבִּישׁ אֶת־מָרְדֳּכַי וּלְהָסִיר שַׂקּוֹ מֵעָלָיו וְלֹא קִבֵּל׃",
+      "tr": "vattavoyna na'arot ester vesariseha vayyaggidu lah vattitchalchal hammalka me'od vattishlach begadim lehalbish et-mardokhay ulehasir saqqo me'alav velo qibbel."
+     }
+    },
+    {
+     "zh": "以斯帖就把王派来在她面前侍候的一个太监哈他革叫来，吩咐他去见末底改，要知道这是怎么回事，是为了什么。",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖就把王所派伺候他的一个太监、名叫哈他革召来、吩咐他去见末底改、要知道这是甚么事、是甚么缘故．"
+     },
+     "sa": {
+      "text": "וַתִּקְרָא אֶסְתֵּר לַהֲתָךְ מִסָּרִיסֵי הַמֶּלֶךְ אֲשֶׁר הֶעֱמִיד לְפָנֶיהָ וַתְּצַוֵּהוּ עַל־מָרְדֳּכָי לָדַעַת מַה־זֶּה וְעַל־מַה־זֶּה׃",
+      "tr": "vattiqra ester lahatakh missarise hammelekh asher he'emid lefaneha vattetsavvehu al-mardokhay lada'at ma-ze ve'al-ma-ze."
+     }
+    },
+    {
+     "zh": "哈他革就出去，到末底改那里，在王门前的城中广场上。",
+     "old": {
+      "who": "和合本",
+      "text": "于是哈他革出到朝门前的宽阔处见末底改．"
+     },
+     "sa": {
+      "text": "וַיֵּצֵא הֲתָךְ אֶל־מָרְדֳּכָי אֶל־רְחוֹב הָעִיר אֲשֶׁר לִפְנֵי שַׁעַר־הַמֶּלֶךְ׃",
+      "tr": "vayyetse hatakh el-mardokhay el-rechov ha'ir asher lifne sha'ar-hammelekh."
+     }
+    },
+    {
+     "zh": "末底改把自己遇到的一切都告诉了他，又说了那笔银子的确数：哈曼答应称这么多银子交进王库，好灭绝犹大人。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改将自己所遇的事、并哈曼为灭绝犹大人应许捐入王库的银数、都告诉了他．"
+     },
+     "sa": {
+      "text": "וַיַּגֶּד־לוֹ מָרְדֳּכַי אֵת כָּל־אֲשֶׁר קָרָהוּ וְאֵת פָּרָשַׁת הַכֶּסֶף אֲשֶׁר אָמַר הָמָן לִשְׁקוֹל עַל־גִּנְזֵי הַמֶּלֶךְ בַּיְּהוּדִים לְאַבְּדָם׃",
+      "tr": "vayyagged-lo mardokhay et kol-asher qarahu ve'et parashat hakkesef asher amar haman lishqol al-ginze hammelekh bayyehudim le'abbedam."
+     }
+    },
+    {
+     "zh": "他又把在书珊城颁布的、要灭绝犹大人的那道法令的抄本交给他，叫他拿给以斯帖看，向她说明，并吩咐她进去见王，向王恳求，为她的本族在王面前求情。",
+     "old": {
+      "who": "和合本",
+      "text": "又将所抄写传遍书珊城要灭绝犹大人的旨意交给哈他革、要给以斯帖看、又要给他说明、并嘱咐他进去见王、为本族的人、在王面前恳切祈求。"
+     },
+     "sa": {
+      "text": "וְאֶת־פַּתְשֶׁגֶן כְּתָב־הַדָּת אֲשֶׁר־נִתַּן בְּשׁוּשָׁן לְהַשְׁמִידָם נָתַן לוֹ לְהַרְאוֹת אֶת־אֶסְתֵּר וּלְהַגִּיד לָהּ וּלְצַוּוֹת עָלֶיהָ לָבוֹא אֶל־הַמֶּלֶךְ לְהִתְחַנֶּן־לוֹ וּלְבַקֵּשׁ מִלְּפָנָיו עַל־עַמָּהּ׃",
+      "tr": "ve'et-patshegen ketav-haddat asher-nittan beshushan lehashmidam natan lo lehar'ot et-ester ulehaggid lah uletsavvvot aleha lavo el-hammelekh lehitchannen-lo ulevaqqesh millefanav al-ammah."
+     }
+    },
+    {
+     "zh": "哈他革回来，把末底改的话告诉了以斯帖。",
+     "old": {
+      "who": "和合本",
+      "text": "哈他革回来、将末底改的话告诉以斯帖．"
+     },
+     "sa": {
+      "text": "וַיָּבוֹא הֲתָךְ וַיַּגֵּד לְאֶסְתֵּר אֵת דִּבְרֵי מָרְדֳּכָי׃",
+      "tr": "vayyavo hatakh vayyagged le'ester et divre mardokhay."
+     }
+    },
+    {
+     "zh": "以斯帖对哈他革说话，吩咐他去对末底改说：",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖就吩咐哈他革去见末底改说、"
+     },
+     "sa": {
+      "text": "וַתֹּאמֶר אֶסְתֵּר לַהֲתָךְ וַתְּצַוֵּהוּ אֶל־מָרְדֳּכָי׃",
+      "tr": "vattomer ester lahatakh vattetsavvehu el-mardokhay."
+     }
+    },
+    {
+     "zh": "「王所有的臣仆和王各省的人民都知道，无论男女，没有被召就进到王那里、到里面院子里去的，只有一条法令：处死，除非王向他伸出金杖，他才能活。我已经三十天没有被召进到王那里去了。」",
+     "old": {
+      "who": "和合本",
+      "text": "王的一切臣仆、和各省的人民、都知道有一个定例、若不蒙召、擅入内院见王的、无论男女必被治死．除非王向他伸出金杖、不得存活．现在我没有蒙召进去见王已经三十日了。"
+     },
+     "sa": {
+      "text": "כָּל־עַבְדֵי הַמֶּלֶךְ וְעַם־מְדִינוֹת הַמֶּלֶךְ יוֹדְעִים אֲשֶׁר כָּל־אִישׁ וְאִשָּׁה אֲשֶׁר יָבוֹא־אֶל־הַמֶּלֶךְ אֶל־הֶחָצֵר הַפְּנִימִית אֲשֶׁר לֹא־יִקָּרֵא אַחַת דָּתוֹ לְהָמִית לְבַד מֵאֲשֶׁר יוֹשִׁיט־לוֹ הַמֶּלֶךְ אֶת־שַׁרְבִיט הַזָּהָב וְחָיָה וַאֲנִי לֹא נִקְרֵאתי לָבוֹא אֶל־הַמֶּלֶךְ זֶה שְׁלוֹשִׁים יוֹם׃",
+      "tr": "kol-avde hammelekh ve'am-medinot hammelekh yod'im asher kol-ish ve'isha asher yavo-el-hammelekh el-hechatser happenimit asher lo-yiqqare achat dato lehamit levad me'asher yoshit-lo hammelekh et-sharvit hazzahav vechaya va'ani lo niqrety lavo el-hammelekh ze sheloshim yom."
+     }
+    },
+    {
+     "zh": "人就把以斯帖的话告诉了末底改。",
+     "old": {
+      "who": "和合本",
+      "text": "人就把以斯帖这话告诉末底改。"
+     },
+     "sa": {
+      "text": "וַיַּגִּידוּ לְמָרְדֳּכָי אֵת דִּבְרֵי אֶסְתֵּר׃",
+      "tr": "vayyaggidu lemardokhay et divre ester."
+     }
+    },
+    {
+     "zh": "末底改叫人回话给以斯帖说：「你不要以为你在王宫里，就比所有的犹大人更能逃脱。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改托人回复以斯帖说、你莫想在王宫里强过一切犹大人、得免这祸．"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר מָרְדֳּכַי לְהָשִׁיב אֶל־אֶסְתֵּר אַל־תְּדַמִּי בְנַפְשֵׁךְ לְהִמָּלֵט בֵּית־הַמֶּלֶךְ מִכָּל־הַיְּהוּדִים׃",
+      "tr": "vayyomer mardokhay lehashiv el-ester al-tedammi venafshekh lehimmalet bet-hammelekh mikkol-hayyehudim."
+     }
+    },
+    {
+     "zh": "你若在这个时候一声不响，犹大人会从别的地方得到解脱和拯救，而你和你父亲的家要灭亡。谁知道你得了王后的位分，不是为了这样的时刻呢？」",
+     "old": {
+      "who": "和合本",
+      "text": "此时你若闭口不言、犹大人必从别处得解脱、蒙拯救、你和你父家、必致灭亡．焉知你得了王后的位分、不是为现今的机会么。",
+      "notes": [
+       {
+        "w": "焉知",
+        "note": "原文是「谁知道」，是一个问句，没有答案。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "כִּי אִם־הַחֲרֵשׁ תַּחֲרִישִׁי בָּעֵת הַזֹּאת רֶוַח וְהַצָּלָה יַעֲמוֹד לַיְּהוּדִים מִמָּקוֹם אַחֵר וְאַתְּ וּבֵית־אָבִיךְ תֹּאבֵדוּ וּמִי יוֹדֵעַ אִם־לְעֵת כָּזֹאת הִגַּעַתְּ לַמַּלְכוּת׃",
+      "tr": "ki im-hacharesh tacharishi ba'et hazzot revach vehatsala ya'amod layyehudim mimmaqom acher ve'att uvet-avikh tovedu umi yodea' im-le'et kazot higga'att lammalkhut."
+     }
+    },
+    {
+     "zh": "以斯帖叫人回话给末底改说：",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖就吩咐人回报末底改说、"
+     },
+     "sa": {
+      "text": "וַתֹּאמֶר אֶסְתֵּר לְהָשִׁיב אֶל־מָרְדֳּכָי׃",
+      "tr": "vattomer ester lehashiv el-mardokhay."
+     }
+    },
+    {
+     "zh": "「你去，把书珊城所有的犹大人聚集起来，为我禁食，三天三夜不吃不喝。我和我的宫女也这样禁食。这样以后，我要进去见王，不照法令；我若死，就死吧。」",
+     "old": {
+      "who": "和合本",
+      "text": "你当去招聚书珊城所有的犹大人、为我禁食三昼三夜、不吃不喝．我和我的宫女、也要这样禁食．然后我违例进去见王．我若死就死罢。",
+      "notes": [
+       {
+        "w": "三昼三夜",
+        "note": "原文是「三天，夜里白天」，这里的「三天」是不是整三个昼夜，下一章说她「第三天」就去了，所以通行的读法是不满三整天。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "לֵךְ כְּנוֹס אֶת־כָּל־הַיְּהוּדִים הַנִּמְצְאִים בְּשׁוּשָׁן וְצוּמוּ עָלַי וְאַל־תֹּאכְלוּ וְאַל־תִּשְׁתּוּ שְׁלֹשֶׁת יָמִים לַיְלָה וָיוֹם גַּם־אֲנִי וְנַעֲרֹתַי אָצוּם כֵּן וּבְכֵן אָבוֹא אֶל־הַמֶּלֶךְ אֲשֶׁר לֹא־כַדָּת וְכַאֲשֶׁר אָבַדְתִּי אָבָדְתִּי׃",
+      "tr": "lekh kenos et-kol-hayyehudim hannimtse'im beshushan vetsumu alay ve'al-tokhlu ve'al-tishtu sheloshet yamim layla vayom gam-ani vena'arotay atsum ken uvekhen avo el-hammelekh asher lo-khaddat vekha'asher avadti avadeti."
+     }
+    },
+    {
+     "zh": "末底改就走了，照以斯帖吩咐他的一切去做。",
+     "old": {
+      "who": "和合本",
+      "text": "于是末底改照以斯帖一切所吩咐的去行。"
+     },
+     "sa": {
+      "text": "וַיַּעֲבֹר מָרְדֳּכָי וַיַּעַשׂ כְּכֹל אֲשֶׁר־צִוְּתָה עָלָיו אֶסְתֵּר׃",
+      "tr": "vayya'avor mardokhay vayya'as kekhol asher-tsivveta alav ester."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 5 章 · 以斯帖请王和哈曼赴宴",
+   "no": 5,
+   "intro": "第三天，以斯帖没被召就进去见王，王向她伸出金杖。她只请王和哈曼赴宴，第二天再说所求。哈曼回家，听了妻子和朋友的话，叫人做一根五十肘高的木头，要挂末底改。",
+   "verses": [
+    {
+     "zh": "第三天，以斯帖穿上王后的朝服，站在王宫的内院，对着王的宫殿。王坐在殿里他的王位上，对着殿门。",
+     "old": {
+      "who": "和合本",
+      "text": "第三日、以斯帖穿上朝服、进王宫的内院、对殿站立．王在殿里坐在宝座上、对着殿门．",
+      "notes": [
+       {
+        "w": "朝服",
+        "note": "原文是「穿上王家的」，没有「衣服」二字，指王后的衣饰。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיְהִי בַּיּוֹם הַשְּׁלִישִׁי וַתִּלְבַּשׁ אֶסְתֵּר מַלְכוּת וַתַּעֲמֹד בַּחֲצַר בֵּית־הַמֶּלֶךְ הַפְּנִימִית נֹכַח בֵּית הַמֶּלֶךְ וְהַמֶּלֶךְ יוֹשֵׁב עַל־כִּסֵּא מַלְכוּתוֹ בְּבֵית הַמַּלְכוּת נֹכַח פֶּתַח הַבָּיִת׃",
+      "tr": "vayhi bayyom hashelishi vattilbash ester malkhut vatta'amod bachatsar bet-hammelekh happenimit nokhach bet hammelekh vehammelekh yoshev al-kisse malkhuto bevet hammalkhut nokhach petach habbayit."
+     }
+    },
+    {
+     "zh": "王看见王后以斯帖站在院子里，她就得了王的喜爱。王把手里的金杖向以斯帖伸出，以斯帖就走近，摸了杖头。",
+     "old": {
+      "who": "和合本",
+      "text": "王见王后以斯帖站在院内、就施恩于他、向他伸出手中的金杖．以斯帖便向前摸杖头。"
+     },
+     "sa": {
+      "text": "וַיְהִי כִרְאוֹת הַמֶּלֶךְ אֶת־אֶסְתֵּר הַמַּלְכָּה עֹמֶדֶת בֶּחָצֵר נָשְׂאָה חֵן בְּעֵינָיו וַיּוֹשֶׁט הַמֶּלֶךְ לְאֶסְתֵּר אֶת־שַׁרְבִיט הַזָּהָב אֲשֶׁר בְּיָדוֹ וַתִּקְרַב אֶסְתֵּר וַתִּגַּע בְּרֹאשׁ הַשַּׁרְבִיט׃",
+      "tr": "vayhi khir'ot hammelekh et-ester hammalka omedet bechatser nas'a chen be'enav vayyoshet hammelekh le'ester et-sharvit hazzahav asher beyado vattiqrav ester vattigga' berosh hasharvit."
+     }
+    },
+    {
+     "zh": "王对她说：「王后以斯帖，你有什么事？你要什么？就是王国的一半，也要给你。」",
+     "old": {
+      "who": "和合本",
+      "text": "王对他说、王后以斯帖阿、你要甚么、你求甚么．就是国的一半、也必赐给你。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר לָהּ הַמֶּלֶךְ מַה־לָּךְ אֶסְתֵּר הַמַּלְכָּה וּמַה־בַּקָּשָׁתֵךְ עַד־חֲצִי הַמַּלְכוּת וְיִנָּתֵן לָךְ׃",
+      "tr": "vayyomer lah hammelekh ma-lakh ester hammalka uma-baqqashatekh ad-chatsi hammalkhut veyinnaten lakh."
+     }
+    },
+    {
+     "zh": "以斯帖说：「王若觉得好，请王和哈曼今天来赴我为王预备的筵席。」",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖说、王若以为美、就请王带着哈曼今日赴我所豫备的筵席。"
+     },
+     "sa": {
+      "text": "וַתֹּאמֶר אֶסְתֵּר אִם־עַל־הַמֶּלֶךְ טוֹב יָבוֹא הַמֶּלֶךְ וְהָמָן הַיּוֹם אֶל־הַמִּשְׁתֶּה אֲשֶׁר־עָשִׂיתִי לוֹ׃",
+      "tr": "vattomer ester im-al-hammelekh tov yavo hammelekh vehaman hayyom el-hammishte asher-asiti lo."
+     }
+    },
+    {
+     "zh": "王说：「叫哈曼快来，照以斯帖的话做。」于是王和哈曼来赴以斯帖预备的筵席。",
+     "old": {
+      "who": "和合本",
+      "text": "王说、叫哈曼速速照以斯帖的话去行．于是王带着哈曼赴以斯帖所豫备的筵席．"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ מַהֲרוּ אֶת־הָמָן לַעֲשׂוֹת אֶת־דְּבַר אֶסְתֵּר וַיָּבֹא הַמֶּלֶךְ וְהָמָן אֶל־הַמִּשְׁתֶּה אֲשֶׁר־עָשְׂתָה אֶסְתֵּר׃",
+      "tr": "vayyomer hammelekh maharu et-haman la'asot et-devar ester vayyavo hammelekh vehaman el-hammishte asher-asta ester."
+     }
+    },
+    {
+     "zh": "在喝酒的筵席上，王对以斯帖说：「你要什么，就给你；你请求什么，就是王国的一半，也要办成。」",
+     "old": {
+      "who": "和合本",
+      "text": "在酒席筵前、王又问以斯帖说、你要甚么、我必赐给你、你求甚么、就是国的一半、也必为你成就。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לְאֶסְתֵּר בְּמִשְׁתֵּה הַיַּיִן מַה־שְּׁאֵלָתֵךְ וְיִנָּתֵן לָךְ וּמַה־בַּקָּשָׁתֵךְ עַד־חֲצִי הַמַּלְכוּת וְתֵעָשׂ׃",
+      "tr": "vayyomer hammelekh le'ester bemishte hayyayin ma-she'elatekh veyinnaten lakh uma-baqqashatekh ad-chatsi hammalkhut vete'as."
+     }
+    },
+    {
+     "zh": "以斯帖回答说：「我所要的，我所请求的，",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖回答说、我有所要、我有所求、"
+     },
+     "sa": {
+      "text": "וַתַּעַן אֶסְתֵּר וַתֹּאמַר שְׁאֵלָתִי וּבַקָּשָׁתִי׃",
+      "tr": "vatta'an ester vattomar she'elati uvaqqashati."
+     }
+    },
+    {
+     "zh": "若是我蒙王喜爱，若是王觉得好，赐给我所要的，成全我所请求的，就请王和哈曼再来赴我要为他们预备的筵席，明天我就照王所问的去做。」",
+     "old": {
+      "who": "和合本",
+      "text": "我若在王眼前蒙恩、王若愿意赐我所要的、准我所求的、就请王带着哈曼再赴我所要豫备的筵席．明日我必照王所问的说明。",
+      "notes": [
+       {
+        "w": "明日我必照王所问的说明",
+        "note": "原文是「明天我要照王的话做」，意思是明天回答王的问题；和合本加了「说明」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "אִם־מָצָאתִי חֵן בְּעֵינֵי הַמֶּלֶךְ וְאִם־עַל־הַמֶּלֶךְ טוֹב לָתֵת אֶת־שְׁאֵלָתִי וְלַעֲשׂוֹת אֶת־בַּקָּשָׁתִי יָבוֹא הַמֶּלֶךְ וְהָמָן אֶל־הַמִּשְׁתֶּה אֲשֶׁר אֶעֱשֶׂה לָהֶם וּמָחָר אֶעֱשֶׂה כִּדְבַר הַמֶּלֶךְ׃",
+      "tr": "im-matsati chen be'ene hammelekh ve'im-al-hammelekh tov latet et-she'elati vela'asot et-baqqashati yavo hammelekh vehaman el-hammishte asher e'ese lahem umachar e'ese kidvar hammelekh."
+     }
+    },
+    {
+     "zh": "那天哈曼出来，心里欢喜快乐。可是哈曼一看见末底改在王的门口，不站起来，也不动一动，就对末底改满心是怒气。",
+     "old": {
+      "who": "和合本",
+      "text": "那日哈曼心中快乐、欢欢喜喜的出来．但见末底改在朝门不站起来、连身也不动、就满心恼怒末底改．"
+     },
+     "sa": {
+      "text": "וַיֵּצֵא הָמָן בַּיּוֹם הַהוּא שָׂמֵחַ וְטוֹב לֵב וְכִרְאוֹת הָמָן אֶת־מָרְדֳּכַי בְּשַׁעַר הַמֶּלֶךְ וְלֹא־קָם וְלֹא־זָע מִמֶּנּוּ וַיִּמָּלֵא הָמָן עַל־מָרְדֳּכַי חֵמָה׃",
+      "tr": "vayyetse haman bayyom hahu sameach vetov lev vekhir'ot haman et-mardokhay besha'ar hammelekh velo-qam velo-za' mimmennu vayyimmale haman al-mardokhay chema."
+     }
+    },
+    {
+     "zh": "哈曼忍住了，回到家里，派人把他的朋友和他的妻子细利斯请来。",
+     "old": {
+      "who": "和合本",
+      "text": "哈曼暂且忍耐回家、叫人请他朋友和他妻子细利斯来。"
+     },
+     "sa": {
+      "text": "וַיִּתְאַפַּק הָמָן וַיָּבוֹא אֶל־בֵּיתוֹ וַיִּשְׁלַח וַיָּבֵא אֶת־אֹהֲבָיו וְאֶת־זֶרֶשׁ אִשְׁתּוֹ׃",
+      "tr": "vayyit'appaq haman vayyavo el-beto vayyishlach vayyave et-ohavav ve'et-zeresh ishto."
+     }
+    },
+    {
+     "zh": "哈曼对他们讲他财富的荣耀，他有那么多儿子，王怎样使他高升，怎样把他抬高在首领和王的臣仆之上。",
+     "old": {
+      "who": "和合本",
+      "text": "哈曼将他富厚的荣耀、众多的儿女、和王抬举他使他超乎首领臣仆之上、都述说给他们听。"
+     },
+     "sa": {
+      "text": "וַיְסַפֵּר לָהֶם הָמָן אֶת־כְּבוֹד עָשְׁרוֹ וְרֹב בָּנָיו וְאֵת כָּל־אֲשֶׁר גִּדְּלוֹ הַמֶּלֶךְ וְאֵת אֲשֶׁר נִשְּׂאוֹ עַל־הַשָּׂרִים וְעַבְדֵי הַמֶּלֶךְ׃",
+      "tr": "vaysapper lahem haman et-kevod ashro verov banav ve'et kol-asher giddelo hammelekh ve'et asher nisse'o al-hassarim ve'avde hammelekh."
+     }
+    },
+    {
+     "zh": "哈曼又说：「王后以斯帖设的筵席，除了我，没有叫别人和王一起去；明天她又请我和王一起去。",
+     "old": {
+      "who": "和合本",
+      "text": "哈曼又说、王后以斯帖豫备筵席、除了我之外不许别人随王赴席．明日王后又请我随王赴席．"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הָמָן אַף לֹא־הֵבִיאָה אֶסְתֵּר הַמַּלְכָּה עִם־הַמֶּלֶךְ אֶל־הַמִּשְׁתֶּה אֲשֶׁר־עָשָׂתָה כִּי אִם־אוֹתִי וְגַם־לְמָחָר אֲנִי קָרוּא־לָהּ עִם־הַמֶּלֶךְ׃",
+      "tr": "vayyomer haman af lo-hevi'a ester hammalka im-hammelekh el-hammishte asher-asata ki im-oti vegam-lemachar ani qaru-lah im-hammelekh."
+     }
+    },
+    {
+     "zh": "可是我每次看见犹大人末底改坐在王的门口，这一切对我都不值什么。」",
+     "old": {
+      "who": "和合本",
+      "text": "只是我见犹大人末底改坐在朝门、虽有这一切荣耀、也与我无益。"
+     },
+     "sa": {
+      "text": "וְכָל־זֶה אֵינֶנּוּ שֹׁוֶה לִי בְּכָל־עֵת אֲשֶׁר אֲנִי רֹאֶה אֶת־מָרְדֳּכַי הַיְּהוּדִי יוֹשֵׁב בְּשַׁעַר הַמֶּלֶךְ׃",
+      "tr": "vekhol-ze enennu shove li bekhol-et asher ani ro'e et-mardokhay hayyehudi yoshev besha'ar hammelekh."
+     }
+    },
+    {
+     "zh": "他的妻子细利斯和他所有的朋友对他说：「叫人做一根木头，高五十肘（约二十五米），明天早晨对王说，把末底改挂在上面；然后你就可以高高兴兴地和王去赴筵席。」哈曼觉得这话好，就叫人做了那根木头。",
+     "old": {
+      "who": "和合本",
+      "text": "他的妻细利斯和他一切的朋友对他说、不如立一个五丈高的木架、明早求王将末底改挂在其上、然后你可以欢欢喜喜的随王赴席．哈曼以这话为美、就叫人作了木架。",
+      "notes": [
+       {
+        "w": "木架",
+        "note": "原文是「树、木头」，和第 2 章 23 节「挂在木头上」是同一个词，没有「架」字。"
+       },
+       {
+        "w": "五丈",
+        "note": "原文是「五十肘」，一肘约半米。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַתֹּאמֶר לוֹ זֶרֶשׁ אִשְׁתּוֹ וְכָל־אֹהֲבָיו יַעֲשׂוּ־עֵץ גָּבֹהַּ חֲמִשִּׁים אַמָּה וּבַבֹּקֶר אֱמֹר לַמֶּלֶךְ וְיִתְלוּ אֶת־מָרְדֳּכַי עָלָיו וּבֹא־עִם־הַמֶּלֶךְ אֶל הַמִּשְׁתֶּה שָׂמֵחַ וַיִּיטַב הַדָּבָר לִפְנֵי הָמָן וַיַּעַשׂ הָעֵץ׃",
+      "tr": "vattomer lo zeresh ishto vekhol-ohavav ya'asu-ets gavoah chamishim amma uvabboqer emor lammelekh veyitlu et-mardokhay alav uvo-im-hammelekh el hammishte sameach vayyitav haddavar lifne haman vayya'as ha'ets."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 6 章 · 王给末底改的尊荣",
+   "no": 6,
+   "intro": "王夜里睡不着，叫人念《日志》，读到末底改曾告发两个太监，就问他得了什么赏，答说没有。哈曼正好来求挂末底改，却被王命令给末底改穿朝服、骑马走遍城里。",
+   "verses": [
+    {
+     "zh": "那一夜，王睡不着觉，就吩咐人把记事的书，就是《日志》拿来，念给王听。",
+     "old": {
+      "who": "和合本",
+      "text": "那夜王睡不着觉、就吩咐人取历史来、念给他听。"
+     },
+     "sa": {
+      "text": "בַּלַּיְלָה הַהוּא נָדְדָה שְׁנַת הַמֶּלֶךְ וַיֹּאמֶר לְהָבִיא אֶת־סֵפֶר הַזִּכְרֹנוֹת דִּבְרֵי הַיָּמִים וַיִּהְיוּ נִקְרָאִים לִפְנֵי הַמֶּלֶךְ׃",
+      "tr": "ballayla hahu nadeda shenat hammelekh vayyomer lehavi et-sefer hazzikhronot divre hayyamim vayyihyu niqra'im lifne hammelekh."
+     }
+    },
+    {
+     "zh": "书上写着，末底改曾经告发辟探和提列，就是王的两个守门的太监，说他们想要下手害亚哈随鲁王。",
+     "old": {
+      "who": "和合本",
+      "text": "正遇见书上写着说、王的太监中有两个守门的辟探和提列想要下手害亚哈随鲁王．末底改将这事告诉王后。",
+      "notes": [
+       {
+        "w": "告诉王后",
+        "note": "原文是「告发」，没有说告诉了谁；这件事第 2 章 22 节记过，是先告诉王后，再由王后转告王。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיִּמָּצֵא כָתוּב אֲשֶׁר הִגִּיד מָרְדֳּכַי עַל־בִּגְתָנָא וָתֶרֶשׁ שְׁנֵי סָרִיסֵי הַמֶּלֶךְ מִשֹּׁמְרֵי הַסַּף אֲשֶׁר בִּקְשׁוּ לִשְׁלֹחַ יָד בַּמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ׃",
+      "tr": "vayyimmatse khatuv asher higgid mardokhay al-bigtana vateresh shene sarise hammelekh mishomre hassaf asher biqshu lishloach yad bammelekh achashverosh."
+     }
+    },
+    {
+     "zh": "王说：「为了这件事，给末底改什么尊荣和高位没有？」王的侍从们说：「没有给他什么。」",
+     "old": {
+      "who": "和合本",
+      "text": "王说、末底改行了这事、赐他甚么尊荣爵位没有．伺候王的臣仆回答说、没有赐他甚么。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ מַה־נַּעֲשָׂה יְקָר וּגְדוּלָּה לְמָרְדֳּכַי עַל־זֶה וַיֹּאמְרוּ נַעֲרֵי הַמֶּלֶךְ מְשָׁרְתָיו לֹא־נַעֲשָׂה עִמּוֹ דָּבָר׃",
+      "tr": "vayyomer hammelekh ma-na'asa yeqar ugedulla lemardokhay al-ze vayyomru na'are hammelekh meshartav lo-na'asa immo davar."
+     }
+    },
+    {
+     "zh": "王说：「谁在院子里？」那时哈曼正进到王宫的外院，要对王说，把末底改挂在他为末底改预备的那根木头上。",
+     "old": {
+      "who": "和合本",
+      "text": "王说、谁在院子里．（那时哈曼正进王宫的外院、要求王将末底改挂在他所豫备的木架上）"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ מִי בֶחָצֵר וְהָמָן בָּא לַחֲצַר בֵּית־הַמֶּלֶךְ הַחִיצוֹנָה לֵאמֹר לַמֶּלֶךְ לִתְלוֹת אֶת־מָרְדֳּכַי עַל־הָעֵץ אֲשֶׁר־הֵכִין לוֹ׃",
+      "tr": "vayyomer hammelekh mi vechatser vehaman ba lachatsar bet-hammelekh hachitsona lemor lammelekh litlot et-mardokhay al-ha'ets asher-hekhin lo."
+     }
+    },
+    {
+     "zh": "王的侍从对王说：「看哪，哈曼站在院子里。」王说：「叫他进来。」",
+     "old": {
+      "who": "和合本",
+      "text": "臣仆说、哈曼站在院内．王说、叫他进来。"
+     },
+     "sa": {
+      "text": "וַיֹּאמְרוּ נַעֲרֵי הַמֶּלֶךְ אֵלָיו הִנֵּה הָמָן עֹמֵד בֶּחָצֵר וַיֹּאמֶר הַמֶּלֶךְ יָבוֹא׃",
+      "tr": "vayyomru na'are hammelekh elav hinne haman omed bechatser vayyomer hammelekh yavo."
+     }
+    },
+    {
+     "zh": "哈曼进来，王对他说：「王想要尊荣的那个人，该怎么待他？」哈曼心里想：「王想给谁尊荣，还有谁比我更该得呢？」",
+     "old": {
+      "who": "和合本",
+      "text": "哈曼就进去．王问他说、王所喜悦尊荣的人、当如何待他呢．哈曼心里说、王所喜悦尊荣的不是我是谁呢。"
+     },
+     "sa": {
+      "text": "וַיָּבוֹא הָמָן וַיֹּאמֶר לוֹ הַמֶּלֶךְ מַה־לַעֲשׂוֹת בָּאִישׁ אֲשֶׁר הַמֶּלֶךְ חָפֵץ בִּיקָרוֹ וַיֹּאמֶר הָמָן בְּלִבּוֹ לְמִי יַחְפֹּץ הַמֶּלֶךְ לַעֲשׂוֹת יְקָר יוֹתֵר מִמֶּנִּי׃",
+      "tr": "vayyavo haman vayyomer lo hammelekh ma-la'asot ba'ish asher hammelekh chafets biqaro vayyomer haman belibbo lemi yachpots hammelekh la'asot yeqar yoter mimmenni."
+     }
+    },
+    {
+     "zh": "哈曼对王说：「王想要尊荣的那个人，",
+     "old": {
+      "who": "和合本",
+      "text": "哈曼就回答说、王所喜悦尊荣的人、"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הָמָן אֶל־הַמֶּלֶךְ אִישׁ אֲשֶׁר הַמֶּלֶךְ חָפֵץ בִּיקָרוֹ׃",
+      "tr": "vayyomer haman el-hammelekh ish asher hammelekh chafets biqaro."
+     }
+    },
+    {
+     "zh": "就让人把王穿过的朝服拿来，把王骑过的马拿来，就是头上戴着王冠的那匹马。",
+     "old": {
+      "who": "和合本",
+      "text": "当将王常穿的朝服、和戴冠的御马、",
+      "notes": [
+       {
+        "w": "戴冠的御马",
+        "note": "原文只说「头上戴了王冠」，没有说是马头还是人头；通行的读法是马头，也有人读成那个人的头。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "יָבִיאוּ לְבוּשׁ מַלְכוּת אֲשֶׁר לָבַשׁ־בּוֹ הַמֶּלֶךְ וְסוּס אֲשֶׁר רָכַב עָלָיו הַמֶּלֶךְ וַאֲשֶׁר נִתַּן כֶּתֶר מַלְכוּת בְּרֹאשׁוֹ׃",
+      "tr": "yavi'u levush malkhut asher lavash-bo hammelekh vesus asher rakhav alav hammelekh va'asher nittan keter malkhut berosho."
+     }
+    },
+    {
+     "zh": "把朝服和马交在王的一位最尊贵的首领手里，让人给王想要尊荣的那个人穿上，叫他骑在马上，走过城里的广场，在他面前喊着说：『王想要尊荣的人，就这样待他！』」",
+     "old": {
+      "who": "和合本",
+      "text": "都交给王极尊贵的一个大臣、命他将衣服给王所喜悦尊荣的人穿上、使他骑上马走遍城里的街市、在他面前宣告说、王所喜悦尊荣的人、就如此待他。"
+     },
+     "sa": {
+      "text": "וְנָתוֹן הַלְּבוּשׁ וְהַסּוּס עַל־יַד־אִישׁ מִשָּׂרֵי הַמֶּלֶךְ הַפַּרְתְּמִים וְהִלְבִּישׁוּ אֶת־הָאִישׁ אֲשֶׁר הַמֶּלֶךְ חָפֵץ בִּיקָרוֹ וְהִרְכִּיבֻהוּ עַל־הַסּוּס בִּרְחוֹב הָעִיר וְקָרְאוּ לְפָנָיו כָּכָה יֵעָשֶׂה לָאִישׁ אֲשֶׁר הַמֶּלֶךְ חָפֵץ בִּיקָרוֹ׃",
+      "tr": "venaton hallevush vehassus al-yad-ish missare hammelekh happartemim vehilbishu et-ha'ish asher hammelekh chafets biqaro vehirkivuhu al-hassus birchov ha'ir veqar'u lefanav kakha ye'ase la'ish asher hammelekh chafets biqaro."
+     }
+    },
+    {
+     "zh": "王对哈曼说：「快，照你所说的，把朝服和马拿去，对坐在王门口的犹大人末底改这样做，你所说的，一样也不可少。」",
+     "old": {
+      "who": "和合本",
+      "text": "王对哈曼说、你速速将这衣服和马、照你所说的、向坐在朝门的犹大人末底改去行、凡你所说的、一样不可缺。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לְהָמָן מַהֵר קַח אֶת־הַלְּבוּשׁ וְאֶת־הַסּוּס כַּאֲשֶׁר דִּבַּרְתָּ וַעֲשֵׂה־כֵן לְמָרְדֳּכַי הַיְּהוּדִי הַיּוֹשֵׁב בְּשַׁעַר הַמֶּלֶךְ אַל־תַּפֵּל דָּבָר מִכֹּל אֲשֶׁר דִּבַּרְתָּ׃",
+      "tr": "vayyomer hammelekh lehaman maher qach et-hallevush ve'et-hassus ka'asher dibbarta va'ase-khen lemardokhay hayyehudi hayyoshev besha'ar hammelekh al-tappel davar mikkol asher dibbarta."
+     }
+    },
+    {
+     "zh": "哈曼就拿了朝服和马，给末底改穿上，叫他骑在马上，走过城里的广场，在他面前喊着说：「王想要尊荣的人，就这样待他！」",
+     "old": {
+      "who": "和合本",
+      "text": "于是哈曼将朝服给末底改穿上、使他骑上马走遍城里的街市、在他面前宣告说、王所喜悦尊荣的人、就如此待他。"
+     },
+     "sa": {
+      "text": "וַיִקַּח הָמָן אֶת־הַלְּבוּשׁ וְאֶת־הַסּוּס וַיַּלְבֵּשׁ אֶת־מָרְדֳּכָי וַיַּרְכִּיבֵהוּ בִּרְחוֹב הָעִיר וַיִּקְרָא לְפָנָיו כָּכָה יֵעָשֶׂה לָאִישׁ אֲשֶׁר הַמֶּלֶךְ חָפֵץ בִּיקָרוֹ׃",
+      "tr": "vayiqqach haman et-hallevush ve'et-hassus vayyalbesh et-mardokhay vayyarkivehu birchov ha'ir vayyiqra lefanav kakha ye'ase la'ish asher hammelekh chafets biqaro."
+     }
+    },
+    {
+     "zh": "末底改回到王的门口，哈曼却赶紧回家，悲伤，蒙着头（表示羞愧和悲痛）。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改仍回到朝门．哈曼却忧忧闷闷的蒙着头、急忙回家去了．"
+     },
+     "sa": {
+      "text": "וַיָּשָׁב מָרְדֳּכַי אֶל־שַׁעַר הַמֶּלֶךְ וְהָמָן נִדְחַף אֶל־בֵּיתוֹ אָבֵל וַחֲפוּי רֹאשׁ׃",
+      "tr": "vayyashav mardokhay el-sha'ar hammelekh vehaman nidchaf el-beto avel vachafuy rosh."
+     }
+    },
+    {
+     "zh": "哈曼把所遇到的一切，讲给他的妻子细利斯和他所有的朋友听。他的智者和他的妻子细利斯对他说：「末底改若是犹大人的后代，你在他面前已经开始败落，你就胜不过他，一定要在他面前败落。」",
+     "old": {
+      "who": "和合本",
+      "text": "将所遇的一切事、详细说给他的妻细利斯和他的众朋友听．他的智慧人和他的妻细利斯对他说、你在末底改面前始而败落、他如果是犹大人、你必不能胜他、终必在他面前败落。"
+     },
+     "sa": {
+      "text": "וַיְסַפֵּר הָמָן לְזֶרֶשׁ אִשְׁתּוֹ וּלְכָל־אֹהֲבָיו אֵת כָּל־אֲשֶׁר קָרָהוּ וַיֹּאמְרוּ לוֹ חֲכָמָיו וְזֶרֶשׁ אִשְׁתּוֹ אִם מִזֶּרַע הַיְּהוּדִים מָרְדֳּכַי אֲשֶׁר הַחִלּוֹתָ לִנְפֹּל לְפָנָיו לֹא־תוּכַל לוֹ כִּי־נָפוֹל תִּפּוֹל לְפָנָיו׃",
+      "tr": "vaysapper haman lezeresh ishto ulekhol-ohavav et kol-asher qarahu vayyomru lo chakhamav vezeresh ishto im mizzera' hayyehudim mardokhay asher hachillota linpol lefanav lo-tukhal lo ki-nafol tippol lefanav."
+     }
+    },
+    {
+     "zh": "他们还在跟他说话的时候，王的太监到了，催哈曼赶快去赴以斯帖预备的筵席。",
+     "old": {
+      "who": "和合本",
+      "text": "他们还与哈曼说话的时候、王的太监来催哈曼快去赴以斯帖所豫备的筵席。"
+     },
+     "sa": {
+      "text": "עוֹדָם מְדַבְּרִים עִמּוֹ וְסָרִיסֵי הַמֶּלֶךְ הִגִּיעוּ וַיַּבְהִלוּ לְהָבִיא אֶת־הָמָן אֶל־הַמִּשְׁתֶּה אֲשֶׁר־עָשְׂתָה אֶסְתֵּר׃",
+      "tr": "odam medabberim immo vesarise hammelekh higgi'u vayyavhilu lehavi et-haman el-hammishte asher-asta ester."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 7 章 · 以斯帖说出哈曼，哈曼被挂",
+   "no": 7,
+   "intro": "第二次筵席上，以斯帖说她和她的族人被卖了，要被杀光，指出敌人就是哈曼。王盛怒离席，回来见哈曼伏在王后的榻上，就下令把他挂在他为末底改做的木头上。",
+   "verses": [
+    {
+     "zh": "王和哈曼来，和王后以斯帖一起喝酒。",
+     "old": {
+      "who": "和合本",
+      "text": "王带着哈曼来赴王后以斯帖的筵席．"
+     },
+     "sa": {
+      "text": "וַיָּבֹא הַמֶּלֶךְ וְהָמָן לִשְׁתּוֹת עִם־אֶסְתֵּר הַמַּלְכָּה׃",
+      "tr": "vayyavo hammelekh vehaman lishtot im-ester hammalka."
+     }
+    },
+    {
+     "zh": "第二天，在喝酒的筵席上，王又对以斯帖说：「王后以斯帖，你要什么，就给你；你请求什么，就是王国的一半，也要办成。」",
+     "old": {
+      "who": "和合本",
+      "text": "这第二次在酒席筵前、王又问以斯帖说、王后以斯帖阿、你要甚么、我必赐给你、你求甚么、就是国的一半、也必为你成就。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לְאֶסְתֵּר גַּם בַּיּוֹם הַשֵּׁנִי בְּמִשְׁתֵּה הַיַּיִן מַה־שְּׁאֵלָתֵךְ אֶסְתֵּר הַמַּלְכָּה וְתִנָּתֵן לָךְ וּמַה־בַּקָּשָׁתֵךְ עַד־חֲצִי הַמַּלְכוּת וְתֵעָשׂ׃",
+      "tr": "vayyomer hammelekh le'ester gam bayyom hasheni bemishte hayyayin ma-she'elatekh ester hammalka vetinnaten lakh uma-baqqashatekh ad-chatsi hammalkhut vete'as."
+     }
+    },
+    {
+     "zh": "王后以斯帖回答说：「王啊，我若蒙你喜爱，王若觉得好，求王把我的性命赐给我，这是我所要的；把我的本族赐给我，这是我所请求的。",
+     "old": {
+      "who": "和合本",
+      "text": "王后以斯帖回答说、我若在王眼前蒙恩、王若以为美、我所愿的、是愿王将我的性命赐给我、我所求的、是求王将我的本族赐给我．"
+     },
+     "sa": {
+      "text": "וַתַּעַן אֶסְתֵּר הַמַּלְכָּה וַתֹּאמַר אִם־מָצָאתִי חֵן בְּעֵינֶיךָ הַמֶּלֶךְ וְאִם־עַל־הַמֶּלֶךְ טוֹב תִּנָּתֶן־לִי נַפְשִׁי בִּשְׁאֵלָתִי וְעַמִּי בְּבַקָּשָׁתִי׃",
+      "tr": "vatta'an ester hammalka vattomar im-matsati chen be'enekha hammelekh ve'im-al-hammelekh tov tinnaten-li nafshi bish'elati ve'ammi bevaqqashati."
+     }
+    },
+    {
+     "zh": "因为我和我的本族被卖了，要被毁灭、杀死、灭绝。若只是被卖作奴隶和婢女，我就闭口不说了，但那敌人抵不上王受的损害。」",
+     "old": {
+      "who": "和合本",
+      "text": "因我和我的本族被卖了、要剪除杀戮灭绝我们．我们若被卖为奴为婢、我也闭口不言、但王的损失、敌人万不能补足。",
+      "notes": [
+       {
+        "w": "万不能补足",
+        "note": "原文是「那敌人抵不上王的损害」，意思不太清楚，有两种读法，见这一节的对照。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "כִּי נִמְכַּרְנוּ אֲנִי וְעַמִּי לְהַשְׁמִיד לַהֲרוֹג וּלְאַבֵּד וְאִלּוּ לַעֲבָדִים וְלִשְׁפָחוֹת נִמְכַּרְנוּ הֶחֱרַשְׁתִּי כִּי אֵין הַצָּר שֹׁוֶה בְּנֵזֶק הַמֶּלֶךְ׃",
+      "tr": "ki nimkarnu ani ve'ammi lehashmid laharog ule'abbed ve'illu la'avadim velishfachot nimkarnu hecherashti ki en hatsar shove benezeq hammelekh."
+     }
+    },
+    {
+     "zh": "亚哈随鲁王对王后以斯帖说：「那是谁？他在哪里？竟敢心里起意这样做的人！」",
+     "old": {
+      "who": "和合本",
+      "text": "亚哈随鲁王问王后以斯帖说、擅敢起意如此行的是谁、这人在哪里呢。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ וַיֹּאמֶר לְאֶסְתֵּר הַמַּלְכָּה מִי הוּא זֶה וְאֵי־זֶה הוּא אֲשֶׁר־מְלָאוֹ לִבּוֹ לַעֲשׂוֹת כֵּן׃",
+      "tr": "vayyomer hammelekh achashverosh vayyomer le'ester hammalka mi hu ze ve'e-ze hu asher-mela'o libbo la'asot ken."
+     }
+    },
+    {
+     "zh": "以斯帖说：「仇人，敌人，就是这个恶人哈曼！」哈曼在王和王后面前就惊恐起来。",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖说、仇人敌人就是这恶人哈曼．哈曼在王和王后面前就甚惊惶。"
+     },
+     "sa": {
+      "text": "וַתֹּאמֶר־אֶסְתֵּר אִישׁ צַר וְאוֹיֵב הָמָן הָרָע הַזֶּה וְהָמָן נִבְעַת מִלִּפְנֵי הַמֶּלֶךְ וְהַמַּלְכָּה׃",
+      "tr": "vattomer-ester ish tsar ve'oyev haman hara' hazze vehaman niv'at millifne hammelekh vehammalka."
+     }
+    },
+    {
+     "zh": "王在盛怒中从喝酒的筵席上起来，到王宫的花园去了。哈曼留下来，向王后以斯帖求命，因为他看出王已经定了要加害他。",
+     "old": {
+      "who": "和合本",
+      "text": "王便大怒、起来离开酒席往御园去了．哈曼见王定意要加罪与他、就起来、求王后以斯帖救命。"
+     },
+     "sa": {
+      "text": "וְהַמֶּלֶךְ קָם בַּחֲמָתוֹ מִמִּשְׁתֵּה הַיַּיִן אֶל־גִּנַּת הַבִּיתָן וְהָמָן עָמַד לְבַקֵּשׁ עַל־נַפְשׁוֹ מֵאֶסְתֵּר הַמַּלְכָּה כִּי רָאָה כִּי־כָלְתָה אֵלָיו הָרָעָה מֵאֵת הַמֶּלֶךְ׃",
+      "tr": "vehammelekh qam bachamato mimmishte hayyayin el-ginnat habbitan vehaman amad levaqqesh al-nafsho me'ester hammalka ki ra'a ki-khalta elav hara'a me'et hammelekh."
+     }
+    },
+    {
+     "zh": "王从王宫的花园回到喝酒的屋里，哈曼正伏在以斯帖所靠的榻上。王说：「他竟然还要在宫里、在我面前制伏王后吗？」这话一出王的口，人们就蒙住了哈曼的脸。",
+     "old": {
+      "who": "和合本",
+      "text": "王从御园回到酒席之处、见哈曼伏在以斯帖所靠的榻上．王说、他竟敢在宫内、在我面前、凌辱王后么．这话一出王口、人就蒙了哈曼的脸。",
+      "notes": [
+       {
+        "w": "凌辱",
+        "note": "原文是「制伏」，没有说怎样制伏：可以读成侵犯她的身体，也可以只是把她制在手里；王的话是一句气话。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְהַמֶּלֶךְ שָׁב מִגִּנַּת הַבִּיתָן אֶל־בֵּית מִשְׁתֵּה הַיַּיִן וְהָמָן נֹפֵל עַל־הַמִּטָּה אֲשֶׁר אֶסְתֵּר עָלֶיהָ וַיֹּאמֶר הַמֶּלֶךְ הֲגַם לִכְבּוֹשׁ אֶת־הַמַּלְכָּה עִמִּי בַּבָּיִת הַדָּבָר יָצָא מִפִּי הַמֶּלֶךְ וּפְנֵי הָמָן חָפוּ׃",
+      "tr": "vehammelekh shav migginnat habbitan el-bet mishte hayyayin vehaman nofel al-hammitta asher ester aleha vayyomer hammelekh hagam likhbosh et-hammalka immi babbayit haddavar yatsa mippi hammelekh ufene haman chafu."
+     }
+    },
+    {
+     "zh": "在王面前侍候的太监中有一个哈波拿说：「看哪，哈曼为那个曾经替王说过好话的末底改做的那根木头，就立在哈曼家里，高五十肘。」王说：「把他挂在上面！」",
+     "old": {
+      "who": "和合本",
+      "text": "伺候王的一个太监、名叫哈波拿、说、哈曼为那救王有功的末底改、作了五丈高的木架、现今立在哈曼家里．王说、把哈曼挂在其上。",
+      "notes": [
+       {
+        "w": "救王有功",
+        "note": "原文是「说了有益于王的话」，指末底改告发两个太监的事（第 2 章 21 至 23 节）。"
+       },
+       {
+        "w": "木架",
+        "note": "原文是「木头」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר חַרְבוֹנָה אֶחָד מִן־הַסָּרִיסִים לִפְנֵי הַמֶּלֶךְ גַּם הִנֵּה־הָעֵץ אֲשֶׁר־עָשָׂה הָמָן לְמָרְדֳּכַי אֲשֶׁר דִּבֶּר־טוֹב עַל־הַמֶּלֶךְ עֹמֵד בְּבֵית הָמָן גָּבֹהַּ חֲמִשִּׁים אַמָּה וַיֹּאמֶר הַמֶּלֶךְ תְּלֻהוּ עָלָיו׃",
+      "tr": "vayyomer charvona echad min-hassarisim lifne hammelekh gam hinne-ha'ets asher-asa haman lemardokhay asher dibber-tov al-hammelekh omed bevet haman gavoah chamishim amma vayyomer hammelekh teluhu alav."
+     }
+    },
+    {
+     "zh": "人就把哈曼挂在他为末底改所预备的那根木头上。王的怒气才消了。",
+     "old": {
+      "who": "和合本",
+      "text": "于是人将哈曼挂在他为末底改所豫备的木架上．王的忿怒这才止息。"
+     },
+     "sa": {
+      "text": "וַיִּתְלוּ אֶת־הָמָן עַל־הָעֵץ אֲשֶׁר־הֵכִין לְמָרְדֳּכָי וַחֲמַת הַמֶּלֶךְ שָׁכָכָה׃",
+      "tr": "vayyitlu et-haman al-ha'ets asher-hekhin lemardokhay vachamat hammelekh shakhakha."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 8 章 · 新的命令：犹大人可以自卫",
+   "no": 8,
+   "intro": "王把哈曼的家给了以斯帖，把戒指给了末底改。以斯帖哭着求王废除哈曼的信，王许末底改另写命令：犹大人可在亚达月十三日聚集，杀攻击他们的人。书珊城欢呼。",
+   "verses": [
+    {
+     "zh": "当天，亚哈随鲁王把犹大人的敌人哈曼的家，赐给了王后以斯帖。末底改也来到王面前，因为以斯帖已经说明了他是她的什么人。",
+     "old": {
+      "who": "和合本",
+      "text": "当日亚哈随鲁王把犹大人仇敌哈曼的家产赐给王后以斯帖。末底改也来到王面前、因为以斯帖已经告诉王末底改是他的亲属。",
+      "notes": [
+       {
+        "w": "家产",
+        "note": "原文是「家」，包括家里的一切，也就是他的产业。"
+       },
+       {
+        "w": "亲属",
+        "note": "原文是「他是她的什么人」，没有用「亲属」这个词。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "בַּיּוֹם הַהוּא נָתַן הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ לְאֶסְתֵּר הַמַּלְכָּה אֶת־בֵּית הָמָן צֹרֵר הַיְּהוּדִים וּמָרְדֳּכַי בָּא לִפְנֵי הַמֶּלֶךְ כִּי־הִגִּידָה אֶסְתֵּר מַה הוּא־לָהּ׃",
+      "tr": "bayyom hahu natan hammelekh achashverosh le'ester hammalka et-bet haman tsorer hayyehudim umardokhay ba lifne hammelekh ki-higgida ester ma hu-lah."
+     }
+    },
+    {
+     "zh": "王摘下他从哈曼那里收回来的戒指，给了末底改；以斯帖派末底改管哈曼的家。",
+     "old": {
+      "who": "和合本",
+      "text": "王摘下自己的戒指、就是从哈曼追回的、给了末底改．以斯帖派末底改管理哈曼的家产。"
+     },
+     "sa": {
+      "text": "וַיָּסַר הַמֶּלֶךְ אֶת־טַבַּעְתּוֹ אֲשֶׁר הֶעֱבִיר מֵהָמָן וַיִּתְּנָהּ לְמָרְדֳּכָי וַתָּשֶׂם אֶסְתֵּר אֶת־מָרְדֳּכַי עַל־בֵּית הָמָן׃",
+      "tr": "vayyasar hammelekh et-tabba'to asher he'evir mehaman vayyittenah lemardokhay vattasem ester et-mardokhay al-bet haman."
+     }
+    },
+    {
+     "zh": "以斯帖又对王说话，俯伏在王的脚前，哭着恳求王，除掉亚甲族哈曼的恶，和他对犹大人所设的计谋。",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖又俯伏在王脚前、流泪哀告、求他除掉亚甲族哈曼害犹大人的恶谋。"
+     },
+     "sa": {
+      "text": "וַתּוֹסֶף אֶסְתֵּר וַתְּדַבֵּר לִפְנֵי הַמֶּלֶךְ וַתִּפֹּל לִפְנֵי רַגְלָיו וַתֵּבְךְּ וַתִּתְחַנֶּן־לוֹ לְהַעֲבִיר אֶת־רָעַת הָמָן הָאֲגָגִי וְאֵת מַחֲשַׁבְתּוֹ אֲשֶׁר חָשַׁב עַל־הַיְּהוּדִים׃",
+      "tr": "vattosef ester vattedabber lifne hammelekh vattippol lifne raglav vattevk vattitchannen-lo leha'avir et-ra'at haman ha'agagi ve'et machashavto asher chashav al-hayyehudim."
+     }
+    },
+    {
+     "zh": "王向以斯帖伸出金杖，以斯帖就起来，站在王面前，",
+     "old": {
+      "who": "和合本",
+      "text": "王向以斯帖伸出金杖．以斯帖就起来、站在王前、"
+     },
+     "sa": {
+      "text": "וַיּוֹשֶׁט הַמֶּלֶךְ לְאֶסְתֵּר אֵת שַׁרְבִט הַזָּהָב וַתָּקָם אֶסְתֵּר וַתַּעֲמֹד לִפְנֵי הַמֶּלֶךְ׃",
+      "tr": "vayyoshet hammelekh le'ester et sharvit hazzahav vattaqam ester vatta'amod lifne hammelekh."
+     }
+    },
+    {
+     "zh": "说：「王若觉得好，我若蒙王喜爱，王又觉得这件事合适，也看我顺眼，就请王下令写信，废除哈米大他的儿子、亚甲族哈曼所定的那些信，就是他写下来、要灭绝王各省犹大人的那些信。",
+     "old": {
+      "who": "和合本",
+      "text": "说、亚甲族哈米大他的儿子哈曼、设谋传旨、要杀灭在王各省的犹大人．现今王若愿意、我若在王眼前蒙恩、王若以为美、若喜悦我、请王另下旨意废除哈曼所传的那旨意。",
+      "notes": [
+       {
+        "w": "旨意",
+        "note": "原文是「信」，指一封封送出去的文书。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַתֹּאמֶר אִם־עַל־הַמֶּלֶךְ טוֹב וְאִם־מָצָאתִי חֵן לְפָנָיו וְכָשֵׁר הַדָּבָר לִפְנֵי הַמֶּלֶךְ וְטוֹבָה אֲנִי בְּעֵינָיו יִכָּתֵב לְהָשִׁיב אֶת־הַסְּפָרִים מַחֲשֶׁבֶת הָמָן בֶּן־הַמְּדָתָא הָאֲגָגִי אֲשֶׁר כָּתַב לְאַבֵּד אֶת־הַיְּהוּדִים אֲשֶׁר בְּכָל־מְדִינוֹת הַמֶּלֶךְ׃",
+      "tr": "vattomer im-al-hammelekh tov ve'im-matsati chen lefanav vekhasher haddavar lifne hammelekh vetova ani be'enav yikkatev lehashiv et-hassefarim machashevet haman ben-hammedata ha'agagi asher katav le'abbed et-hayyehudim asher bekhol-medinot hammelekh."
+     }
+    },
+    {
+     "zh": "因为我怎么能看着灾祸落在我本族身上？我怎么能看着我的亲族被灭绝呢？」",
+     "old": {
+      "who": "和合本",
+      "text": "我何忍见我本族的人受害、何忍见我同宗的人被灭呢。"
+     },
+     "sa": {
+      "text": "כִּי אֵיכָכָה אוּכַל וְרָאִיתִי בָּרָעָה אֲשֶׁר־יִמְצָא אֶת־עַמִּי וְאֵיכָכָה אוּכַל וְרָאִיתִי בְּאָבְדַן מוֹלַדְתִּי׃",
+      "tr": "ki ekhakha ukhal vera'iti bara'a asher-yimtsa et-ammi ve'ekhakha ukhal vera'iti be'avdan moladti."
+     }
+    },
+    {
+     "zh": "亚哈随鲁王对王后以斯帖和犹大人末底改说：「看哪，我已经把哈曼的家给了以斯帖，他们也已经把哈曼挂在木头上，因为他伸手要害犹大人。",
+     "old": {
+      "who": "和合本",
+      "text": "亚哈随鲁王对王后以斯帖和犹大人末底改说、因哈曼要下手害犹大人、我已将他的家产赐给以斯帖、人也将哈曼挂在木架上。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ אֲחַשְׁוֵרֹשׁ לְאֶסְתֵּר הַמַּלְכָּה וּלְמָרְדֳּכַי הַיְּהוּדִי הִנֵּה בֵית־הָמָן נָתַתִּי לְאֶסְתֵּר וְאֹתוֹ תָּלוּ עַל־הָעֵץ עַל אֲשֶׁר־שָׁלַח יָדוֹ בַּיְּהוּדִים׃",
+      "tr": "vayyomer hammelekh achashverosh le'ester hammalka ulemardokhay hayyehudi hinne vet-haman natatti le'ester ve'oto talu al-ha'ets al asher-shalach yado bayyehudim."
+     }
+    },
+    {
+     "zh": "现在，你们可以照你们觉得好的，奉王的名给犹大人写信，用王的戒指盖印；因为奉王的名写的、用王的戒指盖了印的文书，是不能废除的。」",
+     "old": {
+      "who": "和合本",
+      "text": "现在你们可以随意奉王的名写谕旨给犹大人、用王的戒指盖印．因为奉王名所写用王戒指盖印的谕旨、人都不能废除。"
+     },
+     "sa": {
+      "text": "וְאַתֶּם כִּתְבוּ עַל־הַיְּהוּדִים כַּטּוֹב בְּעֵינֵיכֶם בְּשֵׁם הַמֶּלֶךְ וְחִתְמוּ בְּטַבַּעַת הַמֶּלֶךְ כִּי־כְתָב אֲשֶׁר־נִכְתָּב בְּשֵׁם־הַמֶּלֶךְ וְנַחְתּוֹם בְּטַבַּעַת הַמֶּלֶךְ אֵין לְהָשִׁיב׃",
+      "tr": "ve'attem kitvu al-hayyehudim kattov be'enekhem beshem hammelekh vechitmu betabba'at hammelekh ki-khetav asher-nikhtav beshem-hammelekh venachtom betabba'at hammelekh en lehashiv."
+     }
+    },
+    {
+     "zh": "那时是三月，就是西弯月（犹太历的三月，约在公历五、六月），二十三日，王的书记被召来，照着末底改一切所吩咐的，给犹大人，和总督、省长，以及从印度直到古实、一百二十七省的首领，每一省照它的文字，每一族照它的语言，也给犹大人照他们的文字和语言，写了信。",
+     "old": {
+      "who": "和合本",
+      "text": "三月、就是西弯月、二十三日、将王的书记召来、按着末底改所吩咐的用各省的文字、各族的方言、并犹大人的文字方言写谕旨、传给那从印度直到古实一百二十七省的犹大人、和总督省长首领。"
+     },
+     "sa": {
+      "text": "וַיִקָּרְאוּ סֹפְרֵי־הַמֶּלֶךְ בָּעֵת־הַהִיא בַּחֹדֶשׁ הַשְּׁלִישִׁי הוּא־חֹדֶשׁ סִיוָן בִּשְׁלוֹשָׁה וְעֶשְׂרִים בּוֹ וַיִּכָּתֵב כְּכָל־אֲשֶׁר־צִוָּה מָרְדֳּכַי אֶל־הַיְּהוּדִים וְאֶל הָאֲחַשְׁדַּרְפְּנִים־וְהַפַּחוֹת וְשָׂרֵי הַמְּדִינוֹת אֲשֶׁר מֵהֹדּוּ וְעַד־כּוּשׁ שֶׁבַע וְעֶשְׂרִים וּמֵאָה מְדִינָה מְדִינָה וּמְדִינָה כִּכְתָבָהּ וְעַם וָעָם כִּלְשֹׁנוֹ וְאֶל־הַיְּהוּדִים כִּכְתָבָם וְכִלְשׁוֹנָם׃",
+      "tr": "vayiqqar'u sofre-hammelekh ba'et-hahi bachodesh hashelishi hu-chodesh sivan bishlosha ve'esrim bo vayyikkatev kekhol-asher-tsivva mardokhay el-hayyehudim ve'el ha'achashdarpenim-vehappachot vesare hammedinot asher mehoddu ve'ad-kush sheva' ve'esrim ume'a medina medina umedina kikhtavah ve'am va'am kilshono ve'el-hayyehudim kikhtavam vekhilshonam."
+     }
+    },
+    {
+     "zh": "末底改奉亚哈随鲁王的名写，用王的戒指盖印，由骑马的送信人送出，他们骑的是王家的快马，是王家马群里养大的。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改奉亚哈随鲁王的名写谕旨、用王的戒指盖印、交给骑御马圈快马的驿卒传到各处。"
+     },
+     "sa": {
+      "text": "וַיִּכְתֹּב בְּשֵׁם הַמֶּלֶךְ אֲחַשְׁוֵרֹשׁ וַיַּחְתֹּם בְּטַבַּעַת הַמֶּלֶךְ וַיִּשְׁלַח סְפָרִים בְּיַד הָרָצִים בַּסּוּסִים רֹכְבֵי הָרֶכֶשׁ הָאֲחַשְׁתְּרָנִים בְּנֵי הָרַמָּכִים׃",
+      "tr": "vayyikhtov beshem hammelekh achashverosh vayyachtom betabba'at hammelekh vayyishlach sefarim beyad haratsim bassusim rokhve harekhesh ha'achashteranim bene harammakhim."
+     }
+    },
+    {
+     "zh": "信上说，王准犹大人在每一座城里聚集起来，为自己的性命站起来，把攻击他们的各民族、各省的全部武装，连小孩和妇女，都毁灭、杀死、灭绝，他们的财物夺来作掠物，",
+     "sa": {
+      "text": "אֲשֶׁר נָתַן הַמֶּלֶךְ לַיְּהוּדִים אֲשֶׁר בְּכָל־עִיר־וָעִיר לְהִקָּהֵל וְלַעֲמֹד עַל־נַפְשָׁם לְהַשְׁמִיד וְלַהֲרֹג וּלְאַבֵּד אֶת־כָּל־חֵיל עַם וּמְדִינָה הַצָּרִים אֹתָם טַף וְנָשִׁים וּשְׁלָלָם לָבוֹז׃",
+      "tr": "asher natan hammelekh layyehudim asher bekhol-ir-va'ir lehiqqahel vela'amod al-nafsham lehashmid velaharog ule'abbed et-kol-chel am umedina hatsarim otam taf venashim ushelalam lavoz."
+     }
+    },
+    {
+     "zh": "在亚哈随鲁王所有的省里，在一天之内，就是十二月，亚达月十三日。",
+     "old": {
+      "who": "和合本",
+      "text": "谕旨中王准各省各城的犹大人在一日之间、十二月、就是亚达月、十三日、聚集保护性命、剪除杀戮灭绝那要攻击犹大人的一切仇敌、和他们的妻子儿女、夺取他们的财为掠物。"
+     },
+     "sa": {
+      "text": "בְּיוֹם אֶחָד בְּכָל־מְדִינוֹת הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ בִּשְׁלוֹשָׁה עָשָׂר לְחֹדֶשׁ שְׁנֵים־עָשָׂר הוּא־חֹדֶשׁ אֲדָר׃",
+      "tr": "beyom echad bekhol-medinot hammelekh achashverosh bishlosha asar lechodesh shenem-asar hu-chodesh adar."
+     }
+    },
+    {
+     "zh": "这信的抄本要作为法令，在每一省颁布，向所有的民族公开，好叫犹大人预备好，在那一天向他们的仇敌报仇。",
+     "old": {
+      "who": "和合本",
+      "text": "抄录这谕旨、颁行各省、宣告各族、使犹大人豫备等候那日、在仇敌身上报仇。"
+     },
+     "sa": {
+      "text": "פַּתְשֶׁגֶן הַכְּתָב לְהִנָּתֵן דָּת בְּכָל־מְדִינָה וּמְדִינָה גָּלוּי לְכָל־הָעַמִּים וְלִהְיוֹת הַיְּהוּדִים עֲתִידִים לַיּוֹם הַזֶּה לְהִנָּקֵם מֵאֹיְבֵיהֶם׃",
+      "tr": "patshegen hakketav lehinnaten dat bekhol-medina umedina galuy lekhol-ha'ammim velihyot hayyehudim atidim layyom hazze lehinnaqem me'oyvehem."
+     }
+    },
+    {
+     "zh": "骑快马、骑王家马的送信人，被王的命令催着，急急忙忙出去了；法令也在书珊城颁布了。",
+     "old": {
+      "who": "和合本",
+      "text": "于是骑快马的驿卒、被王命催促、急忙起行．谕旨也传遍书珊城。"
+     },
+     "sa": {
+      "text": "הָרָצִים רֹכְבֵי הָרֶכֶשׁ הָאֲחַשְׁתְּרָנִים יָצְאוּ מְבֹהָלִים וּדְחוּפִים בִּדְבַר הַמֶּלֶךְ וְהַדָּת נִתְּנָה בְּשׁוּשַׁן הַבִּירָה׃",
+      "tr": "haratsim rokhve harekhesh ha'achashteranim yatse'u mevohalim udechufim bidvar hammelekh vehaddat nittena beshushan habbira."
+     }
+    },
+    {
+     "zh": "末底改从王面前出来，穿着蓝色和白色的朝服，戴着一顶大金冠，披着细麻和紫色的外袍。书珊城的人都欢呼喜乐。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改穿着蓝色白色的朝服、头戴大金冠冕、又穿紫色细麻布的外袍、从王面前出来．书珊城的人民、都欢呼快乐。"
+     },
+     "sa": {
+      "text": "וּמָרְדֳּכַי יָצָא מִלִּפְנֵי הַמֶּלֶךְ בִּלְבוּשׁ מַלְכוּת תְּכֵלֶת וָחוּר וַעֲטֶרֶת זָהָב גְּדוֹלָה וְתַכְרִיךְ בּוּץ וְאַרְגָּמָן וְהָעִיר שׁוּשָׁן צָהֲלָה וְשָׂמֵחָה׃",
+      "tr": "umardokhay yatsa millifne hammelekh bilvush malkhut tekhelet vachur va'ateret zahav gedola vetakhrikh buts ve'argaman veha'ir shushan tsahala vesamecha."
+     }
+    },
+    {
+     "zh": "犹大人有了光亮、喜乐、欢欣和尊荣。",
+     "old": {
+      "who": "和合本",
+      "text": "犹大人有光荣欢喜快乐而得尊贵。"
+     },
+     "sa": {
+      "text": "לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן וִיקָר׃",
+      "tr": "layyehudim hayeta ora vesimcha vesason viqar."
+     }
+    },
+    {
+     "zh": "在每一省，每一城，王的谕旨和法令传到的地方，犹大人都有欢喜和快乐，有筵席，有节日。那地上的许多人成了犹大人，因为犹大人带来的恐惧落在他们身上。",
+     "old": {
+      "who": "和合本",
+      "text": "王的谕旨所到的各省各城、犹大人都欢喜快乐、设摆筵宴、以那日为吉日。那国的人民、有许多因惧怕犹大人、就入了犹大籍。",
+      "notes": [
+       {
+        "w": "入了犹大籍",
+        "note": "原文是动词「使自己成为犹大人」，没有说是正式改信，还是只是自称犹大人。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּבְכָל־מְדִינָה וּמְדִינָה וּבְכָל־עִיר וָעִיר מְקוֹם אֲשֶׁר דְּבַר־הַמֶּלֶךְ וְדָתוֹ מַגִּיעַ שִׂמְחָה וְשָׂשׂוֹן לַיְּהוּדִים מִשְׁתֶּה וְיוֹם טוֹב וְרַבִּים מֵעַמֵּי הָאָרֶץ מִתְיַהֲדִים כִּי־נָפַל פַּחַד־הַיְּהוּדִים עֲלֵיהֶם׃",
+      "tr": "uvekhol-medina umedina uvekhol-ir va'ir meqom asher devar-hammelekh vedato maggia' simcha vesason layyehudim mishte veyom tov verabbim me'amme ha'arets mityahadim ki-nafal pachad-hayyehudim alehem."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 9 章 · 亚达月十三日，普珥日的由来",
+   "no": 9,
+   "intro": "亚达月十三日，犹大人在各省聚集，杀了攻击他们的人：书珊城五百人和哈曼的十个儿子，各省七万五千人；书珊城次日又杀三百人。他们没有夺财物。这两天定为每年的普珥日。",
+   "verses": [
+    {
+     "zh": "十二月，就是亚达月，十三日，王的话和法令要执行的那一天，就是犹大人的仇敌盼着制服他们的那一天，情势翻转了：犹大人反而制服了恨他们的人。",
+     "old": {
+      "who": "和合本",
+      "text": "十二月、乃亚达月、十三日、王的谕旨将要举行、就是犹大人的仇敌盼望辖制他们的日子、犹大人反倒辖制恨他们的人．",
+      "notes": [
+       {
+        "w": "辖制",
+        "note": "原文是「掌权、制服」，和下半句「反而制服」是同一个词。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וּבִשְׁנֵים עָשָׂר חֹדֶשׁ הוּא־חֹדֶשׁ אֲדָר בִּשְׁלוֹשָׁה עָשָׂר יוֹם בּוֹ אֲשֶׁר הִגִּיעַ דְּבַר־הַמֶּלֶךְ וְדָתוֹ לְהֵעָשׂוֹת בַּיּוֹם אֲשֶׁר שִׂבְּרוּ אֹיְבֵי הַיְּהוּדִים לִשְׁלוֹט בָּהֶם וְנַהֲפוֹךְ הוּא אֲשֶׁר יִשְׁלְטוּ הַיְּהוּדִים הֵמָּה בְּשֹׂנְאֵיהֶם׃",
+      "tr": "uvishnem asar chodesh hu-chodesh adar bishlosha asar yom bo asher higgia' devar-hammelekh vedato lehe'asot bayyom asher sibberu oyve hayyehudim lishlot bahem venahafokh hu asher yishletu hayyehudim hemma beson'ehem."
+     }
+    },
+    {
+     "zh": "犹大人在亚哈随鲁王所有的省里，在他们的城中聚集，要对那些寻求他们灾祸的人下手；没有一个人能站在他们面前，因为对他们的恐惧落在所有的民族身上。",
+     "old": {
+      "who": "和合本",
+      "text": "犹大人在亚哈随鲁王各省的城里聚集、下手击杀那要害他们的人．无人能敌挡他们、因为各族都惧怕他们。"
+     },
+     "sa": {
+      "text": "נִקְהֲלוּ הַיְּהוּדִים בְּעָרֵיהֶם בְּכָל־מְדִינוֹת הַמֶּלֶךְ אֳחַשְׁוֵרוֹשׁ לִשְׁלֹחַ יָד בִּמְבַקְשֵׁי רָעָתָם וְאִישׁ לֹא־עָמַד לִפְנֵיהֶם כִּי־נָפַל פַּחְדָּם עַל־כָּל־הָעַמִּים׃",
+      "tr": "niqhalu hayyehudim be'arehem bekhol-medinot hammelekh ochashverosh lishloach yad bimvaqshe ra'atam ve'ish lo-amad lifnehem ki-nafal pachdam al-kol-ha'ammim."
+     }
+    },
+    {
+     "zh": "各省的首领、总督、省长，和办王家事务的人，都扶助犹大人，因为对末底改的恐惧落在他们身上。",
+     "old": {
+      "who": "和合本",
+      "text": "各省的首领总督省长和办理王事的人、因惧怕末底改、就都帮助犹大人。"
+     },
+     "sa": {
+      "text": "וְכָל־שָׂרֵי הַמְּדִינוֹת וְהָאֲחַשְׁדַּרְפְּנִים וְהַפַּחוֹת וְעֹשֵׂי הַמְּלָאכָה אֲשֶׁר לַמֶּלֶךְ מְנַשְּׂאִים אֶת־הַיְּהוּדִים כִּי־נָפַל פַּחַד־מָרְדֳּכַי עֲלֵיהֶם׃",
+      "tr": "vekhol-sare hammedinot veha'achashdarpenim vehappachot ve'ose hammelakha asher lammelekh menasse'im et-hayyehudim ki-nafal pachad-mardokhay alehem."
+     }
+    },
+    {
+     "zh": "因为末底改在王宫里地位高大，他的名声传遍所有的省，这个人末底改越来越大。",
+     "old": {
+      "who": "和合本",
+      "text": "末底改在朝中为大、名声传遍各省、日渐昌盛。"
+     },
+     "sa": {
+      "text": "כִּי־גָדוֹל מָרְדֳּכַי בְּבֵית הַמֶּלֶךְ וְשָׁמְעוֹ הוֹלֵךְ בְּכָל־הַמְּדִינוֹת כִּי־הָאִישׁ מָרְדֳּכַי הוֹלֵךְ וְגָדוֹל׃",
+      "tr": "ki-gadol mardokhay bevet hammelekh vesham'o holekh bekhol-hammedinot ki-ha'ish mardokhay holekh vegadol."
+     }
+    },
+    {
+     "zh": "犹大人用刀击杀他们所有的仇敌，杀戮，灭绝，对恨他们的人，照自己的意思去做。",
+     "old": {
+      "who": "和合本",
+      "text": "犹大人用刀击杀一切仇敌、任意杀灭恨他们的人．"
+     },
+     "sa": {
+      "text": "וַיַּכּוּ הַיְּהוּדִים בְּכָל־אֹיְבֵיהֶם מַכַּת־חֶרֶב וְהֶרֶג וְאַבְדָן וַיַּעֲשׂוּ בְשֹׂנְאֵיהֶם כִּרְצוֹנָם׃",
+      "tr": "vayyakku hayyehudim bekhol-oyvehem makkat-cherev vehereg ve'avdan vayya'asu veson'ehem kirtsonam."
+     }
+    },
+    {
+     "zh": "在书珊城，犹大人杀死、灭绝了五百人。",
+     "old": {
+      "who": "和合本",
+      "text": "在书珊城、犹大人杀灭了五百人．"
+     },
+     "sa": {
+      "text": "וּבְשׁוּשַׁן הַבִּירָה הָרְגוּ הַיְּהוּדִים וְאַבֵּד חֲמֵשׁ מֵאוֹת אִישׁ׃",
+      "tr": "uveshushan habbira hargu hayyehudim ve'abbed chamesh me'ot ish."
+     }
+    },
+    {
+     "zh": "还有巴珊大他、达分、亚斯帕他、",
+     "old": {
+      "who": "和合本",
+      "text": "又杀巴珊大他、达分、亚斯帕他、"
+     },
+     "sa": {
+      "text": "וְאֵת פַּרְשַׁנְדָּתָא וְאֵת דַּלְפוֹן וְאֵת אַסְפָּתָא׃",
+      "tr": "ve'et parshandata ve'et dalfon ve'et aspata."
+     }
+    },
+    {
+     "zh": "破拉他、亚大利雅、亚利大他、",
+     "old": {
+      "who": "和合本",
+      "text": "破拉他、亚大利雅、亚利大他、"
+     },
+     "sa": {
+      "text": "וְאֵת פּוֹרָתָא וְאֵת אֲדַלְיָא וְאֵת אֲרִידָתָא׃",
+      "tr": "ve'et porata ve'et adalya ve'et aridata."
+     }
+    },
+    {
+     "zh": "帕玛斯他、亚利赛、亚利代、瓦耶撒他，",
+     "old": {
+      "who": "和合本",
+      "text": "帕玛斯他、亚利赛、亚利代、瓦耶撒他．"
+     },
+     "sa": {
+      "text": "וְאֵת פַּרְמַשְׁתָּא וְאֵת אֲרִיסַי וְאֵת אֲרִדַי וְאֵת וַיְזָתָא׃",
+      "tr": "ve'et parmashta ve'et arisay ve'et ariday ve'et vayzata."
+     }
+    },
+    {
+     "zh": "这是哈曼的十个儿子；哈曼是哈米大他的儿子，是犹大人的仇敌。犹大人杀了这十个人，但是没有伸手去夺财物。",
+     "old": {
+      "who": "和合本",
+      "text": "这十人都是哈米大他的孙子、犹大人仇敌哈曼的儿子．犹大人却没有下手夺取财物。",
+      "notes": [
+       {
+        "w": "孙子",
+        "note": "原文是「哈曼的十个儿子」，「哈米大他的儿子哈曼」是说哈曼是谁的儿子；不是说这十个人是哈米大他的孙子。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "עֲשֶׂרֶת בְּנֵי הָמָן בֶּן־הַמְּדָתָא צֹרֵר הַיְּהוּדִים הָרָגוּ וּבַבִּזָּה לֹא שָׁלְחוּ אֶת־יָדָם׃",
+      "tr": "aseret bene haman ben-hammedata tsorer hayyehudim haragu uvabbizza lo shalchu et-yadam."
+     }
+    },
+    {
+     "zh": "那一天，书珊城被杀的人数，呈到了王面前。",
+     "old": {
+      "who": "和合本",
+      "text": "当日将书珊城被杀的人数、呈在王前．"
+     },
+     "sa": {
+      "text": "בַּיּוֹם הַהוּא בָּא מִסְפַּר הַהֲרוּגִים בְּשׁוּשַׁן הַבִּירָה לִפְנֵי הַמֶּלֶךְ׃",
+      "tr": "bayyom hahu ba mispar haharugim beshushan habbira lifne hammelekh."
+     }
+    },
+    {
+     "zh": "王对王后以斯帖说：「犹大人在书珊城杀死、灭绝了五百人，还有哈曼的十个儿子；在王其余的省里，他们做了什么呢？现在你要什么，就给你；你还请求什么，就办成。」",
+     "old": {
+      "who": "和合本",
+      "text": "王对王后以斯帖说、犹大人在书珊城杀灭了五百人、又杀了哈曼的十个儿子．在王的各省不知如何呢．现在你要甚么、我必赐给你、你还求甚么、也必为你成就。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לְאֶסְתֵּר הַמַּלְכָּה בְּשׁוּשַׁן הַבִּירָה הָרְגוּ הַיְּהוּדִים וְאַבֵּד חֲמֵשׁ מֵאוֹת אִישׁ וְאֵת עֲשֶׂרֶת בְּנֵי־הָמָן בִּשְׁאָר מְדִינוֹת הַמֶּלֶךְ מֶה עָשׂוּ וּמַה־שְּׁאֵלָתֵךְ וְיִנָּתֵן לָךְ וּמַה־בַּקָּשָׁתֵךְ עוֹד וְתֵעָשׂ׃",
+      "tr": "vayyomer hammelekh le'ester hammalka beshushan habbira hargu hayyehudim ve'abbed chamesh me'ot ish ve'et aseret bene-haman bish'ar medinot hammelekh me asu uma-she'elatekh veyinnaten lakh uma-baqqashatekh od vete'as."
+     }
+    },
+    {
+     "zh": "以斯帖说：「王若觉得好，求王准书珊的犹大人，明天也照今天的法令做，并且把哈曼的十个儿子挂在木头上。」",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖说、王若以为美、求你准书珊的犹大人、明日也照今日的旨意行、并将哈曼十个儿子的尸首、挂在木架上。",
+      "notes": [
+       {
+        "w": "尸首",
+        "note": "原文只说「挂在木头上」，没有「尸首」。哈曼的十个儿子在第 6 至 10 节已经被杀，所以通行的读法是把已死的人挂起来示众。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַתֹּאמֶר אֶסְתֵּר אִם־עַל־הַמֶּלֶךְ טוֹב יִנָּתֵן גַּם־מָחָר לַיְּהוּדִים אֲשֶׁר בְּשׁוּשָׁן לַעֲשׂוֹת כְּדָת הַיּוֹם וְאֵת עֲשֶׂרֶת בְּנֵי־הָמָן יִתְלוּ עַל־הָעֵץ׃",
+      "tr": "vattomer ester im-al-hammelekh tov yinnaten gam-machar layyehudim asher beshushan la'asot kedat hayyom ve'et aseret bene-haman yitlu al-ha'ets."
+     }
+    },
+    {
+     "zh": "王说可以这样做。法令就在书珊颁布，人也把哈曼的十个儿子挂起来了。",
+     "old": {
+      "who": "和合本",
+      "text": "王便允准如此行．旨意传在书珊．人就把哈曼十个儿子的尸首挂起来了。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר הַמֶּלֶךְ לְהֵעָשׂוֹת כֵּן וַתִּנָּתֵן דָּת בְּשׁוּשָׁן וְאֵת עֲשֶׂרֶת בְּנֵי־הָמָן תָּלוּ׃",
+      "tr": "vayyomer hammelekh lehe'asot ken vattinnaten dat beshushan ve'et aseret bene-haman talu."
+     }
+    },
+    {
+     "zh": "亚达月十四日，书珊的犹大人又聚集起来，在书珊杀了三百人，但是没有伸手去夺财物。",
+     "old": {
+      "who": "和合本",
+      "text": "亚达月十四日、书珊的犹大人又聚集在书珊、杀了三百人．却没有下手夺取财物。"
+     },
+     "sa": {
+      "text": "וַיִּקָּהֲלוּ הַיְּהוּדִים אֲשֶׁר־בְּשׁוּשָׁן גַּם בְּיוֹם אַרְבָּעָה עָשָׂר לְחֹדֶשׁ אֲדָר וַיַּהַרְגוּ בְשׁוּשָׁן שְׁלֹשׁ מֵאוֹת אִישׁ וּבַבִּזָּה לֹא שָׁלְחוּ אֶת־יָדָם׃",
+      "tr": "vayyiqqahalu hayyehudim asher-beshushan gam beyom arba'a asar lechodesh adar vayyahargu veshushan shelosh me'ot ish uvabbizza lo shalchu et-yadam."
+     }
+    },
+    {
+     "zh": "王各省其余的犹大人也聚集起来，为自己的性命站起来，从仇敌那里得了安息。他们杀了恨他们的人七万五千，但是没有伸手去夺财物。",
+     "old": {
+      "who": "和合本",
+      "text": "在王各省其余的犹大人也都聚集保护性命、杀了恨他们的人七万五千．却没有下手夺取财物．这样、就脱离仇敌、得享平安。"
+     },
+     "sa": {
+      "text": "וּשְׁאָר הַיְּהוּדִים אֲשֶׁר בִּמְדִינוֹת הַמֶּלֶךְ נִקְהֲלוּ וְעָמֹד עַל־נַפְשָׁם וְנוֹחַ מֵאֹיְבֵיהֶם וְהָרֹג בְּשֹׂנְאֵיהֶם חֲמִשָּׁה וְשִׁבְעִים אָלֶף וּבַבִּזָּה לֹא שָׁלְחוּ אֶת־יָדָם׃",
+      "tr": "ushe'ar hayyehudim asher bimdinot hammelekh niqhalu ve'amod al-nafsham venoach me'oyvehem veharog beson'ehem chamisha veshiv'im alef uvabbizza lo shalechu et-yadam."
+     }
+    },
+    {
+     "zh": "这是在亚达月十三日；十四日他们安息，把这一天定为设筵宴、欢乐的日子。",
+     "old": {
+      "who": "和合本",
+      "text": "亚达月十三日、行了这事．十四日安息、以这日为设筵欢乐的日子．"
+     },
+     "sa": {
+      "text": "בְּיוֹם־שְׁלֹשָׁה עָשָׂר לְחֹדֶשׁ אֲדָר וְנוֹחַ בְּאַרְבָּעָה עָשָׂר בּוֹ וְעָשֹׂה אֹתוֹ יוֹם מִשְׁתֶּה וְשִׂמְחָה׃",
+      "tr": "beyom-shelosha asar lechodesh adar venoach be'arba'a asar bo ve'aso oto yom mishte vesimcha."
+     }
+    },
+    {
+     "zh": "书珊的犹大人在十三日和十四日聚集，十五日安息，把这一天定为设筵宴、欢乐的日子。",
+     "old": {
+      "who": "和合本",
+      "text": "但书珊的犹大人这十三日十四日聚集杀戮仇敌．十五日安息、以这日为设筵欢乐的日子．"
+     },
+     "sa": {
+      "text": "וְהַיְּהוּדִים אֲשֶׁר־בְּשׁוּשָׁן נִקְהֲלוּ בִּשְׁלֹשָׁה עָשָׂר בּוֹ וּבְאַרְבָּעָה עָשָׂר בּוֹ וְנוֹחַ בַּחֲמִשָּׁה עָשָׂר בּוֹ וְעָשֹׂה אֹתוֹ יוֹם מִשְׁתֶּה וְשִׂמְחָה׃",
+      "tr": "vehayyehudim asher-beshushan niqhalu bishlosha asar bo uve'arba'a asar bo venoach bachamisha asar bo ve'aso oto yom mishte vesimcha."
+     }
+    },
+    {
+     "zh": "所以住在没有城墙的村镇的犹大人，把亚达月十四日定为欢乐、设筵宴、过节的日子，并且互相送一份一份的食物。",
+     "old": {
+      "who": "和合本",
+      "text": "所以住无城墙乡村的犹大人、如今都以亚达月十四日为设筵欢乐的吉日、彼此餽送礼物。",
+      "notes": [
+       {
+        "w": "餽送礼物",
+        "note": "原文是「送份」，指一份一份的食物。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "עַל־כֵּן הַיְּהוּדִים הַפְּרָזִים הַיֹּשְׁבִים בְּעָרֵי הַפְּרָזוֹת עֹשִׂים אֵת יוֹם אַרְבָּעָה עָשָׂר לְחֹדֶשׁ אֲדָר שִׂמְחָה וּמִשְׁתֶּה וְיוֹם טוֹב וּמִשְׁלוֹחַ מָנוֹת אִישׁ לְרֵעֵהוּ׃",
+      "tr": "al-ken hayyehudim happerazim hayyoshvim be'are happerazot osim et yom arba'a asar lechodesh adar simcha umishte veyom tov umishloach manot ish lere'ehu."
+     }
+    },
+    {
+     "zh": "末底改把这些事记下来，写信给亚哈随鲁王各省远近所有的犹大人，",
+     "old": {
+      "who": "和合本",
+      "text": "末底改记录这事、写信与亚哈随鲁王各省远近所有的犹大人、"
+     },
+     "sa": {
+      "text": "וַיִּכְתֹּב מָרְדֳּכַי אֶת־הַדְּבָרִים הָאֵלֶּה וַיִּשְׁלַח סְפָרִים אֶל־כָּל־הַיְּהוּדִים אֲשֶׁר בְּכָל־מְדִינוֹת הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ הַקְּרוֹבִים וְהָרְחוֹקִים׃",
+      "tr": "vayyikhtov mardokhay et-haddevarim ha'elle vayyishlach sefarim el-kol-hayyehudim asher bekhol-medinot hammelekh achashverosh haqqerovim veharchoqim."
+     }
+    },
+    {
+     "zh": "要他们每年都守亚达月十四日和十五日，",
+     "old": {
+      "who": "和合本",
+      "text": "嘱咐他们每年守亚达月十四十五两日、"
+     },
+     "sa": {
+      "text": "לְקַיֵּם עֲלֵיהֶם לִהְיוֹת עֹשִׂים אֵת יוֹם אַרְבָּעָה עָשָׂר לְחֹדֶשׁ אֲדָר וְאֵת יוֹם־חֲמִשָּׁה עָשָׂר בּוֹ בְּכָל־שָׁנָה וְשָׁנָה׃",
+      "tr": "leqayyem alehem lihyot osim et yom arba'a asar lechodesh adar ve'et yom-chamisha asar bo bekhol-shana veshana."
+     }
+    },
+    {
+     "zh": "作为犹大人从仇敌那里得到安息的日子，作为这个月从忧愁转为欢喜、从悲哀转为节日的月；要把这两天作为设筵宴、欢乐、互相送一份份食物、周济穷人的日子。",
+     "old": {
+      "who": "和合本",
+      "text": "以这月的两日、为犹大人脱离仇敌得平安、转忧为喜、转悲为乐的吉日．在这两日设筵欢乐、彼此餽送礼物、赒济穷人。"
+     },
+     "sa": {
+      "text": "כַּיָּמִים אֲשֶׁר־נָחוּ בָהֶם הַיְּהוּדִים מֵאוֹיְבֵיהֶם וְהַחֹדֶשׁ אֲשֶׁר נֶהְפַּךְ לָהֶם מִיָּגוֹן לְשִׂמְחָה וּמֵאֵבֶל לְיוֹם טוֹב לַעֲשׂוֹת אוֹתָם יְמֵי מִשְׁתֶּה וְשִׂמְחָה וּמִשְׁלוֹחַ מָנוֹת אִישׁ לְרֵעֵהוּ וּמַתָּנוֹת לָאֶבְיוֹנִים׃",
+      "tr": "kayyamim asher-nachu vahem hayyehudim me'oyvehem vehachodesh asher nehpakh lahem miyyagon lesimcha ume'evel leyom tov la'asot otam yeme mishte vesimcha umishloach manot ish lere'ehu umattanot la'evyonim."
+     }
+    },
+    {
+     "zh": "犹大人就接受了他们已经开始做的，和末底改写给他们的。",
+     "old": {
+      "who": "和合本",
+      "text": "于是犹大人、按着末底改所写与他们的信、应承照初次所守的守为永例。"
+     },
+     "sa": {
+      "text": "וְקִבֵּל הַיְּהוּדִים אֵת אֲשֶׁר־הֵחֵלּוּ לַעֲשׂוֹת וְאֵת אֲשֶׁר־כָּתַב מָרְדֳּכַי אֲלֵיהֶם׃",
+      "tr": "veqibbel hayyehudim et asher-hechellu la'asot ve'et asher-katav mardokhay alehem."
+     }
+    },
+    {
+     "zh": "因为亚甲族哈米大他的儿子哈曼，是所有犹大人的仇敌，他谋害犹大人，要灭绝他们，掷了普珥，就是签，要打乱他们、灭绝他们。",
+     "old": {
+      "who": "和合本",
+      "text": "是因犹大人的仇敌、亚甲族哈米大他的儿子哈曼、设谋杀害犹大人、掣普珥、就是掣签、为要杀尽灭绝他们。"
+     },
+     "sa": {
+      "text": "כִּי הָמָן בֶּן־הַמְּדָתָא הָאֲגָגִי צֹרֵר כָּל־הַיְּהוּדִים חָשַׁב עַל־הַיְּהוּדִים לְאַבְּדָם וְהִפִּיל פּוּר הוּא הַגּוֹרָל לְהֻמָּם וּלְאַבְּדָם׃",
+      "tr": "ki haman ben-hammedata ha'agagi tsorer kol-hayyehudim chashav al-hayyehudim le'abbedam vehippil pur hu haggoral lehummam ule'abbedam."
+     }
+    },
+    {
+     "zh": "但是这事到了王面前的时候，王下了命令，用书信使他谋害犹大人的恶谋归到他自己的头上，人就把他和他的儿子们挂在木头上。",
+     "old": {
+      "who": "和合本",
+      "text": "这事报告于王、王便降旨使哈曼谋害犹大人的恶事、归到他自己的头上、并吩咐把他和他的众子、都挂在木架上。"
+     },
+     "sa": {
+      "text": "וּבְבֹאָהּ לִפְנֵי הַמֶּלֶךְ אָמַר עִם־הַסֵּפֶר יָשׁוּב מַחֲשַׁבְתּוֹ הָרָעָה אֲשֶׁר־חָשַׁב עַל־הַיְּהוּדִים עַל־רֹאשׁוֹ וְתָלוּ אֹתוֹ וְאֶת־בָּנָיו עַל־הָעֵץ׃",
+      "tr": "uvevo'ah lifne hammelekh amar im-hassefer yashuv machashavto hara'a asher-chashav al-hayyehudim al-rosho vetalu oto ve'et-banav al-ha'ets."
+     }
+    },
+    {
+     "zh": "所以他们照着「普珥」这个名字，把这两天叫作普珥日。因此，为了这封信上所有的话，也为了他们所看见的、所遇到的事，",
+     "old": {
+      "who": "和合本",
+      "text": "照着普珥的名字、犹大人就称这两日为普珥日．他们因这信上的话、又因所看见所遇见的事、"
+     },
+     "sa": {
+      "text": "עַל־כֵּן קָרְאוּ לַיָּמִים הָאֵלֶּה פוּרִים עַל־שֵׁם הַפּוּר עַל־כֵּן עַל־כָּל־דִּבְרֵי הָאִגֶּרֶת הַזֹּאת וּמָה־רָאוּ עַל־כָּכָה וּמָה הִגִּיעַ אֲלֵיהֶם׃",
+      "tr": "al-ken qare'u layyamim ha'elle furim al-shem happur al-ken al-kol-divre ha'iggeret hazzot uma-ra'u al-kakha uma higgia' alehem."
+     }
+    },
+    {
+     "zh": "犹大人就为自己、为自己的后代、为所有归附他们的人，立定并接受了这件事：每年都按所写的、按规定的时间守这两天，永不废掉。",
+     "old": {
+      "who": "和合本",
+      "text": "就应承自己与后裔、并归附他们的人、每年按时必守这两日、永远不废。"
+     },
+     "sa": {
+      "text": "קִיְּמוּ וְקִבְּלֻו הַיְּהוּדִים עֲלֵיהֶם וְעַל־זַרְעָם וְעַל כָּל־הַנִּלְוִים עֲלֵיהֶם וְלֹא יַעֲבוֹר לִהְיוֹת עֹשִׂים אֵת שְׁנֵי הַיָּמִים הָאֵלֶּה כִּכְתָבָם וְכִזְמַנָּם בְּכָל־שָׁנָה וְשָׁנָה׃",
+      "tr": "qiyyemu veqibbeluv hayyehudim alehem ve'al-zar'am ve'al kol-hannilvim alehem velo ya'avor lihyot osim et shene hayyamim ha'elle kikhtavam vekhizmannam bekhol-shana veshana."
+     }
+    },
+    {
+     "zh": "这两天无论哪一代、哪一家、哪一省、哪一城，都要被记念、被遵守；这些普珥日在犹大人中间不可废掉，对它们的记念也不可从他们的后代中断绝。",
+     "old": {
+      "who": "和合本",
+      "text": "各省各城、家家户户、世世代代、记念遵守这两日、使这普珥日在犹大人中不可废掉．在他们后裔中也不可忘记。"
+     },
+     "sa": {
+      "text": "וְהַיָּמִים הָאֵלֶּה נִזְכָּרִים וְנַעֲשִׂים בְּכָל־דּוֹר וָדוֹר מִשְׁפָּחָה וּמִשְׁפָּחָה מְדִינָה וּמְדִינָה וְעִיר וָעִיר וִימֵי הַפּוּרִים הָאֵלֶּה לֹא יַעַבְרוּ מִתּוֹךְ הַיְּהוּדִים וְזִכְרָם לֹא־יָסוּף מִזַּרְעָם׃",
+      "tr": "vehayyamim ha'elle nizkarim vena'asim bekhol-dor vador mishpacha umishpacha medina umedina ve'ir va'ir vime happurim ha'elle lo ya'avru mittokh hayyehudim vezikhram lo-yasuf mizzar'am."
+     }
+    },
+    {
+     "zh": "亚比孩的女儿王后以斯帖，和犹大人末底改，以全部的权柄写信，确定这第二封关于普珥日的信。",
+     "old": {
+      "who": "和合本",
+      "text": "亚比孩的女儿王后以斯帖和犹大人末底改以全权写第二封信、坚嘱犹大人守这普珥日．"
+     },
+     "sa": {
+      "text": "וַתִּכְתֹּב אֶסְתֵּר הַמַּלְכָּה בַת־אֲבִיחַיִל וּמָרְדֳּכַי הַיְּהוּדִי אֶת־כָּל־תֹּקֶף לְקַיֵּם אֵת אִגֶּרֶת הַפּוּרִים הַזֹּאת הַשֵּׁנִית׃",
+      "tr": "vattikhtov ester hammalka vat-avichayil umardokhay hayyehudi et-kol-toqef leqayyem et iggeret happurim hazzot hashenit."
+     }
+    },
+    {
+     "zh": "末底改把信送给亚哈随鲁王国所有一百二十七省的所有犹大人，信上是平安和真实的话，",
+     "old": {
+      "who": "和合本",
+      "text": "用和平诚实话、写信给亚哈随鲁王国中一百二十七省所有的犹大人、"
+     },
+     "sa": {
+      "text": "וַיִּשְׁלַח סְפָרִים אֶל־כָּל־הַיְּהוּדִים אֶל־שֶׁבַע וְעֶשְׂרִים וּמֵאָה מְדִינָה מַלְכוּת אֲחַשְׁוֵרוֹשׁ דִּבְרֵי שָׁלוֹם וֶאֱמֶת׃",
+      "tr": "vayyishlach sefarim el-kol-hayyehudim el-sheva' ve'esrim ume'a medina malkhut achashverosh divre shalom ve'emet."
+     }
+    },
+    {
+     "zh": "要按规定的时间守这些普珥日，就照犹大人末底改和王后以斯帖所嘱咐他们的，也照他们为自己和后代所立定的，关于禁食和哀求的事。",
+     "old": {
+      "who": "和合本",
+      "text": "劝他们按时守这普珥日、禁食呼求、是照犹大人末底改和王后以斯帖所嘱咐的、也照犹大人为自己与后裔所应承的。"
+     },
+     "sa": {
+      "text": "לְקַיֵּם אֶת־יְמֵי הַפֻּרִים הָאֵלֶּה בִּזְמַנֵּיהֶם כַּאֲשֶׁר קִיַּם עֲלֵיהֶם מָרְדֳּכַי הַיְּהוּדִי וְאֶסְתֵּר הַמַּלְכָּה וְכַאֲשֶׁר קִיְּמוּ עַל־נַפְשָׁם וְעַל־זַרְעָם דִּבְרֵי הַצֹּמוֹת וְזַעֲקָתָם׃",
+      "tr": "leqayyem et-yeme happurim ha'elle bizmannehem ka'asher qiyyam alehem mardokhay hayyehudi ve'ester hammalka vekha'asher qiyyemu al-nafsham ve'al-zar'am divre hatsomot veza'aqatam."
+     }
+    },
+    {
+     "zh": "以斯帖的命令确定了这些关于普珥日的事，也写在书上。",
+     "old": {
+      "who": "和合本",
+      "text": "以斯帖命定守普珥日．这事也记录在书上。"
+     },
+     "sa": {
+      "text": "וּמַאֲמַר אֶסְתֵּר קִיַּם דִּבְרֵי הַפֻּרִים הָאֵלֶּה וְנִכְתָּב בַּסֵּפֶר׃",
+      "tr": "uma'amar ester qiyyam divre happurim ha'elle venikhtav bassefer."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 10 章 · 末底改作王的副手",
+   "no": 10,
+   "intro": "亚哈随鲁王向全国征税。书里最后交代：末底改作了王的副手，在犹大人中为大，为本族求好处，对他的后代说平安的话。他的事记在玛代和波斯诸王的年代记上。",
+   "verses": [
+    {
+     "zh": "亚哈随鲁王向陆地和海岛都征收了税。",
+     "old": {
+      "who": "和合本",
+      "text": "亚哈随鲁王使旱地和海岛的人民都进贡。"
+     },
+     "sa": {
+      "text": "וַיָּשֶׂם הַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ מַס עַל־הָאָרֶץ וְאִיֵּי הַיָּם׃",
+      "tr": "vayyasem hammelekh achashverosh mas al-ha'arets ve'iyye hayyam."
+     }
+    },
+    {
+     "zh": "他凭权力和大能所做的一切事，和王抬举末底改、使他高升的详细情形，不都写在《玛代和波斯诸王的年代记》上吗？",
+     "old": {
+      "who": "和合本",
+      "text": "他以权柄能力所行的、并他抬举末底改使他高升的事、岂不都写在玛代和波斯王的历史上么。"
+     },
+     "sa": {
+      "text": "וְכָל־מַעֲשֵׂה תָקְפּוֹ וּגְבוּרָתוֹ וּפָרָשַׁת גְּדֻלַּת מָרְדֳּכַי אֲשֶׁר גִּדְּלוֹ הַמֶּלֶךְ הֲלוֹא־הֵם כְּתוּבִים עַל־סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי מָדַי וּפָרָס׃",
+      "tr": "vekhol-ma'ase taqpo ugevurato ufarashat gedullat mardokhay asher giddelo hammelekh halo-hem ketuvim al-sefer divre hayyamim lemalkhe maday ufaras."
+     }
+    },
+    {
+     "zh": "因为犹大人末底改作了亚哈随鲁王的副手，在犹大人中为大，被他许多族人喜爱；他为自己的民族求好处，对他所有的后代说平安的话。",
+     "old": {
+      "who": "和合本",
+      "text": "犹大人末底改作亚哈随鲁王的宰相、在犹大人中为大、得他众弟兄的喜悦、为本族的人求好处、向他们说和平的话。",
+      "notes": [
+       {
+        "w": "宰相",
+        "note": "原文是「王的第二位」，指仅次于王的人，没有「宰相」这个官名。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "כִּי מָרְדֳּכַי הַיְּהוּדִי מִשְׁנֶה לַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ וְגָדוֹל לַיְּהוּדִים וְרָצוּי לְרֹב אֶחָיו דֹּרֵשׁ טוֹב לְעַמּוֹ וְדֹבֵר שָׁלוֹם לְכָל־זַרְעוֹ׃",
+      "tr": "ki mardokhay hayyehudi mishne lammelekh achashverosh vegadol layyehudim veratsuy lerov echav doresh tov le'ammo vedover shalom lekhol-zar'o."
+     }
+    }
+   ]
+  }
+ ]
+}

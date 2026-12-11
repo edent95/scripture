@@ -1,0 +1,2527 @@
+{
+ "slug": "nehemiah",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Nehemiah Hears About Jerusalem and Prays",
+   "no": 1,
+   "intro": "Nehemiah is the king of Persia's cupbearer. His brother and some men from Judah tell him that the wall of Jerusalem is broken down and its gates burned, and that the people who returned are in trouble. He sits down and weeps, fasts for days, and prays: he confesses the sins of Israel and asks God to give him favor with the king.",
+   "verses": [
+    {
+     "h": "8be8d5f1",
+     "en": "The words of Nehemiah son of Hacaliah. In the month of Chislev, in the twentieth year, I was in Susa the citadel.",
+     "cmp": [
+      {
+       "w": "nechemyah",
+       "note": "「尼希米」这个名字的意思是「耶和华安慰」。",
+       "en": "The name Nehemiah means \"the LORD comforts.\""
+      },
+      {
+       "w": "shenat esrim",
+       "note": "原文只说「第二十年」，没有说是谁的第二十年。通行的看法是亚达薛西王，约公元前 445 年。",
+       "en": "The Hebrew says only \"the twentieth year,\" without naming the king. The usual understanding is King Artaxerxes, about 445 BCE."
+      }
+     ]
+    },
+    {
+     "h": "a2e0e2df",
+     "en": "Hanani, one of my brothers, came, he and some men from Judah, and I asked them about the Jews, the remnant who had survived from the captivity, and about Jerusalem.",
+     "cmp": [
+      {
+       "w": "achi",
+       "note": "「兄弟」这个词也可以指同族的人，不一定是亲兄弟。",
+       "en": "The word for \"brother\" can also mean a kinsman, not only a brother by birth."
+      }
+     ]
+    },
+    {
+     "h": "8eb99874",
+     "en": "They said to me, \"The survivors who are left from the captivity there in the province are in great trouble and shame. The wall of Jerusalem is broken down, and its gates are burned with fire.\""
+    },
+    {
+     "h": "6f1c375b",
+     "en": "When I heard these words I sat down and wept, and I mourned for days, and I was fasting and praying before the God of heaven."
+    },
+    {
+     "h": "3bee8cf5",
+     "en": "And I said, \"O LORD, God of heaven, the great and awesome God, who keeps covenant and steadfast love with those who love him and keep his commandments:",
+     "cmp": [
+      {
+       "w": "ha-berit vehachesed",
+       "note": "「约」和「慈爱」常常连着说：上帝立了约，就用不变的爱守住它。",
+       "en": "Covenant and steadfast love are often named together: God made the covenant and keeps it with love that does not change."
+      }
+     ]
+    },
+    {
+     "h": "abe03340",
+     "en": "Let your ear be attentive and your eyes open, to hear the prayer of your servant that I pray before you today, day and night, for the people of Israel your servants, confessing the sins of the people of Israel that we have sinned against you. Even I and my father's house have sinned."
+    },
+    {
+     "h": "b47b1d9c",
+     "en": "We have acted very corruptly against you and have not kept the commandments, the statutes, and the rules that you commanded your servant Moses.",
+     "cmp": [
+      {
+       "w": "chavol chavalnu",
+       "note": "原文用同一个词的两种形式叠在一起，加重语气，意思是「败坏得很」。",
+       "en": "The Hebrew doubles one verb for emphasis: \"we have acted most corruptly.\""
+      },
+      {
+       "w": "chuqqim umishpatim",
+       "note": "「律例」是定下的规矩，「典章」是判案的准则，都是上帝通过摩西定给以色列人的。",
+       "en": "\"Statutes\" are the fixed rules and \"rules\" are the standards for judging cases; both were given to Israel through Moses."
+      }
+     ]
+    },
+    {
+     "h": "eef353ca",
+     "en": "Remember the word that you commanded your servant Moses, saying, 'If you are unfaithful, I will scatter you among the peoples,"
+    },
+    {
+     "h": "5c753743",
+     "en": "but if you return to me and keep my commandments and do them, though your dispersed be in the uttermost parts of heaven, from there I will gather them and bring them to the place that I have chosen, to make my name dwell there.'",
+     "cmp": [
+      {
+       "w": "hamakom asher bacharti",
+       "note": "「我选定的地方」，通行的理解是耶路撒冷的圣殿。这句话和摩西五经里申命记常说的「耶和华选定、让他的名住在那里的地方」是同一种说法。",
+       "en": "\"The place that I have chosen\" is usually understood to be the temple in Jerusalem. The wording is the same as the phrase in Deuteronomy, \"the place the LORD chooses to make his name dwell.\""
+      }
+     ]
+    },
+    {
+     "h": "8e8dd911",
+     "en": "They are your servants and your people, whom you redeemed by your great power and by your strong hand."
+    },
+    {
+     "h": "08aeff31",
+     "en": "O Lord, please let your ear be attentive to the prayer of your servant and to the prayer of your servants who delight to fear your name, and give success to your servant today and grant him mercy in the sight of this man.\" Now I was cupbearer to the king.",
+     "cmp": [
+      {
+       "w": "mashkeh",
+       "note": "「斟酒的人」是王身边的近臣，负责给王斟酒，还要先尝一口，能常常见到王。和合本译「酒政」。",
+       "en": "The cupbearer served the king his wine, a trusted post that gave daily access to him. The Chinese Union Version has jiǔzhèng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · The King Sends Nehemiah; He Inspects the Wall by Night",
+   "no": 2,
+   "intro": "The king sees that his cupbearer looks sad. Nehemiah explains and asks to be sent to rebuild Jerusalem; the king agrees and gives him letters and timber. Nehemiah inspects the broken wall at night, then urges the people to rebuild. When local rulers mock them, he answers that the God of heaven will make them prosper.",
+   "verses": [
+    {
+     "h": "4baa5379",
+     "en": "In the month of Nisan, in the twentieth year of King Artaxerxes, when wine was before him, I took up the wine and gave it to the king. Now I had never been sad in his presence.",
+     "cmp": [
+      {
+       "w": "nisan",
+       "note": "尼散月是犹太历的正月；第 1 章说的基斯流月是九月，所以这一章的事发生在那件事的约四个月之后。",
+       "en": "Nisan is the first month of the Jewish calendar; Chislev in chapter 1 is the ninth, so this scene falls about four months after that one."
+      }
+     ]
+    },
+    {
+     "h": "d1c26a98",
+     "en": "And the king said to me, \"Why is your face sad, seeing you are not sick? This is nothing but sadness of heart.\" Then I was very much afraid."
+    },
+    {
+     "h": "6e43aead",
+     "en": "I said to the king, \"May the king live forever! Why should my face not be sad, when the city, the place of my fathers' graves, lies in ruins, and its gates have been eaten by fire?\""
+    },
+    {
+     "h": "1bbe262d",
+     "en": "Then the king said to me, \"What are you requesting?\" So I prayed to the God of heaven."
+    },
+    {
+     "h": "0ad70bcc",
+     "en": "And I said to the king, \"If it pleases the king, and if your servant has found favor in your sight, send me to Judah, to the city of my fathers' graves, that I may rebuild it.\""
+    },
+    {
+     "h": "577882c6",
+     "en": "And the king said to me, the queen sitting beside him, \"How long will your journey be, and when will you return?\" So it pleased the king to send me, and I gave him a time.",
+     "cmp": [
+      {
+       "w": "shegal",
+       "note": "「王后」这个词在圣经里很少见，有人读成王的妻子，有人读成妃嫔。",
+       "en": "This word for the woman beside the king is rare in the Bible; some take it as the queen, others as a royal consort."
+      }
+     ]
+    },
+    {
+     "h": "5b5bca3e",
+     "en": "And I said to the king, \"If it pleases the king, let letters be given me for the governors of the province Beyond the River, that they may let me pass until I come to Judah,"
+    },
+    {
+     "h": "e3775c49",
+     "en": "and a letter to Asaph, the keeper of the king's forest, that he may give me timber to make beams for the gates of the fortress of the temple, and for the wall of the city, and for the house that I shall occupy.\" And the king granted me what I asked, for the good hand of my God was upon me.",
+     "cmp": [
+      {
+       "w": "pardes",
+       "note": "「园林」这个词是从波斯话借来的，指王的园子或林场。英文里表示「乐园」的那个词也是从它来的。",
+       "en": "This word, borrowed from Persian, means a royal park or forest; the English word \"paradise\" comes from the same source."
+      }
+     ]
+    },
+    {
+     "h": "c4ce90f5",
+     "en": "Then I came to the governors of the province Beyond the River and gave them the king's letters. Now the king had sent with me officers of the army and horsemen."
+    },
+    {
+     "h": "593238b6",
+     "en": "But when Sanballat the Horonite and Tobiah the servant, the Ammonite, heard this, it displeased them greatly that someone had come to seek the welfare of the people of Israel.",
+     "cmp": [
+      {
+       "w": "ha-eved",
+       "note": "「奴仆」也可以指替王做事的官员。这个词在这里到底是说多比雅出身低，还是说他是官员，读法不一，这里照字面译。",
+       "en": "\"Servant\" can also mean an official who serves a ruler. Whether the word here marks Tobiah's low origin or his office is disputed; it is translated literally."
+      }
+     ]
+    },
+    {
+     "h": "65fd49b3",
+     "en": "So I came to Jerusalem and was there three days."
+    },
+    {
+     "h": "05da6726",
+     "en": "Then I arose in the night, I and a few men with me. And I told no one what my God had put into my heart to do for Jerusalem. There was no animal with me except the animal that I rode."
+    },
+    {
+     "h": "c80b2e58",
+     "en": "I went out by the Valley Gate in the night, toward the Dragon's Spring and to the Dung Gate, and I inspected the walls of Jerusalem that were broken down and its gates that had been destroyed by fire.",
+     "cmp": [
+      {
+       "w": "en hatanin",
+       "note": "「井」前面这个词通常指大蛇、海怪，也有人读成豺狼。和合本取「野狗」，注了「或作龙」。",
+       "en": "The word before \"spring\" usually means a serpent or sea monster; some read it as jackal. The Chinese Union Version has \"wild dog\" with a note \"or dragon.\""
+      },
+      {
+       "w": "sha'ar ha-ashpot",
+       "note": "「粪厂门」的意思是倒垃圾和灰烬的门，英文通常照字面译成「粪门」。",
+       "en": "This gate's name means the gate of the refuse and ash heaps, often rendered Dung Gate."
+      }
+     ]
+    },
+    {
+     "h": "5907e760",
+     "en": "Then I went on to the Fountain Gate and to the King's Pool, but there was no room for the animal I rode to pass."
+    },
+    {
+     "h": "2c5099f9",
+     "en": "Then I went up in the night by the valley and inspected the wall, and I turned back and entered by the Valley Gate, and so I returned."
+    },
+    {
+     "h": "bf4565f8",
+     "en": "And the officials did not know where I had gone or what I was doing, and I had not yet told the Jews, the priests, the nobles, the officials, and the rest who were to do the work."
+    },
+    {
+     "h": "209f8bc7",
+     "en": "Then I said to them, \"You see the trouble we are in, how Jerusalem lies in ruins and its gates are burned with fire. Come, let us rebuild the wall of Jerusalem, that we may no longer suffer disgrace.\""
+    },
+    {
+     "h": "b42e72ae",
+     "en": "And I told them how the hand of my God had been upon me for good, and also the words that the king had spoken to me. And they said, \"Let us rise up and build.\" So they strengthened their hands for the good work.",
+     "cmp": [
+      {
+       "w": "vayechazqu yedeihem",
+       "note": "字面是「他们使自己的手强壮起来」，意思是鼓起劲来动手。",
+       "en": "Literally \"they made their hands strong,\" meaning they took heart and set to work."
+      }
+     ]
+    },
+    {
+     "h": "47431525",
+     "en": "But when Sanballat the Horonite and Tobiah the servant, the Ammonite, and Geshem the Arab heard of it, they mocked us and despised us and said, \"What is this thing that you are doing? Are you rebelling against the king?\""
+    },
+    {
+     "h": "467265a1",
+     "en": "Then I replied to them, \"The God of heaven will make us prosper, and we his servants will arise and build, but you have no portion or right or memorial in Jerusalem.\"",
+     "cmp": [
+      {
+       "w": "tsedaqah",
+       "note": "这里这个词指「权利」「可以主张的名分」，三样合起来是说他们在耶路撒冷没有任何产业、权利或可以被人记住的地位。",
+       "en": "Here the word means a rightful claim; the three terms together say they have no holding, claim or remembered standing in Jerusalem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Who Built Which Part of the Wall",
+   "no": 3,
+   "intro": "The chapter lists, section by section, who repaired which part of Jerusalem's wall and which gate: priests, Levites, district rulers, goldsmiths and merchants, often the stretch facing their own houses. Some nobles of Tekoa refuse to work. At the end Sanballat and Tobiah mock the builders, and Nehemiah prays.",
+   "verses": [
+    {
+     "h": "c0af8462",
+     "en": "Then Eliashib the high priest rose up with his brothers the priests, and they built the Sheep Gate. They consecrated it and set its doors; they consecrated it as far as the Tower of the Hundred, as far as the Tower of Hananel."
+    },
+    {
+     "h": "9f3caaa4",
+     "en": "Next to him the men of Jericho built, and next to him Zaccur the son of Imri built."
+    },
+    {
+     "h": "8a7382a8",
+     "en": "The sons of Hassenaah built the Fish Gate. They laid its beams and set its doors, its locks, and its bars."
+    },
+    {
+     "h": "3f716ecf",
+     "en": "Next to them Meremoth the son of Uriah, son of Hakkoz, repaired. Next to them Meshullam the son of Berechiah, son of Meshezabel, repaired. Next to them Zadok the son of Baana repaired.",
+     "cmp": [
+      {
+       "w": "hechezik",
+       "note": "这一章反复出现的「修补」，字面是「使它坚固」。建造新门用另一个词（建造）。",
+       "en": "The verb translated \"repaired,\" used again and again in this chapter, literally means \"made strong.\" Building a new gate uses a different verb, \"built.\""
+      }
+     ]
+    },
+    {
+     "h": "e2297693",
+     "en": "Next to them the Tekoites repaired, but their nobles did not bring their necks to the work of their lords.",
+     "cmp": [
+      {
+       "w": "adonehem",
+       "note": "「他们的主人」，通行的理解是指负责工程的人，也有人读成「他们的主」，指上帝。",
+       "en": "\"Their lords\" is usually understood as those in charge of the work; some read it as \"their Lord,\" meaning God."
+      }
+     ]
+    },
+    {
+     "h": "4e7d6207",
+     "en": "Joiada the son of Paseah and Meshullam the son of Besodeiah repaired the Old Gate. They laid its beams and set its doors, its locks, and its bars."
+    },
+    {
+     "h": "ba68fb6b",
+     "en": "Next to them Melatiah the Gibeonite and Jadon the Meronothite, the men of Gibeon and of Mizpah, repaired, for the seat of the governor of the province Beyond the River."
+    },
+    {
+     "h": "a2f4490e",
+     "en": "Next to him Uzziel the son of Harhaiah, of the goldsmiths, repaired. Next to him Hananiah, one of the perfumers, repaired; and they restored Jerusalem as far as the Broad Wall.",
+     "cmp": [
+      {
+       "w": "vaya'azvu",
+       "note": "这个动词字面是「撇下」「留下」，所以也有人读成：他们把耶路撒冷这一段原样留着，不动它，直到宽墙。这里取通行的「修整」一种读法。",
+       "en": "The verb literally means \"left\" or \"abandoned,\" so some read: they left this stretch of Jerusalem as it was, as far as the Broad Wall. The common reading, \"restored,\" is used here."
+      }
+     ]
+    },
+    {
+     "h": "a707fe1c",
+     "en": "Next to them Rephaiah the son of Hur, ruler of half the district of Jerusalem, repaired."
+    },
+    {
+     "h": "777cb701",
+     "en": "Next to them Jedaiah the son of Harumaph repaired opposite his own house; and next to him Hattush the son of Hashabneiah repaired."
+    },
+    {
+     "h": "8277e952",
+     "en": "Malchijah the son of Harim and Hasshub the son of Pahath-moab repaired another section, and the Tower of the Ovens."
+    },
+    {
+     "h": "90e32fb1",
+     "en": "Next to him Shallum the son of Hallohesh, ruler of half the district of Jerusalem, repaired, he and his daughters.",
+     "cmp": [
+      {
+       "w": "uvenotav",
+       "note": "「他的女儿们」，字面照译。也有人读成他管辖的附属小镇（圣经里常把小镇叫大城的「女儿」）。",
+       "en": "Translated literally, \"his daughters.\" Some read it as the dependent villages under his rule, since the Bible often calls small towns the \"daughters\" of a larger one."
+      }
+     ]
+    },
+    {
+     "h": "a9fbcb65",
+     "en": "Hanun and the inhabitants of Zanoah repaired the Valley Gate. They built it and set its doors, its locks, and its bars, and repaired a thousand cubits of the wall, as far as the Dung Gate."
+    },
+    {
+     "h": "86490504",
+     "en": "Malchijah the son of Rechab, ruler of the district of Beth-haccherem, repaired the Dung Gate. He built it and set its doors, its locks, and its bars."
+    },
+    {
+     "h": "e668dba2",
+     "en": "Shallun the son of Col-hozeh, ruler of the district of Mizpah, repaired the Fountain Gate. He built it and covered it and set its doors, its locks, and its bars. And he repaired the wall of the Pool of Shelah by the king's garden, as far as the stairs that go down from the city of David."
+    },
+    {
+     "h": "a6ad0da6",
+     "en": "After him Nehemiah the son of Azbuk, ruler of half the district of Beth-zur, repaired, to a point opposite the tombs of David, and as far as the artificial pool, and as far as the house of the mighty men.",
+     "cmp": [
+      {
+       "w": "nechemyah ben azbuq",
+       "note": "这个尼希米和本书说「我」的尼希米是两个人，只是同名。",
+       "en": "This Nehemiah is a different man from the Nehemiah who speaks as \"I\" in this book; they only share a name."
+      }
+     ]
+    },
+    {
+     "h": "4e12583b",
+     "en": "After him the Levites repaired: Rehum the son of Bani. Next to him Hashabiah, ruler of half the district of Keilah, repaired for his district."
+    },
+    {
+     "h": "2a251a4e",
+     "en": "After him their brothers repaired: Bavvai the son of Henadad, ruler of half the district of Keilah."
+    },
+    {
+     "h": "4f4bd3cb",
+     "en": "Next to him Ezer the son of Jeshua, ruler of Mizpah, repaired another section, opposite the ascent to the armory at the Angle."
+    },
+    {
+     "h": "ee95a6b5",
+     "en": "After him Baruch the son of Zabbai zealously repaired another section, from the Angle to the door of the house of Eliashib the high priest."
+    },
+    {
+     "h": "5d822b6e",
+     "en": "After him Meremoth the son of Uriah, son of Hakkoz, repaired another section, from the door of Eliashib's house to the end of Eliashib's house."
+    },
+    {
+     "h": "76d94fa1",
+     "en": "After him the priests, the men of the Plain, repaired.",
+     "cmp": [
+      {
+       "w": "hakikkar",
+       "note": "这个词的意思是「圆圈」「一片平地」，常指约旦河谷的平原，也可能指耶路撒冷四周的地区。",
+       "en": "The word means \"circle\" or \"a stretch of flat land,\" often the plain of the Jordan, and here possibly the district around Jerusalem."
+      }
+     ]
+    },
+    {
+     "h": "18c6826a",
+     "en": "After him Benjamin and Hasshub repaired opposite their house. After him Azariah the son of Maaseiah, son of Ananiah, repaired beside his own house."
+    },
+    {
+     "h": "f653d415",
+     "en": "After him Binnui the son of Henadad repaired another section, from the house of Azariah to the Angle and to the corner."
+    },
+    {
+     "h": "5b040cef",
+     "en": "Palal the son of Uzai repaired opposite the Angle and the tower projecting from the upper house of the king, by the court of the guard. After him Pedaiah the son of Parosh repaired."
+    },
+    {
+     "h": "93c8b131",
+     "en": "Now the temple servants were living on Ophel, up to the point opposite the Water Gate on the east and the projecting tower."
+    },
+    {
+     "h": "00284520",
+     "en": "After him the Tekoites repaired another section, opposite the great projecting tower and as far as the wall of Ophel."
+    },
+    {
+     "h": "8dd1dac3",
+     "en": "Above the Horse Gate the priests repaired, each opposite his own house."
+    },
+    {
+     "h": "20552e1c",
+     "en": "After him Zadok the son of Immer repaired opposite his own house. After him Shemaiah the son of Shecaniah, the keeper of the East Gate, repaired."
+    },
+    {
+     "h": "85aa30a6",
+     "en": "After him Hananiah the son of Shelemiah and Hanun the sixth son of Zalaph repaired another section. After him Meshullam the son of Berechiah repaired opposite his own chamber."
+    },
+    {
+     "h": "ede05231",
+     "en": "After him Malchijah, the son of the goldsmith, repaired as far as the house of the temple servants and of the merchants, opposite the Muster Gate, and to the upper room of the corner."
+    },
+    {
+     "h": "b49cf920",
+     "en": "And between the upper room of the corner and the Sheep Gate the goldsmiths and the merchants repaired."
+    },
+    {
+     "h": "f70aa764",
+     "en": "Now when Sanballat heard that we were building the wall, he was angry and greatly enraged, and he jeered at the Jews.",
+     "cmp": [
+      {
+       "w": "3:33",
+       "note": "这一节在希伯来文里是第 3 章第 33 节，在和合本里是第 4 章第 1 节。所以从这里起到第 38 节，是和合本第 4 章的 1 到 6 节；希伯来文的第 4 章因此比和合本少六节。",
+       "en": "In the Hebrew this verse is 3:33; in the Chinese Union Version it is 4:1. Verses 3:33 to 3:38 are 4:1 to 4:6 there, so chapter 4 in the Hebrew has six fewer verses than in the Chinese Union Version."
+      }
+     ]
+    },
+    {
+     "h": "cf9356b8",
+     "en": "And he said in the presence of his brothers and the army of Samaria, \"What are these feeble Jews doing? Will they restore it for themselves? Will they sacrifice? Will they finish in a day? Will they revive the stones out of the heaps of rubbish, and burned ones at that?\"",
+     "cmp": [
+      {
+       "w": "hayaazvu lahem",
+       "note": "「他们想自己把它修复起来吗」，这句的动词字面是「撇下」「留下」，意思不太清楚，通行的读法是「修复」或「自己保护自己」。",
+       "en": "The verb in \"will they restore it for themselves\" literally means \"leave\" or \"abandon,\" and its sense here is unclear; common readings are \"restore\" or \"protect themselves.\""
+      }
+     ]
+    },
+    {
+     "h": "fe4b85e0",
+     "en": "Tobiah the Ammonite was beside him, and he said, \"Even what they are building, if a fox goes up on it, he will break down their stone wall!\""
+    },
+    {
+     "h": "e1b9d21b",
+     "en": "Hear, O our God, for we are despised. Turn their taunt back on their own heads and give them up as plunder in a land of captivity."
+    },
+    {
+     "h": "3bcadeeb",
+     "en": "Do not cover their iniquity, and let not their sin be blotted out from before you, for they have provoked you to anger in the presence of the builders."
+    },
+    {
+     "h": "3b93632f",
+     "en": "So we built the wall, and all the wall was joined together up to half of it, for the people had a mind to work.",
+     "cmp": [
+      {
+       "w": "chetsyah",
+       "note": "「到一半」，通行的读法是修到应有高度的一半；也有人读成修了城墙全长的一半。",
+       "en": "\"To half of it\" is usually read as half the intended height; some read it as half the wall's length."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Builders With a Weapon in One Hand",
+   "no": 4,
+   "intro": "The neighbouring enemies learn that the wall is rising and plot to attack Jerusalem. Nehemiah prays and posts a guard day and night, and stations the people by clans behind the wall. From then on half the men work while half hold weapons, and even the builders wear swords at their sides.",
+   "verses": [
+    {
+     "h": "595c8613",
+     "en": "But when Sanballat and Tobiah and the Arabs and the Ammonites and the Ashdodites heard that the repair of the walls of Jerusalem was going forward and that the breaches were beginning to be closed, they were very angry.",
+     "cmp": [
+      {
+       "w": "4:1",
+       "note": "从这一节起，希伯来文的节号比和合本少六：这一节是和合本的 4:7，第 17 节是和合本的 4:23。这一章和合本的 1 到 6 节，在希伯来文里是第 3 章 33 到 38 节（见第 3 章）。",
+       "en": "From here the Hebrew numbering is six behind the Chinese Union Version: this verse is 4:7 there and verse 17 is 4:23. The Chinese Union Version's 4:1 to 4:6 are 3:33 to 3:38 in the Hebrew (see chapter 3)."
+      },
+      {
+       "w": "arukhah",
+       "note": "「有了进展」，字面是「长出新肉」，像伤口开始愈合。",
+       "en": "Literally \"new flesh came up,\" like a wound beginning to heal."
+      }
+     ]
+    },
+    {
+     "h": "0f7f31df",
+     "en": "And they all plotted together to come and fight against Jerusalem and to cause confusion in it."
+    },
+    {
+     "h": "965c78fa",
+     "en": "And we prayed to our God and set a guard as a protection against them day and night."
+    },
+    {
+     "h": "71e4439e",
+     "en": "But Judah said, \"The strength of the burden-bearers is failing, and there is much rubble. We are not able to build on the wall.\""
+    },
+    {
+     "h": "b0541088",
+     "en": "And our enemies said, \"They will not know or see anything until we come into the midst of them and kill them and stop the work.\""
+    },
+    {
+     "h": "91229d46",
+     "en": "When the Jews who lived near them came, they said to us ten times, from all the places, \"Wherever you turn, they will be upon us.\"",
+     "cmp": [
+      {
+       "w": "asher tashuvu aleinu",
+       "note": "这半句的读法不确定。本站取「无论你们转向哪里，他们都会扑到我们身上」；另一种常见读法是「你们必须回到我们这里来」，意思是请在外面做工的人回城里来。",
+       "en": "The reading of this clause is uncertain. This site takes \"wherever you turn, they will be upon us\"; another common reading is \"you must return to us,\" asking those working outside to come back into the city."
+      }
+     ]
+    },
+    {
+     "h": "a10259f4",
+     "en": "So in the lowest parts of the space behind the wall, in the open places, I stationed the people by their clans, with their swords, their spears, and their bows."
+    },
+    {
+     "h": "6d0576b6",
+     "en": "And I looked, and I rose and said to the nobles and to the officials and to the rest of the people, \"Do not be afraid of them. Remember the Lord, who is great and awesome, and fight for your brothers, your sons, your daughters, your wives, and your homes.\""
+    },
+    {
+     "h": "64f9085e",
+     "en": "When our enemies heard that it was known to us, and God had frustrated their plan, we all returned to the wall, each to his work."
+    },
+    {
+     "h": "3ea5e706",
+     "en": "From that day on, half of my young men worked on the construction, and half of them held the spears, the shields, the bows, and the coats of mail. And the officers stood behind the whole house of Judah."
+    },
+    {
+     "h": "9a1ded86",
+     "en": "The builders on the wall and those who carried burdens were loaded, each working at the task with one hand and holding his weapon with the other."
+    },
+    {
+     "h": "1fb58a18",
+     "en": "And each of the builders had his sword strapped at his side while he built. The one who sounded the horn was beside me.",
+     "cmp": [
+      {
+       "w": "shofar",
+       "note": "「号角」是用公羊角做的，吹出的声音很响，古时用来报信、集合和打仗。",
+       "en": "The shofar is made from a ram's horn; its loud blast was used to send signals, call people together and go to war."
+      }
+     ]
+    },
+    {
+     "h": "59aa253b",
+     "en": "And I said to the nobles and to the officials and to the rest of the people, \"The work is great and widely spread, and we are separated on the wall, far from one another."
+    },
+    {
+     "h": "2f742db7",
+     "en": "In the place where you hear the sound of the horn, rally to us there. Our God will fight for us.\""
+    },
+    {
+     "h": "da84cf33",
+     "en": "So we carried on the work, and half of them held the spears from the break of dawn until the stars came out."
+    },
+    {
+     "h": "0d66f2e7",
+     "en": "Likewise at that time I said to the people, \"Let every man and his young man pass the night within Jerusalem, that they may be a guard for us by night and a laborer by day.\""
+    },
+    {
+     "h": "2b934928",
+     "en": "So neither I nor my brothers nor my young men nor the men of the guard who followed me, none of us took off our clothes; each had his weapon even at the water.",
+     "cmp": [
+      {
+       "w": "ish shilcho hamayim",
+       "note": "最后几个词的读法不确定：「他的兵器」「水」，常见的读法是去取水也带着兵器；另一种读法是只在洗澡、洗衣时才脱衣服。",
+       "en": "The last words are uncertain, literally \"each his weapon, the water.\" The usual reading is that each kept his weapon even when fetching water; another reading is that clothes came off only for washing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · The Poor Cry Out, and Nehemiah Has the Debts Eased",
+   "no": 5,
+   "intro": "During the building, poor families cry out: to buy grain and pay the king's tax they have pledged their fields and even sold their children into slavery to fellow Jews. Nehemiah is furious and calls an assembly. The nobles and officials agree to return the pledges and the interest, and take an oath. He adds that in twelve years as governor he never took the governor's food allowance.",
+   "verses": [
+    {
+     "h": "69f4f927",
+     "en": "Now there arose a great outcry of the people and of their wives against their Jewish brothers."
+    },
+    {
+     "h": "32ae5d34",
+     "en": "For there were those who said, \"With our sons and our daughters, we are many; we must get grain, that we may eat and keep alive.\""
+    },
+    {
+     "h": "d07ba2fc",
+     "en": "There were also those who said, \"We are mortgaging our fields, our vineyards, and our houses to get grain because of the famine.\""
+    },
+    {
+     "h": "7cb4457c",
+     "en": "And there were those who said, \"We have borrowed money for the king's tax, on our fields and our vineyards.\""
+    },
+    {
+     "h": "13696e05",
+     "en": "\"Now our flesh is as the flesh of our brothers, our children as their children. Yet we are forcing our sons and our daughters to be slaves, and some of our daughters have already been enslaved, but it is not in our power to help it, for our fields and our vineyards belong to others.\"",
+     "cmp": [
+      {
+       "w": "kovshim",
+       "note": "「强迫」这个词的意思是把人压下去、使他服从。这里说的是为了还债，把儿女交出去做奴隶。",
+       "en": "The verb means to press someone down and make him submit. Here it is about handing children over as slaves to pay a debt."
+      }
+     ]
+    },
+    {
+     "h": "fed03503",
+     "en": "I was very angry when I heard their outcry and these words."
+    },
+    {
+     "h": "98500782",
+     "en": "I took counsel with myself, and I brought charges against the nobles and the officials. I said to them, \"You are exacting interest, each from his brother.\" And I held a great assembly against them.",
+     "cmp": [
+      {
+       "w": "masha",
+       "note": "「取利」这个词字面是「重担」「抬起」，在这里指向借债的人加上的负担，也就是利息。摩西五经里有禁止向同胞取利的规定（例如出埃及记 22 章）。",
+       "en": "The word is literally a \"burden\" or \"lifting,\" here the load laid on a debtor, meaning interest. The Five Books of Moses forbid charging interest to a fellow Israelite (for example Exodus 22)."
+      }
+     ]
+    },
+    {
+     "h": "780ba5a3",
+     "en": "And I said to them, \"We have done our best to buy back our Jewish brothers who were sold to the nations, but now you even sell your brothers that they may be sold to us!\" They were silent and could not find a word to say."
+    },
+    {
+     "h": "cf84e6ab",
+     "en": "And I said, \"The thing that you are doing is not good. Ought you not to walk in the fear of our God, to prevent the taunts of the nations our enemies?"
+    },
+    {
+     "h": "3dab44dc",
+     "en": "Moreover I and my brothers and my young men are lending them money and grain. Let us abandon this exacting of interest."
+    },
+    {
+     "h": "d7fceb1d",
+     "en": "Return to them this very day their fields, their vineyards, their olive orchards, and their houses, and the hundredth of money, grain, wine, and oil that you have been exacting from them.\"",
+     "cmp": [
+      {
+       "w": "me'at",
+       "note": "「百分之一」，字面是「一百的一份」。原文没有说多长时间算一次，通行的理解是每月百分之一，也有人读成一次性的百分之一。",
+       "en": "Literally \"the hundredth part.\" The text does not say how often; it is usually understood as one percent a month, though some read it as a one-time hundredth."
+      }
+     ]
+    },
+    {
+     "h": "ebebc52b",
+     "en": "Then they said, \"We will restore it and require nothing from them. We will do as you say.\" And I called the priests and made them swear to do as they had promised.",
+     "cmp": [
+      {
+       "w": "vaashbi'em",
+       "note": "「让这些人起誓」，原文的「他们」在文法上可以指祭司，通行的理解是指放债的人，在祭司面前起誓。",
+       "en": "The Hebrew \"them\" could grammatically be the priests; it is usually understood as the creditors, who swear before the priests."
+      }
+     ]
+    },
+    {
+     "h": "c2ef7768",
+     "en": "I also shook out my lap and said, \"So may God shake out from his house and from his labor every man who does not perform this promise. So may he be shaken out and emptied.\" And all the assembly said \"Amen\" and praised the LORD. And the people did as they had promised.",
+     "cmp": [
+      {
+       "w": "chotsni",
+       "note": "「怀」是长袍系腰带后，衣服在胸前兜成的一个口袋，古人用它装东西。抖空它，是用动作说：不守誓的人要像这样被抖得什么也不剩。",
+       "en": "The \"lap\" is the fold of a robe above the belt, used as a pocket. Shaking it out acts the curse: whoever breaks the oath will be emptied out like this."
+      },
+      {
+       "w": "amen",
+       "note": "「阿们」是「确实如此」「但愿这样」的意思，会众用它表示同意。",
+       "en": "\"Amen\" means \"truly\" or \"so be it\"; the assembly uses it to agree."
+      }
+     ]
+    },
+    {
+     "h": "14dd5f46",
+     "en": "Moreover, from the time that I was appointed to be their governor in the land of Judah, from the twentieth year to the thirty-second year of Artaxerxes the king, twelve years, neither I nor my brothers ate the food allowance of the governor.",
+     "cmp": [
+      {
+       "w": "pechah",
+       "note": "「省长」是波斯帝国派到一个省里管事的官，「省长的口粮」是百姓供给他的饮食费用。",
+       "en": "The governor was the official the Persian empire set over a province; \"the governor's food\" was the provision the people owed him for his table."
+      }
+     ]
+    },
+    {
+     "h": "d9ba3951",
+     "en": "The former governors who were before me laid heavy burdens on the people and took from them food and wine, besides forty shekels of silver. Even their young men lorded it over the people. But I did not do so, because of the fear of God."
+    },
+    {
+     "h": "6d509fff",
+     "en": "I also persevered in the work on this wall, and we acquired no land, and all my young men were gathered there for the work."
+    },
+    {
+     "h": "d964892c",
+     "en": "Moreover there were at my table 150 men, Jews and officials, besides those who came to us from the nations around us."
+    },
+    {
+     "h": "54e03c4b",
+     "en": "Now what was prepared for me each day was one ox and six choice sheep and birds, and every ten days all kinds of wine in abundance. Yet with all this I did not demand the food allowance of the governor, because the service was heavy on this people."
+    },
+    {
+     "h": "dc2d0a82",
+     "en": "Remember for my good, O my God, all that I have done for this people."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · Schemes Against Nehemiah; the Wall Is Finished",
+   "no": 6,
+   "intro": "His enemies invite Nehemiah to a meeting four times, planning to harm him, then send an open letter claiming he plans to rebel and be king. A hired man urges him to hide in the temple; Nehemiah sees through it and refuses. The wall is finished on the twenty-fifth of Elul, in fifty-two days, and the surrounding nations lose heart.",
+   "verses": [
+    {
+     "h": "9a27677b",
+     "en": "Now when it was heard by Sanballat and Tobiah and Geshem the Arab and the rest of our enemies that I had built the wall and that no breach was left in it, though up to that time I had not set doors in the gates,"
+    },
+    {
+     "h": "72e735ac",
+     "en": "Sanballat and Geshem sent to me, saying, \"Come, let us meet together in the villages in the plain of Ono.\" But they intended to do me harm.",
+     "cmp": [
+      {
+       "w": "bakkephirim",
+       "note": "这个词可以读成「在村子里」，也可以读成一个叫「基非林」的地名。和合本取「一个庄村」，这里也取「村子」。",
+       "en": "The word can mean \"in the villages\" or be a place name, Kephirim. The Chinese Union Version has \"a village\"; this site takes \"villages.\""
+      }
+     ]
+    },
+    {
+     "h": "77b52f7d",
+     "en": "So I sent messengers to them, saying, \"I am doing a great work and cannot come down. Why should the work stop while I leave it and come down to you?\""
+    },
+    {
+     "h": "6d2e74b4",
+     "en": "They sent to me four times in this way, and I answered them in the same manner."
+    },
+    {
+     "h": "b1b178bb",
+     "en": "In the same way Sanballat for the fifth time sent his servant to me with an open letter in his hand."
+    },
+    {
+     "h": "97e0279f",
+     "en": "In it was written, \"It is reported among the nations, and Gashmu says so, that you and the Jews intend to rebel; that is why you are building the wall. And according to these reports you wish to become their king.",
+     "cmp": [
+      {
+       "w": "gashmu",
+       "note": "这是「基善」的另一种写法，写信的人在这里用它。和合本在括号里注明「就是基善」。",
+       "en": "This is another spelling of Geshem, the form used in this letter. The Chinese Union Version notes in brackets that it is the same man."
+      }
+     ]
+    },
+    {
+     "h": "8f4ee030",
+     "en": "And you have also set up prophets to proclaim concerning you in Jerusalem, 'There is a king in Judah.' And now it will be reported to the king according to these words. So now come, and let us take counsel together.\""
+    },
+    {
+     "h": "8eecd55f",
+     "en": "Then I sent to him, saying, \"No such things as you say have been done, for you are inventing them out of your own mind.\""
+    },
+    {
+     "h": "99d47f30",
+     "en": "For they all wanted to frighten us, thinking, \"Their hands will drop from the work, and it will not be done.\" But now, strengthen my hands."
+    },
+    {
+     "h": "e395babe",
+     "en": "Now when I went to the house of Shemaiah the son of Delaiah, son of Mehetabel, who was shut up at home, he said, \"Let us meet together in the house of God, within the temple. Let us close the doors of the temple, for they are coming to kill you; at night they are coming to kill you.\"",
+     "cmp": [
+      {
+       "w": "atsur",
+       "note": "「把自己关起来」，原文没有说他为什么关着门。有人读成他在装作受了什么限制，好显得他的话有来历；这里照字面译。",
+       "en": "\"Shut up\" is all the text says; it gives no reason. Some think he feigned some restriction to lend weight to his words; it is translated literally."
+      }
+     ]
+    },
+    {
+     "h": "b3f79dad",
+     "en": "But I said, \"Should such a man as I run away? And what man such as I could go into the temple and live? I will not go in.\"",
+     "cmp": [
+      {
+       "w": "umi chamoni",
+       "note": "通行的理解是：殿的里面只有祭司能进，尼希米不是祭司，进去会犯规。原文没有把这个原因写出来。",
+       "en": "It is usually understood that only priests could enter the inner sanctuary and Nehemiah was not a priest. The text itself does not give the reason."
+      }
+     ]
+    },
+    {
+     "h": "1ba6261d",
+     "en": "And I discerned that God had not sent him, but he had pronounced this prophecy against me because Tobiah and Sanballat had hired him."
+    },
+    {
+     "h": "bbc7d72b",
+     "en": "For this purpose he was hired, that I should be afraid and act in this way and sin, and so they could give me a bad name in order to taunt me."
+    },
+    {
+     "h": "a4ae4674",
+     "en": "Remember, O my God, Tobiah and Sanballat, according to these things that they did, and also the prophetess Noadiah and the rest of the prophets who wanted to make me afraid."
+    },
+    {
+     "h": "9c74c9c2",
+     "en": "So the wall was finished on the twenty-fifth day of Elul, in fifty-two days.",
+     "cmp": [
+      {
+       "w": "chamishim ushnayim yom",
+       "note": "「五十二天」。原文只给了这个数目，没有说从哪一天起算。",
+       "en": "\"Fifty-two days\" is the only figure the text gives; it does not say from which day the count starts."
+      }
+     ]
+    },
+    {
+     "h": "b3ba6fe1",
+     "en": "And when all our enemies heard of it, and all the nations around us saw it, they lost their confidence, for they perceived that this work had been accomplished with the help of our God.",
+     "cmp": [
+      {
+       "w": "vayippelu me'od be'eineihem",
+       "note": "字面是「在自己的眼中大大跌落」，意思是自信心垮了。",
+       "en": "Literally \"they fell greatly in their own eyes,\" meaning their confidence collapsed."
+      }
+     ]
+    },
+    {
+     "h": "7f7ec160",
+     "en": "Also in those days the nobles of Judah sent many letters to Tobiah, and the letters of Tobiah came to them."
+    },
+    {
+     "h": "4a76aa99",
+     "en": "For many in Judah were bound by oath to him, because he was the son-in-law of Shecaniah the son of Arah, and his son Jehohanan had taken the daughter of Meshullam the son of Berechiah as his wife."
+    },
+    {
+     "h": "abaed067",
+     "en": "Also they spoke of his good deeds in my presence and reported my words to him. And Tobiah sent letters to make me afraid."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · The List of Those Who Came Back First",
+   "no": 7,
+   "intro": "With the wall finished and the gates hung, Nehemiah puts men in charge of the gates and of Jerusalem. The city is large but thinly settled, so he finds the register of those who first returned from exile and copies it here: families and towns by number, priests, Levites and temple workers, 42,360 in all, plus servants, singers, animals and the gifts given.",
+   "verses": [
+    {
+     "h": "01f7f44d",
+     "en": "Now when the wall had been built and I had set up the doors, and the gatekeepers, the singers, and the Levites had been appointed,"
+    },
+    {
+     "h": "11ec8557",
+     "en": "I gave my brother Hanani and Hananiah the commander of the fortress charge over Jerusalem, for he was like a faithful man and feared God more than many.",
+     "cmp": [
+      {
+       "w": "ke-ish emet",
+       "note": "字面是「像个诚实可靠的人」，这个「像」通常当作「是」。",
+       "en": "Literally \"like a man of truth\"; the \"like\" is usually taken as \"was.\""
+      }
+     ]
+    },
+    {
+     "h": "55f7ba40",
+     "en": "And I said to them, \"Let not the gates of Jerusalem be opened until the sun is hot, and while the guards are still standing watch, let them shut and bar the doors. Appoint guards from among the inhabitants of Jerusalem, each at his post and each in front of his own house.\""
+    },
+    {
+     "h": "acf9519f",
+     "en": "The city was wide and large, but the people within it were few, and no houses had been rebuilt."
+    },
+    {
+     "h": "274d5fa7",
+     "en": "Then my God put it into my heart to assemble the nobles and the officials and the people to be enrolled by genealogy. And I found the book of the genealogy of those who came up at the first, and I found written in it:",
+     "cmp": [
+      {
+       "w": "sefer hayachas",
+       "note": "这一章的名单，也出现在以斯拉记第 2 章，大体相同。两处的数目和个别名字有出入，本站照这里的底本译，不拿另一处来改。",
+       "en": "A very similar list appears in Ezra chapter 2. The numbers and a few names differ between the two; this site follows the Hebrew text before it here and does not correct one by the other."
+      }
+     ]
+    },
+    {
+     "h": "0390ffff",
+     "en": "These are the people of the province who came up out of the captivity of those exiles whom Nebuchadnezzar king of Babylon had carried into exile. They returned to Jerusalem and Judah, each to his own town."
+    },
+    {
+     "h": "317c719b",
+     "en": "They came with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, and Baanah. The number of the men of the people of Israel:",
+     "cmp": [
+      {
+       "w": "nechemyah",
+       "note": "这个尼希米是跟着所罗巴伯回来的第一批人之一，和本书说「我」的尼希米不是同一个人；后者是约一个世纪以后的人。",
+       "en": "This Nehemiah is one of those who came back with Zerubbabel, not the Nehemiah who speaks as \"I\" in this book, who lived about a century later."
+      }
+     ]
+    },
+    {
+     "h": "f0e7f74f",
+     "en": "The sons of Parosh, two thousand one hundred and seventy-two."
+    },
+    {
+     "h": "081d5039",
+     "en": "The sons of Shephatiah, three hundred and seventy-two."
+    },
+    {
+     "h": "6eee0f98",
+     "en": "The sons of Arah, six hundred and fifty-two."
+    },
+    {
+     "h": "c42e4fe1",
+     "en": "The sons of Pahath-moab, namely of the sons of Jeshua and Joab, two thousand eight hundred and eighteen."
+    },
+    {
+     "h": "b486c63b",
+     "en": "The sons of Elam, one thousand two hundred and fifty-four."
+    },
+    {
+     "h": "d2d76ac4",
+     "en": "The sons of Zattu, eight hundred and forty-five."
+    },
+    {
+     "h": "36e8a205",
+     "en": "The sons of Zaccai, seven hundred and sixty."
+    },
+    {
+     "h": "ff61c645",
+     "en": "The sons of Binnui, six hundred and forty-eight."
+    },
+    {
+     "h": "d39d20e1",
+     "en": "The sons of Bebai, six hundred and twenty-eight."
+    },
+    {
+     "h": "afb96a2c",
+     "en": "The sons of Azgad, two thousand three hundred and twenty-two."
+    },
+    {
+     "h": "ddb40c12",
+     "en": "The sons of Adonikam, six hundred and sixty-seven."
+    },
+    {
+     "h": "61f3365e",
+     "en": "The sons of Bigvai, two thousand and sixty-seven."
+    },
+    {
+     "h": "ff16ea1d",
+     "en": "The sons of Adin, six hundred and fifty-five."
+    },
+    {
+     "h": "d5f4cfdb",
+     "en": "The sons of Ater, namely of Hezekiah, ninety-eight."
+    },
+    {
+     "h": "d68d1973",
+     "en": "The sons of Hashum, three hundred and twenty-eight."
+    },
+    {
+     "h": "d3772274",
+     "en": "The sons of Bezai, three hundred and twenty-four."
+    },
+    {
+     "h": "7cdcbbab",
+     "en": "The sons of Hariph, one hundred and twelve."
+    },
+    {
+     "h": "30ab10a4",
+     "en": "The sons of Gibeon, ninety-five."
+    },
+    {
+     "h": "86a09b21",
+     "en": "The men of Bethlehem and Netophah, one hundred and eighty-eight."
+    },
+    {
+     "h": "b8ca5619",
+     "en": "The men of Anathoth, one hundred and twenty-eight."
+    },
+    {
+     "h": "cbfa0543",
+     "en": "The men of Beth-azmaveth, forty-two."
+    },
+    {
+     "h": "4505ab3c",
+     "en": "The men of Kiriath-jearim, Chephirah, and Beeroth, seven hundred and forty-three."
+    },
+    {
+     "h": "6d9763b6",
+     "en": "The men of Ramah and Geba, six hundred and twenty-one."
+    },
+    {
+     "h": "d8d3a230",
+     "en": "The men of Michmas, one hundred and twenty-two."
+    },
+    {
+     "h": "6fcad5a1",
+     "en": "The men of Bethel and Ai, one hundred and twenty-three."
+    },
+    {
+     "h": "90c12194",
+     "en": "The men of the other Nebo, fifty-two."
+    },
+    {
+     "h": "fada93db",
+     "en": "The sons of the other Elam, one thousand two hundred and fifty-four."
+    },
+    {
+     "h": "aebc5e84",
+     "en": "The sons of Harim, three hundred and twenty."
+    },
+    {
+     "h": "ec721ed6",
+     "en": "The sons of Jericho, three hundred and forty-five."
+    },
+    {
+     "h": "bdfd6b4a",
+     "en": "The sons of Lod, Hadid, and Ono, seven hundred and twenty-one."
+    },
+    {
+     "h": "dc2bcdef",
+     "en": "The sons of Senaah, three thousand nine hundred and thirty."
+    },
+    {
+     "h": "b2424785",
+     "en": "The priests: the sons of Jedaiah, of the house of Jeshua, nine hundred and seventy-three."
+    },
+    {
+     "h": "e5cd59a0",
+     "en": "The sons of Immer, one thousand and fifty-two."
+    },
+    {
+     "h": "664bcd0d",
+     "en": "The sons of Pashhur, one thousand two hundred and forty-seven."
+    },
+    {
+     "h": "71ea4e81",
+     "en": "The sons of Harim, one thousand and seventeen."
+    },
+    {
+     "h": "32d6f255",
+     "en": "The Levites: the sons of Jeshua, of Kadmiel, of the sons of Hodevah, seventy-four."
+    },
+    {
+     "h": "36aab382",
+     "en": "The singers: the sons of Asaph, one hundred and forty-eight."
+    },
+    {
+     "h": "a036e057",
+     "en": "The gatekeepers: the sons of Shallum, the sons of Ater, the sons of Talmon, the sons of Akkub, the sons of Hatita, the sons of Shobai, one hundred and thirty-eight."
+    },
+    {
+     "h": "4991cf32",
+     "en": "The temple servants: the sons of Ziha, the sons of Hasupha, the sons of Tabbaoth,"
+    },
+    {
+     "h": "79b6eb4e",
+     "en": "the sons of Keros, the sons of Siaha, the sons of Padon,"
+    },
+    {
+     "h": "2a0978f6",
+     "en": "the sons of Lebanah, the sons of Hagabah, the sons of Shalmai,"
+    },
+    {
+     "h": "52d75b41",
+     "en": "the sons of Hanan, the sons of Giddel, the sons of Gahar,"
+    },
+    {
+     "h": "83632e4d",
+     "en": "the sons of Reaiah, the sons of Rezin, the sons of Nekoda,"
+    },
+    {
+     "h": "b834e623",
+     "en": "the sons of Gazzam, the sons of Uzza, the sons of Paseah,"
+    },
+    {
+     "h": "53cafad4",
+     "en": "the sons of Besai, the sons of Meunim, the sons of Nephishesim,"
+    },
+    {
+     "h": "002767a6",
+     "en": "the sons of Bakbuk, the sons of Hakupha, the sons of Harhur,"
+    },
+    {
+     "h": "1d182e81",
+     "en": "the sons of Bazlith, the sons of Mehida, the sons of Harsha,"
+    },
+    {
+     "h": "335f71b3",
+     "en": "the sons of Barkos, the sons of Sisera, the sons of Temah,"
+    },
+    {
+     "h": "4f8e0bb5",
+     "en": "the sons of Neziah, the sons of Hatipha."
+    },
+    {
+     "h": "3dbb3377",
+     "en": "The sons of the servants of Solomon: the sons of Sotai, the sons of Sophereth, the sons of Perida,",
+     "cmp": [
+      {
+       "w": "avdei shelomoh",
+       "note": "「所罗门的仆人」，指所罗门王时代起为王做事的人的后代。",
+       "en": "\"Solomon's servants\" are the descendants of those who had been in King Solomon's service."
+      }
+     ]
+    },
+    {
+     "h": "3a90f722",
+     "en": "the sons of Jaala, the sons of Darkon, the sons of Giddel,"
+    },
+    {
+     "h": "a6f8d739",
+     "en": "the sons of Shephatiah, the sons of Hattil, the sons of Pochereth-hazzebaim, the sons of Amon.",
+     "cmp": [
+      {
+       "w": "pokheret hatsvayim",
+       "note": "这是一个人名，字面意思是「捕羚羊的人」。",
+       "en": "This is a personal name, literally \"the gazelle trapper.\""
+      }
+     ]
+    },
+    {
+     "h": "79f8628b",
+     "en": "All the temple servants and the sons of the servants of Solomon were three hundred and ninety-two."
+    },
+    {
+     "h": "6b2f1d4d",
+     "en": "The following were those who came up from Tel-melah, Tel-harsha, Cherub, Addon, and Immer, but they could not prove their fathers' houses or their descent, whether they were of Israel:"
+    },
+    {
+     "h": "b23d63f4",
+     "en": "the sons of Delaiah, the sons of Tobiah, the sons of Nekoda, six hundred and forty-two."
+    },
+    {
+     "h": "fcb0e7eb",
+     "en": "Also from the priests: the sons of Hobaiah, the sons of Hakkoz, the sons of Barzillai, who had taken a wife from the daughters of Barzillai the Gileadite and was called by their name."
+    },
+    {
+     "h": "69d2a8ad",
+     "en": "These sought their registration among those enrolled in the genealogies, but it was not found, so they were excluded from the priesthood as unclean.",
+     "cmp": [
+      {
+       "w": "vayego'alu",
+       "note": "这个动词的意思是「被玷污」，指他们因为查不到家谱，被算作没有资格做祭司。",
+       "en": "The verb means \"were defiled\": since no record could be found they were counted as unfit for the priesthood."
+      }
+     ]
+    },
+    {
+     "h": "0ce3e5a8",
+     "en": "The governor told them that they were not to eat of the most holy things until a priest with Urim and Thummim should arise.",
+     "cmp": [
+      {
+       "w": "hatirshata",
+       "note": "「省长」这个词是波斯语的官衔，在这里指第一批回乡时的那位省长；原文没有写他的名字。",
+       "en": "The word is a Persian title for the governor; here it means the governor at the time of the first return, whose name the text does not give."
+      }
+     ]
+    },
+    {
+     "h": "894d5bfb",
+     "en": "The whole assembly together was forty-two thousand three hundred and sixty,"
+    },
+    {
+     "h": "78675d2f",
+     "en": "besides their male and female servants, of whom there were seven thousand three hundred and thirty-seven; and they had two hundred and forty-five male and female singers."
+    },
+    {
+     "h": "5182c4b4",
+     "en": "Their camels were four hundred and thirty-five, and donkeys six thousand seven hundred and twenty.",
+     "cmp": [
+      {
+       "w": "gemalim",
+       "note": "底本这一节只有骆驼和驴。以斯拉记第 2 章的名单里，还有马七百三十六匹、骡子二百四十五匹。本站只译底本有的。",
+       "en": "The Hebrew text used here has only camels and donkeys. The parallel list in Ezra chapter 2 also has 736 horses and 245 mules. This site translates only what its text has."
+      }
+     ]
+    },
+    {
+     "h": "f6e29ce3",
+     "en": "Some of the heads of fathers' houses gave to the work. The governor gave to the treasury one thousand darics of gold, fifty basins, and five hundred and thirty priests' garments."
+    },
+    {
+     "h": "eddd44aa",
+     "en": "And some of the heads of fathers' houses gave into the treasury of the work twenty thousand darics of gold and two thousand two hundred minas of silver."
+    },
+    {
+     "h": "e4d673e5",
+     "en": "And what the rest of the people gave was twenty thousand darics of gold, two thousand minas of silver, and sixty-seven priests' garments."
+    },
+    {
+     "h": "fc7a1e69",
+     "en": "So the priests, the Levites, the gatekeepers, the singers, some of the people, the temple servants, and all Israel lived in their towns. When the seventh month came, the people of Israel were in their towns.",
+     "cmp": [
+      {
+       "w": "hachodesh hashevi'i",
+       "note": "七月是犹太历里最重要的一个月：月初有吹号的节日，十日是赎罪日，十五日起是住棚节。下一章就从七月初一开始。这半句「到了七月，以色列人已经在各自的城里了」，和合本放在第 8 章 1 节的开头。",
+       "en": "The seventh month holds the busiest festivals of the Jewish year: a day of trumpet blasts at its start, the Day of Atonement on the tenth, and Booths from the fifteenth. The next chapter opens on its first day. The Chinese Union Version places the clause \"when the seventh month came, the people of Israel were in their towns\" at the start of 8:1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · Ezra reads the Law at the Water Gate and the people keep the Festival of Booths",
+   "no": 8,
+   "intro": "On the first day of the seventh month the people gather before the Water Gate, and the scribe Ezra reads the Law from dawn to midday while the Levites explain it. The people weep, but Nehemiah tells them to celebrate instead. The next day they find the command about booths and live in booths for seven days.",
+   "verses": [
+    {
+     "h": "17c9eb2a",
+     "en": "All the people gathered as one man into the square that was in front of the Water Gate. They told Ezra the scribe to bring the book of the Law of Moses, which the LORD had commanded Israel.",
+     "cmp": [
+      {
+       "w": "hashvi'i",
+       "note": "这一节的「七月」在原文里属于上一章末尾（7:73），和合本把它放到这一节开头。本站照底本，这一节不写月份，月份见下一节。",
+       "en": "The words \"the seventh month\" belong at the end of 7:73 in the Hebrew text; the Chinese Union Version moves them to the start of this verse. The translation follows the Hebrew and gives the month in verse 2."
+      }
+     ]
+    },
+    {
+     "h": "46db72e7",
+     "en": "On the first day of the seventh month Ezra the priest brought the Law before the assembly, both men and women and all who could understand what they heard."
+    },
+    {
+     "h": "0772f109",
+     "en": "He read from it in the square in front of the Water Gate from the light until midday, in the presence of the men and the women and those who could understand. The ears of all the people were toward the book of the Law."
+    },
+    {
+     "h": "e618a9be",
+     "en": "Ezra the scribe stood on a platform of wood that they had made for the purpose. Beside him on his right stood Mattithiah, Shema, Anaiah, Uriah, Hilkiah, and Maaseiah; and on his left Pedaiah, Mishael, Malchijah, Hashum, Hashbaddanah, Zechariah, and Meshullam.",
+     "cmp": [
+      {
+       "w": "migdal-etz",
+       "note": "「木台」字面是「木头的塔」，指一座用木头搭起来的高台。",
+       "en": "\"Platform\" is literally a \"tower of wood,\" a raised stand built of timber."
+      }
+     ]
+    },
+    {
+     "h": "a04468ed",
+     "en": "Ezra opened the book in the sight of all the people, for he was above all the people; and when he opened it all the people stood."
+    },
+    {
+     "h": "8200081a",
+     "en": "Ezra blessed the LORD, the great God, and all the people answered, \"Amen, Amen,\" lifting up their hands. Then they bowed their heads and worshiped the LORD with their faces to the ground."
+    },
+    {
+     "h": "1215bcd7",
+     "en": "Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, Pelaiah, and the Levites were causing the people to understand the Law, while the people stood in their place."
+    },
+    {
+     "h": "d95b2ea4",
+     "en": "They read in the book, in the Law of God, clearly; and they gave the sense, so that the people understood the reading.",
+     "cmp": [
+      {
+       "w": "meforash",
+       "note": "「念得分明」这个词，有人读成「分段」「译出来」，意思是把希伯来文译成百姓日常说的话（亚兰文），再讲解。也有人读成「清清楚楚」，本站取后一种。",
+       "en": "The word translated \"clearly\" is also read as \"with interpretation\" or \"translated,\" that is, rendered into the people's everyday Aramaic and then explained. The translation takes the plain meaning \"clearly.\""
+      }
+     ]
+    },
+    {
+     "h": "60c3316e",
+     "en": "Nehemiah, who was the governor, and Ezra the priest and scribe, and the Levites who taught the people said to all the people, \"This day is holy to the LORD your God; do not mourn or weep.\" For all the people wept as they heard the words of the Law."
+    },
+    {
+     "h": "89fafda4",
+     "en": "He said to them, \"Go, eat the fat and drink the sweet, and send portions to him for whom nothing is prepared, for this day is holy to our Lord. And do not be grieved, for the joy of the LORD is your strength.\"",
+     "cmp": [
+      {
+       "w": "ma'uzzekhem",
+       "note": "「力量」这个词也可以指「避难所」「保护」。「耶和华的喜乐」可以是耶和华自己的喜乐，也可以是人因耶和华而有的喜乐；和合本取后一种。",
+       "en": "The word for \"strength\" can also mean \"refuge\" or \"stronghold.\" \"The joy of the LORD\" can be the LORD's own joy or the joy people have in him; the Chinese Union Version takes the second."
+      }
+     ]
+    },
+    {
+     "h": "7c1b8614",
+     "en": "And the Levites quieted all the people, saying, \"Be still, for this day is holy; do not be grieved.\""
+    },
+    {
+     "h": "531a7bdd",
+     "en": "And all the people went their way to eat and drink and to send portions and to make great rejoicing, because they had understood the words that were declared to them."
+    },
+    {
+     "h": "681b396f",
+     "en": "On the second day the heads of fathers' houses of all the people, with the priests and the Levites, came together to Ezra the scribe in order to study the words of the Law."
+    },
+    {
+     "h": "1ddf9d3d",
+     "en": "And they found written in the Law that the LORD had commanded by Moses that the people of Israel should dwell in booths during the feast of the seventh month,",
+     "cmp": [
+      {
+       "w": "bassukkot",
+       "note": "「棚」是用树枝搭的临时住处。《利未记》第 23 章记着，七月十五日起守这个节，住七天的棚，是后来叫「住棚节」的节日。",
+       "en": "A \"booth\" is a temporary shelter made of branches. Leviticus 23 records this feast, kept from the fifteenth day of the seventh month with seven days in booths; it is the later \"Festival of Booths.\""
+      }
+     ]
+    },
+    {
+     "h": "616715f0",
+     "en": "and that they should proclaim and publish in all their cities and in Jerusalem, \"Go out to the hills and bring branches of olive, wild olive, myrtle, palm, and other leafy trees to make booths, as it is written.\"",
+     "cmp": [
+      {
+       "w": "'ale-'etz shemen",
+       "note": "「野橄榄树」字面是「油树」，通常认为指野橄榄或另一种出油的树。",
+       "en": "\"Wild olive\" is literally \"oil tree,\" usually understood as wild olive or some other oil-bearing tree."
+      }
+     ]
+    },
+    {
+     "h": "4bca93cc",
+     "en": "So the people went out and brought them and made booths for themselves, each on his roof, and in their courtyards and in the courts of the house of God, and in the square at the Water Gate and in the square at the Gate of Ephraim."
+    },
+    {
+     "h": "372792df",
+     "en": "And all the assembly of those who had returned from the captivity made booths and lived in the booths, for from the days of Joshua the son of Nun to that day the people of Israel had not done so. And there was very great rejoicing.",
+     "cmp": [
+      {
+       "w": "mimei Yeshua bin-Nun",
+       "note": "「约书亚」和第 7 节的「耶书亚」在原文是同一个名字。「从约书亚的日子起没有这样做过」，不一定是说七百多年里完全没人搭过棚；这句话的意思，通常理解为没有这样全体一起、这样欢乐地做过。",
+       "en": "\"Joshua\" is the same name as \"Jeshua\" in verse 7. \"From the days of Joshua the son of Nun\" is usually understood to mean that it had not been kept in this way, by the whole assembly and with such joy, not that no one had ever built a booth in all that time."
+      }
+     ]
+    },
+    {
+     "h": "fb9c10a2",
+     "en": "And day by day, from the first day to the last day, he read from the book of the Law of God. They kept the feast seven days, and on the eighth day there was a solemn assembly, according to the rule.",
+     "cmp": [
+      {
+       "w": "'atseret",
+       "note": "「圣会」原文是「聚集」「留住」，指节期最后放下工作、聚在一起的那一天。第八天的规定见《利未记》23:36。",
+       "en": "\"Solemn assembly\" is a word meaning a \"gathering\" or \"holding back,\" the closing day of the feast when work stops and people gather. The rule for the eighth day is in Leviticus 23:36."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · Fasting, confession, and the Levites' prayer",
+   "no": 9,
+   "intro": "On the twenty-fourth day the Israelites fast in sackcloth, separate themselves from foreigners, and confess their sins and their fathers' sins. The Levites lead a long prayer that goes from creation, Abraham, the exodus, the wilderness and the gift of the land through the people's repeated rebellion and rescue, and ends with the people now being slaves in that same land.",
+   "verses": [
+    {
+     "h": "f9a8ee8c",
+     "en": "On the twenty-fourth day of this month the people of Israel were assembled with fasting and in sackcloth and with earth on them."
+    },
+    {
+     "h": "ef349e0f",
+     "en": "And the seed of Israel separated themselves from all foreigners and stood and confessed their sins and the iniquities of their fathers."
+    },
+    {
+     "h": "9bcc052c",
+     "en": "And they stood in their place and read from the book of the Law of the LORD their God for a quarter of the day; and for another quarter they confessed and worshiped the LORD their God."
+    },
+    {
+     "h": "d447818e",
+     "en": "On the stairs of the Levites stood Jeshua, Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani; and they cried out with a loud voice to the LORD their God."
+    },
+    {
+     "h": "ab2eb20c",
+     "en": "Then the Levites, Jeshua, Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah, said, \"Stand up and bless the LORD your God from everlasting to everlasting. Blessed be your glorious name, which is exalted above all blessing and praise.",
+     "cmp": [
+      {
+       "w": "qumu barakhu",
+       "note": "从这一节起到第 37 节是一整篇祷告，原文没有说是谁在祷告。有些古希腊文抄本在第 6 节前加了「以斯拉说」。本站照底本，把整篇放在这几位利未人的话里，只在开头开引号、结尾收引号。",
+       "en": "From here to verse 37 the whole passage is one prayer, and the Hebrew does not say who prays. Some ancient Greek manuscripts add \"And Ezra said\" before verse 6. The translation follows the Hebrew and keeps the whole prayer inside the Levites' words, with one opening and one closing quotation mark."
+      }
+     ]
+    },
+    {
+     "h": "27b58a03",
+     "en": "You are the LORD, you alone. You have made heaven, the heaven of heavens, with all their host, the earth and all that is on it, the seas and all that is in them; and you give life to all of them; and the host of heaven worships you.",
+     "cmp": [
+      {
+       "w": "tseva'am",
+       "note": "「万军」字面是「军队」，指天上的一切；通常理解为日月星辰，也有人理解为天使，或者两样都包括。",
+       "en": "\"Host\" is literally \"army\" and means everything in the heavens; it is usually understood as sun, moon and stars, though some also include angels, or both."
+      }
+     ]
+    },
+    {
+     "h": "2ebce5b4",
+     "en": "You are the LORD, the God who chose Abram and brought him out of Ur of the Chaldeans and gave him the name Abraham."
+    },
+    {
+     "h": "3f3ac6cd",
+     "en": "You found his heart faithful before you, and made with him the covenant to give to his offspring the land of the Canaanite, the Hittite, the Amorite, the Perizzite, the Jebusite, and the Girgashite. And you have fulfilled your promise, for you are righteous."
+    },
+    {
+     "h": "48248ecd",
+     "en": "And you saw the affliction of our fathers in Egypt and heard their cry at the Red Sea,"
+    },
+    {
+     "h": "1a347dff",
+     "en": "and performed signs and wonders against Pharaoh and all his servants and all the people of his land, for you knew that they acted arrogantly against our fathers. And you made a name for yourself, as it is to this day."
+    },
+    {
+     "h": "619205c6",
+     "en": "And you divided the sea before them, so that they went through the midst of the sea on dry land, and you cast their pursuers into the depths, as a stone into mighty waters."
+    },
+    {
+     "h": "934192f5",
+     "en": "By a pillar of cloud you led them in the day, and by a pillar of fire in the night to light for them the way in which they should go."
+    },
+    {
+     "h": "a1123851",
+     "en": "You came down on Mount Sinai and spoke with them from heaven and gave them right rules and true laws, good statutes and commandments,"
+    },
+    {
+     "h": "c664816d",
+     "en": "and you made known to them your holy Sabbath and commanded them commandments and statutes and a law by Moses your servant."
+    },
+    {
+     "h": "7517463e",
+     "en": "You gave them bread from heaven for their hunger and brought water for them out of the rock for their thirst, and you told them to go in to possess the land that you had sworn to give them."
+    },
+    {
+     "h": "0ad367f9",
+     "en": "But they and our fathers acted arrogantly and stiffened their neck and did not listen to your commandments."
+    },
+    {
+     "h": "1275a36e",
+     "en": "They refused to obey and were not mindful of the wonders that you performed among them, but they stiffened their neck and appointed a leader in their rebellion to return to their slavery. But you are a God of forgiveness, gracious and merciful, slow to anger and abounding in steadfast love, and you did not forsake them.",
+     "cmp": [
+      {
+       "w": "bemiryam",
+       "note": "底本这里是「在他们的悖逆中」。不少希伯来文抄本和古译本是「在埃及」，读成「要回到埃及，回到他们作奴隶的地方」；和合本取这一种。本站照底本。这件事见《民数记》第 14 章第 4 节。",
+       "en": "The base text has \"in their rebellion.\" Many Hebrew manuscripts and ancient versions have \"in Egypt,\" giving \"to return to their slavery in Egypt,\" which the Chinese Union Version follows. The translation keeps the base text. The event is Numbers 14:4."
+      }
+     ]
+    },
+    {
+     "h": "b47bd886",
+     "en": "Even when they had made for themselves a calf of cast metal and said, 'This is your god who brought you up out of Egypt,' and had committed great blasphemies,",
+     "cmp": [
+      {
+       "w": "zeh 'eloheikha",
+       "note": "「这是你的神」的说法和《出埃及记》第 32 章第 4 节几乎一样，只是那里是「这些是你的神」（复数）。",
+       "en": "\"This is your god\" is almost the wording of Exodus 32:4, except that there it is plural: \"These are your gods.\""
+      }
+     ]
+    },
+    {
+     "h": "29a4aa70",
+     "en": "you in your great mercies did not forsake them in the wilderness. The pillar of cloud did not depart from them by day, to lead them in the way, nor the pillar of fire by night to light for them the way by which they should go."
+    },
+    {
+     "h": "6a2feba6",
+     "en": "You gave your good Spirit to instruct them and did not withhold your manna from their mouth and gave them water for their thirst."
+    },
+    {
+     "h": "238d429d",
+     "en": "Forty years you sustained them in the wilderness, and they lacked nothing; their clothes did not wear out and their feet did not swell."
+    },
+    {
+     "h": "cd585480",
+     "en": "And you gave them kingdoms and peoples and allotted to them every corner. So they took possession of the land of Sihon king of Heshbon and the land of Og king of Bashan.",
+     "cmp": [
+      {
+       "w": "lefe'ah",
+       "note": "「一块一块」这个词字面是「照边角」，意思不很确定，通常理解为把地分到各个角落、各个区域。",
+       "en": "\"Corner by corner\" translates a word that literally means \"to a corner\" and is of uncertain sense; it is usually understood as dividing the land region by region."
+      }
+     ]
+    },
+    {
+     "h": "ac054f15",
+     "en": "You multiplied their children as the stars of heaven, and you brought them into the land that you had told their fathers to enter and possess."
+    },
+    {
+     "h": "0d435eda",
+     "en": "So the descendants went in and possessed the land, and you subdued before them the inhabitants of the land, the Canaanites, and gave them into their hand, with their kings and the peoples of the land, to do with them as they would."
+    },
+    {
+     "h": "672cf68d",
+     "en": "And they captured fortified cities and a rich land, and took possession of houses full of all good things, cisterns already hewn, vineyards, olive orchards, and fruit trees in abundance. So they ate and were filled and became fat and delighted themselves in your great goodness."
+    },
+    {
+     "h": "e13cbd33",
+     "en": "Nevertheless they were disobedient and rebelled against you and cast your law behind their back and killed your prophets, who had warned them in order to turn them back to you, and they committed great blasphemies."
+    },
+    {
+     "h": "cb09312b",
+     "en": "Therefore you gave them into the hand of their enemies, who made them suffer. And in the time of their suffering they cried out to you and you heard them from heaven, and according to your great mercies you gave them saviors who saved them from the hand of their enemies.",
+     "cmp": [
+      {
+       "w": "moshi'im",
+       "note": "「拯救的人」就是《士师记》里的士师（以色列人还没有王的时候，领导百姓、带兵打仗的人）；这里没有用「士师」这个词。",
+       "en": "The \"saviors\" are the judges of the book of Judges; this prayer does not use the word \"judges.\""
+      }
+     ]
+    },
+    {
+     "h": "95d0bbb7",
+     "en": "But as soon as they had rest they did evil again before you, and you abandoned them to the hand of their enemies, so that they had dominion over them. Yet when they turned and cried to you, you heard from heaven, and many times you delivered them according to your mercies."
+    },
+    {
+     "h": "fbdc268f",
+     "en": "And you warned them in order to turn them back to your law. Yet they acted arrogantly and did not listen to your commandments, but sinned against your rules, by which a person shall live if he does them, and turned a stubborn shoulder and stiffened their neck and would not obey.",
+     "cmp": [
+      {
+       "w": "katef sorerat",
+       "note": "「转开肩膀」字面是「给了一个倔强的肩膀」，像牛不肯套上轭。",
+       "en": "\"Turned a stubborn shoulder\" is literally \"gave a stubborn shoulder,\" like an ox refusing the yoke."
+      }
+     ]
+    },
+    {
+     "h": "49a695dd",
+     "en": "Many years you bore with them and warned them by your Spirit through your prophets, yet they would not give ear. Therefore you gave them into the hand of the peoples of the lands."
+    },
+    {
+     "h": "8169f0b3",
+     "en": "Nevertheless, in your great mercies you did not make an end of them or forsake them, for you are a gracious and merciful God."
+    },
+    {
+     "h": "fc1858ed",
+     "en": "Now therefore, our God, the great, the mighty, and the awesome God, who keeps covenant and steadfast love, let not all the hardship seem little to you that has come upon us, upon our kings, our princes, our priests, our prophets, our fathers, and all your people, from the days of the kings of Assyria until this day."
+    },
+    {
+     "h": "28d3a726",
+     "en": "Yet you have been righteous in all that has come upon us, for you have dealt faithfully and we have acted wickedly."
+    },
+    {
+     "h": "091066dd",
+     "en": "Our kings, our princes, our priests, and our fathers have not kept your law or paid attention to your commandments and your warnings that you gave them."
+    },
+    {
+     "h": "64feeb87",
+     "en": "Even in their own kingdom, and amid your great goodness that you gave them, and in the large and rich land that you set before them, they did not serve you and did not turn from their evil deeds."
+    },
+    {
+     "h": "cc3fe2eb",
+     "en": "Behold, we are slaves this day; in the land that you gave to our fathers to enjoy its fruit and its good gifts, behold, we are slaves in it."
+    },
+    {
+     "h": "90a9faa0",
+     "en": "And its rich yield goes to the kings whom you have set over us because of our sins. They rule over our bodies and over our livestock as they please, and we are in great distress.\"",
+     "cmp": [
+      {
+       "w": "'avadim",
+       "note": "这是整篇祷告的结尾：从创造讲到「我们今天在这地上作奴仆」。这里的「王」通常理解为当时统治犹大的波斯王。",
+       "en": "This closes the prayer, which runs from creation to \"we are slaves this day in the land.\" The \"kings\" are usually understood as the Persian rulers who then governed Judah."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · The people sign a pledge to keep the Law",
+   "no": 10,
+   "intro": "The Israelites make a written pledge, and Nehemiah, the priests, the Levites, and the heads of the people sign it. All the people swear to keep the Law and promise: no marriage with the peoples of the land, no trade on the Sabbath, rest in the seventh year, and yearly gifts of silver, wood, first fruits, and tithes, so that the house of God is not neglected.",
+   "verses": [
+    {
+     "h": "6ba03717",
+     "en": "Because of all this we make a firm covenant in writing, and on the sealed document are the names of our princes, our Levites, and our priests.",
+     "cmp": [
+      {
+       "w": "'amanah",
+       "note": "这一章的节号比和合本多一：底本第 10 章第 1 节，就是和合本的 9:38；后面每一节都比和合本同一节号的内容晚一节（底本 10:2 是和合本 10:1，依此类推）。「签名」原文是「盖印」，古时用印章代替签字。「约定」这个词不是平常说的「约」，而是「可靠的、有保证的约定」。",
+       "en": "The verse numbers in this chapter run one ahead of the Chinese Union Version: Hebrew 10:1 is its 9:38, and every later verse here is one verse ahead of the same number there (Hebrew 10:2 is its 10:1, and so on). The word translated \"sign\" is literally \"seal\"; in that time a seal took the place of a signature. The word for \"covenant\" is not the usual berit but amanah, a \"firm, secure agreement.\""
+      }
+     ]
+    },
+    {
+     "h": "842fa512",
+     "en": "Those who sealed were Nehemiah the governor, the son of Hacaliah, and Zedekiah,"
+    },
+    {
+     "h": "fba501da",
+     "en": "Seraiah, Azariah, Jeremiah,"
+    },
+    {
+     "h": "07adcfe0",
+     "en": "Pashhur, Amariah, Malchijah,"
+    },
+    {
+     "h": "efda5f40",
+     "en": "Hattush, Shebaniah, Malluch,"
+    },
+    {
+     "h": "ef7247db",
+     "en": "Harim, Meremoth, Obadiah,"
+    },
+    {
+     "h": "b7c115a9",
+     "en": "Daniel, Ginnethon, Baruch,"
+    },
+    {
+     "h": "02651431",
+     "en": "Meshullam, Abijah, Mijamin,"
+    },
+    {
+     "h": "882180cc",
+     "en": "Maaziah, Bilgai, Shemaiah; these are the priests."
+    },
+    {
+     "h": "93e01102",
+     "en": "And the Levites: Jeshua the son of Azaniah, Binnui of the sons of Henadad, Kadmiel,"
+    },
+    {
+     "h": "7821f940",
+     "en": "and their brothers Shebaniah, Hodiah, Kelita, Pelaiah, Hanan,"
+    },
+    {
+     "h": "4440a983",
+     "en": "Mica, Rehob, Hashabiah,"
+    },
+    {
+     "h": "c3f48c5f",
+     "en": "Zaccur, Sherebiah, Shebaniah,"
+    },
+    {
+     "h": "c1cf81eb",
+     "en": "Hodiah, Bani, Beninu."
+    },
+    {
+     "h": "0b3aea26",
+     "en": "The heads of the people: Parosh, Pahath-moab, Elam, Zattu, Bani,"
+    },
+    {
+     "h": "fda4d957",
+     "en": "Bunni, Azgad, Bebai,"
+    },
+    {
+     "h": "367f0573",
+     "en": "Adonijah, Bigvai, Adin,"
+    },
+    {
+     "h": "eb07a273",
+     "en": "Ater, Hezekiah, Azzur,"
+    },
+    {
+     "h": "26cbbd56",
+     "en": "Hodiah, Hashum, Bezai,"
+    },
+    {
+     "h": "c0461640",
+     "en": "Hariph, Anathoth, Nebai,"
+    },
+    {
+     "h": "33035ff9",
+     "en": "Magpiash, Meshullam, Hezir,"
+    },
+    {
+     "h": "48afc3ad",
+     "en": "Meshezabel, Zadok, Jaddua,"
+    },
+    {
+     "h": "fce8b8d7",
+     "en": "Pelatiah, Hanan, Anaiah,"
+    },
+    {
+     "h": "cce67f60",
+     "en": "Hoshea, Hananiah, Hasshub,"
+    },
+    {
+     "h": "0a08e039",
+     "en": "Hallohesh, Pilha, Shobek,"
+    },
+    {
+     "h": "a34d1a7f",
+     "en": "Rehum, Hashabnah, Maaseiah,"
+    },
+    {
+     "h": "70ab18ce",
+     "en": "Ahijah, Hanan, Anan,"
+    },
+    {
+     "h": "49734947",
+     "en": "Malluch, Harim, Baanah."
+    },
+    {
+     "h": "6dfa21ca",
+     "en": "The rest of the people, the priests, the Levites, the gatekeepers, the singers, the temple servants, and all who have separated themselves from the peoples of the lands to the Law of God, their wives, their sons, and their daughters, all who have knowledge and understanding,",
+     "cmp": [
+      {
+       "w": "hanetinim",
+       "note": "「尼提宁」字面是「被给出的人」，指交给殿里、为祭司和利未人做杂务的人，《以斯拉记》第 2 章也有他们的名单。",
+       "en": "\"Temple servants\" (the Nethinim) are literally \"those given,\" people assigned to the temple to serve the priests and Levites; Ezra chapter 2 also lists them."
+      }
+     ]
+    },
+    {
+     "h": "43e81225",
+     "en": "join with their brothers, their nobles, and enter into a curse and an oath to walk in God's Law that was given by Moses the servant of God, and to observe and do all the commandments of the LORD our Lord and his rules and his statutes.",
+     "cmp": [
+      {
+       "w": "ba'alah u-vishvu'ah",
+       "note": "「咒誓」字面是「咒诅和誓言」：起誓的人说出，若违背就愿自己受咒诅。",
+       "en": "\"A curse and an oath\" is one act: the swearer calls down a curse on himself if he breaks the oath."
+      }
+     ]
+    },
+    {
+     "h": "257856b7",
+     "en": "We will not give our daughters to the peoples of the land or take their daughters for our sons.",
+     "cmp": [
+      {
+       "w": "'ammei ha'arets",
+       "note": "「这地的各民族」和下一节用的是同一个词。同一件事第 13 章第 23 到 27 节再讲。",
+       "en": "\"The peoples of the land\" is the same phrase as in the next verse. The matter returns in 13:23-27."
+      }
+     ]
+    },
+    {
+     "h": "446f98de",
+     "en": "And if the peoples of the land bring in goods or any grain on the Sabbath day to sell, we will not buy from them on the Sabbath or on a holy day. And we will forgo the crops of the seventh year and the exaction of every debt.",
+     "cmp": [
+      {
+       "w": "massa' khol-yad",
+       "note": "「债」字面是「每一只手上的担子」，指别人手里欠的债。「第七年」的规定见《出埃及记》第 23 章 10 到 11 节、《申命记》第 15 章；第七年田地歇着，欠债也免除。",
+       "en": "\"Debt\" is literally \"the burden of every hand,\" that is, what anyone owes. The seventh-year rules are in Exodus 23:10-11 and Deuteronomy 15: the land rests and debts are released."
+      }
+     ]
+    },
+    {
+     "h": "1f5712a0",
+     "en": "We also take on ourselves the obligation to give yearly a third of a shekel for the service of the house of our God:",
+     "cmp": [
+      {
+       "w": "sheloshit hashekel",
+       "note": "《出埃及记》第 30 章 13 节规定的是半舍客勒；这里是三分之一。",
+       "en": "Exodus 30:13 sets the sum at half a shekel; here it is a third."
+      }
+     ]
+    },
+    {
+     "h": "da86dc9a",
+     "en": "for the showbread, the regular grain offering, the regular burnt offering, the Sabbaths, the new moons, the appointed feasts, the holy things, and the sin offerings to make atonement for Israel, and for all the work of the house of our God."
+    },
+    {
+     "h": "82ee3d10",
+     "en": "We cast lots, the priests, the Levites, and the people, for the wood offering, to bring it into the house of our God, according to our fathers' houses, at appointed times, year by year, to burn on the altar of the LORD our God, as it is written in the Law."
+    },
+    {
+     "h": "94f58ee1",
+     "en": "We will bring the first fruits of our ground and the first fruits of all fruit of every tree, year by year, to the house of the LORD;"
+    },
+    {
+     "h": "d8c363e4",
+     "en": "also, as it is written in the Law, the firstborn of our sons and of our livestock, and the firstborn of our herds and flocks, to bring to the house of our God, to the priests who minister in the house of our God.",
+     "cmp": [
+      {
+       "w": "bekhorot baneinu",
+       "note": "按律法，头生的儿子不是真的交给祭司，是用钱赎回来（《民数记》第 18 章 15 到 16 节）；这一节只说「送到殿里」，没有讲怎样赎。",
+       "en": "By the Law a firstborn son is not actually given to the priest but redeemed with money (Numbers 18:15-16); this verse says only \"bring to the house\" and does not mention redemption."
+      }
+     ]
+    },
+    {
+     "h": "a243e95d",
+     "en": "And we will bring the first of our dough, and our contributions, the fruit of every tree, the wine and the oil, to the priests, to the chambers of the house of our God; and to the Levites the tithe of our ground, for it is the Levites who collect the tithes in all our towns where we labor.",
+     "cmp": [
+      {
+       "w": "'arisotenu",
+       "note": "「新磨的第一份面」这个词意思不确定：有人读成「粗磨的面」，有人读成「面团」，通常理解为收成里头一份做好的面。",
+       "en": "The word rendered \"the first of our dough\" is uncertain: some read \"coarse meal,\" some \"dough.\" It is usually understood as the first portion of the harvest made into flour or dough."
+      }
+     ]
+    },
+    {
+     "h": "21dbb4eb",
+     "en": "And the priest, the son of Aaron, shall be with the Levites when the Levites receive the tithes; and the Levites shall bring up the tithe of the tithe to the house of our God, to the chambers of the storehouse."
+    },
+    {
+     "h": "0412d4b4",
+     "en": "For the people of Israel and the sons of Levi are to bring the contribution of grain, wine, and oil to the chambers, where the vessels of the sanctuary are, as well as the priests who minister, and the gatekeepers and the singers. We will not neglect the house of our God."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · Lots for settling Jerusalem, and the lists of who lived where",
+   "no": 11,
+   "intro": "Jerusalem is thinly settled, so the leaders live in it and the rest cast lots to bring one in ten to live there; volunteers are blessed. Then the chapter lists who lived in Jerusalem, the heads of families, priests, Levites, and gatekeepers, and the towns and villages of Judah and Benjamin where the others lived.",
+   "verses": [
+    {
+     "h": "dd365ab0",
+     "en": "Now the leaders of the people lived in Jerusalem, and the rest of the people cast lots to bring one out of ten to live in Jerusalem the holy city, while nine-tenths remained in the other towns.",
+     "cmp": [
+      {
+       "w": "'ir haqodesh",
+       "note": "「圣城」字面是「圣洁的城」，这里指耶路撒冷。城墙已修好（第 6 章），但城里住的人还少；这一章讲的是怎样补足。",
+       "en": "\"The holy city\" is literally \"the city of holiness,\" meaning Jerusalem. The wall was finished (chapter 6) but the city was still thinly settled; this chapter tells how that was made up."
+      }
+     ]
+    },
+    {
+     "h": "bde16eaa",
+     "en": "And the people blessed all the men who willingly offered to live in Jerusalem."
+    },
+    {
+     "h": "6dbcf67c",
+     "en": "These are the heads of the province who lived in Jerusalem; but in the towns of Judah each lived on his own property in their towns: Israel, the priests, the Levites, the temple servants, and the descendants of Solomon's servants.",
+     "cmp": [
+      {
+       "w": "'avdei Shelomoh",
+       "note": "「所罗门的奴仆的后代」也列在《以斯拉记》第 2 章被掳后回来的人名单里，是一群世代在殿里做事的人。",
+       "en": "\"The descendants of Solomon's servants\" are also listed among the returned exiles in Ezra chapter 2, a group who served in the temple for generations."
+      }
+     ]
+    },
+    {
+     "h": "3fe2693d",
+     "en": "And in Jerusalem lived some of the sons of Judah and of the sons of Benjamin. Of the sons of Judah: Athaiah the son of Uzziah, son of Zechariah, son of Amariah, son of Shephatiah, son of Mahalalel, of the sons of Perez;"
+    },
+    {
+     "h": "f4c10c42",
+     "en": "and Maaseiah the son of Baruch, son of Col-hozeh, son of Hazaiah, son of Adaiah, son of Joiarib, son of Zechariah, son of the Shilonite."
+    },
+    {
+     "h": "9ef778b7",
+     "en": "All the sons of Perez who lived in Jerusalem were 468 valiant men."
+    },
+    {
+     "h": "a7f6f769",
+     "en": "And these are the sons of Benjamin: Sallu the son of Meshullam, son of Joed, son of Pedaiah, son of Kolaiah, son of Maaseiah, son of Ithiel, son of Jeshaiah,"
+    },
+    {
+     "h": "c5d153f9",
+     "en": "and after him Gabbai and Sallai, 928."
+    },
+    {
+     "h": "5029346a",
+     "en": "Joel the son of Zichri was their overseer, and Judah the son of Hassenuah was second over the city."
+    },
+    {
+     "h": "867efc7a",
+     "en": "Of the priests: Jedaiah the son of Joiarib, Jachin,"
+    },
+    {
+     "h": "7b91d8d7",
+     "en": "Seraiah the son of Hilkiah, son of Meshullam, son of Zadok, son of Meraioth, son of Ahitub, ruler of the house of God,",
+     "cmp": [
+      {
+       "w": "nagid",
+       "note": "「领袖」这个词，也可以读成「总管」，是管理上帝殿的人。它在原文里放在这串名字的末尾，字面上也可以指最后的亚希突；通常理解为指西莱雅。",
+       "en": "\"Ruler\" (nagid) can also be read as \"chief officer,\" the one in charge of the house of God. In the Hebrew it stands at the end of the string of names and could grammatically refer to the last of them, Ahitub; it is usually understood to refer to Seraiah."
+      }
+     ]
+    },
+    {
+     "h": "35d5947b",
+     "en": "and their brothers who did the work of the house, 822; and Adaiah the son of Jeroham, son of Pelaliah, son of Amzi, son of Zechariah, son of Pashhur, son of Malchijah,"
+    },
+    {
+     "h": "71d10346",
+     "en": "and his brothers, heads of fathers' houses, 242; and Amashsai the son of Azarel, son of Ahzai, son of Meshillemoth, son of Immer,"
+    },
+    {
+     "h": "a67ff33e",
+     "en": "and their brothers, mighty men of valor, 128; their overseer was Zabdiel the son of Haggedolim.",
+     "cmp": [
+      {
+       "w": "hagedolim",
+       "note": "「哈基多琳」是照和合本的写法，把它当作一个人名；这个词在希伯来文里是「大人物们」，所以也可以读成「撒巴第业，是大人物的儿子」。",
+       "en": "\"Haggedolim\" is treated here as a name, as in the Chinese Union Version; in Hebrew the word means \"the great ones,\" so it can also be read \"Zabdiel, the son of one of the great men.\""
+      }
+     ]
+    },
+    {
+     "h": "8f1e3edf",
+     "en": "And of the Levites: Shemaiah the son of Hasshub, son of Azrikam, son of Hashabiah, son of Bunni;"
+    },
+    {
+     "h": "964cdcd6",
+     "en": "and Shabbethai and Jozabad, of the chiefs of the Levites, who were over the outside work of the house of God;"
+    },
+    {
+     "h": "dba9d042",
+     "en": "and Mattaniah the son of Mica, son of Zabdi, son of Asaph, who was the leader who began the thanksgiving in prayer, and Bakbukiah, the second among his brothers; and Abda the son of Shammua, son of Galal, son of Jeduthun.",
+     "cmp": [
+      {
+       "w": "rosh hatehilla",
+       "note": "「领头的」字面是「开头的头」，通常理解为在祷告时起头、带领人称谢的人。",
+       "en": "\"The leader\" is literally \"the head of the beginning,\" usually understood as the one who starts the thanksgiving and leads the others in prayer."
+      }
+     ]
+    },
+    {
+     "h": "06441782",
+     "en": "All the Levites in the holy city were 284."
+    },
+    {
+     "h": "45de16b6",
+     "en": "The gatekeepers: Akkub, Talmon, and their brothers who kept watch at the gates, 172."
+    },
+    {
+     "h": "c17600f9",
+     "en": "The rest of Israel, the priests and the Levites, lived in all the towns of Judah, each on his inheritance."
+    },
+    {
+     "h": "fce91ccf",
+     "en": "But the temple servants lived on Ophel; Ziha and Gishpa were over the temple servants."
+    },
+    {
+     "h": "6552056d",
+     "en": "The overseer of the Levites in Jerusalem was Uzzi the son of Bani, son of Hashabiah, son of Mattaniah, son of Mica, of the sons of Asaph, the singers, over the work of the house of God."
+    },
+    {
+     "h": "93e82069",
+     "en": "For there was a command from the king concerning them, and a fixed provision for the singers, as each day required.",
+     "cmp": [
+      {
+       "w": "hammelekh",
+       "note": "「王」通常理解为波斯王；这是说王下了命令，供给歌唱的人每天的口粮。",
+       "en": "\"The king\" is usually understood as the Persian king; the verse says he gave an order that the singers be provided for day by day."
+      }
+     ]
+    },
+    {
+     "h": "4122b877",
+     "en": "And Pethahiah the son of Meshezabel, of the sons of Zerah the son of Judah, was at the king's side in all matters concerning the people."
+    },
+    {
+     "h": "0feb01ea",
+     "en": "And as for the villages with their fields, some of the people of Judah lived in Kiriath-arba and its villages, and in Dibon and its villages, and in Jekabzeel and its villages,",
+     "cmp": [
+      {
+       "w": "qiryat ha'arba'",
+       "note": "从这一节到第 35 节是一串地名：犹大人住在南边，从基列亚巴到别是巴；便雅悯人住在北边，从迦巴到罗德。「村庄」字面是「女儿」，指依附在大城旁边的小村。",
+       "en": "From here to verse 35 comes a string of place names: Judah in the south, from Kiriath-arba to Beersheba, and Benjamin in the north, from Geba to Lod. \"Villages\" is literally \"daughters,\" small settlements dependent on a larger town."
+      }
+     ]
+    },
+    {
+     "h": "a0b26fd2",
+     "en": "and in Jeshua and in Moladah and Beth-pelet,"
+    },
+    {
+     "h": "842c508e",
+     "en": "in Hazar-shual, in Beersheba and its villages,"
+    },
+    {
+     "h": "a33cdba8",
+     "en": "in Ziklag, in Meconah and its villages,"
+    },
+    {
+     "h": "c9e9af98",
+     "en": "in En-rimmon, in Zorah, in Jarmuth,"
+    },
+    {
+     "h": "883ebcd1",
+     "en": "Zanoah, Adullam, and their villages, Lachish and its fields, and Azekah and its villages. So they encamped from Beersheba to the Valley of Hinnom."
+    },
+    {
+     "h": "2e717013",
+     "en": "The people of Benjamin also lived from Geba onward, at Michmash, Aija, Bethel and its villages,"
+    },
+    {
+     "h": "7d1cf1f0",
+     "en": "Anathoth, Nob, Ananiah,"
+    },
+    {
+     "h": "dd58ff45",
+     "en": "Hazor, Ramah, Gittaim,"
+    },
+    {
+     "h": "311b2604",
+     "en": "Hadid, Zeboim, Neballat,"
+    },
+    {
+     "h": "50d91c81",
+     "en": "Lod, and Ono, the valley of craftsmen."
+    },
+    {
+     "h": "18089196",
+     "en": "And certain divisions of the Levites in Judah were joined to Benjamin.",
+     "cmp": [
+      {
+       "w": "machloqot",
+       "note": "这一节有两种通行读法：一种是犹大地里的几班利未人，改住到了便雅悯的地方；另一种是原来属犹大的几班，后来并入便雅悯。本站取后一种。",
+       "en": "Two readings are common: some Levite divisions from Judah settled in Benjamin's territory, or some divisions that had belonged to Judah were joined to Benjamin. The translation takes the second."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · Priests and Levites listed, and the dedication of the wall",
+   "no": 12,
+   "intro": "The chapter lists the priests and Levites who returned with Zerubbabel and Jeshua, and their descendants over several generations. Then the wall is dedicated: priests and Levites purify themselves, and Nehemiah leads the people in two processions on the wall that meet at the temple for sacrifices and rejoicing. Men are put in charge of the storerooms for the offerings.",
+   "verses": [
+    {
+     "h": "1a3a70e6",
+     "en": "These are the priests and the Levites who came up with Zerubbabel the son of Shealtiel, and with Jeshua: Seraiah, Jeremiah, Ezra,",
+     "cmp": [
+      {
+       "w": "'alu 'im-Zerubbavel",
+       "note": "所罗巴伯和耶书亚是第一批从巴比伦回到犹大的人的领头人，事见《以斯拉记》第 2 章。从这一节到第 11 节，是那时的祭司和利未人的名单，到押杜亚为止。",
+       "en": "Zerubbabel and Jeshua led the first group of exiles back from Babylon to Judah (Ezra chapter 2). Verses 1-11 list the priests and Levites of that time and the generations that followed, down to Jaddua."
+      }
+     ]
+    },
+    {
+     "h": "d08108bb",
+     "en": "Amariah, Malluch, Hattush,"
+    },
+    {
+     "h": "2286933d",
+     "en": "Shecaniah, Rehum, Meremoth,"
+    },
+    {
+     "h": "8d948e48",
+     "en": "Iddo, Ginnethoi, Abijah,"
+    },
+    {
+     "h": "8b56592f",
+     "en": "Mijamin, Maadiah, Bilgah,"
+    },
+    {
+     "h": "01d8d127",
+     "en": "Shemaiah, Joiarib, Jedaiah,"
+    },
+    {
+     "h": "54df29e6",
+     "en": "Sallu, Amok, Hilkiah, Jedaiah. These were the chiefs of the priests and of their brothers in the days of Jeshua."
+    },
+    {
+     "h": "7daa0978",
+     "en": "And the Levites: Jeshua, Binnui, Kadmiel, Sherebiah, Judah, and Mattaniah, who with his brothers was in charge of the songs of thanksgiving."
+    },
+    {
+     "h": "a37d8874",
+     "en": "And Bakbukiah and Unni their brothers stood opposite them in the watches of service."
+    },
+    {
+     "h": "c1ac98d6",
+     "en": "And Jeshua fathered Joiakim, and Joiakim fathered Eliashib, and Eliashib fathered Joiada,"
+    },
+    {
+     "h": "4e96f204",
+     "en": "And Joiada fathered Jonathan, and Jonathan fathered Jaddua."
+    },
+    {
+     "h": "8a833154",
+     "en": "And in the days of Joiakim the priests, heads of fathers' houses, were: of Seraiah, Meraiah; of Jeremiah, Hananiah;",
+     "cmp": [
+      {
+       "w": "lishraya",
+       "note": "从这一节到第 21 节，原文每一对是「属某某的，某某」，本站写成「某某家族的首领是某某」。前一个名字是第 1 到 7 节里的祭司（个别名字拼写略有不同），后一个名字是约雅金的时候那一家的首领。",
+       "en": "From this verse to verse 21, each pair reads \"of [priest], [name]\" in the Hebrew, written here as \"the head of the family of [priest] was [name].\" The first name is a priest from verses 1-7 (a few are spelled slightly differently), the second is the head of that priestly house in Joiakim's time."
+      }
+     ]
+    },
+    {
+     "h": "ddd760d9",
+     "en": "of Ezra, Meshullam; of Amariah, Jehohanan;"
+    },
+    {
+     "h": "4e12a205",
+     "en": "of Malluchi, Jonathan; of Shebaniah, Joseph;"
+    },
+    {
+     "h": "b3f829a6",
+     "en": "of Harim, Adna; of Meraioth, Helkai;"
+    },
+    {
+     "h": "8996225b",
+     "en": "of Iddo, Zechariah; of Ginnethon, Meshullam;"
+    },
+    {
+     "h": "c881a4e4",
+     "en": "of Abijah, Zichri; of Miniamin, no name given; of Moadiah, Piltai;"
+    },
+    {
+     "h": "d254119a",
+     "en": "of Bilgah, Shammua; of Shemaiah, Jehonathan;"
+    },
+    {
+     "h": "8c134eeb",
+     "en": "of Joiarib, Mattenai; of Jedaiah, Uzzi;"
+    },
+    {
+     "h": "14471fd9",
+     "en": "of Sallai, Kallai; of Amok, Eber;"
+    },
+    {
+     "h": "0e0b9888",
+     "en": "of Hilkiah, Hashabiah; of Jedaiah, Nethanel."
+    },
+    {
+     "h": "f0f1b3ef",
+     "en": "In the days of Eliashib, Joiada, Johanan, and Jaddua, the Levites were recorded as heads of fathers' houses; so also the priests, until the reign of Darius the Persian.",
+     "cmp": [
+      {
+       "w": "Daryavesh haparsi",
+       "note": "「大利乌」是哪一位波斯王，说法不一：有人认为是大利乌二世（约公元前 423 到 404 年在位），有人认为是大利乌三世（约公元前 336 到 331 年在位）。",
+       "en": "Which Persian king Darius is meant is disputed: some say Darius II (reigned about 423-404 BC), others Darius III (about 336-331 BC)."
+      }
+     ]
+    },
+    {
+     "h": "32b5b045",
+     "en": "The sons of Levi, heads of fathers' houses, were written in the Book of the Chronicles down to the days of Johanan the son of Eliashib.",
+     "cmp": [
+      {
+       "w": "sefer divrei hayamim",
+       "note": "「年代记」字面是「日子的事」，这个书名也是《历代志》的希伯来文书名。这里是不是指今天的《历代志》，不清楚，通常理解为另一份记录。",
+       "en": "\"Chronicles\" is literally \"matters of the days,\" which is also the Hebrew title of the biblical books of Chronicles. Whether those books are meant here is unclear; it is usually understood as a separate record."
+      }
+     ]
+    },
+    {
+     "h": "715ff3c5",
+     "en": "And the chiefs of the Levites: Hashabiah, Sherebiah, and Jeshua the son of Kadmiel, with their brothers opposite them, to praise and give thanks, as commanded by David the man of God, watch opposite watch.",
+     "cmp": [
+      {
+       "w": "mishmar le'ummat mishmar",
+       "note": "「一班对一班」是说两组人面对面轮流唱，像两队轮番应答。",
+       "en": "\"Watch opposite watch\" describes two groups standing face to face and singing in turn, answering each other."
+      }
+     ]
+    },
+    {
+     "h": "1cffe5e1",
+     "en": "Mattaniah, Bakbukiah, Obadiah, Meshullam, Talmon, and Akkub were gatekeepers standing watch at the storehouses of the gates."
+    },
+    {
+     "h": "4ee1758b",
+     "en": "These were in the days of Joiakim the son of Jeshua, son of Jozadak, and in the days of Nehemiah the governor and of Ezra the priest and scribe."
+    },
+    {
+     "h": "abe00246",
+     "en": "And at the dedication of the wall of Jerusalem they sought out the Levites from all their places to bring them to Jerusalem to celebrate the dedication with gladness, with thanksgivings and with singing, with cymbals, harps, and lyres."
+    },
+    {
+     "h": "6ebe8f80",
+     "en": "And the sons of the singers gathered together from the district surrounding Jerusalem and from the villages of the Netophathites,",
+     "cmp": [
+      {
+       "w": "bene hamsorerim",
+       "note": "和合本没有单独译这一节，把它的意思并进了下一节；原文这一节的句子没有结束，一直连到第 29 节。",
+       "en": "The Chinese Union Version has no separate verse here and runs this verse into the next; in the Hebrew the sentence does not end here but continues through verse 29."
+      }
+     ]
+    },
+    {
+     "h": "2381a061",
+     "en": "also from Beth-gilgal and from the fields of Geba and Azmaveth, for the singers had built themselves villages around Jerusalem."
+    },
+    {
+     "h": "fd4f6332",
+     "en": "And the priests and the Levites purified themselves, and they purified the people and the gates and the wall."
+    },
+    {
+     "h": "4fa331c8",
+     "en": "Then I brought up the leaders of Judah onto the wall and appointed two great choirs that gave thanks and went in procession. One went to the right on the wall toward the Dung Gate.",
+     "cmp": [
+      {
+       "w": "va'a'aleh",
+       "note": "从这一节起，尼希米又用「我」来讲了，是他自己的叙述（第 38、40 节也是）；前面这一章的名单和记述不是第一人称。",
+       "en": "From this verse Nehemiah again speaks in the first person, as in verses 38 and 40; the lists and accounts earlier in this chapter are not in the first person."
+      }
+     ]
+    },
+    {
+     "h": "a1840a61",
+     "en": "And after them went Hoshaiah and half of the leaders of Judah,"
+    },
+    {
+     "h": "0e626d3e",
+     "en": "and Azariah, Ezra, Meshullam,"
+    },
+    {
+     "h": "25a958ec",
+     "en": "Judah, Benjamin, Shemaiah, and Jeremiah,"
+    },
+    {
+     "h": "b64c9359",
+     "en": "and some of the priests' sons with trumpets: Zechariah the son of Jonathan, son of Shemaiah, son of Mattaniah, son of Micaiah, son of Zaccur, son of Asaph;"
+    },
+    {
+     "h": "2e1c3f06",
+     "en": "and his relatives, Shemaiah, Azarel, Milalai, Gilalai, Maai, Nethanel, Judah, and Hanani, with the musical instruments of David the man of God; and Ezra the scribe went before them."
+    },
+    {
+     "h": "c118a988",
+     "en": "At the Fountain Gate they went straight up the stairs of the city of David, at the ascent of the wall, above the house of David, to the Water Gate on the east."
+    },
+    {
+     "h": "a9453895",
+     "en": "The second choir went the other way, and I followed it, with half of the people, on the wall, above the Tower of the Ovens, to the Broad Wall,"
+    },
+    {
+     "h": "ef05ba52",
+     "en": "and above the Gate of Ephraim and by the Old Gate and the Fish Gate and the Tower of Hananel and the Tower of the Hundred, to the Sheep Gate; and they stopped at the Gate of the Guard."
+    },
+    {
+     "h": "f924bdeb",
+     "en": "So both choirs of those who gave thanks stood in the house of God, and I and half of the officials with me;"
+    },
+    {
+     "h": "6d8830e2",
+     "en": "and the priests Eliakim, Maaseiah, Miniamin, Micaiah, Elioenai, Zechariah, and Hananiah, with trumpets;"
+    },
+    {
+     "h": "7d5895de",
+     "en": "and Maaseiah, Shemaiah, Eleazar, Uzzi, Jehohanan, Malchijah, Elam, and Ezer. And the singers sang with Jezrahiah as their leader."
+    },
+    {
+     "h": "162c48c9",
+     "en": "And they offered great sacrifices that day and rejoiced, for God had made them rejoice with great joy; the women and children also rejoiced. And the joy of Jerusalem was heard far away."
+    },
+    {
+     "h": "97f4126d",
+     "en": "On that day men were appointed over the chambers for the stores, the contributions, the firstfruits, and the tithes, to gather into them the portions required by the Law for the priests and Levites from the fields of the towns, for Judah rejoiced over the priests and Levites who were serving."
+    },
+    {
+     "h": "31acdba9",
+     "en": "They performed the service of their God and the service of purification, and so did the singers and the gatekeepers, according to the command of David and his son Solomon."
+    },
+    {
+     "h": "1c251267",
+     "en": "For long ago in the days of David and Asaph there were leaders of the singers, and songs of praise and thanksgiving to God."
+    },
+    {
+     "h": "957cb31d",
+     "en": "And all Israel in the days of Zerubbabel and in the days of Nehemiah gave the daily portions for the singers and the gatekeepers; and they set apart what was for the Levites, and the Levites set apart what was for the sons of Aaron."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13 · Nehemiah's reforms after his return",
+   "no": 13,
+   "intro": "The people hear the Law read and separate foreigners from Israel. Nehemiah, after an absence, returns to find that a priest has given Tobiah a room in the temple, the Levites are unpaid, trade goes on during the Sabbath, and men have married foreign women. He deals with each in turn and several times asks God to remember him.",
+   "verses": [
+    {
+     "h": "0348421f",
+     "en": "On that day they read from the book of Moses in the hearing of the people, and in it was found written that no Ammonite or Moabite should ever enter the assembly of God,",
+     "cmp": [
+      {
+       "w": "'Ammoni u-Mo'avi",
+       "note": "这条规定在《申命记》第 23 章第 3 到 6 节。「上帝的会众」指以色列人聚集敬拜的团体。",
+       "en": "This rule is in Deuteronomy 23:3-6. \"The assembly of God\" means the gathered community of Israel."
+      }
+     ]
+    },
+    {
+     "h": "d1e0dbb4",
+     "en": "because they did not meet the people of Israel with bread and water, but hired Balaam against them to curse them; yet our God turned the curse into a blessing."
+    },
+    {
+     "h": "c7b4ecbb",
+     "en": "When they heard the Law, they separated from Israel all those of mixed descent.",
+     "cmp": [
+      {
+       "w": "'erev",
+       "note": "「混杂的人」这个词，是《出埃及记》第 12 章 38 节同去的「杂族的人」用的那一个词，指不是以色列血统、混在百姓里的人。这一节没有说具体分出去了哪些人，怎样分。",
+       "en": "\"Those of mixed descent\" uses the word that describes the \"mixed multitude\" who left Egypt with Israel in Exodus 12:38, people not of Israelite descent living among the people. The verse does not say which people were separated or how."
+      }
+     ]
+    },
+    {
+     "h": "bdc90ddf",
+     "en": "Now before this, Eliashib the priest, who was appointed over the chambers of the house of our God, and who was related to Tobiah,"
+    },
+    {
+     "h": "08b11060",
+     "en": "prepared for him a large chamber where previously they had put the grain offering, the frankincense, the vessels, and the tithes of grain, wine, and oil, which were commanded for the Levites, the singers, and the gatekeepers, and the contributions for the priests."
+    },
+    {
+     "h": "847b38e4",
+     "en": "While all this was taking place I was not in Jerusalem, for in the thirty-second year of Artaxerxes king of Babylon I had gone to the king. And after some time I asked leave of the king.",
+     "cmp": [
+      {
+       "w": "bishnat shloshim ushtayim",
+       "note": "亚达薛西三十二年约是公元前 432 年；这一节说尼希米当年回到王那里，所以他这次不在耶路撒冷的时间，没有写明多长。",
+       "en": "The thirty-second year of Artaxerxes is about 432 BC. Nehemiah had gone back to the king, and the text does not say how long he was away."
+      }
+     ]
+    },
+    {
+     "h": "c172bca6",
+     "en": "and I came to Jerusalem and then discovered the evil that Eliashib had done for Tobiah, preparing a chamber for him in the courts of the house of God."
+    },
+    {
+     "h": "9b9965bc",
+     "en": "And I was very angry, and I threw all the household furniture of Tobiah out of the chamber."
+    },
+    {
+     "h": "ef41c3c1",
+     "en": "Then I gave orders, and they cleansed the chambers, and I brought back there the vessels of the house of God, with the grain offering and the frankincense."
+    },
+    {
+     "h": "43354335",
+     "en": "I also found out that the portions of the Levites had not been given to them, so that the Levites and the singers, who did the work, had fled each to his field."
+    },
+    {
+     "h": "e5614b36",
+     "en": "So I confronted the officials and said, \"Why is the house of God forsaken?\" And I gathered them and set them in their stations."
+    },
+    {
+     "h": "71c606bb",
+     "en": "Then all Judah brought the tithe of the grain, wine, and oil into the storehouses."
+    },
+    {
+     "h": "c8001024",
+     "en": "And I appointed as treasurers over the storehouses Shelemiah the priest, Zadok the scribe, and Pedaiah of the Levites, and as their assistant Hanan the son of Zaccur, son of Mattaniah, for they were counted faithful, and their duty was to distribute to their brothers."
+    },
+    {
+     "h": "c3a77e72",
+     "en": "Remember me, O my God, concerning this, and do not wipe out my good deeds that I have done for the house of my God and for its services."
+    },
+    {
+     "h": "3b516efe",
+     "en": "In those days I saw in Judah people treading winepresses on the Sabbath, and bringing in heaps of grain and loading them on donkeys, and also wine, grapes, figs, and all kinds of loads, which they brought into Jerusalem on the Sabbath day. And I warned them on the day when they sold food."
+    },
+    {
+     "h": "90ee1f95",
+     "en": "Tyrians also, who lived in the city, brought in fish and all kinds of goods and sold them on the Sabbath to the people of Judah, and in Jerusalem."
+    },
+    {
+     "h": "c928c80e",
+     "en": "Then I confronted the nobles of Judah and said to them, \"What is this evil thing that you are doing, profaning the Sabbath day?"
+    },
+    {
+     "h": "8d8fde82",
+     "en": "Did not your fathers act in this way, and did not our God bring all this disaster on us and on this city? Now you are bringing more wrath on Israel by profaning the Sabbath.\"",
+     "cmp": [
+      {
+       "w": "lechalel et-hashabbat",
+       "note": "「亵渎」这个词字面是「把圣的当作平常」。尼希米把眼前的事同祖先时代降下的灾祸连在一起，通常理解为指被掳（参看第 9 章第 30 节、第 32 节）。",
+       "en": "\"Profane\" literally means to treat what is holy as common. Nehemiah links what is happening to the disaster that fell in his ancestors' time, usually understood as the exile (compare 9:30 and 9:32)."
+      }
+     ]
+    },
+    {
+     "h": "fd504727",
+     "en": "As soon as it began to grow dark at the gates of Jerusalem before the Sabbath, I commanded that the doors should be shut and gave orders that they should not be opened until after the Sabbath. And I stationed some of my servants at the gates, so that no load might be brought in on the Sabbath day."
+    },
+    {
+     "h": "dadacf5e",
+     "en": "Then the merchants and sellers of all kinds of wares lodged outside Jerusalem once or twice."
+    },
+    {
+     "h": "9612938e",
+     "en": "But I warned them and said to them, \"Why do you lodge outside the wall? If you do so again, I will lay hands on you.\" From that time on they did not come on the Sabbath."
+    },
+    {
+     "h": "66c1e104",
+     "en": "And I commanded the Levites that they should purify themselves and come and guard the gates, to keep the Sabbath day holy. Remember this also in my favor, O my God, and spare me according to the greatness of your steadfast love."
+    },
+    {
+     "h": "690e2b0f",
+     "en": "In those days also I saw the Jews who had married women of Ashdod, Ammon, and Moab."
+    },
+    {
+     "h": "9dc86676",
+     "en": "And half of their children spoke the language of Ashdod, and they could not speak the language of Judah, but only the language of each people.",
+     "cmp": [
+      {
+       "w": "yehudit",
+       "note": "「犹大话」就是犹大人说的话，通常指希伯来文。这里的「一半」，原文也可以读成「有一半的话」，意思是孩子一句话里一半是亚实突话。",
+       "en": "\"The language of Judah\" (Yehudit) is the speech of Judah, usually understood as Hebrew. \"Half\" could also be read as half of what they said, so that their speech was half Ashdodite."
+      }
+     ]
+    },
+    {
+     "h": "c576a081",
+     "en": "And I confronted them and cursed them and beat some of them and pulled out their hair, and I made them take an oath in the name of God: \"You shall not give your daughters to their sons, nor take their daughters for your sons or for yourselves.",
+     "cmp": [
+      {
+       "w": "'im-titnu",
+       "note": "这一句是起誓的话，原文用的是一种「如果……就愿……」的誓语形式，意思是不可以。起誓的话到哪里结束、尼希米自己的责备从哪里开始，原文没有标记；本站把第 25 到 27 节放在同一段引号里。",
+       "en": "This is the oath itself, in a form that literally says \"if you give... \" and means \"you shall not.\" The Hebrew does not mark where the oath ends and Nehemiah's own rebuke begins; here verses 25 to 27 are kept in one quotation."
+      }
+     ]
+    },
+    {
+     "h": "5086ed9d",
+     "en": "Did not Solomon king of Israel sin on account of such women? Among many nations there was no king like him, and he was beloved by his God, and God made him king over all Israel; nevertheless, foreign women made even him sin."
+    },
+    {
+     "h": "4079b77e",
+     "en": "Shall it then be heard of you that you do all this great evil and are unfaithful to our God by marrying foreign women?\""
+    },
+    {
+     "h": "9bed28df",
+     "en": "And one of the sons of Joiada, the son of Eliashib the high priest, was son-in-law to Sanballat the Horonite; therefore I chased him away from me.",
+     "cmp": [
+      {
+       "w": "chatan leSanballat",
+       "note": "参巴拉是反对修城墙的人之一（第 2、4、6 章）。「和伦人」通常理解为来自北边的伯和仑一带的人。",
+       "en": "Sanballat was one of those who opposed the building of the wall (chapters 2, 4, 6). \"The Horonite\" is usually understood to mean from Beth-horon in the north."
+      }
+     ]
+    },
+    {
+     "h": "8332881d",
+     "en": "Remember them, O my God, because they have desecrated the priesthood and the covenant of the priesthood and the Levites."
+    },
+    {
+     "h": "eea6c49b",
+     "en": "Thus I cleansed them from everything foreign, and I established the duties of the priests and Levites, each in his work;"
+    },
+    {
+     "h": "09ff5668",
+     "en": "and I provided for the wood offering at appointed times, and for the firstfruits. Remember me, O my God, for good.",
+     "cmp": [
+      {
+       "w": "zokhrah-li 'elohai letovah",
+       "note": "全书最后一句是祷告。尼希米在这卷书里多次这样求上帝记念他（5:19、13:14、13:22 和这一节）。",
+       "en": "The book ends on a prayer. Nehemiah asks God several times in this book to remember him (5:19, 13:14, 13:22, and here)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Book of Nehemiah",
+ "summary": "A book of the Hebrew Bible, the scripture of Judaism and also the Christian Old Testament. In the fifth century BCE Nehemiah, cupbearer to the king of Persia, is sent to Jerusalem, rebuilds its broken wall in fifty-two days against threats and schemes, and as governor works to bring the people back to the law. Most of it is told by Nehemiah himself as \"I.\" 13 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《尼希米记》是希伯来文圣经里的一卷。这部圣经是犹太教的经书（犹太人叫它「塔纳赫」），也是基督教圣经的前一大半，基督徒叫它「旧约」。书里讲的是公元前 5 世纪的事：以色列人的国家早已亡了，一部分人被掳到巴比伦，后来波斯帝国取代巴比伦，准许他们回耶路撒冷。可是一百多年过去，耶路撒冷的城墙还是塌的。尼希米是波斯王的近臣，他向王请假回去，带着大家把城墙修好，又当了省长，整顿城里的人的生活和敬拜。全书 13 章：前 7 章讲修墙和安排城里的事，第 8 到 10 章讲百姓聚在一起听人读律法、认罪、立约，后 3 章讲人口、祭司的名单、城墙奉献和尼希米后来的整顿。在希伯来文圣经里，这卷书和《以斯拉记》合成一卷书；基督教的圣经把它们分成两卷。"
+  },
+  {
+   "q": "谁写的，什么时候写的",
+   "a": "书的第一句是「这是哈迦利亚的儿子尼希米的话」。书里大段是尼希米用「我」写的回忆（第 1 到 7 章、第 12 章后半的一段、第 13 章大半），传统上认为这些是他自己写的。整卷书（连同《以斯拉记》）现在的样子，不少学者认为是后来的编者编成的，年代约在公元前 4 世纪。书里的年份是波斯王亚达薛西在位的年数：第二十年约是公元前 445 年，第三十二年约是公元前 433 年。作者和年代的说法不一，本站只照录，不判断。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "大半是尼希米用「我」讲自己的事。他的叙述照第一人称译，不加引号；只有他转述别人的话、人物对话、他对别人说的话和长篇祷告才用「」。第 8 章起，叙述常常改成第三人称，讲祭司和文士以斯拉（读律法的人）、利未人和百姓；第 9 章是利未人带领的一篇长祷告。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是名单：第 3 章写谁修了城墙的哪一段，第 7 章写第一批回乡的人的家族和数目，第 10、11、12 章也各有名单。本站逐节照译，没有省略，读不下去时可以略读。二是尼希米的祷告：他常在事情中间插一句短短的祷告，如「我的上帝啊，求你记得我」，这是原文的写法。三是和合本与希伯来文的节号在几处不一样，第 3 章末和第 4 章最明显，那里已经按希伯来文的节号译并写明。四是书里有几件争论大的事，例如不许与外族人通婚、不许在安息日做买卖，本站照原文译，不评论。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "省长",
+     "波斯帝国派到一个省里管事的官。尼希米被派为犹大省的省长。"
+    ],
+    [
+     "被掳",
+     "被巴比伦王掳到外国。书里说的「被掳的人」，指后来又回到犹大的那些人和他们的后代。"
+    ],
+    [
+     "以色列人、犹大人",
+     "都指这群人。「犹大人」也常写成「犹太人」，这里照和合本写犹大人。"
+    ],
+    [
+     "利未人",
+     "利未支派的人，专管殿里的事。"
+    ],
+    [
+     "尼提宁",
+     "在殿里做杂役的人。"
+    ],
+    [
+     "约",
+     "双方郑重立下、不能反悔的约定。书里先是上帝和以色列人立的约，第 10 章百姓又自己立约，答应遵守律法。"
+    ],
+    [
+     "安息日",
+     "每周第七天，不做工。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "从第 1 章顺着读：尼希米听说城墙破了，向上帝祷告，向王请求，到了耶路撒冷夜里察看城墙（第 1、2 章），这是整卷书的起头。第 4 到 6 章讲修墙时外面的威胁和里面的纠纷。第 8 章讲百姓聚集听人读律法。名单多的章（3、7、10、11、12）可以先翻过，等想查某一家或某一道城门时再回来读。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "Nehemiah is a book of the Hebrew Bible. That Bible is the scripture of Judaism (Jews call it the Tanakh) and also the first and larger part of the Christian Bible, which Christians call the Old Testament. The events belong to the fifth century BCE. The Israelite kingdom had long since fallen and many people had been taken captive to Babylon; later the Persian empire replaced Babylon and allowed them to return to Jerusalem. More than a century on, Jerusalem's wall was still in ruins. Nehemiah, a trusted servant of the Persian king, asks leave to go, leads the rebuilding of the wall, and as governor reorders the city's life and worship. The book has 13 chapters: chapters 1 to 7 tell the rebuilding and the arrangements for the city; chapters 8 to 10 tell how the people gather to hear the law read, confess, and make a covenant; the last three give lists of settlers and priests, the dedication of the wall, and Nehemiah's later reforms. In the Hebrew Bible this book and Ezra form one book; the Christian Bible divides them into two."
+  },
+  {
+   "q": "Who wrote it, and when",
+   "a": "The first line reads, \"The words of Nehemiah son of Hacaliah.\" Large parts are Nehemiah's memoir in the first person (chapters 1 to 7, part of the second half of chapter 12, and most of chapter 13), and tradition holds that he wrote them himself. As for the whole book together with Ezra in its present form, many scholars hold that it was put together by a later editor, around the fourth century BCE. The dates in the book are the regnal years of the Persian king Artaxerxes: his twentieth year is about 445 BCE and his thirty-second about 433 BCE. Views on authorship and date differ, and this site only reports them."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Much of the book is Nehemiah telling his own story as \"I.\" In this translation his narration has no quotation marks; marks are used only when he reports what others said, for dialogue, for what he says to others, and for long prayers. From chapter 8 the narration often turns to the third person, about the priest and scribe Ezra (who reads the law), the Levites and the people; chapter 9 is a long prayer led by the Levites."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, lists: chapter 3 names who repaired which stretch of the wall, chapter 7 lists the families of the first returnees with their numbers, and chapters 10, 11 and 12 have lists too. This site translates them verse by verse without cutting any; skim them if they wear you out. Second, Nehemiah's prayers: he often breaks into a short prayer in the middle of events, such as \"Remember me, O my God,\" as the Hebrew does. Third, verse numbers in the Chinese Union Version differ from the Hebrew in a few places, most clearly at the end of chapter 3 and in chapter 4; the translation follows the Hebrew numbering and says so. Fourth, the book has a few hotly disputed matters, such as the ban on marriage with foreigners and on trading on the sabbath. The text is translated as it stands, without comment."
+  },
+  {
+   "q": "Words you will keep meeting",
+   "a": "These come up again and again.",
+   "terms": [
+    [
+     "Governor",
+     "The official the Persian empire set over a province. Nehemiah is made governor of Judah."
+    ],
+    [
+     "Captivity",
+     "Being carried off to a foreign land by the king of Babylon. \"Those from the captivity\" are the people who later returned to Judah, and their descendants."
+    ],
+    [
+     "Israel, Judah, Jews",
+     "All refer to this one people. \"Jews\" is the same word as \"people of Judah.\""
+    ],
+    [
+     "Levites",
+     "Members of the tribe of Levi, who looked after the work of the temple."
+    ],
+    [
+     "Temple servants",
+     "People who did the lower work of the temple (in Hebrew, Nethinim, \"those given\")."
+    ],
+    [
+     "Covenant",
+     "A solemn agreement that cannot be taken back. In this book God's covenant with Israel is recalled, and in chapter 10 the people make their own, promising to keep the law."
+    ],
+    [
+     "Sabbath",
+     "The seventh day of the week, a day without work."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Start at chapter 1 and read on: Nehemiah hears the wall is broken, prays, asks the king, and inspects the wall by night in chapter 2. Chapters 4 to 6 tell of the threats from outside and the quarrels inside. Chapter 8 tells how the people gather to hear the law read. The list-heavy chapters (3, 7, 10, 11, 12) can be skimmed on a first reading and returned to when you want to look up a family or a gate."
+  }
+ ],
+ "compare": [
+  "希伯来文原文用的是列宁格勒抄本（公元 1008 年前后抄成，现存最早的完整希伯来文圣经抄本）的电子版 Unicode/XML Leningrad Codex。页面上显示的是只带元音点的那一档：经文本身没有动，去掉的是吟诵用的重音号、排版用的分段记号和校注记号。罗马转写是本站按一套简易规则机械生成的，接近今天的读法，不分元音长短，个别词的读音机械判断不出来。希伯来文从右往左写。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，把谁在说话写清楚。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号，两版对着看就知道哪些是补的。白话、英文和所有说明都是 AI 从希伯来文译写的，没有经过圣经学者、教会或犹太教学者审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。",
+  "这一卷的节号有几处和合本与希伯来文不一样。第 3 章末六节（3:33–38）在和合本里是第 4 章的 1 到 6 节，所以希伯来文的第 4 章只有 17 节，和合本有 23 节；此外，第 7 章从 68 节起希伯来文比和合本少一节（和合本多了一节讲马和骡子），所以希伯来文第 7 章有 72 节、和合本 73 节；希伯来文第 10 章 1 节是和合本的 9:38，所以希伯来文第 9 章有 37 节、和合本 38 节，第 10 章 40 节、和合本 39 节。本站照希伯来文的节号，并在对照栏里对好和合本的那一节，写明了出入。",
+  "和合本有几个词和原文的意思有出入，本站照原文译，并在那一节下面写明：例如第 3 章 8 节的「银匠」，原文指冶炼金属的人，本站译「金匠」；第 7 章 68 节的「马七百三十六匹、骡子二百四十五匹」，本站用的底本这一节没有。这一卷的叙述大半是尼希米用「我」写的，译文照第一人称写，不加引号；人物对话、他对别人说的话和长篇祷告才用「」。"
+ ],
+ "compareEn": [
+  "The Hebrew is the Leningrad Codex (copied about 1008 CE, the oldest complete manuscript of the Hebrew Bible) in its electronic edition, the Unicode/XML Leningrad Codex. The page shows the text with vowel points only: the wording is untouched; what is left out are the cantillation accents, the paragraph markers and the editors' note marks. The romanization is generated mechanically by a simple set of rules close to modern pronunciation; it does not mark vowel length, and a few words cannot be resolved mechanically. Hebrew is written from right to left.",
+  "The plain-Chinese version is written for readers who have never opened a Bible: everyday words, and it is made clear who is speaking. Words that are not in the Hebrew but are needed to follow it are always in round brackets; what is in brackets is the usual explanation, not scripture. The English stays close to the wording and adds no brackets, so comparing the two shows what was supplied. The Chinese, the English and all the notes were written by AI from the Hebrew and have not been reviewed by biblical scholars, a church or Jewish scholars.",
+  "The comparison column is the Chinese Union Version of 1919, taken from Wikisource and converted to simplified characters, with its original punctuation. Wikisource carries the edition that calls God Shén; the plain-Chinese column writes Shàngdì.",
+  "Verse numbers in this book differ in places between the Chinese Union Version and the Hebrew. The last six verses of chapter 3 (3:33 to 3:38) are verses 1 to 6 of chapter 4 in the Chinese Union Version, so chapter 4 has 17 verses in the Hebrew and 23 there; from 7:68 the Hebrew runs one verse behind (the Union Version has an extra verse on horses and mules), so chapter 7 has 72 verses in the Hebrew and 73 there; Hebrew 10:1 is 9:38 in the Union Version, so chapter 9 has 37 verses in the Hebrew and 38 there, and chapter 10 has 40 against 39. This site follows the Hebrew numbering, lines up the matching Chinese Union Version verse in the comparison column, and says so where they differ.",
+  "In a few places the Union Version differs from the sense of the Hebrew, and this site follows the Hebrew and says so under the verse: for example \"silversmith\" in 3:8, where the Hebrew means one who smelts metal and this site writes \"goldsmith,\" and the \"736 horses and 245 mules\" in 7:68, which the Hebrew text used here does not have. Most of the book is Nehemiah telling his own story as \"I\"; the translation does so without quotation marks, and uses them only for dialogue, for what he says to others, and for long prayers."
+ ]
+}
