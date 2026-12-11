@@ -23,6 +23,7 @@
   --mono: var(--sans); /* 标签也用 MiSans,靠字距和小字号区分;变量名留着,用它的地方很多 */
   --deva: 'MiSansDevanagari VF', 'MiSansDevanagari', 'Kohinoor Devanagari', 'Noto Sans Devanagari', sans-serif;
   --latn: 'Inter', 'MiSans VF', ui-sans-serif, system-ui, sans-serif; /* 罗马转写:要带点的字母齐全 */
+  --hebrew: 'Frank Ruhl Libre', 'SBL Hebrew', 'Ezra SIL', 'Times New Roman', 'Arial Hebrew', serif;
   --arabic: 'Amiri Quran', 'Amiri', 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', serif;
 }
 @media (prefers-color-scheme: dark) {
@@ -790,6 +791,7 @@ main { overflow-x: clip; }
 /* 阿拉伯文原文:从右到左,字要大、行要松,读音符号才不挤 */
 /* 希腊文原文:MiSans 没有带气号、重音的希腊字母,用已经在加载的 Inter(转写那一行也是它) */
 .deva[lang='grc'], .book-page .deva[lang='grc'] { font-family: var(--latn); font-size: 1.14rem; line-height: 1.85; overflow-wrap: anywhere; }
+.deva[lang='he'], .book-page .deva[lang='he'] { direction: rtl; text-align: start; font-family: var(--hebrew); font-size: 1.5rem; line-height: 2.1; color: var(--ink); overflow-wrap: anywhere; }
 .deva[lang='ar'], .book-page .deva[lang='ar'] { direction: rtl; text-align: start; font-family: var(--arabic); font-size: 1.7rem; line-height: 2.5; color: var(--ink); overflow-wrap: anywhere; }
 /* 第一段的第一个字放大(只中文、英文正文) */
 .verse:first-child .zh-text::first-letter, body[data-lang='en'] .verse:first-child .en-text::first-letter {

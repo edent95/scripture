@@ -10,12 +10,13 @@ const OUT = process.env.OUT_DIR;
 const { build, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
 const { arTranslit } = await import('../scripts/ar-translit.mjs');
 const { grcTranslit } = await import('../scripts/grc-translit.mjs');
+const { heTranslit } = await import('../scripts/he-translit.mjs');
 const { startServer } = await import('../scripts/serve.mjs');
 const { iastToDeva } = await import('../scripts/iast-to-deva.mjs');
 
 test('梵文、巴利文、文言、希腊文、阿拉伯文书架三十二部全部通过校验', () => {
   const books = loadBooks();
-  assert.equal(books.length, 60);
+  assert.equal(books.length, 61);
 });
 
 test('罗马转写转天城体：复合词连字符不断开、词间保留半音符、句读转成 । ॥', () => {
@@ -394,6 +395,15 @@ test('导读：每部书有「读之前先知道这几件事」，多章书每�
   }
 });
 
+test('希伯来文转写：简易写法，叠音写两遍，上帝的名字写 YHWH，重音号和分段记号不转写', () => {
+  assert.equal(heTranslit('בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ׃'), "bereshit bara elohim et hashamayim ve'et ha'arets.");
+  assert.equal(heTranslit('בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃ פ'), "bereshit bara elohim et hashamayim ve'et ha'arets.");
+  assert.equal(heTranslit('וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם׃'), 'veruach elohim merachefet al-pene hammayim.');
+  assert.equal(heTranslit('וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ'), "vayyomer elohim yehi raqia'");
+  assert.equal(heTranslit('אֶת־כָּל־עֵשֶׂב וּבְכָל־הָאָרֶץ לְאָכְלָה'), "et-kol-esev uvekhol-ha'arets le'okhla");
+  assert.equal(heTranslit('יְהוָה אֱלֹהִים לַיהוָה'), 'YHWH elohim la-YHWH');
+});
+
 test('字体：全站只引 MiSans（转写另用 Inter），样式里没有别的字体家族', () => {
   build();
   const html = readFileSync(join(OUT, 'index.html'), 'utf8');
@@ -472,6 +482,8 @@ test('人名、地名带英文：同名的人按英文版那一节挑，平常�
   assert.match(namesHtml(bible, '到了撒拉米，', 'they reached Salamis', new Set(), esc), /class="nm-en gl" lang="en">Salamis/);
   assert.doesNotMatch(readFileSync(join(OUT, 'en/mark/1/index.html'), 'utf8'), /data-names|class="nm/);
   assert.doesNotMatch(readFileSync(join(OUT, 'heart-sutra/index.html'), 'utf8'), /data-names|class="nm/);
+  // 一个名字都没有的章不放按钮
+  assert.doesNotMatch(readFileSync(join(OUT, 'genesis/1/index.html'), 'utf8'), /data-names|class="nm/);
 });
 
 test('故事版：只在有故事版的中文章节页出现，默认藏着；每一幕接着上一幕盖满整章，引号里的话必须出自那几节白话', async () => {
