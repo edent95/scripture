@@ -1,0 +1,705 @@
+{
+ "slug": "1thessalonians",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting and Thanks for the Thessalonians",
+   "no": 1,
+   "intro": "Paul, Silvanus and Timothy greet the church in Thessalonica and thank God for them: they received the gospel in the middle of affliction and became an example to believers across Macedonia and Achaia. People everywhere tell how they turned from idols to God and now wait for his Son from heaven. “We” is the three writers; “you” is the Thessalonian believers.",
+   "verses": [
+    {
+     "h": "58ad952c",
+     "en": "Paul and Silvanus and Timothy, to the church of the Thessalonians in God the Father and the Lord Jesus Christ: grace to you and peace.",
+     "cmp": [
+      {
+       "w": "Silouanos",
+       "note": "原文是「西拉瓦诺」，一般认为是《使徒行传》里那位西拉的拉丁式名字。白话跟和合本写「西拉」，英文照原文的写法。",
+       "en": "The Greek has Silouanos (Silvanus), generally taken to be the Latin form of the name of the Silas of Acts. The Chinese follows the Union Version and writes Xīlā (Silas); the English keeps Silvanus."
+      }
+     ]
+    },
+    {
+     "h": "78ab29e3",
+     "en": "We give thanks to God always for all of you, making mention of you in our prayers, unceasingly",
+     "cmp": [
+      {
+       "w": "adialeiptōs",
+       "note": "「不停地」这个词在原文第 2 节末尾，意思接着第 3 节的「记着」，白话把它放进了第 3 节。",
+       "en": "The word \"unceasingly\" stands at the end of verse 2 in the Greek but goes with \"remembering\" in verse 3; the Chinese moves it into verse 3."
+      }
+     ]
+    },
+    {
+     "h": "aa58887c",
+     "en": "remembering your work of faith and labor of love and endurance of hope in our Lord Jesus Christ, before our God and Father,",
+     "cmp": [
+      {
+       "w": "tou ergou tēs pisteōs",
+       "note": "原文是三组「甲的乙」：信的工作、爱的劳苦、盼望的忍耐。通常理解成「因信而做的工、因爱而受的劳苦、因盼望而有的忍耐」，和合本就是这样译的；白话和英文留着原文的结构。",
+       "en": "The Greek has three \"X of Y\" pairs: work of faith, labor of love, endurance of hope. They are usually understood as work that comes from faith, labor prompted by love, endurance sustained by hope, and the Union Version translates them that way; the Chinese and English keep the Greek structure."
+      }
+     ]
+    },
+    {
+     "h": "cf346f96",
+     "en": "knowing, brothers loved by God, your election,"
+    },
+    {
+     "h": "f1aa3ce2",
+     "en": "because our gospel did not come to you in word only, but also in power and in the Holy Spirit and in full conviction, just as you know what kind of men we were among you for your sake."
+    },
+    {
+     "h": "723f8e05",
+     "en": "And you became imitators of us and of the Lord, having received the word in much affliction with the joy of the Holy Spirit,"
+    },
+    {
+     "h": "821fe7e7",
+     "en": "so that you became an example to all who believe in Macedonia and in Achaia."
+    },
+    {
+     "h": "a0258979",
+     "en": "For from you the word of the Lord has sounded out, not only in Macedonia and Achaia, but in every place your faith toward God has gone out, so that we have no need to say anything."
+    },
+    {
+     "h": "d637c106",
+     "en": "For they themselves report about us what kind of entrance we had among you, and how you turned to God from idols to serve a living and true God,",
+     "cmp": [
+      {
+       "w": "eisodon",
+       "note": "字面是「进入」，指保罗他们初到帖撒罗尼迦的那一次；可以指他们是怎样来的，也可以指他们受到怎样的接待。白话写「怎样的情形」，两种都容得下。",
+       "en": "Literally \"entrance,\" the first visit of Paul and his companions to Thessalonica; it may mean the manner of their coming or the welcome they received. The Chinese says \"how things were when we came,\" which allows either."
+      }
+     ]
+    },
+    {
+     "h": "a5bef9d9",
+     "en": "and to wait for his Son from the heavens, whom he raised from the dead, Jesus, who rescues us from the coming wrath."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Looking Back on the Visit to Thessalonica",
+   "no": 2,
+   "intro": "Paul recalls his time in Thessalonica: fresh from insults in Philippi, he and his companions still spoke the gospel boldly, without flattery or greed, working night and day and treating the believers like a nurse and a father. He thanks God that they accepted the word, says they have suffered from their own people as the Judean churches did from the Jews, and tells how he tried to return.",
+   "verses": [
+    {
+     "h": "d7bd5df7",
+     "en": "For you yourselves know, brothers, that our entrance among you has not been empty,"
+    },
+    {
+     "h": "6a960d0e",
+     "en": "but having suffered before and been insulted, as you know, in Philippi, we were bold in our God to speak to you the gospel of God amid much struggle."
+    },
+    {
+     "h": "1726860c",
+     "en": "For our appeal is not from error, nor from impurity, nor with deceit,"
+    },
+    {
+     "h": "7bfa0682",
+     "en": "but just as we have been approved by God to be entrusted with the gospel, so we speak, not as pleasing men but God, who tests our hearts."
+    },
+    {
+     "h": "af861f29",
+     "en": "For we never came with words of flattery, as you know, nor with a pretext for greed, God is witness,"
+    },
+    {
+     "h": "565259c5",
+     "en": "nor seeking glory from men, neither from you nor from others,"
+    },
+    {
+     "h": "b087e05f",
+     "en": "though we could have carried weight as apostles of Christ. But we were gentle in your midst, as when a nurse cherishes her own children.",
+     "cmp": [
+      {
+       "w": "en barei einai",
+       "note": "字面是「在重量里」。可以读成「摆出使徒的分量、要人尊重」，也可以读成「成为你们的负担（要你们供养）」。白话和英文取前一种；第 9 节说到不加重负担，用的是同一个词根。",
+       "en": "Literally \"to be in weight.\" It can mean \"to throw our weight about, to claim respect as apostles\" or \"to be a burden (by asking for support).\" The Chinese and English take the first; verse 9, on not burdening anyone, uses the same root."
+      },
+      {
+       "w": "ēpioi",
+       "note": "底本是「温和的」。不少古抄本这里多一个字母，成了「婴孩」，那样这一句是「我们在你们当中成了婴孩」。",
+       "en": "The edition reads ēpioi, \"gentle.\" Many early manuscripts have one more letter, nēpioi, \"infants,\" which would give \"we became infants in your midst.\""
+      }
+     ]
+    },
+    {
+     "h": "16d3f1c3",
+     "en": "So, longing for you, we were pleased to share with you not only the gospel of God but also our own lives, because you had become beloved to us."
+    },
+    {
+     "h": "f954e5ca",
+     "en": "For you remember, brothers, our labor and toil: working night and day so as not to burden any of you, we proclaimed to you the gospel of God."
+    },
+    {
+     "h": "be68ecde",
+     "en": "You are witnesses, and God, how holy and righteous and blameless we were toward you who believe,"
+    },
+    {
+     "h": "24b84ee8",
+     "en": "just as you know how each one of you, as a father his own children,"
+    },
+    {
+     "h": "b5a1b7e9",
+     "en": "we exhorted you and encouraged you and charged you to walk worthily of God, who calls you into his own kingdom and glory."
+    },
+    {
+     "h": "ebe5df32",
+     "en": "And for this reason we also give thanks to God unceasingly, that when you received the word of God which you heard from us, you accepted it not as the word of men but, as it truly is, the word of God, which is also at work in you who believe."
+    },
+    {
+     "h": "484d78d0",
+     "en": "For you, brothers, became imitators of the churches of God that are in Judea in Christ Jesus, because you too suffered the same things from your own countrymen as they did from the Jews,",
+     "cmp": [
+      {
+       "w": "tōn Ioudaiōn tōn … apokteinantōn",
+       "note": "第 14 节末的「犹太人」和第 15、16 节的一串说法（「杀了」「赶出」「不讨上帝喜欢」「作对」「拦阻」）在原文里是连着的一个长句。古抄本没有标点，这一串可以读成对「犹太人」的描述，也可以读成限定「那些杀了主耶稣的犹太人」。白话照原文的次序译，不加逗号以外的判断。",
+       "en": "The \"Jews\" at the end of verse 14 and the string of participles in verses 15–16 (\"who killed,\" \"drove out,\" \"do not please God,\" \"are opposed,\" \"hindering\") form one long sentence in Greek. The manuscripts have no punctuation, so the string can be read as describing \"the Jews\" or as limiting the reference to \"those Jews who killed the Lord Jesus.\" The translations follow the Greek order without deciding."
+      }
+     ]
+    },
+    {
+     "h": "9a98bad0",
+     "en": "who both killed the Lord Jesus and the prophets and drove us out, and do not please God, and are opposed to all men,"
+    },
+    {
+     "h": "a0b388f8",
+     "en": "hindering us from speaking to the nations that they may be saved, so as always to fill up their sins. But the wrath has come upon them at last.",
+     "cmp": [
+      {
+       "w": "eis telos",
+       "note": "可以读成「终于、到底」，也可以读成「到了极处、彻底地」，还有人读成「直到末了」。和合本取第二种（「已经到了极处」），白话和英文取第一种。",
+       "en": "This can be read \"at last, finally,\" or \"to the utmost, completely,\" and some take it as \"until the end.\" The Union Version takes the second: yǐjīng dàole jíchù (\"has reached the utmost\"). The Chinese and English here take the first."
+      }
+     ]
+    },
+    {
+     "h": "8d0d3d09",
+     "en": "But we, brothers, having been orphaned from you for a short time, in face not in heart, were all the more eager with great desire to see your face."
+    },
+    {
+     "h": "e899b04e",
+     "en": "For we wanted to come to you, I Paul indeed once and again, and Satan hindered us."
+    },
+    {
+     "h": "61b09ca6",
+     "en": "For what is our hope or joy or crown of boasting before our Lord Jesus at his coming? Is it not you?",
+     "cmp": [
+      {
+       "w": "parousia",
+       "note": "这个词的意思是「来到、在场」，当时也用来说君王驾临一座城。这封信里用了四次（2:19、3:13、4:15、5:23），都指主耶稣再来；白话一律写「来临」，和合本有时写「来」，有时写「降临」。",
+       "en": "The word means \"arrival, presence\" and was also used for a ruler’s state visit to a city. This letter uses it four times (2:19, 3:13, 4:15, 5:23), always of the Lord Jesus coming again; the English writes \"coming\" throughout."
+      }
+     ]
+    },
+    {
+     "h": "51925cb8",
+     "en": "For you are our glory and joy."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Timothy Sent and His Good Report",
+   "no": 3,
+   "intro": "Afraid the Thessalonian believers might give way under affliction, Paul stayed behind in Athens and sent Timothy back to them. Timothy has now returned with news that their faith and love hold and that they long to see Paul; he is comforted and thanks God. He prays that God will open his way to them, increase their love, and keep them blameless at the coming of the Lord Jesus.",
+   "verses": [
+    {
+     "h": "195c1bb5",
+     "en": "Therefore, when we could bear it no longer, we thought it good to be left behind in Athens alone,"
+    },
+    {
+     "h": "ee22efd1",
+     "en": "and we sent Timothy, our brother and God’s fellow worker in the gospel of Christ, to strengthen you and encourage you for the sake of your faith,",
+     "cmp": [
+      {
+       "w": "synergon tou theou",
+       "note": "底本是「上帝的同工」，可以理解成「和上帝一同做工的人」，也可以理解成「在上帝的事上和我们一同做工的人」。古抄本在这里读法很多：有的作「上帝的仆役」，有的两个词都有。",
+       "en": "The edition reads \"God’s fellow worker,\" which can mean one who works together with God or one who works with us in God’s service. The manuscripts vary here: some read \"God’s servant\" (diakonon), and some combine the two."
+      }
+     ]
+    },
+    {
+     "h": "49accfa7",
+     "en": "that no one be shaken in these afflictions. For you yourselves know that we are appointed for this."
+    },
+    {
+     "h": "281ac7dc",
+     "en": "For indeed when we were with you, we kept telling you beforehand that we were going to be afflicted, just as it also happened, and you know."
+    },
+    {
+     "h": "4d411710",
+     "en": "For this reason, when I too could bear it no longer, I sent to know your faith, lest somehow the tempter had tempted you and our labor should be in vain."
+    },
+    {
+     "h": "5171bfe3",
+     "en": "But now that Timothy has come to us from you and has brought us good news of your faith and love, and that you always have a good remembrance of us, longing to see us just as we also long to see you,",
+     "cmp": [
+      {
+       "w": "euangelisamenou",
+       "note": "「带来好消息」用的就是「传福音」那个动词。新约里这个词几乎都指传讲耶稣的福音，这里用在提摩太带回的消息上。",
+       "en": "\"Brought good news\" is the verb elsewhere translated \"preach the gospel.\" In the New Testament it almost always refers to proclaiming the gospel of Jesus; here it is used of the report Timothy brought back."
+      }
+     ]
+    },
+    {
+     "h": "8fdb4097",
+     "en": "for this reason we were comforted, brothers, about you in all our distress and affliction through your faith,"
+    },
+    {
+     "h": "7aef3cba",
+     "en": "for now we live, if you stand firm in the Lord."
+    },
+    {
+     "h": "a81abc91",
+     "en": "For what thanksgiving can we give back to God for you, for all the joy with which we rejoice because of you before our God,"
+    },
+    {
+     "h": "446f5dcd",
+     "en": "night and day praying most earnestly to see your face and to supply what is lacking in your faith?",
+     "cmp": [
+      {
+       "w": "deomenoi",
+       "note": "原文第 9、10 两节是一个问句，「祈求」是接在「喜乐」后面的分词。白话把问号放在第 9 节末，第 10 节另起一句。",
+       "en": "In Greek verses 9 and 10 are one question, with \"praying\" a participle attached to the rejoicing. The Chinese ends the question at verse 9 and makes verse 10 a new sentence."
+      }
+     ]
+    },
+    {
+     "h": "2f8bc2cb",
+     "en": "Now may our God and Father himself and our Lord Jesus direct our way to you;"
+    },
+    {
+     "h": "1dff4759",
+     "en": "and may the Lord make you increase and abound in love for one another and for all, just as we also do for you,"
+    },
+    {
+     "h": "e7f05883",
+     "en": "so as to strengthen your hearts, blameless in holiness before our God and Father at the coming of our Lord Jesus with all his holy ones.",
+     "cmp": [
+      {
+       "w": "meta pantōn tōn hagiōn autou",
+       "note": "「他所有的圣者」可以指天使（旧约《撒迦利亚书》14:5 有相近的说法），也可以指属于上帝的人，就是别处译作「圣徒」的那个词。白话写「圣者」，不定是哪一种。",
+       "en": "\"All his holy ones\" may be angels (compare Zechariah 14:5) or God’s people, the word elsewhere translated \"saints.\" The Chinese writes shèngzhě (\"holy ones\") and leaves it open."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · How to Live; Those Who Have Died",
+   "no": 4,
+   "intro": "Paul urges the Thessalonians to live as they were taught, and more so: avoid sexual immorality, do not wrong a brother, love one another, live quietly and work with your hands. Then he turns to believers who have died: when the Lord comes down from heaven the dead will rise first, then the living will be caught up with them to meet the Lord and be with him always.",
+   "verses": [
+    {
+     "h": "1cad492b",
+     "en": "Finally then, brothers, we ask you and urge you in the Lord Jesus, that as you received from us how you ought to walk and please God, just as you are in fact walking, that you abound still more."
+    },
+    {
+     "h": "ef12103d",
+     "en": "For you know what instructions we gave you through the Lord Jesus."
+    },
+    {
+     "h": "ec85b13c",
+     "en": "For this is the will of God, your sanctification: that you abstain from sexual immorality,"
+    },
+    {
+     "h": "e58aea13",
+     "en": "that each of you know how to gain control of his own vessel in holiness and honor,",
+     "cmp": [
+      {
+       "w": "to heautou skeuos ktasthai",
+       "note": "字面是「得着（或管住）自己的器皿」。「器皿」历来有两种读法：指自己的身体，全句是「管住自己的身体」；或指妻子，全句是「娶自己的妻子」或「和自己的妻子相处」。和合本取前一种，白话也取前一种；英文照字面写「器皿」。",
+       "en": "Literally \"to acquire (or gain control of) his own vessel.\" \"Vessel\" has long been read two ways: one’s own body, giving \"control his own body,\" or a wife, giving \"take a wife for himself\" or \"live with his own wife.\" The Union Version and the Chinese here take the first; the English keeps \"vessel.\""
+      }
+     ]
+    },
+    {
+     "h": "31cac9a0",
+     "en": "not in the passion of desire, like the nations who do not know God,"
+    },
+    {
+     "h": "e99932f4",
+     "en": "that no one overstep and take advantage of his brother in the matter, because the Lord is an avenger concerning all these things, just as we also told you before and solemnly testified.",
+     "cmp": [
+      {
+       "w": "en tō pragmati",
+       "note": "「在这件事上」一般理解为接着上文，指男女的事（例如侵犯别人的妻子）；也有人读成「在买卖上」，那样这一节就换了话题，讲生意上不要欺诈。",
+       "en": "\"In the matter\" is usually taken to continue the subject of sexual conduct (for example, wronging a brother by taking his wife); others read \"in business,\" so that the verse turns to fraud in commercial dealings."
+      }
+     ]
+    },
+    {
+     "h": "596febb3",
+     "en": "For God did not call us for impurity but in holiness."
+    },
+    {
+     "h": "39d2f76b",
+     "en": "Therefore whoever rejects this rejects not man but God, who also gives his Holy Spirit to you."
+    },
+    {
+     "h": "ac9d9eac",
+     "en": "Now concerning brotherly love you have no need for anyone to write to you, for you yourselves are taught by God to love one another;"
+    },
+    {
+     "h": "569b2110",
+     "en": "for indeed you do this toward all the brothers in the whole of Macedonia. But we urge you, brothers, to abound still more,"
+    },
+    {
+     "h": "da28c368",
+     "en": "and to make it your ambition to live quietly and to mind your own affairs and to work with your hands, just as we instructed you,"
+    },
+    {
+     "h": "2879ce10",
+     "en": "so that you may walk properly toward outsiders and have need of nothing.",
+     "cmp": [
+      {
+       "w": "mēdenos chreian echēte",
+       "note": "可以读成「不缺什么东西」，也可以读成「不需要靠任何人」。和合本和白话取前一种。",
+       "en": "This can be read \"have need of nothing\" or \"have need of no one,\" that is, depend on nobody. The Union Version and the Chinese take the first."
+      }
+     ]
+    },
+    {
+     "h": "b5c88449",
+     "en": "But we do not want you to be uninformed, brothers, about those who are asleep, so that you may not grieve as the rest do, who have no hope."
+    },
+    {
+     "h": "1cf1b08d",
+     "en": "For if we believe that Jesus died and rose, so also God will bring with him those who have fallen asleep through Jesus.",
+     "cmp": [
+      {
+       "w": "dia tou Iēsou",
+       "note": "「借着耶稣」在原文里夹在「睡了的人」和「带来」中间，可以连着前面读（「借着耶稣睡了的人」），也可以连着后面读（「上帝要借着耶稣把睡了的人带来」）。白话和英文取前一种。",
+       "en": "\"Through Jesus\" stands between \"those who have fallen asleep\" and \"will bring\" and can go with either: \"those who fell asleep through Jesus,\" or \"God will, through Jesus, bring those who have fallen asleep.\" The Chinese and English take the first."
+      }
+     ]
+    },
+    {
+     "h": "82320823",
+     "en": "For this we say to you by a word of the Lord, that we who are alive, who are left until the coming of the Lord, will certainly not precede those who have fallen asleep;"
+    },
+    {
+     "h": "21e9acce",
+     "en": "because the Lord himself will come down from heaven with a shout of command, with the voice of an archangel and with the trumpet of God, and the dead in Christ will rise first;"
+    },
+    {
+     "h": "3bfba9cc",
+     "en": "then we who are alive, who are left, will be caught up together with them in clouds to meet the Lord in the air; and so we will always be with the Lord.",
+     "cmp": [
+      {
+       "w": "harpagēsometha",
+       "note": "这个词的意思是「被一把抓走、被夺去」，说的是突然而有力的动作。和合本译「被提」，后来教会里讲「被提」就是从这一节来的；白话沿用这个词。",
+       "en": "The verb means \"to be snatched, seized,\" a sudden and forceful action. The Union Version has bèi tí (\"be lifted up\"), the source of the later Chinese church term for the \"rapture\"; the Chinese here keeps that word."
+      }
+     ]
+    },
+    {
+     "h": "e4a867c5",
+     "en": "Therefore comfort one another with these words."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · The Day of the Lord; Final Instructions",
+   "no": 5,
+   "intro": "Paul need not write about when the day of the Lord will come: it comes like a thief in the night. But believers belong to the day, so they should stay awake and sober, wearing faith, love and hope. Short instructions follow: never repay evil with evil, rejoice always, pray without ceasing, give thanks in everything, do not quench the Spirit. He closes with a blessing and greetings.",
+   "verses": [
+    {
+     "h": "3a1a040e",
+     "en": "Now concerning the times and the seasons, brothers, you have no need to have anything written to you,"
+    },
+    {
+     "h": "89c1843e",
+     "en": "for you yourselves know accurately that the day of the Lord comes like a thief in the night."
+    },
+    {
+     "h": "0162e227",
+     "en": "When they say, “Peace and security,” then sudden destruction comes upon them, like the birth pain upon a woman with child, and they will certainly not escape."
+    },
+    {
+     "h": "a049041b",
+     "en": "But you, brothers, are not in darkness, for the day to overtake you like a thief;"
+    },
+    {
+     "h": "4b8818ca",
+     "en": "for you are all sons of light and sons of day. We are not of night nor of darkness.",
+     "cmp": [
+      {
+       "w": "huioi phōtos",
+       "note": "「某某的儿子」是希伯来话的说法，意思是「属于某某的人」。「光的儿子」就是属于光的人，不分男女。",
+       "en": "\"Sons of X\" is a Hebrew way of saying \"people who belong to X.\" \"Sons of light\" are those who belong to the light, men and women alike."
+      }
+     ]
+    },
+    {
+     "h": "44af0ffb",
+     "en": "So then let us not sleep as the rest do, but let us keep awake and be sober."
+    },
+    {
+     "h": "78ead0af",
+     "en": "For those who sleep, sleep at night, and those who get drunk are drunk at night;"
+    },
+    {
+     "h": "b15fc8c1",
+     "en": "but since we are of the day, let us be sober, having put on the breastplate of faith and love, and as a helmet the hope of salvation;"
+    },
+    {
+     "h": "ca298293",
+     "en": "because God did not appoint us for wrath but for obtaining salvation through our Lord Jesus Christ,"
+    },
+    {
+     "h": "a1553167",
+     "en": "who died for us so that, whether we are awake or asleep, we may live together with him.",
+     "cmp": [
+      {
+       "w": "eite grēgorōmen eite katheudōmen",
+       "note": "「醒着」「睡着」用的是第 6 节那两个词。这里一般理解为「活着」和「死了」，接着第 4 章讲死了的信徒的话；字面上仍是「醒着」「睡着」，白话和英文照字面写。",
+       "en": "\"Awake\" and \"asleep\" are the same two words as in verse 6. Here they are usually understood as \"alive\" and \"dead,\" picking up what chapter 4 says about believers who have died; the translations keep the literal words."
+      }
+     ]
+    },
+    {
+     "h": "a7af11b1",
+     "en": "Therefore encourage one another and build one another up, just as you are in fact doing."
+    },
+    {
+     "h": "e29ddb5c",
+     "en": "Now we ask you, brothers, to recognize those who labor among you and lead you in the Lord and admonish you,",
+     "cmp": [
+      {
+       "w": "proistamenous",
+       "note": "这个词可以是「站在前面带领、管理」，也可以是「照顾、保护」。和合本译「治理」，白话写「带领」。原文三个说法（劳苦、带领、劝诫）说的是同一批人。",
+       "en": "The word can mean \"stand in front, lead, manage\" or \"care for, protect.\" The Union Version has zhìlǐ (\"govern\"); the Chinese here writes \"lead.\" The three descriptions (labor, lead, admonish) refer to one group of people."
+      }
+     ]
+    },
+    {
+     "h": "0f683972",
+     "en": "and to esteem them most highly in love because of their work. Be at peace among yourselves."
+    },
+    {
+     "h": "1597db28",
+     "en": "And we urge you, brothers, admonish the disorderly, encourage the fainthearted, help the weak, be patient with all.",
+     "cmp": [
+      {
+       "w": "ataktous",
+       "note": "字面是「不在队列里的、不守秩序的」。当时也用来说该做的事不做的人，所以有人译「闲懒的」；《帖撒罗尼迦后书》3:6–11 用同一个词根说那些不肯做工的人。",
+       "en": "Literally \"out of rank, disorderly.\" It was also used of people who shirk what they ought to do, so some translate \"idle\"; 2 Thessalonians 3:6–11 uses the same root of those who refuse to work."
+      }
+     ]
+    },
+    {
+     "h": "96aad9b7",
+     "en": "See that no one repays anyone evil for evil, but always pursue what is good for one another and for all."
+    },
+    {
+     "h": "55a8c488",
+     "en": "Rejoice always,"
+    },
+    {
+     "h": "63bf940a",
+     "en": "pray unceasingly,"
+    },
+    {
+     "h": "5b220df9",
+     "en": "give thanks in everything; for this is the will of God in Christ Jesus for you."
+    },
+    {
+     "h": "cb4528a1",
+     "en": "Do not quench the Spirit,"
+    },
+    {
+     "h": "8b6ddf28",
+     "en": "do not despise prophecies,"
+    },
+    {
+     "h": "4de7a693",
+     "en": "but test everything; hold fast what is good,"
+    },
+    {
+     "h": "f3262c17",
+     "en": "abstain from every form of evil.",
+     "cmp": [
+      {
+       "w": "apo pantos eidous ponērou",
+       "note": "「样」这个词可以是「种类」，也可以是「外表、样子」。前一种读法是「各种各样的恶」，后一种是「凡是看上去恶的」。和合本和白话取前一种。",
+       "en": "The word eidos can mean \"kind\" or \"outward appearance.\" The first gives \"every kind of evil,\" the second \"everything that looks evil.\" The Union Version and the Chinese take the first."
+      }
+     ]
+    },
+    {
+     "h": "888a6d2f",
+     "en": "Now may the God of peace himself sanctify you entirely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ."
+    },
+    {
+     "h": "b3d82e26",
+     "en": "Faithful is he who calls you, who will also do it."
+    },
+    {
+     "h": "c5857042",
+     "en": "Brothers, pray for us."
+    },
+    {
+     "h": "ced50b24",
+     "en": "Greet all the brothers with a holy kiss."
+    },
+    {
+     "h": "b1bfb925",
+     "en": "I adjure you by the Lord that the letter be read to all the brothers."
+    },
+    {
+     "h": "ce678a3b",
+     "en": "The grace of our Lord Jesus Christ be with you."
+    }
+   ]
+  }
+ ],
+ "title": "The First Letter to the Thessalonians",
+ "summary": "A short letter from Paul to a young church in the Greek city of Thessalonica, written about 50 CE and among the earliest books of the New Testament. He looks back on his visit, rejoices at news that they are standing firm under pressure, tells them how to live, and answers their worry about believers who have died before the Lord comes. 5 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信，不是故事。写信的是保罗，最早把对耶稣的信仰传到各地的人之一；信的开头还署了他的两个同伴西拉和提摩太。收信的是帖撒罗尼迦城里信耶稣的人。一般认为这封信写在公元 50 年前后，是新约里最早写成的书之一，比四卷福音书都早。信很短，五章，用的是当时通行的希腊文。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "从头到尾是写信的人在说话，所以本站的译文整封信不加引号。信里多半说「我们」，指保罗、西拉和提摩太；有三处保罗单说「我」（2:18、3:5、5:27）。「你们」是帖撒罗尼迦的信徒；「弟兄们」是对他们的称呼，男女都在内。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "帖撒罗尼迦是马其顿（今希腊北部）的大港口。照《使徒行传》第 17 章的记载，保罗一行在那里传道不久，就有人起来反对，他们只好匆匆离开，往南到了雅典。留下的是一群刚信不久的人，多数原来拜偶像，不是犹太人，而且正受同乡的排挤。保罗放心不下，派提摩太回去看他们；提摩太带回了好消息，保罗就写了这封信。一般认为他当时在哥林多。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是前三章几乎都在回忆和叙旧，「你们知道」「你们记得」反复出现，那是保罗在和读信的人对证往事。二是信里一再说到主耶稣的「来临」，当时的信徒盼望这事很快发生，第 4 章后半和第 5 章开头专门讲它；「睡了的人」是说已经死了的信徒。三是第 2 章 14–16 节有几句关于犹太人的很重的话，本站照原文译，不缓和、不加强，也不加评论。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "福音",
+     "好消息，指关于耶稣的消息。信里也说「上帝的道」「主的道」，是同一件事。"
+    ],
+    [
+     "教会",
+     "信耶稣的人聚成的群体，不是指一座建筑。"
+    ],
+    [
+     "弟兄们",
+     "一同信的人，男女都在内。保罗这样称呼收信的人。"
+    ],
+    [
+     "患难",
+     "信徒因为信而受到的排挤和迫害。"
+    ],
+    [
+     "来临",
+     "主耶稣再来。这封信每一章的末尾都说到它。"
+    ],
+    [
+     "睡了的人",
+     "已经死了的人。信里说他们将来要复活。"
+    ],
+    [
+     "主的日子",
+     "主来审判的那一天。旧约的先知已经用这个说法。"
+    ],
+    [
+     "愤怒",
+     "上帝对罪的惩罚。"
+    ],
+    [
+     "圣洁",
+     "分别出来归上帝，在生活上不沾污秽。第 4 章特别指男女关系上的事。"
+    ],
+    [
+     "外族人",
+     "不是犹太人的人。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信很短，可以一口气读完。第 1–3 章是回忆和感谢：保罗怎样到他们那里，怎样离开，怎样惦记他们。第 4–5 章是劝勉和解答。想先读最有名的一段，读第 4 章 13–18 节（死了的信徒怎么样）和第 5 章 1–11 节（主的日子）；第 5 章 12–22 节是一串短短的吩咐，最容易读。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a letter, not a story. Its writer is Paul, one of the first to carry faith in Jesus from place to place; the opening also names two companions, Silvanus (Silas) and Timothy. Its readers were the believers in Jesus in the city of Thessalonica. It is generally dated to about 50 CE, which makes it one of the earliest books of the New Testament, earlier than any of the four Gospels. It is short, five chapters, in the common Greek of the time."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "The writers speak from beginning to end, so this site’s translation puts no quotation marks around the letter. Mostly it says “we,” meaning Paul, Silvanus and Timothy; three times Paul says “I” on his own (2:18, 3:5, 5:27). “You” is the Thessalonian believers; “brothers” is how he addresses them, women as well as men."
+  },
+  {
+   "q": "The setting",
+   "a": "Thessalonica was the great port of Macedonia, in what is now northern Greece. According to Acts 17, Paul and his companions had not preached there long before opposition broke out and they had to leave in a hurry, travelling south to Athens. They left behind a group of very new believers, most of them former idol-worshippers and not Jews, who were under pressure from their own townspeople. Paul could not stop worrying and sent Timothy back to them; Timothy returned with good news, and Paul wrote this letter. He is generally thought to have been in Corinth at the time."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, the opening three chapters are almost all recollection; “you know” and “you remember” keep recurring because Paul is checking the past against his readers’ own memory. Second, the letter keeps returning to the “coming” of the Lord Jesus, which believers then expected soon; the second half of chapter 4 and the start of chapter 5 deal with it directly, and “those who are asleep” means believers who have died. Third, 2:14–16 contains some very harsh sentences about the Jews; this site translates them as they stand, neither softened nor sharpened, and without comment."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Gospel",
+     "Good news, the news about Jesus. The letter also says “the word of God” and “the word of the Lord” for the same thing."
+    ],
+    [
+     "Church",
+     "The community of those who believe in Jesus, not a building."
+    ],
+    [
+     "Brothers",
+     "Fellow believers, women as well as men. Paul addresses his readers this way."
+    ],
+    [
+     "Affliction",
+     "The hostility and persecution believers met because of their faith."
+    ],
+    [
+     "Coming",
+     "The return of the Lord Jesus. Every chapter of this letter ends by mentioning it."
+    ],
+    [
+     "Those who are asleep",
+     "People who have died. The letter says they will rise."
+    ],
+    [
+     "The day of the Lord",
+     "The day when the Lord comes to judge. The Old Testament prophets already used the phrase."
+    ],
+    [
+     "Wrath",
+     "God’s punishment of sin."
+    ],
+    [
+     "Holiness",
+     "Being set apart for God and keeping clear of impurity in how one lives. Chapter 4 applies it especially to sexual conduct."
+    ],
+    [
+     "The nations (Gentiles)",
+     "People who are not Jews."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter is short enough to read in one sitting. Chapters 1–3 are recollection and thanks: how Paul came to them, how he left, how he worried about them. Chapters 4–5 are instruction and answers. For the best-known passages, read 4:13–18 (what happens to believers who have died) and 5:1–11 (the day of the Lord); 5:12–22 is a string of short instructions and the easiest part to read."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。这封信里有几处原文可以读成两种意思（如 4:4 的「器皿」、2:16 的「终于」），正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走；和合本的「外邦人」本站写「外族人」。",
+  "这是一封信，全篇是写信的人在说话，所以译文整篇不加引号；全信只有 5:3 一处替别人说了一句话（「平安稳妥」），用了引号。信的开头署名的第二个人，原文写的是「西拉瓦诺」，和合本写「西拉」，本站的白话跟和合本，英文照原文。和合本有几处把「我们」译成了「我」，又有两处分节和底本不同（2:6–7、2:11–12），都在那几节下面注明了。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. In a few places the Greek can be read in two ways (for example \"vessel\" in 4:4 and \"at last\" in 2:16); the text follows one and the other is given under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version.",
+  "This is a letter, and the writers speak throughout, so the translation uses no quotation marks around it; the only quoted words in the whole letter are \"Peace and security\" in 5:3, put in other people’s mouths. The second name in the opening is Silouanos (Silvanus) in Greek; the Union Version writes Xīlā (Silas), the plain Chinese follows it, and the English keeps Silvanus. The Union Version several times turns \"we\" into \"I,\" and twice divides verses differently from the Greek edition (2:6–7 and 2:11–12); these are noted under the verses concerned."
+ ]
+}

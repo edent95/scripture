@@ -48,6 +48,27 @@ export const EMBLEMS = {
   john: ['maurer:7,29', 'epi:7,1,2', 6], // 七件神迹
   acts: ['epi:12,5,7', 'hypo:9,2,4', 6], // 十二使徒;火焰一样向外
   romans: ['hypo:16,5,7', 'epi:8,3,2', 6], // 十六章
+  '1corinthians': ['hypo:13,4,5', 'epi:8,1,2', 6], // 第十三章讲爱
+  '2corinthians': ['epi:13,4,5', 'hypo:7,2,3', 6], // 十三章
+  galatians: ['hypo:6,1,4', 'epi:9,2,2', 6], // 六章
+  ephesians: ['rose:6,1', 'hypo:12,5,4', 6], // 六章;合而为一
+  philippians: ['epi:4,1,2', 'hypo:8,3,4', 6], // 四章
+  colossians: ['hypo:4,1,3', 'epi:12,5,3', 7], // 四章;万有同心
+  '1thessalonians': ['rose:5,2', 'hypo:10,3,4', 6], // 五章
+  '2thessalonians': ['hypo:3,1,3', 'epi:9,4,3', 6], // 三章
+  '1timothy': ['epi:6,1,3', 'hypo:6,1,2', 6], // 六章
+  '2timothy': ['maurer:4,37', 'hypo:8,1,3', 6], // 四章
+  titus: ['epi:3,1,3', 'hypo:6,5,4', 6], // 三章
+  philemon: ['rose:1,2', 'epi:5,2,2', 5], // 一封短信
+  hebrews: ['hypo:13,5,6', 'epi:13,2,2', 6], // 十三章
+  james: ['epi:5,2,3', 'hypo:10,1,3', 6], // 五章
+  '1peter': ['hypo:5,1,3', 'epi:10,3,2', 6], // 五章
+  '2peter': ['rose:3,2', 'hypo:9,2,4', 6], // 三章
+  '1john': ['maurer:5,49', 'epi:5,1,2', 6], // 五章
+  '2john': ['rose:2,1', 'hypo:6,1,3', 5], // 第二封
+  '3john': ['rose:3,1', 'epi:6,1,2', 5], // 第三封
+  jude: ['epi:5,3,2.4', 'hypo:5,2,2', 6],
+  revelation: ['hypo:7,2,5', 'epi:7,3,3', 7], // 七:七印、七号、七碗
 };
 
 /** 首页分组之间的分隔小章:不属于哪一部书,按这几个名字确定性地派生(每次构建都一样) */

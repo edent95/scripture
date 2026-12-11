@@ -1,0 +1,349 @@
+{
+ "slug": "jude",
+ "order": 57,
+ "tradition": "christianity",
+ "origLang": "grc",
+ "title": "犹大书",
+ "sanskrit": "Iouda",
+ "oldTranslator": "和合",
+ "summary": "新约里一封只有 25 节的短信。自称「雅各的弟兄」的犹大劝信徒为信仰争战，提防混进来的人；信里举了许多旧约和犹太古书（如《以诺书》）的例子，结尾是一段有名的颂赞。共 1 章。",
+ "source": {
+  "orig": {
+   "name": "SBL Greek New Testament（SBLGNT 1.2，去掉校勘符号）",
+   "en": "SBL Greek New Testament (SBLGNT 1.2, text-critical sigla removed)",
+   "url": "https://sblgnt.com/",
+   "license": "CC BY 4.0，© 2010 Society of Biblical Literature 与 Logos Bible Software",
+   "licenseEn": "CC BY 4.0, © 2010 Society of Biblical Literature and Logos Bible Software"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 为信仰争战，提防混进来的人",
+   "no": 1,
+   "intro": "犹大说，必须写信劝大家为信仰争战，因为有人混进来，把上帝的恩典当放纵的借口，又否认耶稣基督。他举古时受罚的例子（出埃及的百姓、离开本位的天使、所多玛），再用一串比喻形容这些人，说他们的结局早有预言。最后劝读的人守住自己，怜悯疑惑的人，以颂赞结束。",
+   "verses": [
+    {
+     "zh": "耶稣基督（上帝选立的那位救主）的仆人、雅各的弟兄犹大（不是出卖耶稣的那个犹大），写信给那些蒙召的人，就是在父上帝里蒙爱、为耶稣基督蒙保守的人：",
+     "old": {
+      "who": "和合本",
+      "text": "耶稣基督的仆人、雅各的弟兄犹大、写信给那被召、在父神里蒙爱、为耶稣基督保守的人．"
+     },
+     "sa": {
+      "text": "Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος, ἀδελφὸς δὲ Ἰακώβου, τοῖς ἐν θεῷ πατρὶ ἠγαπημένοις καὶ Ἰησοῦ Χριστῷ τετηρημένοις κλητοῖς·",
+      "tr": "Ioudas Iēsou Christou doulos, adelphos de Iakōbou, tois en theōi patri ēgapēmenois kai Iēsou Christōi tetērēmenois klētois;"
+     }
+    },
+    {
+     "zh": "愿怜悯、平安和爱多多地加给你们。",
+     "old": {
+      "who": "和合本",
+      "text": "愿怜恤、平安、慈爱、多多的加给你们。"
+     },
+     "sa": {
+      "text": "ἔλεος ὑμῖν καὶ εἰρήνη καὶ ἀγάπη πληθυνθείη.",
+      "tr": "eleos hymin kai eirēnē kai agapē plēthyntheiē."
+     }
+    },
+    {
+     "zh": "亲爱的，我本来热切地想给你们写信，谈我们共同得到的拯救，现在却觉得必须写信劝你们，要为那一次就完全交给圣徒（属于上帝的人）的信仰（所信的道理）奋力争战。",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、我想尽心写信给你们、论我们同得救恩的时候、就不得不写信劝你们、要为从前一次交付圣徒的真道、竭力的争辩。",
+      "notes": [
+       {
+        "w": "亲爱的弟兄阿",
+        "note": "原文只有「亲爱的」，「弟兄」是和合本补的；第 17、20 节同。"
+       },
+       {
+        "w": "真道",
+        "note": "原文是「信」，这里指所信的内容；第 20 节同。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ἀγαπητοί, πᾶσαν σπουδὴν ποιούμενος γράφειν ὑμῖν περὶ τῆς κοινῆς ἡμῶν σωτηρίας ἀνάγκην ἔσχον γράψαι ὑμῖν παρακαλῶν ἐπαγωνίζεσθαι τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει.",
+      "tr": "Agapētoi, pasan spoudēn poioumenos graphein hymin peri tēs koinēs hēmōn sōtērias anankēn eschon grapsai hymin parakalōn epagōnizesthai tēi hapax paradotheisēi tois hagiois pistei."
+     }
+    },
+    {
+     "zh": "因为有些人偷偷混了进来，他们是早就被写明要受这审判的，是不敬畏上帝的人；他们把我们上帝的恩典（上帝白白给的好意）变成放纵情欲的借口，又否认我们唯一的主宰和主耶稣基督。",
+     "old": {
+      "who": "和合本",
+      "text": "因为有些人偷着进来、就是自古被定受刑罚的、是不虔诚的、将我们神的恩变作放纵情欲的机会、并且不认独一的主宰我们主耶稣基督。"
+     },
+     "sa": {
+      "text": "παρεισέδυσαν γάρ τινες ἄνθρωποι, οἱ πάλαι προγεγραμμένοι εἰς τοῦτο τὸ κρίμα, ἀσεβεῖς, τὴν τοῦ θεοῦ ἡμῶν χάριτα μετατιθέντες εἰς ἀσέλγειαν καὶ τὸν μόνον δεσπότην καὶ κύριον ἡμῶν Ἰησοῦν Χριστὸν ἀρνούμενοι.",
+      "tr": "pareisedysan gar tines anthrōpoi, hoi palai progegrammenoi eis touto to krima, asebeis, tēn tou theou hēmōn charita metatithentes eis aselgeian kai ton monon despotēn kai kyrion hēmōn Iēsoun Christon arnoumenoi."
+     }
+    },
+    {
+     "zh": "这一切你们虽然都已经知道了，我还是要提醒你们：耶稣把百姓（以色列人）从埃及地救出来，后来却把那些不信的人灭了；",
+     "old": {
+      "who": "和合本",
+      "text": "从前主救了他的百姓出埃及地、后来就把那些不信的灭绝了．这一切的事、你们虽然都知道、我却仍要题醒你们。",
+      "notes": [
+       {
+        "w": "主救了",
+        "note": "本站的底本这里是「耶稣」；和合本跟的抄本是「主」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ὑπομνῆσαι δὲ ὑμᾶς βούλομαι, εἰδότας ὑμᾶς ἅπαξ πάντα, ὅτι Ἰησοῦς λαὸν ἐκ γῆς Αἰγύπτου σώσας τὸ δεύτερον τοὺς μὴ πιστεύσαντας ἀπώλεσεν,",
+      "tr": "Hypomnēsai de hymas boulomai, eidotas hymas hapax panta, hoti Iēsous laon ek gēs Aigyptou sōsas to deuteron tous mē pisteusantas apōlesen,"
+     }
+    },
+    {
+     "zh": "又有一些天使（上帝的使者），没有守住自己的职位，反而离开了自己的住处（犹太古书《以诺书》讲过这事），他就用永远的锁链把他们拘留在幽暗里，等候那大日子的审判；",
+     "old": {
+      "who": "和合本",
+      "text": "又有不守本位、离开自己住处的天使、主用锁链把他们永远拘留在黑暗里、等候大日的审判。"
+     },
+     "sa": {
+      "text": "ἀγγέλους τε τοὺς μὴ τηρήσαντας τὴν ἑαυτῶν ἀρχὴν ἀλλὰ ἀπολιπόντας τὸ ἴδιον οἰκητήριον εἰς κρίσιν μεγάλης ἡμέρας δεσμοῖς ἀϊδίοις ὑπὸ ζόφον τετήρηκεν·",
+      "tr": "angelous te tous mē tērēsantas tēn heautōn archēn alla apolipontas to idion oikētērion eis krisin megalēs hēmeras desmois aïdiois hypo zophon tetērēken;"
+     }
+    },
+    {
+     "zh": "所多玛、蛾摩拉（旧约里被火烧毁的两座城）和周围的城也是这样，同他们一样放纵淫乱，去追随别样的肉体，就受了永火的刑罚，摆在那里作鉴戒。",
+     "old": {
+      "who": "和合本",
+      "text": "又如所多玛、蛾摩拉、和周围城邑的人、也照他们一味的行淫、随从逆性的情欲、就受永火的刑罚、作为鉴戒。",
+      "notes": [
+       {
+        "w": "随从逆性的情欲",
+        "note": "原文字面是「去追随别样的肉体」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὡς Σόδομα καὶ Γόμορρα καὶ αἱ περὶ αὐτὰς πόλεις, τὸν ὅμοιον τρόπον τούτοις ἐκπορνεύσασαι καὶ ἀπελθοῦσαι ὀπίσω σαρκὸς ἑτέρας, πρόκεινται δεῖγμα πυρὸς αἰωνίου δίκην ὑπέχουσαι.",
+      "tr": "hōs Sodoma kai Gomorra kai hai peri autas poleis, ton homoion tropon toutois ekporneusasai kai apelthousai opisō sarkos heteras, prokeintai deigma pyros aiōniou dikēn hypechousai."
+     }
+    },
+    {
+     "zh": "然而这些人也照样，做着梦，一面玷污肉体，一面不服主的权柄，又毁谤那些有荣耀的。",
+     "old": {
+      "who": "和合本",
+      "text": "这些作梦的人、也像他们污秽身体、轻慢主治的、毁谤在尊位的。"
+     },
+     "sa": {
+      "text": "Ὁμοίως μέντοι καὶ οὗτοι ἐνυπνιαζόμενοι σάρκα μὲν μιαίνουσιν, κυριότητα δὲ ἀθετοῦσιν, δόξας δὲ βλασφημοῦσιν.",
+      "tr": "Homoiōs mentoi kai houtoi enypniazomenoi sarka men miainousin, kyriotēta de athetousin, doxas de blasphēmousin."
+     }
+    },
+    {
+     "zh": "天使长米迦勒同魔鬼（引人作恶的那一位）争辩、为摩西（传下犹太律法的人）的尸体争论的时候，尚且不敢用毁谤的话定他的罪，只说：「愿主责备你！」（这事出自犹太人的古书。）",
+     "old": {
+      "who": "和合本",
+      "text": "天使长米迦勒、为摩西的尸首与魔鬼争辩的时候、尚且不敢用毁谤的话罪责他、只说、主责备你罢。"
+     },
+     "sa": {
+      "text": "ὁ δὲ Μιχαὴλ ὁ ἀρχάγγελος, ὅτε τῷ διαβόλῳ διακρινόμενος διελέγετο περὶ τοῦ Μωϋσέως σώματος, οὐκ ἐτόλμησεν κρίσιν ἐπενεγκεῖν βλασφημίας, ἀλλὰ εἶπεν· Ἐπιτιμήσαι σοι κύριος.",
+      "tr": "ho de Michaēl ho archangelos, hote tōi diabolōi diakrinomenos dielegeto peri tou Mōÿseōs sōmatos, ouk etolmēsen krisin epenenkein blasphēmias, alla eipen; Epitimēsai soi kyrios."
+     }
+    },
+    {
+     "zh": "这些人却毁谤他们不懂的事；他们像没有理性的畜类一样凭本能懂得的那些事，正是在这些事上败坏了自己。",
+     "old": {
+      "who": "和合本",
+      "text": "但这些人毁谤他们所不知道的．他们本性所知道的事与那没有灵性的畜类一样、在这事上竟败坏了自己。"
+     },
+     "sa": {
+      "text": "οὗτοι δὲ ὅσα μὲν οὐκ οἴδασιν βλασφημοῦσιν, ὅσα δὲ φυσικῶς ὡς τὰ ἄλογα ζῷα ἐπίστανται, ἐν τούτοις φθείρονται.",
+      "tr": "houtoi de hosa men ouk oidasin blasphēmousin, hosa de physikōs hōs ta aloga zōia epistantai, en toutois phtheirontai."
+     }
+    },
+    {
+     "zh": "他们有祸了！因为他们走了该隐（杀了弟弟的人）的路，为了报酬一头冲进巴兰（为钱替人咒诅的先知）的错谬，又在可拉（带头反叛摩西的人）那样的背叛里灭亡了。",
+     "old": {
+      "who": "和合本",
+      "text": "他们有祸了．因为走了该隐的道路、又为利往巴兰的错谬里直奔、并在可拉的背叛中灭亡了。"
+     },
+     "sa": {
+      "text": "οὐαὶ αὐτοῖς, ὅτι τῇ ὁδῷ τοῦ Κάϊν ἐπορεύθησαν, καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν, καὶ τῇ ἀντιλογίᾳ τοῦ Κόρε ἀπώλοντο.",
+      "tr": "ouai autois, hoti tēi hodōi tou Kaïn eporeuthēsan, kai tēi planēi tou Balaam misthou exechythēsan, kai tēi antilogiāi tou Kore apōlonto."
+     }
+    },
+    {
+     "zh": "这些人在你们的爱宴（信徒一同吃的饭）上是暗礁，同你们一起吃喝，毫无惧怕，只顾喂养自己；他们是没有水的云，被风吹来吹去；是深秋没有果子的树，死了又死，连根拔起；",
+     "old": {
+      "who": "和合本",
+      "text": "这样的人、在你们的爱席上、与你们同吃的时候、正是礁石．他们作牧人、只知餧养自己、无所惧怕．是没有雨的云彩、被风飘荡．是秋天没有果子的树、死而又死、连根被拔出来．"
+     },
+     "sa": {
+      "text": "οὗτοί εἰσιν οἱ ἐν ταῖς ἀγάπαις ὑμῶν σπιλάδες συνευωχούμενοι, ἀφόβως ἑαυτοὺς ποιμαίνοντες, νεφέλαι ἄνυδροι ὑπὸ ἀνέμων παραφερόμεναι, δένδρα φθινοπωρινὰ ἄκαρπα δὶς ἀποθανόντα ἐκριζωθέντα,",
+      "tr": "houtoi eisin hoi en tais agapais hymōn spilades syneuōchoumenoi, aphobōs heautous poimainontes, nephelai anydroi hypo anemōn parapheromenai, dendra phthinopōrina akarpa dis apothanonta ekrizōthenta,"
+     }
+    },
+    {
+     "zh": "是海里的狂浪，翻涌出自己可耻的泡沫；是流荡的星，有漆黑的幽暗永远为他们留着。",
+     "old": {
+      "who": "和合本",
+      "text": "是海里的狂浪、涌出自己可耻的沫子来．是流荡的星、有墨黑的幽暗为他们永远存留。"
+     },
+     "sa": {
+      "text": "κύματα ἄγρια θαλάσσης ἐπαφρίζοντα τὰς ἑαυτῶν αἰσχύνας, ἀστέρες πλανῆται οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται.",
+      "tr": "kymata agria thalassēs epaphrizonta tas heautōn aischynas, asteres planētai hois ho zophos tou skotous eis aiōna tetērētai."
+     }
+    },
+    {
+     "zh": "亚当（人类的始祖）的第七代孙以诺也曾针对这些人预言（下面的话引自犹太古书《以诺书》）说：「看哪，主带着他千千万万的圣者来了，",
+     "old": {
+      "who": "和合本",
+      "text": "亚当的七世孙以诺、曾豫言这些人说、看哪、主带着他的千万圣者降临、"
+     },
+     "sa": {
+      "text": "Προεφήτευσεν δὲ καὶ τούτοις ἕβδομος ἀπὸ Ἀδὰμ Ἑνὼχ λέγων· Ἰδοὺ ἦλθεν κύριος ἐν ἁγίαις μυριάσιν αὐτοῦ,",
+      "tr": "Proephēteusen de kai toutois hebdomos apo Adam Henōch legōn; Idou ēlthen kyrios en hagiais myriasin autou,"
+     }
+    },
+    {
+     "zh": "要审判所有的人，也要定所有不敬畏上帝的人的罪，因为他们不敬畏地做了种种不敬畏的事，又因为不敬畏的罪人说了种种顶撞他的硬话。」",
+     "old": {
+      "who": "和合本",
+      "text": "要在众人身上行审判、证实那一切不敬虔的人、所妄行一切不敬虔的事、又证实不敬虔之罪人所说顶撞他的刚愎话。"
+     },
+     "sa": {
+      "text": "ποιῆσαι κρίσιν κατὰ πάντων καὶ ἐλέγξαι πάντας τοὺς ἀσεβεῖς περὶ πάντων τῶν ἔργων ἀσεβείας αὐτῶν ὧν ἠσέβησαν καὶ περὶ πάντων τῶν σκληρῶν ὧν ἐλάλησαν κατʼ αὐτοῦ ἁμαρτωλοὶ ἀσεβεῖς.",
+      "tr": "poiēsai krisin kata pantōn kai elenxai pantas tous asebeis peri pantōn tōn ergōn asebeias autōn hōn ēsebēsan kai peri pantōn tōn sklērōn hōn elalēsan katʼ autou hamartōloi asebeis."
+     }
+    },
+    {
+     "zh": "这些人爱发牢骚，怨自己命不好，随着自己的欲望走；他们嘴里说夸大的话，为了得好处就奉承人。",
+     "old": {
+      "who": "和合本",
+      "text": "这些人是私下议论、常发怨言的、随从自己的情欲而行、口中说夸大的话、为得便宜谄媚人。"
+     },
+     "sa": {
+      "text": "οὗτοί εἰσιν γογγυσταί, μεμψίμοιροι, κατὰ τὰς ἐπιθυμίας αὐτῶν πορευόμενοι, καὶ τὸ στόμα αὐτῶν λαλεῖ ὑπέρογκα, θαυμάζοντες πρόσωπα ὠφελείας χάριν.",
+      "tr": "houtoi eisin gongystai, mempsimoiroi, kata tas epithymias autōn poreuomenoi, kai to stoma autōn lalei hyperonka, thaumazontes prosōpa ōpheleias charin."
+     }
+    },
+    {
+     "zh": "至于你们，亲爱的，要记住我们的主耶稣基督的使徒（耶稣派出去的人）从前说过的话；",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、你们要记念我们主耶稣基督之使徒从前所说的话．"
+     },
+     "sa": {
+      "text": "Ὑμεῖς δέ, ἀγαπητοί, μνήσθητε τῶν ῥημάτων τῶν προειρημένων ὑπὸ τῶν ἀποστόλων τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ·",
+      "tr": "Hymeis de, agapētoi, mnēsthēte tōn rhēmatōn tōn proeirēmenōn hypo tōn apostolōn tou kyriou hēmōn Iēsou Christou;"
+     }
+    },
+    {
+     "zh": "他们曾对你们说：「到了末后的时候，必有讥笑的人，随着自己不敬畏上帝的欲望走。」",
+     "old": {
+      "who": "和合本",
+      "text": "他们曾对你们说过、末世必有好讥诮的人、随从自己不敬虔的私欲而行。"
+     },
+     "sa": {
+      "text": "ὅτι ἔλεγον ὑμῖν· Ἐπʼ ἐσχάτου χρόνου ἔσονται ἐμπαῖκται κατὰ τὰς ἑαυτῶν ἐπιθυμίας πορευόμενοι τῶν ἀσεβειῶν.",
+      "tr": "hoti elegon hymin; Epʼ eschatou chronou esontai empaiktai kata tas heautōn epithymias poreuomenoi tōn asebeiōn."
+     }
+    },
+    {
+     "zh": "这些人就是制造分裂的，是属血气（只凭人的本性）的，没有灵。",
+     "old": {
+      "who": "和合本",
+      "text": "这就是那些引人结党、属乎血气、没有圣灵的人。",
+      "notes": [
+       {
+        "w": "圣灵",
+        "note": "原文只是「灵」，没有「圣」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "οὗτοί εἰσιν οἱ ἀποδιορίζοντες, ψυχικοί, πνεῦμα μὴ ἔχοντες.",
+      "tr": "houtoi eisin hoi apodiorizontes, psychikoi, pneuma mē echontes."
+     }
+    },
+    {
+     "zh": "至于你们，亲爱的，要在你们至圣的信仰上建造自己，在圣灵（上帝的灵）里祷告，",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、你们却要在至圣的真道上造就自己、在圣灵里祷告、"
+     },
+     "sa": {
+      "text": "ὑμεῖς δέ, ἀγαπητοί, ἐποικοδομοῦντες ἑαυτοὺς τῇ ἁγιωτάτῃ ὑμῶν πίστει, ἐν πνεύματι ἁγίῳ προσευχόμενοι,",
+      "tr": "hymeis de, agapētoi, epoikodomountes heautous tēi hagiōtatēi hymōn pistei, en pneumati hagiōi proseuchomenoi,"
+     }
+    },
+    {
+     "zh": "保守自己在上帝的爱里，等候我们的主耶稣基督的怜悯，直到永生（永远的生命）。",
+     "old": {
+      "who": "和合本",
+      "text": "保守自己常在神的爱中、仰望我们主耶稣基督的怜悯、直到永生。"
+     },
+     "sa": {
+      "text": "ἑαυτοὺς ἐν ἀγάπῃ θεοῦ τηρήσατε προσδεχόμενοι τὸ ἔλεος τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ εἰς ζωὴν αἰώνιον.",
+      "tr": "heautous en agapēi theou tērēsate prosdechomenoi to eleos tou kyriou hēmōn Iēsou Christou eis zōēn aiōnion."
+     }
+    },
+    {
+     "zh": "那些心里疑惑的人，你们要怜悯；",
+     "old": {
+      "who": "和合本",
+      "text": "有些人存疑心、你们要怜悯他们．"
+     },
+     "sa": {
+      "text": "καὶ οὓς μὲν ἐλεᾶτε διακρινομένους,",
+      "tr": "kai hous men eleate diakrinomenous,"
+     }
+    },
+    {
+     "zh": "有些人，你们要从火里抢出来，救他们；还有些人，你们要带着惧怕怜悯他们，连那被肉体玷污的衣服也要憎恶。",
+     "old": {
+      "who": "和合本",
+      "text": "有些人你们要从火中抢出来搭救他们．有些人你们要存惧怕的心怜悯他们．连那被情欲沾染的衣服也当厌恶。",
+      "notes": [
+       {
+        "w": "被情欲沾染",
+        "note": "原文是「被肉体玷污」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "οὓς δὲ σῴζετε ἐκ πυρὸς ἁρπάζοντες, οὓς δὲ ἐλεᾶτε ἐν φόβῳ, μισοῦντες καὶ τὸν ἀπὸ τῆς σαρκὸς ἐσπιλωμένον χιτῶνα.",
+      "tr": "hous de sōizete ek pyros harpazontes, hous de eleate en phobōi, misountes kai ton apo tēs sarkos espilōmenon chitōna."
+     }
+    },
+    {
+     "zh": "那能保守你们不跌倒、使你们毫无瑕疵、欢欢喜喜站在他荣耀面前的，",
+     "old": {
+      "who": "和合本",
+      "text": "那能保守你们不失脚、叫你们无瑕无疵、欢欢喜喜站在他荣耀之前的、我们的救主独一的神、",
+      "notes": [
+       {
+        "w": "我们的救主独一的神",
+        "note": "这半句在底本是第 25 节的开头，和合本排在第 24 节末。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Τῷ δὲ δυναμένῳ φυλάξαι ὑμᾶς ἀπταίστους καὶ στῆσαι κατενώπιον τῆς δόξης αὐτοῦ ἀμώμους ἐν ἀγαλλιάσει",
+      "tr": "Tōi de dynamenōi phylaxai hymas aptaistous kai stēsai katenōpion tēs doxēs autou amōmous en agalliasei"
+     }
+    },
+    {
+     "zh": "就是独一的上帝、我们的救主：愿荣耀、威严、能力、权柄，借着我们的主耶稣基督归给他，从万世以前，到现在，直到永永远远。阿们（意思是「确实如此」）。",
+     "old": {
+      "who": "和合本",
+      "text": "愿荣耀、威严、能力、权柄、因我们的主耶稣基督、归与他、从万古以前、并现今、直到永永远远。阿们。"
+     },
+     "sa": {
+      "text": "μόνῳ θεῷ σωτῆρι ἡμῶν διὰ Ἰησοῦ Χριστοῦ τοῦ κυρίου ἡμῶν δόξα μεγαλωσύνη κράτος καὶ ἐξουσία πρὸ παντὸς τοῦ αἰῶνος καὶ νῦν καὶ εἰς πάντας τοὺς αἰῶνας· ἀμήν.",
+      "tr": "monōi theōi sōtēri hēmōn dia Iēsou Christou tou kyriou hēmōn doxa megalōsynē kratos kai exousia pro pantos tou aiōnos kai nyn kai eis pantas tous aiōnas; amēn."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -15,7 +15,7 @@ const { iastToDeva } = await import('../scripts/iast-to-deva.mjs');
 
 test('梵文、巴利文、文言、希腊文、阿拉伯文书架三十二部全部通过校验', () => {
   const books = loadBooks();
-  assert.equal(books.length, 39);
+  assert.equal(books.length, 60);
 });
 
 test('罗马转写转天城体：复合词连字符不断开、词间保留半音符、句读转成 । ॥', () => {
@@ -421,7 +421,7 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
           // 英文章节页：宽 ≤60，章号永远在（搜的就是「bhagavad gita chapter 2」「john 14」）
           assert.ok(titleWidth(t) <= 60, `${p} title 超过 60：${t}`);
           const n = ch.en.match(/^Chapter (\d+)\s*·/)?.[1];
-          if (n && b.slug !== 'upanishads') assert.match(t, new RegExp(`(Chapter|Mark|Matthew|Luke|John|Acts|Romans) ${n}( |$)`), `${p} title 缺章号：${t}`);
+          if (n && b.slug !== 'upanishads') assert.match(t, new RegExp(`(Chapter|[A-Z][a-z]+) ${n}( |$)`), `${p} title 缺章号：${t}`);
         }
         assert.ok(html(p).includes(`<p class="whole-book"><a href="${bookPath(b, lang)}">`), `${p} 缺回目录链接`);
         const canon = isOpening(b, i) ? bookPath(b, lang) : p;

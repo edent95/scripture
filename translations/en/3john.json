@@ -1,0 +1,209 @@
+{
+ "slug": "3john",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Gaius Welcomes the Brothers; Diotrephes Refuses",
+   "no": 1,
+   "intro": "“The elder” writes to Gaius. He praises him for walking in the truth and for welcoming travelling brothers who were strangers to him, and asks him to send them on their way. Then Diotrephes: he loves to be first, will not accept the elder, refuses the brothers and expels those who would welcome them. Gaius should imitate good, not evil. The elder vouches for Demetrius and hopes to visit soon.",
+   "verses": [
+    {
+     "h": "1e876fae",
+     "en": "The elder to the beloved Gaius, whom I love in truth."
+    },
+    {
+     "h": "c9bf14aa",
+     "en": "Beloved, I pray that in all things you may prosper and be in health, just as your soul prospers.",
+     "cmp": [
+      {
+       "w": "euchomai",
+       "note": "这个词可以是「祈求」，也可以只是「愿」。祝收信人身体健康是当时书信开头的客套话，这里加了一句「正像你的灵魂顺利一样」。",
+       "en": "The verb can mean \"I pray\" or simply \"I wish.\" A wish for the recipient’s health was a stock opening of letters at the time; here it is extended with \"just as your soul prospers.\""
+      }
+     ]
+    },
+    {
+     "h": "3770a93a",
+     "en": "For I rejoiced greatly when brothers came and bore witness to your truth, just as you are walking in truth.",
+     "cmp": [
+      {
+       "w": "sou tē alētheia",
+       "note": "字面是「为你的真理作见证」，就是证明该犹忠于真理。和合本译「证明你心里存的真理」。",
+       "en": "Literally \"bore witness to your truth,\" that is, to Gaius’s faithfulness to the truth."
+      }
+     ]
+    },
+    {
+     "h": "e9ab0c4c",
+     "en": "I have no greater joy than this, to hear that my children are walking in the truth."
+    },
+    {
+     "h": "6afef191",
+     "en": "Beloved, you act faithfully in whatever you do for the brothers, and strangers at that,"
+    },
+    {
+     "h": "2f8fd1c6",
+     "en": "who bore witness to your love before the church; you will do well to send them on their way in a manner worthy of God,",
+     "cmp": [
+      {
+       "w": "propempsas",
+       "note": "「送上路」在当时不只是送行，还包括给路上要用的钱粮。「配得过上帝」是说照着配得上上帝的样子去送；和合本读成「你若配得过神」。",
+       "en": "\"Send on the way\" meant more than a farewell: it included supplying food and money for the journey. \"Worthy of God\" describes the manner of the sending; the Union Version reads it as a condition on Gaius (\"if you are worthy of God\")."
+      }
+     ]
+    },
+    {
+     "h": "56e977f2",
+     "en": "for they went out for the sake of the Name, taking nothing from the pagans."
+    },
+    {
+     "h": "ed598e95",
+     "en": "Therefore we ought to support such people, so that we may become fellow workers for the truth.",
+     "cmp": [
+      {
+       "w": "synergoi … tē alētheia",
+       "note": "可以读成「同他们一起为真理做工」，也可以读成「同真理一起做工」。和合本取前一种，白话也是。",
+       "en": "Can be read \"fellow workers (with them) for the truth\" or \"fellow workers with the truth.\" The Union Version and the Chinese here take the first."
+      }
+     ]
+    },
+    {
+     "h": "600a39df",
+     "en": "I wrote something to the church, but Diotrephes, who loves to be first among them, does not accept us."
+    },
+    {
+     "h": "6183bcdb",
+     "en": "For this reason, if I come, I will call attention to the works that he does, talking nonsense about us with evil words; and not content with that, he himself does not receive the brothers, and he hinders those who want to and throws them out of the church."
+    },
+    {
+     "h": "bca12f30",
+     "en": "Beloved, do not imitate what is evil but what is good. The one who does good is of God; the one who does evil has not seen God."
+    },
+    {
+     "h": "694d5c82",
+     "en": "Demetrius has been borne witness to by everyone and by the truth itself; and we also bear witness, and you know that our testimony is true."
+    },
+    {
+     "h": "d31a6d36",
+     "en": "I had much to write to you, but I do not want to write to you with ink and pen;"
+    },
+    {
+     "h": "4a5346fc",
+     "en": "but I hope to see you soon, and we will speak mouth to mouth."
+    },
+    {
+     "h": "f89535dc",
+     "en": "Peace to you. The friends greet you. Greet the friends by name.",
+     "cmp": [
+      {
+       "w": "Eirēnē soi",
+       "note": "本站的底本和和合本都把这一句算作第 15 节；有的版本把它并进第 14 节，全信就只有 14 节。",
+       "en": "The edition this site follows and the Union Version both count this as verse 15; some editions attach it to verse 14, giving the letter 14 verses."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Third Letter of John",
+ "summary": "A private note from “the elder” to his friend Gaius, praising him for housing travelling brothers, complaining of Diotrephes, who refuses them and wants to be first, and commending Demetrius. 1 chapter.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "新约里最短的一卷，一封写给个人的便信，15 节，一张莎草纸写完。它不讲道理，讲的是一件具体的事：路过的弟兄该不该接待，谁接待了，谁不肯。信里没有提耶稣的名字，只说「那名」。一般认为写在公元一世纪末。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "写信的人和《约翰二书》一样只自称「长老」，没有写名字。传统上认为是使徒约翰；也有不少学者认为是另一位被称为「长老」的人。收信的是该犹，长老的朋友，看来是某个教会里有家业、能接待客人的人；新约别处也有叫该犹的，是不是同一个人无从知道。信里还提到两个人：丢特腓，那个教会里喜欢居首位的人；低米丢，很可能就是带这封信去的人。全篇是长老一个人在说话，所以译文不加引号。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "那时候有人为了传扬耶稣四处走，不向不信的人要钱，吃住全靠各地的信徒接待。该犹接待了这样一批素不相识的弟兄，他们回来后在长老的教会里称赞他。丢特腓却不肯接待，还拦阻别人、把愿意接待的人赶出教会；长老先前写给那个教会的信，他也不理。丢特腓为什么这样做，信里只说他「喜欢居首位」，没有说别的原因，本站也不猜。长老写信谢谢该犹，请他继续这样做，并说自己打算亲自去一趟。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这封信很短，反复出现的就是这几个词。",
+   "terms": [
+    [
+     "真理",
+     "上帝那里的真实。信里说「在真理里行走」，就是照真理生活。"
+    ],
+    [
+     "弟兄",
+     "一同信的人。这里特别指那些出门在外、传扬耶稣的信徒。"
+    ],
+    [
+     "接待",
+     "接到家里吃住，走的时候再给路费。"
+    ],
+    [
+     "作见证",
+     "出来证明一个人、一件事是真的。信里弟兄们为该犹作见证，众人为低米丢作见证。"
+    ],
+    [
+     "教会",
+     "信耶稣的人聚成的群体，当时在信徒家里聚会。"
+    ],
+    [
+     "长老",
+     "教会里带头的人；这里是写信人对自己的称呼。"
+    ]
+   ]
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "The shortest book of the New Testament: a private note of 15 verses, one sheet of papyrus. It does not argue doctrine; it deals with one practical matter: whether travelling brothers should be given hospitality, who gave it and who refused. The letter never mentions Jesus by name, speaking only of \"the Name.\" It is generally dated to the end of the first century."
+  },
+  {
+   "q": "Who writes to whom",
+   "a": "As in 2 John, the writer calls himself only \"the elder\" and gives no name. Tradition identifies him with the apostle John; many scholars think of another figure known as \"the elder.\" The recipient is Gaius, a friend of the elder and apparently a man of some means in his church who could house guests; other men named Gaius appear in the New Testament, and there is no way to tell whether any is the same person. Two others are mentioned: Diotrephes, who loves to be first in that church, and Demetrius, very likely the bearer of the letter. The elder speaks throughout, so the translation uses no quotation marks."
+  },
+  {
+   "q": "What was going on",
+   "a": "Some believers travelled to make Jesus known, took no money from unbelievers, and depended wholly on local believers for food and lodging. Gaius took in a group of such brothers, strangers to him, and on their return they praised him before the elder’s church. Diotrephes refused to receive them, stopped others from doing so and expelled those who were willing; he also ignored an earlier letter the elder wrote to that church. Why he acted so the letter does not say beyond that he \"loves to be first,\" and this site does not guess. The elder writes to thank Gaius, to ask him to continue, and to say that he means to come in person."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "The letter is very short; these are the words it repeats.",
+   "terms": [
+    [
+     "Truth",
+     "What is real with God. \"Walking in truth\" is living according to it."
+    ],
+    [
+     "Brothers",
+     "Fellow believers; here especially those travelling to make Jesus known."
+    ],
+    [
+     "Receive, welcome",
+     "To take someone in with food and lodging, and to provide for the road when they leave."
+    ],
+    [
+     "Bear witness",
+     "To vouch that a person or a thing is true. The brothers bear witness to Gaius, everyone to Demetrius."
+    ],
+    [
+     "Church",
+     "The community of believers in Jesus, which then met in members’ homes."
+    ],
+    [
+     "Elder",
+     "A leader in a church; here the writer’s name for himself."
+    ]
+   ]
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。有两种通行读法的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走。和合本的「外邦人」本站写「外族人」。",
+  "这是一封信，全篇是长老一个人在说话，所以译文整篇不加引号。和合本在几处补了原文没有的字（「亲爱的兄弟阿」的「兄弟」、「主的名」的「主」、「低米丢行善」的「行善」），白话照原文写，那几节有注。结尾的问安，有的版本并进第 14 节，全信只有 14 节；本站的底本和和合本都分作第 15 节。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. Where there are two common readings, the text follows one and the other is given under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version.",
+  "This is a letter, the elder speaking throughout, so the translation puts no quotation marks around it. In a few places the Union Version supplies words the Greek does not have (\"brother\" after \"beloved,\" \"the Lord’s\" before \"name,\" \"does good\" after \"Demetrius\"); the plain Chinese follows the Greek and the verses are noted. Some editions attach the closing greetings to verse 14, giving the letter 14 verses; the edition this site follows and the Union Version both count them as verse 15."
+ ]
+}

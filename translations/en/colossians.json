@@ -1,0 +1,755 @@
+{
+ "slug": "colossians",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Greeting; Thanks; All Things Created through Christ",
+   "no": 1,
+   "intro": "Paul and Timothy greet the believers in Colossae, thank God for their faith and love, and pray that they may know God’s will. Then comes a passage about Christ: he is the image of the invisible God; all things were created through him and are reconciled through him. The Colossians too have been reconciled. Paul then speaks of his sufferings and his task of making this mystery known.",
+   "verses": [
+    {
+     "h": "de7f4d96",
+     "en": "Paul, an apostle of Christ Jesus through the will of God, and Timothy the brother,"
+    },
+    {
+     "h": "01fb3268",
+     "en": "to the saints and faithful brothers in Christ at Colossae: grace to you and peace from God our Father."
+    },
+    {
+     "h": "2a0398f2",
+     "en": "We give thanks to God, the Father of our Lord Jesus Christ, always when we pray for you,"
+    },
+    {
+     "h": "9729155e",
+     "en": "having heard of your faith in Christ Jesus and the love that you have for all the saints,"
+    },
+    {
+     "h": "1ba9cd94",
+     "en": "because of the hope laid up for you in the heavens, of which you heard before in the word of the truth of the gospel"
+    },
+    {
+     "h": "d4edee2b",
+     "en": "that has come to you, just as also in all the world it is bearing fruit and growing, as it does among you too, from the day you heard and came to know the grace of God in truth,"
+    },
+    {
+     "h": "1bf3bb01",
+     "en": "just as you learned from Epaphras, our beloved fellow slave, who is a faithful servant of Christ on our behalf,",
+     "cmp": [
+      {
+       "w": "hyper hēmōn",
+       "note": "本站的底本是「替我们」；另有不少抄本是「为你们」。按信里的说法，歌罗西的教会是以巴弗带出来的，保罗自己没有去过（2:1）。「一同作奴仆的」原文是「同作奴隶的」，和合本译「一同作仆人的」。",
+       "en": "The edition this site follows reads \"on our behalf\"; many manuscripts read \"on your behalf.\" According to the letter, the church at Colossae began through Epaphras; Paul himself had not been there (2:1). \"Fellow slave\" is rendered \"fellow servant\" in the Union Version."
+      }
+     ]
+    },
+    {
+     "h": "f028a59d",
+     "en": "and who also made known to us your love in the Spirit."
+    },
+    {
+     "h": "3e1419e5",
+     "en": "For this reason we also, from the day we heard, do not cease praying for you and asking that you may be filled with the knowledge of his will in all spiritual wisdom and understanding,"
+    },
+    {
+     "h": "adbd284d",
+     "en": "to walk worthily of the Lord, pleasing him in everything, bearing fruit in every good work and growing in the knowledge of God,"
+    },
+    {
+     "h": "0487ebdf",
+     "en": "being strengthened with all power according to the might of his glory, for all endurance and patience; with joy",
+     "cmp": [
+      {
+       "w": "meta charas",
+       "note": "「欢欢喜喜地」可以连着前面读（欢欢喜喜地坚忍），也可以连着下一节读（欢欢喜喜地感谢父）。和合本取前一种，白话和英文取后一种。",
+       "en": "\"With joy\" can go with what precedes (endurance and patience with joy) or with the next verse (with joy giving thanks to the Father). The Union Version takes the first; the Chinese and English here take the second."
+      }
+     ]
+    },
+    {
+     "h": "7d1ed870",
+     "en": "giving thanks to the Father, who has qualified you for a share in the inheritance of the saints in the light,"
+    },
+    {
+     "h": "6b821984",
+     "en": "who rescued us from the authority of darkness and transferred us into the kingdom of the Son of his love,"
+    },
+    {
+     "h": "1b73d266",
+     "en": "in whom we have redemption, the forgiveness of sins;"
+    },
+    {
+     "h": "90b894f0",
+     "en": "who is the image of the invisible God, the firstborn of all creation,",
+     "cmp": [
+      {
+       "w": "prōtotokos pasēs ktiseōs",
+       "note": "第 15 到 20 节句子对称，许多学者认为是一首早期的颂歌。它分两半：第 15–17 节讲他和一切受造之物，第 18–20 节讲他和教会、和好；两半各有一个「首生」。「一切受造之物的首生者」历来有两种读法：一种是「在一切受造之物以先、地位在它们之上」，和合本取这种，译「是首生的、在一切被造的以先」；另一种是「受造之物当中最先的一个」。「首生」在旧约里也用来说长子的地位。白话和英文照字面留着。",
+       "en": "Verses 15 to 20 are balanced lines that many scholars take to be an early hymn. It has two halves: verses 15–17 on his relation to all creation, verses 18–20 on his relation to the church and to reconciliation, each with its own \"firstborn.\" \"Firstborn of all creation\" has two readings: \"before all creation and ranking over it,\" which the Union Version follows; or \"the first among created things.\" In the Old Testament \"firstborn\" is also used for the rank of an eldest son. The translations keep the bare phrase."
+      }
+     ]
+    },
+    {
+     "h": "7fa710ae",
+     "en": "because in him all things were created, in the heavens and on the earth, the visible and the invisible, whether thrones or dominions or rulers or authorities; all things have been created through him and for him.",
+     "cmp": [
+      {
+       "w": "en autō",
+       "note": "字面是「在他里面」，也可以读成「靠着他」，和合本取后一种。「宝座、主权、执政的、掌权的」是当时对各等有权势者的叫法，在这封信里主要指人看不见的灵界势力（见 2:10、2:15）。和合本译「有位的、主治的、执政的、掌权的」。",
+       "en": "Literally \"in him,\" which can also be read \"by him,\" as the Union Version does. \"Thrones, dominions, rulers, authorities\" were current names for ranks of powers; in this letter they mainly mean unseen spiritual powers (see 2:10 and 2:15)."
+      }
+     ]
+    },
+    {
+     "h": "04b4c8fe",
+     "en": "And he is before all things, and in him all things hold together."
+    },
+    {
+     "h": "c9c202e5",
+     "en": "And he is the head of the body, the church; who is the beginning, the firstborn from the dead, so that in everything he might come to have first place,"
+    },
+    {
+     "h": "1f0b37ad",
+     "en": "because in him all the fullness was pleased to dwell,",
+     "cmp": [
+      {
+       "w": "eudokēsen pan to plērōma katoikēsai",
+       "note": "原文没有写主语。可以读成「上帝乐意让一切的丰满住在他里面」，白话取这种；也可以读成「一切的丰满乐意住在他里面」，英文照这种字面。「一切的丰满」在 2:9 说得更全：「神性一切的丰满」。",
+       "en": "No subject is expressed. It can be read \"God was pleased to have all the fullness dwell in him,\" as the Chinese does, or \"all the fullness was pleased to dwell in him,\" as the English does. \"All the fullness\" is spelled out in 2:9: \"all the fullness of deity.\""
+      }
+     ]
+    },
+    {
+     "h": "121025a7",
+     "en": "and through him to reconcile all things to himself, having made peace through the blood of his cross, [through him] whether the things on the earth or the things in the heavens.",
+     "cmp": [
+      {
+       "w": "[di' autou]",
+       "note": "方括号是底本自己的记号：第二个「借着他」有些重要的古抄本没有，底本的编者拿不准，所以括起来。和合本只译了一次。「都与自己和好了」是白话为了把句子说完整重复的，原文只在句首说一次「和好」。",
+       "en": "The square brackets are the edition’s own: some important manuscripts lack the second \"through him,\" and the editors mark it as doubtful. The Union Version translates the phrase once. The Chinese repeats \"reconciled to himself\" at the end to complete the sentence; the Greek says \"reconcile\" only once."
+      }
+     ]
+    },
+    {
+     "h": "4d6c92a4",
+     "en": "And you, who were once alienated and enemies in mind, in evil works,"
+    },
+    {
+     "h": "629a8c86",
+     "en": "yet now you have been reconciled in the body of his flesh through death, to present you holy and without blemish and beyond reproach before him,"
+    },
+    {
+     "h": "bb9b2a73",
+     "en": "if indeed you continue in the faith, founded and steadfast and not shifting from the hope of the gospel that you heard, which was proclaimed in all creation under heaven, of which I, Paul, became a servant."
+    },
+    {
+     "h": "1cd936a3",
+     "en": "Now I rejoice in my sufferings for you, and I fill up in my flesh what is lacking in the afflictions of Christ for the sake of his body, which is the church,",
+     "cmp": [
+      {
+       "w": "ta hysterēmata tōn thlipseōn tou Christou",
+       "note": "字面是「基督的患难所缺少的」。这句话历来难解，通行的读法有：属于基督的人在世上还要受的那一份苦，保罗替教会多担一些；或保罗因为传基督而受的苦还没有受完。原文没有说基督的死有什么不够。白话和英文照字面译。",
+       "en": "Literally \"the things lacking of the afflictions of Christ.\" A long-standing difficulty. Common readings: the share of suffering still to be borne in the world by those who belong to Christ, of which Paul takes on more for the church’s sake; or the sufferings Paul must still undergo in proclaiming Christ. The Greek does not say that anything is lacking in Christ’s death. The translations keep the wording."
+      }
+     ]
+    },
+    {
+     "h": "e93fa91f",
+     "en": "of which I became a servant according to the stewardship of God given to me for you, to fulfill the word of God,"
+    },
+    {
+     "h": "45f48ff3",
+     "en": "the mystery that was hidden from the ages and from the generations, but now has been made manifest to his saints,"
+    },
+    {
+     "h": "6662d99b",
+     "en": "to whom God willed to make known what is the riches of the glory of this mystery among the nations, which is Christ in you, the hope of glory,",
+     "cmp": [
+      {
+       "w": "Christos en hymin",
+       "note": "「在你们里面」也可以读成「在你们当中」，和前半句「在外族人当中」是同一个介词。和合本译「在你们心里」。",
+       "en": "\"In you\" can also be read \"among you\"; it is the same preposition as in \"among the nations\" just before. The Union Version has zài nǐmen xīnlǐ (\"in your hearts\")."
+      }
+     ]
+    },
+    {
+     "h": "14ab34c6",
+     "en": "whom we proclaim, admonishing every person and teaching every person in all wisdom, so that we may present every person mature in Christ;"
+    },
+    {
+     "h": "148f6e5f",
+     "en": "for which I also labor, striving according to his working that works in me in power."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Fullness in Christ; Free from Human Rules",
+   "no": 2,
+   "intro": "Paul says he struggles for believers who have never seen him, so that they may know God’s mystery, which is Christ, and not be misled by plausible talk. All the fullness of deity dwells in Christ; they were buried and raised with him, and the record of debt was nailed to the cross. So no one should judge them over food, festivals, angel worship, or rules of “do not.”",
+   "verses": [
+    {
+     "h": "0067c480",
+     "en": "For I want you to know how great a struggle I have for you and for those in Laodicea and for as many as have not seen my face in the flesh,"
+    },
+    {
+     "h": "429a1ace",
+     "en": "so that their hearts may be encouraged, being knit together in love and into all the riches of the full assurance of understanding, into the knowledge of the mystery of God, Christ,",
+     "cmp": [
+      {
+       "w": "tou mystēriou tou theou, Christou",
+       "note": "字面是「上帝的奥秘、基督」。这几个字在古抄本里有十来种不同的写法（「上帝的奥秘」「上帝和基督的奥秘」「上帝就是基督之父的奥秘」等），多数学者认为这最短、最难的一种是原样，别的是抄写的人为了说清楚加的。",
+       "en": "Literally \"the mystery of God, Christ.\" The manuscripts have a dozen or so forms of this phrase (\"the mystery of God,\" \"of God and of Christ,\" \"of God the Father of Christ\" and others); most scholars take this shortest and hardest form as original and the rest as scribes’ clarifications."
+      }
+     ]
+    },
+    {
+     "h": "aaed2263",
+     "en": "in whom are all the treasures of wisdom and knowledge, hidden."
+    },
+    {
+     "h": "34ef9268",
+     "en": "I say this so that no one may delude you with persuasive speech."
+    },
+    {
+     "h": "a54455ea",
+     "en": "For even if I am absent in the flesh, yet I am with you in the spirit, rejoicing and seeing your good order and the firmness of your faith in Christ."
+    },
+    {
+     "h": "c7c40564",
+     "en": "As therefore you received Christ Jesus the Lord, walk in him,"
+    },
+    {
+     "h": "7596be2e",
+     "en": "rooted and being built up in him and established in the faith just as you were taught, abounding in thanksgiving."
+    },
+    {
+     "h": "dc7aae70",
+     "en": "See that no one takes you captive through philosophy and empty deceit, according to the tradition of men, according to the elements of the world and not according to Christ;",
+     "cmp": [
+      {
+       "w": "ta stoicheia tou kosmou",
+       "note": "字面是「世界的元素」，第 20 节又出现一次。这个说法有三种通行的读法：一是组成世界的基本东西（地、水、火、风），以及当时人认为管着它们的灵界势力；二是星辰和附在星辰上的灵；三是「入门的粗浅道理、起码的规条」，和合本取这一种，译「世上的小学」。白话在括号里取第一种。「哲学」在当时泛指各种讲人生和宇宙的学说；原文没有说歌罗西这一套具体是什么。",
+       "en": "Literally \"the elements of the world\"; the phrase returns in verse 20. It has three common readings: the basic stuff of the world (earth, water, fire, air) together with the spirit powers thought to rule it; the stars and the spirits attached to them; or \"elementary teachings, rudimentary rules,\" which the Union Version follows with shìshàng de xiǎoxué (\"the world’s primary schooling\"). The Chinese gloss takes the first. \"Philosophy\" then covered teachings of many kinds about life and the cosmos; the Greek does not say what the teaching at Colossae was."
+      }
+     ]
+    },
+    {
+     "h": "020b49a6",
+     "en": "because in him dwells all the fullness of deity bodily,"
+    },
+    {
+     "h": "9612d2b3",
+     "en": "and you have been made full in him, who is the head of every ruler and authority,"
+    },
+    {
+     "h": "cdbbcd2a",
+     "en": "in whom you were also circumcised with a circumcision not made with hands, in the putting off of the body of the flesh, in the circumcision of Christ,",
+     "cmp": [
+      {
+       "w": "en tē peritomē tou Christou",
+       "note": "字面是「基督的割礼」。可以读成「基督给人行的割礼」，和合本取这种；也可以读成「基督自己受的割礼」，指他的死。",
+       "en": "Literally \"the circumcision of Christ.\" It can be read \"the circumcision Christ performs,\" as the Union Version does, or \"the circumcision Christ himself underwent,\" meaning his death."
+      }
+     ]
+    },
+    {
+     "h": "ca22275a",
+     "en": "having been buried with him in baptism, in which you were also raised with him through faith in the working of God, who raised him from the dead."
+    },
+    {
+     "h": "9d470669",
+     "en": "And you, being dead in the trespasses and the uncircumcision of your flesh, he made you alive together with him, having forgiven us all the trespasses,"
+    },
+    {
+     "h": "fe78c430",
+     "en": "having wiped out the handwritten record against us with its decrees, which was opposed to us; and he has taken it out of the way, nailing it to the cross.",
+     "cmp": [
+      {
+       "w": "cheirographon",
+       "note": "字面是「亲手写的东西」，当时指欠债的人亲笔写下的字据。和合本译「字据」。",
+       "en": "Literally \"a thing written by hand,\" then the term for a note of debt in the debtor’s own hand. The Union Version has zìjù (\"written bond\")."
+      }
+     ]
+    },
+    {
+     "h": "ba60c054",
+     "en": "Having stripped the rulers and the authorities, he made a public show of them, leading them in triumph in it.",
+     "cmp": [
+      {
+       "w": "apekdysamenos … thriambeusas",
+       "note": "第一个动词字面是「脱下」，可以读成「剥去（对方的武装）」，也可以读成「从自己身上脱去（这些势力）」；和合本译「掳来」。第二个动词说的是罗马将军得胜后的凯旋游行，战败的人被牵着走在队伍里。句末的「靠着它」可以指十字架，和合本和白话取这种；也可以读成「靠着他」，指基督。",
+       "en": "The first verb is literally \"stripping off,\" read either as \"disarming\" them or as \"stripping them off from himself\"; the Union Version has \"took captive.\" The second refers to a Roman general’s triumphal procession, in which the defeated were led along. The final \"in it\" may be the cross, as the Union Version and the Chinese take it, or \"in him,\" meaning Christ."
+      }
+     ]
+    },
+    {
+     "h": "973e0da5",
+     "en": "Therefore let no one judge you in food or in drink or in the matter of a festival or a new moon or sabbaths,"
+    },
+    {
+     "h": "9219503e",
+     "en": "which are a shadow of the things to come, but the body is of Christ.",
+     "cmp": [
+      {
+       "w": "to de sōma tou Christou",
+       "note": "字面是「身体却是基督的」。「身体」在这里和「影子」相对，指投下影子的那个实物。和合本译「那形体却是基督」。",
+       "en": "Literally \"but the body is of Christ.\" \"Body\" stands over against \"shadow\": the solid thing that casts it. The Union Version has \"but the body is Christ.\""
+      }
+     ]
+    },
+    {
+     "h": "fbcdc888",
+     "en": "Let no one rule against you, delighting in humility and the worship of angels, going into detail about what he has seen, puffed up without cause by the mind of his flesh,",
+     "cmp": [
+      {
+       "w": "thrēskeia tōn angelōn, ha heoraken embateuōn",
+       "note": "这一节的原文很难。「天使的敬拜」可以读成「人去敬拜天使」，和合本和白话取这种；也可以读成「天使所作的敬拜」，意思是那些人自称在异象里看见、参加了天使对上帝的敬拜。embateuōn 字面是「踏进去」，可以指「细细追究」，也是当时秘密宗教里「入门者踏进圣所」的用词。「谦卑」在这里多半指禁食之类苦待自己的做法（见第 23 节）。",
+       "en": "The Greek of this verse is difficult. \"Worship of angels\" can be worship offered to angels, as the Union Version and the Chinese take it, or the worship that angels offer, which these people claimed to have seen and joined in visions. Embateuōn is literally \"stepping into\": it can mean \"investigating in detail\" and was also a term in the mystery religions for an initiate entering the sanctuary. \"Humility\" here probably means practices of self-denial such as fasting (see verse 23)."
+      }
+     ]
+    },
+    {
+     "h": "7d1f3357",
+     "en": "and not holding fast to the head, from whom the whole body, supplied and knit together through the joints and ligaments, grows with the growth of God."
+    },
+    {
+     "h": "13ead577",
+     "en": "If you died with Christ from the elements of the world, why, as though living in the world, do you submit to decrees:"
+    },
+    {
+     "h": "b89a05a8",
+     "en": "“Do not handle, do not taste, do not touch,”",
+     "cmp": [
+      {
+       "w": "Mē hapsēi",
+       "note": "和合本把这一节和上一节合在一起译，文字放在上一节的对照栏，所以这里是空的。",
+       "en": "The Union Version translates this verse together with the previous one and its text is shown beside that verse, so nothing is shown here."
+      }
+     ]
+    },
+    {
+     "h": "61c511b4",
+     "en": "which are all destined to perish with the using, according to the commandments and teachings of men?"
+    },
+    {
+     "h": "57798c30",
+     "en": "These have indeed an appearance of wisdom in self-made worship and humility and severe treatment of the body, but are of no value against the indulgence of the flesh.",
+     "cmp": [
+      {
+       "w": "ouk en timē tini pros plēsmonēn tēs sarkos",
+       "note": "字面是「不在任何价值里，对着肉体的满足」。这半句历来难解，主要有两种读法：一种是「对于克制肉体的放纵没有任何价值」，和合本、白话、英文都取这种；另一种是「没有任何价值，只是让肉体得到满足」。",
+       "en": "Literally \"not in any value, toward the satisfying of the flesh.\" A long-standing difficulty with two main readings: \"of no value in checking the indulgence of the flesh,\" followed by the Union Version and the translations here; or \"of no value, serving only to gratify the flesh.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Old Self Off, New Self On; Rules for the Household",
+   "no": 3,
+   "intro": "Paul says that since they were raised with Christ they should set their minds on things above, for their life is hidden with Christ in God. They are to put to death immorality and greed, put away anger and lying, and put on compassion, humility, patience and love, as people who have put on the new self. Instructions follow for wives and husbands, children and fathers, slaves and masters.",
+   "verses": [
+    {
+     "h": "a222d3a3",
+     "en": "If then you were raised with Christ, seek the things above, where Christ is, seated at the right hand of God;"
+    },
+    {
+     "h": "e7f0fd2a",
+     "en": "set your minds on the things above, not on the things on the earth,"
+    },
+    {
+     "h": "e42e4212",
+     "en": "for you died, and your life is hidden with Christ in God."
+    },
+    {
+     "h": "4002883b",
+     "en": "When Christ, your life, is manifested, then you also will be manifested with him in glory."
+    },
+    {
+     "h": "645626b5",
+     "en": "Put to death therefore the members that are on the earth: sexual immorality, uncleanness, passion, evil desire, and greed, which is idolatry;"
+    },
+    {
+     "h": "a8da67ac",
+     "en": "because of which the wrath of God is coming upon the sons of disobedience;",
+     "cmp": [
+      {
+       "w": "epi tous huious tēs apeitheias",
+       "note": "字面是「临到不顺从之子」，是希伯来话的说法，意思是「不顺从的人」。有几份重要的古抄本没有这半句，本站的底本收了。",
+       "en": "Literally \"upon the sons of disobedience,\" a Hebrew turn of phrase for \"disobedient people.\" Several important manuscripts lack these words; the edition this site follows includes them."
+      }
+     ]
+    },
+    {
+     "h": "d64f5f5c",
+     "en": "in which you also once walked, when you lived in these things."
+    },
+    {
+     "h": "fe243298",
+     "en": "But now you also, put them all away: anger, rage, malice, slander, foul talk out of your mouth."
+    },
+    {
+     "h": "10fe351b",
+     "en": "Do not lie to one another, having put off the old man with his practices"
+    },
+    {
+     "h": "b880f898",
+     "en": "and having put on the new, which is being renewed unto knowledge according to the image of the one who created it,"
+    },
+    {
+     "h": "9ade9258",
+     "en": "where there is no Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave, free, but Christ is all and in all."
+    },
+    {
+     "h": "d8252b97",
+     "en": "Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, humility, gentleness, patience,"
+    },
+    {
+     "h": "5ed56417",
+     "en": "bearing with one another and forgiving each other, if anyone has a complaint against anyone; just as the Lord forgave you, so also should you."
+    },
+    {
+     "h": "987b07bf",
+     "en": "And over all these, love, which is the bond of perfection."
+    },
+    {
+     "h": "b1842c90",
+     "en": "And let the peace of Christ rule in your hearts, to which also you were called in one body; and be thankful.",
+     "cmp": [
+      {
+       "w": "brabeuetō",
+       "note": "字面是「当裁判」，就是在比赛里判定输赢。和合本译「作主」。2:18「判你们得不到奖赏」用的是同一个词根。",
+       "en": "Literally \"act as umpire,\" deciding the contest. The Union Version has zuòzhǔ (\"be master\"). \"Rule against you\" in 2:18 uses the same root."
+      }
+     ]
+    },
+    {
+     "h": "01a09bbd",
+     "en": "Let the word of Christ dwell in you richly, in all wisdom teaching and admonishing one another, with psalms, hymns, spiritual songs, singing with grace in your hearts to God.",
+     "cmp": [
+      {
+       "w": "psalmois, hymnois, ōdais pneumatikais",
+       "note": "这一节原文几处的断句都有两种读法：「用一切智慧」可以连着「住在你们里面」，也可以连着「教导、劝戒」；「诗篇、颂歌、属灵的歌」可以连着「教导、劝戒」（用诗歌彼此教导），和合本取这种，也可以连着「歌唱」。白话取后一种，英文没有断开。",
+       "en": "Several phrases in this verse can be attached either way: \"in all wisdom\" to \"dwell in you\" or to \"teaching and admonishing\"; \"psalms, hymns, spiritual songs\" to \"teaching and admonishing\" (teaching one another by means of songs), as the Union Version takes it, or to \"singing.\" The Chinese takes the latter; the English leaves it open."
+      }
+     ]
+    },
+    {
+     "h": "cd78a439",
+     "en": "And whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him."
+    },
+    {
+     "h": "b57e2ca9",
+     "en": "Wives, submit to your husbands, as is fitting in the Lord.",
+     "cmp": [
+      {
+       "w": "hypotassesthe",
+       "note": "字面是「把自己排在……之下」。第 18 节到 4:1 这一段依次对妻子和丈夫、儿女和父亲、奴隶和主人说话，是当时讲治家之道常用的格式；《以弗所书》5:22–6:9 有一段更长的，结构相同。白话和英文照原文译。",
+       "en": "Literally \"place yourselves under.\" From verse 18 to 4:1 the letter addresses in turn wives and husbands, children and fathers, slaves and masters, a form commonly used at the time for teaching on household management; Ephesians 5:22–6:9 has a longer passage of the same structure. The translations follow the Greek as it stands."
+      }
+     ]
+    },
+    {
+     "h": "458a65cd",
+     "en": "Husbands, love your wives and do not be harsh with them."
+    },
+    {
+     "h": "8c1c6951",
+     "en": "Children, obey your parents in everything, for this is pleasing in the Lord."
+    },
+    {
+     "h": "19067c5c",
+     "en": "Fathers, do not provoke your children, so that they may not lose heart."
+    },
+    {
+     "h": "910f0776",
+     "en": "Slaves, obey in everything those who are your masters according to the flesh, not with eye-service, as people-pleasers, but in singleness of heart, fearing the Lord.",
+     "cmp": [
+      {
+       "w": "tois kata sarka kyriois",
+       "note": "「主人」和「主」在原文是同一个词（kyrios）。这一段里「肉身的主人」「主」「主基督」「在天上的主」来回用的都是它。",
+       "en": "\"Master\" and \"Lord\" are the same Greek word (kyrios). This passage moves back and forth with it: \"masters according to the flesh,\" \"the Lord,\" \"the Lord Christ,\" \"a Master in heaven.\""
+      }
+     ]
+    },
+    {
+     "h": "994e88e5",
+     "en": "Whatever you do, work from the soul, as for the Lord and not for people,"
+    },
+    {
+     "h": "8d889694",
+     "en": "knowing that from the Lord you will receive the reward of the inheritance. You are slaves to the Lord Christ.",
+     "cmp": [
+      {
+       "w": "tō kyriō Christō douleuete",
+       "note": "动词可以读成陈述（你们是在给主基督作奴隶），也可以读成命令（你们要给主基督作奴隶）。和合本取前一种，译「你们所事奉的乃是主基督」。",
+       "en": "The verb can be a statement (you are slaves to the Lord Christ) or a command (be slaves to the Lord Christ). The Union Version takes the first, with \"the one you serve is the Lord Christ.\""
+      }
+     ]
+    },
+    {
+     "h": "c18d627c",
+     "en": "For the one who does wrong will receive back the wrong he did, and there is no partiality."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Prayer and Speech; the Letter Carriers; Greetings",
+   "no": 4,
+   "intro": "Paul finishes the household instructions: masters are to treat their slaves justly. He tells them to persevere in prayer, to pray for his preaching too, and to act and speak wisely toward outsiders. He then introduces Tychicus, who carries the letter, and Onesimus, who goes with him; passes on greetings from his companions; asks that the letter be read in Laodicea as well; and signs off in his own hand.",
+   "verses": [
+    {
+     "h": "77f0bc38",
+     "en": "Masters, give to your slaves what is just and fair, knowing that you also have a Master in heaven."
+    },
+    {
+     "h": "c17f811b",
+     "en": "Persevere in prayer, keeping watch in it with thanksgiving,"
+    },
+    {
+     "h": "904b1739",
+     "en": "praying at the same time for us also, that God may open to us a door for the word, to speak the mystery of Christ, on account of which I am also in chains,"
+    },
+    {
+     "h": "398e0f50",
+     "en": "so that I may make it manifest, as I ought to speak."
+    },
+    {
+     "h": "c3fc6903",
+     "en": "Walk in wisdom toward those outside, buying up the time.",
+     "cmp": [
+      {
+       "w": "ton kairon exagorazomenoi",
+       "note": "字面是「把时机买下来」，是做买卖的说法，意思是抓住每一个机会。和合本译「爱惜光阴」。「外面的人」指不信耶稣的人。",
+       "en": "Literally \"buying up the opportune time,\" a market expression for seizing every opportunity. The Union Version has àixī guāngyīn (\"treasure the time\"). \"Those outside\" means people who do not believe in Jesus."
+      }
+     ]
+    },
+    {
+     "h": "72567260",
+     "en": "Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each one."
+    },
+    {
+     "h": "6c746906",
+     "en": "Tychicus will make known to you all my affairs, the beloved brother and faithful servant and fellow slave in the Lord,"
+    },
+    {
+     "h": "91d9a23a",
+     "en": "whom I have sent to you for this very purpose, that you may know how we are and that he may encourage your hearts,"
+    },
+    {
+     "h": "9fd31119",
+     "en": "with Onesimus, the faithful and beloved brother, who is one of you. They will make known to you everything here.",
+     "cmp": [
+      {
+       "w": "syn Onēsimō",
+       "note": "一般认为这位阿尼西母就是《腓利门书》里保罗替他求情的那个奴隶；那封信提到的人名（亚基布、以巴弗、马可、亚里达古、底马、路加）也都在这一章里出现。",
+       "en": "This Onesimus is generally taken to be the slave for whom Paul pleads in the letter to Philemon; the people named in that letter (Archippus, Epaphras, Mark, Aristarchus, Demas, Luke) all appear in this chapter too."
+      }
+     ]
+    },
+    {
+     "h": "9b3bbb32",
+     "en": "Aristarchus my fellow prisoner greets you, and Mark the cousin of Barnabas, about whom you received instructions: if he comes to you, welcome him;"
+    },
+    {
+     "h": "7e8763cc",
+     "en": "and Jesus who is called Justus. These are the only ones of the circumcision who are fellow workers for the kingdom of God, and they have been a comfort to me.",
+     "cmp": [
+      {
+       "w": "Iēsous ho legomenos Ioustos",
+       "note": "这个人的名字原文就是「耶稣」，当时是犹太人常用的名字；和合本写成「耶数」，好和耶稣基督分开，白话跟和合本。",
+       "en": "This man’s name is simply \"Jesus\" in Greek, a common Jewish name at the time. The Union Version writes it with a different character, Yēshù, to keep him apart from Jesus Christ, and the Chinese here follows it."
+      }
+     ]
+    },
+    {
+     "h": "0d1c791d",
+     "en": "Epaphras, who is one of you, a slave of Christ, greets you, always striving for you in his prayers, that you may stand mature and fully assured in all the will of God."
+    },
+    {
+     "h": "bd1bc3d0",
+     "en": "For I bear him witness that he has much toil for you and for those in Laodicea and those in Hierapolis."
+    },
+    {
+     "h": "8541343d",
+     "en": "Luke the beloved physician greets you, and Demas."
+    },
+    {
+     "h": "ada63dea",
+     "en": "Greet the brothers in Laodicea, and Nympha and the church at her house.",
+     "cmp": [
+      {
+       "w": "Nymphan kai tēn kat' oikon autēs ekklēsian",
+       "note": "本站的底本读作女人的名字宁法和「她家里的教会」。另有抄本是「他家里」（那样宁法是男人的名字）或「他们家里」。和合本写「他家里」；1919 年的中文不分「他」「她」。",
+       "en": "The edition this site follows reads a woman’s name, Nympha, and \"the church at her house.\" Other manuscripts read \"his house\" (making the name a man’s, Nymphas) or \"their house.\" The pronoun in the Union Version of 1919 does not mark gender."
+      }
+     ]
+    },
+    {
+     "h": "8db1caac",
+     "en": "And when this letter has been read among you, see that it is also read in the church of the Laodiceans, and that you also read the one from Laodicea.",
+     "cmp": [
+      {
+       "w": "tēn ek Laodikeias",
+       "note": "字面是「从老底嘉来的那一封」，指保罗写给老底嘉、要转给歌罗西人念的一封信。这封信没有传下来；也有人认为就是今天的《以弗所书》。",
+       "en": "Literally \"the one from Laodicea\": a letter Paul wrote to Laodicea that was to be passed on to Colossae. It has not survived; some think it is the letter now called Ephesians."
+      }
+     ]
+    },
+    {
+     "h": "8a245bfd",
+     "en": "And say to Archippus, “See to the ministry that you received in the Lord, that you fulfill it.”"
+    },
+    {
+     "h": "3e48b486",
+     "en": "The greeting is in my own hand, Paul’s. Remember my chains. Grace be with you."
+    }
+   ]
+  }
+ ],
+ "title": "The Letter to the Colossians",
+ "summary": "A letter in Paul’s name to believers in the small city of Colossae, whom he had never met: it sets out who Christ is, the one through whom all things were made and reconciled, warns against a teaching built on rules and visions, and describes the new life at home and with others. 4 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信。收信的是歌罗西城里信耶稣的人；歌罗西是今天土耳其西南部的一座小城，离老底嘉、希拉波立两座城不远。信里说，那里的人是从一个叫以巴弗的本地人那里听到福音的，写信的人自己没有去过。信不长，前一半讲基督是谁，后一半讲信的人该怎样过日子。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "信里自称是保罗写的，和提摩太联名，结尾说是保罗亲笔问安，写的时候他被关着。传统上认为就是保罗写的，时间在公元 60 年前后；也有学者根据用词和文笔，认为是他的学生在他死后用他的名义写的，那样就要晚一二十年。本站的导读照信里的说法，称写信的人为保罗。通篇是他一个人在说话，「我」是保罗，「我们」多半是保罗和同工，「你们」是歌罗西的信徒，所以译文整篇不加引号。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "歌罗西有人在教一套东西，信里叫它「哲学和空洞的骗人话」。从信里反驳的话看，这套东西包括：在饮食、节期、安息日上守规矩，苦待身体，敬拜天使，看重异象，守「不可拿，不可尝，不可摸」一类的条文（第 2 章）。它到底是哪一派，信里没有说，学者的看法也不一。信的回答是：神性一切的丰满都在基督里，信的人在他里面已经得了丰满，不需要再添这些。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是第 1 章第 15 到 20 节讲基督的那一段，句子短，分量重（「首生者」「万有」「丰满」），本站照原文结构译，几种读法写在那几节下面。二是「宝座、主权、执政的、掌权的」「世界的元素」这些说法，指的是当时人相信的各等看不见的势力，第 2 章有几节原文本来就难懂。三是第 3 章末到第 4 章初对妻子和丈夫、儿女和父亲、奴隶和主人的吩咐，是当时讲治家的常见格式；本站照原文译，原文说「奴隶」就写「奴隶」，不缓和、不加强，也不加评论。四是最后一章有十来个人名，多数也出现在《腓利门书》里，两封信是一起送出去的。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "基督",
+     "希腊话，意思是「受膏的人」，就是上帝选立的那位救主。在这封信里是耶稣的称号。"
+    ],
+    [
+     "丰满",
+     "原文 plērōma，装得满满的、一点不缺。信里说「神性一切的丰满」住在基督里，信的人也在他里面「得了丰满」。"
+    ],
+    [
+     "奥秘",
+     "从前隐藏、如今公开的事。在这封信里，奥秘的内容就是基督，以及基督也在外族人当中。"
+    ],
+    [
+     "头、身体",
+     "信里把基督叫作「头」，把教会叫作他的「身体」。"
+    ],
+    [
+     "执政的、掌权的",
+     "各等有权势者的名称，在这封信里主要指人看不见的灵界势力。信里说它们都是借着基督造的，基督是它们的头。"
+    ],
+    [
+     "世界的元素",
+     "意思有争议：可以指管着这世界的各种势力，也可以指粗浅的入门规条。见 2:8 的注。"
+    ],
+    [
+     "圣徒",
+     "属于上帝的人，就是指一般的信徒。"
+    ],
+    [
+     "旧人、新人",
+     "信耶稣以前的那个自己和以后的那个自己。信里用脱衣服、穿衣服来打比方。"
+    ],
+    [
+     "在基督里、和基督一同",
+     "信里说信的人和基督一同死、一同埋葬、一同复活，生命和基督一同藏在上帝里面。本站照字面留着。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信只有 4 章，可以从头读到尾。想先读好懂的，从第 3 章读起，那里讲日常怎样待人；想读最有名的一段，读第 1 章第 15 到 20 节；第 2 章最难，先看那一章的导读再读。读完可以接着读只有一章的《腓利门书》，两封信里是同一批人。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a letter. Its readers are the believers in Jesus in Colossae, a small city in what is now southwestern Turkey, not far from the cities of Laodicea and Hierapolis. The letter says they heard the gospel from a local man named Epaphras, and that the writer himself had never been there. It is short: the first half is about who Christ is, the second about how believers should live."
+  },
+  {
+   "q": "Who wrote to whom",
+   "a": "The letter says it is from Paul, together with Timothy, and ends with a greeting in Paul’s own hand; he is a prisoner as he writes. Tradition holds that Paul wrote it, around 60 CE; some scholars, on grounds of vocabulary and style, think a pupil of his wrote it in his name after his death, which would put it ten or twenty years later. This site’s notes follow the letter’s own account and call the writer Paul. He alone speaks throughout: \"I\" is Paul, \"we\" is mostly Paul and his co-workers, \"you\" are the believers at Colossae, so the translation puts no quotation marks around the letter."
+  },
+  {
+   "q": "What was going on",
+   "a": "Someone at Colossae was teaching something the letter calls \"philosophy and empty deceit.\" Judging from what the letter argues against, it involved rules about food, festivals and sabbaths, harsh treatment of the body, the worship of angels, a high regard for visions, and regulations of the kind \"do not handle, do not taste, do not touch\" (chapter 2). The letter does not say what school this was, and scholars differ. Its answer is that all the fullness of deity is in Christ, and that believers have already been made full in him and need nothing added."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, the passage about Christ in chapter 1, verses 15 to 20, is made of short, weighty lines (\"firstborn,\" \"all things,\" \"fullness\"); this site keeps the structure of the Greek and gives the main readings under those verses. Second, phrases such as \"thrones, dominions, rulers, authorities\" and \"the elements of the world\" refer to ranks of unseen powers that people of the time believed in, and several verses in chapter 2 are obscure in the Greek itself. Third, the instructions to wives and husbands, children and fathers, slaves and masters at the end of chapter 3 and the start of chapter 4 follow a common form of the time for teaching on the household; this site translates them as they stand, writes \"slaves\" where the Greek says slaves, and neither softens, sharpens nor comments. Fourth, the last chapter has about ten personal names, most of which also appear in Philemon; the two letters were sent together."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "Christ",
+     "A Greek word meaning \"anointed one,\" the savior chosen by God. In this letter it is a title of Jesus."
+    ],
+    [
+     "Fullness",
+     "Greek plērōma: what is filled full, lacking nothing. The letter says \"all the fullness of deity\" dwells in Christ and that believers \"have been made full\" in him."
+    ],
+    [
+     "Mystery",
+     "Something once hidden and now made public. In this letter its content is Christ, and Christ among the Gentiles."
+    ],
+    [
+     "Head, body",
+     "The letter calls Christ the \"head\" and the church his \"body.\""
+    ],
+    [
+     "Rulers, authorities",
+     "Names for ranks of powers, in this letter mainly unseen spiritual powers. The letter says they were all created through Christ and that he is their head."
+    ],
+    [
+     "The elements of the world",
+     "The meaning is disputed: either the powers that govern this world or elementary rules. See the note at 2:8."
+    ],
+    [
+     "Saints",
+     "People who belong to God, meaning ordinary believers."
+    ],
+    [
+     "Old self, new self",
+     "The person one was before believing in Jesus and the person one is after. The letter uses the picture of taking clothes off and putting them on."
+    ],
+    [
+     "In Christ, with Christ",
+     "The letter says believers died, were buried and were raised with Christ, and that their life is hidden with Christ in God. This site keeps these phrases as they stand."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has only 4 chapters and can be read straight through. For the easiest part, start at chapter 3, on everyday conduct; for the best-known passage, read chapter 1, verses 15 to 20; chapter 2 is the hardest, so read its introduction first. Afterward you can go on to Philemon, a single chapter, which involves the same group of people."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号。有两种通行读法的地方，正文取一种，另一种写在那一节下面。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名地名跟和合本走；和合本的「外邦人」本站写「外族人」。",
+  "这封信里底本与和合本有几处排法和读法不同。第 2 章第 20、21 两节，和合本合在一起译，文字都放在第 21 节，所以第 20 节的对照栏是空的。第 1 章第 20 节底本有一个方括号［借着他］，是底本编者拿不准的字，照录。底本的人称有几处和和合本不一样（1:12「你们」、2:13「我们」、3:4「你们的生命」），1:22 底本是「你们得以和好了」，4:15 底本是「她家里的教会」；这些都写在各节下面。",
+  "原文的 doulos，和合本多译「仆人」。本站在对奴隶和主人说话的一段（3:22–4:1）和 3:11 写「奴隶」；说以巴弗、推基古是基督的 doulos 的地方（1:7、4:7、4:12），和《罗马书》1:1 一样写「奴仆」。英文都写 slave。",
+  "这是一封信，通篇是写信的人一个人在说话，所以译文整篇不加引号，只有 2:21 引别人的规条、4:17 托人转告的一句话用了引号。信里抽象的说法（「一切的丰满」「基督的割礼」「世界的元素」）照原文的结构译；第 1 章第 15–20 节和第 2 章有几节历来读法不一，正文各取一种，别的读法写在那一节下面，不作判断。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The English stays close to the wording and adds no parentheses. Where there are two common readings, the text follows one and the other is given under that verse. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God 神 (Shén); this site’s plain Chinese writes 上帝 (Shàngdì). Names of people and places follow the Union Version.",
+  "In a few places the edition and the Union Version differ in arrangement or reading. The Union Version translates 2:20 and 2:21 together and prints the whole under verse 21, so nothing is shown beside verse 20. In 1:20 the edition has a bracketed [through him], words its editors regard as doubtful; the brackets are kept. The edition differs from the Union Version in person at several points (1:12 \"you,\" 2:13 \"us,\" 3:4 \"your life\"); at 1:22 it reads \"you have been reconciled,\" and at 4:15 \"the church at her house.\" Each is noted under its verse.",
+  "The Union Version mostly renders the Greek doulos as 仆人 (púrén, \"servant\"). In the passage addressed to slaves and masters (3:22–4:1) and at 3:11 the Chinese here writes 奴隶 (núlì, \"slave\"); where Epaphras and Tychicus are called a doulos or fellow doulos of Christ (1:7, 4:7, 4:12) it writes 奴仆 (núpú, \"bond-servant\"), as at Romans 1:1. The English has \"slave\" throughout.",
+  "This is a letter, with its writer speaking throughout, so the translation puts no quotation marks around it; they appear only at 2:21, where other people’s rules are quoted, and at 4:17, a message to be passed on. Abstract phrases (\"all the fullness,\" \"the circumcision of Christ,\" \"the elements of the world\") keep the structure of the Greek. Chapter 1, verses 15–20, and several verses of chapter 2 have long been read in more than one way; the text follows one reading in each case and gives the others under the verse without judging between them."
+ ]
+}

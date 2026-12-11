@@ -1,0 +1,335 @@
+{
+ "slug": "philemon",
+ "order": 49,
+ "tradition": "christianity",
+ "origLang": "grc",
+ "title": "腓利门书",
+ "sanskrit": "Pros Philēmona",
+ "oldTranslator": "和合",
+ "summary": "保罗在监里写给信徒腓利门的一封私人短信，为他的奴隶阿尼西母求情，请他接纳这个人，不再当作奴隶，而当作亲爱的弟兄。共 1 章。",
+ "source": {
+  "orig": {
+   "name": "SBL Greek New Testament（SBLGNT 1.2，去掉校勘符号）",
+   "en": "SBL Greek New Testament (SBLGNT 1.2, text-critical sigla removed)",
+   "url": "https://sblgnt.com/",
+   "license": "CC BY 4.0，© 2010 Society of Biblical Literature 与 Logos Bible Software",
+   "licenseEn": "CC BY 4.0, © 2010 Society of Biblical Literature and Logos Bible Software"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 为奴隶阿尼西母向他的主人求情",
+   "no": 1,
+   "intro": "保罗先问安，感谢腓利门对信徒的爱。然后说正事：腓利门的奴隶阿尼西母离开了主人，在保罗被囚的地方成了信徒。保罗打发他回去，不用命令，而凭着爱求腓利门接纳他，不再当作奴隶，而当作亲爱的弟兄；他欠的账保罗来还。最后请腓利门预备住处，并转达问安。",
+   "verses": [
+    {
+     "zh": "保罗，为基督（上帝选立的那位救主）耶稣被囚的，和弟兄提摩太，（写信）给我们亲爱的同工腓利门，",
+     "old": {
+      "who": "和合本",
+      "text": "为基督耶稣被囚的保罗、同兄弟提摩太、写信给我们所亲爱的同工腓利门、"
+     },
+     "sa": {
+      "text": "Παῦλος δέσμιος Χριστοῦ Ἰησοῦ καὶ Τιμόθεος ὁ ἀδελφὸς Φιλήμονι τῷ ἀγαπητῷ καὶ συνεργῷ ἡμῶν",
+      "tr": "Paulos desmios Christou Iēsou kai Timotheos ho adelphos Philēmoni tōi agapētōi kai synergōi hēmōn"
+     }
+    },
+    {
+     "zh": "和姊妹亚腓亚，和我们的战友亚基布，以及在你家里聚会的教会（信耶稣的人聚成的群体）。",
+     "old": {
+      "who": "和合本",
+      "text": "和妹子亚腓亚、并与我们同当兵的亚基布、以及在你家的教会．"
+     },
+     "sa": {
+      "text": "καὶ Ἀπφίᾳ τῇ ἀδελφῇ καὶ Ἀρχίππῳ τῷ συστρατιώτῃ ἡμῶν καὶ τῇ κατʼ οἶκόν σου ἐκκλησίᾳ·",
+      "tr": "kai Apphiāi tēi adelphēi kai Archippōi tōi systratiōtēi hēmōn kai tēi katʼ oikon sou ekklēsiāi;"
+     }
+    },
+    {
+     "zh": "愿恩典（上帝白白给的好意）和平安从我们的父上帝和主耶稣基督临到你们。",
+     "old": {
+      "who": "和合本",
+      "text": "愿恩惠平安、从神我们的父、和主耶稣基督、归与你们。"
+     },
+     "sa": {
+      "text": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ.",
+      "tr": "charis hymin kai eirēnē apo theou patros hēmōn kai kyriou Iēsou Christou."
+     }
+    },
+    {
+     "zh": "我在祷告里提到你的时候，总是感谢我的上帝，",
+     "old": {
+      "who": "和合本",
+      "text": "我祷告的时候题到你、常为你感谢我的神．"
+     },
+     "sa": {
+      "text": "Εὐχαριστῶ τῷ θεῷ μου πάντοτε μνείαν σου ποιούμενος ἐπὶ τῶν προσευχῶν μου,",
+      "tr": "Eucharistō tōi theōi mou pantote mneian sou poioumenos epi tōn proseuchōn mou,"
+     }
+    },
+    {
+     "zh": "因为听说了你的爱和信（信靠），就是你对主耶稣、对所有圣徒（属于上帝的人）所存的。",
+     "old": {
+      "who": "和合本",
+      "text": "因听说你的爱心、并你向主耶稣和众圣徒的信心．"
+     },
+     "sa": {
+      "text": "ἀκούων σου τὴν ἀγάπην καὶ τὴν πίστιν ἣν ἔχεις πρὸς τὸν κύριον Ἰησοῦν καὶ εἰς πάντας τοὺς ἁγίους,",
+      "tr": "akouōn sou tēn agapēn kai tēn pistin hēn echeis pros ton kyrion Iēsoun kai eis pantas tous hagious,"
+     }
+    },
+    {
+     "zh": "（我求的是：）愿你因信而有的分享显出功效，使人认识我们里面为基督而有的一切美事。",
+     "old": {
+      "who": "和合本",
+      "text": "愿你与人所同有的信心显出功效、使人知道你们各样善事都是为基督作的。",
+      "notes": [
+       {
+        "w": "你们",
+        "note": "本站的底本是「我们里面」，有些古抄本是「你们里面」，和合本跟的是后一种。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὅπως ἡ κοινωνία τῆς πίστεώς σου ἐνεργὴς γένηται ἐν ἐπιγνώσει παντὸς ἀγαθοῦ τοῦ ἐν ἡμῖν εἰς Χριστόν·",
+      "tr": "hopōs hē koinōnia tēs pisteōs sou energēs genētai en epignōsei pantos agathou tou en hēmin eis Christon;"
+     }
+    },
+    {
+     "zh": "弟兄啊，我因你的爱得了很大的喜乐和安慰，因为圣徒的心借着你得了舒畅。",
+     "old": {
+      "who": "和合本",
+      "text": "兄弟阿、我为你的爱心、大有快乐、大得安慰．因众圣徒的心从你得了畅快。"
+     },
+     "sa": {
+      "text": "χαρὰν γὰρ πολλὴν ἔσχον καὶ παράκλησιν ἐπὶ τῇ ἀγάπῃ σου, ὅτι τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ, ἀδελφέ.",
+      "tr": "charan gar pollēn eschon kai paraklēsin epi tēi agapēi sou, hoti ta splanchna tōn hagiōn anapepautai dia sou, adelphe."
+     }
+    },
+    {
+     "zh": "所以，我虽然在基督里很可以放胆吩咐你做该做的事，",
+     "old": {
+      "who": "和合本",
+      "text": "我虽然靠着基督能放胆吩咐你合宜的事．"
+     },
+     "sa": {
+      "text": "Διό, πολλὴν ἐν Χριστῷ παρρησίαν ἔχων ἐπιτάσσειν σοι τὸ ἀνῆκον,",
+      "tr": "Dio, pollēn en Christōi parrēsian echōn epitassein soi to anēkon,"
+     }
+    },
+    {
+     "zh": "却宁愿凭着爱来求你。我保罗就是这样一个人：上了年纪，现在又是为基督耶稣被囚的。",
+     "old": {
+      "who": "和合本",
+      "text": "然而像我这有年纪的保罗、现在又是为基督耶稣被囚的、宁可凭着爱心求你．"
+     },
+     "sa": {
+      "text": "διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ, τοιοῦτος ὢν ὡς Παῦλος πρεσβύτης νυνὶ δὲ καὶ δέσμιος Χριστοῦ Ἰησοῦ—",
+      "tr": "dia tēn agapēn mallon parakalō, toioutos ōn hōs Paulos presbytēs nyni de kai desmios Christou Iēsou—"
+     }
+    },
+    {
+     "zh": "我为我的孩子阿尼西母求你，他是我在捆锁中生的（意思是他因保罗信了耶稣）。",
+     "old": {
+      "who": "和合本",
+      "text": "就是为我在捆锁中所生的儿子阿尼西母求你．"
+     },
+     "sa": {
+      "text": "παρακαλῶ σε περὶ τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς Ὀνήσιμον,",
+      "tr": "parakalō se peri tou emou teknou, hon egennēsa en tois desmois Onēsimon,"
+     }
+    },
+    {
+     "zh": "他从前对你没有用处，现在对你对我都很有用处。",
+     "old": {
+      "who": "和合本",
+      "text": "他从前与你没有益处、但如今与你我都有益处．"
+     },
+     "sa": {
+      "text": "τόν ποτέ σοι ἄχρηστον νυνὶ δὲ σοὶ καὶ ἐμοὶ εὔχρηστον,",
+      "tr": "ton pote soi achrēston nyni de soi kai emoi euchrēston,"
+     }
+    },
+    {
+     "zh": "我现在打发他回到你那里去；他就是我的心肝。",
+     "old": {
+      "who": "和合本",
+      "text": "我现在打发他亲自回你那里去．他是我心上的人。"
+     },
+     "sa": {
+      "text": "ὃν ἀνέπεμψά σοι αὐτόν, τοῦτʼ ἔστιν τὰ ἐμὰ σπλάγχνα·",
+      "tr": "hon anepempsa soi auton, toutʼ estin ta ema splanchna;"
+     }
+    },
+    {
+     "zh": "我本来想把他留在我身边，让他在我为福音（好消息）受捆锁的时候替你服事我；",
+     "old": {
+      "who": "和合本",
+      "text": "我本来有意将他留下、在我为福音所受的捆锁中替你伺候我。"
+     },
+     "sa": {
+      "text": "ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν, ἵνα ὑπὲρ σοῦ μοι διακονῇ ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου,",
+      "tr": "hon egō eboulomēn pros emauton katechein, hina hyper sou moi diakonēi en tois desmois tou euangeliou,"
+     }
+    },
+    {
+     "zh": "但没有得到你的同意，我什么都不愿意做，好使你的善行不是出于勉强，而是出于自愿。",
+     "old": {
+      "who": "和合本",
+      "text": "但不知道你的意思、我就不愿意这样行、叫你的善行不是出于勉强、乃是出于甘心。"
+     },
+     "sa": {
+      "text": "χωρὶς δὲ τῆς σῆς γνώμης οὐδὲν ἠθέλησα ποιῆσαι, ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ ἀλλὰ κατὰ ἑκούσιον·",
+      "tr": "chōris de tēs sēs gnōmēs ouden ēthelēsa poiēsai, hina mē hōs kata anankēn to agathon sou ēi alla kata hekousion;"
+     }
+    },
+    {
+     "zh": "也许他暂时离开你，正是为了让你永远得着他，",
+     "old": {
+      "who": "和合本",
+      "text": "他暂时离开你、或者是叫你永远得着他。"
+     },
+     "sa": {
+      "text": "τάχα γὰρ διὰ τοῦτο ἐχωρίσθη πρὸς ὥραν ἵνα αἰώνιον αὐτὸν ἀπέχῃς,",
+      "tr": "tacha gar dia touto echōristhē pros hōran hina aiōnion auton apechēis,"
+     }
+    },
+    {
+     "zh": "不再当作奴隶，而是高过奴隶，是亲爱的弟兄。对我尤其是这样，对你就更是了，无论按肉身说，还是在主里说。",
+     "old": {
+      "who": "和合本",
+      "text": "不再是奴仆、乃是高过奴仆、是亲爱的兄弟、在我实在是如此、何况在你呢。这也不拘是按肉体说、是按主说、",
+      "notes": [
+       {
+        "w": "奴仆",
+        "note": "原文 doulos 是「奴隶」，指属于主人、没有人身自由的人；和合本译「奴仆」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν, μάλιστα ἐμοί, πόσῳ δὲ μᾶλλον σοὶ καὶ ἐν σαρκὶ καὶ ἐν κυρίῳ.",
+      "tr": "ouketi hōs doulon alla hyper doulon, adelphon agapēton, malista emoi, posōi de mallon soi kai en sarki kai en kyriōi."
+     }
+    },
+    {
+     "zh": "所以，你如果把我当作同伴，就接纳他，像接纳我一样。",
+     "old": {
+      "who": "和合本",
+      "text": "你若以我为同伴、就收纳他、如同收纳我一样。"
+     },
+     "sa": {
+      "text": "Εἰ οὖν με ἔχεις κοινωνόν, προσλαβοῦ αὐτὸν ὡς ἐμέ.",
+      "tr": "Ei oun me echeis koinōnon, proslabou auton hōs eme."
+     }
+    },
+    {
+     "zh": "他如果亏负了你什么，或者欠你什么，都记在我的账上。",
+     "old": {
+      "who": "和合本",
+      "text": "他若亏负你、或欠你甚么、都归在我的帐上．"
+     },
+     "sa": {
+      "text": "εἰ δέ τι ἠδίκησέν σε ἢ ὀφείλει, τοῦτο ἐμοὶ ἐλλόγα·",
+      "tr": "ei de ti ēdikēsen se ē opheilei, touto emoi elloga;"
+     }
+    },
+    {
+     "zh": "我保罗亲手写在这里：我来偿还。我就不用提，连你自己也是欠我的。",
+     "old": {
+      "who": "和合本",
+      "text": "我必偿还．这是我保罗亲笔写的．我并不用对你说、连你自己也是亏欠于我。"
+     },
+     "sa": {
+      "text": "ἐγὼ Παῦλος ἔγραψα τῇ ἐμῇ χειρί, ἐγὼ ἀποτίσω· ἵνα μὴ λέγω σοι ὅτι καὶ σεαυτόν μοι προσοφείλεις.",
+      "tr": "egō Paulos egrapsa tēi emēi cheiri, egō apotisō; hina mē legō soi hoti kai seauton moi prosopheileis."
+     }
+    },
+    {
+     "zh": "是的，弟兄，愿我在主里从你得些益处；请你让我的心在基督里得舒畅。",
+     "old": {
+      "who": "和合本",
+      "text": "兄弟阿、望你使我在主里因你得快乐．并望你使我的心在基督里得畅快。"
+     },
+     "sa": {
+      "text": "ναί, ἀδελφέ, ἐγώ σου ὀναίμην ἐν κυρίῳ· ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ.",
+      "tr": "nai, adelphe, egō sou onaimēn en kyriōi; anapauson mou ta splanchna en Christōi."
+     }
+    },
+    {
+     "zh": "我写信给你，是深信你会听从，知道你要做的会超过我所说的。",
+     "old": {
+      "who": "和合本",
+      "text": "我写信给你、深信你必顺服、知道你所要行的、必过于我所说的。"
+     },
+     "sa": {
+      "text": "πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι, εἰδὼς ὅτι καὶ ὑπὲρ ἃ λέγω ποιήσεις.",
+      "tr": "pepoithōs tēi hypakoēi sou egrapsa soi, eidōs hoti kai hyper ha legō poiēseis."
+     }
+    },
+    {
+     "zh": "同时也请你给我预备住处，因为我盼望借着你们的祷告，我能蒙恩回到你们那里。",
+     "old": {
+      "who": "和合本",
+      "text": "此外你还要给我豫备住处、因为我盼望借着你们的祷告、必蒙恩到你们那里去。"
+     },
+     "sa": {
+      "text": "ἅμα δὲ καὶ ἑτοίμαζέ μοι ξενίαν, ἐλπίζω γὰρ ὅτι διὰ τῶν προσευχῶν ὑμῶν χαρισθήσομαι ὑμῖν.",
+      "tr": "hama de kai hetoimaze moi xenian, elpizō gar hoti dia tōn proseuchōn hymōn charisthēsomai hymin."
+     }
+    },
+    {
+     "zh": "为基督耶稣和我一同被囚的以巴弗问你安；",
+     "old": {
+      "who": "和合本",
+      "text": "为基督耶稣与我同坐监的以巴弗问你安。"
+     },
+     "sa": {
+      "text": "Ἀσπάζεταί σε Ἐπαφρᾶς ὁ συναιχμάλωτός μου ἐν Χριστῷ Ἰησοῦ,",
+      "tr": "Aspazetai se Epaphras ho synaichmalōtos mou en Christōi Iēsou,"
+     }
+    },
+    {
+     "zh": "我的同工马可、亚里达古、底马、路加也问你安。",
+     "old": {
+      "who": "和合本",
+      "text": "与我同工的马可、亚里达古、底马、路加、也都问你安。"
+     },
+     "sa": {
+      "text": "Μᾶρκος, Ἀρίσταρχος, Δημᾶς, Λουκᾶς, οἱ συνεργοί μου.",
+      "tr": "Markos, Aristarchos, Dēmas, Loukas, hoi synergoi mou."
+     }
+    },
+    {
+     "zh": "愿主耶稣基督的恩典与你们的灵同在。",
+     "old": {
+      "who": "和合本",
+      "text": "愿我们主耶稣基督的恩、常在你的心里。阿们。",
+      "notes": [
+       {
+        "w": "我们主",
+        "note": "本站的底本没有「我们」两个字。"
+       },
+       {
+        "w": "你的心里",
+        "note": "原文是「与你们的灵同在」，「你们」是复数。"
+       },
+       {
+        "w": "阿们",
+        "note": "本站的底本没有「阿们」，较晚的抄本有。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν.",
+      "tr": "Hē charis tou kyriou Iēsou Christou meta tou pneumatos hymōn."
+     }
+    }
+   ]
+  }
+ ]
+}

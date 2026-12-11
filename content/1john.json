@@ -1,0 +1,1401 @@
+{
+ "slug": "1john",
+ "order": 54,
+ "tradition": "christianity",
+ "origLang": "grc",
+ "title": "约翰一书",
+ "sanskrit": "Iōannou A",
+ "oldTranslator": "和合",
+ "summary": "新约里一封没有署名的短信，写给一群因为有人离开而不安的信徒。信里反复讲三件事：信耶稣是在肉身里来的基督，遵守上帝的命令，彼此相爱；因为上帝是光，上帝就是爱。共 5 章。",
+ "source": {
+  "orig": {
+   "name": "SBL Greek New Testament（SBLGNT 1.2，去掉校勘符号）",
+   "en": "SBL Greek New Testament (SBLGNT 1.2, text-critical sigla removed)",
+   "url": "https://sblgnt.com/",
+   "license": "CC BY 4.0，© 2010 Society of Biblical Literature 与 Logos Bible Software",
+   "licenseEn": "CC BY 4.0, © 2010 Society of Biblical Literature and Logos Bible Software"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 生命的道，上帝是光",
+   "no": 1,
+   "intro": "写信的人先说：他要传的是从起初就有、他们亲耳听见、亲眼看见、亲手摸过的「生命的道」，写出来是要读的人和他们同有一份。接着是全信的头一句信息：上帝是光。所以，嘴上说同上帝相交却在黑暗里行走，是说谎；说自己没有罪，是骗自己；承认罪的，罪就得赦免。",
+   "verses": [
+    {
+     "zh": "那从起初就有的，我们听见过的，我们亲眼看见过的，我们仔细看过、亲手摸过的，说的是生命的道（道，原文是「话」）；",
+     "old": {
+      "who": "和合本",
+      "text": "论到从起初原有的生命之道、就是我们所听见所看见、亲眼看过、亲手摸过的．"
+     },
+     "sa": {
+      "text": "Ὃ ἦν ἀπʼ ἀρχῆς, ὃ ἀκηκόαμεν, ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν, ὃ ἐθεασάμεθα καὶ αἱ χεῖρες ἡμῶν ἐψηλάφησαν, περὶ τοῦ λόγου τῆς ζωῆς—",
+      "tr": "Ho ēn apʼ archēs, ho akēkoamen, ho heōrakamen tois ophthalmois hēmōn, ho etheasametha kai hai cheires hēmōn epsēlaphēsan, peri tou logou tēs zōēs—"
+     }
+    },
+    {
+     "zh": "这生命显现出来了，我们看见了，现在作见证，把那永远的生命传给你们；这生命原来在父（上帝）那里，后来向我们显现了。",
+     "old": {
+      "who": "和合本",
+      "text": "（这生命已经显现出来、我们也看见过、现在又作见证、将原与父同在、且显现与我们那永远的生命、传给你们．）",
+      "notes": [
+       {
+        "w": "（这生命已经显现出来",
+        "note": "这一节的括号是和合本自己加的，表示这是插进来的一句话。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "καὶ ἡ ζωὴ ἐφανερώθη, καὶ ἑωράκαμεν καὶ μαρτυροῦμεν καὶ ἀπαγγέλλομεν ὑμῖν τὴν ζωὴν τὴν αἰώνιον ἥτις ἦν πρὸς τὸν πατέρα καὶ ἐφανερώθη ἡμῖν—",
+      "tr": "kai hē zōē ephanerōthē, kai heōrakamen kai martyroumen kai apangellomen hymin tēn zōēn tēn aiōnion hētis ēn pros ton patera kai ephanerōthē hēmin—"
+     }
+    },
+    {
+     "zh": "我们把看见过、听见过的也传给你们，好让你们也同我们相交（彼此有分，同在一起）；我们的相交，又是同父和他儿子耶稣基督（上帝选立的那位救主）的相交。",
+     "old": {
+      "who": "和合本",
+      "text": "我们将所看见、所听见的、传给你们、使你们与我们相交、我们乃是与父并他儿子耶稣基督相交的．"
+     },
+     "sa": {
+      "text": "ὃ ἑωράκαμεν καὶ ἀκηκόαμεν ἀπαγγέλλομεν καὶ ὑμῖν, ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθʼ ἡμῶν· καὶ ἡ κοινωνία δὲ ἡ ἡμετέρα μετὰ τοῦ πατρὸς καὶ μετὰ τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ·",
+      "tr": "ho heōrakamen kai akēkoamen apangellomen kai hymin, hina kai hymeis koinōnian echēte methʼ hēmōn; kai hē koinōnia de hē hēmetera meta tou patros kai meta tou huiou autou Iēsou Christou;"
+     }
+    },
+    {
+     "zh": "我们写这些，是要让我们的喜乐满足。",
+     "old": {
+      "who": "和合本",
+      "text": "我们将这些话写给你们、使你们的喜乐充足。",
+      "notes": [
+       {
+        "w": "写给你们",
+        "note": "本站的底本没有「给你们」，只有加重语气的「我们」。"
+       },
+       {
+        "w": "你们的喜乐",
+        "note": "底本是「我们的喜乐」；和合本跟的抄本是「你们的」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "καὶ ταῦτα γράφομεν ἡμεῖς ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη.",
+      "tr": "kai tauta graphomen hēmeis hina hē chara hēmōn ēi peplērōmenē."
+     }
+    },
+    {
+     "zh": "我们从他那里听见、又传给你们的信息就是：上帝是光，在他里面一点黑暗也没有。",
+     "old": {
+      "who": "和合本",
+      "text": "神就是光、在他毫无黑暗．这是我们从主所听见、又报给你们的信息。",
+      "notes": [
+       {
+        "w": "从主",
+        "note": "原文只是「从他」，「主」字是和合本补的。一般理解为从耶稣那里。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Καὶ ἔστιν αὕτη ἡ ἀγγελία ἣν ἀκηκόαμεν ἀπʼ αὐτοῦ καὶ ἀναγγέλλομεν ὑμῖν, ὅτι ὁ θεὸς φῶς ἐστιν καὶ σκοτία ἐν αὐτῷ οὐκ ἔστιν οὐδεμία.",
+      "tr": "Kai estin hautē hē angelia hēn akēkoamen apʼ autou kai anangellomen hymin, hoti ho theos phōs estin kai skotia en autōi ouk estin oudemia."
+     }
+    },
+    {
+     "zh": "我们如果说自己同他相交，却在黑暗里行走，就是说谎，没有照真理（上帝那里的真实）去做；",
+     "old": {
+      "who": "和合本",
+      "text": "我们若说是与神相交、却仍在黑暗里行、就是说谎话、不行真理了．"
+     },
+     "sa": {
+      "text": "ἐὰν εἴπωμεν ὅτι κοινωνίαν ἔχομεν μετʼ αὐτοῦ καὶ ἐν τῷ σκότει περιπατῶμεν, ψευδόμεθα καὶ οὐ ποιοῦμεν τὴν ἀλήθειαν·",
+      "tr": "ean eipōmen hoti koinōnian echomen metʼ autou kai en tōi skotei peripatōmen, pseudometha kai ou poioumen tēn alētheian;"
+     }
+    },
+    {
+     "zh": "我们如果在光里行走，像他在光里一样，就彼此相交，他儿子耶稣的血也洗净我们一切的罪（违背上帝的事）。",
+     "old": {
+      "who": "和合本",
+      "text": "我们若在光明中行、如同神在光明中、就彼此相交、他儿子耶稣的血也洗净我们一切的罪。"
+     },
+     "sa": {
+      "text": "ἐὰν δὲ ἐν τῷ φωτὶ περιπατῶμεν ὡς αὐτός ἐστιν ἐν τῷ φωτί, κοινωνίαν ἔχομεν μετʼ ἀλλήλων καὶ τὸ αἷμα Ἰησοῦ τοῦ υἱοῦ αὐτοῦ καθαρίζει ἡμᾶς ἀπὸ πάσης ἁμαρτίας.",
+      "tr": "ean de en tōi phōti peripatōmen hōs autos estin en tōi phōti, koinōnian echomen metʼ allēlōn kai to haima Iēsou tou huiou autou katharizei hēmas apo pasēs hamartias."
+     }
+    },
+    {
+     "zh": "我们如果说自己没有罪，就是自己骗自己，真理不在我们里面。",
+     "old": {
+      "who": "和合本",
+      "text": "我们若说自己无罪、便是自欺、真理不在我们心里了。"
+     },
+     "sa": {
+      "text": "ἐὰν εἴπωμεν ὅτι ἁμαρτίαν οὐκ ἔχομεν, ἑαυτοὺς πλανῶμεν καὶ ἡ ἀλήθεια οὐκ ἔστιν ἐν ἡμῖν.",
+      "tr": "ean eipōmen hoti hamartian ouk echomen, heautous planōmen kai hē alētheia ouk estin en hēmin."
+     }
+    },
+    {
+     "zh": "我们如果承认自己的罪，他是信实的，是公义的，会赦免我们的罪，洗净我们一切的不义。",
+     "old": {
+      "who": "和合本",
+      "text": "我们若认自己的罪、神是信实的、是公义的、必要赦免我们的罪、洗净我们一切的不义。",
+      "notes": [
+       {
+        "w": "神是信实的",
+        "note": "「神」字是和合本补的，原文只是「他」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν, πιστός ἐστιν καὶ δίκαιος ἵνα ἀφῇ ἡμῖν τὰς ἁμαρτίας καὶ καθαρίσῃ ἡμᾶς ἀπὸ πάσης ἀδικίας.",
+      "tr": "ean homologōmen tas hamartias hēmōn, pistos estin kai dikaios hina aphēi hēmin tas hamartias kai katharisēi hēmas apo pasēs adikias."
+     }
+    },
+    {
+     "zh": "我们如果说自己没有犯过罪，就是把他当成说谎的，他的话也不在我们里面。",
+     "old": {
+      "who": "和合本",
+      "text": "我们若说自己没有犯过罪、便是以神为说谎的．他的道也不在我们心里了。"
+     },
+     "sa": {
+      "text": "ἐὰν εἴπωμεν ὅτι οὐχ ἡμαρτήκαμεν, ψεύστην ποιοῦμεν αὐτὸν καὶ ὁ λόγος αὐτοῦ οὐκ ἔστιν ἐν ἡμῖν.",
+      "tr": "ean eipōmen hoti ouch hēmartēkamen, pseustēn poioumen auton kai ho logos autou ouk estin en hēmin."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 2 章 · 遵守命令，不要爱世界，敌基督",
+   "no": 2,
+   "intro": "写信的人说，写信是要读的人不犯罪；万一犯了，有耶稣基督在父那里替他们说话。怎样知道自己认识上帝？看是否遵守他的命令、爱弟兄。他劝他们别爱世界，又说现在是最后时刻：有些人从他们中间出去了，否认耶稣是基督，这些就是敌基督。读的人要守住起初听见的。",
+   "verses": [
+    {
+     "zh": "我的孩子们，我写这些给你们，是要你们不犯罪（违背上帝的事）。如果有人犯了罪，我们在父（上帝）那里有一位替我们说话的，就是那义者耶稣基督（上帝选立的那位救主）；",
+     "old": {
+      "who": "和合本",
+      "text": "我小子们哪、我将这些话写给你们、是要叫你们不犯罪。若有人犯罪、在父那里我们有一位中保、就是那义者耶稣基督．"
+     },
+     "sa": {
+      "text": "Τεκνία μου, ταῦτα γράφω ὑμῖν ἵνα μὴ ἁμάρτητε. καὶ ἐάν τις ἁμάρτῃ, παράκλητον ἔχομεν πρὸς τὸν πατέρα Ἰησοῦν Χριστὸν δίκαιον,",
+      "tr": "Teknia mou, tauta graphō hymin hina mē hamartēte. kai ean tis hamartēi, paraklēton echomen pros ton patera Iēsoun Christon dikaion,"
+     }
+    },
+    {
+     "zh": "他自己就是为我们的罪献上的赎罪祭（使罪得赦免的祭），不单是为我们的罪，也是为全世界的。",
+     "old": {
+      "who": "和合本",
+      "text": "他为我们的罪作了挽回祭．不是单为我们的罪、也是为普天下人的罪。"
+     },
+     "sa": {
+      "text": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου.",
+      "tr": "kai autos hilasmos estin peri tōn hamartiōn hēmōn, ou peri tōn hēmeterōn de monon alla kai peri holou tou kosmou."
+     }
+    },
+    {
+     "zh": "我们如果遵守他的命令，由此就知道我们是认识他的。",
+     "old": {
+      "who": "和合本",
+      "text": "我们若遵守他的诫命、就晓得是认识他。"
+     },
+     "sa": {
+      "text": "Καὶ ἐν τούτῳ γινώσκομεν ὅτι ἐγνώκαμεν αὐτόν, ἐὰν τὰς ἐντολὰς αὐτοῦ τηρῶμεν.",
+      "tr": "Kai en toutōi ginōskomen hoti egnōkamen auton, ean tas entolas autou tērōmen."
+     }
+    },
+    {
+     "zh": "谁说「我认识他」，却不遵守他的命令，就是说谎的，真理（上帝那里的真实）不在这人里面；",
+     "old": {
+      "who": "和合本",
+      "text": "人若说我认识他、却不遵守他的诫命、便是说谎话的、真理也不在他心里了。"
+     },
+     "sa": {
+      "text": "ὁ λέγων ὅτι Ἔγνωκα αὐτὸν καὶ τὰς ἐντολὰς αὐτοῦ μὴ τηρῶν ψεύστης ἐστίν, καὶ ἐν τούτῳ ἡ ἀλήθεια οὐκ ἔστιν·",
+      "tr": "ho legōn hoti Egnōka auton kai tas entolas autou mē tērōn pseustēs estin, kai en toutōi hē alētheia ouk estin;"
+     }
+    },
+    {
+     "zh": "谁遵守他的话，上帝的爱就真的在这人里面成全了。由此我们知道我们是在他里面：",
+     "old": {
+      "who": "和合本",
+      "text": "凡遵守主道的、爱神的心在他里面实在是完全的、从此我们知道我们是在主里面．",
+      "notes": [
+       {
+        "w": "爱神的心",
+        "note": "原文是「上帝的爱」，可以指人对上帝的爱，也可以指上帝的爱；和合本取前一种。"
+       },
+       {
+        "w": "主道",
+        "note": "原文是「他的话」，「主」字是和合本补的；下半句的「主」也是。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὃς δʼ ἂν τηρῇ αὐτοῦ τὸν λόγον, ἀληθῶς ἐν τούτῳ ἡ ἀγάπη τοῦ θεοῦ τετελείωται. ἐν τούτῳ γινώσκομεν ὅτι ἐν αὐτῷ ἐσμεν·",
+      "tr": "hos dʼ an tērēi autou ton logon, alēthōs en toutōi hē agapē tou theou teteleiōtai. en toutōi ginōskomen hoti en autōi esmen;"
+     }
+    },
+    {
+     "zh": "谁说自己住在他里面，就该照那一位（耶稣）所行的去行。",
+     "old": {
+      "who": "和合本",
+      "text": "人若说他住在主里面、就该自己照主所行的去行。"
+     },
+     "sa": {
+      "text": "ὁ λέγων ἐν αὐτῷ μένειν ὀφείλει καθὼς ἐκεῖνος περιεπάτησεν καὶ αὐτὸς περιπατεῖν.",
+      "tr": "ho legōn en autōi menein opheilei kathōs ekeinos periepatēsen kai autos peripatein."
+     }
+    },
+    {
+     "zh": "亲爱的，我写给你们的不是一条新命令，而是你们从起初就有的旧命令；这旧命令就是你们听过的话。",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、我写给你们的、不是一条新命令、乃是你们从起初所受的旧命令．这旧命令就是你们所听见的道。",
+      "notes": [
+       {
+        "w": "亲爱的弟兄阿",
+        "note": "原文只有「亲爱的」，「弟兄」是和合本补的；后面几章同一个称呼也是这样。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ἀγαπητοί, οὐκ ἐντολὴν καινὴν γράφω ὑμῖν, ἀλλʼ ἐντολὴν παλαιὰν ἣν εἴχετε ἀπʼ ἀρχῆς· ἡ ἐντολὴ ἡ παλαιά ἐστιν ὁ λόγος ὃν ἠκούσατε.",
+      "tr": "Agapētoi, ouk entolēn kainēn graphō hymin, allʼ entolēn palaian hēn eichete apʼ archēs; hē entolē hē palaia estin ho logos hon ēkousate."
+     }
+    },
+    {
+     "zh": "然而，我写给你们的又是一条新命令，这在他身上是真的，在你们身上也是真的；因为黑暗正在过去，真光已经照着。",
+     "old": {
+      "who": "和合本",
+      "text": "再者、我写给你们的是一条新命令、在主是真的、在你们也是真的．因为黑暗渐渐过去、真光已经照耀。"
+     },
+     "sa": {
+      "text": "πάλιν ἐντολὴν καινὴν γράφω ὑμῖν, ὅ ἐστιν ἀληθὲς ἐν αὐτῷ καὶ ἐν ὑμῖν, ὅτι ἡ σκοτία παράγεται καὶ τὸ φῶς τὸ ἀληθινὸν ἤδη φαίνει.",
+      "tr": "palin entolēn kainēn graphō hymin, ho estin alēthes en autōi kai en hymin, hoti hē skotia paragetai kai to phōs to alēthinon ēdē phainei."
+     }
+    },
+    {
+     "zh": "谁说自己在光里，却恨自己的弟兄（一同信的人），他到现在还在黑暗里。",
+     "old": {
+      "who": "和合本",
+      "text": "人若说自己在光明中、却恨他的弟兄、他到如今还是在黑暗里。"
+     },
+     "sa": {
+      "text": "ὁ λέγων ἐν τῷ φωτὶ εἶναι καὶ τὸν ἀδελφὸν αὐτοῦ μισῶν ἐν τῇ σκοτίᾳ ἐστὶν ἕως ἄρτι.",
+      "tr": "ho legōn en tōi phōti einai kai ton adelphon autou misōn en tēi skotiāi estin heōs arti."
+     }
+    },
+    {
+     "zh": "爱自己弟兄的，住在光里，在他里面没有使人绊倒的东西；",
+     "old": {
+      "who": "和合本",
+      "text": "爱弟兄的就是住在光明中、在他并没有绊跌的缘由。"
+     },
+     "sa": {
+      "text": "ὁ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ ἐν τῷ φωτὶ μένει, καὶ σκάνδαλον ἐν αὐτῷ οὐκ ἔστιν·",
+      "tr": "ho agapōn ton adelphon autou en tōi phōti menei, kai skandalon en autōi ouk estin;"
+     }
+    },
+    {
+     "zh": "恨自己弟兄的，却在黑暗里，在黑暗里行走，不知道自己往哪里去，因为黑暗弄瞎了他的眼睛。",
+     "old": {
+      "who": "和合本",
+      "text": "惟独恨弟兄的是在黑暗里、且在黑暗里行、也不知道往那里去、因为黑暗叫他眼睛瞎了。"
+     },
+     "sa": {
+      "text": "ὁ δὲ μισῶν τὸν ἀδελφὸν αὐτοῦ ἐν τῇ σκοτίᾳ ἐστὶν καὶ ἐν τῇ σκοτίᾳ περιπατεῖ, καὶ οὐκ οἶδεν ποῦ ὑπάγει, ὅτι ἡ σκοτία ἐτύφλωσεν τοὺς ὀφθαλμοὺς αὐτοῦ.",
+      "tr": "ho de misōn ton adelphon autou en tēi skotiāi estin kai en tēi skotiāi peripatei, kai ouk oiden pou hypagei, hoti hē skotia etyphlōsen tous ophthalmous autou."
+     }
+    },
+    {
+     "zh": "孩子们，我写给你们，因为你们的罪靠着他的名得了赦免；",
+     "old": {
+      "who": "和合本",
+      "text": "小子们哪、我写信给你们、因为你们的罪借着主名得了赦免。"
+     },
+     "sa": {
+      "text": "Γράφω ὑμῖν, τεκνία, ὅτι ἀφέωνται ὑμῖν αἱ ἁμαρτίαι διὰ τὸ ὄνομα αὐτοῦ·",
+      "tr": "Graphō hymin, teknia, hoti apheōntai hymin hai hamartiai dia to onoma autou;"
+     }
+    },
+    {
+     "zh": "父老们，我写给你们，因为你们认识那从起初就有的那一位；年轻人，我写给你们，因为你们胜了那恶者（指魔鬼）。",
+     "old": {
+      "who": "和合本",
+      "text": "父老阿、我写信给你们、因为你们认识那从起初原有的。少年人哪、我写信给你们、因为你们胜了那恶者。小子们哪、我曾写信给你们、因为你们认识父。",
+      "notes": [
+       {
+        "w": "小子们哪、我曾写信给你们、因为你们认识父",
+        "note": "这一句在本站的底本里是第 14 节的开头，和合本排在第 13 节的末尾。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "γράφω ὑμῖν, πατέρες, ὅτι ἐγνώκατε τὸν ἀπʼ ἀρχῆς· γράφω ὑμῖν, νεανίσκοι, ὅτι νενικήκατε τὸν πονηρόν.",
+      "tr": "graphō hymin, pateres, hoti egnōkate ton apʼ archēs; graphō hymin, neaniskoi, hoti nenikēkate ton ponēron."
+     }
+    },
+    {
+     "zh": "小孩子们，我写了给你们，因为你们认识父；父老们，我写了给你们，因为你们认识那从起初就有的那一位；年轻人，我写了给你们，因为你们刚强，上帝的话住在你们里面，你们也胜了那恶者。",
+     "old": {
+      "who": "和合本",
+      "text": "父老阿、我曾写信给你们、因为你们认识那从起初原有的。少年人哪、我曾写信给你们、因为你们刚强、神的道常存在你们心里、你们也胜了那恶者。"
+     },
+     "sa": {
+      "text": "ἔγραψα ὑμῖν, παιδία, ὅτι ἐγνώκατε τὸν πατέρα· ἔγραψα ὑμῖν, πατέρες, ὅτι ἐγνώκατε τὸν ἀπʼ ἀρχῆς· ἔγραψα ὑμῖν, νεανίσκοι, ὅτι ἰσχυροί ἐστε καὶ ὁ λόγος τοῦ θεοῦ ἐν ὑμῖν μένει καὶ νενικήκατε τὸν πονηρόν.",
+      "tr": "egrapsa hymin, paidia, hoti egnōkate ton patera; egrapsa hymin, pateres, hoti egnōkate ton apʼ archēs; egrapsa hymin, neaniskoi, hoti ischyroi este kai ho logos tou theou en hymin menei kai nenikēkate ton ponēron."
+     }
+    },
+    {
+     "zh": "不要爱世界（指不认上帝的人世），也不要爱世界上的东西。谁爱世界，父的爱就不在他里面；",
+     "old": {
+      "who": "和合本",
+      "text": "不要爱世界、和世界上的事。人若爱世界、爱父的心就不在他里面了。",
+      "notes": [
+       {
+        "w": "爱父的心",
+        "note": "原文是「父的爱」，和合本读成人对父的爱。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Μὴ ἀγαπᾶτε τὸν κόσμον μηδὲ τὰ ἐν τῷ κόσμῳ. ἐάν τις ἀγαπᾷ τὸν κόσμον, οὐκ ἔστιν ἡ ἀγάπη τοῦ πατρὸς ἐν αὐτῷ·",
+      "tr": "Mē agapate ton kosmon mēde ta en tōi kosmōi. ean tis agapāi ton kosmon, ouk estin hē agapē tou patros en autōi;"
+     }
+    },
+    {
+     "zh": "因为世界上的一切，就是肉体的欲望、眼睛的欲望和靠家产而来的骄傲，都不是从父来的，而是从世界来的；",
+     "old": {
+      "who": "和合本",
+      "text": "因为凡世界上的事、就像肉体的情欲、眼目的情欲、并今生的骄傲、都不是从父来的、乃是从世界来的。"
+     },
+     "sa": {
+      "text": "ὅτι πᾶν τὸ ἐν τῷ κόσμῳ, ἡ ἐπιθυμία τῆς σαρκὸς καὶ ἡ ἐπιθυμία τῶν ὀφθαλμῶν καὶ ἡ ἀλαζονεία τοῦ βίου, οὐκ ἔστιν ἐκ τοῦ πατρός, ἀλλὰ ἐκ τοῦ κόσμου ἐστίν·",
+      "tr": "hoti pan to en tōi kosmōi, hē epithymia tēs sarkos kai hē epithymia tōn ophthalmōn kai hē alazoneia tou biou, ouk estin ek tou patros, alla ek tou kosmou estin;"
+     }
+    },
+    {
+     "zh": "世界和它的欲望正在过去，遵行上帝旨意的人却永远长存。",
+     "old": {
+      "who": "和合本",
+      "text": "这世界、和其上的情欲、都要过去．惟独遵行神旨意的、是永远常存。"
+     },
+     "sa": {
+      "text": "καὶ ὁ κόσμος παράγεται καὶ ἡ ἐπιθυμία αὐτοῦ, ὁ δὲ ποιῶν τὸ θέλημα τοῦ θεοῦ μένει εἰς τὸν αἰῶνα.",
+      "tr": "kai ho kosmos paragetai kai hē epithymia autou, ho de poiōn to thelēma tou theou menei eis ton aiōna."
+     }
+    },
+    {
+     "zh": "小孩子们，现在是最后的时刻了。你们听说过敌基督（同基督作对的）要来，现在已经出了许多敌基督；由此我们知道现在是最后的时刻了。",
+     "old": {
+      "who": "和合本",
+      "text": "小子们哪、如今是末时了．你们曾听见说、那敌基督的要来、现在已经有好些敌基督的出来了．从此我们就知道如今是末时了。"
+     },
+     "sa": {
+      "text": "Παιδία, ἐσχάτη ὥρα ἐστίν, καὶ καθὼς ἠκούσατε ὅτι ἀντίχριστος ἔρχεται, καὶ νῦν ἀντίχριστοι πολλοὶ γεγόνασιν· ὅθεν γινώσκομεν ὅτι ἐσχάτη ὥρα ἐστίν.",
+      "tr": "Paidia, eschatē hōra estin, kai kathōs ēkousate hoti antichristos erchetai, kai nyn antichristoi polloi gegonasin; hothen ginōskomen hoti eschatē hōra estin."
+     }
+    },
+    {
+     "zh": "他们是从我们中间出去的，却本来不属于我们；要是属于我们，他们就会留下来和我们在一起。（他们出去，）是要显明他们都不属于我们。",
+     "old": {
+      "who": "和合本",
+      "text": "他们从我们中间出去、却不是属我们的．若是属我们的、就必仍旧与我们同在．他们出去、显明都不是属我们的。"
+     },
+     "sa": {
+      "text": "ἐξ ἡμῶν ἐξῆλθαν, ἀλλʼ οὐκ ἦσαν ἐξ ἡμῶν· εἰ γὰρ ἐξ ἡμῶν ἦσαν, μεμενήκεισαν ἂν μεθʼ ἡμῶν· ἀλλʼ ἵνα φανερωθῶσιν ὅτι οὐκ εἰσὶν πάντες ἐξ ἡμῶν.",
+      "tr": "ex hēmōn exēlthan, allʼ ouk ēsan ex hēmōn; ei gar ex hēmōn ēsan, memenēkeisan an methʼ hēmōn; allʼ hina phanerōthōsin hoti ouk eisin pantes ex hēmōn."
+     }
+    },
+    {
+     "zh": "你们从那圣者受了膏抹（一般认为指上帝赐的灵），你们大家都知道。",
+     "old": {
+      "who": "和合本",
+      "text": "你们从那圣者受了恩膏、并且知道这一切的事。",
+      "notes": [
+       {
+        "w": "知道这一切的事",
+        "note": "底本是「你们大家都知道」；和合本跟的抄本是「你们知道一切」。"
+       },
+       {
+        "w": "恩膏",
+        "note": "原文是「膏抹」，就是往头上倒油的那个动作；和合本译「恩膏」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "καὶ ὑμεῖς χρῖσμα ἔχετε ἀπὸ τοῦ ἁγίου καὶ οἴδατε πάντες·",
+      "tr": "kai hymeis chrisma echete apo tou hagiou kai oidate pantes;"
+     }
+    },
+    {
+     "zh": "我写给你们，不是因为你们不知道真理，而是因为你们知道，也知道没有一样虚谎是从真理来的。",
+     "old": {
+      "who": "和合本",
+      "text": "我写信给你们、不是因你们不知道真理、正是因你们知道、并且知道没有虚谎是从真理出来的。"
+     },
+     "sa": {
+      "text": "οὐκ ἔγραψα ὑμῖν ὅτι οὐκ οἴδατε τὴν ἀλήθειαν, ἀλλʼ ὅτι οἴδατε αὐτήν, καὶ ὅτι πᾶν ψεῦδος ἐκ τῆς ἀληθείας οὐκ ἔστιν.",
+      "tr": "ouk egrapsa hymin hoti ouk oidate tēn alētheian, allʼ hoti oidate autēn, kai hoti pan pseudos ek tēs alētheias ouk estin."
+     }
+    },
+    {
+     "zh": "谁是说谎的呢？不就是那否认耶稣是基督的吗？否认父和子的，这人就是敌基督。",
+     "old": {
+      "who": "和合本",
+      "text": "谁是说谎话的呢．不是那不认耶稣为基督的么．不认父与子的、这就是敌基督的。"
+     },
+     "sa": {
+      "text": "τίς ἐστιν ὁ ψεύστης εἰ μὴ ὁ ἀρνούμενος ὅτι Ἰησοῦς οὐκ ἔστιν ὁ χριστός; οὗτός ἐστιν ὁ ἀντίχριστος, ὁ ἀρνούμενος τὸν πατέρα καὶ τὸν υἱόν.",
+      "tr": "tis estin ho pseustēs ei mē ho arnoumenos hoti Iēsous ouk estin ho christos? houtos estin ho antichristos, ho arnoumenos ton patera kai ton huion."
+     }
+    },
+    {
+     "zh": "凡否认子的，也就没有父；承认子的，连父也有了。",
+     "old": {
+      "who": "和合本",
+      "text": "凡不认子的就没有父．认子的连父也有了。"
+     },
+     "sa": {
+      "text": "πᾶς ὁ ἀρνούμενος τὸν υἱὸν οὐδὲ τὸν πατέρα ἔχει· ὁ ὁμολογῶν τὸν υἱὸν καὶ τὸν πατέρα ἔχει.",
+      "tr": "pas ho arnoumenos ton huion oude ton patera echei; ho homologōn ton huion kai ton patera echei."
+     }
+    },
+    {
+     "zh": "至于你们，从起初听见的，要让它留在你们里面。从起初听见的如果留在你们里面，你们也就会住在子里面，住在父里面。",
+     "old": {
+      "who": "和合本",
+      "text": "论到你们、务要将那从起初所听见的常存在心里．若将从起初所听见的存在心里、你们就必住在子里面、也必住在父里面。"
+     },
+     "sa": {
+      "text": "ὑμεῖς ὃ ἠκούσατε ἀπʼ ἀρχῆς, ἐν ὑμῖν μενέτω· ἐὰν ἐν ὑμῖν μείνῃ ὃ ἀπʼ ἀρχῆς ἠκούσατε, καὶ ὑμεῖς ἐν τῷ υἱῷ καὶ ἐν τῷ πατρὶ μενεῖτε.",
+      "tr": "hymeis ho ēkousate apʼ archēs, en hymin menetō; ean en hymin meinēi ho apʼ archēs ēkousate, kai hymeis en tōi huiōi kai en tōi patri meneite."
+     }
+    },
+    {
+     "zh": "他亲自应许给我们的，就是永生（永远的生命）。",
+     "old": {
+      "who": "和合本",
+      "text": "主所应许我们的就是永生。"
+     },
+     "sa": {
+      "text": "καὶ αὕτη ἐστὶν ἡ ἐπαγγελία ἣν αὐτὸς ἐπηγγείλατο ἡμῖν, τὴν ζωὴν τὴν αἰώνιον.",
+      "tr": "kai hautē estin hē epangelia hēn autos epēngeilato hēmin, tēn zōēn tēn aiōnion."
+     }
+    },
+    {
+     "zh": "我写这些给你们，说的是那些要把你们引入歧途的人。",
+     "old": {
+      "who": "和合本",
+      "text": "我将这些话写给你们、是指着那引诱你们的人说的。"
+     },
+     "sa": {
+      "text": "Ταῦτα ἔγραψα ὑμῖν περὶ τῶν πλανώντων ὑμᾶς.",
+      "tr": "Tauta egrapsa hymin peri tōn planōntōn hymas."
+     }
+    },
+    {
+     "zh": "至于你们，你们从他受的膏抹留在你们里面，用不着谁来教你们；他的膏抹在一切事上教你们，这膏抹是真的，不是假的；你们要照它教你们的，住在他里面。",
+     "old": {
+      "who": "和合本",
+      "text": "你们从主所受的恩膏、常存在你们心里、并不用人教训你们．自有主的恩膏在凡事上教训你们．这恩膏是真的、不是假的．你们要按这恩膏的教训、住在主里面。"
+     },
+     "sa": {
+      "text": "καὶ ὑμεῖς τὸ χρῖσμα ὃ ἐλάβετε ἀπʼ αὐτοῦ μένει ἐν ὑμῖν, καὶ οὐ χρείαν ἔχετε ἵνα τις διδάσκῃ ὑμᾶς· ἀλλʼ ὡς τὸ αὐτοῦ χρῖσμα διδάσκει ὑμᾶς περὶ πάντων, καὶ ἀληθές ἐστιν καὶ οὐκ ἔστιν ψεῦδος, καὶ καθὼς ἐδίδαξεν ὑμᾶς, μένετε ἐν αὐτῷ.",
+      "tr": "kai hymeis to chrisma ho elabete apʼ autou menei en hymin, kai ou chreian echete hina tis didaskēi hymas; allʼ hōs to autou chrisma didaskei hymas peri pantōn, kai alēthes estin kai ouk estin pseudos, kai kathōs edidaxen hymas, menete en autōi."
+     }
+    },
+    {
+     "zh": "现在，孩子们，要住在他里面；这样，他显现的时候，我们就可以坦然无惧，在他来的时候不至于在他面前羞愧退缩。",
+     "old": {
+      "who": "和合本",
+      "text": "小子们哪、你们要住在主里面．这样、他若显现、我们就可以坦然无惧．当他来的时候、在他面前也不至于惭愧。"
+     },
+     "sa": {
+      "text": "Καὶ νῦν, τεκνία, μένετε ἐν αὐτῷ, ἵνα ἐὰν φανερωθῇ σχῶμεν παρρησίαν καὶ μὴ αἰσχυνθῶμεν ἀπʼ αὐτοῦ ἐν τῇ παρουσίᾳ αὐτοῦ.",
+      "tr": "Kai nyn, teknia, menete en autōi, hina ean phanerōthēi schōmen parrēsian kai mē aischynthōmen apʼ autou en tēi parousiāi autou."
+     }
+    },
+    {
+     "zh": "你们如果知道他是公义的，就知道凡行公义的人都是从他生的。",
+     "old": {
+      "who": "和合本",
+      "text": "你们若知道他是公义的、就知道凡行公义之人都是他所生的。"
+     },
+     "sa": {
+      "text": "ἐὰν εἰδῆτε ὅτι δίκαιός ἐστιν, γινώσκετε ὅτι πᾶς ὁ ποιῶν τὴν δικαιοσύνην ἐξ αὐτοῦ γεγέννηται.",
+      "tr": "ean eidēte hoti dikaios estin, ginōskete hoti pas ho poiōn tēn dikaiosynēn ex autou gegennētai."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 3 章 · 上帝的儿女，彼此相爱",
+   "no": 3,
+   "intro": "写信的人说，我们现在已是上帝的儿女，将来还要像他。接着把人分成两边：行义、不犯罪的出于上帝，犯罪的出于魔鬼；不爱弟兄的不出于上帝，恨弟兄的像杀了兄弟的该隐。爱不是嘴上说，是像耶稣舍命，看见弟兄缺乏就帮。最后归到一条命令：信耶稣基督的名，彼此相爱。",
+   "verses": [
+    {
+     "zh": "你们看，父（上帝）给了我们怎样的爱，让我们被称为上帝的儿女；我们也真的是。世界（指不认上帝的人世）不认识我们，就是因为它不认识他。",
+     "old": {
+      "who": "和合本",
+      "text": "你看父赐给我们是何等的慈爱、使我们得称为神的儿女．我们也真是他的儿女．世人所以不认识我们、是因未曾认识他。"
+     },
+     "sa": {
+      "text": "ἴδετε ποταπὴν ἀγάπην δέδωκεν ἡμῖν ὁ πατὴρ ἵνα τέκνα θεοῦ κληθῶμεν, καὶ ἐσμέν. διὰ τοῦτο ὁ κόσμος οὐ γινώσκει ἡμᾶς ὅτι οὐκ ἔγνω αὐτόν.",
+      "tr": "idete potapēn agapēn dedōken hēmin ho patēr hina tekna theou klēthōmen, kai esmen. dia touto ho kosmos ou ginōskei hēmas hoti ouk egnō auton."
+     }
+    },
+    {
+     "zh": "亲爱的，我们现在是上帝的儿女，将来会怎样还没有显明。我们知道，他显现的时候，我们会像他，因为我们会看见他本来的样子。",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、我们现在是神的儿女、将来如何、还未显明．但我们知道主若显现、我们必要像他．因为必得见他的真体。",
+      "notes": [
+       {
+        "w": "亲爱的弟兄阿",
+        "note": "原文只有「亲爱的」，「弟兄」是和合本补的；第 21 节同。"
+       },
+       {
+        "w": "主若显现",
+        "note": "「主」字原文没有；原文的主语没有写出来。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἀγαπητοί, νῦν τέκνα θεοῦ ἐσμεν, καὶ οὔπω ἐφανερώθη τί ἐσόμεθα. οἴδαμεν ὅτι ἐὰν φανερωθῇ ὅμοιοι αὐτῷ ἐσόμεθα, ὅτι ὀψόμεθα αὐτὸν καθώς ἐστιν.",
+      "tr": "agapētoi, nyn tekna theou esmen, kai oupō ephanerōthē ti esometha. oidamen hoti ean phanerōthēi homoioi autōi esometha, hoti opsometha auton kathōs estin."
+     }
+    },
+    {
+     "zh": "凡对他存着这盼望的人，都使自己纯洁，像那一位（耶稣）纯洁一样。",
+     "old": {
+      "who": "和合本",
+      "text": "凡向他有这指望的、就洁净自己、像他洁净一样。"
+     },
+     "sa": {
+      "text": "καὶ πᾶς ὁ ἔχων τὴν ἐλπίδα ταύτην ἐπʼ αὐτῷ ἁγνίζει ἑαυτὸν καθὼς ἐκεῖνος ἁγνός ἐστιν.",
+      "tr": "kai pas ho echōn tēn elpida tautēn epʼ autōi hagnizei heauton kathōs ekeinos hagnos estin."
+     }
+    },
+    {
+     "zh": "凡犯罪（违背上帝的事）的，也就是做不法的事；罪就是不法。",
+     "old": {
+      "who": "和合本",
+      "text": "凡犯罪的、就是违背律法．违背律法就是罪。"
+     },
+     "sa": {
+      "text": "Πᾶς ὁ ποιῶν τὴν ἁμαρτίαν καὶ τὴν ἀνομίαν ποιεῖ, καὶ ἡ ἁμαρτία ἐστὶν ἡ ἀνομία.",
+      "tr": "Pas ho poiōn tēn hamartian kai tēn anomian poiei, kai hē hamartia estin hē anomia."
+     }
+    },
+    {
+     "zh": "你们知道，那一位显现是要除去罪，在他里面没有罪。",
+     "old": {
+      "who": "和合本",
+      "text": "你们知道主曾显现、是要除掉人的罪．在他并没有罪。",
+      "notes": [
+       {
+        "w": "人的罪",
+        "note": "「人的」是和合本补的。"
+       },
+       {
+        "w": "主曾显现",
+        "note": "原文是「那一位」，这封信用它专指耶稣。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "καὶ οἴδατε ὅτι ἐκεῖνος ἐφανερώθη ἵνα τὰς ἁμαρτίας ἄρῃ, καὶ ἁμαρτία ἐν αὐτῷ οὐκ ἔστιν.",
+      "tr": "kai oidate hoti ekeinos ephanerōthē hina tas hamartias arēi, kai hamartia en autōi ouk estin."
+     }
+    },
+    {
+     "zh": "凡住在他里面的，就不犯罪；凡犯罪的，没有看见过他，也没有认识他。",
+     "old": {
+      "who": "和合本",
+      "text": "凡住在他里面的、就不犯罪．凡犯罪的、是未曾看见他、也未曾认识他。"
+     },
+     "sa": {
+      "text": "πᾶς ὁ ἐν αὐτῷ μένων οὐχ ἁμαρτάνει· πᾶς ὁ ἁμαρτάνων οὐχ ἑώρακεν αὐτὸν οὐδὲ ἔγνωκεν αὐτόν.",
+      "tr": "pas ho en autōi menōn ouch hamartanei; pas ho hamartanōn ouch heōraken auton oude egnōken auton."
+     }
+    },
+    {
+     "zh": "孩子们，不要让人把你们引入歧途。行义的才是义人，正像那一位是义的；",
+     "old": {
+      "who": "和合本",
+      "text": "小子们哪、不要被人诱惑、行义的才是义人．正如主是义的一样。"
+     },
+     "sa": {
+      "text": "τεκνία, μηδεὶς πλανάτω ὑμᾶς· ὁ ποιῶν τὴν δικαιοσύνην δίκαιός ἐστιν, καθὼς ἐκεῖνος δίκαιός ἐστιν·",
+      "tr": "teknia, mēdeis planatō hymas; ho poiōn tēn dikaiosynēn dikaios estin, kathōs ekeinos dikaios estin;"
+     }
+    },
+    {
+     "zh": "犯罪的是出于魔鬼（引人作恶的那一位），因为魔鬼从起初就犯罪。上帝的儿子显现，就是为了毁掉魔鬼的作为。",
+     "old": {
+      "who": "和合本",
+      "text": "犯罪的是属魔鬼、因为魔鬼从起初就犯罪。神的儿子显现出来、为要除灭魔鬼的作为。"
+     },
+     "sa": {
+      "text": "ὁ ποιῶν τὴν ἁμαρτίαν ἐκ τοῦ διαβόλου ἐστίν, ὅτι ἀπʼ ἀρχῆς ὁ διάβολος ἁμαρτάνει. εἰς τοῦτο ἐφανερώθη ὁ υἱὸς τοῦ θεοῦ ἵνα λύσῃ τὰ ἔργα τοῦ διαβόλου.",
+      "tr": "ho poiōn tēn hamartian ek tou diabolou estin, hoti apʼ archēs ho diabolos hamartanei. eis touto ephanerōthē ho huios tou theou hina lysēi ta erga tou diabolou."
+     }
+    },
+    {
+     "zh": "凡从上帝生的，就不犯罪，因为上帝的种子留在他里面；他也不能犯罪，因为他是从上帝生的。",
+     "old": {
+      "who": "和合本",
+      "text": "凡从神生的、就不犯罪、因神的道存在他心里．他也不能犯罪、因为他是由神生的。",
+      "notes": [
+       {
+        "w": "神的道",
+        "note": "原文是「他的种子」，和合本把「种子」解释成「神的道」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ ἁμαρτίαν οὐ ποιεῖ, ὅτι σπέρμα αὐτοῦ ἐν αὐτῷ μένει, καὶ οὐ δύναται ἁμαρτάνειν, ὅτι ἐκ τοῦ θεοῦ γεγέννηται.",
+      "tr": "pas ho gegennēmenos ek tou theou hamartian ou poiei, hoti sperma autou en autōi menei, kai ou dynatai hamartanein, hoti ek tou theou gegennētai."
+     }
+    },
+    {
+     "zh": "上帝的儿女和魔鬼的儿女由此就显出来了：凡不行义的，就不是出于上帝，不爱自己弟兄（一同信的人）的也是这样。",
+     "old": {
+      "who": "和合本",
+      "text": "从此就显出谁是神的儿女、谁是魔鬼的儿女．凡不行义的、就不属神．不爱弟兄的也是如此。"
+     },
+     "sa": {
+      "text": "ἐν τούτῳ φανερά ἐστιν τὰ τέκνα τοῦ θεοῦ καὶ τὰ τέκνα τοῦ διαβόλου· πᾶς ὁ μὴ ποιῶν δικαιοσύνην οὐκ ἔστιν ἐκ τοῦ θεοῦ, καὶ ὁ μὴ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ.",
+      "tr": "en toutōi phanera estin ta tekna tou theou kai ta tekna tou diabolou; pas ho mē poiōn dikaiosynēn ouk estin ek tou theou, kai ho mē agapōn ton adelphon autou."
+     }
+    },
+    {
+     "zh": "因为你们从起初听见的信息就是：我们要彼此相爱；",
+     "old": {
+      "who": "和合本",
+      "text": "我们应当彼此相爱．这就是你们从起初所听见的命令。",
+      "notes": [
+       {
+        "w": "命令",
+        "note": "原文是「信息」，和 1:5 是同一个词。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ὅτι αὕτη ἐστὶν ἡ ἀγγελία ἣν ἠκούσατε ἀπʼ ἀρχῆς, ἵνα ἀγαπῶμεν ἀλλήλους·",
+      "tr": "Hoti hautē estin hē angelia hēn ēkousate apʼ archēs, hina agapōmen allēlous;"
+     }
+    },
+    {
+     "zh": "不要像该隐（旧约里杀了弟弟的人）；他是出于那恶者（指魔鬼）的，杀了自己的兄弟。他为什么杀他呢？因为他自己的行为是恶的，他兄弟的行为是义的。",
+     "old": {
+      "who": "和合本",
+      "text": "不可像该隐．他是属那恶者、杀了他的兄弟。为甚么杀了他呢．因自己的行为是恶的、兄弟的行为是善的。"
+     },
+     "sa": {
+      "text": "οὐ καθὼς Κάϊν ἐκ τοῦ πονηροῦ ἦν καὶ ἔσφαξεν τὸν ἀδελφὸν αὐτοῦ· καὶ χάριν τίνος ἔσφαξεν αὐτόν; ὅτι τὰ ἔργα αὐτοῦ πονηρὰ ἦν, τὰ δὲ τοῦ ἀδελφοῦ αὐτοῦ δίκαια.",
+      "tr": "ou kathōs Kaïn ek tou ponērou ēn kai esphaxen ton adelphon autou; kai charin tinos esphaxen auton? hoti ta erga autou ponēra ēn, ta de tou adelphou autou dikaia."
+     }
+    },
+    {
+     "zh": "弟兄们，世界要是恨你们，不要惊奇。",
+     "old": {
+      "who": "和合本",
+      "text": "弟兄们、世人若恨你们、不要以为希奇。"
+     },
+     "sa": {
+      "text": "μὴ θαυμάζετε, ἀδελφοί, εἰ μισεῖ ὑμᾶς ὁ κόσμος.",
+      "tr": "mē thaumazete, adelphoi, ei misei hymas ho kosmos."
+     }
+    },
+    {
+     "zh": "我们知道我们已经从死里出来，进到生命里了，因为我们爱弟兄。不爱的人仍然留在死里。",
+     "old": {
+      "who": "和合本",
+      "text": "我们因为爱弟兄、就晓得是已经出死入生了。没有爱心的、仍住在死中。"
+     },
+     "sa": {
+      "text": "ἡμεῖς οἴδαμεν ὅτι μεταβεβήκαμεν ἐκ τοῦ θανάτου εἰς τὴν ζωήν, ὅτι ἀγαπῶμεν τοὺς ἀδελφούς· ὁ μὴ ἀγαπῶν μένει ἐν τῷ θανάτῳ.",
+      "tr": "hēmeis oidamen hoti metabebēkamen ek tou thanatou eis tēn zōēn, hoti agapōmen tous adelphous; ho mē agapōn menei en tōi thanatōi."
+     }
+    },
+    {
+     "zh": "凡恨自己弟兄的，就是杀人的；你们知道，凡杀人的，没有永生（永远的生命）留在他里面。",
+     "old": {
+      "who": "和合本",
+      "text": "凡恨他弟兄的、就是杀人的．你们晓得凡杀人的、没有永生存在他里面。"
+     },
+     "sa": {
+      "text": "πᾶς ὁ μισῶν τὸν ἀδελφὸν αὐτοῦ ἀνθρωποκτόνος ἐστίν, καὶ οἴδατε ὅτι πᾶς ἀνθρωποκτόνος οὐκ ἔχει ζωὴν αἰώνιον ἐν αὐτῷ μένουσαν.",
+      "tr": "pas ho misōn ton adelphon autou anthrōpoktonos estin, kai oidate hoti pas anthrōpoktonos ouk echei zōēn aiōnion en autōi menousan."
+     }
+    },
+    {
+     "zh": "那一位为我们舍了命，我们由此就知道了什么是爱；我们也应该为弟兄舍命。",
+     "old": {
+      "who": "和合本",
+      "text": "主为我们舍命、我们从此就知道何为爱．我们也当为弟兄舍命。"
+     },
+     "sa": {
+      "text": "ἐν τούτῳ ἐγνώκαμεν τὴν ἀγάπην, ὅτι ἐκεῖνος ὑπὲρ ἡμῶν τὴν ψυχὴν αὐτοῦ ἔθηκεν· καὶ ἡμεῖς ὀφείλομεν ὑπὲρ τῶν ἀδελφῶν τὰς ψυχὰς θεῖναι.",
+      "tr": "en toutōi egnōkamen tēn agapēn, hoti ekeinos hyper hēmōn tēn psychēn autou ethēken; kai hēmeis opheilomen hyper tōn adelphōn tas psychas theinai."
+     }
+    },
+    {
+     "zh": "谁有世上的家产，看见自己的弟兄有缺乏，却对他关上怜悯的心，上帝的爱怎么能留在他里面呢？",
+     "old": {
+      "who": "和合本",
+      "text": "凡有世上财物的、看见弟兄穷乏、却塞住怜恤的心、爱神的心怎能存在他里面呢。",
+      "notes": [
+       {
+        "w": "爱神的心",
+        "note": "原文是「上帝的爱」，见 2:5 的说明。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὃς δʼ ἂν ἔχῃ τὸν βίον τοῦ κόσμου καὶ θεωρῇ τὸν ἀδελφὸν αὐτοῦ χρείαν ἔχοντα καὶ κλείσῃ τὰ σπλάγχνα αὐτοῦ ἀπʼ αὐτοῦ, πῶς ἡ ἀγάπη τοῦ θεοῦ μένει ἐν αὐτῷ;",
+      "tr": "hos dʼ an echēi ton bion tou kosmou kai theōrēi ton adelphon autou chreian echonta kai kleisēi ta splanchna autou apʼ autou, pōs hē agapē tou theou menei en autōi?"
+     }
+    },
+    {
+     "zh": "孩子们，我们爱，不要只在话语和舌头上，而要在行为和真实里。",
+     "old": {
+      "who": "和合本",
+      "text": "小子们哪、我们相爱、不要只在言语和舌头上．总要在行为和诚实上。"
+     },
+     "sa": {
+      "text": "Τεκνία, μὴ ἀγαπῶμεν λόγῳ μηδὲ τῇ γλώσσῃ ἀλλὰ ἐν ἔργῳ καὶ ἀληθείᾳ.",
+      "tr": "Teknia, mē agapōmen logōi mēde tēi glōssēi alla en ergōi kai alētheiāi."
+     }
+    },
+    {
+     "zh": "由此我们会知道我们是出于真理（上帝那里的真实）的，并且在他面前可以使我们的心安下来：",
+     "old": {
+      "who": "和合本",
+      "text": "从此、就知道我们是属真理的、并且我们的心在神面前可以安稳。"
+     },
+     "sa": {
+      "text": "ἐν τούτῳ γνωσόμεθα ὅτι ἐκ τῆς ἀληθείας ἐσμέν, καὶ ἔμπροσθεν αὐτοῦ πείσομεν τὴν καρδίαν ἡμῶν",
+      "tr": "en toutōi gnōsometha hoti ek tēs alētheias esmen, kai emprosthen autou peisomen tēn kardian hēmōn"
+     }
+    },
+    {
+     "zh": "就算我们的心责备我们，上帝比我们的心大，他什么都知道。",
+     "old": {
+      "who": "和合本",
+      "text": "我们的心若责备我们、神比我们的心大、一切事没有不知道的。"
+     },
+     "sa": {
+      "text": "ὅτι ἐὰν καταγινώσκῃ ἡμῶν ἡ καρδία, ὅτι μείζων ἐστὶν ὁ θεὸς τῆς καρδίας ἡμῶν καὶ γινώσκει πάντα.",
+      "tr": "hoti ean kataginōskēi hēmōn hē kardia, hoti meizōn estin ho theos tēs kardias hēmōn kai ginōskei panta."
+     }
+    },
+    {
+     "zh": "亲爱的，如果我们的心不责备我们，我们在上帝面前就坦然无惧；",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、我们的心若不责备我们、就可以向神坦然无惧了．"
+     },
+     "sa": {
+      "text": "ἀγαπητοί, ἐὰν ἡ καρδία μὴ καταγινώσκῃ ἡμῶν, παρρησίαν ἔχομεν πρὸς τὸν θεόν,",
+      "tr": "agapētoi, ean hē kardia mē kataginōskēi hēmōn, parrēsian echomen pros ton theon,"
+     }
+    },
+    {
+     "zh": "我们无论求什么，都从他得到，因为我们遵守他的命令，做他看为可喜悦的事。",
+     "old": {
+      "who": "和合本",
+      "text": "并且我们一切所求的、就从他得着．因为我们遵守他的命令、行他所喜悦的事。"
+     },
+     "sa": {
+      "text": "καὶ ὃ ἐὰν αἰτῶμεν λαμβάνομεν ἀπʼ αὐτοῦ, ὅτι τὰς ἐντολὰς αὐτοῦ τηροῦμεν καὶ τὰ ἀρεστὰ ἐνώπιον αὐτοῦ ποιοῦμεν.",
+      "tr": "kai ho ean aitōmen lambanomen apʼ autou, hoti tas entolas autou tēroumen kai ta aresta enōpion autou poioumen."
+     }
+    },
+    {
+     "zh": "他的命令就是：我们要信他儿子耶稣基督（上帝选立的那位救主）的名，并且照他给我们的命令彼此相爱。",
+     "old": {
+      "who": "和合本",
+      "text": "神的命令就是叫我们信他儿子耶稣基督的名、且照他所赐给我们的命令彼此相爱。"
+     },
+     "sa": {
+      "text": "καὶ αὕτη ἐστὶν ἡ ἐντολὴ αὐτοῦ, ἵνα πιστεύσωμεν τῷ ὀνόματι τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ καὶ ἀγαπῶμεν ἀλλήλους, καθὼς ἔδωκεν ἐντολὴν ἡμῖν.",
+      "tr": "kai hautē estin hē entolē autou, hina pisteusōmen tōi onomati tou huiou autou Iēsou Christou kai agapōmen allēlous, kathōs edōken entolēn hēmin."
+     }
+    },
+    {
+     "zh": "遵守他命令的，就住在他里面，他也住在这人里面。我们知道他住在我们里面，是凭着他赐给我们的灵。",
+     "old": {
+      "who": "和合本",
+      "text": "遵守神命令的、就住在神里面．神也住在他里面。我们所以知道神住在我们里面、是因他所赐给我们的圣灵。",
+      "notes": [
+       {
+        "w": "圣灵",
+        "note": "原文只是「灵」，没有「圣」字。"
+       },
+       {
+        "w": "遵守神命令的",
+        "note": "这一节的四个「神」字原文都是「他」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "καὶ ὁ τηρῶν τὰς ἐντολὰς αὐτοῦ ἐν αὐτῷ μένει καὶ αὐτὸς ἐν αὐτῷ· καὶ ἐν τούτῳ γινώσκομεν ὅτι μένει ἐν ἡμῖν, ἐκ τοῦ πνεύματος οὗ ἡμῖν ἔδωκεν.",
+      "tr": "kai ho tērōn tas entolas autou en autōi menei kai autos en autōi; kai en toutōi ginōskomen hoti menei en hēmin, ek tou pneumatos hou hēmin edōken."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 4 章 · 察验各样的灵，上帝就是爱",
+   "no": 4,
+   "intro": "前半章教人分辨：不是什么灵都可以信，承认耶稣基督是在肉身里来的，才出于上帝；不承认的是敌基督的灵。后半章回到爱：爱出于上帝，上帝就是爱；他差遣儿子来，爱就显明了，所以我们也要彼此相爱。完全的爱里没有惧怕。说爱上帝却恨弟兄的，是说谎。",
+   "verses": [
+    {
+     "zh": "亲爱的，不要什么灵（这里指借人说话的灵）都信，要察验那些灵是不是出于上帝，因为有许多假先知（冒充替上帝传话的人）已经出来，到世上来了。",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、一切的灵、你们不可都信．总要试验那些灵是出于神的不是．因为世上有许多假先知已经出来了。",
+      "notes": [
+       {
+        "w": "亲爱的弟兄阿",
+        "note": "原文只有「亲爱的」，「弟兄」是和合本补的；第 7、11 节同。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ἀγαπητοί, μὴ παντὶ πνεύματι πιστεύετε, ἀλλὰ δοκιμάζετε τὰ πνεύματα εἰ ἐκ τοῦ θεοῦ ἐστιν, ὅτι πολλοὶ ψευδοπροφῆται ἐξεληλύθασιν εἰς τὸν κόσμον.",
+      "tr": "Agapētoi, mē panti pneumati pisteuete, alla dokimazete ta pneumata ei ek tou theou estin, hoti polloi pseudoprophētai exelēlythasin eis ton kosmon."
+     }
+    },
+    {
+     "zh": "你们由此认出上帝的灵：凡承认耶稣基督（上帝选立的那位救主）是在肉身里来的灵，就是出于上帝的；",
+     "old": {
+      "who": "和合本",
+      "text": "凡灵认耶稣基督是成了肉身来的、就是出于神的．从此你们可以认出神的灵来。"
+     },
+     "sa": {
+      "text": "ἐν τούτῳ γινώσκετε τὸ πνεῦμα τοῦ θεοῦ· πᾶν πνεῦμα ὃ ὁμολογεῖ Ἰησοῦν Χριστὸν ἐν σαρκὶ ἐληλυθότα ἐκ τοῦ θεοῦ ἐστιν,",
+      "tr": "en toutōi ginōskete to pneuma tou theou; pan pneuma ho homologei Iēsoun Christon en sarki elēlythota ek tou theou estin,"
+     }
+    },
+    {
+     "zh": "凡不承认耶稣的灵，就不是出于上帝；这是那敌基督（同基督作对的）的灵。你们听说过它要来，现在它已经在世上了。",
+     "old": {
+      "who": "和合本",
+      "text": "凡灵不认耶稣、就不是出于神．这是那敌基督者的灵．你们从前听见他要来．现在已经在世上了。"
+     },
+     "sa": {
+      "text": "καὶ πᾶν πνεῦμα ὃ μὴ ὁμολογεῖ τὸν Ἰησοῦν ἐκ τοῦ θεοῦ οὐκ ἔστιν· καὶ τοῦτό ἐστιν τὸ τοῦ ἀντιχρίστου, ὃ ἀκηκόατε ὅτι ἔρχεται, καὶ νῦν ἐν τῷ κόσμῳ ἐστὶν ἤδη.",
+      "tr": "kai pan pneuma ho mē homologei ton Iēsoun ek tou theou ouk estin; kai touto estin to tou antichristou, ho akēkoate hoti erchetai, kai nyn en tōi kosmōi estin ēdē."
+     }
+    },
+    {
+     "zh": "孩子们，你们是出于上帝的，并且已经胜了他们，因为在你们里面的那一位，比在世界（指不认上帝的人世）上的那一位更大。",
+     "old": {
+      "who": "和合本",
+      "text": "小子们哪、你们是属神的、并且胜了他们．因为那在你们里面的、比那在世界上的更大。"
+     },
+     "sa": {
+      "text": "ὑμεῖς ἐκ τοῦ θεοῦ ἐστε, τεκνία, καὶ νενικήκατε αὐτούς, ὅτι μείζων ἐστὶν ὁ ἐν ὑμῖν ἢ ὁ ἐν τῷ κόσμῳ·",
+      "tr": "hymeis ek tou theou este, teknia, kai nenikēkate autous, hoti meizōn estin ho en hymin ē ho en tōi kosmōi;"
+     }
+    },
+    {
+     "zh": "他们是出于世界的，所以说的是出于世界的话，世界也听他们。",
+     "old": {
+      "who": "和合本",
+      "text": "他们是属世界的．所以论世界的事、世人也听从他们。"
+     },
+     "sa": {
+      "text": "αὐτοὶ ἐκ τοῦ κόσμου εἰσίν· διὰ τοῦτο ἐκ τοῦ κόσμου λαλοῦσιν καὶ ὁ κόσμος αὐτῶν ἀκούει.",
+      "tr": "autoi ek tou kosmou eisin; dia touto ek tou kosmou lalousin kai ho kosmos autōn akouei."
+     }
+    },
+    {
+     "zh": "我们是出于上帝的；认识上帝的听我们，不出于上帝的不听我们。由此我们认出真理（上帝那里的真实）的灵和谬误的灵。",
+     "old": {
+      "who": "和合本",
+      "text": "我们是属神的．认识神的就听从我们．不属神的就不听从我们．从此我们可以认出真理的灵、和谬妄的灵来。"
+     },
+     "sa": {
+      "text": "ἡμεῖς ἐκ τοῦ θεοῦ ἐσμεν· ὁ γινώσκων τὸν θεὸν ἀκούει ἡμῶν, ὃς οὐκ ἔστιν ἐκ τοῦ θεοῦ οὐκ ἀκούει ἡμῶν. ἐκ τούτου γινώσκομεν τὸ πνεῦμα τῆς ἀληθείας καὶ τὸ πνεῦμα τῆς πλάνης.",
+      "tr": "hēmeis ek tou theou esmen; ho ginōskōn ton theon akouei hēmōn, hos ouk estin ek tou theou ouk akouei hēmōn. ek toutou ginōskomen to pneuma tēs alētheias kai to pneuma tēs planēs."
+     }
+    },
+    {
+     "zh": "亲爱的，我们要彼此相爱，因为爱是出于上帝的；凡有爱的，都是从上帝生的，并且认识上帝。",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、我们应当彼此相爱．因为爱是从神来的．凡有爱心的、都是由神而生、并且认识神。"
+     },
+     "sa": {
+      "text": "Ἀγαπητοί, ἀγαπῶμεν ἀλλήλους, ὅτι ἡ ἀγάπη ἐκ τοῦ θεοῦ ἐστιν, καὶ πᾶς ὁ ἀγαπῶν ἐκ τοῦ θεοῦ γεγέννηται καὶ γινώσκει τὸν θεόν.",
+      "tr": "Agapētoi, agapōmen allēlous, hoti hē agapē ek tou theou estin, kai pas ho agapōn ek tou theou gegennētai kai ginōskei ton theon."
+     }
+    },
+    {
+     "zh": "不爱的人不认识上帝，因为上帝就是爱。",
+     "old": {
+      "who": "和合本",
+      "text": "没有爱心的、就不认识神．因为神就是爱。"
+     },
+     "sa": {
+      "text": "ὁ μὴ ἀγαπῶν οὐκ ἔγνω τὸν θεόν, ὅτι ὁ θεὸς ἀγάπη ἐστίν.",
+      "tr": "ho mē agapōn ouk egnō ton theon, hoti ho theos agapē estin."
+     }
+    },
+    {
+     "zh": "上帝差遣他的独生子到世界上来，让我们靠着他得生命；上帝的爱由此在我们中间显明了。",
+     "old": {
+      "who": "和合本",
+      "text": "神差他独生子到世间来、使我们借着他得生、神爱我们的心、在此就显明了。"
+     },
+     "sa": {
+      "text": "ἐν τούτῳ ἐφανερώθη ἡ ἀγάπη τοῦ θεοῦ ἐν ἡμῖν, ὅτι τὸν υἱὸν αὐτοῦ τὸν μονογενῆ ἀπέσταλκεν ὁ θεὸς εἰς τὸν κόσμον ἵνα ζήσωμεν διʼ αὐτοῦ.",
+      "tr": "en toutōi ephanerōthē hē agapē tou theou en hēmin, hoti ton huion autou ton monogenē apestalken ho theos eis ton kosmon hina zēsōmen diʼ autou."
+     }
+    },
+    {
+     "zh": "爱就在这里：不是我们爱了上帝，而是他爱了我们，差遣他的儿子，为我们的罪（违背上帝的事）作了赎罪祭（使罪得赦免的祭）。",
+     "old": {
+      "who": "和合本",
+      "text": "不是我们爱神、乃是神爱我们、差他的儿子、为我们的罪作了挽回祭、这就是爱了。",
+      "notes": [
+       {
+        "w": "挽回祭",
+        "note": "和 2:2 是同一个词，本站写「赎罪祭」，两种读法见那一节的说明。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἐν τούτῳ ἐστὶν ἡ ἀγάπη, οὐχ ὅτι ἡμεῖς ἠγαπήκαμεν τὸν θεόν, ἀλλʼ ὅτι αὐτὸς ἠγάπησεν ἡμᾶς καὶ ἀπέστειλεν τὸν υἱὸν αὐτοῦ ἱλασμὸν περὶ τῶν ἁμαρτιῶν ἡμῶν.",
+      "tr": "en toutōi estin hē agapē, ouch hoti hēmeis ēgapēkamen ton theon, allʼ hoti autos ēgapēsen hēmas kai apesteilen ton huion autou hilasmon peri tōn hamartiōn hēmōn."
+     }
+    },
+    {
+     "zh": "亲爱的，上帝既然这样爱了我们，我们也应该彼此相爱。",
+     "old": {
+      "who": "和合本",
+      "text": "亲爱的弟兄阿、神既是这样爱我们、我们也当彼此相爱。"
+     },
+     "sa": {
+      "text": "ἀγαπητοί, εἰ οὕτως ὁ θεὸς ἠγάπησεν ἡμᾶς, καὶ ἡμεῖς ὀφείλομεν ἀλλήλους ἀγαπᾶν.",
+      "tr": "agapētoi, ei houtōs ho theos ēgapēsen hēmas, kai hēmeis opheilomen allēlous agapan."
+     }
+    },
+    {
+     "zh": "从来没有人见过上帝；我们如果彼此相爱，上帝就住在我们里面，他的爱也在我们里面成全了。",
+     "old": {
+      "who": "和合本",
+      "text": "从来没有人见过神．我们若彼此相爱、神就住在我们里面、爱他的心在我们里面得以完全了．",
+      "notes": [
+       {
+        "w": "爱他的心",
+        "note": "原文是「他的爱」，和合本读成人对上帝的爱；见 2:5 的说明。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "θεὸν οὐδεὶς πώποτε τεθέαται· ἐὰν ἀγαπῶμεν ἀλλήλους, ὁ θεὸς ἐν ἡμῖν μένει καὶ ἡ ἀγάπη αὐτοῦ ἐν ἡμῖν τετελειωμένη ἐστιν.",
+      "tr": "theon oudeis pōpote tetheatai; ean agapōmen allēlous, ho theos en hēmin menei kai hē agapē autou en hēmin teteleiōmenē estin."
+     }
+    },
+    {
+     "zh": "我们知道我们住在他里面，他也住在我们里面，是因为他把他的灵分赐给了我们。",
+     "old": {
+      "who": "和合本",
+      "text": "神将他的灵赐给我们、从此就知道我们是住在他里面、他也住在我们里面。"
+     },
+     "sa": {
+      "text": "Ἐν τούτῳ γινώσκομεν ὅτι ἐν αὐτῷ μένομεν καὶ αὐτὸς ἐν ἡμῖν, ὅτι ἐκ τοῦ πνεύματος αὐτοῦ δέδωκεν ἡμῖν.",
+      "tr": "En toutōi ginōskomen hoti en autōi menomen kai autos en hēmin, hoti ek tou pneumatos autou dedōken hēmin."
+     }
+    },
+    {
+     "zh": "父（上帝）差遣子作世界的救主，这是我们看见过、并且作见证的。",
+     "old": {
+      "who": "和合本",
+      "text": "父差子作世人的救主、这是我们所看见且作见证的。"
+     },
+     "sa": {
+      "text": "καὶ ἡμεῖς τεθεάμεθα καὶ μαρτυροῦμεν ὅτι ὁ πατὴρ ἀπέσταλκεν τὸν υἱὸν σωτῆρα τοῦ κόσμου.",
+      "tr": "kai hēmeis tetheametha kai martyroumen hoti ho patēr apestalken ton huion sōtēra tou kosmou."
+     }
+    },
+    {
+     "zh": "谁承认耶稣是上帝的儿子，上帝就住在他里面，他也住在上帝里面。",
+     "old": {
+      "who": "和合本",
+      "text": "凡认耶稣为神儿子的、神就住在他里面、他也住在神里面。"
+     },
+     "sa": {
+      "text": "ὃς ἐὰν ὁμολογήσῃ ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ, ὁ θεὸς ἐν αὐτῷ μένει καὶ αὐτὸς ἐν τῷ θεῷ.",
+      "tr": "hos ean homologēsēi hoti Iēsous estin ho huios tou theou, ho theos en autōi menei kai autos en tōi theōi."
+     }
+    },
+    {
+     "zh": "上帝对我们的爱，我们已经认识，也已经相信。上帝就是爱；住在爱里的，就住在上帝里面，上帝也住在他里面。",
+     "old": {
+      "who": "和合本",
+      "text": "神爱我们的心、我们也知道也信。神就是爱．住在爱里面的、就是住在神里面、神也住在他里面。"
+     },
+     "sa": {
+      "text": "καὶ ἡμεῖς ἐγνώκαμεν καὶ πεπιστεύκαμεν τὴν ἀγάπην ἣν ἔχει ὁ θεὸς ἐν ἡμῖν. Ὁ θεὸς ἀγάπη ἐστίν, καὶ ὁ μένων ἐν τῇ ἀγάπῃ ἐν τῷ θεῷ μένει καὶ ὁ θεὸς ἐν αὐτῷ μένει.",
+      "tr": "kai hēmeis egnōkamen kai pepisteukamen tēn agapēn hēn echei ho theos en hēmin. Ho theos agapē estin, kai ho menōn en tēi agapēi en tōi theōi menei kai ho theos en autōi menei."
+     }
+    },
+    {
+     "zh": "这样，爱在我们中间成全了，使我们在审判的日子可以坦然无惧；因为那一位（耶稣）怎样，我们在这世界上也怎样。",
+     "old": {
+      "who": "和合本",
+      "text": "这样、爱在我们里面得以完全、我们就可以在审判的日子、坦然无惧．因为他如何、我们在这世上也如何。"
+     },
+     "sa": {
+      "text": "ἐν τούτῳ τετελείωται ἡ ἀγάπη μεθʼ ἡμῶν, ἵνα παρρησίαν ἔχωμεν ἐν τῇ ἡμέρᾳ τῆς κρίσεως, ὅτι καθὼς ἐκεῖνός ἐστιν καὶ ἡμεῖς ἐσμεν ἐν τῷ κόσμῳ τούτῳ.",
+      "tr": "en toutōi teteleiōtai hē agapē methʼ hēmōn, hina parrēsian echōmen en tēi hēmerāi tēs kriseōs, hoti kathōs ekeinos estin kai hēmeis esmen en tōi kosmōi toutōi."
+     }
+    },
+    {
+     "zh": "爱里没有惧怕；完全的爱把惧怕赶出去，因为惧怕带着刑罚，惧怕的人在爱里还没有成全。",
+     "old": {
+      "who": "和合本",
+      "text": "爱里没有惧怕．爱既完全、就把惧怕除去．因为惧怕里含着刑罚．惧怕的人在爱里未得完全。"
+     },
+     "sa": {
+      "text": "φόβος οὐκ ἔστιν ἐν τῇ ἀγάπῃ, ἀλλʼ ἡ τελεία ἀγάπη ἔξω βάλλει τὸν φόβον, ὅτι ὁ φόβος κόλασιν ἔχει, ὁ δὲ φοβούμενος οὐ τετελείωται ἐν τῇ ἀγάπῃ.",
+      "tr": "phobos ouk estin en tēi agapēi, allʼ hē teleia agapē exō ballei ton phobon, hoti ho phobos kolasin echei, ho de phoboumenos ou teteleiōtai en tēi agapēi."
+     }
+    },
+    {
+     "zh": "我们爱，因为他先爱了我们。",
+     "old": {
+      "who": "和合本",
+      "text": "我们爱、因为神先爱我们。",
+      "notes": [
+       {
+        "w": "神先爱我们",
+        "note": "「神」字是和合本补的，原文是「他」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἡμεῖς ἀγαπῶμεν, ὅτι αὐτὸς πρῶτος ἠγάπησεν ἡμᾶς.",
+      "tr": "hēmeis agapōmen, hoti autos prōtos ēgapēsen hēmas."
+     }
+    },
+    {
+     "zh": "谁要是说「我爱上帝」，却恨自己的弟兄（一同信的人），就是说谎的；不爱自己看得见的弟兄，就不能爱看不见的上帝。",
+     "old": {
+      "who": "和合本",
+      "text": "人若说、我爱神、却恨他的弟兄、就是说谎话的．不爱他所看见的弟兄、就不能爱没有看见的神。"
+     },
+     "sa": {
+      "text": "ἐάν τις εἴπῃ ὅτι Ἀγαπῶ τὸν θεόν, καὶ τὸν ἀδελφὸν αὐτοῦ μισῇ, ψεύστης ἐστίν· ὁ γὰρ μὴ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ ὃν ἑώρακεν, τὸν θεὸν ὃν οὐχ ἑώρακεν οὐ δύναται ἀγαπᾶν.",
+      "tr": "ean tis eipēi hoti Agapō ton theon, kai ton adelphon autou misēi, pseustēs estin; ho gar mē agapōn ton adelphon autou hon heōraken, ton theon hon ouch heōraken ou dynatai agapan."
+     }
+    },
+    {
+     "zh": "爱上帝的，也要爱自己的弟兄，这是我们从他受的命令。",
+     "old": {
+      "who": "和合本",
+      "text": "爱神的、也当爱弟兄、这是我们从神所受的命令。"
+     },
+     "sa": {
+      "text": "καὶ ταύτην τὴν ἐντολὴν ἔχομεν ἀπʼ αὐτοῦ, ἵνα ὁ ἀγαπῶν τὸν θεὸν ἀγαπᾷ καὶ τὸν ἀδελφὸν αὐτοῦ.",
+      "tr": "kai tautēn tēn entolēn echomen apʼ autou, hina ho agapōn ton theon agapāi kai ton adelphon autou."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 5 章 · 胜过世界的信，上帝的见证",
+   "no": 5,
+   "intro": "写信的人把信、爱、守命令连在一起：信耶稣是基督的人是从上帝生的，爱上帝就是守他的命令，这样的信胜过世界。耶稣是借着水和血来的，灵、水、血三样一同作见证；上帝的见证就是：他赐了永生，这生命在他儿子里面。结尾讲祷告、讲「至于死的罪」，再说三件「我们知道」的事。",
+   "verses": [
+    {
+     "zh": "凡信耶稣是基督（上帝选立的那位救主）的，都是从上帝生的；凡爱那生他的，也爱那从他生的。",
+     "old": {
+      "who": "和合本",
+      "text": "凡信耶稣是基督的、都是从神而生．凡爱生他之神的、也必爱从神生的。"
+     },
+     "sa": {
+      "text": "Πᾶς ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς ἐκ τοῦ θεοῦ γεγέννηται, καὶ πᾶς ὁ ἀγαπῶν τὸν γεννήσαντα ἀγαπᾷ καὶ τὸν γεγεννημένον ἐξ αὐτοῦ.",
+      "tr": "Pas ho pisteuōn hoti Iēsous estin ho christos ek tou theou gegennētai, kai pas ho agapōn ton gennēsanta agapāi kai ton gegennēmenon ex autou."
+     }
+    },
+    {
+     "zh": "我们爱上帝、照他的命令去做的时候，由此就知道我们爱上帝的儿女；",
+     "old": {
+      "who": "和合本",
+      "text": "我们若爱神、又遵守他的诫命、从此就知道我们爱神的儿女。"
+     },
+     "sa": {
+      "text": "ἐν τούτῳ γινώσκομεν ὅτι ἀγαπῶμεν τὰ τέκνα τοῦ θεοῦ, ὅταν τὸν θεὸν ἀγαπῶμεν καὶ τὰς ἐντολὰς αὐτοῦ ποιῶμεν·",
+      "tr": "en toutōi ginōskomen hoti agapōmen ta tekna tou theou, hotan ton theon agapōmen kai tas entolas autou poiōmen;"
+     }
+    },
+    {
+     "zh": "因为爱上帝就是遵守他的命令，他的命令并不沉重，",
+     "old": {
+      "who": "和合本",
+      "text": "我们遵守神的诫命、这就是爱他了．并且他的诫命不是难守的。"
+     },
+     "sa": {
+      "text": "αὕτη γάρ ἐστιν ἡ ἀγάπη τοῦ θεοῦ ἵνα τὰς ἐντολὰς αὐτοῦ τηρῶμεν, καὶ αἱ ἐντολαὶ αὐτοῦ βαρεῖαι οὐκ εἰσίν,",
+      "tr": "hautē gar estin hē agapē tou theou hina tas entolas autou tērōmen, kai hai entolai autou bareiai ouk eisin,"
+     }
+    },
+    {
+     "zh": "因为凡从上帝生的，就胜过世界（指不认上帝的人世）。胜了世界的那胜利，就是我们的信；",
+     "old": {
+      "who": "和合本",
+      "text": "因为凡从神生的、就胜过世界．使我们胜了世界的、就是我们的信心。"
+     },
+     "sa": {
+      "text": "ὅτι πᾶν τὸ γεγεννημένον ἐκ τοῦ θεοῦ νικᾷ τὸν κόσμον. καὶ αὕτη ἐστὶν ἡ νίκη ἡ νικήσασα τὸν κόσμον, ἡ πίστις ἡμῶν·",
+      "tr": "hoti pan to gegennēmenon ek tou theou nikāi ton kosmon. kai hautē estin hē nikē hē nikēsasa ton kosmon, hē pistis hēmōn;"
+     }
+    },
+    {
+     "zh": "胜过世界的是谁呢？不就是那信耶稣是上帝儿子的吗？",
+     "old": {
+      "who": "和合本",
+      "text": "胜过世界的是谁呢．不是那信耶稣是神儿子的么．"
+     },
+     "sa": {
+      "text": "τίς δέ ἐστιν ὁ νικῶν τὸν κόσμον εἰ μὴ ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ;",
+      "tr": "tis de estin ho nikōn ton kosmon ei mē ho pisteuōn hoti Iēsous estin ho huios tou theou?"
+     }
+    },
+    {
+     "zh": "这位借着水和血来的，就是耶稣基督；不是单凭着水，而是凭着水和血。作见证的是灵（上帝的灵），因为灵就是真理（上帝那里的真实）。",
+     "old": {
+      "who": "和合本",
+      "text": "这借着水和血而来的就是耶稣基督．不是单用水、乃是用水又用血。",
+      "notes": [
+       {
+        "w": "不是单用水、乃是用水又用血",
+        "note": "和合本的第 6 节到这里为止。底本这一节还有后半句「作见证的是灵，因为灵就是真理」，和合本排作第 7 节。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Οὗτός ἐστιν ὁ ἐλθὼν διʼ ὕδατος καὶ αἵματος, Ἰησοῦς Χριστός· οὐκ ἐν τῷ ὕδατι μόνον ἀλλʼ ἐν τῷ ὕδατι καὶ ἐν τῷ αἵματι· καὶ τὸ πνεῦμά ἐστιν τὸ μαρτυροῦν, ὅτι τὸ πνεῦμά ἐστιν ἡ ἀλήθεια.",
+      "tr": "Houtos estin ho elthōn diʼ hydatos kai haimatos, Iēsous Christos; ouk en tōi hydati monon allʼ en tōi hydati kai en tōi haimati; kai to pneuma estin to martyroun, hoti to pneuma estin hē alētheia."
+     }
+    },
+    {
+     "zh": "因为作见证的有三样：",
+     "old": {
+      "who": "和合本",
+      "text": "并且有圣灵作见证、因为圣灵就是真理。",
+      "notes": [
+       {
+        "w": "并且有圣灵作见证、因为圣灵就是真理",
+        "note": "和合本这一节的话是底本第 6 节的后半句。底本第 7 节只有「因为作见证的有三样」，和合本排在第 8 节的开头。「圣」字原文没有。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὅτι τρεῖς εἰσιν οἱ μαρτυροῦντες,",
+      "tr": "hoti treis eisin hoi martyrountes,"
+     }
+    },
+    {
+     "zh": "灵、水和血，这三样归于一。",
+     "old": {
+      "who": "和合本",
+      "text": "作见证的原来有三、就是圣灵、水、与血这三样也都归于一。",
+      "notes": [
+       {
+        "w": "作见证的原来有三",
+        "note": "这半句在底本是第 7 节。"
+       },
+       {
+        "w": "圣灵",
+        "note": "原文只是「灵」，没有「圣」字。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "τὸ πνεῦμα καὶ τὸ ὕδωρ καὶ τὸ αἷμα, καὶ οἱ τρεῖς εἰς τὸ ἕν εἰσιν.",
+      "tr": "to pneuma kai to hydōr kai to haima, kai hoi treis eis to hen eisin."
+     }
+    },
+    {
+     "zh": "我们既然接受人的见证，上帝的见证更大；因为这就是上帝的见证：他为自己的儿子作了见证。",
+     "old": {
+      "who": "和合本",
+      "text": "我们既领受人的见证、神的见证更该领受了．因神的见证、是为他儿子作的。",
+      "notes": [
+       {
+        "w": "更该领受了",
+        "note": "原文只说上帝的见证「更大」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "εἰ τὴν μαρτυρίαν τῶν ἀνθρώπων λαμβάνομεν, ἡ μαρτυρία τοῦ θεοῦ μείζων ἐστίν, ὅτι αὕτη ἐστὶν ἡ μαρτυρία τοῦ θεοῦ ὅτι μεμαρτύρηκεν περὶ τοῦ υἱοῦ αὐτοῦ.",
+      "tr": "ei tēn martyrian tōn anthrōpōn lambanomen, hē martyria tou theou meizōn estin, hoti hautē estin hē martyria tou theou hoti memartyrēken peri tou huiou autou."
+     }
+    },
+    {
+     "zh": "信上帝儿子的，这见证就在他里面；不信上帝的，是把上帝当成说谎的，因为他不信上帝为自己儿子作的见证。",
+     "old": {
+      "who": "和合本",
+      "text": "信神儿子的、就有这见证在他心里．不信神的、就是将神当作说谎的．因不信神为他儿子作的见证。"
+     },
+     "sa": {
+      "text": "ὁ πιστεύων εἰς τὸν υἱὸν τοῦ θεοῦ ἔχει τὴν μαρτυρίαν ἐν αὑτῷ· ὁ μὴ πιστεύων τῷ θεῷ ψεύστην πεποίηκεν αὐτόν, ὅτι οὐ πεπίστευκεν εἰς τὴν μαρτυρίαν ἣν μεμαρτύρηκεν ὁ θεὸς περὶ τοῦ υἱοῦ αὐτοῦ.",
+      "tr": "ho pisteuōn eis ton huion tou theou echei tēn martyrian en hautōi; ho mē pisteuōn tōi theōi pseustēn pepoiēken auton, hoti ou pepisteuken eis tēn martyrian hēn memartyrēken ho theos peri tou huiou autou."
+     }
+    },
+    {
+     "zh": "这见证就是：上帝把永生（永远的生命）赐给了我们，这生命在他儿子里面。",
+     "old": {
+      "who": "和合本",
+      "text": "这见证、就是神赐给我们永生、这永生也是在他儿子里面。"
+     },
+     "sa": {
+      "text": "καὶ αὕτη ἐστὶν ἡ μαρτυρία, ὅτι ζωὴν αἰώνιον ἔδωκεν ὁ θεὸς ἡμῖν, καὶ αὕτη ἡ ζωὴ ἐν τῷ υἱῷ αὐτοῦ ἐστιν.",
+      "tr": "kai hautē estin hē martyria, hoti zōēn aiōnion edōken ho theos hēmin, kai hautē hē zōē en tōi huiōi autou estin."
+     }
+    },
+    {
+     "zh": "有子的，就有生命；没有上帝儿子的，就没有生命。",
+     "old": {
+      "who": "和合本",
+      "text": "人有了神的儿子就有生命．没有神的儿子就没有生命。",
+      "notes": [
+       {
+        "w": "人有了神的儿子",
+        "note": "原文前半句只说「有子的」，后半句才说「上帝的儿子」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὁ ἔχων τὸν υἱὸν ἔχει τὴν ζωήν· ὁ μὴ ἔχων τὸν υἱὸν τοῦ θεοῦ τὴν ζωὴν οὐκ ἔχει.",
+      "tr": "ho echōn ton huion echei tēn zōēn; ho mē echōn ton huion tou theou tēn zōēn ouk echei."
+     }
+    },
+    {
+     "zh": "我写这些给你们这些信上帝儿子的名的人，是要你们知道自己有永生。",
+     "old": {
+      "who": "和合本",
+      "text": "我将这些话写给你们信奉神儿子之名的人、要叫你们知道自己有永生。"
+     },
+     "sa": {
+      "text": "Ταῦτα ἔγραψα ὑμῖν ἵνα εἰδῆτε ὅτι ζωὴν ἔχετε αἰώνιον, τοῖς πιστεύουσιν εἰς τὸ ὄνομα τοῦ υἱοῦ τοῦ θεοῦ.",
+      "tr": "Tauta egrapsa hymin hina eidēte hoti zōēn echete aiōnion, tois pisteuousin eis to onoma tou huiou tou theou."
+     }
+    },
+    {
+     "zh": "我们在他面前有这样坦然无惧的心：我们如果照他的旨意求什么，他就听我们。",
+     "old": {
+      "who": "和合本",
+      "text": "我们若照他的旨意求甚么、他就听我们．这是我们向他所存坦然无惧的心。"
+     },
+     "sa": {
+      "text": "καὶ αὕτη ἐστὶν ἡ παρρησία ἣν ἔχομεν πρὸς αὐτόν, ὅτι ἐάν τι αἰτώμεθα κατὰ τὸ θέλημα αὐτοῦ ἀκούει ἡμῶν.",
+      "tr": "kai hautē estin hē parrēsia hēn echomen pros auton, hoti ean ti aitōmetha kata to thelēma autou akouei hēmōn."
+     }
+    },
+    {
+     "zh": "既然知道我们无论求什么他都听，也就知道我们向他求的已经得着了。",
+     "old": {
+      "who": "和合本",
+      "text": "既然知道他听我们一切所求的、就知道我们所求于他的无不得着。"
+     },
+     "sa": {
+      "text": "καὶ ἐὰν οἴδαμεν ὅτι ἀκούει ἡμῶν ὃ ἐὰν αἰτώμεθα, οἴδαμεν ὅτι ἔχομεν τὰ αἰτήματα ἃ ᾐτήκαμεν ἀπʼ αὐτοῦ.",
+      "tr": "kai ean oidamen hoti akouei hēmōn ho ean aitōmetha, oidamen hoti echomen ta aitēmata ha ēitēkamen apʼ autou."
+     }
+    },
+    {
+     "zh": "谁看见自己的弟兄（一同信的人）犯了不至于死的罪（违背上帝的事），就要祈求，（上帝）就会把生命赐给他，就是赐给那些犯了不至于死的罪的人。有至于死的罪；我不是说要为那种罪祈求。",
+     "old": {
+      "who": "和合本",
+      "text": "人若看见弟兄犯了不至于死的罪、就当为他祈求、神必将生命赐给他．有至于死的罪、我不说当为这罪祈求。",
+      "notes": [
+       {
+        "w": "神必将生命赐给他",
+        "note": "「神」字原文没有，原文只是「他会把生命给他」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἐάν τις ἴδῃ τὸν ἀδελφὸν αὐτοῦ ἁμαρτάνοντα ἁμαρτίαν μὴ πρὸς θάνατον, αἰτήσει, καὶ δώσει αὐτῷ ζωήν, τοῖς ἁμαρτάνουσιν μὴ πρὸς θάνατον. ἔστιν ἁμαρτία πρὸς θάνατον· οὐ περὶ ἐκείνης λέγω ἵνα ἐρωτήσῃ.",
+      "tr": "ean tis idēi ton adelphon autou hamartanonta hamartian mē pros thanaton, aitēsei, kai dōsei autōi zōēn, tois hamartanousin mē pros thanaton. estin hamartia pros thanaton; ou peri ekeinēs legō hina erōtēsēi."
+     }
+    },
+    {
+     "zh": "一切不义都是罪，也有不至于死的罪。",
+     "old": {
+      "who": "和合本",
+      "text": "凡不义的事都是罪．也有不至于死的罪。"
+     },
+     "sa": {
+      "text": "πᾶσα ἀδικία ἁμαρτία ἐστίν, καὶ ἔστιν ἁμαρτία οὐ πρὸς θάνατον.",
+      "tr": "pasa adikia hamartia estin, kai estin hamartia ou pros thanaton."
+     }
+    },
+    {
+     "zh": "我们知道，凡从上帝生的就不犯罪；那从上帝生的（那一位）保守他，那恶者（指魔鬼）碰不到他。",
+     "old": {
+      "who": "和合本",
+      "text": "我们知道凡从神生的必不犯罪．从神生的必保守自己、那恶者也就无法害他。",
+      "notes": [
+       {
+        "w": "保守自己",
+        "note": "底本是「保守他」；和合本跟的抄本是「保守自己」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Οἴδαμεν ὅτι πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ οὐχ ἁμαρτάνει, ἀλλʼ ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ αὐτόν, καὶ ὁ πονηρὸς οὐχ ἅπτεται αὐτοῦ.",
+      "tr": "Oidamen hoti pas ho gegennēmenos ek tou theou ouch hamartanei, allʼ ho gennētheis ek tou theou tērei auton, kai ho ponēros ouch haptetai autou."
+     }
+    },
+    {
+     "zh": "我们知道我们是出于上帝的，整个世界都躺在那恶者手下。",
+     "old": {
+      "who": "和合本",
+      "text": "我们知道我们是属神的、全世界都卧在那恶者手下。"
+     },
+     "sa": {
+      "text": "οἴδαμεν ὅτι ἐκ τοῦ θεοῦ ἐσμεν, καὶ ὁ κόσμος ὅλος ἐν τῷ πονηρῷ κεῖται.",
+      "tr": "oidamen hoti ek tou theou esmen, kai ho kosmos holos en tōi ponērōi keitai."
+     }
+    },
+    {
+     "zh": "我们也知道上帝的儿子已经来了，并且给了我们领悟的心，让我们认识那位真实的；我们也在那位真实的里面，就是在他儿子耶稣基督里面。这一位是真上帝，也是永生。",
+     "old": {
+      "who": "和合本",
+      "text": "我们也知道神的儿子已经来到、且将智慧赐给我们、使我们认识那位真实的、我们也在那位真实的里面、就是在他儿子耶稣基督里面。这是真神、也是永生。"
+     },
+     "sa": {
+      "text": "οἴδαμεν δὲ ὅτι ὁ υἱὸς τοῦ θεοῦ ἥκει, καὶ δέδωκεν ἡμῖν διάνοιαν ἵνα γινώσκωμεν τὸν ἀληθινόν· καὶ ἐσμὲν ἐν τῷ ἀληθινῷ, ἐν τῷ υἱῷ αὐτοῦ Ἰησοῦ Χριστῷ. οὗτός ἐστιν ὁ ἀληθινὸς θεὸς καὶ ζωὴ αἰώνιος.",
+      "tr": "oidamen de hoti ho huios tou theou hēkei, kai dedōken hēmin dianoian hina ginōskōmen ton alēthinon; kai esmen en tōi alēthinōi, en tōi huiōi autou Iēsou Christōi. houtos estin ho alēthinos theos kai zōē aiōnios."
+     }
+    },
+    {
+     "zh": "孩子们，要保守自己，远离偶像（人造的神像）。",
+     "old": {
+      "who": "和合本",
+      "text": "小子们哪、你们要自守、远避偶像。"
+     },
+     "sa": {
+      "text": "Τεκνία, φυλάξατε ἑαυτὰ ἀπὸ τῶν εἰδώλων.",
+      "tr": "Teknia, phylaxate heauta apo tōn eidōlōn."
+     }
+    }
+   ]
+  }
+ ]
+}

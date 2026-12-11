@@ -1,0 +1,1378 @@
+{
+ "slug": "1timothy",
+ "order": 46,
+ "tradition": "christianity",
+ "origLang": "grc",
+ "title": "提摩太前书",
+ "sanskrit": "Pros Timotheon A",
+ "oldTranslator": "和合",
+ "summary": "信里自称保罗，写给留在以弗所带领教会的学生提摩太：制止教别样东西的人，安排聚会的祷告，说明什么样的人可以作监督和执事，怎样对待寡妇、长老和奴隶，并提防贪财。共 6 章。",
+ "source": {
+  "orig": {
+   "name": "SBL Greek New Testament（SBLGNT 1.2，去掉校勘符号）",
+   "en": "SBL Greek New Testament (SBLGNT 1.2, text-critical sigla removed)",
+   "url": "https://sblgnt.com/",
+   "license": "CC BY 4.0，© 2010 Society of Biblical Literature 与 Logos Bible Software",
+   "licenseEn": "CC BY 4.0, © 2010 Society of Biblical Literature and Logos Bible Software"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 问安，别样的教导，保罗蒙怜悯",
+   "no": 1,
+   "intro": "信的开头，写信的人自称使徒保罗，向提摩太问安，要他留在以弗所，制止一些人教别样的东西、纠缠故事和家谱。他说律法本是好的，是为作恶的人设的。接着讲自己从前迫害人，却蒙了怜悯，成了后来信的人的样本。最后把这吩咐交托给提摩太，并点了两个人的名。",
+   "verses": [
+    {
+     "zh": "保罗，照着我们的救主上帝和我们的盼望基督（上帝选立的那位救主）耶稣的命令，作基督耶稣的使徒（被派出去传福音的人），",
+     "old": {
+      "who": "和合本",
+      "text": "奉我们救主神、和我们的盼望基督耶稣之命、作基督耶稣使徒的保罗、"
+     },
+     "sa": {
+      "text": "Παῦλος ἀπόστολος Χριστοῦ Ἰησοῦ κατʼ ἐπιταγὴν θεοῦ σωτῆρος ἡμῶν καὶ Χριστοῦ Ἰησοῦ τῆς ἐλπίδος ἡμῶν",
+      "tr": "Paulos apostolos Christou Iēsou katʼ epitagēn theou sōtēros hēmōn kai Christou Iēsou tēs elpidos hēmōn"
+     }
+    },
+    {
+     "zh": "（写信）给提摩太，我在信（信靠）里的真孩子。愿恩典（上帝白白给的好意）、怜悯、平安从父上帝和我们的主基督耶稣临到你。",
+     "old": {
+      "who": "和合本",
+      "text": "写信给那因信主作我真儿子的提摩太．愿恩惠怜悯平安、从父神和我们主基督耶稣、归与你。"
+     },
+     "sa": {
+      "text": "Τιμοθέῳ γνησίῳ τέκνῳ ἐν πίστει· χάρις, ἔλεος, εἰρήνη ἀπὸ θεοῦ πατρὸς καὶ Χριστοῦ Ἰησοῦ τοῦ κυρίου ἡμῶν.",
+      "tr": "Timotheōi gnēsiōi teknōi en pistei; charis, eleos, eirēnē apo theou patros kai Christou Iēsou tou kyriou hēmōn."
+     }
+    },
+    {
+     "zh": "我往马其顿（希腊北部的地区）去的时候，曾劝你留在以弗所（今土耳其西岸的大城），好吩咐某些人不要教别样的教导，",
+     "old": {
+      "who": "和合本",
+      "text": "我往马其顿去的时候、曾劝你仍住在以弗所、好嘱咐那几个人、不可传异教、",
+      "notes": [
+       {
+        "w": "异教",
+        "note": "原文是一个动词，「教不一样的东西」，指教会里有人教的和保罗所传的不同，不是指别的宗教。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Καθὼς παρεκάλεσά σε προσμεῖναι ἐν Ἐφέσῳ, πορευόμενος εἰς Μακεδονίαν, ἵνα παραγγείλῃς τισὶν μὴ ἑτεροδιδασκαλεῖν",
+      "tr": "Kathōs parekalesa se prosmeinai en Ephesōi, poreuomenos eis Makedonian, hina parangeilēis tisin mē heterodidaskalein"
+     }
+    },
+    {
+     "zh": "也不要理会那些编造的故事和没完没了的家谱；这些东西只引起争辩，不能推进上帝凭着信所作的安排。",
+     "old": {
+      "who": "和合本",
+      "text": "也不可听从荒渺无凭的话语、和无穷的家谱．这等事只生辩论、并不发明神在信上所立的章程。"
+     },
+     "sa": {
+      "text": "μηδὲ προσέχειν μύθοις καὶ γενεαλογίαις ἀπεράντοις, αἵτινες ἐκζητήσεις παρέχουσι μᾶλλον ἢ οἰκονομίαν θεοῦ τὴν ἐν πίστει—",
+      "tr": "mēde prosechein mythois kai genealogiais aperantois, haitines ekzētēseis parechousi mallon ē oikonomian theou tēn en pistei—"
+     }
+    },
+    {
+     "zh": "这吩咐的目的是爱，这爱出于洁净的心、无愧的良心和不虚假的信。",
+     "old": {
+      "who": "和合本",
+      "text": "但命令的总归就是爱．这爱是从清洁的心、和无亏的良心、无伪的信心、生出来的。"
+     },
+     "sa": {
+      "text": "τὸ δὲ τέλος τῆς παραγγελίας ἐστὶν ἀγάπη ἐκ καθαρᾶς καρδίας καὶ συνειδήσεως ἀγαθῆς καὶ πίστεως ἀνυποκρίτου,",
+      "tr": "to de telos tēs parangelias estin agapē ek katharas kardias kai syneidēseōs agathēs kai pisteōs anypokritou,"
+     }
+    },
+    {
+     "zh": "有些人偏离了这些，转去讲空话，",
+     "old": {
+      "who": "和合本",
+      "text": "有人偏离这些、反去讲虚浮的话．"
+     },
+     "sa": {
+      "text": "ὧν τινες ἀστοχήσαντες ἐξετράπησαν εἰς ματαιολογίαν,",
+      "tr": "hōn tines astochēsantes exetrapēsan eis mataiologian,"
+     }
+    },
+    {
+     "zh": "想要作律法（上帝通过摩西颁布的规矩）的教师，却不明白自己说的是什么，也不明白自己一口咬定的是什么。",
+     "old": {
+      "who": "和合本",
+      "text": "想要作教法师、却不明白自己所讲说的、所论定的。"
+     },
+     "sa": {
+      "text": "θέλοντες εἶναι νομοδιδάσκαλοι, μὴ νοοῦντες μήτε ἃ λέγουσιν μήτε περὶ τίνων διαβεβαιοῦνται.",
+      "tr": "thelontes einai nomodidaskaloi, mē noountes mēte ha legousin mēte peri tinōn diabebaiountai."
+     }
+    },
+    {
+     "zh": "我们知道，律法是好的，只要人照着它本来的用处去用；",
+     "old": {
+      "who": "和合本",
+      "text": "我们知道律法原是好的、只要人用得合宜．"
+     },
+     "sa": {
+      "text": "Οἴδαμεν δὲ ὅτι καλὸς ὁ νόμος ἐάν τις αὐτῷ νομίμως χρῆται,",
+      "tr": "Oidamen de hoti kalos ho nomos ean tis autōi nomimōs chrētai,"
+     }
+    },
+    {
+     "zh": "也要知道这一点：律法不是为义人（行得正的人）设的，而是为不守法的和不服管的、不敬虔的和犯罪的、不圣洁的和轻慢神圣的、杀父亲的和杀母亲的、杀人的、",
+     "old": {
+      "who": "和合本",
+      "text": "因为律法不是为义人设立的、乃是为不法和不服的、不虔诚和犯罪的、不圣洁和恋世俗的、弑父母和杀人的、"
+     },
+     "sa": {
+      "text": "εἰδὼς τοῦτο, ὅτι δικαίῳ νόμος οὐ κεῖται, ἀνόμοις δὲ καὶ ἀνυποτάκτοις, ἀσεβέσι καὶ ἁμαρτωλοῖς, ἀνοσίοις καὶ βεβήλοις, πατρολῴαις καὶ μητρολῴαις, ἀνδροφόνοις,",
+      "tr": "eidōs touto, hoti dikaiōi nomos ou keitai, anomois de kai anypotaktois, asebesi kai hamartōlois, anosiois kai bebēlois, patrolōiais kai mētrolōiais, androphonois,"
+     }
+    },
+    {
+     "zh": "淫乱的、和男人同睡的男人、拐卖人口的、说谎的、起假誓的，以及其他一切违背健全教导的事设的。",
+     "old": {
+      "who": "和合本",
+      "text": "行淫和亲男色的、抢人口和说谎话的、并起假誓的、或是为别样敌正道的事设立的。"
+     },
+     "sa": {
+      "text": "πόρνοις, ἀρσενοκοίταις, ἀνδραποδισταῖς, ψεύσταις, ἐπιόρκοις, καὶ εἴ τι ἕτερον τῇ ὑγιαινούσῃ διδασκαλίᾳ ἀντίκειται,",
+      "tr": "pornois, arsenokoitais, andrapodistais, pseustais, epiorkois, kai ei ti heteron tēi hygiainousēi didaskaliāi antikeitai,"
+     }
+    },
+    {
+     "zh": "这是照着那位有福的上帝荣耀的福音（好消息）说的，这福音已经托付给我。",
+     "old": {
+      "who": "和合本",
+      "text": "这是照着可称颂之神交托我荣耀福音说的。"
+     },
+     "sa": {
+      "text": "κατὰ τὸ εὐαγγέλιον τῆς δόξης τοῦ μακαρίου θεοῦ, ὃ ἐπιστεύθην ἐγώ.",
+      "tr": "kata to euangelion tēs doxēs tou makariou theou, ho episteuthēn egō."
+     }
+    },
+    {
+     "zh": "我感谢那给我力量的，我们的主基督耶稣，因为他认为我可靠，派我服事他。",
+     "old": {
+      "who": "和合本",
+      "text": "我感谢那给我力量的、我们主基督耶稣、因他以我有忠心、派我服事他。"
+     },
+     "sa": {
+      "text": "Χάριν ἔχω τῷ ἐνδυναμώσαντί με Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν, ὅτι πιστόν με ἡγήσατο θέμενος εἰς διακονίαν,",
+      "tr": "Charin echō tōi endynamōsanti me Christōi Iēsou tōi kyriōi hēmōn, hoti piston me hēgēsato themenos eis diakonian,"
+     }
+    },
+    {
+     "zh": "我从前是亵渎（冒犯上帝）的、迫害人的、凌辱人的；然而我蒙了怜悯，因为我是在不信的时候、不明白的情形下做的。",
+     "old": {
+      "who": "和合本",
+      "text": "我从前是亵渎神的、逼迫人的、侮慢人的．然而我还蒙了怜悯、因我是不信不明白的时候而作的。"
+     },
+     "sa": {
+      "text": "τὸ πρότερον ὄντα βλάσφημον καὶ διώκτην καὶ ὑβριστήν· ἀλλὰ ἠλεήθην, ὅτι ἀγνοῶν ἐποίησα ἐν ἀπιστίᾳ,",
+      "tr": "to proteron onta blasphēmon kai diōktēn kai hybristēn; alla ēleēthēn, hoti agnoōn epoiēsa en apistiāi,"
+     }
+    },
+    {
+     "zh": "我们主的恩典格外地满溢出来，连同在基督耶稣里的信和爱。",
+     "old": {
+      "who": "和合本",
+      "text": "并且我主的恩是格外丰盛、使我在基督耶稣里有信心和爱心。"
+     },
+     "sa": {
+      "text": "ὑπερεπλεόνασεν δὲ ἡ χάρις τοῦ κυρίου ἡμῶν μετὰ πίστεως καὶ ἀγάπης τῆς ἐν Χριστῷ Ἰησοῦ.",
+      "tr": "hyperepleonasen de hē charis tou kyriou hēmōn meta pisteōs kai agapēs tēs en Christōi Iēsou."
+     }
+    },
+    {
+     "zh": "这话是可信的，值得完全接受：基督耶稣到世上来，是要拯救罪人。在罪人当中我是头一个。",
+     "old": {
+      "who": "和合本",
+      "text": "基督耶稣降世、为要拯救罪人．这话是可信的、是十分可佩服的．在罪人中我是个罪魁。",
+      "notes": [
+       {
+        "w": "罪魁",
+        "note": "原文是「第一个」，可以指排在最前，也可以指最严重。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "πιστὸς ὁ λόγος καὶ πάσης ἀποδοχῆς ἄξιος, ὅτι Χριστὸς Ἰησοῦς ἦλθεν εἰς τὸν κόσμον ἁμαρτωλοὺς σῶσαι· ὧν πρῶτός εἰμι ἐγώ,",
+      "tr": "pistos ho logos kai pasēs apodochēs axios, hoti Christos Iēsous ēlthen eis ton kosmon hamartōlous sōsai; hōn prōtos eimi egō,"
+     }
+    },
+    {
+     "zh": "然而我蒙了怜悯，正是为了这个缘故：好让基督耶稣在我这头一个罪人身上显出他全部的忍耐，给以后要信靠他而得永生（永远的生命）的人作一个样本。",
+     "old": {
+      "who": "和合本",
+      "text": "然而我蒙了怜悯、是因耶稣基督要在我这罪魁身上、显明他一切的忍耐、给后来信他得永生的人作榜样。"
+     },
+     "sa": {
+      "text": "ἀλλὰ διὰ τοῦτο ἠλεήθην, ἵνα ἐν ἐμοὶ πρώτῳ ἐνδείξηται Χριστὸς Ἰησοῦς τὴν ἅπασαν μακροθυμίαν, πρὸς ὑποτύπωσιν τῶν μελλόντων πιστεύειν ἐπʼ αὐτῷ εἰς ζωὴν αἰώνιον.",
+      "tr": "alla dia touto ēleēthēn, hina en emoi prōtōi endeixētai Christos Iēsous tēn hapasan makrothymian, pros hypotypōsin tōn mellontōn pisteuein epʼ autōi eis zōēn aiōnion."
+     }
+    },
+    {
+     "zh": "愿尊贵和荣耀归给那万世的君王，那不朽坏的、看不见的、独一的上帝，直到永永远远。阿们。",
+     "old": {
+      "who": "和合本",
+      "text": "但愿尊贵荣耀归与那不能朽坏不能看见永世的君王、独一的神、直到永永远远。阿们。"
+     },
+     "sa": {
+      "text": "τῷ δὲ βασιλεῖ τῶν αἰώνων, ἀφθάρτῳ, ἀοράτῳ, μόνῳ θεῷ, τιμὴ καὶ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν.",
+      "tr": "tōi de basilei tōn aiōnōn, aphthartōi, aoratōi, monōi theōi, timē kai doxa eis tous aiōnas tōn aiōnōn; amēn."
+     }
+    },
+    {
+     "zh": "提摩太我儿，我照着从前关于你的那些预言（有人替上帝说的话），把这吩咐交托给你，好让你凭着这些预言打那美好的仗，",
+     "old": {
+      "who": "和合本",
+      "text": "我儿提摩太阿、我照从前指着你的豫言、将这命令交托你、叫你因此可以打那美好的仗．"
+     },
+     "sa": {
+      "text": "Ταύτην τὴν παραγγελίαν παρατίθεμαί σοι, τέκνον Τιμόθεε, κατὰ τὰς προαγούσας ἐπὶ σὲ προφητείας, ἵνα στρατεύῃ ἐν αὐταῖς τὴν καλὴν στρατείαν,",
+      "tr": "Tautēn tēn parangelian paratithemai soi, teknon Timothee, kata tas proagousas epi se prophēteias, hina strateuēi en autais tēn kalēn strateian,"
+     }
+    },
+    {
+     "zh": "持守信和无愧的良心。有些人把良心丢开，在信仰上就像船触礁沉了一样。",
+     "old": {
+      "who": "和合本",
+      "text": "常存信心、和无亏的良心．有人丢弃良心、就在真道上如同船破坏了一般。"
+     },
+     "sa": {
+      "text": "ἔχων πίστιν καὶ ἀγαθὴν συνείδησιν, ἥν τινες ἀπωσάμενοι περὶ τὴν πίστιν ἐναυάγησαν·",
+      "tr": "echōn pistin kai agathēn syneidēsin, hēn tines apōsamenoi peri tēn pistin enauagēsan;"
+     }
+    },
+    {
+     "zh": "其中有许米乃和亚力山大；我已经把他们交给撒旦（引人作恶的魔鬼），让他们受管教，不再亵渎。",
+     "old": {
+      "who": "和合本",
+      "text": "其中有许米乃和亚力山大．我已经把他们交给撒但、使他们受责罚、就不再谤渎了。"
+     },
+     "sa": {
+      "text": "ὧν ἐστιν Ὑμέναιος καὶ Ἀλέξανδρος, οὓς παρέδωκα τῷ Σατανᾷ ἵνα παιδευθῶσι μὴ βλασφημεῖν.",
+      "tr": "hōn estin Hymenaios kai Alexandros, hous paredōka tōi Satanāi hina paideuthōsi mē blasphēmein."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 2 章 · 为所有的人祷告，男人和女人",
+   "no": 2,
+   "intro": "保罗劝人为所有的人、为君王和在高位的人祷告，理由是上帝愿意人人得救，上帝和人之间只有一位中间人基督耶稣。然后分别说男人和女人：男人要举手祷告，不发怒；女人要打扮得体，安静地学，他不准女人教导、辖管男人，并举亚当和夏娃作理由。",
+   "verses": [
+    {
+     "zh": "所以我首先劝（大家）：要为所有的人恳求、祷告、代求、感谢，",
+     "old": {
+      "who": "和合本",
+      "text": "我劝你第一要为万人恳求、祷告、代求、祝谢．",
+      "notes": [
+       {
+        "w": "我劝你",
+        "note": "「你」字是和合本补的；原文只说「我劝」，没有说劝谁。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Παρακαλῶ οὖν πρῶτον πάντων ποιεῖσθαι δεήσεις, προσευχάς, ἐντεύξεις, εὐχαριστίας, ὑπὲρ πάντων ἀνθρώπων,",
+      "tr": "Parakalō oun prōton pantōn poieisthai deēseis, proseuchas, enteuxeis, eucharistias, hyper pantōn anthrōpōn,"
+     }
+    },
+    {
+     "zh": "为君王和一切在高位的人也要这样，好让我们能十分敬虔（敬畏上帝地生活）、庄重地过平静安宁的日子。",
+     "old": {
+      "who": "和合本",
+      "text": "为君王和一切在位的也该如此．使我们可以敬虔端正、平安无事的度日。"
+     },
+     "sa": {
+      "text": "ὑπὲρ βασιλέων καὶ πάντων τῶν ἐν ὑπεροχῇ ὄντων, ἵνα ἤρεμον καὶ ἡσύχιον βίον διάγωμεν ἐν πάσῃ εὐσεβείᾳ καὶ σεμνότητι.",
+      "tr": "hyper basileōn kai pantōn tōn en hyperochēi ontōn, hina ēremon kai hēsychion bion diagōmen en pasēi eusebeiāi kai semnotēti."
+     }
+    },
+    {
+     "zh": "这是好的，在我们的救主上帝面前是蒙悦纳的。",
+     "old": {
+      "who": "和合本",
+      "text": "这是好的、在神我们救主面前可蒙悦纳。"
+     },
+     "sa": {
+      "text": "τοῦτο καλὸν καὶ ἀπόδεκτον ἐνώπιον τοῦ σωτῆρος ἡμῶν θεοῦ,",
+      "tr": "touto kalon kai apodekton enōpion tou sōtēros hēmōn theou,"
+     }
+    },
+    {
+     "zh": "他愿意所有的人都得救（得到上帝的拯救，不至于灭亡），并且认识真理。",
+     "old": {
+      "who": "和合本",
+      "text": "他愿意万人得救、明白真道．"
+     },
+     "sa": {
+      "text": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι καὶ εἰς ἐπίγνωσιν ἀληθείας ἐλθεῖν.",
+      "tr": "hos pantas anthrōpous thelei sōthēnai kai eis epignōsin alētheias elthein."
+     }
+    },
+    {
+     "zh": "因为上帝只有一位，在上帝和人之间的中间人也只有一位，就是身为人的基督（上帝选立的那位救主）耶稣。",
+     "old": {
+      "who": "和合本",
+      "text": "因为只有一位神、在神和人中间、只有一位中保、乃是降世为人的基督耶稣。",
+      "notes": [
+       {
+        "w": "降世为人的",
+        "note": "原文只有一个词「人」，和上半句的「人」是同一个词；「降世」是和合本补的。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "εἷς γὰρ θεός, εἷς καὶ μεσίτης θεοῦ καὶ ἀνθρώπων ἄνθρωπος Χριστὸς Ἰησοῦς,",
+      "tr": "heis gar theos, heis kai mesitēs theou kai anthrōpōn anthrōpos Christos Iēsous,"
+     }
+    },
+    {
+     "zh": "他献出自己，作所有人的赎价；这是在合适的时候所作的见证。",
+     "old": {
+      "who": "和合本",
+      "text": "他舍自己作万人的赎价．到了时候、这事必证明出来。"
+     },
+     "sa": {
+      "text": "ὁ δοὺς ἑαυτὸν ἀντίλυτρον ὑπὲρ πάντων, τὸ μαρτύριον καιροῖς ἰδίοις·",
+      "tr": "ho dous heauton antilytron hyper pantōn, to martyrion kairois idiois;"
+     }
+    },
+    {
+     "zh": "我为此被派作传令的人，作使徒（被派出去传福音的人），我说的是真话，不是说谎，又在信（信靠）和真理上作外族人（不是犹太人的人）的教师。",
+     "old": {
+      "who": "和合本",
+      "text": "我为此奉派、作传道的、作使徒、作外邦人的师傅、教导他们相信、学习真道。我说的是真话、并不是谎言。"
+     },
+     "sa": {
+      "text": "εἰς ὃ ἐτέθην ἐγὼ κῆρυξ καὶ ἀπόστολος— ἀλήθειαν λέγω, οὐ ψεύδομαι— διδάσκαλος ἐθνῶν ἐν πίστει καὶ ἀληθείᾳ.",
+      "tr": "eis ho etethēn egō kēryx kai apostolos— alētheian legō, ou pseudomai— didaskalos ethnōn en pistei kai alētheiāi."
+     }
+    },
+    {
+     "zh": "所以我愿意男人在各处祷告，举起圣洁的手，不发怒，不争论。",
+     "old": {
+      "who": "和合本",
+      "text": "我愿男人无忿怒、无争论、举起圣洁的手、随处祷告。"
+     },
+     "sa": {
+      "text": "Βούλομαι οὖν προσεύχεσθαι τοὺς ἄνδρας ἐν παντὶ τόπῳ, ἐπαίροντας ὁσίους χεῖρας χωρὶς ὀργῆς καὶ διαλογισμοῦ.",
+      "tr": "Boulomai oun proseuchesthai tous andras en panti topōi, epairontas hosious cheiras chōris orgēs kai dialogismou."
+     }
+    },
+    {
+     "zh": "同样，我也愿意女人穿着得体，带着羞耻心和自制来打扮自己，不靠编的发式、黄金、珍珠或贵重的衣服，",
+     "old": {
+      "who": "和合本",
+      "text": "又愿女人廉耻、自守、以正派衣裳为妆饰、不以编发、黄金、珍珠、和贵价的衣裳为妆饰．"
+     },
+     "sa": {
+      "text": "ὡσαύτως καὶ γυναῖκας ἐν καταστολῇ κοσμίῳ μετὰ αἰδοῦς καὶ σωφροσύνης κοσμεῖν ἑαυτάς, μὴ ἐν πλέγμασιν καὶ χρυσίῳ ἢ μαργαρίταις ἢ ἱματισμῷ πολυτελεῖ,",
+      "tr": "hōsautōs kai gynaikas en katastolēi kosmiōi meta aidous kai sōphrosynēs kosmein heautas, mē en plegmasin kai chrysiōi ē margaritais ē himatismōi polytelei,"
+     }
+    },
+    {
+     "zh": "而是靠善行；这才和自称敬畏上帝的女人相称。",
+     "old": {
+      "who": "和合本",
+      "text": "只要有善行．这才与自称是敬神的女人相宜。"
+     },
+     "sa": {
+      "text": "ἀλλʼ ὃ πρέπει γυναιξὶν ἐπαγγελλομέναις θεοσέβειαν, διʼ ἔργων ἀγαθῶν.",
+      "tr": "allʼ ho prepei gynaixin epangellomenais theosebeian, diʼ ergōn agathōn."
+     }
+    },
+    {
+     "zh": "女人要安静地学，完全顺服。",
+     "old": {
+      "who": "和合本",
+      "text": "女人要沉静学道、一味的顺服。"
+     },
+     "sa": {
+      "text": "γυνὴ ἐν ἡσυχίᾳ μανθανέτω ἐν πάσῃ ὑποταγῇ·",
+      "tr": "gynē en hēsychiāi manthanetō en pasēi hypotagēi;"
+     }
+    },
+    {
+     "zh": "我不准女人教导，也不准她辖管男人；她要安安静静的。",
+     "old": {
+      "who": "和合本",
+      "text": "我不许女人讲道、也不许他辖管男人、只要沉静。"
+     },
+     "sa": {
+      "text": "διδάσκειν δὲ γυναικὶ οὐκ ἐπιτρέπω, οὐδὲ αὐθεντεῖν ἀνδρός, ἀλλʼ εἶναι ἐν ἡσυχίᾳ.",
+      "tr": "didaskein de gynaiki ouk epitrepō, oude authentein andros, allʼ einai en hēsychiāi."
+     }
+    },
+    {
+     "zh": "因为先造出来的是亚当，然后才是夏娃（经上说上帝最先造的一男一女）。",
+     "old": {
+      "who": "和合本",
+      "text": "因为先造的是亚当、后造的是夏娃。"
+     },
+     "sa": {
+      "text": "Ἀδὰμ γὰρ πρῶτος ἐπλάσθη, εἶτα Εὕα·",
+      "tr": "Adam gar prōtos eplasthē, eita Heua;"
+     }
+    },
+    {
+     "zh": "而且受骗的不是亚当，是女人被骗得彻底，落到了违命的地步。",
+     "old": {
+      "who": "和合本",
+      "text": "且不是亚当被引诱、乃是女人被引诱、陷在罪里。"
+     },
+     "sa": {
+      "text": "καὶ Ἀδὰμ οὐκ ἠπατήθη, ἡ δὲ γυνὴ ἐξαπατηθεῖσα ἐν παραβάσει γέγονεν.",
+      "tr": "kai Adam ouk ēpatēthē, hē de gynē exapatētheisa en parabasei gegonen."
+     }
+    },
+    {
+     "zh": "不过，她会借着生儿育女得救，只要她们持守信、爱和圣洁，又有自制。",
+     "old": {
+      "who": "和合本",
+      "text": "然而女人若常存信心爱心、又圣洁自守、就必在生产上得救。"
+     },
+     "sa": {
+      "text": "σωθήσεται δὲ διὰ τῆς τεκνογονίας, ἐὰν μείνωσιν ἐν πίστει καὶ ἀγάπῃ καὶ ἁγιασμῷ μετὰ σωφροσύνης.",
+      "tr": "sōthēsetai de dia tēs teknogonias, ean meinōsin en pistei kai agapēi kai hagiasmōi meta sōphrosynēs."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 3 章 · 监督和执事该是什么样的人",
+   "no": 3,
+   "intro": "这一章讲教会里两种职分的人该是什么样。监督要无可指摘，只有一个妻子，不酗酒不贪财，管得好自己的家，不是刚信的人，在外人中名声好。执事也要庄重，先经过考验。保罗说写这些是让提摩太知道在上帝的家里怎样行事，末了引了一段讲基督的诗句。",
+   "verses": [
+    {
+     "zh": "这话是可信的：人若想望监督（照管教会的人）的职分，他渴慕的是一件好工作。",
+     "old": {
+      "who": "和合本",
+      "text": "人若想要得监督的职分、就是羡慕善工．这话是可信的．"
+     },
+     "sa": {
+      "text": "Πιστὸς ὁ λόγος· εἴ τις ἐπισκοπῆς ὀρέγεται, καλοῦ ἔργου ἐπιθυμεῖ.",
+      "tr": "Pistos ho logos; ei tis episkopēs oregetai, kalou ergou epithymei."
+     }
+    },
+    {
+     "zh": "所以监督必须无可指摘，只作一个女人的丈夫，头脑清醒，有自制，行事端正，乐意接待客人，善于教导，",
+     "old": {
+      "who": "和合本",
+      "text": "作监督的、必须无可指责、只作一个妇人的丈夫、有节制、自守、端正、乐意接待远人、善于教导．"
+     },
+     "sa": {
+      "text": "δεῖ οὖν τὸν ἐπίσκοπον ἀνεπίλημπτον εἶναι, μιᾶς γυναικὸς ἄνδρα, νηφάλιον, σώφρονα, κόσμιον, φιλόξενον, διδακτικόν,",
+      "tr": "dei oun ton episkopon anepilēmpton einai, mias gynaikos andra, nēphalion, sōphrona, kosmion, philoxenon, didaktikon,"
+     }
+    },
+    {
+     "zh": "不酗酒，不打人，而要温和，不好争斗，不贪爱钱财，",
+     "old": {
+      "who": "和合本",
+      "text": "不因酒滋事、不打人、只要温和、不争竞、不贪财．"
+     },
+     "sa": {
+      "text": "μὴ πάροινον, μὴ πλήκτην, ἀλλὰ ἐπιεικῆ, ἄμαχον, ἀφιλάργυρον,",
+      "tr": "mē paroinon, mē plēktēn, alla epieikē, amachon, aphilargyron,"
+     }
+    },
+    {
+     "zh": "好好管理自己的家，使儿女顺服，凡事庄重。",
+     "old": {
+      "who": "和合本",
+      "text": "好好管理自己的家、使儿女凡事端庄顺服。"
+     },
+     "sa": {
+      "text": "τοῦ ἰδίου οἴκου καλῶς προϊστάμενον, τέκνα ἔχοντα ἐν ὑποταγῇ μετὰ πάσης σεμνότητος·",
+      "tr": "tou idiou oikou kalōs proïstamenon, tekna echonta en hypotagēi meta pasēs semnotētos;"
+     }
+    },
+    {
+     "zh": "人若不知道怎样管理自己的家，怎能照料上帝的教会（信耶稣的人聚成的群体）呢？",
+     "old": {
+      "who": "和合本",
+      "text": "人若不知道管理自己的家、焉能照管神的教会呢。"
+     },
+     "sa": {
+      "text": "(εἰ δέ τις τοῦ ἰδίου οἴκου προστῆναι οὐκ οἶδεν, πῶς ἐκκλησίας θεοῦ ἐπιμελήσεται;)",
+      "tr": "(ei de tis tou idiou oikou prostēnai ouk oiden, pōs ekklēsias theou epimelēsetai?)"
+     }
+    },
+    {
+     "zh": "他不可是刚信不久的人，免得他自高自大，落进魔鬼（引人作恶的那一位）所受的审判里。",
+     "old": {
+      "who": "和合本",
+      "text": "初入教的不可作监督、恐怕他自高自大、就落在魔鬼所受的刑罚里。"
+     },
+     "sa": {
+      "text": "μὴ νεόφυτον, ἵνα μὴ τυφωθεὶς εἰς κρίμα ἐμπέσῃ τοῦ διαβόλου.",
+      "tr": "mē neophyton, hina mē typhōtheis eis krima empesēi tou diabolou."
+     }
+    },
+    {
+     "zh": "他还必须在外面的人中间有好名声，免得受人辱骂，落进魔鬼的圈套。",
+     "old": {
+      "who": "和合本",
+      "text": "监督也必须在教外有好名声、恐怕被人毁谤、落在魔鬼的网罗里。"
+     },
+     "sa": {
+      "text": "δεῖ δὲ καὶ μαρτυρίαν καλὴν ἔχειν ἀπὸ τῶν ἔξωθεν, ἵνα μὴ εἰς ὀνειδισμὸν ἐμπέσῃ καὶ παγίδα τοῦ διαβόλου.",
+      "tr": "dei de kai martyrian kalēn echein apo tōn exōthen, hina mē eis oneidismon empesēi kai pagida tou diabolou."
+     }
+    },
+    {
+     "zh": "执事（在教会里办事服侍的人）也一样，必须庄重，不说两面话，不贪杯，不贪不正当的利益，",
+     "old": {
+      "who": "和合本",
+      "text": "作执事的也是如此、必须端庄、不一口两舌、不好喝酒、不贪不义之财．"
+     },
+     "sa": {
+      "text": "Διακόνους ὡσαύτως σεμνούς, μὴ διλόγους, μὴ οἴνῳ πολλῷ προσέχοντας, μὴ αἰσχροκερδεῖς,",
+      "tr": "Diakonous hōsautōs semnous, mē dilogous, mē oinōi pollōi prosechontas, mē aischrokerdeis,"
+     }
+    },
+    {
+     "zh": "要用洁净的良心持守信（信靠）的奥秘（从前隐藏、如今显明的事）。",
+     "old": {
+      "who": "和合本",
+      "text": "要存清洁的良心、固守真道的奥秘。"
+     },
+     "sa": {
+      "text": "ἔχοντας τὸ μυστήριον τῆς πίστεως ἐν καθαρᾷ συνειδήσει.",
+      "tr": "echontas to mystērion tēs pisteōs en katharāi syneidēsei."
+     }
+    },
+    {
+     "zh": "这些人也要先受考验，没有可指责的地方，然后才让他们作执事。",
+     "old": {
+      "who": "和合本",
+      "text": "这等人也要先受试验．若没有可责之处、然后叫他们作执事。"
+     },
+     "sa": {
+      "text": "καὶ οὗτοι δὲ δοκιμαζέσθωσαν πρῶτον, εἶτα διακονείτωσαν ἀνέγκλητοι ὄντες.",
+      "tr": "kai houtoi de dokimazesthōsan prōton, eita diakoneitōsan anenklētoi ontes."
+     }
+    },
+    {
+     "zh": "（作执事的）妇女也一样，必须庄重，不说人坏话，头脑清醒，凡事可靠。",
+     "old": {
+      "who": "和合本",
+      "text": "女执事也是如此、必须端庄、不说谗言、有节制、凡事忠心。",
+      "notes": [
+       {
+        "w": "女执事",
+        "note": "原文只有「女人们」一个词，没有「执事」两个字；和合本译「女执事」，是取了其中一种读法。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "γυναῖκας ὡσαύτως σεμνάς, μὴ διαβόλους, νηφαλίους, πιστὰς ἐν πᾶσιν.",
+      "tr": "gynaikas hōsautōs semnas, mē diabolous, nēphalious, pistas en pasin."
+     }
+    },
+    {
+     "zh": "执事要只作一个女人的丈夫，好好管理儿女和自己的家。",
+     "old": {
+      "who": "和合本",
+      "text": "执事只要作一个妇人的丈夫、好好管理儿女和自己的家。"
+     },
+     "sa": {
+      "text": "διάκονοι ἔστωσαν μιᾶς γυναικὸς ἄνδρες, τέκνων καλῶς προϊστάμενοι καὶ τῶν ἰδίων οἴκων·",
+      "tr": "diakonoi estōsan mias gynaikos andres, teknōn kalōs proïstamenoi kai tōn idiōn oikōn;"
+     }
+    },
+    {
+     "zh": "因为执事作得好的人，为自己得到美好的地位，并且在基督（上帝选立的那位救主）耶稣里的信上大有胆量。",
+     "old": {
+      "who": "和合本",
+      "text": "因为善作执事的、自己就得到美好的地步、并且在基督耶稣里的真道上大有胆量。"
+     },
+     "sa": {
+      "text": "οἱ γὰρ καλῶς διακονήσαντες βαθμὸν ἑαυτοῖς καλὸν περιποιοῦνται καὶ πολλὴν παρρησίαν ἐν πίστει τῇ ἐν Χριστῷ Ἰησοῦ.",
+      "tr": "hoi gar kalōs diakonēsantes bathmon heautois kalon peripoiountai kai pollēn parrēsian en pistei tēi en Christōi Iēsou."
+     }
+    },
+    {
+     "zh": "我盼望很快到你那里去，却还是把这些写给你；",
+     "old": {
+      "who": "和合本",
+      "text": "我指望快到你那里去、所以先将这些事写给你．"
+     },
+     "sa": {
+      "text": "Ταῦτά σοι γράφω, ἐλπίζων ἐλθεῖν πρὸς σὲ ἐν τάχει,",
+      "tr": "Tauta soi graphō, elpizōn elthein pros se en tachei,"
+     }
+    },
+    {
+     "zh": "万一我耽搁了，你也可以知道在上帝的家里该怎样行事。这家就是永活上帝的教会，是真理的柱子和根基。",
+     "old": {
+      "who": "和合本",
+      "text": "倘若我躭延日久、你也可以知道在神的家中当怎样行．这家就是永生神的教会、真理的柱石和根基。"
+     },
+     "sa": {
+      "text": "ἐὰν δὲ βραδύνω, ἵνα εἰδῇς πῶς δεῖ ἐν οἴκῳ θεοῦ ἀναστρέφεσθαι, ἥτις ἐστὶν ἐκκλησία θεοῦ ζῶντος, στῦλος καὶ ἑδραίωμα τῆς ἀληθείας·",
+      "tr": "ean de bradynō, hina eidēis pōs dei en oikōi theou anastrephesthai, hētis estin ekklēsia theou zōntos, stylos kai hedraiōma tēs alētheias;"
+     }
+    },
+    {
+     "zh": "大家公认，敬虔（敬畏上帝地生活）的奥秘是大的：他在肉身里显现，在灵里被证明为义，被天使（上帝的使者）看见，在外族人（不是犹太人的人）中被传扬，在世上被人相信，在荣耀里被接上去。",
+     "old": {
+      "who": "和合本",
+      "text": "大哉、敬虔的奥秘、无人不以为然．就是神在肉身显现、被圣灵称义、被天使看见、被传于外邦、被世人信服、被接在荣耀里。",
+      "notes": [
+       {
+        "w": "神在肉身显现",
+        "note": "底本这里是「他」（原文是关系代词「那一位」），指基督；较晚的抄本作「神」，和合本照的是那一种。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "καὶ ὁμολογουμένως μέγα ἐστὶν τὸ τῆς εὐσεβείας μυστήριον· Ὃς ἐφανερώθη ἐν σαρκί, ἐδικαιώθη ἐν πνεύματι, ὤφθη ἀγγέλοις, ἐκηρύχθη ἐν ἔθνεσιν, ἐπιστεύθη ἐν κόσμῳ, ἀνελήμφθη ἐν δόξῃ.",
+      "tr": "kai homologoumenōs mega estin to tēs eusebeias mystērion; Hos ephanerōthē en sarki, edikaiōthē en pneumati, ōphthē angelois, ekērychthē en ethnesin, episteuthē en kosmōi, anelēmphthē en doxēi."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 4 章 · 禁嫁娶禁食物的人，对提摩太的嘱咐",
+   "no": 4,
+   "intro": "保罗说，后来会有人离弃信仰，禁止嫁娶、叫人戒掉某些食物；他回答说上帝造的都是好的，带着感谢领受就行。接着是对提摩太本人的嘱咐：拒绝无稽的故事，操练敬虔，不要让人小看他年轻，专心宣读、劝勉、教导，不要忽略自己得的恩赐。",
+   "verses": [
+    {
+     "zh": "圣灵（上帝的灵）明明地说，在后来的时候，有些人会离弃信仰，去听从迷惑人的灵和鬼魔的教导；",
+     "old": {
+      "who": "和合本",
+      "text": "圣灵明说、在后来的时候、必有人离弃真道、听从那引诱人的邪灵、和鬼魔的道理。"
+     },
+     "sa": {
+      "text": "Τὸ δὲ πνεῦμα ῥητῶς λέγει ὅτι ἐν ὑστέροις καιροῖς ἀποστήσονταί τινες τῆς πίστεως, προσέχοντες πνεύμασι πλάνοις καὶ διδασκαλίαις δαιμονίων",
+      "tr": "To de pneuma rhētōs legei hoti en hysterois kairois apostēsontai tines tēs pisteōs, prosechontes pneumasi planois kai didaskaliais daimoniōn"
+     }
+    },
+    {
+     "zh": "这是出于说谎的人的假冒，他们自己的良心像被烧红的铁烙过一样。",
+     "old": {
+      "who": "和合本",
+      "text": "这是因为说谎之人的假冒．这等人的良心、如同被热铁烙惯了一般。"
+     },
+     "sa": {
+      "text": "ἐν ὑποκρίσει ψευδολόγων, κεκαυστηριασμένων τὴν ἰδίαν συνείδησιν,",
+      "tr": "en hypokrisei pseudologōn, kekaustēriasmenōn tēn idian syneidēsin,"
+     }
+    },
+    {
+     "zh": "他们禁止嫁娶，又叫人戒掉某些食物；这些食物是上帝造的，让那些信而且认识真理的人带着感谢来领受。",
+     "old": {
+      "who": "和合本",
+      "text": "他们禁止嫁娶、又禁戒食物、就是神所造叫那信而明白真道的人、感谢着领受的。"
+     },
+     "sa": {
+      "text": "κωλυόντων γαμεῖν, ἀπέχεσθαι βρωμάτων ἃ ὁ θεὸς ἔκτισεν εἰς μετάλημψιν μετὰ εὐχαριστίας τοῖς πιστοῖς καὶ ἐπεγνωκόσι τὴν ἀλήθειαν.",
+      "tr": "kōlyontōn gamein, apechesthai brōmatōn ha ho theos ektisen eis metalēmpsin meta eucharistias tois pistois kai epegnōkosi tēn alētheian."
+     }
+    },
+    {
+     "zh": "因为上帝所造的样样都是好的，只要带着感谢领受，没有一样是该丢弃的，",
+     "old": {
+      "who": "和合本",
+      "text": "凡神所造的物、都是好的．若感谢着领受、就没有一样可弃的．"
+     },
+     "sa": {
+      "text": "ὅτι πᾶν κτίσμα θεοῦ καλόν, καὶ οὐδὲν ἀπόβλητον μετὰ εὐχαριστίας λαμβανόμενον,",
+      "tr": "hoti pan ktisma theou kalon, kai ouden apoblēton meta eucharistias lambanomenon,"
+     }
+    },
+    {
+     "zh": "因为它借着上帝的话和祷告成为圣洁了。",
+     "old": {
+      "who": "和合本",
+      "text": "都因神的道和人的祈求、成为圣洁了。"
+     },
+     "sa": {
+      "text": "ἁγιάζεται γὰρ διὰ λόγου θεοῦ καὶ ἐντεύξεως.",
+      "tr": "hagiazetai gar dia logou theou kai enteuxeōs."
+     }
+    },
+    {
+     "zh": "你把这些事提醒弟兄们（一同信的人），就是基督（上帝选立的那位救主）耶稣的好仆人，在信（信靠）的话和你一向跟从的美好教导上得着培养。",
+     "old": {
+      "who": "和合本",
+      "text": "你若将这些事题醒弟兄们、便是基督耶稣的好执事、在真道的话语、和你向来所服从的善道上、得了教育。",
+      "notes": [
+       {
+        "w": "执事",
+        "note": "原文和第 3 章的「执事」是同一个词，这里是它平常的意思「服事的人、仆人」，不是指教会里的职分。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ταῦτα ὑποτιθέμενος τοῖς ἀδελφοῖς καλὸς ἔσῃ διάκονος Χριστοῦ Ἰησοῦ, ἐντρεφόμενος τοῖς λόγοις τῆς πίστεως καὶ τῆς καλῆς διδασκαλίας ᾗ παρηκολούθηκας,",
+      "tr": "Tauta hypotithemenos tois adelphois kalos esēi diakonos Christou Iēsou, entrephomenos tois logois tēs pisteōs kai tēs kalēs didaskalias hēi parēkolouthēkas,"
+     }
+    },
+    {
+     "zh": "那些不敬的、老太婆爱讲的编造故事，你要拒绝。要操练自己，达到敬虔（敬畏上帝地生活）。",
+     "old": {
+      "who": "和合本",
+      "text": "只是要弃绝那世俗的言语、和老妇荒渺的话、在敬虔上操练自己。"
+     },
+     "sa": {
+      "text": "τοὺς δὲ βεβήλους καὶ γραώδεις μύθους παραιτοῦ. γύμναζε δὲ σεαυτὸν πρὸς εὐσέβειαν·",
+      "tr": "tous de bebēlous kai graōdeis mythous paraitou. gymnaze de seauton pros eusebeian;"
+     }
+    },
+    {
+     "zh": "因为操练身体只有一点益处，敬虔却在一切事上都有益处，它带着今生和来生的应许。",
+     "old": {
+      "who": "和合本",
+      "text": "操练身体、益处还少．惟独敬虔、凡事都有益处．因有今生和来生的应许．"
+     },
+     "sa": {
+      "text": "ἡ γὰρ σωματικὴ γυμνασία πρὸς ὀλίγον ἐστὶν ὠφέλιμος, ἡ δὲ εὐσέβεια πρὸς πάντα ὠφέλιμός ἐστιν, ἐπαγγελίαν ἔχουσα ζωῆς τῆς νῦν καὶ τῆς μελλούσης.",
+      "tr": "hē gar sōmatikē gymnasia pros oligon estin ōphelimos, hē de eusebeia pros panta ōphelimos estin, epangelian echousa zōēs tēs nyn kai tēs mellousēs."
+     }
+    },
+    {
+     "zh": "这话是可信的，值得完全接受。",
+     "old": {
+      "who": "和合本",
+      "text": "这话是可信的、是十分可佩服的。"
+     },
+     "sa": {
+      "text": "πιστὸς ὁ λόγος καὶ πάσης ἀποδοχῆς ἄξιος,",
+      "tr": "pistos ho logos kai pasēs apodochēs axios,"
+     }
+    },
+    {
+     "zh": "我们劳苦、受人辱骂，正是为了这个，因为我们把盼望放在永活的上帝身上；他是所有人的救主，尤其是信的人的救主。",
+     "old": {
+      "who": "和合本",
+      "text": "我们劳苦努力、正是为此．因我们的指望在乎永生的神．他是万人的救主、更是信徒的救主。",
+      "notes": [
+       {
+        "w": "努力",
+        "note": "底本作「受辱骂」；另一些抄本作「努力奋斗」，和合本照的是那一种。两个词在希腊文里长得相近。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "εἰς τοῦτο γὰρ κοπιῶμεν καὶ ὀνειδιζόμεθα, ὅτι ἠλπίκαμεν ἐπὶ θεῷ ζῶντι, ὅς ἐστιν σωτὴρ πάντων ἀνθρώπων, μάλιστα πιστῶν.",
+      "tr": "eis touto gar kopiōmen kai oneidizometha, hoti ēlpikamen epi theōi zōnti, hos estin sōtēr pantōn anthrōpōn, malista pistōn."
+     }
+    },
+    {
+     "zh": "这些事你要吩咐人，也要教导人。",
+     "old": {
+      "who": "和合本",
+      "text": "这些事你要吩咐人、也要教导人。"
+     },
+     "sa": {
+      "text": "Παράγγελλε ταῦτα καὶ δίδασκε.",
+      "tr": "Parangelle tauta kai didaske."
+     }
+    },
+    {
+     "zh": "不要让任何人小看你年轻；你要在言语、行为、爱、信、纯洁上作信的人的榜样。",
+     "old": {
+      "who": "和合本",
+      "text": "不可叫人小看你年轻．总要在言语、行为、爱心、信心、清洁上．都作信徒的榜样。"
+     },
+     "sa": {
+      "text": "μηδείς σου τῆς νεότητος καταφρονείτω, ἀλλὰ τύπος γίνου τῶν πιστῶν ἐν λόγῳ, ἐν ἀναστροφῇ, ἐν ἀγάπῃ, ἐν πίστει, ἐν ἁγνείᾳ.",
+      "tr": "mēdeis sou tēs neotētos kataphroneitō, alla typos ginou tōn pistōn en logōi, en anastrophēi, en agapēi, en pistei, en hagneiāi."
+     }
+    },
+    {
+     "zh": "在我来之前，你要专心宣读（经书）、劝勉、教导。",
+     "old": {
+      "who": "和合本",
+      "text": "你要以宣读、劝勉、教导为念、直等到我来。"
+     },
+     "sa": {
+      "text": "ἕως ἔρχομαι πρόσεχε τῇ ἀναγνώσει, τῇ παρακλήσει, τῇ διδασκαλίᾳ.",
+      "tr": "heōs erchomai proseche tēi anagnōsei, tēi paraklēsei, tēi didaskaliāi."
+     }
+    },
+    {
+     "zh": "不要忽略你身上的恩赐（上帝给的本事），这是借着预言，在长老们（教会里带头的年长者）一同按手（把手放在人头上，表示委派）的时候赐给你的。",
+     "old": {
+      "who": "和合本",
+      "text": "你不要轻忽所得的恩赐、就是从前借着豫言、在众长老按手的时候、赐给你的。"
+     },
+     "sa": {
+      "text": "μὴ ἀμέλει τοῦ ἐν σοὶ χαρίσματος, ὃ ἐδόθη σοι διὰ προφητείας μετὰ ἐπιθέσεως τῶν χειρῶν τοῦ πρεσβυτερίου.",
+      "tr": "mē amelei tou en soi charismatos, ho edothē soi dia prophēteias meta epitheseōs tōn cheirōn tou presbyteriou."
+     }
+    },
+    {
+     "zh": "这些事你要用心去做，全身投入，让大家都看得见你的长进。",
+     "old": {
+      "who": "和合本",
+      "text": "这些事你要殷勤去作、并要在此专心、使众人看出你的长进来。"
+     },
+     "sa": {
+      "text": "ταῦτα μελέτα, ἐν τούτοις ἴσθι, ἵνα σου ἡ προκοπὴ φανερὰ ᾖ πᾶσιν·",
+      "tr": "tauta meleta, en toutois isthi, hina sou hē prokopē phanera ēi pasin;"
+     }
+    },
+    {
+     "zh": "你要留心自己，也留心自己的教导，在这些事上坚持下去；因为这样做，你既能救自己，也能救听你的人。",
+     "old": {
+      "who": "和合本",
+      "text": "你要谨慎自己和自己的教训、要在这些事上恒心．因为这样行、又能救自己、又能救听你的人。"
+     },
+     "sa": {
+      "text": "ἔπεχε σεαυτῷ καὶ τῇ διδασκαλίᾳ· ἐπίμενε αὐτοῖς· τοῦτο γὰρ ποιῶν καὶ σεαυτὸν σώσεις καὶ τοὺς ἀκούοντάς σου.",
+      "tr": "epeche seautōi kai tēi didaskaliāi; epimene autois; touto gar poiōn kai seauton sōseis kai tous akouontas sou."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 5 章 · 怎样对待老少、寡妇和长老",
+   "no": 5,
+   "intro": "这一章教提摩太怎样对待教会里的各种人。对年长年轻的男女要像对家里人。然后用很长一段讲寡妇：有儿孙的由儿孙奉养，六十岁以上、有好名声的才登记在册，年轻的寡妇保罗愿意她们再嫁。接着讲长老：带领得好的要加倍敬奉，控告长老要有两三个证人，按手不要急。",
+   "verses": [
+    {
+     "zh": "不要严厉责备年长的男人，要像劝父亲那样劝他；对年轻的男人要像对弟兄，",
+     "old": {
+      "who": "和合本",
+      "text": "不可严责老年人、只要劝他如同父亲．劝少年人如同弟兄．"
+     },
+     "sa": {
+      "text": "Πρεσβυτέρῳ μὴ ἐπιπλήξῃς, ἀλλὰ παρακάλει ὡς πατέρα, νεωτέρους ὡς ἀδελφούς,",
+      "tr": "Presbyterōi mē epiplēxēis, alla parakalei hōs patera, neōterous hōs adelphous,"
+     }
+    },
+    {
+     "zh": "对年长的妇女要像对母亲，对年轻的妇女要像对姐妹，要完全纯洁。",
+     "old": {
+      "who": "和合本",
+      "text": "劝老年妇女如同母亲．劝少年妇女如同姐妹．总要清清洁洁的。"
+     },
+     "sa": {
+      "text": "πρεσβυτέρας ὡς μητέρας, νεωτέρας ὡς ἀδελφὰς ἐν πάσῃ ἁγνείᾳ.",
+      "tr": "presbyteras hōs mēteras, neōteras hōs adelphas en pasēi hagneiāi."
+     }
+    },
+    {
+     "zh": "要敬重寡妇，就是那些真正的寡妇。",
+     "old": {
+      "who": "和合本",
+      "text": "要尊敬那真为寡妇的。"
+     },
+     "sa": {
+      "text": "Χήρας τίμα τὰς ὄντως χήρας.",
+      "tr": "Chēras tima tas ontōs chēras."
+     }
+    },
+    {
+     "zh": "如果一个寡妇有儿女或孙辈，就让他们先学着对自己的家尽孝，报答长辈，因为这在上帝面前是蒙悦纳的。",
+     "old": {
+      "who": "和合本",
+      "text": "若寡妇有儿女、或有孙子孙女、便叫他们先在自己家中学着行孝、报答亲恩．因为这在神面前是可悦纳的。"
+     },
+     "sa": {
+      "text": "εἰ δέ τις χήρα τέκνα ἢ ἔκγονα ἔχει, μανθανέτωσαν πρῶτον τὸν ἴδιον οἶκον εὐσεβεῖν καὶ ἀμοιβὰς ἀποδιδόναι τοῖς προγόνοις, τοῦτο γάρ ἐστιν ἀπόδεκτον ἐνώπιον τοῦ θεοῦ.",
+      "tr": "ei de tis chēra tekna ē ekgona echei, manthanetōsan prōton ton idion oikon eusebein kai amoibas apodidonai tois progonois, touto gar estin apodekton enōpion tou theou."
+     }
+    },
+    {
+     "zh": "真正的寡妇，孤身一人的，把盼望放在上帝身上，日夜不停地恳求和祷告。",
+     "old": {
+      "who": "和合本",
+      "text": "那独居无靠真为寡妇的、是仰赖神、昼夜不住的祈求祷告。"
+     },
+     "sa": {
+      "text": "ἡ δὲ ὄντως χήρα καὶ μεμονωμένη ἤλπικεν ἐπὶ θεὸν καὶ προσμένει ταῖς δεήσεσιν καὶ ταῖς προσευχαῖς νυκτὸς καὶ ἡμέρας·",
+      "tr": "hē de ontōs chēra kai memonōmenē ēlpiken epi theon kai prosmenei tais deēsesin kai tais proseuchais nyktos kai hēmeras;"
+     }
+    },
+    {
+     "zh": "贪图享乐的寡妇，虽然活着，却已经死了。",
+     "old": {
+      "who": "和合本",
+      "text": "但那好宴乐的寡妇、正活着的时候、也是死的。"
+     },
+     "sa": {
+      "text": "ἡ δὲ σπαταλῶσα ζῶσα τέθνηκεν.",
+      "tr": "hē de spatalōsa zōsa tethnēken."
+     }
+    },
+    {
+     "zh": "这些事你也要吩咐她们，好让她们无可指摘。",
+     "old": {
+      "who": "和合本",
+      "text": "这些事你要嘱咐他们、叫他们无可指责。"
+     },
+     "sa": {
+      "text": "καὶ ταῦτα παράγγελλε, ἵνα ἀνεπίλημπτοι ὦσιν·",
+      "tr": "kai tauta parangelle, hina anepilēmptoi ōsin;"
+     }
+    },
+    {
+     "zh": "如果有人不照顾自己的亲属，尤其是自己家里的人，他就是否认了信仰，比不信的人还坏。",
+     "old": {
+      "who": "和合本",
+      "text": "人若不看顾亲属、就是背了真道、比不信的人还不好．不看顾自己家里的人、更是如此。"
+     },
+     "sa": {
+      "text": "εἰ δέ τις τῶν ἰδίων καὶ μάλιστα οἰκείων οὐ προνοεῖ, τὴν πίστιν ἤρνηται καὶ ἔστιν ἀπίστου χείρων.",
+      "tr": "ei de tis tōn idiōn kai malista oikeiōn ou pronoei, tēn pistin ērnētai kai estin apistou cheirōn."
+     }
+    },
+    {
+     "zh": "寡妇登记在册，必须不少于六十岁，只作过一个丈夫的妻子，",
+     "old": {
+      "who": "和合本",
+      "text": "寡妇记在册子上、必须年纪到六十岁、从来只作一个丈夫的妻子、"
+     },
+     "sa": {
+      "text": "Χήρα καταλεγέσθω μὴ ἔλαττον ἐτῶν ἑξήκοντα γεγονυῖα, ἑνὸς ἀνδρὸς γυνή,",
+      "tr": "Chēra katalegesthō mē elatton etōn hexēkonta gegonuia, henos andros gynē,"
+     }
+    },
+    {
+     "zh": "有行善的名声：比如养育过儿女，接待过客人，洗过圣徒（属于上帝的人）的脚，帮助过受苦的人，尽力做过各样的善事。",
+     "old": {
+      "who": "和合本",
+      "text": "又有行善的名声、就如养育儿女、接待远人、洗圣徒的脚、救济遭难的人、竭力行各样善事。"
+     },
+     "sa": {
+      "text": "ἐν ἔργοις καλοῖς μαρτυρουμένη, εἰ ἐτεκνοτρόφησεν, εἰ ἐξενοδόχησεν, εἰ ἁγίων πόδας ἔνιψεν, εἰ θλιβομένοις ἐπήρκεσεν, εἰ παντὶ ἔργῳ ἀγαθῷ ἐπηκολούθησεν.",
+      "tr": "en ergois kalois martyroumenē, ei eteknotrophēsen, ei exenodochēsen, ei hagiōn podas enipsen, ei thlibomenois epērkesen, ei panti ergōi agathōi epēkolouthēsen."
+     }
+    },
+    {
+     "zh": "年轻的寡妇，你要拒绝（登记）；因为她们情欲发动、背离基督（上帝选立的那位救主）的时候，就想嫁人，",
+     "old": {
+      "who": "和合本",
+      "text": "至于年轻的寡妇、就可以辞他．因为他们的情欲发动、违背基督的时候、就想要嫁人。"
+     },
+     "sa": {
+      "text": "νεωτέρας δὲ χήρας παραιτοῦ· ὅταν γὰρ καταστρηνιάσωσιν τοῦ Χριστοῦ, γαμεῖν θέλουσιν,",
+      "tr": "neōteras de chēras paraitou; hotan gar katastrēniasōsin tou Christou, gamein thelousin,"
+     }
+    },
+    {
+     "zh": "这样就被定罪，因为她们废弃了起初的誓约。",
+     "old": {
+      "who": "和合本",
+      "text": "他们被定罪、是因废弃了当初所许的愿．"
+     },
+     "sa": {
+      "text": "ἔχουσαι κρίμα ὅτι τὴν πρώτην πίστιν ἠθέτησαν·",
+      "tr": "echousai krima hoti tēn prōtēn pistin ēthetēsan;"
+     }
+    },
+    {
+     "zh": "同时她们还学会了懒散，挨家挨户地串门；不但懒散，还说闲话，好管闲事，说些不该说的话。",
+     "old": {
+      "who": "和合本",
+      "text": "并且他们又习惯懒惰、挨家闲游．不但是懒惰、又说长道短、好管闲事、说些不当说的话。"
+     },
+     "sa": {
+      "text": "ἅμα δὲ καὶ ἀργαὶ μανθάνουσιν, περιερχόμεναι τὰς οἰκίας, οὐ μόνον δὲ ἀργαὶ ἀλλὰ καὶ φλύαροι καὶ περίεργοι, λαλοῦσαι τὰ μὴ δέοντα.",
+      "tr": "hama de kai argai manthanousin, perierchomenai tas oikias, ou monon de argai alla kai phlyaroi kai periergoi, lalousai ta mē deonta."
+     }
+    },
+    {
+     "zh": "所以我愿意年轻的（寡妇）嫁人，生儿育女，管理家务，不给敌对的人留下辱骂的把柄。",
+     "old": {
+      "who": "和合本",
+      "text": "所以我愿意年轻的寡妇嫁人、生养儿女、治理家务、不给敌人辱骂的把柄．",
+      "notes": [
+       {
+        "w": "年轻的寡妇",
+        "note": "原文只有「年轻的（女人）」，「寡妇」是照上文补的。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "βούλομαι οὖν νεωτέρας γαμεῖν, τεκνογονεῖν, οἰκοδεσποτεῖν, μηδεμίαν ἀφορμὴν διδόναι τῷ ἀντικειμένῳ λοιδορίας χάριν·",
+      "tr": "boulomai oun neōteras gamein, teknogonein, oikodespotein, mēdemian aphormēn didonai tōi antikeimenōi loidorias charin;"
+     }
+    },
+    {
+     "zh": "因为已经有些人偏离了，去跟从撒旦（引人作恶的魔鬼）。",
+     "old": {
+      "who": "和合本",
+      "text": "因为已经有转去随从撒但的。"
+     },
+     "sa": {
+      "text": "ἤδη γάρ τινες ἐξετράπησαν ὀπίσω τοῦ Σατανᾶ.",
+      "tr": "ēdē gar tines exetrapēsan opisō tou Satana."
+     }
+    },
+    {
+     "zh": "如果哪个信主的妇女家里有寡妇，她就该帮助她们，不要让教会（信耶稣的人聚成的群体）受累，好让教会能帮助那些真正的寡妇。",
+     "old": {
+      "who": "和合本",
+      "text": "信主的妇女、若家中有寡妇、自己就当救济他们、不可累着教会、好使教会能救济那真无倚靠的寡妇。"
+     },
+     "sa": {
+      "text": "εἴ τις πιστὴ ἔχει χήρας, ἐπαρκείτω αὐταῖς, καὶ μὴ βαρείσθω ἡ ἐκκλησία, ἵνα ταῖς ὄντως χήραις ἐπαρκέσῃ.",
+      "tr": "ei tis pistē echei chēras, eparkeitō autais, kai mē bareisthō hē ekklēsia, hina tais ontōs chērais eparkesēi."
+     }
+    },
+    {
+     "zh": "带领得好的长老（教会里带头的年长者），应当看作配得加倍的敬奉，尤其是在讲道和教导上劳苦的。",
+     "old": {
+      "who": "和合本",
+      "text": "那善于管理教会的长老、当以为配受加倍的敬奉．那劳苦传道教导人的、更当如此。"
+     },
+     "sa": {
+      "text": "Οἱ καλῶς προεστῶτες πρεσβύτεροι διπλῆς τιμῆς ἀξιούσθωσαν, μάλιστα οἱ κοπιῶντες ἐν λόγῳ καὶ διδασκαλίᾳ·",
+      "tr": "Hoi kalōs proestōtes presbyteroi diplēs timēs axiousthōsan, malista hoi kopiōntes en logōi kai didaskaliāi;"
+     }
+    },
+    {
+     "zh": "因为经上（旧约圣经里）说：「牛踹谷的时候，不可笼住它的嘴。」又说：「工人配得他的工钱。」",
+     "old": {
+      "who": "和合本",
+      "text": "因为经上说、『牛在塲上踹谷的时候、不可笼住他的嘴。』又说、『工人得工价是应当的。』"
+     },
+     "sa": {
+      "text": "λέγει γὰρ ἡ γραφή· Βοῦν ἀλοῶντα οὐ φιμώσεις, καί· Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ.",
+      "tr": "legei gar hē graphē; Boun aloōnta ou phimōseis, kai; Axios ho ergatēs tou misthou autou."
+     }
+    },
+    {
+     "zh": "控告长老的话，除非有两三个证人，不要接受。",
+     "old": {
+      "who": "和合本",
+      "text": "控告长老的呈子、非有两三个见证就不要收。"
+     },
+     "sa": {
+      "text": "κατὰ πρεσβυτέρου κατηγορίαν μὴ παραδέχου, ἐκτὸς εἰ μὴ ἐπὶ δύο ἢ τριῶν μαρτύρων·",
+      "tr": "kata presbyterou katēgorian mē paradechou, ektos ei mē epi dyo ē triōn martyrōn;"
+     }
+    },
+    {
+     "zh": "那些继续犯罪的人，要在众人面前责备，好让其余的人也有所惧怕。",
+     "old": {
+      "who": "和合本",
+      "text": "犯罪的人、当在众人面前责备他、叫其余的人也可以惧怕。"
+     },
+     "sa": {
+      "text": "τοὺς ἁμαρτάνοντας ἐνώπιον πάντων ἔλεγχε, ἵνα καὶ οἱ λοιποὶ φόβον ἔχωσιν.",
+      "tr": "tous hamartanontas enōpion pantōn elenche, hina kai hoi loipoi phobon echōsin."
+     }
+    },
+    {
+     "zh": "我在上帝、基督耶稣和蒙拣选的天使（上帝的使者）面前郑重嘱咐你：要遵守这些话，不带成见，做什么都不偏心。",
+     "old": {
+      "who": "和合本",
+      "text": "我在神和基督耶稣并蒙拣选的天使面前嘱咐你、要遵守这些话、不可存成见、行事也不可有偏心。"
+     },
+     "sa": {
+      "text": "διαμαρτύρομαι ἐνώπιον τοῦ θεοῦ καὶ Χριστοῦ Ἰησοῦ καὶ τῶν ἐκλεκτῶν ἀγγέλων, ἵνα ταῦτα φυλάξῃς χωρὶς προκρίματος, μηδὲν ποιῶν κατὰ πρόσκλισιν.",
+      "tr": "diamartyromai enōpion tou theou kai Christou Iēsou kai tōn eklektōn angelōn, hina tauta phylaxēis chōris prokrimatos, mēden poiōn kata prosklisin."
+     }
+    },
+    {
+     "zh": "不要急着给任何人按手（把手放在人头上，表示委派），也不要在别人的罪上有份；要保守自己纯洁。",
+     "old": {
+      "who": "和合本",
+      "text": "给人行按手的礼、不可急促．不要在别人的罪上有分．要保守自己清洁。"
+     },
+     "sa": {
+      "text": "χεῖρας ταχέως μηδενὶ ἐπιτίθει, μηδὲ κοινώνει ἁμαρτίαις ἀλλοτρίαις· σεαυτὸν ἁγνὸν τήρει.",
+      "tr": "cheiras tacheōs mēdeni epitithei, mēde koinōnei hamartiais allotriais; seauton hagnon tērei."
+     }
+    },
+    {
+     "zh": "不要再只喝水了，为了你的胃和你常犯的病，要用一点酒。",
+     "old": {
+      "who": "和合本",
+      "text": "因你胃口不清、屡次患病、再不要照常喝水、可以稍微用点酒。"
+     },
+     "sa": {
+      "text": "μηκέτι ὑδροπότει, ἀλλὰ οἴνῳ ὀλίγῳ χρῶ διὰ τὸν στόμαχον καὶ τὰς πυκνάς σου ἀσθενείας.",
+      "tr": "mēketi hydropotei, alla oinōi oligōi chrō dia ton stomachon kai tas pyknas sou astheneias."
+     }
+    },
+    {
+     "zh": "有些人的罪是明摆着的，走在前面先到审判那里；有些人的罪是随后才跟上来的。",
+     "old": {
+      "who": "和合本",
+      "text": "有些人的罪是明显的、如同先到审判案前．有些人的罪是随后跟了去的。"
+     },
+     "sa": {
+      "text": "Τινῶν ἀνθρώπων αἱ ἁμαρτίαι πρόδηλοί εἰσιν, προάγουσαι εἰς κρίσιν, τισὶν δὲ καὶ ἐπακολουθοῦσιν·",
+      "tr": "Tinōn anthrōpōn hai hamartiai prodēloi eisin, proagousai eis krisin, tisin de kai epakolouthousin;"
+     }
+    },
+    {
+     "zh": "同样，好行为也是明摆着的；即使不是这样的，也隐藏不住。",
+     "old": {
+      "who": "和合本",
+      "text": "这样、善行也有明显的．那不明显的、也不能隐藏。"
+     },
+     "sa": {
+      "text": "ὡσαύτως καὶ τὰ ἔργα τὰ καλὰ πρόδηλα, καὶ τὰ ἄλλως ἔχοντα κρυβῆναι οὐ δύνανται.",
+      "tr": "hōsautōs kai ta erga ta kala prodēla, kai ta allōs echonta krybēnai ou dynantai."
+     }
+    }
+   ]
+  },
+  {
+   "title": "第 6 章 · 奴隶，贪财，最后的嘱咐",
+   "no": 6,
+   "intro": "先说奴隶要尊敬主人，主人是信徒的更要好好服侍。然后回到教别样教导的人：他们好争辩，把敬虔当作发财的门路。保罗说敬虔加上知足才是大利，贪财是一切恶事的根。他嘱咐提摩太追求义和敬虔，守住命令直到基督显现，又吩咐富人行善，最后要他保守所托付的。",
+   "verses": [
+    {
+     "zh": "凡在轭下作奴隶的，应当认为自己的主人配得十足的尊敬，免得上帝的名和这教导被人毁谤。",
+     "old": {
+      "who": "和合本",
+      "text": "凡在轭下作仆人的、当以自己主人配受十分的恭敬、免得神的名和道理、被人亵渎。",
+      "notes": [
+       {
+        "w": "仆人",
+        "note": "原文是「奴隶」，指属于主人、没有人身自由的人；和合本译「仆人」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ὅσοι εἰσὶν ὑπὸ ζυγὸν δοῦλοι, τοὺς ἰδίους δεσπότας πάσης τιμῆς ἀξίους ἡγείσθωσαν, ἵνα μὴ τὸ ὄνομα τοῦ θεοῦ καὶ ἡ διδασκαλία βλασφημῆται.",
+      "tr": "Hosoi eisin hypo zygon douloi, tous idious despotas pasēs timēs axious hēgeisthōsan, hina mē to onoma tou theou kai hē didaskalia blasphēmētai."
+     }
+    },
+    {
+     "zh": "主人是信的人的，奴隶不可因为他们是弟兄（一同信的人）就轻看他们，反倒要更好地服侍他们，因为得到这服侍好处的，是信的人，是蒙爱的人。这些事你要教导人，劝勉人。",
+     "old": {
+      "who": "和合本",
+      "text": "仆人有信道的主人、不可因为与他是弟兄就轻看他．更要加意服事他．因为得服事之益处的、是信道蒙爱的。你要以此教训人、劝勉人。"
+     },
+     "sa": {
+      "text": "οἱ δὲ πιστοὺς ἔχοντες δεσπότας μὴ καταφρονείτωσαν, ὅτι ἀδελφοί εἰσιν· ἀλλὰ μᾶλλον δουλευέτωσαν, ὅτι πιστοί εἰσιν καὶ ἀγαπητοὶ οἱ τῆς εὐεργεσίας ἀντιλαμβανόμενοι. Ταῦτα δίδασκε καὶ παρακάλει.",
+      "tr": "hoi de pistous echontes despotas mē kataphroneitōsan, hoti adelphoi eisin; alla mallon douleuetōsan, hoti pistoi eisin kai agapētoi hoi tēs euergesias antilambanomenoi. Tauta didaske kai parakalei."
+     }
+    },
+    {
+     "zh": "如果有人教别样的教导，不赞同我们主耶稣基督（上帝选立的那位救主）健全的话，和那合乎敬虔（敬畏上帝地生活）的教导，",
+     "old": {
+      "who": "和合本",
+      "text": "若有人传异教、不服从我们主耶稣基督纯正的话、与那合乎敬虔的道理．"
+     },
+     "sa": {
+      "text": "εἴ τις ἑτεροδιδασκαλεῖ καὶ μὴ προσέρχεται ὑγιαίνουσι λόγοις, τοῖς τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, καὶ τῇ κατʼ εὐσέβειαν διδασκαλίᾳ,",
+      "tr": "ei tis heterodidaskalei kai mē proserchetai hygiainousi logois, tois tou kyriou hēmōn Iēsou Christou, kai tēi katʼ eusebeian didaskaliāi,"
+     }
+    },
+    {
+     "zh": "他就是自高自大，什么也不懂，只是病态地迷恋辩论和字眼之争；嫉妒、纷争、毁谤、恶意的猜疑由此而生，",
+     "old": {
+      "who": "和合本",
+      "text": "他是自高自大、一无所知、专好问难、争辩言词、从此就生出嫉妒、分争、毁谤、妄疑、"
+     },
+     "sa": {
+      "text": "τετύφωται, μηδὲν ἐπιστάμενος, ἀλλὰ νοσῶν περὶ ζητήσεις καὶ λογομαχίας, ἐξ ὧν γίνεται φθόνος, ἔρις, βλασφημίαι, ὑπόνοιαι πονηραί,",
+      "tr": "tetyphōtai, mēden epistamenos, alla nosōn peri zētēseis kai logomachias, ex hōn ginetai phthonos, eris, blasphēmiai, hyponoiai ponērai,"
+     }
+    },
+    {
+     "zh": "还有那些心思败坏、失去了真理的人没完没了的摩擦；他们以为敬虔是发财的门路。",
+     "old": {
+      "who": "和合本",
+      "text": "并那坏了心术、失丧真理之人的争竞。他们以敬虔为得利的门路．"
+     },
+     "sa": {
+      "text": "διαπαρατριβαὶ διεφθαρμένων ἀνθρώπων τὸν νοῦν καὶ ἀπεστερημένων τῆς ἀληθείας, νομιζόντων πορισμὸν εἶναι τὴν εὐσέβειαν.",
+      "tr": "diaparatribai diephtharmenōn anthrōpōn ton noun kai apesterēmenōn tēs alētheias, nomizontōn porismon einai tēn eusebeian."
+     }
+    },
+    {
+     "zh": "其实，敬虔加上知足，才是大大的得利；",
+     "old": {
+      "who": "和合本",
+      "text": "然而敬虔加上知足的心便是大利了．"
+     },
+     "sa": {
+      "text": "ἔστιν δὲ πορισμὸς μέγας ἡ εὐσέβεια μετὰ αὐταρκείας·",
+      "tr": "estin de porismos megas hē eusebeia meta autarkeias;"
+     }
+    },
+    {
+     "zh": "因为我们没有带什么到世上来，也不能带什么出去。",
+     "old": {
+      "who": "和合本",
+      "text": "因为我们没有带甚么到世上来、也不能带甚么去．"
+     },
+     "sa": {
+      "text": "οὐδὲν γὰρ εἰσηνέγκαμεν εἰς τὸν κόσμον, ὅτι οὐδὲ ἐξενεγκεῖν τι δυνάμεθα·",
+      "tr": "ouden gar eisēnenkamen eis ton kosmon, hoti oude exenenkein ti dynametha;"
+     }
+    },
+    {
+     "zh": "只要有吃的、有穿的，我们就该以此为足。",
+     "old": {
+      "who": "和合本",
+      "text": "只要有衣有食、就当知足。"
+     },
+     "sa": {
+      "text": "ἔχοντες δὲ διατροφὰς καὶ σκεπάσματα, τούτοις ἀρκεσθησόμεθα.",
+      "tr": "echontes de diatrophas kai skepasmata, toutois arkesthēsometha."
+     }
+    },
+    {
+     "zh": "那些想要发财的人，却落进试探、圈套和许多愚蠢有害的欲望里，这些欲望使人沉没在败坏和灭亡中。",
+     "old": {
+      "who": "和合本",
+      "text": "但那些想要发财的人、就陷在迷惑、落在网罗、和许多无知有害的私欲里、叫人沉在败坏和灭亡中。"
+     },
+     "sa": {
+      "text": "οἱ δὲ βουλόμενοι πλουτεῖν ἐμπίπτουσιν εἰς πειρασμὸν καὶ παγίδα καὶ ἐπιθυμίας πολλὰς ἀνοήτους καὶ βλαβεράς, αἵτινες βυθίζουσι τοὺς ἀνθρώπους εἰς ὄλεθρον καὶ ἀπώλειαν·",
+      "tr": "hoi de boulomenoi ploutein empiptousin eis peirasmon kai pagida kai epithymias pollas anoētous kai blaberas, haitines bythizousi tous anthrōpous eis olethron kai apōleian;"
+     }
+    },
+    {
+     "zh": "因为贪爱钱财是一切恶事的根；有些人贪图钱财，就被引离了信仰，用许多痛苦把自己刺透了。",
+     "old": {
+      "who": "和合本",
+      "text": "贪财是万恶之根．有人贪恋钱财、就被引诱离了真道、用许多愁苦把自己刺透了。"
+     },
+     "sa": {
+      "text": "ῥίζα γὰρ πάντων τῶν κακῶν ἐστιν ἡ φιλαργυρία, ἧς τινες ὀρεγόμενοι ἀπεπλανήθησαν ἀπὸ τῆς πίστεως καὶ ἑαυτοὺς περιέπειραν ὀδύναις πολλαῖς.",
+      "tr": "rhiza gar pantōn tōn kakōn estin hē philargyria, hēs tines oregomenoi apeplanēthēsan apo tēs pisteōs kai heautous periepeiran odynais pollais."
+     }
+    },
+    {
+     "zh": "但你这属上帝的人啊，要逃避这些事，要追求义、敬虔、信（信靠）、爱、忍耐、温柔。",
+     "old": {
+      "who": "和合本",
+      "text": "但你这属神的人、要逃避这些事、追求公义、敬虔、信心、爱心、忍耐、温柔。"
+     },
+     "sa": {
+      "text": "Σὺ δέ, ὦ ἄνθρωπε θεοῦ, ταῦτα φεῦγε· δίωκε δὲ δικαιοσύνην, εὐσέβειαν, πίστιν, ἀγάπην, ὑπομονήν, πραϋπαθίαν.",
+      "tr": "Sy de, ō anthrōpe theou, tauta pheuge; diōke de dikaiosynēn, eusebeian, pistin, agapēn, hypomonēn, praÿpathian."
+     }
+    },
+    {
+     "zh": "要打信仰上那美好的仗，抓住永生（永远的生命）；你是为这永生蒙召的，也在许多证人面前作过那美好的宣认。",
+     "old": {
+      "who": "和合本",
+      "text": "你要为真道打那美好的仗、持定永生．你为此被召．也在许多见证人面前、已经作了那美好的见证。"
+     },
+     "sa": {
+      "text": "ἀγωνίζου τὸν καλὸν ἀγῶνα τῆς πίστεως, ἐπιλαβοῦ τῆς αἰωνίου ζωῆς, εἰς ἣν ἐκλήθης καὶ ὡμολόγησας τὴν καλὴν ὁμολογίαν ἐνώπιον πολλῶν μαρτύρων.",
+      "tr": "agōnizou ton kalon agōna tēs pisteōs, epilabou tēs aiōniou zōēs, eis hēn eklēthēs kai hōmologēsas tēn kalēn homologian enōpion pollōn martyrōn."
+     }
+    },
+    {
+     "zh": "我在赐万物生命的上帝面前，也在基督耶稣面前嘱咐你，他曾在本丢彼拉多（罗马派来的总督）面前作过那美好的宣认：",
+     "old": {
+      "who": "和合本",
+      "text": "我在叫万物生活的神面前、并在向本丢彼拉多作过那美好见证的基督耶稣面前嘱咐你、"
+     },
+     "sa": {
+      "text": "παραγγέλλω σοι ἐνώπιον τοῦ θεοῦ τοῦ ζῳογονοῦντος τὰ πάντα καὶ Χριστοῦ Ἰησοῦ τοῦ μαρτυρήσαντος ἐπὶ Ποντίου Πιλάτου τὴν καλὴν ὁμολογίαν,",
+      "tr": "parangellō soi enōpion tou theou tou zōiogonountos ta panta kai Christou Iēsou tou martyrēsantos epi Pontiou Pilatou tēn kalēn homologian,"
+     }
+    },
+    {
+     "zh": "你要遵守这命令，没有污点，无可指摘，直到我们的主耶稣基督显现（指他再来）。",
+     "old": {
+      "who": "和合本",
+      "text": "要守这命令、毫不玷污、无可指责、直到我们的主耶稣基督显现．"
+     },
+     "sa": {
+      "text": "τηρῆσαί σε τὴν ἐντολὴν ἄσπιλον ἀνεπίλημπτον μέχρι τῆς ἐπιφανείας τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ,",
+      "tr": "tērēsai se tēn entolēn aspilon anepilēmpton mechri tēs epiphaneias tou kyriou hēmōn Iēsou Christou,"
+     }
+    },
+    {
+     "zh": "到了合适的时候，那位有福的、独一的掌权者要使这显现成就；他是万王之王，万主之主，",
+     "old": {
+      "who": "和合本",
+      "text": "到了日期、那可称颂独有权能的、万王之王、万主之主、"
+     },
+     "sa": {
+      "text": "ἣν καιροῖς ἰδίοις δείξει ὁ μακάριος καὶ μόνος δυνάστης, ὁ βασιλεὺς τῶν βασιλευόντων καὶ κύριος τῶν κυριευόντων,",
+      "tr": "hēn kairois idiois deixei ho makarios kai monos dynastēs, ho basileus tōn basileuontōn kai kyrios tōn kyrieuontōn,"
+     }
+    },
+    {
+     "zh": "只有他不会死，他住在人不能靠近的光里，没有人见过他，也没有人能看见他。愿尊贵和永远的权能归给他。阿们。",
+     "old": {
+      "who": "和合本",
+      "text": "就是那独一不死、住在人不能靠近的光里、是人未曾看见、也是不能看见的、要将他显明出来。但愿尊贵和永远的权能、都归给他。阿们。",
+      "notes": [
+       {
+        "w": "要将他显明出来",
+        "note": "这几个字原文在第 15 节开头（「他要使这显现成就」），和合本挪到了第 16 节。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ὁ μόνος ἔχων ἀθανασίαν, φῶς οἰκῶν ἀπρόσιτον, ὃν εἶδεν οὐδεὶς ἀνθρώπων οὐδὲ ἰδεῖν δύναται· ᾧ τιμὴ καὶ κράτος αἰώνιον· ἀμήν.",
+      "tr": "ho monos echōn athanasian, phōs oikōn aprositon, hon eiden oudeis anthrōpōn oude idein dynatai; hōi timē kai kratos aiōnion; amēn."
+     }
+    },
+    {
+     "zh": "你要吩咐那些在今世富有的人，不要自高，也不要把盼望放在靠不住的钱财上，而要放在上帝身上；他把万物丰丰富富地赐给我们享用。",
+     "old": {
+      "who": "和合本",
+      "text": "你要嘱咐那些今世富足的人、不要自高、也不要倚靠无定的钱财．只要倚靠那厚赐百物给我们享受的神。"
+     },
+     "sa": {
+      "text": "Τοῖς πλουσίοις ἐν τῷ νῦν αἰῶνι παράγγελλε μὴ ὑψηλοφρονεῖν μηδὲ ἠλπικέναι ἐπὶ πλούτου ἀδηλότητι, ἀλλʼ ἐπὶ θεῷ τῷ παρέχοντι ἡμῖν πάντα πλουσίως εἰς ἀπόλαυσιν,",
+      "tr": "Tois plousiois en tōi nyn aiōni parangelle mē hypsēlophronein mēde ēlpikenai epi ploutou adēlotēti, allʼ epi theōi tōi parechonti hēmin panta plousiōs eis apolausin,"
+     }
+    },
+    {
+     "zh": "又要吩咐他们行善，在好事上富足，乐意施舍，肯与人分享，",
+     "old": {
+      "who": "和合本",
+      "text": "又要嘱咐他们行善、在好事上富足、甘心施舍、乐意供给人、"
+     },
+     "sa": {
+      "text": "ἀγαθοεργεῖν, πλουτεῖν ἐν ἔργοις καλοῖς, εὐμεταδότους εἶναι, κοινωνικούς,",
+      "tr": "agathoergein, ploutein en ergois kalois, eumetadotous einai, koinōnikous,"
+     }
+    },
+    {
+     "zh": "这样为自己积存一个美好的根基，预备将来，好让他们抓住那真正的生命。",
+     "old": {
+      "who": "和合本",
+      "text": "为自己积成美好的根基、豫备将来、叫他们持定那真正的生命。"
+     },
+     "sa": {
+      "text": "ἀποθησαυρίζοντας ἑαυτοῖς θεμέλιον καλὸν εἰς τὸ μέλλον, ἵνα ἐπιλάβωνται τῆς ὄντως ζωῆς.",
+      "tr": "apothēsaurizontas heautois themelion kalon eis to mellon, hina epilabōntai tēs ontōs zōēs."
+     }
+    },
+    {
+     "zh": "提摩太啊，要保守所托付给你的，躲开那些不敬的空谈，和那冒称为知识的种种反对论调。",
+     "old": {
+      "who": "和合本",
+      "text": "提摩太阿、你要保守所托付你的、躱避世俗的虚谈、和那敌真道似是而非的学问。"
+     },
+     "sa": {
+      "text": "Ὦ Τιμόθεε, τὴν παραθήκην φύλαξον, ἐκτρεπόμενος τὰς βεβήλους κενοφωνίας καὶ ἀντιθέσεις τῆς ψευδωνύμου γνώσεως,",
+      "tr": "Ō Timothee, tēn parathēkēn phylaxon, ektrepomenos tas bebēlous kenophōnias kai antitheseis tēs pseudōnymou gnōseōs,"
+     }
+    },
+    {
+     "zh": "有些人自称有这知识，就在信仰上偏离了。愿恩典（上帝白白给的好意）与你们同在。",
+     "old": {
+      "who": "和合本",
+      "text": "已经有人自称有这学问、就偏离了真道。愿恩惠常与你们同在。"
+     },
+     "sa": {
+      "text": "ἥν τινες ἐπαγγελλόμενοι περὶ τὴν πίστιν ἠστόχησαν. Ἡ χάρις μεθʼ ὑμῶν.",
+      "tr": "hēn tines epangellomenoi peri tēn pistin ēstochēsan. Hē charis methʼ hymōn."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1156 @@
+{
+ "slug": "galatians",
+ "chapters": [
+  {
+   "title": "Chapter 1 · One Gospel Only; Where Paul’s Gospel Came From",
+   "no": 1,
+   "intro": "After the greeting Paul skips the usual thanksgiving and rebukes the Galatians for turning so quickly to “a different gospel”; anyone who preaches otherwise than he did is to be accursed. He then tells his own story: once a persecutor of the church, he had God’s Son revealed to him; his gospel was not learned from any human being, and for years he hardly met the apostles in Jerusalem.",
+   "verses": [
+    {
+     "h": "9972e6d0",
+     "en": "Paul, an apostle, not from men nor through a man, but through Jesus Christ and God the Father, who raised him from the dead,"
+    },
+    {
+     "h": "ad85b26b",
+     "en": "and all the brothers who are with me, to the churches of Galatia:",
+     "cmp": [
+      {
+       "w": "tais ekklēsiais tēs Galatias",
+       "note": "「加拉太」可以指今土耳其中北部加拉太人住的地区，也可以指范围更大、连南边几座城也算在内的罗马加拉太省。收信的是哪一带的教会，学者看法不一。",
+       "en": "\"Galatia\" may mean the region in north-central Asia Minor where the Galatian people lived, or the larger Roman province of that name, which also took in cities farther south. Scholars differ on which churches are addressed."
+      }
+     ]
+    },
+    {
+     "h": "0e88b7ab",
+     "en": "grace to you and peace from God the Father and our Lord Jesus Christ,"
+    },
+    {
+     "h": "6f16d47c",
+     "en": "who gave himself for our sins so that he might rescue us out of the present evil age, according to the will of our God and Father,"
+    },
+    {
+     "h": "255555eb",
+     "en": "to whom be the glory forever and ever. Amen."
+    },
+    {
+     "h": "c9436fe6",
+     "en": "I am amazed that you are so quickly turning away from the one who called you in the grace of Christ to a different gospel,"
+    },
+    {
+     "h": "cd6dcdd9",
+     "en": "which is not another; only there are some who are troubling you and want to change the gospel of Christ."
+    },
+    {
+     "h": "87a7866c",
+     "en": "But even if we or an angel from heaven should preach to you a gospel contrary to what we preached to you, let him be accursed.",
+     "cmp": [
+      {
+       "w": "anathema estō",
+       "note": "anathema 原指「献出去归神处置的东西」，在这里是「被上帝咒诅、被弃绝」的意思。",
+       "en": "Anathema first meant \"something handed over to the deity\"; here it means \"under God’s curse, cut off.\""
+      }
+     ]
+    },
+    {
+     "h": "b15a3398",
+     "en": "As we have said before, so now I say again: if anyone preaches to you a gospel contrary to what you received, let him be accursed."
+    },
+    {
+     "h": "08f253ba",
+     "en": "For am I now winning over men, or God? Or am I seeking to please men? If I were still pleasing men, I would not be a slave of Christ."
+    },
+    {
+     "h": "10b308e7",
+     "en": "For I make known to you, brothers, that the gospel preached by me is not according to man."
+    },
+    {
+     "h": "ebc11200",
+     "en": "For I did not receive it from a man, nor was I taught it, but it came through a revelation of Jesus Christ.",
+     "cmp": [
+      {
+       "w": "diʼ apokalypseōs Iēsou Christou",
+       "note": "字面是「借着耶稣基督的启示」。可以读成「耶稣基督给的启示」，也可以读成「把耶稣基督显明出来的启示」（参看第 16 节）。白话照原文的结构留着。",
+       "en": "Literally \"through a revelation of Jesus Christ.\" It can be read as a revelation given by Jesus Christ or as a revelation that disclosed Jesus Christ (compare verse 16). The Chinese keeps the Greek structure."
+      }
+     ]
+    },
+    {
+     "h": "03b0579f",
+     "en": "For you have heard of my former way of life in Judaism, that I persecuted the church of God beyond measure and tried to destroy it,"
+    },
+    {
+     "h": "940de07d",
+     "en": "and I advanced in Judaism beyond many of my own age among my people, being far more zealous for the traditions of my fathers."
+    },
+    {
+     "h": "1246f9b5",
+     "en": "But when he who set me apart from my mother’s womb and called me through his grace was pleased"
+    },
+    {
+     "h": "ce7c13a4",
+     "en": "to reveal his Son in me, so that I might preach him among the Gentiles, I did not immediately consult with flesh and blood,",
+     "cmp": [
+      {
+       "w": "en emoi",
+       "note": "字面是「在我里面」。也可以读成「向我」，或「借着我（向别人）」。和合本译「在我心里」。",
+       "en": "Literally \"in me.\" It can also be read \"to me,\" or \"through me (to others).\" The Union Version has zài wǒ xīnli (\"in my heart\")."
+      }
+     ]
+    },
+    {
+     "h": "041e5b66",
+     "en": "nor did I go up to Jerusalem to those who were apostles before me, but I went away into Arabia, and returned again to Damascus."
+    },
+    {
+     "h": "5ca3f6e1",
+     "en": "Then after three years I went up to Jerusalem to visit Cephas, and I stayed with him fifteen days.",
+     "cmp": [
+      {
+       "w": "Kēphan",
+       "note": "「矶法」是亚兰话的「石头」，「彼得」是同一个意思的希腊话，指的是同一个人。这封信两个名字都用（2:7–8 写「彼得」）。",
+       "en": "Cephas is Aramaic for \"rock\"; Peter is the Greek word with the same meaning, and both name the same man. The letter uses both (Peter in 2:7–8)."
+      }
+     ]
+    },
+    {
+     "h": "8443db21",
+     "en": "But I saw none of the other apostles, except James the Lord’s brother."
+    },
+    {
+     "h": "17b8cf5e",
+     "en": "Now in what I am writing to you, look, before God, I am not lying."
+    },
+    {
+     "h": "3fefab7e",
+     "en": "Then I went into the regions of Syria and Cilicia."
+    },
+    {
+     "h": "3bc7f986",
+     "en": "And I was unknown by face to the churches of Judea that are in Christ;"
+    },
+    {
+     "h": "ea67351e",
+     "en": "they only kept hearing, “He who once persecuted us now preaches the faith he once tried to destroy,”"
+    },
+    {
+     "h": "20501d4c",
+     "en": "and they glorified God because of me."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · The Meeting in Jerusalem; Opposing Cephas at Antioch",
+   "no": 2,
+   "intro": "Paul continues his story. Fourteen years later he went to Jerusalem; the leaders did not require the Gentile Titus to be circumcised and recognized Paul’s mission to the Gentiles. Later at Antioch Cephas (Peter), out of fear, stopped eating with Gentiles, and Paul opposed him to his face. This leads to the letter’s thesis: a person is justified by faith, not by works of the law.",
+   "verses": [
+    {
+     "h": "e73d1eb1",
+     "en": "Then after fourteen years I went up again to Jerusalem with Barnabas, taking Titus along also."
+    },
+    {
+     "h": "630d298b",
+     "en": "I went up according to a revelation, and I laid before them the gospel that I preach among the Gentiles, but privately before those of repute, lest somehow I should be running or had run in vain."
+    },
+    {
+     "h": "e1708dde",
+     "en": "But not even Titus, who was with me, though he was a Greek, was compelled to be circumcised."
+    },
+    {
+     "h": "36f83ae6",
+     "en": "But because of the false brothers secretly brought in, who slipped in to spy out our freedom that we have in Christ Jesus, so that they might enslave us—",
+     "cmp": [
+      {
+       "w": "dia de tous pareisaktous pseudadelphous",
+       "note": "第 4–5 节在原文里是一句没有说完的话：「但是因为那些假弟兄……」，后面没有主句。白话在括号里补了「这件事的起因」把它接上；英文照原文留着断开的样子。",
+       "en": "Verses 4–5 are a broken sentence in the Greek: \"But because of the false brothers …\" has no main clause. The Chinese supplies \"(this matter arose)\" in parentheses to carry it; the English leaves the break as it is."
+      }
+     ]
+    },
+    {
+     "h": "8c4f222d",
+     "en": "to them we did not yield in submission even for an hour, so that the truth of the gospel might remain with you."
+    },
+    {
+     "h": "fc617fb5",
+     "en": "But from those who were reputed to be something—whatever they once were makes no difference to me; God does not accept a man’s face—those of repute, I say, added nothing to me."
+    },
+    {
+     "h": "5e2921bd",
+     "en": "On the contrary, when they saw that I had been entrusted with the gospel of the uncircumcision, just as Peter with that of the circumcision",
+     "cmp": [
+      {
+       "w": "to euangelion tēs akrobystias",
+       "note": "字面是「没受割礼的福音」「受割礼的（福音）」，意思是向这两种人传的福音，不是两种内容不同的福音。",
+       "en": "Literally \"the gospel of the uncircumcision\" and \"of the circumcision,\" meaning the gospel as preached to each group, not two different gospels."
+      }
+     ]
+    },
+    {
+     "h": "4b303ebc",
+     "en": "(for he who worked in Peter for an apostleship to the circumcision worked also in me for the Gentiles),"
+    },
+    {
+     "h": "213f9c12",
+     "en": "and when they recognized the grace given to me, James and Cephas and John, who were reputed to be pillars, gave to me and Barnabas the right hand of fellowship, that we should go to the Gentiles and they to the circumcision;"
+    },
+    {
+     "h": "512c405f",
+     "en": "only that we should remember the poor, the very thing I was also eager to do."
+    },
+    {
+     "h": "06387548",
+     "en": "But when Cephas came to Antioch, I opposed him to his face, because he stood condemned."
+    },
+    {
+     "h": "15225a0f",
+     "en": "For before certain men came from James, he used to eat with the Gentiles; but when they came, he drew back and separated himself, fearing those of the circumcision.",
+     "cmp": [
+      {
+       "w": "tous ek peritomēs",
+       "note": "字面是「出于割礼的人」。可以单指受了割礼的人，也就是犹太人；也可以指主张外族信徒必须受割礼的那一派。和合本译「奉割礼的人」。",
+       "en": "Literally \"those from circumcision.\" It may mean simply the circumcised, that is, Jews, or the party that insisted Gentile believers be circumcised. The Union Version has fèng gēlǐ de rén (\"those who hold to circumcision\")."
+      }
+     ]
+    },
+    {
+     "h": "79065ddf",
+     "en": "And the rest of the Jews joined him in the pretense, so that even Barnabas was carried away by their pretense."
+    },
+    {
+     "h": "d14ca9c8",
+     "en": "But when I saw that they were not walking straight in line with the truth of the gospel, I said to Cephas before them all, “If you, being a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”",
+     "cmp": [
+      {
+       "w": "eipon tōi Kēphai",
+       "note": "保罗对矶法说的话到哪里为止，原文没有标记。本站把引号收在这一节末尾；也有人认为这段话一直说到第 21 节，或者是在第 15 节以后不知不觉转成对加拉太人说的。",
+       "en": "The Greek does not mark where Paul’s words to Cephas end. This site closes the quotation at the end of this verse; others take the speech to run to verse 21, or to pass gradually after verse 15 into words addressed to the Galatians."
+      }
+     ]
+    },
+    {
+     "h": "766a1283",
+     "en": "We are Jews by nature and not sinners from among the Gentiles,",
+     "cmp": [
+      {
+       "w": "ex ethnōn hamartōloi",
+       "note": "「外族罪人」是当时犹太人对外族人的习惯说法，因为外族人没有律法；保罗在这里借用这个说法，白话加了引号。",
+       "en": "\"Gentile sinners\" was a stock Jewish phrase for Gentiles, who lived without the law; Paul borrows it here, and the Chinese sets it in quotation marks."
+      }
+     ]
+    },
+    {
+     "h": "1434a6a8",
+     "en": "yet knowing that a person is not justified by works of law but through faith of Jesus Christ, we too have believed in Christ Jesus, so that we might be justified by faith of Christ and not by works of law, because by works of law no flesh will be justified.",
+     "cmp": [
+      {
+       "w": "dia pisteōs Iēsou Christou",
+       "note": "字面是「借着耶稣基督的信」。历来有两种读法：「人对耶稣基督的信」，或「耶稣基督自己的信实（忠心）」。白话取前一种，和合本也是（「因信耶稣基督」）；英文照字面留着。这一节后半的「对基督的信」、第 20 节和 3:22 同。",
+       "en": "Literally \"through faith of Jesus Christ.\" Two readings are long established: \"faith in Jesus Christ,\" or \"the faithfulness of Jesus Christ\" himself. The Chinese takes the first, as does the Union Version; the English keeps the literal phrase. The same applies to \"faith of Christ\" later in this verse, to verse 20 and to 3:22."
+      },
+      {
+       "w": "ex ergōn nomou",
+       "note": "字面是「出于律法的行为」，就是照律法的要求去做的事。最后一句化用了旧约《诗篇》143:2。",
+       "en": "Literally \"out of works of law,\" that is, things done because the law requires them. The last clause echoes Psalm 143:2."
+      }
+     ]
+    },
+    {
+     "h": "415cde4a",
+     "en": "But if, while seeking to be justified in Christ, we ourselves also were found to be sinners, is Christ then a servant of sin? By no means!"
+    },
+    {
+     "h": "cb326323",
+     "en": "For if I build up again the things I tore down, I show myself to be a transgressor."
+    },
+    {
+     "h": "0b873c9f",
+     "en": "For through law I died to law, so that I might live to God. I have been crucified with Christ;"
+    },
+    {
+     "h": "88d24742",
+     "en": "and it is no longer I who live, but Christ lives in me; and the life I now live in the flesh I live by faith, that of the Son of God, who loved me and gave himself for me.",
+     "cmp": [
+      {
+       "w": "en sarki",
+       "note": "这里的 sarx 指的就是肉身、在世上的这条命，不是「人靠自己、不顺从上帝的那一面」，所以白话写「肉身」。",
+       "en": "Sarx here means simply bodily, earthly life, not the side of a person that resists God, so the Chinese writes ròushēn (\"the body of flesh\") rather than its usual word for \"the flesh.\""
+      }
+     ]
+    },
+    {
+     "h": "9dba3b7f",
+     "en": "I do not set aside the grace of God; for if righteousness comes through law, then Christ died for nothing."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · By Faith or by Law; the Promise to Abraham",
+   "no": 3,
+   "intro": "Paul asks the Galatians whether they received the Spirit by works of the law or by faith. He turns to Abraham, who believed God and was counted righteous: those of faith are his children, while those who rely on the law are under a curse from which Christ redeemed us. Why then the law? It came 430 years after the promise, cannot cancel it, and only guarded people until Christ.",
+   "verses": [
+    {
+     "h": "0461ace8",
+     "en": "O foolish Galatians! Who has bewitched you, before whose eyes Jesus Christ was publicly portrayed as crucified?"
+    },
+    {
+     "h": "ade907c6",
+     "en": "This only I want to learn from you: did you receive the Spirit by works of law or by hearing of faith?",
+     "cmp": [
+      {
+       "w": "ex akoēs pisteōs",
+       "note": "字面是「出于信的听」。可以读成「听了就信」，也可以读成「所听见的、关于信的信息」。和合本译「听信福音」，「福音」是补的。这一章的 pneuma（灵）原文都不带「圣」字，和合本一律写「圣灵」；白话照原文写「灵」，只在这里用括号补了一次「圣」。",
+       "en": "Literally \"out of hearing of faith.\" It can be read \"hearing with faith\" or \"the message, heard, about faith.\" The Union Version has tīng xìn fúyīn (\"hearing and believing the gospel\"), supplying \"the gospel.\" Pneuma (\"Spirit\") in this chapter never has \"holy\" with it; the Union Version writes \"Holy Spirit\" throughout, while the Chinese here writes simply \"Spirit,\" supplying \"holy\" in parentheses once, in this verse."
+      }
+     ]
+    },
+    {
+     "h": "a3ff64b3",
+     "en": "Are you so foolish? Having begun by the Spirit, are you now being completed by the flesh?"
+    },
+    {
+     "h": "d7b6897c",
+     "en": "Did you experience so many things in vain? If indeed it was in vain.",
+     "cmp": [
+      {
+       "w": "tosauta epathete",
+       "note": "pathein 可以是「受苦」，也可以是不分好坏的「经历」。和合本取前一种（「受苦如此之多」）；白话和英文取后一种，指上下文说的领受灵和大能的事。",
+       "en": "Pathein can mean \"suffer\" or, neutrally, \"experience.\" The Union Version takes the first (\"suffered so much\"); the Chinese and English take the second, referring to the receiving of the Spirit and the mighty works spoken of in the context."
+      }
+     ]
+    },
+    {
+     "h": "dd07b1b7",
+     "en": "So then, does he who supplies the Spirit to you and works miracles among you do it by works of law or by hearing of faith?"
+    },
+    {
+     "h": "41098757",
+     "en": "Just as Abraham “believed God, and it was counted to him as righteousness.”",
+     "cmp": [
+      {
+       "w": "episteusen tōi theōi",
+       "note": "引自旧约《创世记》15:6。",
+       "en": "Quoted from Genesis 15:6."
+      }
+     ]
+    },
+    {
+     "h": "4349b48a",
+     "en": "Know then that those who are of faith, these are sons of Abraham.",
+     "cmp": [
+      {
+       "w": "hoi ek pisteōs",
+       "note": "字面是「出于信的人」，和第 10 节「出于行律法的人」相对。和合本译「以信为本的人」。",
+       "en": "Literally \"those out of faith,\" set against \"those out of works of law\" in verse 10. The Union Version has yǐ xìn wéi běn de rén (\"those who take faith as their basis\")."
+      }
+     ]
+    },
+    {
+     "h": "b1bb422b",
+     "en": "And the scripture, foreseeing that God would justify the Gentiles by faith, preached the gospel beforehand to Abraham: “In you all the nations will be blessed.”",
+     "cmp": [
+      {
+       "w": "panta ta ethnē",
+       "note": "引自旧约《创世记》12:3（参看 18:18）。「万国」和前半句的「外族人」在原文是同一个词 ethnē。",
+       "en": "Quoted from Genesis 12:3 (compare 18:18). \"Nations\" and \"Gentiles\" in the first half of the verse are the same Greek word, ethnē."
+      }
+     ]
+    },
+    {
+     "h": "85ee648a",
+     "en": "So then those who are of faith are blessed with Abraham, the man of faith."
+    },
+    {
+     "h": "b2c3485b",
+     "en": "For as many as are of works of law are under a curse; for it is written, “Cursed is everyone who does not abide by all the things written in the book of the law, to do them.”",
+     "cmp": [
+      {
+       "w": "Epikataratos pas hos ouk emmenei",
+       "note": "引自旧约《申命记》27:26。",
+       "en": "Quoted from Deuteronomy 27:26."
+      }
+     ]
+    },
+    {
+     "h": "231810cb",
+     "en": "Now that no one is justified before God by law is evident, for “the righteous one will live by faith.”",
+     "cmp": [
+      {
+       "w": "Ho dikaios ek pisteōs zēsetai",
+       "note": "引自旧约《哈巴谷书》2:4，《罗马书》1:17 也引这一句。「凭着信」可以连着「活」读（义人要凭着信而活），也可以连着「义人」读（凭着信而为义的人要活）。",
+       "en": "Quoted from Habakkuk 2:4, also cited in Romans 1:17. \"By faith\" can go with \"will live\" (the righteous one will live by faith) or with \"the righteous one\" (the one who is righteous by faith will live)."
+      }
+     ]
+    },
+    {
+     "h": "bccd3f79",
+     "en": "But the law is not of faith; rather, “The one who does these things will live by them.”",
+     "cmp": [
+      {
+       "w": "Ho poiēsas auta zēsetai en autois",
+       "note": "引自旧约《利未记》18:5。",
+       "en": "Quoted from Leviticus 18:5."
+      }
+     ]
+    },
+    {
+     "h": "4b3c0822",
+     "en": "Christ redeemed us from the curse of the law by becoming a curse for us, for it is written, “Cursed is everyone who hangs on a tree,”",
+     "cmp": [
+      {
+       "w": "epi xylou",
+       "note": "引自旧约《申命记》21:23，原来说的是处死以后把尸体挂在木头上示众的人。xylon 是「木头」，也可以指树；这里指十字架。",
+       "en": "Quoted from Deuteronomy 21:23, which speaks of an executed person whose body is hung up on wood for display. Xylon is \"wood\" and can mean a tree; here it points to the cross."
+      }
+     ]
+    },
+    {
+     "h": "07313f88",
+     "en": "so that the blessing of Abraham might come to the Gentiles in Christ Jesus, so that we might receive the promise of the Spirit through faith."
+    },
+    {
+     "h": "0b758a81",
+     "en": "Brothers, I speak in human terms: even a man’s covenant, once ratified, no one sets aside or adds to.",
+     "cmp": [
+      {
+       "w": "diathēkēn",
+       "note": "diathēkē 在平常的希腊话里是「遗嘱」，在圣经的希腊文里又用来指上帝和人立的「约」。这里两个意思都用上了：先拿人的遗嘱作比，第 17 节转到上帝的约。",
+       "en": "In everyday Greek diathēkē means \"a will\"; in biblical Greek it is also the word for God’s \"covenant.\" Both senses are in play: the comparison starts from a human will and moves in verse 17 to God’s covenant."
+      }
+     ]
+    },
+    {
+     "h": "8e165bd6",
+     "en": "Now the promises were spoken to Abraham and to his seed. It does not say, “And to seeds,” as of many, but as of one, “And to your seed,” who is Christ.",
+     "cmp": [
+      {
+       "w": "tōi spermati sou",
+       "note": "「后裔」原文是「种子」，是单数的集合名词，保罗在这里按单数来讲。引的话见旧约《创世记》12:7、13:15、17:8 等处。原文没有说出主语，白话写「经上」，和合本补的是「神」。",
+       "en": "\"Seed\" (sperma) is a collective noun in the singular, and Paul presses the singular here. The words come from Genesis 12:7; 13:15; 17:8 and similar places. The Greek has no stated subject for \"says\"; the Chinese supplies \"scripture,\" the Union Version \"God.\""
+      }
+     ]
+    },
+    {
+     "h": "98be6ab8",
+     "en": "What I mean is this: a covenant previously ratified by God, the law, which came four hundred and thirty years later, does not annul, so as to make the promise void.",
+     "cmp": [
+      {
+       "w": "tetrakosia kai triakonta etē",
+       "note": "四百三十年这个数目见旧约《出埃及记》12:40。",
+       "en": "The figure of 430 years comes from Exodus 12:40."
+      }
+     ]
+    },
+    {
+     "h": "482595d5",
+     "en": "For if the inheritance is by law, it is no longer by promise; but God has graciously given it to Abraham through promise."
+    },
+    {
+     "h": "88db2575",
+     "en": "Why then the law? It was added because of transgressions, until the seed should come to whom the promise had been made, ordained through angels by the hand of a mediator.",
+     "cmp": [
+      {
+       "w": "tōn parabaseōn charin",
+       "note": "字面是「为了过犯的缘故」。可以读成「为了约束过犯」，也可以读成「为了使过犯显出来（甚至增多）」（参看《罗马书》5:20）。白话照字面写「因为过犯」。",
+       "en": "Literally \"for the sake of transgressions.\" It can be read \"to restrain transgressions\" or \"to bring transgressions to light (or even increase them)\"; compare Romans 5:20. The Chinese keeps the wording open."
+      }
+     ]
+    },
+    {
+     "h": "a3b9f793",
+     "en": "Now a mediator is not of one, but God is one.",
+     "cmp": [
+      {
+       "w": "ho de mesitēs henos ouk estin",
+       "note": "字面是「中间人不是属于一个的，上帝却是一」。这一节很简短，历来解释极多。通行的理解是：经中间人传下来的律法牵涉两方，应许却是上帝一方直接给的。白话照字面译。",
+       "en": "Literally \"the mediator is not of one, but God is one.\" The verse is very compressed and has been explained in a great many ways. A common view: the law, given through a mediator, involves two parties, whereas the promise came directly from God alone. The translation keeps the words as they stand."
+      }
+     ]
+    },
+    {
+     "h": "429a6bb8",
+     "en": "Is the law then against the promises of God? By no means! For if a law had been given that could make alive, righteousness would indeed have been by law."
+    },
+    {
+     "h": "45aa2018",
+     "en": "But the scripture shut up all things under sin, so that the promise by faith of Jesus Christ might be given to those who believe."
+    },
+    {
+     "h": "fa25e4b4",
+     "en": "Now before faith came, we were held in custody under law, shut up until the faith that was to be revealed."
+    },
+    {
+     "h": "2ccc1433",
+     "en": "So the law has become our guardian until Christ, so that we might be justified by faith.",
+     "cmp": [
+      {
+       "w": "paidagōgos",
+       "note": "paidagōgos 是希腊、罗马人家里看管男孩的奴仆，负责接送、管束，孩子成年就不再归他管；不是教书的老师。和合本译「训蒙的师傅」。",
+       "en": "A paidagōgos was the household slave in Greek and Roman families who minded a boy, escorting and disciplining him until he came of age; he was not a teacher. The Union Version has xùnméng de shīfu (\"a tutor for beginners\")."
+      },
+      {
+       "w": "eis Christon",
+       "note": "可以读成时间上的「直到基督来」，也可以读成方向上的「引到基督那里」；和合本取后一种。",
+       "en": "It can be read of time, \"until Christ came,\" or of direction, \"to lead us to Christ\"; the Union Version takes the second."
+      }
+     ]
+    },
+    {
+     "h": "f97ae9a2",
+     "en": "But now that faith has come, we are no longer under a guardian."
+    },
+    {
+     "h": "2bf0caaa",
+     "en": "For you are all sons of God through faith in Christ Jesus.",
+     "cmp": [
+      {
+       "w": "dia tēs pisteōs en Christōi Iēsou",
+       "note": "「在基督耶稣里」可以连着「信」读（借着对基督耶稣的信），和合本就是这样；也可以单独读（借着信，并且是在基督耶稣里）。白话取后一种。",
+       "en": "\"In Christ Jesus\" can be attached to \"faith\" (through faith in Christ Jesus), as the Union Version has it, or read separately (through faith, and in Christ Jesus). The Chinese takes the second."
+      }
+     ]
+    },
+    {
+     "h": "f1963a49",
+     "en": "For as many of you as were baptized into Christ have put on Christ."
+    },
+    {
+     "h": "9ad7f0d3",
+     "en": "There is neither Jew nor Greek, there is neither slave nor free, there is no male and female; for you are all one in Christ Jesus.",
+     "cmp": [
+      {
+       "w": "arsen kai thēly",
+       "note": "前两对原文用「不……也不」，第三对换成「男和女」，用的是旧约《创世记》1:27 古希腊文译本的字句。",
+       "en": "The first two pairs use \"neither … nor\"; the third changes to \"male and female,\" the wording of Genesis 1:27 in the old Greek version."
+      }
+     ]
+    },
+    {
+     "h": "3eb6d929",
+     "en": "And if you are Christ’s, then you are Abraham’s seed, heirs according to promise."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · From Slaves to Sons; Hagar and Sarah",
+   "no": 4,
+   "intro": "Paul offers a comparison: an heir under age is little different from a slave, but at the set time God sent his Son to redeem those under the law and make them sons. He asks why the Galatians are turning back to observing days and seasons, and recalls how they welcomed him when he was ill. He ends with Abraham’s two sons as an allegory: slavery and freedom.",
+   "verses": [
+    {
+     "h": "fb7b5987",
+     "en": "Now I say, as long as the heir is a child, he differs in nothing from a slave, though he is lord of all,"
+    },
+    {
+     "h": "24303596",
+     "en": "but is under guardians and stewards until the date set by the father."
+    },
+    {
+     "h": "89f6427f",
+     "en": "So we also, when we were children, were enslaved under the elements of the world.",
+     "cmp": [
+      {
+       "w": "ta stoicheia tou kosmou",
+       "note": "stoicheia 本义是「排成一列的东西」，可以指字母、入门的基本道理，可以指构成世界的元素（地、水、火、风），也可以指当时人相信掌管世界的星辰或灵界势力。这里取哪一种，学者看法不一。和合本译「世俗小学」，取的是「入门的道理」。第 9 节同。",
+       "en": "Stoicheia, at root \"things set in a row,\" can mean letters of the alphabet or first principles, the elements that make up the world (earth, water, fire, air), or the heavenly bodies and spirit powers thought to rule the world. Scholars differ on which is meant here. The Union Version has shìsú xiǎoxué (\"worldly elementary learning\"), taking it as first principles. The same word recurs in verse 9."
+      }
+     ]
+    },
+    {
+     "h": "e7ccd4a6",
+     "en": "But when the fullness of time came, God sent forth his Son, born of a woman, born under law,"
+    },
+    {
+     "h": "fdb94398",
+     "en": "so that he might redeem those under law, so that we might receive adoption as sons.",
+     "cmp": [
+      {
+       "w": "tēn huiothesian",
+       "note": "huiothesia 是「收养为儿子」的意思，被收养的人有完全的继承权。",
+       "en": "Huiothesia means \"adoption as a son\"; the adopted person had full rights of inheritance."
+      }
+     ]
+    },
+    {
+     "h": "54633a1e",
+     "en": "And because you are sons, God sent forth the Spirit of his Son into our hearts, crying, “Abba, Father!”",
+     "cmp": [
+      {
+       "w": "Abba ho patēr",
+       "note": "「阿爸」是亚兰话的「父亲」，《马可福音》14:36 耶稣祷告时用的就是这个词；《罗马书》8:15 也有这一句。",
+       "en": "Abba is Aramaic for \"father,\" the word Jesus uses in prayer at Mark 14:36; the same cry appears in Romans 8:15."
+      }
+     ]
+    },
+    {
+     "h": "58d035b5",
+     "en": "So you are no longer a slave but a son, and if a son, also an heir through God."
+    },
+    {
+     "h": "eb27cb9f",
+     "en": "But formerly, when you did not know God, you were enslaved to those that by nature are not gods."
+    },
+    {
+     "h": "50f4558d",
+     "en": "But now that you have come to know God, or rather to be known by God, how is it that you turn back again to the weak and poor elements, to which you want to be enslaved all over again?"
+    },
+    {
+     "h": "ae624ff2",
+     "en": "You observe days and months and seasons and years."
+    },
+    {
+     "h": "d1bed2ba",
+     "en": "I am afraid for you, lest somehow I have labored over you in vain."
+    },
+    {
+     "h": "97fea9d5",
+     "en": "Become as I am, because I also have become as you are, brothers, I beg you. You did me no wrong."
+    },
+    {
+     "h": "7be7e360",
+     "en": "You know that it was because of a weakness of the flesh that I preached the gospel to you the first time,",
+     "cmp": [
+      {
+       "w": "to proteron",
+       "note": "可以是「头一次」（暗示保罗去过不止一次），也可以只是「从前」。",
+       "en": "It can mean \"the first time\" (implying more than one visit) or simply \"formerly.\""
+      }
+     ]
+    },
+    {
+     "h": "a6c7f647",
+     "en": "and what was a trial to you in my flesh you did not despise or spit out, but you received me as an angel of God, as Christ Jesus.",
+     "cmp": [
+      {
+       "w": "oude exeptysate",
+       "note": "「厌弃」原文是「吐唾沫」。当时的人见到某些病人会吐唾沫避邪，也可以只是表示嫌恶。保罗得的是什么病，信里没有说。",
+       "en": "\"Reject\" is literally \"spit out.\" People of the time spat to ward off evil at the sight of certain illnesses; it may also simply express disgust. The letter does not say what Paul’s illness was."
+      }
+     ]
+    },
+    {
+     "h": "37981ccc",
+     "en": "Where then is your blessedness? For I testify to you that, if possible, you would have torn out your eyes and given them to me."
+    },
+    {
+     "h": "3e346928",
+     "en": "So have I become your enemy by telling you the truth?"
+    },
+    {
+     "h": "5e1589d7",
+     "en": "They are zealous for you, but not in a good way; rather they want to shut you out, so that you may be zealous for them."
+    },
+    {
+     "h": "ec0cbbfb",
+     "en": "Now it is good to be zealously sought in a good thing at all times, and not only when I am present with you,"
+    },
+    {
+     "h": "98834dad",
+     "en": "my children, for whom I am again in the pains of childbirth until Christ is formed in you."
+    },
+    {
+     "h": "a83a2604",
+     "en": "I could wish to be present with you now and to change my tone, for I am at a loss about you."
+    },
+    {
+     "h": "d3e0fe72",
+     "en": "Tell me, you who want to be under law, do you not hear the law?"
+    },
+    {
+     "h": "e2baea73",
+     "en": "For it is written that Abraham had two sons, one by the slave woman and one by the free woman.",
+     "cmp": [
+      {
+       "w": "ek tēs paidiskēs",
+       "note": "故事见旧约《创世记》第 16、21 章：撒拉不能生育，把婢女夏甲给亚伯拉罕，生了以实玛利；后来撒拉自己照上帝的应许生了以撒。保罗没有提撒拉的名字。",
+       "en": "The story is in Genesis 16 and 21: Sarah, unable to bear children, gave her slave Hagar to Abraham, and Ishmael was born; later Sarah herself bore Isaac, as God had promised. Paul does not name Sarah."
+      }
+     ]
+    },
+    {
+     "h": "e3e2f52f",
+     "en": "But the one by the slave woman was born according to the flesh, and the one by the free woman through promise."
+    },
+    {
+     "h": "17ad542d",
+     "en": "These things are spoken as an allegory: for these women are two covenants. One is from Mount Sinai, bearing children for slavery; she is Hagar.",
+     "cmp": [
+      {
+       "w": "allēgoroumena",
+       "note": "字面是「这些事是用寓意说的」，就是说故事另有所指。西奈山是摩西领受律法的地方。",
+       "en": "Literally \"these things are said allegorically,\" that is, the story points to something else. Mount Sinai is where Moses received the law."
+      }
+     ]
+    },
+    {
+     "h": "767797b8",
+     "en": "Now Hagar is Mount Sinai in Arabia, and she corresponds to the present Jerusalem, for she is in slavery with her children.",
+     "cmp": [
+      {
+       "w": "to de Hagar Sina oros estin",
+       "note": "这半句各抄本不一样：本站的底本是「夏甲就是亚拉伯的西奈山」，另一些抄本没有「夏甲」，读作「西奈是亚拉伯的一座山」。",
+       "en": "The manuscripts differ here: the edition this site follows reads \"Now Hagar is Mount Sinai in Arabia\"; others lack \"Hagar\" and read \"For Sinai is a mountain in Arabia.\""
+      }
+     ]
+    },
+    {
+     "h": "c85fde1c",
+     "en": "But the Jerusalem above is free, and she is our mother."
+    },
+    {
+     "h": "c396ac8b",
+     "en": "For it is written, “Rejoice, barren woman who does not bear; break forth and shout, you who have no birth pains; for the children of the desolate woman are more than those of her who has the husband.”",
+     "cmp": [
+      {
+       "w": "Euphranthēti, steira",
+       "note": "引自旧约《以赛亚书》54:1。",
+       "en": "Quoted from Isaiah 54:1."
+      }
+     ]
+    },
+    {
+     "h": "a66feb80",
+     "en": "Now you, brothers, like Isaac, are children of promise."
+    },
+    {
+     "h": "1f8bf08e",
+     "en": "But just as at that time the one born according to the flesh persecuted the one born according to the Spirit, so it is now also."
+    },
+    {
+     "h": "cf11efd4",
+     "en": "But what does the scripture say? “Cast out the slave woman and her son, for the son of the slave woman shall not inherit with the son of the free woman.”",
+     "cmp": [
+      {
+       "w": "Ekbale tēn paidiskēn",
+       "note": "引自旧约《创世记》21:10，原是撒拉对亚伯拉罕说的话。",
+       "en": "Quoted from Genesis 21:10, where the words are spoken by Sarah to Abraham."
+      }
+     ]
+    },
+    {
+     "h": "ac2d212d",
+     "en": "Therefore, brothers, we are not children of a slave woman but of the free woman."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · Freedom in Christ; Walking by the Spirit",
+   "no": 5,
+   "intro": "Paul concludes: Christ has set us free, so do not take up a yoke of slavery again; whoever accepts circumcision must keep the whole law and is cut off from Christ. He has harsh words for the troublemakers. Freedom is not an opening for the flesh but for serving one another in love; he lists the works of the flesh and the fruit of the Spirit.",
+   "verses": [
+    {
+     "h": "b00d77f2",
+     "en": "For freedom Christ set us free; stand firm therefore, and do not be held again in a yoke of slavery."
+    },
+    {
+     "h": "0043c499",
+     "en": "Look, I, Paul, say to you that if you let yourselves be circumcised, Christ will be of no benefit to you."
+    },
+    {
+     "h": "d2657565",
+     "en": "And I testify again to every man who lets himself be circumcised that he is a debtor to do the whole law."
+    },
+    {
+     "h": "8d77fc8b",
+     "en": "You have been cut off from Christ, you who are being justified by law; you have fallen away from grace."
+    },
+    {
+     "h": "f8c9e3b3",
+     "en": "For we, by the Spirit, from faith, eagerly await the hope of righteousness.",
+     "cmp": [
+      {
+       "w": "elpida dikaiosynēs",
+       "note": "字面是「义的盼望」。可以读成「所盼望的义」，和合本就是这样；也可以读成「义所带来的盼望」。这一章的 pneuma（灵）原文都不带「圣」字，和合本一律写「圣灵」；白话照原文写「灵」，只在这里用括号补了一次「圣」。",
+       "en": "Literally \"hope of righteousness.\" It can be read \"the righteousness we hope for,\" as the Union Version has it, or \"the hope that righteousness brings.\" Pneuma (\"Spirit\") in this chapter never has \"holy\" with it; the Union Version writes \"Holy Spirit\" throughout, the Chinese here writes simply \"Spirit,\" supplying \"holy\" in parentheses once, in this verse."
+      }
+     ]
+    },
+    {
+     "h": "686a6a52",
+     "en": "For in Christ Jesus neither circumcision nor uncircumcision counts for anything, but faith working through love.",
+     "cmp": [
+      {
+       "w": "pistis diʼ agapēs energoumenē",
+       "note": "字面是「借着爱做工的信」。和合本译「使人生发仁爱的信心」，把方向倒了过来。",
+       "en": "Literally \"faith working through love.\" The Union Version has shǐ rén shēngfā rén'ài de xìnxīn (\"the faith that produces love\"), which turns the relation around."
+      }
+     ]
+    },
+    {
+     "h": "5b164f9a",
+     "en": "You were running well; who cut in on you so that you do not obey the truth?"
+    },
+    {
+     "h": "810369ec",
+     "en": "This persuasion is not from him who calls you."
+    },
+    {
+     "h": "a5c02c93",
+     "en": "A little leaven leavens the whole lump."
+    },
+    {
+     "h": "1be6b071",
+     "en": "I am confident about you in the Lord that you will think nothing else; but the one who is troubling you will bear the judgment, whoever he may be."
+    },
+    {
+     "h": "bbdbff16",
+     "en": "But I, brothers, if I still preach circumcision, why am I still persecuted? Then the stumbling block of the cross has been removed."
+    },
+    {
+     "h": "36cc3488",
+     "en": "I wish those who unsettle you would even castrate themselves!",
+     "cmp": [
+      {
+       "w": "apokopsontai",
+       "note": "字面是「把自己割掉」。绝大多数人理解成阉割；少数人理解成「把自己（从教会）隔开」。",
+       "en": "Literally \"cut themselves off.\" Nearly all take it of castration; a few have taken it as \"cut themselves off (from the community).\""
+      }
+     ]
+    },
+    {
+     "h": "f1108895",
+     "en": "For you were called to freedom, brothers; only do not use the freedom as an opportunity for the flesh, but through love be slaves to one another."
+    },
+    {
+     "h": "61527467",
+     "en": "For the whole law is fulfilled in one word, in this: “You shall love your neighbor as yourself.”",
+     "cmp": [
+      {
+       "w": "Agapēseis ton plēsion sou hōs seauton",
+       "note": "引自旧约《利未记》19:18。",
+       "en": "Quoted from Leviticus 19:18."
+      }
+     ]
+    },
+    {
+     "h": "e00a0a88",
+     "en": "But if you bite and devour one another, watch out that you are not consumed by one another."
+    },
+    {
+     "h": "2047f56d",
+     "en": "But I say, walk by the Spirit, and you will not carry out the desire of the flesh."
+    },
+    {
+     "h": "4149ac2f",
+     "en": "For the flesh desires against the Spirit, and the Spirit against the flesh; for these are opposed to each other, so that you do not do the things you want."
+    },
+    {
+     "h": "525db46a",
+     "en": "But if you are led by the Spirit, you are not under law."
+    },
+    {
+     "h": "ff66e155",
+     "en": "Now the works of the flesh are evident, which are sexual immorality, impurity, debauchery,"
+    },
+    {
+     "h": "a1e903ce",
+     "en": "idolatry, sorcery, enmities, strife, jealousy, outbursts of anger, selfish rivalries, dissensions, factions,"
+    },
+    {
+     "h": "70692a08",
+     "en": "envyings, drunkenness, carousings, and things like these, about which I tell you beforehand, as I told you before, that those who practice such things will not inherit the kingdom of God."
+    },
+    {
+     "h": "edb82f51",
+     "en": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,",
+     "cmp": [
+      {
+       "w": "pistis",
+       "note": "这里的 pistis 和别处译「信」的是同一个词；排在一串品德里，多数人理解成「信实、可靠」，和合本也是。「果子」原文是单数。",
+       "en": "Pistis here is the same word translated \"faith\" elsewhere; in a list of virtues most take it as \"faithfulness, reliability,\" as does the Union Version. \"Fruit\" is singular in the Greek."
+      }
+     ]
+    },
+    {
+     "h": "38aeda69",
+     "en": "gentleness, self-control; against such things there is no law."
+    },
+    {
+     "h": "6a538d98",
+     "en": "And those who belong to Christ have crucified the flesh with its passions and desires."
+    },
+    {
+     "h": "474ba6d4",
+     "en": "If we live by the Spirit, let us also keep in step with the Spirit."
+    },
+    {
+     "h": "ae866203",
+     "en": "Let us not become conceited, provoking one another, envying one another."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · Bearing One Another’s Burdens; Boasting Only in the Cross",
+   "no": 6,
+   "intro": "Paul gives everyday instructions: restore gently anyone caught in a wrong, bear one another’s burdens, test your own work; a person reaps what he sows. He then ends in his own large handwriting: those pressing circumcision want to look good and avoid persecution; he boasts only in the cross of Christ, and what counts is a new creation.",
+   "verses": [
+    {
+     "h": "98084b2f",
+     "en": "Brothers, even if a person is caught in some trespass, you who are spiritual restore such a one in a spirit of gentleness, watching yourself, lest you also be tempted."
+    },
+    {
+     "h": "60a0f59a",
+     "en": "Bear one another’s burdens, and so you will fulfill the law of Christ.",
+     "cmp": [
+      {
+       "w": "ton nomon tou Christou",
+       "note": "「基督的律法」这个说法在这封信里只出现这一次，保罗没有解释；多数人联系 5:14「爱邻人」那句话来理解。",
+       "en": "\"The law of Christ\" occurs only here in the letter and Paul does not explain it; most read it in the light of the love command in 5:14."
+      }
+     ]
+    },
+    {
+     "h": "82705d21",
+     "en": "For if anyone thinks he is something when he is nothing, he deceives himself."
+    },
+    {
+     "h": "2a9cba9a",
+     "en": "But let each one test his own work, and then he will have his reason to boast in himself alone and not in another;"
+    },
+    {
+     "h": "cfd249b2",
+     "en": "for each one will bear his own load."
+    },
+    {
+     "h": "eb88240f",
+     "en": "Let the one who is taught the word share in all good things with the one who teaches."
+    },
+    {
+     "h": "8735ae56",
+     "en": "Do not be deceived: God is not mocked; for whatever a person sows, that he will also reap."
+    },
+    {
+     "h": "d174f46f",
+     "en": "For the one who sows to his own flesh will from the flesh reap corruption, but the one who sows to the Spirit will from the Spirit reap eternal life."
+    },
+    {
+     "h": "a945b0a6",
+     "en": "And let us not grow weary in doing good, for in due season we will reap, if we do not give up."
+    },
+    {
+     "h": "524a0292",
+     "en": "So then, as we have opportunity, let us do good to all, and especially to those of the household of the faith."
+    },
+    {
+     "h": "6d77dc74",
+     "en": "See with what large letters I have written to you with my own hand.",
+     "cmp": [
+      {
+       "w": "pēlikois grammasin",
+       "note": "当时的信多半由人代笔，写信的人在末尾亲手添几句。从这里起是保罗自己写的。字为什么大，信里没有说。",
+       "en": "Letters of the time were usually written down by a scribe, with the sender adding a few lines in his own hand at the end. From here on Paul himself writes. The letter does not say why the writing is large."
+      }
+     ]
+    },
+    {
+     "h": "e0fc4c47",
+     "en": "As many as want to make a good showing in the flesh, these compel you to be circumcised, only so that they may not be persecuted for the cross of Christ."
+    },
+    {
+     "h": "742bd9f3",
+     "en": "For not even those who are circumcised keep the law themselves, but they want you to be circumcised so that they may boast in your flesh."
+    },
+    {
+     "h": "88d8b55d",
+     "en": "But far be it from me to boast except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world.",
+     "cmp": [
+      {
+       "w": "diʼ hou",
+       "note": "可以读成「借着这十字架」，也可以读成「借着他（耶稣基督）」；原文的代词两种都通。",
+       "en": "It can be read \"through which (the cross)\" or \"through whom (Jesus Christ)\"; the Greek pronoun allows either."
+      }
+     ]
+    },
+    {
+     "h": "82954938",
+     "en": "For neither circumcision is anything, nor uncircumcision, but a new creation."
+    },
+    {
+     "h": "e25ed588",
+     "en": "And as many as walk by this rule, peace be upon them, and mercy, and upon the Israel of God.",
+     "cmp": [
+      {
+       "w": "kai epi ton Israēl tou theou",
+       "note": "「上帝的以色列」只在这里出现。句中的 kai 可以读成「也就是」（照这准则行事的人就是上帝的以色列），也可以读成「和」（另指以色列人，或其中信的人）。白话照字面写「也临到」，不判断。",
+       "en": "\"The Israel of God\" occurs only here. The kai before it can be read \"that is\" (those who walk by this rule are the Israel of God) or \"and\" (a further group: Israel, or the believers within it). The translation keeps the plain \"and upon\" without deciding."
+      }
+     ]
+    },
+    {
+     "h": "dc171951",
+     "en": "From now on let no one cause me trouble, for I bear the marks of Jesus on my body.",
+     "cmp": [
+      {
+       "w": "ta stigmata tou Iēsou",
+       "note": "stigma 是烙在奴隶或牲口身上表示归谁所有的记号。一般认为保罗指的是他因传福音挨打留下的伤疤。",
+       "en": "Stigmata were marks branded on slaves or animals to show ownership. Paul is generally taken to mean the scars left by the beatings he received for preaching."
+      }
+     ]
+    },
+    {
+     "h": "843f3eb4",
+     "en": "The grace of our Lord Jesus Christ be with your spirit, brothers. Amen."
+    }
+   ]
+  }
+ ],
+ "title": "The Letter to the Galatians",
+ "summary": "Paul’s sharpest letter, written to churches he had founded in Galatia after other teachers told them that Gentile believers must be circumcised and keep the Jewish law. He defends his message and argues that a person is put right with God by faith, not by works of the law, and that believers are free. 6 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信。写信的人是保罗，最早把对耶稣的信仰传到各地的人之一（他的经历见《使徒行传》后半卷）；收信的是加拉太地区的几处教会，加拉太在今天土耳其的中部。这些教会是保罗自己去传福音建立起来的。一般认为这封信写在公元 50 年前后（估计从 48 年到 55 年不等），是新约里最早写成的几卷书之一，用的是当时通行的希腊文。它讲的问题和《罗马书》相近，但短得多，口气也急得多。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "从头到尾是保罗一个人在说话，所以本站的译文整封信不加引号。「我」是保罗，「你们」是加拉太的信徒，「那些人」「搅扰你们的人」是后来到他们那里去教导的人。保罗说「我们」时，有时指他和同工，有时指犹太人出身的信徒，有时指所有信的人，要看上下文。引号只用在他引旧约的话、或转述一句别人的话的地方。"
+  },
+  {
+   "q": "当时出了什么事",
+   "a": "最早信耶稣的人都是犹太人，照旧守犹太人的律法。保罗向外族人传福音，没有要他们先受割礼、守律法。他离开加拉太以后，另有人到了那里，对这些外族信徒说：光信不够，还要受割礼、守律法，才算上帝的子民；他们大概还说保罗不是正牌的使徒，他传的是从耶路撒冷的使徒那里学来又打了折扣的东西。加拉太人动摇了，保罗听到消息就写了这封信。所以信的前两章，他先讲自己的经历，说明他的福音不是从人来的；后面才讲道理。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是口气很重。别的信开头都有一段感谢的话，这封信没有，问安一完就责备；信里还有咒诅的话和挖苦的话（1:8–9、5:12），本站照原文译，不缓和。二是第 3、4 章引了很多旧约，尤其是亚伯拉罕的故事：上帝应许他、他信了上帝、他有两个儿子。保罗假定读者知道这些故事，本站在括号和注里补了最少的交代。三是几个字反复出现而且意思很重：义、信、律法、肉体、灵、自由。四是有几句话很简短，历来解释不一（如 3:20、4:3 的「世界上那些基本的东西」、6:16），本站照字面译，把别的读法写在那一节下面。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释；写法和《罗马书》一致。",
+   "terms": [
+    [
+     "义、称义",
+     "「义」是在上帝面前算为对。「称义」是被上帝算为对、被他接纳。这封信争的就是：外族人凭什么被称为义。"
+    ],
+    [
+     "信",
+     "信靠。信里说人被称为义是凭着信，不是靠行律法。"
+    ],
+    [
+     "律法",
+     "上帝通过摩西颁给犹太人的规矩，包括割礼、饮食的规定、节期。「行律法」原文是「律法的行为」，指照律法的要求去做的事。"
+    ],
+    [
+     "割礼",
+     "割去包皮的仪式，是犹太人身份的记号。信里常用「受割礼的人」指犹太人，「没受割礼的人」指外族人。"
+    ],
+    [
+     "外族人",
+     "不是犹太人的人。信里有时说「希腊人」，也是这个意思。"
+    ],
+    [
+     "福音",
+     "好消息，指关于耶稣基督的消息。"
+    ],
+    [
+     "应许",
+     "上帝答应要给的。这封信里主要指上帝对亚伯拉罕的应许：万国都要因他得福。"
+    ],
+    [
+     "肉体",
+     "在这封信里多半不是指身体，而是指人靠自己、不顺从上帝的那一面。有几处指的就是身体（如讲割礼和生病的地方），本站在那里另有说明。"
+    ],
+    [
+     "灵",
+     "上帝的灵。信里把「靠着灵」和「靠着肉体」对着说。原文多半不带「圣」字，本站照写「灵」。"
+    ],
+    [
+     "自由、奴隶",
+     "信里把在律法之下比作作奴隶，把属于基督比作儿子、自由人。"
+    ],
+    [
+     "基督",
+     "希腊话，意思是「受膏的人」，就是上帝选立的那一位救主。在这封信里已经是耶稣的称号，常说「在基督里」。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信 6 章，可以分三段：第 1–2 章，保罗讲自己的经历，说明他的福音和使徒身份从哪里来；第 3–4 章讲道理，用亚伯拉罕的故事说明人被称为义是凭着信；第 5–6 章讲得了自由的人该怎样活。信不长，从头读就可以。想先读好懂的，读第 5 章后半（肉体的行为和灵的果子）和第 6 章；最集中说出全信主张的是 2:15–21。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is a letter. Its writer is Paul, one of the first to carry faith in Jesus from place to place (his story is told in the second half of Acts); its readers were several churches in Galatia, in the middle of what is now Turkey. Paul had founded these churches himself. The letter is generally dated around 50 CE (estimates run from 48 to 55), which makes it one of the earliest writings in the New Testament, and it was written in the common Greek of the time. Its subject is close to that of Romans, but it is far shorter and far more urgent in tone."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Paul speaks from beginning to end, so this site’s translation puts no quotation marks around the letter. \"I\" is Paul; \"you\" are the believers in Galatia; \"they\" and \"those who trouble you\" are teachers who arrived after him. When Paul says \"we,\" he sometimes means himself and his companions, sometimes believers of Jewish birth, sometimes all believers; the context decides. Quotation marks appear only where he quotes the Old Testament or reports someone’s words."
+  },
+  {
+   "q": "What had happened",
+   "a": "The first believers in Jesus were all Jews and went on keeping the Jewish law. Paul preached to Gentiles without requiring them to be circumcised and keep the law first. After he left Galatia, others came and told these Gentile believers that faith was not enough: they must be circumcised and keep the law to belong to God’s people. They probably also said that Paul was no real apostle and that his message was a watered-down version of what he had learned from the apostles in Jerusalem. The Galatians wavered, and when Paul heard of it he wrote this letter. That is why the first two chapters tell his own story, to show that his gospel did not come from human beings; the argument proper follows."
+  },
+  {
+   "q": "Where you may get stuck",
+   "a": "First, the tone is severe. Paul’s other letters open with a thanksgiving; this one has none and goes straight from greeting to rebuke. It also contains curses and a biting remark (1:8–9; 5:12), which this site translates as they stand, unsoftened. Second, chapters 3 and 4 draw heavily on the Old Testament, above all the story of Abraham: God’s promise to him, his believing God, his two sons. Paul assumes his readers know these stories; this site supplies the bare minimum in parentheses and notes. Third, a few words recur and carry great weight: righteousness, faith, law, flesh, Spirit, freedom. Fourth, some sentences are very compressed and have been explained in different ways (such as 3:20, \"the elements of the world\" in 4:3, and 6:16); this site translates them literally and gives the other readings under the verse."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations, and they match those used for Romans.",
+   "terms": [
+    [
+     "Righteousness, to justify",
+     "\"Righteousness\" is being in the right before God. \"To be justified\" is to be counted right and accepted by him. The dispute in this letter is on what basis Gentiles are justified."
+    ],
+    [
+     "Faith",
+     "Trust. The letter says a person is justified by faith, not by works of the law."
+    ],
+    [
+     "The law",
+     "The rules God gave the Jews through Moses, including circumcision, food laws and festivals. \"Works of the law\" are things done because the law requires them."
+    ],
+    [
+     "Circumcision",
+     "The cutting away of the foreskin, the mark of being a Jew. The letter often says \"the circumcision\" for Jews and \"the uncircumcision\" for Gentiles."
+    ],
+    [
+     "Gentiles",
+     "People who are not Jews. The letter sometimes says \"Greeks\" in the same sense."
+    ],
+    [
+     "Gospel",
+     "Good news, meaning the news about Jesus Christ."
+    ],
+    [
+     "Promise",
+     "What God has undertaken to give. In this letter it is chiefly God’s promise to Abraham that all nations would be blessed in him."
+    ],
+    [
+     "Flesh",
+     "In this letter usually not the body but the side of a person that relies on itself and does not submit to God. In a few places it does mean the body (where circumcision or illness is in view), and the notes say so."
+    ],
+    [
+     "Spirit",
+     "The Spirit of God. The letter sets \"by the Spirit\" against \"by the flesh.\" The Greek mostly has no \"holy\" with it, and the translation follows."
+    ],
+    [
+     "Freedom, slavery",
+     "The letter compares being under the law to slavery, and belonging to Christ to being a son and a free person."
+    ],
+    [
+     "Christ",
+     "Greek for \"anointed one,\" the deliverer chosen by God. In this letter it is already a title for Jesus, often in the phrase \"in Christ.\""
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter has 6 chapters in three parts: chapters 1–2, Paul’s own story, showing where his gospel and his apostleship came from; chapters 3–4, the argument, using the story of Abraham to show that a person is justified by faith; chapters 5–6, how those who have been set free should live. It is short enough to read straight through. For the easiest way in, read the second half of chapter 5 (the works of the flesh and the fruit of the Spirit) and chapter 6; the letter’s thesis is stated most compactly in 2:15–21."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。这封信里抽象的说法（「耶稣基督的信」「律法的行为」「义的盼望」），白话照原文的结构译，没有把它们改写成一句解释；有两种通行读法的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名跟和合本走（如「矶法」就是彼得），只有大马士革、西奈山用今天的写法；和合本的「外邦人」本站写「外族人」，「希利尼人」写「希腊人」。",
+  "这封信里有三处用词和和合本明显不同。一是「灵」：原文的 pneuma 在这封信里几乎都不带「圣」字，和合本一律写「圣灵」，白话照原文写「灵」。二是「肉体」：同一个词 sarx，和合本有时译「肉体」，有时译「情欲」「血气」「肉身」，白话尽量用同一个词，指身体的地方另加说明。三是节的分法：「我已经和基督一同钉在十字架上」这一句，底本排在 2:19 末尾，和合本排在 2:20 开头，本站跟底本。另有几处底本和和合本所依据的抄本用字不同（如 4:6「我们的心」、4:28「你们」），都写在那一节的注里。",
+  "这是一封信，全篇是保罗一个人在说话，所以译文整篇不加引号，只有引旧约、转述别人的话才用。2:14 保罗在安提阿对矶法说的话到哪里结束，原文没有标记，本站把引号收在那一节末尾。信里引旧约，白话照这封信的希腊文译，和旧约原处的字句常有出入，出处写在对照注里。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The letter’s abstract phrases (\"faith of Jesus Christ,\" \"works of law,\" \"hope of righteousness\") keep their structure in the Chinese rather than being rewritten as explanations, and where there are two common readings it follows one in the text and gives the other under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version (its Jīfǎ, Cephas, is Peter), except that Damascus and Mount Sinai are written as they are today.",
+  "Three things in this letter differ visibly from the Union Version. First, \"Spirit\": pneuma in this letter almost never has \"holy\" with it; the Union Version writes \"Holy Spirit\" throughout, while the Chinese here writes simply \"Spirit.\" Second, \"flesh\": for the one word sarx the Union Version uses several renderings (\"flesh,\" \"lusts,\" \"blood and breath,\" \"body\"); the Chinese here keeps to one word as far as it can and notes the places where the body is meant. Third, verse division: \"I have been crucified with Christ\" stands at the end of 2:19 in the edition this site follows and at the start of 2:20 in the Union Version; this site follows the edition. A few places where the edition and the manuscripts behind the Union Version differ in wording (such as \"our hearts\" in 4:6 and \"you\" in 4:28) are noted under the verse.",
+  "This is a letter, Paul speaking throughout, so the translation puts no quotation marks around it; they appear only where he quotes the Old Testament or reports someone’s words. The Greek does not mark where Paul’s words to Cephas at Antioch (2:14) end; this site closes the quotation at the end of that verse. Old Testament quotations are translated from this letter’s Greek, so the wording often differs from the Old Testament passage itself, whose reference is given in the notes."
+ ]
+}

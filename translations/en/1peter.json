@@ -1,0 +1,857 @@
+{
+ "slug": "1peter",
+ "chapters": [
+  {
+   "title": "Chapter 1 · A Living Hope; Be Holy",
+   "no": 1,
+   "intro": "Peter greets believers scattered across what is now Turkey and blesses God, who through the resurrection of Jesus has given them a living hope and an inheritance kept in heaven; so they rejoice even in trials. Then he urges them: be holy as the one who called you is holy, live in reverent fear, for you were ransomed with the blood of Christ, and love one another sincerely.",
+   "verses": [
+    {
+     "h": "af2dc1dc",
+     "en": "Peter, an apostle of Jesus Christ, to the chosen sojourners of the Dispersion in Pontus, Galatia, Cappadocia, Asia and Bithynia,",
+     "cmp": [
+      {
+       "w": "eklektois parepidēmois diasporas",
+       "note": "字面是「散居之中蒙拣选的寄居者」。「散居」本是犹太人称呼住在本土以外的同胞的说法，这里用在信耶稣的人身上；从信的内容看，收信人多半是外族人（见 1:14、1:18、4:3）。",
+       "en": "Literally \"chosen sojourners of the Dispersion.\" \"Dispersion\" was the Jewish term for Jews living outside their homeland and is here applied to believers in Jesus; the letter's contents suggest that most of the readers were Gentiles (see 1:14, 1:18, 4:3)."
+      }
+     ]
+    },
+    {
+     "h": "757437e2",
+     "en": "according to the foreknowledge of God the Father, in the sanctification of the Spirit, for obedience and sprinkling of the blood of Jesus Christ: may grace and peace be multiplied to you.",
+     "cmp": [
+      {
+       "w": "eis hypakoēn kai rhantismon haimatos Iēsou Christou",
+       "note": "字面是「以至于顺从和耶稣基督的血的洒」。「洒血」的说法出自旧约《出埃及记》24:3–8：百姓答应顺从，摩西就把祭牲的血洒在他们身上，立约就此成立。",
+       "en": "Literally \"for obedience and sprinkling of the blood of Jesus Christ.\" The sprinkling goes back to Exodus 24:3–8, where the people promise obedience and Moses sprinkles them with the blood of the sacrifice to seal the covenant."
+      }
+     ]
+    },
+    {
+     "h": "5d0cc515",
+     "en": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,"
+    },
+    {
+     "h": "f228e611",
+     "en": "to an inheritance imperishable and undefiled and unfading, kept in heaven for you,"
+    },
+    {
+     "h": "e06edc4d",
+     "en": "who by the power of God are being guarded through faith for a salvation ready to be revealed in the last time."
+    },
+    {
+     "h": "312cf1c9",
+     "en": "In this you rejoice greatly, though now for a little while, if necessary, you have been grieved by trials of various kinds,"
+    },
+    {
+     "h": "caddb9a4",
+     "en": "so that the tested genuineness of your faith, more precious than gold that perishes though it is tested by fire, may be found to result in praise and glory and honor at the revelation of Jesus Christ."
+    },
+    {
+     "h": "c6b42bd8",
+     "en": "Though you have not seen him, you love him; though you do not now see him, you believe in him and rejoice greatly with joy inexpressible and filled with glory,"
+    },
+    {
+     "h": "5f6d6e27",
+     "en": "receiving the outcome of your faith, the salvation of souls."
+    },
+    {
+     "h": "742bcbbd",
+     "en": "Concerning this salvation the prophets who prophesied about the grace that was to be yours searched and inquired carefully,"
+    },
+    {
+     "h": "919246ad",
+     "en": "inquiring what time or what kind of time the Spirit of Christ in them was indicating when he testified beforehand to the sufferings destined for Christ and the glories after them.",
+     "cmp": [
+      {
+       "w": "eis tina ē poion kairon",
+       "note": "可以读成「什么时候、怎样的时候」（白话、英文、和合本），也可以读成「哪一个人、或什么时候」。",
+       "en": "It can be read \"what time or what kind of time\" (so the Chinese, the English and the Union Version) or \"what person or what time.\""
+      }
+     ]
+    },
+    {
+     "h": "f95b48ee",
+     "en": "To them it was revealed that they were serving not themselves but you in these things, which have now been announced to you through those who brought you the gospel by the Holy Spirit sent from heaven, things into which angels long to look."
+    },
+    {
+     "h": "db830174",
+     "en": "Therefore, having girded up the loins of your mind, being fully sober, set your hope on the grace that is being brought to you at the revelation of Jesus Christ.",
+     "cmp": [
+      {
+       "w": "nēphontes teleiōs",
+       "note": "「完全」可以接前面（「完全清醒」），也可以接后面（「完全地盼望」）；和合本取后一种（「专心盼望」），白话和英文取前一种。",
+       "en": "\"Fully\" can go with what precedes (\"fully sober\") or with what follows (\"set your hope fully\"). The Union Version takes the second; the Chinese and English here take the first."
+      }
+     ]
+    },
+    {
+     "h": "0d121031",
+     "en": "As children of obedience, do not be conformed to the former desires of your ignorance,"
+    },
+    {
+     "h": "dbe573bd",
+     "en": "but as the one who called you is holy, be holy yourselves also in all your conduct,"
+    },
+    {
+     "h": "b6cad570",
+     "en": "because it is written, \"You shall be holy, because I am holy.\"",
+     "cmp": [
+      {
+       "w": "hagioi esesthe",
+       "note": "引的是旧约《利未记》11:44–45、19:2。",
+       "en": "The quotation is Leviticus 11:44–45 and 19:2."
+      }
+     ]
+    },
+    {
+     "h": "be1b671a",
+     "en": "And if you call on as Father the one who judges impartially according to each one's work, conduct yourselves with fear during the time of your sojourning,"
+    },
+    {
+     "h": "a5012bea",
+     "en": "knowing that you were ransomed from the futile way of life handed down from your fathers, not with perishable things, silver or gold,"
+    },
+    {
+     "h": "ea685ebd",
+     "en": "but with the precious blood of Christ, as of a lamb without blemish and without spot."
+    },
+    {
+     "h": "bf255f1f",
+     "en": "He was foreknown before the foundation of the world, but was made manifest at the end of the times for your sake,"
+    },
+    {
+     "h": "8d3374a3",
+     "en": "who through him are believers in God, who raised him from the dead and gave him glory, so that your faith and hope are in God."
+    },
+    {
+     "h": "5deec132",
+     "en": "Having purified your souls by obedience to the truth for a brotherly love without pretense, love one another earnestly from the heart,"
+    },
+    {
+     "h": "63fff8ba",
+     "en": "having been born again, not of perishable seed but of imperishable, through the living and abiding word of God;",
+     "cmp": [
+      {
+       "w": "dia logou zōntos theou kai menontos",
+       "note": "「活的、长存的」可以形容「话」（白话、英文、和合本），也可以形容「上帝」：「借着那永活长存的上帝的话」。",
+       "en": "\"Living and abiding\" can describe the word (so the Chinese, the English and the Union Version) or God: \"through the word of the living and abiding God.\""
+      }
+     ]
+    },
+    {
+     "h": "c49edd18",
+     "en": "for \"All flesh is like grass, and all its glory like the flower of grass. The grass withered, and the flower fell off,",
+     "cmp": [
+      {
+       "w": "pasa sarx hōs chortos",
+       "note": "第 24–25 节引的是旧约《以赛亚书》40:6–8，照的是古希腊文译本的字句。《雅各书》1:10–11 用了同一个比方。",
+       "en": "Verses 24–25 quote Isaiah 40:6–8 in the wording of the old Greek version. James 1:10–11 uses the same image."
+      }
+     ]
+    },
+    {
+     "h": "4dad1d64",
+     "en": "but the word of the Lord abides forever.\" And this is the word that was proclaimed as good news to you."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Living Stones, God’s People; Submission and Suffering",
+   "no": 2,
+   "intro": "Peter says that believers come to Christ, the \"living stone,\" and are themselves built like living stones into a spiritual house; they are now a chosen race, God’s own people. Then, on life among unbelievers: keep your conduct good; submit, for the Lord’s sake, to emperor and governors; household slaves are to submit even to harsh masters, because Christ suffered without reviling and left them an example.",
+   "verses": [
+    {
+     "h": "45ac4f11",
+     "en": "Therefore, putting off all malice and all deceit and pretenses and envies and all slanders,"
+    },
+    {
+     "h": "512c13f2",
+     "en": "like newborn infants long for the pure milk of the word, so that by it you may grow up into salvation,",
+     "cmp": [
+      {
+       "w": "to logikon adolon gala",
+       "note": "logikos 和「话」（logos）同根，可以理解成「属于话语的」（指上帝的话，白话和英文），也可以理解成「属灵的、属理性的」，和合本取后一种（「灵奶」）。《罗马书》12:1 用了同一个词。",
+       "en": "Logikos is related to logos (\"word\") and can be taken as \"of the word\" (God's word; so the Chinese and English here) or as \"spiritual, rational,\" which the Union Version follows with língnǎi (\"spiritual milk\"). The same word occurs in Romans 12:1."
+      }
+     ]
+    },
+    {
+     "h": "7ad84f82",
+     "en": "if you have tasted that the Lord is good."
+    },
+    {
+     "h": "93e78965",
+     "en": "Coming to him, a living stone, rejected by people but in God's sight chosen and precious,"
+    },
+    {
+     "h": "e0ea60f4",
+     "en": "you yourselves also, like living stones, are being built up as a spiritual house, to be a holy priesthood, to offer spiritual sacrifices acceptable to God through Jesus Christ."
+    },
+    {
+     "h": "7faa1993",
+     "en": "For it stands in scripture: \"Behold, I lay in Zion a stone, a cornerstone chosen and precious, and the one who believes in him will never be put to shame.\"",
+     "cmp": [
+      {
+       "w": "lithon akrogōniaion",
+       "note": "第 6–8 节连引三处讲「石头」的旧约经文：《以赛亚书》28:16、《诗篇》118:22、《以赛亚书》8:14。《罗马书》9:33 也把第一处和第三处合在一起引。",
+       "en": "Verses 6–8 string together three Old Testament \"stone\" texts: Isaiah 28:16, Psalm 118:22 and Isaiah 8:14. Romans 9:33 also combines the first and third."
+      }
+     ]
+    },
+    {
+     "h": "8abf1e0f",
+     "en": "So the honor is for you who believe; but for those who do not believe, \"The stone that the builders rejected, this has become the head of the corner,\"",
+     "cmp": [
+      {
+       "w": "hymin oun hē timē",
+       "note": "字面是「所以尊贵归你们信的人」。也可以理解成「他（这石头）在你们信的人看来是宝贵的」，和合本取后一种。",
+       "en": "Literally \"to you therefore who believe is the honor.\" It can also be taken as \"to you who believe he is precious,\" which the Union Version follows."
+      }
+     ]
+    },
+    {
+     "h": "3820585f",
+     "en": "and \"A stone of stumbling and a rock of offense.\" They stumble because they disobey the word, to which also they were appointed.",
+     "cmp": [
+      {
+       "w": "eis ho kai etethēsan",
+       "note": "字面是「他们也是被放到这上头的」。被安排的是「不顺从」还是「不顺从的人要绊倒」这个结果，读法不一；白话照字面，不加判断。",
+       "en": "Literally \"to which also they were set.\" Whether what is appointed is their disobedience or the stumbling that follows disobedience is read both ways; the translations keep the wording and do not decide."
+      }
+     ]
+    },
+    {
+     "h": "7a6eae6d",
+     "en": "But you are a chosen race, a royal priesthood, a holy nation, a people for his possession, so that you may proclaim the excellencies of him who called you out of darkness into his marvelous light.",
+     "cmp": [
+      {
+       "w": "basileion hierateuma",
+       "note": "这几个称呼原是旧约里对以色列说的话（《出埃及记》19:5–6、《以赛亚书》43:20–21），这里用在收信的信徒身上。basileion 可以是形容词（「君王的祭司团」），也可以单独成词（「王的家、祭司团」）。",
+       "en": "These titles were first spoken to Israel in the Old Testament (Exodus 19:5–6; Isaiah 43:20–21) and are here applied to the readers. Basileion can be an adjective (\"royal priesthood\") or a noun on its own (\"a king's house, a priesthood\")."
+      }
+     ]
+    },
+    {
+     "h": "2ad38796",
+     "en": "Once you were not a people, but now you are God's people; you had not received mercy, but now you have received mercy."
+    },
+    {
+     "h": "28aa923e",
+     "en": "Beloved, I urge you as aliens and sojourners to abstain from the fleshly desires, which wage war against the soul,"
+    },
+    {
+     "h": "72f37d1d",
+     "en": "keeping your conduct among the nations good, so that, in the very thing in which they speak against you as evildoers, they may from your good works, as they observe them, glorify God on the day of visitation.",
+     "cmp": [
+      {
+       "w": "en hēmera episkopēs",
+       "note": "字面是「察看的日子」，指上帝亲自来察看世人的时候：可以是末日的审判，也可以是这些人蒙上帝眷顾而回转的那一天。",
+       "en": "Literally \"on the day of visitation,\" the time when God comes to inspect: either the final judgment or the day when these people are themselves visited by God and turn to him."
+      }
+     ]
+    },
+    {
+     "h": "10fc7f84",
+     "en": "Be subject for the Lord's sake to every human institution, whether to the emperor as supreme,",
+     "cmp": [
+      {
+       "w": "pasē anthrōpinē ktisei",
+       "note": "ktisis 在别处都是「受造之物」，所以这里也可以读成「每一个受造的人」；通行的读法是「人设立的一切制度」，和合本、白话、英文都取这一种。",
+       "en": "Elsewhere ktisis means \"creature, creation,\" so the phrase can also be read \"every human creature\"; the usual reading is \"every human institution,\" followed by the Union Version and the translations here."
+      }
+     ]
+    },
+    {
+     "h": "e4af6f74",
+     "en": "or to governors as sent by him for the punishment of evildoers and the praise of those who do good."
+    },
+    {
+     "h": "e0f98f02",
+     "en": "For such is the will of God, that by doing good you should silence the ignorance of foolish people."
+    },
+    {
+     "h": "72475372",
+     "en": "Live as free people, yet not using your freedom as a covering for evil, but as slaves of God."
+    },
+    {
+     "h": "af7791a8",
+     "en": "Honor everyone. Love the brotherhood. Fear God. Honor the emperor."
+    },
+    {
+     "h": "b2351a7a",
+     "en": "Household slaves, be subject to your masters with all fear, not only to the good and gentle but also to the crooked.",
+     "cmp": [
+      {
+       "w": "hoi oiketai",
+       "note": "这个词指家里的仆役，在当时多半是奴隶。「敬畏」的对象可以是主人，也可以是上帝（参看第 17 节「敬畏上帝」）；白话照原文不点明。",
+       "en": "The word means household servants, who at that time were mostly slaves. The \"fear\" can be directed to the masters or to God (compare \"fear God\" in verse 17); the translations leave it open as the Greek does."
+      }
+     ]
+    },
+    {
+     "h": "b513023e",
+     "en": "For this is a gracious thing, if because of consciousness of God someone endures sorrows while suffering unjustly.",
+     "cmp": [
+      {
+       "w": "touto gar charis",
+       "note": "字面是「这是恩典」，和别处译「恩典」的是同一个词；这里的意思是「上帝所喜悦、称许的事」。第 20 节末尾同。",
+       "en": "Literally \"this is grace,\" the same word translated \"grace\" elsewhere; here it means something that wins God's favor. So also at the end of verse 20."
+      }
+     ]
+    },
+    {
+     "h": "b020b8e3",
+     "en": "For what credit is it if, when you sin and are beaten, you endure? But if when you do good and suffer you endure, this is a gracious thing with God."
+    },
+    {
+     "h": "ffcaec1f",
+     "en": "For to this you were called, because Christ also suffered for you, leaving you an example so that you might follow in his footsteps."
+    },
+    {
+     "h": "56fa7ba3",
+     "en": "He committed no sin, nor was deceit found in his mouth.",
+     "cmp": [
+      {
+       "w": "hos hamartian ouk epoiēsen",
+       "note": "第 22–25 节的话大半取自旧约《以赛亚书》第 53 章（53:9、53:4–6、53:12），那一章讲一位替人受苦的「仆人」。",
+       "en": "The wording of verses 22–25 is largely drawn from Isaiah 53 (53:9, 53:4–6, 53:12), the chapter about a \"servant\" who suffers for others."
+      }
+     ]
+    },
+    {
+     "h": "a0adfb4f",
+     "en": "When he was reviled, he did not revile in return; when he suffered, he did not threaten, but handed himself over to the one who judges justly."
+    },
+    {
+     "h": "25470652",
+     "en": "He himself bore our sins in his body on the tree, so that we, having died to sins, might live to righteousness; by his wound you were healed."
+    },
+    {
+     "h": "ab1174c3",
+     "en": "For you were like sheep going astray, but now you have returned to the shepherd and overseer of your souls."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Wives and Husbands; Suffering for Doing Right",
+   "no": 3,
+   "intro": "Peter tells wives to submit to their husbands and adorn themselves with conduct, not outward dress, and husbands to honor their wives. Then to all: do not repay evil for evil. Those who suffer for doing right are blessed and should answer for their hope. Christ is the example: put to death, made alive in the spirit, he proclaimed to the spirits in prison and is at God’s right hand.",
+   "verses": [
+    {
+     "h": "2dcfd981",
+     "en": "Likewise, wives, be subject to your own husbands, so that even if some do not obey the word, they may be won without a word through the conduct of their wives,",
+     "cmp": [
+      {
+       "w": "homoiōs … hypotassomenai",
+       "note": "「照样」接的是 2:13「要顺服」、2:18「作家仆的要顺服」，用的是同一个动词。这一段（2:18–3:7）本站照原文译，不缓和，也不加评论。",
+       "en": "\"Likewise\" picks up \"be subject\" in 2:13 and 2:18, with the same verb. This site translates the passage (2:18–3:7) as it stands, without softening and without comment."
+      }
+     ]
+    },
+    {
+     "h": "93e06c34",
+     "en": "when they observe your pure conduct in fear."
+    },
+    {
+     "h": "fbccc358",
+     "en": "Let your adornment not be the outward one of braiding hair and putting on gold ornaments or wearing garments,"
+    },
+    {
+     "h": "b4c5feb4",
+     "en": "but the hidden person of the heart, with the imperishable quality of a gentle and quiet spirit, which is very precious in the sight of God."
+    },
+    {
+     "h": "6bf68aff",
+     "en": "For in this way the holy women of former times who hoped in God also used to adorn themselves, being subject to their own husbands,"
+    },
+    {
+     "h": "7c6a6f5b",
+     "en": "as Sarah obeyed Abraham, calling him lord; and you have become her children if you do good and do not fear any terror.",
+     "cmp": [
+      {
+       "w": "kyrion auton kalousa",
+       "note": "撒拉称亚伯拉罕为「我主」，见旧约《创世记》18:12。",
+       "en": "Sarah speaks of Abraham as \"my lord\" in Genesis 18:12."
+      }
+     ]
+    },
+    {
+     "h": "d7c00a4b",
+     "en": "Likewise, husbands, live with your wives according to knowledge, showing honor to the female as to the weaker vessel, as also fellow heirs of the grace of life, so that your prayers may not be hindered.",
+     "cmp": [
+      {
+       "w": "hōs asthenesterō skeuei tō gynaikeiō",
+       "note": "字面是「当作比较软弱的器皿，就是女性的」。「器皿」是当时对人或人的身体的一种说法；「软弱」多半理解成体力上的。和合本没有译出「器皿」，写成「因他比你软弱」。",
+       "en": "Literally \"as to a weaker vessel, the female one.\" \"Vessel\" was a way of speaking of a person or of the body; the weakness is mostly understood as physical. The Union Version does not render \"vessel\" and writes simply \"because she is weaker than you.\""
+      }
+     ]
+    },
+    {
+     "h": "2dd2fefc",
+     "en": "Finally, all of you be like-minded, sympathetic, loving as brothers, tenderhearted, humble-minded,"
+    },
+    {
+     "h": "fd1673b8",
+     "en": "not repaying evil for evil or insult for insult, but on the contrary blessing, because to this you were called, so that you might inherit a blessing."
+    },
+    {
+     "h": "c3a4d2a6",
+     "en": "For \"The one who wants to love life and see good days, let him keep his tongue from evil and his lips from speaking deceit;"
+    },
+    {
+     "h": "b74b26c5",
+     "en": "let him turn away from evil and do good; let him seek peace and pursue it."
+    },
+    {
+     "h": "14c35718",
+     "en": "For the eyes of the Lord are on the righteous, and his ears are open to their petition; but the face of the Lord is against those who do evil.\""
+    },
+    {
+     "h": "09dc5fa0",
+     "en": "And who is there to harm you if you become zealous for what is good?"
+    },
+    {
+     "h": "9adbb6eb",
+     "en": "But even if you should suffer for righteousness' sake, you are blessed. Do not fear their fear, nor be troubled,",
+     "cmp": [
+      {
+       "w": "ton de phobon autōn mē phobēthēte",
+       "note": "字面是「不要怕他们的怕」，取自旧约《以赛亚书》8:12。可以理解成「不要怕他们的恐吓」（白话、和合本），也可以理解成「不要怕他们所怕的」。英文照字面。",
+       "en": "Literally \"do not fear their fear,\" taken from Isaiah 8:12. It can mean \"do not fear their threats\" (so the Chinese and the Union Version) or \"do not fear what they fear.\" The English keeps the literal wording."
+      }
+     ]
+    },
+    {
+     "h": "61c7a15f",
+     "en": "but in your hearts sanctify Christ as Lord, always ready to make a defense to everyone who asks you for an account of the hope that is in you,",
+     "cmp": [
+      {
+       "w": "kyrion de ton Christon hagiasate",
+       "note": "可以读成「尊基督为主、为圣」（白话和英文），也可以读成「尊主基督为圣」（和合本）。这句话仿的是《以赛亚书》8:13「要尊万军之主为圣」。",
+       "en": "It can be read \"sanctify Christ as Lord\" (so the Chinese and English here) or \"sanctify the Lord Christ\" (so the Union Version). The sentence echoes Isaiah 8:13, \"the Lord of hosts, him you shall sanctify.\""
+      }
+     ]
+    },
+    {
+     "h": "65ee13a4",
+     "en": "yet with gentleness and fear, having a good conscience, so that in the very thing in which you are spoken against, those who revile your good conduct in Christ may be put to shame."
+    },
+    {
+     "h": "bce27fd3",
+     "en": "For it is better to suffer for doing good, if the will of God should so will, than for doing evil."
+    },
+    {
+     "h": "2c6c3cfc",
+     "en": "For Christ also suffered once for sins, the righteous for the unrighteous, so that he might bring you to God, having been put to death in the flesh but made alive in the spirit,",
+     "cmp": [
+      {
+       "w": "thanatōtheis men sarki zōopoiētheis de pneumati",
+       "note": "「肉体」和「灵」在原文是两个并列的词，没有介词。通行的读法有两种：「在肉体的范围里被处死，在灵的范围里活过来」（白话和英文），或「被处死是在肉身，活过来是借着（圣）灵」。和合本写「按着肉体说……按着灵性说」。",
+       "en": "\"Flesh\" and \"spirit\" are two parallel words without prepositions. Two readings are common: \"put to death in the sphere of the flesh, made alive in the sphere of the spirit\" (so the Chinese and English here), or \"put to death in the body, made alive by the Spirit.\""
+      }
+     ]
+    },
+    {
+     "h": "ebd4480a",
+     "en": "in which also he went and made proclamation to the spirits in prison,",
+     "cmp": [
+      {
+       "w": "tois en phylakē pneumasin poreutheis ekēryxen",
+       "note": "第 19–20 节是新约里最难解的地方之一，本站照字面译，不取哪一种解释。历来的读法主要有三种：基督死后去向洪水时代死去的人的灵宣告；基督向被囚禁的、从前悖逆的灵体（天使一类）宣告自己得胜；基督的灵在挪亚的日子借着挪亚向当时的人传讲，那些人如今在监牢里。",
+       "en": "Verses 19–20 are among the hardest in the New Testament; this site translates them literally and adopts no interpretation. Three main readings exist: after his death Christ made proclamation to the spirits of people who died in the flood; Christ announced his victory to imprisoned rebellious spirit beings (angelic powers); or the spirit of Christ preached through Noah to Noah's contemporaries, who are now in prison."
+      }
+     ]
+    },
+    {
+     "h": "ba1fcbfc",
+     "en": "who formerly disobeyed, when the patience of God waited in the days of Noah while the ark was being built, in which a few, that is, eight souls, were brought safely through water.",
+     "cmp": [
+      {
+       "w": "diesōthēsan di’ hydatos",
+       "note": "可以读成「经过水而得救」，也可以读成「借着水得救」（和合本）。洪水和方舟的事见旧约《创世记》第 6–8 章；八个人是挪亚夫妇、三个儿子和三个儿媳。",
+       "en": "It can be read \"were brought safely through the water\" or \"were saved by means of water\" (so the Union Version). The flood and the ark are in Genesis 6–8; the eight are Noah and his wife, their three sons and the sons' wives."
+      }
+     ]
+    },
+    {
+     "h": "f9334588",
+     "en": "Baptism, which corresponds to this, now saves you also, not a removal of dirt from the flesh but an appeal to God for a good conscience, through the resurrection of Jesus Christ,",
+     "cmp": [
+      {
+       "w": "syneidēseōs agathēs eperōtēma eis theon",
+       "note": "eperōtēma 在新约里只见这一处，可以是「恳求」（向上帝求一个无愧的良心，白话和英文），也可以是「许诺、立约时的应答」（凭着无愧的良心向上帝许诺）。两种读法都通行。",
+       "en": "Eperōtēma occurs only here in the New Testament. It can mean \"appeal\" (an appeal to God for a good conscience; so the Chinese and English here) or \"pledge,\" the answer given in making an agreement (a pledge to God from a good conscience). Both readings are common."
+      }
+     ]
+    },
+    {
+     "h": "90f7811a",
+     "en": "who is at the right hand of God, having gone into heaven, with angels and authorities and powers made subject to him."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Living for God’s Will; Suffering for the Name of Christ",
+   "no": 4,
+   "intro": "Since Christ suffered in the flesh, Peter says, arm yourselves with the same mind and no longer live in the excesses of the nations; they slander you, but they will give account to the judge. The end of all things is near, so pray, and love and serve one another. Do not be surprised or ashamed to suffer for the name of Christ; entrust yourselves to the Creator.",
+   "verses": [
+    {
+     "h": "ad38c328",
+     "en": "Since therefore Christ suffered in the flesh, arm yourselves also with the same way of thinking, for the one who has suffered in the flesh has ceased from sin,",
+     "cmp": [
+      {
+       "w": "ho pathōn sarki pepautai hamartias",
+       "note": "「在肉身受过苦的人已经和罪断绝」指谁，读法不一：泛指为信受苦的人，指受了洗、算是和基督同死的人，或指基督自己。白话照字面。",
+       "en": "Who \"the one who has suffered in the flesh\" is, is read differently: anyone who suffers for the faith, the baptized person who has died with Christ, or Christ himself. The translations keep the wording."
+      }
+     ]
+    },
+    {
+     "h": "c0cdf2de",
+     "en": "so as to live the remaining time in the flesh no longer by human desires but by the will of God."
+    },
+    {
+     "h": "b0e4ee1b",
+     "en": "For the time that is past is sufficient for having done what the nations want, having walked in acts of debauchery, lusts, drunkenness, revelries, drinking parties and lawless idolatries."
+    },
+    {
+     "h": "f466b403",
+     "en": "In this they are surprised that you do not run with them into the same flood of dissipation, and they slander you;"
+    },
+    {
+     "h": "65ea7049",
+     "en": "they will give an account to him who is ready to judge the living and the dead."
+    },
+    {
+     "h": "5f6be85c",
+     "en": "For to this end the gospel was proclaimed also to the dead, so that though judged in the flesh according to human standards, they might live in the spirit according to God.",
+     "cmp": [
+      {
+       "w": "kai nekrois euēngelisthē",
+       "note": "「死人」指谁，通行的读法有三种：生前听了福音、如今已经死去的信徒；3:19 说的那些「在监牢里的灵」；灵性上死了的人。白话照字面写「死人」，不取哪一种。",
+       "en": "Who \"the dead\" are is read in three common ways: believers who heard the gospel while alive and have since died; the \"spirits in prison\" of 3:19; or the spiritually dead. The translations keep the literal \"the dead\" and adopt none of these."
+      }
+     ]
+    },
+    {
+     "h": "d89b5437",
+     "en": "The end of all things has drawn near. Therefore be sober-minded and alert for the sake of prayers."
+    },
+    {
+     "h": "729ab819",
+     "en": "Above all, have earnest love for one another, because love covers a multitude of sins.",
+     "cmp": [
+      {
+       "w": "agapē kalyptei plēthos hamartiōn",
+       "note": "这句话出自旧约《箴言》10:12；《雅各书》5:20 也用了「遮盖许多的罪」。",
+       "en": "The saying goes back to Proverbs 10:12; James 5:20 also has \"cover a multitude of sins.\""
+      }
+     ]
+    },
+    {
+     "h": "4aecf3e3",
+     "en": "Be hospitable to one another without grumbling."
+    },
+    {
+     "h": "b1e1420b",
+     "en": "As each has received a gift, use it to serve one another, as good stewards of the varied grace of God:"
+    },
+    {
+     "h": "9e18089a",
+     "en": "if anyone speaks, as speaking oracles of God; if anyone serves, as from the strength that God supplies, so that in all things God may be glorified through Jesus Christ, to whom belong the glory and the might forever and ever. Amen."
+    },
+    {
+     "h": "2f24afde",
+     "en": "Beloved, do not be surprised at the fiery ordeal among you, which is coming upon you to test you, as though something strange were happening to you,"
+    },
+    {
+     "h": "c9ee8753",
+     "en": "but rejoice insofar as you share in the sufferings of Christ, so that you may also rejoice and be glad at the revelation of his glory."
+    },
+    {
+     "h": "8c1f5f13",
+     "en": "If you are insulted for the name of Christ, you are blessed, because the Spirit of glory and of God rests upon you."
+    },
+    {
+     "h": "63679f10",
+     "en": "For let none of you suffer as a murderer or a thief or an evildoer, or as a meddler in others' affairs;",
+     "cmp": [
+      {
+       "w": "allotriepiskopos",
+       "note": "这个词在现存的希腊文献里这是头一次出现，字面是「察看别人的事的人」，确切意思不明；通行的理解是「好管闲事的」，也有人理解成「侵吞别人财物的」。",
+       "en": "This is the first known occurrence of the word in Greek. Literally \"an overseer of what belongs to others\"; its exact sense is uncertain. It is usually taken as \"meddler,\" though some take it as one who misappropriates others' property."
+      }
+     ]
+    },
+    {
+     "h": "68ae37d6",
+     "en": "but if as a Christian, let him not be ashamed, but let him glorify God in this name.",
+     "cmp": [
+      {
+       "w": "Christianos",
+       "note": "「基督徒」这个叫法在新约里只出现三次（这里和《使徒行传》11:26、26:28），起初是外人对信耶稣的人的称呼。",
+       "en": "The name \"Christian\" occurs only three times in the New Testament (here and Acts 11:26; 26:28) and began as outsiders' name for believers in Jesus."
+      }
+     ]
+    },
+    {
+     "h": "2a7116d4",
+     "en": "For it is the time for the judgment to begin from the house of God; and if it is first from us, what will be the end of those who disobey the gospel of God?"
+    },
+    {
+     "h": "91aa22f8",
+     "en": "And if the righteous one is scarcely saved, where will the ungodly and the sinner appear?",
+     "cmp": [
+      {
+       "w": "ei ho dikaios molis sōzetai",
+       "note": "这一节是旧约《箴言》11:31 在古希腊文译本里的字句，原文没有标明是引语。",
+       "en": "This verse is Proverbs 11:31 in the wording of the old Greek version; the Greek does not mark it as a quotation."
+      }
+     ]
+    },
+    {
+     "h": "a5215ffb",
+     "en": "Therefore let those also who suffer according to the will of God entrust their souls to a faithful Creator while doing good."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · To Elders and the Young; Closing Greetings",
+   "no": 5,
+   "intro": "As a fellow elder Peter urges the elders to shepherd God’s flock willingly, not for gain, as examples. The younger are to submit to the older, and all are to be humble and cast their anxiety on God. Stay alert, resist the devil, a roaring lion; after a little suffering God will strengthen you. He closes by naming Silvanus and sending greetings from the church \"in Babylon\" and from Mark.",
+   "verses": [
+    {
+     "h": "962b6e1b",
+     "en": "So I exhort the elders among you, as a fellow elder and a witness of the sufferings of Christ, and also a sharer in the glory that is going to be revealed:"
+    },
+    {
+     "h": "5ee2298c",
+     "en": "shepherd the flock of God that is among you, exercising oversight not under compulsion but willingly, as God would have it; not for shameful gain but eagerly;"
+    },
+    {
+     "h": "1b63ad09",
+     "en": "not as lording it over those allotted to you, but being examples to the flock."
+    },
+    {
+     "h": "a0caa728",
+     "en": "And when the chief Shepherd appears, you will receive the unfading crown of glory."
+    },
+    {
+     "h": "699dfcb1",
+     "en": "Likewise, you who are younger, be subject to the elders. And all of you, clothe yourselves with humility toward one another, because \"God opposes the proud, but gives grace to the humble.\"",
+     "cmp": [
+      {
+       "w": "presbyterois",
+       "note": "和第 1 节的「长老」是同一个词。这里可以指年纪大的人（白话、和合本），也可以指教会的长老；英文用的词两种意思都留着。引的话出自旧约《箴言》3:34，《雅各书》4:6 引了同一句。",
+       "en": "The same word as \"elders\" in verse 1. Here it can mean older people (so the Chinese and the Union Version) or the church's elders; the English \"elders\" leaves both open. The quotation is Proverbs 3:34, which James 4:6 also quotes."
+      }
+     ]
+    },
+    {
+     "h": "5853dafe",
+     "en": "Humble yourselves therefore under the mighty hand of God, so that he may exalt you in due time,"
+    },
+    {
+     "h": "98e3a4bf",
+     "en": "casting all your anxiety on him, because he cares about you."
+    },
+    {
+     "h": "27044892",
+     "en": "Be sober, be watchful. Your adversary the devil walks about like a roaring lion, seeking someone to devour."
+    },
+    {
+     "h": "4a17182d",
+     "en": "Resist him, firm in the faith, knowing that the same kinds of sufferings are being accomplished in your brotherhood in the world."
+    },
+    {
+     "h": "6ba89645",
+     "en": "And the God of all grace, who called you to his eternal glory in Christ, after you have suffered a little while, will himself restore, confirm, strengthen and establish you."
+    },
+    {
+     "h": "b9be4f95",
+     "en": "To him be the might forever and ever. Amen."
+    },
+    {
+     "h": "cf5befde",
+     "en": "Through Silvanus, the faithful brother as I regard him, I have written to you briefly, exhorting and testifying that this is the true grace of God; stand firm in it.",
+     "cmp": [
+      {
+       "w": "dia Silouanou",
+       "note": "字面是「经由西拉瓦诺」。可以指由他执笔代写，也可以指由他把信送去；和合本取后一种（「转交」），白话写「托」，两种意思都留着。",
+       "en": "Literally \"through Silvanus.\" It can mean that he did the writing or that he carried the letter; the Union Version takes the second. The Chinese tuō (\"entrusted to\") and the English \"through\" leave both open."
+      }
+     ]
+    },
+    {
+     "h": "07c4c0ec",
+     "en": "She who is in Babylon, chosen together with you, greets you, and so does Mark my son.",
+     "cmp": [
+      {
+       "w": "hē en Babylōni syneklektē",
+       "note": "巴比伦是旧约里灭了耶路撒冷、掳走犹太人的帝国的都城。多数人认为这里是罗马城的代称（《启示录》也这样用）；也有人认为就是指两河流域的巴比伦。马可，传统上认为就是《使徒行传》里的约翰马可，也是《马可福音》归在他名下的那一位。",
+       "en": "Babylon was the capital of the empire that destroyed Jerusalem and exiled the Jews in the Old Testament. Most take it here as a cipher for Rome (as in Revelation); some take it as Babylon in Mesopotamia. Mark is traditionally identified with John Mark of Acts, to whom the Gospel of Mark is ascribed."
+      }
+     ]
+    },
+    {
+     "h": "d7760751",
+     "en": "Greet one another with a kiss of love. Peace to all of you who are in Christ."
+    }
+   ]
+  }
+ ],
+ "title": "The First Letter of Peter",
+ "summary": "A letter in the name of the apostle Peter to believers scattered across what is now Turkey, who were being slandered and made to suffer for their faith: it reminds them of the hope they have been given and tells them how to live among unbelievers and how to bear suffering. 5 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一封信，写给散在今土耳其北部和西部几个地区的信徒。他们因为信了耶稣，不再跟着周围的人照旧过日子，就被人看作怪人、被毁谤，有的还吃了苦头。信从头到尾在做两件事：提醒他们已经得着的盼望有多大，告诉他们在这样的处境里该怎样做人。用的是当时通行的希腊文，全信 5 章。"
+  },
+  {
+   "q": "谁写给谁",
+   "a": "信的开头自称「彼得，耶稣基督的使徒」，就是福音书里耶稣十二个门徒中带头的那一位；结尾说信是托西拉写的，从「巴比伦」发出，多数人认为那是罗马城的代称。传统上认为是彼得晚年在罗马写的，约在公元 60 年代前半。也有不少学者认为是他身后的人用他的名义写的，年代在公元 70 到 90 年代，理由之一是信的希腊文相当讲究。收信人从内容看多半是外族人（信里说他们从前「无知」、过着外族人的日子），但信里用了许多本来说以色列的话来称呼他们：「散居的」「寄居的」「蒙拣选的族类」「上帝的子民」。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "信里说的苦，多半不是官府有计划的迫害，而是邻居、家人、主人的排挤、辱骂和诬告：信徒不再参加拜偶像的宴饮，别人就「觉得奇怪，毁谤你们」（4:4）。当时的家是一个大家庭，一家之主管着妻子、儿女和奴仆；妻子或奴仆自己信了另一个神，会被看作不守本分。信里对家仆、妻子、丈夫各说了一段话，就是在这个处境里说的。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是句子长，一句话常常跨好几节，本站拆短了，但一节仍对一节。二是引旧约很多，而且常常不说明是引的，本站在那一节下面注了出处。三是有几段历来争论很大：第 2 章末到第 3 章初叫家仆顺服主人、妻子顺服丈夫，本站照原文译，不缓和、不加强、不评论；第 3 章第 19–20 节说基督「去向监牢里的灵宣告」，第 4 章第 6 节说「福音也传给了死人」，这两处到底指什么，自古就有好几种读法，本站照字面译，把几种读法列在那一节下面，不作判断。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在信里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "寄居的、客旅",
+     "住在别人地方的外来人。信里用来说信徒在这个世界上的处境。"
+    ],
+    [
+     "盼望",
+     "信里指对上帝将来要成就的事的确信，不是「但愿如此」的意思。"
+    ],
+    [
+     "显现",
+     "指耶稣基督再来、让所有人看见的时候。"
+    ],
+    [
+     "试炼",
+     "考验人的难处。信里把它比作火炼金子。"
+    ],
+    [
+     "受苦",
+     "信里出现十几次，既说基督受的苦，也说信徒因为信而受的苦。"
+    ],
+    [
+     "顺服",
+     "把自己放在别人的权柄之下。信里对所有人、家仆、妻子、年轻人各用了一次。"
+    ],
+    [
+     "品行",
+     "平日怎样过日子、怎样待人。信里要信徒靠好的品行回应毁谤。"
+    ],
+    [
+     "恩典",
+     "上帝白白给的好意。"
+    ],
+    [
+     "外族人",
+     "不是犹太人的人；这封信里实际指不信的人。"
+    ],
+    [
+     "圣洁",
+     "分别出来归上帝，和一般人过得不一样。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全信不长，可以从头读。大致分三段：1:1–2:10 讲信徒得着了什么、如今是什么人；2:11–4:11 讲在不信的人当中怎样生活，包括对家仆、妻子、丈夫说的话；4:12–5:14 再讲受苦，并嘱咐长老和年轻人。想先读最常被引用的话，看 2:9–10、3:15、5:7。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "It is a letter to believers scattered over several regions in the north and west of what is now Turkey. Because they had come to believe in Jesus and no longer lived as their neighbors did, they were regarded as odd, were slandered, and some were made to suffer. The letter does two things throughout: it reminds them how great a hope they have been given, and it tells them how to conduct themselves in such a situation. It is written in the common Greek of the time and has 5 chapters."
+  },
+  {
+   "q": "Who wrote it, and to whom",
+   "a": "The opening names the writer as \"Peter, an apostle of Jesus Christ,\" the leading figure among the twelve disciples in the Gospels; the close says it was written through Silvanus and sent from \"Babylon,\" which most take as a cipher for Rome. Tradition holds that Peter wrote it in Rome late in his life, in the early 60s CE. Many scholars think it was written in his name after his death, in the 70s to 90s, one reason being the polished Greek. The contents suggest that most of the readers were Gentiles (it speaks of their former \"ignorance\" and their life as the nations live), yet it addresses them in language first used of Israel: \"the Dispersion,\" \"sojourners,\" \"a chosen race,\" \"God's people.\""
+  },
+  {
+   "q": "The setting",
+   "a": "The suffering in view is mostly not organized persecution by the authorities but exclusion, insult and accusation from neighbors, family members and masters: the believers no longer joined in the feasts held for the gods, and others were \"surprised … and slander you\" (4:4). A household then was a large unit in which the head ruled wife, children and slaves; a wife or slave who took up another god on her or his own could be seen as stepping out of line. The passages addressed to household slaves, wives and husbands are spoken into that situation."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, the sentences are long and often run across several verses; the translation breaks them up but keeps verse for verse. Second, the Old Testament is quoted often, frequently without saying so; the source is noted under the verse. Third, several passages have long been disputed. From the end of chapter 2 into chapter 3 household slaves are told to submit to masters and wives to husbands; this is translated as written, neither softened nor sharpened, without comment. Chapter 3:19–20 says Christ \"made proclamation to the spirits in prison,\" and 4:6 says \"the gospel was proclaimed also to the dead\"; what these mean has been read in several ways since antiquity, and this site translates literally, lists the readings under the verse and does not decide."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the letter. The glosses are only the shortest common explanations.",
+   "terms": [
+    [
+     "sojourners, aliens",
+     "Outsiders living in someone else's land. The letter uses the words for the believers' position in the world."
+    ],
+    [
+     "hope",
+     "In the letter, confidence about what God will do, not a mere wish."
+    ],
+    [
+     "revelation",
+     "The time when Jesus Christ comes again and is seen by all."
+    ],
+    [
+     "trials",
+     "Hardships that test a person. The letter compares them to fire refining gold."
+    ],
+    [
+     "suffering",
+     "Used more than a dozen times, both of what Christ suffered and of what believers suffer for their faith."
+    ],
+    [
+     "be subject",
+     "To place oneself under another's authority. The letter says it once each to everyone, to household slaves, to wives and to the young."
+    ],
+    [
+     "conduct",
+     "How one lives and treats others day to day. Believers are to answer slander by good conduct."
+    ],
+    [
+     "grace",
+     "God's favor, freely given."
+    ],
+    [
+     "the nations",
+     "Non-Jews; in this letter, in effect, unbelievers."
+    ],
+    [
+     "holy",
+     "Set apart for God, living differently from others."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The letter is short and can be read straight through. It falls roughly into three parts: 1:1–2:10 on what believers have received and who they now are; 2:11–4:11 on how to live among unbelievers, including the words to household slaves, wives and husbands; 4:12–5:14 on suffering again, with instructions to elders and the young. For the most quoted lines, see 2:9–10, 3:15 and 5:7."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。有两种通行读法的地方，正文取一种，另一种写在那一节下面。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名地名跟和合本走；和合本的「外邦人」本站写「外族人」，「灵魂」本站多写「性命」，「仆人」在原文是「奴仆」的地方写「奴仆」「家仆」。",
+  "这是一封信，全篇是写信的人在说话，所以译文整篇不加引号，只有引旧约的地方才用。信里有好些话取自旧约却没有标明（如 2:22–25 取自《以赛亚书》第 53 章，4:18 是《箴言》11:31），本站只在明说「经上写着」或整段照引的地方加引号，其余在那一节下面注明出处。",
+  "底本与和合本不同的几处：3:18 底本是「把你们带到上帝面前」，和合本是「我们」；5:5 底本没有「彼此顺服」的「顺服」；5:10 底本多一个动词「给你们立稳根基」；3:15–16 的分节，「带着温柔和敬畏」底本在第 16 节开头，和合本在第 15 节末。第 2:18–3:7 对家仆、妻子、丈夫说的话，和 3:19–20、4:6 那两处难解的经文，本站都照原文字面译，没有缓和，也没有替读者选一种解释。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. Where there are two common readings the translation follows one in the text and gives the other under that verse. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God Shén; this site’s plain Chinese writes Shàngdì. Names follow the Union Version. Where the Union Version writes línghún (\"soul\") this site mostly writes xìngmìng (\"life\"), and where it writes púrén (\"servant\") for words that mean slave or household slave, this site says so.",
+  "This is a letter, the writer speaking throughout, so the translation puts no quotation marks around it; they appear only where the Old Testament is quoted. A good deal of Old Testament wording is used without being marked (2:22–25 draws on Isaiah 53; 4:18 is Proverbs 11:31); quotation marks are used only where the letter says \"it is written\" or quotes a whole passage, and elsewhere the source is given under the verse.",
+  "Places where the Greek edition and the Union Version differ: in 3:18 the edition reads \"bring you to God\" where the Union Version has \"us\"; in 5:5 the edition lacks the word \"be subject\" in \"toward one another\"; in 5:10 it has a fourth verb, \"establish\"; and in 3:15–16 \"with gentleness and fear\" opens verse 16 in the edition but closes verse 15 in the Union Version. The words to household slaves, wives and husbands in 2:18–3:7, and the two difficult passages 3:19–20 and 4:6, are translated literally, without softening and without choosing an interpretation for the reader."
+ ]
+}

@@ -1,0 +1,2779 @@
+{
+ "slug": "revelation",
+ "chapters": [
+  {
+   "title": "Chapter 1 · John on Patmos Sees One like a Son of Man",
+   "no": 1,
+   "intro": "God gave Jesus Christ what must soon happen, and an angel showed it to John. John greets the seven churches in Asia, then tells how on Patmos he heard a loud voice, turned, and saw among seven golden lampstands one like a son of man, who tells him to write what he sees. From verse 17 to the end of chapter 3 this figure is speaking.",
+   "verses": [
+    {
+     "h": "5a52ad8c",
+     "en": "The revelation of Jesus Christ, which God gave him to show his servants what must happen soon; and he made it known by sending through his angel to his servant John,",
+     "cmp": [
+      {
+       "w": "Apokalypsis Iēsou Christou",
+       "note": "「启示」原文是 apokalypsis，字面是「揭开」，书名就取自这第一个词。「耶稣基督的启示」可以读成「耶稣基督给的启示」，也可以读成「关于耶稣基督的启示」；白话照原文结构写，不选。",
+       "en": "Apokalypsis, literally \"an uncovering,\" is the first word of the book and gives it its name. \"The revelation of Jesus Christ\" can mean the revelation he gives or the revelation about him; both translations keep the Greek structure and do not choose."
+      }
+     ]
+    },
+    {
+     "h": "ffa89d64",
+     "en": "who testified to the word of God and to the testimony of Jesus Christ, to all that he saw."
+    },
+    {
+     "h": "24e95b3a",
+     "en": "Blessed is the one who reads aloud, and those who hear, the words of the prophecy and keep what is written in it, for the time is near."
+    },
+    {
+     "h": "be9c9a99",
+     "en": "John to the seven churches that are in Asia: grace to you and peace from the one who is and who was and who is coming, and from the seven spirits that are before his throne,",
+     "cmp": [
+      {
+       "w": "ho ōn kai ho ēn kai ho erchomenos",
+       "note": "字面是「那现在在的、那过去在的、那正在来的」。和合本调成「昔在今在以后永在」；原文的次序是今、昔、将来，末一项是「要来」，不是「永在」。",
+       "en": "Literally \"the one being and the one who was and the one coming.\" The Union Version reorders this as \"who was, who is, and who will always be\"; the Greek order is present, past, coming, and the last term is \"coming,\" not \"always being.\""
+      },
+      {
+       "w": "tōn hepta pneumatōn",
+       "note": "「七灵」照原文写。历来有两种读法：一种认为指上帝的灵（七表示完全），一种认为指宝座前的七位天使。",
+       "en": "\"The seven spirits\" is kept as it stands. It has been read either as God’s Spirit (seven for fullness) or as seven angels before the throne."
+      }
+     ]
+    },
+    {
+     "h": "b82e983f",
+     "en": "and from Jesus Christ, the faithful witness, the firstborn of the dead and the ruler of the kings of the earth. To him who loves us and freed us from our sins by his blood,",
+     "cmp": [
+      {
+       "w": "lysanti",
+       "note": "本站的底本是 lysanti「释放」；较晚的许多抄本是 lousanti「洗净」，只差一个字母。和合本译「使我们脱离」，跟的是前一种。",
+       "en": "The edition followed here reads lysanti, \"freed\"; many later manuscripts read lousanti, \"washed,\" one letter different. The Union Version follows the first."
+      }
+     ]
+    },
+    {
+     "h": "6e96a89d",
+     "en": "and made us a kingdom, priests to his God and Father, to him be the glory and the might for ever and ever. Amen.",
+     "cmp": [
+      {
+       "w": "basileian, hiereis",
+       "note": "原文是「一个国度，祭司」两个名词并排。和合本写「成为国民，作……祭司」。",
+       "en": "The Greek sets two nouns side by side: \"a kingdom, priests.\" The Union Version writes \"made us citizens of a kingdom, priests.\""
+      }
+     ]
+    },
+    {
+     "h": "e33acf4f",
+     "en": "Look, he is coming with the clouds, and every eye will see him, even those who pierced him, and all the tribes of the earth will mourn over him. Yes, amen.",
+     "cmp": [
+      {
+       "w": "meta tōn nephelōn",
+       "note": "这一节的话取自旧约《但以理书》7:13（驾云而来）和《撒迦利亚书》12:10（看那被刺的、为他哀哭）。",
+       "en": "The wording draws on Daniel 7:13 (coming with the clouds) and Zechariah 12:10 (looking on the pierced one and mourning)."
+      }
+     ]
+    },
+    {
+     "h": "80b408e0",
+     "en": "“I am the Alpha and the Omega,” says the Lord God, “the one who is and who was and who is coming, the Almighty.”"
+    },
+    {
+     "h": "426f456e",
+     "en": "I, John, your brother and partner in the affliction and kingdom and endurance in Jesus, came to be on the island called Patmos on account of the word of God and the testimony of Jesus.",
+     "cmp": [
+      {
+       "w": "dia ton logon tou theou",
+       "note": "原文只说他「因为上帝的话和耶稣的见证」在岛上，没有说是怎么去的。传统的说法是他因传道被流放到那里。",
+       "en": "The Greek says only that he was on the island \"on account of the word of God and the testimony of Jesus,\" not how he came there. The traditional account is that he was exiled there for his preaching."
+      }
+     ]
+    },
+    {
+     "h": "5e179db5",
+     "en": "I came to be in the spirit on the Lord’s day, and I heard behind me a loud voice like a trumpet",
+     "cmp": [
+      {
+       "w": "en pneumati",
+       "note": "字面是「在灵里」，指他进入一种看见异象的状态。和合本写「被圣灵感动」。4:2 同。",
+       "en": "Literally \"in spirit,\" the state in which he sees the visions. The Union Version writes \"moved by the Holy Spirit.\" The same at 4:2."
+      }
+     ]
+    },
+    {
+     "h": "0a40b39f",
+     "en": "saying, “Write what you see in a scroll and send it to the seven churches: to Ephesus and to Smyrna and to Pergamum and to Thyatira and to Sardis and to Philadelphia and to Laodicea.”"
+    },
+    {
+     "h": "47059075",
+     "en": "And I turned to see the voice that was speaking with me; and having turned I saw seven golden lampstands,"
+    },
+    {
+     "h": "8f5a426a",
+     "en": "and in the midst of the lampstands one like a son of man, clothed in a robe reaching to the feet and girded at the chest with a golden sash.",
+     "cmp": [
+      {
+       "w": "homoion huion anthrōpou",
+       "note": "字面是「像一个人的儿子」，就是样子像人。这个说法出自旧约《但以理书》7:13；福音书里耶稣常自称「人子」。",
+       "en": "Literally \"like a son of man,\" that is, human in appearance. The phrase comes from Daniel 7:13; in the Gospels Jesus often calls himself \"the Son of Man.\""
+      }
+     ]
+    },
+    {
+     "h": "5ee31859",
+     "en": "His head and his hair were white as white wool, as snow, and his eyes were like a flame of fire,"
+    },
+    {
+     "h": "ee4f8feb",
+     "en": "and his feet were like burnished bronze, as if refined in a furnace, and his voice was like the sound of many waters,",
+     "cmp": [
+      {
+       "w": "chalkolibanōi",
+       "note": "这个词只见于这卷书，指一种贵重的铜或铜合金，确切是什么不清楚。白话写「亮铜」。",
+       "en": "The word is found only in this book and names some precious bronze or alloy; exactly what is not known. \"Burnished bronze\" is the usual rendering."
+      }
+     ]
+    },
+    {
+     "h": "acc98630",
+     "en": "and he had in his right hand seven stars, and from his mouth came a sharp two-edged sword, and his face was like the sun shining in its strength."
+    },
+    {
+     "h": "3e360869",
+     "en": "And when I saw him, I fell at his feet as though dead; and he laid his right hand on me, saying, “Do not be afraid. I am the first and the last,",
+     "cmp": [
+      {
+       "w": "Mē phobou",
+       "note": "从这里开引号，到 3:22 才收：第 2、3 章给七个教会的话都是这一位在说。",
+       "en": "The quotation opened here closes only at 3:22: the messages to the seven churches in chapters 2 and 3 are all spoken by this figure."
+      }
+     ]
+    },
+    {
+     "h": "dc76f8c1",
+     "en": "and the living one. I was dead, and look, I am alive for ever and ever, and I have the keys of death and of Hades."
+    },
+    {
+     "h": "2969f5d9",
+     "en": "Write therefore what you saw, and what is, and what is about to happen after this."
+    },
+    {
+     "h": "cab42eb5",
+     "en": "As for the mystery of the seven stars that you saw on my right hand, and the seven golden lampstands: the seven stars are the angels of the seven churches, and the seven lampstands are the seven churches.",
+     "cmp": [
+      {
+       "w": "angeloi tōn hepta ekklēsiōn",
+       "note": "「使者」原文是 angelos，和别处译「天使」的是同一个词。七个教会的 angelos，有人读作各教会在天上的天使，有人读作教会的负责人或送信的人。白话跟和合本写「使者」，英文写 angel。",
+       "en": "The word is angelos, the same word translated \"angel\" elsewhere. The angelos of each church is read by some as its heavenly angel, by others as its leader or a human messenger. The Chinese follows the Union Version with shǐzhě (\"messenger\"); the English keeps \"angel.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · To Ephesus, Smyrna, Pergamum and Thyatira",
+   "no": 2,
+   "intro": "Continuing from chapter 1, the one like a son of man dictates four short messages, to the churches in Ephesus, Smyrna, Pergamum and Thyatira. Each has the same shape: who is speaking, “I know” your strengths and faults, a call to repent or hold fast, and a promise to the one who conquers. He alone speaks throughout; “you” is the church addressed.",
+   "verses": [
+    {
+     "h": "1cd159c1",
+     "en": "To the angel of the church in Ephesus write: ‘These things says the one who holds the seven stars in his right hand, who walks in the midst of the seven golden lampstands:",
+     "cmp": [
+      {
+       "w": "Tōi angelōi",
+       "note": "「使者」原文是 angelos，和「天使」同一个词，见 1:20 的注。这一章还在 1:17 开的引号里面，所以每封信用『』括起来。",
+       "en": "Angelos is the same word as \"angel\"; see the note at 1:20. The chapter stands inside the quotation opened at 1:17, so each message is set in inner quotation marks."
+      }
+     ]
+    },
+    {
+     "h": "6df26e8d",
+     "en": "I know your works, and your toil and your endurance, and that you cannot bear evil people, and you tested those who call themselves apostles and are not, and found them false;"
+    },
+    {
+     "h": "f3e0b0e7",
+     "en": "and you have endurance, and you bore up for the sake of my name, and have not grown weary."
+    },
+    {
+     "h": "71531680",
+     "en": "But I have against you that you have left your first love."
+    },
+    {
+     "h": "68e358cf",
+     "en": "Remember therefore from where you have fallen, and repent and do the first works; but if not, I am coming to you and will move your lampstand from its place, unless you repent."
+    },
+    {
+     "h": "c39b48ed",
+     "en": "But this you have, that you hate the works of the Nicolaitans, which I also hate.",
+     "cmp": [
+      {
+       "w": "tōn Nikolaitōn",
+       "note": "尼哥拉派只在这卷书里提到（这里和第 15 节），主张什么已经无从确知。和合本写「尼哥拉一党人」。",
+       "en": "The Nicolaitans are mentioned only in this book (here and in verse 15); what they taught is no longer known for certain."
+      }
+     ]
+    },
+    {
+     "h": "9750c642",
+     "en": "Let the one who has an ear hear what the Spirit says to the churches. To the one who conquers I will give to eat from the tree of life, which is in the paradise of God.’",
+     "cmp": [
+      {
+       "w": "to pneuma",
+       "note": "原文只是「灵」，没有「圣」字，和合本写「圣灵」。七封信的这一句都一样。",
+       "en": "The Greek has simply \"the Spirit,\" without \"Holy\"; the Union Version writes \"the Holy Spirit.\" The sentence is the same in all seven messages."
+      }
+     ]
+    },
+    {
+     "h": "f57568ee",
+     "en": "And to the angel of the church in Smyrna write: ‘These things says the first and the last, who was dead and came to life:"
+    },
+    {
+     "h": "a4d4d9ad",
+     "en": "I know your affliction and your poverty, but you are rich, and the slander from those who say they are Jews and are not, but are a synagogue of Satan.",
+     "cmp": [
+      {
+       "w": "synagōgē tou Satana",
+       "note": "字面就是「撒旦的会堂」，3:9 又说一次。这是信里对当地一群人的指责，白话照原文译，不缓和也不加重。和合本写「撒但一会的人」。",
+       "en": "Literally \"a synagogue of Satan,\" said again at 3:9. It is the message’s charge against a local group; both translations give it as it stands, neither softened nor sharpened."
+      }
+     ]
+    },
+    {
+     "h": "c273a101",
+     "en": "Do not fear what you are about to suffer. Look, the devil is about to throw some of you into prison so that you may be tested, and you will have affliction for ten days. Be faithful until death, and I will give you the crown of life."
+    },
+    {
+     "h": "5b48fc95",
+     "en": "Let the one who has an ear hear what the Spirit says to the churches. The one who conquers will surely not be harmed by the second death.’",
+     "cmp": [
+      {
+       "w": "tou thanatou tou deuterou",
+       "note": "「第二次死」是什么，这里没有说，要到 20:14、21:8 才说明。",
+       "en": "What \"the second death\" is goes unexplained here; the book says at 20:14 and 21:8."
+      }
+     ]
+    },
+    {
+     "h": "aca4cc23",
+     "en": "And to the angel of the church in Pergamum write: ‘These things says the one who has the sharp two-edged sword:"
+    },
+    {
+     "h": "b4b35aa1",
+     "en": "I know where you live, where the throne of Satan is, and you hold fast my name, and you did not deny my faith even in the days of Antipas, my witness, my faithful one, who was killed among you, where Satan lives.",
+     "cmp": [
+      {
+       "w": "tēn pistin mou",
+       "note": "字面是「我的信」，可以读成「对我的信」（白话取这一种），也可以读成「我的道、我所传的信仰」（和合本写「我的道」）。",
+       "en": "Literally \"my faith\": either \"faith in me\" (taken in the Chinese) or \"the faith that is mine,\" the teaching (so the Union Version)."
+      }
+     ]
+    },
+    {
+     "h": "008b72d8",
+     "en": "But I have a few things against you, that you have there some who hold the teaching of Balaam, who taught Balak to put a stumbling block before the sons of Israel, to eat food sacrificed to idols and to commit sexual immorality.",
+     "cmp": [
+      {
+       "w": "Balaam",
+       "note": "巴兰和巴勒的事见旧约《民数记》22–25 章、31:16。",
+       "en": "For Balaam and Balak see Numbers 22–25 and 31:16."
+      }
+     ]
+    },
+    {
+     "h": "f5e5ecbd",
+     "en": "So you also have some who likewise hold the teaching of the Nicolaitans."
+    },
+    {
+     "h": "337ac7e1",
+     "en": "Repent therefore; but if not, I am coming to you soon and will make war against them with the sword of my mouth."
+    },
+    {
+     "h": "0898c05e",
+     "en": "Let the one who has an ear hear what the Spirit says to the churches. To the one who conquers I will give of the hidden manna, and I will give him a white stone, and on the stone a new name written, which no one knows except the one who receives it.’"
+    },
+    {
+     "h": "b754cf42",
+     "en": "And to the angel of the church in Thyatira write: ‘These things says the Son of God, who has eyes like a flame of fire, and whose feet are like burnished bronze:"
+    },
+    {
+     "h": "1d94e422",
+     "en": "I know your works, and your love and faith and service and endurance, and that your last works are more than the first."
+    },
+    {
+     "h": "243b7e72",
+     "en": "But I have against you that you tolerate the woman Jezebel, who calls herself a prophetess, and teaches and misleads my servants to commit sexual immorality and to eat food sacrificed to idols.",
+     "cmp": [
+      {
+       "w": "Iezabel",
+       "note": "耶洗别是旧约《列王纪》里以色列王亚哈的王后，带头拜别的神。这里多半是拿这个名字称推雅推喇的一个女人，不是她的真名。",
+       "en": "Jezebel is the queen of King Ahab in the books of Kings, who promoted the worship of other gods. Here the name is most likely applied to a woman in Thyatira and is not her real name."
+      }
+     ]
+    },
+    {
+     "h": "dcee2258",
+     "en": "And I gave her time to repent, and she is not willing to repent of her sexual immorality."
+    },
+    {
+     "h": "16313e44",
+     "en": "Look, I am throwing her onto a bed, and those who commit adultery with her into great affliction, unless they repent of her works;",
+     "cmp": [
+      {
+       "w": "eis klinēn",
+       "note": "原文只说「扔在床上」，通常理解成病床。和合本写「病卧在床」。信里的「淫乱」「通奸」可以照字面读，也常被读成比喻（指跟着去拜偶像）；白话照字面译。",
+       "en": "The Greek says only \"onto a bed,\" usually understood as a sickbed. The \"immorality\" and \"adultery\" here can be read literally or, as often, as a figure for joining in idolatry; the translations keep the literal words."
+      }
+     ]
+    },
+    {
+     "h": "67481b68",
+     "en": "and I will kill her children with death. And all the churches will know that I am the one who searches kidneys and hearts, and I will give to each of you according to your works.",
+     "cmp": [
+      {
+       "w": "en thanatōi",
+       "note": "字面是「用死亡杀死」，这个「死亡」常指瘟疫（6:8 同）。「她的儿女」和合本写「他的党类」，原文是「孩子」。「肺腑和心」原文是「肾和心」，古人认为是人的情感和心思所在。",
+       "en": "Literally \"kill with death\"; \"death\" often means pestilence (as at 6:8). \"Her children\" is the Greek; the Union Version writes \"her followers.\" \"Kidneys and hearts\" were thought of as the seat of feeling and thought."
+      }
+     ]
+    },
+    {
+     "h": "e9e64bb7",
+     "en": "But to you I say, to the rest in Thyatira, as many as do not hold this teaching, who have not known the deep things of Satan, as they say: I do not lay on you any other burden;"
+    },
+    {
+     "h": "5b8186f1",
+     "en": "only hold fast what you have until I come."
+    },
+    {
+     "h": "113a1a03",
+     "en": "And the one who conquers and who keeps my works until the end, to him I will give authority over the nations,"
+    },
+    {
+     "h": "af8f7536",
+     "en": "and he will shepherd them with a rod of iron, as vessels of clay are shattered,",
+     "cmp": [
+      {
+       "w": "poimanei",
+       "note": "字面是「牧养」，像牧人拿杖管羊。这句话取自旧约《诗篇》2:9。和合本写「辖管」。",
+       "en": "Literally \"will shepherd,\" as a herdsman rules the flock with his staff. The words come from Psalm 2:9."
+      }
+     ]
+    },
+    {
+     "h": "222b6f56",
+     "en": "as I also have received from my Father; and I will give him the morning star."
+    },
+    {
+     "h": "0a291326",
+     "en": "Let the one who has an ear hear what the Spirit says to the churches.’"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · To Sardis, Philadelphia and Laodicea",
+   "no": 3,
+   "intro": "The last three of the seven messages. Sardis has a name for being alive but is dead and must wake up. Philadelphia has little strength yet has kept his word, and an open door is set before it. Laodicea is neither cold nor hot and thinks itself rich; he will spit it out, yet he stands at the door and knocks. His speech, begun in chapter 1, ends here.",
+   "verses": [
+    {
+     "h": "b1fe22d6",
+     "en": "And to the angel of the church in Sardis write: ‘These things says the one who has the seven spirits of God and the seven stars: I know your works, that you have a name that you are alive, and you are dead."
+    },
+    {
+     "h": "e5ac0f39",
+     "en": "Become watchful, and strengthen the things that remain, which were about to die, for I have not found your works completed before my God."
+    },
+    {
+     "h": "ed9af7f2",
+     "en": "Remember therefore how you have received and heard, and keep it, and repent. If therefore you do not watch, I will come like a thief, and you will surely not know at what hour I will come upon you."
+    },
+    {
+     "h": "805ac591",
+     "en": "But you have a few names in Sardis who have not soiled their garments, and they will walk with me in white, for they are worthy."
+    },
+    {
+     "h": "2665544d",
+     "en": "The one who conquers will thus be clothed in white garments, and I will surely not wipe his name out of the book of life, and I will confess his name before my Father and before his angels."
+    },
+    {
+     "h": "0a291326",
+     "en": "Let the one who has an ear hear what the Spirit says to the churches.’"
+    },
+    {
+     "h": "a2e91184",
+     "en": "And to the angel of the church in Philadelphia write: ‘These things says the holy one, the true one, who has the key of David, who opens and no one will shut, and shuts and no one opens:",
+     "cmp": [
+      {
+       "w": "tēn klein Dauid",
+       "note": "「大卫的钥匙」和后半句取自旧约《以赛亚书》22:22，那里说的是把王宫的钥匙交给一个管家。",
+       "en": "\"The key of David\" and the words that follow come from Isaiah 22:22, where the key of the royal house is given to a steward."
+      }
+     ]
+    },
+    {
+     "h": "388d918b",
+     "en": "I know your works. Look, I have set before you an opened door, which no one is able to shut. I know that you have little power, and yet you kept my word and did not deny my name.",
+     "cmp": [
+      {
+       "w": "idou dedōka",
+       "note": "原文把「看哪……一扇敞开的门」插在「我知道你做的事」和「你力量很小」中间；和合本把它挪到了节末。白话照原文的次序。",
+       "en": "The Greek inserts \"Look … an opened door\" between \"I know your works\" and \"you have little power\"; the Union Version moves it to the end of the verse. The translations keep the Greek order."
+      }
+     ]
+    },
+    {
+     "h": "0bb9ad66",
+     "en": "Look, I am giving some of the synagogue of Satan, of those who say they are Jews and are not, but lie; look, I will make them come and bow down before your feet, and know that I have loved you."
+    },
+    {
+     "h": "40eac1df",
+     "en": "Because you kept the word of my endurance, I also will keep you from the hour of trial that is about to come upon the whole inhabited world, to try those who dwell on the earth.",
+     "cmp": [
+      {
+       "w": "ton logon tēs hypomonēs mou",
+       "note": "字面是「我的忍耐的话」，可以读成「我要人忍耐的吩咐」（白话取这一种），也可以读成「关于我怎样忍耐的道」。「保守你免受」原文是 tērēsō ek，可以指不让他进到试炼里，也可以指在试炼中护住他。",
+       "en": "Literally \"the word of my endurance\": either \"my command to endure\" (taken in the Chinese) or \"the message about my endurance.\" \"Keep you from\" (tērēsō ek) can mean keeping him out of the trial or guarding him through it."
+      }
+     ]
+    },
+    {
+     "h": "fbc1513f",
+     "en": "I am coming soon. Hold fast what you have, so that no one takes your crown."
+    },
+    {
+     "h": "f3ef2c91",
+     "en": "The one who conquers, I will make him a pillar in the temple of my God, and he will surely never go out of it again, and I will write on him the name of my God and the name of the city of my God, the new Jerusalem, which comes down out of heaven from my God, and my new name."
+    },
+    {
+     "h": "0a291326",
+     "en": "Let the one who has an ear hear what the Spirit says to the churches.’"
+    },
+    {
+     "h": "de8de208",
+     "en": "And to the angel of the church in Laodicea write: ‘These things says the Amen, the faithful and true witness, the beginning of God’s creation:",
+     "cmp": [
+      {
+       "w": "hē archē tēs ktiseōs tou theou",
+       "note": "archē 可以是「开头、本源」，也可以是「为首的、统治者」。白话写「本源」，和合本取后一种，写「在神创造万物之上为元首」。",
+       "en": "Archē can mean \"beginning, origin\" or \"ruler, first in rank.\" The English writes \"beginning,\" the Chinese běnyuán (\"origin\"); the Union Version takes the second sense, \"head over all that God created.\""
+      }
+     ]
+    },
+    {
+     "h": "a1a6cad6",
+     "en": "I know your works, that you are neither cold nor hot. Would that you were cold or hot."
+    },
+    {
+     "h": "9383b2f1",
+     "en": "So, because you are lukewarm and neither hot nor cold, I am about to spit you out of my mouth."
+    },
+    {
+     "h": "91507fc2",
+     "en": "Because you say, I am rich and have grown rich and have need of nothing, and you do not know that you are the wretched one, and pitiable and poor and blind and naked,"
+    },
+    {
+     "h": "06aae8ea",
+     "en": "I advise you to buy from me gold refined by fire so that you may be rich, and white garments so that you may be clothed and the shame of your nakedness may not be shown, and salve to anoint your eyes so that you may see."
+    },
+    {
+     "h": "40a529da",
+     "en": "As many as I love, I reprove and discipline; be zealous therefore and repent."
+    },
+    {
+     "h": "4e2cb65f",
+     "en": "Look, I stand at the door and knock; if anyone hears my voice and opens the door, I will come in to him and will eat with him, and he with me."
+    },
+    {
+     "h": "100b33be",
+     "en": "The one who conquers, I will give to him to sit with me on my throne, as I also conquered and sat down with my Father on his throne."
+    },
+    {
+     "h": "0a291326",
+     "en": "Let the one who has an ear hear what the Spirit says to the churches.’”"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · The Throne in Heaven",
+   "no": 4,
+   "intro": "John sees a door open in heaven and a voice calls him up. He sees a throne with one seated on it; around it twenty-four elders, before it seven burning lamps and a sea like glass, and four living creatures full of eyes. The creatures say “Holy” day and night, and the elders fall down and cast their crowns before the throne. The hymns show the seated one is God.",
+   "verses": [
+    {
+     "h": "e11fafac",
+     "en": "After these things I looked, and look, a door opened in heaven, and the first voice that I heard, like a trumpet speaking with me, saying, “Come up here, and I will show you what must happen.” After these things",
+     "cmp": [
+      {
+       "w": "meta tauta",
+       "note": "节末的 meta tauta（这以后）在底本里属于下一句，白话把它放在第 2 节开头；英文照节的分法留在这里。",
+       "en": "The closing meta tauta (\"after these things\") belongs in the edition to the next sentence; the Chinese puts it at the start of verse 2, while the English leaves it where the verse division has it. The Union Version attaches it to \"what must happen.\""
+      }
+     ]
+    },
+    {
+     "h": "7dc42674",
+     "en": "at once I came to be in the spirit; and look, a throne stood in heaven, and on the throne one seated,"
+    },
+    {
+     "h": "3967e47c",
+     "en": "and the one seated was like jasper stone and carnelian in appearance, and around the throne was a rainbow like an emerald in appearance."
+    },
+    {
+     "h": "95ff2ba5",
+     "en": "And around the throne were twenty-four thrones, and on the thrones twenty-four elders seated, clothed in white garments, and on their heads golden crowns.",
+     "cmp": [
+      {
+       "w": "thronoi eikosi tessares",
+       "note": "长老坐的「座位」和上帝的「宝座」在原文是同一个词 thronos。这二十四位长老是谁，书里没有说。",
+       "en": "The elders’ \"thrones\" and God’s \"throne\" are the same word, thronos; the Chinese calls the elders’ seats zuòwèi (\"seats\"). The book does not say who the twenty-four elders are."
+      }
+     ]
+    },
+    {
+     "h": "5ae43088",
+     "en": "And from the throne come flashes of lightning and voices and thunders; and seven lamps of fire were burning before the throne, which are the seven spirits of God,"
+    },
+    {
+     "h": "f0f8c750",
+     "en": "and before the throne something like a sea of glass, like crystal. And in the midst of the throne and around the throne were four living creatures full of eyes in front and behind;",
+     "cmp": [
+      {
+       "w": "tessara zōa",
+       "note": "zōon 字面是「活的东西」，和后面译「兽」的 thērion 不是一个词。这四个活物的样子取自旧约《以西结书》第 1 章和《以赛亚书》第 6 章。",
+       "en": "Zōon is literally \"a living thing,\" a different word from thērion, the \"beast\" of later chapters. The four creatures draw on Ezekiel 1 and Isaiah 6."
+      }
+     ]
+    },
+    {
+     "h": "1ea74256",
+     "en": "and the first living creature was like a lion, and the second living creature like a calf, and the third living creature had a face like a man’s, and the fourth living creature was like an eagle flying."
+    },
+    {
+     "h": "81116d85",
+     "en": "And the four living creatures, each one of them having six wings, are full of eyes around and within, and they have no rest day and night, saying, “Holy, holy, holy is the Lord God, the Almighty, who was and who is and who is coming.”",
+     "cmp": [
+      {
+       "w": "ho ēn kai ho ōn kai ho erchomenos",
+       "note": "这里的次序是「昔在、今在、将要来」，和 1:4、1:8 的「今在、昔在、将要来」不同，白话各照原文的次序。",
+       "en": "Here the order is \"who was and who is and who is coming,\" unlike \"who is and who was\" at 1:4 and 1:8; the translations keep each order as it stands."
+      }
+     ]
+    },
+    {
+     "h": "e62f48f2",
+     "en": "And whenever the living creatures give glory and honor and thanks to the one seated on the throne, who lives for ever and ever,"
+    },
+    {
+     "h": "c0c3500a",
+     "en": "the twenty-four elders will fall down before the one seated on the throne and will worship the one who lives for ever and ever, and will cast their crowns before the throne, saying,"
+    },
+    {
+     "h": "1ce799ed",
+     "en": "“Worthy are you, our Lord and God, to receive the glory and the honor and the power, for you created all things, and because of your will they existed and were created.”"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · The Sealed Scroll and the Lamb",
+   "no": 5,
+   "intro": "The one on the throne holds a scroll sealed with seven seals; no one is worthy to open it, and John weeps. An elder tells him the Lion of the tribe of Judah has conquered and can open it. John looks and sees a Lamb standing as though slaughtered. The Lamb takes the scroll, and the creatures, elders, countless angels and every created thing praise him.",
+   "verses": [
+    {
+     "h": "8d9d7bf9",
+     "en": "And I saw on the right hand of the one seated on the throne a scroll written inside and on the back, sealed up with seven seals.",
+     "cmp": [
+      {
+       "w": "sphragisin hepta",
+       "note": "「印」是封口用的印记：把书卷卷起来，用蜡或泥封住，上面盖印，不弄破印就打不开。",
+       "en": "A \"seal\" is a mark stamped on wax or clay closing a rolled scroll; the scroll cannot be opened without breaking it."
+      }
+     ]
+    },
+    {
+     "h": "6c1e36ba",
+     "en": "And I saw a mighty angel proclaiming in a loud voice, “Who is worthy to open the scroll and to break its seals?”"
+    },
+    {
+     "h": "25b21eda",
+     "en": "And no one in heaven or on the earth or under the earth was able to open the scroll or to look at it."
+    },
+    {
+     "h": "3bea18ce",
+     "en": "And I was weeping much because no one was found worthy to open the scroll or to look at it."
+    },
+    {
+     "h": "ebf86c01",
+     "en": "And one of the elders says to me, “Do not weep. Look, the Lion who is of the tribe of Judah, the Root of David, has conquered, so as to open the scroll and its seven seals.”",
+     "cmp": [
+      {
+       "w": "ho leōn ho ek tēs phylēs Iouda, hē rhiza Dauid",
+       "note": "两个称呼都出自旧约：「犹大的狮子」见《创世记》49:9，「大卫的根」见《以赛亚书》11:1、10，都是犹太人对所盼望的那位王的叫法。",
+       "en": "Both titles come from the Old Testament: the lion of Judah from Genesis 49:9, the root of David from Isaiah 11:1, 10. Both were names for the king the Jews hoped for."
+      }
+     ]
+    },
+    {
+     "h": "32676cd7",
+     "en": "And I saw in the midst of the throne and of the four living creatures and in the midst of the elders a Lamb standing as though slaughtered, having seven horns and seven eyes, which are the seven spirits of God sent out into all the earth.",
+     "cmp": [
+      {
+       "w": "arnion hestēkos hōs esphagmenon",
+       "note": "长老说的是「狮子」，约翰看见的却是「羔羊」。原文没有说羔羊是谁；从下文「你曾被杀，用你的血买了人」看是指耶稣，括号是本站补的。「被杀」原文是 sphazō，宰杀牲口的那个词。",
+       "en": "The elder announces a lion; what John sees is a lamb. The Greek does not name the Lamb; the hymn that follows (\"you were slaughtered and bought with your blood\") points to Jesus, and the Chinese adds that in parentheses. \"Slaughtered\" is sphazō, the word for butchering an animal."
+      }
+     ]
+    },
+    {
+     "h": "6232a211",
+     "en": "And he came and took it from the right hand of the one seated on the throne.",
+     "cmp": [
+      {
+       "w": "eilēphen",
+       "note": "原文没有宾语，只说「他来，接了过去」。和合本补了「书卷」，白话补在括号里。",
+       "en": "The Greek has no object: \"he came and took.\" The Union Version supplies \"the scroll,\" as does the Chinese; the English supplies \"it.\""
+      }
+     ]
+    },
+    {
+     "h": "44fe275f",
+     "en": "And when he took the scroll, the four living creatures and the twenty-four elders fell down before the Lamb, each having a harp and golden bowls full of incense, which are the prayers of the saints.",
+     "cmp": [
+      {
+       "w": "phialas chrysas",
+       "note": "phialē 是浅口的碗，和后面「七碗」是同一个词。和合本这里写「金炉」。",
+       "en": "Phialē is a shallow bowl, the same word as the \"seven bowls\" later in the book. The Union Version here writes \"golden censers.\""
+      }
+     ]
+    },
+    {
+     "h": "a5075f0a",
+     "en": "And they sing a new song, saying, “Worthy are you to take the scroll and to open its seals, for you were slaughtered and bought for God with your blood people from every tribe and tongue and people and nation,",
+     "cmp": [
+      {
+       "w": "ēgorasas tōi theōi",
+       "note": "底本的原文是「为上帝买了」，没有说买的是谁，「人」字是补的。有些抄本作「买了我们」。",
+       "en": "The edition reads \"bought for God,\" with no object; \"people\" is supplied. Some manuscripts read \"bought us.\""
+      }
+     ]
+    },
+    {
+     "h": "d192e21d",
+     "en": "and you made them a kingdom and priests to our God, and they reign on the earth.”",
+     "cmp": [
+      {
+       "w": "basileuousin",
+       "note": "底本是现在时「他们作王」；另有许多抄本是将来时「他们将要作王」。",
+       "en": "The edition has the present, \"they reign\"; many manuscripts have the future, \"they will reign.\""
+      }
+     ]
+    },
+    {
+     "h": "617172e0",
+     "en": "And I looked, and I heard the voice of many angels around the throne and the living creatures and the elders, and their number was myriads of myriads and thousands of thousands,"
+    },
+    {
+     "h": "e956f54c",
+     "en": "saying in a loud voice, “Worthy is the Lamb who was slaughtered to receive the power and wealth and wisdom and strength and honor and glory and blessing.”"
+    },
+    {
+     "h": "b3bcd6c0",
+     "en": "And every created thing that is in heaven and on the earth and under the earth and on the sea, and all that is in them, I heard saying, “To the one seated on the throne and to the Lamb be the blessing and the honor and the glory and the might for ever and ever.”"
+    },
+    {
+     "h": "a9d15734",
+     "en": "And the four living creatures said, “Amen.” And the elders fell down and worshiped."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · The First Six Seals",
+   "no": 6,
+   "intro": "The Lamb opens the seals one by one. With each of the first four a horse and rider come out: white with a bow, red taking peace from the earth, black with scales, pale green named Death. At the fifth John sees the souls of the slain crying out under the altar. At the sixth the earth quakes, stars fall, and everyone hides from the wrath of the Lamb.",
+   "verses": [
+    {
+     "h": "70ab26ca",
+     "en": "And I saw when the Lamb opened one of the seven seals, and I heard one of the four living creatures saying as with a voice of thunder, “Come!”",
+     "cmp": [
+      {
+       "w": "Erchou",
+       "note": "只有一个字「来」（也可以是「去」）。可以是叫骑马的出来，也可以是对约翰说的；和合本写「你来」。",
+       "en": "A single word, \"Come\" (or \"Go\"). It may summon the rider or be addressed to John; the Union Version writes \"You, come.\""
+      }
+     ]
+    },
+    {
+     "h": "b8efe0df",
+     "en": "And I looked, and look, a white horse, and the one seated on it had a bow, and a crown was given to him, and he went out conquering and in order to conquer.",
+     "cmp": [
+      {
+       "w": "hippos leukos",
+       "note": "这四匹马和骑马的是谁、代表什么，原文都没有说，历来说法很多；白话只照所见的写。",
+       "en": "The text does not say who or what the four horses and riders are, and many answers have been given; the translations only report what is seen."
+      }
+     ]
+    },
+    {
+     "h": "72d91b98",
+     "en": "And when he opened the second seal, I heard the second living creature saying, “Come!”"
+    },
+    {
+     "h": "2545d26b",
+     "en": "And another horse came out, fiery red, and to the one seated on it it was given to take peace from the earth, and that they should slaughter one another, and a great sword was given to him."
+    },
+    {
+     "h": "0340375f",
+     "en": "And when he opened the third seal, I heard the third living creature saying, “Come!” And I looked, and look, a black horse, and the one seated on it had a pair of scales in his hand."
+    },
+    {
+     "h": "4b87b8c9",
+     "en": "And I heard something like a voice in the midst of the four living creatures saying, “A quart of wheat for a denarius, and three quarts of barley for a denarius, and do not harm the oil and the wine.”",
+     "cmp": [
+      {
+       "w": "Choinix sitou dēnariou",
+       "note": "原文是「一科尼克斯小麦一个得拿利」。一科尼克斯约一升，大约是一个人一天的口粮；一个得拿利是一天的工钱。这是粮价涨了许多倍的饥荒价。",
+       "en": "Literally \"a choinix of wheat for a denarius.\" A choinix is about a quart, roughly one person’s grain for a day; a denarius is a day’s wage. This is a famine price, many times the usual one."
+      }
+     ]
+    },
+    {
+     "h": "2b3f1ea4",
+     "en": "And when he opened the fourth seal, I heard the voice of the fourth living creature saying, “Come!”"
+    },
+    {
+     "h": "8f3be8a9",
+     "en": "And I looked, and look, a pale green horse, and the one seated upon it, his name was Death, and Hades was following with him; and authority was given to them over a fourth of the earth, to kill with sword and with famine and with death and by the wild beasts of the earth.",
+     "cmp": [
+      {
+       "w": "hippos chlōros",
+       "note": "chlōros 是青草的那种绿，也指病人、死人发青的脸色。和合本写「灰色」。末尾「瘟疫」原文是 thanatos「死亡」，在这种并列里通常指瘟疫。",
+       "en": "Chlōros is the green of grass and also the greenish pallor of the sick or the dead. Near the end, \"with death\" (thanatos) in such a list usually means pestilence, which is what the Chinese writes."
+      }
+     ]
+    },
+    {
+     "h": "a4e1c89b",
+     "en": "And when he opened the fifth seal, I saw under the altar the souls of those who had been slaughtered on account of the word of God and on account of the testimony that they held."
+    },
+    {
+     "h": "7f663820",
+     "en": "And they cried out in a loud voice, saying, “How long, O Master, holy and true, do you not judge and avenge our blood on those who dwell on the earth?”"
+    },
+    {
+     "h": "fafd18a3",
+     "en": "And a white robe was given to each of them, and they were told to rest a little while longer, until the number was also completed of their fellow servants and their brothers who were about to be killed as they were.",
+     "cmp": [
+      {
+       "w": "heōs plērōthōsin",
+       "note": "字面是「直到……也被充满（或：完成）」，通常理解成「凑满数目」，和合本也这样译。",
+       "en": "Literally \"until … should also be fulfilled (or completed),\" usually understood as \"until their number is complete,\" as the Union Version also has it."
+      }
+     ]
+    },
+    {
+     "h": "c618d22d",
+     "en": "And I saw when he opened the sixth seal, and a great earthquake happened, and the sun became black as sackcloth of hair, and the whole moon became like blood,"
+    },
+    {
+     "h": "450c34cd",
+     "en": "and the stars of heaven fell to the earth, as a fig tree drops its unripe figs when shaken by a great wind,"
+    },
+    {
+     "h": "34c275d8",
+     "en": "and the heaven was split apart like a scroll being rolled up, and every mountain and island was moved from its place."
+    },
+    {
+     "h": "dbaf9762",
+     "en": "And the kings of the earth and the great ones and the commanders of thousands and the rich and the strong and every slave and free person hid themselves in the caves and in the rocks of the mountains,"
+    },
+    {
+     "h": "b6d4d93b",
+     "en": "and they say to the mountains and to the rocks, “Fall on us and hide us from the face of the one seated on the throne and from the wrath of the Lamb,"
+    },
+    {
+     "h": "a6645616",
+     "en": "for the great day of their wrath has come, and who is able to stand?”",
+     "cmp": [
+      {
+       "w": "tēs orgēs autōn",
+       "note": "底本是「他们的愤怒」，指坐宝座的和羔羊；不少抄本是「他的愤怒」。和合本也写「他们」。",
+       "en": "The edition reads \"their wrath,\" that of the one on the throne and of the Lamb; many manuscripts read \"his wrath.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · The 144,000 Sealed and the Great Multitude",
+   "no": 7,
+   "intro": "Two scenes come between the sixth seal and the seventh. Four angels hold back the winds while another tells them to wait until God’s servants are sealed on their foreheads: 144,000, twelve thousand from each of twelve tribes of Israel. Then John sees a multitude no one could count, from every nation, in white robes before the throne. An elder says they are those coming out of the great affliction.",
+   "verses": [
+    {
+     "h": "028fbd38",
+     "en": "After this I saw four angels standing at the four corners of the earth, holding back the four winds of the earth, so that no wind might blow on the earth or on the sea or on any tree."
+    },
+    {
+     "h": "ba3caed4",
+     "en": "And I saw another angel coming up from the rising of the sun, having the seal of the living God, and he cried out in a loud voice to the four angels to whom it was given to harm the earth and the sea,"
+    },
+    {
+     "h": "e87774a2",
+     "en": "saying, “Do not harm the earth or the sea or the trees until we have sealed the servants of our God on their foreheads.”",
+     "cmp": [
+      {
+       "w": "sphragisōmen",
+       "note": "这里的「印」是盖在人身上的记号，表明这人属于谁，和第 5、6 章封书卷的印是同一个词。",
+       "en": "The \"seal\" here is a mark set on a person to show whose he is; it is the same word as the seals that close the scroll in chapters 5 and 6."
+      }
+     ]
+    },
+    {
+     "h": "69eac270",
+     "en": "And I heard the number of those sealed: a hundred and forty-four thousand, sealed from every tribe of the sons of Israel:",
+     "cmp": [
+      {
+       "w": "hekaton tesserakonta tessares chiliades",
+       "note": "十四万四千是十二乘一万二千。这个数目和这些人是谁，历来有照字面读和当作象征读的不同说法；白话只照数目写。",
+       "en": "A hundred and forty-four thousand is twelve times twelve thousand. Whether the number and the people are to be taken literally or as a symbol has long been read in different ways; the translations simply give the number."
+      }
+     ]
+    },
+    {
+     "h": "4534d8bc",
+     "en": "from the tribe of Judah twelve thousand sealed, from the tribe of Reuben twelve thousand, from the tribe of Gad twelve thousand,"
+    },
+    {
+     "h": "f2fe315c",
+     "en": "from the tribe of Asher twelve thousand, from the tribe of Naphtali twelve thousand, from the tribe of Manasseh twelve thousand,"
+    },
+    {
+     "h": "2601cb4c",
+     "en": "from the tribe of Simeon twelve thousand, from the tribe of Levi twelve thousand, from the tribe of Issachar twelve thousand,"
+    },
+    {
+     "h": "19bb2af8",
+     "en": "from the tribe of Zebulun twelve thousand, from the tribe of Joseph twelve thousand, from the tribe of Benjamin twelve thousand sealed.",
+     "cmp": [
+      {
+       "w": "ek phylēs",
+       "note": "这份名单和旧约里的十二支派名单不完全一样：没有但，没有以法莲，却有约瑟和他的儿子玛拿西，利未也算在内。原文没有解释。",
+       "en": "The list differs from the Old Testament lists of the twelve tribes: Dan and Ephraim are absent, while Joseph and his son Manasseh both appear and Levi is counted. The text gives no explanation."
+      }
+     ]
+    },
+    {
+     "h": "9c01ec78",
+     "en": "After these things I looked, and look, a great multitude that no one was able to number, from every nation and tribes and peoples and tongues, standing before the throne and before the Lamb, clothed in white robes, and palm branches in their hands;"
+    },
+    {
+     "h": "2a150dca",
+     "en": "and they cry out in a loud voice, saying, “Salvation belongs to our God who is seated on the throne, and to the Lamb.”",
+     "cmp": [
+      {
+       "w": "Hē sōtēria tōi theōi hēmōn",
+       "note": "字面是「救恩归于我们的上帝」，意思是拯救出于他、是他的。",
+       "en": "Literally \"the salvation to our God\": the rescue is his and comes from him."
+      }
+     ]
+    },
+    {
+     "h": "36d4cf36",
+     "en": "And all the angels stood around the throne and the elders and the four living creatures, and they fell on their faces before the throne and worshiped God,"
+    },
+    {
+     "h": "dcb50359",
+     "en": "saying, “Amen! The blessing and the glory and the wisdom and the thanksgiving and the honor and the power and the strength be to our God for ever and ever. Amen.”"
+    },
+    {
+     "h": "726190cc",
+     "en": "And one of the elders answered, saying to me, “These who are clothed in the white robes, who are they, and where did they come from?”"
+    },
+    {
+     "h": "f6fdd8fc",
+     "en": "And I said to him, “My lord, you know.” And he said to me, “These are the ones coming out of the great affliction, and they washed their robes and made them white in the blood of the Lamb.",
+     "cmp": [
+      {
+       "w": "Kyrie mou",
+       "note": "「我主」是对尊长的敬称，像说「先生」，这里不是指上帝。",
+       "en": "\"My lord\" is a respectful address, like \"sir\"; it does not here mean God."
+      }
+     ]
+    },
+    {
+     "h": "0ad313d1",
+     "en": "Because of this they are before the throne of God, and they serve him day and night in his temple, and the one seated on the throne will spread his tent over them."
+    },
+    {
+     "h": "26790495",
+     "en": "They will hunger no more and thirst no more, nor will the sun fall on them, nor any burning heat,"
+    },
+    {
+     "h": "b10abf13",
+     "en": "for the Lamb who is in the midst of the throne will shepherd them and will guide them to springs of waters of life, and God will wipe away every tear from their eyes.”"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · The Seventh Seal and the First Four Trumpets",
+   "no": 8,
+   "intro": "The seventh seal is opened and heaven is silent for about half an hour. Seven angels receive seven trumpets; another offers incense with the prayers of the saints. The first four trumpets sound: hail and fire on the land, a burning mountain into the sea, a star named Wormwood on the rivers, sun, moon and stars struck, a third each time. An eagle cries woe.",
+   "verses": [
+    {
+     "h": "a832b02a",
+     "en": "And when he opened the seventh seal, there came a silence in heaven for about half an hour.",
+     "cmp": [
+      {
+       "w": "hotan ēnoixen",
+       "note": "原文只说「他揭开」，没有「羔羊」二字，和合本补了出来。",
+       "en": "The Greek says only \"when he opened\"; the Union Version supplies \"the Lamb,\" which the Chinese adds in parentheses."
+      }
+     ]
+    },
+    {
+     "h": "f0b2f0a4",
+     "en": "And I saw the seven angels who stand before God, and seven trumpets were given to them."
+    },
+    {
+     "h": "2bb9893c",
+     "en": "And another angel came and stood at the altar, having a golden censer, and much incense was given to him so that he might offer it with the prayers of all the saints on the golden altar that is before the throne."
+    },
+    {
+     "h": "dbb8a9b4",
+     "en": "And the smoke of the incense went up with the prayers of the saints from the hand of the angel before God."
+    },
+    {
+     "h": "a0a9d59a",
+     "en": "And the angel took the censer and filled it from the fire of the altar and threw it onto the earth; and there came thunders and voices and flashes of lightning and an earthquake."
+    },
+    {
+     "h": "3f4f3573",
+     "en": "And the seven angels who had the seven trumpets prepared themselves to sound them."
+    },
+    {
+     "h": "dfa6743f",
+     "en": "And the first sounded his trumpet, and there came hail and fire mixed with blood, and it was thrown onto the earth; and a third of the earth was burned up, and a third of the trees was burned up, and all green grass was burned up."
+    },
+    {
+     "h": "58ef5ca9",
+     "en": "And the second angel sounded his trumpet, and something like a great mountain burning with fire was thrown into the sea; and a third of the sea became blood,"
+    },
+    {
+     "h": "e7b7ca29",
+     "en": "and a third of the creatures that were in the sea, those having life, died, and a third of the ships were destroyed."
+    },
+    {
+     "h": "ab9812ee",
+     "en": "And the third angel sounded his trumpet, and a great star fell from heaven, burning like a torch, and it fell on a third of the rivers and on the springs of waters."
+    },
+    {
+     "h": "525201f0",
+     "en": "And the name of the star is called Wormwood. And a third of the waters became wormwood, and many of the people died from the waters, because they were made bitter.",
+     "cmp": [
+      {
+       "w": "ho Apsinthos",
+       "note": "apsinthos 是苦艾，一种极苦的草。和合本写「茵蔯」，是另一种草的名字，今天多写「苦艾」。",
+       "en": "Apsinthos is wormwood, a very bitter plant. The Union Version writes yīnchén, the name of a different herb; the Chinese here uses kǔ’ài (\"bitter wormwood\"), the usual word today."
+      }
+     ]
+    },
+    {
+     "h": "a5e3b646",
+     "en": "And the fourth angel sounded his trumpet, and a third of the sun was struck and a third of the moon and a third of the stars, so that a third of them might be darkened, and the day might not shine for a third of it, and the night likewise."
+    },
+    {
+     "h": "f31c566e",
+     "en": "And I looked, and I heard an eagle flying in midheaven saying in a loud voice, “Woe, woe, woe to those who dwell on the earth, from the remaining blasts of the trumpet of the three angels who are about to sound.”",
+     "cmp": [
+      {
+       "w": "Ouai ouai ouai",
+       "note": "原文连说三声「祸哉」，正好对着还没吹的三支号；9:12、11:14 把第五、第六支号叫作第一、第二样灾祸。白话把三声拆开写了。",
+       "en": "The Greek has three cries of \"woe,\" matching the three trumpets still to sound; 9:12 and 11:14 call the fifth and sixth trumpets the first and second woe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · The Fifth and Sixth Trumpets",
+   "no": 9,
+   "intro": "The fifth trumpet: a star opens the shaft of the abyss, and from its smoke come locusts with tails like scorpions, allowed to torment for five months, but not kill, those without God’s seal. The sixth trumpet: four angels bound at the Euphrates are released with two hundred million cavalry, and fire, smoke and sulfur from the horses’ mouths kill a third of humankind. The rest still do not repent.",
+   "verses": [
+    {
+     "h": "890a50a1",
+     "en": "And the fifth angel sounded his trumpet, and I saw a star fallen from heaven to the earth, and the key of the shaft of the abyss was given to him.",
+     "cmp": [
+      {
+       "w": "tou phreatos tēs abyssou",
+       "note": "字面是「深渊的井」：abyssos 是深不见底的深渊，phrear 是通到它的井口、竖坑。和合本合起来写「无底坑」。",
+       "en": "Literally \"the well of the abyss\": abyssos is the bottomless deep, phrear the well or shaft leading down to it. The Union Version combines the two as \"the bottomless pit.\""
+      }
+     ]
+    },
+    {
+     "h": "af02e684",
+     "en": "And he opened the shaft of the abyss, and smoke went up from the shaft like the smoke of a great furnace, and the sun and the air were darkened by the smoke of the shaft."
+    },
+    {
+     "h": "46228b0a",
+     "en": "And from the smoke locusts came out onto the earth, and power was given to them as the scorpions of the earth have power."
+    },
+    {
+     "h": "4103fd73",
+     "en": "And they were told not to harm the grass of the earth or any green thing or any tree, but only the people who do not have the seal of God on their foreheads."
+    },
+    {
+     "h": "f36e4344",
+     "en": "And it was given to them not to kill them, but that they should be tormented five months; and their torment was like the torment of a scorpion when it stings a person."
+    },
+    {
+     "h": "e4119def",
+     "en": "And in those days people will seek death and will surely not find it, and they will long to die, and death flees from them."
+    },
+    {
+     "h": "f17f15fd",
+     "en": "And the appearance of the locusts was like horses prepared for war, and on their heads were something like crowns like gold, and their faces were like human faces,"
+    },
+    {
+     "h": "4c71f688",
+     "en": "and they had hair like the hair of women, and their teeth were like those of lions,"
+    },
+    {
+     "h": "3e207b8c",
+     "en": "and they had breastplates like breastplates of iron, and the sound of their wings was like the sound of chariots of many horses running into war,"
+    },
+    {
+     "h": "38d1aade",
+     "en": "and they have tails like scorpions, and stings, and in their tails is their power to harm people for five months."
+    },
+    {
+     "h": "32e5c865",
+     "en": "They have over them as king the angel of the abyss; his name in Hebrew is Abaddon, and in Greek he has the name Apollyon.",
+     "cmp": [
+      {
+       "w": "ton angelon tēs abyssou",
+       "note": "「天使」原文是 angelos，和合本这里写「使者」。两个名字的意思原文没有解释，括号是本站补的。",
+       "en": "The word is angelos, \"angel\"; the Union Version here writes \"messenger.\" The Greek does not explain the two names: Abaddon is Hebrew for \"destruction,\" Apollyon Greek for \"destroyer\"; the Chinese adds these meanings in parentheses."
+      }
+     ]
+    },
+    {
+     "h": "5dcfbc9c",
+     "en": "The first woe has passed; look, two woes are still coming after these things."
+    },
+    {
+     "h": "dd32e3aa",
+     "en": "And the sixth angel sounded his trumpet, and I heard a voice from the horns of the golden altar that is before God,",
+     "cmp": [
+      {
+       "w": "ek tōn keratōn",
+       "note": "祭坛的四个角上各有一个突起，叫「角」。底本这里没有「四」字，许多抄本有。",
+       "en": "The \"horns\" are the projections at the corners of an altar. The edition has no \"four\" here; many manuscripts read \"the four horns.\""
+      }
+     ]
+    },
+    {
+     "h": "f72553ab",
+     "en": "saying to the sixth angel, the one who had the trumpet, “Release the four angels who are bound at the great river Euphrates.”"
+    },
+    {
+     "h": "50268cfa",
+     "en": "And the four angels were released, who had been prepared for the hour and day and month and year, to kill a third of humankind."
+    },
+    {
+     "h": "b06c701c",
+     "en": "And the number of the troops of cavalry was two myriads of myriads; I heard their number.",
+     "cmp": [
+      {
+       "w": "dismyriades myriadōn",
+       "note": "字面是「两万个一万」，就是两亿。",
+       "en": "Literally \"twice ten thousand times ten thousand,\" that is, two hundred million."
+      }
+     ]
+    },
+    {
+     "h": "667ae2db",
+     "en": "And this is how I saw the horses in the vision and those seated on them: they had breastplates the color of fire and of hyacinth and of sulfur, and the heads of the horses were like heads of lions, and from their mouths come fire and smoke and sulfur."
+    },
+    {
+     "h": "4ca61b1c",
+     "en": "By these three plagues a third of humankind was killed, by the fire and the smoke and the sulfur coming out of their mouths."
+    },
+    {
+     "h": "37cdb31b",
+     "en": "For the power of the horses is in their mouth and in their tails; for their tails are like snakes, having heads, and with them they do harm."
+    },
+    {
+     "h": "fc67162f",
+     "en": "And the rest of humankind, who were not killed in these plagues, did not even repent of the works of their hands, so as not to worship the demons and the idols of gold and of silver and of bronze and of stone and of wood, which can neither see nor hear nor walk,"
+    },
+    {
+     "h": "e29b4c22",
+     "en": "and they did not repent of their murders or of their sorceries or of their sexual immorality or of their thefts.",
+     "cmp": [
+      {
+       "w": "tōn pharmakōn",
+       "note": "字面是「药、毒药」，指用药和咒语行的邪术。",
+       "en": "Literally \"drugs, potions,\" meaning sorcery worked with drugs and spells."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · The Mighty Angel and the Little Scroll",
+   "no": 10,
+   "intro": "Between the sixth trumpet and the seventh come two scenes; this is the first. A mighty angel comes down from heaven, one foot on the sea and one on the land, holding a little scroll open. Seven thunders speak, but John is forbidden to write what they say. The angel swears there will be no more delay. John eats the scroll: sweet in his mouth, bitter in his stomach.",
+   "verses": [
+    {
+     "h": "afd47a24",
+     "en": "And I saw another mighty angel coming down from heaven, wrapped in a cloud, and the rainbow over his head, and his face was like the sun, and his feet like pillars of fire,"
+    },
+    {
+     "h": "188c7a0d",
+     "en": "and he had in his hand a little scroll, opened. And he set his right foot on the sea and his left on the land,"
+    },
+    {
+     "h": "1c1d7864",
+     "en": "and he cried out in a loud voice, as a lion roars. And when he cried out, the seven thunders spoke their own voices."
+    },
+    {
+     "h": "e571f2c4",
+     "en": "And when the seven thunders spoke, I was about to write; and I heard a voice from heaven saying, “Seal up what the seven thunders spoke, and do not write it.”"
+    },
+    {
+     "h": "e7803057",
+     "en": "And the angel whom I saw standing on the sea and on the land raised his right hand to heaven"
+    },
+    {
+     "h": "56e1acf8",
+     "en": "and swore by the one who lives for ever and ever, who created the heaven and the things in it and the earth and the things in it and the sea and the things in it, “There will be no more delay,",
+     "cmp": [
+      {
+       "w": "chronos ouketi estai",
+       "note": "字面是「时间不再有了」。通行的理解是「不再拖延」（白话取这一种）；和合本写「不再有时日了」，也有人读成「时间到此为止」。",
+       "en": "Literally \"time will be no longer.\" The usual understanding is \"no more delay,\" taken here; the Union Version has \"there will be no more days,\" and some read it as the end of time itself."
+      }
+     ]
+    },
+    {
+     "h": "ee0ccf51",
+     "en": "but in the days of the voice of the seventh angel, when he is about to sound his trumpet, the mystery of God is also accomplished, as he announced as good news to his own servants the prophets.”"
+    },
+    {
+     "h": "4fb71d6b",
+     "en": "And the voice that I heard from heaven was again speaking with me and saying, “Go, take the scroll that is opened in the hand of the angel who stands on the sea and on the land.”",
+     "cmp": [
+      {
+       "w": "to biblion",
+       "note": "这一节原文写的是「书卷」，第 2、9、10 节写的是「小书卷」，指的是同一卷。和合本这里也写「小书卷」。",
+       "en": "This verse says \"scroll\" (biblion) where verses 2, 9 and 10 say \"little scroll\" (biblaridion); the same scroll is meant. The Union Version writes \"little scroll\" here too."
+      }
+     ]
+    },
+    {
+     "h": "4928885e",
+     "en": "And I went to the angel, telling him to give me the little scroll. And he says to me, “Take it and eat it up, and it will make your stomach bitter, but in your mouth it will be sweet as honey.”",
+     "cmp": [
+      {
+       "w": "kataphage auto",
+       "note": "吃书卷的事取自旧约《以西结书》2:8–3:3，那里先知也吃下一卷书，嘴里甜得像蜜。",
+       "en": "The eating of the scroll draws on Ezekiel 2:8–3:3, where the prophet eats a scroll that is sweet as honey in his mouth."
+      }
+     ]
+    },
+    {
+     "h": "90d53e7e",
+     "en": "And I took the little scroll from the hand of the angel and ate it up, and it was in my mouth sweet as honey; and when I had eaten it, my stomach was made bitter."
+    },
+    {
+     "h": "8f3b18fd",
+     "en": "And they say to me, “You must again prophesy about many peoples and nations and tongues and kings.”",
+     "cmp": [
+      {
+       "w": "epi laois",
+       "note": "介词 epi 在这里可以是「论到、指着」（白话取这一种），也可以是「对着」或「针对」。",
+       "en": "The preposition epi here can mean \"about, concerning\" (taken here), or \"before,\" or \"against.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · The Two Witnesses and the Seventh Trumpet",
+   "no": 11,
+   "intro": "John is told to measure God’s temple; the nations will trample the holy city for forty-two months. Two witnesses prophesy in sackcloth for 1,260 days, are killed by the beast from the abyss, lie in the street three and a half days, then come to life and go up to heaven. That is the second woe. The seventh trumpet sounds, and voices declare the world’s kingdom the Lord’s.",
+   "verses": [
+    {
+     "h": "6bdf4514",
+     "en": "And a reed like a rod was given to me, saying, “Rise and measure the temple of God and the altar and those who worship in it.",
+     "cmp": [
+      {
+       "w": "legōn",
+       "note": "原文只有一个「说」字，没有说是谁在说。从第 3 节「我的两个见证人」看，说话的是上帝或基督。引号收在第 3 节末；原文没有标点，这段话到哪里为止并不确定。",
+       "en": "The Greek has only \"saying,\" without a speaker; \"my two witnesses\" in verse 3 shows it is God or Christ. The quotation is closed at the end of verse 3; the Greek has no such marks, and where the speech ends is uncertain."
+      }
+     ]
+    },
+    {
+     "h": "09c2764b",
+     "en": "And leave out the court that is outside the temple, and do not measure it, for it was given to the nations, and they will trample the holy city for forty-two months.",
+     "cmp": [
+      {
+       "w": "mēnas tesserakonta dyo",
+       "note": "四十二个月、下一节的一千二百六十天，按一个月三十天算是同样长，都是三年半；12:14 的「一载、二载、半载」也是。数目照原文写，不换算。",
+       "en": "Forty-two months and the 1,260 days of the next verse are the same length at thirty days a month, three and a half years, as is the \"time, times and half a time\" of 12:14. The numbers are given as written."
+      }
+     ]
+    },
+    {
+     "h": "6bbb436e",
+     "en": "And I will give to my two witnesses, and they will prophesy for a thousand two hundred and sixty days, clothed in sackcloth.”",
+     "cmp": [
+      {
+       "w": "prophēteusousin",
+       "note": "原文是「说预言」，就是替上帝传话。和合本写「传道」。",
+       "en": "The Greek is \"will prophesy,\" that is, speak for God. The Union Version writes \"will preach.\""
+      }
+     ]
+    },
+    {
+     "h": "4a5c7933",
+     "en": "These are the two olive trees and the two lampstands that stand before the Lord of the earth.",
+     "cmp": [
+      {
+       "w": "hai dyo elaiai kai hai dyo lychniai",
+       "note": "两棵橄榄树和灯台的说法取自旧约《撒迦利亚书》第 4 章。这两个见证人是谁，原文没有说。",
+       "en": "The two olive trees and the lampstand come from Zechariah 4. The text does not say who the two witnesses are."
+      }
+     ]
+    },
+    {
+     "h": "b9d833f4",
+     "en": "And if anyone wants to harm them, fire comes out of their mouth and devours their enemies; and if anyone should want to harm them, in this way he must be killed."
+    },
+    {
+     "h": "0316dbc7",
+     "en": "These have the authority to shut the heaven, so that no rain may fall during the days of their prophesying, and they have authority over the waters to turn them into blood, and to strike the earth with every plague as often as they wish."
+    },
+    {
+     "h": "0cd7e5d3",
+     "en": "And when they finish their testimony, the beast that comes up out of the abyss will make war with them and will conquer them and will kill them.",
+     "cmp": [
+      {
+       "w": "to thērion",
+       "note": "「兽」在这里第一次出现，原文带着冠词，像是读者已经知道的；它的来历要到第 13 章和第 17 章才讲。",
+       "en": "The \"beast\" appears here for the first time, with the definite article as though already known; its story is told only in chapters 13 and 17."
+      }
+     ]
+    },
+    {
+     "h": "cc40668f",
+     "en": "And their corpse lies on the street of the great city, which is spiritually called Sodom and Egypt, where also their Lord was crucified.",
+     "cmp": [
+      {
+       "w": "pneumatikōs",
+       "note": "字面是「按灵的说法」，就是说这不是城的真名，是借来形容它的。原文没有写城名，只说是「他们的主被钉十字架的地方」。",
+       "en": "Literally \"spiritually\": these are not the city’s real names but names applied to describe it. The Greek does not name the city, saying only \"where their Lord was crucified.\""
+      }
+     ]
+    },
+    {
+     "h": "e291d2ec",
+     "en": "And those from the peoples and tribes and tongues and nations look at their corpse for three and a half days, and they do not allow their corpses to be placed in a tomb."
+    },
+    {
+     "h": "8c792ee9",
+     "en": "And those who dwell on the earth rejoice over them and make merry, and they will send gifts to one another, because these two prophets tormented those who dwell on the earth."
+    },
+    {
+     "h": "32b9bf65",
+     "en": "And after the three and a half days a breath of life from God entered them, and they stood on their feet, and great fear fell on those who were watching them."
+    },
+    {
+     "h": "11349c5c",
+     "en": "And they heard a loud voice from heaven saying to them, “Come up here!” And they went up into heaven in the cloud, and their enemies watched them."
+    },
+    {
+     "h": "038c6f66",
+     "en": "And in that hour there came a great earthquake, and a tenth of the city fell, and seven thousand people were killed in the earthquake, and the rest became afraid and gave glory to the God of heaven."
+    },
+    {
+     "h": "8848b31f",
+     "en": "The second woe has passed; look, the third woe is coming soon."
+    },
+    {
+     "h": "5c600470",
+     "en": "And the seventh angel sounded his trumpet, and there came loud voices in heaven, saying, “The kingdom of the world has become the kingdom of our Lord and of his Christ, and he will reign for ever and ever.”",
+     "cmp": [
+      {
+       "w": "tou kyriou hēmōn kai tou christou autou",
+       "note": "字面是「我们的主和他的基督」：「主」指上帝，「他的基督」是上帝所选立的那一位。和合本写「我主和主基督」。",
+       "en": "Literally \"of our Lord and of his Christ\": \"Lord\" is God, and \"his Christ\" is God’s anointed one. The Union Version writes \"our Lord and the Lord Christ.\""
+      }
+     ]
+    },
+    {
+     "h": "5599c6b1",
+     "en": "And the twenty-four elders who sit before God on their thrones fell on their faces and worshiped God,"
+    },
+    {
+     "h": "c5857c65",
+     "en": "saying, “We give thanks to you, Lord God, the Almighty, who is and who was, for you have taken your great power and begun to reign.",
+     "cmp": [
+      {
+       "w": "ho ōn kai ho ēn",
+       "note": "这里只说「今在、昔在」，没有 1:4、1:8、4:8 的「将要来的」。和合本写「昔在今在」。",
+       "en": "Here only \"who is and who was,\" without the \"who is coming\" of 1:4, 1:8 and 4:8."
+      }
+     ]
+    },
+    {
+     "h": "99a387db",
+     "en": "And the nations raged, and your wrath came, and the time for the dead to be judged, and to give the reward to your servants the prophets and to the saints and to those who fear your name, the small and the great, and to destroy those who destroy the earth.”"
+    },
+    {
+     "h": "da7aad53",
+     "en": "And the temple of God that is in heaven was opened, and the ark of his covenant was seen in his temple; and there came flashes of lightning and voices and thunders and an earthquake and great hail."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · The Woman, the Child and the Dragon",
+   "no": 12,
+   "intro": "John sees two signs in heaven: a woman about to give birth, and a great red dragon waiting to devour her child. The child is snatched up to God and the woman flees into the wilderness. War breaks out in heaven; the dragon, named as the Devil and Satan, is defeated by Michael and thrown down to earth, where he pursues the woman and her other offspring.",
+   "verses": [
+    {
+     "h": "6807db16",
+     "en": "And a great sign was seen in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars,",
+     "cmp": [
+      {
+       "w": "sēmeion",
+       "note": "sēmeion 是「记号、兆头」，指有所指的奇异景象。和合本译成「异象」；白话写「兆头」，第 13 章同一个词说的是兽行的事，那里写「神迹」。",
+       "en": "Sēmeion is a \"sign,\" a marvel that points to something. The Union Version renders it yìxiàng (\"vision\"); the Chinese here writes zhàotou (\"portent\"), and in chapter 13, where the same word is used for what the beast performs, shénjì (\"miracles\")."
+      }
+     ]
+    },
+    {
+     "h": "a1689cce",
+     "en": "and she was with child; and she cries out, being in labor and in torment to give birth."
+    },
+    {
+     "h": "a46eb9fb",
+     "en": "And another sign was seen in heaven: and behold, a great fiery-red dragon, having seven heads and ten horns, and on his heads seven diadems,",
+     "cmp": [
+      {
+       "w": "diadēmata",
+       "note": "diadēma 是王戴的头带，白话写「王冠」；第 1 节妇人头上的 stephanos 是花环式的冠，白话写「冠冕」。和合本两处都写「冠冕」。",
+       "en": "A diadēma is the band worn by a king, here \"diadem\"; the woman's stephanos in verse 1 is a wreath-crown. The Union Version uses the same word, guānmiǎn (\"crown\"), for both; the Chinese here distinguishes them."
+      }
+     ]
+    },
+    {
+     "h": "d4fc3763",
+     "en": "and his tail drags a third of the stars of heaven, and it threw them to the earth. And the dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child."
+    },
+    {
+     "h": "7bcd0bdc",
+     "en": "And she gave birth to a son, a male, who is going to shepherd all the nations with an iron rod; and her child was snatched away to God and to his throne.",
+     "cmp": [
+      {
+       "w": "poimainein",
+       "note": "poimainein 字面是「牧羊」，引申为「管治」。这句用的是旧约《诗篇》第 2 篇的话，2:27、19:15 也用同一句。和合本译「辖管」。",
+       "en": "Poimainein is literally \"to shepherd,\" and by extension \"to rule.\" The wording comes from Psalm 2 and recurs at 2:27 and 19:15. The Union Version has xiáguǎn (\"govern\")."
+      }
+     ]
+    },
+    {
+     "h": "cbd41fc3",
+     "en": "And the woman fled into the wilderness, where she has a place prepared by God, so that they may nourish her there one thousand two hundred sixty days."
+    },
+    {
+     "h": "e3c6ebe6",
+     "en": "And there was war in heaven: Michael and his angels making war with the dragon. And the dragon made war, and his angels,",
+     "cmp": [
+      {
+       "w": "hoi angeloi autou",
+       "note": "米迦勒的「天使」和龙的「使者」原文是同一个词 angeloi（使者）。白话照和合本的习惯，上帝一边的写「天使」，龙一边的写「使者」。",
+       "en": "Michael's \"angels\" and the dragon's \"angels\" are the same Greek word, angeloi (\"messengers\"). The Chinese, like the Union Version, writes tiānshǐ (\"heavenly messengers\") for Michael's side and shǐzhě (\"messengers\") for the dragon's."
+      }
+     ]
+    },
+    {
+     "h": "f6309199",
+     "en": "and he did not prevail, nor was a place found for them any longer in heaven."
+    },
+    {
+     "h": "e29c6d40",
+     "en": "And the great dragon was thrown down, the ancient serpent, who is called Devil and Satan, the one who leads the whole world astray; he was thrown down to the earth, and his angels were thrown down with him."
+    },
+    {
+     "h": "2b046725",
+     "en": "And I heard a loud voice in heaven saying, “Now the salvation and the power and the kingdom of our God and the authority of his Christ have come, because the accuser of our brothers has been thrown down, who accuses them before our God day and night."
+    },
+    {
+     "h": "a73d44e3",
+     "en": "And they conquered him because of the blood of the Lamb and because of the word of their testimony, and they did not love their life even unto death."
+    },
+    {
+     "h": "bf08dfa5",
+     "en": "Therefore rejoice, O heavens and you who dwell in them! Woe to the earth and the sea, because the devil has come down to you, having great wrath, knowing that he has little time.”"
+    },
+    {
+     "h": "7ab12739",
+     "en": "And when the dragon saw that he had been thrown down to the earth, he pursued the woman who had given birth to the male child."
+    },
+    {
+     "h": "6bb2f7b7",
+     "en": "And the two wings of the great eagle were given to the woman, so that she might fly into the wilderness, to her place, where she is nourished for a time and times and half a time, away from the face of the serpent.",
+     "cmp": [
+      {
+       "w": "kairon kai kairous kai hēmisy kairou",
+       "note": "字面是「一个时期、几个时期、半个时期」，出自旧约《但以理书》。通常算作一年、两年、半年，共三年半，和第 6 节的一千二百六十天、13:5 的四十二个月一样长。和合本写「一载二载半载」。",
+       "en": "Literally \"a time and times and half a time,\" a phrase from Daniel. It is usually reckoned as one year, two years and half a year, three and a half in all, the same length as the 1,260 days of verse 6 and the forty-two months of 13:5. The Union Version writes \"one year, two years, half a year.\""
+      }
+     ]
+    },
+    {
+     "h": "8648e942",
+     "en": "And the serpent threw water like a river out of his mouth after the woman, so that he might make her be swept away by the river."
+    },
+    {
+     "h": "67ca3873",
+     "en": "And the earth helped the woman, and the earth opened its mouth and swallowed the river that the dragon had thrown out of his mouth;"
+    },
+    {
+     "h": "a99ef88f",
+     "en": "and the dragon was enraged at the woman, and went away to make war with the rest of her offspring, those who keep the commandments of God and hold the testimony of Jesus;",
+     "cmp": [
+      {
+       "w": "tēn martyrian Iēsou",
+       "note": "「耶稣的见证」可以读成「为耶稣作的见证」（和合本这样译），也可以读成「耶稣自己作的见证」。白话照原文的结构写，不取舍。",
+       "en": "\"The testimony of Jesus\" can mean testimony borne to Jesus, which is how the Union Version takes it, or the testimony Jesus himself bore. The Chinese keeps the Greek construction and does not choose."
+      }
+     ]
+    },
+    {
+     "h": "9ff7b739",
+     "en": "and he stood on the sand of the sea.",
+     "cmp": [
+      {
+       "w": "kai estathē",
+       "note": "底本把这一句编为 12:18。和合本没有单独的第 18 节，这句话在它的 12:17 末尾（「那时龙就站在海边的沙上」），所以对照栏是空的。较晚的抄本这里是「我就站在」，说的是约翰，那样读就连到下一章。",
+       "en": "The edition this site follows numbers this sentence 12:18. The Union Version has no separate verse 18 and puts the sentence at the end of its 12:17, so the comparison column is empty here. Later manuscripts read \"and I stood,\" meaning John, which attaches the sentence to the next chapter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13 · The Beast from the Sea and the Beast from the Earth",
+   "no": 13,
+   "intro": "John sees a beast rise from the sea; the dragon gives it authority, it blasphemes God, makes war on the saints, and the whole earth worships it. A second beast rises from the earth, deceives people with signs, has an image of the first beast made, and makes everyone take a mark without which no one can buy or sell. The number of the beast is 666.",
+   "verses": [
+    {
+     "h": "3cff1327",
+     "en": "And I saw a beast coming up out of the sea, having ten horns and seven heads, and on its horns ten diadems, and on its heads names of blasphemy."
+    },
+    {
+     "h": "49483a5f",
+     "en": "And the beast that I saw was like a leopard, and its feet were like a bear's, and its mouth like a lion's mouth. And the dragon gave it his power and his throne and great authority."
+    },
+    {
+     "h": "24941024",
+     "en": "And one of its heads was as though slain unto death, and its death-wound was healed. And the whole earth marveled, following after the beast,",
+     "cmp": [
+      {
+       "w": "hōs esphagmenēn",
+       "note": "「好像被杀」和 5:6 说羔羊「像是被杀过的」是同一个说法。和合本这里写「似乎受了死伤」。",
+       "en": "\"As though slain\" is the same expression used of the Lamb at 5:6. The Union Version here writes \"seemed to have received a death-wound.\""
+      }
+     ]
+    },
+    {
+     "h": "b995860e",
+     "en": "and they worshiped the dragon because he gave the authority to the beast, and they worshiped the beast, saying, “Who is like the beast, and who is able to make war with it?”"
+    },
+    {
+     "h": "c7253842",
+     "en": "And a mouth was given to it speaking great things and blasphemies, and authority was given to it to act for forty-two months.",
+     "cmp": [
+      {
+       "w": "edothē autōi",
+       "note": "「给了它」原文是被动式，没有说是谁给的，这一章反复这样写（第 5、7、14、15 节）。白话照样不补主语，有的地方写成「准它」。",
+       "en": "\"Was given to it\" is passive and does not say by whom; the chapter repeats the construction (verses 5, 7, 14, 15). The Chinese likewise supplies no giver, sometimes writing zhǔn tā (\"it was allowed\")."
+      }
+     ]
+    },
+    {
+     "h": "c8c74a69",
+     "en": "And it opened its mouth in blasphemies against God, to blaspheme his name and his dwelling, those who dwell in heaven."
+    },
+    {
+     "h": "1ddd733e",
+     "en": "And it was given to it to make war with the saints and to conquer them, and authority was given to it over every tribe and people and tongue and nation."
+    },
+    {
+     "h": "62877eaa",
+     "en": "And all who dwell on the earth will worship it, everyone whose name has not been written from the foundation of the world in the book of life of the Lamb who was slain.",
+     "cmp": [
+      {
+       "w": "apo katabolēs kosmou",
+       "note": "「从创世以来」在原文放在句末，紧跟着「被杀的」。可以连着「写」读（名字从创世以来没有写上，17:8 就是这个意思），白话与和合本取这一种；也可以连着「被杀」读：「从创世以来就被杀的羔羊」。",
+       "en": "\"From the foundation of the world\" stands at the end of the Greek sentence, right after \"slain.\" It can go with \"written\" (names not written since the foundation of the world, as at 17:8), which the Chinese here and the Union Version follow; or with \"slain\": \"the Lamb slain from the foundation of the world.\""
+      }
+     ]
+    },
+    {
+     "h": "1315d23a",
+     "en": "If anyone has an ear, let him hear."
+    },
+    {
+     "h": "6c5e1890",
+     "en": "If anyone is for captivity, into captivity he goes; if anyone is to be killed by the sword, by the sword he is to be killed. Here is the endurance and the faith of the saints.",
+     "cmp": [
+      {
+       "w": "ei tis en machairēi apoktanthēnai",
+       "note": "这一节各抄本差别很大。底本的读法近于旧约《耶利米书》15:2；另一种读法是「谁用刀杀人，就必被刀杀」。",
+       "en": "The manuscripts differ widely in this verse. The reading followed here is close to Jeremiah 15:2; the other reading is \"if anyone kills with the sword, with the sword he must be killed.\""
+      }
+     ]
+    },
+    {
+     "h": "e066f085",
+     "en": "And I saw another beast coming up out of the earth, and it had two horns like a lamb, and it was speaking like a dragon."
+    },
+    {
+     "h": "0770efc6",
+     "en": "And it exercises all the authority of the first beast in its presence. And it makes the earth and those who dwell in it worship the first beast, whose death-wound was healed."
+    },
+    {
+     "h": "20b8a03a",
+     "en": "And it performs great signs, so that it even makes fire come down from heaven to the earth before people.",
+     "cmp": [
+      {
+       "w": "sēmeia megala",
+       "note": "这里的「神迹」和 12:1 的「兆头」是同一个词 sēmeion。和合本这里写「奇事」。",
+       "en": "\"Signs\" here is the same word, sēmeion, as the \"sign\" of 12:1. The Chinese writes shénjì (\"miracles\") here; the Union Version has qíshì (\"wonders\")."
+      }
+     ]
+    },
+    {
+     "h": "c216b668",
+     "en": "And it leads astray those who dwell on the earth because of the signs that it was given to perform in the presence of the beast, telling those who dwell on the earth to make an image for the beast that has the wound of the sword and came to life."
+    },
+    {
+     "h": "054f9570",
+     "en": "And it was given to it to give breath to the image of the beast, so that the image of the beast might even speak and might cause as many as do not worship the image of the beast to be killed.",
+     "cmp": [
+      {
+       "w": "pneuma",
+       "note": "pneuma 可以是「气息」，也可以是「灵」。白话写「气息」，和合本写「生气」。",
+       "en": "Pneuma can mean \"breath\" or \"spirit.\" The Chinese writes qìxī (\"breath\"); the Union Version has shēngqì (\"the breath of life\")."
+      }
+     ]
+    },
+    {
+     "h": "79a602d5",
+     "en": "And it makes all, the small and the great, and the rich and the poor, and the free and the slaves, to be given a mark on their right hand or on their forehead,"
+    },
+    {
+     "h": "11d4bd27",
+     "en": "and so that no one can buy or sell except the one who has the mark, the name of the beast or the number of its name."
+    },
+    {
+     "h": "9efc22bd",
+     "en": "Here is wisdom: let the one who has understanding calculate the number of the beast, for it is the number of a man; and its number is six hundred sixty-six.",
+     "cmp": [
+      {
+       "w": "hexakosioi hexēkonta hex",
+       "note": "有的抄本作六百一十六。「人的数目」可以读成「一个人的数目」（指某个人的名字），也可以读成「人算得出来的数目」。古时希腊文、希伯来文的字母兼作数字，一个名字可以加出一个数；历来猜这个数指谁的说法很多，本站不取。",
+       "en": "Some manuscripts read six hundred sixteen. \"The number of a man\" can mean one particular man's number (his name) or \"a human number,\" one that people can reckon. Greek and Hebrew letters doubled as numerals, so a name could be added up to a sum; many guesses have been made about whom the number points to, and this site adopts none of them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 14 · The Lamb and the 144,000; Three Angels; Two Harvests",
+   "no": 14,
+   "intro": "John sees the Lamb on Mount Zion with 144,000 who sing a new song. Three angels announce that the hour of judgment has come, that Babylon the great has fallen, and that those who worship the beast will drink the wine of God’s wrath. Then come two harvests: one seated on a cloud reaps the earth, and an angel gathers its grapes into the winepress of God’s wrath.",
+   "verses": [
+    {
+     "h": "d734357e",
+     "en": "And I looked, and behold, the Lamb standing on Mount Zion, and with him one hundred forty-four thousand, having his name and the name of his Father written on their foreheads."
+    },
+    {
+     "h": "5406b71e",
+     "en": "And I heard a voice from heaven like the sound of many waters and like the sound of great thunder, and the voice that I heard was like harpists playing on their harps."
+    },
+    {
+     "h": "65791e4b",
+     "en": "And they sing as it were a new song before the throne and before the four living creatures and the elders; and no one was able to learn the song except the one hundred forty-four thousand, who had been purchased from the earth."
+    },
+    {
+     "h": "d1e813a1",
+     "en": "These are the ones who were not defiled with women, for they are virgins. These are the ones who follow the Lamb wherever he goes. These were purchased from among mankind as firstfruits for God and for the Lamb,",
+     "cmp": [
+      {
+       "w": "parthenoi",
+       "note": "parthenoi 字面是「处女、童身的人」，这里用在男人身上。有人照字面读，有人读成比喻（没有拜别的神，旧约常把拜偶像说成淫乱）。白话照字面写，不取舍。",
+       "en": "Parthenoi is literally \"virgins,\" here applied to men. Some read it literally; others take it as a figure for not having worshiped other gods, since the Old Testament often calls idolatry fornication. The Chinese translates literally and does not choose."
+      }
+     ]
+    },
+    {
+     "h": "1389f280",
+     "en": "and in their mouth no lie was found; they are blameless."
+    },
+    {
+     "h": "ba97d90c",
+     "en": "And I saw another angel flying in midheaven, having an eternal gospel to proclaim to those who dwell on the earth, and to every nation and tribe and tongue and people,"
+    },
+    {
+     "h": "fb4863f3",
+     "en": "saying with a loud voice, “Fear God and give him glory, because the hour of his judgment has come, and worship him who made the heaven and the earth and sea and springs of waters.”"
+    },
+    {
+     "h": "7a8ae680",
+     "en": "And another angel, a second, followed, saying, “Fallen, fallen is Babylon the great, who has made all the nations drink of the wine of the passion of her fornication.”",
+     "cmp": [
+      {
+       "w": "tou oinou tou thymou tēs porneias autēs",
+       "note": "thymos 可以是「烈怒」，也可以是「强烈的欲望」，所以这句也可以读成「她淫乱的情欲之酒」。第 10 节「上帝烈怒的酒」用的是同一个词，白话两处都写「烈怒」，英文这里取了「情欲」。巴比伦在原文是阴性，所以写「她」。",
+       "en": "Thymos can mean \"wrath\" or \"passion,\" so the phrase can be \"the wine of the wrath of her fornication\" or \"the wine of the passion of her fornication.\" Verse 10 uses the same word for God's wrath; the Chinese writes liènù (\"fierce wrath\") in both places, while the English takes \"passion\" here. Babylon is feminine in Greek, hence \"she.\""
+      }
+     ]
+    },
+    {
+     "h": "34ac8c82",
+     "en": "And another angel, a third, followed them, saying with a loud voice, “If anyone worships the beast and its image, and receives a mark on his forehead or on his hand,"
+    },
+    {
+     "h": "3665211a",
+     "en": "he also will drink of the wine of the wrath of God, which has been mixed undiluted in the cup of his anger, and he will be tormented in fire and sulfur before holy angels and before the Lamb."
+    },
+    {
+     "h": "ea275168",
+     "en": "And the smoke of their torment goes up forever and ever, and they have no rest day and night, those who worship the beast and its image, and anyone who receives the mark of its name.”"
+    },
+    {
+     "h": "ec5f3839",
+     "en": "Here is the endurance of the saints, those who keep the commandments of God and the faith of Jesus.",
+     "cmp": [
+      {
+       "w": "tēn pistin Iēsou",
+       "note": "字面是「耶稣的信」。可以读成「对耶稣的信」（白话取这一种），也可以读成「耶稣自己的信实」。和合本译成「耶稣真道」。",
+       "en": "Literally \"the faith of Jesus.\" It can mean faith in Jesus, which the Chinese follows, or Jesus's own faithfulness. The Union Version renders it \"the true way of Jesus.\""
+      }
+     ]
+    },
+    {
+     "h": "28ed6de0",
+     "en": "And I heard a voice from heaven saying, “Write: Blessed are the dead who die in the Lord from now on.” “Yes,” says the Spirit, “so that they may rest from their labors, for their works follow with them.”"
+    },
+    {
+     "h": "585e322a",
+     "en": "And I looked, and behold, a white cloud, and on the cloud one seated like a son of man, having on his head a golden crown and in his hand a sharp sickle.",
+     "cmp": [
+      {
+       "w": "homoion huion anthrōpou",
+       "note": "字面是「像一个人的儿子」，就是样子像人。这个说法出自旧约《但以理书》7:13，1:13 也用过；福音书里「人子」是耶稣对自己的称呼。多数人认为这里指耶稣，也有人认为是一位天使，因为下一节说「另一位天使」。",
+       "en": "Literally \"like a son of man,\" that is, human in appearance. The phrase comes from Daniel 7:13 and was used at 1:13; in the Gospels \"the Son of Man\" is Jesus's name for himself. Most take the figure here to be Jesus; some take it to be an angel, since the next verse says \"another angel.\""
+      }
+     ]
+    },
+    {
+     "h": "04e49962",
+     "en": "And another angel came out of the temple, crying with a loud voice to the one seated on the cloud, “Send your sickle and reap, because the hour to reap has come, because the harvest of the earth is fully ripe.”"
+    },
+    {
+     "h": "7700379f",
+     "en": "And the one seated on the cloud swung his sickle over the earth, and the earth was reaped."
+    },
+    {
+     "h": "5ae40430",
+     "en": "And another angel came out of the temple that is in heaven, he also having a sharp sickle."
+    },
+    {
+     "h": "546d44bf",
+     "en": "And another angel came out from the altar, the one having authority over the fire, and he called with a loud voice to the one having the sharp sickle, saying, “Send your sharp sickle and gather the clusters of the vine of the earth, because its grapes are ripe.”"
+    },
+    {
+     "h": "82a18067",
+     "en": "And the angel swung his sickle to the earth and gathered the vine of the earth and threw it into the great winepress of the wrath of God."
+    },
+    {
+     "h": "0531b978",
+     "en": "And the winepress was trodden outside the city, and blood came out of the winepress up to the bridles of the horses, for one thousand six hundred stadia."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 15 · Seven Angels with the Seven Last Plagues",
+   "no": 15,
+   "intro": "John sees seven angels with the seven last plagues. Those who have conquered the beast stand on a sea of glass mixed with fire and sing the song of Moses and of the Lamb, praising God's works. Then the temple in heaven opens, the seven angels come out and receive seven golden bowls full of God's wrath, and the temple fills with smoke so that no one can enter.",
+   "verses": [
+    {
+     "h": "da19ef1d",
+     "en": "And I saw another sign in heaven, great and marvelous: seven angels having seven plagues, the last ones, because in them the wrath of God was brought to completion."
+    },
+    {
+     "h": "0087a068",
+     "en": "And I saw as it were a sea of glass mixed with fire, and those who conquer the beast and its image and the number of its name standing on the sea of glass, having harps of God.",
+     "cmp": [
+      {
+       "w": "epi tēn thalassan",
+       "note": "epi 可以是「在上面」，也可以是「在旁边」，所以也可以读成「站在玻璃海边」。白话与和合本取「在海上」。",
+       "en": "Epi can mean \"on\" or \"beside,\" so the phrase can also be read \"standing beside the sea of glass.\" The Chinese here and the Union Version take \"on.\""
+      }
+     ]
+    },
+    {
+     "h": "13d39c82",
+     "en": "And they sing the song of Moses the slave of God and the song of the Lamb, saying, “Great and marvelous are your works, Lord God, the Almighty; just and true are your ways, King of the ages.",
+     "cmp": [
+      {
+       "w": "ho basileus tōn aiōnōn",
+       "note": "底本作「万世的王」，和合本相同。不少早期抄本作「万国的王」，较晚的抄本还有作「众圣徒的王」的。",
+       "en": "The edition followed here reads \"King of the ages,\" as does the Union Version. A good number of early manuscripts read \"King of the nations,\" and some later ones \"King of the saints.\""
+      }
+     ]
+    },
+    {
+     "h": "513c33fe",
+     "en": "Who will not fear, Lord, and glorify your name? For you alone are holy. For all the nations will come and worship before you, for your righteous acts have been revealed.”"
+    },
+    {
+     "h": "79da63d5",
+     "en": "And after these things I looked, and the temple of the tent of the testimony in heaven was opened,"
+    },
+    {
+     "h": "94e50f4e",
+     "en": "and the seven angels who had the seven plagues came out of the temple, clothed in pure bright linen and girded around their chests with golden sashes."
+    },
+    {
+     "h": "4e02ac57",
+     "en": "And one of the four living creatures gave to the seven angels seven golden bowls full of the wrath of God, who lives forever and ever."
+    },
+    {
+     "h": "0486f769",
+     "en": "And the temple was filled with smoke from the glory of God and from his power, and no one was able to enter the temple until the seven plagues of the seven angels were completed."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 16 · The Seven Bowls Poured Out",
+   "no": 16,
+   "intro": "The seven angels pour out their bowls in turn: on the earth, bringing sores; on the sea and the rivers, which turn to blood; on the sun, which scorches people; on the beast's throne, darkening its kingdom; on the Euphrates, which dries up while three unclean spirits gather the kings at Armageddon; and on the air, bringing a great earthquake. People still blaspheme God and do not repent.",
+   "verses": [
+    {
+     "h": "8988b4bc",
+     "en": "And I heard a loud voice from the temple saying to the seven angels, “Go and pour out the seven bowls of the wrath of God onto the earth.”"
+    },
+    {
+     "h": "b59b5a01",
+     "en": "And the first went and poured out his bowl onto the earth, and a foul and painful sore came upon the people who had the mark of the beast and who worshiped its image."
+    },
+    {
+     "h": "5b619492",
+     "en": "And the second poured out his bowl into the sea, and it became blood like that of a dead man, and every living soul died, the things in the sea."
+    },
+    {
+     "h": "7e84fd02",
+     "en": "And the third poured out his bowl into the rivers and the springs of waters, and it became blood."
+    },
+    {
+     "h": "077fc68d",
+     "en": "And I heard the angel of the waters saying, “You are just, the one who is and who was, the Holy One, because you judged these things,",
+     "cmp": [
+      {
+       "w": "ho ōn kai ho ēn",
+       "note": "原文是「那今在、昔在的」，和 11:17 一样，没有 1:4、1:8、4:8 的「将要来的」。和合本写成「昔在今在」，次序和原文相反。",
+       "en": "The Greek has \"the one who is and who was,\" as at 11:17, without the \"who is to come\" of 1:4, 1:8 and 4:8. The Union Version puts \"was\" before \"is,\" the reverse of the Greek order."
+      }
+     ]
+    },
+    {
+     "h": "bd566817",
+     "en": "because they poured out the blood of saints and prophets, and you have given them blood to drink; they deserve it.”"
+    },
+    {
+     "h": "a805d578",
+     "en": "And I heard the altar saying, “Yes, Lord God, the Almighty, true and just are your judgments.”"
+    },
+    {
+     "h": "85557334",
+     "en": "And the fourth poured out his bowl on the sun, and it was given to it to scorch people with fire."
+    },
+    {
+     "h": "c5b8da61",
+     "en": "And people were scorched with great heat, and they blasphemed the name of God who has the authority over these plagues, and they did not repent so as to give him glory."
+    },
+    {
+     "h": "dfc5a0b8",
+     "en": "And the fifth poured out his bowl on the throne of the beast, and its kingdom became darkened, and they were gnawing their tongues from the pain,"
+    },
+    {
+     "h": "6986af28",
+     "en": "and they blasphemed the God of heaven because of their pains and because of their sores, and they did not repent of their works."
+    },
+    {
+     "h": "44163865",
+     "en": "And the sixth poured out his bowl on the great river Euphrates, and its water was dried up, so that the way might be prepared for the kings from the rising of the sun."
+    },
+    {
+     "h": "b19a6037",
+     "en": "And I saw, out of the mouth of the dragon and out of the mouth of the beast and out of the mouth of the false prophet, three unclean spirits like frogs;",
+     "cmp": [
+      {
+       "w": "tou pseudoprophētou",
+       "note": "「假先知」在这里第一次出现，原文没有说他是谁。19:20 说他就是在兽面前行神迹的那一个，也就是 13:11 起从地里上来的那只兽。",
+       "en": "The \"false prophet\" appears here for the first time, without explanation. At 19:20 he is identified as the one who performed signs before the beast, that is, the beast from the earth of 13:11 onward."
+      }
+     ]
+    },
+    {
+     "h": "8bbe15ff",
+     "en": "for they are spirits of demons performing signs, which go out to the kings of the whole world, to gather them for the war of the great day of God the Almighty."
+    },
+    {
+     "h": "6f8c5cb1",
+     "en": "“Behold, I am coming like a thief. Blessed is the one who stays awake and keeps his garments, so that he may not walk naked and they see his shame.”",
+     "cmp": [
+      {
+       "w": "Idou erchomai hōs kleptēs",
+       "note": "这一句是突然插进来的，原文没有说是谁说的，和合本用括号括起来。3:3 耶稣说过「我必临到你那里，如同贼一样」，所以白话在括号里补了「耶稣说」。",
+       "en": "This sentence breaks in abruptly, and the Greek names no speaker; the Union Version sets it in parentheses. At 3:3 Jesus says \"I will come like a thief,\" so the Chinese supplies \"Jesus says\" in parentheses."
+      }
+     ]
+    },
+    {
+     "h": "b391f89b",
+     "en": "And they gathered them to the place that is called in Hebrew Harmagedon.",
+     "cmp": [
+      {
+       "w": "Harmagedōn",
+       "note": "底本拼作 Harmagedōn，通常解作「米吉多山」；米吉多是以色列北部的一处古战场。和合本写「哈米吉多顿」。原文的动词是单数，主语是第 14 节的「灵」，和合本补成「那三个鬼魔」。",
+       "en": "The edition followed here spells it Harmagedōn, usually explained as \"mountain of Megiddo,\" Megiddo being an old battlefield in northern Israel; the familiar English form is Armageddon. The verb is singular with the \"spirits\" of verse 14 as subject; the Union Version supplies \"those three demons.\""
+      }
+     ]
+    },
+    {
+     "h": "3a570f64",
+     "en": "And the seventh poured out his bowl on the air, and a loud voice came out of the temple from the throne, saying, “It is done!”"
+    },
+    {
+     "h": "0cddbd66",
+     "en": "And there were flashes of lightning and sounds and thunders, and there was a great earthquake, such as had not been since people came to be on the earth, so mighty an earthquake, so great."
+    },
+    {
+     "h": "4465369e",
+     "en": "And the great city came to be in three parts, and the cities of the nations fell. And Babylon the great was remembered before God, to give her the cup of the wine of the fury of his wrath."
+    },
+    {
+     "h": "fe9c01ad",
+     "en": "And every island fled, and mountains were not found."
+    },
+    {
+     "h": "f4ee39fb",
+     "en": "And great hail, about a talent in weight, comes down from heaven on people; and people blasphemed God because of the plague of the hail, because its plague is exceedingly great."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 17 · The Great Prostitute on the Beast",
+   "no": 17,
+   "intro": "An angel carries John into a wilderness and shows him a woman seated on a scarlet beast with seven heads and ten horns, named Babylon the great and drunk with the blood of the saints. He explains: the heads are seven mountains and seven kings; the horns are ten kings who will fight the Lamb and lose, then burn the prostitute. The woman is the great city.",
+   "verses": [
+    {
+     "h": "6f4cf415",
+     "en": "And one of the seven angels who had the seven bowls came and spoke with me, saying, “Come, I will show you the judgment of the great prostitute who is seated on many waters,"
+    },
+    {
+     "h": "f50bb626",
+     "en": "with whom the kings of the earth committed fornication, and those who dwell on the earth were made drunk with the wine of her fornication.”"
+    },
+    {
+     "h": "99ccbf18",
+     "en": "And he carried me away into a wilderness in the Spirit. And I saw a woman seated on a scarlet beast, full of names of blasphemy, having seven heads and ten horns.",
+     "cmp": [
+      {
+       "w": "en pneumati",
+       "note": "字面是「在灵里」，1:10、4:2、21:10 也这样说，指约翰是在上帝的灵带领的状态下看见这些的。和合本译成「我被圣灵感动」。",
+       "en": "Literally \"in spirit\" or \"in the Spirit,\" as at 1:10, 4:2 and 21:10: John sees these things in a state brought on by God's Spirit. The Union Version renders it \"I was moved by the Holy Spirit.\""
+      }
+     ]
+    },
+    {
+     "h": "7ed97a1c",
+     "en": "And the woman was clothed in purple and scarlet, and gilded with gold and precious stone and pearls, having in her hand a golden cup full of abominations and the unclean things of her fornication,"
+    },
+    {
+     "h": "50db1df9",
+     "en": "and on her forehead a name written, a mystery: “Babylon the great, the mother of the prostitutes and of the abominations of the earth.”",
+     "cmp": [
+      {
+       "w": "mystērion",
+       "note": "「奥秘」可以是在说这个名字（名字有隐藏的意思），白话取这一种；也可以是名字的一部分：「奥秘，大巴比伦……」，和合本近于后一种。",
+       "en": "\"Mystery\" may describe the name (it carries a hidden meaning), which the Chinese follows, or may be part of the name itself: \"Mystery, Babylon the great…,\" which is closer to the Union Version."
+      }
+     ]
+    },
+    {
+     "h": "b8e6e798",
+     "en": "And I saw the woman drunk with the blood of the saints and with the blood of the witnesses of Jesus. And seeing her, I marveled with great marvel.",
+     "cmp": [
+      {
+       "w": "tōn martyrōn Iēsou",
+       "note": "martys 是「见证人」。后来这个词专指为信仰被杀的人（殉道者）；这里两层意思都带着。",
+       "en": "Martys means \"witness.\" The word later came to mean specifically one killed for the faith, whence English \"martyr\"; both senses are in play here."
+      }
+     ]
+    },
+    {
+     "h": "9153a805",
+     "en": "And the angel said to me, “Why did you marvel? I will tell you the mystery of the woman and of the beast that carries her, which has the seven heads and the ten horns."
+    },
+    {
+     "h": "91e81e5f",
+     "en": "The beast that you saw was, and is not, and is about to come up out of the abyss, and it goes to destruction. And those who dwell on the earth, whose name has not been written on the book of life from the foundation of the world, will marvel when they see the beast, that it was and is not and will be present."
+    },
+    {
+     "h": "a80e134f",
+     "en": "Here is the mind that has wisdom: the seven heads are seven mountains, where the woman is seated on them. And they are seven kings;"
+    },
+    {
+     "h": "e414a800",
+     "en": "the five have fallen, the one is, the other has not yet come, and when he comes he must remain a little while,"
+    },
+    {
+     "h": "bb136381",
+     "en": "and the beast that was and is not, it is itself an eighth and is of the seven, and it goes to destruction.",
+     "cmp": [
+      {
+       "w": "ek tōn hepta estin",
+       "note": "字面是「出于那七个」，可以是「是七个里的一个」，也可以是「和那七个是一类」（和合本「和那七位同列」）。白话照字面写。",
+       "en": "Literally \"is of the seven,\" which may mean \"is one of the seven\" or \"belongs with the seven\" (so the Union Version). The Chinese keeps the literal wording."
+      }
+     ]
+    },
+    {
+     "h": "67b33366",
+     "en": "And the ten horns that you saw are ten kings, who have not yet received a kingdom, but they receive authority as kings for one hour with the beast."
+    },
+    {
+     "h": "bde00a04",
+     "en": "These have one mind, and they give their power and authority to the beast."
+    },
+    {
+     "h": "5400d7f7",
+     "en": "These will make war with the Lamb, and the Lamb will conquer them, because he is Lord of lords and King of kings, and those with him are called and chosen and faithful.”"
+    },
+    {
+     "h": "5627566b",
+     "en": "And he says to me, “The waters that you saw, where the prostitute is seated, are peoples and crowds and nations and tongues."
+    },
+    {
+     "h": "b2b9927c",
+     "en": "And the ten horns that you saw, and the beast, these will hate the prostitute, and they will make her desolate and naked, and they will eat her flesh, and they will burn her up with fire;"
+    },
+    {
+     "h": "a3b4b5f0",
+     "en": "for God put it into their hearts to carry out his purpose, and to be of one purpose and to give their kingdom to the beast, until the words of God are fulfilled."
+    },
+    {
+     "h": "3ffa31e3",
+     "en": "And the woman whom you saw is the great city that has kingship over the kings of the earth.”"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 18 · Babylon the Great Has Fallen",
+   "no": 18,
+   "intro": "An angel announces that Babylon the great has fallen. A voice from heaven calls God’s people to come out of her, for her plagues will arrive in a single day. Kings, merchants and seafarers who grew rich from her stand far off and lament the great city. Finally an angel hurls a great millstone into the sea: so Babylon will be thrown down.",
+   "verses": [
+    {
+     "h": "814ec414",
+     "en": "After these things I saw another angel coming down out of heaven, having great authority, and the earth was lit up by his glory."
+    },
+    {
+     "h": "bc067138",
+     "en": "And he cried out with a mighty voice, saying, “Fallen, fallen is Babylon the great, and she has become a dwelling place of demons and a prison of every unclean spirit and a prison of every unclean bird and a prison of every unclean and hated beast,",
+     "cmp": [
+      {
+       "w": "phylakē",
+       "note": "phylakē 是「监牢、看守的地方」，也可以指「栖身之处」。白话写「牢笼」，和合本写「巢穴」。",
+       "en": "Phylakē is \"prison, place of guard,\" and can also mean a \"haunt.\" The Chinese writes láolóng (\"cage, prison\"); the Union Version has cháoxué (\"lair\")."
+      }
+     ]
+    },
+    {
+     "h": "6a5b64c9",
+     "en": "because by the wine of the passion of her fornication all the nations have fallen, and the kings of the earth committed fornication with her, and the merchants of the earth grew rich from the power of her luxury.”",
+     "cmp": [
+      {
+       "w": "peptōkan",
+       "note": "底本作「倒下了」（peptōkan）；不少抄本作「喝了」（pepōkan），两个词只差一个字母，14:8 说的是「叫万国喝」。「烈怒」的另一种读法见 14:8 的注。",
+       "en": "The edition followed here reads \"have fallen\" (peptōkan); many manuscripts read \"have drunk\" (pepōkan), one letter different, and 14:8 speaks of making the nations drink. On \"passion\" or \"wrath,\" see the note at 14:8."
+      }
+     ]
+    },
+    {
+     "h": "5f16afb4",
+     "en": "And I heard another voice from heaven saying, “Come out of her, my people, so that you may not share in her sins, and so that you may not receive of her plagues;"
+    },
+    {
+     "h": "a50f2e65",
+     "en": "for her sins have piled up as far as heaven, and God has remembered her unjust deeds."
+    },
+    {
+     "h": "0c3888c8",
+     "en": "Pay her back as she herself also paid, and double the double according to her works; in the cup in which she mixed, mix a double portion for her."
+    },
+    {
+     "h": "9e59b730",
+     "en": "As much as she glorified herself and lived in luxury, give her that much torment and mourning. For in her heart she says, ‘I sit as a queen, and I am not a widow, and mourning I will never see.’"
+    },
+    {
+     "h": "d538832c",
+     "en": "Therefore in one day her plagues will come, death and mourning and famine, and she will be burned up with fire, because mighty is the Lord God who judged her.”"
+    },
+    {
+     "h": "259c09c6",
+     "en": "And the kings of the earth, who committed fornication and lived in luxury with her, will weep and beat their breasts over her when they see the smoke of her burning,"
+    },
+    {
+     "h": "9b651af6",
+     "en": "standing far off because of the fear of her torment, saying, “Woe, woe, the great city, Babylon the mighty city, because in one hour your judgment came.”"
+    },
+    {
+     "h": "3f31ed56",
+     "en": "And the merchants of the earth weep and mourn over her, because no one buys their cargo any longer,"
+    },
+    {
+     "h": "3f1f5ff2",
+     "en": "cargo of gold and silver and precious stone and pearls, and fine linen and purple and silk and scarlet, and every kind of citron wood and every article of ivory and every article of most precious wood and of bronze and of iron and of marble,"
+    },
+    {
+     "h": "2d915839",
+     "en": "and cinnamon and spice and incense and myrrh and frankincense and wine and oil and fine flour and wheat and cattle and sheep, and of horses and of chariots and of bodies, and souls of men.",
+     "cmp": [
+      {
+       "w": "sōmatōn, kai psychas anthrōpōn",
+       "note": "字面是「身体，和人的魂」。「身体」是当时买卖奴隶的行话；「人的魂」也是「人口」的意思，这里可以是同一件事的另一种说法，也可以另指一类人。和合本译「奴仆、人口」。",
+       "en": "Literally \"bodies, and souls of men.\" \"Bodies\" was the trade term for slaves; \"souls of men\" likewise means \"human beings,\" and may restate the same thing or name a further group. The Union Version has \"slaves, persons.\""
+      }
+     ]
+    },
+    {
+     "h": "e683931a",
+     "en": "“And the fruit of your soul's desire has gone from you, and all the rich things and the bright things have perished from you, and they will never find them again.”"
+    },
+    {
+     "h": "8425ad4f",
+     "en": "The merchants of these things, who grew rich from her, will stand far off because of the fear of her torment, weeping and mourning,"
+    },
+    {
+     "h": "e5d18e70",
+     "en": "saying, “Woe, woe, the great city, she who was clothed in fine linen and purple and scarlet, and gilded with gold and precious stone and pearl,"
+    },
+    {
+     "h": "a8ef6307",
+     "en": "because in one hour such great wealth was laid waste.” And every shipmaster and everyone who sails to a place, and sailors and as many as work the sea, stood far off"
+    },
+    {
+     "h": "746db1df",
+     "en": "and cried out, seeing the smoke of her burning, saying, “What city is like the great city?”"
+    },
+    {
+     "h": "331a6e86",
+     "en": "And they threw dust on their heads and cried out, weeping and mourning, saying, “Woe, woe, the great city, in which all who had ships on the sea grew rich from her costliness, because in one hour she was laid waste.”"
+    },
+    {
+     "h": "a70bd31d",
+     "en": "Rejoice over her, O heaven, and you saints and apostles and prophets, because God has judged your judgment upon her.",
+     "cmp": [
+      {
+       "w": "ekrinen ho theos to krima hymōn ex autēs",
+       "note": "字面是「上帝从她身上判了你们的案」，意思是上帝替你们向她追讨了。和合本译成「伸了你们的冤」。这一节原文没有说是谁在说话，白话没有加引号。",
+       "en": "Literally \"God has judged your judgment out of her,\" that is, God has exacted from her the verdict owed to you. The Union Version has \"avenged your wrong.\" The Greek does not mark who is speaking in this verse, and the Chinese adds no quotation marks."
+      }
+     ]
+    },
+    {
+     "h": "ac0b92dc",
+     "en": "And one mighty angel took up a stone like a great millstone and threw it into the sea, saying, “Thus with violence will Babylon the great city be thrown down, and it will never be found again."
+    },
+    {
+     "h": "a01a91d7",
+     "en": "And the sound of harpists and musicians and flute players and trumpeters will never be heard in you again, and no craftsman of any craft will ever be found in you again, and the sound of a mill will never be heard in you again,"
+    },
+    {
+     "h": "06066268",
+     "en": "and the light of a lamp will never shine in you again, and the voice of bridegroom and bride will never be heard in you again; because your merchants were the great ones of the earth, because by your sorcery all the nations were led astray,"
+    },
+    {
+     "h": "a0c9a19f",
+     "en": "and in her was found the blood of prophets and of saints and of all who have been slain on the earth.”"
+    }
+   ]
+  },
+  {
+   "title": "Chapter 19 · The Wedding of the Lamb; the Rider on the White Horse",
+   "no": 19,
+   "intro": "A great crowd in heaven shouts “Hallelujah” because the great prostitute has been judged, and announces the wedding of the Lamb. John tries to worship the angel and is stopped. Then heaven opens and a rider on a white horse appears, called the Word of God, followed by the armies of heaven. The beast and the false prophet are seized and thrown alive into the lake of fire.",
+   "verses": [
+    {
+     "h": "4ed4757f",
+     "en": "After these things I heard as it were a loud voice of a great crowd in heaven, saying, “Hallelujah! The salvation and the glory and the power belong to our God,",
+     "cmp": [
+      {
+       "w": "Hallēlouia",
+       "note": "「哈利路亚」是希伯来话，意思是「你们要赞美主」。新约里只在这一章出现，共四次。",
+       "en": "\"Hallelujah\" is Hebrew for \"praise the Lord.\" In the New Testament it occurs only in this chapter, four times."
+      }
+     ]
+    },
+    {
+     "h": "bedc391e",
+     "en": "because true and just are his judgments; because he judged the great prostitute who was corrupting the earth with her fornication, and he avenged the blood of his slaves from her hand.”"
+    },
+    {
+     "h": "3167b843",
+     "en": "And a second time they said, “Hallelujah! And her smoke goes up forever and ever.”"
+    },
+    {
+     "h": "051930c3",
+     "en": "And the twenty-four elders and the four living creatures fell down and worshiped God who is seated on the throne, saying, “Amen. Hallelujah!”"
+    },
+    {
+     "h": "88dc9e41",
+     "en": "And a voice came out from the throne, saying, “Praise our God, all his slaves, and those who fear him, the small and the great.”"
+    },
+    {
+     "h": "7b05bd72",
+     "en": "And I heard as it were the voice of a great crowd and like the sound of many waters and like the sound of mighty thunders, saying, “Hallelujah! For the Lord God, the Almighty, has begun to reign."
+    },
+    {
+     "h": "50231d4b",
+     "en": "Let us rejoice and be glad, and we will give him the glory, because the wedding of the Lamb has come, and his wife has made herself ready,",
+     "cmp": [
+      {
+       "w": "hē gynē autou",
+       "note": "原文是「他的妻子」，21:9 才用「新娘」（nymphē）这个词，并说新娘就是羔羊的妻子。白话与和合本这里都写「新娘／新妇」。",
+       "en": "The Greek says \"his wife\"; the word \"bride\" (nymphē) comes at 21:9, which says the bride is the wife of the Lamb. The Chinese here, like the Union Version, writes \"bride.\""
+      }
+     ]
+    },
+    {
+     "h": "cf745fcd",
+     "en": "and it was given to her to clothe herself in fine linen, bright and pure.” For the fine linen is the righteous acts of the saints.",
+     "cmp": [
+      {
+       "w": "ta dikaiōmata tōn hagiōn",
+       "note": "dikaiōmata 是复数，「义的行为」；15:4 用同一个词说上帝「公义的作为」。也有人读成「（上帝）给圣徒的公义判决」。",
+       "en": "Dikaiōmata is plural, \"righteous deeds\"; 15:4 uses the same word of God's \"righteous acts.\" Some read it as \"the just verdicts (given by God) for the saints.\""
+      }
+     ]
+    },
+    {
+     "h": "c4f4bd36",
+     "en": "And he says to me, “Write: Blessed are those who have been invited to the wedding supper of the Lamb.” And he says to me, “These are the true words of God.”",
+     "cmp": [
+      {
+       "w": "kai legei moi",
+       "note": "原文只说「他对我说」，没有说是谁；从第 10 节看是一位天使，多半是 17:1 那一位。和合本也补了「天使」。",
+       "en": "The Greek says only \"he says to me\" without naming the speaker; verse 10 shows it is an angel, probably the one from 17:1. The Union Version also supplies \"the angel.\""
+      }
+     ]
+    },
+    {
+     "h": "3b226812",
+     "en": "And I fell before his feet to worship him. And he says to me, “See that you do not! I am a fellow slave of you and of your brothers who hold the testimony of Jesus. Worship God!” For the testimony of Jesus is the spirit of prophecy.",
+     "cmp": [
+      {
+       "w": "hē gar martyria Iēsou estin to pneuma tēs prophēteias",
+       "note": "「耶稣的见证」可以是「为耶稣作的见证」，也可以是「耶稣作的见证」；「预言的灵」可以指感动先知说话的灵，也可以指预言的精髓（和合本「预言中的灵意」）。这句是天使说的还是约翰加的说明，原文也看不出来。白话照原文的结构写，放在引号外。",
+       "en": "\"The testimony of Jesus\" may be testimony about Jesus or testimony borne by Jesus; \"the spirit of prophecy\" may be the Spirit who inspires prophets or the essence of prophecy (so the Union Version). Nor does the Greek show whether the sentence is the angel's or John's own comment. The Chinese keeps the Greek construction and sets it outside the quotation."
+      }
+     ]
+    },
+    {
+     "h": "3b038cf0",
+     "en": "And I saw heaven opened, and behold, a white horse, and the one seated on it called Faithful and True, and in righteousness he judges and makes war."
+    },
+    {
+     "h": "e699d8f8",
+     "en": "And his eyes are a flame of fire, and on his head are many diadems, having a name written that no one knows except himself,"
+    },
+    {
+     "h": "e8efd982",
+     "en": "and clothed in a garment dipped in blood, and his name is called the Word of God.",
+     "cmp": [
+      {
+       "w": "ho Logos tou Theou",
+       "note": "logos 是「话」。和合本译成「道」，《约翰福音》1:1「太初有道」是同一个词。白话沿用「道」，括号里写「话」。",
+       "en": "Logos is \"word.\" The Union Version renders it dào (\"the Way/Word\"), as at John 1:1. The Chinese keeps dào and adds huà (\"word\") in parentheses."
+      }
+     ]
+    },
+    {
+     "h": "984bba3d",
+     "en": "And the armies that are in heaven were following him on white horses, clothed in fine linen, white and pure."
+    },
+    {
+     "h": "b6baa2ab",
+     "en": "And out of his mouth comes a sharp sword, so that with it he may strike the nations, and he himself will shepherd them with an iron rod, and he himself treads the winepress of the wine of the fury of the wrath of God the Almighty."
+    },
+    {
+     "h": "7db98ca2",
+     "en": "And he has on his garment and on his thigh a name written: King of kings and Lord of lords."
+    },
+    {
+     "h": "49651ce5",
+     "en": "And I saw one angel standing in the sun, and he cried out with a loud voice, saying to all the birds that fly in midheaven, “Come, be gathered for the great supper of God,"
+    },
+    {
+     "h": "2536995a",
+     "en": "so that you may eat the flesh of kings and the flesh of commanders and the flesh of mighty men and the flesh of horses and of those seated on them, and the flesh of all, both free and slave and small and great.”"
+    },
+    {
+     "h": "3d1d272a",
+     "en": "And I saw the beast and the kings of the earth and their armies gathered to make war with the one seated on the horse and with his army."
+    },
+    {
+     "h": "89c030f2",
+     "en": "And the beast was seized, and with it the false prophet who had performed the signs in its presence, by which he led astray those who had received the mark of the beast and those who worship its image. The two were thrown alive into the lake of fire that burns with sulfur."
+    },
+    {
+     "h": "4cb99c23",
+     "en": "And the rest were killed with the sword of the one seated on the horse, the sword that came out of his mouth, and all the birds were gorged with their flesh."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 20 · The Thousand Years; the Great White Throne",
+   "no": 20,
+   "intro": "An angel binds the dragon, Satan, for a thousand years in the abyss. Those beheaded for Jesus come to life and reign with Christ for the thousand years: the first resurrection. Then Satan is released, gathers Gog and Magog against the saints, and is thrown into the lake of fire. Finally the dead stand before a great white throne and are judged by their works.",
+   "verses": [
+    {
+     "h": "ae5d352c",
+     "en": "And I saw an angel coming down out of heaven, having the key of the abyss and a great chain in his hand."
+    },
+    {
+     "h": "516f9885",
+     "en": "And he seized the dragon, the ancient serpent, who is Devil and Satan, and bound him for a thousand years,"
+    },
+    {
+     "h": "e31ee7f4",
+     "en": "and threw him into the abyss, and shut it and sealed it over him, so that he might not lead the nations astray any longer, until the thousand years were completed; after these things he must be released for a little time."
+    },
+    {
+     "h": "19ed9311",
+     "en": "And I saw thrones, and they sat on them, and judgment was given to them, and the souls of those who had been beheaded because of the testimony of Jesus and because of the word of God, and those who had not worshiped the beast or its image and had not received the mark on their forehead and on their hand; and they came to life and reigned with Christ for a thousand years.",
+     "cmp": [
+      {
+       "w": "kai hoitines",
+       "note": "「还有那些没有拜过兽的人」可以是另一批人，也可以就是前面被斩首的那些人的进一步说明。原文两种读法都通，白话照原文的次序写。坐在宝座上的是谁，原文没有说。",
+       "en": "\"And those who had not worshiped the beast\" may be a second group or a further description of the beheaded. The Greek allows both, and the Chinese keeps its order. The text does not say who sits on the thrones."
+      },
+      {
+       "w": "chilia etē",
+       "note": "这「一千年」只在这一章出现。它是照字面算的一段时间还是象征，它在耶稣再来之前还是之后，历来读法不一，本站照字面译，不取舍。",
+       "en": "The \"thousand years\" appears only in this chapter. Whether it is a literal span or a symbol, and whether it comes before or after the return of Jesus, has long been read differently; this site translates literally and does not choose."
+      }
+     ]
+    },
+    {
+     "h": "669237ba",
+     "en": "The rest of the dead did not come to life until the thousand years were completed. This is the first resurrection."
+    },
+    {
+     "h": "8c77007a",
+     "en": "Blessed and holy is the one who has a share in the first resurrection; over these the second death has no authority, but they will be priests of God and of Christ, and they will reign with him for a thousand years."
+    },
+    {
+     "h": "32facb98",
+     "en": "And when the thousand years are completed, Satan will be released from his prison,"
+    },
+    {
+     "h": "57565e77",
+     "en": "and he will go out to lead astray the nations that are in the four corners of the earth, Gog and Magog, to gather them for the war; their number is like the sand of the sea.",
+     "cmp": [
+      {
+       "w": "ton Gōg kai Magōg",
+       "note": "歌革和玛各出自旧约《以西结书》第 38、39 章，那里歌革是一个首领，玛各是他的地方；这里两个名字都用来称呼地上四方的列国。",
+       "en": "Gog and Magog come from Ezekiel 38 and 39, where Gog is a ruler and Magog his land; here both names stand for the nations at the four corners of the earth."
+      }
+     ]
+    },
+    {
+     "h": "f1850580",
+     "en": "And they went up over the breadth of the earth and surrounded the camp of the saints and the beloved city. And fire came down out of heaven and devoured them;"
+    },
+    {
+     "h": "3ebfd576",
+     "en": "and the devil who was leading them astray was thrown into the lake of fire and sulfur, where both the beast and the false prophet are, and they will be tormented day and night forever and ever."
+    },
+    {
+     "h": "0785253b",
+     "en": "And I saw a great white throne and the one seated on it, from whose face the earth and the heaven fled, and no place was found for them."
+    },
+    {
+     "h": "29f12a81",
+     "en": "And I saw the dead, the great and the small, standing before the throne, and books were opened; and another book was opened, which is the book of life; and the dead were judged from the things written in the books, according to their works."
+    },
+    {
+     "h": "c96a7866",
+     "en": "And the sea gave up the dead who were in it, and Death and Hades gave up the dead who were in them, and they were judged, each one, according to their works."
+    },
+    {
+     "h": "3abe1344",
+     "en": "And Death and Hades were thrown into the lake of fire. This is the second death, the lake of fire."
+    },
+    {
+     "h": "bb5f7ee5",
+     "en": "And if anyone was not found written in the book of life, he was thrown into the lake of fire."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 21 · A New Heaven and a New Earth; the New Jerusalem",
+   "no": 21,
+   "intro": "John sees a new heaven and earth, and the holy city, new Jerusalem, coming down from heaven. A voice from the throne says God will dwell among people, and death and pain will be no more. An angel shows him the city: twelve gates, twelve foundations, pure gold, its length, width and height equal. It needs no temple or sun, for God and the Lamb are its temple and light.",
+   "verses": [
+    {
+     "h": "e808c1ea",
+     "en": "And I saw a new heaven and a new earth; for the first heaven and the first earth had passed away, and the sea is no more."
+    },
+    {
+     "h": "abc76680",
+     "en": "And I saw the holy city, new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband."
+    },
+    {
+     "h": "0febc59b",
+     "en": "And I heard a loud voice from the throne saying, “Behold, the dwelling of God is with mankind, and he will dwell with them, and they will be his peoples, and God himself will be with them,",
+     "cmp": [
+      {
+       "w": "laoi autou",
+       "note": "底本的「子民」是复数（「他的各族子民」），有的抄本是单数。「帐幕」和「同住」在原文是同一个词根（skēnē、skēnōsei），字面是「支搭帐幕」。",
+       "en": "\"Peoples\" is plural in the edition followed here; some manuscripts have the singular \"people.\" \"Dwelling\" and \"will dwell\" share one root in Greek (skēnē, skēnōsei), literally \"tent\" and \"pitch a tent.\""
+      }
+     ]
+    },
+    {
+     "h": "bd85ff5f",
+     "en": "and he will wipe away every tear from their eyes, and death will be no more, nor will there be mourning or crying or pain any more. The first things have passed away.”"
+    },
+    {
+     "h": "9ba19325",
+     "en": "And the one seated on the throne said, “Behold, I am making all things new.” And he says, “Write, because these words are faithful and true.”"
+    },
+    {
+     "h": "5c6c6f5a",
+     "en": "And he said to me, “They are done. I am the Alpha and the Omega, the beginning and the end. To the one who thirsts I will give from the spring of the water of life freely."
+    },
+    {
+     "h": "be2151a0",
+     "en": "The one who conquers will inherit these things, and I will be God to him and he will be a son to me."
+    },
+    {
+     "h": "964802ef",
+     "en": "But for the cowardly and unbelieving and abominable and murderers and fornicators and sorcerers and idolaters and all the liars, their share is in the lake that burns with fire and sulfur, which is the second death.”"
+    },
+    {
+     "h": "ef361c8c",
+     "en": "And one of the seven angels who had the seven bowls full of the seven last plagues came and spoke with me, saying, “Come, I will show you the bride, the wife of the Lamb.”"
+    },
+    {
+     "h": "8b896174",
+     "en": "And he carried me away in the Spirit to a great and high mountain, and showed me the holy city Jerusalem coming down out of heaven from God,"
+    },
+    {
+     "h": "1ef00b18",
+     "en": "having the glory of God; its radiance like a most precious stone, like a jasper stone clear as crystal;"
+    },
+    {
+     "h": "bda1d975",
+     "en": "having a great and high wall, having twelve gates, and at the gates twelve angels, and names inscribed, which are those of the twelve tribes of the sons of Israel;"
+    },
+    {
+     "h": "9b99aa3f",
+     "en": "on the east three gates, and on the north three gates, and on the south three gates, and on the west three gates;"
+    },
+    {
+     "h": "cf609790",
+     "en": "and the wall of the city having twelve foundations, and on them twelve names of the twelve apostles of the Lamb."
+    },
+    {
+     "h": "e6a3ab70",
+     "en": "And the one speaking with me had a measure, a golden reed, so that he might measure the city and its gates and its wall."
+    },
+    {
+     "h": "af596002",
+     "en": "And the city lies foursquare, and its length is as great as the width. And he measured the city with the reed, twelve thousand stadia; its length and width and height are equal."
+    },
+    {
+     "h": "c924ff62",
+     "en": "And he measured its wall, one hundred forty-four cubits, a man's measure, which is an angel's.",
+     "cmp": [
+      {
+       "w": "hekaton tesserakonta tessarōn pēchōn",
+       "note": "一肘是从手肘到中指尖的长度，约四十五厘米。原文没有说一百四十四肘是城墙的高还是厚。",
+       "en": "A cubit is the length from elbow to fingertip, about forty-five centimeters. The text does not say whether the 144 cubits are the wall's height or its thickness."
+      }
+     ]
+    },
+    {
+     "h": "8bd41585",
+     "en": "And the material of its wall is jasper, and the city is pure gold, like clear glass."
+    },
+    {
+     "h": "87357ad8",
+     "en": "The foundations of the wall of the city are adorned with every precious stone: the first foundation jasper, the second sapphire, the third chalcedony, the fourth emerald,",
+     "cmp": [
+      {
+       "w": "iaspis, sapphiros, chalkēdōn, smaragdos",
+       "note": "这十二种宝石的古名今天指哪一种石头，多半拿不准（古人说的 sapphiros 很可能是青金石）。白话用今天和原词对应的矿物名，和合本有几处写法不同（第三「绿玛瑙」、第六「红宝石」、第七「黄璧玺」、第八「水苍玉」、第九「红璧玺」、第十「翡翠」、第十一「紫玛瑙」）。",
+       "en": "Which stones the twelve ancient names refer to is largely uncertain (ancient sapphiros was probably lapis lazuli). The Chinese here uses the modern mineral names that correspond to the Greek words; the Union Version differs for several of them (the third, sixth, seventh, eighth, ninth, tenth and eleventh)."
+      }
+     ]
+    },
+    {
+     "h": "97d4bf9e",
+     "en": "the fifth sardonyx, the sixth carnelian, the seventh chrysolite, the eighth beryl, the ninth topaz, the tenth chrysoprase, the eleventh jacinth, the twelfth amethyst."
+    },
+    {
+     "h": "cc5093d8",
+     "en": "And the twelve gates are twelve pearls; each one of the gates was of a single pearl. And the street of the city is pure gold, like transparent glass."
+    },
+    {
+     "h": "76d06ba0",
+     "en": "And I saw no temple in it, for the Lord God, the Almighty, is its temple, and the Lamb."
+    },
+    {
+     "h": "c3a89fa5",
+     "en": "And the city has no need of the sun or of the moon to shine on it, for the glory of God lit it up, and its lamp is the Lamb."
+    },
+    {
+     "h": "05cdc72a",
+     "en": "And the nations will walk by its light, and the kings of the earth bring their glory into it;"
+    },
+    {
+     "h": "db82b88c",
+     "en": "and its gates will never be shut by day, for there will be no night there,"
+    },
+    {
+     "h": "2a889c26",
+     "en": "and they will bring the glory and the honor of the nations into it."
+    },
+    {
+     "h": "d92008f0",
+     "en": "And nothing unclean will ever enter it, nor anyone who practices abomination and falsehood, but only those who are written in the Lamb's book of life."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 22 · The River of the Water of Life; “I Am Coming Soon”",
+   "no": 22,
+   "intro": "The angel shows John the river of the water of life and the tree of life in the city. Then the book closes: these words are trustworthy and must not be sealed; John again tries to worship the angel and is stopped; Jesus says three times, “I am coming soon”; a warning forbids adding to or taking from the book. The “I” is sometimes John, sometimes Jesus.",
+   "verses": [
+    {
+     "h": "46ffbcb6",
+     "en": "And he showed me a river of water of life, bright as crystal, coming out from the throne of God and of the Lamb"
+    },
+    {
+     "h": "8540d8c4",
+     "en": "in the middle of its street. And on this side of the river and on that was the tree of life, producing twelve fruits, yielding its fruit each month, and the leaves of the tree are for the healing of the nations.",
+     "cmp": [
+      {
+       "w": "en mesōi tēs plateias autēs",
+       "note": "「在城里大街的中间」可以连着上一节读（河流在大街中间），底本的标点是这样，白话照它；也可以连着下文读：「在大街中间、河的两边有生命树」。「十二样果子」也可以读成「结十二次果子」。",
+       "en": "\"In the middle of its street\" can go with the previous verse (the river runs down the middle of the street), as the punctuation of the edition followed here has it, or with what follows: \"in the middle of the street and on either side of the river was the tree of life.\" \"Twelve fruits\" can be twelve kinds or twelve crops."
+      }
+     ]
+    },
+    {
+     "h": "52cb471a",
+     "en": "And there will no longer be any curse. And the throne of God and of the Lamb will be in it, and his slaves will serve him,"
+    },
+    {
+     "h": "ce96eb1f",
+     "en": "and they will see his face, and his name will be on their foreheads."
+    },
+    {
+     "h": "c6a249f6",
+     "en": "And night will be no more, and they have no need of the light of a lamp or the light of the sun, because the Lord God will shine on them, and they will reign forever and ever."
+    },
+    {
+     "h": "21a0c1a8",
+     "en": "And he said to me, “These words are faithful and true, and the Lord, the God of the spirits of the prophets, sent his angel to show his slaves the things that must happen soon.”"
+    },
+    {
+     "h": "964f9c75",
+     "en": "“And behold, I am coming soon. Blessed is the one who keeps the words of the prophecy of this book.”",
+     "cmp": [
+      {
+       "w": "kai idou erchomai tachy",
+       "note": "原文没有标明这一句换了说话的人。「我很快就来」在第 12、20 节是耶稣的话，所以白话在括号里补了「耶稣说」；和合本没有标。",
+       "en": "The Greek does not mark a change of speaker here. \"I am coming soon\" is Jesus's saying in verses 12 and 20, so the Chinese supplies \"Jesus says\" in parentheses; the Union Version does not mark it."
+      }
+     ]
+    },
+    {
+     "h": "ab4a8cd2",
+     "en": "And I, John, am the one who heard and saw these things. And when I heard and saw, I fell down to worship before the feet of the angel who was showing me these things."
+    },
+    {
+     "h": "f8e7f531",
+     "en": "And he says to me, “See that you do not! I am a fellow slave of you and of your brothers the prophets and of those who keep the words of this book. Worship God!”"
+    },
+    {
+     "h": "a62baf98",
+     "en": "And he says to me, “Do not seal up the words of the prophecy of this book, for the time is near."
+    },
+    {
+     "h": "8107b618",
+     "en": "Let the one who does wrong still do wrong, and let the filthy one still be filthy, and let the righteous one still do righteousness, and let the holy one still be holy.”"
+    },
+    {
+     "h": "def96731",
+     "en": "“Behold, I am coming soon, and my reward is with me, to repay each one as his work is."
+    },
+    {
+     "h": "dcc00382",
+     "en": "I am the Alpha and the Omega, the first and the last, the beginning and the end.”"
+    },
+    {
+     "h": "5f420adc",
+     "en": "Blessed are those who wash their robes, so that their right may be to the tree of life and they may enter the city by the gates.",
+     "cmp": [
+      {
+       "w": "hoi plynontes tas stolas autōn",
+       "note": "底本作「洗净自己袍子的」，和合本相同；较晚的抄本作「遵行他诫命的」，两种写法在希腊文里字形很像。第 14、15 节是谁说的，原文没有标，白话没有加引号。",
+       "en": "The edition followed here reads \"those who wash their robes,\" as does the Union Version; later manuscripts read \"those who do his commandments,\" which looks similar in Greek. The text does not mark who speaks verses 14 and 15, and the Chinese adds no quotation marks."
+      }
+     ]
+    },
+    {
+     "h": "ef9ec23f",
+     "en": "Outside are the dogs and the sorcerers and the fornicators and the murderers and the idolaters and everyone who loves and practices falsehood."
+    },
+    {
+     "h": "1052ba13",
+     "en": "“I, Jesus, sent my angel to testify these things to you for the churches. I am the root and the offspring of David, the bright morning star.”"
+    },
+    {
+     "h": "8d44d503",
+     "en": "And the Spirit and the bride say, “Come.” And let the one who hears say, “Come.” And let the one who thirsts come; let the one who wishes take the water of life freely."
+    },
+    {
+     "h": "ef59eea1",
+     "en": "I testify to everyone who hears the words of the prophecy of this book: if anyone adds to them, God will add to him the plagues that are written in this book;"
+    },
+    {
+     "h": "62d86e29",
+     "en": "and if anyone takes away from the words of the book of this prophecy, God will take away his share from the tree of life and out of the holy city, which are written in this book."
+    },
+    {
+     "h": "c90db0d3",
+     "en": "The one who testifies these things says, “Yes, I am coming soon.” Amen. Come, Lord Jesus!"
+    },
+    {
+     "h": "35f9a02a",
+     "en": "The grace of the Lord Jesus be with all."
+    }
+   ]
+  }
+ ],
+ "title": "The Revelation to John",
+ "summary": "The last book of the New Testament: a man named John, on the island of Patmos, writes down for seven churches in Asia the visions he was shown, of the throne in heaven and the Lamb, of seals, trumpets and bowls, a dragon and two beasts, the fall of a great city, and at the end a new heaven and a new earth. 22 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是新约的最后一卷，写的是一连串异象（上帝让人看见的景象）。写的人自称约翰，说自己在拔摩岛上看见、听见了这些，受命写下来，送给亚西亚（今土耳其西部）的七个教会。书名「启示」原文的意思是「揭开」，取自全书第一个词。这类用异象和象征讲上帝怎样审判、怎样收场的书，在当时的犹太人和早期信徒中间是一种常见的写法，旧约的《但以理书》后半、《以西结书》也是这样写的，这卷书里许多形象就取自那里。"
+  },
+  {
+   "q": "谁写的，写给谁",
+   "a": "书里四次自称「约翰」，没有再说自己是谁。传统上认为他就是耶稣的门徒、使徒约翰；不少学者认为是另一位也叫约翰的早期信徒，因为这卷书的希腊文和《约翰福音》的很不一样。写作的年代一般认为在公元一世纪末，约公元 95 年前后，也有人认为更早，在公元 60 年代末。收信的七个教会在以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非、老底嘉，都是亚西亚省的城，第 2、3 章是分别给它们的七封短信。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "全书是约翰用「我」讲他看见了什么、听见了什么。异象里说话的很多：像人子的那一位（第 1–3 章，指耶稣）、坐在宝座上的那一位（上帝）、天使、长老、活物、天上的大声音。本站在每段话前面照原文写明是谁说的；原文没有说是谁的，就照样不说。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "那时亚西亚是罗马帝国的一个省，各城都有敬拜罗马皇帝和各样神明的庙。信耶稣的人不肯参加这些敬拜，因此受排挤，有的被关进监牢，有的被杀（书里提到一个叫安提帕的人）。约翰说自己也是「为了上帝的话和耶稣的见证」才在拔摩岛上的。这卷书是写给这样处境里的人的，书里反复说的是：要忍耐，要忠信到底，上帝终究要审判。"
+  },
+  {
+   "q": "书里的数目和形象怎么读",
+   "a": "书里几乎每一页都是形象：有七个角七只眼睛的羔羊、长满眼睛的活物、从海里上来的兽、口里伸出剑的骑马者；数目也反复出现：七、十二、四、三分之一、十四万四千、四十二个月、一千二百六十天。其中一些书里自己解释了（七个灯台是七个教会，香是圣徒的祷告），大多数没有解释。本站的做法是照原文写：看见什么写什么，数目是多少写多少，不把它们换成解释，也不说它们指历史上的谁、哪一年。只有读者不知道就读不下去的地方，才在括号里补一句，比如「羔羊（指耶稣）」。"
+  },
+  {
+   "q": "历来有几种读法",
+   "a": "这卷书历来有好几种读法：有的认为它说的主要是约翰那个时代已经发生的事，有的认为它说的是历史末了将要发生的事，有的认为它是用象征讲善恶相争、任何时代都适用的道理，也有把这几种合起来读的。本站只照字面译，不选边，导读和注里也不判断哪一种对。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。括号里的说明只是最短的通行解释。",
+   "terms": [
+    [
+     "羔羊",
+     "小羊。书里用它称耶稣，说他「像是被杀过的」，共出现近三十次。原文没有直说羔羊是谁，本站在每章第一次出现时用括号注明。"
+    ],
+    [
+     "宝座",
+     "王的座位。第 4 章起，天上的宝座和坐在上面的那一位（上帝）是全书的中心。"
+    ],
+    [
+     "四个活物、二十四位长老",
+     "围在宝座周围敬拜的两班。活物样子像狮子、小牛、人和鹰；长老穿白衣、戴金冠冕。书里没有说他们是谁。"
+    ],
+    [
+     "七印、七号、七碗",
+     "三组各七样的灾。印是封书卷口的印记，羔羊一个一个揭开；号是七位天使吹的七支号角；碗是七位天使倒出来的七个碗，里面盛着上帝的愤怒。"
+    ],
+    [
+     "灯台、七灵",
+     "七个金灯台，书里说就是七个教会。七灵在宝座前，书里说是「上帝的七灵」；有人认为指上帝的灵，有人认为指七位天使。"
+    ],
+    [
+     "龙、兽",
+     "龙在第 12 章出现，书里说它就是魔鬼、撒旦。兽有两只，一只从海里上来，一只从地里上来（第 13 章），都和龙一伙。书里没有说兽是历史上的谁。"
+    ],
+    [
+     "无底坑",
+     "深不见底的深渊，是关邪恶势力的地方。"
+    ],
+    [
+     "得胜的",
+     "忍耐到底、没有背弃信仰的人。七封信每一封末尾都有一句许给「得胜的」的话。"
+    ],
+    [
+     "见证",
+     "把所看见、所信的说出来。书里常说「耶稣的见证」；作见证的人往往因此被杀，后来「殉道者」这个词就是从希腊文的「见证人」来的。"
+    ],
+    [
+     "圣徒",
+     "属于上帝的人，就是信徒，不是指特别圣洁的少数人。"
+    ],
+    [
+     "全能者",
+     "对上帝的称呼，在新约里几乎只见于这卷书。"
+    ],
+    [
+     "阿们",
+     "希伯来话，意思是「确实如此」，用在祷告和颂赞的末尾。"
+    ],
+    [
+     "大巴比伦",
+     "后半卷里一座大城的名字。巴比伦是旧约里灭了耶路撒冷的那个帝国的都城，书里借这个名字称一座与上帝为敌的大城。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "全书 22 章，大致是这样排的：第 1 章，约翰看见像人子的那一位；第 2–3 章，给七个教会的七封短信；第 4–5 章，天上的宝座和羔羊；第 6 章到第 8 章开头，七个印；第 8–11 章，七支号角；第 12–14 章，妇人、龙和两只兽；第 15–16 章，七个碗；第 17–18 章，大巴比伦倾倒；第 19–20 章，骑白马的、一千年和最后的审判；第 21–22 章，新天新地和新耶路撒冷。想先读好懂的，从第 2–3 章的七封信读起，再读第 4–5 章和最后两章。中间的灾一组接一组，读不下去时先看每章的导读。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book this is",
+   "a": "This is the last book of the New Testament, and it is a record of visions. Its writer calls himself John and says that he saw and heard these things on the island of Patmos and was told to write them down and send them to seven churches in Asia, the western part of what is now Turkey. The title \"Revelation\" translates the first word of the book, which means \"an uncovering.\" Books like this, which tell through visions and symbols how God will judge and how things will end, were a familiar kind of writing among Jews and early believers; the second half of Daniel and much of Ezekiel are written this way, and many of this book’s images are drawn from them."
+  },
+  {
+   "q": "Who wrote it, and to whom",
+   "a": "The writer names himself \"John\" four times and says nothing more about who he is. Tradition holds that he is John the apostle, the disciple of Jesus; many scholars think he is another early believer of the same name, since the Greek of this book is very unlike that of the Gospel of John. It is usually dated to the end of the first century, about 95 CE; some put it earlier, in the late 60s. The seven churches are in Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia and Laodicea, all cities of the province of Asia, and chapters 2 and 3 are seven short messages, one for each."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Throughout, John says \"I\" and tells what he saw and heard. Within the visions many speak: the one like a son of man (chapters 1–3, who is Jesus), the one seated on the throne (God), angels, elders, living creatures, loud voices from heaven. The translation says who is speaking where the Greek says so; where the Greek does not say, neither does the translation."
+  },
+  {
+   "q": "The setting",
+   "a": "Asia was then a province of the Roman Empire, and its cities had temples for the worship of the emperor and of many gods. Believers in Jesus would not join that worship and were pushed aside for it; some were imprisoned and some killed (the book names one, Antipas). John says that he himself was on Patmos \"on account of the word of God and the testimony of Jesus.\" The book is written to people in that position, and what it says over and over is: endure, be faithful to the end, God will judge."
+  },
+  {
+   "q": "How to read the numbers and images",
+   "a": "Almost every page is made of images: a Lamb with seven horns and seven eyes, living creatures full of eyes, a beast rising from the sea, a rider with a sword coming out of his mouth. Numbers recur as well: seven, twelve, four, a third, 144,000, forty-two months, 1,260 days. The book explains a few of these itself (the seven lampstands are the seven churches; the incense is the prayers of the saints) and leaves most unexplained. This site writes them as they stand: what is seen is what is written, a number is given as that number, and nothing is replaced by an interpretation or matched to a person or a year in history. Only where a reader could not go on without it does the Chinese add a few words in parentheses, such as \"the Lamb (meaning Jesus).\""
+  },
+  {
+   "q": "The different ways it has been read",
+   "a": "This book has long been read in several ways: as mainly about events of John’s own time, already past; as about what is still to come at the end of history; as a symbolic picture of the struggle of good and evil that holds for every age; or as some combination of these. This site only translates what the text says and does not take a side, and its introductions and notes do not judge which reading is right."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These words recur throughout the book. The explanations are only the shortest common ones.",
+   "terms": [
+    [
+     "The Lamb",
+     "A young sheep. The book uses it as a name for Jesus, \"standing as though slaughtered,\" nearly thirty times. The Greek never says outright who the Lamb is; the Chinese notes it in parentheses at the first mention in each chapter."
+    ],
+    [
+     "The throne",
+     "A king’s seat. From chapter 4 on, the throne in heaven and the one seated on it (God) are the center of the book."
+    ],
+    [
+     "The four living creatures, the twenty-four elders",
+     "Two groups that worship around the throne. The creatures are like a lion, a calf, a man and an eagle; the elders wear white and have golden crowns. The book does not say who they are."
+    ],
+    [
+     "Seven seals, seven trumpets, seven bowls",
+     "Three series of seven disasters. The seals close a scroll and are opened one by one by the Lamb; the trumpets are blown by seven angels; the bowls, full of the wrath of God, are poured out by seven angels."
+    ],
+    [
+     "Lampstands, the seven spirits",
+     "Seven golden lampstands, which the book says are the seven churches. The seven spirits are before the throne and are called \"the seven spirits of God\"; some take them as God’s Spirit, others as seven angels."
+    ],
+    [
+     "The dragon, the beast",
+     "The dragon appears in chapter 12, and the book says it is the devil, Satan. There are two beasts, one rising from the sea and one from the earth (chapter 13), both on the dragon’s side. The book does not say who in history the beasts are."
+    ],
+    [
+     "The abyss",
+     "The bottomless deep, the place where the powers of evil are shut up. The Union Version calls it \"the bottomless pit.\""
+    ],
+    [
+     "The one who conquers",
+     "One who endures to the end and does not abandon the faith. Each of the seven messages ends with a promise to \"the one who conquers.\""
+    ],
+    [
+     "Testimony, witness",
+     "Saying openly what one has seen and believes. The book often speaks of \"the testimony of Jesus\"; those who bear it are often killed for it, and the word \"martyr\" comes from the Greek for \"witness.\""
+    ],
+    [
+     "Saints",
+     "Those who belong to God, that is, believers; not a specially holy few."
+    ],
+    [
+     "The Almighty",
+     "A title of God, found in the New Testament almost only in this book."
+    ],
+    [
+     "Amen",
+     "A Hebrew word meaning \"truly, so it is,\" used at the end of prayers and praises."
+    ],
+    [
+     "Babylon the great",
+     "The name of a great city in the second half of the book. Babylon was the capital of the empire that destroyed Jerusalem in the Old Testament; the book borrows the name for a great city opposed to God."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The 22 chapters are laid out roughly like this: chapter 1, John sees the one like a son of man; chapters 2–3, the seven messages to the seven churches; chapters 4–5, the throne in heaven and the Lamb; chapter 6 to the start of chapter 8, the seven seals; chapters 8–11, the seven trumpets; chapters 12–14, the woman, the dragon and the two beasts; chapters 15–16, the seven bowls; chapters 17–18, the fall of Babylon the great; chapters 19–20, the rider on the white horse, the thousand years and the last judgment; chapters 21–22, the new heaven and new earth and the new Jerusalem. For an easier way in, start with the seven messages in chapters 2–3, then read chapters 4–5 and the last two chapters. The disasters in the middle come one series after another; when the going gets hard, read the introduction to each chapter first."
+  }
+ ],
+ "compare": [
+  "希腊文原文用 SBL Greek New Testament（SBLGNT），只去掉了底本里的校勘符号，经文本身没有动；罗马转写是本站按通行规则机械生成的，不标重音。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，长句拆短，但一节对一节，原文有的意思不少、原文没有的不添。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号。白话、英文和所有说明都是 AI 从希腊文译写的，没有经过圣经学者或教会审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，几个异体字改成了通行写法，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。人名地名跟和合本走。有几处和合本与底本的分节或断句不同（如 1:4–5、2:27–28、4:1–2），白话照底本，差别写在那一节下面。",
+  "这卷书是异象的记录，白话照所见的写：七印、七号、七碗、兽、龙、羔羊和各样数目都照原文，不解释成历史上的谁或哪一年，也不把象征换成一句解释。书里没有直说、但读者不知道就读不下去的，只在括号里补最短的一句，如「羔羊（指耶稣）」。这卷书历来有指过去、指将来、当作象征等几种读法，本站不选边；一个词或一句话有两种通行理解的，正文取一种，另一种写在那一节下面。",
+  "有两个词的译法要交代。angelos 一般译「天使」；第 1–3 章里七个教会各自的 angelos，白话跟和合本写「使者」，因为它可以指天使，也可以指教会的负责人或送信的人，英文一律写 angel。pneuma（灵）在七封信里原文不带「圣」字，白话写「灵」，和合本写「圣灵」。另外，从 1:17 到第 3 章末是那位像人子的一口气说的话，引号在 1:17 开、3:22 收，中间每封信用『』括起来。"
+ ],
+ "compareEn": [
+  "The Greek is the SBL Greek New Testament (SBLGNT) with its text-critical sigla removed and nothing else changed; the romanization is generated mechanically by this site under the usual conventions, without accents.",
+  "The Chinese is written for readers who have never opened a Bible: everyday words and shorter sentences, but verse for verse, with nothing in the Greek left out and nothing added. Words that are not in the Greek but are needed to follow it are put in parentheses; they give the usual explanation and are not part of the text. The English stays close to the wording and adds no parentheses. The Chinese, the English and all the notes were translated and written by AI from the Greek and have not been reviewed by biblical scholars or by any church.",
+  "The older Chinese version shown alongside is the Mandarin Union Version of 1919, taken from Chinese Wikisource, converted to simplified characters with a few variant characters normalized and its original punctuation kept. Wikisource carries the edition that calls God 神 (Shén); this site’s plain Chinese writes 上帝 (Shàngdì). Names follow the Union Version. In a few places the Union Version divides verses or sentences differently from the Greek edition (for example 1:4–5, 2:27–28, 4:1–2); the translations follow the edition, and the difference is noted under the verse.",
+  "The book is a record of visions, and the translations write what is seen: the seven seals, seven trumpets and seven bowls, the beast, the dragon, the Lamb and all the numbers stand as in the Greek, with no identification of anyone or any year in history and no symbol swapped for an explanation. Where the book does not say something outright that a reader needs in order to go on, the Chinese adds the shortest possible note in parentheses, such as \"the Lamb (meaning Jesus).\" The book has long been read as about the past, about the future, or as symbol, and this site takes no side; where a word or sentence has two common understandings, one is followed in the text and the other is given under that verse.",
+  "Two words need a remark. Angelos is normally \"angel\"; for the angelos of each of the seven churches in chapters 1–3 the Chinese follows the Union Version with 使者 (shǐzhě, \"messenger\"), since the word may mean an angel or the church’s leader or a human messenger, while the English writes \"angel\" throughout. Pneuma (\"spirit\") stands without \"holy\" in the seven messages; the Chinese writes 灵 (líng, \"spirit\") where the Union Version writes 圣灵 (Shènglíng, \"Holy Spirit\"). Also, from 1:17 to the end of chapter 3 the one like a son of man speaks without a break: the quotation opens at 1:17 and closes at 3:22, with each message set in inner quotation marks."
+ ]
+}

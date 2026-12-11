@@ -1,0 +1,199 @@
+{
+ "slug": "2john",
+ "order": 55,
+ "tradition": "christianity",
+ "origLang": "grc",
+ "title": "约翰二书",
+ "sanskrit": "Iōannou B",
+ "oldTranslator": "和合",
+ "summary": "新约里最短的书信之一。自称「长老」的人写给「蒙拣选的夫人和她的儿女」：要彼此相爱，守住起初听见的教导，不要接待那些不承认耶稣基督在肉身里来的人。共 1 章。",
+ "source": {
+  "orig": {
+   "name": "SBL Greek New Testament（SBLGNT 1.2，去掉校勘符号）",
+   "en": "SBL Greek New Testament (SBLGNT 1.2, text-critical sigla removed)",
+   "url": "https://sblgnt.com/",
+   "license": "CC BY 4.0，© 2010 Society of Biblical Literature 与 Logos Bible Software",
+   "licenseEn": "CC BY 4.0, © 2010 Society of Biblical Literature and Logos Bible Software"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 在真理和爱里行走，提防迷惑人的",
+   "no": 1,
+   "intro": "自称「长老」的人写信给「蒙拣选的夫人和她的儿女」。他先说自己因为她的儿女照真理行事而欢喜，再求她：我们要彼此相爱，这是从起初就有的命令。然后提醒：有许多迷惑人的出来了，不承认耶稣基督是在肉身里来的；这样的人来了，不要接进家里。他盼望不久当面再谈。",
+   "verses": [
+    {
+     "zh": "我这作长老（教会里带头的人）的，写信给蒙拣选的夫人和她的儿女，就是我在真理（上帝那里的真实）里所爱的；不单是我，凡认识真理的人也都爱你们；",
+     "old": {
+      "who": "和合本",
+      "text": "作长老的写信给蒙拣选的太太、和他的儿女、就是我诚心所爱的．不但我爱、也是一切知道真理之人所爱的．",
+      "notes": [
+       {
+        "w": "太太",
+        "note": "原文是对有身份的女子的尊称，本站写「夫人」。"
+       },
+       {
+        "w": "诚心所爱的",
+        "note": "原文是「在真理里所爱的」，也可以读成「真心所爱的」；和合本取后一种。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "Ὁ πρεσβύτερος ἐκλεκτῇ κυρίᾳ καὶ τοῖς τέκνοις αὐτῆς, οὓς ἐγὼ ἀγαπῶ ἐν ἀληθείᾳ, καὶ οὐκ ἐγὼ μόνος ἀλλὰ καὶ πάντες οἱ ἐγνωκότες τὴν ἀλήθειαν,",
+      "tr": "Ho presbyteros eklektēi kyriāi kai tois teknois autēs, hous egō agapō en alētheiāi, kai ouk egō monos alla kai pantes hoi egnōkotes tēn alētheian,"
+     }
+    },
+    {
+     "zh": "这是因为那住在我们里面的真理，它也要永远和我们同在。",
+     "old": {
+      "who": "和合本",
+      "text": "爱你们是为真理的缘故、这真理存在我们里面、也必永远与我们同在．"
+     },
+     "sa": {
+      "text": "διὰ τὴν ἀλήθειαν τὴν μένουσαν ἐν ἡμῖν, καὶ μεθʼ ἡμῶν ἔσται εἰς τὸν αἰῶνα·",
+      "tr": "dia tēn alētheian tēn menousan en hēmin, kai methʼ hēmōn estai eis ton aiōna;"
+     }
+    },
+    {
+     "zh": "恩典（上帝白白给的好意）、怜悯、平安，从父上帝、从父的儿子耶稣基督（上帝选立的那位救主），在真理和爱里，必与我们同在。",
+     "old": {
+      "who": "和合本",
+      "text": "恩惠、怜悯、平安、从父神和他儿子耶稣基督、在真理和爱心上、必常与我们同在。",
+      "notes": [
+       {
+        "w": "他儿子",
+        "note": "原文是「父的儿子」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "ἔσται μεθʼ ἡμῶν χάρις ἔλεος εἰρήνη παρὰ θεοῦ πατρός, καὶ παρὰ Ἰησοῦ Χριστοῦ τοῦ υἱοῦ τοῦ πατρός, ἐν ἀληθείᾳ καὶ ἀγάπῃ.",
+      "tr": "estai methʼ hēmōn charis eleos eirēnē para theou patros, kai para Iēsou Christou tou huiou tou patros, en alētheiāi kai agapēi."
+     }
+    },
+    {
+     "zh": "我发现你的儿女当中有人在真理里行走，正照着我们从父受的命令，就非常欢喜。",
+     "old": {
+      "who": "和合本",
+      "text": "我见你的儿女、有照我们从父所受之命令遵行真理的、就甚欢喜。"
+     },
+     "sa": {
+      "text": "Ἐχάρην λίαν ὅτι εὕρηκα ἐκ τῶν τέκνων σου περιπατοῦντας ἐν ἀληθείᾳ, καθὼς ἐντολὴν ἐλάβομεν παρὰ τοῦ πατρός.",
+      "tr": "Echarēn lian hoti heurēka ek tōn teknōn sou peripatountas en alētheiāi, kathōs entolēn elabomen para tou patros."
+     }
+    },
+    {
+     "zh": "夫人，现在我请求你：我们要彼此相爱。我写给你的这一条不是新命令，而是我们从起初就有的。",
+     "old": {
+      "who": "和合本",
+      "text": "太太阿、我现在劝你、我们大家要彼此相爱．这并不是我写一条新命令给你、乃是我们从起初所受的命令。"
+     },
+     "sa": {
+      "text": "καὶ νῦν ἐρωτῶ σε, κυρία, οὐχ ὡς ἐντολὴν καινὴν γράφων σοι ἀλλὰ ἣν εἴχομεν ἀπʼ ἀρχῆς, ἵνα ἀγαπῶμεν ἀλλήλους.",
+      "tr": "kai nyn erōtō se, kyria, ouch hōs entolēn kainēn graphōn soi alla hēn eichomen apʼ archēs, hina agapōmen allēlous."
+     }
+    },
+    {
+     "zh": "爱就是：我们照着他的命令行走。这命令就是：你们要在爱里行走，正像你们从起初听见的。",
+     "old": {
+      "who": "和合本",
+      "text": "我们若照他的命令行、这就是爱。你们从起初所听见当行的、就是这命令。"
+     },
+     "sa": {
+      "text": "καὶ αὕτη ἐστὶν ἡ ἀγάπη, ἵνα περιπατῶμεν κατὰ τὰς ἐντολὰς αὐτοῦ· αὕτη ἡ ἐντολή ἐστιν, καθὼς ἠκούσατε ἀπʼ ἀρχῆς, ἵνα ἐν αὐτῇ περιπατῆτε.",
+      "tr": "kai hautē estin hē agapē, hina peripatōmen kata tas entolas autou; hautē hē entolē estin, kathōs ēkousate apʼ archēs, hina en autēi peripatēte."
+     }
+    },
+    {
+     "zh": "因为有许多迷惑人的已经出来，到世上去了；他们不承认耶稣基督是在肉身里来的。这样的人就是那迷惑人的，就是敌基督（同基督作对的）。",
+     "old": {
+      "who": "和合本",
+      "text": "因为世上有许多迷惑人的出来、他们不认耶稣基督是成了肉身来的．这就是那迷惑人、敌基督的。"
+     },
+     "sa": {
+      "text": "ὅτι πολλοὶ πλάνοι ἐξῆλθον εἰς τὸν κόσμον, οἱ μὴ ὁμολογοῦντες Ἰησοῦν Χριστὸν ἐρχόμενον ἐν σαρκί· οὗτός ἐστιν ὁ πλάνος καὶ ὁ ἀντίχριστος.",
+      "tr": "hoti polloi planoi exēlthon eis ton kosmon, hoi mē homologountes Iēsoun Christon erchomenon en sarki; houtos estin ho planos kai ho antichristos."
+     }
+    },
+    {
+     "zh": "你们要自己小心，不要失掉我们辛苦做成的，而要得到满足的报偿。",
+     "old": {
+      "who": "和合本",
+      "text": "你们要小心、不要失去你们所作的工、乃要得着满足的赏赐。",
+      "notes": [
+       {
+        "w": "你们所作的工",
+        "note": "底本是「我们所做成的」；和合本跟的抄本是「你们所做的」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "βλέπετε ἑαυτούς, ἵνα μὴ ἀπολέσητε ἃ εἰργασάμεθα, ἀλλὰ μισθὸν πλήρη ἀπολάβητε.",
+      "tr": "blepete heautous, hina mē apolesēte ha eirgasametha, alla misthon plērē apolabēte."
+     }
+    },
+    {
+     "zh": "凡是越过基督的教导、不留在其中的，就没有上帝；留在这教导里的，这人既有父，又有子。",
+     "old": {
+      "who": "和合本",
+      "text": "凡越过基督的教训、不常守着的、就没有神．常守这教训的、就有父又有子。"
+     },
+     "sa": {
+      "text": "πᾶς ὁ προάγων καὶ μὴ μένων ἐν τῇ διδαχῇ τοῦ Χριστοῦ θεὸν οὐκ ἔχει· ὁ μένων ἐν τῇ διδαχῇ, οὗτος καὶ τὸν πατέρα καὶ τὸν υἱὸν ἔχει.",
+      "tr": "pas ho proagōn kai mē menōn en tēi didachēi tou Christou theon ouk echei; ho menōn en tēi didachēi, houtos kai ton patera kai ton huion echei."
+     }
+    },
+    {
+     "zh": "如果有人到你们那里，带来的不是这教导，不要接他进家里，也不要向他问安；",
+     "old": {
+      "who": "和合本",
+      "text": "若有人到你们那里、不是传这教训、不要接他到家里、也不要问他的安．"
+     },
+     "sa": {
+      "text": "εἴ τις ἔρχεται πρὸς ὑμᾶς καὶ ταύτην τὴν διδαχὴν οὐ φέρει, μὴ λαμβάνετε αὐτὸν εἰς οἰκίαν καὶ χαίρειν αὐτῷ μὴ λέγετε·",
+      "tr": "ei tis erchetai pros hymas kai tautēn tēn didachēn ou pherei, mē lambanete auton eis oikian kai chairein autōi mē legete;"
+     }
+    },
+    {
+     "zh": "因为向他问安的，就在他的恶行上有分。",
+     "old": {
+      "who": "和合本",
+      "text": "因为问他安的、就在他的恶行上有分。"
+     },
+     "sa": {
+      "text": "ὁ λέγων γὰρ αὐτῷ χαίρειν κοινωνεῖ τοῖς ἔργοις αὐτοῦ τοῖς πονηροῖς.",
+      "tr": "ho legōn gar autōi chairein koinōnei tois ergois autou tois ponērois."
+     }
+    },
+    {
+     "zh": "我还有许多话要写给你们，却不愿意用纸和墨写；我盼望到你们那里去，当面同你们说，让你们的喜乐满足。",
+     "old": {
+      "who": "和合本",
+      "text": "我还有许多事要写给你们、却不愿意用纸墨写出来．但盼望到你们那里、与你们当面谈论、使你们的喜乐满足。"
+     },
+     "sa": {
+      "text": "Πολλὰ ἔχων ὑμῖν γράφειν οὐκ ἐβουλήθην διὰ χάρτου καὶ μέλανος, ἀλλὰ ἐλπίζω γενέσθαι πρὸς ὑμᾶς καὶ στόμα πρὸς στόμα λαλῆσαι, ἵνα ἡ χαρὰ ὑμῶν πεπληρωμένη ᾖ.",
+      "tr": "Polla echōn hymin graphein ouk eboulēthēn dia chartou kai melanos, alla elpizō genesthai pros hymas kai stoma pros stoma lalēsai, hina hē chara hymōn peplērōmenē ēi."
+     }
+    },
+    {
+     "zh": "你那蒙拣选的姐妹的儿女向你问安。",
+     "old": {
+      "who": "和合本",
+      "text": "你那蒙拣选之姊妹的儿女都问你安。"
+     },
+     "sa": {
+      "text": "Ἀσπάζεταί σε τὰ τέκνα τῆς ἀδελφῆς σου τῆς ἐκλεκτῆς.",
+      "tr": "Aspazetai se ta tekna tēs adelphēs sou tēs eklektēs."
+     }
+    }
+   ]
+  }
+ ]
+}
