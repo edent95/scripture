@@ -151,11 +151,14 @@ const ORIG = {
   lzh: { zh: '文言', en: 'Classical Chinese', short: '文' },
   ar: { zh: '阿拉伯文', en: 'Arabic', short: '阿' },
   grc: { zh: '希腊文', en: 'Greek', short: '希' },
+  he: { zh: '希伯来文', en: 'Hebrew', short: '希伯来' },
 };
 // 原文是汉字的书：没有天城体，也没有罗马转写那一行
 const isHan = (b) => origCode(b) === 'lzh';
 // 原文栏放的是什么：梵文、巴利文是天城体 + 罗马转写；阿拉伯文、希腊文是原文 + 罗马转写；文言只有原文
-const ownScript = (b) => ['ar', 'grc'].includes(origCode(b));
+const ownScript = (b) => ['ar', 'grc', 'he'].includes(origCode(b));
+// 从右往左写的原文
+const isRtl = (b) => ['ar', 'he'].includes(origCode(b));
 const scriptNote = (b, lang) =>
   ownScript(b)
     ? lang === 'en' ? `the ${orig(b, 'en')} text and a romanization` : `附${orig(b, 'zh')}原文与罗马转写`
@@ -164,7 +167,7 @@ const scriptNote = (b, lang) =>
       : lang === 'en' ? `the ${orig(b, 'en')} in Devanagari and romanization` : `附${orig(b, 'zh')}天城体与罗马转写`;
 const origCode = (b) => b?.origLang ?? 'sa';
 const orig = (b, lang) => ORIG[origCode(b)][lang];
-const langs = (lang, b) => (b ? [T[lang].htmlLang, origCode(b)] : [T[lang].htmlLang, 'sa', 'pi', 'lzh', 'ar', 'grc']);
+const langs = (lang, b) => (b ? [T[lang].htmlLang, origCode(b)] : [T[lang].htmlLang, 'sa', 'pi', 'lzh', 'ar', 'grc', 'he']);
 
 const title = (b, lang) => (lang === 'en' ? b.en.title : b.title);
 // 英文版 <title> 与 description 用的「大家搜的名字」。页面上的书名照旧用直译名（The Heart of the Perfection of Wisdom），
@@ -194,6 +197,7 @@ const EN_SEARCH_NAME = {
   zhongyong: 'The Doctrine of the Mean (Zhongyong)',
   zhuangzi: 'Zhuangzi: The Inner Chapters',
   quran: 'Quran',
+  genesis: 'Genesis (Book of Genesis)',
   mark: 'Gospel of Mark',
   matthew: 'Gospel of Matthew',
   luke: 'Gospel of Luke',
@@ -225,7 +229,7 @@ const EN_SEARCH_NAME = {
 // 章节页 title 里圣经章的写法：「John 14」，跟大家查经节的写法一致
 // 奥义书各篇本身就是一部书，章号是本站的排序，不是大家搜的词
 const NO_CH_KEY = new Set(['upanishads']);
-const BIBLE_REF = { mark: 'Mark', matthew: 'Matthew', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Romans',
+const BIBLE_REF = { genesis: 'Genesis', mark: 'Mark', matthew: 'Matthew', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Romans',
   '1corinthians': '1 Corinthians', '2corinthians': '2 Corinthians', 'galatians': 'Galatians', 'ephesians': 'Ephesians', 'philippians': 'Philippians', 'colossians': 'Colossians', '1thessalonians': '1 Thessalonians', '2thessalonians': '2 Thessalonians', '1timothy': '1 Timothy', '2timothy': '2 Timothy', 'titus': 'Titus', 'philemon': 'Philemon', 'hebrews': 'Hebrews', 'james': 'James', '1peter': '1 Peter', '2peter': '2 Peter', '1john': '1 John', '2john': '2 John', '3john': '3 John', 'jude': 'Jude', 'revelation': 'Revelation',
 };
 export const enSearchName = (b) => EN_SEARCH_NAME[b.slug] ?? b.en.title.replace(/^The /, '');
@@ -365,7 +369,7 @@ ${hreflang}<meta property="og:type" content="article">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@5.0.0/lib/Devanagari/MiSansDevanagariVF.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;1,400&family=Amiri+Quran&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;1,400&family=Amiri+Quran&family=Frank+Ruhl+Libre&display=swap">
 <link rel="stylesheet" href="/styles.css">
 <script>try{var t=localStorage.getItem('scripture.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>\n` : ''}</head>
@@ -411,7 +415,7 @@ function titleSize(text, lang) {
   if (lang === 'zh') return text.length <= 3 ? 23 : text.length <= 4 ? 19.5 : text.length <= 5 ? 16 : 13.5;
   return text.length <= 16 ? 12.5 : text.length <= 28 ? 10.5 : text.length <= 44 ? 8.8 : 7.2;
 }
-const SEAL = { zh: { sa: '梵', pi: '巴', lzh: '文', ar: '阿', grc: '希' }, en: { sa: 'SKT', pi: 'PALI', lzh: 'CHN', ar: 'ARAB', grc: 'GRK' } };
+const SEAL = { zh: { sa: '梵', pi: '巴', lzh: '文', ar: '阿', grc: '希', he: '来' }, en: { sa: 'SKT', pi: 'PALI', lzh: 'CHN', ar: 'ARAB', grc: 'GRK', he: 'HEB' } };
 
 function bookCard(b, lang, n, pending = false) {
   const t = T[lang];
@@ -643,7 +647,7 @@ function verseHtml(v, j, lang, b, seen) {
   // 中文版：白话（下挂三语对照）→ 古译 → 梵文，不放英文；英文版：英文（下挂三语对照）→ 梵文，不放中文栏
   const sa = `
     <div class="col sa" data-col="sa" data-label="${esc(orig(b, lang))}">
-      <p class="${isHan(b) ? 'han' : 'deva'}" lang="${origCode(b)}"${origCode(b) === 'ar' ? ' dir="rtl"' : ''}>${esc(v.sa.text)}</p>${v.sa.tr ? `
+      <p class="${isHan(b) ? 'han' : 'deva'}" lang="${origCode(b)}"${isRtl(b) ? ' dir="rtl"' : ''}>${esc(v.sa.text)}</p>${v.sa.tr ? `
       <p class="iast" lang="${origCode(b)}-Latn">${esc(v.sa.tr)}</p>` : ''}
     </div>`;
   const cols = lang === 'en' ? [enHtml(v, lang), sa] : [zh, oldHtml(v), sa];

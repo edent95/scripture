@@ -1,0 +1,399 @@
+{
+ "slug": "genesis",
+ "order": 32,
+ "tradition": "christianity",
+ "origLang": "he",
+ "title": "创世记",
+ "sanskrit": "Bereshit",
+ "oldTranslator": "和合",
+ "summary": "希伯来文圣经的第一卷，这部圣经是犹太教的经书，也是基督教的旧约。讲世界和人是怎么来的，再讲亚伯拉罕一家四代的故事，以色列人就出自这一家。全书 50 章，现在先收第 1 章：上帝用六天造出天地万物。",
+ "source": {
+  "orig": {
+   "name": "Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）",
+   "en": "Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)",
+   "url": "https://tanach.us/",
+   "license": "底本声明可以不受限制地查看和复制",
+   "licenseEn": "the edition states it may be viewed and copied without restriction"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 上帝用六天造出天地万物",
+   "no": 1,
+   "intro": "这是圣经的开头，讲世界是怎么来的。上帝说一句话，一样东西就出现：头三天分出光和暗、天和水、海和陆地，陆地长出草木；后三天放进日月星辰、鱼和鸟、走兽和人。每一天的写法都一样，像一首格式固定的诗。",
+   "verses": [
+    {
+     "zh": "起初，上帝创造了天和地。",
+     "old": {
+      "who": "和合本",
+      "text": "起初神创造天地。"
+     },
+     "sa": {
+      "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ׃",
+      "tr": "bereshit bara elohim et hashamayim ve'et ha'arets."
+     }
+    },
+    {
+     "zh": "那时地还没有样子，空空的；深水（当时到处是水）上面一片黑暗，上帝的灵在水面上盘旋。",
+     "old": {
+      "who": "和合本",
+      "text": "地是空虚混沌．渊面黑暗．神的灵运行在水面上。"
+     },
+     "sa": {
+      "text": "וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם׃",
+      "tr": "veha'arets hayta tohu vavohu vechoshekh al-pene tehom veruach elohim merachefet al-pene hammayim."
+     }
+    },
+    {
+     "zh": "上帝说：「要有光。」就有了光。",
+     "old": {
+      "who": "和合本",
+      "text": "神说、要有光、就有了光。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַיְהִי־אוֹר׃",
+      "tr": "vayyomer elohim yehi or vayhi-or."
+     }
+    },
+    {
+     "zh": "上帝看光是好的，就把光和黑暗分开。",
+     "old": {
+      "who": "和合本",
+      "text": "神看光是好的、就把光暗分开了。"
+     },
+     "sa": {
+      "text": "וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ׃",
+      "tr": "vayyar elohim et-ha'or ki-tov vayyavdel elohim ben ha'or uven hachoshekh."
+     }
+    },
+    {
+     "zh": "上帝把光叫作「白天」，把黑暗叫作「夜晚」。有了晚上，有了早晨（就这样过了一天），这是第一天。",
+     "old": {
+      "who": "和合本",
+      "text": "神称光为昼、称暗为夜．有晚上、有早晨、这是头一日。"
+     },
+     "sa": {
+      "text": "וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד׃",
+      "tr": "vayyiqra elohim la'or yom velachoshekh qara layla vayhi-erev vayhi-voqer yom echad."
+     }
+    },
+    {
+     "zh": "上帝说：「水的中间要有一层穹苍，把水和水隔开。」（穹苍：古人眼里罩在大地上方的一层硬顶，像一只倒扣的碗；顶的上面也有水。）",
+     "old": {
+      "who": "和合本",
+      "text": "神说、诸水之间要有空气、将水分为上下。",
+      "notes": [
+       {
+        "w": "空气",
+        "note": "原文这个词指一层捶打、铺开的东西，像罩在上面的一层顶，不是今天说的空气。本站译「穹苍」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ בְּתוֹךְ הַמָּיִם וִיהִי מַבְדִּיל בֵּין מַיִם לָמָיִם׃",
+      "tr": "vayyomer elohim yehi raqia' betokh hammayim vihi mavdil ben mayim lamayim."
+     }
+    },
+    {
+     "zh": "上帝就造了穹苍，把穹苍下面的水和穹苍上面的水隔开。事情就这样成了。",
+     "old": {
+      "who": "和合本",
+      "text": "神就造出空气、将空气以下的水、空气以上的水分开了．事就这样成了。"
+     },
+     "sa": {
+      "text": "וַיַּעַשׂ אֱלֹהִים אֶת־הָרָקִיעַ וַיַּבְדֵּל בֵּין הַמַּיִם אֲשֶׁר מִתַּחַת לָרָקִיעַ וּבֵין הַמַּיִם אֲשֶׁר מֵעַל לָרָקִיעַ וַיְהִי־כֵן׃",
+      "tr": "vayya'as elohim et-haraqia' vayyavdel ben hammayim asher mittachat laraqia' uven hammayim asher me'al laraqia' vayhi-khen."
+     }
+    },
+    {
+     "zh": "上帝把穹苍叫作「天」。有了晚上，有了早晨，这是第二天。",
+     "old": {
+      "who": "和合本",
+      "text": "神称空气为天．有晚上、有早晨、是第二日。"
+     },
+     "sa": {
+      "text": "וַיִּקְרָא אֱלֹהִים לָרָקִיעַ שָׁמָיִם וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם שֵׁנִי׃",
+      "tr": "vayyiqra elohim laraqia' shamayim vayhi-erev vayhi-voqer yom sheni."
+     }
+    },
+    {
+     "zh": "上帝说：「天底下的水要聚到一处，让干的地露出来。」事情就这样成了。",
+     "old": {
+      "who": "和合本",
+      "text": "神说、天下的水要聚在一处、使旱地露出来．事就这样成了。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים יִקָּווּ הַמַּיִם מִתַּחַת הַשָּׁמַיִם אֶל־מָקוֹם אֶחָד וְתֵרָאֶה הַיַּבָּשָׁה וַיְהִי־כֵן׃",
+      "tr": "vayyomer elohim yiqqavu hammayim mittachat hashamayim el-maqom echad vetera'e hayyabbasha vayhi-khen."
+     }
+    },
+    {
+     "zh": "上帝把干的地叫作「陆地」，把聚在一起的水叫作「海」。上帝看这是好的。",
+     "old": {
+      "who": "和合本",
+      "text": "神称旱地为地、称水的聚处为海．神看着是好的。"
+     },
+     "sa": {
+      "text": "וַיִּקְרָא אֱלֹהִים לַיַּבָּשָׁה אֶרֶץ וּלְמִקְוֵה הַמַּיִם קָרָא יַמִּים וַיַּרְא אֱלֹהִים כִּי־טוֹב׃",
+      "tr": "vayyiqra elohim layyabbasha erets ulemiqve hammayim qara yammim vayyar elohim ki-tov."
+     }
+    },
+    {
+     "zh": "上帝说：「地要长出青绿的东西来：结种子的草和菜，还有地上结果子的树，各照各的种类（每一种只生出自己那一种），果子里有自己的种子。」事情就这样成了。",
+     "old": {
+      "who": "和合本",
+      "text": "神说、地要发生青草、和结种子的菜蔬、并结果子的树木、各从其类、果子都包着核．事就这样成了。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים תַּדְשֵׁא הָאָרֶץ דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי לְמִינוֹ אֲשֶׁר זַרְעוֹ־בוֹ עַל־הָאָרֶץ וַיְהִי־כֵן׃",
+      "tr": "vayyomer elohim tadshe ha'arets deshe esev mazria' zera' ets peri ose peri lemino asher zar'o-vo al-ha'arets vayhi-khen."
+     }
+    },
+    {
+     "zh": "地就长出了青绿的东西：结种子的草和菜，各照各的种类；结果子的树，果子里有自己的种子，也各照各的种类。上帝看这是好的。",
+     "old": {
+      "who": "和合本",
+      "text": "于是地发生了青草、和结种子的菜蔬、各从其类、并结果子的树木、各从其类、果子都包着核。神看着是好的．"
+     },
+     "sa": {
+      "text": "וַתּוֹצֵא הָאָרֶץ דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע לְמִינֵהוּ וְעֵץ עֹשֶׂה־פְּרִי אֲשֶׁר זַרְעוֹ־בוֹ לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טוֹב׃",
+      "tr": "vattotse ha'arets deshe esev mazria' zera' leminehu ve'ets ose-peri asher zar'o-vo leminehu vayyar elohim ki-tov."
+     }
+    },
+    {
+     "zh": "有了晚上，有了早晨，这是第三天。",
+     "old": {
+      "who": "和合本",
+      "text": "有晚上、有早晨、是第三日。"
+     },
+     "sa": {
+      "text": "וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם שְׁלִישִׁי׃",
+      "tr": "vayhi-erev vayhi-voqer yom shelishi."
+     }
+    },
+    {
+     "zh": "上帝说：「天上那层穹苍里要有发光的东西，把白天和夜晚分开；它们要作记号，用来定节期（一年里过节的日子）、日子和年份；",
+     "old": {
+      "who": "和合本",
+      "text": "神说、天上要有光体、可以分昼夜、作记号、定节令、日子、年岁．"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים יְהִי מְאֹרֹת בִּרְקִיעַ הַשָּׁמַיִם לְהַבְדִּיל בֵּין הַיּוֹם וּבֵין הַלָּיְלָה וְהָיוּ לְאֹתֹת וּלְמוֹעֲדִים וּלְיָמִים וְשָׁנִים׃",
+      "tr": "vayyomer elohim yehi me'orot birqia' hashamayim lehavdil ben hayyom uven hallayla vehayu le'otot ulemo'adim uleyamim veshanim."
+     }
+    },
+    {
+     "zh": "它们要在天上那层穹苍里发光，照在地上。」事情就这样成了。",
+     "old": {
+      "who": "和合本",
+      "text": "并要发光在天空、普照在地上．事就这样成了。"
+     },
+     "sa": {
+      "text": "וְהָיוּ לִמְאוֹרֹת בִּרְקִיעַ הַשָּׁמַיִם לְהָאִיר עַל־הָאָרֶץ וַיְהִי־כֵן׃",
+      "tr": "vehayu lim'orot birqia' hashamayim leha'ir al-ha'arets vayhi-khen."
+     }
+    },
+    {
+     "zh": "上帝造了两个大光：大的那个（太阳）管白天，小的那个（月亮）管夜晚；又造了星星。",
+     "old": {
+      "who": "和合本",
+      "text": "于是神造了两个大光、大的管昼、小的管夜．又造众星。"
+     },
+     "sa": {
+      "text": "וַיַּעַשׂ אֱלֹהִים אֶת־שְׁנֵי הַמְּאֹרֹת הַגְּדֹלִים אֶת־הַמָּאוֹר הַגָּדֹל לְמֶמְשֶׁלֶת הַיּוֹם וְאֶת־הַמָּאוֹר הַקָּטֹן לְמֶמְשֶׁלֶת הַלַּיְלָה וְאֵת הַכּוֹכָבִים׃",
+      "tr": "vayya'as elohim et-shene hamme'orot haggedolim et-hamma'or haggadol lememshelet hayyom ve'et-hamma'or haqqaton lememshelet hallayla ve'et hakkokhavim."
+     }
+    },
+    {
+     "zh": "上帝把它们放在天上那层穹苍里，让它们照在地上，",
+     "old": {
+      "who": "和合本",
+      "text": "就把这些光摆列在天空、普照在地上、"
+     },
+     "sa": {
+      "text": "וַיִּתֵּן אֹתָם אֱלֹהִים בִּרְקִיעַ הַשָּׁמָיִם לְהָאִיר עַל־הָאָרֶץ׃",
+      "tr": "vayyitten otam elohim birqia' hashamayim leha'ir al-ha'arets."
+     }
+    },
+    {
+     "zh": "管白天和夜晚，把光和黑暗分开。上帝看这是好的。",
+     "old": {
+      "who": "和合本",
+      "text": "管理昼夜、分别明暗．神看着是好的．"
+     },
+     "sa": {
+      "text": "וְלִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה וּלֲהַבְדִּיל בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ וַיַּרְא אֱלֹהִים כִּי־טוֹב׃",
+      "tr": "velimshol bayyom uvallayla ulahavdil ben ha'or uven hachoshekh vayyar elohim ki-tov."
+     }
+    },
+    {
+     "zh": "有了晚上，有了早晨，这是第四天。",
+     "old": {
+      "who": "和合本",
+      "text": "有晚上、有早晨、是第四日。"
+     },
+     "sa": {
+      "text": "וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם רְבִיעִי׃",
+      "tr": "vayhi-erev vayhi-voqer yom revi'i."
+     }
+    },
+    {
+     "zh": "上帝说：「水里要涌出成群的活物；要有鸟在大地上方、天上那层穹苍底下飞。」",
+     "old": {
+      "who": "和合本",
+      "text": "神说、水要多多滋生有生命的物．要有雀鸟飞在地面以上、天空之中。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים יִשְׁרְצוּ הַמַּיִם שֶׁרֶץ נֶפֶשׁ חַיָּה וְעוֹף יְעוֹפֵף עַל־הָאָרֶץ עַל־פְּנֵי רְקִיעַ הַשָּׁמָיִם׃",
+      "tr": "vayyomer elohim yishretsu hammayim sherets nefesh chayya ve'of ye'ofef al-ha'arets al-pene reqia' hashamayim."
+     }
+    },
+    {
+     "zh": "上帝就创造了大海兽，创造了水里成群游动的各种活物，各照各的种类；又创造了各种有翅膀的鸟，各照各的种类。上帝看这是好的。",
+     "old": {
+      "who": "和合本",
+      "text": "神就造出大鱼、和水中所滋生各样有生命的动物、各从其类．又造出各样飞鸟、各从其类．神看着是好的。",
+      "notes": [
+       {
+        "w": "大鱼",
+        "note": "原文这个词指海里巨大的怪兽，在别的经卷里也指大蛇，不是普通的鱼。本站译「大海兽」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיִּבְרָא אֱלֹהִים אֶת־הַתַּנִּינִם הַגְּדֹלִים וְאֵת כָּל־נֶפֶשׁ הַחַיָּה הָרֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ הַמַּיִם לְמִינֵהֶם וְאֵת כָּל־עוֹף כָּנָף לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טוֹב׃",
+      "tr": "vayyivra elohim et-hattanninim haggedolim ve'et kol-nefesh hachayya haromeset asher shartsu hammayim leminehem ve'et kol-of kanaf leminehu vayyar elohim ki-tov."
+     }
+    },
+    {
+     "zh": "上帝赐福给它们（祝它们兴旺），说：「你们要多生多养，住满海里的水；鸟也要在地上多起来。」",
+     "old": {
+      "who": "和合本",
+      "text": "神就赐福给这一切、说、滋生繁多、充满海中的水．雀鸟也要多生在地上。"
+     },
+     "sa": {
+      "text": "וַיְבָרֶךְ אֹתָם אֱלֹהִים לֵאמֹר פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הַמַּיִם בַּיַּמִּים וְהָעוֹף יִרֶב בָּאָרֶץ׃",
+      "tr": "vayvarekh otam elohim lemor peru urevu umil'u et-hammayim bayyammim veha'of yirev ba'arets."
+     }
+    },
+    {
+     "zh": "有了晚上，有了早晨，这是第五天。",
+     "old": {
+      "who": "和合本",
+      "text": "有晚上、有早晨、是第五日。"
+     },
+     "sa": {
+      "text": "וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם חֲמִישִׁי׃",
+      "tr": "vayhi-erev vayhi-voqer yom chamishi."
+     }
+    },
+    {
+     "zh": "上帝说：「地要生出各种活物，各照各的种类：牲畜、爬行的动物（蛇、蜥蜴、虫子之类）和野兽，各照各的种类。」事情就这样成了。",
+     "old": {
+      "who": "和合本",
+      "text": "神说、地要生出活物来、各从其类．牲畜、昆虫、野兽、各从其类．事就这样成了。",
+      "notes": [
+       {
+        "w": "昆虫",
+        "note": "原文这个词泛指贴着地面爬动的小动物，蛇、蜥蜴、虫子都算，不只是昆虫。本站译「爬行的动物」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים תּוֹצֵא הָאָרֶץ נֶפֶשׁ חַיָּה לְמִינָהּ בְּהֵמָה וָרֶמֶשׂ וְחַיְתוֹ־אֶרֶץ לְמִינָהּ וַיְהִי־כֵן׃",
+      "tr": "vayyomer elohim totse ha'arets nefesh chayya leminah behema varemes vechayto-erets leminah vayhi-khen."
+     }
+    },
+    {
+     "zh": "上帝就造了各种野兽，各照各的种类；各种牲畜，各照各的种类；地上各种爬行的动物，各照各的种类。上帝看这是好的。",
+     "old": {
+      "who": "和合本",
+      "text": "于是神造出野兽、各从其类．牲畜、各从其类．地上一切昆虫、各从其类．神看着是好的。"
+     },
+     "sa": {
+      "text": "וַיַּעַשׂ אֱלֹהִים אֶת־חַיַּת הָאָרֶץ לְמִינָהּ וְאֶת־הַבְּהֵמָה לְמִינָהּ וְאֵת כָּל־רֶמֶשׂ הָאֲדָמָה לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טוֹב׃",
+      "tr": "vayya'as elohim et-chayyat ha'arets leminah ve'et-habbehema leminah ve'et kol-remes ha'adama leminehu vayyar elohim ki-tov."
+     }
+    },
+    {
+     "zh": "上帝说：「我们要照着我们的形象、按着我们的样子造人，让他们管海里的鱼、天上的鸟、牲畜和全地，还有一切在地上爬的动物。」",
+     "old": {
+      "who": "和合本",
+      "text": "神说、我们要照着我们的形像、按着我们的样式造人、使他们管理海里的鱼、空中的鸟、地上的牲畜、和全地、并地上所爬的一切昆虫。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ וְיִרְדּוּ בִדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבַבְּהֵמָה וּבְכָל־הָאָרֶץ וּבְכָל־הָרֶמֶשׂ הָרֹמֵשׂ עַל־הָאָרֶץ׃",
+      "tr": "vayyomer elohim na'ase adam betsalmenu kidmutenu veyirdu vidgat hayyam uve'of hashamayim uvabbehema uvekhol-ha'arets uvekhol-haremes haromes al-ha'arets."
+     }
+    },
+    {
+     "zh": "上帝就照着自己的形象创造了人；照着上帝的形象创造了人；创造了他们，有男有女。",
+     "old": {
+      "who": "和合本",
+      "text": "神就照着自己的形像造人、乃是照着他的形像造男造女。"
+     },
+     "sa": {
+      "text": "וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ זָכָר וּנְקֵבָה בָּרָא אֹתָם׃",
+      "tr": "vayyivra elohim et-ha'adam betsalmo betselem elohim bara oto zakhar uneqeva bara otam."
+     }
+    },
+    {
+     "zh": "上帝赐福给他们，对他们说：「你们要多生多养，住满这地，制服它；要管海里的鱼、天上的鸟和地上一切爬动的活物。」",
+     "old": {
+      "who": "和合本",
+      "text": "神就赐福给他们．又对他们说、要生养众多、遍满地面、治理这地．也要管理海里的鱼、空中的鸟．和地上各样行动的活物。",
+      "notes": [
+       {
+        "w": "治理",
+        "note": "原文的词是「制服」「踩在脚下」的意思，口气比「治理」重。本站照原文译「制服」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיְבָרֶךְ אֹתָם אֱלֹהִים וַיֹּאמֶר לָהֶם אֱלֹהִים פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ וְכִבְשֻׁהָ וּרְדוּ בִּדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבְכָל־חַיָּה הָרֹמֶשֶׂת עַל־הָאָרֶץ׃",
+      "tr": "vayvarekh otam elohim vayyomer lahem elohim peru urevu umil'u et-ha'arets vekhivshuha uredu bidgat hayyam uve'of hashamayim uvekhol-chayya haromeset al-ha'arets."
+     }
+    },
+    {
+     "zh": "上帝说：「你们看，我把全地上一切结种子的草和菜，和一切果子里带种子的树，都给了你们，这些要作你们的食物。",
+     "old": {
+      "who": "和合本",
+      "text": "神说、看哪、我将遍地上一切结种子的菜蔬、和一切树上所结有核的果子、全赐给你们作食物。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר אֱלֹהִים הִנֵּה נָתַתִּי לָכֶם אֶת־כָּל־עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל־פְּנֵי כָל־הָאָרֶץ וְאֶת־כָּל־הָעֵץ אֲשֶׁר־בּוֹ פְרִי־עֵץ זֹרֵעַ זָרַע לָכֶם יִהְיֶה לְאָכְלָה׃",
+      "tr": "vayyomer elohim hinne natatti lakhem et-kol-esev zorea' zera' asher al-pene khol-ha'arets ve'et-kol-ha'ets asher-bo feri-ets zorea' zara' lakhem yihye le'okhla."
+     }
+    },
+    {
+     "zh": "至于地上一切的野兽、天上一切的鸟，和一切在地上爬动的活物，我把一切青草绿叶给它们作食物。」事情就这样成了。",
+     "old": {
+      "who": "和合本",
+      "text": "至于地上的走兽、和空中的飞鸟、并各样爬在地上有生命的物、我将青草赐给他们作食物．事就这样成了。"
+     },
+     "sa": {
+      "text": "וּלְכָל־חַיַּת הָאָרֶץ וּלְכָל־עוֹף הַשָּׁמַיִם וּלְכֹל רוֹמֵשׂ עַל־הָאָרֶץ אֲשֶׁר־בּוֹ נֶפֶשׁ חַיָּה אֶת־כָּל־יֶרֶק עֵשֶׂב לְאָכְלָה וַיְהִי־כֵן׃",
+      "tr": "ulekhol-chayyat ha'arets ulekhol-of hashamayim ulekhol romes al-ha'arets asher-bo nefesh chayya et-kol-yereq esev le'okhla vayhi-khen."
+     }
+    },
+    {
+     "zh": "上帝看着他所造的一切，都非常好。有了晚上，有了早晨，这是第六天。",
+     "old": {
+      "who": "和合本",
+      "text": "神看着一切所造的都甚好．有晚上、有早晨、是第六日。"
+     },
+     "sa": {
+      "text": "וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם הַשִּׁשִּׁי׃",
+      "tr": "vayyar elohim et-kol-asher asa vehinne-tov me'od vayhi-erev vayhi-voqer yom hashishi."
+     }
+    }
+   ]
+  }
+ ]
+}

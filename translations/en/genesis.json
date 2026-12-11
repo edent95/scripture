@@ -1,0 +1,347 @@
+{
+ "slug": "genesis",
+ "chapters": [
+  {
+   "title": "Chapter 1 · God Makes the World in Six Days",
+   "no": 1,
+   "intro": "The opening of the Bible: how the world came to be. God speaks and a thing appears. The first three days separate light from dark, sky from water, and sea from land, which grows plants; the last three fill them with sun, moon and stars, fish and birds, animals and humankind. Every day follows the same pattern, like a poem with a fixed form.",
+   "verses": [
+    {
+     "h": "e41711eb",
+     "en": "In the beginning God created the heavens and the earth.",
+     "cmp": [
+      {
+       "w": "bereshit bara",
+       "note": "这一句也可以读成「上帝开始创造天地的时候」，然后接着第 2 节说那时候地是什么样子。两种读法都通行，这里取传统的一种。",
+       "en": "This can also be read \"When God began to create the heavens and the earth,\" leading into verse 2. Both readings are current; the traditional one is used here."
+      }
+     ]
+    },
+    {
+     "h": "64e35f78",
+     "en": "The earth was formless and empty, and darkness was over the face of the deep, and the spirit of God was hovering over the face of the waters.",
+     "cmp": [
+      {
+       "w": "tohu vavohu",
+       "note": "两个押韵的词，合起来是说地还没有样子、上面什么都没有。和合本译「空虚混沌」。",
+       "en": "Two rhyming words that together mean shapeless and with nothing on it. The Chinese Union Version has kōngxū hùndùn (\"empty and chaotic\")."
+      },
+      {
+       "w": "ruach elohim",
+       "note": "「灵」这个词也是「风」「气息」的意思，所以这一句也有人读成「上帝的风」或「一阵大风」在水面上吹。",
+       "en": "The word for \"spirit\" also means \"wind\" or \"breath,\" so some read \"a wind from God\" or \"a mighty wind\" sweeping over the waters."
+      }
+     ]
+    },
+    {
+     "h": "4f2f0a32",
+     "en": "God said, \"Let there be light,\" and there was light."
+    },
+    {
+     "h": "1b17c6a7",
+     "en": "God saw that the light was good, and God separated the light from the darkness."
+    },
+    {
+     "h": "4e5856e4",
+     "en": "God called the light Day, and the darkness he called Night. And there was evening and there was morning, one day.",
+     "cmp": [
+      {
+       "w": "yom echad",
+       "note": "原文是「一天」，不是「第一天」，后面几天才说「第二」「第三」。先说晚上再说早晨；犹太人的传统据此把一天从日落算起。",
+       "en": "Literally \"one day,\" not \"the first day\"; the later days are numbered \"second,\" \"third.\" Evening is named before morning, and Jewish tradition accordingly counts a day from sunset."
+      }
+     ]
+    },
+    {
+     "h": "e72e5cad",
+     "en": "God said, \"Let there be a vault in the midst of the waters, and let it separate waters from waters.\"",
+     "cmp": [
+      {
+       "w": "raqia'",
+       "note": "词根的意思是把金属捶薄、铺开。古代近东的人想象天是一层硬顶，顶的上面还有水，下面是人住的地方。白话在括号里交代了这个背景，英文只照字面写「一层拱顶」。",
+       "en": "The root means to hammer metal thin and spread it out. People of the ancient Near East pictured the sky as a solid dome with water above it and the inhabited world below. The plain-Chinese column explains this in brackets; the English simply says \"vault.\""
+      }
+     ]
+    },
+    {
+     "h": "c4dcf082",
+     "en": "So God made the vault and separated the waters that were under the vault from the waters that were above the vault. And it was so."
+    },
+    {
+     "h": "a3327832",
+     "en": "God called the vault Sky. And there was evening and there was morning, a second day."
+    },
+    {
+     "h": "0961b045",
+     "en": "God said, \"Let the waters under the sky be gathered into one place, and let the dry land appear.\" And it was so."
+    },
+    {
+     "h": "ddb79ec4",
+     "en": "God called the dry land Earth, and the gathered waters he called Seas. And God saw that it was good.",
+     "cmp": [
+      {
+       "w": "erets",
+       "note": "「陆地」和第 1 节「天和地」的「地」在原文是同一个词。白话为了分清，这里写成「陆地」。",
+       "en": "The word for \"Earth\" here is the same Hebrew word as \"the earth\" in verse 1. The plain-Chinese column writes lùdì (\"dry land\") here to keep the two apart."
+      }
+     ]
+    },
+    {
+     "h": "41d1113a",
+     "en": "God said, \"Let the earth sprout vegetation: plants yielding seed, and fruit trees on the earth bearing fruit each according to its kind, with its seed in it.\" And it was so.",
+     "cmp": [
+      {
+       "w": "lemino",
+       "note": "「各照各的种类」在这一章出现十次，和合本译「各从其类」。意思是每一样生出来的都是它自己那一种。",
+       "en": "\"According to its kind\" occurs ten times in this chapter: each thing brings forth its own sort."
+      }
+     ]
+    },
+    {
+     "h": "f8c9af7c",
+     "en": "The earth brought forth vegetation: plants yielding seed according to their kinds, and trees bearing fruit with its seed in it, according to their kinds. And God saw that it was good."
+    },
+    {
+     "h": "30537a53",
+     "en": "And there was evening and there was morning, a third day."
+    },
+    {
+     "h": "f5966cf2",
+     "en": "God said, \"Let there be lights in the vault of the sky to separate the day from the night, and let them be for signs and for seasons and for days and years,"
+    },
+    {
+     "h": "1d21b012",
+     "en": "and let them be lights in the vault of the sky to give light upon the earth.\" And it was so."
+    },
+    {
+     "h": "8da84c2f",
+     "en": "God made the two great lights, the greater light to rule the day and the lesser light to rule the night, and the stars.",
+     "cmp": [
+      {
+       "w": "hamma'or haggadol",
+       "note": "原文不说「太阳」「月亮」，只说「大的光」「小的光」。白话在括号里补了是哪两个，英文照原文没有补。",
+       "en": "The Hebrew does not say \"sun\" and \"moon,\" only \"the greater light\" and \"the lesser light.\" The plain-Chinese column names them in brackets; the English does not."
+      }
+     ]
+    },
+    {
+     "h": "d91189df",
+     "en": "God set them in the vault of the sky to give light upon the earth,"
+    },
+    {
+     "h": "5271aa9d",
+     "en": "to rule over the day and over the night, and to separate the light from the darkness. And God saw that it was good."
+    },
+    {
+     "h": "2e29a457",
+     "en": "And there was evening and there was morning, a fourth day."
+    },
+    {
+     "h": "630c8e71",
+     "en": "God said, \"Let the waters swarm with swarms of living creatures, and let birds fly above the earth across the face of the vault of the sky.\"",
+     "cmp": [
+      {
+       "w": "al-pene reqia'",
+       "note": "字面是鸟「在穹苍的面上」飞，就是从地上看过去，贴着那层顶的这一面飞。白话写成「穹苍底下」。",
+       "en": "Literally the birds fly \"upon the face of the vault,\" that is, across its near side as seen from the ground. The plain-Chinese column says \"beneath the vault.\""
+      }
+     ]
+    },
+    {
+     "h": "1850c3d2",
+     "en": "So God created the great sea monsters and every living creature that moves, with which the waters swarm, according to their kinds, and every winged bird according to its kind. And God saw that it was good.",
+     "cmp": [
+      {
+       "w": "vayyivra",
+       "note": "「创造」这个词在这一章只用在三处：第 1 节造天地，这一节造活物，第 27 节造人。别处用的是平常的「造」。在希伯来文圣经里，这个词只用来说上帝做的事。",
+       "en": "The verb \"create\" is used at only three points in this chapter: heaven and earth in verse 1, living creatures here, and humankind in verse 27. Elsewhere the ordinary word \"make\" is used. In the Hebrew Bible this verb is used only of what God does."
+      }
+     ]
+    },
+    {
+     "h": "60670379",
+     "en": "God blessed them, saying, \"Be fruitful and multiply and fill the waters in the seas, and let birds multiply on the earth.\""
+    },
+    {
+     "h": "96e99e62",
+     "en": "And there was evening and there was morning, a fifth day."
+    },
+    {
+     "h": "37500c22",
+     "en": "God said, \"Let the earth bring forth living creatures according to their kinds: livestock and creeping things and wild animals of the earth according to their kinds.\" And it was so."
+    },
+    {
+     "h": "eafd01c3",
+     "en": "God made the wild animals of the earth according to their kinds, and the livestock according to their kinds, and everything that creeps on the ground according to its kind. And God saw that it was good."
+    },
+    {
+     "h": "ff86c45d",
+     "en": "God said, \"Let us make humankind in our image, according to our likeness, and let them rule over the fish of the sea and the birds of the sky and the livestock and all the earth and every creeping thing that creeps on the earth.\"",
+     "cmp": [
+      {
+       "w": "na'ase",
+       "note": "上帝在这里说「我们」，原文没有说明是对谁说。历来有几种读法：对身边的天上侍从说；君王式的自称；自己同自己商量；基督教后来读成三位一体。本站照字面译，不选。",
+       "en": "God says \"us\" here, and the text does not say to whom. Readings that have been proposed: God addresses the heavenly court; a royal plural; God deliberating with himself; later Christian readers saw the Trinity. The translation keeps the literal wording and does not choose."
+      },
+      {
+       "w": "uvekhol-ha'arets",
+       "note": "「全地」夹在一串动物中间，原文就是这样。古叙利亚文译本这里是「地上一切的野兽」，有人认为那才是原来的读法。本站照希伯来文底本译。",
+       "en": "\"All the earth\" stands in the middle of a list of animals; that is what the Hebrew has. The ancient Syriac version reads \"all the wild animals of the earth,\" which some take to be the original reading. The translation follows the Hebrew text."
+      },
+      {
+       "w": "betsalmenu",
+       "note": "「形象」这个词平常指照着某人的样子做的像。人「照着上帝的形象」造，具体指什么，原文没有解释，历来说法很多；这一节紧接着说的是让人管别的活物。",
+       "en": "The word \"image\" ordinarily means a statue or likeness made to represent someone. What it means for humankind to be made \"in the image of God\" is not explained, and many answers have been given; the verse itself goes straight on to humankind ruling the other creatures."
+      }
+     ]
+    },
+    {
+     "h": "77e0c86c",
+     "en": "So God created humankind in his image; in the image of God he created him; male and female he created them.",
+     "cmp": [
+      {
+       "w": "ha'adam",
+       "note": "「人」这个词原文读作「亚当」，在这里不是人名，是泛指人；从第 2 章起才渐渐用作第一个人的名字。这一节原文是三行诗，前两行说「他」，第三行说「他们」，英文照原文，白话前两行都写成「人」。",
+       "en": "The word for \"humankind\" is adam. Here it is not a name but means human beings in general; only from chapter 2 on does it gradually become the name of the first man. The verse is three lines of verse: the first two say \"him,\" the third \"them.\" The English follows the Hebrew; the plain-Chinese column writes \"humankind\" in both of the first two lines."
+      }
+     ]
+    },
+    {
+     "h": "924bfb08",
+     "en": "God blessed them, and God said to them, \"Be fruitful and multiply and fill the earth and subdue it, and rule over the fish of the sea and the birds of the sky and every living thing that moves on the earth.\""
+    },
+    {
+     "h": "b976ef66",
+     "en": "God said, \"See, I have given you every seed-bearing plant that is on the face of all the earth, and every tree that has fruit bearing seed; they shall be yours for food."
+    },
+    {
+     "h": "4a3581e3",
+     "en": "And to every wild animal of the earth and to every bird of the sky and to everything that creeps on the earth, in which there is the breath of life, I have given every green plant for food.\" And it was so.",
+     "cmp": [
+      {
+       "w": "le'okhla",
+       "note": "第 29、30 两节里，人和动物的食物都只有植物。到第 9 章洪水以后，经文才说人可以吃肉。",
+       "en": "In verses 29 and 30 the food given to both humans and animals is plants only. Not until chapter 9, after the flood, does the text say that humans may eat meat."
+      }
+     ]
+    },
+    {
+     "h": "6c3d97f9",
+     "en": "God saw everything that he had made, and behold, it was very good. And there was evening and there was morning, the sixth day."
+    }
+   ]
+  }
+ ],
+ "title": "The Book of Genesis",
+ "summary": "The first book of the Hebrew Bible, which is both the Jewish scriptures and the Christian Old Testament: how the world and humankind began, and the story of one family, Abraham, Isaac, Jacob and Joseph, from which the people of Israel came. Chapter 1 is here so far; the book has 50 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《创世记》是希伯来文圣经的第一卷。这部圣经是犹太教的经书（犹太人叫它「塔纳赫」），也是基督教圣经的前一大半，基督徒叫它「旧约」。《创世记》和后面四卷合称「摩西五经」，犹太人叫「妥拉」（意思是教导、律法）。书名「创世记」是后来的译名；希伯来文用全书的头一个词作书名，意思是「起初」。全书 50 章，前 11 章讲世界和人类的开头，后 39 章讲一家人四代的故事。本站现在只收了第 1 章。"
+  },
+  {
+   "q": "谁写的，什么时候写的",
+   "a": "书里没有写作者。犹太教和基督教的传统说是摩西写的（约公元前 13 世纪或更早）。不少学者认为，它是把几种来源不同、年代不同的材料编在一起的，现在的样子大约定型在公元前 6 到 5 世纪。两种说法本站都照录，不判断。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "全书是一个讲故事的人在叙述，他自己不出场。引号里的话是故事里的角色说的；在第 1 章里，说话的只有上帝。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是古人眼里的世界和今天不一样：大地是平的，四周和底下是水，头顶罩着一层硬顶（本站译「穹苍」），顶上面也有水。第 1 章是照这个样子写的，不是照今天的天文学写的。二是重复：同样的句子一再出现（「上帝说」「事情就这样成了」「有了晚上，有了早晨」），这是原文的写法，像诗的格式，不是啰嗦。三是这一章该怎么读，历来就有不同看法：有人照字面读成六个昼夜，有人把「天」读成很长的时期，有人读成一首讲上帝和世界关系的诗。本站只译原文，不选边。四是有些事原文本来就没有解释：第一天就有了光，太阳却到第四天才造；上帝说「我们」，没说是对谁说。读到这些地方不明白，是原文没有说，不是你漏看了。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "上帝",
+     "原文是「伊罗兴」，希伯来文里泛指神的词。和合本（本站对照栏用的版本）写「神」，本站写「上帝」，是同一个词。"
+    ],
+    [
+     "穹苍",
+     "古人想象中罩在大地上方的一层硬顶，把上面的水和下面的水隔开。上帝把它叫作「天」。"
+    ],
+    [
+     "各照各的种类",
+     "每一样生出来的都是它自己那一种。和合本译「各从其类」。"
+    ],
+    [
+     "赐福",
+     "说话祝对方兴旺、多子多孙。在这卷书里，上帝的赐福是会成真的。"
+    ],
+    [
+     "形象",
+     "照着某人的样子做的像。书里说人是照着上帝的形象造的。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "从第 1 章顺着读。第 1 章自成一段：六天，每天一件事，格式都一样。头三天是分开（光和暗、上面的水和下面的水、海和陆地），后三天是往里面放东西（日月星辰、水里的活物和鸟、走兽和人）。第七天写在第 2 章开头，本站还没有收。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "Genesis is the first book of the Hebrew Bible. That Bible is the scripture of Judaism (Jews call it the Tanakh) and also the first and larger part of the Christian Bible, which Christians call the Old Testament. Genesis and the four books after it are together called the Five Books of Moses, in Hebrew the Torah (\"teaching\" or \"law\"). The name \"Genesis\" is a later title; in Hebrew the book is called by its first word, which means \"in the beginning.\" It has 50 chapters: the first 11 tell how the world and humankind began, the other 39 the story of four generations of one family. Only chapter 1 is on this site so far."
+  },
+  {
+   "q": "Who wrote it, and when",
+   "a": "The book names no author. Jewish and Christian tradition says Moses wrote it (around the 13th century BCE or earlier). Many scholars hold that it was put together from several sources of different dates and reached its present form around the 6th to 5th century BCE. Both views are simply reported here."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "A narrator who never appears tells the whole book. Words in quotation marks are spoken by characters in the story; in chapter 1 the only speaker is God."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, the ancient picture of the world is not ours: the earth is flat, with water around and beneath it, and a solid dome overhead (the \"vault\") with water above that too. Chapter 1 is written to that picture, not to modern astronomy. Second, repetition: the same sentences return again and again (\"God said,\" \"And it was so,\" \"there was evening and there was morning\"). That is how the Hebrew is written, like the pattern of a poem. Third, how this chapter should be read has long been disputed: some read six literal days, some read the \"days\" as long ages, some read it as a poem about God and the world. This site translates the text and takes no side. Fourth, some things the text simply does not explain: there is light on the first day, yet the sun is not made until the fourth; God says \"us\" without saying to whom. If these puzzle you, it is because the text does not say, not because you missed something."
+  },
+  {
+   "q": "Words you will keep meeting",
+   "a": "These come up again and again.",
+   "terms": [
+    [
+     "God",
+     "In Hebrew, Elohim, the general word for a god. The Chinese Union Version in the comparison column writes Shén; this site writes Shàngdì. It is the same word."
+    ],
+    [
+     "Vault",
+     "The solid dome that ancient people pictured over the earth, holding apart the waters above and the waters below. God names it Sky."
+    ],
+    [
+     "According to its kind",
+     "Each thing brings forth its own sort."
+    ],
+    [
+     "Bless",
+     "To speak prosperity and many offspring over someone. In this book God's blessing comes true."
+    ],
+    [
+     "Image",
+     "A likeness made to represent someone. The book says humankind was made in the image of God."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Start at chapter 1 and read on. Chapter 1 stands by itself: six days, one work each day, all in the same pattern. The first three days separate (light from dark, the waters above from the waters below, sea from land); the last three fill (sun, moon and stars; fish and birds; animals and humankind). The seventh day comes at the start of chapter 2, which is not on this site yet."
+  }
+ ],
+ "compare": [
+  "希伯来文原文用的是列宁格勒抄本（公元 1008 年前后抄成，现存最早的完整希伯来文圣经抄本）的电子版 Unicode/XML Leningrad Codex。页面上显示的是只带元音点的那一档：经文本身没有动，去掉的是吟诵用的重音号、排版用的分段记号和校注记号。罗马转写是本站按一套简易规则机械生成的，接近今天的读法，不分元音长短，个别词的读音机械判断不出来。希伯来文从右往左写。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，把谁在说话写清楚。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号，两版对着看就知道哪些是补的。白话、英文和所有说明都是 AI 从希伯来文译写的，没有经过圣经学者、教会或犹太教学者审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。",
+  "和合本有几个词和原文的意思有出入，本站照原文译，并在那一节下面写明：第 6 节的「空气」，原文指一层罩在上面的硬顶，本站译「穹苍」；第 21 节的「大鱼」，原文是海里的巨兽；第 24 节的「昆虫」，原文泛指地上爬的小动物；第 28 节的「治理」，原文是「制服」。",
+  "第 1 章的原文有很整齐的格式：每一天都是「上帝说」开头，「有了晚上，有了早晨，这是第几天」结尾，同一句话每次出现都用同一个译法，没有为了好读换说法。"
+ ],
+ "compareEn": [
+  "The Hebrew is the Leningrad Codex (copied about 1008 CE, the oldest complete manuscript of the Hebrew Bible) in its electronic edition, the Unicode/XML Leningrad Codex. The page shows the text with vowel points only: the wording is untouched; what is left out are the cantillation accents, the paragraph markers and the editors' note marks. The romanization is generated mechanically by a simple set of rules close to modern pronunciation; it does not mark vowel length, and a few words cannot be resolved mechanically. Hebrew is written from right to left.",
+  "The plain-Chinese version is written for readers who have never opened a Bible: everyday words, and it is made clear who is speaking. Words that are not in the Hebrew but are needed to follow it are always in round brackets; what is in brackets is the usual explanation, not scripture. The English stays close to the wording and adds no brackets, so comparing the two shows what was supplied. The Chinese, the English and all the notes were written by AI from the Hebrew and have not been reviewed by biblical scholars, a church or Jewish scholars.",
+  "The comparison column is the Chinese Union Version of 1919, taken from Wikisource and converted to simplified characters, with its original punctuation. Wikisource carries the edition that calls God Shén; the plain-Chinese column writes Shàngdì.",
+  "In a few places the Union Version differs from the sense of the Hebrew. This site follows the Hebrew and says so under the verse: in verse 6 the Union Version has \"air\" where the Hebrew means a solid dome (\"vault\"); in verse 21 \"great fish\" where the Hebrew means great sea monsters; in verse 24 \"insects\" where the Hebrew means small creeping animals in general; in verse 28 \"govern\" where the Hebrew says \"subdue.\"",
+  "The Hebrew of chapter 1 is tightly patterned: each day opens with \"God said\" and closes with \"there was evening and there was morning,\" and each recurring sentence is translated the same way every time rather than varied for style."
+ ]
+}

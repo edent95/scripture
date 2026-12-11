@@ -8,11 +8,13 @@
 //   底本没有、和合本有的节（马可福音 7:16、9:44、9:46、11:26、15:28）带 omitted: true，原文栏放一个「—」占位，节号才不会错开；
 //   这样的节白话写明「底本没有这一节」，并在对照注里说明较晚的抄本这里有什么。
 //   希腊文取自 https://github.com/LogosBible/SBLGNT（CC BY 4.0），和合本取自维基文库《聖經 (和合本)》（1919 年，公有领域）。
-// 罗马转写由 scripts/grc-translit.mjs 从希腊文机械生成。跑完接着跑 node scripts/import-dashboard.mjs。
+//   旧约（面板 id 是 he-<卷>）的行是 { v, he, heAcc, cuv }，由 scripts/bible-rows-ot.mjs 生成，底本是 Unicode/XML Leningrad Codex。
+// 罗马转写由 scripts/grc-translit.mjs（希腊文）、scripts/he-translit.mjs（希伯来文）机械生成。跑完接着跑 node scripts/import-dashboard.mjs。
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { verseKey } from './content.mjs';
 import { grcTranslit } from './grc-translit.mjs';
+import { heTranslit } from './he-translit.mjs';
 
 const argv = process.argv.slice(2);
 const rowsFiles = new Map();
@@ -59,9 +61,14 @@ for (const ch of draft.chapters) {
     const at = `${ch.no}:${i + 1}`;
     if (row.v !== i + 1) throw new Error(`${at} 原文的节号是 ${row.v}`);
     if (!v.zh?.trim() || !v.en?.trim()) throw new Error(`${at} 缺白话或英译`);
-    if (/[⸀-⸅]/.test(row.grc)) throw new Error(`${at} 希腊文里还有校勘符号`);
-    const sa = row.omitted ? { t: 'sa', text: '—', tr: '—' } : { t: 'sa', text: row.grc.normalize('NFC'), tr: grcTranslit(row.grc) };
-    if (/[Ͱ-Ͽἀ-῿]/.test(sa.tr)) throw new Error(`${at} 转写里还有希腊字母：${sa.tr}`);
+    // 旧约的行带 he（只带元音点的希伯来文，显示用）和 heAcc（带重音号，只给转写判断读音），见 bible-rows-ot.mjs
+    const hebrew = row.he !== undefined;
+    const origText = hebrew ? row.he : row.grc;
+    if (/[⸀-⸅]/.test(origText)) throw new Error(`${at} 希腊文里还有校勘符号`);
+    const sa = row.omitted
+      ? { t: 'sa', text: '—', tr: '—' }
+      : { t: 'sa', text: origText.normalize('NFC'), tr: hebrew ? heTranslit(row.heAcc ?? row.he) : grcTranslit(row.grc) };
+    if (/[Ͱ-Ͽἀ-῿\u0591-\u05f4]/.test(sa.tr)) throw new Error(`${at} 转写里还有原文字母：${sa.tr}`);
     blocks.push({ t: 'p', text: v.zh.trim() });
     blocks.push({ t: 'old', who: draft.oldWho, text: normalizeOld(row.cuv), plain: '', notes: (v.notes ?? []).map(([w, note]) => ({ w, note })) });
     blocks.push(sa);

@@ -10,12 +10,13 @@ const OUT = process.env.OUT_DIR;
 const { build, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
 const { arTranslit } = await import('../scripts/ar-translit.mjs');
 const { grcTranslit } = await import('../scripts/grc-translit.mjs');
+const { heTranslit } = await import('../scripts/he-translit.mjs');
 const { startServer } = await import('../scripts/serve.mjs');
 const { iastToDeva } = await import('../scripts/iast-to-deva.mjs');
 
 test('梵文、巴利文、文言、希腊文、阿拉伯文书架三十二部全部通过校验', () => {
   const books = loadBooks();
-  assert.equal(books.length, 60);
+  assert.equal(books.length, 61);
 });
 
 test('罗马转写转天城体：复合词连字符不断开、词间保留半音符、句读转成 । ॥', () => {
@@ -392,6 +393,15 @@ test('导读：每部书有「读之前先知道这几件事」，多章书每�
       }
     });
   }
+});
+
+test('希伯来文转写：简易写法，叠音写两遍，上帝的名字写 YHWH，重音号和分段记号不转写', () => {
+  assert.equal(heTranslit('בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ׃'), "bereshit bara elohim et hashamayim ve'et ha'arets.");
+  assert.equal(heTranslit('בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃ פ'), "bereshit bara elohim et hashamayim ve'et ha'arets.");
+  assert.equal(heTranslit('וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם׃'), 'veruach elohim merachefet al-pene hammayim.');
+  assert.equal(heTranslit('וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ'), "vayyomer elohim yehi raqia'");
+  assert.equal(heTranslit('אֶת־כָּל־עֵשֶׂב וּבְכָל־הָאָרֶץ לְאָכְלָה'), "et-kol-esev uvekhol-ha'arets le'okhla");
+  assert.equal(heTranslit('יְהוָה אֱלֹהִים לַיהוָה'), 'YHWH elohim la-YHWH');
 });
 
 test('字体：全站只引 MiSans（转写另用 Inter），样式里没有别的字体家族', () => {

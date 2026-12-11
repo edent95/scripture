@@ -34,7 +34,7 @@ export function validateBook(book, file) {
   need(SLUG.test(book.slug ?? ''), file, `slug 不合法: ${book.slug}`);
   need(file.endsWith(`${book.slug}.json`), file, '文件名必须等于 slug');
   need(TRADITIONS[book.tradition], file, `未知 tradition: ${book.tradition}`);
-  need(book.origLang === undefined || ['sa', 'pi', 'ar', 'grc', 'lzh'].includes(book.origLang), file, `origLang 只能是 sa、pi、ar、grc 或 lzh: ${book.origLang}`);
+  need(book.origLang === undefined || ['sa', 'pi', 'ar', 'grc', 'he', 'lzh'].includes(book.origLang), file, `origLang 只能是 sa、pi、ar、grc、he 或 lzh: ${book.origLang}`);
   needText(book.title, `${file} title`);
   needText(book.sanskrit, `${file} sanskrit`);
   needText(book.summary, `${file} summary`);

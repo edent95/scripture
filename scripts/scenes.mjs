@@ -1292,6 +1292,33 @@ function mark(P, A) {
   return { frame: { seeds: false }, body: water(P, A, { reflect: 22 }) + sky + light + opening + net + boat };
 }
 
+/** 创世记:水面上罩着一层拱顶(第 1 章的「穹苍」),顶的上面还有几道水纹;顶下左边一轮太阳、右边一弯月亮和几颗星,水中间露出一块干地,地上一株刚冒头的苗 —— 不画人 */
+function genesis(P, A) {
+  const R = 118;
+  const dome = `<path d="M${-R} ${f(GY)}A${R} ${R} 0 0 1 ${R} ${f(GY)}" stroke="${P.ink}" stroke-width="0.85"/><path d="M${-R + 7} ${f(GY)}A${R - 7} ${R - 7} 0 0 1 ${R - 7} ${f(GY)}" stroke="${P.faint}" stroke-width="0.45"/>`;
+  const upper = [0, 1, 2]
+    .map((k) => {
+      const r = R + 12 + k * 11;
+      const a0 = 0.5 + k * 0.1;
+      const x = r * Math.cos(a0);
+      const y = GY - r * Math.sin(a0);
+      return `<path d="M${f(-x)} ${f(y)}A${f(r)} ${f(r)} 0 0 1 ${f(x)} ${f(y)}" stroke="${k ? P.faint : P.ink}" stroke-width="${k ? 0.45 : 0.55}" stroke-dasharray="${9 - k * 2} ${5 + k}">${ntFlow(A, k % 2 ? 28 : -28, 5 + k)}</path>`;
+    })
+    .join('');
+  const sun = `<g>${ntPulse(A, 5, 0.55)}<circle cx="-52" cy="${f(FY - 4)}" r="15" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/>${range(12)
+    .map((i) => {
+      const a = (i * Math.PI) / 6;
+      return `<path d="M${f(-52 + 20 * Math.cos(a))} ${f(FY - 4 + 20 * Math.sin(a))}L${f(-52 + (i % 2 ? 25 : 29) * Math.cos(a))} ${f(FY - 4 + (i % 2 ? 25 : 29) * Math.sin(a))}" stroke="${P.foil}" stroke-width="0.6"/>`;
+    })
+    .join('')}</g>`;
+  const moon = `<path d="M58 ${f(FY - 20)}a14 14 0 1 0 10 24a11 11 0 1 1 -10 -24Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/>`;
+  const star = (x, y, s) => `<path d="M${x} ${f(y - s)}L${f(x + s * 0.26)} ${f(y - s * 0.26)}L${x + s} ${f(y)}L${f(x + s * 0.26)} ${f(y + s * 0.26)}L${x} ${f(y + s)}L${f(x - s * 0.26)} ${f(y + s * 0.26)}L${x - s} ${f(y)}L${f(x - s * 0.26)} ${f(y - s * 0.26)}Z" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.7"/>`;
+  const stars = star(22, FY - 46, 4.5) + star(84, FY + 22, 3.5) + star(34, FY + 4, 3) + star(-8, FY - 64, 3.5) + star(92, FY - 34, 2.6);
+  const land = `<path d="M-46 ${f(GY)}C-30 ${f(GY - 20)} 26 ${f(GY - 24)} 50 ${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><path d="M-22 ${f(GY - 6)}H24M-10 ${f(GY - 12)}H16" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const sprout = `<path d="M2 ${f(GY - 19)}V${f(GY - 40)}M2 ${f(GY - 30)}C-8 ${f(GY - 32)} -12 ${f(GY - 40)} -10 ${f(GY - 46)}C-2 ${f(GY - 44)} 2 ${f(GY - 38)} 2 ${f(GY - 30)}M2 ${f(GY - 34)}C10 ${f(GY - 36)} 15 ${f(GY - 44)} 13 ${f(GY - 50)}C5 ${f(GY - 48)} 2 ${f(GY - 42)} 2 ${f(GY - 34)}" stroke="${P.ink}" stroke-width="0.65" fill="${P.paper}"/>`;
+  return { frame: { seeds: false, rays: false }, body: water(P, A, { reflect: 20 }) + upper + dome + stars + moon + sun + land + sprout };
+}
+
 /** 马太福音:一座山(登山宝训),山顶上方焦点处一颗八芒的星(东方的星),星光一道虚线落到山顶;山脚几级台阶似的等高线 —— 不画人 */
 function matthew(P, A) {
   const peak = FY + RADII[2] + 4;
@@ -1970,6 +1997,7 @@ const SUBJECTS = {
   zhongyong,
   zhuangzi,
   quran,
+  genesis,
   mark,
   matthew,
   luke,
