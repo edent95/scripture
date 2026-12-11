@@ -1,0 +1,713 @@
+{
+ "slug": "ruth",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Naomi Returns from Moab with Ruth",
+   "no": 1,
+   "intro": "In a famine Naomi's family leaves Judah for Moab. Her husband and both sons die there, and she decides to go home to Bethlehem. One daughter-in-law returns to her own people; the other, Ruth, swears to stay with her. They reach Bethlehem, where Naomi says she should be called Mara, \"bitter.\"",
+   "verses": [
+    {
+     "h": "40959245",
+     "en": "In the days when the judges judged, there was a famine in the land. A man from Bethlehem in Judah went to live as a stranger in the fields of Moab, he and his wife and his two sons."
+    },
+    {
+     "h": "1e00133e",
+     "en": "The man's name was Elimelech, his wife's name was Naomi, and the names of his two sons were Mahlon and Chilion, Ephrathites from Bethlehem in Judah. They came to the fields of Moab and stayed there.",
+     "cmp": [
+      {
+       "w": "efratim",
+       "note": "「以法他人」说的是伯利恒一带的家族；伯利恒也叫以法他。",
+       "en": "\"Ephrathites\" are people of the Bethlehem district; Ephrathah is another name for the area."
+      }
+     ]
+    },
+    {
+     "h": "08628c25",
+     "en": "Elimelech, Naomi's husband, died, and she was left, she and her two sons."
+    },
+    {
+     "h": "295fe35f",
+     "en": "They took Moabite women as wives for themselves; the name of the one was Orpah and the name of the second was Ruth. They lived there about ten years."
+    },
+    {
+     "h": "7f686232",
+     "en": "Then both of them, Mahlon and Chilion, also died, and the woman was left without her two children and without her husband."
+    },
+    {
+     "h": "0bf17c91",
+     "en": "She rose, she and her daughters-in-law, to return from the fields of Moab, for she had heard in the fields of Moab that the LORD had visited his people and given them bread."
+    },
+    {
+     "h": "ded38f3b",
+     "en": "She left the place where she had been, and her two daughters-in-law were with her, and they went on the road to return to the land of Judah."
+    },
+    {
+     "h": "8ad46f92",
+     "en": "Naomi said to her two daughters-in-law, \"Go, return, each of you, to her mother's house. May the LORD deal kindly with you, as you have dealt with the dead and with me.",
+     "cmp": [
+      {
+       "w": "chesed",
+       "note": "「好好对待」原文是「赫赛德」，指对人忠心、肯尽情分的好，在这卷书里反复出现。",
+       "en": "Hesed means loyal kindness, the goodness that keeps faith with someone; it comes up again and again in this book."
+      }
+     ]
+    },
+    {
+     "h": "ce9a5b5f",
+     "en": "May the LORD grant that you find rest, each in the house of her husband.\" Then she kissed them, and they raised their voices and wept."
+    },
+    {
+     "h": "94d4107e",
+     "en": "They said to her, \"No, we will return with you to your people.\""
+    },
+    {
+     "h": "950be3b7",
+     "en": "Naomi said, \"Return, my daughters. Why would you go with me? Are there still sons in my womb, that they could be husbands for you?"
+    },
+    {
+     "h": "928e4c5f",
+     "en": "Return, my daughters, go, for I am too old to belong to a husband. Even if I said, 'There is hope for me,' even if I belonged tonight to a husband and also bore sons,"
+    },
+    {
+     "h": "be0b200b",
+     "en": "would you wait for them until they grew up? Would you shut yourselves in for them and not belong to a husband? No, my daughters, for it is far more bitter for me than for you, because the hand of the LORD has gone out against me.\"",
+     "cmp": [
+      {
+       "w": "mar-li me'od mikkem",
+       "note": "这句话的「从」可以读成比较，意思是「我比你们苦得多」；也可以读成「因为你们」，意思是「为了你们的缘故，我很愁苦」。两种读法都通行，这里取前一种，和合本取后一种。",
+       "en": "The word \"from\" here can express comparison, \"it is much more bitter for me than for you,\" or cause, \"I am very bitter because of you.\" Both readings are current; the first is used here, and the Chinese Union Version takes the second."
+      }
+     ]
+    },
+    {
+     "h": "13070ce4",
+     "en": "They raised their voices and wept again. Orpah kissed her mother-in-law, but Ruth clung to her.",
+     "cmp": [
+      {
+       "w": "davqah",
+       "note": "「紧紧跟着」是「黏住、紧贴」的意思，创世记第 2 章里夫妻「连合」用的是同一个词。",
+       "en": "The verb means to cling or stick to; it is the same verb used in Genesis 2 for a man joining to his wife."
+      }
+     ]
+    },
+    {
+     "h": "c24e6eed",
+     "en": "She said, \"See, your sister-in-law has returned to her people and to her gods. Return after your sister-in-law.\"",
+     "cmp": [
+      {
+       "w": "elohehah",
+       "note": "原文这个词形式上是复数，说的是俄珥巴自己族人拜的神，所以不写「上帝」。",
+       "en": "The word is plural in form; it refers to the gods Orpah's own people worshipped, which is why the Chinese does not use the word Shàngdì."
+      }
+     ]
+    },
+    {
+     "h": "64f944fc",
+     "en": "But Ruth said, \"Do not press me to leave you, to turn back from following you. For where you go I will go, and where you lodge I will lodge. Your people will be my people, and your God my God."
+    },
+    {
+     "h": "7a2ecce6",
+     "en": "Where you die I will die, and there I will be buried. Thus may the LORD do to me, and thus may he add, if anything but death parts me from you.\"",
+     "cmp": [
+      {
+       "w": "koh ya'aseh YHWH li vekoh yosif",
+       "note": "这是当时发誓的固定说法，没有说出「这样」指什么。后半句的那个小词可以读成「除非」，也可以读成「只有」，意思是「只有死才能把我和你分开」，两种读法意思相近。",
+       "en": "This is a fixed oath formula; it does not say what \"thus\" refers to. The small word at the start of the last clause can mean \"if anything but\" or \"only\": \"only death will part me from you.\" The sense is close either way."
+      }
+     ]
+    },
+    {
+     "h": "bd8b06fb",
+     "en": "When she saw that Ruth was determined to go with her, she stopped speaking to her."
+    },
+    {
+     "h": "6bf34501",
+     "en": "So the two of them went on until they came to Bethlehem. When they came to Bethlehem, the whole town was stirred because of them, and the women said, \"Is this Naomi?\""
+    },
+    {
+     "h": "48615f6c",
+     "en": "She said to them, \"Do not call me Naomi; call me Mara, for Shaddai has made it very bitter for me.",
+     "cmp": [
+      {
+       "w": "no'omi / mara",
+       "note": "「拿俄米」的意思是「我的甜美」，「玛拉」的意思是「苦」。原文说的是「沙代」，是对上帝的一个古老称呼，所以译作「全能的上帝」，和耶和华是同一位。",
+       "en": "Naomi means \"my pleasant one\" and Mara means \"bitter.\" Shaddai (\"the Almighty\") is an old title for God, here the same God as the LORD."
+      }
+     ]
+    },
+    {
+     "h": "b98a482c",
+     "en": "I went out full, and the LORD has brought me back empty. Why do you call me Naomi, when the LORD has testified against me and Shaddai has done me harm?\"",
+     "cmp": [
+      {
+       "w": "ana vi",
+       "note": "「作证反对我」也可以读成「使我受苦」，那是和合本「降祸」的读法；两种读法都通行，这里取前一种。",
+       "en": "The phrase can mean \"testified against me\" or \"afflicted me.\" The Chinese Union Version takes the second; both are current, and the first is used here."
+      }
+     ]
+    },
+    {
+     "h": "1260e660",
+     "en": "So Naomi returned, and Ruth the Moabite, her daughter-in-law, with her, who returned from the fields of Moab. They came to Bethlehem at the beginning of the barley harvest."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Ruth Gleans in Boaz's Field",
+   "no": 2,
+   "intro": "Ruth goes out to glean grain to feed Naomi and happens upon the field of Boaz, a relative of Naomi's husband. Boaz has heard about her, tells her to stay in his field, and orders his workers to leave extra grain for her. Naomi says Boaz is a close relative with a duty to help them, a redeemer.",
+   "verses": [
+    {
+     "h": "aa30a2e9",
+     "en": "Naomi had a relative on her husband's side, a man of great worth, from the clan of Elimelech, and his name was Boaz.",
+     "cmp": [
+      {
+       "w": "gibbor chayil",
+       "note": "这个词组原本指有力量的战士，也可以指有才干、有财富、有身份的人，各处用法不同。这里没有说是哪一种。",
+       "en": "The phrase originally means a mighty warrior, but it can also mean a person of ability, wealth or standing, depending on the passage. Here it does not say which."
+      }
+     ]
+    },
+    {
+     "h": "9210883a",
+     "en": "Ruth the Moabite said to Naomi, \"Let me go to the field and glean among the ears of grain behind whoever shows me favor.\" She said to her, \"Go, my daughter.\"",
+     "cmp": [
+      {
+       "w": "shibbolim",
+       "note": "原文是「麦穗」。拾麦穗是以色列人的规矩给穷人留的一条路，这里路得没有提这条规矩，只说要跟在肯善待她的人后面。",
+       "en": "The word means ears of grain. Gleaning was the way Israel's rules left open for the poor; Ruth does not mention that rule here, only that she will follow whoever is kind to her."
+      }
+     ]
+    },
+    {
+     "h": "dd682f3f",
+     "en": "She went and came and gleaned in the field behind the reapers. And she happened to come to the part of the field belonging to Boaz, who was of the clan of Elimelech.",
+     "cmp": [
+      {
+       "w": "vayyiqer miqreha",
+       "note": "原文用了一个「碰巧」的说法，字面是「她的机遇碰上了」。书里没有说这是偶然还是安排，由读者自己体会。",
+       "en": "The Hebrew uses a phrase for chance, literally \"her chance chanced upon.\" The book does not say whether it was accident or design."
+      }
+     ]
+    },
+    {
+     "h": "a1d5a9dd",
+     "en": "Just then Boaz came from Bethlehem. He said to the reapers, \"The LORD be with you,\" and they said to him, \"May the LORD bless you.\""
+    },
+    {
+     "h": "977819c2",
+     "en": "Boaz said to his servant who was in charge of the reapers, \"Whose young woman is this?\""
+    },
+    {
+     "h": "ed8b5aa8",
+     "en": "The servant in charge of the reapers answered, \"She is a Moabite young woman, the one who came back with Naomi from the fields of Moab."
+    },
+    {
+     "h": "3074b931",
+     "en": "She said, 'Let me glean, please, and gather among the sheaves behind the reapers.' She came and has been standing from morning until now; she has sat in the house only a little.\"",
+     "cmp": [
+      {
+       "w": "habbayit",
+       "note": "「屋」原文只写「那屋」，没有说是谁的屋。一般读成田边供收割的人歇脚的屋子；也有人读成她几乎没有坐下歇过。",
+       "en": "The text says only \"the house\" and does not say whose. It is usually read as a shelter in the field where workers rested; some read it as meaning she hardly sat down at all."
+      }
+     ]
+    },
+    {
+     "h": "5abc9c67",
+     "en": "Boaz said to Ruth, \"Have you not heard, my daughter? Do not go to glean in another field, and do not leave this one, but stay close to my young women."
+    },
+    {
+     "h": "04847f00",
+     "en": "Keep your eyes on the field that they are reaping, and go after them. Have I not ordered the young men not to touch you? And when you are thirsty, go to the vessels and drink from what the young men have drawn.\""
+    },
+    {
+     "h": "c6fee543",
+     "en": "She fell on her face and bowed to the ground and said to him, \"Why have I found favor in your eyes, that you take notice of me, when I am a foreigner?\"",
+     "cmp": [
+      {
+       "w": "lehakkireni / nokhriyyah",
+       "note": "「留意我」和「外族人」在原文里是同一个词根（认得、认出）的两种用法，路得的话里有一点文字游戏：我是个「不被认得的人」，你为什么「认出」我？",
+       "en": "\"Take notice of\" and \"foreigner\" come from the same Hebrew root (to recognize); Ruth's words play on it: I am one who is not recognized, so why do you recognize me?"
+      }
+     ]
+    },
+    {
+     "h": "ab8ae4d5",
+     "en": "Boaz answered her, \"It has been fully told to me all that you have done for your mother-in-law after the death of your husband, and how you left your father and your mother and the land of your birth and came to a people that you did not know yesterday or the day before.",
+     "cmp": [
+      {
+       "w": "temol shilshom",
+       "note": "「昨天前天」是固定说法，意思是「从前」「一向」。",
+       "en": "\"Yesterday or the day before\" is a set phrase meaning \"formerly\" or \"previously.\""
+      }
+     ]
+    },
+    {
+     "h": "6b0556cb",
+     "en": "May the LORD repay what you have done, and may your wages be full from the LORD, the God of Israel, under whose wings you have come to take refuge.\""
+    },
+    {
+     "h": "3d3863ea",
+     "en": "She said, \"May I find favor in your eyes, my lord, for you have comforted me and spoken to the heart of your servant, though I am not even like one of your servants.\""
+    },
+    {
+     "h": "5892d117",
+     "en": "At mealtime Boaz said to her, \"Come here and eat some of the bread, and dip your piece in the vinegar.\" So she sat beside the reapers, and he handed her roasted grain, and she ate and was satisfied, and had some left over."
+    },
+    {
+     "h": "4f05b972",
+     "en": "When she rose to glean, Boaz commanded his young men, \"Let her glean even among the sheaves, and do not shame her."
+    },
+    {
+     "h": "0f880548",
+     "en": "And pull out some for her from the bundles and leave it, and let her glean, and do not rebuke her.\""
+    },
+    {
+     "h": "6816b8d9",
+     "en": "So she gleaned in the field until evening, and she beat out what she had gleaned, and it was about an ephah of barley."
+    },
+    {
+     "h": "7233c760",
+     "en": "She picked it up and went into the town, and her mother-in-law saw what she had gleaned. She also brought out what she had left over after being satisfied and gave it to her."
+    },
+    {
+     "h": "991c239f",
+     "en": "Her mother-in-law said to her, \"Where did you glean today, and where did you work? Blessed be the one who took notice of you.\" So she told her mother-in-law with whom she had worked and said, \"The name of the man with whom I worked today is Boaz.\""
+    },
+    {
+     "h": "0eb74298",
+     "en": "Naomi said to her daughter-in-law, \"Blessed be he by the LORD, who has not abandoned his kindness to the living or to the dead.\" Naomi also said to her, \"The man is a relative of ours; he is one of our redeemers.\"",
+     "cmp": [
+      {
+       "w": "go'el",
+       "note": "「赎回人」这个词的字面是「赎的人」，指有责任替亲人买回卖掉的田地、替死者讨回公道的近亲。在这卷书里，它还连着另一件事：替没有儿子就去世的亲人娶寡妇、留下后代。",
+       "en": "Go'el literally means \"one who redeems\": a close relative responsible for buying back a family's sold land or avenging a death. In this book it is tied to another duty, marrying the widow of a relative who died childless so that his line goes on."
+      },
+      {
+       "w": "asher lo azav chasdo",
+       "note": "「他没有收回恩情」里的「他」，也可以读成耶和华：「愿他蒙耶和华赐福，耶和华没有收回他对活人和死人的恩情。」两种读法都通行，这里取说的是波阿斯。",
+       "en": "The \"he\" who has not abandoned his kindness can also be read as the LORD. Both readings are current; here it is Boaz."
+      }
+     ]
+    },
+    {
+     "h": "c624f7e3",
+     "en": "Ruth the Moabite said, \"He also said to me, 'Stay close to my young men until they have finished all my harvest.'\""
+    },
+    {
+     "h": "478b7b89",
+     "en": "Naomi said to Ruth her daughter-in-law, \"It is good, my daughter, that you go out with his young women, so that no one meets you in another field and harms you.\""
+    },
+    {
+     "h": "4ee65872",
+     "en": "So she stayed close to the young women of Boaz to glean until the end of the barley harvest and the wheat harvest, and she lived with her mother-in-law."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Ruth Goes to Boaz at the Threshing Floor",
+   "no": 3,
+   "intro": "Naomi wants to find a settled home for Ruth, meaning a new marriage, and tells her to go by night to the threshing floor and lie at the feet of the sleeping Boaz. Ruth does so and asks him to act as her redeemer. Boaz agrees, but says there is a nearer relative, whom he will ask first in the morning.",
+   "verses": [
+    {
+     "h": "6b14977d",
+     "en": "Naomi her mother-in-law said to her, \"My daughter, should I not seek a resting place for you, that it may be well with you?"
+    },
+    {
+     "h": "78768b22",
+     "en": "Now, is not Boaz our kinsman, with whose young women you have been? See, he is winnowing barley on the threshing floor tonight."
+    },
+    {
+     "h": "8f41a0b9",
+     "en": "So wash and anoint yourself and put on your cloak and go down to the threshing floor. Do not make yourself known to the man until he has finished eating and drinking."
+    },
+    {
+     "h": "85ceda5b",
+     "en": "When he lies down, note the place where he lies, and go in and uncover the place at his feet and lie down, and he will tell you what to do.\"",
+     "cmp": [
+      {
+       "w": "margelot",
+       "note": "「脚边的地方」原词字面是「脚所在的地方」，原文没有说是盖着脚的被子、衣服，还是别的东西。第 7 节也是这个词。",
+       "en": "The word means \"the place of the feet.\" It does not say what covered them, a blanket, a garment or something else. Verse 7 uses the same word."
+      }
+     ]
+    },
+    {
+     "h": "68414956",
+     "en": "She said to her, \"All that you say I will do.\""
+    },
+    {
+     "h": "85fc3b7e",
+     "en": "So she went down to the threshing floor and did all that her mother-in-law had commanded her."
+    },
+    {
+     "h": "3fc06988",
+     "en": "Boaz ate and drank, and his heart was glad, and he went to lie down at the end of the heap of grain. Then she came quietly and uncovered the place at his feet and lay down."
+    },
+    {
+     "h": "a834a7f9",
+     "en": "At midnight the man was startled and turned over, and there was a woman lying at his feet."
+    },
+    {
+     "h": "b85670e3",
+     "en": "He said, \"Who are you?\" She said, \"I am Ruth, your servant. Spread your wing over your servant, for you are a redeemer.\"",
+     "cmp": [
+      {
+       "w": "kenafekha",
+       "note": "「衣角」的原词是「翅膀」，和第 2 章第 12 节波阿斯说的「他的翅膀底下」是同一个词。书里没有解释这两处的关系。",
+       "en": "The word for the corner of his garment is literally \"wing,\" the same word as \"under whose wings\" in 2:12. The book does not explain any link between the two places."
+      }
+     ]
+    },
+    {
+     "h": "3abf8585",
+     "en": "He said, \"May you be blessed by the LORD, my daughter. You have made your last kindness better than the first, in that you have not gone after the young men, whether poor or rich.",
+     "cmp": [
+      {
+       "w": "chasdekh ha'acharon min harishon",
+       "note": "「最后的」和「先前的」各指哪一次，原文没有说明；一般读成先前是对拿俄米，后来是眼前这一次。",
+       "en": "The text does not say which acts are the \"last\" and the \"first\"; the usual reading is that the first was her kindness to Naomi and the last is this one."
+      }
+     ]
+    },
+    {
+     "h": "40f5a20a",
+     "en": "And now, my daughter, do not be afraid. All that you say I will do for you, for all the gate of my people knows that you are a woman of worth.",
+     "cmp": [
+      {
+       "w": "eshet chayil",
+       "note": "「能干又有品格的女人」和第 2 章第 1 节形容波阿斯的「有能力的人」是同一个词。「城里人」原文是「我族人的城门」：当时城门口是人聚在一起议事的地方。",
+       "en": "\"A woman of worth\" uses the same word as \"a man of great worth\" for Boaz in 2:1. \"The gate of my people\" stands for the townspeople, since the town gate was where people met to settle matters."
+      }
+     ]
+    },
+    {
+     "h": "20897474",
+     "en": "And now, it is true that I am a redeemer, but there is also a redeemer nearer than I."
+    },
+    {
+     "h": "652e67af",
+     "en": "Stay the night, and in the morning, if he will redeem you, good, let him redeem; but if he does not want to redeem you, I will redeem you, as the LORD lives. Lie down until morning.\"",
+     "cmp": [
+      {
+       "w": "chai YHWH",
+       "note": "「我指着活着的耶和华发誓」是当时发誓的固定说法，字面是「耶和华是活着的」。",
+       "en": "This is a fixed oath formula; literally \"As the LORD lives.\""
+      }
+     ]
+    },
+    {
+     "h": "40aa8767",
+     "en": "So she lay at his feet until morning, and she rose before one person could recognize another. And he said, \"Let it not be known that the woman came to the threshing floor.\""
+    },
+    {
+     "h": "9c2d432d",
+     "en": "And he said, \"Bring the cloak that is on you and hold it.\" She held it, and he measured out six of barley and laid it on her, and he went into the town.",
+     "cmp": [
+      {
+       "w": "vayavo / vatavo",
+       "note": "最后一个字在这个抄本里是「他进城去了」。传统的读法和不少抄本是「她进城去了」。两种读法都通行，这里照抄本。",
+       "en": "The last verb in this manuscript is \"he went into the town.\" The traditional reading and many manuscripts have \"she went into the town.\" Both are current; the manuscript is followed here."
+      },
+      {
+       "w": "shesh se'orim",
+       "note": "原文只写「六」大麦，没有写量的单位，也没有说这是多少。",
+       "en": "The Hebrew says only \"six of barley,\" with no unit given and no indication of how much that was."
+      }
+     ]
+    },
+    {
+     "h": "05400878",
+     "en": "She came to her mother-in-law, who said, \"Who are you, my daughter?\" And she told her all that the man had done for her.",
+     "cmp": [
+      {
+       "w": "mi at biti",
+       "note": "字面是「你是谁，我的女儿」。可以读成「你现在是什么身份了」，也可以读成「你怎么样了」。两种读法都通行，这里照字面。",
+       "en": "Literally \"Who are you, my daughter?\" It can mean \"What is your standing now?\" or \"How did it go?\" Both are current; the literal wording is kept."
+      }
+     ]
+    },
+    {
+     "h": "76618aa1",
+     "en": "She said, \"He gave me these six of barley, for he said to me, 'Do not go back empty-handed to your mother-in-law.'\""
+    },
+    {
+     "h": "6b4e7a53",
+     "en": "She said, \"Sit still, my daughter, until you know how the matter falls, for the man will not rest unless he finishes the matter today.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Boaz Redeems the Land and Marries Ruth",
+   "no": 4,
+   "intro": "At the town gate Boaz asks the nearer relative to redeem Naomi's land and marry Ruth. The man refuses, so before the elders Boaz buys the land and marries Ruth. They have a son, Obed, grandfather of David. The book ends with the line from Perez to David.",
+   "verses": [
+    {
+     "h": "5d5fbd63",
+     "en": "Boaz went up to the gate and sat down there, and there the redeemer of whom Boaz had spoken was passing by. He said, \"Turn aside, so-and-so, sit here,\" and he turned aside and sat down.",
+     "cmp": [
+      {
+       "w": "peloni almoni",
+       "note": "「某某人」是一个固定说法，用在不说出名字的时候，原文把两个词连在一起。",
+       "en": "\"So-and-so\" is a fixed phrase, two words joined, used when a person's name is not given."
+      }
+     ]
+    },
+    {
+     "h": "face5167",
+     "en": "He took ten men of the elders of the town and said, \"Sit here,\" and they sat down."
+    },
+    {
+     "h": "0e40765b",
+     "en": "Then he said to the redeemer, \"Naomi, who has come back from the fields of Moab, is selling the piece of land that belonged to our brother Elimelech.",
+     "cmp": [
+      {
+       "w": "makhrah",
+       "note": "「要卖」的动词是完成式，字面是「她卖了」，可以读成她已经决定卖、或者正要卖。这里取「要卖」。",
+       "en": "The verb is in the perfect tense, literally \"she has sold,\" and can mean she has decided to sell or is about to sell. \"Is selling\" is used here."
+      }
+     ]
+    },
+    {
+     "h": "ca2fec4a",
+     "en": "So I thought I would uncover your ear, saying, 'Buy it in the presence of those sitting here and in the presence of the elders of my people. If you will redeem it, redeem it; but if not, tell me, so that I may know, for there is no one besides you to redeem it, and I come after you.'\" He said, \"I will redeem it.\""
+    },
+    {
+     "h": "95a5e6ea",
+     "en": "Boaz said, \"On the day you buy the field from the hand of Naomi, you also acquire Ruth the Moabite, the wife of the dead man, to raise up the name of the dead man on his inheritance.\"",
+     "cmp": [
+      {
+       "w": "qanitah",
+       "note": "这个动词和买田用的是同一个词，字面是「取得」。这个字的写法是「我取得」，读法是「你取得」，这里照读法译成「你」。第 10 节波阿斯说「我娶了」用的还是这个词。",
+       "en": "The verb is the same as for buying the field, literally \"acquire.\" The written form is \"I acquire\" and the traditional reading is \"you acquire\"; the reading is followed here. In verse 10 Boaz uses the same verb of himself."
+      }
+     ]
+    },
+    {
+     "h": "d02d9f70",
+     "en": "The redeemer said, \"I cannot redeem it for myself, lest I ruin my own inheritance. Take my right of redemption for yourself, for I cannot redeem it.\""
+    },
+    {
+     "h": "1570d233",
+     "en": "Now this was the custom formerly in Israel concerning redeeming and exchanging, to make a matter binding: one man took off his sandal and gave it to the other, and this was the attestation in Israel.",
+     "cmp": [
+      {
+       "w": "na'alo",
+       "note": "这一节是讲故事的人对当时读者说的话，说明脱鞋的意思。「从前」说明这个规矩到写这卷书的时候已经不用了。",
+       "en": "This verse is the narrator speaking to his readers to explain the sandal. \"Formerly\" shows that the custom was no longer in use when the book was written."
+      }
+     ]
+    },
+    {
+     "h": "8cbe97be",
+     "en": "So the redeemer said to Boaz, \"Buy it for yourself,\" and he took off his sandal."
+    },
+    {
+     "h": "d0514ff5",
+     "en": "Boaz said to the elders and all the people, \"You are witnesses today that I have bought from the hand of Naomi all that belonged to Elimelech and all that belonged to Chilion and Mahlon."
+    },
+    {
+     "h": "ee3b963f",
+     "en": "Also Ruth the Moabite, the wife of Mahlon, I have acquired as my wife, to raise up the name of the dead man on his inheritance, so that the name of the dead man will not be cut off from among his brothers and from the gate of his place. You are witnesses today.\""
+    },
+    {
+     "h": "000f56fa",
+     "en": "All the people at the gate and the elders said, \"We are witnesses. May the LORD make the woman who is coming into your house like Rachel and Leah, who together built up the house of Israel. May you prosper in Ephrathah and be renowned in Bethlehem.",
+     "cmp": [
+      {
+       "w": "va'aseh chayil",
+       "note": "「兴盛」的原话是「做出有能力的事」，和第 2 章的「有能力的人」、第 3 章的「有才干的女人」是同一个词根。",
+       "en": "The phrase, \"do worthily,\" shares a root with \"a man of worth\" in chapter 2 and \"a woman of worth\" in chapter 3."
+      }
+     ]
+    },
+    {
+     "h": "6133345e",
+     "en": "May your house be like the house of Perez, whom Tamar bore to Judah, through the offspring that the LORD will give you by this young woman.\""
+    },
+    {
+     "h": "882da729",
+     "en": "So Boaz took Ruth, and she became his wife, and he went in to her, and the LORD gave her conception, and she bore a son."
+    },
+    {
+     "h": "0714e1e3",
+     "en": "The women said to Naomi, \"Blessed be the LORD, who has not left you today without a redeemer, and may his name be called in Israel.",
+     "cmp": [
+      {
+       "w": "yiqqare shemo",
+       "note": "「他的名字」的「他」，原文没有说是谁。从下文看，一般读成这个新生的孩子，这里照这个读法写。",
+       "en": "The text does not say who \"his\" refers to. From what follows it is usually read as the newborn child, and the Chinese follows that reading."
+      }
+     ]
+    },
+    {
+     "h": "ae7ac89f",
+     "en": "He will be a restorer of life to you and a nourisher of your old age, for your daughter-in-law who loves you has borne him, she who is better to you than seven sons.\""
+    },
+    {
+     "h": "8beb9552",
+     "en": "Naomi took the child and laid him in her lap and became his nurse."
+    },
+    {
+     "h": "cf9ddb59",
+     "en": "The neighbor women gave him a name, saying, \"A son has been born to Naomi.\" And they called his name Obed. He was the father of Jesse, the father of David.",
+     "cmp": [
+      {
+       "w": "vattiqrena lo hashkhenot shem",
+       "note": "照习惯是父母给孩子起名，这里是邻居的妇女起的。她们说的「给拿俄米生了儿子」，原文也没有解释。",
+       "en": "Usually a parent names a child; here the neighbor women do. The text does not explain why they say the son is \"born to Naomi.\""
+      }
+     ]
+    },
+    {
+     "h": "4aaa69c5",
+     "en": "These are the descendants of Perez: Perez fathered Hezron,"
+    },
+    {
+     "h": "98a02d76",
+     "en": "and Hezron fathered Ram, and Ram fathered Amminadab,"
+    },
+    {
+     "h": "916b19e6",
+     "en": "and Amminadab fathered Nahshon, and Nahshon fathered Salmah,",
+     "cmp": [
+      {
+       "w": "salmah / salmon",
+       "note": "这个名字在第 20 节和第 21 节的拼法略有不同，是同一个人。和合本两处都写「撒门」，这里照和合本。",
+       "en": "The name is spelled Salmah in verse 20 and Salmon in verse 21; it is the same man. The Chinese Union Version writes the same name both times, and this site follows it."
+      }
+     ]
+    },
+    {
+     "h": "23d1e6f5",
+     "en": "and Salmon fathered Boaz, and Boaz fathered Obed,"
+    },
+    {
+     "h": "dfa3479c",
+     "en": "and Obed fathered Jesse, and Jesse fathered David."
+    }
+   ]
+  }
+ ],
+ "title": "The Book of Ruth",
+ "summary": "A short story in the Hebrew Bible, which is both the Jewish scriptures and the Christian Old Testament. A famine drives a family from Bethlehem to Moab; Naomi, left a widow, comes home with her Moabite daughter-in-law Ruth, and Ruth and the farmer Boaz end up married, in the family line that leads to King David. 4 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《路得记》是一个短篇故事，只有 4 章。这部圣经是犹太教的经书（犹太人叫它「塔纳赫」），也是基督教圣经的前一大半，基督徒叫它「旧约」。故事发生在「士师（以色列人还没有王的时候，领导百姓的人）」掌权的年代：伯利恒闹饥荒，一家人逃到邻国摩押，丈夫和两个儿子相继死去，只剩寡妇拿俄米和她的两个摩押儿媳。拿俄米回到伯利恒，儿媳路得跟着她，靠捡麦穗养活婆婆，最后嫁给了田主波阿斯。书的结尾说，他们的曾孙是大卫（以色列后来的王）。书名是主角的名字，希伯来文叫「路特」。基督教圣经把它排在《士师记》后面，犹太教的排法不同，把它放在「文集」这一部分里，每年在庆祝收割的节日里诵读。"
+  },
+  {
+   "q": "谁写的，什么时候写的",
+   "a": "书里没有写作者。传统上说是先知撒母耳写的；不少学者认为这是后来才写成的，时间在以色列人被掳去巴比伦之前或之后，各有各的说法，没有定论。故事本身发生的年代是「士师掌权的日子」，大约在公元前 12 到 11 世纪。两种说法本站都照录，不判断。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "全书是一个讲故事的人在叙述，他自己不出场。书里的人物说话很多，几乎一半的篇幅是对话：拿俄米、路得、波阿斯、田里的仆人、城里的妇女和长老，都是自己开口。引号里的话是这些人说的。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是当时的几样风俗，不知道就读不懂。捡麦穗：律法规定收割时田里掉下的麦穗要留给穷人、寡妇和外来的人去捡，路得就是这样养活婆婆的。赎回人：家族里有人穷到卖了田地，或者死了没有儿子，近亲有责任出面把田买回来，还要娶那个寡妇，生下的孩子算死者的后代，让他的名字不断。第 3 章和第 4 章讲的就是这件事。二是第 3 章夜里的场景，原文写得很简短，没有说明波阿斯和路得之间发生了什么，也没有说路得这样做是不是当时的习惯，读到这里不明白，是原文没有说。三是第 4 章里脱鞋、城门口坐着长老，是当时办一件事要让人作见证的方式。四是路得是摩押人，是外族人，书里反复提到这一点，但没有解释这对别人意味着什么。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "赎回人",
+     "原文是「果埃勒」，字面是「赎的人」，指家族里有责任替亲人出面的近亲：买回卖掉的田地，也要为死去又没有儿子的亲人娶他的寡妇、留下后代。和合本译「至近的亲属」。"
+    ],
+    [
+     "捡麦穗",
+     "收割的人走过之后，田里剩下的麦穗，按律法留给穷人、寡妇和外来的人去捡，田主不能再收回。"
+    ],
+    [
+     "产业",
+     "分到手、世代相传的土地。卖掉它，就等于这一家在这块地上的名字断了。"
+    ],
+    [
+     "恩情",
+     "原文是「赫赛德」，指对人忠心、肯尽情分的好，不只是一时的善意。书里拿俄米、波阿斯都用这个词称赞别人。"
+    ],
+    [
+     "全能者",
+     "原文是「沙代」，是对上帝的一个古老称呼，书里拿俄米用它来说自己的苦。"
+    ],
+    [
+     "城门口",
+     "当时城门口是人聚在一起的地方，城里年长有威望的长老坐在这里议事、断案、作见证。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "从第 1 章顺着读，全书不到半小时就能读完。第 1 章是一家人在摩押和回来的路上，路得说那一番话；第 2 章是田里捡麦穗；第 3 章是打谷场上夜里的一幕；第 4 章是城门口办手续，最后是一份家谱。读第 3、4 章之前，先看一下上面「赎回人」的解释。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "Ruth is a short story, only four chapters long. The Hebrew Bible is the scripture of Judaism (Jews call it the Tanakh) and also the first and larger part of the Christian Bible, which Christians call the Old Testament. The story is set in the time of the judges (leaders of the people before Israel had a king): a famine in Bethlehem sends one family to the neighboring country of Moab, where the husband and both sons die, leaving the widow Naomi and her two Moabite daughters-in-law. Naomi goes back to Bethlehem with one of them, Ruth, who feeds her mother-in-law by gathering grain after the reapers and ends up marrying the landowner Boaz. The book closes by saying their great-grandson was David, later king of Israel. The title is the heroine's name, Rut in Hebrew. Christian Bibles place the book after Judges; the Jewish order puts it among the Writings, and it is read each year at the festival of the harvest."
+  },
+  {
+   "q": "Who wrote it, and when",
+   "a": "The book names no author. Tradition says the prophet Samuel wrote it; many scholars think it was written later, either before or after the exile in Babylon, with no agreement. The story itself is set in \"the days when the judges judged,\" around the 12th to 11th century BCE. Both views are simply reported here."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "A narrator who never appears tells the story. The characters speak a great deal, and nearly half the book is dialogue: Naomi, Ruth, Boaz, his workers, the women of the town and the elders all speak for themselves. Words in quotation marks belong to them."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, several customs of the time that are not explained. Gleaning: the law said that grain dropped during the harvest was to be left for the poor, widows and foreigners to gather, and this is how Ruth feeds her mother-in-law. The redeemer: when a family has had to sell its land, or a man has died without a son, a close relative is responsible to step in, buy the land back and marry the widow, and a child born that way counts as the dead man's, so that his name does not die out. Chapters 3 and 4 are about this. Second, the night scene in chapter 3: the Hebrew is brief and does not say what happened between Boaz and Ruth, or whether Ruth was following a known custom. If you are puzzled, it is because the text does not say. Third, in chapter 4 the sandal and the elders sitting at the town gate are the way a matter was made binding before witnesses. Fourth, Ruth is a Moabite, a foreigner, and the book keeps mentioning it, but does not explain what that meant to others."
+  },
+  {
+   "q": "Words you will keep meeting",
+   "a": "These come up again and again.",
+   "terms": [
+    [
+     "Redeemer",
+     "In Hebrew go'el, literally \"one who redeems\": a close relative who is responsible to act for the family, to buy back sold land and to marry the widow of a relative who died without a son so that his line continues. The Chinese Union Version has \"nearest kinsman.\""
+    ],
+    [
+     "Gleaning",
+     "Grain left in the field after the reapers had passed was left, by the law, for the poor, widows and foreigners to gather, and the owner could not take it back."
+    ],
+    [
+     "Inheritance",
+     "Land handed down in a family from generation to generation. If it is lost, the family loses its place on the land."
+    ],
+    [
+     "Kindness",
+     "In Hebrew hesed: loyal goodness that keeps faith with someone, more than a passing kind act. Naomi and Boaz both use the word in praise."
+    ],
+    [
+     "Almighty",
+     "In Hebrew Shaddai, an old title for God, which Naomi uses when she speaks of her bitterness."
+    ],
+    [
+     "The gate",
+     "The town gate was where people gathered; the elders, older men of standing, sat there to settle matters, hear cases and act as witnesses."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Start at chapter 1 and read straight through; the whole book can be read in under half an hour. Chapter 1 is the family in Moab and the road home, with Ruth's speech; chapter 2 is the gleaning in the field; chapter 3 is the night at the threshing floor; chapter 4 is the business at the gate, and last a family line. Before chapters 3 and 4, look again at the explanation of \"redeemer\" above."
+  }
+ ],
+ "compare": [
+  "希伯来文原文用的是列宁格勒抄本（公元 1008 年前后抄成，现存最早的完整希伯来文圣经抄本）的电子版 Unicode/XML Leningrad Codex。页面上显示的是只带元音点的那一档：经文本身没有动，去掉的是吟诵用的重音号、排版用的分段记号和校注记号。罗马转写是本站按一套简易规则机械生成的，接近今天的读法，不分元音长短，个别词的读音机械判断不出来。希伯来文从右往左写。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，把谁在说话写清楚。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号，两版对着看就知道哪些是补的。白话、英文和所有说明都是 AI 从希伯来文译写的，没有经过圣经学者、教会或犹太教学者审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。",
+  "和合本有几个词和原文的意思有出入，本站照原文译，并在那一节下面写明：第 2 章第 1 节的「大财主」，原文是「有能力的人」，不一定指财富；第 2 章第 20 节与第 3 章第 9 节的「至近的亲属」，原文是「赎回人」，没有「至近」；第 3 章第 4 节的「被」，原文只说「脚那边」；第 3 章第 15 节的「六簸箕」，原文只说「六」，没有说量器；第 4 章第 1 节的「恰巧」，原文是「看哪」；第 4 章第 16 节的「养母」，原文是「抚养的人」。",
+  "有几处原文可以有两种通行的读法，本站取一种，另一种写在那一节的对照里：第 1 章第 13 节「我比你们苦得多」（和合本读成「为你们的缘故」）、第 1 章第 21 节的「作证反对我」（和合本读成「降祸」）、第 2 章第 20 节「他」指的是波阿斯还是耶和华、第 3 章第 15 节进城的是「他」还是「她」、第 4 章第 5 节的「你娶」还是「我娶」。"
+ ],
+ "compareEn": [
+  "The Hebrew is the Leningrad Codex (copied about 1008 CE, the oldest complete manuscript of the Hebrew Bible) in its electronic edition, the Unicode/XML Leningrad Codex. The page shows the text with vowel points only: the wording is untouched; what is left out are the cantillation accents, the paragraph markers and the editors' note marks. The romanization is generated mechanically by a simple set of rules close to modern pronunciation; it does not mark vowel length, and a few words cannot be resolved mechanically. Hebrew is written from right to left.",
+  "The plain-Chinese version is written for readers who have never opened a Bible: everyday words, and it is made clear who is speaking. Words that are not in the Hebrew but are needed to follow it are always in round brackets; what is in brackets is the usual explanation, not scripture. The English stays close to the wording and adds no brackets, so comparing the two shows what was supplied. The Chinese, the English and all the notes were written by AI from the Hebrew and have not been reviewed by biblical scholars, a church or Jewish scholars.",
+  "The comparison column is the Chinese Union Version of 1919, taken from Wikisource and converted to simplified characters, with its original punctuation. Wikisource carries the edition that calls God Shén; the plain-Chinese column writes Shàngdì.",
+  "In a few places the Union Version differs from the sense of the Hebrew. This site follows the Hebrew and says so under the verse: in 2:1 \"wealthy man\" where the Hebrew says \"a man of worth,\" not necessarily wealth; in 2:20 and 3:9 \"nearest kinsman\" where the Hebrew says \"redeemer,\" with no \"nearest\"; in 3:4 \"blanket\" where the Hebrew says only \"the place at his feet\"; in 3:15 \"six ephah-baskets\" where the Hebrew says only \"six\"; in 4:1 \"it happened\" where the Hebrew says \"behold\"; in 4:16 \"foster mother\" where the Hebrew says \"one who raises him.\"",
+  "Several verses can be read in two current ways. This site takes one and gives the other under the verse: 1:13 \"it is far more bitter for me than for you\" (the Union Version has \"for your sake\"); 1:21 \"testified against me\" (the Union Version has \"brought calamity\"); whether the \"he\" in 2:20 is Boaz or the LORD; whether it is \"he\" or \"she\" who goes into the town in 3:15; and whether it is \"you\" or \"I\" who acquires Ruth in 4:5."
+ ]
+}
