@@ -889,3 +889,16 @@ main { overflow-x: clip; }
 .names-en .nm-en { display: inline; }
 .names-en .nm-en.gl { margin-left: 0.2em; }
 .names-en .nm-en.gr { margin-right: 0.2em; }
+
+/* 故事版：白话之外的一层。开着时经文列表藏起来，换成一篇分幕的短文；字比经文稍大、行距松，读着像小说 */
+.retell { max-width: var(--measure); padding-top: 8px; scroll-margin-top: calc(var(--header-h, 64px) + 72px); }
+.retell[hidden] { display: none; }
+.retell-on .verses, .retell-on .read-count, .retell-on .read-bar { display: none; }
+.retell-note { margin: 0 0 28px; padding: 12px 16px; border-radius: 12px; background: var(--surface, rgba(127, 127, 127, 0.08)); color: var(--muted); font-size: 0.86rem; line-height: 1.7; }
+.retell-scene { margin: 0 0 44px; }
+.retell-title { margin: 0 0 14px; font-size: 1.18rem; font-weight: 700; line-height: 1.4; }
+.retell-scene p { margin: 0 0 1.05em; font-size: 1.1rem; line-height: 2; }
+.retell-ref { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: 0.84rem; font-weight: 600; }
+.retell-ref:hover { color: var(--ink); }
+/* 故事版开着时，白话 / 古译 / 原文三颗栏目开关管不到它，调暗并停用 */
+.retell-on .col-toggle [data-toggle] { opacity: 0.38; pointer-events: none; }

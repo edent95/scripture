@@ -160,7 +160,8 @@
       return lo + 1;
     };
     const remember = () => {
-      if (!items.length) return;
+      // 故事版开着时经文列表是藏起来的，量不到位置，不记
+      if (!items.length || document.body.classList.contains('retell-on')) return;
       last[book] = { ch: Number(ch), v: here(), t: Date.now() };
       try { localStorage.setItem(LAST, JSON.stringify(last)); } catch {}
     };
@@ -171,7 +172,7 @@
     let painting = false;
     const paint = () => {
       painting = false;
-      if (!items.length || !list) return;
+      if (!items.length || !list || document.body.classList.contains('retell-on')) return;
       if (count) {
         count.textContent = `${here()} / ${total}`;
         count.hidden = false;
@@ -358,5 +359,45 @@
     try { localStorage.setItem(KEY, on ? 'en' : 'zh'); } catch {}
     apply();
   });
+  apply();
+})();
+
+// 故事版：默认显示白话；点「故事版」把经文列表换成小说式的改写，再点换回来。选择记在本机；点某一幕下面的「对照」回到白话的那一节。
+(() => {
+  const btn = document.querySelector('[data-retell]');
+  const article = document.getElementById('retell');
+  if (!btn || !article) return;
+  const KEY = 'scripture.retell';
+  let on = false;
+  try { on = localStorage.getItem(KEY) === '1'; } catch {}
+  // 带着 #v 段号进来的是要看那一节原话，不换成故事版
+  if (/^#v\d+$/.test(location.hash)) on = false;
+  const apply = () => {
+    document.body.classList.toggle('retell-on', on);
+    article.hidden = !on;
+    btn.setAttribute('aria-pressed', String(on));
+  };
+  const set = (v) => {
+    on = v;
+    try { localStorage.setItem(KEY, on ? '1' : '0'); } catch {}
+    apply();
+  };
+  btn.addEventListener('click', () => {
+    set(!on);
+    // 贴在顶上的工具条在窄屏会折成两行，按它实际的底边留位置，开头那句说明才不会被盖住
+    if (on) {
+      const bar = document.querySelector('.col-toggle');
+      scrollTo({ top: scrollY + article.getBoundingClientRect().top - (bar?.getBoundingClientRect().bottom ?? 0) - 12 });
+    }
+  });
+  for (const a of article.querySelectorAll('[data-retell-off]')) {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      set(false);
+      const target = document.querySelector(a.getAttribute('href'));
+      target?.scrollIntoView({ block: 'start' });
+      history.replaceState(null, '', a.getAttribute('href'));
+    });
+  }
   apply();
 })();
