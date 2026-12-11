@@ -341,3 +341,22 @@
     if (e.target === guide) guide.close();
   });
 })();
+
+// 人名、地名:默认中文名、每章第一次出现带括号里的英文;点「英文名」全部换成英文。选择记在本机。
+(() => {
+  const btn = document.querySelector('[data-names]');
+  if (!btn) return;
+  const KEY = 'scripture.names';
+  let on = false;
+  try { on = localStorage.getItem(KEY) === 'en'; } catch {}
+  const apply = () => {
+    document.body.classList.toggle('names-en', on);
+    btn.setAttribute('aria-pressed', String(on));
+  };
+  btn.addEventListener('click', () => {
+    on = !on;
+    try { localStorage.setItem(KEY, on ? 'en' : 'zh'); } catch {}
+    apply();
+  });
+  apply();
+})();

@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { loadBooks, TRADITIONS } from './content.mjs';
 import { DIVIDER_SEEDS, coverTone, dividerMark, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
 import { sceneSvg } from './panels.mjs';
+import { hasNames, namesHtml } from './names.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ?? join(ROOT, 'dist');
@@ -610,11 +611,11 @@ function oldHtml(v) {
     </div>`;
 }
 
-function verseHtml(v, j, lang, b) {
+function verseHtml(v, j, lang, b, seen) {
   const t = T[lang];
   const zh = `
     <div class="col zh" data-col="zh">
-      <p class="zh-text">${esc(v.zh)}</p>${cmpHtml(v, lang)}
+      <p class="zh-text">${seen ? namesHtml(b, v.zh, v.en?.text ?? '', seen, esc) : esc(v.zh)}</p>${cmpHtml(v, lang)}
     </div>`;
   // 中文版：白话（下挂三语对照）→ 古译 → 梵文，不放英文；英文版：英文（下挂三语对照）→ 梵文，不放中文栏
   const sa = `
@@ -693,6 +694,9 @@ function chapterPage(b, i, lang) {
     old: hasOld && lang === 'zh' ? `<button type="button" data-toggle="old" aria-pressed="true">${esc(oldLabel)}</button>` : '',
     sa: `<button type="button" data-toggle="sa" aria-pressed="true">${esc(orig(b, lang))}</button>`,
   };
+  // 人名、地名带英文(只有圣经、古兰经的中文版):默认每章第一次出现带括号里的英文,点「英文名」全部换成英文
+  const seen = lang === 'zh' && hasNames(b) ? new Set() : null;
+  const namesBtn = seen ? '\n  <button type="button" class="names-toggle" data-names aria-pressed="false">英文名</button>' : '';
   const order = lang === 'en' ? ['en', 'sa', 'zh', 'old'] : ['zh', 'en', 'old', 'sa'];
   const sub = single ? summary(b, lang) : '';
   const chIntro = lang === 'en' ? ch.enIntro : ch.intro;
@@ -720,12 +724,12 @@ function chapterPage(b, i, lang) {
 ${bookBanner(b, lang, { heading, sub, meta: `${t.verses(ch.verses.length)} · ${esc(compareLabel(b, lang, ch))}`, compact: true, small: single ? undefined : title(b, lang) })}
 ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wholeBook(lang === 'en' ? enSearchName(b) : b.title))}</a></p>
 `}${storyHtml(ch, lang)}<div class="col-toggle" role="group" aria-label="${t.cols}">
-  ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${guideBtn}
+  ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${namesBtn}${guideBtn}
   <span class="read-count" aria-label="${t.position}" hidden></span>
   <span class="read-bar" aria-hidden="true"></span>
 </div>
 <div class="read-grid">
-<ol class="verses">${ch.verses.map((v, j) => verseHtml(v, j, lang, b)).join('')}
+<ol class="verses">${ch.verses.map((v, j) => verseHtml(v, j, lang, b, seen)).join('')}
 </ol>
 ${emblemPicture(b.slug, 'page-emblem', { size: 420 }).replace('loading="eager"', 'loading="lazy"')}
 </div>${single ? compareSection(b, lang) : ''}${sourceNote(b, lang, ch)}
