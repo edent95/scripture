@@ -1,0 +1,3874 @@
+{
+ "slug": "joshua",
+ "chapters": [
+  {
+   "title": "Chapter 1 · After Moses, the LORD Commissions Joshua",
+   "no": 1,
+   "intro": "After Moses dies, the LORD tells Joshua to lead the people across the Jordan into the land promised to them, to be strong, and to recite the law day and night. Joshua orders the officers to prepare provisions and reminds the tribes already settled east of the river of their promise to cross and help. They agree to obey him.",
+   "verses": [
+    {
+     "h": "8d9ce769",
+     "en": "After the death of Moses the servant of the LORD, the LORD said to Joshua son of Nun, Moses' attendant,",
+     "cmp": [
+      {
+       "w": "mesharet",
+       "note": "「帮手」原文是「服侍的人」，指一直在摩西身边伺候、办事的人。",
+       "en": "The word translated \"attendant\" means one who serves, someone who stayed at Moses' side and carried out his orders."
+      }
+     ]
+    },
+    {
+     "h": "69f02d16",
+     "en": "\"Moses my servant is dead. Now arise, cross this Jordan, you and all this people, to the land that I am giving to them, to the people of Israel."
+    },
+    {
+     "h": "cd243ef2",
+     "en": "Every place that the sole of your foot treads on I have given to you, as I spoke to Moses."
+    },
+    {
+     "h": "696d1728",
+     "en": "From the wilderness and this Lebanon as far as the great river, the river Euphrates, all the land of the Hittites, and to the Great Sea toward the going down of the sun, shall be your territory."
+    },
+    {
+     "h": "068dccb1",
+     "en": "No one shall stand before you all the days of your life. As I was with Moses, so I will be with you. I will not let you drop, and I will not forsake you.",
+     "cmp": [
+      {
+       "w": "lo arpekha",
+       "note": "字面是「我不松开你」，像松手让人掉下去。和合本译「不撇下你」，是同一句话。",
+       "en": "Literally \"I will not loosen you,\" as of letting go of something held. It is paired with \"I will not forsake you.\""
+      }
+     ]
+    },
+    {
+     "h": "c3d27ffd",
+     "en": "Be strong and courageous, for you shall cause this people to inherit the land that I swore to their fathers to give to them."
+    },
+    {
+     "h": "8caa895d",
+     "en": "Only be strong and very courageous, to keep and to do according to all the law that Moses my servant commanded you. Do not turn from it to the right or to the left, so that you may succeed wherever you go.",
+     "cmp": [
+      {
+       "w": "tashkil",
+       "note": "这个动词有「有见识」「办事成功」两层意思，这一节和下一节各出现一次。本站译「成功」「有成就」。",
+       "en": "This verb carries both \"act wisely\" and \"succeed\"; it occurs here and again in the next verse. This site renders it \"succeed\" and \"have success.\""
+      }
+     ]
+    },
+    {
+     "h": "4e7727a1",
+     "en": "This book of the law shall not depart from your mouth, and you shall recite it day and night, so that you may keep and do all that is written in it. For then you will make your way prosperous, and then you will have success.",
+     "cmp": [
+      {
+       "w": "vehagita",
+       "note": "这个动词本来指低声念、喃喃出声，也用于鸽子的咕咕声。和合本译「思想」；本站译「低声诵读」。",
+       "en": "The verb means to murmur or utter in a low voice, and is also used of the cooing of doves. The Chinese Union Version has \"meditate\" in the sense of thinking; this site has \"recite in a low voice.\""
+      }
+     ]
+    },
+    {
+     "h": "352507b9",
+     "en": "Have I not commanded you? Be strong and courageous. Do not tremble and do not be dismayed, for the LORD your God is with you wherever you go.\""
+    },
+    {
+     "h": "4e4f8381",
+     "en": "Then Joshua commanded the officers of the people,"
+    },
+    {
+     "h": "15412982",
+     "en": "\"Go through the camp and command the people, 'Prepare provisions for yourselves, for within three days you are to cross this Jordan, to go in to take possession of the land that the LORD your God is giving you to possess.'\""
+    },
+    {
+     "h": "277fd3dc",
+     "en": "And to the Reubenites, the Gadites and the half-tribe of Manasseh Joshua said,"
+    },
+    {
+     "h": "110c0f3d",
+     "en": "\"Remember the word that Moses the servant of the LORD commanded you: 'The LORD your God is giving you rest and will give you this land.'",
+     "cmp": [
+      {
+       "w": "menikha",
+       "note": "「安顿下来」原文是「歇下来」，和安息日的「安息」不是同一个词，意思是不再到处打仗、安顿下来。",
+       "en": "The \"rest\" here means being settled and free from enemies; it is not the Sabbath word."
+      }
+     ]
+    },
+    {
+     "h": "b3c17cc7",
+     "en": "Your wives, your little ones, and your livestock shall remain in the land that Moses gave you beyond the Jordan, but you, all the mighty men of valor, shall cross armed before your brothers and help them,",
+     "cmp": [
+      {
+       "w": "chamushim",
+       "note": "这个词有两种通行的读法：「带着兵器」（本站取这一种），或「排成五队」。",
+       "en": "The word is understood in two ways: \"armed\" (taken here), or \"in battle ranks, in fives.\""
+      }
+     ]
+    },
+    {
+     "h": "38b95e8b",
+     "en": "until the LORD gives rest to your brothers as to you, and they also take possession of the land that the LORD your God is giving them. Then you shall return to the land of your possession and shall possess it, the land that Moses the servant of the LORD gave you beyond the Jordan toward the sunrise.\""
+    },
+    {
+     "h": "45f1cb88",
+     "en": "And they answered Joshua, \"All that you have commanded us we will do, and wherever you send us we will go."
+    },
+    {
+     "h": "1efbe927",
+     "en": "Just as we obeyed Moses in all things, so we will obey you. Only may the LORD your God be with you, as he was with Moses!"
+    },
+    {
+     "h": "5d031491",
+     "en": "Whoever rebels against your command and does not obey your words, whatever you command him, shall be put to death. Only be strong and courageous!\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Two Spies in Rahab's House",
+   "no": 2,
+   "intro": "Joshua secretly sends two men to spy out Jericho. They lodge with a prostitute named Rahab. When the king of Jericho sends for them she hides them and says they have gone. She tells them the people of the land are terrified by what the LORD has done, and asks them to swear to spare her family. They agree, with a scarlet cord in the window, and return to Joshua.",
+   "verses": [
+    {
+     "h": "5edf68e6",
+     "en": "Joshua son of Nun sent two men secretly from Shittim as spies, saying, \"Go, see the land, and Jericho.\" So they went and came to the house of a prostitute whose name was Rahab, and lay down there.",
+     "cmp": [
+      {
+       "w": "zonah",
+       "note": "「妓女」这个词，古代译本里有人把它读成「开客店的女人」，是另一种读法；本站取最通行的「妓女」，和合本也是。",
+       "en": "The word is zonah, \"prostitute.\" Some ancient translators understood it as \"innkeeper\"; this site takes the usual sense, as the Chinese Union Version does."
+      }
+     ]
+    },
+    {
+     "h": "f27f7060",
+     "en": "It was told to the king of Jericho, \"Behold, men of Israel came here tonight to search out the land.\""
+    },
+    {
+     "h": "024c2967",
+     "en": "Then the king of Jericho sent to Rahab, saying, \"Bring out the men who have come to you, who entered your house, for they have come to search out all the land.\""
+    },
+    {
+     "h": "aba49760",
+     "en": "But the woman took the two men and hid them, and she said, \"Yes, the men came to me, but I did not know where they were from."
+    },
+    {
+     "h": "fddb5059",
+     "en": "And when the gate was about to be shut, in the dark, the men went out. I do not know where the men went. Pursue them quickly, for you will overtake them.\""
+    },
+    {
+     "h": "61ca18cc",
+     "en": "But she had brought them up to the roof and hidden them in the stalks of flax that she had laid out on the roof.",
+     "cmp": [
+      {
+       "w": "pishtei ha-etz",
+       "note": "「亚麻秆」字面是「木头的亚麻」，指亚麻的茎，晒干了摆在平房顶上。和合本译「麻稭」。",
+       "en": "Literally \"flax of wood,\" the stalks of the flax plant, laid out to dry on a flat roof. The Chinese Union Version has \"hemp stalks.\""
+      }
+     ]
+    },
+    {
+     "h": "9053d977",
+     "en": "So the men pursued them on the road to the Jordan as far as the fords, and the gate was shut after the pursuers had gone out."
+    },
+    {
+     "h": "d0ef98d9",
+     "en": "Before the men lay down, she came up to them on the roof,"
+    },
+    {
+     "h": "72e5122d",
+     "en": "and said to the men, \"I know that the LORD has given you the land, and that the fear of you has fallen on us, and that all the inhabitants of the land melt away before you."
+    },
+    {
+     "h": "646c5f9f",
+     "en": "For we have heard how the LORD dried up the water of the Red Sea before you when you came out of Egypt, and what you did to the two kings of the Amorites who were beyond the Jordan, to Sihon and to Og, whom you devoted to destruction.",
+     "cmp": [
+      {
+       "w": "yam suf",
+       "note": "「红海」原文是「芦苇海」。",
+       "en": "Yam suf, literally \"Sea of Reeds\"; English Bibles usually say \"Red Sea.\""
+      }
+     ]
+    },
+    {
+     "h": "cbc19b9e",
+     "en": "And when we heard it, our hearts melted, and there was no spirit left in anyone because of you, for the LORD your God, he is God in the heavens above and on the earth beneath.",
+     "cmp": [
+      {
+       "w": "vayyimmas",
+       "note": "第 9 节「吓得发软」和这一节「心就化了」，原文是两个不同的动词，意思都是「融化」；只有这一节说到心。",
+       "en": "Verse 9 (\"melt away\") and this verse (\"melted\") use two different Hebrew verbs, both meaning to melt."
+      }
+     ]
+    },
+    {
+     "h": "648208a9",
+     "en": "Now then, please swear to me by the LORD that, since I have dealt kindly with you, you also will deal kindly with my father's house, and give me a sure sign,",
+     "cmp": [
+      {
+       "w": "chesed",
+       "note": "「慈爱」是守约不变的爱，因为有了彼此的约定而不离不弃。喇合说她「施了」，也要他们「施」，同一个词。",
+       "en": "Chesed is loyal love, the faithfulness owed within a bond. Rahab says she has \"dealt\" it and asks them to \"deal\" it back, with the same word."
+      }
+     ]
+    },
+    {
+     "h": "713cdf02",
+     "en": "and save alive my father and mother, my brothers and sisters, and all who belong to them, and deliver our lives from death.\"",
+     "cmp": [
+      {
+       "w": "achyotay",
+       "note": "「姐妹」这个词，原文抄写的写法是单数「姐妹」，读法是复数「姐妹们」；本站取读法。",
+       "en": "The written form of \"sisters\" is singular (\"my sister\"); the traditional reading is plural. This site follows the reading."
+      }
+     ]
+    },
+    {
+     "h": "0f2e4bf4",
+     "en": "The men said to her, \"Our life for yours, even to death! If you do not tell this business of ours, then when the LORD gives us the land we will deal with you with kindness and faithfulness.\""
+    },
+    {
+     "h": "de18a9e2",
+     "en": "Then she let them down by a rope through the window, for her house was in the city wall, and she lived in the wall."
+    },
+    {
+     "h": "12c4b381",
+     "en": "And she said to them, \"Go to the hill country, or the pursuers will meet you. Hide there for three days until the pursuers return, and afterward you may go on your way.\""
+    },
+    {
+     "h": "a0ad42bf",
+     "en": "The men said to her, \"We will be free from this oath of yours that you have made us swear.",
+     "cmp": [
+      {
+       "w": "neqiyyim",
+       "note": "原文这里没有「除非」两个字：「我们不受你叫我们起的誓约束」，接着直接说下面的条件。读者要自己接上：下面几件你不做，誓就不算。",
+       "en": "The Hebrew has no word for \"unless\": \"we are free from your oath\" is followed directly by the conditions, and the reader supplies the link."
+      }
+     ]
+    },
+    {
+     "h": "c3a6be5c",
+     "en": "Behold, when we come into the land, you shall tie this scarlet cord in the window through which you let us down, and you shall gather into your house your father and mother, your brothers, and all your father's household.",
+     "cmp": [
+      {
+       "w": "tiqvat chut hashani",
+       "note": "「线绳」这个词在别处是「盼望」，这里指绳子。和合本这里译「线绳」。",
+       "en": "The word for \"cord\" is tiqvah, which elsewhere means \"hope.\" Here it means a cord."
+      }
+     ]
+    },
+    {
+     "h": "e33e776b",
+     "en": "Then if anyone goes out of the doors of your house into the street, his blood shall be on his own head, and we shall be free. But as for anyone who is with you in the house, his blood shall be on our head if a hand is laid on him."
+    },
+    {
+     "h": "37a60102",
+     "en": "But if you tell this business of ours, then we shall be free from your oath that you have made us swear.\""
+    },
+    {
+     "h": "fd438bec",
+     "en": "And she said, \"According to your words, so be it.\" Then she sent them away, and they departed. And she tied the scarlet cord in the window."
+    },
+    {
+     "h": "36296a5c",
+     "en": "They departed and came to the hill country and remained there three days until the pursuers returned. The pursuers had searched all along the road and had not found them."
+    },
+    {
+     "h": "9b91b527",
+     "en": "Then the two men returned. They came down from the hill country and crossed over and came to Joshua son of Nun, and they told him all that had befallen them."
+    },
+    {
+     "h": "08ab3dad",
+     "en": "They said to Joshua, \"Truly the LORD has given all the land into our hands. And also, all the inhabitants of the land melt away before us.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · The Ark Enters the Jordan and the Waters Stop",
+   "no": 3,
+   "intro": "Israel camps at the Jordan for three days. Joshua tells the people to follow the priests who carry the ark, at a distance, and to consecrate themselves. When the priests' feet touch the water, the river stops far upstream, standing in one heap, and the whole nation crosses on dry ground.",
+   "verses": [
+    {
+     "h": "06edeeb1",
+     "en": "Joshua rose early in the morning and set out from Shittim, he and all the people of Israel, and they came to the Jordan and lodged there before they crossed."
+    },
+    {
+     "h": "7b4d3c81",
+     "en": "At the end of three days the officers went through the camp"
+    },
+    {
+     "h": "07d799f5",
+     "en": "and commanded the people, \"When you see the ark of the covenant of the LORD your God, and the Levitical priests carrying it, then you shall set out from your place and follow it.",
+     "cmp": [
+      {
+       "w": "hakohanim haleviyyim",
+       "note": "「祭司」是在坛前替百姓献祭的人。「祭司利未人」字面是「祭司，利未人」，指祭司都出自利未支派（利未人）。申命记里常这样称呼。",
+       "en": "Literally \"the priests, the Levites,\" meaning priests who belong to the tribe of Levi. The phrase is common in Deuteronomy."
+      }
+     ]
+    },
+    {
+     "h": "665b075c",
+     "en": "Yet there shall be a distance between you and it, about two thousand cubits by measure. Do not come near it, in order that you may know the way you shall go, for you have not passed this way before.\""
+    },
+    {
+     "h": "529b801d",
+     "en": "And Joshua said to the people, \"Consecrate yourselves, for tomorrow the LORD will do wonders among you.\"",
+     "cmp": [
+      {
+       "w": "hitqaddeshu",
+       "note": "「分别为圣」的意思是把自己交出来，专归上帝，不做平常的事。书里没有写这里具体要做什么。",
+       "en": "To consecrate oneself is to set oneself apart for God. The text does not say what this involved here."
+      }
+     ]
+    },
+    {
+     "h": "349ab40d",
+     "en": "And Joshua said to the priests, \"Take up the ark of the covenant and cross over before the people.\" So they took up the ark of the covenant and went before the people."
+    },
+    {
+     "h": "0f7afe38",
+     "en": "The LORD said to Joshua, \"Today I will begin to exalt you in the sight of all Israel, that they may know that, as I was with Moses, so I will be with you."
+    },
+    {
+     "h": "a5a1d353",
+     "en": "And you shall command the priests who carry the ark of the covenant, 'When you come to the edge of the waters of the Jordan, you shall stand still in the Jordan.'\""
+    },
+    {
+     "h": "b254b246",
+     "en": "And Joshua said to the people of Israel, \"Come here and hear the words of the LORD your God.\""
+    },
+    {
+     "h": "01ee72ce",
+     "en": "And Joshua said, \"By this you shall know that the living God is among you and that he will without fail drive out from before you the Canaanites, the Hittites, the Hivites, the Perizzites, the Girgashites, the Amorites, and the Jebusites.",
+     "cmp": [
+      {
+       "w": "el chai",
+       "note": "和合本把这一节并进第 11 节，这一节的和合本栏所以是空的。原文「活的上帝」，和合本译「永生神」。",
+       "en": "The Chinese Union Version has merged this verse into verse 11, so its column here is empty. \"Living God\" is translated \"God of eternal life\" there."
+      }
+     ]
+    },
+    {
+     "h": "25ef3080",
+     "en": "Behold, the ark of the covenant of the Lord of all the earth is crossing before you into the Jordan."
+    },
+    {
+     "h": "4fa928f1",
+     "en": "Now therefore take twelve men from the tribes of Israel, from each tribe a man."
+    },
+    {
+     "h": "06604588",
+     "en": "And when the soles of the feet of the priests bearing the ark of the LORD, the Lord of all the earth, rest in the waters of the Jordan, the waters of the Jordan shall be cut off from flowing downstream, and the waters coming down from above shall stand in one heap.\"",
+     "cmp": [
+      {
+       "w": "ned echad",
+       "note": "「一堆」指堆起来的东西。出埃及记第 15 章唱红海的歌里也用这个词。",
+       "en": "The word ned means something piled up. It is also used in the song of the sea in Exodus 15."
+      }
+     ]
+    },
+    {
+     "h": "36eff423",
+     "en": "So when the people set out from their tents to cross the Jordan, with the priests bearing the ark of the covenant before the people,"
+    },
+    {
+     "h": "97c73f7a",
+     "en": "and as soon as those bearing the ark had come to the Jordan, and the feet of the priests bearing the ark were dipped in the brink of the water for the Jordan overflows all its banks throughout the time of harvest,"
+    },
+    {
+     "h": "00b5a078",
+     "en": "the waters coming down from above stood and rose up in one heap very far away, at Adam, the city that is beside Zarethan, and those flowing down toward the sea of the Arabah, the Salt Sea, were completely cut off. And the people crossed opposite Jericho."
+    },
+    {
+     "h": "f59b6ebe",
+     "en": "Now the priests bearing the ark of the covenant of the LORD stood firmly on dry ground in the midst of the Jordan, and all Israel was crossing on dry ground until all the nation had finished crossing the Jordan."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · Twelve Stones from the Jordan",
+   "no": 4,
+   "intro": "When all have crossed, the LORD has one man from each tribe take a stone from where the priests stood, to serve as a sign when children later ask what the stones mean. Joshua sets up twelve more stones in the river bed. The priests come up, the water returns, and Israel camps at Gilgal, where the stones are set up.",
+   "verses": [
+    {
+     "h": "31153d0e",
+     "en": "When all the nation had finished crossing the Jordan, the LORD said to Joshua,"
+    },
+    {
+     "h": "25acad4f",
+     "en": "\"Take twelve men from the people, from each tribe a man,"
+    },
+    {
+     "h": "b98fd005",
+     "en": "and command them, 'Take twelve stones from here out of the midst of the Jordan, from the place where the priests' feet stood firm, and carry them over with you and lay them down in the place where you lodge tonight.'\""
+    },
+    {
+     "h": "aa989d82",
+     "en": "Then Joshua called the twelve men whom he had appointed from the people of Israel, a man from each tribe."
+    },
+    {
+     "h": "52d4e61a",
+     "en": "And Joshua said to them, \"Cross over before the ark of the LORD your God into the midst of the Jordan, and each of you take up a stone on his shoulder, according to the number of the tribes of the people of Israel,"
+    },
+    {
+     "h": "b27a091f",
+     "en": "that this may be a sign among you. When your children ask in time to come, 'What do these stones mean to you?'"
+    },
+    {
+     "h": "a4de13e3",
+     "en": "then you shall tell them that the waters of the Jordan were cut off before the ark of the covenant of the LORD. When it passed over the Jordan, the waters of the Jordan were cut off. So these stones shall be to the people of Israel a memorial forever.\""
+    },
+    {
+     "h": "e0816547",
+     "en": "And the people of Israel did as Joshua commanded and took up twelve stones out of the midst of the Jordan, according to the number of the tribes of the people of Israel, just as the LORD told Joshua. And they carried them over with them to the place where they lodged and laid them down there."
+    },
+    {
+     "h": "094793c0",
+     "en": "And Joshua set up twelve stones in the midst of the Jordan, in the place where the feet of the priests bearing the ark of the covenant had stood; and they are there to this day.",
+     "cmp": [
+      {
+       "w": "ad hayyom hazzeh",
+       "note": "「直到今天」是写书的人说的话，说他写的时候石头还在。书里没有说是哪一天。",
+       "en": "\"To this day\" is the narrator's own remark, saying the stones were still there when he wrote. The text does not say when that was."
+      },
+      {
+       "w": "hekim",
+       "note": "这一节说约书亚在河中另立十二块石头，和第 8 节、第 20 节带到吉甲的那十二块不是同一堆；原文没有写「另」字，通行的读法是河里一堆、吉甲一堆。",
+       "en": "This verse is usually read as a second set of twelve stones set up in the riverbed, apart from the twelve carried to Gilgal in verses 8 and 20. The Hebrew has no word for \"another.\""
+      }
+     ]
+    },
+    {
+     "h": "5f7eca22",
+     "en": "For the priests bearing the ark stood in the midst of the Jordan until everything was finished that the LORD commanded Joshua to tell the people, according to all that Moses had commanded Joshua. The people hurried and crossed over."
+    },
+    {
+     "h": "ecbab705",
+     "en": "And when all the people had finished crossing, the ark of the LORD and the priests crossed over in the presence of the people."
+    },
+    {
+     "h": "0244e704",
+     "en": "The sons of Reuben and the sons of Gad and the half-tribe of Manasseh crossed over armed before the people of Israel, as Moses had told them."
+    },
+    {
+     "h": "2ecde450",
+     "en": "About forty thousand ready for war crossed over before the LORD for battle, to the plains of Jericho.",
+     "cmp": [
+      {
+       "w": "kearbaim eleph",
+       "note": "民数记第 26 章数过这三个支派的男丁，总数比这里的「约四万」多得多。书里没有解释这两处怎么对得上。",
+       "en": "The census in Numbers 26 counts far more men in these three tribes than \"about forty thousand.\" The book does not say how the two figures relate."
+      }
+     ]
+    },
+    {
+     "h": "1ffbf315",
+     "en": "On that day the LORD exalted Joshua in the sight of all Israel, and they stood in awe of him just as they had stood in awe of Moses all the days of his life."
+    },
+    {
+     "h": "2cd5a9a0",
+     "en": "And the LORD said to Joshua,"
+    },
+    {
+     "h": "2c91f79a",
+     "en": "\"Command the priests bearing the ark of the testimony to come up out of the Jordan.\""
+    },
+    {
+     "h": "9b7ce1c7",
+     "en": "So Joshua commanded the priests, \"Come up out of the Jordan.\""
+    },
+    {
+     "h": "24bd88d7",
+     "en": "And when the priests bearing the ark of the covenant of the LORD came up from the midst of the Jordan, and the soles of the priests' feet were lifted up to the dry ground, the waters of the Jordan returned to their place and overflowed all its banks as before."
+    },
+    {
+     "h": "771d7a67",
+     "en": "The people came up out of the Jordan on the tenth day of the first month, and they camped at Gilgal on the eastern border of Jericho.",
+     "cmp": [
+      {
+       "w": "gilgal",
+       "note": "「吉甲」的意思是「滚动」。第 5 章会解释这地方名字的来由。",
+       "en": "Gilgal sounds like the Hebrew word for \"rolling.\" Chapter 5 gives the reason for the name."
+      }
+     ]
+    },
+    {
+     "h": "094abf80",
+     "en": "And those twelve stones that they had taken out of the Jordan, Joshua set up at Gilgal."
+    },
+    {
+     "h": "49ccb95b",
+     "en": "And he said to the people of Israel, \"When your children ask their fathers in time to come, 'What do these stones mean?'"
+    },
+    {
+     "h": "55280ac4",
+     "en": "then you shall let your children know, 'Israel passed over this Jordan on dry ground."
+    },
+    {
+     "h": "a22a7cf4",
+     "en": "For the LORD your God dried up the waters of the Jordan for you until you passed over, as the LORD your God did to the Red Sea, which he dried up for us until we passed over,"
+    },
+    {
+     "h": "7f3caf0f",
+     "en": "so that all the peoples of the earth may know that the hand of the LORD is mighty, that you may fear the LORD your God forever.'\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · At Gilgal: Circumcision, Passover, the Manna Stops",
+   "no": 5,
+   "intro": "The kings west of the Jordan lose heart when they hear how the river was dried up. At Gilgal Joshua circumcises the men born in the wilderness, the people keep the Passover and eat the produce of the land, and the manna stops. At Jericho Joshua meets a man with a drawn sword who says he is commander of the army of the LORD.",
+   "verses": [
+    {
+     "h": "88681160",
+     "en": "When all the kings of the Amorites who were beyond the Jordan to the west, and all the kings of the Canaanites who were by the sea, heard how the LORD had dried up the waters of the Jordan for the people of Israel until they had crossed over, their hearts melted, and there was no longer any spirit in them because of the people of Israel."
+    },
+    {
+     "h": "da5a4cd7",
+     "en": "At that time the LORD said to Joshua, \"Make for yourself flint knives and circumcise the sons of Israel a second time.\"",
+     "cmp": [
+      {
+       "w": "charvot tsurim",
+       "note": "「刀」原文平常指剑，这里是燧石做的，所以译「刀」。「第二次」是说再行一次割礼，书里没有说头一次指的是哪一次。",
+       "en": "The word translated \"knives\" usually means swords; here they are made of flint. \"A second time\" means again; the text does not say which earlier occasion it has in mind."
+      }
+     ]
+    },
+    {
+     "h": "d17226d5",
+     "en": "So Joshua made himself flint knives and circumcised the sons of Israel at Gibeath-haaraloth."
+    },
+    {
+     "h": "172d216c",
+     "en": "This is the reason Joshua circumcised them: all the people who came out of Egypt who were males, all the men of war, died in the wilderness on the way after they had come out of Egypt."
+    },
+    {
+     "h": "2d022e0a",
+     "en": "Though all the people who came out had been circumcised, yet all the people who were born in the wilderness on the way after they had come out of Egypt had not been circumcised."
+    },
+    {
+     "h": "2b0a9879",
+     "en": "For the people of Israel walked forty years in the wilderness, until all the nation, the men of war who came out of Egypt, perished, because they did not obey the voice of the LORD; the LORD swore to them that he would not let them see the land that the LORD had sworn to their fathers to give to us, a land flowing with milk and honey."
+    },
+    {
+     "h": "41fa4508",
+     "en": "So it was their sons, whom he raised up in their place, that Joshua circumcised, for they were uncircumcised, because they had not been circumcised on the way."
+    },
+    {
+     "h": "1887e8aa",
+     "en": "When the whole nation had finished being circumcised, they remained in their places in the camp until they were healed."
+    },
+    {
+     "h": "19f4bec4",
+     "en": "And the LORD said to Joshua, \"Today I have rolled away the reproach of Egypt from you.\" And so the name of that place is called Gilgal to this day.",
+     "cmp": [
+      {
+       "w": "gilgal / galloti",
+       "note": "「吉甲」和「滚去」两个词读音相近，经文用它解释地名的由来。",
+       "en": "The name Gilgal sounds like the verb \"I have rolled away\" (galloti), and the text uses this to explain the name."
+      }
+     ]
+    },
+    {
+     "h": "c5e2716a",
+     "en": "While the people of Israel were encamped at Gilgal, they kept the Passover on the fourteenth day of the month in the evening on the plains of Jericho."
+    },
+    {
+     "h": "adeb2d3c",
+     "en": "And the day after the Passover, on that very day, they ate of the produce of the land: unleavened cakes and parched grain."
+    },
+    {
+     "h": "7b544b57",
+     "en": "And the manna ceased on the morrow, when they ate of the produce of the land. And there was no longer manna for the people of Israel, but they ate of the fruit of the land of Canaan that year."
+    },
+    {
+     "h": "19c7c460",
+     "en": "When Joshua was at Jericho, he lifted up his eyes and looked, and behold, a man was standing before him with his drawn sword in his hand. And Joshua went to him and said to him, \"Are you for us, or for our adversaries?\""
+    },
+    {
+     "h": "d39088e9",
+     "en": "And he said, \"No; but I am the commander of the army of the LORD. Now I have come.\" And Joshua fell on his face to the earth and worshiped and said to him, \"What does my lord say to his servant?\"",
+     "cmp": [
+      {
+       "w": "sar tseva YHWH",
+       "note": "这个人是谁，书里没有明说。他不回答「站在哪一边」，只说自己是耶和华军队的统帅；约书亚称他「我的主」，向他下拜。",
+       "en": "The text does not say who this is. He does not answer \"for us or for them\"; he says he is the commander of the LORD's army, and Joshua calls him \"my lord\" and bows to him."
+      }
+     ]
+    },
+    {
+     "h": "4e62c6cf",
+     "en": "And the commander of the army of the LORD said to Joshua, \"Take off your sandals from your feet, for the place where you are standing is holy.\" And Joshua did so."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · The Wall of Jericho Falls",
+   "no": 6,
+   "intro": "Jericho is shut up tight. The LORD tells Israel to march around it with the ark and seven ram's-horn trumpets, once a day for six days and seven times on the seventh, and then to shout. The wall falls. The people take the city, kill everyone and every animal in it with the sword, and burn it. Only Rahab and her family are spared. Joshua swears a curse on anyone who rebuilds it.",
+   "verses": [
+    {
+     "h": "444ca1dc",
+     "en": "Now Jericho was shut up inside and outside because of the people of Israel; none went out and none came in."
+    },
+    {
+     "h": "925edcc5",
+     "en": "And the LORD said to Joshua, \"See, I have given Jericho into your hand, with its king and the mighty men of valor."
+    },
+    {
+     "h": "23162b1d",
+     "en": "You shall march around the city, all the men of war going around the city once. Thus shall you do for six days."
+    },
+    {
+     "h": "12f5a4ae",
+     "en": "Seven priests shall bear seven trumpets of rams' horns before the ark. On the seventh day you shall march around the city seven times, and the priests shall blow the trumpets.",
+     "cmp": [
+      {
+       "w": "shofrot hayyovelim",
+       "note": "「羊角号」字面是「公羊角的号」。其中「角」字在别处指公羊，也是「禧年」这个词的来源。",
+       "en": "Literally \"trumpets of rams' horns.\" The word yovel means a ram, and is also the source of the word for the jubilee year."
+      }
+     ]
+    },
+    {
+     "h": "bf9e3cbc",
+     "en": "And when they make a long blast with the ram's horn, when you hear the sound of the trumpet, then all the people shall shout with a great shout, and the wall of the city will fall down flat, and the people shall go up, each man straight ahead.\""
+    },
+    {
+     "h": "109bee36",
+     "en": "So Joshua son of Nun called the priests and said to them, \"Take up the ark of the covenant, and let seven priests bear seven trumpets of rams' horns before the ark of the LORD.\""
+    },
+    {
+     "h": "fb13b0ad",
+     "en": "And he said to the people, \"Go forward. March around the city, and let the armed men pass on before the ark of the LORD.\""
+    },
+    {
+     "h": "c84b87b5",
+     "en": "And as Joshua had commanded the people, the seven priests bearing the seven trumpets of rams' horns before the LORD went forward and blew the trumpets, with the ark of the covenant of the LORD following them."
+    },
+    {
+     "h": "453687f2",
+     "en": "The armed men were going before the priests who blew the trumpets, and the rear guard was going after the ark, while they blew the trumpets as they went."
+    },
+    {
+     "h": "a9936c1c",
+     "en": "But Joshua commanded the people, \"You shall not shout or make your voice heard, neither shall any word go out of your mouth, until the day I tell you to shout. Then you shall shout.\""
+    },
+    {
+     "h": "4905494d",
+     "en": "So Joshua caused the ark of the LORD to go around the city, circling it once. And they came into the camp and spent the night in the camp."
+    },
+    {
+     "h": "77ff033e",
+     "en": "Then Joshua rose early in the morning, and the priests took up the ark of the LORD."
+    },
+    {
+     "h": "33a5a40d",
+     "en": "And the seven priests bearing the seven trumpets of rams' horns before the ark of the LORD walked on, and they blew the trumpets continually; the armed men were going before them, and the rear guard was going after the ark of the LORD, while the trumpets blew as they went."
+    },
+    {
+     "h": "0cb4c7b2",
+     "en": "And on the second day they marched around the city once and returned to the camp. So they did for six days."
+    },
+    {
+     "h": "8beeaa44",
+     "en": "On the seventh day they rose early, at the dawning of the day, and marched around the city in the same way seven times. It was only on that day that they marched around the city seven times."
+    },
+    {
+     "h": "37e61a0a",
+     "en": "And at the seventh time, when the priests had blown the trumpets, Joshua said to the people, \"Shout, for the LORD has given you the city."
+    },
+    {
+     "h": "bb1f8b6f",
+     "en": "And the city and all that is within it shall be devoted to the LORD for destruction. Only Rahab the prostitute and all who are with her in her house shall live, because she hid the messengers whom we sent."
+    },
+    {
+     "h": "7da98e05",
+     "en": "But you, keep yourselves from the devoted things, lest when you have devoted them you take any of the devoted things and make the camp of Israel a thing for destruction and bring trouble upon it.",
+     "cmp": [
+      {
+       "w": "vaakhartem",
+       "note": "「招来灾祸」这个动词，第 7 章讲亚干的事时会再出现。",
+       "en": "This verb, \"bring trouble,\" returns in chapter 7 in the story of Achan."
+      }
+     ]
+    },
+    {
+     "h": "dc4dbee3",
+     "en": "But all silver and gold, and every vessel of bronze and iron, are holy to the LORD; they shall go into the treasury of the LORD.\""
+    },
+    {
+     "h": "2e1928dd",
+     "en": "So the people shouted, and the trumpets were blown. As soon as the people heard the sound of the trumpet, they shouted a great shout, and the wall fell down flat, so that the people went up into the city, each man straight ahead, and they captured the city."
+    },
+    {
+     "h": "c620239d",
+     "en": "Then they devoted all in the city to destruction, both men and women, young and old, oxen, sheep, and donkeys, with the edge of the sword."
+    },
+    {
+     "h": "2825bf6d",
+     "en": "And to the two men who had spied out the land, Joshua said, \"Go into the prostitute's house and bring out from there the woman and all who belong to her, as you swore to her.\""
+    },
+    {
+     "h": "4ae040a0",
+     "en": "So the young men who had been spies went in and brought out Rahab and her father and mother and brothers and all who belonged to her. And they brought all her relatives and put them outside the camp of Israel."
+    },
+    {
+     "h": "b3db0494",
+     "en": "And they burned the city with fire, and everything in it. Only the silver and gold, and the vessels of bronze and of iron, they put into the treasury of the house of the LORD."
+    },
+    {
+     "h": "a2257f53",
+     "en": "But Rahab the prostitute and her father's household and all who belonged to her, Joshua saved alive. And she has lived in Israel to this day, because she hid the messengers whom Joshua sent to spy out Jericho."
+    },
+    {
+     "h": "8790e75c",
+     "en": "Joshua laid an oath on them at that time, saying, \"Cursed before the LORD be the man who rises up and rebuilds this city, Jericho. At the cost of his firstborn shall he lay its foundation, and at the cost of his youngest son shall he set up its gates.\"",
+     "cmp": [
+      {
+       "w": "bivkhoro",
+       "note": "原文用的是「在……里 / 用……」这个小词，所以有两种通行读法：他奠基时要死长子，或他要用长子的命奠基。本站照字面写「用」，不取其一。",
+       "en": "The Hebrew uses the small preposition \"in / with,\" so the line can be read as \"he will lose his firstborn when he lays the foundation\" or \"he will lay it at the cost of his firstborn.\" This site keeps the literal \"with.\""
+      }
+     ]
+    },
+    {
+     "h": "d7a01ea2",
+     "en": "So the LORD was with Joshua, and his fame was in all the land."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · Achan Takes the Devoted Things; Ai Defeats Israel",
+   "no": 7,
+   "intro": "Someone has taken what was devoted to destruction at Jericho, and Israel is beaten at Ai, losing thirty-six men. Joshua falls before the LORD, who tells him to remove the devoted things. Tribe by tribe, clan by clan, Achan of Judah is picked out and confesses. In the valley of Achor he, his family and his belongings are stoned and burned.",
+   "verses": [
+    {
+     "h": "4c5f9bf6",
+     "en": "But the people of Israel broke faith in regard to the devoted things, for Achan the son of Carmi, son of Zabdi, son of Zerah, of the tribe of Judah, took some of the devoted things. And the anger of the LORD burned against the people of Israel.",
+     "cmp": [
+      {
+       "w": "maal",
+       "note": "「背信」是重话，指对该守的东西不忠，在利未记里用于动了归给上帝的圣物。本章接着写的，就是这个词在这里指的事。",
+       "en": "The word is a strong one for breaking faith, used in Leviticus of misusing what belongs to God. The rest of the chapter shows what it consisted of."
+      }
+     ]
+    },
+    {
+     "h": "a16bda54",
+     "en": "Joshua sent men from Jericho to Ai, which is near Beth-aven, east of Bethel, and said to them, \"Go up and spy out the land.\" And the men went up and spied out Ai."
+    },
+    {
+     "h": "c898f85c",
+     "en": "And they returned to Joshua and said to him, \"Do not let all the people go up, but let about two or three thousand men go up and attack Ai. Do not make the whole people toil up there, for they are few.\""
+    },
+    {
+     "h": "bf74445b",
+     "en": "So about three thousand men of the people went up there, and they fled before the men of Ai,"
+    },
+    {
+     "h": "3b639c02",
+     "en": "and the men of Ai killed about thirty-six of them and chased them before the gate as far as Shebarim and struck them down at the descent. And the hearts of the people melted and became as water."
+    },
+    {
+     "h": "e763601e",
+     "en": "Then Joshua tore his clothes and fell to the earth on his face before the ark of the LORD until the evening, he and the elders of Israel. And they put dust on their heads."
+    },
+    {
+     "h": "c1e6a09f",
+     "en": "And Joshua said, \"Alas, O Lord GOD, why have you brought this people over the Jordan at all, to give us into the hands of the Amorites, to destroy us? Would that we had been content to dwell beyond the Jordan!"
+    },
+    {
+     "h": "08801a83",
+     "en": "O Lord, what can I say, when Israel has turned their backs before their enemies!"
+    },
+    {
+     "h": "4ba30304",
+     "en": "For the Canaanites and all the inhabitants of the land will hear of it and will surround us and cut off our name from the earth. And what will you do for your great name?\""
+    },
+    {
+     "h": "a9e392d9",
+     "en": "The LORD said to Joshua, \"Get up! Why have you fallen on your face?"
+    },
+    {
+     "h": "5e32a995",
+     "en": "Israel has sinned; they have transgressed my covenant that I commanded them; they have taken some of the devoted things; they have stolen and lied and put them among their own belongings."
+    },
+    {
+     "h": "230ac7ff",
+     "en": "Therefore the people of Israel cannot stand before their enemies. They turn their backs before their enemies, because they have become devoted for destruction. I will be with you no more, unless you destroy the devoted things from among you."
+    },
+    {
+     "h": "4d33c690",
+     "en": "Get up! Consecrate the people and say, 'Consecrate yourselves for tomorrow; for thus says the LORD, God of Israel, \"There are devoted things in your midst, O Israel. You cannot stand before your enemies until you take away the devoted things from among you.\""
+    },
+    {
+     "h": "762c9afa",
+     "en": "In the morning therefore you shall be brought near by your tribes. And the tribe that the LORD takes shall come near by clans. And the clan that the LORD takes shall come near by households. And the household that the LORD takes shall come near man by man.",
+     "cmp": [
+      {
+       "w": "yilkedennu",
+       "note": "「取中」这个动词的意思是「捉住」。书里没有写用什么办法来取，只说是耶和华取中。",
+       "en": "The verb means \"to catch\" or \"to take.\" The text does not say by what means the taking was done, only that it is the LORD who takes."
+      }
+     ]
+    },
+    {
+     "h": "db9b676e",
+     "en": "And he who is taken with the devoted things shall be burned with fire, he and all that he has, because he has transgressed the covenant of the LORD, and because he has done an outrageous thing in Israel.'\"",
+     "cmp": [
+      {
+       "w": "nevalah",
+       "note": "「蠢事」字面是「愚蠢」，在经文里常指严重违反以色列人群体规矩的事。",
+       "en": "Literally \"folly\"; in the scriptures it often means an outrage, a grave breach of the community's standards."
+      }
+     ]
+    },
+    {
+     "h": "02d92b4c",
+     "en": "So Joshua rose early in the morning and brought Israel near tribe by tribe, and the tribe of Judah was taken."
+    },
+    {
+     "h": "c21d1a77",
+     "en": "And he brought near the clan of Judah, and the clan of the Zerahites was taken. And he brought near the clan of the Zerahites man by man, and Zabdi was taken."
+    },
+    {
+     "h": "d8bd8b9c",
+     "en": "And he brought near his household man by man, and Achan the son of Carmi, son of Zabdi, son of Zerah, of the tribe of Judah, was taken."
+    },
+    {
+     "h": "0c3e0347",
+     "en": "Then Joshua said to Achan, \"My son, give glory to the LORD God of Israel and make confession to him. And tell me now what you have done; do not hide it from me.\"",
+     "cmp": [
+      {
+       "w": "todah",
+       "note": "这个词平常是感谢、赞美的话，这里是认错的话：把实情说出来，也算是荣耀上帝。",
+       "en": "This word usually means thanks or praise; here it means confession, speaking the truth to him."
+      }
+     ]
+    },
+    {
+     "h": "6080158c",
+     "en": "And Achan answered Joshua, \"Truly I have sinned against the LORD God of Israel, and this is what I did:"
+    },
+    {
+     "h": "cf762425",
+     "en": "When I saw among the spoil a beautiful cloak from Shinar, and two hundred shekels of silver, and a bar of gold weighing fifty shekels, then I coveted them and took them. And see, they are hidden in the earth inside my tent, with the silver underneath.\"",
+     "cmp": [
+      {
+       "w": "lashon zahav",
+       "note": "「一条金子」字面是「金子的舌头」，指舌头形状的一块金子。",
+       "en": "Literally \"a tongue of gold,\" a tongue-shaped piece of gold."
+      },
+      {
+       "w": "shinar",
+       "note": "「示拿」是古代对巴比伦一带的叫法，在今伊拉克南部。",
+       "en": "Shinar is the old name for the region of Babylon, in what is now southern Iraq."
+      }
+     ]
+    },
+    {
+     "h": "99c13028",
+     "en": "So Joshua sent messengers, and they ran to the tent, and behold, it was hidden in his tent with the silver underneath."
+    },
+    {
+     "h": "73e2aba1",
+     "en": "And they took them out of the tent and brought them to Joshua and to all the people of Israel, and they laid them down before the LORD."
+    },
+    {
+     "h": "fe06b9fe",
+     "en": "And Joshua and all Israel with him took Achan the son of Zerah, and the silver and the cloak and the bar of gold, and his sons and daughters and his oxen and donkeys and sheep and his tent and all that he had, and they brought them up to the Valley of Achor."
+    },
+    {
+     "h": "8d1155e0",
+     "en": "And Joshua said, \"Why did you bring trouble on us? The LORD brings trouble on you today.\" And all Israel stoned him with stones; they burned them with fire and stoned them with stones.",
+     "cmp": [
+      {
+       "w": "akhartanu / yakhorkha",
+       "note": "「招来灾祸」和「亚割」是同一个字根，所以下一节说这地方叫「亚割谷」。",
+       "en": "\"Bring trouble\" and \"Achor\" share one root, which is why the next verse names the place the Valley of Achor."
+      },
+      {
+       "w": "otam",
+       "note": "「他们」指谁，原文没有交代：亚干本人之外，是他的儿女和他所有的东西，书里没有说得更清楚。",
+       "en": "The text does not say who \"them\" are beyond Achan himself: his sons and daughters and what he owned, but it is not made clearer."
+      }
+     ]
+    },
+    {
+     "h": "cc9f6f58",
+     "en": "And they raised over him a great heap of stones that remains to this day. Then the LORD turned from his burning anger. Therefore that place has been called the Valley of Achor to this day."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · Ai Taken by Ambush; the Altar on Mount Ebal",
+   "no": 8,
+   "intro": "This time the LORD tells Joshua to set an ambush. Thirty thousand men hide behind Ai while Joshua and the main force feign defeat and draw the men of the city out. The ambushers take the city and burn it; all twelve thousand of its people are killed and its king is hanged on a tree. Joshua then builds an altar on Mount Ebal and reads the whole law aloud.",
+   "verses": [
+    {
+     "h": "8279cd7a",
+     "en": "And the LORD said to Joshua, \"Do not fear and do not be dismayed. Take all the fighting men with you, and arise, go up to Ai. See, I have given into your hand the king of Ai, and his people, his city, and his land."
+    },
+    {
+     "h": "052c560e",
+     "en": "And you shall do to Ai and its king as you did to Jericho and its king. Only its spoil and its livestock you shall take as plunder for yourselves. Set an ambush against the city, behind it.\"",
+     "cmp": [
+      {
+       "w": "rak shelalah uvhemtah",
+       "note": "在耶利哥，城里的一切都要彻底灭尽；这里牲畜和战利品归以色列人。原文没有说为什么不一样。",
+       "en": "At Jericho everything in the city was to be devoted to destruction; here the livestock and spoil go to Israel. The text does not say why the two differ."
+      }
+     ]
+    },
+    {
+     "h": "0d2a72e5",
+     "en": "So Joshua and all the fighting men arose to go up to Ai. And Joshua chose thirty thousand mighty men of valor and sent them out by night"
+    },
+    {
+     "h": "9a88f9e5",
+     "en": "with these commands: \"Behold, you shall lie in ambush against the city, behind it. Do not go very far from the city, but all of you remain ready."
+    },
+    {
+     "h": "4fc93fd7",
+     "en": "And I and all the people who are with me will approach the city. And when they come out against us just as before, we shall flee before them."
+    },
+    {
+     "h": "a08c3ee0",
+     "en": "And they will come out after us until we have drawn them away from the city. For they will say, 'They are fleeing from us, just as before.' So we will flee before them."
+    },
+    {
+     "h": "77a659a1",
+     "en": "Then you shall rise up from the ambush and seize the city, for the LORD your God will give it into your hand."
+    },
+    {
+     "h": "1e770a88",
+     "en": "And as soon as you have taken the city, you shall set the city on fire. You shall do according to the word of the LORD. See, I have commanded you.\""
+    },
+    {
+     "h": "bc331739",
+     "en": "So Joshua sent them out. And they went to the place of ambush and lay between Bethel and Ai, to the west of Ai. But Joshua spent that night among the people."
+    },
+    {
+     "h": "fe81af1d",
+     "en": "Joshua arose early in the morning and mustered the people, and he and the elders of Israel went up before the people to Ai."
+    },
+    {
+     "h": "99aa5a89",
+     "en": "And all the fighting men who were with him went up and drew near and came before the city and encamped on the north side of Ai, with a ravine between them and Ai."
+    },
+    {
+     "h": "483731b8",
+     "en": "He took about five thousand men and set them in ambush between Bethel and Ai, to the west of the city."
+    },
+    {
+     "h": "bdff8036",
+     "en": "So they stationed the people, the main camp that was north of the city and its rear west of the city. But Joshua went that night into the midst of the valley.",
+     "cmp": [
+      {
+       "w": "aqevo",
+       "note": "「后队」字面是「脚跟」。这一节和前后几节的人数、位置，学者有不同的理解，有人认为是同一批埋伏的人的另一种说法。本站照字面译。",
+       "en": "Literally \"its heel,\" meaning the rear. How this verse relates to the ambushers in the surrounding verses, whether it is the same group described differently, is understood in different ways; this site translates literally."
+      }
+     ]
+    },
+    {
+     "h": "96ba245a",
+     "en": "And as soon as the king of Ai saw this, the men of the city hurried and went out early to meet Israel in battle, he and all his people, at the appointed time before the Arabah. But he did not know that there was an ambush against him behind the city."
+    },
+    {
+     "h": "5ae5901d",
+     "en": "And Joshua and all Israel pretended to be beaten before them and fled in the direction of the wilderness."
+    },
+    {
+     "h": "3cd2808d",
+     "en": "So all the people who were in the city were called together to pursue them, and as they pursued Joshua they were drawn away from the city."
+    },
+    {
+     "h": "358e23c6",
+     "en": "Not a man was left in Ai or Bethel who did not go out after Israel. They left the city open and pursued Israel."
+    },
+    {
+     "h": "11e3844f",
+     "en": "Then the LORD said to Joshua, \"Stretch out the javelin that is in your hand toward Ai, for I will give it into your hand.\" And Joshua stretched out the javelin that was in his hand toward the city."
+    },
+    {
+     "h": "7d598cef",
+     "en": "And the men in ambush rose quickly out of their place, and as soon as he stretched out his hand they ran and entered the city and captured it. And they hurried to set the city on fire."
+    },
+    {
+     "h": "d6787ec1",
+     "en": "So when the men of Ai looked back, behold, the smoke of the city went up to heaven, and they had no power to flee this way or that. And the people who fled to the wilderness turned back against the pursuers.",
+     "cmp": [
+      {
+       "w": "yadayim",
+       "note": "「没有力量」字面是「没有手」，意思是没有办法，使不上力。",
+       "en": "Literally \"no hands in them,\" meaning they had no way, no strength to act."
+      }
+     ]
+    },
+    {
+     "h": "19c18d51",
+     "en": "When Joshua and all Israel saw that the ambush had captured the city and that the smoke of the city went up, then they turned back and struck down the men of Ai."
+    },
+    {
+     "h": "c998346d",
+     "en": "And the others came out from the city against them, so that they were in the midst of Israel, some on this side, and some on that side. And Israel struck them down until there was left none that survived or escaped."
+    },
+    {
+     "h": "797dab5d",
+     "en": "But the king of Ai they took alive, and brought him to Joshua."
+    },
+    {
+     "h": "ea0f3d60",
+     "en": "When Israel had finished killing all the inhabitants of Ai in the open wilderness where they pursued them, and all of them to the very last had fallen by the edge of the sword, all Israel returned to Ai and struck it down with the edge of the sword."
+    },
+    {
+     "h": "7cae024e",
+     "en": "And all who fell that day, both men and women, were twelve thousand, all the people of Ai."
+    },
+    {
+     "h": "2dfbbb53",
+     "en": "For Joshua did not draw back his hand with which he stretched out the javelin until he had devoted to destruction all the inhabitants of Ai."
+    },
+    {
+     "h": "a529ebbc",
+     "en": "Only the livestock and the spoil of that city Israel took as their plunder, according to the word of the LORD that he commanded Joshua."
+    },
+    {
+     "h": "2f5c2d05",
+     "en": "So Joshua burned Ai and made it forever a heap of ruins, a desolation to this day.",
+     "cmp": [
+      {
+       "w": "tel olam",
+       "note": "「废墟」这个词指古城一层层倒塌、堆起来形成的土丘。",
+       "en": "The word tel means a mound built up from the layers of a ruined ancient city."
+      }
+     ]
+    },
+    {
+     "h": "c387370d",
+     "en": "And he hanged the king of Ai on a tree until evening. And at sunset Joshua commanded, and they took his body down from the tree and threw it at the entrance of the gate of the city and raised over it a great heap of stones, which stands there to this day."
+    },
+    {
+     "h": "66770db6",
+     "en": "At that time Joshua built an altar to the LORD, the God of Israel, on Mount Ebal,"
+    },
+    {
+     "h": "368feef0",
+     "en": "just as Moses the servant of the LORD had commanded the people of Israel, as it is written in the Book of the Law of Moses, an altar of uncut stones, on which no man has wielded an iron tool. And they offered on it burnt offerings to the LORD and sacrificed peace offerings."
+    },
+    {
+     "h": "44872b49",
+     "en": "And there, in the presence of the people of Israel, he wrote on the stones a copy of the law of Moses, which he had written.",
+     "cmp": [
+      {
+       "w": "mishneh",
+       "note": "「抄本」这个词也可以读成「重述」或「第二份」。本站取「抄」。",
+       "en": "The word mishneh can also be read as \"repetition\" or \"second copy.\" This site takes it as \"copy.\""
+      }
+     ]
+    },
+    {
+     "h": "93c8b9fb",
+     "en": "And all Israel, sojourner as well as native born, with their elders and officers and their judges, stood on opposite sides of the ark before the Levitical priests who carried the ark of the covenant of the LORD, half of them in front of Mount Gerizim and half of them in front of Mount Ebal, just as Moses the servant of the LORD had commanded at the first, that they should bless the people of Israel."
+    },
+    {
+     "h": "e4e9fe4e",
+     "en": "And afterward he read all the words of the law, the blessing and the curse, according to all that is written in the Book of the Law."
+    },
+    {
+     "h": "32f1889c",
+     "en": "There was not a word of all that Moses commanded that Joshua did not read before all the assembly of Israel, and the women, and the little ones, and the sojourners who lived among them."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · The Gibeonites Trick Israel into a Covenant",
+   "no": 9,
+   "intro": "The kings west of the Jordan unite against Israel. The people of Gibeon, afraid, put on worn sacks, patched sandals and dry bread to look like travelers from a far country and ask Joshua for a treaty. Israel does not ask the LORD, and agrees. Three days later the truth comes out. Because the leaders swore, they spare the Gibeonites and make them woodcutters and water carriers.",
+   "verses": [
+    {
+     "h": "d185e1db",
+     "en": "As soon as all the kings who were beyond the Jordan in the hill country and in the lowland all along the coast of the Great Sea toward Lebanon, the Hittites, the Amorites, the Canaanites, the Perizzites, the Hivites, and the Jebusites, heard of this,"
+    },
+    {
+     "h": "0712d776",
+     "en": "they gathered together as one to fight against Joshua and Israel."
+    },
+    {
+     "h": "680001d6",
+     "en": "But when the inhabitants of Gibeon heard what Joshua had done to Jericho and to Ai,"
+    },
+    {
+     "h": "19d9bd89",
+     "en": "they on their part acted with cunning and went and made as if they were envoys, and took worn-out sacks for their donkeys, and wineskins, worn-out and torn and mended,",
+     "cmp": [
+      {
+       "w": "vayitstayyaru",
+       "note": "「装作使者」这个词有两种通行的读法：「扮成使者」，或「备了干粮」（第 12 节用的是后一个词的写法）。本站取前一种。",
+       "en": "The word is understood in two ways: \"made themselves envoys,\" or \"provisioned themselves\" (the form used in verse 12). This site takes the first."
+      }
+     ]
+    },
+    {
+     "h": "2dc85c00",
+     "en": "with worn-out, patched sandals on their feet, and worn-out clothes on them. And all their provisions were dry and crumbly.",
+     "cmp": [
+      {
+       "w": "niqquddim",
+       "note": "这个词的意思是干硬碎裂、成了渣；有人读成发霉，本站取字面。",
+       "en": "The word means dry and crumbling into bits; some take it as moldy. This site keeps the literal sense."
+      }
+     ]
+    },
+    {
+     "h": "5a7666a3",
+     "en": "And they went to Joshua in the camp at Gilgal and said to him and to the men of Israel, \"We have come from a distant country, so now make a covenant with us.\""
+    },
+    {
+     "h": "1dcdf686",
+     "en": "But the men of Israel said to the Hivites, \"Perhaps you live among us; then how could we make a covenant with you?\""
+    },
+    {
+     "h": "375c4a09",
+     "en": "They said to Joshua, \"We are your servants.\" And Joshua said to them, \"Who are you? And where do you come from?\""
+    },
+    {
+     "h": "1c3bfaff",
+     "en": "They said to him, \"From a very distant country your servants have come, because of the name of the LORD your God. For we have heard a report of him, and all that he did in Egypt,"
+    },
+    {
+     "h": "734a1d7c",
+     "en": "and all that he did to the two kings of the Amorites who were beyond the Jordan, to Sihon the king of Heshbon, and to Og king of Bashan, who lived in Ashtaroth."
+    },
+    {
+     "h": "729439d0",
+     "en": "So our elders and all the inhabitants of our country said to us, 'Take provisions in your hand for the journey, and go to meet them and say to them, We are your servants. So now make a covenant with us.'"
+    },
+    {
+     "h": "573df7e8",
+     "en": "Here is our bread. It was still warm when we took it from our houses as our food on the day we set out to go to you, but now, behold, it is dry and crumbly."
+    },
+    {
+     "h": "11ca0ba4",
+     "en": "These wineskins were new when we filled them, and behold, they have burst. And these garments and sandals of ours are worn out from the very long journey.\""
+    },
+    {
+     "h": "8d0fb6c3",
+     "en": "So the men took some of their provisions, but did not ask counsel from the mouth of the LORD.",
+     "cmp": [
+      {
+       "w": "pi YHWH",
+       "note": "原文字面是「求问耶和华的口」，是说求问耶和华要他们怎么做；书里没有写通常用什么办法求问。",
+       "en": "\"The mouth of the LORD\" means asking the LORD for direction; the text does not say by what means this was usually done."
+      }
+     ]
+    },
+    {
+     "h": "6034b10d",
+     "en": "And Joshua made peace with them and made a covenant with them, to let them live, and the leaders of the congregation swore to them."
+    },
+    {
+     "h": "bb135b81",
+     "en": "At the end of three days after making a covenant with them, they heard that they were their neighbors and that they lived among them."
+    },
+    {
+     "h": "818a67c1",
+     "en": "And the people of Israel set out and reached their cities on the third day. Now their cities were Gibeon, Chephirah, Beeroth, and Kiriath-jearim."
+    },
+    {
+     "h": "7b42344c",
+     "en": "But the people of Israel did not attack them, because the leaders of the congregation had sworn to them by the LORD, the God of Israel. Then all the congregation murmured against the leaders."
+    },
+    {
+     "h": "562f2674",
+     "en": "But all the leaders said to all the congregation, \"We have sworn to them by the LORD, the God of Israel, and now we may not touch them."
+    },
+    {
+     "h": "40ee9941",
+     "en": "This we will do to them: let them live, lest wrath be upon us because of the oath that we swore to them.\""
+    },
+    {
+     "h": "4e1d8227",
+     "en": "And the leaders said to them, \"Let them live.\" So they became cutters of wood and drawers of water for all the congregation, as the leaders had said of them.",
+     "cmp": [
+      {
+       "w": "chotvei etsim veshoavei mayim",
+       "note": "「劈柴打水」是做最粗重杂活的人，只管供应烧火和用水。",
+       "en": "\"Cutters of wood and drawers of water\" are those who do the heaviest chores, supplying fuel and water."
+      }
+     ]
+    },
+    {
+     "h": "90f74004",
+     "en": "Joshua summoned them, and he said to them, \"Why did you deceive us, saying, 'We are very far from you,' when you dwell among us?"
+    },
+    {
+     "h": "f61a0829",
+     "en": "Now therefore you are cursed, and some of you shall never be anything but servants, cutters of wood and drawers of water for the house of my God.\""
+    },
+    {
+     "h": "58d14e67",
+     "en": "They answered Joshua, \"Because it was told to your servants for a certain truth that the LORD your God had commanded his servant Moses to give you all the land, and to destroy all the inhabitants of the land from before you, so we feared greatly for our lives because of you, and did this thing."
+    },
+    {
+     "h": "9c5bf044",
+     "en": "And now, behold, we are in your hand. Whatever seems good and right in your sight to do to us, do it.\""
+    },
+    {
+     "h": "f7ef3686",
+     "en": "So he did this to them: he saved them from the hand of the people of Israel, and they did not kill them."
+    },
+    {
+     "h": "4345522a",
+     "en": "But Joshua made them that day cutters of wood and drawers of water for the congregation and for the altar of the LORD, to this day, in the place that he should choose."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · The Sun Stands Still at Gibeon and the Southern Kings Fall",
+   "no": 10,
+   "intro": "Five Amorite kings besiege Gibeon, and the Gibeonites call Joshua to help. He marches all night and routs them; the sun stands still for about a day. The five kings are captured and killed, and Joshua then takes the cities of the south one after another.",
+   "verses": [
+    {
+     "h": "4c65e903",
+     "en": "When Adoni-zedek king of Jerusalem heard that Joshua had captured Ai and devoted it to destruction, that as he had done to Jericho and its king so he had done to Ai and its king, and that the inhabitants of Gibeon had made peace with Israel and were living among them,",
+     "cmp": [
+      {
+       "w": "vayacharimah",
+       "note": "这是「彻底灭尽」一词的动词形式：把一座城和城里的人、物整个归给上帝，不留给自己，通常是全部毁掉。这一章里反复出现，都写成「彻底灭尽」。",
+       "en": "The verb form of the word rendered \"devoted to destruction\": a city and what is in it are given over wholly to God and not kept, usually by destroying everything. It recurs through this chapter."
+      }
+     ]
+    },
+    {
+     "h": "4840b286",
+     "en": "they were very afraid, because Gibeon was a great city, like one of the royal cities, and it was greater than Ai, and all its men were warriors.",
+     "cmp": [
+      {
+       "w": "vayyire'u",
+       "note": "原文只写「他们很害怕」，用的是复数，没有点名；这里读成耶路撒冷王和他的人。",
+       "en": "The verb is plural and names no one; it is read here as the king of Jerusalem and his people."
+      }
+     ]
+    },
+    {
+     "h": "2c9efc16",
+     "en": "So Adoni-zedek king of Jerusalem sent to Hoham king of Hebron, to Piram king of Jarmuth, to Japhia king of Lachish, and to Debir king of Eglon, saying,"
+    },
+    {
+     "h": "53e57b55",
+     "en": "\"Come up to me and help me, and let us strike Gibeon, for it has made peace with Joshua and with the people of Israel.\""
+    },
+    {
+     "h": "10297816",
+     "en": "So the five kings of the Amorites, the king of Jerusalem, the king of Hebron, the king of Jarmuth, the king of Lachish and the king of Eglon, gathered and went up, they and all their camps, and they encamped against Gibeon and fought against it."
+    },
+    {
+     "h": "0fa88672",
+     "en": "The men of Gibeon sent to Joshua at the camp at Gilgal, saying, \"Do not let your hands drop from your servants. Come up to us quickly and save us and help us, for all the kings of the Amorites who live in the hill country have gathered against us.\""
+    },
+    {
+     "h": "bbb6402d",
+     "en": "So Joshua went up from Gilgal, he and all the people of war with him and all the mighty warriors."
+    },
+    {
+     "h": "58dee88f",
+     "en": "The LORD said to Joshua, \"Do not fear them, for I have given them into your hand; not one of them will stand before you.\""
+    },
+    {
+     "h": "8a508cfc",
+     "en": "Joshua came upon them suddenly, having gone up from Gilgal all night."
+    },
+    {
+     "h": "e799564b",
+     "en": "The LORD threw them into confusion before Israel, and he struck them with a great slaughter at Gibeon and pursued them by the way of the ascent of Beth-horon and struck them as far as Azekah and as far as Makkedah."
+    },
+    {
+     "h": "6ba96a44",
+     "en": "As they fled before Israel, while they were on the descent of Beth-horon, the LORD threw great stones from the sky on them as far as Azekah, and they died. More died from the hailstones than the Israelites killed with the sword.",
+     "cmp": [
+      {
+       "w": "avanim gedolot",
+       "note": "原文是「大石头」，后一句才点明是「冰雹的石头」。这里按字面写成石头，不把前一句也改成「冰雹」。",
+       "en": "The text says \"great stones\" first and only then names them \"stones of hail.\" The translation keeps the literal \"stones\" in the first clause."
+      }
+     ]
+    },
+    {
+     "h": "14025ec4",
+     "en": "Then Joshua spoke to the LORD on the day when the LORD gave the Amorites over to the people of Israel, and he said in the sight of Israel, \"Sun, be still at Gibeon, and moon, in the valley of Aijalon.\"",
+     "cmp": [
+      {
+       "w": "dom",
+       "note": "这个词的意思是「静止、不动」，也有「沉默」的意思；所以这一句有人读成「停住」，有人读成「不要再照了」。这里取「停住」，和下一节「停住」「站住」相接。",
+       "en": "The word means \"be still, be silent,\" so some read \"stop moving\" and others \"stop shining.\" This translation takes \"be still,\" matching the next verse."
+      }
+     ]
+    },
+    {
+     "h": "44ab35c8",
+     "en": "And the sun was still, and the moon stood, until the nation took vengeance on its enemies. Is this not written in the Book of Jashar? The sun stood in the middle of the sky and did not hurry to set for about a whole day.",
+     "cmp": [
+      {
+       "w": "sefer hayashar",
+       "note": "「雅煞珥书」是一本今天已经失传的书，名字大致是「正直之书」（或「正直的人的书」）。《撒母耳记下》第 1 章也引过它。",
+       "en": "The Book of Jashar, \"the Book of the Upright,\" is a lost work, also cited in 2 Samuel 1."
+      }
+     ]
+    },
+    {
+     "h": "fc9297a8",
+     "en": "There has been no day like it before or since, when the LORD listened to the voice of a man, for the LORD fought for Israel."
+    },
+    {
+     "h": "bf49f8f7",
+     "en": "Then Joshua returned, and all Israel with him, to the camp at Gilgal."
+    },
+    {
+     "h": "c96ad8b1",
+     "en": "These five kings fled and hid in the cave at Makkedah."
+    },
+    {
+     "h": "7d4ef33d",
+     "en": "It was told to Joshua, \"The five kings have been found, hidden in the cave at Makkedah.\""
+    },
+    {
+     "h": "a9509558",
+     "en": "Joshua said, \"Roll large stones against the mouth of the cave and set men by it to guard them."
+    },
+    {
+     "h": "79a5fd32",
+     "en": "But do not stand still. Pursue your enemies and strike them from behind. Do not let them enter their cities, for the LORD your God has given them into your hand.\"",
+     "cmp": [
+      {
+       "w": "vezinavtem",
+       "note": "字面是「砍掉他们的尾巴」，指追在逃跑的人后面，打落在最后的人。",
+       "en": "Literally \"cut off their tail\": to strike the stragglers at the rear of a fleeing force."
+      }
+     ]
+    },
+    {
+     "h": "36f21d90",
+     "en": "When Joshua and the people of Israel had finished striking them with a very great slaughter, until they were finished, the survivors who survived of them entered the fortified cities."
+    },
+    {
+     "h": "0a08b2fa",
+     "en": "Then all the people returned safely to the camp, to Joshua at Makkedah; no one moved his tongue against any of the people of Israel.",
+     "cmp": [
+      {
+       "w": "lo charats leshono",
+       "note": "字面是「没有人动一动自己的舌头」，是一句成语，指出声攻击或恐吓人；和合本译「敢向以色列人饶舌」。",
+       "en": "To \"move the tongue\" against someone is an idiom for speaking against or threatening him."
+      }
+     ]
+    },
+    {
+     "h": "48f8ef52",
+     "en": "Then Joshua said, \"Open the mouth of the cave and bring these five kings out to me from the cave.\""
+    },
+    {
+     "h": "b37afa8c",
+     "en": "They did so and brought those five kings out to him from the cave: the king of Jerusalem, the king of Hebron, the king of Jarmuth, the king of Lachish and the king of Eglon."
+    },
+    {
+     "h": "06e563a5",
+     "en": "When they brought these kings out to Joshua, Joshua summoned all the men of Israel and said to the commanders of the men of war who had gone with him, \"Come near; put your feet on the necks of these kings.\" And they came near and put their feet on their necks."
+    },
+    {
+     "h": "6944e38e",
+     "en": "Joshua said to them, \"Do not be afraid or dismayed; be strong and courageous, for thus the LORD will do to all your enemies against whom you fight.\""
+    },
+    {
+     "h": "5f61a563",
+     "en": "After that Joshua struck them and put them to death, and he hung them on five trees, and they were hanging on the trees until evening.",
+     "cmp": [
+      {
+       "w": "etsim",
+       "note": "这个词是「树」，也是「木头」，所以也有人读成挂在五根木桩上。这里取「树」。",
+       "en": "The word means both \"trees\" and \"wood,\" so some read \"five stakes.\" \"Trees\" is used here."
+      }
+     ]
+    },
+    {
+     "h": "99730b88",
+     "en": "At the time of the going down of the sun Joshua commanded, and they took them down from the trees and threw them into the cave where they had hidden, and they set large stones at the mouth of the cave, which remain to this very day."
+    },
+    {
+     "h": "0ae9f607",
+     "en": "Joshua captured Makkedah on that day and struck it and its king with the edge of the sword. He devoted to destruction them and every person in it; he left no survivor. And he did to the king of Makkedah as he had done to the king of Jericho."
+    },
+    {
+     "h": "6f04c0fb",
+     "en": "Then Joshua passed on from Makkedah, and all Israel with him, to Libnah and fought against Libnah."
+    },
+    {
+     "h": "8e84a66d",
+     "en": "The LORD gave it also and its king into the hand of Israel, and he struck it with the edge of the sword, and every person in it; he left no survivor in it. And he did to its king as he had done to the king of Jericho."
+    },
+    {
+     "h": "1acca1c1",
+     "en": "Then Joshua passed on from Libnah, and all Israel with him, to Lachish and encamped against it and fought against it."
+    },
+    {
+     "h": "15c6bd86",
+     "en": "The LORD gave Lachish into the hand of Israel, and he captured it on the second day and struck it with the edge of the sword, and every person in it, just as he had done to Libnah."
+    },
+    {
+     "h": "0f5cdd3f",
+     "en": "Then Horam king of Gezer came up to help Lachish, and Joshua struck him and his people until he left him no survivor."
+    },
+    {
+     "h": "8809e896",
+     "en": "Then Joshua passed on from Lachish, and all Israel with him, to Eglon, and they encamped against it and fought against it."
+    },
+    {
+     "h": "a0145db9",
+     "en": "They captured it on that day and struck it with the edge of the sword, and every person in it he devoted to destruction that day, just as he had done to Lachish."
+    },
+    {
+     "h": "bfdf9040",
+     "en": "Then Joshua went up from Eglon, and all Israel with him, to Hebron, and they fought against it."
+    },
+    {
+     "h": "0b941780",
+     "en": "They captured it and struck it with the edge of the sword, and its king and all its towns and every person in it; he left no survivor, just as he had done to Eglon, and he devoted it to destruction and every person in it."
+    },
+    {
+     "h": "ffc563a1",
+     "en": "Then Joshua turned back, and all Israel with him, to Debir and fought against it."
+    },
+    {
+     "h": "e289911b",
+     "en": "He captured it and its king and all its towns, and they struck them with the edge of the sword and devoted to destruction every person in it; he left no survivor. Just as he had done to Hebron, so he did to Debir and its king, and as he had done to Libnah and its king."
+    },
+    {
+     "h": "e2da67a7",
+     "en": "So Joshua struck the whole land, the hill country and the Negeb and the lowland and the slopes, and all their kings; he left no survivor, and he devoted to destruction all that breathed, just as the LORD God of Israel had commanded."
+    },
+    {
+     "h": "1d55d06b",
+     "en": "Joshua struck them from Kadesh-barnea to Gaza, and all the land of Goshen, as far as Gibeon."
+    },
+    {
+     "h": "1aa7a0ee",
+     "en": "Joshua captured all these kings and their land at one time, because the LORD God of Israel fought for Israel."
+    },
+    {
+     "h": "bf49f8f7",
+     "en": "Then Joshua returned, and all Israel with him, to the camp at Gilgal."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · The Northern Kings Fall at the Waters of Merom",
+   "no": 11,
+   "intro": "Jabin king of Hazor calls the northern kings together, and they camp at the waters of Merom. Joshua attacks suddenly and wins, burns Hazor and takes many cities. The chapter ends by summing up the conquest: Joshua took the whole land and gave it to the tribes, and the land had rest from war.",
+   "verses": [
+    {
+     "h": "5974e1f6",
+     "en": "When Jabin king of Hazor heard of this, he sent to Jobab king of Madon, to the king of Shimron, to the king of Achshaph,"
+    },
+    {
+     "h": "3675d758",
+     "en": "and to the kings who were in the north, in the hill country, and in the Arabah south of Chinneroth, and in the lowland, and in the heights of Dor on the west,",
+     "cmp": [
+      {
+       "w": "kinerot",
+       "note": "基尼烈这个词在这里可以指基尼烈湖，也可以指湖边的一带地方。这里按和合本的写法，不判断是哪一个。",
+       "en": "Chinneroth can mean the lake of that name or the district around it. The translation does not choose."
+      }
+     ]
+    },
+    {
+     "h": "b09ad9a7",
+     "en": "to the Canaanites in the east and the west, the Amorites, the Hittites, the Perizzites and the Jebusites in the hill country, and the Hivites below Hermon in the land of Mizpah."
+    },
+    {
+     "h": "d8c1f402",
+     "en": "They came out, they and all their camps with them, a great multitude like the sand on the seashore, with very many horses and chariots."
+    },
+    {
+     "h": "89a602c6",
+     "en": "All these kings met together and came and camped together at the waters of Merom to fight against Israel."
+    },
+    {
+     "h": "99d38bbd",
+     "en": "The LORD said to Joshua, \"Do not be afraid because of them, for tomorrow at this time I will give all of them over, slain, before Israel. You shall hamstring their horses and burn their chariots with fire.\"",
+     "cmp": [
+      {
+       "w": "te'aker",
+       "note": "动词的意思是割断马后腿的筋，让它不能再跑、不能再拉战车。",
+       "en": "The verb means to cut the tendons of a horse's hind legs so that it can no longer run or draw a chariot."
+      }
+     ]
+    },
+    {
+     "h": "4edea6cb",
+     "en": "So Joshua came upon them suddenly at the waters of Merom, he and all the people of war with him, and fell upon them."
+    },
+    {
+     "h": "82f0dc36",
+     "en": "The LORD gave them into the hand of Israel, and they struck them and pursued them as far as Great Sidon and Misrephoth-maim and eastward as far as the valley of Mizpeh. They struck them until they left them no survivor."
+    },
+    {
+     "h": "ec6c3224",
+     "en": "Joshua did to them as the LORD had told him: he hamstrung their horses and burned their chariots with fire."
+    },
+    {
+     "h": "92e996c8",
+     "en": "At that time Joshua turned back and captured Hazor and struck its king with the sword, for Hazor formerly was the head of all those kingdoms."
+    },
+    {
+     "h": "5197bc7f",
+     "en": "They struck every person in it with the edge of the sword, devoting them to destruction; no one who breathed was left, and he burned Hazor with fire."
+    },
+    {
+     "h": "69e75667",
+     "en": "Joshua captured all the cities of these kings, and all their kings, and struck them with the edge of the sword, devoting them to destruction, just as Moses the servant of the LORD had commanded."
+    },
+    {
+     "h": "84825b47",
+     "en": "But Israel burned none of the cities that stood on their mounds, except Hazor alone; that Joshua burned.",
+     "cmp": [
+      {
+       "w": "al tilam",
+       "note": "「土丘」这个词指古城一层压一层的废墟堆成的小丘，和合本译「山冈」。",
+       "en": "The word tel means a mound built up from the layers of earlier cities; the Chinese Union Version has \"hill.\""
+      }
+     ]
+    },
+    {
+     "h": "f2c08f2f",
+     "en": "All the spoil of these cities and the livestock the people of Israel took as plunder for themselves; but every person they struck with the edge of the sword until they had destroyed them, and they left no one who breathed."
+    },
+    {
+     "h": "961cce29",
+     "en": "As the LORD had commanded Moses his servant, so Moses commanded Joshua, and so Joshua did; he left nothing undone of all that the LORD had commanded Moses."
+    },
+    {
+     "h": "c4b62d50",
+     "en": "So Joshua took all that land: the hill country and all the Negeb and all the land of Goshen and the lowland and the Arabah and the hill country of Israel and its lowland,",
+     "cmp": [
+      {
+       "w": "goshen",
+       "note": "这里的歌珊和第 10 章一样，指迦南南部的一片地，不是埃及的歌珊。",
+       "en": "This Goshen is the district in the south of Canaan, as in chapter 10, not the Goshen of Egypt."
+      }
+     ]
+    },
+    {
+     "h": "df10b368",
+     "en": "from Mount Halak, which rises toward Seir, as far as Baal-gad in the valley of Lebanon below Mount Hermon. And he captured all their kings and struck them and put them to death.",
+     "cmp": [
+      {
+       "w": "har hechalak",
+       "note": "哈拉山的名字意思大概是「光秃的山」；它的位置今天不能确定。",
+       "en": "The name Halak probably means \"bare\" or \"smooth\"; the mountain cannot be located with certainty today."
+      }
+     ]
+    },
+    {
+     "h": "3a2204d9",
+     "en": "Joshua made war a long time with all those kings."
+    },
+    {
+     "h": "38152f6d",
+     "en": "There was not a city that made peace with the people of Israel except the Hivites living in Gibeon; they took all the rest in battle."
+    },
+    {
+     "h": "433a9ea9",
+     "en": "For it was from the LORD to harden their hearts that they should meet Israel in battle, in order that he might devote them to destruction and that they should receive no mercy, but that he might destroy them, just as the LORD had commanded Moses.",
+     "cmp": [
+      {
+       "w": "lechazeq et libam",
+       "note": "「使他们的心刚硬」用的动词，和《出埃及记》里说耶和华使法老的心刚硬用的是同一个动词。",
+       "en": "The verb \"to harden their hearts\" is the same verb used of the LORD hardening Pharaoh's heart in Exodus."
+      }
+     ]
+    },
+    {
+     "h": "d81fa648",
+     "en": "At that time Joshua came and cut off the Anakim from the hill country, from Hebron, from Debir, from Anab, from all the hill country of Judah and from all the hill country of Israel. Joshua devoted them to destruction with their cities."
+    },
+    {
+     "h": "b7bf97f1",
+     "en": "None of the Anakim was left in the land of the people of Israel; only in Gaza, in Gath and in Ashdod did some remain."
+    },
+    {
+     "h": "ae0734ff",
+     "en": "So Joshua took the whole land, according to all that the LORD had spoken to Moses, and Joshua gave it for an inheritance to Israel according to their tribal divisions. And the land had rest from war."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · The List of the Thirty-One Defeated Kings",
+   "no": 12,
+   "intro": "This chapter is a list. It first names the two kings east of the Jordan whom Moses defeated, Sihon and Og, with their lands; then the kings west of the Jordan whom Joshua defeated, one by one, and ends with the total of thirty-one.",
+   "verses": [
+    {
+     "h": "dc8533f0",
+     "en": "These are the kings of the land whom the people of Israel struck and whose land they took in possession beyond the Jordan toward the sunrise, from the valley of the Arnon to Mount Hermon, and all the Arabah on the east:"
+    },
+    {
+     "h": "11d17eed",
+     "en": "Sihon king of the Amorites, who lived at Heshbon. He ruled from Aroer, which is on the edge of the valley of the Arnon, and from the middle of the valley, and half of Gilead, as far as the river Jabbok, the border of the Ammonites,",
+     "cmp": [
+      {
+       "w": "sichon",
+       "note": "西宏和噩是摩西时代在约旦河东击败的两个王，《民数记》第 21 章有详细的记载。",
+       "en": "Sihon and Og are the two kings defeated east of the Jordan in Moses' time; their story is told in Numbers 21."
+      }
+     ]
+    },
+    {
+     "h": "9266bde8",
+     "en": "and the Arabah to the Sea of Chinneroth eastward, and as far as the Sea of the Arabah, the Salt Sea, eastward, in the direction of Beth-jeshimoth, and to the south, below the slopes of Pisgah."
+    },
+    {
+     "h": "7e89f18b",
+     "en": "And the territory of Og king of Bashan, one of the remnant of the Rephaim, who lived at Ashtaroth and at Edrei,"
+    },
+    {
+     "h": "e4cffed2",
+     "en": "and ruled over Mount Hermon and Salecah and all of Bashan as far as the border of the Geshurites and the Maacathites, and half of Gilead, to the border of Sihon king of Heshbon."
+    },
+    {
+     "h": "d082eab0",
+     "en": "Moses the servant of the LORD and the people of Israel struck them, and Moses the servant of the LORD gave their land as a possession to the Reubenites and the Gadites and the half-tribe of Manasseh."
+    },
+    {
+     "h": "952af530",
+     "en": "These are the kings of the land whom Joshua and the people of Israel struck on the west side of the Jordan, from Baal-gad in the valley of Lebanon to Mount Halak, which rises toward Seir. And Joshua gave their land to the tribes of Israel as a possession according to their divisions,",
+     "cmp": [
+      {
+       "w": "be'ever hayarden yamah",
+       "note": "「约旦河那边」原文是同一个说法：第 1 节指东岸，这一节指西岸，要看说话的人站在哪一边。",
+       "en": "The phrase \"beyond the Jordan\" is the same in Hebrew in verse 1 and here, but it points to the east bank in verse 1 and to the west bank here, so the speaker's position shifts."
+      }
+     ]
+    },
+    {
+     "h": "06d68d2e",
+     "en": "in the hill country, in the lowland, in the Arabah, in the slopes, in the wilderness and in the Negeb, the Hittites, the Amorites, the Canaanites, the Perizzites, the Hivites and the Jebusites:"
+    },
+    {
+     "h": "d6fa0440",
+     "en": "the king of Jericho, one; the king of Ai, which is beside Bethel, one;"
+    },
+    {
+     "h": "0591e995",
+     "en": "the king of Jerusalem, one; the king of Hebron, one;"
+    },
+    {
+     "h": "783614d0",
+     "en": "the king of Jarmuth, one; the king of Lachish, one;"
+    },
+    {
+     "h": "8c52a7fc",
+     "en": "the king of Eglon, one; the king of Gezer, one;"
+    },
+    {
+     "h": "46739427",
+     "en": "the king of Debir, one; the king of Geder, one;"
+    },
+    {
+     "h": "6b71f91e",
+     "en": "the king of Hormah, one; the king of Arad, one;"
+    },
+    {
+     "h": "d224c885",
+     "en": "the king of Libnah, one; the king of Adullam, one;"
+    },
+    {
+     "h": "7416f86b",
+     "en": "the king of Makkedah, one; the king of Bethel, one;"
+    },
+    {
+     "h": "b0bc0229",
+     "en": "the king of Tappuah, one; the king of Hepher, one;"
+    },
+    {
+     "h": "c57444b2",
+     "en": "the king of Aphek, one; the king of Lasharon, one;"
+    },
+    {
+     "h": "4b6c87ec",
+     "en": "the king of Madon, one; the king of Hazor, one;"
+    },
+    {
+     "h": "e557478b",
+     "en": "the king of Shimron-meron, one; the king of Achshaph, one;"
+    },
+    {
+     "h": "65824d77",
+     "en": "the king of Taanach, one; the king of Megiddo, one;"
+    },
+    {
+     "h": "ea6096e4",
+     "en": "the king of Kedesh, one; the king of Jokneam in Carmel, one;"
+    },
+    {
+     "h": "baa8c126",
+     "en": "the king of Dor in the heights of Dor, one; the king of Goiim in Gilgal, one;",
+     "cmp": [
+      {
+       "w": "goyim lagilgal",
+       "note": "「戈印」可以是地名，也可以读成「列国的王」，意思是几个民族共有的一个王。和合本与这里都取地名。这个吉甲不一定是以色列人驻营的那个吉甲。",
+       "en": "\"Goiim\" can be a place name or read as \"king of nations.\" The Chinese Union Version and this translation take it as a place name. This Gilgal need not be the Gilgal of Israel's camp."
+      }
+     ]
+    },
+    {
+     "h": "b21ca5af",
+     "en": "the king of Tirzah, one: in all, thirty-one kings.",
+     "cmp": [
+      {
+       "w": "sheloshim ve'echad",
+       "note": "按这份名单一个一个数，正好是三十一个：约旦河西的名单从第 9 节数起，每节两个，最后一节一个。",
+       "en": "Counted one by one, the list gives exactly thirty-one: two per verse from verse 9, and one in the last verse."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13 · The Land Still Unconquered and the Land East of the Jordan",
+   "no": 13,
+   "intro": "Joshua is old, and the LORD tells him that very much land remains, which he names, and that Joshua is to divide the land among the other nine and a half tribes. The chapter then recalls how Moses assigned the land east of the Jordan to Reuben, Gad and half of Manasseh, and gave Levi no land.",
+   "verses": [
+    {
+     "h": "3033fe4f",
+     "en": "Now Joshua was old, advanced in years, and the LORD said to him, \"You are old, advanced in years, and very much of the land still remains to be possessed."
+    },
+    {
+     "h": "5f335a62",
+     "en": "This is the land that remains: all the districts of the Philistines and all those of the Geshurites,"
+    },
+    {
+     "h": "b0a4f15a",
+     "en": "from the Shihor, which is east of Egypt, northward to the border of Ekron, it is counted as Canaanite; the five rulers of the Philistines, those of Gaza, Ashdod, Ashkelon, Gath and Ekron, and the Avvim,",
+     "cmp": [
+      {
+       "w": "hashichor",
+       "note": "西曷河是在埃及东边的一条河；原文是「在埃及面前」，通行的读法是埃及的东边，这里照这个读法。",
+       "en": "The Shihor is a watercourse \"before Egypt,\" which is usually taken to mean on Egypt's east side."
+      },
+      {
+       "w": "ve'avim",
+       "note": "「亚卫人」这个词，按原文的分节属于这一节的末尾，第 4 节开头的「从南边」接在后面。和合本把「南方」连在亚卫人上，读成「南方亚卫人之地」；两种读法都通行，这里照原文的分节。",
+       "en": "In the Hebrew verse division \"the Avvim\" ends this verse and \"from the south\" opens verse 4. The Chinese Union Version joins \"south\" to the Avvim; both readings are current, and this translation follows the verse division."
+      }
+     ]
+    },
+    {
+     "h": "58f78803",
+     "en": "from the south, all the land of the Canaanites, and Mearah that belongs to the Sidonians, as far as Aphek, to the border of the Amorites,",
+     "cmp": [
+      {
+       "w": "me'arah",
+       "note": "这个词也是「洞穴」的意思，所以有人读成西顿人的一个洞，有人读成地名。和合本和这里取地名。",
+       "en": "The word also means \"cave,\" so some read a cave belonging to the Sidonians; this translation takes it as a place name, as the Chinese Union Version does."
+      }
+     ]
+    },
+    {
+     "h": "302c39b2",
+     "en": "and the land of the Gebalites, and all Lebanon toward the sunrise, from Baal-gad below Mount Hermon to Lebo-hamath,"
+    },
+    {
+     "h": "bb6da148",
+     "en": "all the inhabitants of the hill country from Lebanon to Misrephoth-maim, all the Sidonians, I myself will drive them out from before the people of Israel. Only allot it to Israel for an inheritance, as I have commanded you."
+    },
+    {
+     "h": "04c09534",
+     "en": "Now therefore divide this land for an inheritance to the nine tribes and half of the tribe of Manasseh.\""
+    },
+    {
+     "h": "9e749d6f",
+     "en": "With the other half of Manasseh the Reubenites and the Gadites received their inheritance, which Moses gave them beyond the Jordan eastward, as Moses the servant of the LORD gave it to them:"
+    },
+    {
+     "h": "f42bffd7",
+     "en": "from Aroer, which is on the edge of the valley of the Arnon, and the city that is in the middle of the valley, and all the tableland by Medeba as far as Dibon,"
+    },
+    {
+     "h": "2a39417c",
+     "en": "and all the cities of Sihon king of the Amorites, who reigned in Heshbon, as far as the border of the Ammonites,"
+    },
+    {
+     "h": "e2883941",
+     "en": "and Gilead, and the border of the Geshurites and Maacathites, and all Mount Hermon, and all Bashan to Salecah,"
+    },
+    {
+     "h": "73f46685",
+     "en": "all the kingdom of Og in Bashan, who reigned in Ashtaroth and in Edrei; he alone was left of the remnant of the Rephaim. These Moses had struck and driven out."
+    },
+    {
+     "h": "a4b92538",
+     "en": "But the people of Israel did not drive out the Geshurites or the Maacathites; so Geshur and Maacath live in the midst of Israel to this day."
+    },
+    {
+     "h": "5c7a9532",
+     "en": "Only to the tribe of Levi he gave no inheritance; the offerings by fire to the LORD God of Israel are their inheritance, as he said to them."
+    },
+    {
+     "h": "4cff3972",
+     "en": "And Moses gave an inheritance to the tribe of the people of Reuben according to their families."
+    },
+    {
+     "h": "8158cb06",
+     "en": "Their territory was from Aroer, which is on the edge of the valley of the Arnon, and the city that is in the middle of the valley, and all the tableland by Medeba,"
+    },
+    {
+     "h": "eed96d5a",
+     "en": "Heshbon and all its cities that are in the tableland, Dibon, and Bamoth-baal, and Beth-baal-meon,"
+    },
+    {
+     "h": "42733180",
+     "en": "and Jahaz, and Kedemoth, and Mephaath,"
+    },
+    {
+     "h": "85a31afc",
+     "en": "and Kiriathaim, and Sibmah, and Zereth-shahar on the hill of the valley,"
+    },
+    {
+     "h": "de22345c",
+     "en": "and Beth-peor, and the slopes of Pisgah, and Beth-jeshimoth,"
+    },
+    {
+     "h": "ac7c5a3e",
+     "en": "and all the cities of the tableland, and all the kingdom of Sihon king of the Amorites, who reigned in Heshbon, whom Moses struck with the leaders of Midian, Evi and Rekem and Zur and Hur and Reba, the princes of Sihon, who lived in the land."
+    },
+    {
+     "h": "7769b195",
+     "en": "Balaam also, the son of Beor, the diviner, the people of Israel killed with the sword among the rest of their slain.",
+     "cmp": [
+      {
+       "w": "haqosem",
+       "note": "「行占卜的」是对巴兰的称呼，指靠占卜问神的人。他在《民数记》第 22 至 24 章里出现过。",
+       "en": "Haqosem, \"the diviner,\" names Balaam's trade, seeking answers by divination. He appears in Numbers 22-24."
+      }
+     ]
+    },
+    {
+     "h": "732f763f",
+     "en": "And the border of the people of Reuben was the Jordan and its territory. This was the inheritance of the people of Reuben according to their families, the cities and their villages."
+    },
+    {
+     "h": "4ffa4297",
+     "en": "Moses gave an inheritance also to the tribe of Gad, to the people of Gad, according to their families."
+    },
+    {
+     "h": "02c58b90",
+     "en": "Their territory was Jazer and all the cities of Gilead and half the land of the Ammonites, to Aroer, which is before Rabbah,"
+    },
+    {
+     "h": "90aeef24",
+     "en": "and from Heshbon to Ramath-mizpeh and Betonim, and from Mahanaim to the territory of Debir,"
+    },
+    {
+     "h": "d033f936",
+     "en": "and in the valley Beth-haram, Beth-nimrah, Succoth and Zaphon, the rest of the kingdom of Sihon king of Heshbon, the Jordan and its territory, to the edge of the Sea of Chinnereth, beyond the Jordan eastward."
+    },
+    {
+     "h": "d2a68c72",
+     "en": "This is the inheritance of the people of Gad according to their families, the cities and their villages."
+    },
+    {
+     "h": "6fa83959",
+     "en": "Moses gave an inheritance also to the half-tribe of Manasseh. It was for the half-tribe of the people of Manasseh according to their families."
+    },
+    {
+     "h": "f75d9eec",
+     "en": "Their territory was from Mahanaim, all Bashan, the whole kingdom of Og king of Bashan, and all the towns of Jair, which are in Bashan, sixty cities,",
+     "cmp": [
+      {
+       "w": "chavvot ya'ir",
+       "note": "「睚珥的村镇」是一个固定的名字，指睚珥（玛拿西的一个后代）的名下的一批村镇；《民数记》第 32 章也讲到。和合本译「睚珥的一切城邑」。",
+       "en": "Havvoth-jair, \"the towns of Jair,\" is a fixed name for a group of towns named for Jair, a descendant of Manasseh; see also Numbers 32."
+      }
+     ]
+    },
+    {
+     "h": "45d13ae2",
+     "en": "and half of Gilead, and Ashtaroth and Edrei, the cities of the kingdom of Og in Bashan. These were for the people of Machir the son of Manasseh, for half of the people of Machir according to their families."
+    },
+    {
+     "h": "dee615da",
+     "en": "These are the inheritances that Moses distributed in the plains of Moab, beyond the Jordan east of Jericho."
+    },
+    {
+     "h": "36d4263a",
+     "en": "But to the tribe of Levi Moses gave no inheritance; the LORD God of Israel is their inheritance, as he said to them."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 14 · The Allotment Begins and Caleb Asks for Hebron",
+   "no": 14,
+   "intro": "The land west of the Jordan is to be divided by lot among nine and a half tribes. At Gilgal, Caleb, now eighty-five, reminds Joshua of the hill country Moses promised him forty-five years earlier, says he is as strong as ever, and Joshua gives him Hebron.",
+   "verses": [
+    {
+     "h": "4d26ebf4",
+     "en": "These are the inheritances that the people of Israel received in the land of Canaan, which Eleazar the priest and Joshua the son of Nun and the heads of the fathers' houses of the tribes of the people of Israel gave them to inherit."
+    },
+    {
+     "h": "ad09abbf",
+     "en": "Their inheritance was by lot, as the LORD had commanded through Moses for the nine and a half tribes."
+    },
+    {
+     "h": "e92625da",
+     "en": "For Moses had given an inheritance to the two and a half tribes beyond the Jordan, but to the Levites he gave no inheritance among them."
+    },
+    {
+     "h": "a71de314",
+     "en": "For the people of Joseph were two tribes, Manasseh and Ephraim. And no portion was given to the Levites in the land, but only cities to live in, with their pasturelands for their livestock and their property."
+    },
+    {
+     "h": "6951ca1f",
+     "en": "As the LORD had commanded Moses, so the people of Israel did; they divided the land."
+    },
+    {
+     "h": "d6b4d6f8",
+     "en": "Then the people of Judah came to Joshua at Gilgal. And Caleb the son of Jephunneh the Kenizzite said to him, \"You know what the LORD said to Moses the man of God in Kadesh-barnea concerning you and me.",
+     "cmp": [
+      {
+       "w": "haqenizzi",
+       "note": "迦勒被称作「基尼洗人」，这个名字在别处也是以东一带的一个族的名字，所以有人认为迦勒的祖上不是犹大本族人，后来才加入犹大支派；也有人认为这是他某位祖先的名字。",
+       "en": "Caleb is called \"the Kenizzite,\" a name that elsewhere belongs to a clan associated with Edom, so some think his forebears were not originally Judahites; others take it as the name of an ancestor."
+      }
+     ]
+    },
+    {
+     "h": "71f836d5",
+     "en": "I was forty years old when Moses the servant of the LORD sent me from Kadesh-barnea to spy out the land, and I brought him word again as it was in my heart."
+    },
+    {
+     "h": "d894dd53",
+     "en": "But my brothers who went up with me made the heart of the people melt; yet I wholly followed the LORD my God.",
+     "cmp": [
+      {
+       "w": "himsu et lev",
+       "note": "「心化了」是说吓得没了勇气。这是原文的说法，白话照字面写。",
+       "en": "To make a heart \"melt\" means to take away its courage; the translation keeps the literal image."
+      }
+     ]
+    },
+    {
+     "h": "dd8cd339",
+     "en": "And Moses swore on that day, saying, 'Surely the land on which your foot has trodden shall be an inheritance for you and your children forever, because you have wholly followed the LORD my God.'"
+    },
+    {
+     "h": "1172ddcb",
+     "en": "And now, behold, the LORD has kept me alive, as he said, these forty-five years since the time that the LORD spoke this word to Moses, while Israel walked in the wilderness. And now, behold, I am this day eighty-five years old.",
+     "cmp": [
+      {
+       "w": "asher halakh yisra'el bamidbar",
+       "note": "这半句可以读成「那些年以色列人一直在旷野里走」，也可以读成「那时以色列人在旷野里走」。这里取前一种读法。",
+       "en": "This half-line can mean \"all the years Israel walked in the wilderness\" or \"at the time Israel was walking in the wilderness.\" The first is taken here."
+      }
+     ]
+    },
+    {
+     "h": "0dab57ca",
+     "en": "I am still as strong today as I was on the day that Moses sent me; my strength now is as my strength was then, for war and for going out and coming in."
+    },
+    {
+     "h": "0d2939d4",
+     "en": "So now give me this hill country of which the LORD spoke on that day. For you heard on that day how the Anakim were there, with great fortified cities. It may be that the LORD will be with me, and I shall drive them out, as the LORD said.\""
+    },
+    {
+     "h": "1dbea673",
+     "en": "Then Joshua blessed him, and he gave Hebron to Caleb the son of Jephunneh for an inheritance."
+    },
+    {
+     "h": "8e01c738",
+     "en": "Therefore Hebron became the inheritance of Caleb the son of Jephunneh the Kenizzite to this day, because he wholly followed the LORD, the God of Israel."
+    },
+    {
+     "h": "fc285879",
+     "en": "Now the name of Hebron formerly was Kiriath-arba; this Arba was the greatest man among the Anakim. And the land had rest from war.",
+     "cmp": [
+      {
+       "w": "qiryat arba'",
+       "note": "「亚巴」和希伯来文的「四」同形，所以这个名字也有人读成「四城」；这一节照人名读，因为下半句说亚巴是个人。",
+       "en": "\"Arba\" is also the Hebrew word for \"four,\" so the name is sometimes read \"city of four\"; here it is read as a person's name because the next clause calls Arba a man."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 15 · The Land and Cities of the Tribe of Judah",
+   "no": 15,
+   "intro": "This chapter records the land given to the tribe of Judah: first the boundary all the way round, then the towns region by region, the south, the lowland, the hill country and the wilderness. In the middle comes Caleb's taking of Debir and the marriage of his daughter to Othniel.",
+   "verses": [
+    {
+     "h": "846d1dc9",
+     "en": "The lot for the tribe of the people of Judah according to their families reached southward to the boundary of Edom, to the wilderness of Zin at the farthest south."
+    },
+    {
+     "h": "dc2ed404",
+     "en": "And their southern boundary ran from the end of the Salt Sea, from the bay that faces southward.",
+     "cmp": [
+      {
+       "w": "lashon",
+       "note": "「海湾」原文是「舌头」，指伸进陆地里的一片水。第 5 节也用这个词。",
+       "en": "The word for \"bay\" is literally \"tongue,\" a stretch of water reaching into the land. It recurs in verse 5."
+      }
+     ]
+    },
+    {
+     "h": "3c5dac8f",
+     "en": "It goes out southward to the ascent of Akrabbim and passes along to Zin and goes up south of Kadesh-barnea, passes along by Hezron, goes up to Addar, turns about to Karka,"
+    },
+    {
+     "h": "227d6ec4",
+     "en": "passes along to Azmon, goes out by the Brook of Egypt, and the boundary comes out at the sea. This shall be your southern boundary."
+    },
+    {
+     "h": "154d1c30",
+     "en": "And the eastern boundary is the Salt Sea, to the mouth of the Jordan. And the boundary on the north side runs from the bay of the sea at the mouth of the Jordan."
+    },
+    {
+     "h": "86ba739b",
+     "en": "And the boundary goes up to Beth-hoglah and passes along north of Beth-arabah; and the boundary goes up to the stone of Bohan the son of Reuben."
+    },
+    {
+     "h": "07034e33",
+     "en": "And the boundary goes up to Debir from the Valley of Achor, and so northward, turning toward Gilgal, which is opposite the ascent of Adummim, which is on the south side of the valley. And the boundary passes along to the waters of En-shemesh and comes out at En-rogel.",
+     "cmp": [
+      {
+       "w": "devirah / hagilgal",
+       "note": "这里的底璧和吉甲，是边界上的两个地点，不是别处同名的那座城和以色列人驻营的那个吉甲。",
+       "en": "This Debir and this Gilgal are landmarks on the boundary, not the town of Debir in the south or the Gilgal of Israel's camp."
+      }
+     ]
+    },
+    {
+     "h": "5260bd77",
+     "en": "Then the boundary goes up by the Valley of the Son of Hinnom at the southern shoulder of the Jebusite, that is, Jerusalem; and the boundary goes up to the top of the mountain that lies over against the Valley of Hinnom on the west, at the northern end of the Valley of Rephaim."
+    },
+    {
+     "h": "7e87400f",
+     "en": "Then the boundary extends from the top of the mountain to the spring of the waters of Nephtoah, and from there to the cities of Mount Ephron; then the boundary bends around to Baalah, that is, Kiriath-jearim."
+    },
+    {
+     "h": "7873a810",
+     "en": "And the boundary circles west of Baalah to Mount Seir, passes along to the shoulder of Mount Jearim on the north, that is, Chesalon, and goes down to Beth-shemesh and passes along by Timnah."
+    },
+    {
+     "h": "0b12d101",
+     "en": "The boundary goes out to the shoulder of Ekron on the north, then the boundary bends around to Shikkeron and passes along to Mount Baalah and comes out at Jabneel. Then the boundary comes out at the sea."
+    },
+    {
+     "h": "a85d4e9e",
+     "en": "And the western boundary was the Great Sea with its coast. This is the boundary around the people of Judah according to their families."
+    },
+    {
+     "h": "d47e18bf",
+     "en": "To Caleb the son of Jephunneh he gave a portion among the people of Judah, according to the commandment of the LORD to Joshua, Kiriath-arba, the father of Anak, which is Hebron.",
+     "cmp": [
+      {
+       "w": "avi ha'anaq",
+       "note": "这里说亚巴是「亚衲的祖先」，第 14 章 15 节说他是「亚衲族人里最大的人」。原文两处的说法不一样，这里照原文各译各的。",
+       "en": "Here Arba is \"the father of Anak\"; in 14:15 he is \"the greatest man among the Anakim.\" The Hebrew differs, and each is translated as it stands."
+      }
+     ]
+    },
+    {
+     "h": "391c07b7",
+     "en": "And Caleb drove out from there the three sons of Anak, Sheshai and Ahiman and Talmai, the descendants of Anak."
+    },
+    {
+     "h": "0d832eae",
+     "en": "From there he went up against the inhabitants of Debir. The name of Debir formerly was Kiriath-sepher."
+    },
+    {
+     "h": "5bc22a92",
+     "en": "And Caleb said, \"Whoever strikes Kiriath-sepher and captures it, to him I will give my daughter Achsah as wife.\""
+    },
+    {
+     "h": "eae7b58b",
+     "en": "And Othniel the son of Kenaz, the brother of Caleb, captured it; and he gave him his daughter Achsah as wife."
+    },
+    {
+     "h": "26eb5c36",
+     "en": "When she came to him, she urged him to ask her father for a field. And she got down from her donkey, and Caleb said to her, \"What do you want?\"",
+     "cmp": [
+      {
+       "w": "vatesitehu",
+       "note": "这个动词的主语是押撒，宾语是俄陀聂。《士师记》第 1 章 14 节有同一件事，有的抄本和古译本读成是俄陀聂劝押撒，这里照原文。",
+       "en": "The subject is Achsah and the object Othniel. Judges 1:14 tells the same story; some manuscripts and ancient versions read that he urged her, but this translation follows the Hebrew here."
+      }
+     ]
+    },
+    {
+     "h": "82840f07",
+     "en": "She said, \"Give me a blessing. Since you have set me in the land of the Negeb, give me also springs of water.\" And he gave her the upper springs and the lower springs."
+    },
+    {
+     "h": "6386b4ea",
+     "en": "This is the inheritance of the tribe of the people of Judah according to their families."
+    },
+    {
+     "h": "a0aae7b7",
+     "en": "The cities belonging to the tribe of the people of Judah in the extreme south, toward the boundary of Edom, were Kabzeel, Eder, Jagur,"
+    },
+    {
+     "h": "95444dfd",
+     "en": "Kinah, Dimonah, Adadah,"
+    },
+    {
+     "h": "26ce2dd5",
+     "en": "Kedesh, Hazor, Ithnan,"
+    },
+    {
+     "h": "258ff07f",
+     "en": "Ziph, Telem, Bealoth,"
+    },
+    {
+     "h": "7e0de632",
+     "en": "Hazor-hadattah, and Kerioth-hezron, which is Hazor,"
+    },
+    {
+     "h": "c17e44c4",
+     "en": "Amam, Shema, Moladah,"
+    },
+    {
+     "h": "c8982e2b",
+     "en": "Hazar-gaddah, Heshmon, Beth-pelet,"
+    },
+    {
+     "h": "5c5a0c0b",
+     "en": "Hazar-shual, Beersheba, Biziothiah,"
+    },
+    {
+     "h": "58a86f69",
+     "en": "Baalah, Iim, Ezem,"
+    },
+    {
+     "h": "dacf413e",
+     "en": "Eltolad, Chesil, Hormah,"
+    },
+    {
+     "h": "71398106",
+     "en": "Ziklag, Madmannah, Sansannah,"
+    },
+    {
+     "h": "e8dc5735",
+     "en": "Lebaoth, Shilhim, Ain, Rimmon: in all, twenty-nine cities with their villages.",
+     "cmp": [
+      {
+       "w": "esrim vetesha",
+       "note": "这一组名字，从第 21 节数起，比「二十九」多。原文没有说明为什么，这里照原文列出名字和总数。",
+       "en": "The names listed from verse 21 on add up to more than twenty-nine. The text does not say why; the names and the total are given as they stand."
+      }
+     ]
+    },
+    {
+     "h": "3485b881",
+     "en": "In the lowland: Eshtaol, Zorah, Ashnah,"
+    },
+    {
+     "h": "1f35aa6b",
+     "en": "Zanoah, En-gannim, Tappuah, Enam,"
+    },
+    {
+     "h": "902b5f50",
+     "en": "Jarmuth, Adullam, Socoh, Azekah,"
+    },
+    {
+     "h": "a36f326d",
+     "en": "Shaaraim, Adithaim, Gederah, Gederothaim: fourteen cities with their villages.",
+     "cmp": [
+      {
+       "w": "arba esreh",
+       "note": "这一组名字数起来比十四多一个。「基底拉」和「基底罗他音」也有人读成同一个地方的两种叫法；这里照原文都列出。",
+       "en": "The names here come to one more than fourteen. Some read Gederah and Gederothaim as two names for one place; both are given as they stand."
+      }
+     ]
+    },
+    {
+     "h": "f7cb634a",
+     "en": "Zenan, Hadashah, Migdal-gad,"
+    },
+    {
+     "h": "fc90b770",
+     "en": "Dilean, Mizpeh, Joktheel,"
+    },
+    {
+     "h": "4d85c5d5",
+     "en": "Lachish, Bozkath, Eglon,"
+    },
+    {
+     "h": "02910ccd",
+     "en": "Cabbon, Lahmam, Chitlish,"
+    },
+    {
+     "h": "a5705a67",
+     "en": "Gederoth, Beth-dagon, Naamah, Makkedah: sixteen cities with their villages."
+    },
+    {
+     "h": "5b5a3a35",
+     "en": "Libnah, Ether, Ashan,"
+    },
+    {
+     "h": "e61cd856",
+     "en": "Iphtah, Ashnah, Nezib,"
+    },
+    {
+     "h": "8b42f337",
+     "en": "Keilah, Achzib, Mareshah: nine cities with their villages."
+    },
+    {
+     "h": "c2a4fe09",
+     "en": "Ekron, with its towns and its villages;"
+    },
+    {
+     "h": "e94dee8e",
+     "en": "from Ekron westward, all that was by Ashdod, with their villages;"
+    },
+    {
+     "h": "60dacd15",
+     "en": "Ashdod, its towns and its villages; Gaza, its towns and its villages; as far as the Brook of Egypt and the Great Sea with its coast."
+    },
+    {
+     "h": "82cf26c4",
+     "en": "And in the hill country: Shamir, Jattir, Socoh,"
+    },
+    {
+     "h": "4ea7c7c4",
+     "en": "Dannah, Kiriath-sannah, that is, Debir,"
+    },
+    {
+     "h": "1caf22e1",
+     "en": "Anab, Eshtemoh, Anim,"
+    },
+    {
+     "h": "e03200d1",
+     "en": "Goshen, Holon, Giloh: eleven cities with their villages."
+    },
+    {
+     "h": "51be641b",
+     "en": "Arab, Dumah, Eshan,"
+    },
+    {
+     "h": "fb67905b",
+     "en": "Janim, Beth-tappuah, Aphekah,"
+    },
+    {
+     "h": "150aa4fc",
+     "en": "Humtah, Kiriath-arba, that is, Hebron, and Zior: nine cities with their villages."
+    },
+    {
+     "h": "e4507467",
+     "en": "Maon, Carmel, Ziph, Juttah,"
+    },
+    {
+     "h": "992ac933",
+     "en": "Jezreel, Jokdeam, Zanoah,"
+    },
+    {
+     "h": "4db95979",
+     "en": "Kain, Gibeah, Timnah: ten cities with their villages."
+    },
+    {
+     "h": "c5bff91c",
+     "en": "Halhul, Beth-zur, Gedor,"
+    },
+    {
+     "h": "cbec4ee0",
+     "en": "Maarath, Beth-anoth, Eltekon: six cities with their villages."
+    },
+    {
+     "h": "815b6863",
+     "en": "Kiriath-baal, that is, Kiriath-jearim, and Rabbah: two cities with their villages."
+    },
+    {
+     "h": "ece93736",
+     "en": "In the wilderness: Beth-arabah, Middin, Secacah,"
+    },
+    {
+     "h": "81fc3174",
+     "en": "Nibshan, the City of Salt, and En-gedi: six cities with their villages."
+    },
+    {
+     "h": "374b3b9f",
+     "en": "But the Jebusites, the inhabitants of Jerusalem, the people of Judah could not drive out; so the Jebusites live with the people of Judah in Jerusalem to this day.",
+     "cmp": [
+      {
+       "w": "lo yakhelu",
+       "note": "原文说的是「不能」。这一节没有说为什么不能，也没有说是打不过还是别的缘故，这里照原文。",
+       "en": "The text says \"could not\" and gives no reason, whether defeat or something else; the translation keeps it as it stands."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 16 · The Lot of the Descendants of Joseph and the Land of Ephraim",
+   "no": 16,
+   "intro": "The chapter begins with the lot for the descendants of Joseph, Manasseh and Ephraim, and then traces the boundary of Ephraim. Some cities set apart for Ephraim lay inside Manasseh's land. The Canaanites of Gezer were not driven out.",
+   "verses": [
+    {
+     "h": "10c489b5",
+     "en": "The lot for the people of Joseph went out from the Jordan at Jericho, at the waters of Jericho on the east, into the wilderness, going up from Jericho into the hill country of Bethel.",
+     "cmp": [
+      {
+       "w": "mei yericho",
+       "note": "「耶利哥的水」是耶利哥东边的泉水一带；这里只是边界上的一个标记。",
+       "en": "The \"waters of Jericho\" are the springs east of the city, here only a landmark on the boundary."
+      }
+     ]
+    },
+    {
+     "h": "d68407de",
+     "en": "Then from Bethel it goes to Luz and passes along to the boundary of the Archites at Ataroth,",
+     "cmp": [
+      {
+       "w": "luzah",
+       "note": "《创世记》第 28 章说路斯是伯特利从前的名字；这里把两个名字并排写，是当作边界上的两个点，还是同一处，原文没有说。",
+       "en": "Genesis 28 says Luz was the earlier name of Bethel; here the two names stand side by side, and the text does not say whether they are two points or one."
+      }
+     ]
+    },
+    {
+     "h": "9cc650e2",
+     "en": "then goes down westward to the boundary of the Japhletites, as far as the boundary of Lower Beth-horon, then to Gezer, and it ends at the sea."
+    },
+    {
+     "h": "c4975ae0",
+     "en": "The people of Joseph, Manasseh and Ephraim, received their inheritance."
+    },
+    {
+     "h": "337c7396",
+     "en": "The territory of the people of Ephraim according to their families was as follows: the boundary of their inheritance on the east was Ataroth-addar as far as Upper Beth-horon,"
+    },
+    {
+     "h": "b857fb10",
+     "en": "and the boundary goes out to the sea; on the north is Michmethath. Then the boundary turns eastward to Taanath-shiloh and passes along beyond it on the east to Janoah."
+    },
+    {
+     "h": "f9a8d1e7",
+     "en": "Then it goes down from Janoah to Ataroth and to Naarah, and touches Jericho, and comes out at the Jordan."
+    },
+    {
+     "h": "89105303",
+     "en": "From Tappuah the boundary goes westward to the brook of Kanah and ends at the sea. This is the inheritance of the tribe of the people of Ephraim according to their families,",
+     "cmp": [
+      {
+       "w": "nachal qanah",
+       "note": "「加拿」的意思是「芦苇」，所以也有人读成「芦苇溪」。这里照和合本的写法，当作河的名字。",
+       "en": "Kanah means \"reed,\" so some read \"the brook of reeds.\" Here it is taken as a name, as in the Chinese Union Version."
+      }
+     ]
+    },
+    {
+     "h": "e294b9c2",
+     "en": "together with the cities that were set apart for the people of Ephraim within the inheritance of the people of Manasseh, all those cities with their villages."
+    },
+    {
+     "h": "b1c8df2d",
+     "en": "But they did not drive out the Canaanites who lived in Gezer, so the Canaanites have lived in the midst of Ephraim to this day, but have become forced laborers.",
+     "cmp": [
+      {
+       "w": "mas oved",
+       "note": "「做苦工的奴仆」是说被迫替别人出劳力的人。《士师记》第 1 章 29 节也记了基色的迦南人没有被赶出去。",
+       "en": "Mas oved means a forced-labor servant, one made to work for others. Judges 1:29 also records that the Canaanites of Gezer were not driven out."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 17 · The Land Given to Manasseh",
+   "no": 17,
+   "intro": "The division by lot continues with Manasseh, who receives land on both sides of the Jordan; the five daughters of Zelophehad receive an inheritance too. The descendants of Joseph complain that their share is small, and Joshua tells them to clear the forested hills and drive out the Canaanites, iron chariots and all.",
+   "verses": [
+    {
+     "h": "a71887fe",
+     "en": "And the lot was for the tribe of Manasseh, for he was the firstborn of Joseph. For Machir, the firstborn of Manasseh, the father of Gilead, because he was a man of war, Gilead and Bashan were his.",
+     "cmp": [
+      {
+       "w": "avi hagilad",
+       "note": "「基列」在这里既是地名，也是人名：玛吉是基列的父亲，基列地又归了玛吉的后代。和合本在「父」字旁注明，原文也可读成「主」。",
+       "en": "\"Gilead\" is both a place and a man here: Machir is the father of Gilead, and the land of Gilead goes to Machir's descendants. The Chinese Union Version notes that \"father\" can also be read as \"lord.\""
+      }
+     ]
+    },
+    {
+     "h": "3177dfcf",
+     "en": "And there was a share for the rest of the sons of Manasseh by their clans: for the sons of Abiezer, and for the sons of Helek, and for the sons of Asriel, and for the sons of Shechem, and for the sons of Hepher, and for the sons of Shemida. These were the male descendants of Manasseh son of Joseph by their clans."
+    },
+    {
+     "h": "b20d560a",
+     "en": "But Zelophehad, son of Hepher, son of Gilead, son of Machir, son of Manasseh, had no sons, only daughters. These are the names of his daughters: Mahlah, Noah, Hoglah, Milcah and Tirzah."
+    },
+    {
+     "h": "edda05b9",
+     "en": "They came near before Eleazar the priest and before Joshua son of Nun and before the leaders, saying, \"The LORD commanded Moses to give us an inheritance among our brothers.\" So he gave them, according to the mouth of the LORD, an inheritance among the brothers of their father.",
+     "cmp": [
+      {
+       "w": "nachalah",
+       "note": "这几个女儿提出要求的经过，记在《民数记》第 27 章。「产业」是分到手、世代相传的土地；这里女儿也分到了。",
+       "en": "The daughters' request is told in Numbers 27. An \"inheritance\" is land handed down in a family; here daughters receive it too."
+      }
+     ]
+    },
+    {
+     "h": "c01f95b3",
+     "en": "And ten portions fell to Manasseh, besides the land of Gilead and Bashan, which are across the Jordan.",
+     "cmp": [
+      {
+       "w": "chavlei",
+       "note": "「份」字面是「绳」：古时用绳子量地，量出来的一段就是一份。同样的词在 14 节也用了（「一条绳」）。",
+       "en": "The word for \"portion\" is literally \"ropes\": land was measured out with a cord, and each measured stretch was a portion. The same word appears in verse 14 (\"one cord\")."
+      }
+     ]
+    },
+    {
+     "h": "7f9c9e5d",
+     "en": "For the daughters of Manasseh received an inheritance among his sons, and the land of Gilead belonged to the rest of the sons of Manasseh."
+    },
+    {
+     "h": "4ed28d5e",
+     "en": "The border of Manasseh ran from Asher to Michmethath, which is before Shechem, and the border went to the right, toward the inhabitants of En-tappuah.",
+     "cmp": [
+      {
+       "w": "yamin",
+       "note": "「右」是古人定方向的说法：面向日出的东方，右手边是南，左手边是北。",
+       "en": "\"Right\" follows the old way of giving directions: facing the sunrise in the east, the right hand is south and the left hand is north. \"Asher\" here means the land of the tribe of Asher."
+      }
+     ]
+    },
+    {
+     "h": "5b28e281",
+     "en": "The land of Tappuah belonged to Manasseh, but Tappuah on the border of Manasseh belonged to the sons of Ephraim."
+    },
+    {
+     "h": "1f863188",
+     "en": "And the border went down to the Wadi Kanah, to the south of the wadi. These cities belonged to Ephraim among the cities of Manasseh, and the border of Manasseh was north of the wadi, and its end was at the sea."
+    },
+    {
+     "h": "3a667a54",
+     "en": "Southward it was Ephraim's and northward Manasseh's, and the sea was its border. They met Asher on the north and Issachar on the east."
+    },
+    {
+     "h": "a4286fc2",
+     "en": "And Manasseh had, in Issachar and in Asher, Beth-shean and its daughter towns, and Ibleam and its daughter towns, and the inhabitants of Dor and its daughter towns, and the inhabitants of En-dor and its daughter towns, and the inhabitants of Taanach and its daughter towns, and the inhabitants of Megiddo and its daughter towns: the three of Naphet.",
+     "cmp": [
+      {
+       "w": "benoteha",
+       "note": "「属它的镇子」字面是「它的女儿们」：围着一座大城、归它管的小镇小村，希伯来文常这样说。",
+       "en": "\"Its daughter towns\" is literally \"its daughters\": the smaller towns and villages around a main city and dependent on it."
+      },
+      {
+       "w": "shloshet hanafet",
+       "note": "最后三个字意思不能确定。和合本读成「三处山冈」；也有人读成「第三个是那弗」，指前面名单里的一处。这里取「山冈」。",
+       "en": "The last words are uncertain. The Chinese Union Version reads \"three hills\"; others read \"the third is Naphet,\" pointing back at a place in the list. Here \"hills\" is used."
+      }
+     ]
+    },
+    {
+     "h": "4febd03f",
+     "en": "But the sons of Manasseh were not able to drive out the inhabitants of these cities, for the Canaanites were determined to dwell in this land."
+    },
+    {
+     "h": "5aa49601",
+     "en": "And when the Israelites grew strong, they put the Canaanites to forced labor, but they did not drive them out.",
+     "cmp": [
+      {
+       "w": "horesh lo horisho",
+       "note": "原文把「赶走」说了两遍（「赶走，没有赶走他们」），是加重语气。这里译成「却没有把他们赶走」。",
+       "en": "The Hebrew doubles the verb (\"drive out, they did not drive them out\"), which adds emphasis. Here it is rendered \"they did not drive them out.\""
+      }
+     ]
+    },
+    {
+     "h": "79e88afa",
+     "en": "The sons of Joseph spoke to Joshua, saying, \"Why have you given me as an inheritance only one lot and one portion, when I am a numerous people, since until now the LORD has blessed me?\""
+    },
+    {
+     "h": "1bf63491",
+     "en": "Joshua said to them, \"If you are a numerous people, go up to the forest and clear a place for yourselves there, in the land of the Perizzites and the Rephaim, since the hill country of Ephraim is too narrow for you.\"",
+     "cmp": [
+      {
+       "w": "uvere'ta",
+       "note": "「砍出来」这个词也可以读成「造出来」，同《创世记》第 1 章里「创造」是同一个字根；这里指砍树开出地来。",
+       "en": "The verb for \"clear\" is the same root as \"create\" in Genesis 1; here it means cutting down trees to make room."
+      }
+     ]
+    },
+    {
+     "h": "689e4872",
+     "en": "The sons of Joseph said, \"The hill country will not be enough for us, and there is a chariot of iron among all the Canaanites who dwell in the valley land, both those in Beth-shean and its daughter towns and those in the Valley of Jezreel.\""
+    },
+    {
+     "h": "bb463c45",
+     "en": "Joshua said to the house of Joseph, to Ephraim and to Manasseh, \"You are a numerous people and have great strength; you shall not have one lot only."
+    },
+    {
+     "h": "477bc83c",
+     "en": "The hill country shall be yours; though it is forest, you shall clear it, and its farthest reaches shall be yours. For you shall drive out the Canaanites, though they have chariots of iron, though they are strong.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 18 · Seven Portions and the Land of Benjamin",
+   "no": 18,
+   "intro": "The tent of meeting is set up at Shiloh, and seven tribes still have no land. Joshua sends three men from each tribe to walk the land and write it down in seven parts, and then casts lots before the LORD. The chapter records the borders and towns that fall to Benjamin.",
+   "verses": [
+    {
+     "h": "558a2374",
+     "en": "The whole congregation of the Israelites assembled at Shiloh and set up the tent of meeting there. The land had been subdued before them."
+    },
+    {
+     "h": "e58efe3d",
+     "en": "There remained among the Israelites seven tribes who had not yet received their inheritance."
+    },
+    {
+     "h": "d3295485",
+     "en": "Joshua said to the Israelites, \"How long will you be slack about going in to take possession of the land that the LORD, the God of your fathers, has given you?",
+     "cmp": [
+      {
+       "w": "mitrapim",
+       "note": "这个词的意思是手松下来、懒得动。约书亚在责备他们拖着不去占地。",
+       "en": "The verb means to let the hands drop, to be slack. Joshua is reproaching them for putting off taking the land."
+      }
+     ]
+    },
+    {
+     "h": "786ef127",
+     "en": "Provide for yourselves three men for each tribe, and I will send them, and they shall arise and walk through the land and write it down according to their inheritance, and come back to me.",
+     "cmp": [
+      {
+       "w": "yikhtevu",
+       "note": "「写」在这里是把土地的样子和城邑记下来，好分成份。和合本旁注说也可读成「画图」。",
+       "en": "Here \"write\" means recording the shape of the land and its towns so that it can be divided into portions. The Chinese Union Version notes that it can also be read \"draw a map.\""
+      }
+     ]
+    },
+    {
+     "h": "9ce4c871",
+     "en": "They shall divide it into seven portions. Judah shall remain in his border on the south, and the house of Joseph shall remain in their border on the north."
+    },
+    {
+     "h": "970cdb5e",
+     "en": "You shall write the land in seven portions and bring it here to me, and I will cast lots for you here before the LORD our God."
+    },
+    {
+     "h": "4f26952e",
+     "en": "But the Levites have no portion in your midst, for the priesthood of the LORD is their inheritance. And Gad and Reuben and the half-tribe of Manasseh have received their inheritance beyond the Jordan on the east, which Moses the servant of the LORD gave them.\""
+    },
+    {
+     "h": "a9a0fa5e",
+     "en": "The men arose and went. Joshua commanded those who went to write the land, saying, \"Go and walk through the land and write it down, and return to me, and I will cast a lot for you here before the LORD at Shiloh.\""
+    },
+    {
+     "h": "58160e7d",
+     "en": "The men went and passed through the land and wrote it down by cities in seven portions in a book, and they came to Joshua at the camp at Shiloh."
+    },
+    {
+     "h": "a3fcfc04",
+     "en": "Joshua cast a lot for them at Shiloh before the LORD, and there Joshua divided the land among the Israelites according to their portions."
+    },
+    {
+     "h": "8b3f26bf",
+     "en": "The lot of the tribe of the sons of Benjamin came up by their clans, and the border of their lot went out between the sons of Judah and the sons of Joseph.",
+     "cmp": [
+      {
+       "w": "vaya'al hagoral",
+       "note": "「签上来了」是抽签的说法，就是这一支派被抽中了。便雅悯的地夹在北边的约瑟家和南边的犹大之间。",
+       "en": "\"The lot came up\" is how drawing a lot is described: this tribe was the one drawn. Benjamin's land lies between the house of Joseph in the north and Judah in the south."
+      }
+     ]
+    },
+    {
+     "h": "e0750bfb",
+     "en": "Their border on the north side was from the Jordan, and the border went up to the slope of Jericho on the north, and went up through the hill country westward, and its end was at the wilderness of Beth-aven."
+    },
+    {
+     "h": "75062a85",
+     "en": "And the border passed from there to Luz, to the slope of Luz on the south, which is Bethel. The border went down to Ataroth-addar, on the mountain that lies south of lower Beth-horon."
+    },
+    {
+     "h": "fdf6f947",
+     "en": "Then the border was drawn and turned on the sea side to the south, from the mountain that faces Beth-horon on the south, and its end was at Kiriath-baal, that is Kiriath-jearim, a city of the sons of Judah. This was the west side.",
+     "cmp": [
+      {
+       "w": "pe'at yam",
+       "note": "「海那一边」就是西边，因为大海（地中海）在这片地的西面。",
+       "en": "\"The sea side\" means the west, because the Great Sea (the Mediterranean) lies to the west of the land."
+      }
+     ]
+    },
+    {
+     "h": "63f355c7",
+     "en": "The south side began from the end of Kiriath-jearim, and the border went out westward and went out to the spring of the waters of Nephtoah."
+    },
+    {
+     "h": "32a9addc",
+     "en": "The border went down to the end of the mountain that faces the valley of the son of Hinnom, which is in the valley of Rephaim on the north, and it went down the valley of Hinnom, to the slope of the Jebusite on the south, and went down to En-rogel."
+    },
+    {
+     "h": "6b829605",
+     "en": "It was drawn on the north and went out to En-shemesh and went out to Geliloth, which is opposite the ascent of Adummim, and went down to the stone of Bohan son of Reuben."
+    },
+    {
+     "h": "b1410a4f",
+     "en": "And it passed on to the slope opposite the Arabah on the north and went down to the Arabah."
+    },
+    {
+     "h": "3ef25ed8",
+     "en": "The border passed on to the slope of Beth-hoglah on the north, and the end of the border was at the northern tongue of the Salt Sea, at the south end of the Jordan. This was the southern border."
+    },
+    {
+     "h": "920854ca",
+     "en": "The Jordan bounded it on the east side. This was the inheritance of the sons of Benjamin by their clans, with its borders all around."
+    },
+    {
+     "h": "8e5e037d",
+     "en": "The cities of the tribe of the sons of Benjamin by their clans were Jericho, Beth-hoglah, Emek-keziz,"
+    },
+    {
+     "h": "4a748b23",
+     "en": "Beth-arabah, Zemaraim, Bethel,"
+    },
+    {
+     "h": "eecc5308",
+     "en": "Avvim, Parah, Ophrah,"
+    },
+    {
+     "h": "0bd45ae0",
+     "en": "Chephar-ammoni, Ophni and Geba: twelve cities with their villages."
+    },
+    {
+     "h": "6784b1ba",
+     "en": "Gibeon, Ramah, Beeroth,"
+    },
+    {
+     "h": "9722a221",
+     "en": "Mizpeh, Chephirah, Mozah,"
+    },
+    {
+     "h": "b0df997b",
+     "en": "Rekem, Irpeel, Taralah,"
+    },
+    {
+     "h": "f212bf6f",
+     "en": "Zela, Haeleph, and the Jebusite, that is Jerusalem, Gibeath and Kiriath: fourteen cities with their villages. This was the inheritance of the sons of Benjamin by their clans.",
+     "cmp": [
+      {
+       "w": "hayevusi hi yerushalayim",
+       "note": "原文写的是「耶布斯人」，在这里用来指耶布斯人的城，说明它就是耶路撒冷。和合本把「洗拉以利弗」拆成两个名字，这样凑成十四座城；也有人读成一个地名。",
+       "en": "The Hebrew says \"the Jebusite,\" here standing for the Jebusites' city, and says it is Jerusalem. The Chinese Union Version splits \"Zela-haeleph\" into two names to reach fourteen cities; others read it as one place name."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 19 · The Other Six Tribes Receive Their Land",
+   "no": 19,
+   "intro": "Six tribes draw their lots in turn: Simeon, Zebulun, Issachar, Asher, Naphtali and Dan. The borders and towns of each are listed one by one. Last, the Israelites give Joshua the town he asked for, Timnath-serah, and the division of the land is complete.",
+   "verses": [
+    {
+     "h": "c1417435",
+     "en": "The second lot came out for Simeon, for the tribe of the sons of Simeon, by their clans, and their inheritance was in the midst of the inheritance of the sons of Judah."
+    },
+    {
+     "h": "98951dcd",
+     "en": "And they had in their inheritance Beer-sheba, Sheba, Moladah,"
+    },
+    {
+     "h": "400a04ad",
+     "en": "Hazar-shual, Balah, Ezem,"
+    },
+    {
+     "h": "f7e90e1a",
+     "en": "Eltolad, Bethul, Hormah,"
+    },
+    {
+     "h": "4662ca52",
+     "en": "Ziklag, Beth-marcaboth, Hazar-susah,"
+    },
+    {
+     "h": "7ad908d9",
+     "en": "Beth-lebaoth and Sharuhen: thirteen cities with their villages."
+    },
+    {
+     "h": "6b903fb5",
+     "en": "Ain, Rimmon, Ether and Ashan: four cities with their villages."
+    },
+    {
+     "h": "2aa1a2df",
+     "en": "And all the villages that were around these cities as far as Baalath-beer, Ramah of the Negev. This was the inheritance of the tribe of the sons of Simeon by their clans."
+    },
+    {
+     "h": "b507292a",
+     "en": "The inheritance of the sons of Simeon was taken from the portion of the sons of Judah, for the share of the sons of Judah was too much for them, and the sons of Simeon received an inheritance in the midst of theirs.",
+     "cmp": [
+      {
+       "w": "mechevel",
+       "note": "「份」字面是「绳」，就是量地用的绳子量出来的一段。",
+       "en": "The word for \"portion\" is literally \"rope,\" the stretch measured out with a surveyor's cord."
+      }
+     ]
+    },
+    {
+     "h": "4fe7e381",
+     "en": "The third lot came up for the sons of Zebulun by their clans, and the border of their inheritance reached as far as Sarid."
+    },
+    {
+     "h": "2815c66b",
+     "en": "Their border went up westward, to Maralah, and touched Dabbesheth, and touched the wadi that is before Jokneam."
+    },
+    {
+     "h": "e05958e8",
+     "en": "And it turned from Sarid eastward, toward the rising of the sun, to the border of Chisloth-tabor, and went out to Daberath and went up to Japhia."
+    },
+    {
+     "h": "b78e71cc",
+     "en": "From there it passed on eastward toward the sunrise to Gath-hepher, to Eth-kazin, and went out to Rimmon, extending to Neah.",
+     "cmp": [
+      {
+       "w": "rimmon hamtoar",
+       "note": "「延伸到」这个词也可以读成地名的一部分，整个名字是「临门梅脱」。和合本读成「临门延到尼亚」，这里照这个读法。",
+       "en": "The word for \"extending\" can also be read as part of the place name, \"Rimmon-methoar.\" The Chinese Union Version reads \"Rimmon stretching to Neah,\" and this translation follows it."
+      }
+     ]
+    },
+    {
+     "h": "d8787f0b",
+     "en": "The border turned around it on the north to Hannathon, and its end was the valley of Iphtah-el."
+    },
+    {
+     "h": "3ceb683f",
+     "en": "And Kattath, Nahalal, Shimron, Idalah and Bethlehem: twelve cities with their villages.",
+     "cmp": [
+      {
+       "w": "beit lachem",
+       "note": "这个伯利恒在北方，和犹大地那座有名的伯利恒不是同一座，一般这样理解。",
+       "en": "This Bethlehem is in the north and is generally understood to be a different town from the well-known Bethlehem in Judah."
+      },
+      {
+       "w": "shtem-esre",
+       "note": "原文写「十二座城」，这一段列出来的名字却不是十二个。原文没有解释，照原文写。",
+       "en": "The text says \"twelve cities,\" but the names listed in this section do not add up to twelve. The text gives no explanation; the translation follows it as it stands."
+      }
+     ]
+    },
+    {
+     "h": "e4dfa58f",
+     "en": "This was the inheritance of the sons of Zebulun by their clans: these cities with their villages."
+    },
+    {
+     "h": "731f2ed7",
+     "en": "The fourth lot came out for Issachar, for the sons of Issachar by their clans."
+    },
+    {
+     "h": "cf0d0d0d",
+     "en": "Their border included Jezreel, Chesulloth, Shunem,"
+    },
+    {
+     "h": "aec6ced9",
+     "en": "Hapharaim, Shion, Anaharath,"
+    },
+    {
+     "h": "9f4fcaeb",
+     "en": "Rabbith, Kishion, Ebez,"
+    },
+    {
+     "h": "a46f5333",
+     "en": "and Remeth, and En-gannim, and En-haddah, and Beth-pazzez."
+    },
+    {
+     "h": "746ccc07",
+     "en": "The border touched Tabor, Shahazumah and Beth-shemesh, and its end was the Jordan: sixteen cities with their villages."
+    },
+    {
+     "h": "1af221d9",
+     "en": "This was the inheritance of the tribe of the sons of Issachar by their clans: the cities with their villages."
+    },
+    {
+     "h": "a918fbe4",
+     "en": "The fifth lot came out for the tribe of the sons of Asher by their clans."
+    },
+    {
+     "h": "415f76c3",
+     "en": "Their border included Helkath, Hali, Beten, Achshaph,"
+    },
+    {
+     "h": "e7b85646",
+     "en": "Allammelech, Amad and Mishal; it touched Carmel on the west and Shihor-libnath."
+    },
+    {
+     "h": "f0c72ca5",
+     "en": "It turned toward the sunrise to Beth-dagon and touched Zebulun and the valley of Iphtah-el on the north, Beth-emek and Neiel, and went out to Cabul on the left,",
+     "cmp": [
+      {
+       "w": "mi-s'mol",
+       "note": "「左边」是古人定方向的说法：面向东方，左手是北，右手是南。",
+       "en": "\"On the left\" follows the old way of giving directions: facing east, the left hand is north and the right hand is south."
+      }
+     ]
+    },
+    {
+     "h": "acb1540a",
+     "en": "and Ebron, Rehob, Hammon and Kanah, as far as Sidon the great."
+    },
+    {
+     "h": "805aba1a",
+     "en": "The border turned to Ramah, as far as the fortified city of Tyre; the border turned to Hosah, and its end was at the sea, from the region of Achzib,",
+     "cmp": [
+      {
+       "w": "mechevel achziva",
+       "note": "最后一个短语可以读成「从亚革悉一带起」，也可以读成「在亚革悉一带」。这里取后一种。",
+       "en": "The last phrase can be read \"from the region of Achzib\" or \"in the region of Achzib.\" The second is used here."
+      }
+     ]
+    },
+    {
+     "h": "a8e359a0",
+     "en": "and Ummah, Aphek and Rehob: twenty-two cities with their villages.",
+     "cmp": [
+      {
+       "w": "esrim ushtayim",
+       "note": "原文写「二十二座城」，列出来的名字数目对不上。原文没有解释，照原文写。",
+       "en": "The text says \"twenty-two cities,\" but the names listed do not match that number. The text gives no explanation; the translation follows it as it stands."
+      }
+     ]
+    },
+    {
+     "h": "6af691ea",
+     "en": "This was the inheritance of the tribe of the sons of Asher by their clans: these cities with their villages."
+    },
+    {
+     "h": "cf549aba",
+     "en": "The sixth lot came out for the sons of Naphtali, for the sons of Naphtali by their clans."
+    },
+    {
+     "h": "0ec6ae77",
+     "en": "Their border was from Heleph, from the oak in Zaanannim, and Adami-nekeb and Jabneel, as far as Lakkum, and its end was the Jordan."
+    },
+    {
+     "h": "30640acd",
+     "en": "The border turned westward to Aznoth-tabor and went out from there to Hukkok, and touched Zebulun on the south and touched Asher on the west, and Judah at the Jordan toward the sunrise.",
+     "cmp": [
+      {
+       "w": "uvihudah hayarden",
+       "note": "这里的「犹大」指的是什么不清楚：犹大支派的地离这里很远。有人读成靠近约旦河的一处地方，有人认为文字有传抄的问题。这里照字面写。",
+       "en": "What \"Judah\" refers to here is unclear, since the tribe of Judah lies far to the south. Some read a place near the Jordan, others suspect a problem in the copying of the text. It is rendered literally."
+      }
+     ]
+    },
+    {
+     "h": "972d2ef9",
+     "en": "The fortified cities were Ziddim, Zer, Hammath, Rakkath, Chinnereth,"
+    },
+    {
+     "h": "e3c088bc",
+     "en": "Adamah, Ramah, Hazor,"
+    },
+    {
+     "h": "c88a645e",
+     "en": "Kedesh, Edrei, En-hazor,"
+    },
+    {
+     "h": "9a8e158b",
+     "en": "Yiron, Migdal-el, Horem, Beth-anath and Beth-shemesh: nineteen cities with their villages.",
+     "cmp": [
+      {
+       "w": "tish'a-esreh",
+       "note": "原文说「十九座城」，名单里一共只有十六个名字。数目和名单对不上，这里照原文写，没有补。",
+       "en": "The text says nineteen cities, but the list gives only sixteen names. The number is translated as written and nothing has been added."
+      }
+     ]
+    },
+    {
+     "h": "5999bcd7",
+     "en": "This was the inheritance of the tribe of the sons of Naphtali by their clans: the cities with their villages."
+    },
+    {
+     "h": "1cf20472",
+     "en": "The seventh lot came out for the tribe of the sons of Dan by their clans."
+    },
+    {
+     "h": "8011d597",
+     "en": "The border of their inheritance included Zorah, Eshtaol, Ir-shemesh,"
+    },
+    {
+     "h": "fcc7082b",
+     "en": "Shaalabbin, Aijalon, Ithlah,"
+    },
+    {
+     "h": "e269a326",
+     "en": "Elon, Timnah, Ekron,"
+    },
+    {
+     "h": "dfc143ce",
+     "en": "Eltekeh, Gibbethon, Baalath,"
+    },
+    {
+     "h": "7331d149",
+     "en": "Jehud, Bene-berak, Gath-rimmon,"
+    },
+    {
+     "h": "8d294881",
+     "en": "Me-jarkon and Rakkon, with the border opposite Joppa."
+    },
+    {
+     "h": "0da2a540",
+     "en": "The border of the sons of Dan went out beyond them. The sons of Dan went up and fought against Leshem and captured it and struck it with the edge of the sword and took possession of it and lived in it, and they called Leshem Dan, after the name of Dan their father.",
+     "cmp": [
+      {
+       "w": "vayetze gvul",
+       "note": "这一节的头一句有两种读法：一是他们的地界向外扩出去，二是原来分到的地从他们手里丢了。后面的话（上去攻打别的城）两种读法都说得通。这里取前一种。",
+       "en": "The first clause can be read two ways: their territory extended outward, or their territory slipped away from them. What follows, going up to fight another city, fits either. The first is used here."
+      }
+     ]
+    },
+    {
+     "h": "86b8f65f",
+     "en": "This was the inheritance of the tribe of the sons of Dan by their clans: these cities with their villages."
+    },
+    {
+     "h": "cc08503a",
+     "en": "When they had finished distributing the land as inheritance by its borders, the Israelites gave an inheritance among them to Joshua son of Nun."
+    },
+    {
+     "h": "263ad4c0",
+     "en": "According to the word of the LORD they gave him the city that he asked for, Timnath-serah in the hill country of Ephraim. And he built the city and lived in it."
+    },
+    {
+     "h": "331a34ac",
+     "en": "These are the inheritances that Eleazar the priest and Joshua son of Nun and the heads of the fathers' houses of the tribes of the Israelites distributed by lot at Shiloh before the LORD, at the entrance of the tent of meeting. So they finished dividing the land.",
+     "cmp": [
+      {
+       "w": "rashei ha'avot",
+       "note": "「父家」是同一个祖先传下来的大家族；每个支派分成几个这样的大家族，各有一位首领。",
+       "en": "A \"father's house\" is a large family descended from one ancestor; each tribe was made up of several, each with its head."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 20 · The Six Cities of Refuge",
+   "no": 20,
+   "intro": "The LORD tells Joshua to set apart the cities of refuge that Moses spoke of: six in all, on both sides of the Jordan. A person who killed by accident can flee to one and is safe from the avenger of blood, and stays there until he has stood trial and the high priest of that time has died.",
+   "verses": [
+    {
+     "h": "b7688973",
+     "en": "The LORD spoke to Joshua, saying,"
+    },
+    {
+     "h": "38279793",
+     "en": "\"Speak to the Israelites, saying, 'Appoint for yourselves the cities of refuge of which I spoke to you through Moses,"
+    },
+    {
+     "h": "35040f41",
+     "en": "so that the killer who strikes a person by mistake, without knowing, may flee there. They shall be for you a refuge from the avenger of blood.",
+     "cmp": [
+      {
+       "w": "rotze'ach makkeh nefesh bishgagah",
+       "note": "「凶手」这个词平常也用在故意杀人的人身上；这一节用「出于过失」「事先不知道」两个说法，限定指的是失手打死人的人。",
+       "en": "The word for \"killer\" is also used of those who murder on purpose; this verse limits it with \"by mistake\" and \"without knowing,\" so it means a person who killed by accident."
+      }
+     ]
+    },
+    {
+     "h": "eebc6585",
+     "en": "He shall flee to one of these cities and stand at the entrance of the gate of the city and state his case in the hearing of the elders of that city, and they shall gather him into the city to them and give him a place, and he shall dwell among them."
+    },
+    {
+     "h": "a73e56a5",
+     "en": "And if the avenger of blood pursues him, they shall not hand the killer over into his hand, because he struck his neighbor without knowing and did not hate him in time past."
+    },
+    {
+     "h": "11d7cad6",
+     "en": "He shall dwell in that city until he stands before the congregation for judgment, until the death of the high priest who is in those days. Then the killer may return and come to his own city and his own house, to the city from which he fled.'\"",
+     "cmp": [
+      {
+       "w": "mot hakohen hagadol",
+       "note": "大祭司死了才能回家，这条规定也见于《民数记》第 35 章。经文没有说为什么要等到那时。",
+       "en": "The rule that he may go home only at the high priest's death is also in Numbers 35. The text does not say why the wait lasts until then."
+      }
+     ]
+    },
+    {
+     "h": "2d077637",
+     "en": "So they set apart Kedesh in Galilee in the hill country of Naphtali, and Shechem in the hill country of Ephraim, and Kiriath-arba, that is Hebron, in the hill country of Judah.",
+     "cmp": [
+      {
+       "w": "vayakdishu et kedesh",
+       "note": "「分别出来」和「基低斯」是同一个字根（「分别为圣」的意思），读起来是一个文字游戏：他们把「基低斯」分别出来。",
+       "en": "\"Set apart\" and \"Kedesh\" come from the same root (to be holy, set apart), which makes a play on words: they \"set apart Kedesh.\""
+      }
+     ]
+    },
+    {
+     "h": "4759eea1",
+     "en": "And beyond the Jordan at Jericho, eastward, they gave Bezer in the wilderness on the tableland, from the tribe of Reuben, and Ramoth in Gilead, from the tribe of Gad, and Golan in Bashan, from the tribe of Manasseh."
+    },
+    {
+     "h": "7c3785c7",
+     "en": "These were the cities appointed for all the Israelites and for the stranger who lives among them, so that anyone who strikes a person by mistake may flee there and not die by the hand of the avenger of blood until he stands before the congregation."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 21 · The Forty-Eight Cities of the Levites",
+   "no": 21,
+   "intro": "The Levites, who received no tribal land, ask for the towns Moses had spoken of. The Israelites give them forty-eight towns with pasturelands out of the other tribes' land, and the chapter ends by saying that not one of the LORD's good promises failed.",
+   "verses": [
+    {
+     "h": "dc5be7cf",
+     "en": "The heads of the fathers' houses of the Levites approached Eleazar the priest and Joshua son of Nun and the heads of the fathers' houses of the tribes of the Israelites",
+     "cmp": [
+      {
+       "w": "rashei avot",
+       "note": "「父家」是同一个祖先传下来的大家族。利未支派分成几个这样的大家族，各有一位首领。",
+       "en": "A \"father's house\" is a large family descended from one ancestor. The tribe of Levi was made up of several, each with its head."
+      }
+     ]
+    },
+    {
+     "h": "97a5dad2",
+     "en": "and said to them at Shiloh in the land of Canaan, \"The LORD commanded through Moses that we be given cities to live in, with their pasturelands for our livestock.\""
+    },
+    {
+     "h": "93e10f68",
+     "en": "So the Israelites gave the Levites from their inheritance, according to the word of the LORD, these cities and their pasturelands."
+    },
+    {
+     "h": "49689681",
+     "en": "The lot came out for the clans of the Kohathites. And to the sons of Aaron the priest, from among the Levites, there came by lot from the tribe of Judah and from the tribe of Simeon and from the tribe of Benjamin thirteen cities."
+    },
+    {
+     "h": "5b65e17f",
+     "en": "And to the rest of the sons of Kohath there came by lot, from the clans of the tribe of Ephraim and from the tribe of Dan and from the half-tribe of Manasseh, ten cities."
+    },
+    {
+     "h": "fb561580",
+     "en": "And to the sons of Gershon, from the clans of the tribe of Issachar and from the tribe of Asher and from the tribe of Naphtali and from the half-tribe of Manasseh in Bashan, by lot, thirteen cities."
+    },
+    {
+     "h": "d3dbb135",
+     "en": "To the sons of Merari by their clans, from the tribe of Reuben and from the tribe of Gad and from the tribe of Zebulun, twelve cities."
+    },
+    {
+     "h": "b1356590",
+     "en": "The Israelites gave the Levites these cities and their pasturelands by lot, as the LORD had commanded through Moses."
+    },
+    {
+     "h": "ea957776",
+     "en": "They gave from the tribe of the sons of Judah and from the tribe of the sons of Simeon these cities, which are called by name,",
+     "cmp": [
+      {
+       "w": "asher yikra",
+       "note": "和合本没有给这一节单独编号，把它并进了第 10 节。这一节只是引出后面的名单：下面要一个一个点出城名。",
+       "en": "The Chinese Union Version has no separate number for this verse and joins it to verse 10. It only introduces the list that follows, naming the cities one by one."
+      }
+     ]
+    },
+    {
+     "h": "22f29bac",
+     "en": "and they were for the sons of Aaron, of the clans of the Kohathites, of the sons of Levi, for theirs was the first lot."
+    },
+    {
+     "h": "7a3f230d",
+     "en": "They gave them Kiriath-arba, the father of Anak, that is Hebron, in the hill country of Judah, and the pasturelands around it,"
+    },
+    {
+     "h": "9c3b44b1",
+     "en": "but the fields of the city and its villages they gave to Caleb son of Jephunneh as his possession."
+    },
+    {
+     "h": "b4bac546",
+     "en": "To the sons of Aaron the priest they gave Hebron, the city of refuge for the killer, and its pasturelands, and Libnah and its pasturelands,"
+    },
+    {
+     "h": "3ba8fbe1",
+     "en": "Jattir and its pasturelands, and Eshtemoa and its pasturelands,"
+    },
+    {
+     "h": "c7594774",
+     "en": "Holon and its pasturelands, and Debir and its pasturelands,"
+    },
+    {
+     "h": "f7cf44fe",
+     "en": "Ain and its pasturelands, Juttah and its pasturelands, and Beth-shemesh and its pasturelands: nine cities from these two tribes."
+    },
+    {
+     "h": "2d1a6e4e",
+     "en": "And from the tribe of Benjamin: Gibeon and its pasturelands, Geba and its pasturelands,"
+    },
+    {
+     "h": "9e849be4",
+     "en": "Anathoth and its pasturelands and Almon and its pasturelands: four cities."
+    },
+    {
+     "h": "95759dc9",
+     "en": "All the cities of the sons of Aaron, the priests, were thirteen cities with their pasturelands."
+    },
+    {
+     "h": "a3634afb",
+     "en": "And to the clans of the sons of Kohath, the Levites who were left of the sons of Kohath, the cities of their lot were from the tribe of Ephraim."
+    },
+    {
+     "h": "378133c4",
+     "en": "They gave them Shechem, the city of refuge for the killer, and its pasturelands, in the hill country of Ephraim, and Gezer and its pasturelands,"
+    },
+    {
+     "h": "a191ed8c",
+     "en": "Kibzaim and its pasturelands and Beth-horon and its pasturelands: four cities."
+    },
+    {
+     "h": "09857396",
+     "en": "And from the tribe of Dan: Eltekeh and its pasturelands, Gibbethon and its pasturelands,"
+    },
+    {
+     "h": "5c89e636",
+     "en": "Aijalon and its pasturelands and Gath-rimmon and its pasturelands: four cities."
+    },
+    {
+     "h": "ff0d5838",
+     "en": "And from the half-tribe of Manasseh: Taanach and its pasturelands and Gath-rimmon and its pasturelands: two cities.",
+     "cmp": [
+      {
+       "w": "gat rimmon",
+       "note": "「迦特临门」在上一节从但支派分出的城里已经出现过，这里原文又写了一次。《历代志上》第 6 章里对应的名单，这两座城写的是另外两个名字。",
+       "en": "\"Gath-rimmon\" has already appeared in the previous verse among the cities from Dan, and the Hebrew repeats it here. The matching list in 1 Chronicles 6 gives names of two other cities at this point."
+      }
+     ]
+    },
+    {
+     "h": "e10d12a6",
+     "en": "All the cities of the rest of the clans of the sons of Kohath were ten cities with their pasturelands."
+    },
+    {
+     "h": "c4e7044e",
+     "en": "And to the sons of Gershon, of the clans of the Levites, from the half-tribe of Manasseh, they gave Golan in Bashan, the city of refuge for the killer, and its pasturelands, and Be-eshterah and its pasturelands: two cities."
+    },
+    {
+     "h": "289648d8",
+     "en": "And from the tribe of Issachar: Kishion and its pasturelands, Daberath and its pasturelands,"
+    },
+    {
+     "h": "04afe7ae",
+     "en": "Jarmuth and its pasturelands and En-gannim and its pasturelands: four cities."
+    },
+    {
+     "h": "6771694f",
+     "en": "And from the tribe of Asher: Mishal and its pasturelands, Abdon and its pasturelands,"
+    },
+    {
+     "h": "bde98498",
+     "en": "Helkath and its pasturelands and Rehob and its pasturelands: four cities."
+    },
+    {
+     "h": "b1bcaf5e",
+     "en": "And from the tribe of Naphtali: Kedesh in Galilee, the city of refuge for the killer, and its pasturelands, and Hammoth-dor and its pasturelands, and Kartan and its pasturelands: three cities."
+    },
+    {
+     "h": "abe755e5",
+     "en": "All the cities of the Gershonites by their clans were thirteen cities with their pasturelands."
+    },
+    {
+     "h": "53ff1486",
+     "en": "And to the clans of the sons of Merari, the Levites who were left, from the tribe of Zebulun: Jokneam and its pasturelands, Kartah and its pasturelands,"
+    },
+    {
+     "h": "31d660e3",
+     "en": "Dimnah and its pasturelands and Nahalal and its pasturelands: four cities."
+    },
+    {
+     "h": "023704c0",
+     "en": "And from the tribe of Reuben: Bezer and its pasturelands, Jahaz and its pasturelands,"
+    },
+    {
+     "h": "1f263e85",
+     "en": "Kedemoth and its pasturelands and Mephaath and its pasturelands: four cities."
+    },
+    {
+     "h": "f898e9df",
+     "en": "And from the tribe of Gad: Ramoth in Gilead, the city of refuge for the killer, and its pasturelands, and Mahanaim and its pasturelands,"
+    },
+    {
+     "h": "7d960994",
+     "en": "Heshbon and its pasturelands and Jazer and its pasturelands: four cities in all."
+    },
+    {
+     "h": "3f77728c",
+     "en": "All these cities went to the sons of Merari by their clans, who were the rest of the clans of the Levites, and their lot was twelve cities."
+    },
+    {
+     "h": "2673983b",
+     "en": "All the cities of the Levites within the possession of the Israelites were forty-eight cities with their pasturelands."
+    },
+    {
+     "h": "e107fa28",
+     "en": "Each of these cities had its pasturelands around it; so it was with all these cities."
+    },
+    {
+     "h": "043b7886",
+     "en": "So the LORD gave to Israel all the land that he had sworn to give to their fathers, and they took possession of it and lived in it."
+    },
+    {
+     "h": "c4101a41",
+     "en": "And the LORD gave them rest all around, according to all that he had sworn to their fathers. Not one of all their enemies stood before them; the LORD gave all their enemies into their hand."
+    },
+    {
+     "h": "9feb9ac8",
+     "en": "Not one word of all the good words that the LORD had spoken to the house of Israel failed; all came to pass."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 22 · The Altar by the Jordan",
+   "no": 22,
+   "intro": "Reuben, Gad and half of Manasseh return to their land east of the Jordan and build a great altar by the river. The other Israelites take it for rebellion against the LORD and gather for war, but first send Phinehas and ten leaders to ask. The eastern tribes explain that the altar is a witness, not a place for sacrifice, and everyone is satisfied.",
+   "verses": [
+    {
+     "h": "54a38d3c",
+     "en": "Then Joshua summoned the Reubenites and the Gadites and the half-tribe of Manasseh",
+     "cmp": [
+      {
+       "w": "az yikra",
+       "note": "这三个支派的地在约旦河东边（见第 4 节）。他们这时是在约旦河西边的示罗，和其余的以色列人在一起。",
+       "en": "These three tribes hold land east of the Jordan. As verse 4 shows, they crossed over to help the other tribes take the land west of it, and now the fighting is over."
+      }
+     ]
+    },
+    {
+     "h": "52d24f3a",
+     "en": "and said to them, \"You have kept all that Moses the servant of the LORD commanded you, and you have listened to my voice in all that I commanded you."
+    },
+    {
+     "h": "92abd642",
+     "en": "For many days, to this day, you have not left your brothers, and you have kept the charge of the commandment of the LORD your God."
+    },
+    {
+     "h": "a0598064",
+     "en": "And now the LORD your God has given rest to your brothers, as he spoke to them. Now turn and go to your tents, to the land of your possession that Moses the servant of the LORD gave you beyond the Jordan.",
+     "cmp": [
+      {
+       "w": "ohalekhem",
+       "note": "「帐棚」是说家：以色列人原来住帐棚，后来「回帐棚」成了回家的说法。",
+       "en": "\"Tents\" stands for home: the Israelites once lived in tents, and \"to your tents\" became a way of saying \"home.\""
+      }
+     ]
+    },
+    {
+     "h": "505ffdfe",
+     "en": "Only take great care to do the commandment and the law that Moses the servant of the LORD commanded you: to love the LORD your God, and to walk in all his ways, and to keep his commandments, and to cling to him, and to serve him with all your heart and with all your soul.\""
+    },
+    {
+     "h": "d96a558d",
+     "en": "So Joshua blessed them and sent them away, and they went to their tents."
+    },
+    {
+     "h": "c333220e",
+     "en": "To the one half of the tribe of Manasseh Moses had given land in Bashan, and to the other half Joshua gave land among their brothers west of the Jordan. And also when Joshua sent them to their tents he blessed them,"
+    },
+    {
+     "h": "68484918",
+     "en": "and he said to them, \"Return to your tents with great wealth, with very many cattle, with silver and gold and bronze and iron, and with very many garments. Divide the spoil of your enemies with your brothers.\""
+    },
+    {
+     "h": "b3a38795",
+     "en": "So the sons of Reuben and the sons of Gad and the half-tribe of Manasseh turned and went from the Israelites, from Shiloh, which is in the land of Canaan, to go to the land of Gilead, to the land of their possession, which they had taken possession of according to the word of the LORD through Moses."
+    },
+    {
+     "h": "8ce4be27",
+     "en": "They came to the region of the Jordan, which is in the land of Canaan, and the sons of Reuben and the sons of Gad and the half-tribe of Manasseh built there an altar by the Jordan, a great altar to look at.",
+     "cmp": [
+      {
+       "w": "geliloth hayarden",
+       "note": "「基利绿」字面是「一圈一圈的地方」，在这里可以读成一处地名，也可以读成「约旦河一带」。这座坛在河的哪一边，经文没有说清。",
+       "en": "\"Geliloth\" literally means \"circles\" or \"districts\" and can be read as a place name or as \"the region of the Jordan.\" The text does not make clear on which side of the river the altar stood."
+      }
+     ]
+    },
+    {
+     "h": "22c4abb7",
+     "en": "The Israelites heard it said, \"Look, the sons of Reuben and the sons of Gad and the half-tribe of Manasseh have built the altar facing the land of Canaan, at the region of the Jordan, on the side of the Israelites.\""
+    },
+    {
+     "h": "5294225f",
+     "en": "When the Israelites heard it, the whole congregation of the Israelites assembled at Shiloh to go up against them for war."
+    },
+    {
+     "h": "3e9f5824",
+     "en": "And the Israelites sent to the sons of Reuben and the sons of Gad and the half-tribe of Manasseh, to the land of Gilead, Phinehas son of Eleazar the priest,"
+    },
+    {
+     "h": "623dc875",
+     "en": "and ten leaders with him, one leader for each father's house of all the tribes of Israel, and each was the head of their fathers' house among the thousands of Israel.",
+     "cmp": [
+      {
+       "w": "alfei yisrael",
+       "note": "「千」是支派下面一个大分支的叫法（字面是「一千」）。有人认为它原来指能出一千人上阵的族群，有人认为只是个单位的名称。",
+       "en": "The \"thousands\" are large divisions within a tribe (literally \"a thousand\"). Some think the word first meant a group able to field a thousand fighters; others think it is simply the name of a unit."
+      }
+     ]
+    },
+    {
+     "h": "e651ff21",
+     "en": "They came to the sons of Reuben and the sons of Gad and the half-tribe of Manasseh, to the land of Gilead, and spoke with them, saying,"
+    },
+    {
+     "h": "3c34f368",
+     "en": "\"Thus says the whole congregation of the LORD: 'What is this breach of faith that you have committed against the God of Israel, to turn away today from following the LORD by building for yourselves an altar, to rebel today against the LORD?",
+     "cmp": [
+      {
+       "w": "ma'al",
+       "note": "「背信」是对约的另一方不忠实。在圣经里，这个词常用来说人对上帝不忠，或拿了不该拿的东西。",
+       "en": "\"Breach of faith\" means unfaithfulness toward the other party in a covenant. In the Bible it is often used of acting unfaithfully toward God, or of taking what should not be taken."
+      }
+     ]
+    },
+    {
+     "h": "834d60b6",
+     "en": "Is the iniquity of Peor too little for us, from which we have not cleansed ourselves to this day, though there was a plague on the congregation of the LORD?",
+     "cmp": [
+      {
+       "w": "avon pe'or",
+       "note": "毗珥的事记在《民数记》第 25 章：以色列人在摩押境内的毗珥，跟着当地的神，随后有瘟疫发生。",
+       "en": "The affair of Peor is told in Numbers 25: the Israelites at Peor in Moab joined in the worship of the local god, and a plague followed."
+      }
+     ]
+    },
+    {
+     "h": "af4bde0b",
+     "en": "And you, you turn away today from following the LORD! If you rebel today against the LORD, tomorrow he will be angry with the whole congregation of Israel."
+    },
+    {
+     "h": "b7abb1cc",
+     "en": "But if the land of your possession is unclean, cross over to the land of the possession of the LORD, where the tabernacle of the LORD stands, and take possession among us. Only do not rebel against the LORD, and do not rebel against us, by building for yourselves an altar besides the altar of the LORD our God."
+    },
+    {
+     "h": "f761cd0b",
+     "en": "Did not Achan son of Zerah commit a breach of faith in the matter of the devoted things, and wrath fell on the whole congregation of Israel? And he was one man; he did not perish alone for his iniquity.'\"",
+     "cmp": [
+      {
+       "w": "achan ben zerach",
+       "note": "亚干的事记在《约书亚记》第 7 章：耶利哥城里该归给上帝的东西被他偷拿，以色列人因此在艾城打了败仗，他和家人被处死。",
+       "en": "Achan's story is in Joshua 7: he took things from Jericho that had been set aside for God, Israel was defeated at Ai because of it, and he and his household were put to death."
+      }
+     ]
+    },
+    {
+     "h": "60618689",
+     "en": "Then the sons of Reuben and the sons of Gad and the half-tribe of Manasseh answered and spoke to the heads of the thousands of Israel,"
+    },
+    {
+     "h": "6c7b8988",
+     "en": "\"The Mighty One, God, the LORD! The Mighty One, God, the LORD! He knows, and Israel shall know: if it was in rebellion or in breach of faith against the LORD, do not save us this day!",
+     "cmp": [
+      {
+       "w": "el elohim yhwh",
+       "note": "这里一连用了三个称呼：「伊勒」是「大能者」，「伊罗兴」是「上帝」，再加上名字「耶和华」。整句说了两遍，是郑重起誓的口气。",
+       "en": "Three titles come together here: El (\"the Mighty One\"), Elohim (\"God\") and the name the LORD. Saying it twice gives the tone of a solemn oath."
+      }
+     ]
+    },
+    {
+     "h": "0a618d2d",
+     "en": "If we built an altar for ourselves to turn away from following the LORD, or to offer burnt offering or grain offering on it, or to make peace offerings on it, may the LORD himself call us to account.",
+     "cmp": [
+      {
+       "w": "olah u-minchah u-shelamim",
+       "note": "素祭是用面粉做的祭，平安祭是献上之后由献祭的人分吃祭肉的祭。",
+       "en": "A grain offering is made of flour; a peace offering is one whose meat the worshiper shares in eating after it is offered."
+      }
+     ]
+    },
+    {
+     "h": "7e0c705d",
+     "en": "No! We did this out of concern, for a reason. We said that tomorrow your children might say to our children, 'What have you to do with the LORD, the God of Israel?"
+    },
+    {
+     "h": "0046d492",
+     "en": "The LORD has made the Jordan a border between us and you, sons of Reuben and sons of Gad; you have no portion in the LORD.' And so your children would make our children stop fearing the LORD.",
+     "cmp": [
+      {
+       "w": "cheleq",
+       "note": "「份」是分到的一份产业、一份权利。说你们在耶和华那里没有份，意思是你们不算耶和华的人。这句话在 27 节又出现一次。",
+       "en": "A \"portion\" is an allotted share or a right. To say you have no portion in the LORD means you do not belong to the LORD's people. The same words come again in verse 27."
+      }
+     ]
+    },
+    {
+     "h": "a39a409b",
+     "en": "So we said, 'Let us now act and build the altar, not for burnt offering and not for sacrifice,'"
+    },
+    {
+     "h": "317c902b",
+     "en": "for it is a witness between us and you and between the generations after us, that we do the service of the LORD before him with our burnt offerings and our sacrifices and our peace offerings. Then your children will not say to our children tomorrow, 'You have no portion in the LORD.'"
+    },
+    {
+     "h": "17c8e105",
+     "en": "And we said, if they should speak so to us or to our generations tomorrow, we shall say, 'See the copy of the altar of the LORD, which our fathers made, not for burnt offering and not for sacrifice, but it is a witness between us and you.'"
+    },
+    {
+     "h": "051edc36",
+     "en": "Far be it from us to rebel against the LORD and to turn away today from following the LORD by building an altar for burnt offering, for grain offering or for sacrifice, besides the altar of the LORD our God that stands before his tabernacle!\""
+    },
+    {
+     "h": "bf1bc97d",
+     "en": "When Phinehas the priest and the leaders of the congregation, the heads of the thousands of Israel who were with him, heard the words that the sons of Reuben and the sons of Gad and the sons of Manasseh spoke, it was good in their eyes."
+    },
+    {
+     "h": "714e612a",
+     "en": "Phinehas son of Eleazar the priest said to the sons of Reuben and the sons of Gad and the sons of Manasseh, \"Today we know that the LORD is in our midst, because you have not committed this breach of faith against the LORD. Now you have delivered the Israelites from the hand of the LORD.\""
+    },
+    {
+     "h": "e5d6c98e",
+     "en": "Then Phinehas son of Eleazar the priest and the leaders returned from the sons of Reuben and from the sons of Gad, from the land of Gilead to the land of Canaan, to the Israelites, and brought them word."
+    },
+    {
+     "h": "dea4f62c",
+     "en": "The matter was good in the eyes of the Israelites, and the Israelites blessed God, and they spoke no more of going up against them for war to destroy the land in which the sons of Reuben and the sons of Gad lived."
+    },
+    {
+     "h": "f64dc728",
+     "en": "The sons of Reuben and the sons of Gad called the altar, \"For it is a witness between us that the LORD is God.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 23 · Joshua's Charge in His Old Age",
+   "no": 23,
+   "intro": "Joshua, now very old, calls the elders and leaders of Israel together. He reminds them that every good thing the LORD promised has come true, and warns them to keep the law of Moses and not to mix with the nations that remain, or the evil the LORD has also spoken of will come upon them.",
+   "verses": [
+    {
+     "h": "e2110831",
+     "en": "A long time after the LORD had given rest to Israel from all their enemies around them, Joshua was old, advanced in days."
+    },
+    {
+     "h": "efd6f709",
+     "en": "Joshua summoned all Israel, their elders and their heads and their judges and their officers, and said to them, \"I am old, advanced in days."
+    },
+    {
+     "h": "9da4d6cf",
+     "en": "You have seen all that the LORD your God has done to all these nations because of you, for it is the LORD your God who has fought for you."
+    },
+    {
+     "h": "4eec2ebc",
+     "en": "See, I have allotted to you as an inheritance for your tribes these nations that remain, along with all the nations that I have cut off, from the Jordan to the Great Sea at the going down of the sun.",
+     "cmp": [
+      {
+       "w": "hipalti lachem benachalah",
+       "note": "「抽签分给」字面是「使它落下」，指签落在哪一支派，那一块地就归谁。「产业」是分到手、世代相传的土地。约书亚说的是他已经抽签分出去的地，包括还没有占下来的。",
+       "en": "The verb for \"allotted\" literally means \"made to fall,\" as a lot falls to a tribe. An \"inheritance\" is land handed down in a family. Joshua speaks of land he has already assigned by lot, including land not yet taken."
+      }
+     ]
+    },
+    {
+     "h": "984b0bee",
+     "en": "The LORD your God himself will thrust them out from before you and drive them from your sight, and you shall take possession of their land, as the LORD your God promised you."
+    },
+    {
+     "h": "18fe3d26",
+     "en": "Therefore be very strong to keep and to do all that is written in the book of the law of Moses, turning aside from it neither to the right nor to the left,"
+    },
+    {
+     "h": "c0886b05",
+     "en": "so that you do not mix with these nations that remain among you, and do not mention the name of their gods or make anyone swear by them, and do not serve them or bow down to them,"
+    },
+    {
+     "h": "71b68a76",
+     "en": "but cling to the LORD your God, as you have done to this day.",
+     "cmp": [
+      {
+       "w": "tidbaku",
+       "note": "「紧紧靠着」这个词在第 12 节又出现了：靠着耶和华，或是靠着剩下的民族，是这一章要人选的路。",
+       "en": "The word \"cling\" returns in verse 12: clinging to the LORD or clinging to the nations that remain is the choice this chapter sets out."
+      }
+     ]
+    },
+    {
+     "h": "d8ebe33b",
+     "en": "For the LORD has driven out from before you great and strong nations, and as for you, no one has stood before you to this day."
+    },
+    {
+     "h": "bdec7657",
+     "en": "One man of you puts a thousand to flight, for the LORD your God is the one who fights for you, as he promised you."
+    },
+    {
+     "h": "9e850819",
+     "en": "Take good care, then, for your own lives, to love the LORD your God."
+    },
+    {
+     "h": "da10a3ab",
+     "en": "For if you turn back and cling to the remnant of these nations that remain among you, and intermarry with them, and go in to them and they to you,",
+     "cmp": [
+      {
+       "w": "shov tashuvu",
+       "note": "「转过身去」是离开原来走的路。上下文是离开耶和华，所以这里译成转身离开他。",
+       "en": "\"Turn back\" means to leave the path one was on. The context is turning away from the LORD, so it is rendered \"turn away\" from him."
+      }
+     ]
+    },
+    {
+     "h": "b5ccd081",
+     "en": "know for certain that the LORD your God will no longer drive these nations out from before you, but they shall be a snare and a trap for you, a whip on your sides and thorns in your eyes, until you perish from this good land that the LORD your God has given you."
+    },
+    {
+     "h": "1669f056",
+     "en": "And now I am going the way of all the earth, and you know with all your heart and all your soul that not one word has failed of all the good words that the LORD your God spoke concerning you; all have come to pass for you, and not one of them has failed."
+    },
+    {
+     "h": "48eb5da0",
+     "en": "Just as every good thing that the LORD your God spoke to you has come upon you, so the LORD will bring upon you every evil thing, until he has destroyed you from this good land that the LORD your God has given you.",
+     "cmp": [
+      {
+       "w": "hadavar hatov / hadavar hara",
+       "note": "这里的「事」和上一节的「话」是同一个词，既是「话」也是「事」：说出来的话成了事。",
+       "en": "The word translated \"thing\" here and \"word\" in the previous verse is the same Hebrew word (davar), which means both: what is spoken becomes what happens."
+      }
+     ]
+    },
+    {
+     "h": "0eca423d",
+     "en": "When you transgress the covenant of the LORD your God, which he commanded you, and go and serve other gods and bow down to them, then the anger of the LORD will burn against you, and you shall perish quickly from the good land that he has given you.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 24 · The Covenant at Shechem and the Death of Joshua",
+   "no": 24,
+   "intro": "At Shechem Joshua gathers Israel and recounts what God did from Abraham to the conquest of Canaan, then asks them to choose whom they will serve. The people answer that they will serve the LORD, and a covenant is made. Joshua dies at the age of one hundred and ten.",
+   "verses": [
+    {
+     "h": "b351e2df",
+     "en": "Joshua gathered all the tribes of Israel to Shechem and summoned the elders of Israel, their heads, their judges and their officers, and they presented themselves before God.",
+     "cmp": [
+      {
+       "w": "shivtei yisrael",
+       "note": "「支派」是以色列十二个大家族，各出自雅各的一个儿子。",
+       "en": "The \"tribes\" are the twelve great families of Israel, each descended from one of Jacob's sons."
+      }
+     ]
+    },
+    {
+     "h": "60ef3449",
+     "en": "Joshua said to all the people, \"Thus says the LORD, the God of Israel: 'Long ago your fathers, Terah the father of Abraham and the father of Nahor, lived beyond the River and served other gods."
+    },
+    {
+     "h": "634d0ca0",
+     "en": "Then I took your father Abraham from beyond the River and led him through all the land of Canaan, and I multiplied his offspring and gave him Isaac."
+    },
+    {
+     "h": "e4d4c73d",
+     "en": "And to Isaac I gave Jacob and Esau, and to Esau I gave Mount Seir to possess, but Jacob and his sons went down to Egypt."
+    },
+    {
+     "h": "628e5a9b",
+     "en": "Then I sent Moses and Aaron, and I struck Egypt with what I did in its midst, and afterward I brought you out."
+    },
+    {
+     "h": "b4a08d8d",
+     "en": "I brought your fathers out of Egypt, and you came to the sea, and the Egyptians pursued your fathers with chariots and horsemen to the Red Sea."
+    },
+    {
+     "h": "a764cadd",
+     "en": "They cried out to the LORD, and he put darkness between you and the Egyptians and brought the sea upon them and covered them. Your own eyes saw what I did in Egypt. Then you lived in the wilderness many days.",
+     "cmp": [
+      {
+       "w": "vayatzaku el-yhwh",
+       "note": "这里的「我」是耶和华在说话，可是这一句说「他们向耶和华呼求，他就……」，换成了第三人称。原文就是这样，没有改。",
+       "en": "The speaker is the LORD (\"I\"), yet this sentence says \"they cried out to the LORD, and he put darkness,\" shifting to the third person. The Hebrew reads this way and it is left as it is."
+      }
+     ]
+    },
+    {
+     "h": "f4454a4d",
+     "en": "Then I brought you to the land of the Amorites who lived beyond the Jordan, and they fought with you, and I gave them into your hand, and you took possession of their land, and I destroyed them before you."
+    },
+    {
+     "h": "43edef70",
+     "en": "Then Balak son of Zippor, king of Moab, arose and fought against Israel, and he sent and summoned Balaam son of Beor to curse you."
+    },
+    {
+     "h": "b8af4515",
+     "en": "But I would not listen to Balaam, and he blessed you again and again, and I delivered you out of his hand."
+    },
+    {
+     "h": "16e4e10e",
+     "en": "You crossed the Jordan and came to Jericho, and the citizens of Jericho fought against you, and the Amorites, the Perizzites, the Canaanites, the Hittites, the Girgashites, the Hivites and the Jebusites, and I gave them into your hand."
+    },
+    {
+     "h": "32ff8e21",
+     "en": "And I sent the hornet before you, and it drove them out before you, the two kings of the Amorites, not by your sword or by your bow.",
+     "cmp": [
+      {
+       "w": "hatzir'ah",
+       "note": "「黄蜂」是传统的译法，《出埃及记》和《申命记》里也有这个词；也有人认为它指瘟疫，或使人心惊胆战的恐慌。",
+       "en": "\"Hornet\" is the traditional rendering; the word also occurs in Exodus and Deuteronomy. Some think it means a plague, or a terror that makes people panic."
+      }
+     ]
+    },
+    {
+     "h": "256829a7",
+     "en": "I gave you a land on which you had not labored and cities that you had not built, and you live in them; you eat of vineyards and olive groves that you did not plant.'"
+    },
+    {
+     "h": "0ea3f9fb",
+     "en": "Now therefore fear the LORD and serve him in integrity and in faithfulness, and put away the gods that your fathers served beyond the River and in Egypt, and serve the LORD."
+    },
+    {
+     "h": "d7d35c34",
+     "en": "And if it is evil in your eyes to serve the LORD, choose for yourselves today whom you will serve, whether the gods that your fathers served that were beyond the River, or the gods of the Amorites in whose land you live. But as for me and my house, we will serve the LORD.\""
+    },
+    {
+     "h": "5a7fe582",
+     "en": "The people answered, \"Far be it from us to forsake the LORD to serve other gods,"
+    },
+    {
+     "h": "217c1b8c",
+     "en": "for it is the LORD our God who brought us and our fathers up from the land of Egypt, out of the house of slavery, and who did those great signs before our eyes and guarded us in all the way that we went and among all the peoples through whom we passed."
+    },
+    {
+     "h": "5294b7fd",
+     "en": "And the LORD drove out before us all the peoples, the Amorites who lived in the land. We also will serve the LORD, for he is our God.\""
+    },
+    {
+     "h": "013d430e",
+     "en": "But Joshua said to the people, \"You are not able to serve the LORD, for he is a holy God; he is a jealous God; he will not forgive your transgressions or your sins.",
+     "cmp": [
+      {
+       "w": "elohim kedoshim",
+       "note": "「圣洁」这个词在原文里是复数，后面的动词却是单数，所以通常译成「圣洁的上帝」。也有人保留复数的写法，读成「至圣者」。",
+       "en": "The Hebrew word for \"holy\" is plural, but the verb after it is singular, so it is usually rendered \"a holy God.\" Some keep the plural and read it as \"the Holy One.\""
+      }
+     ]
+    },
+    {
+     "h": "6b2f81c8",
+     "en": "If you forsake the LORD and serve foreign gods, then he will turn and do you harm and consume you, after having done you good.\""
+    },
+    {
+     "h": "284e1b05",
+     "en": "And the people said to Joshua, \"No, but we will serve the LORD.\""
+    },
+    {
+     "h": "492f20aa",
+     "en": "Then Joshua said to the people, \"You are witnesses against yourselves that you have chosen the LORD for yourselves, to serve him.\" And they said, \"We are witnesses.\"",
+     "cmp": [
+      {
+       "w": "edim atem bachem",
+       "note": "「你们自己作见证」字面是「你们是见证人，对着你们自己」：将来你们违背的时候，你们自己的话要成为指控你们的证据。",
+       "en": "Literally \"you are witnesses against yourselves\": if they break their word later, their own words will stand as evidence against them."
+      }
+     ]
+    },
+    {
+     "h": "05509415",
+     "en": "\"Now therefore put away the foreign gods that are among you, and incline your heart to the LORD, the God of Israel.\""
+    },
+    {
+     "h": "05d451c0",
+     "en": "And the people said to Joshua, \"The LORD our God we will serve, and his voice we will obey.\""
+    },
+    {
+     "h": "4c2a4243",
+     "en": "So Joshua made a covenant with the people that day, and he set a statute and an ordinance for them at Shechem.",
+     "cmp": [
+      {
+       "w": "chok umishpat",
+       "note": "「律例」是定下的规矩，「典章」是判案的准则。经文没有写出这些条文的内容。",
+       "en": "A \"statute\" is a fixed rule and an \"ordinance\" a standard for judging cases. The text does not say what they contained."
+      }
+     ]
+    },
+    {
+     "h": "64c88ebe",
+     "en": "Joshua wrote these words in the book of the law of God, and he took a great stone and set it up there under the oak that was by the sanctuary of the LORD."
+    },
+    {
+     "h": "eb18a138",
+     "en": "Joshua said to all the people, \"See, this stone shall be a witness against us, for it has heard all the words of the LORD that he spoke to us, and it shall be a witness against you, lest you deny your God.\""
+    },
+    {
+     "h": "e37046c4",
+     "en": "So Joshua sent the people away, each to his inheritance."
+    },
+    {
+     "h": "ce15ae15",
+     "en": "After these things Joshua son of Nun, the servant of the LORD, died, being one hundred and ten years old."
+    },
+    {
+     "h": "d6cd18d1",
+     "en": "They buried him in the territory of his inheritance at Timnath-serah, which is in the hill country of Ephraim, north of Mount Gaash."
+    },
+    {
+     "h": "3f948d0d",
+     "en": "Israel served the LORD all the days of Joshua and all the days of the elders who outlived Joshua and had known all the work of the LORD that he had done for Israel."
+    },
+    {
+     "h": "9650d836",
+     "en": "The bones of Joseph, which the Israelites brought up from Egypt, they buried at Shechem, in the piece of land that Jacob bought from the sons of Hamor, the father of Shechem, for a hundred qesitahs, and it became an inheritance of the sons of Joseph.",
+     "cmp": [
+      {
+       "w": "atzmot yosef",
+       "note": "约瑟临死前，要以色列人将来离开埃及时把他的骸骨带走（《创世记》第 50 章）；《出埃及记》第 13 章说摩西把骸骨带上了路。",
+       "en": "Before he died Joseph asked that his bones be taken along when the Israelites left Egypt (Genesis 50), and Exodus 13 says Moses took the bones with him."
+      }
+     ]
+    },
+    {
+     "h": "0d2d630c",
+     "en": "And Eleazar son of Aaron died, and they buried him at Gibeah of Phinehas his son, which had been given to him in the hill country of Ephraim.",
+     "cmp": [
+      {
+       "w": "givat pinchas",
+       "note": "「山冈」也可以读成地名「非尼哈的基比亚」。这座山冈在以法莲山地，给了非尼哈。",
+       "en": "\"Hill\" can also be read as a place name, \"Gibeah of Phinehas.\" It lies in the hill country of Ephraim and had been given to Phinehas."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Book of Joshua",
+ "summary": "The sixth book of the Hebrew Bible, which is both the Jewish scriptures and the Christian Old Testament: after Moses dies, Joshua leads Israel across the Jordan, the cities of Canaan fall one after another, the land is divided among the tribes, and Joshua gives his last words to the people. 24 chapters.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《约书亚记》是希伯来文圣经的第六卷。这部圣经是犹太教的经书（犹太人叫它「塔纳赫」），也是基督教圣经的前一大半，基督徒叫它「旧约」。犹太教的排法里，它是「前先知书」的第一卷，后面接着《士师记》《撒母耳记》《列王纪》；基督教的排法里，它排在摩西五经之后，属于历史书。书名取自主角约书亚，他的名字大致的意思是「耶和华拯救」。全书 24 章：第 1 到 12 章讲约书亚带以色列人过约旦河，攻取迦南地；第 13 到 21 章讲这片地怎样分给各个支派；第 22 章讲河东三个支派立的一座坛引起的误会；第 23、24 章是约书亚临终的话，和在示剑立的约。"
+  },
+  {
+   "q": "谁写的，什么时候写的",
+   "a": "书里没有写作者。传统上认为大部分出自约书亚本人（《塔木德》这样说，记他去世的最后几节，说是别人补的）；不少学者认为，这卷书和后面的《士师记》《撒母耳记》《列王纪》是同一套历史著作的开头，约在公元前 7 到 6 世纪编成，用了更早的材料。书里讲的事，传统上排在约公元前 13 世纪；这些事的经过和年代，历史学者和考古学者的看法分歧很大。两种说法本站都照录，不判断。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "全书是一个讲故事的人在叙述，他自己不出场，偶尔插一句「直到今天」，说的是他写书那个时候的事。书里的话主要是几种人说的：耶和华（上帝的名字）对约书亚说话，约书亚对百姓、首领和各支派说话，还有故事里别的人，比如喇合、基遍人。引号里是谁说的，白话在引号前面都写明了。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是「彻底灭尽」。书里反复写到，耶利哥、艾城等城里的人和牲畜，被当作归给耶和华的东西，全部杀尽，一样不留。原文用的是同一个词，本站照原文译，不缓和、不加强，也不评论。二是名单很长：第 12 到 21 章是一串串的王名、城名、边界和分地的名单，原文一项一项写，本站照译，不省略；第一次读可以先跳过。三是书里有些事原文自己不解释：为什么耶利哥的战利品要灭尽，艾城的却可以拿；为什么有人被留下、有人不留。读到不明白，是原文没有说，不是你漏看了。四是有些概括的说法（如「全地」）后面又写还有地方没占下，原文就是这样，本站不去调和。五是书里记了几件神迹（河水断开、城墙塌下），本站照原文译，不加解释。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "耶和华",
+     "上帝的名字。原文只有四个辅音字母，犹太人后来不直接念出来，读经时改念「主」。和合本和本站都写「耶和华」。"
+    ],
+    [
+     "彻底灭尽",
+     "把一座城或一样东西完全当作归给耶和华的，里面的一切不留，不归自己。用在人和牲畜身上，就是全部杀尽；用在金银财物上，就是放进耶和华的库里。和合本有时译「灭绝」「毁灭」「咒诅」，本站统一写「彻底灭尽」和「当灭尽的东西」。"
+    ],
+    [
+     "约柜",
+     "装着刻有十条诫命的两块石版的箱子，是以色列人认为上帝与他们同在的记号。祭司抬着它，走在队伍前面。"
+    ],
+    [
+     "支派",
+     "以色列十二个大家族，各出自雅各的一个儿子。支派下面分宗族，宗族下面分家。"
+    ],
+    [
+     "产业",
+     "分到手、世代相传的土地。书里说这片地是耶和华赐给以色列人作产业的。"
+    ],
+    [
+     "抽签",
+     "用抽签的办法决定哪个支派分到哪一块地（第 14 章以后）。书里把结果看作耶和华定的。"
+    ],
+    [
+     "约",
+     "双方郑重立下、不能反悔的约定。书里有耶和华与以色列人的约，也有以色列人与基遍人立的约，立了就要照着守。"
+    ],
+    [
+     "逃城",
+     "给杀了人的人躲避报仇的城。第 20 章定了六座。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "想读故事，可以从第 1 章顺着读到第 11 章：约书亚受命、两个探子和喇合（第 2 章）、过约旦河（第 3、4 章）、耶利哥城墙塌下（第 6 章）、亚干拿了当灭尽的东西（第 7 章）、基遍人设计（第 9 章）、日头停住（第 10 章）。第 12 到 21 章是名单和地界，可以先看每章的导读，再决定细读哪些。第 22 章是河东三个支派的坛，第 24 章是约书亚的临别立约：「至于我和我的家，我们要事奉耶和华」就在这一章。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "Joshua is the sixth book of the Hebrew Bible. That Bible is the scripture of Judaism (Jews call it the Tanakh) and also the first and larger part of the Christian Bible, which Christians call the Old Testament. In the Jewish arrangement it is the first of the Former Prophets, followed by Judges, Samuel and Kings; in the Christian arrangement it comes after the Five Books of Moses and counts among the historical books. It is named after its main figure, Joshua, whose name means roughly \"the LORD saves.\" It has 24 chapters: chapters 1 to 12 tell how Joshua leads Israel across the Jordan and takes the land of Canaan; chapters 13 to 21 tell how the land is divided among the tribes; chapter 22 tells of a misunderstanding over an altar built by three tribes east of the river; chapters 23 and 24 are Joshua's last words and the covenant made at Shechem."
+  },
+  {
+   "q": "Who wrote it, and when",
+   "a": "The book names no author. Tradition holds that most of it is by Joshua himself (the Talmud says so, and says the last verses, which report his death, were added by others); many scholars hold that it is the opening of one long history, together with Judges, Samuel and Kings, put together around the 7th to 6th century BCE from older material. Tradition places the events around the 13th century BCE; historians and archaeologists disagree widely about what happened and when. Both views are simply reported here."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "A narrator who never appears tells the whole book, now and then adding \"to this day,\" meaning the time when he wrote. The speech in it comes mainly from a few kinds of speaker: the LORD speaks to Joshua; Joshua speaks to the people, the leaders and the tribes; and other characters speak, such as Rahab and the Gibeonites. The translation makes clear before each quotation who is speaking."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, \"devoted to destruction.\" The book repeatedly tells how the people and animals of Jericho, Ai and other cities are treated as belonging to the LORD and are all killed, nothing left. The Hebrew uses one word for this, and it is translated as it stands, neither softened nor sharpened, and without comment. Second, the lists are long: chapters 12 to 21 are strings of kings, towns, boundaries and allotments, written out item by item and translated without cutting; you may skip them on a first reading. Third, the text leaves some things unexplained: why the spoil of Jericho is destroyed while that of Ai may be taken, why some people are spared and others not. If you do not understand them, it is because the text does not say. Fourth, some sweeping statements (\"all the land\") are followed later by mention of places not yet taken; the text is as it is and this site does not harmonize it. Fifth, the book records several wonders (the river stopping, the wall falling), which are translated as written and not explained."
+  },
+  {
+   "q": "Words you will keep meeting",
+   "a": "These come up again and again.",
+   "terms": [
+    [
+     "The LORD",
+     "The name of God. In Hebrew it is four consonants, which Jews later stopped pronouncing, saying \"the Lord\" instead when reading aloud. English Bibles traditionally print it as \"the LORD\" in capitals, and this site does the same."
+    ],
+    [
+     "Devoted to destruction",
+     "To set a city or a thing wholly apart for the LORD, so that nothing in it is kept for oneself. Applied to people and animals it means killing them all; applied to silver, gold and metal vessels it means putting them in the LORD's treasury. The Chinese Union Version sometimes says \"destroy,\" \"annihilate\" or \"curse\"; this site always uses the one phrase."
+    ],
+    [
+     "Ark",
+     "The box holding the two stone tablets with the commandments, the sign for the Israelites that God was with them. Priests carry it at the head of the people."
+    ],
+    [
+     "Tribe",
+     "One of the twelve divisions of Israel, each descended from one of the twelve sons of Jacob. A tribe is divided into clans, and a clan into households."
+    ],
+    [
+     "Inheritance",
+     "Land received and passed down through the generations. The book says the land is given to Israel by the LORD as an inheritance."
+    ],
+    [
+     "Casting lots",
+     "Deciding by lot which tribe receives which piece of land (from chapter 14 on). The book takes the result as the LORD's decision."
+    ],
+    [
+     "Covenant",
+     "A solemn agreement that cannot be taken back. In the book there is a covenant between the LORD and Israel, and also one between Israel and the Gibeonites, which must be kept once made."
+    ],
+    [
+     "City of refuge",
+     "A city where someone who has killed a person can flee from the avenger. Chapter 20 names six."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "For the story, read chapters 1 to 11 in order: Joshua is commissioned, the two spies and Rahab (chapter 2), the crossing of the Jordan (chapters 3 and 4), the fall of Jericho (chapter 6), Achan and the devoted things (chapter 7), the trick of the Gibeonites (chapter 9), the sun standing still (chapter 10). Chapters 12 to 21 are lists and boundaries; read the chapter introductions first and decide which to read closely. Chapter 22 is the altar of the eastern tribes, and chapter 24 is Joshua's farewell and the covenant, which contains the line \"as for me and my house, we will serve the LORD.\""
+  }
+ ],
+ "compare": [
+  "希伯来文原文用的是列宁格勒抄本（公元 1008 年前后抄成，现存最早的完整希伯来文圣经抄本）的电子版 Unicode/XML Leningrad Codex。页面上显示的是只带元音点的那一档：经文本身没有动，去掉的是吟诵用的重音号、排版用的分段记号和校注记号。书写的写法和读法不同的地方（有 5 处以上，如 2:13、3:4、3:16），本站留读法。罗马转写是本站按一套简易规则机械生成的，接近今天的读法，不分元音长短，个别词的读音机械判断不出来。希伯来文从右往左写。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，把谁在说话写清楚。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号，两版对着看就知道哪些是补的。白话、英文和所有说明都是 AI 从希伯来文译写的，没有经过圣经学者、教会或犹太教学者审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。和合本的节号在个别地方和希伯来文不同，本站跟希伯来文，对照栏已经挪好；和合本把相邻两节并在一起的地方（如第 3 章第 10 节并进第 11 节），对照栏留空并在注里说明。",
+  "和合本有几个词和原文的意思有出入，本站照原文译，并在那一节下面写明，例如：第 1 章第 8 节的「思想」，原文是低声诵读；第 5 章第 13 节的「靠近耶利哥」，原文只说「在耶利哥」；第 4 章第 16 节的「法柜」，原文是「见证的柜」，就是约柜；第 7 章第 1 节的「犯了罪」，原文是「背信」；第 6 章第 26 节的「必丧长子」，原文是「用他的长子」，有两种读法。后半卷也有这样的例子：第 10 章第 12 节，和合本写约书亚「祷告耶和华」，原文只是「对耶和华说话」；第 17 章第 7 节，和合本写「往北」，原文是「往右」，古人面向东方定方向，右手边是南。",
+  "这卷书里有一个反复出现的词，原文是同一个，和合本却按上下文译成「毁灭」「灭绝」「杀尽」「当灭的物」「咒诅」等。本站一律译成动词「彻底灭尽」和名词「当灭尽的东西」，括号说明在每章第一次出现时写一次；写到人和牲畜被杀的地方，照原文译，没有缓和，也没有加评论。"
+ ],
+ "compareEn": [
+  "The Hebrew is the Leningrad Codex (copied about 1008 CE, the oldest complete manuscript of the Hebrew Bible) in its electronic edition, the Unicode/XML Leningrad Codex. The page shows the text with vowel points only: the wording is untouched; what is left out are the cantillation accents, the paragraph markers and the editors' note marks. Where the written form and the traditional reading differ (several places, for example 2:13, 3:4 and 3:16), this site keeps the reading. The romanization is generated mechanically by a simple set of rules close to modern pronunciation; it does not mark vowel length, and a few words cannot be resolved mechanically. Hebrew is written from right to left.",
+  "The plain-Chinese version is written for readers who have never opened a Bible: everyday words, and it is made clear who is speaking. Words that are not in the Hebrew but are needed to follow it are always in round brackets; what is in brackets is the usual explanation, not scripture. The English stays close to the wording and adds no brackets, so comparing the two shows what was supplied. The Chinese, the English and all the notes were written by AI from the Hebrew and have not been reviewed by biblical scholars, a church or Jewish scholars.",
+  "The comparison column is the Chinese Union Version of 1919, taken from Wikisource and converted to simplified characters, with its original punctuation. Wikisource carries the edition that calls God Shén; the plain-Chinese column writes Shàngdì. In a few places the Union Version numbers verses differently from the Hebrew; this site follows the Hebrew and has realigned the column. Where the Union Version runs two neighboring verses together (for example 3:10 into 3:11), its column is left empty and a note says so.",
+  "In a few places the Union Version differs from the sense of the Hebrew. This site follows the Hebrew and says so under the verse. Examples: in 1:8 the Union Version has \"meditate\" where the Hebrew means to recite in a low voice; in 5:13 \"near Jericho\" where the Hebrew says \"in Jericho\"; in 4:16 \"the ark of the law\" where the Hebrew says \"the ark of the testimony,\" the same ark as before; in 7:1 \"sinned\" where the Hebrew says \"broke faith\"; in 6:26 \"lose his firstborn\" where the Hebrew says \"with his firstborn,\" which can be read in two ways. The later chapters have such cases too: in 10:12 the Union Version has Joshua \"pray to the LORD\" where the Hebrew says only that he \"spoke to the LORD\"; in 17:7 it has \"northward\" where the Hebrew says \"to the right,\" which on the old way of giving directions, facing east, means south.",
+  "One word recurs throughout this book and is the same in Hebrew, but the Union Version renders it by context as \"destroy,\" \"annihilate,\" \"kill off,\" \"the thing to be destroyed\" or \"cursed.\" This site always uses \"devoted to destruction\" (the verb) and \"the devoted things\" (the noun), with a bracketed explanation once in each chapter. Where people and animals are killed, the Hebrew is translated as it stands, without softening and without comment."
+ ]
+}
