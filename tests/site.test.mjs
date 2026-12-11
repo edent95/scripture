@@ -440,3 +440,31 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
   assert.ok(html('/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://scripture.eden-tan.com/vimalakirti-sutra/">'));
   assert.doesNotMatch(readFileSync(join(OUT, 'sitemap.xml'), 'utf8'), /vimalakirti-sutra\/1\/</);
 });
+
+test('人名、地名带英文：同名的人按英文版那一节挑，平常词和「犹太人」不标，每章第一次出现才带括号，括号并进原有的说明', async () => {
+  const { splitNames, namesHtml } = await import('../scripts/names.mjs');
+  const bible = { tradition: 'christianity' };
+  const names = (zh, en) => splitNames(bible, zh, en).filter((p) => typeof p !== 'string').map((p) => `${p.zh}=${p.en}`);
+  assert.deepEqual(names('雅各生约瑟', 'Jacob fathered Joseph'), ['雅各=Jacob', '约瑟=Joseph']);
+  assert.deepEqual(names('雅各和约翰', 'James and John'), ['雅各=James', '约翰=John']);
+  assert.deepEqual(names('要多加小心，他很高大', 'Be careful; he is tall'), []);
+  assert.deepEqual(names('犹太人来到犹太地区', 'The Jews came to Judea'), ['犹太=Judea']);
+  assert.deepEqual(names('耶路撒冷', 'Jerusalem'), ['耶路撒冷=Jerusalem']);
+  const esc = (s) => s;
+  const seen = new Set();
+  const html = namesHtml(bible, '彼得（门徒里带头的）对彼得说', 'Peter said to Peter', seen, esc);
+  assert.equal((html.match(/nm-tip/g) ?? []).length, 1);
+  assert.match(html, /（<span class="nm-tip">Peter，<\/span>门徒里带头的）/);
+  const q = namesHtml({ tradition: 'islam' }, '穆萨的故事', 'the story of Moses', new Set(), esc);
+  assert.match(q, /（Musa，圣经的摩西 Moses）/);
+  assert.deepEqual(splitNames({ tradition: 'chinese' }, '约翰', 'John'), ['约翰']);
+
+  build();
+  const mark = readFileSync(join(OUT, 'mark/1/index.html'), 'utf8');
+  assert.match(mark, /data-names/);
+  assert.match(mark, /<span class="nm-zh">耶稣<\/span><span class="nm-en[^"]*" lang="en">Jesus<\/span>/);
+  // 换成英文时:英文贴着汉字的一边留空,贴着标点的一边不留
+  assert.match(namesHtml(bible, '到了撒拉米，', 'they reached Salamis', new Set(), esc), /class="nm-en gl" lang="en">Salamis/);
+  assert.doesNotMatch(readFileSync(join(OUT, 'en/mark/1/index.html'), 'utf8'), /data-names|class="nm/);
+  assert.doesNotMatch(readFileSync(join(OUT, 'heart-sutra/index.html'), 'utf8'), /data-names|class="nm/);
+});

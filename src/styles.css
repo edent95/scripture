@@ -881,3 +881,11 @@ main { overflow-x: clip; }
 .whole-book { margin: 14px 0 0; font-size: 0.9rem; }
 .whole-book a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .whole-book a:hover { color: var(--fg); }
+
+/* 人名、地名带英文(圣经、古兰经的白话栏):默认中文名 + 每章第一次出现的括号英文;body.names-en 时全部换成英文 */
+.nm-en { display: none; }
+.nm-tip { color: var(--muted); font-size: 0.88em; }
+.names-en .nm-zh, .names-en .nm-tip { display: none; }
+.names-en .nm-en { display: inline; }
+.names-en .nm-en.gl { margin-left: 0.2em; }
+.names-en .nm-en.gr { margin-right: 0.2em; }
