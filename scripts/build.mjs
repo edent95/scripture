@@ -712,6 +712,12 @@ export function retellOf(b, ch) {
   }
   const scenes = storyCache.get(b.slug)?.chapters.find((c) => c.no === ch.no)?.scenes;
   if (!scenes) return null;
+  checkScenes(b, ch, scenes);
+  return scenes;
+}
+
+/** 一章的故事版合不合规矩（不合就抛错）；`scripts/check-story.mjs` 交稿前也用它 */
+export function checkScenes(b, ch, scenes) {
   // 每一幕接着上一幕、盖满整章，对话（「」里的话）必须在这几节的白话里找得到
   let next = 1;
   for (const sc of scenes) {
@@ -727,7 +733,13 @@ export function retellOf(b, ch) {
     }
   }
   if (next !== ch.verses.length + 1) throw new Error(`${b.slug} 第 ${ch.no} 章故事版只写到第 ${next - 1} 节，这一章有 ${ch.verses.length} 节`);
-  return scenes;
+  for (const sc of scenes) {
+    if (!sc.title || !sc.paras?.length) throw new Error(`${b.slug} 第 ${ch.no} 章故事版：第 ${sc.from}–${sc.to} 节这一幕缺标题或正文`);
+    for (const p of sc.paras) {
+      if (/[A-Za-z]{2,}|[—]|\(|\)|[“”"]/.test(p)) throw new Error(`${b.slug} 第 ${ch.no} 章故事版：第 ${sc.from}–${sc.to} 节有英文、破折号、半角括号或弯引号：${p.slice(0, 30)}`);
+      if ((p.match(/「/g) ?? []).length !== (p.match(/」/g) ?? []).length) throw new Error(`${b.slug} 第 ${ch.no} 章故事版：第 ${sc.from}–${sc.to} 节引号不成对：${p.slice(0, 30)}`);
+    }
+  }
 }
 
 function retellHtml(b, ch, scenes) {
