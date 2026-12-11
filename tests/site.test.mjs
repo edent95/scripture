@@ -468,3 +468,22 @@ test('人名、地名带英文：同名的人按英文版那一节挑，平常�
   assert.doesNotMatch(readFileSync(join(OUT, 'en/mark/1/index.html'), 'utf8'), /data-names|class="nm/);
   assert.doesNotMatch(readFileSync(join(OUT, 'heart-sutra/index.html'), 'utf8'), /data-names|class="nm/);
 });
+
+test('故事版：只在有故事版的中文章节页出现，默认藏着；每一幕接着上一幕盖满整章，引号里的话必须出自那几节白话', async () => {
+  const { retellOf } = await import('../scripts/build.mjs');
+  build();
+  const mark = loadBooks().find((b) => b.slug === 'mark');
+  const scenes = retellOf(mark, mark.chapters[0]);
+  assert.equal(scenes[0].from, 1);
+  assert.equal(scenes.at(-1).to, mark.chapters[0].verses.length);
+  const html = readFileSync(join(OUT, 'mark/1/index.html'), 'utf8');
+  assert.match(html, /<button type="button" class="retell-toggle" data-retell aria-pressed="false">故事版<\/button>/);
+  assert.match(html, /<article class="retell" id="retell" aria-label="故事版" hidden>/);
+  assert.match(html, /故事版是改写，不是译文/);
+  assert.equal(html.split('class="retell-scene"').length - 1, scenes.length);
+  assert.equal(html.split('data-col="zh"').length - 1, mark.chapters[0].verses.length, '白话原样保留');
+  for (const p of ['mark/2/index.html', 'en/mark/1/index.html', 'heart-sutra/index.html']) assert.doesNotMatch(readFileSync(join(OUT, p), 'utf8'), /data-retell|class="retell/);
+  // 编的台词会被拒绝
+  const fake = { slug: 'fake-story', chapters: [{ no: 1, verses: [{ zh: '他说：「来，跟着我。」' }] }] };
+  assert.equal(retellOf(fake, fake.chapters[0]), null);
+});

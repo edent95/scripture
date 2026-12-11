@@ -1,7 +1,7 @@
 // content/*.json + translations/en + src/ -> dist/：中文版（/…）与英文版（/en/…）两套静态页，外加 sitemap / robots / llms.txt。
 // 中文版收全部经书；英文版只收有英译的书，其余在英文首页列为「Chinese only for now」并链到中文页。
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
-import { cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBooks, TRADITIONS } from './content.mjs';
@@ -700,6 +700,54 @@ function storyHtml(ch, lang) {
 </section>\n`;
 }
 
+// 故事版（用户 2026-12-11 定）：白话之外另开的一层，读起来像小说；不是译文，不和白话融合。
+// 放在 translations/story/<slug>.json：{ chapters: [{ no, scenes: [{ from, to, title, paras: [] }] }] }，一幕对应连着的几节。
+// 规矩写在 AGENTS.md「故事版」：情节和对话只用这一章经文里有的，补的背景放圆括号。只有中文版；默认显示白话，点「故事版」才换。
+const STORY_DIR = join(ROOT, 'translations/story');
+const storyCache = new Map();
+export function retellOf(b, ch) {
+  if (!storyCache.has(b.slug)) {
+    const f = join(STORY_DIR, `${b.slug}.json`);
+    storyCache.set(b.slug, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null);
+  }
+  const scenes = storyCache.get(b.slug)?.chapters.find((c) => c.no === ch.no)?.scenes;
+  if (!scenes) return null;
+  // 每一幕接着上一幕、盖满整章，对话（「」里的话）必须在这几节的白话里找得到
+  let next = 1;
+  for (const sc of scenes) {
+    if (sc.from !== next || sc.to < sc.from) throw new Error(`${b.slug} 第 ${ch.no} 章故事版：第 ${sc.from}–${sc.to} 节这一幕没有接着上一幕`);
+    next = sc.to + 1;
+    const plain = ch.verses.slice(sc.from - 1, sc.to).map((v) => v.zh.replace(/（[^（）]*）/g, '')).join('').replace(/[「」『』]/g, '');
+    for (const p of sc.paras) {
+      for (const q of p.match(/「[^」]*」/g) ?? []) {
+        for (const piece of q.replace(/[「」『』]/g, '').split(/[。！？]/).filter((x) => x.length > 1)) {
+          if (!plain.includes(piece)) throw new Error(`${b.slug} 第 ${ch.no} 章故事版：「${piece}」不在第 ${sc.from}–${sc.to} 节的白话里（对话不许编）`);
+        }
+      }
+    }
+  }
+  if (next !== ch.verses.length + 1) throw new Error(`${b.slug} 第 ${ch.no} 章故事版只写到第 ${next - 1} 节，这一章有 ${ch.verses.length} 节`);
+  return scenes;
+}
+
+function retellHtml(b, ch, scenes) {
+  const seen = hasNames(b) ? new Set() : null;
+  const text = (sc, p) => (seen ? namesHtml(b, p, ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '), seen, esc) : esc(p));
+  return `
+<article class="retell" id="retell" aria-label="故事版" hidden>
+  <p class="retell-note">故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。</p>${scenes
+    .map(
+      (sc) => `
+  <section class="retell-scene">
+    <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p) => `
+    <p>${text(sc, p)}</p>`).join('')}
+    <a class="retell-ref" href="#v${sc.from}" data-retell-off>对照第 ${sc.from}–${sc.to} 节 →</a>
+  </section>`,
+    )
+    .join('')}
+</article>`;
+}
+
 function chapterPage(b, i, lang) {
   const t = T[lang];
   const ch = b.chapters[i];
@@ -720,6 +768,8 @@ function chapterPage(b, i, lang) {
   // 人名、地名带英文(只有圣经、古兰经的中文版):默认每章第一次出现带括号里的英文,点「英文名」全部换成英文
   const seen = lang === 'zh' && hasNames(b) ? new Set() : null;
   const namesBtn = seen ? '\n  <button type="button" class="names-toggle" data-names aria-pressed="false">英文名</button>' : '';
+  const scenes = lang === 'zh' ? retellOf(b, ch) : null;
+  const retellBtn = scenes ? '\n  <button type="button" class="retell-toggle" data-retell aria-pressed="false">故事版</button>' : '';
   const order = lang === 'en' ? ['en', 'sa', 'zh', 'old'] : ['zh', 'en', 'old', 'sa'];
   const sub = single ? summary(b, lang) : '';
   const chIntro = lang === 'en' ? ch.enIntro : ch.intro;
@@ -747,11 +797,11 @@ function chapterPage(b, i, lang) {
 ${bookBanner(b, lang, { heading, sub, meta: `${t.verses(ch.verses.length)} · ${esc(compareLabel(b, lang, ch))}`, compact: true, small: single ? undefined : title(b, lang) })}
 ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wholeBook(lang === 'en' ? enSearchName(b) : b.title))}</a></p>
 `}${storyHtml(ch, lang)}<div class="col-toggle" role="group" aria-label="${t.cols}">
-  ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${namesBtn}${guideBtn}
+  ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${retellBtn}${namesBtn}${guideBtn}
   <span class="read-count" aria-label="${t.position}" hidden></span>
   <span class="read-bar" aria-hidden="true"></span>
 </div>
-<div class="read-grid">
+<div class="read-grid">${scenes ? retellHtml(b, ch, scenes) : ''}
 <ol class="verses">${ch.verses.map((v, j) => verseHtml(v, j, lang, b, seen)).join('')}
 </ol>
 ${emblemPicture(b.slug, 'page-emblem', { size: 420 }).replace('loading="eager"', 'loading="lazy"')}
