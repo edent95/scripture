@@ -2291,6 +2291,43 @@ function jonah(P, A) {
   return { frame: { seeds: false }, body: sea + ring + tail + boat + crest };
 }
 
+/** 入菩萨行论:水面上一座三孔拱桥(「对想到对岸去的人,愿我是船,是堤,是桥」),桥顶立一盏灯(「需要灯的,愿我是灯」),
+ *  焦点是一轮慢慢升起来的月亮(菩提心是「升起来的一轮心月,让世间烦恼的燥热凉下来」),水里一圈月影,桥边泊一条小船。不画人 */
+function bodhicarya(P, A) {
+  const water = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 24)} ${f(GY + 12 + i * 10)}H${f(150 - i * 24)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  // 桥身:上沿一道大弧(桥面),下面中间一个大拱、两边各一个小拱
+  const deck = `<path d="M-130 ${f(GY)}Q0 ${f(GY - 84)} 130 ${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.9"/>` +
+    `<path d="M-116 ${f(GY)}Q0 ${f(GY - 70)} 116 ${f(GY)}" stroke="${P.faint}" stroke-width="0.45"/>`;
+  const arch = (cx, rx, ry) => `<path d="M${f(cx - rx)} ${f(GY)}A${f(rx)} ${f(ry)} 0 0 1 ${f(cx + rx)} ${f(GY)}" stroke="${P.ink}" stroke-width="0.65"/>`;
+  const arches = arch(0, 44, 28) + arch(-82, 15, 11) + arch(82, 15, 11);
+  // 桥栏:沿桥面等距的九根短柱
+  const posts = range(9)
+    .map((i) => {
+      const t = 0.14 + (i / 8) * 0.72;
+      const x = -130 + 260 * t, y = GY - 168 * t * (1 - t);
+      return `<path d="M${f(x)} ${f(y)}v-5" stroke="${P.ink}" stroke-width="0.5"/>`;
+    })
+    .join('');
+  // 桥顶的灯:一根灯柱、一只灯盏、一点金色的火
+  const ly = GY - 42;
+  const lamp = `<path d="M0 ${f(ly)}V${f(ly - 13)}M-5 ${f(ly - 13)}Q0 ${f(ly - 8)} 5 ${f(ly - 13)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>` +
+    `<path d="M0 ${f(ly - 14)}C-3 ${f(ly - 17)} -1 ${f(ly - 20)} 0 ${f(ly - 23)}C1 ${f(ly - 20)} 3 ${f(ly - 17)} 0 ${f(ly - 14)}Z" fill="${P.foil}" stroke="none">${A ? '<animate attributeName="opacity" values="1;0.55;1" dur="3.2s" repeatCount="indefinite"/>' : ''}</path>`;
+  // 月亮:从桥后升到焦点
+  const r = RADII[1];
+  const moon = `<g transform="translate(0 ${f(FY)})"><g>${A ? '<animateTransform attributeName="transform" type="translate" values="0 30;0 0;0 0;0 30" keyTimes="0;0.4;0.92;1" dur="16s" repeatCount="indefinite"/>' : ''}` +
+    `<circle r="${f(r)}" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><path d="M${f(-r * 0.55)} ${f(-r * 0.6)}A${f(r * 0.82)} ${f(r * 0.82)} 0 0 0 ${f(-r * 0.55)} ${f(r * 0.6)}" stroke="${P.faint}" stroke-width="0.5"/></g></g>`;
+  const halo = `<circle cx="0" cy="${f(FY)}" r="${f(RADII[2])}" stroke="${P.foil}" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.7"/>`;
+  // 水里的月影:大拱下面几道越来越短的金色虚线
+  const shadow = range(3)
+    .map((i) => `<path d="M${f(-16 + i * 4)} ${f(GY + 8 + i * 7)}H${f(16 - i * 4)}" stroke="${P.foil}" stroke-width="0.6" stroke-dasharray="3 3">${A ? `<animate attributeName="opacity" values="0.3;1;0.3" dur="5s" begin="${f(i * 0.8)}s" repeatCount="indefinite"/>` : ''}</path>`)
+    .join('');
+  // 小船:泊在右边桥脚外的水面上
+  const boat = `<g transform="translate(104 ${f(GY + 20)})"><g>${A ? '<animateTransform attributeName="transform" type="rotate" values="0;3;0;-3;0" dur="6s" repeatCount="indefinite"/>' : ''}<path d="M-16 -3Q0 7 16 -3Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/><path d="M-8 -3h16" stroke="${P.faint}" stroke-width="0.4"/></g></g>`;
+  return { frame: { seeds: false }, body: halo + moon + water + deck + arches + posts + lamp + shadow + boat };
+}
+
 const SUBJECTS = {
   lotus,
   'heart-sutra': heart,
@@ -2310,6 +2347,7 @@ const SUBJECTS = {
   'thirty-verses': thirtyVerses,
   'twenty-verses': twentyVerses,
   'gateway-to-logic': logic,
+  bodhicaryavatara: bodhicarya,
   buddhacarita,
   'metta-sutta': metta,
   'mangala-sutta': mangala,
