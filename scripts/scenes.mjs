@@ -1274,6 +1274,67 @@ function daodejing(P, A) {
   return { frame: { seeds: false }, body: water(P, A, { reflect: 20 }) + hills + stream + empty };
 }
 
+/** 出埃及记:一丛着了火却没有烧掉的荆棘(3:2),旁边一根牧人的手杖(4:2)和一双脱下的鞋(3:5「把脚上的鞋脱下来」) —— 不画人 */
+function exodus(P, A) {
+  const tips = [[-30, FY + 8], [-14, FY - 14], [2, FY - 24], [18, FY - 12], [34, FY + 6]];
+  const stems = tips
+    .map(([x, y], i) => `<path d="M${i % 2 ? 4 : -4} ${f(GY)}C${f(x * 0.3)} ${f(GY - 30)} ${f(x * 0.9)} ${f((GY + y) / 2)} ${x} ${f(y + 12)}" stroke="${P.ink}" stroke-width="0.7"/>`)
+    .join('');
+  const twigs = [[-22, GY - 40], [-8, GY - 58], [10, GY - 52], [24, GY - 36]]
+    .map(([x, y], i) => `<path d="M${x} ${f(y)}L${f(x + (i % 2 ? 14 : -14))} ${f(y - 14)}" stroke="${P.faint}" stroke-width="0.5"/><ellipse cx="${f(x + (i % 2 ? 14 : -14))}" cy="${f(y - 14)}" rx="3.4" ry="1.7" transform="rotate(${i % 2 ? -40 : 40} ${f(x + (i % 2 ? 14 : -14))} ${f(y - 14)})" stroke="${P.ink}" stroke-width="0.45"/>`)
+    .join('');
+  const fire = `<g>${ntPulse(A, 2.6, 0.6)}${tips.map(([x, y], i) => flame(P, x, y + 14, 34 + (i === 2 ? 14 : 0) - (i % 2) * 6, P.foil, 0.85)).join('')}</g>`;
+  const glow = [1, 2].map((k) => `<circle cx="0" cy="${f(FY + 6)}" r="${f(RADII[k] + 22)}" stroke="${P.foil}" stroke-width="0.4" stroke-dasharray="2 5">${ntFlow(A, -14, 4 + k)}</circle>`).join('');
+  const staff = `<path d="M82 ${f(GY)}L92 ${f(GY - 100)}C95 ${f(GY - 118)} 74 ${f(GY - 126)} 68 ${f(GY - 110)}" stroke="${P.ink}" stroke-width="0.85"/><path d="M85 ${f(GY - 30)}L86 ${f(GY - 40)}M88 ${f(GY - 66)}L89 ${f(GY - 74)}" stroke="${P.faint}" stroke-width="0.5"/>`;
+  const sandal = (x, y, r) => `<g transform="translate(${x} ${f(y)}) rotate(${r})"><path d="M-17 0C-17 -5 -8 -6 0 -6C10 -6 17 -4 17 0C17 5 8 6 0 6C-9 6 -17 5 -17 0Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/><path d="M-6 -5C-5 -13 5 -13 6 -5M-11 0H11" stroke="${P.ink}" stroke-width="0.5"/></g>`;
+  const shoes = sandal(-82, GY + 10, -6) + sandal(-110, GY + 20, 8);
+  return { frame: { seeds: false }, body: ntGround(P) + glow + stems + twigs + fire + staff + shoes };
+}
+
+/** 利未记:一座四个角上带尖角的方形祭坛(出 27:1-2),坛上柴火烧着,一缕烟往上升 —— 不画人 */
+function leviticus(P, A) {
+  const top = GY - 50;
+  const hx = (x, y, s) => `<path d="M${f(x - s * 3)} ${f(y)}L${f(x)} ${f(y - 15)}L${f(x + s * 3)} ${f(y)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/>`;
+  const body = `<path d="M-52 ${f(GY)}V${f(top)}H52V${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.85"/><path d="M-52 ${f(top)}L-40 ${f(top - 12)}H64L52 ${f(top)}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/><path d="M52 ${f(top)}V${f(GY)}L64 ${f(GY - 12)}V${f(top - 12)}" stroke="${P.faint}" stroke-width="0.5"/>${range(4).map((i) => `<path d="M-52 ${f(top + 12 + i * 9)}H52" stroke="${P.faint}" stroke-width="0.4"/>`).join('')}<path d="M-52 ${f(GY - 6)}H52" stroke="${P.ink}" stroke-width="0.5"/>`;
+  const horns = hx(-52, top, 1) + hx(52, top, 1) + hx(-40, top - 12, 0.8) + hx(64, top - 12, 0.8);
+  const wood = `<path d="M-30 ${f(top - 5)}L26 ${f(top - 14)}M-24 ${f(top - 13)}L32 ${f(top - 5)}M-34 ${f(top - 9)}H34" stroke="${P.ink}" stroke-width="0.7"/>`;
+  const fire = `<g>${ntPulse(A, 2.4, 0.6)}${flame(P, -14, top - 8, 38, P.foil, 0.9)}${flame(P, 6, top - 8, 54, P.foil, 0.95)}${flame(P, 24, top - 8, 32, P.foil, 0.85)}</g>`;
+  const sx = 6;
+  const smoke = `<path d="M${sx} ${f(top - 66)}C${sx - 22} ${f(top - 84)} ${sx + 22} ${f(top - 98)} ${sx - 4} ${f(top - 118)}C${sx - 22} ${f(top - 132)} ${sx + 12} ${f(top - 142)} ${sx + 2} ${f(top - 156)}" stroke="${P.ink}" stroke-width="0.7" stroke-dasharray="6 4">${ntFlow(A, -20, 3.4)}</path><path d="M${sx + 10} ${f(top - 70)}C${sx + 30} ${f(top - 88)} ${sx - 6} ${f(top - 102)} ${sx + 14} ${f(top - 122)}" stroke="${P.faint}" stroke-width="0.45" stroke-dasharray="3 5">${ntFlow(A, -16, 4.4)}</path>`;
+  return { frame: { seeds: false }, body: ntGround(P) + smoke + body + wood + horns + fire };
+}
+
+/** 民数记:旷野中央一座长方形的帐幕(民 2),四周东西南北各三支派、十二组小帐篷整齐排开(俯视) —— 不画人 */
+function numbers(P, A) {
+  const tent = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-11 8L0 -8L11 8Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.65"/><path d="M0 -8V8" stroke="${P.faint}" stroke-width="0.4"/></g>`;
+  const slots = [];
+  [-38, 0, 38].forEach((o) => {
+    slots.push([o, -66, 0], [o, 66, 0], [-104, o, 0], [104, o, 0]);
+  });
+  const tents = slots.map(([x, y, r]) => tent(x, y, r)).join('');
+  const camp = `<rect x="-124" y="-84" width="248" height="168" stroke="${P.faint}" stroke-width="0.45" stroke-dasharray="2 4"/><rect x="-62" y="-42" width="124" height="84" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const court = `<rect x="-38" y="-17" width="76" height="34" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><rect x="-20" y="-9" width="26" height="18" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.9"></rect><path d="M-20 0H6M-28 -17V17" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const spokes = `<path d="M0 -42V-56M0 42V56M-62 0H-94M62 0H94" stroke="${P.faint}" stroke-width="0.45"/>`;
+  const dot = `<g>${ntPulse(A, 3.2, 0.4)}<circle cx="-7" cy="0" r="2.6" fill="${P.foil}" stroke="none"/><circle cx="-7" cy="0" r="6" stroke="${P.foil}" stroke-width="0.5"/></g>`;
+  return { frame: { seeds: false }, body: camp + spokes + tents + court + dot };
+}
+
+/** 申命记:两块并排立着的圆顶石版,各刻五道横线(十条诫命,5:22),背后是一座山(摩西死在尼波山,34:1) —— 不画人 */
+function deuteronomy(P, A) {
+  const peak = FY - 30;
+  const ridge = (k, dy) => `M${f(-150 * k)} ${f(GY)}C${f(-100 * k)} ${f(GY - 6)} ${f(-50 * k)} ${f(peak + dy + 40)} ${f(-14 * k)} ${f(peak + dy + 10)}L0 ${f(peak + dy)}L${f(18 * k)} ${f(peak + dy + 12)}C${f(56 * k)} ${f(peak + dy + 44)} ${f(104 * k)} ${f(GY - 8)} ${f(150 * k)} ${f(GY)}`;
+  const mount = `<path d="${ridge(1, 0)}Z" fill="${P.paper}" stroke="none"/><path d="${ridge(1, 0)}" stroke="${P.ink}" stroke-width="0.75"/><path d="${ridge(0.62, 38)}" stroke="${P.faint}" stroke-width="0.45"/>`;
+  const tab = (x0) => {
+    const w = 40, h = 70, t = GY - h;
+    const edge = `M${x0} ${f(GY)}V${f(t + w / 2)}A${w / 2} ${w / 2} 0 0 1 ${x0 + w} ${f(t + w / 2)}V${f(GY)}Z`;
+    const lines = range(5).map((i) => `<path d="M${x0 + 8} ${f(t + 24 + i * 8.5)}H${x0 + w - 8}" stroke="${P.ink}" stroke-width="0.7"/>`).join('');
+    return `<path d="${edge}" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><path d="M${x0 + 4} ${f(GY)}V${f(t + w / 2)}A${w / 2 - 4} ${w / 2 - 4} 0 0 1 ${x0 + w - 4} ${f(t + w / 2)}V${f(GY)}" stroke="${P.faint}" stroke-width="0.4"/>${lines}`;
+  };
+  const tablets = `<g>${ntPulse(A, 4.6, 0.7)}${tab(-46)}${tab(6)}</g>`;
+  const sun = `<circle cx="0" cy="${f(peak - 16)}" r="3" stroke="${P.foil}" stroke-width="0.6"/>`;
+  return { frame: { seeds: false }, body: ntGround(P) + mount + tablets + sun };
+}
+
 /** 马可福音:加利利湖上一条小船,船尾一张撒下去的网(「得人的渔夫」);天在焦点处裂开,一道光落到桅顶 —— 不画人 */
 function mark(P, A) {
   const deck = GY - 9;
@@ -1998,6 +2059,10 @@ const SUBJECTS = {
   zhuangzi,
   quran,
   genesis,
+  exodus,
+  leviticus,
+  numbers,
+  deuteronomy,
   mark,
   matthew,
   luke,

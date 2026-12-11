@@ -43,6 +43,10 @@ export const EMBLEMS = {
   zhuangzi: ['epi:7,3,2.2', 'hypo:7,2,4', 6], // 内篇七篇
   quran: ['hypo:8,3,5', 'epi:8,1,2', 6], // 八角星
   genesis: ['epi:7,2,3', 'hypo:6,1,3', 6], // 七天;六天造物
+  exodus: ['hypo:10,3,5', 'epi:10,1,2', 6], // 十灾、十条诫命;四十章
+  leviticus: ['epi:4,1,3', 'hypo:9,4,3', 6], // 祭坛四角;二十七章
+  numbers: ['hypo:12,5,5', 'epi:12,1,2', 6], // 十二支派;三十六章
+  deuteronomy: ['epi:2,1,3', 'hypo:17,5,6', 6], // 两块石版;三十四章 = 2 × 17
   mark: ['epi:4,1,3', 'hypo:12,5,4', 6], // 四卷福音书;十二个门徒
   matthew: ['hypo:14,3,6', 'epi:7,2,2', 6], // 家谱三个十四代
   luke: ['rose:12,5', 'hypo:8,3,3', 6], // 七十二人:十二的倍数

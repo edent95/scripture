@@ -1,5 +1,5 @@
 // 把一批圣经译稿并进面板书库的 grc-<卷>.json、面板 index.json 和本站的 translations/en/<slug>.json（已有的章按章号替换）。
-// 用法：node scripts/bible-add.mjs <译稿.json> --rows <章号>=<原文与和合本.json> [--rows ...] [--library <面板书库目录>]
+// 用法：node scripts/bible-add.mjs <译稿.json> --rows <章号>=<原文与和合本.json> [--rows ...] | --rows-dir <一章一份的目录> [--library <面板书库目录>]
 //
 // 译稿.json：{ id 面板书 id（grc-mark）, slug, index 面板目录条目（title、cover、author 原文书名的转写、era、shelf、note）,
 //   part 栏目名（「白话 · 和合本对照 · 希腊文」）, oldWho 对照栏的译本名, en { title, summary, primer, primerEn, compare, compareEn },
@@ -10,7 +10,7 @@
 //   希腊文取自 https://github.com/LogosBible/SBLGNT（CC BY 4.0），和合本取自维基文库《聖經 (和合本)》（1919 年，公有领域）。
 //   旧约（面板 id 是 he-<卷>）的行是 { v, he, heAcc, cuv }，由 scripts/bible-rows-ot.mjs 生成，底本是 Unicode/XML Leningrad Codex。
 // 罗马转写由 scripts/grc-translit.mjs（希腊文）、scripts/he-translit.mjs（希伯来文）机械生成。跑完接着跑 node scripts/import-dashboard.mjs。
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { verseKey } from './content.mjs';
 import { grcTranslit } from './grc-translit.mjs';
@@ -24,6 +24,10 @@ for (let i = 0; i < argv.length; i += 1) {
   if (argv[i] === '--rows') {
     const [no, file] = argv[(i += 1)].split('=');
     rowsFiles.set(Number(no), file);
+  } else if (argv[i] === '--rows-dir') {
+    // 整卷一次给:目录里 <章号>.json 一章一份(bible-rows.mjs / bible-rows-ot.mjs 的输出目录)
+    const dir = argv[(i += 1)];
+    for (const f of readdirSync(dir)) if (/^\d+\.json$/.test(f)) rowsFiles.set(Number(f.split('.')[0]), join(dir, f));
   } else if (argv[i] === '--library') LIBRARY = argv[(i += 1)];
   else draftFile = argv[i];
 }
@@ -31,8 +35,9 @@ if (!draftFile) throw new Error('用法：node scripts/bible-add.mjs <译稿.jso
 
 // 和合本录文里的几个异体字改成通行写法（1919 年原书的字形，简体里不用）；别的字不动
 // 「䍁」是转换工具给「繸」（衣裳的穗子）配的罕用简体，多数字体没有，改回原字
-const VARIANTS = { 汚: '污', 徧: '遍', 痲: '麻', 愼: '慎', 䍁: '繸' };
-const normalizeOld = (s) => s.replace(/[汚徧痲愼䍁]/g, (c) => VARIANTS[c]);
+// 旧约起加两个:毘 → 毗、疎 → 疏(人名地名里的异体字,白话栏写通行字,对照栏跟着改,两栏的名字才对得上)
+const VARIANTS = { 汚: '污', 徧: '遍', 痲: '麻', 愼: '慎', 䍁: '繸', 毘: '毗', 疎: '疏' };
+const normalizeOld = (s) => s.replace(/[汚徧痲愼䍁毘疎]/g, (c) => VARIANTS[c]);
 
 const draft = JSON.parse(readFileSync(draftFile, 'utf8'));
 const readJson = (file, fallback) => (existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : fallback);
