@@ -191,6 +191,7 @@ const EN_SEARCH_NAME = {
   'thirty-verses': 'Trimshika (Thirty Verses)',
   'twenty-verses': 'Vimshatika (Twenty Verses)',
   'gateway-to-logic': 'Nyayapravesha',
+  bodhicaryavatara: 'Bodhicaryavatara (The Way of the Bodhisattva)',
   upanishads: 'Isha, Mandukya and Katha Upanishads',
   'tao-te-ching': 'Tao Te Ching (Dao De Jing)',
   daxue: 'The Great Learning',

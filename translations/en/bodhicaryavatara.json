@@ -1,0 +1,821 @@
+{
+ "slug": "bodhicaryavatara",
+ "title": "Entering the Way of the Bodhisattva",
+ "summary": "The eighth-century Indian monk Shantideva’s verses to himself on how to bring forth the Awakening Mind, the resolve to become a buddha so that all beings may be free of suffering, and how to keep it and live by it. Ten chapters, added in instalments; so far Chapters 1 to 3: the benefits of that mind, offering and confession, and the vow itself.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是印度佛教僧人寂天（Śāntideva）写的一部诗体的书，原文是梵文。一般认为他生活在公元八世纪前后，传统上说他是那烂陀寺（古印度最大的佛教学府）的僧人；他的生平留下的可靠记载很少。全书十品（十章），九百多首偈颂，讲一个人怎样生起「菩提心」，也就是为了让一切众生离苦而立志成佛的心愿，又怎样守住它，照着它过日子。书名的意思是「走进觉悟之行」，汉语里通行的叫法是《入菩萨行论》或《入行论》。它在藏传佛教里特别受重视，到今天还是常讲常背的书。本站分批做，现在先收前三品。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "从头到尾都是作者自己在说话，用的是「我」。他开头就说，这本书不是写来教别人的，是写给自己、提醒自己的。所以书里的「我」既是寂天本人，也是每一个跟着念的人：第二品的供养和忏悔、第三品的发愿，后来的佛教徒常常原样拿来当自己的话念。书里的「你们」有两种：一种是他在向佛和菩萨说话（「各位怙主啊」「各位导师啊」），一种是他偶尔转过来劝大家（第一品第 10、11 颂）。佛和菩萨在书里并不开口。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "作者和他的读者都相信：众生一生接一生地投生（轮回），做过的事会带来以后的苦乐；做恶事的人死后可能落进地狱；生而为人、又有机会听到佛的教法，是极难得的。大乘佛教（佛教的一大流派）的理想是做「菩萨」：不只求自己解脱，而是立志成佛，好去帮所有众生。这本书就是照这个理想写的。前三品合起来是一套当时通行的仪式次序：礼拜、供养、皈依、忏悔、为别人的好事高兴、请佛讲法、请佛留在世间、把功德都用来帮众生，最后正式发愿。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是想象中的供养。第二品第 2 到 19 颂里的花、宝石山、浴室、宝伞，作者手上一样也没有（他自己说「我穷得很」），都是在心里想出来献上的；第 2 到 6 颂是一整句话，到第 6 颂才出现「献给」。二是一句话常常跨两三颂，前一颂只说了半句，要连着下一颂读。三是佛有一串称号，换着用，指的都是佛（见下面「常见的词」）。四是「何况」的句式：先说一件小事已经如何，再说大事更不用提。五是第二品后半写临死的恐惧写得很重（阎魔的差役、屎尿失禁），那是作者在吓自己、逼自己赶快改，不是在咒别人。六是第三品里「把身体交给众生，任打任骂」是发愿时的话，说的是一种决心。七是第一品末尾：第 34 颂说对菩萨起恶念要下地狱，第 36 颂又说伤害过菩萨的人最后也会得到安乐。两句都是这部书的说法，本站照原文译；传统的解释是，恶念有恶报，但菩萨发过愿要帮伤害自己的人（见第三品第 15、16 颂），所以那个人终究会因为这层牵连得益。八是第二品第 55 到 57 颂拿看病作比：佛像医生，佛的教导像医嘱。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在前三品里反复出现，先认一下。",
+   "terms": [
+    [
+     "菩提心",
+     "为了让一切众生离苦而立志成佛的心愿。「菩提」是觉悟。全书的主题。书里也叫它「心宝」。"
+    ],
+    [
+     "菩萨",
+     "发了菩提心、走在成佛路上的人。书里也叫「佛的孩子」「善逝之子」「胜者之子」。"
+    ],
+    [
+     "善逝、胜者、牟尼、如来",
+     "都是佛的称号：走得好的人、战胜了烦恼的人、寂静的圣者、照真理那样来的人。书里说的佛是许多位，不只释迦牟尼一位。"
+    ],
+    [
+     "怙主、导师、救护者",
+     "保护人、带路的人、救人的人，是作者对佛和大菩萨的称呼。"
+    ],
+    [
+     "众生",
+     "一切有感觉的生命：人、动物、天神、地狱里的，都算。古译叫「有情」。"
+    ],
+    [
+     "轮回",
+     "一生接一生、没有起点的生死流转。书里也说「生死」。"
+    ],
+    [
+     "劫",
+     "极长的时间单位，一个世界从形成到毁灭那样长。"
+    ],
+    [
+     "福德",
+     "做好事积下的、会带来好结果的力量。"
+    ],
+    [
+     "皈依",
+     "投靠，把自己托付给佛、法（佛的教法）、僧（修行的团体）。"
+    ],
+    [
+     "功德",
+     "佛和菩萨身上的种种优点、好品质，书里说多得像大海。"
+    ],
+    [
+     "涅槃",
+     "烦恼和生死都熄灭的彻底安宁，不是指死。说佛「入涅槃」时，指佛离开世间、不再露面。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "想先看这本书最有名的段落，从第三品读起：第 6 到 21 颂是一连串「愿我做……」的愿望，第 22、23 颂是正式的誓词，第 25 到 33 颂是发愿之后的欢喜。然后回头读第一品，看作者为什么把菩提心看得这么重。第二品最长，前半是供养，后半是面对死亡的忏悔，可以最后读。每品先看「这一章在讲什么」；括号（）里的字是本站补的。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What this book is",
+   "a": "A book in Sanskrit verse by the Indian Buddhist monk Śāntideva. He is generally placed around the eighth century, and tradition says he was a monk of Nālandā, the largest Buddhist monastic university of ancient India; little reliable is known of his life. Its ten chapters, some nine hundred verses, tell how a person brings forth the Awakening Mind (bodhicitta), the resolve to become a buddha so that all beings may be free of suffering, and how to keep it and live by it. The title means “entering the conduct of awakening”; in English it is often called The Way of the Bodhisattva. It is especially valued in Tibetan Buddhism, where it is still taught and memorized. This site is adding it in instalments; the first three chapters are here now."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "The author speaks throughout, as “I.” He says at the start that he is not writing to teach others but to remind himself. So the “I” is Śāntideva, and also anyone who recites along with him: later Buddhists have used the offering and confession of Chapter 2 and the vow of Chapter 3 as their own words. “You” is of two kinds: sometimes he is addressing the buddhas and bodhisattvas (“O Protectors,” “O Guides”), and now and then he turns to urge everyone (Chapter 1, verses 10 and 11). The buddhas and bodhisattvas never speak in the book."
+  },
+  {
+   "q": "The background",
+   "a": "The author and his readers took it for granted that beings are reborn life after life, that what one does brings later pleasure or pain, that those who do evil may fall into hell after death, and that to be born human and to meet the Buddha’s teaching is a very rare chance. The ideal of Mahāyāna Buddhism, one of the main branches of Buddhism, is the bodhisattva: someone who does not seek release for himself alone but resolves to become a buddha in order to help all beings. The book is written from that ideal. The first three chapters together follow a ritual sequence common at the time: homage, offering, going for refuge, confession, rejoicing in the good others do, asking the buddhas to teach, asking them to remain in the world, dedicating one’s merit to others, and finally the vow."
+  },
+  {
+   "q": "Where a reader may get stuck",
+   "a": "First, the offerings are imagined. The flowers, jewel mountains, bathing halls and parasols of Chapter 2, verses 2 to 19, are things the author does not own (“I am very poor,” he says); he offers them in his mind. Verses 2 to 6 are a single sentence, and “I offer” comes only in verse 6. Second, a sentence often runs over two or three verses, so a verse may hold only half a thought. Third, the Buddha has a string of titles used in turn, all meaning the buddhas (see the words below). Fourth, the “how much more” pattern: a small case is stated, then the greater one. Fifth, the second half of Chapter 2 dwells hard on the terror of dying (the messengers of Yama, losing control of the bowels); the author is frightening himself into changing, not cursing anyone. Sixth, giving his body over to beings “to strike or revile” in Chapter 3 is the language of a vow and expresses a resolve. Seventh, the end of Chapter 1: verse 34 says that ill will toward a bodhisattva leads to hell, and verse 36 that even a wrong done to bodhisattvas ends in happiness. Both are the book’s own claims, translated as they stand; the traditional explanation is that ill will bears its bad result, but bodhisattvas have vowed to help those who harm them (see Chapter 3, verses 15 and 16), so the link with them finally does that person good. Eighth, Chapter 2, verses 55 to 57, use the image of illness: the Buddha is the physician and his teaching the prescription."
+  },
+  {
+   "q": "Words that keep coming up",
+   "a": "These recur throughout the first three chapters.",
+   "terms": [
+    [
+     "Awakening Mind",
+     "Bodhicitta: the resolve to become a buddha so that all beings may be free of suffering. The theme of the whole book, also called “the jewel of a mind.”"
+    ],
+    [
+     "bodhisattva",
+     "One who has that resolve and is on the way to buddhahood. Also called a son of the Buddha, of the Sugatas, or of the Victors."
+    ],
+    [
+     "Sugata, Victor, Sage, Tathāgata",
+     "Titles of a buddha: one who has gone well, one who has conquered the afflictions, the silent sage, one who has come in accord with the truth. The book speaks of many buddhas, not only Śākyamuni."
+    ],
+    [
+     "Protector, Guide",
+     "What the author calls the buddhas and the great bodhisattvas."
+    ],
+    [
+     "beings",
+     "All living things that can feel: humans, animals, gods, those in the hells."
+    ],
+    [
+     "cyclic existence",
+     "Saṃsāra: the beginningless round of birth and death, life after life. Also just “existence.”"
+    ],
+    [
+     "aeon",
+     "Kalpa: an immensely long span of time, as long as a world takes to form and perish."
+    ],
+    [
+     "merit",
+     "The force built up by good deeds, which brings good results later."
+    ],
+    [
+     "refuge",
+     "Entrusting oneself to the Buddha, the Dharma (his teaching) and the community of practitioners."
+    ],
+    [
+     "virtues",
+     "The good qualities of the buddhas and bodhisattvas, said to be as many as an ocean holds."
+    ],
+    [
+     "nirvana",
+     "The final peace in which afflictions and the round of birth and death have gone out; it does not mean death. When a buddha is said to “pass into nirvana,” it means he leaves the world and is seen no more."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "For the book’s best-known passage, start with Chapter 3: verses 6 to 21 are a run of wishes (“May I be …”), verses 22 and 23 are the vow itself, and verses 25 to 33 are the gladness that follows. Then go back to Chapter 1 to see why the author sets such store by the Awakening Mind. Chapter 2 is the longest: offering in the first half, confession in the face of death in the second; it can be read last. Read each chapter’s short introduction first."
+  }
+ ],
+ "compare": [
+  "这部书最关键的词是 bodhicitta。bodhi 是「觉悟」，citta 是「心」，合起来不是泛泛的「觉悟了的心」，而是一个很具体的心愿：为了让一切众生离苦，我要成佛。英文全书固定译 the Awakening Mind；中文保留通行的「菩提心」，每品第一次出现时用括号说明。作者又把它分成 praṇidhi（发愿）和 prasthāna（动身）两种，见第一品第 15、16 颂的对照注。另一个要留意的词是书名里的 saṃvara（第一品第 1 颂）和 śikṣā（第三品第 22、23 颂）：前一个是「戒行」，后一个是「该学的东西」，英文分别译 discipline 和 training，说的都是菩萨给自己立下、要照着去做的那一整套做法，全书后面几品讲的就是它。",
+  "佛的称号是第二个难点。梵文换着用 sugata（走得好的人）、jina（胜者）、muni / munīndra（寂静的圣者、圣者之王）、tathāgata（如来）、nātha（保护者）、nāyaka（带路的人）、tāyin（救护者），多半是为了凑诗的音节，指的都是佛，有时也包括大菩萨。英文照字面分别译 Sugata、Victor、sage、Tathāgata、Protector、Guide、protector，中文保留「善逝」「胜者」「牟尼」「如来」「怙主」「导师」这些传统译名，并在括号里注明是佛。菩萨的名字也有别名：Ajita 是弥勒，Mañjughoṣa 是文殊，Lokeśvara、Avalokita 都是观音。",
+  "古译对照用的是北宋初年天息灾译的《菩提行经》（约公元十世纪末，收在《大正藏》第 32 册，第 1662 号）。这个译本有三点要先知道。一，它把作者题成「圣龙树菩萨集颂」，今天一般认为这部书是寂天作的，不是龙树。二，它比梵文本少：梵文第二品它只译了前 13 颂，梵文第三、第四两品它整个没有，所以本站第二品第 14 颂以后和整个第三品的古译栏是空的。三，它译得很难读，不少地方意思和梵文相反或对不上（例如第一品第 19 颂「福德不间断」译成「间断于福流」，第 14 颂把人名「善财」译成「善哉」）。每一颂的出入都写在那一颂的古译注里；古译下面的「今译」是照古译字面写的，不是照梵文。古译把梵文第一品第 35、36 两颂并成了一颂，本站把它的前两句放在第 35 颂、后两句放在第 36 颂。",
+  "梵文照录 GRETIL 上 Richard Mahoney 录入的电子本，分颂和颂号都照它。这份录文没有品名，本站的品名照通行刊本的叫法（第一品 Bodhicittānuśaṃsā，第二品 Pāpadeśanā，第三品 Bodhicittaparigraha）意译；开头的一句礼敬语 aum namo buddhāya（「唵，礼敬佛」）不属于偈颂，没有收进第 1 颂。录文里有一些明显的录入错误，本站没有改动原文，只在翻译时照通行的读法：第一品第 9 颂 kṣaṇen | na（应为 kṣaṇena | sa-）、第 29 颂 pūrvasukhaiḥ（应为 sarvasukhaiḥ），这两处影响意思，写在那一颂的对照注里；另外 varstraiś（第二品第 12 颂，应为 vastraiś）、nividyaṃ（第 16 颂，应为 naivedyaṃ）、paṅkvīn（第 17 颂，应为 paṅktīn）、pritaṣṭhantāṃ（第 20 颂，应为 pratiṣṭhantāṃ）、sarcacaityāni（第 25 颂，应为 sarva-）等只是拼写问题。天城体是从罗马转写机械转出来的，这些错字也照样带着。",
+  "白话为了让没有背景的人读得懂，补了不少括号；英文贴着梵文字面，不加括号，两版对着看就知道哪些是补的。第三品第 25 到 33 颂是作者教人「这样鼓舞自己的心」时心里说的话，两版都只在第 25 颂开引号、第 33 颂收引号。白话、英译和背景说明都是 AI 写的，没有经过梵文学者或佛教学者审阅。"
+ ],
+ "compareEn": [
+  "The key word of this book is bodhicitta. Bodhi is “awakening” and citta is “mind,” but together they do not mean an awakened mind in general; they name one specific resolve: to become a buddha so that all beings may be free of suffering. The English always says “the Awakening Mind”; the Chinese keeps the customary 菩提心 (pútíxīn, “bodhi-mind”) and explains it in brackets at its first appearance in each chapter. The author divides it into praṇidhi (aspiring) and prasthāna (setting out); see the notes at Chapter 1, verses 15 and 16. Two further words to watch are saṃvara in the title verse (Chapter 1, verse 1) and śikṣā (Chapter 3, verses 22 and 23): “discipline” and “training” in English, 戒行 (jièxíng) and 该学的东西 (“what is to be learned”) in the plain Chinese. Both refer to the whole way of life a bodhisattva takes on, which the later chapters of the book set out.",
+  "The titles of the Buddha are the second difficulty. The Sanskrit alternates sugata (“well-gone”), jina (“victor”), muni and munīndra (“sage,” “lord of sages”), tathāgata, nātha (“protector”), nāyaka (“guide”) and tāyin (“protector, saviour”), mostly to fit the metre; all mean the buddhas, sometimes with the great bodhisattvas included. The English renders each literally; the Chinese keeps the traditional equivalents 善逝 (shànshì), 胜者 (shèngzhě), 牟尼 (móuní), 如来 (rúlái), 怙主 (hùzhǔ) and 导师 (dǎoshī), noting in brackets that the Buddha is meant. Bodhisattvas, too, go by alternative names: Ajita is Maitreya, Mañjughoṣa is Mañjuśrī, and Lokeśvara and Avalokita are both Avalokiteśvara.",
+  "The old Chinese version shown beside the Chinese text is the 菩提行经 (Pútíxíng jīng), translated by Tianxizai early in the Northern Song, at the end of the tenth century (Taishō vol. 32, no. 1662). Three things should be known about it. First, it attributes the work to Nāgārjuna; today the book is generally held to be Śāntideva’s. Second, it is shorter than the Sanskrit: it has only the first 13 verses of Sanskrit Chapter 2 and lacks Sanskrit Chapters 3 and 4 altogether, so on this site the old-translation column is empty from Chapter 2, verse 14 onward and throughout Chapter 3. Third, it is hard to read, and in many places it says the opposite of the Sanskrit or cannot be matched to it: at Chapter 1, verse 19, “unbroken streams of merit” has become “the stream of merit is broken,” and at verse 14 the name Sudhana has been rendered as the exclamation “well done.” The differences are recorded verse by verse in the Chinese notes. It also merges Sanskrit verses 35 and 36 of Chapter 1 into one stanza; the site puts its first two lines with verse 35 and its last two with verse 36.",
+  "The Sanskrit reproduces the e-text entered by Richard Mahoney and hosted by GRETIL, and follows its verse division and numbering. That e-text has no chapter titles; the titles here paraphrase those of the printed editions (Bodhicittānuśaṃsā, Pāpadeśanā, Bodhicittaparigraha). The opening salutation aum namo buddhāya (“Om, homage to the Buddha”) is not part of the verses and is not included in verse 1. The e-text contains some evident typing errors. The site leaves the text untouched and translates according to the usual readings: kṣaṇen | na at Chapter 1, verse 9 (for kṣaṇena | sa-) and pūrvasukhaiḥ at verse 29 (for sarvasukhaiḥ) affect the sense and are discussed in the notes to those verses; varstraiś (Chapter 2, verse 12, for vastraiś), nividyaṃ (verse 16, for naivedyaṃ), paṅkvīn (verse 17, for paṅktīn), pritaṣṭhantāṃ (verse 20, for pratiṣṭhantāṃ), sarcacaityāni (verse 25, for sarva-) and the like are only misspellings. The Devanagari is generated mechanically from the romanized text and carries the same slips.",
+  "The plain Chinese adds a good many bracketed words so that a reader with no background can follow; the English stays close to the Sanskrit and adds none, so comparing the two shows what has been supplied. Chapter 3, verses 25 to 33, are what the author tells the reader to say inwardly to gladden the mind; both versions open the quotation at verse 25 and close it at verse 33. The Chinese, the English and the background notes were written by AI and have not been reviewed by a Sanskrit scholar or a scholar of Buddhism."
+ ],
+ "chapters": [
+  {
+   "title": "Chapter 1 · The Benefits of the Awakening Mind",
+   "intro": "Shantideva begins by saying he writes to train his own mind. A human life is a rare chance, and the thought of doing good is as brief as lightning. He then praises the Awakening Mind, the resolve to become a buddha so that all beings may be free of suffering: it burns away evil, its merit never stops, and it has two kinds, wishing and setting out. Those who have it deserve reverence.",
+   "verses": [
+    {
+     "h": "40e1bd9e",
+     "en": "Having bowed with reverence to the Sugatas, together with their sons and their Dharma-body, and to all who are worthy of honor, I shall set out in brief, in accord with scripture, the entry into the discipline of the Sugatas’ sons.",
+     "cmp": [
+      {
+       "w": "sugatātmajasaṃvarāvatāra",
+       "note": "这个长词就是书名的来历：「走进（avatāra）善逝之子的戒行（saṃvara）」。saṃvara 字面是「约束、守护」，指菩萨给自己立下、要守住的那一整套做法；英文译 discipline，白话写「戒行」。通行的书名 Bodhicaryāvatāra 把「戒行」换成了「觉悟之行」（bodhicaryā）。",
+       "en": "This long compound is where the book’s title comes from: “the entry (avatāra) into the discipline (saṃvara) of the Sugatas’ sons.” Saṃvara literally means “restraint, guarding”: the whole way of life a bodhisattva takes on and keeps. The English says “discipline”; the plain Chinese says 戒行 (jièxíng, “conduct under vows”). The usual title, Bodhicaryāvatāra, replaces “discipline” with “the conduct of awakening” (bodhicaryā)."
+      }
+     ]
+    },
+    {
+     "h": "f4848956",
+     "en": "Nothing here has not been said before, and I have no skill in composition. So I have no thought of benefiting others; I made this to perfume my own mind."
+    },
+    {
+     "h": "2dbd7494",
+     "en": "By this, for now, the force of my faith to cultivate what is wholesome grows. And if another of the same makeup as I should see it, then by that too it will have served a purpose."
+    },
+    {
+     "h": "92744889",
+     "en": "This fortunate moment, so hard to obtain, has been obtained, and it can accomplish a person’s aims. If one does not reflect now on what is beneficial, how will such a meeting come about again?"
+    },
+    {
+     "h": "26cb67b0",
+     "en": "As in the night, in darkness thick with cloud, lightning for an instant shows its light, so at times, by the power of the buddhas, people’s thought turns for a moment toward meritorious deeds."
+    },
+    {
+     "h": "de9c26f3",
+     "en": "Hence the good is always weak, while the power of evil is great and most dreadful. By what other good could it be overcome, if there were no Mind of Perfect Awakening?"
+    },
+    {
+     "h": "f6a4260a",
+     "en": "The lords of sages, reflecting for many aeons, saw this alone to be beneficial; for by it happiness, grown with ease, lifts up immeasurable floods of people."
+    },
+    {
+     "h": "6a766991",
+     "en": "Those who wish to cross over the hundreds of sufferings of existence, those who wish to remove the afflictions of beings, those who wish to enjoy many hundreds of joys must never let go of the Awakening Mind."
+    },
+    {
+     "h": "7662f33d",
+     "en": "A wretch bound in the prison of existence is at once called a son of the Sugatas, and becomes worthy of the reverence of the worlds of humans and gods, the moment the Awakening Mind has arisen.",
+     "cmp": [
+      {
+       "w": "kṣaṇen | na narāmara…",
+       "note": "本站照录的 GRETIL 录文这里印作 kṣaṇen | na narāmaralokavandanīyo，照字面 na 是「不」，意思就反了。通行的刊本作 kṣaṇena | sanarāmaralokavandanīyo（「立刻……连同人和天神的世界都该礼敬他」），是录入时断错了词。白话和英文都照通行的读法译，古译「人天欢喜悉归命」也是这个意思。",
+       "en": "The GRETIL e-text reproduced here prints kṣaṇen | na narāmaralokavandanīyo; read literally, na is “not” and the sense is reversed. The printed editions read kṣaṇena | sanarāmaralokavandanīyo (“at once … to be revered by the world together with its humans and gods”); the e-text has divided the words wrongly. Both translations follow the usual reading, as does the old Chinese version: 人天欢喜悉归命 (rén tiān huānxǐ xī guīmìng, “humans and gods rejoice and all pay homage”)."
+      }
+     ]
+    },
+    {
+     "h": "99342701",
+     "en": "Taking this impure image, it turns it into the priceless image of a Victor-jewel. Hold fast to the elixir called the Awakening Mind, which transmutes so thoroughly.",
+     "cmp": [
+      {
+       "w": "rasajāta",
+       "note": "指古印度炼金术里的一种水银药剂，据说能把贱金属点成金子。英文译 elixir，白话写「点金药水」；比喻菩提心把凡人不净的身体变成佛身。",
+       "en": "A mercury preparation of Indian alchemy, said to turn base metal into gold. The English says “elixir”; the plain Chinese says 点金药水 (diǎnjīn yàoshuǐ, “gold-making potion”). The image is of the Awakening Mind turning an ordinary impure body into the body of a buddha."
+      }
+     ]
+    },
+    {
+     "h": "336fe581",
+     "en": "Well examined by those of immeasurable intellect, the world’s only caravan-leaders, it is of great worth. You who are used to sojourning in the market-towns of the realms of rebirth, hold fast to the jewel of the Awakening Mind."
+    },
+    {
+     "h": "4245be2c",
+     "en": "Like the plantain, every other good deed bears its fruit and then is spent. But the tree of the Awakening Mind bears fruit continually; it is not spent, it only goes on producing."
+    },
+    {
+     "h": "dcbeaf84",
+     "en": "Even one who has done most dreadful evils escapes them in a moment by relying on it, as one escapes great dangers by relying on a hero. Why do ignorant beings not rely on it?"
+    },
+    {
+     "h": "f60d10b3",
+     "en": "Like the fire at the end of an age, it burns up great evils in an instant. Its measureless benefits the wise lord Maitreya declared to Sudhana.",
+     "cmp": [
+      {
+       "w": "maitreyanāthaḥ sudhanāya",
+       "note": "指的是《华严经》最后一部分（梵文本叫 Gaṇḍavyūha，汉译「入法界品」）里的故事：青年善财四处参访老师，弥勒对他用一长串比喻称赞菩提心。这一品后面的不少比喻（种子、药、劫火）都出自那里。",
+       "en": "This points to the last part of the Avataṃsaka, known in Sanskrit as the Gaṇḍavyūha: the youth Sudhana travels from teacher to teacher, and Maitreya praises the Awakening Mind to him in a long string of similes. Several images later in this chapter (seed, medicine, the fire at the end of an age) come from there."
+      }
+     ]
+    },
+    {
+     "h": "7d795280",
+     "en": "That Awakening Mind, in brief, is to be known as of two kinds: the mind that aspires to awakening and the actual setting out for awakening.",
+     "cmp": [
+      {
+       "w": "bodhipraṇidhicitta / bodhiprasthāna",
+       "note": "汉语佛教里通行的叫法是「愿菩提心」和「行菩提心」。praṇidhi 是「发愿、立志」，prasthāna 是「出发、上路」。英文译 the mind that aspires 和 setting out，白话写「发愿求觉悟的心」「动身去求觉悟的心」，下一颂用「想去」和「正在去」来比。",
+       "en": "The usual Chinese Buddhist names are 愿菩提心 (yuàn pútíxīn, “aspiring awakening-mind”) and 行菩提心 (xíng pútíxīn, “engaging awakening-mind”). Praṇidhi is a vow or resolve; prasthāna is departure, taking to the road. The next verse compares them to wishing to go and actually going."
+      }
+     ]
+    },
+    {
+     "h": "be28c0c5",
+     "en": "As the difference is understood between one who wishes to go and one who is going, so the wise should understand the difference between these two, in that order."
+    },
+    {
+     "h": "f2041eef",
+     "en": "The mind that aspires to awakening bears great fruit even in the round of rebirth, yet not an unbroken flow of merit as the mind that has set out does."
+    },
+    {
+     "h": "9a57b390",
+     "en": "From the moment one takes up that mind with an irreversible resolve, for the liberation of the endless realm of beings,"
+    },
+    {
+     "h": "d43a5049",
+     "en": "from then on, even while he sleeps, even when he is heedless again and again, unbroken streams of merit flow forth, equal to the sky."
+    },
+    {
+     "h": "7c6e54bc",
+     "en": "This the Tathāgata himself stated, with reasons, in the Questions of Subāhu, for the sake of beings inclined to the lesser."
+    },
+    {
+     "h": "9ab4dfe4",
+     "en": "One who thinks, “I will remove the headaches of beings,” having that beneficent intention, is possessed of immeasurable merit."
+    },
+    {
+     "h": "d2662789",
+     "en": "How much more one who wishes to remove the immeasurable pain of each single being and to make each single being possessed of immeasurable virtues?"
+    },
+    {
+     "h": "044d7fce",
+     "en": "What mother or father has such a wish for others’ good as this? Do the gods, or the seers, or the Brahmās have it?",
+     "cmp": [
+      {
+       "w": "brahmaṇām",
+       "note": "这个词可以读成「梵天们」（天神里最高的一类），也可以读成「婆罗门们」（祭司阶层）。白话和英文取前一种，因为它排在天神、仙人后面；古译「净行婆罗门」取的是后一种。",
+       "en": "The word can be read as “Brahmās” (the highest class of gods) or as “brahmins” (the priestly class). The plain Chinese and the English take the first, since it follows gods and seers; the old Chinese version takes the second: 净行婆罗门 (jìngxíng póluómén, “brahmins of pure conduct”)."
+      }
+     ]
+    },
+    {
+     "h": "3b9450b1",
+     "en": "Those very beings have never before had this wish arise even for their own sake, not even in a dream; how could it arise for the sake of others?"
+    },
+    {
+     "h": "c63cc5f2",
+     "en": "How is this unprecedented, extraordinary jewel of a being born, whose intention for others’ good does not arise in others even for their own sake?"
+    },
+    {
+     "h": "816caf1d",
+     "en": "The seed of the world’s joy, the medicine for the world’s suffering: how could the merit of this jewel of a mind be measured?"
+    },
+    {
+     "h": "398dcb68",
+     "en": "The mere wish for others’ good surpasses worship of the Buddha; how much more the effort toward the complete happiness of all beings?"
+    },
+    {
+     "h": "e297e448",
+     "en": "Hoping to escape suffering, they run straight toward suffering; out of the very desire for happiness, in their delusion they destroy their own happiness as if it were an enemy."
+    },
+    {
+     "h": "9a728707",
+     "en": "Whoever would satisfy with every happiness those who are beggars for happiness and tormented in many ways, and cuts off all their torments,",
+     "cmp": [
+      {
+       "w": "pūrvasukhaiḥ",
+       "note": "本站照录的 GRETIL 录文作 pūrvasukhaiḥ（「以从前的安乐」），通行的刊本作 sarvasukhaiḥ（「以一切安乐」），后一种才讲得通。白话和英文照「一切安乐」译。",
+       "en": "The GRETIL e-text reproduced here reads pūrvasukhaiḥ (“with former happiness”); the printed editions read sarvasukhaiḥ (“with every happiness”), which alone makes sense. Both translations follow “every happiness.”"
+      }
+     ]
+    },
+    {
+     "h": "722cc72b",
+     "en": "and also destroys their delusion: where is there a good person equal to him? Where is there such a friend? Where is there such merit?"
+    },
+    {
+     "h": "ab541a9f",
+     "en": "Even one who returns a favor done is praised, to say nothing of it; what then is to be said of the bodhisattva, who does good unasked?"
+    },
+    {
+     "h": "53cadc9b",
+     "en": "One who gives a feast to a few people is honored by people as “a doer of good,” though he gives a mere morsel of food, for a moment, with contempt, sustaining them for half a day."
+    },
+    {
+     "h": "59ff871e",
+     "en": "What then of one who gives, to beings limitless in number and for limitless time, the fulfilment of every wish, unexhausted until the beings who fill the sky are exhausted?"
+    },
+    {
+     "h": "48692251",
+     "en": "And whoever harbors a foul thought in his heart against such a lord of the feast, a son of the Victor, will dwell in the hells for as many aeons as the foul thoughts that arose; so the Protector has said."
+    },
+    {
+     "h": "bb658448",
+     "en": "But for one whose mind turns to serene faith, a fruit still greater than that will be produced. For an evil deed against the Victors’ sons takes great force, while good comes without effort."
+    },
+    {
+     "h": "f51d82c9",
+     "en": "I bow to the bodies of those in whom that excellent jewel of a mind has arisen, and toward whom even a wrong done leads to happiness. I go for refuge to those mines of happiness."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · Offering and Confession",
+   "intro": "To gain the Awakening Mind, the author first offers the buddhas and bodhisattvas, in imagination, every lovely thing in the world; he bathes them, robes them, offers flowers and lamps, and gives them himself. He bows, takes refuge, and then confesses the wrongs he has done: death may come at any moment and no one will be able to save him, so he cries to them for protection and promises not to do wrong again.",
+   "verses": [
+    {
+     "h": "e01d4868",
+     "en": "To take hold of that jewel of a mind, I here make proper worship to the Tathāgatas, to the stainless jewel of the true Dharma, and to the sons of the Buddha, oceans of virtues."
+    },
+    {
+     "h": "280eb167",
+     "en": "As many flowers and fruits as there are, and kinds of healing herbs; as many jewels as there are in the world, and waters clear and delightful;"
+    },
+    {
+     "h": "0cfef328",
+     "en": "mountains made of jewels, and likewise forest places delightful in their solitude; creepers bright with their ornaments of flowers, and trees whose branches bow with good fruit;"
+    },
+    {
+     "h": "b1dbfb69",
+     "en": "fragrances and incenses in the worlds of the gods and others, wish-granting trees and trees made of jewels; lakes adorned with lotuses, enchanting beyond measure with the calls of geese;"
+    },
+    {
+     "h": "eb33d08a",
+     "en": "crops that grow without ploughing, and whatever else adorns those worthy of worship; all these, extending to the limits of the realm of space and belonging to no one,"
+    },
+    {
+     "h": "0d300668",
+     "en": "I take up with my mind and offer to the foremost of sages together with their sons. May those supremely worthy of gifts, the greatly compassionate, accept this of mine out of pity for me."
+    },
+    {
+     "h": "c9479fe7",
+     "en": "I am without merit, very poor; I have nothing else at all for worship. Therefore may the Protectors, whose thought is for the good of others, accept this by their own power, for my sake."
+    },
+    {
+     "h": "dd794eb5",
+     "en": "And I give myself to the Victors and to their sons, wholly and entirely. Take possession of me, O foremost of beings; with devotion I enter into your service."
+    },
+    {
+     "h": "183f695a",
+     "en": "Being taken into your possession, I am fearless in existence; I work for the good of beings. I pass beyond my former evil, and I do no further evil again."
+    },
+    {
+     "h": "cee329e5",
+     "en": "In those fragrant bathing halls, delightful with pillars blazing with jewels, with canopies gleaming with pearls, with floors of clear and shining crystal,"
+    },
+    {
+     "h": "ba296f7c",
+     "en": "with many jars made of great jewels, filled with flowers and pleasantly scented water, I bathe the Tathāgatas and their sons, to the accompaniment of song and music."
+    },
+    {
+     "h": "e8a14f95",
+     "en": "With cloths beyond compare, perfumed and washed clean of dirt, I dry their bodies; then I give them fine robes, well dyed and well perfumed."
+    },
+    {
+     "h": "6733c33e",
+     "en": "With heavenly garments, soft, smooth and of many-colored splendor, and with the finest ornaments of every kind, I adorn Samantabhadra, Ajita, Mañjughoṣa, Lokeśvara and the others as well.",
+     "cmp": [
+      {
+       "w": "samantabhadrājitamañjughoṣalokeśvara",
+       "note": "四位菩萨的名字连写成一个词。Ajita「无能胜」是弥勒的别名，Mañjughoṣa「妙音」是文殊的别名，Lokeśvara「世自在」是观音（观自在）的别名。英文照梵文的名字写，白话在括号里给出汉语里常见的叫法。",
+       "en": "Four bodhisattvas’ names run together in one compound. Ajita (“Unconquered”) is another name of Maitreya, Mañjughoṣa (“Sweet Voice”) of Mañjuśrī, and Lokeśvara (“Lord of the World”) of Avalokiteśvara. The English keeps the Sanskrit names; the plain Chinese adds in brackets the names most familiar in Chinese: 弥勒 (Mílè), 文殊 (Wénshū), 观音 (Guānyīn)."
+      }
+     ]
+    },
+    {
+     "h": "d80b67a0",
+     "en": "With the finest perfumes, whose fragrance spreads through all the three-thousand worlds, I anoint the bodies of all the lords of sages, which blaze with the radiance of gold well refined, well polished and well washed."
+    },
+    {
+     "h": "50ac0595",
+     "en": "With mandārava, blue lotus, jasmine and all other fragrant and pleasing flowers, and with garlands delightful in their arrangement, I honor the lords of sages, most worthy of honor."
+    },
+    {
+     "h": "41836653",
+     "en": "I cense them with clouds of incense, delightful with rich and spreading fragrance; and I offer them an oblation of foods soft and hard and of drinks of many kinds."
+    },
+    {
+     "h": "d74863b4",
+     "en": "I offer jewel lamps set in rows on golden lotuses; and on floors smeared with perfume I scatter heaps of pleasing flowers."
+    },
+    {
+     "h": "4bf92fc0",
+     "en": "To those made of loving-kindness I also offer clouds of palaces, lovely with hanging strings of pearls and gems, radiant, adorning the faces of the directions, delightful with songs of praise."
+    },
+    {
+     "h": "28481ccb",
+     "en": "I hold up for the great sages jewelled parasols of surpassing beauty, raised high, strung with pearls, on golden handles of lovely form."
+    },
+    {
+     "h": "d575df5b",
+     "en": "And beyond this, may delightful clouds of offerings arise and remain, and clouds of instrumental music and song that gladden all beings."
+    },
+    {
+     "h": "e40df97c",
+     "en": "May showers of flowers, jewels and the like fall without interruption on all the jewels of the true Dharma, on shrines and on images."
+    },
+    {
+     "h": "a9061ccf",
+     "en": "As Mañjughoṣa and the others worship the Victors, so do I worship the Tathāgatas, the Protectors, together with their sons."
+    },
+    {
+     "h": "700dce04",
+     "en": "And with hymns that are oceans of melodious tones I praise those oceans of virtues; and may clouds of sung praise surely arise before them."
+    },
+    {
+     "h": "ebd62255",
+     "en": "With prostrations as many as the atoms in all the fields, I bow to the buddhas of all three times, together with the Dharma and the supreme assembly."
+    },
+    {
+     "h": "3404f620",
+     "en": "I venerate all shrines, and likewise the places connected with the Bodhisattva; I pay homage to the preceptors and likewise to the ascetics worthy of veneration.",
+     "cmp": [
+      {
+       "w": "bodhisattvāśrayān",
+       "note": "字面是「菩萨的依处」。一般理解为和菩萨（成佛以前的释迦牟尼，包括他的前生）有关的地方，如出生、修行的圣地；也有读成「菩萨们的住处」的。英文和白话取前一种。",
+       "en": "Literally “the supports of the bodhisattva.” Usually taken as the places connected with the Bodhisattva (Śākyamuni before his awakening, including his earlier lives), such as the sites of his birth and practice; some read it as “the dwellings of bodhisattvas.” Both translations take the first sense."
+      }
+     ]
+    },
+    {
+     "h": "74085439",
+     "en": "I go to the Buddha for refuge, until I reach the seat of awakening; I go to the Dharma for refuge, and likewise to the assembly of bodhisattvas."
+    },
+    {
+     "h": "ac1d1c8d",
+     "en": "With palms joined I make this declaration to the perfectly awakened ones who dwell in all the directions, and to the greatly compassionate bodhisattvas:"
+    },
+    {
+     "h": "fc55fbd2",
+     "en": "Whatever evil I, a brute, have done or caused to be done, in beginningless cyclic existence or in this very life,"
+    },
+    {
+     "h": "58991435",
+     "en": "and whatever I approved of in my delusion, to my own destruction: that transgression I confess, burned by remorse."
+    },
+    {
+     "h": "f9b1a7ca",
+     "en": "Whatever offence I have committed, out of insolence, by body, speech or mind against the Three Jewels, against my mother and father, against my teachers or others;"
+    },
+    {
+     "h": "a36a379f",
+     "en": "whatever dreadful evil I, an evil man corrupted by many faults, have done, O Guides, all of it I confess."
+    },
+    {
+     "h": "f894ec07",
+     "en": "How am I to get out of this? I am in constant dread, O Guides. Let death not come to me soon, while my heap of evil is undiminished."
+    },
+    {
+     "h": "217a7144",
+     "en": "How am I to get out of this? Rescue me quickly, lest death swiftly come upon me while my evil is undiminished."
+    },
+    {
+     "h": "fd7f5bb2",
+     "en": "This Death does not consider what has been done and what is left undone; he kills by betraying trust. He is not to be trusted by the healthy or the sick, a great thunderbolt out of nowhere."
+    },
+    {
+     "h": "2be4c562",
+     "en": "For the sake of the dear and the not dear I have done evil in many ways. This I did not understand: that I must leave everything and go."
+    },
+    {
+     "h": "101b650a",
+     "en": "Whatever thing is experienced becomes a memory. Like what is experienced in a dream, all that has gone is not seen again."
+    },
+    {
+     "h": "40c2e598",
+     "en": "Those not dear to me will cease to be; the one dear to me will cease to be; I too will cease to be; and everything will cease to be."
+    },
+    {
+     "h": "01af86ae",
+     "en": "Even while I remain right here, many dear and not dear have gone; but the evil done on their account remains, dreadful, before me."
+    },
+    {
+     "h": "72f2b2cf",
+     "en": "That I am thus a mere passer-by I did not consider; through delusion, attachment and hatred I have done evil in many ways."
+    },
+    {
+     "h": "101e36cd",
+     "en": "Night and day, without pause, the spending of my life increases, and there is no income coming in. Shall I not die, then?"
+    },
+    {
+     "h": "4ec6d572",
+     "en": "Though lying here on my bed, though surrounded by kinsmen, I alone must bear the pain of the cutting of the vital points and the rest."
+    },
+    {
+     "h": "fbe453b7",
+     "en": "For one seized by the messengers of Yama, where is a kinsman, where a friend? Merit alone is a protection then, and that I have not cultivated."
+    },
+    {
+     "h": "3f76a4ee",
+     "en": "Out of attachment to this impermanent life, not knowing this danger, heedless, O Protectors, I have acquired much evil."
+    },
+    {
+     "h": "a04c6ecc",
+     "en": "Even one being led off today to have a limb cut off withers; parched with thirst, with piteous gaze, he sees the world as altogether changed."
+    },
+    {
+     "h": "12dc8adb",
+     "en": "How much more one overpowered by the terrifying messengers of Yama, gripped by the fever of great terror, smeared with the excrement he has voided,"
+    },
+    {
+     "h": "479cb053",
+     "en": "seeking protection in the four directions with frightened glances: “What good person will be my protection from this great danger?”"
+    },
+    {
+     "h": "4a2c7246",
+     "en": "Seeing the directions empty of protection, I fall again into bewilderment. What shall I do then, in that place of great terror?"
+    },
+    {
+     "h": "cd557329",
+     "en": "This very day I go for refuge to the Victors, protectors of the world, of great power, who strive to guard the world and take away all fear."
+    },
+    {
+     "h": "30024828",
+     "en": "And to the Dharma they have realized, which destroys the fear of cyclic existence, I go for refuge with all my heart, and likewise to the assembly of bodhisattvas."
+    },
+    {
+     "h": "5ae78d0f",
+     "en": "Trembling with fear, I give myself to Samantabhadra; and again, of my own accord, I give myself to Mañjughoṣa."
+    },
+    {
+     "h": "69617c69",
+     "en": "And to the Protector Avalokita, whose conduct is suffused with compassion, I cry out in terror a cry of distress: may he protect me, a wrongdoer."
+    },
+    {
+     "h": "df8497a5",
+     "en": "And to the noble Ākāśagarbha and to Kṣitigarbha, and to all the greatly compassionate ones, seeking protection I cry out with all my heart."
+    },
+    {
+     "h": "6ccb18a7",
+     "en": "I bow to the Wielder of the Vajra, at the mere sight of whom the messengers of Yama and other malignant ones flee in terror to the four directions."
+    },
+    {
+     "h": "812434dd",
+     "en": "Having transgressed your word, now, seeing the danger, I go to you for refuge in fear. Quickly destroy this danger!"
+    },
+    {
+     "h": "6ca050a6",
+     "en": "Even one afraid of a passing illness would not disregard the physician’s word; how much less one in the grip of the four hundred and four diseases?",
+     "cmp": [
+      {
+       "w": "vyādhiśataiś caturbhiś caturuttaraiḥ",
+       "note": "字面是「四个一百再加四的病」，即四百零四种病，是古印度医学和佛经里对一切疾病的总数的说法。接下来两颂把佛比作医生：小病尚且要听医嘱，何况这样的重病。英文和白话都照数字译。",
+       "en": "Literally “hundreds of diseases, four, plus four”: four hundred and four, the traditional total of all diseases in Indian medicine and Buddhist texts. The next two verses compare the Buddha to a physician: one obeys the doctor even for a slight illness, how much more for one so grave. Both translations keep the number."
+      }
+     ]
+    },
+    {
+     "h": "f2b497e8",
+     "en": "By even one of which all the people living in Jambudvīpa perish, and for which no medicine is found in any direction."
+    },
+    {
+     "h": "3430e014",
+     "en": "In this, that I disregard the word of the all-knowing physician who removes every barb: shame on me, utterly deluded!"
+    },
+    {
+     "h": "5915f385",
+     "en": "I stand with the utmost care even at other precipices; how much more at the precipice a thousand leagues deep and of long duration?"
+    },
+    {
+     "h": "87b0a091",
+     "en": "“Death will not come this very day”: such ease of mine is not proper. The hour will surely come when I shall not be."
+    },
+    {
+     "h": "8bc502e2",
+     "en": "Who has granted me freedom from fear? And how shall I escape? I shall certainly not be. Why is my mind at ease?"
+    },
+    {
+     "h": "a1bb1ef4",
+     "en": "Of the things once experienced and now perished, what substance remains to me, I who, absorbed in them, transgressed the word of my teachers?"
+    },
+    {
+     "h": "4a83cd2d",
+     "en": "Leaving this world of the living, and kinsmen and acquaintances as well, I shall go alone to who knows where. What are all the dear and the not dear to me?"
+    },
+    {
+     "h": "2f387f3a",
+     "en": "This alone is the thought proper for me, always, night and day: suffering is certain from what is unwholesome; how may I escape from it?"
+    },
+    {
+     "h": "88f653b7",
+     "en": "Whatever evil I, childish and deluded, have accumulated, whether what is blameworthy by nature or what is blameworthy by enactment,",
+     "cmp": [
+      {
+       "w": "prakṛtyā sāvadyam / prajñaptyāvadyam",
+       "note": "佛教戒律里的一对分类，汉语叫「性罪」和「遮罪」：前一种是本身就不对的事，谁做都有过失，如杀生、偷盗；后一种本身不算恶，只因为佛为出家人定了规矩才成为过失，如过了中午吃饭。英文照字面译 by nature / by enactment；白话括号里的两个例子是本站补的。",
+       "en": "A pair from the Buddhist monastic code, called in Chinese 性罪 (xìngzuì, “wrong by nature”) and 遮罪 (zhēzuì, “wrong by prohibition”): acts wrong in themselves whoever does them, such as killing or stealing, and acts not wrong in themselves that count as faults only because the Buddha laid down a rule for monastics, such as eating after noon. The English is literal; the two examples in brackets in the plain Chinese are this site’s additions."
+      }
+     ]
+    },
+    {
+     "h": "c23b4047",
+     "en": "all of it I confess, standing before the Protectors, with palms joined, afraid of suffering, prostrating again and again."
+    },
+    {
+     "h": "62516767",
+     "en": "May the Guides accept my transgression as a transgression. This is not good, O Protectors; I must not do it again."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · Taking Up the Awakening Mind",
+   "intro": "After the homage and confession of the last chapter, the author rejoices in the good others do, asks the buddhas to teach and to stay in the world, and turns all his own good toward helping beings: may he be medicine for the sick, a treasure for the poor, a bridge for those who would cross. Then he makes the vow itself, bringing forth the Awakening Mind as the buddhas of old did, and is glad to have become a child of the Buddha.",
+   "verses": [
+    {
+     "h": "4d4817ef",
+     "en": "I rejoice with gladness in the good done by all beings, which brings rest from the sufferings of the lower realms. May the suffering dwell in happiness."
+    },
+    {
+     "h": "21ecb841",
+     "en": "I rejoice in embodied beings’ release from the suffering of cyclic existence; and I rejoice in the bodhisattvahood and buddhahood of the protectors."
+    },
+    {
+     "h": "c404d8b8",
+     "en": "And I rejoice in the teachers’ oceans of resolve, which bring happiness to all beings and establish the welfare of all beings."
+    },
+    {
+     "h": "82b911ac",
+     "en": "With palms joined I beseech the perfectly awakened ones in all the directions: may they light the lamp of the Dharma for those who through delusion have fallen into suffering."
+    },
+    {
+     "h": "13fbdffc",
+     "en": "With palms joined I entreat the Victors who wish to pass into nirvana: may they remain for endless aeons, lest this world be blind."
+    },
+    {
+     "h": "32bbfa9d",
+     "en": "Having done all this in this way, by the good that I have gained may I become one who stills every suffering of all beings."
+    },
+    {
+     "h": "27cc83c4",
+     "en": "May I be medicine for the sick; may I be both the physician and their attendant, until the sickness does not return."
+    },
+    {
+     "h": "84d76305",
+     "en": "May I destroy the pain of hunger and thirst with showers of food and drink; in the intermediate aeons of famine may I become drink and food.",
+     "cmp": [
+      {
+       "w": "durbhikṣāntarakalpeṣu",
+       "note": "antarakalpa「中劫」是佛教宇宙观里一个世界周期中的一段；传统上说每一段的末尾会有饥荒、疾病、战乱三种灾难之一。英文译 intermediate aeons of famine，白话写「闹饥荒的中劫」。",
+       "en": "An antarakalpa, “intermediate aeon,” is one stretch within a world-cycle in Buddhist cosmology; tradition says each ends in one of three disasters: famine, disease or war. The English says “intermediate aeons of famine”; the plain Chinese says 闹饥荒的中劫 (nào jīhuāng de zhōngjié, “the middle aeons when famine strikes”)."
+      }
+     ]
+    },
+    {
+     "h": "511cc265",
+     "en": "And for poor beings may I be an inexhaustible treasure; in the forms of the various things they need may I stand ready before them."
+    },
+    {
+     "h": "afe793b8",
+     "en": "My bodies, likewise my enjoyments, and my good of all three times, I give up without regard, to accomplish the good of all beings."
+    },
+    {
+     "h": "dcf04061",
+     "en": "Nirvana is the giving up of everything, and my mind seeks nirvana. If I must give up everything, better that it be given to beings."
+    },
+    {
+     "h": "94c201b0",
+     "en": "I have made this self over to all embodied beings to do with as they please. Let them strike it, or revile it, or cover it with dust, continually."
+    },
+    {
+     "h": "79ad3f33",
+     "en": "Let them play with my body, laugh at it and sport with it. I have given the body to them; what is this concern to me?"
+    },
+    {
+     "h": "7c4ed345",
+     "en": "And let them make it do whatever actions bring them happiness. May no harm ever come to anyone on account of me."
+    },
+    {
+     "h": "bb828e6c",
+     "en": "Those in whom a thought of anger or of displeasure arises on account of me: may that very thing be forever the cause of their accomplishing every aim."
+    },
+    {
+     "h": "26deaf37",
+     "en": "Those who will accuse me falsely, and others who do me wrong, and others too who mock me: may they all be sharers in awakening."
+    },
+    {
+     "h": "2b8cc36f",
+     "en": "May I be a protector for those without a protector, a caravan-leader for travellers, and for those who wish to reach the other shore a boat, a causeway and a bridge."
+    },
+    {
+     "h": "baa7f366",
+     "en": "May I be a lamp for those who need a lamp, a bed for those who need a bed; may I be a servant for all embodied beings who need a servant."
+    },
+    {
+     "h": "5acab08e",
+     "en": "May I be for embodied beings a wish-fulfilling gem, a pot of fortune, a spell that works, a great medicinal herb, a wish-granting tree and a cow of plenty."
+    },
+    {
+     "h": "3341701f",
+     "en": "As earth and the other elements are, in many ways, objects of use for the immeasurable beings who dwell throughout the whole of space,"
+    },
+    {
+     "h": "3def79d0",
+     "en": "so may I be, in many ways, the sustenance of the realm of beings that extends to the end of space, until all have attained final peace."
+    },
+    {
+     "h": "d15378d0",
+     "en": "As the Sugatas of old took up the Awakening Mind, and as they abided step by step in the training of the bodhisattvas,"
+    },
+    {
+     "h": "f9fd8928",
+     "en": "so do I bring forth the Awakening Mind for the good of the world, and so shall I train in those trainings in their order.",
+     "cmp": [
+      {
+       "w": "yathā gṛhītaṃ … tadvad utpādayāmi",
+       "note": "第 22、23 两颂是一句话，就是全书所说的「受持菩提心」的那句誓词：前一颂说从前的佛怎样做，这一颂说「我也照样做」。后来的佛教徒（尤其在藏传佛教里）受菩萨戒时常念这两颂。英文用 As … so …，白话用「怎样……我也照样……」。",
+       "en": "Verses 22 and 23 form one sentence, the vow by which the Awakening Mind is “taken up”: the first verse says what the buddhas of old did, the second says “so do I.” Later Buddhists, especially in the Tibetan tradition, often recite these two verses when taking the bodhisattva vow. The English uses “As … so …”; the plain Chinese uses 怎样……我也照样…… (“in the way that … I too, in just that way …”)."
+      }
+     ]
+    },
+    {
+     "h": "cf904df0",
+     "en": "Having thus taken up the Awakening Mind with serene faith, the intelligent person should, to strengthen what comes after, gladden his mind in this way:",
+     "cmp": [
+      {
+       "w": "pṛṣṭhasya puṣṭyartham",
+       "note": "字面是「为了滋养后面的」，意思不太确定；一般理解为「为了让这个心在往后继续增长」。英文译 to strengthen what comes after，白话写「为了让它往后继续壮大」。",
+       "en": "Literally “for the nourishing of what is behind (or after)”; the sense is not quite certain. It is usually taken as “so that this mind may go on growing afterwards.” The English says “to strengthen what comes after”; the plain Chinese says 为了让它往后继续壮大 (“so that it keeps growing stronger from now on”)."
+      }
+     ]
+    },
+    {
+     "h": "4585cb1b",
+     "en": "“Today my birth is fruitful; my human existence is well obtained. Today I have been born into the family of the Buddha; now I am a son of the Buddha."
+    },
+    {
+     "h": "9a9e54be",
+     "en": "So now I must act as those do who act in keeping with their family, so that no stain may come upon this spotless family."
+    },
+    {
+     "h": "b9a04c07",
+     "en": "As a blind man might find a jewel in heaps of rubbish, so, somehow, this Awakening Mind has arisen in me."
+    },
+    {
+     "h": "8384c2f3",
+     "en": "This is the elixir born to destroy the world’s death; this is the inexhaustible treasure that ends the world’s poverty."
+    },
+    {
+     "h": "18a6a12e",
+     "en": "This is the supreme medicine that calms the world’s sickness, the tree of rest for the world, wearied with wandering on the roads of existence."
+    },
+    {
+     "h": "a13f9cd3",
+     "en": "It is the bridge, open to all travellers, for crossing out of the bad destinies; it is the risen moon of the mind, cooling the heat of the world’s afflictions."
+    },
+    {
+     "h": "9aef3060",
+     "en": "It is the great sun that drives away the darkness of the world’s ignorance; it is the fresh butter risen from the churning of the milk of the true Dharma."
+    },
+    {
+     "h": "0c49d42c",
+     "en": "For the caravan of humankind travelling the road of existence and hungry to taste happiness, this feast of happiness is set out, to satisfy all the beings who come as guests."
+    },
+    {
+     "h": "2f30f9d3",
+     "en": "Today, in the presence of all the protectors, I have invited the world to buddhahood, and to happiness in the meantime. May the gods, the asuras and the rest rejoice.”"
+    }
+   ]
+  }
+ ]
+}

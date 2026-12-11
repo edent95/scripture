@@ -26,6 +26,7 @@ export const EMBLEMS = {
   'thirty-verses': ['hypo:15,4,6', 'epi:5,1,2', 6],
   'twenty-verses': ['hypo:10,3,4', 'epi:5,2,1.4', 6],
   'gateway-to-logic': ['rose:3,1', 'hypo:6,1,2', 7],
+  bodhicaryavatara: ['epi:10,1,4', 'hypo:6,1,2.4', 6], // 全书十品;六度(布施到智慧)
   buddhacarita: ['epi:14,3,6', 'hypo:7,2,3', 6],
   'metta-sutta': ['rose:5,1', 'epi:10,3,3', 6],
   'mangala-sutta': ['rose:9,2', 'hypo:9,2,2', 6],

@@ -38,6 +38,9 @@ const BOOKS = [
     { orig: { name: 'GRETIL（Fukita 录入，Lévi 1925 校本）', en: 'GRETIL (input by Fukita; Lévi 1925 edition)', url: GRETIL, license: NC }, old: cbeta('T31n1590') }],
   ['sa-nyayapravesa', 'gateway-to-logic', 'buddhism', '一本辩论和推理的入门手册：怎样立主张、给理由、举例子，哪些论证看着对其实不对，最后讲「亲见」和「推理」两种认识途径。',
     { orig: { name: 'Dhruva 校本（GOS 38，1930），本站据 OCR 校订', en: 'Dhruva edition (GOS 38, 1930), corrected by this site from OCR', url: 'https://jainqq.org/', license: '公有领域', licenseEn: 'public domain' }, old: cbeta('T32n1630') }],
+  // 入菩萨行论（2026-12-12 起，每日上新，分 5 晚做完 10 品）：寂天造；GRETIL 上 Mahoney 录入的梵文本，每品带章号 no；古译对照天息灾《菩提行经》（T1662，题龙树造，缺梵本第 2 品后半和第 3、4 品）。
+  ['sa-bodhicarya', 'bodhicaryavatara', 'buddhism', '八世纪印度僧人寂天写给自己的修行诗：怎样生起「菩提心」，也就是为了让一切众生离苦而立志成佛的心愿，又怎样守住它、照着它过日子。全书十品，分批做，先收前三品：菩提心的好处、供养与忏悔、正式发愿。',
+    { orig: { name: 'GRETIL（Richard Mahoney 录入）', en: 'GRETIL (input by Richard Mahoney)', url: GRETIL, license: NC }, old: cbeta('T32n1662') }],
   ['sa-buddhacarita', 'buddhacarita', 'buddhism', '马鸣用宫廷长诗写佛陀的前半生：出生、宫中享乐、出城见老病死、夜里离家、访师苦行，直到菩提树下降魔、开始觉悟。梵文只存到这里。',
     { orig: { name: 'GRETIL（DSBC 录入，Johnston 1935 校本）', en: 'GRETIL (DSBC transcription of Johnston’s 1935 edition)', url: GRETIL, license: NC }, old: cbeta('T04n0192') }],
   ['pi-metta', 'metta-sutta', 'theravada', '十首偈：先说想求寂静的人该是什么样子——正直、知足、不贪恋，再教人像母亲护着独子那样，把善意毫无界限地给一切众生。',

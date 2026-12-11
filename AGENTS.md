@@ -101,6 +101,7 @@
 - 每晚的会话照 `daily/brief.md` 做（原文 → 古译 → 白话 → 英译 → 盲测 → `npm run check` → 把那一份标 `done` → 日志 → PR）。改每晚的做法就改这份说明。
 - `scripts/daily-run.mjs`：`plan` 看下一份、`run [--item <id>]` 现在做一份、`tick` 给面板定时任务（M4 上 `scripture-daily`，每 30 分钟调一次；01:30–05:00 之间每晚最多开一份，上一份的 PR 还没合并就不开）、`status` 看最近几次。只用 claude 订阅登录，不走 API 计费。状态在本机 `~/.local/state/scripture-daily/`。
 - 书库（面板 `client/public/books/local/`）只在 M4 上，所以只能在 M4 跑。
+- **入菩萨行论**（`sa-bodhicarya` → `/bodhicaryavatara/<品号>/`，2026-12-12 起分 5 晚）：稿子和拼装脚本在 `~/.local/state/scripture-work/bca/`（`chN.mjs` 一品一个文件、`meta.mjs` 是书的导读和对照总结、`assemble.mjs <书库> <仓库>` 拼出面板书库文件和英译叠加层，并断言古译拼回 CBETA 原文一字不差）；后几晚加 `chN.mjs`、改 `assemble.mjs` 里的品列表和古译对位即可。梵文照录 GRETIL（Mahoney 录入），录文的错字不改、翻译照通行读法、影响意思的写进那一颂的对照注。古译天息灾《菩提行经》（T1662）品次：它的第三品起对应梵本第五品起（护戒 = 5、忍辱 = 6、精进 = 7、禅定 = 8、般若 = 9、回向 = 10），梵本第 2 品第 14 颂以后和第 3、4 品它没有；它常两颂并一颂或意思相反，先逐颂对位再写注。每晚要一起改：`BOOKS` 简介、面板 `index.json` 的 note、README、英文 `summary`（都写着「已收第 1–3 品」）、书的导读「从哪里读起」。
 
 ## 怎么跑
 
