@@ -11,7 +11,10 @@
 @keyframes nv-rain { to { transform: translate(-176px, 800px); } }
 @keyframes nv-glow { 50% { opacity: .68; } }
 @keyframes nv-door { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(.74); } }
-@media (prefers-reduced-motion: reduce) { .nv-rain, .nv-glow, .nv-door { animation: none; } }
+/* 灯一盏一盏点亮，亮着一会儿，再从头来 */
+.nv-flame { animation: nv-flame 14s linear infinite; animation-delay: calc(var(--k) * .8s); animation-fill-mode: backwards; }
+@keyframes nv-flame { 0% { opacity: 0; } 4%, 92% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .nv-rain, .nv-glow, .nv-door, .nv-flame { animation: none; } }
 
 .novel { max-width: 36rem; margin: 0 auto; padding: clamp(32px, 5vw, 64px) 0 80px; font-size: 19px; line-height: 1.95; }
 .novel > p { margin: 0 0 1.15em; text-wrap: pretty; }
@@ -41,3 +44,9 @@
   .novel-hero { height: 72svh; }
   .novel-verse { margin: auto auto 16px; }
 }
+
+.novel-nav { display: flex; gap: 12px; margin-top: 24px; }
+.novel-nav a { flex: 1; padding: 14px 20px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--ink); font-weight: 600; line-height: 1.5; }
+.novel-nav a[rel='next'] { text-align: right; }
+.novel-nav a:hover { border-color: var(--ink); text-decoration: none; }
+.novel-nav small { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }

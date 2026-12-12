@@ -913,13 +913,13 @@ export function build() {
   for (const [path, html] of pages) write(join(path, 'index.html'), html);
 
   // 小说《第八十扇门》试读：用户看过定稿前不收录、不进 sitemap、站内没有入口
-  for (const { no, slug, chapter } of NOVEL_CHAPTERS) {
+  for (const { no, slug, parts } of NOVEL_CHAPTERS) {
     const b = books.find((x) => x.slug === slug);
     const alt = { zh: `/door-80/${no}/`, en: `/en/door-80/${no}/` };
     for (const lang of ['zh', 'en']) {
-      const novel = loadNovel(no, lang, b, chapter);
+      const novel = loadNovel(no, lang, b, parts);
       const ui = NOVEL_UI[lang];
-      write(join(alt[lang], 'index.html'), layout({ lang, path: alt[lang], alt, title: `${novel.title} · ${ui.series}`, description: novel.description, noindex: true, footer: ui.footer, body: novelBody(novel, no, lang, chapterPath(b, chapter, lang)) }));
+      write(join(alt[lang], 'index.html'), layout({ lang, path: alt[lang], alt, title: `${novel.title} · ${ui.series}`, description: novel.description, noindex: true, footer: ui.footer, body: novelBody(novel, no, lang, parts.map((c) => chapterPath(b, c, lang))) }));
     }
   }
 

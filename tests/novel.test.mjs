@@ -19,8 +19,8 @@ test('小说：书里的人说的话必须出自那一节译文，改一个字�
 test('小说试读页：中英都有、不收录、不进 sitemap，引文链接指向存在的节，页脚不把小说标成 CC BY', () => {
   build();
   const read = (p) => readFileSync(join(process.env.OUT_DIR, p), 'utf8');
-  for (const l of ['', 'en/']) {
-    const html = read(`${l}door-80/1/index.html`);
+  for (const page of ['door-80/1', 'en/door-80/1', 'door-80/2', 'en/door-80/2']) {
+    const html = read(`${page}/index.html`);
     assert.match(html, /name="robots" content="noindex"/);
     assert.ok(!html.includes('rel="license"'));
     assert.ok(!html.includes('{{'));
