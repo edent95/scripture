@@ -36,5 +36,12 @@ scripture.eden-tan.com — License / 授权
    the same terms; reuse them freely with credit.
    构建脚本与网站代码（scripts/、src/、tests/）同样可以注明出处后自由使用。
 
+4. Not covered: the novel "The Eightieth Door" / 不在授权内：小说《第八十扇门》
+   The fiction in novel/ and the pages under /door-80/ and /en/door-80/ are NOT
+   licensed under CC BY 4.0. Copyright (c) 2026 Eden Tan. All rights reserved.
+   Lines quoted from this site's translations stay under section 2.
+   novel/ 里的小说正文与 /door-80/、/en/door-80/ 页面不适用 CC BY 4.0，
+   保留所有权利；文中引用的本站译文仍按第 2 条授权。
+
 First published / 首次发布: 2026-11-17, https://scripture.eden-tan.com
 (git history and GitHub Pages deployments record the dates of each change.)
