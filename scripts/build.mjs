@@ -9,6 +9,8 @@ import { DIVIDER_SEEDS, coverTone, dividerMark, emblemPicture, writeCovers, writ
 import { sceneSvg } from './panels.mjs';
 import { hasNames, namesHtml } from './names.mjs';
 
+import { NOVEL_CHAPTERS, NOVEL_UI, loadNovel, novelBody } from './novel.mjs';
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ?? join(ROOT, 'dist');
 const SITE = (process.env.SITE_URL ?? 'https://scripture.eden-tan.com').replace(/\/$/, '');
@@ -345,7 +347,7 @@ function langToggle(lang, alt) {
 }
 
 /** alt: { zh, en } 这一页在两种语言里的路径；只有真正对应的页才写 hreflang。 */
-function layout({ lang, path, alt, exact = true, canonical, title: pageTitle, description, body, jsonLd, noindex = false, bodyData = '' }) {
+function layout({ lang, path, alt, exact = true, canonical, title: pageTitle, description, body, jsonLd, noindex = false, bodyData = '', footer }) {
   const t = T[lang];
   const url = SITE + (canonical ?? path);
   // canonical 指向别页时不写 hreflang（hreflang 只该出现在被收录的那一页）
@@ -405,8 +407,8 @@ ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(
 ${body}
 </main>
 <footer class="site-footer">
-  <p>${esc(t.footer)}</p>
-  <p><a href="${MAIN_SITE}/">Eden Tan</a> · <a href="/sitemap.xml">${t.sitemap}</a> · <a href="${LICENSE_URL}" rel="license">CC BY 4.0</a></p>
+  <p>${esc(footer ?? t.footer)}</p>
+  <p><a href="${MAIN_SITE}/">Eden Tan</a> · <a href="/sitemap.xml">${t.sitemap}</a>${footer ? '' : ` · <a href="${LICENSE_URL}" rel="license">CC BY 4.0</a>`}</p>
 </footer>
 <script src="/app.js" defer></script>
 </body>
@@ -909,6 +911,17 @@ export function build() {
     }
   }
   for (const [path, html] of pages) write(join(path, 'index.html'), html);
+
+  // 小说《第八十扇门》试读：用户看过定稿前不收录、不进 sitemap、站内没有入口
+  for (const { no, slug, chapter } of NOVEL_CHAPTERS) {
+    const b = books.find((x) => x.slug === slug);
+    const alt = { zh: `/door-80/${no}/`, en: `/en/door-80/${no}/` };
+    for (const lang of ['zh', 'en']) {
+      const novel = loadNovel(no, lang, b, chapter);
+      const ui = NOVEL_UI[lang];
+      write(join(alt[lang], 'index.html'), layout({ lang, path: alt[lang], alt, title: `${novel.title} · ${ui.series}`, description: novel.description, noindex: true, footer: ui.footer, body: novelBody(novel, no, lang, chapterPath(b, chapter, lang)) }));
+    }
+  }
 
   write(
     '404.html',
