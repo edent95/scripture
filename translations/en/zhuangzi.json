@@ -1,11 +1,11 @@
 {
  "slug": "zhuangzi",
  "title": "Zhuangzi: The Inner Chapters",
- "summary": "Zhuangzi's parables and arguments about living free and easy: a giant bird and the small birds that laugh at it, a useless tree, a butterfly dream, and why \"this\" and \"that\", right and wrong, flip over when you change where you stand. Guo Xiang's edition; so far Chapters 1 and 2 of the seven Inner Chapters.",
+ "summary": "Zhuangzi's parables and arguments about living free and easy: a giant bird and the small birds that laugh at it, a useless tree, a butterfly dream, a cook whose knife never goes dull, and why \"this\" and \"that\", right and wrong, flip over when you change where you stand. Guo Xiang's edition; so far Chapters 1 to 5 of the seven Inner Chapters.",
  "primer": [
   {
    "q": "这是一本什么书",
-   "a": "《庄子》是战国时代庄周（约公元前四世纪，宋国蒙地人）和他的后学的文章合集，和《老子》并称「老庄」，是道家最重要的两部书。今天通行的本子是晋代郭象整理的三十三篇：内篇七篇、外篇十五篇、杂篇十一篇。一般认为内篇最接近庄子本人，外篇、杂篇多是后学写的。本站先收内篇七篇，分几次上：这一次是第一篇《逍遥游》和第二篇《齐物论》。原文照维基文库的郭象本录文，郭象的注、唐代成玄英的疏都不收。"
+   "a": "《庄子》是战国时代庄周（约公元前四世纪，宋国蒙地人）和他的后学的文章合集，和《老子》并称「老庄」，是道家最重要的两部书。今天通行的本子是晋代郭象整理的三十三篇：内篇七篇、外篇十五篇、杂篇十一篇。一般认为内篇最接近庄子本人，外篇、杂篇多是后学写的。本站先收内篇七篇，分几次上，现在有前五篇：《逍遥游》《齐物论》《养生主》《人间世》《德充符》。原文照维基文库的郭象本录文，郭象的注、唐代成玄英的疏都不收。"
   },
   {
    "q": "庄子在讲什么",
@@ -13,23 +13,23 @@
   },
   {
    "q": "是谁在说话",
-   "a": "大部分是寓言：说话的有庄子自己、他的朋友惠子，也有传说里或编出来的人物（南郭子綦、王倪、长梧子），连影子、蝴蝶、小鸟都会说话。尧、舜、孔子这些人也常被借来说话，说的不一定是他们本人的话。书里自己说，这本书「十句有九句是寓言」，就是借别人的口说话。每段的「我」「你」指当时说话的那个人，白话在不明显的地方补了括号。"
+   "a": "大部分是寓言：说话的有庄子自己、他的朋友惠子，也有传说里或编出来的人物（南郭子綦、王倪、长梧子），连影子、蝴蝶、小鸟都会说话。尧、舜、孔子这些人也常被借来说话，说的不一定是他们本人的话。孔子（字仲尼，名丘）在第四、五篇出场最多，有时替庄子讲道理，有时被人批评，和《论语》里的孔子不是一回事。各篇故事也不按时间先后：老聃在第三篇已经去世，第五篇又出来说话。书里自己说，这本书「十句有九句是寓言」，就是借别人的口说话。每段的「我」「你」指当时说话的那个人，白话在不明显的地方补了括号。"
   },
   {
    "q": "读的时候会卡住的地方",
-   "a": "一是故事和议论交错：前一段在讲大鸟，下一段忽然讲做官的人，中间不交代，要自己把两段连起来（多半是用前面的故事打比方）。二是《齐物论》里一长串「这个」「那个」「对」「不对」和反问，越读越绕：庄子是故意这样写的，他在示范「换一个角度，对错就翻过来」。三是「我怎么知道……」这种问句，多半不是在问，而是在说「谁也没法确定」。四是很多名字本身就是编出来、带着意思的（鲲、鹏、冥灵、大椿、罔两），不必当真去查。"
+   "a": "一是故事和议论交错：前一段在讲大鸟，下一段忽然讲做官的人，中间不交代，要自己把两段连起来（多半是用前面的故事打比方）。二是《齐物论》里一长串「这个」「那个」「对」「不对」和反问，越读越绕：庄子是故意这样写的，他在示范「换一个角度，对错就翻过来」。三是「我怎么知道……」这种问句，多半不是在问，而是在说「谁也没法确定」。四是很多名字本身就是编出来、带着意思的（鲲、鹏、冥灵、大椿、罔两），不必当真去查。五是第三到第五篇里有很多少了一只脚、驼背、长得丑的人：古代有砍脚的刑罚，受过刑的人被人看不起，庄子偏偏让他们当主角，说人的高下不在身体齐不齐全。"
   },
   {
    "q": "惠子和当时的辩论",
    "a": "惠子（惠施）是庄子的朋友，也是常和他抬杠的人，属于当时专门辩论名称和概念的「名家」，做过魏国的宰相。《齐物论》里的「坚白」「指不是指」「白马不是马」，都是名家（惠施、公孙龙）有名的辩题；「儒墨之是非」说的是当时最大的两家——儒家（孔子一派）和墨家（墨子一派）——互相攻击。庄子不站在哪一家，他说的是：这样争下去，永远分不出谁对。"
   },
   {
-   "q": "两篇看着矛盾的地方",
+   "q": "前两篇看着矛盾的地方",
    "a": "《逍遥游》说小麻雀理解不了大鹏、彭祖比起大椿太短命，听起来是大的比小的好；《齐物论》又说秋毫之末最大、泰山算小，夭折的孩子最长寿。一般的读法是：前一篇先让人看到自己的眼界有多小，后一篇再说「大」「小」本身也是比出来的，换个比法就倒过来。庄子常常这样先立一个说法、再把它推翻，读的时候不必急着找哪一句是定论。同样，「我怎么知道」「我说你在做梦，我也在做梦」这类话，也是在说连自己的话也不当成定论。"
   },
   {
    "q": "常见的词",
-   "a": "这些词在这两篇里反复出现，先认一下。",
+   "a": "这些词在这几篇里反复出现，先认一下。",
    "terms": [
     [
      "逍遥",
@@ -52,16 +52,16 @@
      "放下成见，用明净的心去照见事物本来的样子。"
     ],
     [
-     "因是",
-     "顺着事物本来如此的样子，不去另立一个对错。"
-    ],
-    [
      "成心",
      "心里已经定了型的看法、成见。"
     ],
     [
-     "天籁",
-     "天吹出的声音：万物自己发出、没有谁在背后主使的声音。"
+     "心斋",
+     "给心做的斋戒：把心里的成见和念头清空，像空屋子那样接纳来到的东西（《人间世》）。"
+    ],
+    [
+     "命",
+     "人力改变不了的事，如生死、贫富、父母是谁；庄子说知道无可奈何，就安心接受。"
     ],
     [
      "物化",
@@ -69,19 +69,19 @@
     ],
     [
      "无用之用",
-     "看起来没用的东西，换个用法就有大用；或正因为没用才保全了自己（逍遥游结尾的大树）。"
+     "看起来没用的东西，换个用法就有大用；或正因为没用才保全了自己（《逍遥游》结尾的大树、《人间世》的栎树）。"
     ]
    ]
   },
   {
    "q": "从哪里读起",
-   "a": "先读《逍遥游》的开头（大鹏和小鸟）和最后两段（大葫芦、大树），这是最好读的故事；再读《齐物论》最后的「庄周梦蝶」和中间的「朝三暮四」。读顺了，再回去读《齐物论》前半那些论是非的段落，一段一段慢慢看。"
+   "a": "先读《逍遥游》的开头（大鹏和小鸟）和最后两段（大葫芦、大树），这是最好读的故事；接着读《养生主》的厨子宰牛和《人间世》的栎树托梦；再读《齐物论》最后的「庄周梦蝶」和中间的「朝三暮四」。读顺了，再回去读《齐物论》前半那些论是非的段落，一段一段慢慢看。"
   }
  ],
  "primerEn": [
   {
    "q": "What kind of book is this",
-   "a": "The Zhuangzi is a collection of writings by Zhuang Zhou (fourth century BCE, from Meng in the state of Song) and his later followers. Together with the Laozi it is one of the two most important Daoist books. The standard text is the 33 chapters arranged by Guo Xiang in the Jin dynasty: seven Inner Chapters, fifteen Outer and eleven Miscellaneous. The Inner Chapters are generally thought closest to Zhuangzi himself; the others are mostly by followers. This site is adding the seven Inner Chapters in stages; this first part has Chapter 1, Free and Easy Wandering, and Chapter 2, On Making All Things Equal. The text is Guo Xiang's edition as transcribed on Chinese Wikisource; Guo Xiang's commentary and Cheng Xuanying's subcommentary are not included."
+   "a": "The Zhuangzi is a collection of writings by Zhuang Zhou (fourth century BCE, from Meng in the state of Song) and his later followers. Together with the Laozi it is one of the two most important Daoist books. The standard text is the 33 chapters arranged by Guo Xiang in the Jin dynasty: seven Inner Chapters, fifteen Outer and eleven Miscellaneous. The Inner Chapters are generally thought closest to Zhuangzi himself; the others are mostly by followers. This site is adding the seven Inner Chapters in stages; so far it has the first five: Free and Easy Wandering, On Making All Things Equal, The Main Point of Nourishing Life, In the World of Men, and The Sign of Full Virtue. The text is Guo Xiang's edition as transcribed on Chinese Wikisource; Guo Xiang's commentary and Cheng Xuanying's subcommentary are not included."
   },
   {
    "q": "What Zhuangzi is about",
@@ -89,23 +89,23 @@
   },
   {
    "q": "Who is speaking",
-   "a": "Most of it is parable. The speakers include Zhuangzi himself and his friend Huizi, legendary or invented figures (Ziqi of the South Wall, Wang Ni, Chang Wuzi), and even a shadow, a butterfly and small birds. Yao, Shun and Confucius are often borrowed as speakers too, and the words are not necessarily their own. The book itself says nine sayings in ten are \"lodged words\", spoken through someone else's mouth. \"I\" and \"you\" in each passage are whoever is speaking there."
+   "a": "Most of it is parable. The speakers include Zhuangzi himself and his friend Huizi, legendary or invented figures (Ziqi of the South Wall, Wang Ni, Chang Wuzi), and even a shadow, a butterfly and small birds. Yao, Shun and Confucius are often borrowed as speakers too, and the words are not necessarily their own. Confucius appears most in Chapters 4 and 5, sometimes voicing Zhuangzi's ideas and sometimes being criticized; he is not the Confucius of the Analects. The stories do not follow one timeline either: Lao Dan has died in Chapter 3 and speaks again in Chapter 5. The book itself says nine sayings in ten are \"lodged words\", spoken through someone else's mouth. \"I\" and \"you\" in each passage are whoever is speaking there."
   },
   {
    "q": "Where readers get stuck",
-   "a": "First, stories and arguments are mixed: one passage is about a giant bird and the next suddenly about officials, with no link given; the reader has to see that the story is a comparison. Second, On Making All Things Equal has long chains of \"this\", \"that\", \"right\", \"not right\" and questions that get more and more tangled. That is on purpose: Zhuangzi is showing how right and wrong flip when you change standpoint. Third, questions like \"how would I know?\" are usually not questions but a way of saying no one can be sure. Fourth, many names are invented and carry meaning (Kun, Peng, Mingling, the great Chun, the penumbra); there is no need to look them up as real."
+   "a": "First, stories and arguments are mixed: one passage is about a giant bird and the next suddenly about officials, with no link given; the reader has to see that the story is a comparison. Second, On Making All Things Equal has long chains of \"this\", \"that\", \"right\", \"not right\" and questions that get more and more tangled. That is on purpose: Zhuangzi is showing how right and wrong flip when you change standpoint. Third, questions like \"how would I know?\" are usually not questions but a way of saying no one can be sure. Fourth, many names are invented and carry meaning (Kun, Peng, Mingling, the great Chun, the penumbra); there is no need to look them up as real. Fifth, Chapters 3 to 5 are full of people with one foot, bent backs or ugly faces. Cutting off a foot was a punishment at the time, and those who had suffered it were looked down on; Zhuangzi makes them his heroes on purpose, to say that a person's worth does not lie in a whole body."
   },
   {
    "q": "Huizi and the debates of the time",
    "a": "Huizi (Hui Shi) was Zhuangzi's friend and favorite sparring partner, one of the \"logicians\" who argued about names and concepts, and at one time chief minister of Wei. \"Hard and white\", \"a finger is not a finger\" and \"a white horse is not a horse\" in Chapter 2 are famous theses of the logicians Hui Shi and Gongsun Long. \"The rights and wrongs of the Confucians and Mohists\" refers to the two biggest schools of the day attacking each other. Zhuangzi takes neither side; his point is that arguing like this will never settle who is right."
   },
   {
-   "q": "Where the two chapters seem to contradict each other",
+   "q": "Where the first two chapters seem to contradict each other",
    "a": "Chapter 1 says the quail cannot understand the Peng and that Pengzu is short-lived next to the great Chun tree, which sounds as if big is better than small. Chapter 2 says the tip of an autumn hair is the biggest thing and Mount Tai is small, and that a child who died young lived longest. The usual reading: the first chapter makes readers see how narrow their own view is, and the second says that big and small are themselves comparisons that flip when you compare differently. Zhuangzi often sets up a view and then knocks it down, so there is no need to look for the one final sentence. Lines like \"how would I know?\" and \"when I say you are dreaming, I am dreaming too\" likewise refuse to treat even his own words as final."
   },
   {
    "q": "Common words",
-   "a": "These words come up again and again in these two chapters.",
+   "a": "These words come up again and again in these chapters.",
    "terms": [
     [
      "free and easy (xiaoyao)",
@@ -128,16 +128,16 @@
      "Dropping fixed views and letting things show themselves as they are."
     ],
     [
-     "going by what is so (yinshi)",
-     "Following things as they are, without setting up another right and wrong."
-    ],
-    [
      "made-up mind (chengxin)",
      "A view that has already set hard; prejudice."
     ],
     [
-     "piping of Heaven (tianlai)",
-     "The sounds things make by themselves, with no one behind them."
+     "fasting of the mind (xinzhai)",
+     "Emptying the mind of fixed ideas so that it can take in whatever comes, like an empty room (Chapter 4)."
+    ],
+    [
+     "fate (ming)",
+     "What no one can change, such as life and death, poverty and wealth, who your parents are. Zhuangzi says to know what cannot be helped and be at peace with it."
     ],
     [
      "transformation of things (wuhua)",
@@ -145,27 +145,29 @@
     ],
     [
      "the use of the useless",
-     "Something that seems useless has a great use if used differently, or survives because it is useless, like the tree at the end of Chapter 1."
+     "Something that seems useless has a great use if used differently, or survives because it is useless, like the tree at the end of Chapter 1 and the oak in Chapter 4."
     ]
    ]
   },
   {
    "q": "Where to start",
-   "a": "Start with the opening of Chapter 1 (the Peng and the small birds) and its last two passages (the gourd and the tree), the easiest stories; then the butterfly dream at the end of Chapter 2 and \"three in the morning\" in its middle. Then go back to the first half of Chapter 2, the passages on right and wrong, one at a time."
+   "a": "Start with the opening of Chapter 1 (the Peng and the small birds) and its last two passages (the gourd and the tree), the easiest stories; next Cook Ding and the ox in Chapter 3 and the oak's dream in Chapter 4; then the butterfly dream at the end of Chapter 2 and \"three in the morning\" in its middle. Then go back to the first half of Chapter 2, the passages on right and wrong, one at a time."
   }
  ],
  "compare": [
-  "书名和篇名的译法。「逍遥游」英文通行译 Free and Easy Wandering，本站照用。「齐物论」可以断成「齐物 / 论」（论怎样把万物看成齐一），也可以断成「齐 / 物论」（把各家的言论看成齐一），两种读法都有人主张；英文 On Making All Things Equal 取前一种，中文导读两层意思都交代。",
+  "书名和篇名的译法。「逍遥游」英文通行译 Free and Easy Wandering，本站照用。「齐物论」可以断成「齐物 / 论」（论怎样把万物看成齐一），也可以断成「齐 / 物论」（把各家的言论看成齐一），两种读法都有人主张；英文 On Making All Things Equal 取前一种，中文导读两层意思都交代。「养生主」多读作「养生的要领」，也有人读作「养护生命的主宰（精神）」，本站取前一种；「人间世」就是人世间；「德充符」是德行充满于内、外面有相应的验证。",
   "「是」最难译。古文的「是」既是「这个」，又是「对」；《齐物论》里「彼是」「是非」两个词交替出现，庄子正是借这个双关在绕：说「这个」的人，就会觉得自己「对」。白话按上下文译成「这个」或「对」，英文也分写成 this 或 right，原文的双关在两种译文里都丢了一半。",
   "鲲、鹏、冥灵、大椿、罔两这些名字，英文用拼音（Kun、Peng、Mingling）或意译（the penumbra），白话照原名并在第一次出现时补一句。「籁」原是一种竹管乐器，英文通行译 piping，白话写「声音」并保留「人籁、地籁、天籁」原词。",
-  "本站原文用维基文库的郭象本录文，繁转简用 OpenCC，之后手改了几个字：录文里的「鬭」「鼔」改成通行的「斗」「鼓」，OpenCC 把「鰌」转成扩展区的「䲡」，改成「鳅」；「枪榆枋」的「枪」（录文作「槍」，另一本作「搶」）照录。录文里带圆括号的字（如「（之德也，）」「（为是）」「（曰）」）是录文本来标出的可能多出来的字，照录。《齐物论》「化声之相待」几句的位置照录文，郭象注本原来排在「何谓和之以天倪」前面。",
+  "《人间世》的「命」和「义」、《德充符》的「德」「才」都没有完全对应的今天的词。「德」在庄子这里不是守规矩的道德，更接近内心的完整与平和；白话多写「德行」，英文写 virtue（《德充符》「德为接」的「德」例外，是恩惠）。「才全」的「才」是天给的禀赋，白话写「天性完整」，英文写 powers being whole。",
+  "本站原文用维基文库的郭象本录文，繁转简用 OpenCC，之后手改了几个字：录文里的「鬭」「鼔」改成通行的「斗」「鼓」，OpenCC 把「鰌」转成扩展区的「䲡」，改成「鳅」；「枪榆枋」的「枪」（录文作「槍」，另一本作「搶」）照录。第三到第五篇同样改了「衞」「愼」「胷」「螳蜋」「懽」「彊」「讁」「釆」「顚」等旧字形，「騞」「闉」「策」没有用 OpenCC 给的生僻简体。录文并列两种写法的地方取它显示的那一种，如《德充符》的「介者」（另一本作「兀者」）。录文里带圆括号的字（如「（之德也，）」「（为是）」「（曰）」）是录文本来标出的可能多出来的字，照录。《齐物论》「化声之相待」几句的位置照录文，郭象注本原来排在「何谓和之以天倪」前面。",
   "白话、英译、导读和这些对照注都是 AI 写的，没有经研究《庄子》的学者审阅。历来注家分歧大的句子，正文取通行的一种，另一种写在那一段的对照注里。"
  ],
  "compareEn": [
-  "Titles. 逍遥游 is translated with the usual Free and Easy Wandering. 齐物论 can be parsed as \"on making things equal\" (齐物 / 论) or as \"making the arguments equal\" (齐 / 物论); both readings have supporters. The English title takes the first; the Chinese guide mentions both.",
+  "Titles. 逍遥游 is translated with the usual Free and Easy Wandering. 齐物论 can be parsed as \"on making things equal\" (齐物 / 论) or as \"making the arguments equal\" (齐 / 物论); both readings have supporters. The English title takes the first; the Chinese guide mentions both. 养生主 is usually read as \"the main point of nourishing life\", sometimes as \"nourishing the lord of life\", that is, the spirit; this site takes the first. 人间世 is the human world; 德充符 is the outward sign that virtue is full inside.",
   "The hardest word is 是 (shì). In classical Chinese it means both \"this\" and \"right\". On Making All Things Equal keeps switching between 彼是 (\"that and this\") and 是非 (\"right and wrong\"), and Zhuangzi is playing on the double meaning: whoever says \"this\" feels he is \"right\". Both translations have to choose \"this\" or \"right\" each time, so half the pun is lost in both.",
   "Kun, Peng, Mingling and the like are given in pinyin, and 罔两 is translated as \"the penumbra\"; the Chinese keeps the original names with a short note the first time. 籁 (lài) was a bamboo pipe; the English uses the usual \"piping\", the Chinese says \"sound\" and keeps the three terms 人籁, 地籁, 天籁.",
-  "The original text is Guo Xiang's edition as transcribed on Chinese Wikisource, converted to simplified characters with OpenCC; a few characters were then fixed by hand (鬭 and 鼔 to the standard 斗 and 鼓; OpenCC's rare 䲡 back to 鳅). Words in parentheses in the original column, such as (之德也，), (为是), (曰), are marked that way in the transcription itself as possible additions and are kept. The lines beginning \"Changing voices depend on each other\" follow the transcription's order; in Guo Xiang's commentary edition they come before \"What is meant by harmonizing them with the boundaries of Heaven?\".",
+  "命 and 义 in Chapter 4 and 德 and 才 in Chapter 5 have no exact modern match. 德 (dé) in Zhuangzi is not the morality of following rules but something nearer to inner wholeness and calm; the Chinese mostly says 德行, the English \"virtue\" (except in 德为接 in Chapter 5, where 德 means favors). 才 (cái) in 才全 is what Heaven has endowed; the Chinese says \"nature being whole\", the English \"powers being whole\".",
+  "The original text is Guo Xiang's edition as transcribed on Chinese Wikisource, converted to simplified characters with OpenCC; a few characters were then fixed by hand (鬭 and 鼔 to the standard 斗 and 鼓; OpenCC's rare 䲡 back to 鳅). In Chapters 3 to 5 old forms such as 衞, 愼, 胷 and 懽 were likewise changed to the standard ones, and OpenCC's rare simplified forms of 騞, 闉 and 筴 were not used. Where the transcription gives two variants, the one it displays is kept, such as 介者 in Chapter 5 (兀者 in other editions). Words in parentheses in the original column, such as (之德也，), (为是), (曰), are marked that way in the transcription itself as possible additions and are kept. The lines beginning \"Changing voices depend on each other\" follow the transcription's order; in Guo Xiang's commentary edition they come before \"What is meant by harmonizing them with the boundaries of Heaven?\".",
   "The Chinese and English translations, the guides and these notes were written by AI and have not been reviewed by a scholar of the Zhuangzi. Where commentators disagree widely, the text takes the most common reading and the other goes in that passage's note."
  ],
  "chapters": [
@@ -664,6 +666,674 @@
        "w": "物化",
        "note": "「物化」字面是「物的变化」，指万物之间的转化：庄周和蝴蝶各是各的，又在梦与醒之间互相转换。英文译 transformation of things。",
        "en": "物化 (wù huà) is literally \"things transform\": Zhou and the butterfly are distinct, yet one passes into the other between dreaming and waking."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · The Main Point of Nourishing Life",
+   "intro": "The title means the main point of nourishing life. It opens by warning against chasing endless knowledge with a limited life. Then comes Cook Ding, whose knife slips through the gaps between an ox's joints and stays sharp for nineteen years: a way to live without being worn down. Three short stories follow, about an official with one foot, a pheasant outside its cage, and the mourning for Lao Dan (Laozi): accept what Heaven gives, including death.",
+   "verses": [
+    {
+     "h": "7125bbcb",
+     "en": "Our life has a limit, but knowledge has no limit. To chase what has no limit with what has a limit is dangerous. To know this and still act as one who knows is simply dangerous!",
+     "cmp": [
+      {
+       "w": "已而为知者，殆而已矣",
+       "note": "「已」在这里一般读作「此」（既然这样），整句是「既然这样，还要自以为聪明地去求知，就只剩危险了」。白话取这一种。",
+       "en": "已 (yǐ) is usually read here as \"this being so\": this being so, to go on acting the knower is nothing but danger. Both versions take this reading."
+      }
+     ]
+    },
+    {
+     "h": "961b07c2",
+     "en": "In doing good, stay away from fame; in doing bad, stay away from punishment. Follow the central channel and make it your rule, and you can protect your body, keep your life whole, care for your parents and live out your years.",
+     "cmp": [
+      {
+       "w": "为恶无近刑",
+       "note": "这句从字面看像是允许做坏事，历来争议很多。有人读作「善恶都是世人的叫法，两边都不要沾」，有人读作「不要做会招来刑罚的坏事」。白话照字面译，用括号点出是世人说的善恶。",
+       "en": "Taken literally this seems to permit doing bad, and it has long been debated. Some read: good and bad are the world's labels, so get caught by neither; others: do no wrong that brings punishment. Both versions stay literal; the Chinese adds in brackets that these are what the world calls good and bad."
+      },
+      {
+       "w": "缘督以为经",
+       "note": "「督」是人背后正中的督脉，引申为「中间、空的地方」。白话写成「中间那条空路」，和后面庖丁的刀走骨节间的空隙对得上。",
+       "en": "督 (dū) is the channel running up the middle of the back, and by extension \"the middle, the empty place\". The Chinese says \"the empty road in the middle\", which fits the cook's blade moving through the gaps."
+      }
+     ]
+    },
+    {
+     "h": "f50e826f",
+     "en": "Cook Ding was cutting up an ox for Lord Wenhui. Wherever his hand touched, wherever his shoulder leaned, wherever his foot stepped, wherever his knee pressed, there was a swish and a crack, and the knife slid in with a zing. Every sound was in tune: it matched the dance of the Mulberry Grove and kept the beat of the Jingshou music."
+    },
+    {
+     "h": "8e949a6f",
+     "en": "Lord Wenhui said: \"Ah, wonderful! Can skill really reach this far?\" Cook Ding put down his knife and answered: \"What I love is the Way, which goes beyond skill.",
+     "cmp": [
+      {
+       "w": "技盖至此乎",
+       "note": "「盖」通「盍」，「怎么」的意思：技术怎么能到这个地步。白话照这个读法。",
+       "en": "盖 (gài) stands for 盍 (hé), \"how\": how can skill reach this?"
+      }
+     ]
+    },
+    {
+     "h": "ec1cc8b5",
+     "en": "When I first began cutting up oxen, all I saw was oxen. After three years, I no longer saw a whole ox. Now I meet it with my spirit and do not look with my eyes. My senses and knowing stop, and my spirit moves as it wishes."
+    },
+    {
+     "h": "454b3752",
+     "en": "I go by the natural lines, strike into the big gaps, guide the knife through the big hollows, and follow what is already there. I have never touched the places where veins and sinews join, much less a big bone!",
+     "cmp": [
+      {
+       "w": "技经肯綮之未尝",
+       "note": "「技经」一般读作「枝经」（经络），「肯綮」是筋骨连接的地方；「未尝」是没有碰过。",
+       "en": "技经 is usually read as 枝经, the branching and main channels; 肯綮 is where flesh and sinew join bone; 未尝 means the knife has never touched them."
+      }
+     ]
+    },
+    {
+     "h": "82d3544f",
+     "en": "A good cook changes his knife once a year, because he cuts. An ordinary cook changes his knife once a month, because he hacks. I have had this knife for nineteen years and have cut up several thousand oxen with it, and its edge is as if fresh from the grindstone."
+    },
+    {
+     "h": "19e64762",
+     "en": "There are gaps in those joints, and the edge of the knife has no thickness. When what has no thickness enters what has a gap, it is so roomy that there is surely space to spare for the edge to wander in. That is why after nineteen years the edge is as if fresh from the grindstone."
+    },
+    {
+     "h": "ba5ab4e4",
+     "en": "Even so, whenever I come to a knotted place, I see how hard it will be. I grow wary and careful, my gaze stops on it, my movements slow, and I move the knife very slightly. Then with a thud it has come apart, like earth crumbling to the ground. I stand there holding the knife, look all around me, linger over it in full satisfaction, then wipe the knife clean and put it away.\""
+    },
+    {
+     "h": "2265fb7a",
+     "en": "Lord Wenhui said: \"Excellent! I have heard the words of Cook Ding, and from them I have learned how to nourish life.\""
+    },
+    {
+     "h": "b3734d03",
+     "en": "Gongwen Xuan saw the Commander of the Right and was startled. He said: \"What man is this? Why does he have only one foot? Is it Heaven, or is it man?\" He said: \"It is Heaven, not man. When Heaven gave him life, it made him one-footed. A man's appearance is given to him, and so I know it is Heaven, not man.\"",
+     "cmp": [
+      {
+       "w": "曰：「天也，非人也",
+       "note": "后一个「曰」是谁说的，有两种读法：公文轩自问自答，或右师回答。白话和英文取自问自答。",
+       "en": "Who speaks in the second half is open: Gongwen Xuan answering himself, or the Commander replying. Both versions take him as answering himself."
+      }
+     ]
+    },
+    {
+     "h": "d401bafc",
+     "en": "The marsh pheasant walks ten steps for one peck and a hundred steps for one drink, yet it does not ask to be kept in a cage. Though its spirit might be kingly there, it would not find it good.",
+     "cmp": [
+      {
+       "w": "神虽王，不善也",
+       "note": "「王」通「旺」。一读：关在笼子里吃得好、精神旺，它也不觉得好；另一读：野鸡在外面精神旺，自己也不觉得这算什么好（已经忘了好不好）。白话取第一种。",
+       "en": "王 (wáng, \"king\") stands for 旺, \"flourishing\". Either: well fed in a cage it would look splendid but not like it; or: living free its spirit flourishes and it does not even notice that this is good. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "942eb8ce",
+     "en": "Lao Dan died. Qin Shi went to mourn him, cried out three times and left. The disciples said: \"Were you not our master's friend?\" He said: \"I was.\" \"Then is it right to mourn him like this?\""
+    },
+    {
+     "h": "10d88d70",
+     "en": "He said: \"It is. At first I took them to be his kind of people, but now I know they are not. When I went in to mourn just now, there were old people weeping for him as if for a son, and young people weeping for him as if for a mother. Among those gathered there, some surely spoke who had not meant to speak, and wept who had not meant to weep. This is to flee from Heaven and go against what is real, forgetting what was received. The ancients called it the punishment for fleeing from Heaven.",
+     "cmp": [
+      {
+       "w": "始也，吾以为其人也",
+       "note": "「其人」有两种读法：指老聃（起初我以为他是得道的至人），或指来哭的人（起初我以为他们是他那样的人）。另有本子作「至人」。白话取第二种。",
+       "en": "\"其人\" may mean Lao Dan (\"at first I took him for the perfect man\"; some editions have 至人), or the mourners (\"at first I took them for his kind of people\"). Both versions take the second."
+      }
+     ]
+    },
+    {
+     "h": "860fa197",
+     "en": "When your master came, it was his time; when he left, he followed along. Be at peace with the time and settled in following along, and grief and joy cannot enter. The ancients called this the Lord's untying of the bonds.\"",
+     "cmp": [
+      {
+       "w": "帝之县解",
+       "note": "「县」就是「悬」，倒挂、悬着；「县解」是把悬着的绳子解开。",
+       "en": "县 (xuán) is 悬, \"to hang\"; 县解 is being cut down from where one hangs."
+      }
+     ]
+    },
+    {
+     "h": "3608932c",
+     "en": "The fat burns out as firewood, but the fire passes on, and no one knows its end.",
+     "cmp": [
+      {
+       "w": "指穷于为薪",
+       "note": "「指」通行的一种读法是「脂」（浇了油脂的柴），另一种是「手指」（用手指往火里添柴，手指有添尽的时候，火还是传下去）。火传下去比喻什么，也有「精神」「生命」「道理」几种说法，白话括号里取「生命」。",
+       "en": "指 (zhǐ) is read as 脂, \"fat\" used as fuel, or as \"fingers\" that push wood onto the fire and can only push so much. What the fire stands for is also open (spirit, life, teaching); the Chinese note takes it as life."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · In the World of Men",
+   "intro": "The title means the human world, and the chapter is about staying whole in dangerous times. Three dialogues come first: Yan Hui wants to reform a tyrant, and Confucius teaches him \"the fasting of the mind\", emptying out fixed ideas; the Duke of She is afraid of failing on a diplomatic mission; and Yan He must tutor a violent prince. Then come huge useless trees and Crooked Shu, who live long because they are of no use, and the song the madman of Chu sings to Confucius.",
+   "verses": [
+    {
+     "h": "36f8b456",
+     "en": "Yan Hui went to see Confucius and asked leave to go. He said: \"Where are you going?\" \"To Wei.\" \"What will you do there?\" Yan Hui said: \"I hear that the lord of Wei is in the prime of his years and acts on his own will alone. He uses his state lightly and does not see his faults. He uses his people's deaths lightly; the dead fill the state as if measured by the marsh, like weeds, and the people have nowhere to turn. I have heard you say, Master: 'Leave the well-ordered state and go to the disordered one; at the doctor's gate there are many sick.' I wish to take what I have heard and think out what to do. Perhaps the state can still be healed?\"",
+     "cmp": [
+      {
+       "w": "死者以国，量乎泽，若蕉",
+       "note": "这几个字断句和解释都有分歧。通行的意思是死的人多得以国计，像填满沼泽的草芥（蕉：草芥）。白话照此译。",
+       "en": "The punctuation and meaning of these words are disputed. The usual sense is that the dead are counted by the whole state and fill the marshes like weeds (蕉)."
+      }
+     ]
+    },
+    {
+     "h": "6753b850",
+     "en": "Confucius said: \"Ah! You will most likely go and only be punished! The Way does not want to be mixed. Mixed, it becomes many; being many, it is troubled; troubled, it is anxious; and once anxious, it is past saving. The perfect men of old first had it in themselves and only then had it in others. When what you have in yourself is not yet settled, what time do you have for what a tyrant does?"
+    },
+    {
+     "h": "94ca390c",
+     "en": "And do you know what it is that makes virtue run off, and where cleverness comes from? Virtue runs off into fame, and cleverness comes out of strife. Fame is what people crush each other with; cleverness is a tool of strife. Both are weapons of ill omen, not things for carrying your conduct through."
+    },
+    {
+     "h": "3dd0d53a",
+     "en": "And though your virtue is deep and your good faith is solid, you have not reached what people feel; though you do not compete for fame, you have not reached people's minds. If you then force talk of benevolence, righteousness and the straight line on a tyrant, this is using others' ugliness to have your own beauty. It is called harming people. One who harms people is sure to be harmed in return. You will most likely be harmed!",
+     "cmp": [
+      {
+       "w": "是以人恶有其美也",
+       "note": "「有」另有本子作「育」（卖弄）：拿别人的丑恶来卖弄自己的好。意思相近。",
+       "en": "Some editions read 育 (\"to sell, show off\") for 有: using others' badness to show off one's own goodness. The sense is close."
+      }
+     ]
+    },
+    {
+     "h": "0add205f",
+     "en": "And if he really delights in the worthy and hates the unworthy, what need is there for you to be something different? Just do not speak up; if you do, the ruler will surely press his advantage and fight to win. Your eyes will be dazzled, your face will go flat, your mouth will busy itself with excuses, your bearing will take shape to suit him, and your mind will go along and complete it. This is to fight fire with fire and flood with water; it is called adding to the excess. Having gone along at the beginning, there will be no end to it. You will most likely speak deep words without being trusted, and you are sure to die in front of the tyrant!"
+    },
+    {
+     "h": "74327f7b",
+     "en": "Once Jie killed Guan Longfeng, and Zhou killed Prince Bi Gan. Both were men who cultivated themselves, who from below bent down to comfort the ruler's people, and from below went against those above them. So their rulers pushed them out because of their cultivation. This came of loving fame."
+    },
+    {
+     "h": "bcbb10a4",
+     "en": "Once Yao attacked Congzhi and Xu'ao, and Yu attacked Youhu. Those states became ruins full of ghosts, and their rulers were put to death. They used arms without stopping and sought gain without end. All of these were seekers of fame and gain. Have you alone not heard of them? Fame and gain are what even a sage cannot overcome, and how much less you! Even so, you must have some plan. Try telling it to me.\"",
+     "cmp": [
+      {
+       "w": "名实者，圣人之所不能胜也",
+       "note": "一读作「碰上求名求利的人，连圣人也没办法」，一读作「名和利的诱惑，连圣人也克服不了」。白话取第一种，英文照字面写 fame and gain，两种都容得下。",
+       "en": "Either: people bent on fame and gain are beyond even a sage's power to change; or: the pull of fame and gain is more than even a sage can overcome. The Chinese takes the first; the English stays literal and allows both."
+      },
+      {
+       "w": "是皆求名实者也",
+       "note": "「名实」在这里是名声和实利。求名利的是谁，有两种读法：被攻打的小国，或尧、禹自己。白话照前一种，后一种也说得通。",
+       "en": "名实 here is fame and gain. Who sought it: the small states that were attacked, or Yao and Yu themselves? The Chinese takes the first; the second is also possible."
+      }
+     ]
+    },
+    {
+     "h": "115b1d2b",
+     "en": "Yan Hui said: \"If I am upright and empty, diligent and single-minded, will that do?\" He said: \"No! How could that do? His arrogance fills him and shows openly, and the look on his face is never steady. Ordinary people do not go against him, and so he presses down what others feel, to give his own mind its ease. With such a man, what is called 'virtue soaking in day by day' does not succeed, and how much less great virtue! He will hold on and not be changed. Outside he will agree, and inside he will not examine himself. How could that do?\""
+    },
+    {
+     "h": "1238b173",
+     "en": "\"Then I will be straight inside and bent outside, and complete what I say by comparing with those above. To be straight inside is to be a companion of Heaven. One who is a companion of Heaven knows that the Son of Heaven and he himself are both children of Heaven. Would he then care whether people approve of his words, or do not approve? Such a man people call a child. This is what is called being a companion of Heaven."
+    },
+    {
+     "h": "253b9f5f",
+     "en": "To be bent outside is to be a companion of men. Holding up the tablet, kneeling, bending and bowing is the ceremony of a minister. Everyone does it; would I dare not do it? If you do what others do, others find no fault with you. This is what is called being a companion of men."
+    },
+    {
+     "h": "d0501282",
+     "en": "To complete what I say by comparing with those above is to be a companion of the ancients. Though the words teach and in fact reproach, they are the ancients' words and not mine. In this way, though I am straight, I will not be blamed for it. This is what is called being a companion of the ancients. Will that do?\""
+    },
+    {
+     "h": "deb08cc4",
+     "en": "Confucius said: \"No! How could that do? You have too many ways of setting things right, and they do not fit. Though rigid, they will not get you blamed. But that is as far as it goes. How could it reach the point of changing him? You are still taking your own mind as your teacher.\"",
+     "cmp": [
+      {
+       "w": "太多政法而不谍",
+       "note": "「政」通「正」，纠正；「谍」的解释不一（妥当、通达、熟悉对方）。白话取「不合适」。",
+       "en": "政 is read as 正, \"to correct\"; 谍 is explained variously as fitting, apt, or knowing the other party. Both versions take \"does not fit\"."
+      }
+     ]
+    },
+    {
+     "h": "3452d9fa",
+     "en": "Yan Hui said: \"I have nothing further to offer. May I ask the method?\" Confucius said: \"Fast, and I will tell you. To act with something in mind, is that easy? Whoever thinks it easy, bright Heaven does not find fitting.\" Yan Hui said: \"My family is poor. I have not drunk wine or eaten strong-smelling food for several months. Can this be counted as fasting?\" He said: \"That is the fasting of sacrifices, not the fasting of the mind.\"",
+     "cmp": [
+      {
+       "w": "有而为，（之）其易邪",
+       "note": "原文的「（之）」连括号都是维基文库录文本来的样子，标的是可能多出来的字，本站照录。有的本子在「有」后多一个「心」字，白话照「存着心去做」译。",
+       "en": "The bracketed (之) is in the Wikisource transcription itself, marking a word that may be a later addition. Some editions add 心 (\"mind\") after 有; both versions follow that sense, acting with something already in mind."
+      }
+     ]
+    },
+    {
+     "h": "b16db25e",
+     "en": "Yan Hui said: \"May I ask about the fasting of the mind?\" Confucius said: \"Make your will one. Do not listen with your ears, listen with your mind. Do not listen with your mind, listen with your qi. Listening stops at the ears; the mind stops at matching. Qi is empty and waits on things. The Way gathers only in emptiness. Emptiness is the fasting of the mind.\"",
+     "cmp": [
+      {
+       "w": "听止于耳，心止于符",
+       "note": "「听止于耳」一般认为是「耳止于听」的倒文：耳朵只管听声音。「符」是符合、对上：心只管拿外面的事物和自己的念头对照。",
+       "en": "\"Listening stops at the ears\" is usually taken as an inversion of \"the ears stop at listening\". 符 is a matching tally: the mind only checks things against its own ideas."
+      }
+     ]
+    },
+    {
+     "h": "5a6f3633",
+     "en": "Yan Hui said: \"Before I was able to act on this, I was really Hui. Now that I can act on it, there has never been a Hui. Can this be called emptiness?\" The Master said: \"That is all of it! I tell you: you can go in and wander inside his cage without being moved by his fame. If it gets in, sing; if it does not get in, stop. Have no gate and no opening; make oneness your house and lodge in what cannot be helped, and you will be nearly there.",
+     "cmp": [
+      {
+       "w": "无门无毒",
+       "note": "「毒」费解。有人读作「窦」（孔洞），意思是不给人留空子；也有人读作「药」，意思是不把自己当成治病的医生。白话取第一种。",
+       "en": "毒 (dú, \"poison\") is obscure here. Some read it as 窦, \"a hole, an opening\"; others as \"medicine\", meaning do not set up as a healer. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "0662ab89",
+     "en": "To stop making tracks is easy; to walk without touching the ground is hard. When you are driven by men it is easy to be false; when you are driven by Heaven it is hard to be false. You have heard of flying with wings, but not of flying without wings. You have heard of knowing with knowledge, but not of knowing without knowledge."
+    },
+    {
+     "h": "aa2e069d",
+     "en": "Look at that empty space: in the empty room brightness is born, and good fortune stops where there is stillness. If it does not stop, this is called galloping while sitting. Let the ears and eyes lead inward and put the mind's knowing outside, and even ghosts and spirits will come to lodge, not to speak of men! This is the changing of the ten thousand things, the knot on which Yu and Shun tied things, what Fuxi and Jiqu practiced to the end of their lives. How much more should it serve ordinary people!\""
+    },
+    {
+     "h": "889bd8d3",
+     "en": "Zigao, Duke of She, was about to go on a mission to Qi. He asked Confucius: \"The king has sent me on a very weighty errand. Qi will probably treat an envoy with great respect and yet not hurry. Even a common man cannot be moved, much less a feudal lord! I am very afraid."
+    },
+    {
+     "h": "ce96e017",
+     "en": "You have often said to me: 'In any affair, small or great, few are completed happily without the Way. If the affair does not succeed, there is sure to be trouble from men. If it succeeds, there is sure to be trouble from yin and yang. To have no trouble afterward whether it succeeds or not, only one who has virtue can do that.' I eat coarse food and nothing fine, and no one at my stove longs to cool off. Yet this morning I received my orders, and this evening I am drinking ice. Am I burning inside? I have not yet come to the facts of the matter, and already I have the trouble of yin and yang. If the affair does not succeed, there is sure to be trouble from men as well. That is both at once, and as a minister I am not able to bear it. Please tell me something.\""
+    },
+    {
+     "h": "6cb04a5b",
+     "en": "Confucius said: \"There are two great rules in the world: one is fate, the other is duty. A child's love for its parents is fate; it cannot be untied from the heart. A subject's service to his lord is duty; there is nowhere to go where there is no lord. There is no escape from them anywhere between heaven and earth. These are what are called the great rules."
+    },
+    {
+     "h": "a39399c1",
+     "en": "So one who serves his parents makes them at ease whatever the place; this is the height of filial love. One who serves his lord is at ease whatever the task; this is the fullness of loyalty. One who serves his own mind has no grief or joy shifting about before him; he knows what cannot be helped and is at peace with it as with fate. This is the height of virtue. As a minister or a son, there are things you cannot avoid. Act on the facts of the matter and forget yourself, and what time will you have for loving life and hating death? Go, sir; that will do!"
+    },
+    {
+     "h": "f006f9a7",
+     "en": "Let me also tell you what I have heard. In all dealings between states, those that are near bind each other with trust, and those that are far show good faith in words. Words must have someone to carry them. To carry words between two sides who are both pleased or both resentful is the hardest thing in the world. When both are pleased there are sure to be many words that overflow with praise; when both are resentful there are sure to be many words that overflow with blame. Whatever overflows looks false; what looks false is not believed; and when it is not believed, the one who carried the words is in danger. So the Exemplary Words say: 'Carry the plain facts, do not carry overflowing words, and you will come close to keeping whole.'",
+     "cmp": [
+      {
+       "w": "故法言曰",
+       "note": "「法言」是当时流传的格言或古书，不是后来汉代扬雄的《法言》。",
+       "en": "The \"Exemplary Words\" are a collection of old sayings, not the later Han book of the same name by Yang Xiong."
+      }
+     ]
+    },
+    {
+     "h": "20cd0dbf",
+     "en": "And those who match strength with skill begin in the open and often end in hiding; when it goes too far there are many strange tricks. Those who drink wine by the ceremony begin in order and often end in disorder; when it goes too far there are many strange amusements. It is so with everything: it begins in good faith and often ends in meanness. What is simple at its start is sure to be huge as it nears its end."
+    },
+    {
+     "h": "0350e117",
+     "en": "Words are wind and waves; carrying them out brings gain and loss. Wind and waves are easily stirred; gain and loss are easily turned to danger. So anger arises from no other cause than clever words and one-sided talk. A beast about to die does not choose its sounds; its breath comes in gasps, and then a vicious mind is born. Press someone too hard, and he is sure to answer with an ill-natured mind, without knowing why it is so. If he does not know why it is so, who knows where it will end?",
+     "cmp": [
+      {
+       "w": "行者，实丧也",
+       "note": "「实丧」就是得失：有的得、有的失。「行」一读作「传话」，一读作「行动」。白话取传话。",
+       "en": "实丧 is gain and loss. 行 is read as carrying the words, or as acting. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "6f7cb7db",
+     "en": "So the Exemplary Words say: 'Do not change the orders, do not force completion.' Going beyond the measure is excess. Changing the orders and forcing completion endanger the affair. A good completion takes a long time; a bad completion cannot be undone. Can you not be careful? Just ride along with things and let your mind wander, entrust yourself to what cannot be helped and nourish what is inside you. That is the utmost. What need is there to do something in return? Nothing is better than to carry out the orders as given, and that is the hard part.\"",
+     "cmp": [
+      {
+       "w": "莫若为致命，此其难者",
+       "note": "「致命」一读作如实传达君命，一读作顺从天命。「此其难者」也有人读成反问：这有什么难呢？白话取「照实传达命令」，并照字面保留「难」。",
+       "en": "致命 is read as delivering the ruler's order faithfully, or as giving oneself to fate. The last phrase is also read as a question, \"is that so hard?\" Both versions take the first readings."
+      }
+     ]
+    },
+    {
+     "h": "34229089",
+     "en": "Yan He was about to become tutor to the heir of Duke Ling of Wei. He asked Qu Boyu: \"Here is a man whose virtue is by nature murderous. If I let him go without bounds, he will endanger our state; if I hold him within bounds, he will endanger my own person. He knows enough to see the faults of others, but not why he is at fault himself. With such a man, what am I to do?\"",
+     "cmp": [
+      {
+       "w": "其知适足以知人之过，而不知其所以过",
+       "note": "「其所以过」也有人读作「别人为什么犯错」：太子只看见百姓的过错，却不知道那是被他逼出来的。白话取通行的「看不出自己的错」。",
+       "en": "其所以过 can also be read as why others do wrong: the prince sees people's faults but not that he drives them to it. Both versions take the common reading, his own faults."
+      }
+     ]
+    },
+    {
+     "h": "b6353cef",
+     "en": "Qu Boyu said: \"A good question! Be on guard, be careful, set yourself right! For your outward form, nothing is better than going along; for your mind, nothing is better than harmony. But even these two have their troubles. In going along, do not go in; in harmony, do not let it come out. If your outward form goes along and goes in, you will be overturned, ruined, brought down and tripped. If your mind is in harmony and it comes out, it will become reputation and fame, omen and evil."
+    },
+    {
+     "h": "ff3e40c8",
+     "en": "If he acts like a baby, be a baby with him. If he acts without boundaries, be without boundaries with him. If he acts without limits, be without limits with him. Lead him through, and bring him to where there is no fault."
+    },
+    {
+     "h": "42b78771",
+     "en": "Do you not know the praying mantis? It angrily raises its arms to block the wheel of a carriage, not knowing that it is not up to the task. This is thinking its talents so fine. Be on guard, be careful! If you keep parading your fine points and offend him with them, you are close to this!"
+    },
+    {
+     "h": "59dfa24e",
+     "en": "Do you not know how a tiger keeper works? He does not dare give it a live animal, for fear of the rage of killing it. He does not dare give it a whole animal, for fear of the rage of tearing it. He times its hunger and fullness and finds his way through its angry mind. A tiger is not of the same kind as man, yet it fawns on the one who feeds it, because he goes along with it. If it kills him, it is because he went against it."
+    },
+    {
+     "h": "0707f602",
+     "en": "The man who loves horses catches the dung in a basket and the urine in a clam shell. But if a mosquito or gadfly happens to settle on the horse and he slaps it at the wrong moment, the horse will break the bit and smash its head and chest. The intention was there, but the love did harm. Can you not be careful?\"",
+     "cmp": [
+      {
+       "w": "意有所至，而爱有所亡",
+       "note": "「亡」是失去、失误：心意在爱它，爱却反而坏了事。",
+       "en": "亡 is loss: the intention is love, yet through it something is lost."
+      }
+     ]
+    },
+    {
+     "h": "d31e5e52",
+     "en": "Carpenter Shi was going to Qi. When he came to Quyuan he saw an oak tree at the altar of the earth god. It was big enough to shade oxen, and measured a hundred spans around; it rose ten fathoms above the hill before it put out branches, and there were ten or more of these that could have been made into boats. The onlookers were like a market crowd, but the master carpenter did not look back and walked on without stopping.",
+     "cmp": [
+      {
+       "w": "其大蔽牛",
+       "note": "有的本子作「其大蔽数千牛」，本站底本没有「数千」两个字，白话和英文都照底本。",
+       "en": "Some editions have \"big enough to shade several thousand oxen\", but this edition says only \"oxen\", and both versions follow it."
+      }
+     ]
+    },
+    {
+     "h": "4a73383e",
+     "en": "His apprentice looked his fill, then ran to catch up with Carpenter Shi and said: \"Since I took up the axe to follow you, Master, I have never seen timber as fine as this. Yet you would not look and walked on without stopping. Why?\" He said: \"Enough! Do not speak of it! It is waste wood. Make a boat of it and it would sink; make a coffin and it would soon rot; make a vessel and it would soon break; make a door and it would ooze sap; make a pillar and worms would eat it. It is a tree that is no timber and has no use, and that is how it could live so long.\""
+    },
+    {
+     "h": "b63daa40",
+     "en": "Carpenter Shi went home, and the oak of the altar appeared to him in a dream and said: \"What do you mean to compare me with? Do you mean to compare me with fine-grained trees? The hawthorn, pear, orange, pomelo, and the rest that bear fruit: when the fruit is ripe they are stripped, and being stripped they are abused. Big limbs are broken, small limbs are torn. Because of what they can do, their lives are made bitter, and so they do not finish the years Heaven gave them but die midway. They bring on themselves the blows of the world. Everything is like this."
+    },
+    {
+     "h": "2292d517",
+     "en": "And I have sought to be of no use for a long time. I came near to dying, and only now have I got it, and it is of great use to me. If I had been of some use, could I have grown this big? And besides, you and I are both things. How is it that you judge me as a thing? You, a waste man close to death, how would you know about a waste tree?\""
+    },
+    {
+     "h": "3d826f9d",
+     "en": "Carpenter Shi woke and told his dream. The apprentice said: \"If it is set on being of no use, why does it serve as the altar tree?\" He said: \"Hush! Say nothing! It is only lodging there, and lets those who do not know it abuse it. If it were not an altar tree, would it not have come close to being cut down? Besides, what it preserves itself with is different from others. To judge it by ordinary standards, is that not far off?\"",
+     "cmp": [
+      {
+       "w": "匠石觉而诊其梦",
+       "note": "「诊」一读作「占问」（占梦），一读作「告诉」。白话取「说给徒弟听」，和下一句徒弟接话对得上。",
+       "en": "诊 (zhěn) is read as divining the dream, or as telling it. Both versions take \"told\", which fits the apprentice's reply."
+      },
+      {
+       "w": "而以义誉之",
+       "note": "「义」是常理；「誉」在这里一般读作评论、衡量，不是称赞。",
+       "en": "义 is the ordinary standard; 誉 here is \"to judge\", not \"to praise\"."
+      }
+     ]
+    },
+    {
+     "h": "1f851c29",
+     "en": "Ziqi of Nanbo was roaming on the hill of Shang when he saw a great tree that was different from others. A thousand teams of four horses could be sheltered and hidden in its shade. Ziqi said: \"What tree is this? It must have unusual timber!\" He looked up at its thin branches: they were twisted and curled and could not be made into beams. He looked down at its big roots: their grain was split and loose and could not be made into coffins. He licked a leaf, and his mouth was burned and hurt. He smelled it, and it made him wild and drunk for three days without end. Ziqi said: \"This is truly a tree that is no timber, and so it has reached this size. Ah! Spirit men are no timber in the same way!\""
+    },
+    {
+     "h": "43141948",
+     "en": "In Song there is a place called Jingshi where catalpa, cypress and mulberry grow well. Those a span or two around are cut down by people who want stakes for tethering monkeys. Those three or four spans around are cut down by people who want ridgepoles for high and famous houses. Those seven or eight spans around are cut down by families of nobles and rich merchants who want side boards for coffins. So they do not finish the years Heaven gave them but die midway by the axe. This is the trouble of being timber."
+    },
+    {
+     "h": "88ed30be",
+     "en": "So in the sacrifice of release, oxen with white foreheads, pigs with upturned snouts, and people with piles cannot be offered to the river. All the shamans and priests know this and take them as unlucky. That is exactly why the spirit man takes them as greatly lucky.",
+     "cmp": [
+      {
+       "w": "不可以适河",
+       "note": "古时有把人或牲畜投进河里祭河神的风俗，「适河」就是被投进河里。",
+       "en": "In an old custom, people and animals were thrown into the river as offerings to its god; 适河, \"go to the river\", is to be thrown in."
+      }
+     ]
+    },
+    {
+     "h": "8e4fbe7c",
+     "en": "There was Crooked Shu: his chin was hidden in his navel, his shoulders were higher than his crown, the knot of his hair pointed at the sky, his five organs had their openings at the top, and his two thighs served as ribs. By sewing and washing he earned enough to fill his mouth; by shaking the winnowing basket and sifting grain he earned enough to feed ten people. When the authorities called up soldiers, Crooked Shu walked among them waving his arms. When the authorities had a great labor levy, Crooked Shu had a chronic illness and was given no work. When the authorities gave out grain to the sick, he received three measures and ten bundles of firewood. If one whose body is crooked is still able to keep himself alive and finish the years Heaven gave him, how much more one whose virtue is crooked!",
+     "cmp": [
+      {
+       "w": "鼓策播精",
+       "note": "「鼓策播精」一读作簸米筛糠，一读作摇蓍草算命。白话取第一种。",
+       "en": "This is read as winnowing and sifting grain, or as shaking yarrow stalks to tell fortunes. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "ae083f4b",
+     "en": "Confucius went to Chu. Jieyu, the madman of Chu, wandered past his gate and said: \"Phoenix, phoenix, how has your virtue declined! The age to come cannot be waited for; the age gone by cannot be chased. When the world has the Way, the sage completes his work. When the world is without the Way, the sage stays alive. In times like these, one only just avoids punishment."
+    },
+    {
+     "h": "1aa7eba3",
+     "en": "Good fortune is lighter than a feather, and no one knows how to carry it. Disaster is heavier than the earth, and no one knows how to avoid it. Enough, enough, of coming to people with virtue! Danger, danger, in drawing lines on the ground and hurrying along them! Thorns, thorns, do not hurt my way! My way is crooked; do not hurt my feet!\"",
+     "cmp": [
+      {
+       "w": "莫之知寘",
+       "note": "录文作「寘」（放下），注明另一本作「避」。意思都是没人知道躲开灾祸。",
+       "en": "The transcription prints 寘 (\"put down\") and notes 避 (\"avoid\") as a variant; either way no one knows how to be free of disaster."
+      },
+      {
+       "w": "迷阳",
+       "note": "「迷阳」一般认为是一种带刺的草（荆棘）；也有人读作「装糊涂」。白话取第一种。",
+       "en": "迷阳 is usually taken as a thorny plant; some read it as \"hide your light, play dull\". Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "706510c1",
+     "en": "The trees on the mountain rob themselves; the grease in the fire burns itself up. Cinnamon can be eaten, so the tree is cut down. Lacquer can be used, so the tree is slashed. Everyone knows the use of the useful, but no one knows the use of the useless."
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · The Sign of Full Virtue",
+   "intro": "The title means that when virtue is full inside, there is a sign of it outside. Most of the heroes have lost a foot as a punishment, or are ugly or misshapen, yet people flock to them, and even Confucius and dukes admire them: their virtue makes others forget their looks. At the end Zhuangzi and Huizi argue over whether a man can be \"without feelings\", by which Zhuangzi means not letting likes and dislikes harm you.",
+   "verses": [
+    {
+     "h": "3544f717",
+     "en": "In Lu there was a man whose foot had been cut off, named Wang Tai. Those who followed and studied with him were as many as those with Confucius. Chang Ji asked Confucius: \"Wang Tai is a man with one foot, yet those who follow him divide Lu in half with you, Master. He stands and does not teach; he sits and does not discuss. They go to him empty and come back full. Is there really such a thing as teaching without words, a mind made complete without outward form? What kind of man is this?\"",
+     "cmp": [
+      {
+       "w": "介者",
+       "note": "「介」和别的本子的「兀」都指被砍掉一只脚的人，砍脚是古代的刑罚。录文写「介」，注明另一本作「兀」，这一篇里都一样。",
+       "en": "介 and the variant 兀 of other editions both mean a man with one foot cut off, an old punishment. The transcription prints 介 and notes 兀 throughout the chapter."
+      }
+     ]
+    },
+    {
+     "h": "1eba67b7",
+     "en": "Confucius said: \"That gentleman is a sage. I have simply been behind and have not yet gone to him! I mean to take him as my teacher, and how much more should those who are not my equal! Why only the state of Lu? I will lead the whole world to follow him.\""
+    },
+    {
+     "h": "9a88d573",
+     "en": "Chang Ji said: \"He is a man with one foot, yet he is superior to you, Master; he must be very far from ordinary people. If that is so, what is special about the way he uses his mind?\" Confucius said: \"Death and life are great matters, yet they cannot make him change with them. Though heaven and earth should overturn and fall, he would not be lost with them. He sees clearly into what has no falsehood and does not shift with things. He lets things change as their fate, and keeps to the source.\""
+    },
+    {
+     "h": "427ecfad",
+     "en": "Chang Ji said: \"What do you mean?\" Confucius said: \"Seen from where they differ, liver and gall are as far apart as Chu and Yue. Seen from where they are the same, the ten thousand things are all one. Such a man does not know what suits his ears and eyes, and lets his mind wander in the harmony of virtue. He sees that in which things are one and does not see what he has lost. He sees the loss of his foot as if it were a clod of earth dropped off.\""
+    },
+    {
+     "h": "1dd53e62",
+     "en": "Chang Ji said: \"He works on himself. With his knowing he gets at his mind, and with his mind he gets at the constant mind. Why should others gather around him?\" Confucius said: \"No one uses running water as a mirror; people use still water as a mirror. Only what is still can still the many who come to be still.",
+     "cmp": [
+      {
+       "w": "物何为最之哉",
+       "note": "「最」是聚集的意思，不是「最好」。",
+       "en": "最 (zuì, \"most\") here means \"to gather\", not \"best\"."
+      }
+     ]
+    },
+    {
+     "h": "7f3d87bc",
+     "en": "Of those that receive life from the earth, only the pine and cypress stand out, green in winter and summer. Of those that receive life from Heaven, only Shun stood out as upright. By good fortune he could set his own life right, and so set right the lives of others."
+    },
+    {
+     "h": "f79b9805",
+     "en": "The sign of keeping to the beginning is the reality of having no fear. One brave warrior will charge alone into nine armies. If a man who seeks a name and can demand this of himself will go so far, how much more one who makes heaven and earth his office and the ten thousand things his storehouse, who only lodges in his body, takes what ears and eyes perceive as images, makes one all that his knowing knows, and whose mind has never died! He will choose his day and rise far up. It is people who follow him. Why would he be willing to make things his business?\"",
+     "cmp": [
+      {
+       "w": "彼且择日而登假",
+       "note": "「登假」的「假」通「遐」，远：升到高远的地方去。",
+       "en": "假 stands for 遐, \"far\": to rise to the far heights."
+      }
+     ]
+    },
+    {
+     "h": "3b84a618",
+     "en": "Shentu Jia was a man with one foot, and he and Zichan of Zheng studied together under Bohun Wuren. Zichan said to Shentu Jia: \"If I go out first, you stay; if you go out first, I stay.\""
+    },
+    {
+     "h": "971f5d3c",
+     "en": "The next day they sat again in the same hall on the same mat. Zichan said to Shentu Jia: \"If I go out first, you stay; if you go out first, I stay. Now I am going out. Can you stay, or can you not? And when you see a chief minister you do not step aside. Are you the equal of a chief minister?\""
+    },
+    {
+     "h": "b9aecb0b",
+     "en": "Shentu Jia said: \"In our master's school, is there really a chief minister like this? Are you pleased with being chief minister, and so put others behind you? I have heard it said: 'When the mirror is bright, dust does not settle on it; when dust settles, it is not bright. Stay long with a worthy man and you will be without fault.' What you are now looking to for greatness is our master, and yet you still say such things. Is that not a fault?\""
+    },
+    {
+     "h": "bb9a0110",
+     "en": "Zichan said: \"You are already like this, and you still compete with Yao in goodness! Weigh your virtue: is it not enough to make you look back at yourself?\""
+    },
+    {
+     "h": "2fb5591a",
+     "en": "Shentu Jia said: \"Many people describe their own faults and think they did not deserve to lose a foot. Few do not describe their faults and think they did not deserve to keep one. To know what cannot be helped and be at peace with it as with fate, only a man of virtue can do this. To wander within range of Yi's bow, right in the middle, is to be on ground where one is hit; not to be hit is fate.",
+     "cmp": [
+      {
+       "w": "自状其过，以不当亡者众",
+       "note": "「自状其过」也读作「自己说出自己的过错」。白话取「替过错辩解」，这样和后半句「不辩解的人少」对得上。英文照字面写 describe。",
+       "en": "自状其过 can also mean simply to state one's faults. The Chinese takes it as arguing one's case; the English stays with the literal \"describe\"."
+      }
+     ]
+    },
+    {
+     "h": "06437006",
+     "en": "Many people laugh at me because their feet are whole and mine are not. I get swollen with anger. But when I go to our master's place, it drains away and I come back to myself. I do not know whether it is that our master washes me with goodness. I have studied with him for nineteen years, and he has never known that I am a man with one foot. Now you and I are wandering inside the body, and you look for me outside the body. Is that not a fault?\" Zichan was abashed; he changed his face and manner and said: \"Do not speak of it any more!\"",
+     "cmp": [
+      {
+       "w": "而未尝知吾介者也",
+       "note": "这句可以读成「老师从没觉得我是断脚的人」，也可以读成「我从没觉得自己是断脚的人」。英文取前一种，中文取后一种。",
+       "en": "This can mean \"he has never known that I am a man with one foot\" or \"I have never known myself as one\". The English takes the first, the Chinese the second."
+      }
+     ]
+    },
+    {
+     "h": "15c8c20e",
+     "en": "In Lu there was a man whose foot had been cut off, named Shushan No-Toes. He came walking on his heels to see Confucius. Confucius said: \"You were not careful, and you have already met with trouble like this. Though you come now, how can it be in time?\" No-Toes said: \"I simply did not know how things are done and used my body lightly, and so I lost my foot. I come now because there is still something more precious than a foot, and I want to keep it whole. There is nothing that heaven does not cover, and nothing that earth does not carry. I took you, Master, to be heaven and earth. How could I know that you would be like this!\""
+    },
+    {
+     "h": "803edb16",
+     "en": "Confucius said: \"It was narrow of me! Why do you not come in, sir? Let me speak of what I have heard.\" No-Toes left. Confucius said: \"Disciples, exert yourselves! No-Toes is a man with one foot, and still he strives to study to make up for the bad acts of his past. How much more should a man whose virtue is whole!\"",
+     "cmp": [
+      {
+       "w": "以（复）补前行之恶",
+       "note": "原文的「（复）」连括号都是维基文库录文本来的样子，标的是可能多出来的字，本站照录。",
+       "en": "The bracketed (复) is in the Wikisource transcription itself, marking a word that may be a later addition; it is kept as it is."
+      }
+     ]
+    },
+    {
+     "h": "8f4712c8",
+     "en": "No-Toes told Lao Dan: \"Confucius has not yet got to be a perfect man, has he? Why does he keep coming to study with you so politely? He still hopes to be known by a name for strange and unreal things. Does he not know that the perfect man takes this as fetters and cuffs on himself?\" Lao Dan said: \"Why do you not simply make him see death and life as one line, and the acceptable and unacceptable as one string, and so untie his fetters and cuffs? Would that do?\" No-Toes said: \"Heaven has punished him; how can he be untied?\"",
+     "cmp": [
+      {
+       "w": "天刑之，安可解",
+       "note": "「天刑之」是说孔子的天性就爱忙于名声，像天生戴着刑具，别人解不开。",
+       "en": "\"Heaven has punished him\" means that Confucius's attachment to name is part of his nature, like shackles he was born with, which no one else can take off."
+      }
+     ]
+    },
+    {
+     "h": "842a0a07",
+     "en": "Duke Ai of Lu asked Confucius: \"In Wei there is an ugly man called Ai Taituo. Men who live with him think of him and cannot leave. Women who see him beg their parents: 'Rather than be someone's wife, I would be this gentleman's concubine', and there are more than ten of them and still more to come. No one has ever heard him lead; he always just goes along with others."
+    },
+    {
+     "h": "07e5ea78",
+     "en": "He has no ruler's position with which to save people from death, no hoarded wealth with which to fill their bellies, and besides he is ugly enough to startle the whole world. He goes along and does not lead, and what he knows does not go beyond the four borders. Yet men and women gather in front of him. There must be something different about him. I summoned him and looked: he was indeed ugly enough to startle the world. But he had been with me less than a month when I began to take to the man; and before a full year was out I trusted him. The state had no chief minister, and I handed the state to him. He was slow and dull before he answered, vague, as if declining. I was ashamed, and in the end I gave him the state. In no time he left me and went away. I grieved as though I had lost something, as though there were no one left in this state to share joy with. What kind of man is this?\"",
+     "cmp": [
+      {
+       "w": "而雌雄合乎前",
+       "note": "「雌雄」一读作男女，一读作禽兽：连鸟兽都聚到他面前。白话取男女，和前面「男人」「女人」对得上。",
+       "en": "雌雄 (\"female and male\") is read as women and men, or as birds and beasts. Both versions take women and men, which fits the opening."
+      }
+     ]
+    },
+    {
+     "h": "f5f6a219",
+     "en": "Confucius said: \"I was once sent on a mission to Chu, and I happened to see piglets nursing at their dead mother. After a short while they blinked, and all left her and ran. She did not see herself in them; she was not like them any more. What they loved in their mother was not her form, but what moved her form. When a man dies in battle, his burial does not make use of coffin plumes. A man whose foot has been cut off has no reason to love his shoes. Both have lost what is basic.",
+     "cmp": [
+      {
+       "w": "不见己焉尔，不得类焉尔",
+       "note": "一读作母猪（死了）不再看见小猪、不再像同类；一读作小猪从母猪身上看不到自己、觉得不是同类了。白话取第一种。",
+       "en": "Either the dead sow no longer sees them and is no longer like herself, or the piglets no longer see themselves in her and find her not of their kind. The Chinese takes the first."
+      }
+     ]
+    },
+    {
+     "h": "f80cd7e7",
+     "en": "Those who serve the Son of Heaven do not trim their nails or pierce their ears. A man who has taken a wife stays outside and is no longer sent on duty. If keeping the form whole is enough to call for this, how much more a man whose virtue is whole! Now Ai Taituo is trusted before he speaks and loved without any merit. He makes others hand over their states to him and only fear that he will not accept. He must be one whose powers are whole and whose virtue takes no form.\""
+    },
+    {
+     "h": "ff78d4fc",
+     "en": "Duke Ai said: \"What is meant by powers being whole?\" Confucius said: \"Death and life, survival and ruin, failure and success, poverty and wealth, worth and unworthiness, blame and praise, hunger and thirst, cold and heat: these are the changes of affairs, the workings of fate. Day and night they alternate before us, and knowing cannot trace where they begin. So they are not worth letting disturb your harmony, and must not be let into the house of the spirit. Make it harmonious, easy and open, without losing its joy; let there be no gap day or night, and be like spring with all things. This is to meet things and give birth to the season in your own mind. This is what is called powers being whole.\"",
+     "cmp": [
+      {
+       "w": "贤（与）不肖",
+       "note": "原文的「（与）」连括号都是维基文库录文本来的样子，标的是可能多出来的字，本站照录。",
+       "en": "The bracketed (与) is in the Wikisource transcription itself, marking a word that may be a later addition; it is kept as it is."
+      }
+     ]
+    },
+    {
+     "h": "68529872",
+     "en": "\"What is meant by virtue taking no form?\" He said: \"Level is the fullness of water at rest. It can serve as a standard, because it keeps itself inside and does not stir outside. Virtue is the cultivation of complete harmony. When virtue takes no form, things cannot leave it.\""
+    },
+    {
+     "h": "31a2541e",
+     "en": "Another day Duke Ai told Minzi: \"At first, I faced south and ruled the world, held the reins of the people and worried over their deaths. I thought I had understood completely. Now I have heard the words of a perfect man, and I fear that I have not the reality of it, that I use my body lightly and will ruin my state. Confucius and I are not lord and subject; we are friends in virtue, that is all!\""
+    },
+    {
+     "h": "8b14f90c",
+     "en": "A man with a lame leg, a twisted back and no lips spoke to Duke Ling of Wei, and Duke Ling was pleased with him; when he looked at people who were whole, their necks seemed thin and scrawny. A man with a goiter as big as a jar spoke to Duke Huan of Qi, and Duke Huan was pleased with him; when he looked at people who were whole, their necks seemed thin and scrawny. So where virtue stands out, the form is forgotten. When people do not forget what they forget, and forget what they do not forget, this is called true forgetting."
+    },
+    {
+     "h": "690afe27",
+     "en": "So the sage has a place where he wanders. For him, knowledge is an offshoot of evil, agreements are glue, favors are a way of patching up, and skill is trade. The sage does not scheme; what use has he for knowledge? He does not chop apart; what use has he for glue? He has lost nothing; what use has he for favors? He does not sell; what use has he for trade? These four are Heaven's feeding. To be fed by Heaven is to be given food by Heaven. Having received food from Heaven, what use has he for man?",
+     "cmp": [
+      {
+       "w": "德为接",
+       "note": "这里的「德」通行的读法是「恩惠、小恩小惠」，不是全篇讲的「德行」。",
+       "en": "德 here is usually read as \"favors\", not the \"virtue\" of the rest of the chapter."
+      },
+      {
+       "w": "天鬻（也）者，天食也",
+       "note": "「鬻」在这里是「养育」；「（也）」连括号都是维基文库录文本来的样子，标的是可能多出来的字。",
+       "en": "鬻 here means \"to nourish\". The bracketed (也) is in the Wikisource transcription itself and marks a word that may be a later addition."
+      }
+     ]
+    },
+    {
+     "h": "6f3db33c",
+     "en": "He has the form of a man but not the feelings of a man. Having the form of a man, he flocks with men. Not having the feelings of a man, right and wrong do not get at him. Tiny and small, that by which he belongs to men! Huge and great, he alone completes his Heaven!"
+    },
+    {
+     "h": "d03bb6c4",
+     "en": "Huizi said to Zhuangzi: \"Is man really without feelings?\" Zhuangzi said: \"Yes.\" Huizi said: \"If a man is without feelings, how can he be called a man?\" Zhuangzi said: \"The Way gives him a face, Heaven gives him a form; how can he not be called a man?\" Huizi said: \"Since he is called a man, how can he be without feelings?\""
+    },
+    {
+     "h": "65c47d53",
+     "en": "Zhuangzi said: \"That is not what I mean by feelings. What I mean by being without feelings is that a man does not let likes and dislikes get in and harm his person, but always goes by what is so of itself and does not add to life.\"",
+     "cmp": [
+      {
+       "w": "是非吾所谓情也",
+       "note": "也可以断成「是非，吾所谓情也」：是非好恶，就是我说的情。白话取「你说的不是我说的情」。",
+       "en": "This can also be punctuated \"right and wrong: that is what I mean by feelings.\" Both versions take \"that is not what I mean by feelings.\""
+      }
+     ]
+    },
+    {
+     "h": "3d17b6c5",
+     "en": "Huizi said: \"If he does not add to life, how does he keep his person?\" Zhuangzi said: \"The Way gives him a face, Heaven gives him a form, and he does not let likes and dislikes get in and harm his person. Now you put your spirit outside and wear out your vital force. You lean on a tree and moan; you slump on your dry wutong wood and doze. Heaven chose your form for you, and you use it to sing about 'hard and white'!\"",
+     "cmp": [
+      {
+       "w": "据槁梧而瞑",
+       "note": "「槁梧」是干枯的梧桐木，一读作用梧桐木做的小桌子，一读作琴。白话取桌子。《齐物论》里也写过惠子靠着梧桐木。",
+       "en": "槁梧, \"dry wutong wood\", is read as an armrest or low table of that wood, or as a zither. The Chinese takes a table. Chapter 2 also shows Huizi leaning on wutong wood."
       }
      ]
     }
