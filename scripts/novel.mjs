@@ -7,23 +7,35 @@ import { fileURLToPath } from 'node:url';
 const DIR = join(dirname(fileURLToPath(import.meta.url)), '../novel/door-80');
 // 引文跨两篇时写 {{2:节号|原句}}，冒号前是 parts 里的第几篇，不写就是第一篇。
 // parts：这一章引的是哪部书的哪几章（content/<slug>.json 的第几章，从 0 数）
+// verse：弹窗上面那一行出处；book：章末「从头读」的书名
+const KATHA = {
+  slug: 'upanishads', parts: [2, 3],
+  verse: { zh: (n, part) => `羯陀奥义书（${part === 2 ? '下' : '上'}）第 ${n} 节`, en: (n, part) => `Katha Upanishad, Part ${part}, verse ${n}` },
+  book: { zh: '《羯陀奥义书》', en: 'the Katha Upanishad' },
+};
+const NOT_SELF = {
+  slug: 'anattalakkhana', parts: [0],
+  verse: { zh: (n) => `无我相经 第 ${n} 节`, en: (n) => `The Characteristic of Not-Self, verse ${n}` },
+  book: { zh: '《无我相经》', en: 'The Characteristic of Not-Self' },
+};
 export const NOVEL_CHAPTERS = [
-  { no: 1, slug: 'upanishads', parts: [2, 3], art: 'street' },
-  { no: 2, slug: 'upanishads', parts: [2, 3], art: 'lamps' },
+  { no: 1, ...KATHA, art: 'street' },
+  { no: 2, ...KATHA, art: 'lamps' },
+  { no: 3, ...NOT_SELF, art: 'grove' },
 ];
 
 export const NOVEL_UI = {
   zh: {
     series: '第八十扇门', kicker: '长篇小说 · 试读', chapter: (n) => `第 ${n} 章`, minutes: (n) => `约 ${n} 分钟`,
     hint: '带虚线的话出自原典，点一下看那一节', truth: '哪些出自原典，哪些是虚构', canon: '出自原典', fiction: '小说虚构',
-    verse: (n, part) => `羯陀奥义书（${part === 2 ? '下' : '上'}）第 ${n} 节`, read: '去读这一节', close: '关闭', readAll: '从头读《羯陀奥义书》', end: (n) => `第 ${n} 章完`, next: '下一章', prev: '上一章', lamps: '没有太阳的天空下，一座大宅的台阶上摆着一排高矮不同的灯，火从第一盏传到最后一盏',
+    read: '去读这一节', close: '关闭', readAll: (book) => `从头读${book}`, grove: '早晨的鹿野苑，大树下摆着六只碗，五只在一边，一只在对面，叶子一片片落下来，有几片是白的', end: (n) => `第 ${n} 章完`, next: '下一章', prev: '上一章', lamps: '没有太阳的天空下，一座大宅的台阶上摆着一排高矮不同的灯，火从第一盏传到最后一盏',
     art: '雨夜的老街：清真寺、印度庙、教堂和华人庙的屋顶在后面，街尾一间没有招牌的店亮着灯，门开着一条缝',
     footer: '《第八十扇门》是虚构小说，不是经文译本。文中带虚线的话取自本站的白话译文（CC BY 4.0）；小说本身保留所有权利。',
   },
   en: {
     series: 'The Eightieth Door', kicker: 'A novel · Preview', chapter: (n) => `Chapter ${n}`, minutes: (n) => `${n} min read`,
     hint: 'Lines with a dotted underline come from the scripture. Tap one to see its verse.', truth: 'What is scripture and what is invented', canon: 'From the scripture', fiction: 'Invented for the novel',
-    verse: (n, part) => `Katha Upanishad, Part ${part}, verse ${n}`, read: 'Read this verse in place', close: 'Close', readAll: 'Read the Katha Upanishad', end: (n) => `End of Chapter ${n}`, next: 'Next chapter', prev: 'Previous chapter', lamps: 'Under a sky with no sun, lamps of many shapes stand on the steps of a great house, the flame passing from the first to the last',
+    read: 'Read this verse in place', close: 'Close', readAll: (book) => `Read ${book}`, grove: 'Morning in the Deer Park: six bowls under a great tree, five on one side and one across from them, with leaves coming down, a few of them white', end: (n) => `End of Chapter ${n}`, next: 'Next chapter', prev: 'Previous chapter', lamps: 'Under a sky with no sun, lamps of many shapes stand on the steps of a great house, the flame passing from the first to the last',
     art: 'An old street on a rainy night: a mosque, a Hindu temple, a church and a Chinese temple behind, and at the end a shop with no sign, its lights on and its door ajar',
     footer: 'The Eightieth Door is a work of fiction, not a translation of scripture. Lines with a dotted underline come from this site’s own translation (CC BY 4.0). All rights in the novel itself are reserved.',
   },
@@ -31,7 +43,7 @@ export const NOVEL_UI = {
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const QUOTE = /\{\{(?:(\d):)?(\d+)\|([^{}]+)\}\}/g;
-const plain = (s) => s.replace(/（[^（）]*）|\([^()]*\)/g, '').replace(/[「」“”]/g, '').replace(/\s+/g, ' ').toLowerCase();
+const plain = (s) => s.replace(/（[^（）]*）|\([^()]*\)/g, '').replace(/[「」“”"]/g, '').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').toLowerCase();
 
 export function parseNovel(raw) {
   const [main, ...rest] = raw.split(/^== /m);
@@ -130,11 +142,39 @@ ${lamps.map(lamp).join('')}
 </svg>`;
 }
 
+// 第三章首屏：早晨的鹿野苑。不画人，只摆六只碗；落叶里有几片已经被「蚀」成白色。
+function groveArt(label) {
+  let seed = 22;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const leaf = 'M0 -15q13 13 0 30q-13 -17 0 -30z';
+  const crown = (cx, cy, r, fill) => Array.from({ length: 11 }, (_, k) => {
+    const a = (k / 11) * Math.PI * 2;
+    return `<circle cx="${(cx + Math.cos(a) * r * 0.95).toFixed(0)}" cy="${(cy + Math.sin(a) * r * 0.5).toFixed(0)}" r="${(r * (0.46 + rnd() * 0.16)).toFixed(0)}"/>`;
+  }).join('').replace(/^/, `<g fill="${fill}"><ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r * 0.6}"/>`) + '</g>';
+  const trunk = (x, w, top, fill) => `<path d="M${x - w / 2} 640q${w * 0.3} -${(640 - top) / 2} ${w * 0.1} -${640 - top}h${w * 0.8}q-${w * 0.2} ${(640 - top) / 2} ${w * 0.1} ${640 - top}z" fill="${fill}"/>`;
+  const bowl = (x, y) => `<ellipse cx="${x}" cy="${y + 25}" rx="34" ry="6" fill="#0b2019" opacity=".5"/><path d="M${x - 30} ${y}h60q-3 26 -30 26t-30 -26z" fill="#33261f"/><ellipse cx="${x}" cy="${y}" rx="30" ry="7" fill="#1b1410"/>`;
+  const leaves = Array.from({ length: 16 }, (_, k) => {
+    const x = 330 + Math.round(rnd() * 940);
+    return `<g transform="translate(${x} 300)"><g class="nv-leaf" style="--k:${k};--dx:${Math.round(rnd() * 160 - 80)}px"><path d="${leaf}" transform="rotate(${Math.round(rnd() * 180)})" fill="${k % 4 === 0 ? '#ffffff' : '#e3b85c'}"/></g></g>`;
+  }).join('');
+  return `<svg class="novel-art" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMax slice" role="img" aria-label="${esc(label)}">
+<defs><linearGradient id="nv-dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2a2b"/><stop offset=".6" stop-color="#3f7160"/><stop offset="1" stop-color="#d9b56e"/></linearGradient>
+<linearGradient id="nv-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6a8" stop-opacity="0"/><stop offset=".45" stop-color="#ffe6a8" stop-opacity=".3"/><stop offset="1" stop-color="#ffe6a8" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 0h1600v760H0z" fill="url(#nv-dawn)"/>
+${[90, 300, 470, 1130, 1310, 1500].map((x, k) => trunk(x, 34 + (k % 3) * 8, 250, '#23493f') + crown(x, 270 + (k % 2) * 40, 130, '#1f443b')).join('')}
+<path d="M0 620q400 -34 800 -14t800 -6v160H0z" fill="#1b3b2d"/>
+${trunk(800, 96, 240, '#2c2119')}${crown(800, 250, 330, '#16352d')}
+<g class="nv-beams" fill="url(#nv-beam)"><path d="M560 300h60l-120 440h-130z"/><path d="M760 320h50l-40 420h-120z"/><path d="M980 300h60l100 440h-140z"/></g>
+${[620, 694, 768, 842, 916].map((x, k) => bowl(x, 628 + Math.abs(k - 2) * 4)).join('')}${bowl(768, 700)}
+${leaves}
+</svg>`;
+}
+
 const BREAK = '<p class="novel-break" aria-hidden="true"><svg viewBox="0 0 34 44" width="22" height="28"><path d="M5 42V17a12 12 0 0 1 24 0v25zM17 5v37" fill="none" stroke="currentColor" stroke-width="2"/></svg></p>';
 
 export function novelBody(novel, no, lang, chapterUrls) {
   const chapterUrl = chapterUrls[0];
-  const { art } = NOVEL_CHAPTERS.find((c) => c.no === no);
+  const { art, verse, book } = NOVEL_CHAPTERS.find((c) => c.no === no);
   const t = NOVEL_UI[lang];
   const para = (p) => {
     if (p === '***') return BREAK;
@@ -143,7 +183,7 @@ export function novelBody(novel, no, lang, chapterUrls) {
     const text = (s) => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
     for (const m of p.matchAll(QUOTE)) {
       out += text(p.slice(at, m.index));
-      out += `<a class="from-book" href="${chapterUrls[(m[1] ?? 1) - 1]}#v${m[2]}" data-verse="${esc(t.verse(m[2], +(m[1] ?? 1)))}" data-full="${esc(novel.verseText(+m[2], +(m[1] ?? 1)))}">${esc(m[3])}</a>`;
+      out += `<a class="from-book" href="${chapterUrls[(m[1] ?? 1) - 1]}#v${m[2]}" data-verse="${esc(verse[lang](m[2], +(m[1] ?? 1)))}" data-full="${esc(novel.verseText(+m[2], +(m[1] ?? 1)))}">${esc(m[3])}</a>`;
       at = m.index + m[0].length;
     }
     return `<p>${out}${text(p.slice(at))}</p>`;
@@ -157,14 +197,14 @@ export function novelBody(novel, no, lang, chapterUrls) {
   };
   const list = (items) => `<ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
   return `<link rel="stylesheet" href="/novel.css">
-<header class="novel-hero">${art === 'lamps' ? lampsArt(t.lamps) : streetArt(t.art)}
+<header class="novel-hero">${{ street: () => streetArt(t.art), lamps: () => lampsArt(t.lamps), grove: () => groveArt(t.grove) }[art]()}
   <div class="novel-title"><p>${t.kicker}</p><p class="novel-series">${t.series}</p><h1>${esc(novel.title)}</h1><p>${t.chapter(no)} · ${t.minutes(minutes)}</p></div>
 </header>
 <article class="novel">
   <p class="novel-hint">${t.hint}</p>
   ${novel.paras.map(para).join('\n  ')}
   <p class="novel-end">${t.end(no)}</p>
-  <details class="novel-truth"><summary>${t.truth}</summary><h2>${t.canon}</h2>${list(novel.canon)}<h2>${t.fiction}</h2>${list(novel.fiction)}<p><a href="${chapterUrl}">${t.readAll} →</a></p></details>
+  <details class="novel-truth"><summary>${t.truth}</summary><h2>${t.canon}</h2>${list(novel.canon)}<h2>${t.fiction}</h2>${list(novel.fiction)}<p><a href="${chapterUrl}">${esc(t.readAll(book[lang]))} →</a></p></details>
   <nav class="novel-nav">${chapterLink(no - 1, t.prev, 'prev')}${chapterLink(no + 1, t.next, 'next')}</nav>
 </article>
 <dialog class="novel-verse" aria-labelledby="nv-ref"><p id="nv-ref"></p><blockquote></blockquote><div><a href="${chapterUrl}">${t.read} →</a><button type="button">${t.close}</button></div></dialog>
