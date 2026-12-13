@@ -1622,6 +1622,40 @@ function ratana(P, A) {
   return { frame: { seeds: false }, body: ground + wind + pillar + ring + gems };
 }
 
+/** 卡拉玛经:十支箭头从四面八方指过来(传说、经典、推理、老师……十种「凭这个就信」),都停在虚线环外;
+ *  环里一点自己亮起来 —— 「当你们自己知道」。地上四块垫脚石是四种安心。不画人 */
+function kalama(P, A) {
+  const ground = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 22)} ${f(GY + 12 + i * 11)}H${f(150 - i * 22)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  const R = RADII[2];
+  // 十支箭头:上半圈和两侧,避开地面以下;每支从远处指向焦点,箭尖停在环外
+  const arrows = range(10)
+    .map((i) => {
+      const a = Math.PI * (1.08 + (i * 0.84) / 9); // 从左下方绕过头顶到右下方
+      const ux = Math.cos(a), uy = Math.sin(a);
+      const r0 = RADII[4] + 22 + (i % 2) * 10, r1 = R + 9;
+      const x0 = r0 * ux, y0 = FY + r0 * uy, x1 = r1 * ux, y1 = FY + r1 * uy;
+      const nx = -uy, ny = ux;
+      const head = `M${f(x1 + ux * 7 + nx * 3)} ${f(y1 + uy * 7 + ny * 3)}L${f(x1)} ${f(y1)}L${f(x1 + ux * 7 - nx * 3)} ${f(y1 + uy * 7 - ny * 3)}`;
+      const anim = A ? `<animate attributeName="opacity" values="0.25;1;0.25" dur="7s" begin="${f(i * 0.7)}s" repeatCount="indefinite"/>` : '';
+      return `<g opacity="${A ? 0.25 : 0.8}"><path d="M${f(x0)} ${f(y0)}L${f(x1)} ${f(y1)}" stroke="${P.ink}" stroke-width="0.55" stroke-dasharray="${i % 2 ? '5 3' : '1 0'}"/><path d="${head}" stroke="${P.ink}" stroke-width="0.6"/>${anim}</g>`;
+    })
+    .join('');
+  // 焦点:虚线金环,里面一点自己亮
+  const ring = `<circle cx="0" cy="${f(FY)}" r="${f(R)}" stroke="${P.foil}" stroke-width="0.9" stroke-dasharray="3 3"/>`;
+  const core = `<circle cx="0" cy="${f(FY)}" r="3.2" fill="${P.foil}" stroke="none"/>` +
+    (A ? ripple(P, 0, FY, 4, R - 3, 6, 2, 0.5) : `<circle cx="0" cy="${f(FY)}" r="${f(RADII[0])}" stroke="${P.foil}" stroke-width="0.5" opacity="0.7"/>`);
+  // 四块垫脚石
+  const stones = range(4)
+    .map((i) => {
+      const x = -78 + i * 52, w = 15 - (i % 2) * 2;
+      return `<path d="M${f(x - w)} ${f(GY)}Q${f(x - w * 0.6)} ${f(GY - 7)} ${f(x)} ${f(GY - 7.5)}Q${f(x + w * 0.7)} ${f(GY - 7)} ${f(x + w)} ${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/><path d="M${f(x - w * 0.5)} ${f(GY + 5)}H${f(x + w * 0.5)}" stroke="${P.faint}" stroke-width="0.4"/>`;
+    })
+    .join('');
+  return { frame: { seeds: false, rays: false }, body: ground + arrows + ring + core + stones };
+}
+
 /** 燃烧经:地面上一排六盏火苗(眼、耳、鼻、舌、身、心),一直在晃、在烧;
  *  焦点是第七朵火,慢慢变小、熄掉,只剩一圈金色的环 —— 看清一切在燃烧、不再着迷,火就灭了。不画人 */
 function adittapariyaya(P, A) {
@@ -2355,6 +2389,7 @@ const SUBJECTS = {
   dhammacakka,
   anattalakkhana,
   adittapariyaya,
+  'kalama-sutta': kalama,
   satipatthana,
   dhammapada,
   'samkhya-karika': samkhya,

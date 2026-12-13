@@ -1,0 +1,340 @@
+{
+ "slug": "kalama-sutta",
+ "title": "The Discourse to the Kālāmas",
+ "summary": "The Kālāmas of Kesamutta, confused by teachers who each praise their own doctrine and run down the rest, ask the Buddha whom to believe. He tells them not to go by tradition, scripture, reasoning or the standing of a teacher, but to know for themselves what leads to harm and what to benefit, and he ends with four assurances that hold whether or not there is a life after death.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一部佛经，原文是巴利文，一种古印度语言；斯里兰卡、缅甸、泰国一带的佛教（南传佛教）的经典就是用它记下来的。它收在巴利文经典的《增支部》里，编号 AN 3.65。巴利文的经名是 Kesamuttisutta（凯萨穆塔经），按佛讲这番话的镇子取名；现在更通行的名字是按听的人取的，叫《卡拉玛经》。中文古代有一部对应的译本，是《中阿含经》的第 16 经《伽蓝经》（四世纪末僧伽提婆译）。那里的「伽蓝」是「卡拉玛」的音译，不是寺院的意思。两个本子的骨架一样，细节差得不少，差在哪里写在经文后面的对照总结里。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "佛陀（约两千五百年前在印度北部讲道的人，姓乔达摩）的时代，有许多修行人和婆罗门在各地游走，各讲各的主张，互相批评。人死后有没有来世、做好事做坏事有没有报应，是当时争得最多的问题之一。凯萨穆塔的卡拉玛人不是佛的弟子；他们听了一拨又一拨人的说法，不知道该信谁，就拿这个问题来问刚到镇上的佛。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "第 1 到 3 段是记经的人在叙述。第 4 段是卡拉玛人发问。第 5 到 22 段是佛在回答，中间穿插着一问一答：凡是「尊者」开头或结尾的短句，都是卡拉玛人答的。第 23 到 28 段是卡拉玛人把佛最后讲的四种安心自己再说一遍，表示听懂了、同意，然后请求做佛的在家信徒。佛说「我们刚才说过」，「我们」就是佛自称。佛的话很长，一段接一段，引号从第 5 段开着，中间只在一问一答的地方收一下，到第 22 段佛说完才最后收上。同一位佛，经里有好几个叫法：世尊、沙门乔达摩、善逝是别人对他的称呼，卡拉玛人当面叫他「尊者」。"
+  },
+  {
+   "q": "那十条「不要凭……」说的是什么",
+   "a": "十条可以分成三组。前四条是来源：听来的、一代代传下来的、大家都这么说的、经典里有的。中间四条是自己的想法：推理讲得通、照道理推得出、琢磨起来像样、合乎自己已经认可的看法。最后两条是看人：说的人看起来靠得住、他是我们的老师。原文每条只有「不要凭……」几个字，没有说不要「怎样」；传统的解释是「不要单凭这一条就接受」。经文接下来给的标准是：自己知道这件事照着做会带来害处还是好处；同时也问一句，明白人对它是责备还是称赞。经文没有说「什么都不要信」，也没有说「只信自己的推理」：推理本身就在那十条里面。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "同样的话重复很多遍：贪心、怨恨、愚痴各问一遍，反面的不贪、不怨恨、不愚痴再问一遍，那十条前后说了四遍，四种安心由佛说一遍、卡拉玛人再说一遍。这是口传经典的习惯，方便背诵。「……」是原文自己的省略，省掉的是同样一段换一个词。佛每问完一组，会说「这番话，就是根据这个道理说的」，意思是：刚才的问答就是那番话的理由。卡拉玛人问的是「谁说的是真话」，佛没有直接回答，而是换成一个他们自己查验得了的问题：这样的念头和做法，带来的是害处还是好处。最后的四种安心是两对「如果」：第一、第二种说有没有来世和报应，第三、第四种说做坏事的人自己会不会遭殃；不管哪一样是真的，一个心里没有敌意、不做坏事的人都不吃亏。第四种里的「从两方面看都是干净的」，原文没有说是哪两方面，传统的解释是「自己没有作恶」和「也没有恶报落下来」。在这部经里，佛没有要卡拉玛人先相信有来世。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在经里反复出现，先认一下。",
+   "terms": [
+    [
+     "世尊",
+     "对佛的尊称。"
+    ],
+    [
+     "沙门、婆罗门",
+     "沙门是离开家、四处修行的人；婆罗门是古印度主持祭祀的祭司阶层。两个词连用，泛指当时各种讲道的人。"
+    ],
+    [
+     "卡拉玛人",
+     "住在凯萨穆塔镇的一个家族。"
+    ],
+    [
+     "贪心、怨恨、愚痴",
+     "旧译贪、嗔、痴。佛教说这是一切不好的行为的三个根；愚痴指看不清事情的真相，不是笨。"
+    ],
+    [
+     "好的（善）、不好的（不善）",
+     "做了会带来好处和快乐的是善，带来害处和痛苦的是不善。"
+    ],
+    [
+     "明白人",
+     "懂事理、有见识的人，旧译「智者」。"
+    ],
+    [
+     "圣弟子",
+     "照佛的教导修行、看清了道理的人。第 17 段起说的「那位圣弟子」，指的是做到了前面说的不贪、不怨恨、不愚痴的人。"
+    ],
+    [
+     "慈爱、怜悯、为别人高兴、平静",
+     "旧译慈、悲、喜、舍：愿别人过得好，愿别人不受苦，看见别人好自己也高兴，对谁都不偏爱也不嫌弃。第 17 段说的是一种修心的练习：让这样的心一个方向一个方向地铺开，直到对所有的生命都一样。"
+    ],
+    [
+     "安心",
+     "可以放心的理由。经里说了四种。"
+    ],
+    [
+     "归依",
+     "投靠、从此跟随。归依佛、法（佛的教导）、僧团，就是正式做佛的信徒。"
+    ]
+   ]
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What this text is",
+   "a": "This is a Buddhist discourse in Pali, an ancient Indian language in which the scriptures of the Buddhism of Sri Lanka, Burma and Thailand (Theravada Buddhism) were preserved. It belongs to the Aṅguttara Nikāya and is numbered AN 3.65. Its Pali title is Kesamuttisutta, after the town where it was spoken; it is better known today by the name of its audience, as the Kālāma Sutta. An ancient Chinese counterpart survives as discourse 16 of the Madhyama Āgama, translated by Saṅghadeva at the end of the fourth century. The two versions share a skeleton but differ in many details; the differences are summed up in the comparison after the text."
+  },
+  {
+   "q": "The setting",
+   "a": "In the time of the Buddha, who taught in northern India about two and a half thousand years ago and whose family name was Gotama, many ascetics and brahmins travelled from place to place, each teaching his own doctrine and criticizing the others. Whether there is a life after death, and whether good and bad deeds bring results, were among the most disputed questions. The Kālāmas of Kesamutta were not followers of the Buddha. Having heard one group after another, they did not know whom to believe, and they put the question to the Buddha when he arrived in their town."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Paragraphs 1 to 3 are the narrator. In paragraph 4 the Kālāmas ask their question. Paragraphs 5 to 22 are the Buddha's answer, broken up by short exchanges: every brief line with \"venerable sir\" in it is the Kālāmas replying. In paragraphs 23 to 28 the Kālāmas repeat the four assurances in their own mouths, to show that they have understood and agree, and then ask to be accepted as lay followers. When the Buddha says \"what we said,\" the \"we\" is himself. His answer is long and runs on from paragraph to paragraph. The same Buddha is called by several names: the Blessed One, the ascetic Gotama and Sugata are what others call him, and the Kālāmas address him as \"venerable sir.\""
+  },
+  {
+   "q": "What the ten \"do not go by\" items mean",
+   "a": "The ten fall into three groups. The first four are sources: what has been heard, what has been handed down, what everyone says, what is in the scriptures. The next four are one's own thinking: logic, inference, reflection on reasons, and agreement with a view one already accepts. The last two concern the speaker: that he seems competent, that he is our teacher. The Pali for each is only \"not by …\" and does not say not to do what; the traditional explanation is \"do not accept a thing on this ground alone.\" The test the text then gives is knowing for oneself whether a thing, when acted on, leads to harm or to benefit, and it also asks whether the wise censure or praise it. The text does not say \"believe nothing,\" nor \"trust only your own reasoning\": reasoning is itself among the ten."
+  },
+  {
+   "q": "Where a reader may get stuck",
+   "a": "The same words are repeated many times: greed, hatred and delusion are each asked about, then their opposites; the ten items are spoken four times; the four assurances are spoken once by the Buddha and once more by the Kālāmas. This is how orally transmitted texts were made easy to memorize. The \"…\" is the text's own abbreviation for the same passage with one word changed. After each round of questions the Buddha says \"it was with reference to this that it was said,\" meaning that the questions and answers just given are the reason for the earlier statement. The Kālāmas asked who was telling the truth; the Buddha does not answer that directly but turns to a question they can check for themselves: whether such states of mind and such conduct lead to harm or to benefit. The four assurances are two pairs of \"ifs\": the first and second concern whether there is another world and a result of deeds, the third and fourth whether harm comes back on one who does harm. Whichever is true, a person whose mind is free of enmity and who does no evil loses nothing. In the fourth, \"purified in both ways\" is not explained in the text; the traditional explanation is \"I do no evil\" and \"no evil befalls me.\" In this discourse the Buddha does not ask the Kālāmas to believe in an afterlife first."
+  },
+  {
+   "q": "Recurring words",
+   "a": "These words come up again and again.",
+   "terms": [
+    [
+     "Blessed One",
+     "A respectful title for the Buddha."
+    ],
+    [
+     "ascetics and brahmins",
+     "Ascetics had left home to wander and practise; brahmins were the priestly class of ancient India. Together the phrase means religious teachers of every kind."
+    ],
+    [
+     "Kālāmas",
+     "A clan living in the town of Kesamutta."
+    ],
+    [
+     "greed, hatred, delusion",
+     "In Buddhist teaching, the three roots of all unwholesome action; delusion is not seeing things as they are, not a lack of intelligence."
+    ],
+    [
+     "wholesome, unwholesome",
+     "What leads to benefit and happiness when done is wholesome; what leads to harm and suffering is unwholesome."
+    ],
+    [
+     "the wise",
+     "People of understanding and good sense."
+    ],
+    [
+     "noble disciple",
+     "One who practises the Buddha's teaching and has seen its truth. From paragraph 17 on, \"that noble disciple\" is the person who has become free of greed, hatred and delusion as just described."
+    ],
+    [
+     "loving-kindness, compassion, gladness, equanimity",
+     "Wishing others well, wishing them free of suffering, being glad at their good fortune, and favouring or rejecting no one. Paragraph 17 describes a training of the mind: letting such a state spread out one direction at a time until it is the same toward all living beings."
+    ],
+    [
+     "assurance",
+     "A reason to be at ease. The text gives four."
+    ],
+    [
+     "going for refuge",
+     "Formally becoming a follower of the Buddha, his teaching (the Dhamma) and the community of monks (the Saṅgha)."
+    ]
+   ]
+  }
+ ],
+ "compare": [
+  "这部经最有名的是那十条「mā ……」。原文每条只有「不要凭……」，没有动词；白话在第一条后面用括号补了「就认定一种说法是对的」，英文补了 go by，补的都是传统注释的读法。十条里的每个词怎么译，写在第 6 段的对照注里。",
+  "第二个差别在几个常用词。akusala / kusala 英文用通行的 unwholesome / wholesome，白话写「不好的 / 好的」，括号里留旧译「不善 / 善」；lobha、dosa、moha 白话写「贪心、怨恨、愚痴」，英文写 greed、hatred、delusion，古译写「贪、恚、痴」；assāsa 白话写「安心」，英文写 assurance，古译写「安隐住处」。",
+  "第三，古译（《中阿含经》第 16 经《伽蓝经》）和巴利本差得多。巴利本说「你们犹豫是应该的」，古译说「汝等莫生疑惑」；古译没有那十条「不要凭……」，也没有一问一答；巴利本「不贪的人不杀生……」那两小段，古译换成了一长段十种善行；作恶的第五样，巴利本是「怂恿别人」，古译是「饮酒」；四种安心里，第一种古译多了「正见」，第二种说的是不受指责、受智者称赞，第三种没有「如果」这个前提，第四种完全不同。古译开头多了佛先说法、结尾多了「欢喜奉行」。本站按巴利本的段落对照，古译没有对应的五段留空；古译的十种善行放在第 13、14 段。",
+  "译文与背景说明是 AI 写的，没有经过巴利文学者或僧人审阅。"
+ ],
+ "compareEn": [
+  "The best-known part of this discourse is the list of ten items beginning with mā. Each is only \"not by …\" in Pali, with no verb. The English supplies \"go by\" and the plain Chinese adds 就认定一种说法是对的 (jiù rèndìng yì zhǒng shuōfǎ shì duì de, \"and so decide a claim is right\") in brackets after the first item; both follow the traditional commentary. How each of the ten words is rendered is set out in the note to paragraph 6.",
+  "A second difference lies in a few key words. For akusala and kusala the English uses the standard \"unwholesome\" and \"wholesome\"; the plain Chinese says 不好的 (bù hǎo de, \"not good\") and 好的 (hǎo de, \"good\"), keeping the old terms 不善 (bú shàn) and 善 (shàn) in brackets. Lobha, dosa and moha are \"greed, hatred, delusion\" in English, 贪心、怨恨、愚痴 (tānxīn, yuànhèn, yúchī, \"greed, resentment, foolish blindness\") in the plain Chinese, and 贪、恚、痴 (tān, huì, chī) in the classical Chinese. Assāsa is \"assurance\" in English, 安心 (ānxīn, \"a mind at ease\") in the plain Chinese, and 安隐住处 (ānwěn zhùchù, \"a secure dwelling place\") in the classical Chinese.",
+  "Third, the classical Chinese version (Madhyama Āgama 16) differs a good deal from the Pali. Where the Pali says \"it is fitting for you to doubt,\" the Chinese says 汝等莫生疑惑 (rǔděng mò shēng yíhuò, \"do not give rise to doubt\"). It has none of the ten items and no question and answer. In place of the two short Pali paragraphs on the person without greed it has a long account of ten kinds of good conduct. The fifth misdeed is drinking liquor rather than urging others on. Of the four assurances, the first adds right view, the second speaks of being free from blame and praised by the wise, the third lacks the opening \"if,\" and the fourth is entirely different. The Chinese also adds a sermon by the Buddha at the start and a stock ending. This site aligns the Chinese to the Pali paragraphs; five paragraphs have no Chinese counterpart and are left empty, and the ten kinds of good conduct are placed at paragraphs 13 and 14.",
+  "The translation and background notes were written by AI and have not been reviewed by a Pali scholar or a monastic."
+ ],
+ "chapters": [
+  {
+   "title": "The Discourse to the Kālāmas",
+   "verses": [
+    {
+     "h": "fb249147",
+     "en": "So I have heard. Once the Blessed One, wandering on tour among the Kosalans together with a large Saṅgha of bhikkhus, arrived at a town of the Kālāmas named Kesamutta.",
+     "cmp": [
+      {
+       "w": "kesamuttaṁ nāma kālāmānaṁ nigamo",
+       "note": "镇名 Kesamutta、族名 Kālāma，白话按读音写「凯萨穆塔」「卡拉玛」，英文照巴利文写。古译音译作「羇舍子」「伽蓝」；这个「伽蓝」是族名，不是寺院。这部经的巴利文经名是 Kesamuttisutta（凯萨穆塔经），《卡拉玛经》是后来通行的叫法。",
+       "en": "The town is Kesamutta and the clan the Kālāmas; the English keeps the Pali names and the plain Chinese spells them by sound, 凯萨穆塔 (Kǎisàmùtǎ) and 卡拉玛 (Kǎlāmǎ). The classical Chinese transliterates them as 羇舍子 (Jīshèzǐ) and 伽蓝 (Qiélán); the second is a clan name here, not the later word for a monastery. The Pali title is Kesamuttisutta; \"Kālāma Sutta\" is the later popular name."
+      }
+     ]
+    },
+    {
+     "h": "ec90e235",
+     "en": "The Kālāmas of Kesamutta heard: \"It is said, sirs, that the ascetic Gotama, the Sakyan son who went forth from the Sakyan clan, has arrived at Kesamutta. And a good report about that Master Gotama has spread thus: 'That Blessed One is … It is good to see such arahants.'\""
+    },
+    {
+     "h": "be12f338",
+     "en": "Then the Kālāmas of Kesamutta went to the Blessed One. Having approached, some bowed to the Blessed One and sat down to one side; some exchanged greetings with the Blessed One and, after courteous and cordial talk, sat down to one side; some raised their joined palms toward the Blessed One and sat down to one side; some announced their name and clan and sat down to one side; some kept silent and sat down to one side. Seated to one side, those Kālāmas of Kesamutta said to the Blessed One:"
+    },
+    {
+     "h": "bb06e660",
+     "en": "\"There are, venerable sir, some ascetics and brahmins who come to Kesamutta. They explain and make shine only their own doctrine, but the doctrines of others they revile, despise, look down on and tear apart. Then, venerable sir, some other ascetics and brahmins come to Kesamutta. They too explain and make shine only their own doctrine, but the doctrines of others they revile, despise, look down on and tear apart. About them, venerable sir, we have doubt, we have uncertainty: 'Which of these good ascetics and brahmins spoke the truth, and which spoke falsely?'\""
+    },
+    {
+     "h": "0e4c1b0e",
+     "en": "\"It is fitting for you to doubt, Kālāmas, fitting for you to be uncertain. Uncertainty has arisen in you about a matter that is open to doubt.",
+     "cmp": [
+      {
+       "w": "Alañhi vo, kālāmā, kaṅkhituṁ",
+       "note": "alaṁ 是「够了、合适」：你们有足够的理由犹豫。白话写「你们犹豫是应该的」，英文写 It is fitting for you to doubt。古译正好相反：「汝等莫生疑惑」（你们不要起疑惑）。",
+       "en": "Alaṁ means \"enough, fitting\": you have reason enough to doubt. The English says \"It is fitting for you to doubt\" and the plain Chinese 你们犹豫是应该的 (nǐmen yóuyù shì yīnggāi de, \"it is right that you hesitate\"). The classical Chinese says the opposite: 汝等莫生疑惑 (rǔděng mò shēng yíhuò, \"do not give rise to doubt\")."
+      }
+     ]
+    },
+    {
+     "h": "9f01e496",
+     "en": "Come, Kālāmas, do not go by oral tradition, nor by a lineage of teaching, nor by hearsay, nor by conformity with the scriptures, nor by logical reasoning, nor by inference, nor by reflection on appearances, nor by acceptance of a view after pondering it, nor by the seeming competence of a speaker, nor because you think: 'This ascetic is our teacher.' When you know for yourselves, Kālāmas: 'These things are unwholesome, these things are blameworthy, these things are censured by the wise, these things, when taken up and carried out in full, lead to harm and suffering,' then, Kālāmas, you should give them up.",
+     "cmp": [
+      {
+       "w": "mā anussavena",
+       "note": "十条都是「mā + 一个名词」：「不要凭……」，原文没有动词。传统注释补的是「接受」，白话写「不要凭……」，在第一条后面用括号补了「就认定一种说法是对的」，英文补了 go by。十条依次是：anussava 反复听来的、口传的；paramparā 一代传一代；itikirā「据说是这样」；piṭakasampadāna 和成套的经典相合；takkahetu 凭推理；nayahetu 凭推论的方法；ākāraparivitakka 琢磨它的理由；diṭṭhinijjhānakkhanti 想过以后认可的看法；bhabbarūpatā 说的人看起来有能力；samaṇo no garu「这位沙门是我们的老师」。古译没有这十条。",
+       "en": "Each of the ten is just mā plus a noun, \"not by …\"; the Pali has no verb. The commentary supplies \"accept\"; the English supplies \"go by,\" and the plain Chinese adds 就认定一种说法是对的 (jiù rèndìng yì zhǒng shuōfǎ shì duì de, \"and so decide a claim is right\") in brackets after the first item. In order: anussava, what has been heard repeatedly; paramparā, handing down in succession; itikirā, \"so they say\"; piṭakasampadāna, agreement with a collection of texts; takkahetu, reasoning; nayahetu, inference by a method; ākāraparivitakka, reflection on reasons; diṭṭhinijjhānakkhanti, a view accepted after pondering; bhabbarūpatā, the apparent competence of a speaker; samaṇo no garu, \"the ascetic is our teacher.\" The classical Chinese has none of the ten."
+      },
+      {
+       "w": "akusalā … viññugarahitā",
+       "note": "akusala 英文用通行的 unwholesome，白话写「不好的」并在括号里留旧译「不善」。viññū 是懂事理的人，白话写「明白人」，英文写 the wise。samattā samādinnā 字面是「完整地、受持了」，白话写「照着去做、一直做下去」。",
+       "en": "For akusala the English uses the standard \"unwholesome\"; the plain Chinese says 不好的 (bù hǎo de, \"not good\") and keeps the old term 不善 (bú shàn) in brackets. Viññū, a person of understanding, is \"the wise\" in English and 明白人 (míngbai rén, \"people who understand\") in Chinese. Samattā samādinnā, literally \"completed, undertaken,\" is 照着去做、一直做下去 (zhàozhe qù zuò, yìzhí zuò xiàqù, \"acted on and kept up\")."
+      }
+     ]
+    },
+    {
+     "h": "4e9121ef",
+     "en": "What do you think, Kālāmas? When greed arises within a person, does it arise for his benefit or for his harm?\" \"For his harm, venerable sir.\" \"And this greedy person, Kālāmas, overcome by greed, his mind seized by it, kills living beings, takes what is not given, goes to another's wife, speaks falsehood, and urges others to do the same, which is for his harm and suffering for a long time.\" \"So it is, venerable sir.\"",
+     "cmp": [
+      {
+       "w": "parampi tathattāya samādapeti",
+       "note": "第五样是「也怂恿别人这样做」，白话、英文都照译。古译在这个位置是「或复饮酒」，凑成杀、盗、淫、妄、酒五样。巴利本用一问一答，古译是佛一口气说完。",
+       "en": "The fifth item is \"and urges others to do the same,\" as in the English and the plain Chinese. The classical Chinese has 或复饮酒 (huò fù yǐn jiǔ, \"or again drinks liquor\") here, making up the list of killing, stealing, sexual misconduct, lying and drink. The Pali proceeds by question and answer; the classical Chinese has the Buddha say it all in one speech."
+      }
+     ]
+    },
+    {
+     "h": "6da61215",
+     "en": "\"What do you think, Kālāmas? When hatred arises within a person, does it arise for his benefit or for his harm?\" \"For his harm, venerable sir.\" \"And this hating person, Kālāmas, overcome by hatred, his mind seized by it, kills living beings, takes what is not given, goes to another's wife, speaks falsehood, and urges others to do the same, which is for his harm and suffering for a long time.\" \"So it is, venerable sir.\""
+    },
+    {
+     "h": "af32d677",
+     "en": "\"What do you think, Kālāmas? When delusion arises within a person, does it arise for his benefit or for his harm?\" \"For his harm, venerable sir.\" \"And this deluded person, Kālāmas, overcome by delusion, his mind seized by it, kills living beings, takes what is not given, goes to another's wife, speaks falsehood, and urges others to do the same, which is for his harm and suffering for a long time.\" \"So it is, venerable sir.\""
+    },
+    {
+     "h": "c3a50dbd",
+     "en": "\"What do you think, Kālāmas? Are these things wholesome or unwholesome?\" \"Unwholesome, venerable sir.\" \"Blameworthy or blameless?\" \"Blameworthy, venerable sir.\" \"Censured by the wise or praised by the wise?\" \"Censured by the wise, venerable sir.\" \"When taken up and carried out in full, do they lead to harm and suffering, or not? How is it for you in this case?\" \"When taken up and carried out in full, venerable sir, they lead to harm and suffering. That is how it is for us in this case.\""
+    },
+    {
+     "h": "96e5e833",
+     "en": "\"So, Kālāmas, as to what we said: 'Come, Kālāmas, do not go by oral tradition, nor by a lineage of teaching, nor by hearsay, nor by conformity with the scriptures, nor by logical reasoning, nor by inference, nor by reflection on appearances, nor by acceptance of a view after pondering it, nor by the seeming competence of a speaker, nor because you think: \"This ascetic is our teacher.\" When you know for yourselves, Kālāmas: These things are unwholesome, these things are blameworthy, these things are censured by the wise, these things, when taken up and carried out in full, lead to harm and suffering, then, Kālāmas, you should give them up,' it was with reference to this that it was said."
+    },
+    {
+     "h": "c66325d9",
+     "en": "Come, Kālāmas, do not go by oral tradition, nor by a lineage of teaching, nor by hearsay, nor by conformity with the scriptures, nor by logical reasoning, nor by inference, nor by reflection on appearances, nor by acceptance of a view after pondering it, nor by the seeming competence of a speaker, nor because you think: 'This ascetic is our teacher.' When you know for yourselves, Kālāmas: 'These things are wholesome, these things are blameless, these things are praised by the wise, these things, when taken up and carried out in full, lead to benefit and happiness,' then, Kālāmas, you should take them up and live by them."
+    },
+    {
+     "h": "9d9e4ca2",
+     "en": "What do you think, Kālāmas? When non-greed arises within a person, does it arise for his benefit or for his harm?\" \"For his benefit, venerable sir.\" \"And this person without greed, Kālāmas, not overcome by greed, his mind not seized by it, does not kill living beings, does not take what is not given, does not go to another's wife, does not speak falsehood, and does not urge others to do the same, which is for his benefit and happiness for a long time.\" \"So it is, venerable sir.\""
+    },
+    {
+     "h": "67d2afb3",
+     "en": "\"What do you think, Kālāmas? When non-hatred arises within a person … When non-delusion arises within a person … for his benefit and happiness.\" \"So it is, venerable sir.\""
+    },
+    {
+     "h": "93bcb896",
+     "en": "\"What do you think, Kālāmas? Are these things wholesome or unwholesome?\" \"Wholesome, venerable sir.\" \"Blameworthy or blameless?\" \"Blameless, venerable sir.\" \"Censured by the wise or praised by the wise?\" \"Praised by the wise, venerable sir.\" \"When taken up and carried out in full, do they lead to benefit and happiness, or not? How is it for you in this case?\" \"When taken up and carried out in full, venerable sir, they lead to benefit and happiness. That is how it is for us in this case.\""
+    },
+    {
+     "h": "9a25ce80",
+     "en": "\"So, Kālāmas, as to what we said: 'Come, Kālāmas, do not go by oral tradition, nor by a lineage of teaching, nor by hearsay, nor by conformity with the scriptures, nor by logical reasoning, nor by inference, nor by reflection on appearances, nor by acceptance of a view after pondering it, nor by the seeming competence of a speaker, nor because you think: \"This ascetic is our teacher.\" When you know for yourselves, Kālāmas: These things are wholesome, these things are blameless, these things are praised by the wise, these things, when taken up and carried out in full, lead to benefit and happiness, then, Kālāmas, you should take them up and live by them,' it was with reference to this that it was said."
+    },
+    {
+     "h": "21c0a2a0",
+     "en": "That noble disciple, Kālāmas, thus free from covetousness, free from ill will, unconfused, clearly aware and mindful, dwells pervading one direction with a mind filled with loving-kindness, likewise the second, likewise the third, likewise the fourth. Thus above, below, across, everywhere, to all as to himself, he dwells pervading the whole world with a mind filled with loving-kindness, vast, exalted, measureless, without enmity, without ill will. With a mind filled with compassion … with a mind filled with gladness … with a mind filled with equanimity he dwells pervading one direction with a mind filled with equanimity, likewise the second, likewise the third, likewise the fourth. Thus above, below, across, everywhere, to all as to himself, he dwells pervading the whole world with a mind filled with equanimity, vast, exalted, measureless, without enmity, without ill will.",
+     "cmp": [
+      {
+       "w": "sabbattatāya",
+       "note": "这个词有两种读法：一种拆成 sabba + attatā，「把一切都当作自己」；一种读作「在一切方面、完全地」。白话取前一种写「对所有的生命都像对自己一样」，英文写 to all as to himself。慈、悲、喜、舍四个词，白话写成平常话并各给一句括号，英文用通行的 loving-kindness、compassion、gladness、equanimity。",
+       "en": "This word is read in two ways: as sabba + attatā, \"to all as to oneself,\" or as \"in every way, entirely.\" The English takes the first, and so does the plain Chinese: 对所有的生命都像对自己一样 (duì suǒyǒu de shēngmìng dōu xiàng duì zìjǐ yíyàng, \"toward all living beings as toward oneself\"). For the four states the English uses the standard loving-kindness, compassion, gladness and equanimity; the plain Chinese uses everyday words with a short gloss each."
+      }
+     ]
+    },
+    {
+     "h": "c2a349c1",
+     "en": "That noble disciple, Kālāmas, whose mind is thus without enmity, thus without ill will, thus undefiled, thus purified, has won four assurances in this very life. 'If there is another world, and if there is fruit and result of deeds well done and badly done, then with the breakup of the body, after death, I shall be reborn in a good destination, a heavenly world.' This is the first assurance he has won.",
+     "cmp": [
+      {
+       "w": "assāsā",
+       "note": "assāsa 本义是「喘过气来」，引申为安慰、放心。白话写「安心」，英文写 assurance，古译写「安隐住处」（安稳的住处）。",
+       "en": "Assāsa is literally \"breathing easily,\" hence relief or comfort. The English says \"assurance,\" the plain Chinese 安心 (ānxīn, \"a mind at ease\"), the classical Chinese 安隐住处 (ānwěn zhùchù, \"a secure dwelling place\")."
+      }
+     ]
+    },
+    {
+     "h": "1d4e0702",
+     "en": "'And if there is no other world, and there is no fruit and result of deeds well done and badly done, then here in this very life I keep myself free from enmity, free from ill will, untroubled and happy.' This is the second assurance he has won."
+    },
+    {
+     "h": "2b1e40e8",
+     "en": "'And if evil is done to one who does it, still I intend evil for no one. Since I do no evil deed, how could suffering touch me?' This is the third assurance he has won.",
+     "cmp": [
+      {
+       "w": "karoto karīyati pāpaṁ",
+       "note": "字面是「对做的人，恶被做」：做坏事的人自己会遭到坏事。英文照字面写 evil is done to one who does it，白话写「做坏事的人会有坏事落到他自己身上」。古译这一条没有「如果」这个前提。",
+       "en": "Literally \"for the doer, evil is done\": harm comes back on the one who does harm. The English keeps the wording; the plain Chinese says 做坏事的人会有坏事落到他自己身上 (zuò huàishì de rén huì yǒu huàishì luò dào tā zìjǐ shēnshang, \"bad things befall the one who does bad things\"). The classical Chinese has no \"if\" in this item."
+      }
+     ]
+    },
+    {
+     "h": "5f1a595f",
+     "en": "'And if evil is not done to one who does it, then I see myself purified in both ways.' This is the fourth assurance he has won.",
+     "cmp": [
+      {
+       "w": "ubhayeneva",
+       "note": "「从两方面」。经文没有说是哪两方面；传统注释说是「自己不作恶」和「作恶也没有恶报落下来」。白话、英文都只照字面写「从两方面看」、in both ways，注释的读法写在书的导读里。古译的第四条完全不同，讲的是慈悯一切、不和众生争斗。",
+       "en": "\"In both ways.\" The text does not say which two; the commentary explains them as \"I do no evil\" and \"no evil befalls even one who does.\" Both the English and the plain Chinese, 从两方面看 (cóng liǎng fāngmiàn kàn, \"seen from two sides\"), leave it literal; the traditional reading is also given in the guide to this text. The fourth item in the classical Chinese is entirely different: it speaks of kindness to all and not quarrelling with living beings."
+      }
+     ]
+    },
+    {
+     "h": "a15e35b0",
+     "en": "That noble disciple, Kālāmas, whose mind is thus without enmity, thus without ill will, thus undefiled, thus purified, has won these four assurances in this very life.\""
+    },
+    {
+     "h": "84fdeab5",
+     "en": "\"So it is, Blessed One! So it is, Sugata! That noble disciple, venerable sir, whose mind is thus without enmity, thus without ill will, thus undefiled, thus purified, has won four assurances in this very life. 'If there is another world, and if there is fruit and result of deeds well done and badly done, then with the breakup of the body, after death, I shall be reborn in a good destination, a heavenly world.' This is the first assurance he has won."
+    },
+    {
+     "h": "1d4e0702",
+     "en": "'And if there is no other world, and there is no fruit and result of deeds well done and badly done, then here in this very life I keep myself free from enmity, free from ill will, untroubled and happy.' This is the second assurance he has won."
+    },
+    {
+     "h": "3637e9c3",
+     "en": "'And if evil is done to one who does it, still I intend evil for no one. Since I do no evil deed, how could suffering touch me?' This is the third assurance he has won."
+    },
+    {
+     "h": "5f1a595f",
+     "en": "'And if evil is not done to one who does it, then I see myself purified in both ways.' This is the fourth assurance he has won."
+    },
+    {
+     "h": "23dfa97d",
+     "en": "That noble disciple, venerable sir, whose mind is thus without enmity, thus without ill will, thus undefiled, thus purified, has won these four assurances in this very life."
+    },
+    {
+     "h": "cae1cbaa",
+     "en": "Excellent, venerable sir! … We here, venerable sir, go for refuge to the Blessed One, to the Dhamma and to the Saṅgha of bhikkhus. May the Blessed One remember us as lay followers who have gone for refuge from this day forth for as long as we live.\" The fifth.",
+     "cmp": [
+      {
+       "w": "…pe… / Pañcamaṁ",
+       "note": "「…pe…」是原文自己的省略号，省掉的是别的经里常见的一串赞叹。结尾的 Pañcamaṁ（第五）是这部经在这一组里的编号，英文照译 The fifth，白话没有译。",
+       "en": "The \"…\" is the text's own abbreviation for a stock passage of praise found in full in other discourses. The closing Pañcamaṁ, \"The fifth,\" is the number of this discourse within its group; the English keeps it and the plain Chinese leaves it out."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
