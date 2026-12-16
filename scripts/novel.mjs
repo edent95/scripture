@@ -42,9 +42,12 @@ export const NOVEL_CHAPTERS = [
   { no: 6, ...LUKE, art: 'road' },
 ];
 
+// 画面那一块的夜色，和 App 的 src/lib/theme.ts NIGHT 一致
+const NIGHT = { 1: '#10162a', 2: '#17122a', 3: '#0e211c', 4: '#24160c', 5: '#1a1420', 6: '#161a28' };
+
 export const NOVEL_UI = {
   zh: {
-    series: '第八十扇门', kicker: '长篇小说 · 试读', chapter: (n) => `第 ${n} 章`, minutes: (n) => `约 ${n} 分钟`,
+    stage: '跟着正文演的画面：读到哪一段，就演到哪里', series: '第八十扇门', kicker: '长篇小说 · 试读', chapter: (n) => `第 ${n} 章`, minutes: (n) => `约 ${n} 分钟`,
     hint: '带虚线的话出自原典，点一下看那一节', truth: '哪些出自原典，哪些是虚构', canon: '出自原典', fiction: '小说虚构',
     read: '去读这一节', close: '关闭', readAll: (book) => `从头读${book}`, grove: '早晨的鹿野苑，大树下摆着六只碗，五只在一边，一只在对面，叶子一片片落下来，有几片是白的', end: (n) => `第 ${n} 章完`,
     sandals: '午后镇外的树林，几百双鞋子围成半圈朝着一棵大树，树的背后另有一双小鞋',
@@ -54,7 +57,7 @@ export const NOVEL_UI = {
     footer: '《第八十扇门》是虚构小说，不是经文译本。文中带虚线的话取自本站的白话译文（CC BY 4.0）；小说本身保留所有权利。',
   },
   en: {
-    series: 'The Eightieth Door', kicker: 'A novel · Preview', chapter: (n) => `Chapter ${n}`, minutes: (n) => `${n} min read`,
+    stage: 'A picture that plays along with the text: it acts out whichever passage you are reading', series: 'The Eightieth Door', kicker: 'A novel · Preview', chapter: (n) => `Chapter ${n}`, minutes: (n) => `${n} min read`,
     hint: 'Lines with a dotted underline come from the scripture. Tap one to see its verse.', truth: 'What is scripture and what is invented', canon: 'From the scripture', fiction: 'Invented for the novel',
     read: 'Read this verse in place', close: 'Close', readAll: (book) => `Read ${book}`, grove: 'Morning in the Deer Park: six bowls under a great tree, five on one side and one across from them, with leaves coming down, a few of them white', end: (n) => `End of Chapter ${n}`,
     sandals: 'A grove outside a town in the afternoon: hundreds of pairs of sandals in a half circle facing a great tree, and one small pair behind it',
@@ -287,8 +290,11 @@ export function novelBody(novel, no, lang, chapterUrls) {
     return `<a rel="${rel}" href="${lang === 'en' ? '/en' : ''}/door-80/${n}/"><small>${label}</small>${esc(title)}</a>`;
   };
   const list = (items) => `<ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  // 有 App 同步过来的画面就放「跟着字走」的画面：固定在上面，读到哪演到哪；没有 JS 时 hidden，照旧是首屏画
+  const film = existsSync(join(DIR, `../../src/novel-film/ch${no}/index.js`));
+  const stage = film ? `<div class="novel-stage" data-no="${no}" style="--night:${NIGHT[no] ?? '#10162a'}" role="img" aria-label="${esc(t.stage)}" hidden><div class="novel-frame"></div></div>\n<script type="module" src="/novel-stage.js"></script>\n` : '';
   return `<link rel="stylesheet" href="/novel.css">
-<header class="novel-hero">${{ street: () => streetArt(t.art), lamps: () => lampsArt(t.lamps), grove: () => groveArt(t.grove), sandals: () => sandalsArt(t.sandals), fire: () => fireArt(t.fire), road: () => roadArt(t.road) }[art]()}
+${stage}<header class="novel-hero">${{ street: () => streetArt(t.art), lamps: () => lampsArt(t.lamps), grove: () => groveArt(t.grove), sandals: () => sandalsArt(t.sandals), fire: () => fireArt(t.fire), road: () => roadArt(t.road) }[art]()}
   <div class="novel-title"><p>${t.kicker}</p><p class="novel-series">${t.series}</p><h1>${esc(novel.title)}</h1><p>${t.chapter(no)} · ${t.minutes(minutes)}</p></div>
 </header>
 <article class="novel">

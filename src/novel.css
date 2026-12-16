@@ -54,3 +54,21 @@
 .novel-nav a[rel='next'] { text-align: right; }
 .novel-nav a:hover { border-color: var(--ink); text-decoration: none; }
 .novel-nav small { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+
+/* 跟着字走的画面（src/novel-stage.js）：固定在顶栏下面，底下化进纸色，往上滑的字在它下面淡掉 */
+.novel-stage { --stage-h: clamp(220px, 40svh, 440px); position: sticky; top: var(--header-h, 64px); z-index: 2; height: var(--stage-h); margin: 0 calc(var(--gutter) * -1); background: var(--night); }
+.novel-stage[hidden] { display: none; }
+.novel-frame { position: relative; width: min(100%, calc(var(--stage-h) * 1.5)); height: 100%; margin: 0 auto; overflow: hidden; }
+.novel-frame canvas { display: block; }
+.novel-paper { position: absolute; inset: 0; pointer-events: none; }
+.novel-paper p { position: absolute; width: 600px; margin: 0; text-align: center; transform-origin: center; }
+.novel-stage::before { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 62px; z-index: 1; pointer-events: none; background: linear-gradient(to bottom, transparent, var(--paper)); }
+.novel-stage::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 104px; pointer-events: none; background: linear-gradient(to bottom, var(--paper), transparent); }
+.has-novel-film .novel-hero { height: auto; min-height: 0; overflow: visible; background: none; color: var(--ink); }
+.has-novel-film .novel-art { display: none; }
+.has-novel-film .novel-title { position: static; padding: 8px var(--gutter) 0; text-shadow: none; }
+.has-novel-film .novel-title p { color: var(--muted); }
+.has-novel-film .novel-title .novel-series { color: var(--muted); font-size: 16px; }
+.has-novel-film .novel-title h1 { font-size: clamp(30px, 5vw, 52px); }
+.has-novel-film .novel { padding-top: 24px; }
+@media (min-width: 700px) { .novel-frame { -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent); } }
