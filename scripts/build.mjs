@@ -182,6 +182,7 @@ const EN_SEARCH_NAME = {
   'mangala-sutta': 'Mangala Sutta',
   'ratana-sutta': 'Ratana Sutta (Jewel Discourse)',
   'kalama-sutta': 'Kalama Sutta',
+  anapanasati: 'Anapanasati Sutta (Mindfulness of Breathing)',
   satipatthana: 'Mahasatipatthana Sutta',
   dhammacakka: 'Dhammacakkappavattana Sutta',
   anattalakkhana: 'Anatta-lakkhana Sutta (Not-self)',

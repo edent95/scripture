@@ -1,0 +1,485 @@
+{
+ "slug": "anapanasati",
+ "title": "The Discourse on Mindfulness of Breathing",
+ "summary": "At the end of the rains retreat at Sāvatthī, the Buddha praises the assembled monks and teaches mindfulness of breathing in sixteen steps, four groups of four, from knowing a long or short breath to contemplating impermanence and letting go. He then shows how this practice fulfils the four foundations of mindfulness, how those fulfil the seven factors of awakening, and how those fulfil true knowledge and liberation.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一部佛经，原文是巴利文，一种古印度语言；斯里兰卡、缅甸、泰国一带的佛教（南传佛教）的经典就是用它记下来的。它收在巴利文经典的《中部》里，编号 MN 118，经名 Ānāpānassatisutta，意思是「留意呼吸的经」，旧译《安般念经》，也译《入出息念经》。经里那十六步留意呼吸的方法，是今天许多「观呼吸」禅修的根据。中文古代没有一部和它整部对应的译本：本站的古译栏取《杂阿含经》（五世纪求那跋陀罗译）里的三部短经，第 815 经对开头的场景，第 803 经对十六步，第 810 经对后面讲四念处、七觉支的部分。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "印度的雨季有三个月，出家人这段时间不四处走，留在一个地方专心修行，叫「安居」；安居结束那天叫「自恣」，比丘们请别人指出自己的过错。这一年佛在舍卫城过雨季。到了自恣那天，佛对大家修行的情形很满意，说要在舍卫城多留一个月，等到下一个满月（迦提月的满月）。各地的比丘听说了都赶来，长老们一人带十个到四十个新比丘。到了那个满月的晚上，佛先夸了这一群比丘，再讲安般念。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "第 1 到 3 段、第 5 到 7 段是记经的人在叙述。第 4 段是佛在自恣那晚说的话。第 8 段起是佛在迦提月满月那晚说的话，一直说到第 38 段「世尊这样说了」为止，中间的引号没有收。经里的「他」「比丘」，指照这个方法修行的人。小引号里的「我吸气长」「我要一边感受着喜，一边吸气」，是修行的人心里对自己说的话。"
+  },
+  {
+   "q": "这部经是怎么排的",
+   "a": "前半（第 1 到 16 段）是场景：佛夸这一群比丘，一口气列出他们里面有哪些圣者、修着哪些修行，最后一样就是安般念。后半是一条链：安般念 → 四念处 → 七觉支 → 明和解脱，一环修好了带出下一环。十六步四个一组：第 1 到 4 步看身体（知道呼吸长短、感觉整个身体、让呼吸平静）；第 5 到 8 步看感受（喜、乐、心的活动、让它平静）；第 9 到 12 步看心（感受心、让心欢喜、定下来、松开）；第 13 到 16 步看法（无常、贪恋褪去、熄灭、放下）。第 23 到 27 段说这四组正好就是四念处；第 28 到 36 段说修四念处怎样一个接一个带出七觉支；第 37、38 段说七觉支怎样带来明和解脱。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "同样的句子重复很多遍，十六步在后面又整段说了一遍，七觉支也说了两遍：这是口传经典的习惯，方便背诵。「……」是原文自己的省略。第 23、24 段有两句不好懂：「一吸一呼也是一种身体」「好好留意一吸一呼，也是感受当中的一种」，佛是在解释为什么前四步算「看着身体」、第二组算「看着感受」；传统的解释是，后一句说的是留意呼吸时生起的喜和乐，它们是感受。第 25 段「忘了留意的人不算在修安般念」，解释第三组为什么算「看着心」。第 1 到 2 步是「知道」，第 3 步起是「练习」：先只是知道呼吸，后面才有意去做。「整个身体」有两种读法：传统注释说是一口气从头到尾的整个过程，今天也有很多人读成全身，本站照字面写。经里没有说每一步要练多久，也没有说一定要按次序一步步来。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在经里反复出现，先认一下。",
+   "terms": [
+    [
+     "比丘",
+     "出家修行的男人。"
+    ],
+    [
+     "世尊",
+     "对佛的尊称。"
+    ],
+    [
+     "念",
+     "把心放在眼前正在发生的事上，记着，不走神。经里说的「留意着」就是有念。"
+    ],
+    [
+     "安般念",
+     "一直留意着自己的呼吸。安般是巴利文 ānāpāna（吸气和呼气）的旧音译。"
+    ],
+    [
+     "四念处",
+     "四个安放念的地方：身体、感受、心、法。「一直看着身体」就是其中的第一个。"
+    ],
+    [
+     "法",
+     "这部经后半说的「法」多指心里出现的种种现象，不是「佛法」的意思。"
+    ],
+    [
+     "七觉支",
+     "七个觉悟的要素，一个带出下一个：念、择法（分辨诸法）、精进（努力）、喜、轻安（身心轻松安宁）、定、舍（平静地看着，不插手）。"
+    ],
+    [
+     "明和解脱",
+     "明是看清真相的智慧，解脱是心从束缚里脱出来。"
+    ],
+    [
+     "喜和乐",
+     "喜是心里涌起、带点兴奋的欢喜；乐是更平稳的舒服。"
+    ],
+    [
+     "身行、心行",
+     "身体的活动和心的活动。传统的解释：身行在这里就是呼吸，心行是感受和念头。"
+    ],
+    [
+     "阿罗汉、不还、一来、入流",
+     "修行的四个层次，由高到低：彻底解脱的人；死后不再回到人间的人；还要回来一次的人；已经走进解脱这条河、不会再往下掉的人。"
+    ]
+   ]
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What this text is",
+   "a": "This is a Buddhist discourse in Pali, the ancient Indian language in which the scriptures of Theravāda Buddhism (Sri Lanka, Myanmar, Thailand) were preserved. It is the 118th discourse of the Majjhima Nikāya (MN 118), the Ānāpānassati Sutta, “the discourse on mindfulness of breathing”. Its sixteen steps of attending to the breath underlie much of today’s breath meditation. No ancient Chinese translation corresponds to the whole discourse; for the classical Chinese column this site uses three short discourses from the Saṁyuktāgama translated by Guṇabhadra in the fifth century: no. 815 for the opening scene, no. 803 for the sixteen steps, and no. 810 for the later part on the foundations of mindfulness and the factors of awakening."
+  },
+  {
+   "q": "The setting",
+   "a": "During the three months of the Indian rainy season monks stayed in one place and practised instead of wandering. The day the retreat ended was the Pavāraṇā, when monks invited one another to point out their faults. That year the Buddha spent the rains at Sāvatthī. At the Pavāraṇā he was pleased with how the monks were practising and said he would stay a further month, until the next full moon, the Komudī. Monks from the countryside came to see him, and the elders each took on ten to forty newer monks. On that full-moon night the Buddha first praised the assembly and then taught mindfulness of breathing."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Paragraphs 1–3 and 5–7 are the narrator. Paragraph 4 is what the Buddha said on the night of the Pavāraṇā. From paragraph 8 the Buddha is speaking on the Komudī full-moon night, and he goes on until “That is what the Blessed One said” in paragraph 38. “He” and “a bhikkhu” mean whoever practises this method. The short quotations, “I breathe in long”, “I shall breathe in experiencing rapture”, are what the meditator notes to himself."
+  },
+  {
+   "q": "How the discourse is arranged",
+   "a": "The first half (paragraphs 1–16) is the setting: the Buddha praises the monks and lists the noble ones among them and the practices they follow, the last of which is mindfulness of breathing. The second half is a chain: mindfulness of breathing → the four foundations of mindfulness → the seven factors of awakening → true knowledge and liberation, each link fulfilling the next. The sixteen steps come in four groups of four: steps 1–4 the body (long and short breaths, the whole body, calming the breath); 5–8 feelings (rapture, pleasure, mental activity, calming it); 9–12 the mind (experiencing it, gladdening, concentrating and freeing it); 13–16 phenomena (impermanence, fading away, cessation, letting go). Paragraphs 23–27 show that the four groups are the four foundations of mindfulness; 28–36 how those bring up the seven factors one after another; 37–38 how the factors bring true knowledge and liberation."
+  },
+  {
+   "q": "Where a reader may get stuck",
+   "a": "The same sentences are repeated many times: the sixteen steps are given again in full, and the seven factors twice. This is the habit of an oral scripture, made for memorising. “…” marks the Pali’s own abbreviations. Two sentences in paragraphs 23 and 24 are hard: “in-breathing and out-breathing is a certain body among bodies” and “close attention to in-breathing and out-breathing is a certain feeling among feelings”. The Buddha is explaining why the first group counts as contemplating the body and the second as contemplating feelings; the traditional explanation of the second is that it means the rapture and pleasure that arise from attending to the breath. Paragraph 25, “no mindfulness of breathing for one who is forgetful”, explains why the third group counts as contemplating the mind. Steps 1 and 2 only “understand”; from step 3 the meditator “trains”, acting deliberately. “The whole body” is read two ways: the commentary takes it as the whole course of each breath, while many today read it as the whole physical body; this site stays literal. The discourse says nothing about how long to spend on each step or whether the steps must be taken in order."
+  },
+  {
+   "q": "Recurring words",
+   "a": "These words come up again and again.",
+   "terms": [
+    [
+     "bhikkhu",
+     "a fully ordained Buddhist monk."
+    ],
+    [
+     "Blessed One",
+     "a title of the Buddha."
+    ],
+    [
+     "mindfulness (sati)",
+     "keeping the mind on what is happening now, remembering it, not drifting off."
+    ],
+    [
+     "mindfulness of breathing (ānāpānassati)",
+     "staying mindful of one’s own breathing in and out."
+    ],
+    [
+     "four foundations of mindfulness",
+     "four places to set mindfulness: the body, feelings, the mind, phenomena."
+    ],
+    [
+     "phenomena (dhamma)",
+     "in the second half, the various states that appear in the mind, not “the Teaching”."
+    ],
+    [
+     "seven factors of awakening",
+     "mindfulness, investigation of states, energy, rapture, tranquillity, concentration, equanimity; each brings up the next."
+    ],
+    [
+     "true knowledge and liberation",
+     "the wisdom that sees things as they are, and the mind’s release from bondage."
+    ],
+    [
+     "rapture and pleasure",
+     "pīti is uplifting, slightly excited joy; sukha is a calmer ease."
+    ],
+    [
+     "bodily and mental formation",
+     "the activity of the body and of the mind; traditionally the breath, and feeling and perception."
+    ],
+    [
+     "arahant, non-returner, once-returner, stream-enterer",
+     "the four stages of awakening, from the highest down."
+    ]
+   ]
+  }
+ ],
+ "compare": [
+  "古译栏不是一部经，是《杂阿含经》的三部短经按内容对位拼起来的（SuttaCentral 列它们为平行经）：第 815 经对第 1 到 16 段的场景，第 803 经对第 17 到 22 段的十六步，第 810 经对第 23 到 38 段的四念处、七觉支、明与解脱。三部经的说法地点和听众都不一样：第 815 经和巴利本最像（舍卫城、安居、长老带新比丘、布萨夜佛夸大众），第 803 经是佛在舍卫城对比丘们讲，第 810 经是阿难自己想出「一法、四法、七法、二法」的问题来问佛。",
+  "场景部分：巴利本列了十位长老的名字，古译没有；巴利本长老最多带四十人，古译说六十人；巴利本列的是四种圣者和各种修行，古译多了四种禅定、四无色定和五种神通，四种圣者的次序是由低到高（巴利本由高到低），所以第 10 到 14 段古译栏空着，内容都在第 9 段。古译说安般念用来「断觉想」（断乱想），巴利本没有说安般念对治什么，而是说它果报大、能让四念处圆满。",
+  "十六步：古译开头多了一段乞食、回住处、坐下、远离五盖，巴利本只说去到森林、树下或空屋坐下。古译没有「让身行平静」的「平静」，最后一组是「无常、断、无欲、灭」，巴利本是「无常、离贪、熄灭、放下」。",
+  "四念处和七觉支：巴利本解释为什么每一组算四念处的哪一处（「一吸一呼也是身体的一种」「好好留意呼吸也是感受的一种」「忘了留意的人不算在修安般念」「用智慧看清放下贪求和忧愁」），古译只说「对身体以外的，也照着比照思惟」。七觉支的次序两本一样；古译最后说「十三法」，巴利本没有这个总数。",
+  "「整个身体」（sabbakāya）、「身行」「心行」、「解脱心」三处，白话和英文都照字面，传统注释的读法写在那一段的对照注和书的导读里。重复的句式：第 35 段原文把七觉支整串对「法」再说一遍，白话和英文把每一句开头的「什么时候……在那个时候」收短了，内容没少。"
+ ],
+ "compareEn": [
+  "The classical Chinese column is not one text but three short discourses from the Saṁyuktāgama, aligned by content (SuttaCentral lists them as parallels): no. 815 for the scene in paragraphs 1–16, no. 803 for the sixteen steps in 17–22, and no. 810 for the foundations of mindfulness, the factors of awakening and liberation in 23–38. Their settings differ: no. 815 is closest to the Pali (Sāvatthī, the rains retreat, elders taking on new monks, the Buddha praising the assembly on an Uposatha night); no. 803 is the Buddha teaching monks at Sāvatthī; in no. 810 Ānanda himself thinks up the question of “one thing, four, seven, two” and asks the Buddha.",
+  "In the scene, the Pali names ten elders and the Chinese does not; the Pali has an elder teaching up to forty monks, the Chinese sixty. The Pali lists the four kinds of noble ones and various practices; the Chinese adds the four meditative absorptions, the four formless attainments and five kinds of higher knowledge, and gives the noble ones from lowest to highest (the Pali goes from highest to lowest), so the Chinese column is empty for paragraphs 10–14 and all of it sits in paragraph 9. The Chinese says breathing practice “cuts off discursive thought”; the Pali says nothing of what it counters, only that it is of great fruit and fulfils the foundations of mindfulness.",
+  "In the sixteen steps, the Chinese begins with going for alms, returning, sitting down and putting aside the five hindrances, where the Pali simply has the monk sit in a forest, at a tree or in an empty hut. The Chinese lacks “calming” in “calming the bodily formation”, and its last group is impermanence, abandoning, dispassion, cessation, where the Pali has impermanence, fading away, cessation, relinquishment.",
+  "In the section on the foundations and the factors, the Pali explains why each group belongs to which foundation (“breathing is a certain body”, “close attention to breathing is a certain feeling”, “no mindfulness of breathing for the forgetful”, “having seen with wisdom the abandoning of covetousness and grief”); the Chinese only says that what is other than the body is to be reflected on by analogy. The order of the seven factors is the same in both; the Chinese ends by counting “thirteen things”, a total the Pali does not give.",
+  "“The whole body” (sabbakāya), the bodily and mental formations, and “liberating the mind” are rendered literally in both versions, with the traditional readings in the notes to those paragraphs and in the primer. In paragraph 35 the Pali repeats the full sequence of seven factors for phenomena; both versions shorten the repeated “on whatever occasion … on that occasion” frame without dropping any step."
+ ],
+ "chapters": [
+  {
+   "title": "The Discourse on Mindfulness of Breathing",
+   "verses": [
+    {
+     "h": "c933afdc",
+     "en": "So I have heard. At one time the Blessed One was staying at Sāvatthī, in the Eastern Park, in the mansion of Migāra’s mother, together with many very well-known elder disciples: Venerable Sāriputta, Venerable Mahāmoggallāna, Venerable Mahākassapa, Venerable Mahākaccāna, Venerable Mahākoṭṭhita, Venerable Mahākappina, Venerable Mahācunda, Venerable Anuruddha, Venerable Revata, Venerable Ānanda, and other very well-known elder disciples.",
+     "cmp": [
+      {
+       "w": "pubbārāme migāramātupāsāde",
+       "note": "「东园鹿母讲堂」是通行的旧译。「鹿母」（Migāramātā）是女信徒毗舍佉的外号，字面是「米迦罗的母亲」；英文照巴利文写 Migāra’s mother。古译只说佛在「祇树给孤独园」（舍卫城的另一座园子），也没有列这十位长老的名字。",
+       "en": "The “Eastern Park, the mansion of Migāra’s mother” is the traditional Chinese 东园鹿母讲堂 (Dōngyuán Lùmǔ Jiǎngtáng). The classical Chinese places the Buddha in Jeta’s Grove instead and does not name the ten elders."
+      }
+     ]
+    },
+    {
+     "h": "b4d860b3",
+     "en": "Now at that time the elder bhikkhus were advising and instructing the new bhikkhus. Some elder bhikkhus were advising and instructing ten bhikkhus, some twenty, some thirty, some forty. And the new bhikkhus, being advised and instructed by the elder bhikkhus, were coming to know a lofty distinction, one stage after another.",
+     "cmp": [
+      {
+       "w": "uḷāraṁ pubbenāparaṁ visesaṁ jānanti",
+       "note": "字面是「知道了一个比一个高的殊胜」。传统的解释是：他们一层一层证得了更高的修行境界。白话写成「有了很大的进步，自己也知道」，英文照字面。",
+       "en": "Literally “they know a lofty distinction, earlier then later”. The commentary takes it as attaining successively higher stages; the Chinese says “made great progress, step by step, and knew it themselves”."
+      }
+     ]
+    },
+    {
+     "h": "8136b913",
+     "en": "Now at that time—on the Uposatha of the fifteenth, the night of the full moon of the Pavāraṇā—the Blessed One was seated in the open air, surrounded by the Saṅgha of bhikkhus. Then the Blessed One, surveying the Saṅgha of bhikkhus, which was utterly silent, addressed the bhikkhus:"
+    },
+    {
+     "h": "edc9441c",
+     "en": "“Bhikkhus, I am content with this practice. I am content at heart, bhikkhus, with this practice. So, bhikkhus, arouse still more energy to attain the unattained, to achieve the unachieved, to realize the unrealized. I shall wait here at Sāvatthī for the Komudī full moon of the fourth month.”",
+     "cmp": [
+      {
+       "w": "āraddhosmi",
+       "note": "āraddha 平常的意思是「开始了、发起了」，这里注释读作「满意」，白话和英文都照这个读法。",
+       "en": "āraddha usually means “begun, undertaken”; here the commentary reads it as “satisfied”, and both versions follow that."
+      },
+      {
+       "w": "komudiṁ cātumāsiniṁ",
+       "note": "Komudī 是「白莲花开的满月」，指雨季第四个月（迦提月）的满月。比丘们本来自恣以后就可以出门游走，佛说要多留一个月。白话写「迦提月的满月」，英文保留 Komudī。",
+       "en": "Komudī, “the white-lotus full moon”, is the full moon of the fourth month of the rains (Kattika). After the Pavāraṇā monks were free to travel; the Buddha says he will stay one more month."
+      }
+     ]
+    },
+    {
+     "h": "fcd3e75e",
+     "en": "The bhikkhus in the countryside heard: “It seems the Blessed One will wait right there at Sāvatthī for the Komudī full moon of the fourth month.” And those country bhikkhus came down to Sāvatthī to see the Blessed One."
+    },
+    {
+     "h": "55d00aee",
+     "en": "And the elder bhikkhus advised and instructed the new bhikkhus still more. Some elder bhikkhus were advising and instructing ten bhikkhus, some twenty, some thirty, some forty. And the new bhikkhus, being advised and instructed by the elder bhikkhus, were coming to know a lofty distinction, one stage after another."
+    },
+    {
+     "h": "3268ab88",
+     "en": "Now at that time—on the Uposatha of the fifteenth, the night of the full moon of Komudī, the fourth month—the Blessed One was seated in the open air, surrounded by the Saṅgha of bhikkhus. Then the Blessed One, surveying the Saṅgha of bhikkhus, which was utterly silent, addressed the bhikkhus:"
+    },
+    {
+     "h": "5282d152",
+     "en": "“Bhikkhus, this assembly is free from idle chatter; bhikkhus, this assembly is free from empty talk; it is pure and established in the essential. Such is this Saṅgha of bhikkhus, bhikkhus, such is this assembly, as an assembly worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world. Such is this Saṅgha of bhikkhus, bhikkhus, such is this assembly, as an assembly to which a little given becomes much, and much given becomes more. Such is this Saṅgha of bhikkhus, bhikkhus, such is this assembly, as an assembly rarely seen in the world. Such is this Saṅgha of bhikkhus, bhikkhus, such is this assembly, as an assembly worth travelling many leagues to see, even carrying one’s provisions in a bag.",
+     "cmp": [
+      {
+       "w": "sāre patiṭṭhitā",
+       "note": "sāra 是树的心材，比喻最结实、最要紧的部分。白话写「站稳在最要紧的东西上」，英文写 the essential。",
+       "en": "sāra is the heartwood of a tree, a figure for what is most solid and essential."
+      }
+     ]
+    },
+    {
+     "h": "1c974cb2",
+     "en": "“Bhikkhus, in this Saṅgha of bhikkhus there are bhikkhus who are arahants with taints destroyed, who have lived the holy life, done what had to be done, laid down the burden, reached their own goal, utterly destroyed the fetters of being, and are completely liberated through final knowledge—there are bhikkhus such as this in this Saṅgha of bhikkhus."
+    },
+    {
+     "h": "b15a2c53",
+     "en": "There are bhikkhus in this Saṅgha of bhikkhus who, with the destruction of the five lower fetters, are of spontaneous birth, due to attain final Nibbāna there, never to return from that world—there are bhikkhus such as this in this Saṅgha of bhikkhus."
+    },
+    {
+     "h": "f33f4206",
+     "en": "There are bhikkhus in this Saṅgha of bhikkhus who, with the destruction of three fetters and the weakening of lust, hate and delusion, are once-returners, returning once to this world to make an end of suffering—there are bhikkhus such as this in this Saṅgha of bhikkhus."
+    },
+    {
+     "h": "46395d45",
+     "en": "There are bhikkhus in this Saṅgha of bhikkhus who, with the destruction of three fetters, are stream-enterers, no longer bound for the lower worlds, fixed in destiny, headed for full awakening—there are bhikkhus such as this in this Saṅgha of bhikkhus."
+    },
+    {
+     "h": "6968e846",
+     "en": "There are bhikkhus in this Saṅgha of bhikkhus who abide devoted to the development of the four foundations of mindfulness—there are bhikkhus such as this in this Saṅgha of bhikkhus."
+    },
+    {
+     "h": "0e0f96df",
+     "en": "There are bhikkhus in this Saṅgha of bhikkhus who abide devoted to the development of the four right strivings … of the four bases of spiritual power … of the five faculties … of the five powers … of the seven factors of awakening … of the noble eightfold path—there are bhikkhus such as this in this Saṅgha of bhikkhus.",
+     "cmp": [
+      {
+       "w": "…pe…",
+       "note": "原文这里用「……」省略了每一项后面相同的那半句；白话、英文都照原文留着省略号。",
+       "en": "The Pali abbreviates the repeated half-sentence after each item; both versions keep the ellipses."
+      }
+     ]
+    },
+    {
+     "h": "d484c0ba",
+     "en": "There are bhikkhus in this Saṅgha of bhikkhus who abide devoted to the development of loving-kindness … of compassion … of altruistic joy … of equanimity … of the perception of foulness … of the perception of impermanence—there are bhikkhus such as this in this Saṅgha of bhikkhus."
+    },
+    {
+     "h": "c650f933",
+     "en": "There are bhikkhus in this Saṅgha of bhikkhus who abide devoted to the development of mindfulness of breathing. Bhikkhus, mindfulness of breathing, when developed and cultivated, is of great fruit and great benefit. Mindfulness of breathing, when developed and cultivated, fulfils the four foundations of mindfulness. The four foundations of mindfulness, when developed and cultivated, fulfil the seven factors of awakening. The seven factors of awakening, when developed and cultivated, fulfil true knowledge and liberation.",
+     "cmp": [
+      {
+       "w": "ānāpānassati",
+       "note": "āna 是吸进、apāna 是呼出（有的注释说反过来），sati 是念。旧译「安那般那念」「安般念」，也译「入出息念」；今天常说「观呼吸」。白话保留「安般念」，第一次出现括号写「一直留意着自己的呼吸」；英文写 mindfulness of breathing。",
+       "en": "āna is breathing in and apāna breathing out (some commentators reverse them), sati is mindfulness. The old Chinese name is 安般念 (ānbānniàn), kept in the plain Chinese; today it is often called “watching the breath”."
+      }
+     ]
+    },
+    {
+     "h": "e0b475fc",
+     "en": "And how, bhikkhus, is mindfulness of breathing developed and cultivated so that it is of great fruit and great benefit? Here, bhikkhus, a bhikkhu, gone to the forest or to the root of a tree or to an empty hut, sits down; having folded his legs crosswise, set his body upright, and established mindfulness in front of him, ever mindful he breathes in, mindful he breathes out.",
+     "cmp": [
+      {
+       "w": "parimukhaṁ satiṁ upaṭṭhapetvā",
+       "note": "字面是「把念立在嘴前 / 面前」。有的注释说是鼻端（气进出的地方），有的说只是「把念放在最前面」。白话、英文都照字面写「放在面前」。",
+       "en": "Literally “setting up mindfulness around the mouth / in front”. Some commentators take it as the nostril tip where the breath passes, others simply as “to the fore”."
+      }
+     ]
+    },
+    {
+     "h": "c8278e00",
+     "en": "Breathing in long, he understands: “I breathe in long”; or breathing out long, he understands: “I breathe out long.” Breathing in short, he understands: “I breathe in short”; or breathing out short, he understands: “I breathe out short.” He trains thus: “I shall breathe in experiencing the whole body”; he trains thus: “I shall breathe out experiencing the whole body.” He trains thus: “I shall breathe in tranquillizing the bodily formation”; he trains thus: “I shall breathe out tranquillizing the bodily formation.”",
+     "cmp": [
+      {
+       "w": "sabbakāyapaṭisaṁvedī",
+       "note": "「整个身体」指什么有两种读法：注释说是「整个呼吸的身」（一口气从头到尾），今天也有很多人读成全身。白话、英文都照字面写「整个身体」，不替读者选。",
+       "en": "“The whole body” is read two ways: the commentary takes it as the whole “body” of each breath from beginning to end; many modern teachers take it as the whole physical body. Both versions stay literal."
+      },
+      {
+       "w": "kāyasaṅkhāra",
+       "note": "身行，字面是「身体的造作」。第 23 段经文自己说呼吸是身体的一种，注释也说这里的身行就是呼吸。白话括号写「这里指呼吸本身」，英文直译 bodily formation。",
+       "en": "kāyasaṅkhāra, “bodily formation”; the commentary identifies it here with the breath itself, which the Chinese notes in brackets."
+      },
+      {
+       "w": "sikkhati",
+       "note": "从第三步起，动词从「知道」换成「练习」（学）：前两步只是知道呼吸是长是短，后面是有意去做。",
+       "en": "From the third step the verb changes from “understands” to “trains”: the first two steps only notice the breath; the rest are deliberate."
+      }
+     ]
+    },
+    {
+     "h": "b67e34f6",
+     "en": "He trains thus: “I shall breathe in experiencing rapture”; he trains thus: “I shall breathe out experiencing rapture.” He trains thus: “I shall breathe in experiencing pleasure”; he trains thus: “I shall breathe out experiencing pleasure.” He trains thus: “I shall breathe in experiencing the mental formation”; he trains thus: “I shall breathe out experiencing the mental formation.” He trains thus: “I shall breathe in tranquillizing the mental formation”; he trains thus: “I shall breathe out tranquillizing the mental formation.”",
+     "cmp": [
+      {
+       "w": "pīti, sukha",
+       "note": "pīti（喜）是心里涌起、带点兴奋的欢喜；sukha（乐）是更平稳的舒服。英文常译 rapture / joy 和 pleasure / happiness。",
+       "en": "pīti is an uplifting, somewhat excited joy; sukha a calmer ease. The Chinese uses the traditional 喜 and 乐 with a short gloss."
+      },
+      {
+       "w": "cittasaṅkhāra",
+       "note": "心行，注释说指感受（受）和辨认（想），所以白话括号写「感受和念头这些心里的活动」。",
+       "en": "The commentary identifies the mental formation with feeling and perception."
+      }
+     ]
+    },
+    {
+     "h": "5c53f396",
+     "en": "He trains thus: “I shall breathe in experiencing the mind”; he trains thus: “I shall breathe out experiencing the mind.” He trains thus: “I shall breathe in gladdening the mind”; he trains thus: “I shall breathe out gladdening the mind.” He trains thus: “I shall breathe in concentrating the mind”; he trains thus: “I shall breathe out concentrating the mind.” He trains thus: “I shall breathe in liberating the mind”; he trains thus: “I shall breathe out liberating the mind.”",
+     "cmp": [
+      {
+       "w": "vimocayaṁ cittaṁ",
+       "note": "字面是「解脱心」，这里是练习中的一步：让心从障碍和执着里松开。白话写「让心松开」，括号补「从束缚里脱出来」，免得读成已经得了最后的解脱。",
+       "en": "Literally “liberating the mind”: a step in training, freeing the mind from hindrances and attachments, not yet final liberation."
+      }
+     ]
+    },
+    {
+     "h": "c63824b3",
+     "en": "He trains thus: “I shall breathe in contemplating impermanence”; he trains thus: “I shall breathe out contemplating impermanence.” He trains thus: “I shall breathe in contemplating fading away”; he trains thus: “I shall breathe out contemplating fading away.” He trains thus: “I shall breathe in contemplating cessation”; he trains thus: “I shall breathe out contemplating cessation.” He trains thus: “I shall breathe in contemplating relinquishment”; he trains thus: “I shall breathe out contemplating relinquishment.”",
+     "cmp": [
+      {
+       "w": "virāga",
+       "note": "virāga 字面是「褪色」，指贪恋褪去，旧译「离欲」「无欲」。古译这一组是「无常、断、无欲、灭」，比巴利本多一个「断」，少一个「舍弃」。",
+       "en": "virāga, literally “fading of colour”, the fading of passion. The classical Chinese has impermanence, abandoning, dispassion, cessation: it adds “abandoning” and lacks “relinquishment”."
+      }
+     ]
+    },
+    {
+     "h": "20e90841",
+     "en": "That is how mindfulness of breathing is developed and cultivated, bhikkhus, so that it is of great fruit and great benefit."
+    },
+    {
+     "h": "a2c58f6c",
+     "en": "And how, bhikkhus, is mindfulness of breathing developed and cultivated so that it fulfils the four foundations of mindfulness? Bhikkhus, on whatever occasion a bhikkhu, breathing in long, understands: “I breathe in long,” or breathing out long, understands: “I breathe out long”; breathing in short, understands: “I breathe in short,” or breathing out short, understands: “I breathe out short”; trains thus: “I shall breathe in experiencing the whole body,” trains thus: “I shall breathe out experiencing the whole body”; trains thus: “I shall breathe in tranquillizing the bodily formation,” trains thus: “I shall breathe out tranquillizing the bodily formation”—on that occasion, bhikkhus, a bhikkhu abides contemplating the body as a body, ardent, fully aware and mindful, having put away covetousness and grief for the world. I say that this is a certain body among the bodies, namely, in-breathing and out-breathing. That is why on that occasion a bhikkhu abides contemplating the body as a body, ardent, fully aware and mindful, having put away covetousness and grief for the world.",
+     "cmp": [
+      {
+       "w": "kāye kāyānupassī",
+       "note": "字面是「在身体上随观身体」。白话写「一直看着身体（只看身体本来的样子）」，下面三处感受、心、法照同一个句式。同一个说法在《大念处经》里译作「在身上随观身而住」。",
+       "en": "Literally “contemplating the body in the body”. The same formula recurs for feelings, mind and phenomena. The Satipaṭṭhāna page on this site renders it more literally in Chinese."
+      },
+      {
+       "w": "vineyya loke abhijjhādomanassaṁ",
+       "note": "abhijjhā 是贪求，domanassa 是忧愁，loke 是「对世间」。白话写「放下了对世间的贪求和忧愁」。",
+       "en": "abhijjhā is covetousness, domanassa grief; “for the world” is loke."
+      }
+     ]
+    },
+    {
+     "h": "1f4043ea",
+     "en": "Bhikkhus, on whatever occasion a bhikkhu trains thus: “I shall breathe in experiencing rapture,” trains thus: “I shall breathe out experiencing rapture”; trains thus: “I shall breathe in experiencing pleasure,” trains thus: “I shall breathe out experiencing pleasure”; trains thus: “I shall breathe in experiencing the mental formation,” trains thus: “I shall breathe out experiencing the mental formation”; trains thus: “I shall breathe in tranquillizing the mental formation,” trains thus: “I shall breathe out tranquillizing the mental formation”—on that occasion, bhikkhus, a bhikkhu abides contemplating feelings as feelings, ardent, fully aware and mindful, having put away covetousness and grief for the world. I say that this is a certain feeling among the feelings, namely, close attention to in-breathing and out-breathing. That is why on that occasion a bhikkhu abides contemplating feelings as feelings, ardent, fully aware and mindful, having put away covetousness and grief for the world.",
+     "cmp": [
+      {
+       "w": "assāsapassāsānaṁ sādhukaṁ manasikāraṁ",
+       "note": "「好好地留意呼吸，也是感受的一种」字面不好懂。注释的解释是：这里说的是由留意呼吸而生起的喜和乐，它们是感受。白话照字面，解释放在书的导读。",
+       "en": "The commentary explains that what is meant is the rapture and pleasure that arise from close attention to the breath, and these are feelings."
+      }
+     ]
+    },
+    {
+     "h": "01d3e1f6",
+     "en": "Bhikkhus, on whatever occasion a bhikkhu trains thus: “I shall breathe in experiencing the mind,” trains thus: “I shall breathe out experiencing the mind”; trains thus: “I shall breathe in gladdening the mind,” trains thus: “I shall breathe out gladdening the mind”; trains thus: “I shall breathe in concentrating the mind,” trains thus: “I shall breathe out concentrating the mind”; trains thus: “I shall breathe in liberating the mind,” trains thus: “I shall breathe out liberating the mind”—on that occasion, bhikkhus, a bhikkhu abides contemplating mind as mind, ardent, fully aware and mindful, having put away covetousness and grief for the world. I do not say that there is development of mindfulness of breathing for one who is forgetful and not fully aware. That is why on that occasion a bhikkhu abides contemplating mind as mind, ardent, fully aware and mindful, having put away covetousness and grief for the world."
+    },
+    {
+     "h": "f5766ebc",
+     "en": "Bhikkhus, on whatever occasion a bhikkhu trains thus: “I shall breathe in contemplating impermanence,” trains thus: “I shall breathe out contemplating impermanence”; trains thus: “I shall breathe in contemplating fading away,” trains thus: “I shall breathe out contemplating fading away”; trains thus: “I shall breathe in contemplating cessation,” trains thus: “I shall breathe out contemplating cessation”; trains thus: “I shall breathe in contemplating relinquishment,” trains thus: “I shall breathe out contemplating relinquishment”—on that occasion, bhikkhus, a bhikkhu abides contemplating phenomena as phenomena, ardent, fully aware and mindful, having put away covetousness and grief for the world. Having seen with wisdom the abandoning of covetousness and grief, he looks on closely with equanimity. That is why on that occasion a bhikkhu abides contemplating phenomena as phenomena, ardent, fully aware and mindful, having put away covetousness and grief for the world.",
+     "cmp": [
+      {
+       "w": "dhammesu dhammānupassī",
+       "note": "dhamma 在这里不是「教法」，是心里出现的种种现象。白话括号写「心里出现的种种现象」，英文写 phenomena。",
+       "en": "dhamma here is not “the Teaching” but mental phenomena in general."
+      },
+      {
+       "w": "ajjhupekkhitā",
+       "note": "「平静地看着」，就是后面七觉支的最后一项「舍」（平静看着、不插手）。",
+       "en": "“Looks on with equanimity” anticipates upekkhā, the last factor of awakening below."
+      }
+     ]
+    },
+    {
+     "h": "0f2d27ba",
+     "en": "That is how mindfulness of breathing is developed and cultivated, bhikkhus, so that it fulfils the four foundations of mindfulness."
+    },
+    {
+     "h": "940cacfe",
+     "en": "And how, bhikkhus, are the four foundations of mindfulness developed and cultivated so that they fulfil the seven factors of awakening? Bhikkhus, on whatever occasion a bhikkhu abides contemplating the body as a body, ardent, fully aware and mindful, having put away covetousness and grief for the world, on that occasion unremitting mindfulness is established in him. On whatever occasion unremitting mindfulness is established in a bhikkhu, on that occasion the mindfulness factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him.",
+     "cmp": [
+      {
+       "w": "āraddho hoti … bhāveti … bhāvanāpāripūriṁ gacchati",
+       "note": "每一个觉支都说三步：在他身上发动了、他在修它、它修到了圆满。下面六个觉支照同一个句式。",
+       "en": "Each factor is described in three steps: it is aroused, he develops it, it reaches fulfilment. The same formula follows for the other six."
+      }
+     ]
+    },
+    {
+     "h": "c3365082",
+     "en": "Abiding thus mindful, he investigates that state with wisdom, examines it, and embarks upon a full inquiry into it. On whatever occasion, abiding thus mindful, a bhikkhu investigates that state with wisdom, examines it, and embarks upon a full inquiry into it, on that occasion the investigation-of-states factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him."
+    },
+    {
+     "h": "4cb69a74",
+     "en": "In one who investigates that state with wisdom, examines it, and embarks upon a full inquiry into it, tireless energy is aroused. On whatever occasion tireless energy is aroused in a bhikkhu who investigates that state with wisdom, examines it, and embarks upon a full inquiry into it, on that occasion the energy factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him."
+    },
+    {
+     "h": "8156b20c",
+     "en": "In one who has aroused energy, unworldly rapture arises. On whatever occasion unworldly rapture arises in a bhikkhu who has aroused energy, on that occasion the rapture factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him.",
+     "cmp": [
+      {
+       "w": "nirāmisā",
+       "note": "āmisa 字面是「诱饵、肉」，指感官的享受。nirāmisa 是不靠它的。白话写「不靠感官享受的」。",
+       "en": "āmisa, “bait” or “flesh”, stands for sensual enjoyment; nirāmisa is free of it."
+      }
+     ]
+    },
+    {
+     "h": "e89acb9d",
+     "en": "In one whose mind is uplifted by rapture, the body becomes tranquil and the mind becomes tranquil. On whatever occasion the body and the mind become tranquil in a bhikkhu whose mind is uplifted by rapture, on that occasion the tranquillity factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him."
+    },
+    {
+     "h": "4e4e0737",
+     "en": "In one whose body is tranquil and who feels pleasure, the mind becomes concentrated. On whatever occasion the mind becomes concentrated in a bhikkhu whose body is tranquil and who feels pleasure, on that occasion the concentration factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him."
+    },
+    {
+     "h": "4bd75182",
+     "en": "He looks on closely with equanimity at the mind thus concentrated. On whatever occasion a bhikkhu looks on closely with equanimity at the mind thus concentrated, on that occasion the equanimity factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him."
+    },
+    {
+     "h": "2bf04f6c",
+     "en": "Bhikkhus, on whatever occasion a bhikkhu abides contemplating feelings as feelings … mind as mind … phenomena as phenomena, ardent, fully aware and mindful, having put away covetousness and grief for the world, on that occasion unremitting mindfulness is established in him. On whatever occasion unremitting mindfulness is established in a bhikkhu, on that occasion the mindfulness factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him. Abiding thus mindful, he investigates that state with wisdom, examines it, and embarks upon a full inquiry into it; on that occasion the investigation-of-states factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him. In one who investigates that state with wisdom, tireless energy is aroused; on that occasion the energy factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him. In one who has aroused energy, unworldly rapture arises; on that occasion the rapture factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him. In one whose mind is uplifted by rapture, the body becomes tranquil and the mind becomes tranquil; on that occasion the tranquillity factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him. In one whose body is tranquil and who feels pleasure, the mind becomes concentrated; on that occasion the concentration factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him. He looks on closely with equanimity at the mind thus concentrated; on that occasion, bhikkhus, the equanimity factor of awakening is aroused in him, and he develops it, and by development it comes to fulfilment in him.",
+     "cmp": [
+      {
+       "w": "…pe…",
+       "note": "原文对感受、心两处用省略号带过，对法这一处把七个觉支整串再说了一遍，每一句都带「比丘们，什么时候……在那个时候……」。白话和英文把这一整串的重复句式收短了（每个觉支只写一次「在那个时候」），意思一样没少。",
+       "en": "The Pali abbreviates feelings and mind, then repeats the whole seven-factor sequence in full for phenomena, each step with its own “on whatever occasion … on that occasion”. Both versions shorten that repeated frame while keeping every step."
+      }
+     ]
+    },
+    {
+     "h": "2caa370e",
+     "en": "That is how the four foundations of mindfulness are developed and cultivated, bhikkhus, so that they fulfil the seven factors of awakening."
+    },
+    {
+     "h": "fe5e1566",
+     "en": "And how, bhikkhus, are the seven factors of awakening developed and cultivated so that they fulfil true knowledge and liberation? Here, bhikkhus, a bhikkhu develops the mindfulness factor of awakening, which is supported by seclusion, supported by fading away, supported by cessation, and ripens in letting go. He develops the investigation-of-states factor of awakening … the energy factor of awakening … the rapture factor of awakening … the tranquillity factor of awakening … the concentration factor of awakening … the equanimity factor of awakening, which is supported by seclusion, supported by fading away, supported by cessation, and ripens in letting go.",
+     "cmp": [
+      {
+       "w": "vossaggapariṇāmiṁ",
+       "note": "字面是「成熟于放下」「转向放下」。白话写「最后走向放下」。",
+       "en": "Literally “maturing in / turning towards relinquishment”."
+      }
+     ]
+    },
+    {
+     "h": "a76a8bbb",
+     "en": "That is how the seven factors of awakening are developed and cultivated, bhikkhus, so that they fulfil true knowledge and liberation.” That is what the Blessed One said. The bhikkhus were satisfied and delighted in the Blessed One’s words. The Discourse on Mindfulness of Breathing is finished, the eighth.",
+     "cmp": [
+      {
+       "w": "niṭṭhitaṁ aṭṭhamaṁ",
+       "note": "「第八」是这部经在《中部》第 12 品里的次序。白话没有译出这个编号。",
+       "en": "“The eighth” is the discourse’s place in its chapter of the Majjhima Nikāya; the Chinese leaves the number out."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

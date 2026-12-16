@@ -1656,6 +1656,36 @@ function kalama(P, A) {
   return { frame: { seeds: false, rays: false }, body: ground + arrows + ring + core + stones };
 }
 
+/** 安般念经:迦提月的满月挂在焦点(佛讲这部经的那个满月夜),月外一圈细环慢慢胀开又收回,像一吸一呼;
+ *  月下半圈十六颗小点分成四组、每组四颗(十六步,身、受、心、法),一颗接一颗亮起;水面上月亮的倒影几道虚线。不画人 */
+function anapanasati(P, A) {
+  const water = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 24)} ${f(GY + 12 + i * 10)}H${f(150 - i * 24)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  // 倒影:月亮正下方水里几道越来越短的金色虚线
+  const reflect = range(4)
+    .map((i) => `<path d="M${f(-26 + i * 5)} ${f(GY + 7 + i * 9)}H${f(26 - i * 5)}" stroke="${P.foil}" stroke-width="0.6" stroke-dasharray="4 3" opacity="${f(0.8 - i * 0.15)}"/>`)
+    .join('');
+  const R = RADII[2];
+  const moon = `<circle cx="0" cy="${f(FY)}" r="${f(R)}" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.9"/><circle cx="0" cy="${f(FY)}" r="${f(R - 4)}" stroke="${P.faint}" stroke-width="0.4"/>`;
+  const ease = 'calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"';
+  const breath = A
+    ? `<circle cx="0" cy="${f(FY)}" r="${f(R + 4)}" stroke="${P.foil}" stroke-width="0.5"><animate attributeName="r" values="${f(R + 4)};${f(RADII[3] + 8)};${f(R + 4)}" dur="8s" repeatCount="indefinite" ${ease}/><animate attributeName="opacity" values="0.9;0.25;0.9" dur="8s" repeatCount="indefinite" ${ease}/></circle>`
+    : `<circle cx="0" cy="${f(FY)}" r="${f(RADII[3])}" stroke="${P.foil}" stroke-width="0.5" opacity="0.6"/>`;
+  // 十六颗点:沿月亮外的一段圆弧(从左下绕过头顶到右下),四组之间留空
+  const RR = RADII[4];
+  const dots = range(16)
+    .map((i) => {
+      const g = Math.floor(i / 4), k = i % 4;
+      const a = Math.PI * (1.02 + (g * 0.25 + k * 0.05) / 0.9 * 0.96);
+      const x = RR * Math.cos(a), y = FY + RR * Math.sin(a);
+      const anim = A ? `<animate attributeName="opacity" values="0.2;1;1;0.2" keyTimes="0;0.06;0.9;1" dur="16s" begin="${i}s" repeatCount="indefinite"/>` : '';
+      return `<circle cx="${f(x)}" cy="${f(y)}" r="${k === 3 ? 2.2 : 1.5}" fill="${k === 3 ? P.foil : P.ink}" stroke="none" opacity="${A ? 0.2 : 0.85}">${anim}</circle>`;
+    })
+    .join('');
+  return { frame: { seeds: false, rays: false }, body: water + reflect + breath + moon + dots };
+}
+
 /** 燃烧经:地面上一排六盏火苗(眼、耳、鼻、舌、身、心),一直在晃、在烧;
  *  焦点是第七朵火,慢慢变小、熄掉,只剩一圈金色的环 —— 看清一切在燃烧、不再着迷,火就灭了。不画人 */
 function adittapariyaya(P, A) {
@@ -2390,6 +2420,7 @@ const SUBJECTS = {
   anattalakkhana,
   adittapariyaya,
   'kalama-sutta': kalama,
+  anapanasati,
   satipatthana,
   dhammapada,
   'samkhya-karika': samkhya,
