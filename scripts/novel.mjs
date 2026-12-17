@@ -28,6 +28,21 @@ const LUKE = {
   verse: { zh: (n) => `路加福音 15:${n}`, en: (n) => `Luke 15:${n}` },
   book: { zh: '《路加福音》第 15 章', en: 'Luke, chapter 15' },
 };
+const LOTUS = {
+  slug: 'lotus-sutra', parts: [3],
+  verse: { zh: (n) => `法华经·譬喻品 第 ${n} 节`, en: (n) => `The Lotus Sutra, The Parable, verse ${n}` },
+  book: { zh: '《法华经·譬喻品》', en: 'the Lotus Sutra' },
+};
+const RUTH = {
+  slug: 'ruth', parts: [0, 3],
+  verse: { zh: (n, part) => `路得记 ${part === 2 ? 4 : 1}:${n}`, en: (n, part) => `Ruth ${part === 2 ? 4 : 1}:${n}` },
+  book: { zh: '《路得记》', en: 'the Book of Ruth' },
+};
+const GITA = {
+  slug: 'bhagavad-gita', parts: [0, 1, 17],
+  verse: { zh: (n, part) => `薄伽梵歌 ${[1, 2, 18][part - 1]}:${n}`, en: (n, part) => `Bhagavad Gita ${[1, 2, 18][part - 1]}:${n}` },
+  book: { zh: '《薄伽梵歌》', en: 'the Bhagavad Gita' },
+};
 const NOT_SELF = {
   slug: 'anattalakkhana', parts: [0],
   verse: { zh: (n) => `无我相经 第 ${n} 节`, en: (n) => `The Characteristic of Not-Self, verse ${n}` },
@@ -40,10 +55,13 @@ export const NOVEL_CHAPTERS = [
   { no: 4, ...KALAMA, art: 'sandals' },
   { no: 5, ...ZHUANGZI, art: 'fire' },
   { no: 6, ...LUKE, art: 'road' },
+  { no: 7, ...LOTUS, art: 'house' },
+  { no: 8, ...RUTH, art: 'field' },
+  { no: 9, ...GITA, art: 'chariot' },
 ];
 
 // 画面那一块的夜色，和 App 的 src/lib/theme.ts NIGHT 一致
-const NIGHT = { 1: '#10162a', 2: '#17122a', 3: '#0e211c', 4: '#24160c', 5: '#1a1420', 6: '#161a28' };
+const NIGHT = { 1: '#10162a', 2: '#17122a', 3: '#0e211c', 4: '#24160c', 5: '#1a1420', 6: '#161a28', 7: '#22110d', 8: '#1f1a0f', 9: '#0d1a22' };
 
 export const NOVEL_UI = {
   zh: {
@@ -52,7 +70,10 @@ export const NOVEL_UI = {
     read: '去读这一节', close: '关闭', readAll: (book) => `从头读${book}`, grove: '早晨的鹿野苑，大树下摆着六只碗，五只在一边，一只在对面，叶子一片片落下来，有几片是白的', end: (n) => `第 ${n} 章完`,
     sandals: '午后镇外的树林，几百双鞋子围成半圈朝着一棵大树，树的背后另有一双小鞋',
     fire: '黄昏的院子，门口挂着一块白布，地上一排柴，火从一根传到下一根',
-    road: '傍晚一条长路通到一间屋子，屋门没有关好，光从门缝漏出来', next: '下一章', prev: '上一章', lamps: '没有太阳的天空下，一座大宅的台阶上摆着一排高矮不同的灯，火从第一盏传到最后一盏',
+    road: '傍晚一条长路通到一间屋子，屋门没有关好，光从门缝漏出来',
+    house: '夜里一座大宅，窗里透出火光，门口停着三辆小车',
+    field: '收割过的麦田，一条小路分成两条，两行脚印往前走，一行脚印往回走',
+    chariot: '天快亮的平原，两边远处各有一排旗子，中间停着一辆没有人的战车，缰绳垂着', next: '下一章', prev: '上一章', lamps: '没有太阳的天空下，一座大宅的台阶上摆着一排高矮不同的灯，火从第一盏传到最后一盏',
     art: '雨夜的老街：清真寺、印度庙、教堂和华人庙的屋顶在后面，街尾一间没有招牌的店亮着灯，门开着一条缝',
     footer: '《第八十扇门》是虚构小说，不是经文译本。文中带虚线的话取自本站的白话译文（CC BY 4.0）；小说本身保留所有权利。',
   },
@@ -62,7 +83,10 @@ export const NOVEL_UI = {
     read: 'Read this verse in place', close: 'Close', readAll: (book) => `Read ${book}`, grove: 'Morning in the Deer Park: six bowls under a great tree, five on one side and one across from them, with leaves coming down, a few of them white', end: (n) => `End of Chapter ${n}`,
     sandals: 'A grove outside a town in the afternoon: hundreds of pairs of sandals in a half circle facing a great tree, and one small pair behind it',
     fire: 'A courtyard at dusk, a white cloth hanging in the doorway, a row of firewood with the flame passing from one stick to the next',
-    road: 'Evening: a long road leading to a house whose door was never quite shut, light coming through the gap', next: 'Next chapter', prev: 'Previous chapter', lamps: 'Under a sky with no sun, lamps of many shapes stand on the steps of a great house, the flame passing from the first to the last',
+    road: 'Evening: a long road leading to a house whose door was never quite shut, light coming through the gap',
+    house: 'A great house at night with firelight in the windows and three small carts waiting at the gate',
+    field: 'A harvested barley field where a path splits in two: two lines of footprints go on, one line turns back',
+    chariot: 'A plain just before dawn, a row of banners far off on each side, and between them an empty chariot with its reins hanging loose', next: 'Next chapter', prev: 'Previous chapter', lamps: 'Under a sky with no sun, lamps of many shapes stand on the steps of a great house, the flame passing from the first to the last',
     art: 'An old street on a rainy night: a mosque, a Hindu temple, a church and a Chinese temple behind, and at the end a shop with no sign, its lights on and its door ajar',
     footer: 'The Eightieth Door is a work of fiction, not a translation of scripture. Lines with a dotted underline come from this site’s own translation (CC BY 4.0). All rights in the novel itself are reserved.',
   },
@@ -264,6 +288,61 @@ function roadArt(label) {
 </svg>`;
 }
 
+// 第七章首屏：夜里的大宅，窗里是火光；门口三辆小车（羊车、鹿车、牛车）。不画人。
+function houseArt(label) {
+  const win = [380, 560, 1040, 1220].map((x, k) => `<g class="nv-flame" style="--k:${k}"><ellipse cx="${x + 40}" cy="${380}" rx="110" ry="80" fill="url(#nv-glow)"/></g><path d="M${x} 420v-80a40 40 0 0 1 80 0v80z" fill="#ff8a4a" opacity=".85"/>`).join('');
+  const cart = (x, s, fill) => `<g transform="translate(${x} 640) scale(${s})" fill="${fill}"><path d="M-46 -40h92v26h-92z"/><path d="M46 -28h54v6h-54z"/><circle cx="-24" cy="-8" r="14" fill="#5a3424"/><circle cx="24" cy="-8" r="14" fill="#5a3424"/></g>`;
+  return `<svg class="novel-art" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMax slice" role="img" aria-label="${esc(label)}">
+<defs><linearGradient id="nv-night7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140806"/><stop offset=".6" stop-color="#3a1a12"/><stop offset="1" stop-color="#6a2e1a"/></linearGradient>
+<radialGradient id="nv-glow"><stop offset="0" stop-color="#ffb26b" stop-opacity=".6"/><stop offset="1" stop-color="#f2643b" stop-opacity="0"/></radialGradient></defs>
+<path d="M0 0h1600v760H0z" fill="url(#nv-night7)"/>
+<path d="M300 300l500 -150 500 150v300H300z" fill="#2a1410"/><path d="M260 312l540 -170 540 170v22l-540 -166 -540 166z" fill="#43201a"/>
+${win}
+<path d="M730 600V470a70 70 0 0 1 140 0v130z" fill="#ffd792"/><path class="nv-door" d="M730 600V470a70 70 0 0 1 70 -70v200z" fill="#140806"/>
+<path d="M0 600h1600v160H0z" fill="#1d0c09"/>
+${cart(560, 0.9, '#8a6a4a')}${cart(800, 1, '#a08060')}${cart(1040, 1.1, '#c9b090')}
+</svg>`;
+}
+
+// 第八章首屏：收割过的麦田，小路分岔：两行脚印往前（路得跟着拿俄米），一行往回（俄珥巴回娘家）。不画人。
+function fieldArt(label) {
+  let seed = 8;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const stubble = Array.from({ length: 140 }, () => {
+    const x = Math.round(rnd() * 1600), y = 560 + Math.round(rnd() * 190);
+    return `M${x} ${y}v-${6 + Math.round(rnd() * 8)}`;
+  }).join('');
+  const steps = (pts, fill) => pts.map(([x, y, r, s], k) => `<ellipse cx="${x + (k % 2 ? 7 : -7) * s}" cy="${y}" rx="${4 * s}" ry="${7 * s}" transform="rotate(${r} ${x} ${y})" fill="${fill}"/>`).join('');
+  const line = (x0, y0, x1, y1, n, dx = 0) => Array.from({ length: n }, (_, k) => { const t = k / (n - 1); return [Math.round(x0 + (x1 - x0) * t + dx), Math.round(y0 + (y1 - y0) * t), Math.round(Math.atan2(x1 - x0, y0 - y1) * 57.3), 1.6 - t * 1.1]; });
+  return `<svg class="novel-art" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMax slice" role="img" aria-label="${esc(label)}">
+<defs><linearGradient id="nv-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3018"/><stop offset=".6" stop-color="#a8864a"/><stop offset="1" stop-color="#e4c47a"/></linearGradient></defs>
+<path d="M0 0h1600v760H0z" fill="url(#nv-gold)"/>
+<path d="M1120 470q60 -60 160 -60t160 60z" fill="#6a5430"/><path d="M1180 450h30v-30h-30zM1250 440h40v-36h-40z" fill="#4a3a20"/>
+<path d="M0 470q800 -30 1600 0v290H0z" fill="#c9a45a"/>
+<path d="M760 760l40 -180 -300 -110h30l300 100 340 -110h30l-330 130 -30 170z" fill="#b08a48"/>
+<g stroke="#8a6a34" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="${stubble}"/></g>
+${steps(line(760, 740, 1160, 480, 12), '#6a4e26')}${steps(line(790, 740, 1180, 482, 12, 6), '#6a4e26')}
+${steps(line(800, 600, 520, 474, 7), '#7a5c30')}
+</svg>`;
+}
+
+// 第九章首屏：天快亮的平原，两边远处各一排旗子；中间一辆空着的战车，缰绳垂着。不画人。
+function chariotArt(label) {
+  const banners = (x0, n, fill) => Array.from({ length: n }, (_, k) => `<path d="M${x0 + k * 46} 470v-70h3v70z" fill="#1a2a34"/><path d="M${x0 + k * 46 + 3} 400h24l-6 9 6 9h-24z" fill="${fill}"/>`).join('');
+  const wheel = (x) => `<circle cx="${x}" cy="610" r="44" fill="none" stroke="#3a2a1a" stroke-width="10"/>${[0, 45, 90, 135].map((a) => `<path d="M${x} 566v88" stroke="#3a2a1a" stroke-width="5" transform="rotate(${a} ${x} 610)"/>`).join('')}`;
+  return `<svg class="novel-art" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMax slice" role="img" aria-label="${esc(label)}">
+<defs><linearGradient id="nv-dawn9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1620"/><stop offset=".55" stop-color="#2e5870"/><stop offset="1" stop-color="#d9a26a"/></linearGradient></defs>
+<path d="M0 0h1600v760H0z" fill="url(#nv-dawn9)"/>
+<path d="M0 470h1600v290H0z" fill="#2a3a40"/>
+${banners(40, 9, '#b8573a')}${banners(1150, 9, '#4f8fa8')}
+<path d="M700 600h200l20 -70h-240z" fill="#6a4a2a"/><path d="M690 530h220v-12h-220z" fill="#8a6a3a"/><path d="M880 518l20 -90h8l-14 90z" fill="#5a3a1a"/>
+${wheel(730)}${wheel(870)}
+<path d="M900 560h180" stroke="#4a3220" stroke-width="8"/>
+<path d="M904 540q60 70 120 20" fill="none" stroke="#d6c9a2" stroke-width="3"/>
+<g fill="#ece6da"><ellipse cx="1150" cy="560" rx="70" ry="34"/><path d="M1200 548l40 -50h22l-20 60z"/><path d="M1100 586h12v64h-12zM1180 586h12v64h-12z"/></g>
+</svg>`;
+}
+
 const BREAK = '<p class="novel-break" aria-hidden="true"><svg viewBox="0 0 34 44" width="22" height="28"><path d="M5 42V17a12 12 0 0 1 24 0v25zM17 5v37" fill="none" stroke="currentColor" stroke-width="2"/></svg></p>';
 
 export function novelBody(novel, no, lang, chapterUrls) {
@@ -294,7 +373,7 @@ export function novelBody(novel, no, lang, chapterUrls) {
   const film = existsSync(join(DIR, `../../src/novel-film/ch${no}/index.js`));
   const stage = film ? `<div class="novel-stage" data-no="${no}" style="--night:${NIGHT[no] ?? '#10162a'}" role="img" aria-label="${esc(t.stage)}" hidden><div class="novel-frame"></div></div>\n<script type="module" src="/novel-stage.js"></script>\n` : '';
   return `<link rel="stylesheet" href="/novel.css">
-${stage}<header class="novel-hero">${{ street: () => streetArt(t.art), lamps: () => lampsArt(t.lamps), grove: () => groveArt(t.grove), sandals: () => sandalsArt(t.sandals), fire: () => fireArt(t.fire), road: () => roadArt(t.road) }[art]()}
+${stage}<header class="novel-hero">${{ street: () => streetArt(t.art), lamps: () => lampsArt(t.lamps), grove: () => groveArt(t.grove), sandals: () => sandalsArt(t.sandals), fire: () => fireArt(t.fire), road: () => roadArt(t.road), house: () => houseArt(t.house), field: () => fieldArt(t.field), chariot: () => chariotArt(t.chariot) }[art]()}
   <div class="novel-title"><p>${t.kicker}</p><p class="novel-series">${t.series}</p><h1>${esc(novel.title)}</h1><p>${t.chapter(no)} · ${t.minutes(minutes)}</p></div>
 </header>
 <article class="novel">
