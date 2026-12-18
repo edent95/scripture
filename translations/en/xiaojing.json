@@ -1,0 +1,801 @@
+{
+ "slug": "xiaojing",
+ "title": "The Classic of Filial Piety",
+ "summary": "About 1,800 characters in eighteen chapters: Confucius explains filial piety to his student Zengzi. It begins with loving and revering one’s parents and caring for the body they gave, and ends with a life that does them honor. The book says what this means for each rank of society, how rulers can govern by it, when a child must object to a parent, and how to mourn. The New Text version.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《孝经》是儒家讲孝道的一本小书，一千八百字左右，分十八章，是「十三经」（儒家的十三部经典）里最短的一部。传统上说是孔子讲给学生曾子听的，由曾子或他的学生记下来；一般认为它是战国时候的人写成的，到汉代已经很流行。从汉代到清末，它是孩子识字以后最早读的书之一。唐玄宗亲自给它作注，刻成石碑，那块碑今天还在西安。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "全书是孔子和曾子两个人的对话。孔子（原文称「仲尼」「子」）是老师，曾子（名叫曾参）是学生，以孝顺出名。曾子只在第一、七、九、十五章开口，其余都是孔子在讲。第一章到第六章是孔子一口气讲下来的，所以第三到第六章开头没有写「孔子说」，白话在括号里补了「孔子接着说」。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "书里的社会分五等：天子统治天下，诸侯各管一国，卿大夫是大臣，士是小官，庶人是普通百姓。第二到第六章就照这五等，分别说什么是各自的孝。当时的地位和家业是从祖先那里传下来的，所以「保住国家」「守住宗庙」「不断祭祀」都算对祖先尽孝：丢了它们，祖先就没人祭了。书里把侍奉父亲和侍奉君主连在一起讲，说父亲也比说母亲多，是那个时代的想法，本站照原文译，不加评论。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是每章末尾常引一两句《诗经》（古代的诗歌集）或《尚书》（古代的文献集），用来给前面的道理作证，诗原来的意思不一定是这个。二是句子喜欢一串一串地排比：「做到甲，就有乙；做到丙，就有丁」，抓住前后两头就行；第九章一连说几个「没有比这更大的」，是各就一件事说的，不是在互相比。三是第十二、十三、十四章的题目都有一个「广」字，意思是「把第一章的话再讲开」，它们分别解释第一章的「要道」「至德」「扬名」。"
+  },
+  {
+   "q": "孝就是听话吗",
+   "a": "照这部书不是。第十五章曾子正好问了这个问题：什么都听父亲的，算不算孝？孔子很不客气地回答「这是什么话」，接着说父亲要做不该做的事，儿女就一定要劝阻，只听命令不算孝。读到前面讲顺从、敬重的几章，可以和这一章放在一起看。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在书里反复出现，先认一下。",
+   "terms": [
+    [
+     "孝",
+     "爱父母、敬父母，包括生前奉养、去世后安葬和祭祀，也包括自己走正路、不让父母蒙羞。"
+    ],
+    [
+     "悌",
+     "敬重兄长。常和「孝」连在一起说「孝悌」。"
+    ],
+    [
+     "先王、明王",
+     "先王是古代圣明的君王；明王是圣明的君王，说的是同一类人。第八章「事其先王」的「先王」指天子自己去世的父王和祖先。"
+    ],
+    [
+     "天子、诸侯、卿大夫、士、庶人",
+     "从高到低的五等人：天下的君王、各国国君、大臣、小官、普通百姓。"
+    ],
+    [
+     "君子",
+     "有德行的人；在这部书里常指在上位、要给百姓做榜样的人。"
+    ],
+    [
+     "社稷",
+     "土神和谷神。国君负责祭它们，所以也用来指国家。"
+    ],
+    [
+     "宗庙",
+     "供奉和祭祀祖先的地方。"
+    ],
+    [
+     "至德、要道",
+     "最高的德行，最要紧的道理，这部书里都指孝。"
+    ],
+    [
+     "鬼、鬼神",
+     "去世的祖先的灵魂，不是害人的鬼怪。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "先读第一章，它是全书的纲；再读第十章（侍奉父母的五件事）和第十五章（该不该什么都听父母的），这两章离今天的生活最近；第十八章讲父母去世以后，也很短。第二到第六章分五等人讲，可以挑着读。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "The Xiaojing, or Classic of Filial Piety, is a small Confucian book about how children should treat their parents. It runs to about 1,800 characters in eighteen chapters and is the shortest of the \"Thirteen Classics.\" Tradition says Confucius taught it to his student Zengzi, and that Zengzi or his own students wrote it down; it is generally thought to have been composed in the Warring States period, and it was widely read by the Han. From the Han to the end of the Qing it was one of the first books children read after learning their characters. Emperor Xuanzong of Tang wrote a commentary on it and had it carved in stone; the stele still stands in Xi’an."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "The whole book is a conversation between two people. Confucius (called \"Zhongni\" and \"the Master\") is the teacher; Zengzi, whose personal name is Shen, is a student known for his devotion to his parents. Zengzi speaks only in Chapters 1, 7, 9 and 15; everything else is Confucius. Chapters 1 to 6 are one continuous speech, which is why Chapters 3 to 6 open without \"the Master said.\""
+  },
+  {
+   "q": "The world behind it",
+   "a": "The book assumes five ranks: the Son of Heaven rules the world, the feudal lords each rule a state, the great officers are ministers, the officers hold minor posts, and the common people farm. Chapters 2 to 6 say what filial piety means for each in turn. Rank and property were inherited from one’s ancestors, so keeping the state, the ancestral temple and the sacrifices all counted as duty to them: if these were lost, no one would sacrifice to the ancestors any more. Linking service to a father with service to a ruler, and speaking of fathers more than mothers, is the thinking of that time; it is translated as it stands, without comment."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, most chapters end with a line or two from the Book of Odes, the ancient collection of songs, or the Book of Documents, quoted in support; the song did not always mean this originally. Second, the sentences like to run in parallel chains: do this and that follows, do this and that follows. It is enough to hold on to the two ends. Chapter 9 says \"nothing is greater\" several times, each time about a different matter; these are not meant to be ranked against each other. Third, Chapters 12, 13 and 14 \"enlarge on\" Chapter 1: they explain its \"essential way,\" its \"supreme virtue\" and its \"making one’s name.\""
+  },
+  {
+   "q": "Does filial piety mean obedience",
+   "a": "Not according to this book. In Chapter 15 Zengzi asks exactly this: is it filial to follow all of a father’s orders? \"What words are these!\" Confucius answers, and goes on to say that when a father is about to do something wrong the child must object, and that merely following orders is not filial piety. The chapters that speak of obedience and respect are best read together with this one."
+  },
+  {
+   "q": "Common words",
+   "a": "These come up again and again.",
+   "terms": [
+    [
+     "Filial piety (xiào)",
+     "Loving and revering one’s parents: supporting them in life, burying them and sacrificing to them after death, and living so as not to disgrace them."
+    ],
+    [
+     "Respect for elder brothers (tì)",
+     "The companion of filial piety; the two are often named together."
+    ],
+    [
+     "Former kings, enlightened kings",
+     "The wise kings of antiquity. In Chapter 8, \"their former kings\" means the king’s own dead father and ancestors."
+    ],
+    [
+     "Son of Heaven, feudal lords, great officers, officers, common people",
+     "The five ranks from highest to lowest: the king over all, the rulers of the states, the ministers, the minor officials, and ordinary people."
+    ],
+    [
+     "Gentleman (jūnzǐ)",
+     "A person of virtue; in this book often someone in authority who sets an example for the people."
+    ],
+    [
+     "Altars of soil and grain",
+     "The gods of soil and grain to whom a ruler sacrificed; hence, the state."
+    ],
+    [
+     "Ancestral temple",
+     "The place where a family’s ancestors were honored with sacrifices."
+    ],
+    [
+     "Supreme virtue, essential way",
+     "In this book both refer to filial piety."
+    ],
+    [
+     "Spirits",
+     "The souls of the dead ancestors, and sometimes the spirits of heaven and earth; not harmful ghosts."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Read Chapter 1 first; it is the outline of the whole. Then Chapter 10, the five duties toward parents, and Chapter 15, whether to obey one’s parents in everything: these two are closest to life today. Chapter 18, on the death of parents, is also short. Chapters 2 to 6 go through the five ranks and can be sampled."
+  }
+ ],
+ "compare": [
+  "「孝」英文通行译 filial piety。piety 带着宗教上虔诚的意思，filial 又是日常不用的词，合起来比中文生硬得多。中文的「孝」是人人会说的字，从给父母端饭到祭祀祖先都叫孝。白话直接写「孝」，英文照通行写 filial piety，读的时候可以想成「对父母的爱、敬和照顾」。",
+  "「敬」贯穿全书。英文按上下文写成 reverence、respect 两个词：对父母、对天、在宗庙里多用 reverence，对一般人和礼节多用 respect。中文是同一个字，所以第十二章「礼者，敬而已矣」和第五章的「敬同」原来是连着的，英文里看不出来。",
+  "几个字和今天的意思不同，最容易读错：「刑于四海」的「刑」是榜样，「严父」是尊敬父亲，「在丑不争」的「丑」是众人，「争子」的「争」是直言劝阻，「臣妾」是男女仆人。白话已经换成今天的说法，在那一段的「三语对照」里说明。",
+  "底本是维基文库录的今文《孝经》，十八章。历史上另有「古文孝经」，分二十二章，文字略有不同，本站不收。本站拿这份录文和维基文库另一份《孝经注疏》里的经文逐字比过，除去通用的异体字，差别只有三处：第九章「以养其父母日严」多一个「其」字，「来助祭」通行本作「来祭」，第七章「陈之以德义」通行本作「陈之于德义」，意思都没有分别，照录文。第三到第六章是孔子的话接着讲，录文没有标开头的引号，本站只补齐了引号，没有改字。有两种读法的句子多照唐玄宗的注解，别的读法写在注里。",
+  "白话和英文都是本站从文言直译的，没经过研究这部书的学者审读。"
+ ],
+ "compareEn": [
+  "Filial piety is the usual English for 孝 (xiào), but it sounds far stiffer than the Chinese. \"Piety\" suggests religion, and \"filial\" is not an everyday word, while 孝 is a word everyone uses, covering everything from bringing one’s parents a meal to sacrificing to one’s ancestors. The plain Chinese simply keeps 孝. In English it helps to think of it as love, respect and care for one’s parents.",
+  "One word, 敬 (jìng), runs through the book. The English splits it into \"reverence,\" mostly for parents, heaven and the ancestral temple, and \"respect,\" mostly for other people and for ritual. In Chinese the link is plain between \"ritual is simply respect\" in Chapter 12 and \"the reverence is the same\" in Chapter 5; in English it disappears.",
+  "Several characters mean something different from modern Chinese and are easily misread: 刑 (xíng) in Chapter 2 is \"pattern,\" not \"punishment\"; 严父 (yán fù) in Chapter 9 is \"to revere one’s father,\" not \"a stern father\"; 丑 (chǒu) in Chapter 10 is \"the many,\" not \"ugly\"; 争 (zhèng) in Chapter 15 is \"to remonstrate,\" not \"to quarrel\"; 臣妾 (chén qiè) in Chapter 8 are servants. Each is noted where it occurs.",
+  "The base text is the New Text version of the Classic of Filial Piety on Chinese Wikisource, in eighteen chapters. An \"Old Text\" version in twenty-two chapters, slightly different in wording, also exists and is not included. The transcription was checked character by character against the text in another Wikisource edition, the one with commentary and subcommentary. Apart from common variant characters there are three differences, none of which changes the sense: two extra characters in Chapter 9, \"their\" before \"father and mother\" and \"assist\" in \"assist at the sacrifices,\" and a different particle in Chapter 7, in \"they set virtue and rightness before them.\" All are kept as transcribed. Chapters 3 to 6 continue Confucius’s speech and lacked opening quotation marks; only quotation marks have been added. Where a line has two readings the translations mostly follow the commentary of Emperor Xuanzong of Tang, and the other reading is given in a note.",
+  "The plain Chinese and the English were both translated directly from the classical text by this site and have not been reviewed by a scholar of the book."
+ ],
+ "chapters": [
+  {
+   "title": "Chapter 1 · Opening the theme",
+   "intro": "Confucius is sitting at home with his student Zengzi beside him. He says the ancient kings had one thing above all that kept the world at peace, and that it is filial piety. He marks out where it begins, with care for the body one’s parents gave, and where it ends, with a life that brings them honor. The whole book is outlined here.",
+   "verses": [
+    {
+     "h": "1b5cd79b",
+     "en": "Zhongni was at home at leisure, and Zengzi was sitting in attendance."
+    },
+    {
+     "h": "7d5965c3",
+     "en": "The Master said: \"The former kings had a supreme virtue and an essential way by which they brought the world into accord; the people were thereby in harmony, and there was no resentment between high and low. Do you know what it was?\""
+    },
+    {
+     "h": "3e6c594a",
+     "en": "Zengzi rose from his mat and said: \"I, Shen, am not quick of mind. How could I know it?\""
+    },
+    {
+     "h": "751f8d6c",
+     "en": "The Master said: \"It is filial piety: the root of virtue, and that from which all teaching grows. Sit down again, and I will tell you."
+    },
+    {
+     "h": "04615aa8",
+     "en": "Our body, limbs, hair and skin are received from our father and mother; not daring to injure them is the beginning of filial piety. To establish oneself and walk in the Way, making one’s name known to later ages and so bringing glory to one’s father and mother, is the end of filial piety."
+    },
+    {
+     "h": "c68b77f7",
+     "en": "Filial piety begins with serving one’s parents, proceeds to serving one’s ruler, and ends with establishing oneself.",
+     "cmp": [
+      {
+       "w": "始于事亲，中于事君，终于立身",
+       "note": "这三步，唐玄宗的注解作：先侍奉父母，再为君主做事，忠和孝都做到了，名声才立得起来。也有古注把它们分配到一生的三个阶段：年轻时侍奉父母，中年做官，年老退休后以立身作结。白话照前一种。",
+       "en": "Emperor Xuanzong of Tang’s commentary reads the three steps as one growing achievement: serving one’s parents, then one’s ruler, and, once loyalty and filial piety are both evident, making one’s name. Another old reading spreads them over a lifetime: youth, middle age in office, and old age. The wording of both translations leaves room for either."
+      }
+     ]
+    },
+    {
+     "h": "18ee02fe",
+     "en": "The Greater Odes say: 'Ever think of your ancestors, and cultivate their virtue.'\"",
+     "cmp": [
+      {
+       "w": "无念尔祖",
+       "note": "字面是「不要想你的祖先」，古注一向把「无」当作没有意思的发语字，「无念」就是「念」，想着。「厥德」的「厥」是「他的 / 他们的」，唐玄宗的注解作祖先的德行，所以是学祖先的样子来修德；白话用括号带出这层意思。",
+       "en": "Taken word for word, 无念 (wú niàn) would be \"do not think of.\" The old commentaries treat 无 as an empty opening particle, so the phrase means \"do think of.\" 厥德 (jué dé) is \"their virtue,\" which Emperor Xuanzong’s commentary takes as the ancestors’ virtue, to be carried on."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 2 · The Son of Heaven",
+   "intro": "Over five chapters Confucius goes down the ranks of society and says what filial piety means for each. First the Son of Heaven, the king over all: loving and revering his own parents, he does not dare to hate or slight anyone, and the whole world takes him as its pattern.",
+   "verses": [
+    {
+     "h": "5b8aac61",
+     "en": "The Master said: \"One who loves his parents does not dare to hate others; one who reveres his parents does not dare to slight others.",
+     "cmp": [
+      {
+       "w": "不敢恶于人",
+       "note": "原文只说「人」。唐玄宗的注解说，是要使人人都不厌恶、怠慢自己的父母；通行的讲法由此把「人」理解成「别人的父母」，白话补在括号里。也可以照字面读成「不敢厌恶任何人」，英文就是照字面译的。",
+       "en": "The text says only 人 (rén, \"people, others\"). Emperor Xuanzong’s commentary connects the line with everyone’s treatment of their own parents, and it is commonly read as \"other people’s parents\"; the plain Chinese adds that in parentheses. The English keeps the bare \"others.\""
+      }
+     ]
+    },
+    {
+     "h": "c5dfbcf2",
+     "en": "When his love and reverence are carried to the full in serving his parents, the teaching of his virtue reaches the common people and becomes a pattern to all within the four seas. Such, in outline, is the filial piety of the Son of Heaven.",
+     "cmp": [
+      {
+       "w": "刑于四海",
+       "note": "「刑」在这里不是刑罚，是「法则、榜样」的意思（同「型」）。",
+       "en": "刑 (xíng) here is not \"punishment\" but \"model, pattern\" (the same word as 型)."
+      }
+     ]
+    },
+    {
+     "h": "8e591419",
+     "en": "The Punishments of Fu say: 'When the One Man has goodness, the millions of the people rely on it.'\"",
+     "cmp": [
+      {
+       "w": "甫刑",
+       "note": "就是《尚书》里的《吕刑》篇，两个名字指同一篇。「一人」指天子，「庆」照古注是「善」。",
+       "en": "This is the chapter of the Book of Documents now usually called 吕刑 (Lǚ xíng), \"The Punishments of Lü.\" \"The One Man\" (一人, yī rén) is the king; 庆 (qìng) is glossed as \"goodness.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 3 · The feudal lords",
+   "intro": "Second, the feudal lords, who rule the states granted by the king. High in rank and rich, their filial piety lies in not being arrogant and not overspending, so that the state handed down by their ancestors is kept and its people live in harmony.",
+   "verses": [
+    {
+     "h": "bfdc7dd0",
+     "en": "\"When one is above others and not arrogant, one is high without being in danger; when one is restrained in spending and careful of the rules, one is full without spilling over."
+    },
+    {
+     "h": "37f3c812",
+     "en": "To be high without danger is the way to keep rank for long; to be full without spilling over is the way to keep wealth for long."
+    },
+    {
+     "h": "b3485678",
+     "en": "Only when wealth and rank do not leave his person can he preserve his altars of soil and grain and keep his people in harmony. Such, in outline, is the filial piety of the feudal lords."
+    },
+    {
+     "h": "5fe88f1e",
+     "en": "The Odes say: 'Trembling and cautious, as if at the edge of a deep abyss, as if treading on thin ice.'\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 4 · The ministers and great officers",
+   "intro": "Third, the ministers and great officers who serve a lord or the king. Their filial piety lies in keeping their dress, their words and their conduct within the rules, so that nothing goes wrong and they can keep up the temple of their ancestors.",
+   "verses": [
+    {
+     "h": "c9382dac",
+     "en": "\"He does not dare to wear clothes that are not the proper clothes of the former kings, nor to speak words that are not the proper words of the former kings, nor to do deeds that are not the virtuous deeds of the former kings."
+    },
+    {
+     "h": "57f43314",
+     "en": "Therefore he says nothing against the rules and does nothing against the Way. His mouth has no words to pick over, and his person has no actions to pick over.",
+     "cmp": [
+      {
+       "w": "口无择言，身无择行",
+       "note": "照唐玄宗的注解：言行都合法度，所以没有什么好挑拣的。清代有学者认为「择」是另一个字「殬」的借用，意思是「败坏」，这两句就是「口里没有坏话，身上没有恶行」。两种读法大意相近。",
+       "en": "This follows Emperor Xuanzong’s commentary: everything he says and does is already proper, so there is nothing to pick out. Some Qing scholars took 择 (zé, \"choose\") as a loan for a word meaning \"spoiled, bad\": \"no bad words in his mouth, no bad actions in his person.\" The overall sense is much the same."
+      }
+     ]
+    },
+    {
+     "h": "566b686e",
+     "en": "His words may fill the world without a fault of speech; his actions may fill the world without resentment or hatred. When these three are complete, he can keep his ancestral temple. Such, in outline, is the filial piety of the ministers and great officers."
+    },
+    {
+     "h": "d855b4ad",
+     "en": "The Odes say: 'Never slack from dawn to night, in the service of the One Man.'\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 5 · The officers",
+   "intro": "Fourth, the officers, the lowest rank of the nobility, who held minor posts. What a mother receives is above all love, what a ruler receives is above all respect, and a father receives both. Carried from home into office, filial piety becomes loyalty, and respect becomes obedience.",
+   "verses": [
+    {
+     "h": "7314c325",
+     "en": "\"He takes the way he serves his father to serve his mother, and the love is the same; he takes the way he serves his father to serve his ruler, and the reverence is the same.",
+     "cmp": [
+      {
+       "w": "资于事父",
+       "note": "「资」照古注是「取」：从侍奉父亲这件事上取来（那份心意），用到母亲和君主身上。",
+       "en": "资 (zī) is glossed as \"take\": one takes from the serving of one’s father the attitude with which one serves mother and ruler."
+      }
+     ]
+    },
+    {
+     "h": "03e3c7bf",
+     "en": "So the mother receives his love and the ruler receives his reverence; the one who receives both is the father."
+    },
+    {
+     "h": "d1b81bfc",
+     "en": "Therefore to serve the ruler with filial piety is loyalty, and to serve one’s seniors with reverence is obedience."
+    },
+    {
+     "h": "217c7c2c",
+     "en": "When he does not fail in loyalty and obedience in serving those above him, he can preserve his salary and position and keep up his sacrifices. Such, in outline, is the filial piety of the officers."
+    },
+    {
+     "h": "91df1d5d",
+     "en": "The Odes say: 'Rise early and go to sleep late; do not disgrace those who gave you birth.'\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 6 · The common people",
+   "intro": "Fifth, the common people: they farm with the seasons, live carefully and thriftily, and support their parents. Having gone through all five, Confucius concludes that from the Son of Heaven down to the common people there is no one for whom filial piety is out of reach.",
+   "verses": [
+    {
+     "h": "9913a7fe",
+     "en": "\"They use the way of heaven, distinguish the benefits of the land, are careful in their conduct and sparing in their spending, so as to support their fathers and mothers: this is the filial piety of the common people."
+    },
+    {
+     "h": "dd880ad6",
+     "en": "Therefore, from the Son of Heaven down to the common people, filial piety has no end and no beginning; and that anyone should worry about falling short of it has never been the case.\"",
+     "cmp": [
+      {
+       "w": "孝无终始而患不及者，未之有也",
+       "note": "历来有两种读法。唐玄宗的注解读作：无论尊卑，孝是一样的，说「怕自己做不到」，没有这种道理，白话照这一种。更早的注家（郑玄等人，唐代的注疏里提到）把「患」读成「祸患」：行孝有头没尾，祸患却不落到身上，从来没有过这种事。前一种是勉励，后一种是警告。",
+       "en": "This line has two old readings. Emperor Xuanzong’s commentary takes it as encouragement: high or low, filial piety is the same for all, and there is no such thing as being unable to reach it. Earlier commentators, Zheng Xuan of the Han among them, take 患 (huàn) as \"calamity\" and make it a warning: that someone should fail to carry filial piety through from beginning to end and calamity not reach him has never happened. Both versions here follow the first."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 7 · Heaven, earth and humankind",
+   "intro": "The \"three powers\" of the traditional title are heaven, earth and humankind. Zengzi marvels at how great filial piety is. Confucius says it is as constant as heaven and as right as earth, the natural conduct of people, so teaching by it succeeds without severity. He then describes how the former kings led by example and the people followed.",
+   "verses": [
+    {
+     "h": "7ba83aaf",
+     "en": "Zengzi said: \"How very great filial piety is!\""
+    },
+    {
+     "h": "c45fa97e",
+     "en": "The Master said: \"Filial piety is the constancy of heaven, the rightness of earth, and the conduct of the people.",
+     "cmp": [
+      {
+       "w": "天之经也，地之义也，民之行也",
+       "note": "成语「天经地义」就从这类话来。《左传》昭公二十五年有几乎一样的句子，但说的是「礼」：「夫礼，天之经也，地之义也，民之行也。」两处谁先谁后，学者看法不一。",
+       "en": "The everyday Chinese idiom 天经地义 (tiān jīng dì yì, \"right and proper beyond question\") goes back to lines like this. The Zuo Commentary (Duke Zhao, year 25) has nearly the same sentence about ritual, 礼 (lǐ), instead of filial piety. Scholars differ on which came first."
+      }
+     ]
+    },
+    {
+     "h": "191ee283",
+     "en": "It is the constancy of heaven and earth, and the people take it as their rule. Taking the brightness of heaven as the rule and following the benefits of the earth, one brings the world into accord. Therefore the teaching succeeds without being stern, and the government brings order without being severe."
+    },
+    {
+     "h": "67becdf4",
+     "en": "The former kings saw that teaching could transform the people. Therefore they led the way with broad love, and none of the people abandoned their parents;",
+     "cmp": [
+      {
+       "w": "先王见教之，可以化民也",
+       "note": "维基文库的录文在「之」后面断开；通行的《十三经注疏》本连读「先王见教之可以化民也」，意思是「先王看到教化可以改变百姓」。两种断法大意一样。",
+       "en": "The Wikisource transcription puts a comma after 之 (zhī). The standard edition with commentaries reads the line straight through: \"The former kings saw that teaching can transform the people.\" The sense hardly changes."
+      }
+     ]
+    },
+    {
+     "h": "1e367756",
+     "en": "they set virtue and rightness before them, and the people rose to act on them; they led the way with respect and yielding, and the people did not contend;"
+    },
+    {
+     "h": "532de794",
+     "en": "they guided them with ritual and music, and the people were in harmony; they showed them what they liked and disliked, and the people knew what was forbidden."
+    },
+    {
+     "h": "c5a170b7",
+     "en": "The Odes say: 'Majestic are you, Grand Master Yin; the people all look to you.'\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 8 · Governing by filial piety",
+   "intro": "Confucius describes how the enlightened kings governed by filial piety: the king did not neglect the envoys of small states, the lords did not mistreat widowers and widows, and the heads of great houses did not wrong their servants. Winning everyone’s glad hearts, they had the help of all in serving their parents and ancestors, and the world was at peace.",
+   "verses": [
+    {
+     "h": "395a16f7",
+     "en": "The Master said: \"In former times, when the enlightened kings governed the world by filial piety, they did not dare to neglect the ministers of small states, how much less the dukes, marquises, earls, viscounts and barons! So they won the glad hearts of the ten thousand states in serving their former kings."
+    },
+    {
+     "h": "1120f45a",
+     "en": "Those who governed a state did not dare to insult widowers and widows, how much less officers and people! So they won the glad hearts of the hundred clans in serving their former lords."
+    },
+    {
+     "h": "12638dcd",
+     "en": "Those who governed a household did not dare to fail their menservants and maidservants, how much less their wives and children! So they won the glad hearts of their people in serving their parents.",
+     "cmp": [
+      {
+       "w": "臣妾",
+       "note": "「臣」「妾」在这里指家里的男仆、女仆，不是大臣和小老婆。「妻子」是妻子和儿女两种人。",
+       "en": "臣妾 (chén qiè) here means menservants and maidservants, not \"ministers and concubines.\" 妻子 (qī zǐ) is two words, \"wife\" and \"children,\" not the modern word for \"wife.\""
+      }
+     ]
+    },
+    {
+     "h": "90946f5a",
+     "en": "This being so, while they lived their parents were at ease, and when sacrifice was offered their spirits enjoyed it. Thus the world was at peace; calamities did not arise, and disorder did not break out."
+    },
+    {
+     "h": "24b72474",
+     "en": "Such was the way the enlightened kings governed the world by filial piety. The Odes say: 'Where there is great virtuous conduct, the states of the four quarters follow it.'\"",
+     "cmp": [
+      {
+       "w": "有觉德行",
+       "note": "「觉」在这里照古注是「大」，不是觉悟、觉得。",
+       "en": "觉 (jué) is glossed here as \"great,\" not \"awakened\" or \"aware.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 9 · The government of the sages",
+   "intro": "Zengzi asks whether anything in the virtue of the sages is greater than filial piety. Confucius says no, and points to the Duke of Zhou, who had his forefathers share in the sacrifices to Heaven. Love and respect begin in a child’s feeling for its parents, and the sages teach by following it; to love others but not one’s own parents is to turn things upside down. The chapter ends with how the gentleman’s conduct wins the people.",
+   "verses": [
+    {
+     "h": "f6181c77",
+     "en": "Zengzi said: \"May I ask: in the virtue of the sages, is there nothing greater than filial piety?\""
+    },
+    {
+     "h": "afc030d6",
+     "en": "The Master said: \"Of all that heaven and earth have given nature to, humankind is the noblest. Of human conduct nothing is greater than filial piety; in filial piety nothing is greater than revering one’s father; in revering one’s father nothing is greater than making him the counterpart of Heaven; and the Duke of Zhou was the man who did this.",
+     "cmp": [
+      {
+       "w": "严父",
+       "note": "今天说「严父」是严厉的父亲；这里「严」是动词，「尊敬」，「严父」就是尊敬父亲。",
+       "en": "In modern Chinese 严父 (yán fù) means \"a stern father.\" Here 严 is a verb, \"to revere\": \"to revere one’s father.\""
+      }
+     ]
+    },
+    {
+     "h": "8675e96b",
+     "en": "In former times the Duke of Zhou, at the suburban sacrifice, made Lord Millet the counterpart of Heaven, and in the Hall of Light he sacrificed to King Wen as the counterpart of the Lord on High. So all within the four seas came, each according to his office, to assist at the sacrifices. How, then, could anything in the virtue of the sages be greater than filial piety?",
+     "cmp": [
+      {
+       "w": "上帝",
+       "note": "这是古代中国人对天上最高主宰的称呼，和后来基督教中文译名借用的「上帝」不是一回事。",
+       "en": "上帝 (Shàngdì), \"the Lord on High,\" is the ancient Chinese name for the highest power in heaven. Chinese Christians later borrowed the same word for God; the two should not be confused."
+      },
+      {
+       "w": "来助祭",
+       "note": "通行的《十三经注疏》本没有「助」字，作「来祭」；唐玄宗的注解也解释成「来助祭」，意思一样。",
+       "en": "The standard edition with commentaries has only 来祭 (lái jì, \"come to sacrifice\"), without 助 (zhù, \"assist\"); Emperor Xuanzong’s commentary explains it as coming to assist, so the sense is the same."
+      }
+     ]
+    },
+    {
+     "h": "c2a0fa99",
+     "en": "So affection is born at the parents’ knees, and as the child supports its father and mother it reveres them more each day. The sages followed this reverence to teach respect, and followed this affection to teach love.",
+     "cmp": [
+      {
+       "w": "以养其父母日严",
+       "note": "维基文库的这份录文比通行的《十三经注疏》本多一个「其」字（通行本作「以养父母日严」），意思没有差别，本站照录文。",
+       "en": "The Wikisource transcription has one more character here, 其 (qí, \"their\"), than the standard edition with commentaries. The meaning is the same; the transcription is kept as it stands."
+      }
+     ]
+    },
+    {
+     "h": "b0e415bc",
+     "en": "The teaching of the sages succeeded without being stern, and their government brought order without being severe, because what they followed was the root."
+    },
+    {
+     "h": "43e277cc",
+     "en": "The way between father and child is of heavenly nature, and it holds the rightness between ruler and minister. Father and mother give one life: no continuing is greater than this. As ruler and as parent he watches over one: no generosity is weightier than this.",
+     "cmp": [
+      {
+       "w": "君亲临之",
+       "note": "照唐玄宗的注解，这一句说的是父亲：他对儿女既像君主，又是亲人。",
+       "en": "Following Emperor Xuanzong’s commentary, this refers to the father, who stands over his children both as a ruler and as their own kin."
+      }
+     ]
+    },
+    {
+     "h": "0599d237",
+     "en": "Therefore not to love one’s own parents but to love others is called perverting virtue; not to revere one’s own parents but to revere others is called perverting ritual."
+    },
+    {
+     "h": "c8efab28",
+     "en": "When what should be in accord is turned upside down, the people have nothing to take as their rule. Such a one does not stand in goodness but wholly in evil virtue; even if he gains his ends, the gentleman does not esteem it.",
+     "cmp": [
+      {
+       "w": "以顺则逆",
+       "note": "这一句很简略，历来断句和讲法不一。白话照唐玄宗的注解：本来应当用顺人心的办法去教化，现在自己倒着做，百姓就没有榜样了。",
+       "en": "This line is terse, and has been divided and explained in different ways. Both versions follow Emperor Xuanzong’s commentary: teaching should go with people’s hearts, but the ruler himself goes against them, so the people are left without a model."
+      }
+     ]
+    },
+    {
+     "h": "07d26038",
+     "en": "The gentleman is not like this. In speaking he considers whether it is worth saying; in acting he considers whether it will give joy. His virtue and rightness can be honored, his undertakings can be taken as a model, his bearing can be looked up to, his advancing and withdrawing can serve as a measure. In this way he watches over his people;"
+    },
+    {
+     "h": "456a8536",
+     "en": "and so his people hold him in awe and love him, take him as their rule and imitate him. Thus he can complete the teaching of his virtue and carry out his government and orders. The Odes say: 'The good man, the gentleman, his bearing has no fault.'\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 10 · The conduct of a filial child",
+   "intro": "Confucius lists five duties toward parents, in daily life, support, illness, mourning and sacrifice, and the feeling each calls for. He then names three things that destroy a person: arrogance, rebellion and fighting. Unless these are given up, even feeding one’s parents meat every day is not filial.",
+   "verses": [
+    {
+     "h": "69f1e39d",
+     "en": "The Master said: \"In serving his parents, the filial child in daily life gives them the utmost reverence; in supporting them, the utmost joy; when they are ill, the utmost concern; in mourning them, the utmost grief; in sacrificing to them, the utmost solemnity. When these five are complete, he is able to serve his parents.",
+     "cmp": [
+      {
+       "w": "养则致其乐",
+       "note": "「乐」可以读成让父母高兴，也可以读成儿女自己和颜悦色。白话写「高高兴兴」，两层都容得下。",
+       "en": "乐 (lè, \"joy\") can be the joy given to the parents or the glad manner of the child. Both versions leave it open."
+      }
+     ]
+    },
+    {
+     "h": "f2691bc6",
+     "en": "One who serves his parents is not arrogant when in a high position, not disorderly when in a low one, and not contentious when among his peers.",
+     "cmp": [
+      {
+       "w": "在丑不争",
+       "note": "「丑」不是丑陋，古注作「众」，指地位差不多的一群人。",
+       "en": "丑 (chǒu) is not \"ugly\" here; the old commentaries gloss it as \"the many,\" a crowd of equals."
+      }
+     ]
+    },
+    {
+     "h": "f2b96b43",
+     "en": "Arrogance in a high position leads to ruin; disorder in a low one leads to punishment; contention among peers leads to weapons."
+    },
+    {
+     "h": "5d325a45",
+     "en": "If these three are not put away, then even if one supports one’s parents daily with the three kinds of meat, one is still unfilial.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 11 · The five punishments",
+   "intro": "Confucius says that of the three thousand offenses that call for punishment, none is greater than being unfilial. Three kinds of people bring great disorder: those who coerce their ruler, those who denounce the sages, and those who reject filial piety.",
+   "verses": [
+    {
+     "h": "43a8ac5b",
+     "en": "The Master said: \"There are three thousand offenses under the five punishments, and none of them is greater than being unfilial.",
+     "cmp": [
+      {
+       "w": "五刑",
+       "note": "照唐玄宗的注解，五刑是墨（在脸上刺字）、劓（割鼻子）、剕（断脚）、宫（毁坏生殖能力）、大辟（处死）。三千条的数目见《尚书·吕刑》。",
+       "en": "Emperor Xuanzong’s commentary lists them: 墨 (mò), tattooing the face; 劓 (yì), cutting off the nose; 剕 (fèi), cutting off the feet; 宫 (gōng), castration or confinement; and 大辟 (dà pì), death. The figure of three thousand is also found in the Book of Documents."
+      }
+     ]
+    },
+    {
+     "h": "bbdc8193",
+     "en": "One who coerces his ruler denies authority; one who denounces the sages denies the law; one who denounces filial piety denies his parents. This is the way to great disorder.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 12 · Enlarging on the essential way",
+   "intro": "Chapter 1 called filial piety the \"essential way\"; this chapter explains why. Filial piety teaches love, respect for elder brothers teaches courtesy, music changes customs, and ritual settles the state. Ritual comes down to respect: by respecting one person you gladden thousands.",
+   "verses": [
+    {
+     "h": "3d72192d",
+     "en": "The Master said: \"For teaching the people to love one another, nothing is better than filial piety; for teaching the people courtesy and compliance, nothing is better than respect for elder brothers;"
+    },
+    {
+     "h": "557fc4e7",
+     "en": "for changing manners and altering customs, nothing is better than music; for giving security to those above and order to the people, nothing is better than ritual."
+    },
+    {
+     "h": "c27a1a8b",
+     "en": "Ritual is simply respect. So respect a man’s father, and the sons are pleased; respect his elder brother, and the younger brothers are pleased; respect his ruler, and the ministers are pleased. Respect one person, and tens of millions are pleased."
+    },
+    {
+     "h": "e0c8907b",
+     "en": "Those respected are few, and those pleased are many. This is what is called the essential way.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 13 · Enlarging on the supreme virtue",
+   "intro": "Chapter 1 also called filial piety the \"supreme virtue\"; this chapter explains why. The gentleman in authority need not go from house to house to teach it. Through his teaching all the fathers, elder brothers and rulers of the world come to be respected.",
+   "verses": [
+    {
+     "h": "7f7ce258",
+     "en": "The Master said: \"The gentleman’s teaching of filial piety does not mean going to every house and seeing people every day."
+    },
+    {
+     "h": "0a0f2821",
+     "en": "Teaching filial piety is the way to show respect to all the fathers in the world; teaching respect for elder brothers is the way to show respect to all the elder brothers in the world; teaching the duty of a minister is the way to show respect to all the rulers in the world."
+    },
+    {
+     "h": "143073cf",
+     "en": "The Odes say: 'The gentleman, happy and easy of manner, is father and mother to the people.' Without the supreme virtue, who could bring the people into accord on so great a scale?\"",
+     "cmp": [
+      {
+       "w": "恺悌君子",
+       "note": "这里的「恺悌」是一个词，意思是和乐、平易近人；「悌」在这个词里不是「敬重兄长」。",
+       "en": "恺悌 (kǎi tì) is a single word, \"happy and easy of manner.\" The 悌 in it does not mean \"respect for elder brothers\" as it does in the sentence before."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 14 · Enlarging on making one’s name",
+   "intro": "Chapter 1 said filial piety is completed in a name known to later ages; this chapter says where that name comes from. What a person does at home, serving parents, respecting elder brothers, managing the household, becomes loyalty, obedience and good government outside.",
+   "verses": [
+    {
+     "h": "21145eb6",
+     "en": "The Master said: \"The gentleman serves his parents with filial piety, and so loyalty can be transferred to his ruler; he serves his elder brothers with respect, and so obedience can be transferred to his seniors; he manages his household well, and so good order can be transferred to his office."
+    },
+    {
+     "h": "b1e3dc9e",
+     "en": "Therefore, when conduct is perfected within, one’s name is established in later ages.\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 15 · Remonstrance",
+   "intro": "Zengzi asks whether a child who simply obeys the father’s orders can be called filial. \"What words are these!\" Confucius says, twice. A ruler needs ministers who will speak up, and a father needs a child who will speak up. When something is not right one must object; merely obeying is not filial piety.",
+   "verses": [
+    {
+     "h": "e2a3c4a6",
+     "en": "Zengzi said: \"As to affectionate love, respect, giving one’s parents peace, and making one’s name, I have received your instruction. May I ask: if a son follows his father’s orders, can that be called filial piety?\""
+    },
+    {
+     "h": "966cc7e9",
+     "en": "The Master said: \"What words are these! What words are these!"
+    },
+    {
+     "h": "df6db16a",
+     "en": "In former times, if the Son of Heaven had seven ministers who would remonstrate, then even if he was without the Way he did not lose the world; if a feudal lord had five ministers who would remonstrate, then even if he was without the Way he did not lose his state; if a great officer had three retainers who would remonstrate, then even if he was without the Way he did not lose his house.",
+     "cmp": [
+      {
+       "w": "争臣",
+       "note": "「争」在这里读作「诤」（zhèng），是直言劝阻，不是争吵、争夺；后面的「争友」「争子」「争于父」也一样。",
+       "en": "争 here is read zhèng (the same as 诤), \"to remonstrate, to object openly,\" not zhēng, \"to fight over.\" The same goes for the remonstrating friend, the remonstrating son and the rest of the chapter."
+      }
+     ]
+    },
+    {
+     "h": "439afde7",
+     "en": "If an officer has a friend who will remonstrate, he does not part from his good name; if a father has a son who will remonstrate, he does not sink into what is not right."
+    },
+    {
+     "h": "8c32f4a6",
+     "en": "Therefore, when something is not right, a son may not fail to remonstrate with his father, and a minister may not fail to remonstrate with his ruler."
+    },
+    {
+     "h": "2ea65583",
+     "en": "So when something is not right, remonstrate. How could simply following a father’s orders be counted as filial piety?\""
+    }
+   ]
+  },
+  {
+   "title": "Chapter 16 · Response from the spirits",
+   "intro": "Confucius says that filial piety carried to its height is answered even by the spirits of heaven and earth: kings who were filial to their parents served heaven and earth with clear understanding, and where reverence was shown in the ancestral temple the ancestors’ spirits made themselves known. The chapter reflects how people of the time saw heaven, earth and the spirits.",
+   "verses": [
+    {
+     "h": "bc76c0e4",
+     "en": "The Master said: \"In former times the enlightened kings served their fathers with filial piety, and so served heaven with clear understanding; they served their mothers with filial piety, and so served earth with discernment; old and young were in due order, and so high and low were well governed. When heaven and earth are clearly understood and discerned, the spirits show themselves."
+    },
+    {
+     "h": "2f5258fc",
+     "en": "So even the Son of Heaven must have someone to honor, which is to say that he has fathers; he must have someone to put first, which is to say that he has elder brothers.",
+     "cmp": [
+      {
+       "w": "言有父也",
+       "note": "天子的父亲通常已经去世（他才会即位），所以唐玄宗的注解说「父」指伯父、叔父，「兄」指同族的各位兄长。",
+       "en": "A king normally comes to the throne after his father’s death, so Emperor Xuanzong’s commentary takes 父 (fù, \"father\") as his uncles and 兄 (xiōng, \"elder brother\") as the elder men of his own generation in the clan."
+      }
+     ]
+    },
+    {
+     "h": "a5cff4b7",
+     "en": "In the ancestral temple he shows the utmost reverence, not forgetting his parents; he cultivates himself and is careful in his conduct, fearing to disgrace his forebears. In the ancestral temple he shows the utmost reverence, and the spirits of the dead make themselves known.",
+     "cmp": [
+      {
+       "w": "鬼神著矣",
+       "note": "前面的「神明」，古注说是天地的神；这里的「鬼神」是祖先的灵魂，不是今天说的妖魔鬼怪。",
+       "en": "The old commentaries take 神明 (shénmíng) in the first paragraph as the spirits of heaven and earth, and 鬼神 (guǐshén) here as the spirits of the ancestors. Neither has anything to do with ghosts and demons in the modern sense."
+      }
+     ]
+    },
+    {
+     "h": "b2a8e0a5",
+     "en": "When filial piety and brotherly respect are carried to the utmost, they reach the spirits and shine over the four seas, and there is nowhere they do not reach."
+    },
+    {
+     "h": "3c427d82",
+     "en": "The Odes say: 'From the west, from the east, from the south, from the north, there were none who did not submit.'\"",
+     "cmp": [
+      {
+       "w": "无思不服",
+       "note": "「思」在这里是没有意思的语助字，不是「思想」。",
+       "en": "思 (sī) here is an empty particle, not \"to think.\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 17 · Serving the ruler",
+   "intro": "Confucius describes how the gentleman serves his ruler: loyal at court, and, when he withdraws, thinking how to mend faults; helping along what is good in the ruler and correcting what is bad. In this way ruler and minister grow close.",
+   "verses": [
+    {
+     "h": "4f958137",
+     "en": "The Master said: \"In serving his superior, the gentleman, when he goes in to court, thinks how to give his full loyalty; when he withdraws, he thinks how to mend faults. He follows and carries out what is good in his ruler, and corrects and checks what is bad. So those above and those below can be close to one another.",
+     "cmp": [
+      {
+       "w": "退思补过",
+       "note": "补谁的过失，有两说。唐玄宗的注解作补救君主的过失；更早的韦昭作「回到自己家里，反省、弥补自己的过失」。原文没说是谁的，白话也没写死。",
+       "en": "Whose faults? Emperor Xuanzong’s commentary says the ruler’s; the earlier commentator Wei Zhao says one’s own, to be thought over after going home. The text does not say, and neither translation decides."
+      }
+     ]
+    },
+    {
+     "h": "6c8c85c1",
+     "en": "The Odes say: 'In my heart I love him, and far off is not called far! I keep him deep within my heart; what day could I forget him?'\"",
+     "cmp": [
+      {
+       "w": "遐不谓矣",
+       "note": "白话和英文照唐玄宗的注解：「遐」是远，虽然远也不说远。《诗经》的注家多把「遐不」读成「何不」，这一句就是「为什么不告诉他呢」，是一首情诗的口气。",
+       "en": "Both versions follow Emperor Xuanzong’s commentary, which takes 遐 (xiá) as \"far\": though far, it is not called far. Commentators on the Book of Odes itself usually read 遐不 as \"why not,\" which gives \"why do I not tell him?\", the voice of a love song."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chapter 18 · Mourning one’s parents",
+   "intro": "The last chapter is about the death of one’s parents. Grief should be real, but after three days one must eat, and mourning does not go beyond three years: the dead must not harm the living. Then come burial, the ancestral temple and the seasonal sacrifices. Only with these is a child’s service to parents complete.",
+   "verses": [
+    {
+     "h": "cf786a02",
+     "en": "The Master said: \"When a filial child has lost a parent, he weeps without drawn-out wailing, performs the rites without attention to his appearance, and speaks without ornament; he is uneasy in fine clothes, hears music without pleasure, and eats good food without relish. Such is the feeling of grief and sorrow.",
+     "cmp": [
+      {
+       "w": "哭不偯",
+       "note": "「偯」（yǐ）是哭声拖长、有高低曲折。真正哀痛的人哭到气尽才停，没有心思拖腔。",
+       "en": "偯 (yǐ) is a drawn-out, modulated wail. In real grief a person weeps until the breath gives out and has no thought for the tune."
+      }
+     ]
+    },
+    {
+     "h": "483a674b",
+     "en": "After three days he eats: this teaches the people not to let the dead harm the living, and that wasting away with grief must not destroy life. This is the rule of the sages.",
+     "cmp": [
+      {
+       "w": "毁不灭性",
+       "note": "「毁」指守丧时因为哀伤、少吃而身体憔悴；「性」在这里是「生命」，不是性格。",
+       "en": "毁 (huǐ) is the wasting of the body through grief and fasting. 性 (xìng) here means \"life,\" not \"nature\" or \"character.\""
+      }
+     ]
+    },
+    {
+     "h": "35426dc5",
+     "en": "Mourning does not go beyond three years, to show the people that it has an end."
+    },
+    {
+     "h": "fdde60a6",
+     "en": "He prepares the inner and outer coffins, the grave clothes and the shroud, and lays the body in; he sets out the square and round sacrificial vessels, and grieves over them;"
+    },
+    {
+     "h": "17e9e8ba",
+     "en": "beating the breast and stamping the feet, weeping and crying, he sees them off in sorrow; he divines for the grave and its ground, and lays them there to rest;"
+    },
+    {
+     "h": "6ec805bd",
+     "en": "he makes an ancestral temple for them, where they receive offerings as spirits; in spring and autumn he sacrifices, and at each season he remembers them."
+    },
+    {
+     "h": "98cd22d2",
+     "en": "To serve them in life with love and reverence, and to serve them in death with grief and sorrow: with this the root of human life is fulfilled, the rightness of death and life is complete, and the filial child’s service to his parents is finished.\""
+    }
+   ]
+  }
+ ]
+}
