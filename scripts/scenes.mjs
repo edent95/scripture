@@ -1578,6 +1578,39 @@ function zhongyong(P, A) {
   return { frame: { seeds: false }, body: water + ripples + kite + plumb + `<g>${beam}${swing}</g>` + pivot };
 }
 
+/** 孝经:一座飞檐的宗庙立在五级台阶上(五等人:天子、诸侯、卿大夫、士、庶人,各有各的孝,台阶从下往上依次亮起);
+ *  焦点是堂前小几上的一碗热饭,金色的热气一缕缕往上升 —— 活着时奉养、去世后祭祀,都是这一碗。不画人 */
+function xiaojing(P, A) {
+  const floor = GY - 30;
+  const eave = FY - RADII[2];
+  const earthLines = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 22)} ${f(GY + 12 + i * 11)}H${f(150 - i * 22)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  const steps = range(5)
+    .map((i) => {
+      const w = 112 - i * 8, y = GY - (i + 1) * 6;
+      const lit = A ? `<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2;1" dur="7.5s" begin="${f(i * 1.5)}s" repeatCount="indefinite"/>` : '';
+      return `<path d="M${-w} ${f(y + 6)}V${f(y)}H${w}V${f(y + 6)}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/><path d="M${-w} ${f(y)}H${w}" stroke="${P.foil}" stroke-width="0.9" opacity="${A ? 0 : 0.55}">${lit}</path>`;
+    })
+    .join('');
+  const pillars = [-68, -42, 42, 68]
+    .map((x) => `<path d="M${x - 2.6} ${f(floor)}V${f(eave)}H${x + 2.6}V${f(floor)}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/><path d="M${x - 5} ${f(floor)}H${x + 5}" stroke="${P.ink}" stroke-width="1.1"/>`)
+    .join('');
+  const beam = `<path d="M-76 ${f(eave)}H76M-76 ${f(eave + 6)}H76" stroke="${P.ink}" stroke-width="0.6"/>${range(13)
+    .map((i) => `<path d="M${-72 + i * 12} ${f(eave)}V${f(eave + 6)}" stroke="${P.faint}" stroke-width="0.4"/>`)
+    .join('')}`;
+  const ridge = eave - 40;
+  const roof = `<path d="M-46 ${f(ridge)}H46C56 ${f(ridge + 22)} 78 ${f(eave - 8)} 106 ${f(eave - 12)}L98 ${f(eave)}H-98L-106 ${f(eave - 12)}C-78 ${f(eave - 8)} -56 ${f(ridge + 22)} -46 ${f(ridge)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><path d="M-52 ${f(ridge - 5)}Q-48 ${f(ridge)} -44 ${f(ridge)}H44Q48 ${f(ridge)} 52 ${f(ridge - 5)}" stroke="${P.foil}" stroke-width="0.9"/>${range(11)
+    .map((i) => { const k = (i - 5) / 5; return `<path d="M${f(k * 40)} ${f(ridge + 2)}Q${f(k * 48)} ${f(ridge + 24)} ${f(k * 84)} ${f(eave - 2)}" stroke="${P.faint}" stroke-width="0.4"/>`; })
+    .join('')}`;
+  const table = `<path d="M-27 ${f(FY + 24)}H27M-21 ${f(FY + 24)}V${f(floor)}M21 ${f(FY + 24)}V${f(floor)}M-21 ${f(FY + 33)}H21" stroke="${P.ink}" stroke-width="0.8"/>`;
+  const bowl = `<path d="M-15 ${f(FY + 6)}C-14 ${f(FY + 16)} -8 ${f(FY + 20)} -6 ${f(FY + 20)}V${f(FY + 24)}H6V${f(FY + 20)}C8 ${f(FY + 20)} 14 ${f(FY + 16)} 15 ${f(FY + 6)}Z" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><path d="M-13 ${f(FY + 6)}Q0 ${f(FY - 6)} 13 ${f(FY + 6)}" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.7"/>`;
+  const steam = [-6, 0, 6]
+    .map((x, i) => `<path d="M${x} ${f(FY - 4)}q-3.5 -5 0 -10t0 -10" stroke="${P.foil}" stroke-width="0.7" opacity="${A ? 0 : 0.8}">${A ? `<animate attributeName="opacity" values="0;0.9;0" dur="4.8s" begin="${f(i * 1.6)}s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 2;0 -5" dur="4.8s" begin="${f(i * 1.6)}s" repeatCount="indefinite"/>` : ''}</path>`)
+    .join('');
+  return { frame: { seeds: false, spiral: false }, body: earthLines + steps + pillars + beam + roof + table + bowl + steam };
+}
+
 /** 宝经:三颗切面宝石排成三角(佛、法、僧),轮流亮起;地上一根深埋的城门石柱(因陀罗柱),
  *  四面的风一道道吹过,石柱不动 —— 「看透圣谛的人像城门石柱,四面的风吹不动」。不画人 */
 function ratana(P, A) {
@@ -2428,6 +2461,7 @@ const SUBJECTS = {
   'tao-te-ching': daodejing,
   daxue,
   zhongyong,
+  xiaojing,
   zhuangzi,
   quran,
   genesis,
