@@ -66,6 +66,15 @@ const T = {
     compareTitle: (o) => `英文、中文、${o}差在哪`,
     compareHint: '每段白话下面的「三语对照」，是这一段里具体的差别。',
     cmpLabel: (n) => `三语对照 ${n}`,
+    sync: {
+      open: '连接我的设备', opened: '我的设备已连接', close: '关上',
+      intro: '手机、平板、电脑连在一起，读到哪、读完了哪些书，每台都一样。不用注册。',
+      start: '从这台开始', have: '别的设备已经有连接码？', join: '连接', bad: '这个码不对，应该是 20 个字母和数字。',
+      invite: '要把这台设备连上吗？两边读过的进度会合在一起，不会丢。', accept: '连上',
+      ok: '已连接，进度同步好了', wait: '正在同步…', fail: '现在同步不了，进度先记在这台，下次打开再补',
+      qr: '连接用的二维码', how: '用另一台设备的相机扫这个码。如果你是从主屏幕图标打开经书的，就在那里点「连接我的设备」，输入下面的连接码：',
+      note: '拿到这个码的人能看到并改动你的阅读进度，只给自己的设备用。', copy: '复制链接', copied: '复制好了', leave: '这台不再同步',
+    },
     toDark: '换成深色',
     toLight: '换成浅色',
     shelfReading: '在读',
@@ -108,6 +117,15 @@ const T = {
     compareTitle: (o) => `Where English, Chinese and ${o} part ways`,
     compareHint: 'The “Three languages” note under a passage gives the specific differences in that passage.',
     cmpLabel: (n) => `Three languages ${n}`,
+    sync: {
+      open: 'Connect my devices', opened: 'My devices are connected', close: 'Close',
+      intro: 'Link your phone, tablet and computer, and each one knows where you stopped and which books you have finished. No sign-up.',
+      start: 'Start with this device', have: 'Already have a code from another device?', join: 'Connect', bad: 'That code does not look right. It should be 20 letters and digits.',
+      invite: 'Connect this device? What you have read on both sides is combined, and nothing is lost.', accept: 'Connect',
+      ok: 'Connected and up to date', wait: 'Syncing…', fail: 'Cannot sync right now. Your place is saved here and will be sent next time.',
+      qr: 'QR code for connecting', how: 'Scan this with the camera on your other device. If you open the site from a home screen icon, tap “Connect my devices” there and enter this code:',
+      note: 'Anyone with this code can see and change your reading progress, so keep it to your own devices.', copy: 'Copy link', copied: 'Copied', leave: 'Stop syncing this device',
+    },
     toDark: 'Switch to dark theme',
     toLight: 'Switch to light theme',
     shelfReading: 'Reading',
@@ -413,6 +431,7 @@ ${body}
   <p><a href="${MAIN_SITE}/">Eden Tan</a> · <a href="/sitemap.xml">${t.sitemap}</a>${footer ? '' : ` · <a href="${LICENSE_URL}" rel="license">CC BY 4.0</a>`}</p>
 </footer>
 <script src="/app.js" defer></script>
+<script type="module" src="/sync.js"></script>
 </body>
 </html>
 `;
@@ -473,6 +492,35 @@ function shelf(key, label, sub = '') {
 </section>`;
 }
 
+// 连接我的设备：点了才开的面板，三种样子（没连接 / 扫码进来问一声 / 已连接）由 src/sync.js 切换
+function syncDialog(lang) {
+  const s = T[lang].sync;
+  return `<dialog class="sync" id="sync" aria-label="${esc(s.open)}">
+  <form method="dialog" class="sync-bar"><h2>${esc(s.open)}</h2><button class="guide-close" aria-label="${esc(s.close)}"><span aria-hidden="true">×</span></button></form>
+  <div data-sync-off>
+    <p>${esc(s.intro)}</p>
+    <button class="sync-main" type="button" data-sync-start>${esc(s.start)}</button>
+    <form class="sync-join" data-sync-join>
+      <label for="sync-input">${esc(s.have)}</label>
+      <div><input id="sync-input" data-sync-input autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX"><button type="submit">${esc(s.join)}</button></div>
+      <p class="sync-error" data-sync-error role="alert" hidden>${esc(s.bad)}</p>
+    </form>
+  </div>
+  <div data-sync-invite hidden>
+    <p>${esc(s.invite)}</p>
+    <button class="sync-main" type="button" data-sync-accept>${esc(s.accept)}</button>
+  </div>
+  <div data-sync-on hidden>
+    <p class="sync-status" data-sync-status role="status" data-ok="${esc(s.ok)}" data-wait="${esc(s.wait)}" data-fail="${esc(s.fail)}"></p>
+    <div class="sync-qr" data-sync-qr data-label="${esc(s.qr)}"></div>
+    <p>${esc(s.how)}</p>
+    <p class="sync-code" data-sync-code></p>
+    <p class="sync-note">${esc(s.note)}</p>
+    <div class="sync-actions"><button type="button" data-sync-copy data-label="${esc(s.copy)}" data-done="${esc(s.copied)}">${esc(s.copy)}</button><button type="button" data-sync-leave>${esc(s.leave)}</button></div>
+  </div>
+</dialog>`;
+}
+
 function homePage(books, lang) {
   const t = T[lang];
   const shown = lang === 'en' ? books.filter(hasEn) : books;
@@ -491,6 +539,7 @@ function homePage(books, lang) {
   <div class="hero-copy">
     ${intro}
     <a class="resume" data-resume hidden></a>
+    <button class="sync-open" type="button" data-sync-open data-off="${esc(t.sync.open)}" data-on="${esc(t.sync.opened)}" hidden>${esc(t.sync.open)}</button>
   </div>
   ${emblemPicture('lotus', 'hero-emblem hero-scene', { kind: 'scenes' })}
 </section>
@@ -521,7 +570,8 @@ ${groups
 </section>`
       : ''
   }
-${shelf('done', t.shelfDone)}`;
+${shelf('done', t.shelfDone)}
+${syncDialog(lang)}`;
   return layout({
     lang,
     path: homePath(lang),
