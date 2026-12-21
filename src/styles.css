@@ -722,6 +722,15 @@ main { overflow-x: clip; }
 :lang(en) .feed-art[data-layout='3'] .feed-title { font-style: italic; font-weight: 700; }
 .feed-art[data-layout='3'] .feed-seal { display: grid; right: 9cqi; bottom: 9cqi; }
 
+/* 会动的封面:夜空金线的一幕铺满,书名在天上,底下一句话说这本书讲什么 */
+.feed-art.film { background: linear-gradient(var(--night-top), var(--night-mid) 78%, var(--night-low)); }
+.feed-art.film::before { display: none; }
+.feed-art.film canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.5s; }
+.feed-art.film.drawn canvas { opacity: 1; }
+.feed-art.film .feed-copy { background: linear-gradient(to bottom, color-mix(in srgb, var(--night-top) 60%, transparent), transparent 36%, transparent 72%, color-mix(in srgb, var(--night-top) 86%, transparent) 84%); }
+.feed-line { margin-top: auto; font-size: max(11px, 5.4cqi); font-weight: 500; line-height: 1.42; text-wrap: balance; }
+.feed-line span { display: inline-block; }
+
 @media (max-width: 480px) {
   .book-list p { font-size: 0.84rem; }
   .book-list .sa-name { font-size: 0.74rem; }
@@ -787,6 +796,18 @@ main { overflow-x: clip; }
 .banner-sub { margin: 22px 0 0; font-size: 1.06rem; line-height: 1.7; opacity: 0.9; }
 .banner-meta { margin: 22px 0 0; font-size: 0.74rem; text-transform: uppercase; opacity: 0.7; }
 .banner-meta::before { content: ''; display: block; width: 44px; height: 1px; margin-bottom: 14px; background: var(--cover-foil); }
+/* 横幅里的同一幕:画布靠右,左边化进底色;手机上在字的下面,上边化开 */
+.book-banner.film { background: linear-gradient(100deg, var(--night-top), var(--cover-bg) 55%); }
+.book-banner.film::before { display: none; }
+.book-banner.film canvas { position: absolute; z-index: 0; top: 0; right: 0; width: 64%; height: 100%; opacity: 0; transition: opacity 0.6s; -webkit-mask: linear-gradient(to right, transparent, #000 38%); mask: linear-gradient(to right, transparent, #000 38%); }
+.book-banner.film.drawn canvas { opacity: 1; }
+@container (max-width: 700px) {
+  .book-banner.film canvas { top: auto; bottom: 0; width: 100%; height: 84cqi; -webkit-mask: linear-gradient(to bottom, transparent, #000 34%); mask: linear-gradient(to bottom, transparent, #000 34%); }
+  .book-banner.film .banner-copy { padding-bottom: 74cqi; }
+  .book-banner.film.compact canvas { height: 100%; -webkit-mask: none; mask: none; }
+  .book-banner.film.compact.drawn canvas { opacity: 0.32; }
+  .book-banner.film.compact .banner-copy { padding-bottom: 32px; }
+}
 @container (max-width: 700px) {
   /* 手机:字在上,线稿压在右下角出血;读经页的横幅矮一些,线稿退到字后面,别把经文推远 */
   .banner-copy { max-width: none; padding: 34px 28px 50cqi; }
@@ -978,3 +999,43 @@ body[data-lang='zh'].hide-zh .col.sa, body[data-lang='en'].hide-en .col.sa { --o
   .story-list > li { flex: 0 0 80%; scroll-snap-align: start; }
 }
 @media (prefers-reduced-motion: reduce) { .story-pic canvas { transition: none; } .story-card:hover canvas { scale: none; } }
+
+/* 品牌指南 /brand/ */
+.brandbook section + section { margin-top: clamp(56px, 8vw, 104px); }
+.brandbook h2 { margin: 0 0 12px; font-size: clamp(1.7rem, 3.4vw, 2.6rem); }
+.brandbook h3:not(.feed-title) { margin: 36px 0 10px; font-size: 1.1rem; }
+.brand-lead { font-size: clamp(1.2rem, 2.4vw, 1.7rem); font-weight: 600; }
+.brand-covers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); margin-top: 24px; }
+.brand-covers .feed-art, .brand-parts .feed-art { aspect-ratio: 5 / 8 !important; }
+.brand-parts { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: clamp(18px, 4vw, 56px); margin-top: 24px; }
+.brand-parts ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-rows: 28fr 48fr 24fr; }
+.brand-parts li { display: flex; flex-direction: column; justify-content: center; gap: 4px; border-top: 1px solid var(--line); }
+.brand-parts li:last-child { border-bottom: 1px solid var(--line); }
+.brandbook small, .brandbook code { color: var(--muted); font-family: var(--latn); font-size: 0.82rem; }
+.brand-nights { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 24px; }
+.brand-nights > div { padding: 22px 24px; border-radius: var(--radius-sm); background: linear-gradient(var(--a), var(--b) 78%, var(--c)); color: #f1f0f6; }
+.brand-nights h3 { margin: 0 0 40px; padding-bottom: 12px; border-bottom: 1px solid #e7bf6a; font-size: 1.3rem; }
+.brand-nights dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 0; font-size: 0.88rem; }
+.brand-nights dd { display: flex; align-items: center; gap: 8px; margin: 0; font-family: var(--latn); }
+.brand-nights i { width: 18px; height: 18px; border: 1px solid rgb(241 240 246 / 0.5); border-radius: 50%; }
+.brand-chips { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px; }
+.brand-chips li { display: flex; flex-direction: column; gap: 4px; font-size: 0.92rem; }
+.brand-chips i { height: 64px; border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.brand-type > div { padding: 18px 0; border-top: 1px solid var(--line); }
+.brand-type p { margin: 6px 0 0; font-size: clamp(1.7rem, 5vw, 3.2rem); line-height: 1.5; overflow-wrap: anywhere; }
+.brand-type p[dir='rtl'] { text-align: left; }
+.brand-logo { display: flex; flex-wrap: wrap; align-items: end; gap: 24px; }
+.brand-logo p { flex: 1 1 260px; margin: 0; }
+.brand-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; margin: 20px 0; }
+.brand-facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.brand-facts dd { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 700; line-height: 1.2; }
+.brand-facts dt { color: var(--muted); }
+.brand-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 4vw, 48px); }
+.brand-two > div { border-top: 3px solid var(--primary); }
+.brand-two > .no { border-color: var(--muted); }
+.brand-two .no p { color: var(--muted); text-decoration: line-through; }
+.brandbook section > ul:not([class]) , .brand-two ul { padding-left: 1.2em; line-height: 1.9; }
+@media (max-width: 640px) {
+  .brand-covers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand-parts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}

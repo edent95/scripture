@@ -55,6 +55,8 @@
 - `scripts/build.mjs` 生成 `dist/`：首页、多章经书的目录页、每章一页（单章经书的章节页就是 `/<slug>/`，多章是 `/<slug>/<n>/`），加 `sitemap.xml`、`robots.txt`、`llms.txt`、`CNAME`、`404.html`。
 - **跨设备同步「连接我的设备」**（2026-12-22）：`src/sync.js`（联网与首页面板）、`src/sync-core.js`（合并规矩，纯计算）、`src/qr.js`（二维码）。几台设备用同一个 20 位连接码，进度存在 Firebase 项目 `eden-tan` 的 Realtime Database `scriptureSync/<码>`，规则在 Eden 仓库的 `database.rules.json`，改数据格式要两边一起改、规则单独部署（先问用户）。只传书的 slug、章、段、时间，不传别的；没连接过的设备不发任何请求。合并只增不减：读过的取最远，停在哪取最新。本地预览走 `scripts/serve.mjs` 里的内存替身（`/__sync`），不碰线上数据。写 `scripture.progress.v1` / `scripture.last.v1` 一律先重读再写（app.js 的 `update`），否则会盖掉同步进来的。
 - **首页分类**（2026-12-22 起）：书分两级，传统在 `content.mjs` 的 `TRADITIONS`，小组在 `scripts/groups.mjs`；全站书序 = 传统 → 小组 → `order`，封面编号、墨色和版式都按这个顺序取。加一部新书必须写进一个小组，否则构建报错。首页「全部」里每个传统只摆 6 本，点分类（`/#christianity`）或小组（`/#christianity-gospels`）才摊开；点进某一类时在读、读完的书也留在里面。逻辑在 `src/app.js`，没有 JS 时全部列出来。
+- **会动的封面**（2026-12-22 起，全部书都有）：一本书 = `src/cover-film/<slug>.js` 一幕 + `src/cover-film/index.js` 一句话（中文 ≤ 20 字，中英各一），缺了测试会挂；还没上线的书可以先画。画笔用 `src/story-film/kit.js`，灯、书卷、殿、帐篷、树这些道具在 `props.js`；不画人、不写字，古兰经只用几何纹样和光。一幕只讲这本书的一件事，8 秒内演完，**停住的最后一幕就是平时的封面**，要最好看、一眼认得。主角放在 x 50–350、y 60–250，底下留给那一句话。**夜色按传统分六种**（`tones.js`，佛经藏蓝、巴利文赭红、印度绛紫红、中国墨绿、圣经暗紫、伊斯兰孔雀蓝）：场景里照写蓝色夜景，`tint` 会换成那个传统的颜色，金线与月光不变，不要在场景里自己配别的底色。播放在 `src/cover-stage.js`：首页同时最多动几张写在里面（手机 1、宽屏 2），滑远的清掉画布；书里的横幅用同一幕，只演一遍，不抢着读经。
+- **品牌指南**在 `/brand/`、`/en/brand/`（`scripts/brand.mjs`，不收录、站内没有入口）：封面、颜色、字体都直接用站上正在用的那一份。改了画风、颜色、字体或动画的规矩，这一页的文字也要跟着改。
 - `src/` 原样复制进 `dist/`（样式、三栏开关脚本、图标）。零依赖，不要为小事加 npm 包。
 - 图标：`src/favicon.svg` 是唯一的源(天城体顶线 + 三根竖笔，中间 Mint)。`favicon.ico`、`apple-touch-icon.png`、`icon-192.png`、`icon-512.png` 由 `node scripts/icons.mjs` 用本机 Chrome 生成并提交;改了 SVG 要重跑。`site.webmanifest` 引用 192/512。
 

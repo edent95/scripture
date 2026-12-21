@@ -1,6 +1,7 @@
 // content/*.json + translations/en + src/ -> dist/：中文版（/…）与英文版（/en/…）两套静态页，外加 sitemap / robots / llms.txt。
 // 中文版收全部经书；英文版只收有英译的书，其余在英文首页列为「Chinese only for now」并链到中文页。
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
+import { COVERS } from '../src/cover-film/index.js';
 import { FILMS, STORIES } from '../src/story-film/index.js';
 import { loadPrevious, pageIndex } from './page-index.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -8,8 +9,9 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBooks, TRADITIONS } from './content.mjs';
 import { GROUPS } from './groups.mjs';
-import { coverTone, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
+import { bookTone, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
 import { sceneSvg } from './panels.mjs';
+import { brandPage } from './brand.mjs';
 import { hasNames, namesHtml } from './names.mjs';
 
 import { NOVEL_CHAPTERS, NOVEL_UI, loadNovel, novelBody } from './novel.mjs';
@@ -105,6 +107,7 @@ const T = {
     storyLabel: '一图看懂',
     primerMeta: (n, min) => `${n} 条 · 大约 ${min} 分钟读完`,
     coverAlt: (name) => `《${name}》封面插画`,
+    coversStop: '停住封面动画', coversPlay: '播放封面动画',
     // 分享图(scripts/og-image.mjs 生成):站名、几部常搜的经名、莲花线稿
     ogImage: '/og-zh.jpg',
     ogAlt: '经书白话直译的分享图：心经、金刚经、大悲咒等经名，旁边一朵莲花线稿',
@@ -166,6 +169,7 @@ const T = {
     storyLabel: 'At a glance',
     primerMeta: (n, min) => `${n} notes · about ${min} min`,
     coverAlt: (name) => `Cover illustration for ${name}`,
+    coversStop: 'Pause cover animations', coversPlay: 'Play cover animations',
     ogImage: '/og-en.jpg',
     ogAlt: 'Scriptures, Plainly: Heart Sutra, Bhagavad Gita and Dhammapada in plain English, beside a line drawing of a lotus',
   },
@@ -482,15 +486,31 @@ function titleSize(text, lang) {
 }
 const SEAL = { zh: { sa: '梵', pi: '巴', lzh: '文', ar: '阿', grc: '希', he: '来' }, en: { sa: 'SKT', pi: 'PALI', lzh: 'CHN', ar: 'ARAB', grc: 'GRK', he: 'HEB' } };
 
+const nightVars = (tone) => (tone.top ? `--night-top:${tone.top};--night-mid:${tone.mid};--night-low:${tone.low};` : '');
+// 会动的封面(src/cover-film/):夜空金线画这本书讲的那一件事,底下一句话说完。画面由 cover-stage.js 画;没有 JS 时显示线稿。
+function filmCover(b, lang, n, name, vars) {
+  const style = vars.replace(/aspect-ratio:[^;]+/, `aspect-ratio:${n % 2 ? '2 / 3' : '5 / 8'}`); // 比线稿封面高:书名、画面、那一句话各占一段,不叠在一起
+  return `<div class="feed-art film" data-film="${b.slug}" data-tone="${b.tradition}" style="${style};${nightVars(bookTone(b, n))}">
+        <canvas role="img" aria-label="${esc(T[lang].coverAlt(name))}" width="0" height="0"></canvas>
+        <noscript><img class="feed-scene" src="/covers/${b.slug}.svg" alt="" width="380" height="380" loading="lazy"></noscript>
+        <div class="feed-copy">
+          <span class="feed-no" aria-hidden="true">No.${String(n + 1).padStart(2, '0')}</span>
+          <span class="feed-kicker">${esc(TRADITIONS[b.tradition][lang])}</span>
+          <h3 class="feed-title">${esc(name)}</h3>
+          <span class="feed-line">${lang === 'zh' ? COVERS[b.slug].zh.split(/(?<=[，；])/).map((x) => `<span>${esc(x)}</span>`).join('') : esc(COVERS[b.slug][lang])}</span>
+        </div>
+      </div>`;
+}
+
+const coverStyle = (b, n, name, lang) => { const tone = bookTone(b, n); return `aspect-ratio:${FEED_RATIOS[n % FEED_RATIOS.length]};--cover-bg:${tone.bg};--cover-ink:${tone.ink};--cover-foil:${tone.foil};--title-size:${titleSize(name, lang)}cqi`; };
 function bookCard(b, lang, n, pending = false) {
   const t = T[lang];
-  const tone = coverTone(n);
   const name = pending ? (EN_PENDING[b.slug]?.[0] ?? b.sanskrit) : title(b, lang);
   const blurb = pending ? (EN_PENDING[b.slug]?.[1] ?? '') : summary(b, lang);
   const tail = pending ? 'Chinese edition ↗' : esc(compareLabel(b, lang));
-  const style = `aspect-ratio:${FEED_RATIOS[n % FEED_RATIOS.length]};--cover-bg:${tone.bg};--cover-ink:${tone.ink};--cover-foil:${tone.foil};--title-size:${titleSize(name, lang)}cqi`;
+  const style = coverStyle(b, n, name, lang);
   return `<li><a class="feed-item" href="${bookPath(b, pending ? 'zh' : lang)}"${pending ? ' hreflang="zh-Hans"' : ''} ${progressAttrs(b)}>
-      <div class="feed-art" data-layout="${n % 4}" data-pattern="${n % 5}" style="${style}">
+      ${COVERS[b.slug] ? filmCover(b, lang, n, name, style) : `<div class="feed-art" data-layout="${n % 4}" data-pattern="${n % 5}" style="${style}">
         <img class="feed-scene" src="/covers/${b.slug}.svg" alt="${esc(t.coverAlt(name))}" width="380" height="380" loading="lazy" decoding="async">
         <div class="feed-copy">
           <span class="feed-no" aria-hidden="true">No.${String(n + 1).padStart(2, '0')}</span>
@@ -498,7 +518,7 @@ function bookCard(b, lang, n, pending = false) {
           <h3 class="feed-title">${esc(name)}</h3>
           <span class="feed-seal" aria-hidden="true">${SEAL[lang][origCode(b)]}</span>
         </div>
-      </div>
+      </div>`}
       <span class="sa-name" lang="${origCode(b)}-Latn">${esc(saName(b, lang))}</span>
       <p>${esc(blurb)}</p>
       <small>${!isSingle(b) ? `${t.chapters(b.chapters.length)} · ` : ''}${t.verses(verseCount(b))} · ${tail}</small>
@@ -622,6 +642,7 @@ function homePage(books, lang) {
     ${intro}
     <a class="resume" data-resume hidden></a>
     <button class="sync-open" type="button" data-sync-open data-off="${esc(t.sync.open)}" data-on="${esc(t.sync.opened)}" hidden>${esc(t.sync.open)}</button>
+    <button class="sync-open" type="button" data-covers-toggle data-stop="${esc(t.coversStop)}" data-play="${esc(t.coversPlay)}" hidden></button>
   </div>
   ${emblemPicture('lotus', 'hero-emblem hero-scene', { kind: 'scenes' })}
 </section>
@@ -646,7 +667,8 @@ ${groups
       : ''
   }
 ${shelf('done', t.shelfDone)}
-${syncDialog(lang)}`;
+${syncDialog(lang)}
+<script type="module" src="/cover-stage.js"></script>`;
   return layout({
     lang,
     path: homePath(lang),
@@ -673,17 +695,19 @@ ${syncDialog(lang)}`;
   });
 }
 
-// 书页的首屏横幅：和首页封面同一张「封面」(同一种墨色、底纹、线稿)，横着铺开。进了书里还认得出是哪一本。
+// 书页的首屏横幅：和首页封面同一张「封面」（同一种夜色、同一幕动画），横着铺开，演一遍就停。进了书里还认得出是哪一本。
 // 这一页其余的点缀(段号圆章、古译的译者签、梵文栏的金线、阅读进度条、下一章卡)也用这本书的三种颜色，变量挂在 .book-page 上。
 const bookN = (b) => BOOK_ORDER.indexOf(b.slug);
 const toneVars = (b) => {
-  const tone = coverTone(bookN(b));
-  return `--cover-bg:${tone.bg};--cover-ink:${tone.ink};--cover-foil:${tone.foil}`;
+  const tone = bookTone(b, bookN(b));
+  return `--cover-bg:${tone.bg};--cover-ink:${tone.ink};--cover-foil:${tone.foil};${nightVars(tone)}`;
 };
 function bookBanner(b, lang, { heading, sub = '', meta, compact = false, small }) {
   const n = bookN(b);
-  return `<section class="book-banner${compact ? ' compact' : ''}" data-pattern="${n % 5}">
-  <img class="banner-scene" src="/covers/${b.slug}.svg" alt="" aria-hidden="true" width="380" height="380" decoding="async">
+  const line = `<img class="banner-scene" src="/covers/${b.slug}.svg" alt="" aria-hidden="true" width="380" height="380" decoding="async">`;
+  const film = COVERS[b.slug];
+  return `<section class="book-banner${compact ? ' compact' : ''}${film ? ' film' : ''}" ${film ? `data-film="${b.slug}" data-tone="${b.tradition}"` : `data-pattern="${n % 5}"`}>
+  ${film ? `<canvas aria-hidden="true" width="0" height="0"></canvas><noscript>${line}</noscript><script type="module" src="/cover-stage.js"></script>` : line}
   <div class="banner-copy">
     <p class="banner-kicker">${esc(TRADITIONS[b.tradition][lang])}<span aria-hidden="true"> · No.${String(n + 1).padStart(2, '0')}</span></p>
     <h1>${esc(heading)}${small ? `<span>${esc(small)}</span>` : `<span lang="${origCode(b)}-Latn">${esc(saName(b, lang))}</span>`}</h1>
@@ -1075,7 +1099,7 @@ export function build() {
   rmSync(OUT, { recursive: true, force: true });
   cpSync(join(ROOT, 'src'), OUT, { recursive: true });
   writeEmblems(OUT);
-  writeCovers(OUT, books.map((b) => b.slug));
+  writeCovers(OUT, books);
 
   const pages = [];
   for (const lang of ['zh', 'en']) {
@@ -1097,6 +1121,13 @@ export function build() {
       const ui = NOVEL_UI[lang];
       write(join(alt[lang], 'index.html'), layout({ lang, path: alt[lang], alt, title: `${novel.title} · ${ui.series}`, description: novel.description, noindex: true, footer: ui.footer, body: novelBody(novel, no, lang, parts.map((c) => chapterPath(b, c, lang))) }));
     }
+  }
+
+  // 品牌指南：给做画面、写文字的人看，不收录、站内没有入口
+  for (const lang of ['zh', 'en']) {
+    const alt = { zh: '/brand/', en: '/en/brand/' };
+    const p = brandPage(lang, books, (b) => filmCover(b, lang, bookN(b), title(b, lang), coverStyle(b, bookN(b), title(b, lang), lang)), esc);
+    write(join(alt[lang], 'index.html'), layout({ lang, path: alt[lang], alt, title: `${p.title} · ${T[lang].siteName}`, description: p.description, noindex: true, body: p.body }));
   }
 
   write(
