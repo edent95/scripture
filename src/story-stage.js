@@ -4,6 +4,13 @@ const article = document.getElementById('retell');
 const stage = article?.querySelector('.retell-stage');
 if (stage) start().catch((e) => { console.error('画面载入失败', e); stage.remove(); document.body.classList.remove('has-story-film'); });
 
+// 手机上故事版占满整个屏幕，工具条滑走了：右上角的 × 回到白话，停在正在读的那一幕对应的经文
+article?.querySelector('.retell-exit')?.addEventListener('click', () => {
+  const line = stage.getBoundingClientRect().bottom + 40;
+  const scenes = [...article.querySelectorAll('.retell-scene')];
+  (scenes.find((x) => x.getBoundingClientRect().bottom > line) ?? scenes.at(-1)).querySelector('[data-retell-off]').click();
+});
+
 async function start() {
   const { createFilm } = await import(`./story-film/${stage.dataset.film}.js`);
   const canvas = stage.querySelector('canvas'), g = canvas.getContext('2d');

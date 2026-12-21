@@ -793,7 +793,8 @@ function retellHtml(b, ch, scenes) {
   const text = (sc, p) => (seen ? namesHtml(b, p, ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '), seen, esc) : esc(p));
   return `
 <article class="retell" id="retell" aria-label="故事版" hidden>${film ? `
-  <div class="retell-stage" data-film="${film.id}" role="img" aria-label="跟着正文演的画面：读到哪一段，就演到哪里"><canvas aria-hidden="true"></canvas></div>` : ''}
+  <div class="retell-stage" data-film="${film.id}" role="img" aria-label="跟着正文演的画面：读到哪一段，就演到哪里"><canvas aria-hidden="true"></canvas></div>
+  <button type="button" class="retell-exit" aria-label="关掉故事版，回到白话"><span aria-hidden="true">×</span></button>` : ''}
   <p class="retell-note">故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。</p>${scenes
     .map(
       (sc, i) => `

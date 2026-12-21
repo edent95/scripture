@@ -389,7 +389,9 @@
       // 有画面的故事版工具条不贴顶，量页头就好，而且画面紧贴着页头，不留缝
       const film = article.querySelector('.retell-stage');
       const bar = document.querySelector(film ? '.site-header' : '.col-toggle');
-      scrollTo({ top: scrollY + article.getBoundingClientRect().top - (bar?.getBoundingClientRect().bottom ?? 0) - (film ? 0 : 12) });
+      // 手机上页头不贴顶（全屏读），画面直接贴到屏幕最上面
+      const edge = film && getComputedStyle(bar).position !== 'sticky' ? 0 : bar?.getBoundingClientRect().bottom ?? 0;
+      scrollTo({ top: scrollY + article.getBoundingClientRect().top - edge - (film ? 0 : 12) });
     }
   });
   for (const a of article.querySelectorAll('[data-retell-off]')) {
