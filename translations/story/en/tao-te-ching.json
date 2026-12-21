@@ -44,6 +44,92 @@
    ]
   },
   {
+   "no": 2,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Once there is beauty, there is ugliness",
+     "paras": [
+      "(This chapter begins with something people do every day: they sort things into beautiful and ugly, good and bad. Laozi says these always come in pairs.) When everyone knows beauty as beauty, there is already ugliness.",
+      "When everyone knows good as good, there is already the not-good. (Mark some things off as good, and whatever is left becomes not good.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Six pairs that cannot be split",
+     "paras": [
+      "(Laozi goes on to name six pairs. In each one, you need both sides before you can speak of either.) What is there and what is not there give rise to each other. (Think of a bowl: as its wall goes up, ring by ring, the empty space inside appears with it.)",
+      "Difficult and easy complete each other. (Only when there is a hard way up can you call the other way easy.)",
+      "Long and short measure each other. (The same bamboo pole is long next to a shorter one, and short next to a longer one.)",
+      "High and low lean on each other. (Dig one side lower, and you have the earth to pile the other side higher.)",
+      "The notes of music and the human voice harmonize with each other.",
+      "Front and back follow each other. (Walk in a circle, and the one in front is also walking behind the last.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "No forcing, and no speeches",
+     "paras": [
+      "(From these pairs Laozi turns to people. “The sage” here means someone who lives by the Way.) So the sage does things by non-action, which means he does not force them and does not meddle.",
+      "He teaches without using words."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "Done, and not held on to",
+     "paras": [
+      "The ten thousand things (everything there is) arise, and he does not turn them away.",
+      "He gives them life, but does not claim them as his own.",
+      "He gets things done, but does not lean on what he has done.",
+      "He completes his work, but does not dwell in it (he does not sit on top of it, waiting for praise).",
+      "Precisely because he does not dwell in it, the credit never leaves him."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "What water is like",
+     "paras": [
+      "(Laozi wants to say what the best kind of character is, so he compares it to water.) The highest good is like water.",
+      "Water is good at helping the ten thousand things (everything there is).",
+      "Yet it does not contend with any of them.",
+      "It stays in the places most people dislike (water runs downhill and settles in the lowest spot), and so it is close to the Way (the root of all things)."
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Seven things, and how to do them",
+     "paras": [
+      "(From water he turns to people. Here are seven things, and what it means to do each one well.) In choosing where to live, be good at finding the right ground.",
+      "In your heart, be good at depth (still, like deep water).",
+      "In giving to others, be good at kindness.",
+      "In speaking, be good at keeping trust (what you say, you do).",
+      "In governing, be good at putting things in order.",
+      "In your work, be good at using ability.",
+      "In making a move, be good at timing."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Back to not contending",
+     "paras": [
+      "(At the end he comes back to water, and to what he said at the start: it “does not contend.”) Precisely because it does not contend, no blame falls on it."
+     ]
+    }
+   ]
+  },
+  {
    "no": 11,
    "scenes": [
     {

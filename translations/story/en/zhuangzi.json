@@ -2,6 +2,114 @@
  "slug": "zhuangzi",
  "chapters": [
   {
+   "no": 1,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "A great fish becomes a great bird",
+     "paras": [
+      "In the northern sea there is a fish whose name is Kun. It is so big that no one knows how many thousand li it measures (a li is about a third of a mile).",
+      "It changes into a bird whose name is Peng. No one knows how many thousand li its back measures either. When it rises up and flies, its wings are like clouds hanging from the sky.",
+      "When a great wind stirs the sea, the bird sets off for the southern sea. The Qi Xie (a book of strange tales) says that “it beats the water for three thousand li.”",
+      "Then it “rides a whirlwind up ninety thousand li, and goes off for six months before it rests.”"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "title": "Ninety thousand li of wind",
+     "paras": [
+      "People on the ground look up, and the sky is so blue. Is that its true color? Or is it only so far away that it has no end? When the Peng looks down from its height, it probably sees the same blue.",
+      "If water is not deep enough, it cannot bear a big boat. Pour a cup of water into a hollow in the floor, and a bit of grass will be a boat on it. Set the cup there, and it sticks fast.",
+      "Wind is the same. If it is not thick enough, it cannot bear great wings. So the Peng climbs ninety thousand li, until all that wind is below it. Only then, with the blue sky on its back, does it head south."
+     ]
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "title": "The cicada and the little dove laugh",
+     "paras": [
+      "The cicada and the little dove laugh at the Peng: “We set off with a flurry and fly till we hit an elm or a sandalwood, and sometimes we don’t make it and just drop to the ground. Why go up ninety thousand li to head south?”",
+      "But some roads are short and some are long. For the fields nearby, three meals are enough. For a hundred li, you pound grain the night before. For a thousand li, you gather grain for three months. What do these two little creatures know?"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 10,
+     "title": "Short lives and long lives",
+     "paras": [
+      "A mushroom that comes up in the morning and dies by night does not know that a month has a beginning and an end. A cicada that is born in summer and dies in autumn does not know that a year has a spring and an autumn. These are the short lives.",
+      "Long ago there was a great Chun tree. Eight thousand years was one spring to it, and eight thousand years was one autumn. Pengzu (said to have lived eight hundred years) is still famous today for his long life, and everyone wants to match him. Is that not sad?"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 13,
+     "title": "The quail laughs too",
+     "paras": [
+      "(Tang, the founding king of the Shang dynasty, also heard about this great bird from his minister Ji.) The quail laughs at it: “I leap and go up, and before I have gone a few yards I come down and flutter among the weeds. That is the best kind of flying too. Where does it think it is going?”",
+      "This is the difference between small and great. Some people are clever enough for one office, or good enough to please one village, or trusted by one ruler and one state. They see themselves as the quail does, and think they have already flown as far as anyone can."
+     ]
+    },
+    {
+     "from": 14,
+     "to": 16,
+     "title": "Depending on nothing",
+     "paras": [
+      "Song Rongzi (a thinker of the time) smiled at such people. If the whole world praised him, he tried no harder. If the whole world blamed him, he did not lose heart. Even so, there was something he had not reached.",
+      "Liezi (a seeker of the Way who was said to ride the wind) traveled on the wind, light and easy, and came back after fifteen days. He no longer had to walk, but he still depended on the wind.",
+      "But suppose you could go along with heaven and earth as they are, ride the changes of the six energies (shade and light, wind and rain, dark and bright), and wander in the boundless. What would you still depend on?",
+      "So it is said: “The perfect man has no self; the spirit man has no merit; the sage has no name.”"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 19,
+     "title": "Offering the world to Xu You",
+     "paras": [
+      "Yao (a sage king of ancient legend) wanted to hand the world over to Xu You (a hermit of legend). He said: “When the sun and moon have come out and the torches are still burning, isn’t it hard for them to give light? When the seasonal rains have fallen and you are still watering the fields, isn’t that wasted labor?”",
+      "Xu You answered that the world was already in order. If he took over now, would it be for the name? “A name is the guest of reality; shall I be a guest?”",
+      "“The wren nests in the deep forest, but uses no more than one branch; the mole drinks from the river, but takes no more than a bellyful. Go home and rest, my lord! I have no use for the world.”"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 24,
+     "title": "The spirit man of Gushe Mountain",
+     "paras": [
+      "Jian Wu told Lian Shu about some wild talk he had heard from Jie Yu (a hermit of Chu who pretended to be mad). It went on without limit, like the Milky Way: “On faraway Gushe Mountain there lives a spirit man, with skin like ice and snow.” He eats no grain. He sucks the wind and drinks the dew, rides the clouds, drives flying dragons, and wanders beyond the four seas. When his spirit is concentrated, the harvest ripens every year.",
+      "Jian Wu thought this was mad and did not believe it. Lian Shu said that the blind cannot share in the sight of patterns, and the deaf cannot share in the sound of bells and drums. “Is it only the body that is deaf and blind? Knowing has it too.” He meant Jian Wu himself.",
+      "“Nothing can harm this man: floods that reach the sky do not drown him, droughts that melt metal and stone and scorch earth and hills do not make him hot.” Why would he bother himself with things?",
+      "A man of Song took ceremonial caps to sell in Yue. But the people of Yue cut their hair short and tattooed their bodies, and had no use for caps. (The spirit man has no more use for the world than that.)",
+      "Yao brought the whole world to order, then went to Gushe Mountain to see four masters of the Way. When he came back he was in a daze, and forgot that he had a world at all."
+     ]
+    },
+    {
+     "from": 25,
+     "to": 28,
+     "title": "What is a giant gourd good for?",
+     "paras": [
+      "Huizi (Zhuangzi’s friend, who loved to argue) told Zhuangzi that the King of Wei had given him some seeds, and they grew into a gourd that could hold five piculs (a huge amount). Filled with water, its shell could not bear the weight. Split into ladles, it was too wide and flat. “It is not that it wasn’t hugely big, but because it was useless I smashed it.”",
+      "Zhuangzi said: “Master, you are really clumsy at using big things.” A family in Song knew how to make a salve that kept hands from chapping in the cold. For generations they had lived by bleaching silk floss in water, and never made more than a few pieces of gold. A stranger paid them a hundred for the recipe.",
+      "The stranger took the recipe to the King of Wu. In winter the king put him in command, and he fought the men of Yue on the water, defeated them badly, and was given land of his own. The salve was the same. One man won land with it, and the others went on bleaching floss. The difference was in how they used it.",
+      "“Now you had a gourd that held five piculs. Why not think of making it into a great float and drifting on the rivers and lakes, instead of worrying that it was too wide and flat to hold anything?” (People tied big gourds to their bodies to stay afloat.)"
+     ]
+    },
+    {
+     "from": 29,
+     "to": 31,
+     "title": "The useless tree",
+     "paras": [
+      "Huizi spoke again. He had a big tree that people call the ailanthus. “Its trunk is so gnarled and knotted that no carpenter’s line can be applied to it, and its small branches are so twisted and bent that no compass or square can be applied to them. It stands by the road and the carpenters do not look at it.” Your words are like that tree, he said: big and useless.",
+      "Zhuangzi asked whether he had never seen a wildcat or a weasel. It crouches low and waits for its prey. It leaps east and west, high or low, “until it steps into a trap and dies in a net.” The yak is as big as clouds hanging from the sky, and yet it cannot catch rats.",
+      "You have this big tree. Why worry that it is useless? Why not plant it where there is nothing at all, in the wide and empty wilds? You could stroll beside it with nothing to do, and lie down beneath it to sleep, free and easy.",
+      "“It will not die young under an axe, and nothing will harm it. If there is no use for it, how can it come to grief?”"
+     ]
+    }
+   ]
+  },
+  {
    "no": 2,
    "scenes": [
     {
