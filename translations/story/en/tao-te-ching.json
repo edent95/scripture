@@ -1,0 +1,48 @@
+{
+ "slug": "tao-te-ching",
+ "chapters": [
+  {
+   "no": 11,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "The hole in the wheel",
+     "paras": [
+      "(Start with a wooden cart wheel. The round block at its center is the hub, and the axle passes through the hole in the middle of it.)",
+      "Thirty spokes share one hub.",
+      "Because the middle of the hub is empty, the cart can be used."
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "The space inside the pot",
+     "paras": [
+      "(Now take a lump of wet clay.) Knead it and shape it into a vessel.",
+      "Because the middle is empty, the vessel can be used.",
+      "(Water, rice, whatever you keep in it: what you use is the empty space inside.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "The space inside the room",
+     "paras": [
+      "(Last, a room.) Cut doors and windows, and you have made a room.",
+      "Because it is empty (the doorways, the windows, the space within), the room can be used."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "What is there and what is not",
+     "paras": [
+      "So what is there gives benefit. (What is there is the part you can see and touch: the spokes, the clay, the walls.)",
+      "What is not there gives use. (What is not there is the empty part: the hole in the hub, the inside of the pot, the inside of the room.)"
+     ]
+    }
+   ]
+  }
+ ]
+}
