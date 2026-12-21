@@ -33,7 +33,7 @@ export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = fals
     const q = g.createRadialGradient(x, y, 0, x, y, r * 6);
     q.addColorStop(0, `rgba(${c},${0.55 * a})`); q.addColorStop(0.3, `rgba(${c},${0.17 * a})`); q.addColorStop(1, `rgba(${c},0)`);
     g.fillStyle = q; g.fillRect(x - r * 6, y - r * 6, r * 12, r * 12);
-    g.beginPath(); g.arc(x, y, r, 0, TAU); fill(`rgba(${c === GOLD ? '255,226,158' : '232,240,255'},${a})`);
+    g.beginPath(); g.arc(x, y, r, 0, TAU); fill(`rgba(${c === GOLD ? '255,226,158' : c === LAMP ? '232,240,255' : c},${a})`);
   };
   const jonah = (x, y, a = 1, r = 4) => light(x, y, r * (1 + 0.06 * Math.sin(now * 2.2)), GOLD, a);
 
