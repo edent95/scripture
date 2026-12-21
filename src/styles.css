@@ -274,22 +274,8 @@ body[data-lang='en'] .en-text { font-size: 1.12rem; line-height: 1.8; }
    左栏:这本书的花纹章 + 标题 + 几条几分钟;右栏:编号的问答。金线只画框和分隔,不写字。 */
 .primer { position: relative; display: grid; gap: clamp(20px, 3vw, 56px); margin: clamp(28px, 4vw, 56px) 0; padding: clamp(26px, 3.4vw, 48px); background: var(--soft); border-radius: var(--radius-md); }
 .primer::before { content: ''; position: absolute; inset: 8px; border: 1px solid color-mix(in srgb, var(--cover-foil, var(--line)) 42%, transparent); border-radius: calc(var(--radius-md) - 8px); pointer-events: none; }
-.primer-emblem { display: none; }
-.primer-emblem img { display: block; width: 100%; height: auto; }
-/* 读经页右边的留白:宽屏上经文只占左边一栏,右边放这本书的大章,跟着往下读一直停在视线旁边(sticky)。
-   窄于 1200px 没有这块留白,不放;章是装饰,不挡字、不接鼠标。 */
-.read-grid { display: block; }
-.page-emblem { display: none; }
-@media (min-width: 1200px) {
-  .read-grid { display: grid; grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr); column-gap: clamp(32px, 5vw, 96px); align-items: start; }
-  .page-emblem { display: block; position: sticky; top: 168px; justify-self: center; width: min(100%, 400px); margin-top: 40px; opacity: 0.78; pointer-events: none; }
-  .page-emblem img { display: block; width: 100%; height: auto; }
-}
-/* 分隔小章(mandala-emblem 技能):两节之间一枚 44px 的小章,两边各一条细线。只放在换话题的地方,不放在经文段落之间 */
-.emblem-divider { display: flex; align-items: center; gap: 20px; max-width: var(--measure); margin: clamp(40px, 6vw, 72px) 0 0; }
-.emblem-divider--wide { max-width: none; margin: clamp(36px, 5vw, 64px) 0 clamp(-8px, -1vw, 0px); }
-.emblem-divider::before, .emblem-divider::after { content: ''; flex: 1; height: 1px; background: var(--line); }
-.emblem-divider picture, .emblem-divider img { display: block; width: 44px; height: 44px; }
+/* 读经页:经文一栏居中(花纹章 2026-12-21 起全站拿掉,右边不再留一块给它) */
+.book-page :is(.verses, .retell, .compare, .source-note, .pager) { margin-inline: auto; }
 .primer .kicker { margin-bottom: 10px; }
 .primer h2 { margin: 0 0 12px; font-size: clamp(1.5rem, 2.4vw, 2.05rem); line-height: 1.25; text-wrap: balance; }
 .primer-meta { margin: 0; color: var(--muted); font-size: 0.82rem; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
@@ -315,8 +301,6 @@ body[data-lang='en'] .en-text { font-size: 1.12rem; line-height: 1.8; }
 @media (min-width: 960px) {
   .primer { grid-template-columns: minmax(220px, 0.36fr) minmax(0, 1fr); }
   .primer-head { position: sticky; top: 96px; align-self: start; }
-  /* 左栏标题下面的留白放这本书的大章:会慢慢描线、转动;窄屏没有这块留白,不放 */
-  .primer-emblem { display: block; width: min(100%, 236px); margin-top: 30px; opacity: 0.92; }
 }
 @media (max-width: 560px) {
   .primer-a { padding-left: 0; }
@@ -346,7 +330,7 @@ html:has(.guide[open]) { overflow: hidden; }
 .guide-intro .ch-intro-text { font-size: 1.04rem; }
 .guide .primer { display: block; margin: 0; padding: 26px 0 0; background: none; border-radius: 0; border-top: 1px solid var(--line); }
 .guide .guide-bar + .primer { border-top: 0; }
-.guide .primer::before, .guide .primer-emblem { display: none; }
+.guide .primer::before { display: none; }
 .guide .primer-head { position: static; margin-bottom: 14px; }
 .guide .primer h2 { font-size: 1.3rem; }
 .guide .primer-a { padding-left: 0; }
@@ -838,11 +822,7 @@ main { overflow-x: clip; }
 .read-count[hidden] { display: none; }
 .read-bar { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: linear-gradient(var(--cover-foil, var(--primary)), var(--cover-foil, var(--primary))) left / calc(var(--read, 0) * 100%) 100% no-repeat; }
 
-/* 章末:一枚花纹章收尾,然后一张这本书颜色的「下一章」卡 */
-.colophon { display: flex; align-items: center; gap: 20px; max-width: var(--measure); margin-top: clamp(40px, 6vw, 72px); }
-.colophon::before, .colophon::after { content: ''; flex: 1; height: 1px; background: var(--line); }
-.colophon-emblem { display: block; width: 72px; }
-.colophon-emblem img { display: block; width: 100%; height: auto; }
+/* 章末:一张这本书颜色的「下一章」卡 */
 .pager { flex-direction: column; align-items: stretch; gap: 20px; padding-top: clamp(28px, 4vw, 48px); }
 .pager a.next-card {
   position: relative;
@@ -904,3 +884,30 @@ main { overflow-x: clip; }
 .retell-ref:hover { color: var(--ink); }
 /* 故事版开着时，白话 / 古译 / 原文三颗栏目开关管不到它，调暗并停用 */
 .retell-on .col-toggle [data-toggle] { opacity: 0.38; pointer-events: none; }
+
+/* 配了画面的故事版（src/story-stage.js）：画面固定在页头下面，字在下面滑，越往上越淡；工具条不再贴顶，把高度让给画面和字 */
+.retell-on:has(.retell-stage) .col-toggle { position: static; }
+.retell:has(.retell-stage) { padding-top: 0; scroll-margin-top: var(--header-h, 64px); }
+.retell-stage { position: sticky; top: var(--header-h, 64px); z-index: 2; height: clamp(200px, 40svh, 420px); margin: 0 0 26px; background: #0b1226; }
+.retell-stage canvas { display: block; width: 100%; height: 100%; }
+.retell-stage::before { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 54px; pointer-events: none; background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--paper) 45%, transparent) 55%, var(--paper)); }
+.retell-stage::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 84px; pointer-events: none; background: linear-gradient(to bottom, var(--paper), transparent); }
+/* 配画面的故事版:画面比字宽一圈,整栏居中 */
+.retell-on .retell:has(.retell-stage) { max-width: 60rem; margin-inline: auto; }
+.retell:has(.retell-stage) > :not(.retell-stage, .retell-exit) { max-width: var(--measure); margin-inline: auto; }
+.retell-exit { display: none; }
+/* 手机（含横着拿）：全屏读。页头跟着滑走，画面贴到屏幕最上面，剩下的全给字；右上角 × 回到白话 */
+@media (max-width: 760px), (max-height: 500px) {
+  .retell:has(.retell-stage) { scroll-margin-top: 0; }
+  .retell-stage { top: 0; height: 42svh; margin-inline: calc(var(--gutter) * -1); }
+  .retell-exit { position: sticky; top: 8px; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; margin: calc(-42svh - 18px) calc(8px - var(--gutter)) calc(42svh - 26px) auto; padding: 0; border: 0; border-radius: 50%; background: rgba(7, 12, 28, 0.55); color: #e8ecf8; font: 400 26px/1 var(--sans); cursor: pointer; }
+  .retell-scene p { line-height: 1.9; }
+}
+/* 手机读经页(所有书、中英两版):全屏读。页头跟着滑走,不再占着屏幕顶上;工具条往下读时收起来,往回滑一点就出来(src/app.js 加 bar-away) */
+@media (max-width: 760px), (max-height: 500px) {
+  body[data-ch] { --header-h: 0px; }
+  body[data-ch] .site-header { position: static; }
+  body[data-ch] .col-toggle { transition: translate 220ms ease; }
+  body.bar-away .col-toggle:not(:focus-within) { translate: 0 -110%; }
+}
+@media (prefers-reduced-motion: reduce) { body[data-ch] .col-toggle { transition: none; } }

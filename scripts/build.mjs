@@ -1,11 +1,12 @@
 // content/*.json + translations/en + src/ -> dist/：中文版（/…）与英文版（/en/…）两套静态页，外加 sitemap / robots / llms.txt。
 // 中文版收全部经书；英文版只收有英译的书，其余在英文首页列为「Chinese only for now」并链到中文页。
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
+import { FILMS } from '../src/story-film/index.js';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBooks, TRADITIONS } from './content.mjs';
-import { DIVIDER_SEEDS, coverTone, dividerMark, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
+import { coverTone, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
 import { sceneSvg } from './panels.mjs';
 import { hasNames, namesHtml } from './names.mjs';
 
@@ -327,7 +328,6 @@ function primerSection(b, lang, open = 2) {
     <p class="kicker">${t.primerKicker}</p>
     <h2>${t.primerTitle}</h2>
     <p class="primer-meta">${t.primerMeta(items.length, minutes)}</p>
-    ${emblemPicture(b.slug, 'primer-emblem', { size: 260 }).replace('loading="eager"', 'loading="lazy"')}
   </header>
   <ol class="primer-list">
   ${items
@@ -497,7 +497,7 @@ function homePage(books, lang) {
 ${shelf('reading', t.shelfReading, t.shelfReadingSub)}
 ${groups
   .map(
-    ([label, list], gi) => `${gi > 0 && DIVIDER_SEEDS[gi - 1] ? dividerMark(DIVIDER_SEEDS[gi - 1], 'emblem-divider--wide') : ''}
+    ([label, list], gi) => `
 <section class="tradition">
   <p class="kicker">${String(gi + 1).padStart(2, '0')}</p>
   <h2>${esc(lang === 'en' ? label.en : label.zh)}</h2>
@@ -585,7 +585,7 @@ ${bookBanner(b, lang, { heading: title(b, lang), sub: summary(b, lang), meta: `$
       return `<li><a href="${chapterPath(b, i, lang)}" data-book="${b.slug}" data-ch="${chNo(b, i) - 1}" data-verses="${ch.verses.length}"><span class="ch-no" aria-hidden="true">${String(chNo(b, i)).padStart(2, '0')}</span><strong>${esc(chTitle(ch, lang))}</strong><span>${t.verses(ch.verses.length)}</span></a></li>`;
     })
     .join('\n  ')}
-</ol>${hasEn(b) ? dividerMark(b.slug) : ''}${compareSection(b, lang)}${sourceNote(b, lang)}
+</ol>${compareSection(b, lang)}${sourceNote(b, lang)}
 </div>`;
   return layout({
     lang,
@@ -769,22 +769,42 @@ export function checkScenes(b, ch, scenes) {
   }
 }
 
+/** 这一章故事版有没有「跟着字走的画面」；有就核对每一刻都只对上一段、先后一致，返回「第几幕第几段 → 第几刻」 */
+export function filmOf(b, ch, scenes) {
+  const id = `${b.slug}-${ch.no}`;
+  const beats = FILMS[id];
+  if (!beats) return null;
+  const paras = scenes.flatMap((sc, i) => sc.paras.map((p, j) => [`${i}.${j}`, p]));
+  const marks = new Map();
+  let last = -1;
+  beats.forEach((bt, n) => {
+    const hits = paras.flatMap(([, p], k) => (p.includes(bt.at) ? [k] : []));
+    if (hits.length !== 1 || hits[0] <= last) throw new Error(`${id} 第 ${n} 刻「${bt.at}」要正好对上一段、而且排在上一刻后面（现在对上 ${hits.length} 段）`);
+    last = hits[0];
+    marks.set(paras[last][0], n);
+  });
+  return { id, marks };
+}
+
 function retellHtml(b, ch, scenes) {
+  const film = filmOf(b, ch, scenes);
   const seen = hasNames(b) ? new Set() : null;
   const text = (sc, p) => (seen ? namesHtml(b, p, ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '), seen, esc) : esc(p));
   return `
-<article class="retell" id="retell" aria-label="故事版" hidden>
+<article class="retell" id="retell" aria-label="故事版" hidden>${film ? `
+  <div class="retell-stage" data-film="${film.id}" role="img" aria-label="跟着正文演的画面：读到哪一段，就演到哪里"><canvas aria-hidden="true"></canvas></div>
+  <button type="button" class="retell-exit" aria-label="关掉故事版，回到白话"><span aria-hidden="true">×</span></button>` : ''}
   <p class="retell-note">故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。</p>${scenes
     .map(
-      (sc) => `
+      (sc, i) => `
   <section class="retell-scene">
-    <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p) => `
-    <p>${text(sc, p)}</p>`).join('')}
+    <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p, j) => `
+    <p${film?.marks.has(`${i}.${j}`) ? ` data-beat="${film.marks.get(`${i}.${j}`)}"` : ''}>${text(sc, p)}</p>`).join('')}
     <a class="retell-ref" href="#v${sc.from}" data-retell-off>对照第 ${sc.from}–${sc.to} 节 →</a>
   </section>`,
     )
     .join('')}
-</article>`;
+</article>${film ? '\n<script type="module" src="/story-stage.js"></script>' : ''}`;
 }
 
 function chapterPage(b, i, lang) {
@@ -845,9 +865,7 @@ ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wh
 <div class="read-grid">${scenes ? retellHtml(b, ch, scenes) : ''}
 <ol class="verses">${versesHtml}
 </ol>
-${emblemPicture(b.slug, 'page-emblem', { size: 420 }).replace('loading="eager"', 'loading="lazy"')}
 </div>${single ? compareSection(b, lang) : ''}${sourceNote(b, lang, ch)}
-<div class="colophon" aria-hidden="true">${emblemPicture(b.slug, 'colophon-emblem', { still: true, size: 96 })}</div>
 <nav class="pager">
   <a class="next-card"${end[3]} href="${end[2]}"><span class="next-kicker">${esc(end[0])}</span><span class="next-title">${esc(end[1])}</span></a>
   ${prev ? `<a class="prev-link" rel="prev" href="${chapterPath(b, i - 1, lang)}">← ${t.prevCh} · ${esc(chTitle(prev, lang))}</a>` : ''}
