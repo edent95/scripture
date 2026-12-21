@@ -72,6 +72,147 @@
      ]
     }
    ]
+  },
+  {
+   "no": 2,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "Inside the great fish",
+     "paras": [
+      "The LORD appointed a great fish to swallow Jonah.",
+      "Jonah was in the belly of the fish three days and three nights.",
+      "From in there, he prayed to the LORD his God."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "title": "A cry from the deep",
+     "paras": [
+      "He said, “I called out of my distress to the LORD, and he answered me; from the belly of Sheol I cried for help, and you heard my voice.” (Sheol is the place where the dead go.)",
+      "“You hurled me into the deep, into the heart of the seas, and the current surrounded me; all your breakers and your waves passed over me.”",
+      "“I said, ‘I am driven away from before your eyes; yet I shall again look toward your holy temple.’” (The temple stood in Jerusalem. It was where the Israelites worshipped God.)"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "title": "Down to the roots of the mountains",
+     "paras": [
+      "“The waters closed in over me up to the throat; the deep surrounded me; weeds were wrapped about my head.”",
+      "“I went down to the roots of the mountains; the earth with its bars was behind me forever.”",
+      "“Yet you brought up my life from the pit, O LORD my God.”",
+      "“When my soul grew faint within me, I remembered the LORD, and my prayer came to you, into your holy temple.”"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "title": "Back on dry land",
+     "paras": [
+      "“Those who pay regard to worthless idols forsake their own loyalty.”",
+      "“But I, with the voice of thanksgiving, will sacrifice to you; what I have vowed I will pay. Salvation belongs to the LORD.”",
+      "Then the LORD spoke to the fish, and it vomited Jonah onto the dry land."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "A second time",
+     "paras": [
+      "The word of the LORD came to Jonah a second time.",
+      "“Arise, go to Nineveh, that great city, and call out to it the proclamation that I tell you.”",
+      "So Jonah got up and went to Nineveh, as the LORD had told him. (The last time he got up, it was to run the other way.)",
+      "Nineveh was an enormous city. It took three days to walk it.",
+      "Jonah started into the city and walked for a day. Then he cried out, “Yet forty days, and Nineveh will be overturned!”"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "title": "The city believes",
+     "paras": [
+      "The people of Nineveh believed God.",
+      "They called a fast, and all of them, from the greatest to the least, put on sackcloth. (Sackcloth is rough, scratchy cloth, worn to show grief.)",
+      "Word reached the king of Nineveh. He got up from his throne, took off his robe, covered himself with sackcloth and sat down in ashes."
+     ]
+    },
+    {
+     "from": 7,
+     "to": 9,
+     "title": "The king’s order",
+     "paras": [
+      "Then he had an order called out through the city, from himself and his nobles: “Let neither human nor animal, herd nor flock, taste anything; let them not feed, and let them not drink water.”",
+      "“Let human and animal be covered with sackcloth, and let them call out to God with strength, and let each turn from his evil way and from the violence that is in his hands.”",
+      "“Who knows? God may turn and relent and turn from his burning anger, so that we do not perish.”"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 10,
+     "title": "The disaster that did not come",
+     "paras": [
+      "God saw what they did. He saw that they had turned from their evil way.",
+      "So he relented. The disaster he had said he would bring on them, he did not bring."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "Jonah is angry",
+     "paras": [
+      "Jonah was deeply displeased, and he was angry. (What angered him was that God had spared Nineveh.)",
+      "He prayed, “Oh, LORD, was this not what I said when I was still in my own land? That is why I hurried to flee to Tarshish, for I knew that you are a gracious and merciful God, slow to anger and abounding in steadfast love, and relenting of evil.”",
+      "“Now, LORD, please take my life from me, for it is better for me to die than to live.”",
+      "The LORD said, “Is it right for you to be angry?”"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "title": "The shelter east of the city",
+     "paras": [
+      "Jonah went out of the city, sat down to the east of it, and made himself a shelter there.",
+      "He sat under it in the shade, waiting to see what would become of the city.",
+      "The LORD God appointed a plant and made it grow up over Jonah, to shade his head and ease his discomfort. (It is often taken to be a castor bean, which grows fast and has very large leaves.)",
+      "Jonah was exceedingly glad because of the plant."
+     ]
+    },
+    {
+     "from": 7,
+     "to": 9,
+     "title": "The worm and the east wind",
+     "paras": [
+      "At dawn the next day God appointed a worm. It attacked the plant, and the plant withered.",
+      "When the sun rose, God appointed a scorching east wind.",
+      "The sun beat down on Jonah’s head until he grew faint. He asked to die, and said, “It is better for me to die than to live.”",
+      "God said to Jonah, “Is it right for you to be angry about the plant?”",
+      "He said, “It is right for me to be angry, even to death.”"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "title": "Should I not pity them?",
+     "paras": [
+      "The LORD said, “You pity the plant, for which you did not labor and which you did not make grow, which came up in a night and perished in a night.”",
+      "“And should I not pity Nineveh, that great city, in which there are more than a hundred and twenty thousand persons who do not know their right hand from their left, and also many animals?”",
+      "(The Book of Jonah ends here. It never tells us what Jonah answered.)"
+     ]
+    }
+   ]
   }
  ]
 }
