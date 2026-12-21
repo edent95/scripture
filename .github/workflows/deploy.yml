@@ -22,10 +22,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm run check
+      # 线上那一版的每页指纹:没变的页沿用旧 lastmod,变了的交 IndexNow。抓不到(第一次)就全站当新页。
+      - name: Fetch the live page index
+        run: curl -fsS --retry 3 --retry-all-errors "https://scripture.eden-tan.com/page-index.json?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/prev-page-index.json" || echo "no previous page index"
+      - run: npm test
+      - run: npm run build
+        env:
+          PREV_PAGE_INDEX: ${{ runner.temp }}/prev-page-index.json
+          CHANGED_PAGES: ${{ runner.temp }}/changed-pages.json
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: changed-pages
+          path: ${{ runner.temp }}/changed-pages.json
+          retention-days: 3
   deploy:
     needs: build
     runs-on: ubuntu-latest
@@ -35,3 +47,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # 尽力而为:失败不影响部署
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: changed-pages
+      - run: node scripts/indexnow.mjs changed-pages.json
+        continue-on-error: true
