@@ -1,4 +1,5 @@
-// 「一图看懂」:一章一张大图。一章提炼成二到四个重点,每个重点是一个物件(母题),
+// 「一图看懂」的静止线稿,2026-12-22 起只在没有 JS 时显示;平时看到的是 src/panel-film/ 里会动的那一幕,母题的名字两边一致。
+// 一章一张大图。一章提炼成二到四个重点,每个重点是一个物件(母题),
 // 全部站在同一条地平线上、同一片夜空下,一条金色的路从第一个走到最后一个 —— 顺着路看,就是这一章讲的事。
 // 连贯性靠两样:全套共用同一个世界(天、地、路、画框),全套共用同一批母题(秤永远是审判,园子永远是乐园,火永远是火狱……)。
 // 规矩(engraved-scenes 技能):不画人、不画人的剪影;动物也不画,只画它留下的痕迹(尘土、飞鸟的 V 形);图里不写字,
@@ -217,15 +218,11 @@ export function sceneSvg(icons, layout = 'wide') {
   const last = road[n - 1];
   const dir = layout === 'tall' && slots[n - 1].r % 2 === 1 ? -1 : 1;
   d += `L${f(last[0] + 40 * dir)} ${f(last[1])}`;
-  out.push(p('pg pa-road', d, ' stroke-dasharray="0.1 4"') + p('pn-trail', d));
+  out.push(p('pg pa-road', d, ' stroke-dasharray="0.1 4"'));
   slots.forEach((s, i) => {
-    // 一站 = 光晕 + 图 + 站牌；src/panel-stage.js 在光走到 data-x / data-y 时把它点亮
-    const halo = `<circle cx="${f(s.x)}" cy="${f(s.y - 8)}" r="44" fill="url(#pn-${layout})"/>`;
-    out.push(`<g class="pn" data-x="${f(s.x)}" data-y="${f(s.y + GY + 34)}">` + halo + g('', ICONS[icons[i]](), ` transform="translate(${f(s.x)} ${f(s.y)})"`));
+    out.push(g('', ICONS[icons[i]](), ` transform="translate(${f(s.x)} ${f(s.y)})"`));
     out.push(F(`M${f(s.x)} ${f(s.y + GY + 6)}V${f(s.y + GY + 27)}`, ' stroke-dasharray="1 2.5"'));
-    out.push(station(s.x, s.y + GY + 34, i + 1) + '</g>');
+    out.push(station(s.x, s.y + GY + 34, i + 1));
   });
-  const glow = `<g class="pn-light"><circle r="11" fill="url(#pn-${layout})"/><circle r="2.4" fill="#ffe29e"/></g>`;
-  const defs = `<defs><radialGradient id="pn-${layout}"><stop offset="0" stop-color="#e7bf6a" stop-opacity="0.34"/><stop offset="0.45" stop-color="#e7bf6a" stop-opacity="0.1"/><stop offset="1" stop-color="#e7bf6a" stop-opacity="0"/></radialGradient></defs>`;
-  return `<svg class="scene-art scene-art--${layout}" viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${defs}${out.join('')}${glow}</svg>`;
+  return `<svg class="scene-art scene-art--${layout}" viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${out.join('')}</svg>`;
 }

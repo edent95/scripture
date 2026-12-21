@@ -306,7 +306,16 @@ test('全站一套画风：首页首屏与 404 有自己的一幕，说明图能
     for (let t = 0; t < f.dur + 1; t += 0.25) { f.step(0.25); f.paint(760, 500); }
   }
   const q = read('quran/112/index.html');
-  assert.ok(q.includes('/panel-stage.js') && q.split('class="pn"').length === 7 && q.includes('id="pn-wide"') && q.includes('id="pn-tall"'), '说明图的站不对');
+  assert.ok(q.includes('/panel-stage.js') && q.includes('data-icons="one,sunworld,nightstar"') && q.split('data-stop="').length === 4, '说明图的站不对');
+  // 会动的母题和线稿的母题名字一致，每个都画得出来
+  const { PANEL_ICONS } = await import('../scripts/panels.mjs');
+  const { panelFilm } = await import('../src/panel-film/film.js');
+  for (let i = 0; i < PANEL_ICONS.length; i += 3) {
+    const film = panelFilm(g, PANEL_ICONS.slice(i, i + 3));
+    for (let t = 0; t < 16; t += 0.2) { film.step(0.2, 1200, 450); film.paint(1200, 450); }
+    assert.equal(film.at, -1, '走完要拉远看全景');
+    film.go(0); film.step(0.1, 350, 320); film.paint(350, 320);
+  }
   const css = read('styles.css');
   assert.doesNotMatch(css + read('favicon.svg'), /#7bdcb5|#f28c38|#7c5ce0|#c4b5fd/i, '还有旧颜色');
   for (const c of ['.theme-toggle {', '.icon-moon {', '.progress {']) assert.ok(css.includes(c), `样式里少了 ${c}`);

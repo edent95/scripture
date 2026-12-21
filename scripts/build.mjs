@@ -871,7 +871,7 @@ export function chapterDescription(b, i, lang) {
 
 // 「一图看懂」:一章一张大图(scripts/panels.mjs)。这一章的几个重点站在同一条地平线上,一条金色的路从左走到右;
 // 图里不写字,路上每一站的点数对应图下面的第几条说明。宽屏一行排开,手机换成两行的那一张。
-function storyHtml(ch, lang) {
+function storyHtml(ch, lang, tradition) {
   if (!ch.points?.length) return '';
   if (lang === 'en' && !ch.enPoints) return '';
   const icons = ch.points.map((pt) => pt.icon);
@@ -879,8 +879,8 @@ function storyHtml(ch, lang) {
   return `<section class="story" aria-label="${T[lang].storyLabel}">
   <p class="kicker">${T[lang].storyLabel}</p>
   <script type="module" src="/panel-stage.js"></script>
-  <figure>${sceneSvg(icons, 'wide')}${sceneSvg(icons, 'tall')}
-  <figcaption><ol style="--n:${icons.length}">${ch.points.map((pt, k) => `<li><span class="story-no" aria-hidden="true">${k + 1}</span>${esc(text(pt, k))}</li>`).join('')}</ol></figcaption></figure>
+  <figure><canvas class="panel-canvas" role="img" aria-label="${esc(ch.points.map(text).join(lang === 'en' ? '; ' : '；'))}" data-tone="${tradition}" data-icons="${icons.join(',')}"></canvas><noscript>${sceneSvg(icons, 'wide')}${sceneSvg(icons, 'tall')}</noscript>
+  <figcaption><ol style="--n:${icons.length}">${ch.points.map((pt, k) => `<li><button type="button" class="story-note" data-stop="${k}"><span class="story-no" aria-hidden="true">${k + 1}</span><span>${esc(text(pt, k))}</span></button></li>`).join('')}</ol></figcaption></figure>
 </section>\n`;
 }
 
@@ -1045,7 +1045,7 @@ function chapterPage(b, i, lang) {
 <nav class="crumbs" aria-label="breadcrumb"><a href="${homePath(lang)}">${t.home}</a> / ${single ? esc(title(b, lang)) : `<a href="${bookPath(b, lang)}">${esc(title(b, lang))}</a> / ${esc(chTitle(ch, lang))}`}</nav>
 ${bookBanner(b, lang, { heading, sub, meta: `${t.verses(ch.verses.length)} · ${esc(compareLabel(b, lang, ch))}`, compact: true, small: single ? undefined : title(b, lang) })}
 ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wholeBook(lang === 'en' ? enSearchName(b) : b.title))}</a></p>
-`}${storyHtml(ch, lang)}<div class="col-toggle" role="group" aria-label="${t.cols}">
+`}${storyHtml(ch, lang, b.tradition)}<div class="col-toggle" role="group" aria-label="${t.cols}">
   ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${retellBtn}${namesBtn}${guideBtn}
   <span class="read-count" aria-label="${t.position}" hidden></span>
   <span class="read-bar" aria-hidden="true"></span>
