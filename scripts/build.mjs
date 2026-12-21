@@ -11,6 +11,7 @@ import { loadBooks, TRADITIONS } from './content.mjs';
 import { GROUPS } from './groups.mjs';
 import { bookTone, writeCovers } from './emblems.mjs';
 import { FOIL, INK, TONES } from '../src/cover-film/tones.js';
+import { STOP_NAMES } from '../src/panel-film/film.js';
 import { sceneSvg } from './panels.mjs';
 import { brandPage } from './brand.mjs';
 import { hasNames, namesHtml } from './names.mjs';
@@ -108,6 +109,7 @@ const T = {
     storyLabel: '一图看懂',
     primerMeta: (n, min) => `${n} 条 · 大约 ${min} 分钟读完`,
     coverAlt: (name) => `《${name}》封面插画`,
+    watch: ['看画面', '一边读，一边看画面', '跟着经文演的画面：读到哪几节，光就走到哪一站', '关掉画面'],
     coversStop: '停住封面动画', coversPlay: '播放封面动画',
     // 分享图(scripts/og-image.mjs 生成):站名、几部常搜的经名、莲花线稿
     ogImage: '/og-zh.jpg',
@@ -170,6 +172,7 @@ const T = {
     storyLabel: 'At a glance',
     primerMeta: (n, min) => `${n} notes · about ${min} min`,
     coverAlt: (name) => `Cover illustration for ${name}`,
+    watch: ['Pictures', 'Read with moving pictures', 'Pictures that follow the text: the light walks to the verses you are reading', 'Turn pictures off'],
     coversStop: 'Pause cover animations', coversPlay: 'Play cover animations',
     ogImage: '/og-en.jpg',
     ogAlt: 'Scriptures, Plainly: Heart Sutra, Bhagavad Gita and Dhammapada in plain English, beside a line drawing of a lotus',
@@ -869,6 +872,30 @@ export function chapterDescription(b, i, lang) {
   return clip(lead + tail, 140);
 }
 
+// 边读边看（用户 2026-12-22 定，古兰经）：translations/film/<slug>.json = { 章号: [[从第几节开始, 母题], …] }，母题在 src/panel-film/，并排两个写 a+b。
+const WATCH_DIR = join(ROOT, 'translations/film');
+const watchCache = new Map();
+export function watchOf(b, ch) {
+  if (!watchCache.has(b.slug)) { const f = join(WATCH_DIR, `${b.slug}.json`); watchCache.set(b.slug, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {}); }
+  const no = chNo(b, b.chapters.indexOf(ch)), stops = watchCache.get(b.slug)[no];
+  if (!stops) return null;
+  const bad = checkStops(stops, ch.verses.length);
+  if (bad) throw new Error(`${b.slug} 第 ${no} 章「边读边看」：${bad}`);
+  return stops;
+}
+/** 查一章的站：从第 1 节开始、往后排、母题都有、相邻两站不重样、一站不超过 9 节。没问题返回 '' */
+export function checkStops(stops, count) {
+  if (stops[0]?.[0] !== 1) return '第一站要从第 1 节开始';
+  for (const [i, [from, name]] of stops.entries()) {
+    if (from > count || (i && from <= stops[i - 1][0])) return `第 ${from} 节的顺序不对（这一章 ${count} 节）`;
+    for (const x of name.split('+')) if (!STOP_NAMES.includes(x)) return `没有这个母题 ${x}`;
+    if (name.split('+').length > 2) return `第 ${from} 节：一站最多并排两个`;
+    if (i && name === stops[i - 1][1]) return `第 ${from} 节和前一站一样，画面不会动`;
+    if ((stops[i + 1]?.[0] ?? count + 1) - from > 9) return `第 ${from} 节这一站太长，超过 9 节`;
+  }
+  return '';
+}
+
 // 「一图看懂」:一章一张大图(scripts/panels.mjs)。这一章的几个重点站在同一条地平线上,一条金色的路从左走到右;
 // 图里不写字,路上每一站的点数对应图下面的第几条说明。宽屏一行排开,手机换成两行的那一张。
 function storyHtml(ch, lang, tradition) {
@@ -1018,6 +1045,8 @@ function chapterPage(b, i, lang) {
   const versesHtml = ch.verses.map((v, j) => verseHtml(v, j, lang, b, seen)).join('');
   const namesBtn = seen && versesHtml.includes('class="nm') ? '\n  <button type="button" class="names-toggle" data-names aria-pressed="false">英文名</button>' : '';
   const scenes = lang === 'zh' ? retellOf(b, ch) : retellEnOf(b, ch);
+  const stops = watchOf(b, ch);
+  const watchBtn = stops ? `\n  <button type="button" class="retell-toggle" data-watch aria-pressed="false" hidden>${t.watch[0]}</button>` : '';
   const retellBtn = scenes ? '\n  <button type="button" class="retell-toggle" data-retell aria-pressed="false">' + t.story.btn + '</button>' : '';
   const order = lang === 'en' ? ['en', 'sa', 'zh', 'old'] : ['zh', 'en', 'old', 'sa'];
   const sub = single ? summary(b, lang) : '';
@@ -1045,12 +1074,16 @@ function chapterPage(b, i, lang) {
 <nav class="crumbs" aria-label="breadcrumb"><a href="${homePath(lang)}">${t.home}</a> / ${single ? esc(title(b, lang)) : `<a href="${bookPath(b, lang)}">${esc(title(b, lang))}</a> / ${esc(chTitle(ch, lang))}`}</nav>
 ${bookBanner(b, lang, { heading, sub, meta: `${t.verses(ch.verses.length)} · ${esc(compareLabel(b, lang, ch))}`, compact: true, small: single ? undefined : title(b, lang) })}
 ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wholeBook(lang === 'en' ? enSearchName(b) : b.title))}</a></p>
-`}${storyHtml(ch, lang, b.tradition)}<div class="col-toggle" role="group" aria-label="${t.cols}">
-  ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${retellBtn}${namesBtn}${guideBtn}
+`}${storyHtml(ch, lang, b.tradition)}${stops ? `<button type="button" class="watch-start" data-watch data-watch-start aria-pressed="false" hidden>${t.watch[1]}</button>
+` : ''}<div class="col-toggle" role="group" aria-label="${t.cols}">
+  ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${retellBtn}${watchBtn}${namesBtn}${guideBtn}
   <span class="read-count" aria-label="${t.position}" hidden></span>
   <span class="read-bar" aria-hidden="true"></span>
 </div>
-<div class="read-grid">${scenes ? retellHtml(b, ch, scenes, lang) : ''}
+<div class="read-grid">${scenes ? retellHtml(b, ch, scenes, lang) : ''}${stops ? `
+<div class="verse-stage retell-stage" data-tone="${b.tradition}" data-stops="${stops.map((x) => x.join(':')).join(' ')}" hidden><canvas role="img" aria-label="${t.watch[2]}"></canvas></div>
+<button type="button" class="verse-exit" data-watch aria-label="${t.watch[3]}" hidden>×</button>
+<script type="module" src="/verse-stage.js"></script>` : ''}
 <ol class="verses">${versesHtml}
 </ol>
 </div>${single ? compareSection(b, lang) : ''}${sourceNote(b, lang, ch)}

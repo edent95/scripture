@@ -1034,3 +1034,16 @@ body[data-lang='zh'].hide-zh .col.sa, body[data-lang='en'].hide-en .col.sa { --o
   .brand-covers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .brand-parts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }
+
+/* 边读边看(古兰经,src/verse-stage.js):画面固定在上面,经文在下面滑。舞台的样子沿用故事版的 .retell-stage */
+.watch-start { display: block; min-height: 52px; margin: 14px 0 22px; padding: 12px 26px; border: 0; border-radius: var(--radius-md); background: var(--primary); color: var(--primary-text); font: inherit; font-weight: 700; cursor: pointer; }
+.watch-start:hover { background: var(--primary-hover); }
+.watch-start[hidden], .verse-exit[hidden], .watch-on .watch-start, body:not(.watch-on) .verse-exit { display: none; }
+.verse-stage[hidden] { display: none; }
+.verse-stage { background: var(--night-mid); overflow: visible; }
+.watch-on .col-toggle { position: static; }
+.watch-on .read-grid { max-width: 60rem; margin-inline: auto; }
+.watch-on .verse { scroll-margin-top: calc(var(--header-h, 64px) + clamp(200px, 40svh, 420px) + 40px); }
+.verse-exit { position: fixed; top: calc(var(--header-h, 64px) + 12px); right: 16px; z-index: 5; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgb(4 14 17 / 0.62); color: #f1f0f6; font-size: 1.4rem; line-height: 1; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+.watch-on.watch-now .verse-exit { opacity: 1; pointer-events: auto; }
+@media (max-width: 760px), (max-height: 500px) { .watch-on .verse { scroll-margin-top: calc(42svh + 30px); } }

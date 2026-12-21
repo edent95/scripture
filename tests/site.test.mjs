@@ -9,7 +9,7 @@ import { validateBook, loadBooks, mergeEnglish, verseKey } from '../scripts/cont
 
 process.env.OUT_DIR = mkdtempSync(join(tmpdir(), 'scripture-dist-'));
 const OUT = process.env.OUT_DIR;
-const { build, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
+const { build, checkStops, watchOf, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
 const { GROUPS, groupIndex } = await import('../scripts/groups.mjs');
 const { arTranslit } = await import('../scripts/ar-translit.mjs');
 const { grcTranslit } = await import('../scripts/grc-translit.mjs');
@@ -319,6 +319,28 @@ test('全站一套画风：首页首屏与 404 有自己的一幕，说明图能
   const css = read('styles.css');
   assert.doesNotMatch(css + read('favicon.svg'), /#7bdcb5|#f28c38|#7c5ce0|#c4b5fd/i, '还有旧颜色');
   for (const c of ['.theme-toggle {', '.icon-moon {', '.progress {']) assert.ok(css.includes(c), `样式里少了 ${c}`);
+});
+
+test('边读边看：古兰经每一章都排好了画面，中英两页都有按钮和舞台，每个母题走得过去、画得出来', async () => {
+  build();
+  const quran = loadBooks().find((b) => b.slug === 'quran');
+  assert.match(checkStops([[1, 'fire'], [3, 'fire']], 5), /一样/);
+  assert.match(checkStops([[1, 'nope']], 5), /没有这个母题/);
+  assert.match(checkStops([[2, 'fire']], 5), /第 1 节/);
+  quran.chapters.forEach((ch, i) => {
+    const stops = watchOf(quran, ch);
+    assert.ok(stops, `古兰经第 ${ch.no} 章还没排画面`);
+    for (const lang of ['zh', 'en']) {
+      const html = readFileSync(join(OUT, chapterPath(quran, i, lang), 'index.html'), 'utf8');
+      assert.ok(html.includes('data-watch-start') && html.includes(`data-stops="1:${stops[0][1]}`) && html.indexOf('class="verse-stage') < html.indexOf('class="verses"'), `第 ${ch.no} 章 ${lang} 缺画面`);
+    }
+  });
+  const { roadFilm, STOP_NAMES } = await import('../src/panel-film/film.js');
+  const grad = { addColorStop() {} };
+  const g = new Proxy({}, { get: (o, k) => o[k] ?? (/Gradient$/.test(k) ? () => grad : () => {}), set: (o, k, v) => ((o[k] = v), true) });
+  const film = roadFilm(g, STOP_NAMES);
+  STOP_NAMES.forEach((_, i) => { film.go(i); for (let t = 0; t < 7; t += 0.25) { film.step(0.25); film.paint(390, 350); } assert.ok(film.held, `${STOP_NAMES[i]} 停不下来`); });
+  film.go(3); film.step(0.1); film.paint(390, 350);
 });
 
 test('书里面的设计：目录页和读经页用这本书在首页的同一张封面做横幅、同一组颜色；读经页有进度位和章末的下一章卡', () => {
