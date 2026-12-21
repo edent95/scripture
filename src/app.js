@@ -464,6 +464,9 @@
   try { on = localStorage.getItem(KEY) === '1'; } catch {}
   // 带着 #v 段号进来的是要看那一节原话，不换成故事版
   if (/^#v\d+$/.test(location.hash)) on = false;
+  // 首页「看故事」点进来的（#retell）直接是故事版，停在画面开头；只管这一次，不改本机记着的选择
+  const asked = location.hash === '#retell';
+  if (asked) on = true;
   const apply = () => {
     document.body.classList.toggle('retell-on', on);
     article.hidden = !on;
@@ -474,8 +477,7 @@
     try { localStorage.setItem(KEY, on ? '1' : '0'); } catch {}
     apply();
   };
-  btn.addEventListener('click', () => {
-    set(!on);
+  const toTop = () => {
     // 贴在顶上的工具条在窄屏会折成两行，按它实际的底边留位置，开头那句说明才不会被盖住
     if (on) {
       // 有画面的故事版工具条不贴顶，量页头就好，而且画面紧贴着页头，不留缝
@@ -485,7 +487,8 @@
       const edge = film && getComputedStyle(bar).position !== 'sticky' ? 0 : bar?.getBoundingClientRect().bottom ?? 0;
       scrollTo({ top: scrollY + article.getBoundingClientRect().top - edge - (film ? 0 : 12) });
     }
-  });
+  };
+  btn.addEventListener('click', () => { set(!on); toTop(); });
   for (const a of article.querySelectorAll('[data-retell-off]')) {
     a.addEventListener('click', (e) => {
       e.preventDefault();
@@ -496,4 +499,5 @@
     });
   }
   apply();
+  if (asked) { toTop(); addEventListener('load', toTop, { once: true }); }
 })();

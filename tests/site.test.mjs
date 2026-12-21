@@ -558,3 +558,14 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
   }
   assert.doesNotMatch(readFileSync(join(OUT, 'mark/1/index.html'), 'utf8'), /retell-stage|story-stage/);
 });
+
+test('首页「看故事」：中文首页一个故事一张卡，链接都点得进故事版；英文首页没有（故事版只有中文）', async () => {
+  const { STORIES, FILMS } = await import('../src/story-film/index.js');
+  const zh = readFileSync(join(OUT, 'index.html'), 'utf8');
+  const links = [...zh.matchAll(/class="story-card" href="([^"#]+)#retell"/g)].map((m) => m[1]);
+  assert.equal(links.length, STORIES.length);
+  for (const l of links) assert.match(readFileSync(join(OUT, l, 'index.html'), 'utf8'), /<article class="retell" id="retell"/);
+  for (const m of zh.matchAll(/data-film="([^"]+)" data-beat="(\d+)"/g)) assert.ok(FILMS[m[1]][Number(m[2])], `${m[1]} 没有第 ${m[2]} 刻`);
+  assert.ok(existsSync(join(OUT, 'story-cards.js')));
+  assert.doesNotMatch(readFileSync(join(OUT, 'en/index.html'), 'utf8'), /story-card/);
+});
