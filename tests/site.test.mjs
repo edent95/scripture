@@ -559,13 +559,34 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
   assert.doesNotMatch(readFileSync(join(OUT, 'mark/1/index.html'), 'utf8'), /retell-stage|story-stage/);
 });
 
-test('首页「看故事」：中文首页一个故事一张卡，链接都点得进故事版；英文首页没有（故事版只有中文）', async () => {
+test('首页「看故事」：一个故事一张卡，链接都点得进故事版；英文首页只排有英文故事版的', async () => {
   const { STORIES, FILMS } = await import('../src/story-film/index.js');
-  const zh = readFileSync(join(OUT, 'index.html'), 'utf8');
-  const links = [...zh.matchAll(/class="story-card" href="([^"#]+)#retell"/g)].map((m) => m[1]);
-  assert.equal(links.length, STORIES.length);
-  for (const l of links) assert.match(readFileSync(join(OUT, l, 'index.html'), 'utf8'), /<article class="retell" id="retell"/);
-  for (const m of zh.matchAll(/data-film="([^"]+)" data-beat="(\d+)"/g)) assert.ok(FILMS[m[1]][Number(m[2])], `${m[1]} 没有第 ${m[2]} 刻`);
+  for (const [home, list] of [['index.html', STORIES], ['en/index.html', STORIES.filter((x) => x.en)]]) {
+    const html = readFileSync(join(OUT, home), 'utf8');
+    const links = [...html.matchAll(/class="story-card" href="([^"#]+)#retell"/g)].map((m) => m[1]);
+    assert.equal(links.length, list.length, home);
+    for (const l of links) assert.match(readFileSync(join(OUT, l, 'index.html'), 'utf8'), /<article class="retell" id="retell"/);
+    for (const m of html.matchAll(/data-film="([^"]+)" data-beat="(\d+)"/g)) assert.ok(FILMS[m[1]][Number(m[2])], `${m[1]} 没有第 ${m[2]} 刻`);
+  }
   assert.ok(existsSync(join(OUT, 'story-cards.js')));
-  assert.doesNotMatch(readFileSync(join(OUT, 'en/index.html'), 'utf8'), /story-card/);
+});
+
+test('英文故事版：和中文一幕对一幕、一段对一段，画面共用同样的刻；整篇没有中文；编的台词被拒绝', async () => {
+  const { checkScenesEn, retellOf, retellEnOf } = await import('../scripts/build.mjs');
+  const { readdirSync } = await import('node:fs');
+  const marks = (h) => [...h.matchAll(/ data-beat="(\d+)"/g)].map((m) => m[1]).join();
+  const story = (h) => h.slice(h.indexOf('<article class="retell"'), h.indexOf('</article>', h.indexOf('<article class="retell"')));
+  const books = loadBooks();
+  for (const f of readdirSync(new URL('../translations/story/en/', import.meta.url))) {
+    const d = JSON.parse(readFileSync(new URL(`../translations/story/en/${f}`, import.meta.url), 'utf8'));
+    for (const c of d.chapters) {
+      const en = readFileSync(join(OUT, `en/${d.slug}/${c.no}/index.html`), 'utf8');
+      assert.doesNotMatch(story(en), /[\u3400-\u9fff]/, `${d.slug} ${c.no}`);
+      assert.equal(marks(en), marks(readFileSync(join(OUT, `${d.slug}/${c.no}/index.html`), 'utf8')));
+    }
+  }
+  const b = books.find((x) => x.slug === 'jonah');
+  const bad = structuredClone(retellEnOf(b, b.chapters[0]));
+  bad[0].paras[1] = '“Go wherever you like.”';
+  assert.throws(() => checkScenesEn(b, b.chapters[0], bad, retellOf(b, b.chapters[0])), /对话不许编/);
 });

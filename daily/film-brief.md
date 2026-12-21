@@ -4,7 +4,7 @@
 
 ## 先读（不读不许动手）
 
-1. `AGENTS.md` 的「内容规矩」「故事版」两节，尤其是「故事版配画面」「每一章都要有画面」。
+1. `docs/story-film.md` 全部（画面的规则都在那里），再读 `AGENTS.md` 的「内容规矩」「故事版」两节。
 2. `src/story-film/kit.js`：画笔、天、海、城、陶罐、放映规矩。
 3. 一份样板的正文和画面：没有情节的章看 `src/story-film/tao-te-ching-11.js` 和 `translations/story/tao-te-ching.json`；有情节的章看 `src/story-film/ruth-4.js` 和 `translations/story/ruth.json`。同一本书已经有画面的，先看那一份，颜色和光的说法要一致。
 4. 这一章的白话：`content/<slug>.json`（全部读完再动手），古译与注释帮你弄懂意思。

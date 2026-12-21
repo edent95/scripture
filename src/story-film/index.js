@@ -9,11 +9,11 @@ for (const f of readdirSync(new URL('.', import.meta.url)).sort()) {
   if (id) FILMS[id] = (await import(`./${f}`)).BEATS;
 }
 
-// 首页「看故事」那一排卡（只有中文版首页）。href 点进去直接是故事版；pic 是卡上演的那一刻：[画面, 第几刻]。
+// 首页「看故事」那一排卡（en 是英文首页的字，写好英文故事版 translations/story/en/ 才加；没有 en 的只出现在中文首页）。href 点进去直接是故事版；pic 是卡上演的那一刻：[画面, 第几刻]。
 // 加一个故事就加一行，排在前面的先看到；构建时会核对画面和章节都在。
 export const STORIES = [
   { slug: 'exodus', no: 14, pic: ['exodus-14', 17], title: '海分开了', from: '出埃及记 · 第 14 章', line: '前面是海，后面是六百辆战车。' },
-  { slug: 'jonah', no: 1, pic: ['jonah-1', 7], title: '往反方向逃的约拿', from: '约拿书 · 全 4 章', line: '叫他往东，他上了往西的船。' },
+  { slug: 'jonah', no: 1, pic: ['jonah-1', 7], title: '往反方向逃的约拿', from: '约拿书 · 全 4 章', line: '叫他往东，他上了往西的船。', en: { title: 'Jonah runs the other way', from: 'Jonah · Chapter 1', line: 'Told to go east, he boards a ship heading west.' } },
   { slug: 'lotus-sutra', no: 4, pic: ['lotus-sutra-4', 11], title: '着火的老房子', from: '法华经 · 譬喻品', line: '孩子还在里面玩，叫不出来。' },
   { slug: 'bhagavad-gita', no: 1, pic: ['bhagavad-gita-1', 11], title: '放下弓的阿周那', from: '薄伽梵歌 · 第一章', line: '对面全是他的亲人。' },
   { slug: 'buddhacarita', no: 5, pic: ['buddhacarita-5', 24], title: '半夜出城的王子', from: '佛所行赞 · 第 5 章', line: '沉重的城门，自己无声地开了。' },

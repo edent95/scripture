@@ -95,6 +95,12 @@ const T = {
     primerKicker: '第一次读',
     primerTitle: '读之前先知道这几件事',
     guideBtn: '导读',
+    story: {
+      btn: '故事版', stage: '跟着正文演的画面：读到哪一段，就演到哪里', exit: '关掉故事版，回到白话',
+      note: '故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。',
+      ref: (a, b) => `对照第 ${a === b ? a : `${a}–${b}`} 节 →`,
+      shelf: '看故事', shelfSub: '字往下滑，画面跟着演。',
+    },
     guideClose: '关上导读',
     storyLabel: '一图看懂',
     primerMeta: (n, min) => `${n} 条 · 大约 ${min} 分钟读完`,
@@ -150,6 +156,12 @@ const T = {
     primerKicker: 'New to this book',
     primerTitle: 'A few things to know before you read',
     guideBtn: 'Guide',
+    story: {
+      btn: 'Story', stage: 'A picture that plays along with the text: it acts out whichever passage you are reading', exit: 'Close the story and go back to the translation',
+      note: 'The story is a retelling, not a translation. Everything that happens and everything anyone says comes from this chapter; background we added is in parentheses. For the exact words, use the verse link under each scene.',
+      ref: (a, b) => `Read ${a === b ? `verse ${a}` : `verses ${a}–${b}`} →`,
+      shelf: 'Watch a story', shelfSub: 'Scroll the words and the picture plays along.',
+    },
     guideClose: 'Close the guide',
     storyLabel: 'At a glance',
     primerMeta: (n, min) => `${n} notes · about ${min} min`,
@@ -564,15 +576,17 @@ function traditionSection([key, label, list], gi, books, lang) {
 </section>`;
 }
 
-/** 首页「看故事」：配了画面的故事版，一个故事一张会动的卡（src/story-cards.js 画），点进去直接是故事版。只有中文版 */
-function storyShelf(books) {
+/** 首页「看故事」：配了画面的故事版，一个故事一张会动的卡（src/story-cards.js 画），点进去直接是故事版。英文版只排已经有英文故事版的 */
+function storyShelf(books, lang) {
+  const list = lang === 'zh' ? STORIES : STORIES.filter((x) => x.en).map((x) => ({ ...x, ...x.en }));
+  if (!list.length) return '';
   // 宽屏一行三张；剩一两张凑不满时，前面几张放大成一行两张，最后一行就不会空着
-  const big = [0, 4, 2][STORIES.length % 3];
-  const cards = STORIES.map((x, k0) => {
+  const big = [0, 4, 2][list.length % 3];
+  const cards = list.map((x, k0) => {
     const b = books.find((y) => y.slug === x.slug);
     const i = b?.chapters.findIndex((_, k) => chNo(b, k) === x.no) ?? -1;
-    if (i < 0 || !retellOf(b, b.chapters[i]) || !FILMS[x.pic[0]]?.[x.pic[1]]) throw new Error(`首页故事卡「${x.title}」对不上章节或画面`);
-    return `<li${k0 < big ? ' class="big"' : ''}><a class="story-card" href="${chapterPath(b, i, 'zh')}#retell">
+    if (i < 0 || !(lang === 'zh' ? retellOf : retellEnOf)(b, b.chapters[i]) || !FILMS[x.pic[0]]?.[x.pic[1]]) throw new Error(`首页故事卡「${x.title}」对不上章节或画面`);
+    return `<li${k0 < big ? ' class="big"' : ''}><a class="story-card" href="${chapterPath(b, i, lang)}#retell">
       <span class="story-pic" data-film="${x.pic[0]}" data-beat="${x.pic[1]}" aria-hidden="true"></span>
       <span class="story-from">${esc(x.from)}</span>
       <span class="story-name">${esc(x.title)}</span>
@@ -581,7 +595,7 @@ function storyShelf(books) {
   });
   return `
 <section class="stories">
-  <h2>看故事<span>字往下滑，画面跟着演。</span></h2>
+  <h2>${T[lang].story.shelf}<span>${T[lang].story.shelfSub}</span></h2>
   <ul class="story-list">
     ${cards.join('\n    ')}
   </ul>
@@ -611,7 +625,7 @@ function homePage(books, lang) {
   </div>
   ${emblemPicture('lotus', 'hero-emblem hero-scene', { kind: 'scenes' })}
 </section>
-${lang === 'zh' ? storyShelf(books) : ''}
+${storyShelf(books, lang)}
 ${categoryNav(groups, shown.length, lang)}
 ${shelf('reading', t.shelfReading, t.shelfReadingSub)}
 ${groups
@@ -841,6 +855,7 @@ function storyHtml(ch, lang) {
 // 故事版（用户 2026-12-11 定）：白话之外另开的一层，读起来像小说；不是译文，不和白话融合。
 // 放在 translations/story/<slug>.json：{ chapters: [{ no, scenes: [{ from, to, title, paras: [] }] }] }，一幕对应连着的几节。
 // 规矩写在 AGENTS.md「故事版」：情节和对话只用这一章经文里有的，补的背景放圆括号。只有中文版；默认显示白话，点「故事版」才换。
+// 英文版在 translations/story/en/<slug>.json，和中文一幕对一幕、一段对一段（画面照中文那份的段落共用），引号里的话出自本站英译。
 const STORY_DIR = join(ROOT, 'translations/story');
 const storyCache = new Map();
 export function retellOf(b, ch) {
@@ -852,6 +867,35 @@ export function retellOf(b, ch) {
   if (!scenes) return null;
   checkScenes(b, ch, scenes);
   return scenes;
+}
+
+/** 英文故事版；没有就返回 null（英文页不出按钮） */
+export function retellEnOf(b, ch) {
+  const key = `en/${b.slug}`;
+  if (!storyCache.has(key)) {
+    const f = join(STORY_DIR, `${key}.json`);
+    storyCache.set(key, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null);
+  }
+  const scenes = storyCache.get(key)?.chapters.find((c) => c.no === chNo(b, b.chapters.indexOf(ch)))?.scenes;
+  if (!scenes) return null;
+  checkScenesEn(b, ch, scenes, retellOf(b, ch));
+  return scenes;
+}
+
+/** 英文故事版的规矩：和中文同样的分幕与段数；“” 里的每一句都在那几节的英译里；没有中文、破折号、直引号 */
+export function checkScenesEn(b, ch, scenes, zh) {
+  const at = (sc) => `${b.slug} ${chNo(b, b.chapters.indexOf(ch))} 英文故事版 ${sc?.from}–${sc?.to}`;
+  const flat = (x) => x.replace(/\([^()]*\)/g, ' ').replace(/[“”"]/g, '').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').toLowerCase();
+  if (!zh || zh.length !== scenes.length) throw new Error(`${at()}：幕数要和中文版一样`);
+  scenes.forEach((sc, i) => {
+    if (sc.from !== zh[i].from || sc.to !== zh[i].to || sc.paras.length !== zh[i].paras.length) throw new Error(`${at(sc)}：起止节号、段数要和中文版一样（中文 ${zh[i].paras.length} 段，英文 ${sc.paras.length} 段）`);
+    const plain = flat(ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '));
+    for (const p of [sc.title, ...sc.paras]) {
+      if (/[\u3400-\u9fff]|—|"/.test(p)) throw new Error(`${at(sc)} 有中文、破折号或直引号：${p.slice(0, 40)}`);
+      if ((p.match(/“/g) ?? []).length !== (p.match(/”/g) ?? []).length) throw new Error(`${at(sc)} 引号不成对：${p.slice(0, 40)}`);
+      for (const q of p.match(/“[^”]*”/g) ?? []) for (const piece of flat(q).split(/[.!?;]/).map((x) => x.trim().replace(/^,|,$/g, '').trim()).filter((x) => x.length > 1)) if (!plain.includes(piece)) throw new Error(`${at(sc)}：“${piece}” 不在这几节的英译里（对话不许编）`);
+    }
+  });
 }
 
 /** 一章的故事版合不合规矩（不合就抛错）；`scripts/check-story.mjs` 交稿前也用它 */
@@ -897,21 +941,22 @@ export function filmOf(b, ch, scenes) {
   return { id, marks };
 }
 
-function retellHtml(b, ch, scenes) {
-  const film = filmOf(b, ch, scenes);
-  const seen = hasNames(b) ? new Set() : null;
+function retellHtml(b, ch, scenes, lang) {
+  const t = T[lang].story;
+  const film = filmOf(b, ch, retellOf(b, ch)); // 每一刻按中文段落核对；英文同样的位置，直接共用
+  const seen = lang === 'zh' && hasNames(b) ? new Set() : null;
   const text = (sc, p) => (seen ? namesHtml(b, p, ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '), seen, esc) : esc(p));
   return `
-<article class="retell" id="retell" aria-label="故事版" hidden>${film ? `
-  <div class="retell-stage" data-film="${film.id}" role="img" aria-label="跟着正文演的画面：读到哪一段，就演到哪里"><canvas aria-hidden="true"></canvas></div>
-  <button type="button" class="retell-exit" aria-label="关掉故事版，回到白话"><span aria-hidden="true">×</span></button>` : ''}
-  <p class="retell-note">故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。</p>${scenes
+<article class="retell" id="retell" aria-label="${t.btn}" hidden>${film ? `
+  <div class="retell-stage" data-film="${film.id}" role="img" aria-label="${esc(t.stage)}"><canvas aria-hidden="true"></canvas></div>
+  <button type="button" class="retell-exit" aria-label="${t.exit}"><span aria-hidden="true">×</span></button>` : ''}
+  <p class="retell-note">${t.note}</p>${scenes
     .map(
       (sc, i) => `
   <section class="retell-scene">
     <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p, j) => `
     <p${film?.marks.has(`${i}.${j}`) ? ` data-beat="${film.marks.get(`${i}.${j}`)}"` : ''}>${text(sc, p)}</p>`).join('')}
-    <a class="retell-ref" href="#v${sc.from}" data-retell-off>对照第 ${sc.from === sc.to ? sc.from : `${sc.from}–${sc.to}`} 节 →</a>
+    <a class="retell-ref" href="#v${sc.from}" data-retell-off>${t.ref(sc.from, sc.to)}</a>
   </section>`,
     )
     .join('')}
@@ -940,8 +985,8 @@ function chapterPage(b, i, lang) {
   // 经文先排出来：这一章一个名字都没标到（如创世记第 1 章）就不放「英文名」按钮，免得点了没反应
   const versesHtml = ch.verses.map((v, j) => verseHtml(v, j, lang, b, seen)).join('');
   const namesBtn = seen && versesHtml.includes('class="nm') ? '\n  <button type="button" class="names-toggle" data-names aria-pressed="false">英文名</button>' : '';
-  const scenes = lang === 'zh' ? retellOf(b, ch) : null;
-  const retellBtn = scenes ? '\n  <button type="button" class="retell-toggle" data-retell aria-pressed="false">故事版</button>' : '';
+  const scenes = lang === 'zh' ? retellOf(b, ch) : retellEnOf(b, ch);
+  const retellBtn = scenes ? '\n  <button type="button" class="retell-toggle" data-retell aria-pressed="false">' + t.story.btn + '</button>' : '';
   const order = lang === 'en' ? ['en', 'sa', 'zh', 'old'] : ['zh', 'en', 'old', 'sa'];
   const sub = single ? summary(b, lang) : '';
   const chIntro = lang === 'en' ? ch.enIntro : ch.intro;
@@ -973,7 +1018,7 @@ ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wh
   <span class="read-count" aria-label="${t.position}" hidden></span>
   <span class="read-bar" aria-hidden="true"></span>
 </div>
-<div class="read-grid">${scenes ? retellHtml(b, ch, scenes) : ''}
+<div class="read-grid">${scenes ? retellHtml(b, ch, scenes, lang) : ''}
 <ol class="verses">${versesHtml}
 </ol>
 </div>${single ? compareSection(b, lang) : ''}${sourceNote(b, lang, ch)}
