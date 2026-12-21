@@ -15,7 +15,7 @@
     { "id": "zhuangzi-3", "status": "done", "doneAt": "2026-12-15", "lang": "lzh", "tradition": "chinese", "title": "庄子·内篇", "slug": "zhuangzi", "part": "第 6–7 篇（大宗师、应帝王）", "source": "维基文库《莊子》", "note": "内篇做完，更新书的简介。" },
     { "id": "anapanasati", "status": "done", "doneAt": "2026-12-16", "lang": "pi", "tradition": "theravada", "title": "安般念经", "slug": "anapanasati", "part": "MN 118 全文", "source": "SuttaCentral 巴利原文（CC0）", "old": "CBETA 对应汉译（按 SuttaCentral parallels）", "note": "讲观呼吸的十六步。" },
     { "id": "bodhicarya-3", "status": "done", "doneAt": "2026-12-17", "lang": "sa", "tradition": "buddhism", "title": "入菩萨行论", "slug": "bodhicaryavatara", "part": "第 7 品", "source": "GRETIL", "old": "CBETA T32n1662", "note": "" },
-    { "id": "xiaojing", "status": "todo", "lang": "lzh", "tradition": "chinese", "title": "孝经", "slug": "xiaojing", "part": "全文 18 章", "source": "维基文库《孝經》（今文本，公有领域）", "note": "每章带章号。" },
+    { "id": "xiaojing", "status": "done", "doneAt": "2026-12-18", "lang": "lzh", "tradition": "chinese", "title": "孝经", "slug": "xiaojing", "part": "全文 18 章", "source": "维基文库《孝經》（今文本，公有领域）", "note": "每章带章号。" },
     { "id": "khaggavisana", "status": "todo", "lang": "pi", "tradition": "theravada", "title": "犀牛角经", "slug": "rhinoceros-sutta", "part": "Snp 1.3 全文", "source": "SuttaCentral 巴利原文（CC0）", "note": "「应当像犀牛角一样独自游行」。" },
     { "id": "bodhicarya-4", "status": "todo", "lang": "sa", "tradition": "buddhism", "title": "入菩萨行论", "slug": "bodhicaryavatara", "part": "第 8 品", "source": "GRETIL", "old": "CBETA T32n1662", "note": "第 8 品很长，一晚只做这一品。" },
     { "id": "lunyu-1", "status": "todo", "lang": "lzh", "tradition": "chinese", "title": "论语", "slug": "lunyu", "part": "第 1–4 篇", "source": "维基文库《論語》（公有领域）", "note": "分 5 晚做完 20 篇；每篇带章号 no；第一晚建书、写书的导读。" },
