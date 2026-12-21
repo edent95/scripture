@@ -516,7 +516,7 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
   for (const [id, beats] of Object.entries(FILMS)) {
     const [, slug, no] = id.match(/^(.+)-(\d+)$/);
     const b = books.find((x) => x.slug === slug);
-    const ch = b.chapters.find((c) => c.no === Number(no));
+    const ch = b.chapters.find((c, i) => chNo(b, i) === Number(no));
     assert.equal(filmOf(b, ch, retellOf(b, ch)).marks.size, beats.length);
     const html = readFileSync(join(OUT, `${slug}/${no}/index.html`), 'utf8');
     assert.match(html, new RegExp(`class="retell-stage" data-film="${id}"`));
