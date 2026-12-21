@@ -29,15 +29,16 @@ function halo(c) {
  * 一章的放映员。beats 每一刻：at 是正文那一段里的几个字，set 布景，dur 演几秒，p 要变到的样子；start 每个布景的起始样子；
  * sets(kit) 返回 { 布景名: ({ s, now, p, B, half }) => 画 }：s 这一刻演了几秒（到 dur 停），now 一直走，B 是这一刻。
  */
-export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = false } = {}) {
+export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = false, fit = [400, 290], cx = 0.5 } = {}) {
   let i = -1, s = 0, now = 0, phase = 0, cut = 1, from = {}, p = {};
+  let bold = 1; // 画得很小时（书的封面）线要加粗，不然看不见
   let x0 = L, x1 = R; // 看得见的左右边：海浪只画这一段，手机省一大半
   const b = () => BEATS[i];
   const seen = (x, m) => x + m > x0 && x - m < x1; // 这一块在不在画面里
 
   // ── 画笔 ──
   const path = (pts) => { g.beginPath(); pts.forEach(([x, y], k) => (k ? g.lineTo(x, y) : g.moveTo(x, y))); };
-  const ink = (c, a, w = 1) => { g.strokeStyle = `rgba(${c},${cl(a)})`; g.lineWidth = w; g.lineCap = g.lineJoin = 'round'; g.stroke(); };
+  const ink = (c, a, w = 1) => { g.strokeStyle = `rgba(${c},${cl(a)})`; g.lineWidth = w * bold; g.lineCap = g.lineJoin = 'round'; g.stroke(); };
   const fill = (c) => { g.fillStyle = c; g.fill(); };
   const ring = (x, y, r, c, a, w = 1) => { if (r <= 0 || a <= 0) return; g.beginPath(); g.arc(x, y, r, 0, TAU); ink(c, a, w); };
   const seg = (x1, y1, x2, y2, c, a, w) => { path([[x1, y1], [x2, y2]]); ink(c, a, w); };
@@ -216,12 +217,13 @@ export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = fals
       for (const key of Object.keys(base)) p[key] = lerp(from[key] ?? base[key], B.p[key] ?? base[key], k);
       phase += still ? 0 : dt * (0.45 + 1.25 * (p.storm ?? 0));
     },
-    /** 画到 W×H：中间 400×290 一定看得见，两边和上面露出更多背景 */
+    /** 画到 W×H：中间 fit（默认 400×290）一定看得见，两边和上面露出更多背景 */
     paint(W, H) {
       if (i < 0) return;
-      const z = Math.min(W / 400, H / 290);
-      x0 = Math.max(L, 200 - W / 2 / z); x1 = Math.min(R, 200 + W / 2 / z);
-      g.save(); g.translate(W / 2 - 200 * z, H - 290 * z); g.scale(z, z);
+      const z = Math.min(W / fit[0], H / fit[1]);
+      bold = fit[0] < 400 ? cl(0.95 / z, 1, 1.9) : 1;
+      x0 = Math.max(L, 200 - (W * cx) / z); x1 = Math.min(R, 200 + (W * (1 - cx)) / z); // cx：中间那一点摆在画面的哪里（横幅偏右）
+      g.save(); g.translate(W * cx - 200 * z, H - fit[1] * z); g.scale(z, z);
       SETS[b().set]({ s, now, p, B: b(), half: W / 2 / z }); // half：从中间到看得见的边有多远
       g.restore();
       if (cut < 1) { g.fillStyle = `rgba(7,12,28,${1 - ease(cut)})`; g.fillRect(0, 0, W, H); }

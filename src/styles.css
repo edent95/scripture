@@ -1,6 +1,6 @@
-/* 跟随 Eden brand guide(https://eden-tan.com/brand-guide/):
-   内容先行;Paper / Soft / Ink / Muted / Line 做底,Mint(浅)/ Orange(深)是主品牌色,
-   Dream Purple 只给链接与行动;全站只用 MiSans 一家(2026-11-25 用户定):正文、标题、标签都是 MiSans,天城体用 MiSans Devanagari;
+/* 品牌:夜空、金线、月白(2026-12-22 起,和封面动画同一套,见 /brand/ 与 src/cover-film/tones.js)。
+   浅色:白纸 + 夜蓝按钮 + 深金链接;深色:夜空底 + 金按钮 + 金链接。书里面的按钮跟着那本书的夜色走。
+   全站只用 MiSans 一家(2026-11-25 用户定):正文、标题、标签都是 MiSans,天城体用 MiSans Devanagari;
    只有罗马转写用 Inter,因为 MiSans 没有 ṃ ḥ ṛ ṭ ḍ ṇ 这些带点的字母,混着显示会一个词两种字体;
    圆角 18 / 28,按钮至少 44px,流体页边距 20–48px。 */
 :root {
@@ -10,11 +10,11 @@
   --ink: #111113;
   --muted: #6e6e73;
   --line: #d9d9df;
-  --primary: #7bdcb5;
-  --primary-hover: #68cda6;
-  --primary-text: #0f2b21;
-  --action: #7c5ce0; /* Dream Purple 的可读文字色(#a78bfa 在白底对比不够) */
-  --action-soft: #a78bfa;
+  --primary: #1c2c50;
+  --primary-hover: #2c4274;
+  --primary-text: #f1f0f6;
+  --action: #85590f; /* 金线的可读文字色(#e7bf6a 在白底对比不够) */
+  --action-soft: #c08a2e;
   --radius-sm: 18px;
   --radius-md: 28px;
   --gutter: clamp(20px, 3vw, 48px);
@@ -29,30 +29,30 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     color-scheme: dark;
-    --paper: #050505;
-    --soft: #161617;
-    --ink: #f5f5f7;
-    --muted: #a1a1a6;
-    --line: #303034;
-    --primary: #f28c38;
-    --primary-hover: #e07c2c;
-    --primary-text: #220d12;
-    --action: #c4b5fd;
-    --action-soft: #c4b5fd;
+    --paper: #070c1a;
+    --soft: #121a2f;
+    --ink: #f1f0f6;
+    --muted: #a4adc6;
+    --line: #2b3654;
+    --primary: #e7bf6a;
+    --primary-hover: #f2d28a;
+    --primary-text: #1b1405;
+    --action: #e7bf6a;
+    --action-soft: #e7bf6a;
   }
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --paper: #050505;
-  --soft: #161617;
-  --ink: #f5f5f7;
-  --muted: #a1a1a6;
-  --line: #303034;
-  --primary: #f28c38;
-  --primary-hover: #e07c2c;
-  --primary-text: #220d12;
-  --action: #c4b5fd;
-  --action-soft: #c4b5fd;
+  --paper: #070c1a;
+  --soft: #121a2f;
+  --ink: #f1f0f6;
+  --muted: #a4adc6;
+  --line: #2b3654;
+  --primary: #e7bf6a;
+  --primary-hover: #f2d28a;
+  --primary-text: #1b1405;
+  --action: #e7bf6a;
+  --action-soft: #e7bf6a;
 }
 
 * { box-sizing: border-box; }
@@ -401,32 +401,19 @@ body.hide-zh .col.zh, body.hide-en .col.en, body.hide-old .col.old, body.hide-sa
   .chapter-list a:hover { padding-left: 4px; }
 }
 
-/* 插画(scripts/scenes.mjs 主题插画、scripts/emblems.mjs 曼陀罗花纹章,都用公式生成):
-   首屏按黄金比例分栏,文字 1.618 : 插画 1;首页是莲花,每部经书一张自己的主题插画;
-   书目卡片右上角一枚静止的花纹章。纹章是配角:永远在内容下面,不挡字。 */
 main { overflow-x: clip; }
-.hero--art {
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr);
-  gap: clamp(24px, 4vw, 64px);
-  align-items: center;
-  max-width: none;
-}
-.hero-emblem { display: block; }
-.hero-emblem img { display: block; width: 100%; height: auto; }
-.hero--art > .hero-emblem { width: min(100%, 560px); justify-self: end; }
-.hero--book > .hero-emblem { width: min(100%, 420px); }
-/* 章节页(读经的页)插画小一些,别把经文推远 */
-.hero.compact > .hero-emblem { width: min(100%, 300px); }
-@media (max-width: 860px) {
-  .hero--art { grid-template-columns: 1fr; }
-  .hero--art > .hero-emblem { justify-self: center; width: min(88vw, 440px); order: 2; }
-  /* 经书页在手机上:插画放在标题下面,小一些 */
-  .hero--book > .hero-emblem { width: min(72vw, 320px); }
-  .hero.compact > .hero-emblem { width: min(52vw, 200px); }
-}
+/* 首页首屏与 404:和书里的横幅同一个构件,画面是首页自己的一幕 */
+.book-banner.home { margin-top: 20px; }
+.book-banner.home h1 { word-break: keep-all; }
+.book-banner.home .banner-copy { max-width: min(54%, 44rem); }
+.book-banner.home .resume { margin-top: 26px; background: var(--cover-foil); color: #1b1405; }
+.book-banner.home .resume:hover { background: #f2d28a; }
+.book-banner.home .sync-open { color: inherit; opacity: 0.82; }
+.book-banner.home .sync-open:hover { opacity: 1; color: inherit; }
+.book-banner.home .banner-tools { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 22px; }
+.book-banner.home .banner-tools a { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+@container (max-width: 700px) { .book-banner.home .banner-copy { max-width: none; } }
+
 
 /* 浅色 / 深色切换:和语言胶囊同高,只有图标;当前是浅色就显示月亮(点了变深),反之显示太阳 */
 .theme-toggle {
@@ -495,6 +482,7 @@ main { overflow-x: clip; }
 }
 
 /* 底本署名:页面末尾一行小字,不抢经文 */
+
 .source-note { max-width: var(--measure); margin: clamp(32px, 4vw, 56px) 0 0; color: var(--muted); font-size: 0.78rem; line-height: 1.7; text-transform: none; }
 .source-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
@@ -722,6 +710,15 @@ main { overflow-x: clip; }
 :lang(en) .feed-art[data-layout='3'] .feed-title { font-style: italic; font-weight: 700; }
 .feed-art[data-layout='3'] .feed-seal { display: grid; right: 9cqi; bottom: 9cqi; }
 
+/* 会动的封面:夜空金线的一幕铺满,书名在天上,底下一句话说这本书讲什么 */
+.feed-art.film { background: linear-gradient(var(--night-top), var(--night-mid) 78%, var(--night-low)); }
+.feed-art.film::before { display: none; }
+.feed-art.film canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.5s; }
+.feed-art.film.drawn canvas { opacity: 1; }
+.feed-art.film .feed-copy { background: linear-gradient(to bottom, color-mix(in srgb, var(--night-top) 60%, transparent), transparent 36%, transparent 72%, color-mix(in srgb, var(--night-top) 86%, transparent) 84%); }
+.feed-line { margin-top: auto; font-size: max(11px, 5.4cqi); font-weight: 500; line-height: 1.42; text-wrap: balance; }
+.feed-line span { display: inline-block; }
+
 @media (max-width: 480px) {
   .book-list p { font-size: 0.84rem; }
   .book-list .sa-name { font-size: 0.74rem; }
@@ -787,6 +784,18 @@ main { overflow-x: clip; }
 .banner-sub { margin: 22px 0 0; font-size: 1.06rem; line-height: 1.7; opacity: 0.9; }
 .banner-meta { margin: 22px 0 0; font-size: 0.74rem; text-transform: uppercase; opacity: 0.7; }
 .banner-meta::before { content: ''; display: block; width: 44px; height: 1px; margin-bottom: 14px; background: var(--cover-foil); }
+/* 横幅里的同一幕:画布靠右,左边化进底色;手机上在字的下面,上边化开 */
+.book-banner.film { background: linear-gradient(100deg, var(--night-top), var(--cover-bg) 55%); }
+.book-banner.film::before { display: none; }
+.book-banner.film canvas { position: absolute; z-index: 0; top: 0; right: 0; width: 64%; height: 100%; opacity: 0; transition: opacity 0.6s; -webkit-mask: linear-gradient(to right, transparent, #000 38%); mask: linear-gradient(to right, transparent, #000 38%); }
+.book-banner.film.drawn canvas { opacity: 1; }
+@container (max-width: 700px) {
+  .book-banner.film canvas { top: auto; bottom: 0; width: 100%; height: 84cqi; -webkit-mask: linear-gradient(to bottom, transparent, #000 34%); mask: linear-gradient(to bottom, transparent, #000 34%); }
+  .book-banner.film .banner-copy { padding-bottom: 74cqi; }
+  .book-banner.film.compact canvas { height: 100%; -webkit-mask: none; mask: none; }
+  .book-banner.film.compact.drawn canvas { opacity: 0.32; }
+  .book-banner.film.compact .banner-copy { padding-bottom: 32px; }
+}
 @container (max-width: 700px) {
   /* 手机:字在上,线稿压在右下角出血;读经页的横幅矮一些,线稿退到字后面,别把经文推远 */
   .banner-copy { max-width: none; padding: 34px 28px 50cqi; }
@@ -794,6 +803,11 @@ main { overflow-x: clip; }
   .book-banner.compact .banner-copy { padding: 30px 28px 32px; }
   .book-banner.compact .banner-scene { right: -22%; bottom: -34%; width: 76%; opacity: 0.34; }
 }
+
+/* 书里面的按钮跟着这本书的夜色(深色模式仍是金) */
+.book-page { --primary: var(--cover-bg); --primary-hover: var(--night-mid, var(--cover-bg)); --primary-text: var(--cover-ink); }
+:root[data-theme='dark'] .book-page { --primary: #e7bf6a; --primary-hover: #f2d28a; --primary-text: #1b1405; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .book-page { --primary: #e7bf6a; --primary-hover: #f2d28a; --primary-text: #1b1405; } }
 
 /* 读经页 */
 .verses { counter-reset: none; }
@@ -836,18 +850,20 @@ body[data-lang='zh'].hide-zh .col.sa, body[data-lang='en'].hide-en .col.sa { --o
 /* 章前导读:这一章在讲什么。左边一道这本书的金线,小标另起一行 */
 
 /* 一图看懂:一章一张大图。宽屏用一行排开的那张,手机用两行的那张;图下面的说明和路上的站一一对应。
-   线稿颜色:.pi 墨线、.pf 淡线、.pg 金线,浅深色都读 CSS 变量。 */
-:root { --panel-gold: #a87624; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) { --panel-gold: #e2b76d; } }
-:root[data-theme='dark'] { --panel-gold: #e2b76d; }
+   画法和封面一样:这本书的夜色作底,.pi 月白线、.pf 淡线、.pg 金线,不跟浅深色变。平时显示的是 .panel-canvas(src/panel-stage.js),线稿只在没有 JS 时出现。 */
 .story { margin: 22px 0 10px; }
 .story figure { margin: 10px 0 0; }
-.scene-art { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--ink) 4%, var(--paper)); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.panel-canvas { display: block; width: 100%; aspect-ratio: 1 / 0.92; border-radius: var(--radius-sm); background: linear-gradient(var(--night-top, #070c1c), var(--night-mid, #1c2c50) 78%, var(--night-low, #0e1730)); }
+@media (min-width: 720px) { .panel-canvas { aspect-ratio: 820 / 310; } }
+.story-note { display: flex; gap: 8px; width: 100%; min-height: 44px; margin: 0; padding: 8px 10px; border: 0; border-radius: 12px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; transition: background 0.3s; }
+.story-note:hover { background: var(--soft); }
+.story-note[aria-current='true'] { background: color-mix(in srgb, var(--cover-foil) 20%, transparent); }
+.scene-art { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); background: linear-gradient(var(--night-top, #070c1c), var(--night-mid, #1c2c50) 78%, var(--night-low, #0e1730)); fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .scene-art--wide { display: none; }
 @media (min-width: 720px) { .scene-art--wide { display: block; } .scene-art--tall { display: none; } }
-.scene-art .pi { stroke: color-mix(in srgb, var(--ink) 74%, transparent); stroke-width: 0.85; }
-.scene-art .pf { stroke: color-mix(in srgb, var(--ink) 24%, transparent); color: color-mix(in srgb, var(--ink) 30%, transparent); stroke-width: 0.5; }
-.scene-art .pg { stroke: var(--panel-gold); color: var(--panel-gold); stroke-width: 1.05; }
+.scene-art .pi { stroke: #cedeff; stroke-width: 0.85; }
+.scene-art .pf { stroke: rgb(206 222 255 / 0.3); color: rgb(226 234 255 / 0.62); stroke-width: 0.5; }
+.scene-art .pg { stroke: #e7bf6a; color: #ffe29e; stroke-width: 1.05; }
 .scene-art .pa-road { stroke-width: 1.5; opacity: 0.85; }
 .story figcaption ol { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
 @media (min-width: 720px) { .story figcaption ol { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 14px; } }
@@ -978,3 +994,61 @@ body[data-lang='zh'].hide-zh .col.sa, body[data-lang='en'].hide-en .col.sa { --o
   .story-list > li { flex: 0 0 80%; scroll-snap-align: start; }
 }
 @media (prefers-reduced-motion: reduce) { .story-pic canvas { transition: none; } .story-card:hover canvas { scale: none; } }
+
+/* 品牌指南 /brand/ */
+.brandbook section + section { margin-top: clamp(56px, 8vw, 104px); }
+.brandbook h2 { margin: 0 0 12px; font-size: clamp(1.7rem, 3.4vw, 2.6rem); }
+.brandbook h3:not(.feed-title) { margin: 36px 0 10px; font-size: 1.1rem; }
+.brand-lead { font-size: clamp(1.2rem, 2.4vw, 1.7rem); font-weight: 600; }
+.brand-covers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 28px); margin-top: 24px; }
+.brand-covers .feed-art, .brand-parts .feed-art { aspect-ratio: 5 / 8 !important; }
+.brand-parts { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: clamp(18px, 4vw, 56px); margin-top: 24px; }
+.brand-parts ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-rows: 28fr 48fr 24fr; }
+.brand-parts li { display: flex; flex-direction: column; justify-content: center; gap: 4px; border-top: 1px solid var(--line); }
+.brand-parts li:last-child { border-bottom: 1px solid var(--line); }
+.brandbook small, .brandbook code { color: var(--muted); font-family: var(--latn); font-size: 0.82rem; }
+.brand-nights { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 24px; }
+.brand-nights > div { padding: 22px 24px; border-radius: var(--radius-sm); background: linear-gradient(var(--a), var(--b) 78%, var(--c)); color: #f1f0f6; }
+.brand-nights h3 { margin: 0 0 40px; padding-bottom: 12px; border-bottom: 1px solid #e7bf6a; font-size: 1.3rem; }
+.brand-nights dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 0; font-size: 0.88rem; }
+.brand-nights dd { display: flex; align-items: center; gap: 8px; margin: 0; font-family: var(--latn); }
+.brand-nights i { width: 18px; height: 18px; border: 1px solid rgb(241 240 246 / 0.5); border-radius: 50%; }
+.brand-chips { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px; }
+.brand-chips li { display: flex; flex-direction: column; gap: 4px; font-size: 0.92rem; }
+.brand-chips i { height: 64px; border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.brand-type > div { padding: 18px 0; border-top: 1px solid var(--line); }
+.brand-type p { margin: 6px 0 0; font-size: clamp(1.7rem, 5vw, 3.2rem); line-height: 1.5; overflow-wrap: anywhere; }
+.brand-type p[dir='rtl'] { text-align: left; }
+.brand-logo { display: flex; flex-wrap: wrap; align-items: end; gap: 24px; }
+.brand-logo p { flex: 1 1 260px; margin: 0; }
+.brand-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; margin: 20px 0; }
+.brand-facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.brand-facts dd { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 700; line-height: 1.2; }
+.brand-facts dt { color: var(--muted); }
+.brand-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 4vw, 48px); }
+.brand-two > div { border-top: 3px solid var(--primary); }
+.brand-two > .no { border-color: var(--muted); }
+.brand-two .no p { color: var(--muted); text-decoration: line-through; }
+.brandbook section > ul:not([class]) , .brand-two ul { padding-left: 1.2em; line-height: 1.9; }
+@media (max-width: 640px) {
+  .brand-covers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand-parts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* 边读边看(古兰经,src/verse-stage.js):画面固定在上面,经文在下面滑。舞台的样子沿用故事版的 .retell-stage */
+.watch-start { display: block; min-height: 52px; margin: 14px 0 22px; padding: 12px 26px; border: 0; border-radius: var(--radius-md); background: var(--primary); color: var(--primary-text); font: inherit; font-weight: 700; cursor: pointer; }
+.watch-start:hover { background: var(--primary-hover); }
+.watch-start[hidden], .verse-exit[hidden], .watch-on .watch-start, body:not(.watch-on) .verse-exit { display: none; }
+.verse-stage[hidden] { display: none; }
+.verse-stage { background: var(--night-mid); overflow: visible; }
+.watch-on .col-toggle { position: static; }
+.watch-on .read-grid { max-width: 60rem; margin-inline: auto; }
+.watch-on .verse { scroll-margin-top: calc(var(--header-h, 64px) + clamp(200px, 40svh, 420px) + 40px); }
+.watch-on .verse > * { transition: opacity 0.45s; }
+.watch-on .verse:not(.lit, :hover, :focus-within, :target) > * { opacity: 0.36; }
+.watch-on .verse .num { transition: opacity 0.45s, background 0.45s, color 0.45s; }
+.watch-on .verse.lit .num { background: var(--cover-foil); color: #1b1405; }
+@media (prefers-reduced-motion: reduce) { .watch-on .verse > *, .watch-on .verse .num { transition: none; } }
+.verse-exit { position: fixed; top: calc(var(--header-h, 64px) + 12px); right: 16px; z-index: 5; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgb(4 14 17 / 0.62); color: #f1f0f6; font-size: 1.4rem; line-height: 1; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+.watch-on.watch-now .verse-exit { opacity: 1; pointer-events: auto; }
+@media (max-width: 760px), (max-height: 500px) { .watch-on .verse { scroll-margin-top: calc(42svh + 30px); } }

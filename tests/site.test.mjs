@@ -1,3 +1,5 @@
+import { COVERS } from '../src/cover-film/index.js';
+import { TONES } from '../src/cover-film/tones.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, mkdtempSync, readFileSync } from 'node:fs';
@@ -7,7 +9,7 @@ import { validateBook, loadBooks, mergeEnglish, verseKey } from '../scripts/cont
 
 process.env.OUT_DIR = mkdtempSync(join(tmpdir(), 'scripture-dist-'));
 const OUT = process.env.OUT_DIR;
-const { build, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
+const { build, checkStops, watchOf, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
 const { GROUPS, groupIndex } = await import('../scripts/groups.mjs');
 const { arTranslit } = await import('../scripts/ar-translit.mjs');
 const { grcTranslit } = await import('../scripts/grc-translit.mjs');
@@ -223,13 +225,14 @@ test('首页封面墙：每本书一张封面（线稿文件存在、墨色与�
   for (const file of ['index.html', 'en/index.html']) {
     const html = readFileSync(join(OUT, file), 'utf8');
     const cards = [...html.matchAll(/data-book="([^"]+)"[^>]*>\s*<div class="feed-art" data-layout="(\d)" data-pattern="(\d)" style="[^"]*--cover-bg:(#[0-9a-f]{6})[^"]*">\s*<img class="feed-scene" src="(\/covers\/[^"]+)"[\s\S]*?<h3 class="feed-title">([^<]+)<\/h3>\s*<span class="feed-seal"[^>]*>([^<]+)</g)];
-    assert.equal(cards.length, books.length, `${file} 封面数不对`);
+    assert.equal(cards.length + html.split('class="feed-art film"').length - 1, books.length, `${file} 封面数不对`);
     cards.forEach(([, slug, layout, , bg, src, name, seal], i) => {
       assert.equal(src, `/covers/${slug}.svg`);
       const svg = readFileSync(join(OUT, src), 'utf8');
       assert.ok(svg.includes(`fill="${bg}"`) || !svg.includes('fill="#'), `${slug} 线稿的实心件要用封面底色`);
       assert.ok(svg.includes('non-scaling-stroke') && !svg.includes('<animate'), `${slug} 封面线稿要静止、线宽不随缩放变`);
-      if (i) assert.ok(cards[i - 1][2] !== layout && cards[i - 1][4] !== bg, `${slug} 和前一本撞版式或撞色`);
+      const prev = i && books.findIndex((b) => b.slug === slug) - books.findIndex((b) => b.slug === cards[i - 1][1]) === 1;
+      if (prev) assert.ok(cards[i - 1][2] !== layout && cards[i - 1][4] !== bg, `${slug} 和前一本撞版式或撞色`);
       if (file.startsWith('en/')) assert.ok(!/[\u4e00-\u9fff]/.test(name + seal), `英文版封面有中文：${name} ${seal}`);
     });
   }
@@ -259,12 +262,94 @@ test('首页分类：每本书只在一个小组里，分类条和小组的数�
   }
 });
 
+test('会动的封面：每一本都有画面文件、中英各一句话，画得出来；同时动的张数有上限', async () => {
+  build();
+  const home = readFileSync(join(OUT, 'index.html'), 'utf8'), en = readFileSync(join(OUT, 'en/index.html'), 'utf8');
+  const slugs = new Set(loadBooks().map((b) => b.slug));
+  const planned = new Set(Object.values(GROUPS).flat().flatMap((x) => x.books));
+  assert.deepEqual([...slugs].filter((x) => !COVERS[x]), [], '有书还没画封面：写 src/cover-film/<slug>.js，再登记进 index.js');
+  const grad = { addColorStop() {} };
+  const g = new Proxy({}, { get: (o, k) => o[k] ?? (/Gradient$/.test(k) ? () => grad : () => {}), set: (o, k, v) => ((o[k] = v), true) });
+  for (const [slug, line] of Object.entries(COVERS)) {
+    // 还没上线的书可以先画好，写进 groups.mjs 就行
+    assert.ok(planned.has(slug), `没有这本书：${slug}`);
+    assert.ok(line.zh.length <= 20 && !/—/.test(line.zh + line.en) && !/[\u4e00-\u9fff]/.test(line.en), `${slug} 那一句不合规矩`);
+    if (slugs.has(slug)) assert.ok(home.includes(`data-film="${slug}"`) && home.replace(/<\/?span[^>]*>/g, '').includes(line.zh) && en.includes(`data-film="${slug}"`), `${slug} 首页没有用上`);
+    const make = (await import(`../src/cover-film/${slug}.js`)).default;
+    const film = make(g);
+    assert.ok(film.dur <= 8, `${slug} 太长`);
+    for (let t = 0; t < film.dur + 1; t += 0.25) { film.step(0.25); film.paint(170, 212); }
+    make(g, { still: true }).paint(340, 453);
+  }
+  assert.match(readFileSync(join(OUT, 'cover-stage.js'), 'utf8'), /wide\.matches \? 2 : 1/);
+});
+
+test('同一个传统的封面同一种夜色，六种互不相同；品牌指南两版都有，用的是正在用的封面与颜色', () => {
+  build();
+  assert.equal(new Set(Object.values(TONES).map((t) => t.bg)).size, Object.keys(GROUPS).length);
+  for (const file of ['brand/index.html', 'en/brand/index.html']) {
+    const html = readFileSync(join(OUT, file), 'utf8');
+    assert.ok(html.includes('noindex') && html.split('data-film="').length === 8, `${file} 封面样张不对`);
+    for (const t of Object.values(TONES)) assert.ok(html.includes(t.bg) && html.includes(t.mid), `${file} 缺夜色 ${t.bg}`);
+  }
+  assert.ok(!readFileSync(join(OUT, 'sitemap.xml'), 'utf8').includes('/brand/'));
+});
+
+test('全站一套画风：首页首屏与 404 有自己的一幕，说明图能逐站点亮，旧的薄荷绿 / 橙 / 紫和莲花线稿不再出现', async () => {
+  build();
+  const read = (f) => readFileSync(join(OUT, f), 'utf8');
+  const grad = { addColorStop() {} };
+  const g = new Proxy({}, { get: (o, k) => o[k] ?? (/Gradient$/.test(k) ? () => grad : () => {}), set: (o, k, v) => ((o[k] = v), true) });
+  for (const [file, film] of [['index.html', 'home'], ['en/index.html', 'home'], ['404.html', 'lost']]) {
+    assert.ok(read(file).includes(`data-film="${film}"`) && !read(file).includes('hero-emblem'), `${file} 首屏不对`);
+    const f = (await import(`../src/cover-film/${film}.js`)).default(g);
+    for (let t = 0; t < f.dur + 1; t += 0.25) { f.step(0.25); f.paint(760, 500); }
+  }
+  const q = read('quran/112/index.html');
+  assert.ok(q.includes('/panel-stage.js') && q.includes('data-icons="one,sunworld,nightstar"') && q.split('data-stop="').length === 4, '说明图的站不对');
+  // 会动的母题和线稿的母题名字一致，每个都画得出来
+  const { PANEL_ICONS } = await import('../scripts/panels.mjs');
+  const { panelFilm } = await import('../src/panel-film/film.js');
+  for (let i = 0; i < PANEL_ICONS.length; i += 3) {
+    const film = panelFilm(g, PANEL_ICONS.slice(i, i + 3));
+    for (let t = 0; t < 16; t += 0.2) { film.step(0.2, 1200, 450); film.paint(1200, 450); }
+    assert.equal(film.at, -1, '走完要拉远看全景');
+    film.go(0); film.step(0.1, 350, 320); film.paint(350, 320);
+  }
+  const css = read('styles.css');
+  assert.doesNotMatch(css + read('favicon.svg'), /#7bdcb5|#f28c38|#7c5ce0|#c4b5fd/i, '还有旧颜色');
+  for (const c of ['.theme-toggle {', '.icon-moon {', '.progress {']) assert.ok(css.includes(c), `样式里少了 ${c}`);
+});
+
+test('边读边看：古兰经每一章都排好了画面，中英两页都有按钮和舞台，每个母题走得过去、画得出来', async () => {
+  build();
+  const quran = loadBooks().find((b) => b.slug === 'quran');
+  assert.match(checkStops([[1, 'fire'], [3, 'fire']], 5), /一样/);
+  assert.match(checkStops([[1, 'nope']], 5), /没有这个母题/);
+  assert.match(checkStops([[2, 'fire']], 5), /第 1 节/);
+  quran.chapters.forEach((ch, i) => {
+    const stops = watchOf(quran, ch);
+    assert.ok(stops, `古兰经第 ${ch.no} 章还没排画面`);
+    for (const lang of ['zh', 'en']) {
+      const html = readFileSync(join(OUT, chapterPath(quran, i, lang), 'index.html'), 'utf8');
+      assert.ok(html.includes('data-watch-start') && html.includes(`data-stops="1:${stops[0][1]}`) && html.indexOf('class="verse-stage') < html.indexOf('class="verses"'), `第 ${ch.no} 章 ${lang} 缺画面`);
+    }
+  });
+  assert.ok(readFileSync(join(OUT, 'verse-stage.js'), 'utf8').includes("classList.add('lit')") && readFileSync(join(OUT, 'styles.css'), 'utf8').includes('.watch-on .verse:not(.lit'), '字没有跟着亮');
+  const { roadFilm, STOP_NAMES } = await import('../src/panel-film/film.js');
+  const grad = { addColorStop() {} };
+  const g = new Proxy({}, { get: (o, k) => o[k] ?? (/Gradient$/.test(k) ? () => grad : () => {}), set: (o, k, v) => ((o[k] = v), true) });
+  const film = roadFilm(g, STOP_NAMES);
+  STOP_NAMES.forEach((_, i) => { film.go(i); for (let t = 0; t < 7; t += 0.25) { film.step(0.25); film.paint(390, 350); } assert.ok(film.held, `${STOP_NAMES[i]} 停不下来`); });
+  film.go(3); film.step(0.1); film.paint(390, 350);
+});
+
 test('书里面的设计：目录页和读经页用这本书在首页的同一张封面做横幅、同一组颜色；读经页有进度位和章末的下一章卡', () => {
   const books = loadBooks();
   build();
   const home = readFileSync(join(OUT, 'index.html'), 'utf8');
   for (const b of books) {
-    const bg = new RegExp(`data-book="${b.slug}"[^>]*>\\s*<div class="feed-art"[^>]*--cover-bg:(#[0-9a-f]{6})`).exec(home)?.[1];
+    const bg = new RegExp(`data-book="${b.slug}"[^>]*>\\s*<div class="feed-art(?: film)?"[^>]*--cover-bg:(#[0-9a-f]{6})`).exec(home)?.[1];
     assert.ok(bg, `${b.slug} 首页封面没找到底色`);
     const pages = b.chapters.map((_, i) => chapterPath(b, i));
     if (!isSingle(b)) pages.push(`/${b.slug}/`);
@@ -272,7 +357,7 @@ test('书里面的设计：目录页和读经页用这本书在首页的同一�
       const html = readFileSync(join(OUT, p, 'index.html'), 'utf8');
       assert.ok(html.includes(`<div class="book-page" style="--cover-bg:${bg};`), `${p} 颜色和首页封面不一致`);
       assert.equal(html.split('<h1>').length - 1, 1, `${p} 要有且只有一个 h1`);
-      assert.ok(html.includes(`<img class="banner-scene" src="/covers/${b.slug}.svg"`), `${p} 横幅缺线稿`);
+      assert.ok(html.includes(`<img class="banner-scene" src="/covers/${b.slug}.svg"`) && html.includes(`data-film="${b.slug}" data-tone="${b.tradition}"`), `${p} 横幅缺画面`);
     }
     b.chapters.forEach((ch, i) => {
       const html = readFileSync(join(OUT, chapterPath(b, i), 'index.html'), 'utf8');

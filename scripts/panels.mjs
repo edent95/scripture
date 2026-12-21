@@ -1,9 +1,10 @@
-// 「一图看懂」:一章一张大图。一章提炼成二到四个重点,每个重点是一个物件(母题),
+// 「一图看懂」的静止线稿,2026-12-22 起只在没有 JS 时显示;平时看到的是 src/panel-film/ 里会动的那一幕,母题的名字两边一致。
+// 一章一张大图。一章提炼成二到四个重点,每个重点是一个物件(母题),
 // 全部站在同一条地平线上、同一片夜空下,一条金色的路从第一个走到最后一个 —— 顺着路看,就是这一章讲的事。
 // 连贯性靠两样:全套共用同一个世界(天、地、路、画框),全套共用同一批母题(秤永远是审判,园子永远是乐园,火永远是火狱……)。
 // 规矩(engraved-scenes 技能):不画人、不画人的剪影;动物也不画,只画它留下的痕迹(尘土、飞鸟的 V 形);图里不写字,
 // 第几个重点用路上的小点数表示(一点、两点、三点、四点),文字说明由页面写在图下面。
-// 画法:内联 SVG;颜色全走 CSS 类(.pi 墨线 / .pf 淡线 / .pg 金线),浅深色自动跟着变;
+// 画法:内联 SVG;颜色全走 CSS 类(.pi 月白线 / .pf 淡线 / .pg 金线),底是这本书的夜色,和封面同一套;
 // 动作只用 CSS 的 transform / opacity(类名 pa-*),「减少动效」时在 styles.css 里一律停掉。
 const f = (v) => (Math.abs(v) < 0.005 ? '0' : Number(v.toFixed(2)).toString());
 const range = (n) => Array.from({ length: n }, (_, i) => i);
@@ -166,7 +167,7 @@ const skyDots = (w, top, bottom) => range(Math.round(w / 9)).map((i) => {
   return circle('pf', x, y, i % 5 === 0 ? 0.9 : 0.5, ' fill="currentColor"');
 }).join('');
 /** 路上的站:菱形里 k 个小点,表示这是第 k 个重点 */
-const station = (x, y, k) => I(`M${x - 6} ${y}L${x} ${y - 6}L${x + 6} ${y}L${x} ${y + 6}Z`, ' fill="var(--paper)"') + range(k).map((j) => dot('pg', x + (j - (k - 1) / 2) * 2.6, y, 0.9)).join('');
+const station = (x, y, k) => I(`M${x - 6} ${y}L${x} ${y - 6}L${x + 6} ${y}L${x} ${y + 6}Z`, ' fill="var(--cover-bg, #101a33)"') + range(k).map((j) => dot('pg', x + (j - (k - 1) / 2) * 2.6, y, 0.9)).join('');
 
 /**
  * 一章一张大图。icons = 这一章几个重点的母题名(二到四个)。

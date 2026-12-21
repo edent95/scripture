@@ -1,0 +1,7 @@
+// 七个灯台亮着，书卷上的七个印一个个揭开，书打开，里面是新的天地。
+import { GOLD, PALE, TAU, cl, lerp, ramp } from '../story-film/kit.js';
+import { cover } from './cover.js';
+export default cover(8, ({ g, ell, fill, ink, light, seg, sky, ground, lamp, scroll, rays, house }) => ({ s }) => {
+  sky(1); const o = ramp(s, 4.4, 6.8); ground(236); light(200, 118, 30, GOLD, 0.6 * o); rays(200, 118, 72, 124, 40, 0.6 * o); const W = lerp(0.2, 1, o); scroll(200, 118, 148, 92, W, 0); if (o > 0.35) { g.save(); g.beginPath(); g.rect(200 - 74 * W, 73, 148 * W, 90); g.clip(); g.globalAlpha = cl((o - 0.35) * 1.8); for (let n = 0; n < 5; n++) { g.beginPath(); g.arc(200, 150, 26 + n * 9, Math.PI, TAU); ink(n ? PALE : GOLD, 0.9 - n * 0.15, 1.3); } light(200, 142, 8, GOLD, 1); for (const [x, h] of [[142, 20], [156, 32], [244, 32], [258, 20]]) house(x, 156, 11, h, 1); seg(126, 157, 274, 157, GOLD, 1, 1.4); g.globalAlpha = 1; g.restore(); }
+  for (let n = 0; n < 7; n++) { const t = cl((s - 0.8 - n * 0.5) / 0.6), y = 80 + n * 12.6; if (t >= 1) continue; g.globalAlpha = 1 - t; ell(200 + (n % 2 ? 1 : -1) * 34 * t, y + 30 * t * t, 8 + 2 * t, 5.4); fill('#e7bf6a'); ink(GOLD, 1, 1.4); ell(200 + (n % 2 ? 1 : -1) * 34 * t, y + 30 * t * t, 3.6, 2.4); ink('112,72,40', 1, 1); g.globalAlpha = 1; } for (let n = 0; n < 7; n++) { const x = 68 + n * 44, y = 236 - Math.abs(n - 3) * 5 + 12; seg(x, y, x, y - 34, GOLD, 1, 2.6); seg(x - 9, y, x + 9, y, GOLD, 1, 2.6); ell(x, y - 17, 3.4, 2.4); fill('#e7bf6a'); lamp(x, y - 33, 0.72, 1); }
+});
