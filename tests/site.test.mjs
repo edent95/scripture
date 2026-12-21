@@ -523,7 +523,7 @@ test('故事版：只在有故事版的中文章节页出现，默认藏着；�
   assert.match(html, /故事版是改写，不是译文/);
   assert.equal(html.split('class="retell-scene"').length - 1, scenes.length);
   assert.equal(html.split('data-col="zh"').length - 1, mark.chapters[0].verses.length, '白话原样保留');
-  for (const p of ['romans/1/index.html', 'en/mark/1/index.html', 'heart-sutra/index.html']) assert.doesNotMatch(readFileSync(join(OUT, p), 'utf8'), /data-retell|class="retell/);
+  for (const p of ['romans/1/index.html', 'en/mark/1/index.html', 'en/heart-sutra/index.html']) assert.doesNotMatch(readFileSync(join(OUT, p), 'utf8'), /data-retell|class="retell/);
   // 编的台词会被拒绝
   const fake = { slug: 'fake-story', chapters: [{ no: 1, verses: [{ zh: '他说：「来，跟着我。」' }] }] };
   assert.equal(retellOf(fake, fake.chapters[0]), null);
@@ -541,7 +541,7 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
     const b = books.find((x) => x.slug === slug);
     const ch = b.chapters.find((c, i) => chNo(b, i) === Number(no));
     assert.equal(filmOf(b, ch, retellOf(b, ch)).marks.size, beats.length);
-    const html = readFileSync(join(OUT, `${slug}/${no}/index.html`), 'utf8');
+    const html = readFileSync(join(OUT, chapterPath(b, b.chapters.indexOf(ch)), 'index.html'), 'utf8'); // 单章的书（心经）没有 /1/ 这一层
     assert.match(html, new RegExp(`class="retell-stage" data-film="${id}"`));
     assert.match(html, /src="\/story-stage\.js"/);
     assert.equal(html.split(' data-beat="').length - 1, beats.length);
