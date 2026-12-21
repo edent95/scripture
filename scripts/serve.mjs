@@ -27,9 +27,38 @@ function rebuild() {
   }
 }
 
+// 「连接我的设备」的本地替身：只在内存里，重启就没了。真正的规则在 Eden 仓库的 database.rules.json（scriptureSync）
+const groups = new Map();
+function syncStub(req, res, code) {
+  const reply = (status, body) => res.writeHead(status, { 'content-type': TYPES['.json'], 'cache-control': 'no-store' }).end(body);
+  const group = groups.get(code) ?? { p: {}, l: {} };
+  if (req.method === 'GET') return reply(200, JSON.stringify(groups.get(code) ?? null));
+  let body = '';
+  req.on('data', (d) => { body += d; });
+  req.on('end', () => {
+    const next = structuredClone(group);
+    try {
+      for (const [path, value] of Object.entries(JSON.parse(body))) {
+        const [kind, book, ch] = path.split('/');
+        if (kind === 'p') {
+          if (value < (next.p[book]?.[ch] ?? 0)) return reply(401, '{"error":"Permission denied"}');
+          (next.p[book] ??= {})[ch] = value;
+        } else {
+          if (value.t < (next.l[book]?.t ?? 0)) return reply(401, '{"error":"Permission denied"}');
+          next.l[book] = value;
+        }
+      }
+    } catch { return reply(400, '{"error":"bad request"}'); }
+    groups.set(code, next);
+    res.writeHead(204).end();
+  });
+}
+
 export function startServer(port = 0, host = '127.0.0.1') {
   const server = createServer((req, res) => {
     const pathname = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    const code = pathname.match(/^\/__sync\/([0-9a-z]{20})\.json$/)?.[1];
+    if (code) return syncStub(req, res, code);
     let file = normalize(join(OUT, pathname));
     if (!file.startsWith(OUT)) return res.writeHead(403).end();
     if (existsSync(file) && statSync(file).isDirectory()) {

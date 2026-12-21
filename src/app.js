@@ -134,7 +134,15 @@
     store = JSON.parse(localStorage.getItem(KEY) || '{}') || {};
     last = JSON.parse(localStorage.getItem(LAST) || '{}') || {};
   } catch { return; }
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch {} };
+  // 写之前先重读：别的标签页或同步（src/sync.js）可能刚写进新进度，不能拿这一页打开时的旧数据盖回去
+  const update = (key, change) => {
+    try {
+      const now = JSON.parse(localStorage.getItem(key) || '{}') || {};
+      change(now);
+      localStorage.setItem(key, JSON.stringify(now));
+      dispatchEvent(new Event('scripture:progress'));
+    } catch {}
+  };
   const seen = (book, ch) => store[book]?.[ch] ?? 0;
 
   // 章节页：记录
@@ -143,8 +151,9 @@
     const total = Number(verses);
     const mark = (n) => {
       if (n <= seen(book, ch)) return;
-      (store[book] ??= {})[ch] = Math.min(n, total);
-      save();
+      const v = Math.min(n, total);
+      (store[book] ??= {})[ch] = v;
+      update(KEY, (now) => { (now[book] ??= {})[ch] = Math.max(v, now[book]?.[ch] ?? 0); });
     };
     const items = [...document.querySelectorAll('.verse')];
     if ('IntersectionObserver' in window) {
@@ -178,7 +187,7 @@
       // 故事版开着时经文列表是藏起来的，量不到位置，不记
       if (!items.length || document.body.classList.contains('retell-on')) return;
       last[book] = { ch: Number(ch), v: here(), t: Date.now() };
-      try { localStorage.setItem(LAST, JSON.stringify(last)); } catch {}
+      update(LAST, (now) => { now[book] = last[book]; });
     };
     // 栏目开关右边写「第几段 / 共几段」，底边的进度线跟着走（经文区滚过了多少）
     const count = document.querySelector('.read-count');
