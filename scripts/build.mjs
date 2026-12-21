@@ -1046,7 +1046,7 @@ function chapterPage(b, i, lang) {
   const namesBtn = seen && versesHtml.includes('class="nm') ? '\n  <button type="button" class="names-toggle" data-names aria-pressed="false">英文名</button>' : '';
   const scenes = lang === 'zh' ? retellOf(b, ch) : retellEnOf(b, ch);
   const stops = watchOf(b, ch);
-  const watchBtn = stops ? `\n  <button type="button" class="retell-toggle" data-watch aria-pressed="false" hidden>${t.watch[0]}</button>` : '';
+  const watchBtn = stops ? `\n  <button type="button" class="watch-toggle" data-watch aria-pressed="false" hidden>${t.watch[0]}</button>` : '';
   const retellBtn = scenes ? '\n  <button type="button" class="retell-toggle" data-retell aria-pressed="false">' + t.story.btn + '</button>' : '';
   const order = lang === 'en' ? ['en', 'sa', 'zh', 'old'] : ['zh', 'en', 'old', 'sa'];
   const sub = single ? summary(b, lang) : '';
