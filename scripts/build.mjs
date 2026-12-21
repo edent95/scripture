@@ -2,6 +2,7 @@
 // 中文版收全部经书；英文版只收有英译的书，其余在英文首页列为「Chinese only for now」并链到中文页。
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
 import { FILMS, STORIES } from '../src/story-film/index.js';
+import { loadPrevious, pageIndex } from './page-index.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -1067,12 +1068,16 @@ export function build() {
     }),
   );
 
-  const lastmod = new Date().toISOString().slice(0, 10);
+  // lastmod 只在那一页内容真的变了才更新(上一版 = 线上的 page-index.json,deploy.yml 先抓下来),见 page-index.mjs
+  const inSitemap = pages.filter(([, , notInSitemap]) => !notInSitemap);
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kuala_Lumpur' });
+  const { index, changed } = pageIndex(inSitemap, loadPrevious(process.env.PREV_PAGE_INDEX), today);
+  write('page-index.json', JSON.stringify(index));
+  if (process.env.CHANGED_PAGES) writeFileSync(process.env.CHANGED_PAGES, JSON.stringify(changed));
   write(
     'sitemap.xml',
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages
-      .filter(([, , notInSitemap]) => !notInSitemap)
-      .map(([p]) => `  <url><loc>${SITE}${p}</loc><lastmod>${lastmod}</lastmod></url>`)
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${inSitemap
+      .map(([p]) => `  <url><loc>${SITE}${p}</loc><lastmod>${index[p][1]}</lastmod></url>`)
       .join('\n')}\n</urlset>\n`,
   );
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
