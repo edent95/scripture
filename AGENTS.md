@@ -54,6 +54,7 @@
 - **中英两版**：中文版在 `/…`，英文版在 `/en/…`，格式见下面「多语言规则」。
 - `scripts/build.mjs` 生成 `dist/`：首页、多章经书的目录页、每章一页（单章经书的章节页就是 `/<slug>/`，多章是 `/<slug>/<n>/`），加 `sitemap.xml`、`robots.txt`、`llms.txt`、`CNAME`、`404.html`。
 - **跨设备同步「连接我的设备」**（2026-12-22）：`src/sync.js`（联网与首页面板）、`src/sync-core.js`（合并规矩，纯计算）、`src/qr.js`（二维码）。几台设备用同一个 20 位连接码，进度存在 Firebase 项目 `eden-tan` 的 Realtime Database `scriptureSync/<码>`，规则在 Eden 仓库的 `database.rules.json`，改数据格式要两边一起改、规则单独部署（先问用户）。只传书的 slug、章、段、时间，不传别的；没连接过的设备不发任何请求。合并只增不减：读过的取最远，停在哪取最新。本地预览走 `scripts/serve.mjs` 里的内存替身（`/__sync`），不碰线上数据。写 `scripture.progress.v1` / `scripture.last.v1` 一律先重读再写（app.js 的 `update`），否则会盖掉同步进来的。
+- **首页分类**（2026-12-22 起）：书分两级，传统在 `content.mjs` 的 `TRADITIONS`，小组在 `scripts/groups.mjs`；全站书序 = 传统 → 小组 → `order`，封面编号、墨色和版式都按这个顺序取。加一部新书必须写进一个小组，否则构建报错。首页「全部」里每个传统只摆 6 本，点分类（`/#christianity`）或小组（`/#christianity-gospels`）才摊开；点进某一类时在读、读完的书也留在里面。逻辑在 `src/app.js`，没有 JS 时全部列出来。
 - `src/` 原样复制进 `dist/`（样式、三栏开关脚本、图标）。零依赖，不要为小事加 npm 包。
 - 图标：`src/favicon.svg` 是唯一的源(天城体顶线 + 三根竖笔，中间 Mint)。`favicon.ico`、`apple-touch-icon.png`、`icon-192.png`、`icon-512.png` 由 `node scripts/icons.mjs` 用本机 Chrome 生成并提交;改了 SVG 要重跑。`site.webmanifest` 引用 192/512。
 

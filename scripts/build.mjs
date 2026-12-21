@@ -6,6 +6,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } fr
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBooks, TRADITIONS } from './content.mjs';
+import { GROUPS } from './groups.mjs';
 import { coverTone, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
 import { sceneSvg } from './panels.mjs';
 import { hasNames, namesHtml } from './names.mjs';
@@ -80,6 +81,10 @@ const T = {
     shelfReading: '在读',
     shelfReadingSub: '点一下，回到上次读到的那一段',
     shelfDone: '读完了',
+    catsLabel: '按分类看',
+    catAll: '全部',
+    seeAll: (n) => `看全部 ${n} 部 →`,
+    backAll: '← 回到全部分类',
     nextCh: '下一章',
     prevCh: '上一章',
     endToc: ['这部书读到最后一章了', '回到目录'],
@@ -131,6 +136,10 @@ const T = {
     shelfReading: 'Reading',
     shelfReadingSub: 'One tap takes you back to the passage you stopped at',
     shelfDone: 'Finished',
+    catsLabel: 'Browse by category',
+    catAll: 'All',
+    seeAll: (n) => `See all ${n} →`,
+    backAll: '← All categories',
     nextCh: 'Next chapter',
     prevCh: 'Previous',
     endToc: ['That was the last chapter', 'Back to contents'],
@@ -521,12 +530,44 @@ function syncDialog(lang) {
 </dialog>`;
 }
 
+// 首页的分类条：点一个传统只看那一类（src/app.js）；没有 JS 时就是跳到那一段的链接
+function categoryNav(groups, total, lang) {
+  const t = T[lang];
+  return `<nav class="cats" id="all" aria-label="${esc(t.catsLabel)}">
+  <a href="#all" data-cat="" aria-current="true">${t.catAll}<span>${total}</span></a>
+  ${groups.map(([key, label, list]) => `<a href="#${key}" data-cat="${key}">${esc(label[lang])}<span>${list.length}</span></a>`).join('\n  ')}
+</nav>`;
+}
+
+// 一个传统：标题下面是各小组的目录，再下面一组一段。app.js 在「全部」里每个传统只摆几本，点进来才摊开全部。
+function traditionSection([key, label, list], gi, books, lang) {
+  const t = T[lang];
+  const note = (x) => (lang === 'en' ? x.noteEn : x.noteZh);
+  const subs = GROUPS[key].map((g) => [g, list.filter((b) => g.books.includes(b.slug))]).filter(([, l]) => l.length);
+  const cards = (l) => `<ul class="book-list">
+    ${l.map((b) => bookCard(b, lang, books.indexOf(b))).join('\n    ')}
+  </ul>`;
+  const named = subs.length > 1;
+  return `
+<section class="tradition" id="${key}" data-tradition="${key}">
+  <p class="kicker">${String(gi + 1).padStart(2, '0')}</p>
+  <h2>${esc(label[lang])}<span>${esc(note(label))}</span></h2>
+  ${named ? `<p class="sub-nav">${subs.map(([g, l]) => `<a href="#${key}-${g.key}">${esc(g[lang])}<span>${l.length}</span></a>`).join('')}</p>` : ''}
+  ${subs.map(([g, l]) => `<div class="sub-group" id="${key}-${g.key}">
+  ${named ? `<h3 class="sub-title">${esc(g[lang])}<span>${esc(note(g))}</span></h3>` : ''}
+  ${cards(l)}
+  </div>`).join('\n  ')}
+  <a class="see-all" href="#${key}" data-see-all hidden>${t.seeAll(list.length)}</a>
+  <a class="see-all" href="#all" data-back-all hidden>${t.backAll}</a>
+</section>`;
+}
+
 function homePage(books, lang) {
   const t = T[lang];
   const shown = lang === 'en' ? books.filter(hasEn) : books;
   const groups = Object.entries(TRADITIONS)
-    .map(([key, label]) => [label, shown.filter((b) => b.tradition === key)])
-    .filter(([, list]) => list.length);
+    .map(([key, label]) => [key, label, shown.filter((b) => b.tradition === key)])
+    .filter(([, , list]) => list.length);
   const pending = books.filter((b) => !hasEn(b));
   const intro =
     lang === 'en'
@@ -543,18 +584,10 @@ function homePage(books, lang) {
   </div>
   ${emblemPicture('lotus', 'hero-emblem hero-scene', { kind: 'scenes' })}
 </section>
+${categoryNav(groups, shown.length, lang)}
 ${shelf('reading', t.shelfReading, t.shelfReadingSub)}
 ${groups
-  .map(
-    ([label, list], gi) => `
-<section class="tradition">
-  <p class="kicker">${String(gi + 1).padStart(2, '0')}</p>
-  <h2>${esc(lang === 'en' ? label.en : label.zh)}</h2>
-  <ul class="book-list">
-    ${list.map((b) => bookCard(b, lang, books.indexOf(b))).join('\n    ')}
-  </ul>
-</section>`,
-  )
+  .map((g, gi) => traditionSection(g, gi, books, lang))
   .join('\n')}${
     lang === 'en' && pending.length
       ? `
