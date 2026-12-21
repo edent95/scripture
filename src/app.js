@@ -288,24 +288,9 @@
     resume.hidden = false;
   }
 
-  // 书架：在读的搬到最上面，读完的搬到最下面；搬空的组藏起来，剩下的重新编号
-  const shelve = (key, cards) => {
-    const section = document.querySelector(`[data-shelf="${key}"]`);
-    if (!section || !cards.length) return;
-    section.querySelector('.book-list').append(...cards.map((a) => a.closest('li')));
-    section.hidden = false;
-  };
-  shelve('reading', reading.map((r) => r.a));
-  shelve('done', finishedCards);
-  if (document.querySelector('[data-shelf]')) {
-    let n = 0;
-    for (const section of document.querySelectorAll('.tradition')) {
-      if (!section.querySelector('.book-list li')) section.hidden = true;
-      if (section.hidden) continue;
-      const kicker = section.querySelector('.kicker');
-      if (kicker) kicker.textContent = String(++n).padStart(2, '0');
-    }
-  }
+  // 在读、读完了：先记在书卡上，由下面的首页分类决定摆进书架还是留在自己那一类
+  reading.forEach((r, i) => { r.a.closest('li').dataset.shelved = 'reading'; r.a.closest('li').dataset.rank = i; });
+  finishedCards.forEach((a, i) => { a.closest('li').dataset.shelved = 'done'; a.closest('li').dataset.rank = i; });
 
   for (const a of document.querySelectorAll('.chapter-list a[data-book]')) {
     const n = Number(a.dataset.verses);
@@ -322,33 +307,116 @@
   }
 })();
 
-// 首页封面墙的瀑布流：手机两列、宽屏三列。第 i 本进第 i % N 列，所以是从左到右一排排读（CSS columns 会变成竖着读）。
-// 要排在上面「搬书架」之后：书卡先归到在读 / 读完了，再各自分列。没有 JS 时 .book-list 是普通网格。
+// 首页：分类 + 封面墙的瀑布流。
+// 「全部」：在读的书在最上面、读完的在最下面，每个传统只摆 PREVIEW 本（各小组轮流取），其余点「看全部」。
+// 点了某一类（网址 #christianity，或小组 #christianity-gospels）：只剩这一类，按小组全部摊开，在读和读完的也在里面，数目才对得上。
+// 瀑布流手机两列、宽屏三列，第 i 本进第 i % N 列，所以是从左到右一排排读（CSS columns 会变成竖着读）。
+// 没有 JS 时 .book-list 是普通网格，全部的书按小组列出来，分类条是跳转链接。
 (() => {
-  const lists = [...document.querySelectorAll('ul.book-list')].map((ul) => {
+  const nav = document.querySelector('.cats');
+  if (!nav) return;
+  const PREVIEW = 6;
+  const wide = matchMedia('(min-width: 1000px)');
+  const feed = () => {
     const wrap = document.createElement('div');
     wrap.className = 'book-list feed';
+    return wrap;
+  };
+  const lay = (wrap, items) => {
+    const n = wide.matches ? 3 : 2;
+    const cols = Array.from({ length: Math.min(n, Math.max(items.length, 1)) }, () => {
+      const col = document.createElement('ul');
+      col.className = 'feed-col';
+      return col;
+    });
+    items.forEach((li, i) => cols[i % cols.length].append(li));
+    wrap.style.setProperty('--feed-cols', n);
+    wrap.replaceChildren(...cols);
+  };
+  const take = (ul) => {
+    const wrap = feed();
     const items = [...ul.children];
     ul.replaceWith(wrap);
     return { wrap, items };
+  };
+  const sections = [...document.querySelectorAll('.tradition')].map((el) => {
+    const subs = [...el.querySelectorAll('.sub-group')].map((sub) => ({ el: sub, ...take(sub.querySelector('ul.book-list')) }));
+    if (!subs.length) return { el, subs, ...take(el.querySelector('ul.book-list')) };
+    const preview = feed();
+    subs[0].el.before(preview);
+    return { el, subs, preview, key: el.dataset.tradition };
   });
-  if (!lists.length) return;
-  const wide = matchMedia('(min-width: 1000px)');
-  const lay = () => {
-    const n = wide.matches ? 3 : 2;
-    for (const { wrap, items } of lists) {
-      const cols = Array.from({ length: Math.min(n, Math.max(items.length, 1)) }, () => {
-        const col = document.createElement('ul');
-        col.className = 'feed-col';
-        return col;
-      });
-      items.forEach((li, i) => cols[i % cols.length].append(li));
-      wrap.style.setProperty('--feed-cols', n);
-      wrap.replaceChildren(...cols);
+  const all = sections.flatMap((s) => s.subs.flatMap((g) => g.items));
+  const shelved = (key) => all.filter((li) => li.dataset.shelved === key).sort((a, b) => a.dataset.rank - b.dataset.rank);
+  // 各小组轮流取一本，取满为止，再按原来的顺序摆
+  const pick = (groups) => {
+    const out = new Set();
+    for (let i = 0; out.size < PREVIEW && groups.some((g) => i < g.length); i++) {
+      for (const g of groups) if (g[i] && out.size < PREVIEW) out.add(g[i]);
+    }
+    return groups.flat().filter((li) => out.has(li));
+  };
+
+  const fromHash = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const s = sections.find((x) => x.key && (id === x.key || x.subs.some((g) => g.el.id === id)));
+    return { cat: s?.key ?? '', target: s && id !== s.key ? document.getElementById(id) : null };
+  };
+  const render = () => {
+    const { cat } = fromHash();
+    for (const a of nav.querySelectorAll('[data-cat]')) {
+      if (a.dataset.cat === cat) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    }
+    let no = 0;
+    for (const s of sections) {
+      if (!s.key) {
+        const items = s.el.dataset.shelf ? shelved(s.el.dataset.shelf) : s.items;
+        s.el.hidden = Boolean(cat) || !items.length;
+        if (!s.el.hidden) lay(s.wrap, items);
+      } else if (cat) {
+        s.el.hidden = s.key !== cat;
+        if (!s.el.hidden) for (const g of s.subs) lay(g.wrap, g.items);
+      } else {
+        const left = s.subs.map((g) => g.items.filter((li) => !li.dataset.shelved));
+        const shown = pick(left);
+        s.el.hidden = false;
+        s.preview.hidden = !shown.length;
+        lay(s.preview, shown);
+        const total = s.subs.reduce((n, g) => n + g.items.length, 0);
+        s.el.querySelector('[data-see-all]').hidden = shown.length === total;
+      }
+      if (s.key) {
+        s.el.classList.toggle('is-open', Boolean(cat));
+        for (const g of s.subs) g.el.hidden = !cat;
+        if (cat) { s.preview.hidden = true; s.el.querySelector('[data-see-all]').hidden = true; }
+        s.el.querySelector('[data-back-all]').hidden = !cat;
+      }
+      if (!s.el.hidden) s.el.querySelector('.kicker').textContent = String(++no).padStart(2, '0');
     }
   };
-  lay();
-  wide.addEventListener?.('change', lay);
+  const settle = () => {
+    (fromHash().target ?? nav).scrollIntoView();
+  };
+
+  render();
+  wide.addEventListener?.('change', render);
+  addEventListener('popstate', render);
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest?.('.cats a, .sub-nav a, .see-all');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    const before = nav.getBoundingClientRect().top;
+    const hash = a.getAttribute('href');
+    const url = hash === '#all' ? location.pathname + location.search : hash;
+    if ((hash === '#all' ? '' : hash) !== location.hash) history.pushState(null, '', url);
+    render();
+    // 换了一类，从分类条看起；分类条还在画面里就不动
+    if (fromHash().target || before < 0) settle();
+  });
+  // 从外面直接打开 /#christianity：摊开以后位置变了，重新对准；返回和刷新由浏览器恢复原来的位置
+  const how = performance.getEntriesByType?.('navigation')[0]?.type;
+  if (fromHash().cat && how !== 'back_forward' && how !== 'reload') addEventListener('load', settle, { once: true });
 })();
 
 // 导读面板：工具条上的「导读」点了才打开；点面板外面、按 Esc 或右上角的 × 关上。不自动弹出，不记状态。
@@ -396,6 +464,9 @@
   try { on = localStorage.getItem(KEY) === '1'; } catch {}
   // 带着 #v 段号进来的是要看那一节原话，不换成故事版
   if (/^#v\d+$/.test(location.hash)) on = false;
+  // 首页「看故事」点进来的（#retell）直接是故事版，停在画面开头；只管这一次，不改本机记着的选择
+  const asked = location.hash === '#retell';
+  if (asked) on = true;
   const apply = () => {
     document.body.classList.toggle('retell-on', on);
     article.hidden = !on;
@@ -406,8 +477,7 @@
     try { localStorage.setItem(KEY, on ? '1' : '0'); } catch {}
     apply();
   };
-  btn.addEventListener('click', () => {
-    set(!on);
+  const toTop = () => {
     // 贴在顶上的工具条在窄屏会折成两行，按它实际的底边留位置，开头那句说明才不会被盖住
     if (on) {
       // 有画面的故事版工具条不贴顶，量页头就好，而且画面紧贴着页头，不留缝
@@ -417,7 +487,8 @@
       const edge = film && getComputedStyle(bar).position !== 'sticky' ? 0 : bar?.getBoundingClientRect().bottom ?? 0;
       scrollTo({ top: scrollY + article.getBoundingClientRect().top - edge - (film ? 0 : 12) });
     }
-  });
+  };
+  btn.addEventListener('click', () => { set(!on); toTop(); });
   for (const a of article.querySelectorAll('[data-retell-off]')) {
     a.addEventListener('click', (e) => {
       e.preventDefault();
@@ -428,4 +499,5 @@
     });
   }
   apply();
+  if (asked) { toTop(); addEventListener('load', toTop, { once: true }); }
 })();
