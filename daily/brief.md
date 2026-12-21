@@ -21,7 +21,7 @@
 2. **古译对照**（`old` 写了才做）：CBETA 的古代汉译，逐字照抄；对不上的段落留空。不收现代人的译本。
 3. **白话**：按准则写，补的字放括号；每章前面两三句「这一章在讲什么」；新书写书的「读之前先知道这几件事」。
 4. **英译**：从原文直译（不从中文转），写进 `translations/en/<slug>.json`，带指纹 `h`；只在真有差别时写三语对照注。
-5. **新书**还要：面板 `index.json` 条目、`import-dashboard.mjs` 的 `BOOKS` 一行（插在所属分组的位置，不是末尾）、`emblems.mjs` 的 `EMBLEMS` 加一行（花纹章已不显示，封面底色和校验还要用）、`scenes.mjs` 的 `SUBJECTS` 一张线稿（不画人）、书数变了重跑 `og-image.mjs`、README 书目。
+5. **新书**还要：面板 `index.json` 条目、`import-dashboard.mjs` 的 `BOOKS` 一行（插在所属分组的位置，不是末尾）、`scripts/groups.mjs` 里所属的小组（`queue.json` 现有的书已经先写好，没写构建会报错）、`emblems.mjs` 的 `EMBLEMS` 加一行（花纹章已不显示，封面底色和校验还要用）、`scenes.mjs` 的 `SUBJECTS` 一张线稿（不画人）、书数变了重跑 `og-image.mjs`、README 书目。
    **接着上一晚的书**（同一个 slug）：并进已有的书，章号 `no` 接着排，网址不变。
 6. 重新导入：`node scripts/import-dashboard.mjs`。
 7. **盲测**：用 Agent 工具起一个全新的子 agent，只给它这次的白话（不给原文、不给英文、不给这份说明），让它逐段复述「这一段在讲什么」，并列出读不懂、会读歧义的句子。照它报的改，改完再导入。盲测结果写进日志的 verified。
