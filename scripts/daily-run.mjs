@@ -5,6 +5,7 @@
  *   node scripts/daily-run.mjs plan                 看下一份是什么、会发给 Claude 的任务说明（不动任何东西）
  *   node scripts/daily-run.mjs run [--item <id>]    现在就做一份（前台跑完，手动试跑用）
  *   node scripts/daily-run.mjs tick [--json]        给面板定时任务每 30 分钟调一次：收昨晚的结果、到了夜里时段就在后台开一份
+ *   node scripts/daily-run.mjs films [--max <n>]    现在就补画面（前台跑完，手动试跑用；照样看额度）
  *   node scripts/daily-run.mjs status               最近几次的结果
  *
  * 一份的流程：从 origin/main 的 daily/queue.json 取第一份 todo → 面板 wt.mjs 开 worktree →
@@ -13,6 +14,10 @@
  *
  * 不开新的一份的情况（都写进结果，不算失败）：不在夜里时段、今晚已经开过、上一份的 PR 还没合并（后面的章要接在它上面）、
  * 书单做完了、claude 不是订阅登录（这一条算失败，要人处理）。
+ *
+ * 补画面（用户 2026-12-22 定：每一章都要有画面，按真实额度补，做完直接上线）：当晚的上新做完、上线以后才开始，
+ * 一章一个会话照 daily/film-brief.md 做，每章由脚本验过才提交，一晚合成一个 PR。先做哪章、用多少额度在 daily/films.json；
+ * 额度每做完一章重读一次（面板 scripts/claude-usage-fetch.mjs，不花 token），读不到就不做。
  *
  * 状态只写在本机 ~/.local/state/scripture-daily/（不进仓库）：current.json 正在跑的一份，runs.jsonl 每份的结果，
  * reported.json 哪些结果已经交给面板报过。
@@ -34,6 +39,9 @@ const GH_REPO = 'edent95/scripture';
 /** 夜里时段（本机时间）：这段时间里每晚最多开一份 */
 const WINDOW = (process.env.SCRIPTURE_DAILY_WINDOW || '01:30-05:00').split('-');
 const TIMEOUT_MIN = Number(process.env.SCRIPTURE_DAILY_TIMEOUT_MIN || 240);
+
+const FILM_WINDOW = (process.env.SCRIPTURE_FILM_WINDOW || '01:30-06:00').split('-');
+const FILM_TIMEOUT_MIN = 60;
 
 // ── 小工具 ───────────────────────────────────────────────────────────────────
 
@@ -116,6 +124,19 @@ export function buildPrompt(brief, item, worktree, branch) {
   ].join('\n');
 }
 
+/** 起一个无人会话，回退出码；超时就连同它的子进程一起停掉，回 'timeout' */
+function session(c, prompt, cwd, logFile, timeoutMin) {
+  return new Promise((resolve) => {
+    const fd = fs.openSync(logFile, 'w');
+    const child = spawn(c.bin, ['-p', '--output-format', 'json', '--permission-mode', 'auto', prompt], {
+      cwd, stdio: ['ignore', fd, fd], detached: true, env: c.env({ SCRIPTURE_DAILY: '1' }),
+    });
+    fs.closeSync(fd);
+    const timer = setTimeout(() => { try { process.kill(-child.pid, 'SIGTERM'); } catch {} resolve('timeout'); }, timeoutMin * 60_000);
+    child.on('exit', (code) => { clearTimeout(timer); resolve(code); });
+  });
+}
+
 // ── 一份（run）────────────────────────────────────────────────────────────────
 
 /** 开工前的检查；能开工就回 { item, open }，不能就回 { skip | fail: 原因 } */
@@ -156,16 +177,8 @@ async function runOne({ wantId, night }) {
     const prompt = buildPrompt(brief, item, worktree, branch);
     const logFile = path.join(STATE, 'logs', `${base.night}-${item.id}.json`);
     fs.mkdirSync(path.dirname(logFile), { recursive: true });
-    const code = await new Promise((resolve) => {
-      const fd = fs.openSync(logFile, 'w');
-      // 先加载技能再干活：白话准则（plain-classics）、日志与 learned 的写法（starter-pack）
-      const child = spawn(c.bin, ['-p', '--output-format', 'json', '--permission-mode', 'auto', prompt], {
-        cwd: worktree, stdio: ['ignore', fd, fd], detached: true, env: c.env({ SCRIPTURE_DAILY: '1' }),
-      });
-      fs.closeSync(fd);
-      const timer = setTimeout(() => { try { process.kill(-child.pid, 'SIGTERM'); } catch {} resolve('timeout'); }, TIMEOUT_MIN * 60_000);
-      child.on('exit', (code) => { clearTimeout(timer); resolve(code); });
-    });
+    // 先加载技能再干活：白话准则（plain-classics）、日志与 learned 的写法（starter-pack）
+    const code = await session(c, prompt, worktree, logFile, TIMEOUT_MIN);
 
     let reply = null;
     let resultText = '';
@@ -187,11 +200,177 @@ async function runOne({ wantId, night }) {
   }
 }
 
+// ── 补画面（films）───────────────────────────────────────────────────────────
+
+/** 额度还让不让再做一章。used 0–100，resetsAt / now 毫秒，start 今晚开始时用了多少。读数不对一律不做 */
+export function filmRoom(conf, { used, resetsAt }, now, start = used) {
+  const week = 7 * 24 * 3600_000;
+  if (!Number.isFinite(used) || !Number.isFinite(resetsAt) || resetsAt <= now || resetsAt - now > week) return { ok: false, why: '读不到 Claude 周额度' };
+  const last = resetsAt - now <= conf.lastHours * 3600_000;
+  const pace = (1 - (resetsAt - now) / week) * 100 * conf.pace;
+  const stop = last ? conf.lastPct : Math.min(start + conf.nightPct, pace);
+  if (used < stop) return { ok: true, stop };
+  const why = last ? `周额度已用 ${used.toFixed(1)}%，留 ${100 - conf.lastPct}% 不动` : used >= pace ? `这周用得比进度快（已用 ${used.toFixed(1)}%），留给你用` : `今晚的份额用完了（${conf.nightPct}%）`;
+  return { ok: false, stop, why };
+}
+
+/** 一章交回来的改动只许落在这几个文件 */
+export const filmPaths = (slug, id) => [`src/story-film/${id}.js`, `src/story-film/${slug}-kit.js`, `translations/story/${slug}.json`];
+
+function readUsage() {
+  const u = JSON.parse(sh('node', [path.join(PD, 'scripts/claude-usage-fetch.mjs'), '--print'], { timeout: 60_000 })).sevenDay ?? {};
+  return { used: Number(u.utilization_precise ?? u.utilization ?? NaN), resetsAt: Date.parse(u.resets_at) };
+}
+
+/** 验一章：文件都在、没碰别的、别的章的故事版没变、测试过。不合格抛错 */
+function checkFilm(wt, c, before) {
+  if (sh('git', ['-C', wt, 'rev-parse', 'HEAD']) !== before) throw new Error('会话自己提交了');
+  const changed = sh('git', ['-C', wt, 'status', '--porcelain', '-uall', '--no-renames']).split('\n').filter(Boolean).map((l) => l.trim().replace(/^\S+\s+/, ''));
+  const allow = filmPaths(c.slug, c.id);
+  const extra = changed.filter((f) => !allow.includes(f));
+  if (extra.length) throw new Error(`动了不该动的文件：${extra.slice(0, 3).join('、')}`);
+  if (!changed.includes(allow[0])) throw new Error('没有交画面文件');
+  const story = JSON.parse(fs.readFileSync(path.join(wt, allow[2]), 'utf8'));
+  let old = { chapters: [] };
+  try { old = JSON.parse(sh('git', ['-C', wt, 'show', `HEAD:${allow[2]}`], { maxBuffer: 32 << 20 })); } catch { /* 这本书第一次有故事版 */ }
+  for (const o of old.chapters) if (o.no !== c.no && JSON.stringify(o) !== JSON.stringify(story.chapters.find((x) => x.no === o.no))) throw new Error(`动了第 ${o.no} 章的故事版`);
+  sh('node', ['scripts/check-story.mjs', allow[2]], { cwd: wt });
+  sh('node', ['--test', '--test-name-pattern', '故事版', 'tests/site.test.mjs'], { cwd: wt, timeout: 600_000, maxBuffer: 32 << 20 });
+  return changed;
+}
+
+async function runFilms({ night, max }) {
+  const root = repoRoot();
+  const startedAt = new Date().toISOString();
+  const base = { kind: 'films', night: night ?? nightKey(), startedAt };
+  const cur = readJson(CURRENT, null);
+  if (cur && alive(cur.pid) && cur.pid !== process.pid) return { ...base, outcome: 'skip', why: `已经有一份在跑（${cur.item}，pid ${cur.pid}）` };
+  writeJson(CURRENT, { pid: process.pid, startedAt, item: '补画面', night: base.night, kind: 'films' });
+  const made = [];
+  const bad = [];
+  let wt = null;
+  try {
+    const open = JSON.parse(sh('gh', ['pr', 'list', '-R', GH_REPO, '--state', 'open', '--limit', '50', '--json', 'number,headRefName'])).filter((p) => /^feat\/\d{8}-films$/.test(p.headRefName));
+    if (open.length) return { ...base, outcome: 'skip', why: `上一晚的画面还没合并（PR #${open[0].number}）` };
+    const c = await claudeLaunch();
+    if (!c.ok) return { ...base, outcome: 'failed', why: `claude 不能用：${c.why}` };
+    sh('git', ['-C', root, 'fetch', '-q', 'origin', 'main']);
+    const conf = JSON.parse(sh('git', ['-C', root, 'show', 'origin/main:daily/films.json']));
+    const first = readUsage();
+    let room = filmRoom(conf, first, Date.now());
+    if (!room.ok) return { ...base, outcome: 'skip', why: room.why };
+
+    const wtOut = sh('node', [WT, 'new', 'feat/films'], { cwd: root, timeout: 600_000 });
+    wt = wtOut.match(/worktree:(\S+)/)?.[1];
+    const branch = wtOut.match(/分支 (feat\/[^\s(（]+)/)?.[1];
+    if (!wt || !branch) return { ...base, outcome: 'failed', why: `开 worktree 失败：${wtOut.slice(-300)}` };
+    writeJson(CURRENT, { pid: process.pid, startedAt, item: '补画面', night: base.night, kind: 'films', worktree: wt, branch });
+    const runs = readRuns();
+    // 当晚新上的那一部先做；以前失败过两次的章不再试
+    const freshId = runs.find((r) => r.night === base.night && r.kind !== 'films' && r.outcome === 'done')?.item;
+    const fresh = JSON.parse(fs.readFileSync(path.join(wt, 'daily/queue.json'), 'utf8')).items.find((x) => x.id === freshId)?.slug ?? '';
+    const fails = {};
+    for (const r of runs) for (const b of r.bad ?? []) fails[b.id] = (fails[b.id] ?? 0) + 1;
+    const giveUp = Object.keys(fails).filter((id) => fails[id] >= 2);
+    const brief = fs.readFileSync(path.join(wt, 'daily/film-brief.md'), 'utf8');
+    let used = first.used;
+    let stopWhy = '';
+    let row = 0;
+    while (made.length < (max ?? conf.maxPerNight)) {
+      if (max === undefined && !inWindow(new Date(), FILM_WINDOW)) { stopWhy = '到早上了'; break; }
+      if (row >= 2) { stopWhy = '连着两章没做成'; break; }
+      const next = JSON.parse(sh('node', ['scripts/film-next.mjs', '--json', '--limit', '1', '--new', fresh, '--skip', [...giveUp, ...bad.map((b) => b.id)].join(',')], { cwd: wt })).next[0];
+      if (!next) { stopWhy = '全部做完了'; break; }
+      const before = sh('git', ['-C', wt, 'rev-parse', 'HEAD']);
+      const prompt = [brief.trim(), '', '## 这一章', '', '```json', JSON.stringify(next, null, 2), '```', '', `- 目录（所有改动都在这里）：${wt}`].join('\n');
+      const logFile = path.join(STATE, 'logs', `${base.night}-film-${next.id}.json`);
+      fs.mkdirSync(path.dirname(logFile), { recursive: true });
+      const code = await session(c, prompt, wt, logFile, FILM_TIMEOUT_MIN);
+      let text = '';
+      try { text = String(JSON.parse(fs.readFileSync(logFile, 'utf8')).result ?? ''); } catch { /* 没有结果 */ }
+      let reply = null;
+      try { reply = JSON.parse([...text.matchAll(/^`?FILM (\{.*\})`?\s*$/gm)].pop()[1]); } catch { /* 没按格式回 */ }
+      try {
+        if (code === 'timeout') throw new Error(`超过 ${FILM_TIMEOUT_MIN} 分钟`);
+        if (!reply?.ok) throw new Error(reply?.why || '会话没有交回结果');
+        const files = checkFilm(wt, next, before);
+        sh('git', ['-C', wt, 'add', '--', ...files]);
+        sh('git', ['-C', wt, 'commit', '-qm', `feat: ${next.title} 的故事版与画面`]);
+        made.push({ id: next.id, title: next.title, path: next.path, beats: reply.beats, summary: reply.summary, learned: reply.learned });
+        row = 0;
+      } catch (e) {
+        // 不合格的稿子留一份在本机日志，再把这个 worktree 退回上一章做完的样子
+        bad.push({ id: next.id, why: String(e.stdout || e.message || e).slice(-300) });
+        row++;
+        sh('git', ['-C', wt, 'add', '-A']);
+        fs.writeFileSync(logFile.replace(/\.json$/, '.patch'), sh('git', ['-C', wt, 'diff', '--cached', before], { maxBuffer: 64 << 20 }));
+        sh('git', ['-C', wt, 'reset', '-q', '--hard', before]);
+      }
+      const u = readUsage();
+      room = filmRoom(conf, u, Date.now(), first.used);
+      if (Number.isFinite(u.used)) used = u.used;
+      if (!room.ok) { stopWhy = room.why; break; }
+    }
+    const out = { ...base, made, bad, usedFrom: first.used, usedTo: used, stopWhy: stopWhy || '到每晚上限了', finishedAt: new Date().toISOString() };
+    if (!made.length) {
+      try { sh('node', [WT, 'done', wt], { cwd: root }); } catch { /* 留着不碍事 */ }
+      return { ...out, outcome: 'failed', why: bad.map((b) => `${b.id}：${b.why}`).join('；').slice(0, 400) || out.stopWhy };
+    }
+    const learned = made.map((m) => String(m.learned ?? '')).filter((l) => /^\[(skill:[a-z0-9-]+|knowledge|rule|project)\] \S/.test(l));
+    const entry = (ls) => [`### feat(film): 每晚补画面：${made.map((m) => m.title).join('、')}`,
+      '- **why**: 用户 2026-12-22 定每一章都要有画面，按真实的 Claude 额度每晚补，做完直接上线。',
+      `- **what**: ${made.map((m) => `${m.id}（${m.beats} 刻）`).join('、')}：translations/story/ 的故事版与 src/story-film/ 的画面。`,
+      `- **ripples**: 这几章的中文页多了「故事版」按钮；以后改这几章故事版的正文要顺着改画面的 at。${bad.length ? `没做成：${bad.map((b) => b.id).join('、')}（失败两次后不再自动试）。` : ''}`,
+      `- **verified**: 每章过了 check-story 与故事版测试，会话逐格看过联络表并请子 agent 盲看：${made.map((m) => `${m.id}：${String(m.summary ?? '').replace(/\s+/g, ' ')}`).join('；')}。没有真人看过，没查真机。`,
+      `- **keywords**: 故事版, 画面, 每晚补画面, ${made.map((m) => m.id).join(', ')}`,
+      ls.length ? `- **learned**:\n${ls.map((l) => `  - ${l.replace(/\s+/g, ' ')}`).join('\n')}` : '- **learned**: 无', ''].join('\n');
+    const log = (ls) => sh('node', ['scripts/append-log.mjs'], { cwd: wt, input: entry(ls), stdio: ['pipe', 'pipe', 'pipe'] });
+    try { log(learned); } catch { log([]); }
+    sh('git', ['-C', wt, 'add', '--', 'logs/entries']);
+    sh('git', ['-C', wt, 'commit', '-qm', 'docs(log): 每晚补画面']);
+    sh('git', ['-C', wt, 'push', '-q', '-u', 'origin', branch]);
+    const body = `${made.map((m) => `- [${m.title}](https://scripture.eden-tan.com${m.path})：${m.beats} 刻。${m.summary ?? ''}`).join('\n')}\n\n周额度 ${first.used.toFixed(1)}% → ${used.toFixed(1)}%。没有真人看过。\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)`;
+    const url = sh('gh', ['pr', 'create', '-R', GH_REPO, '--base', 'main', '--head', branch, '--title', `feat: 每晚补画面 · ${made.length} 章`, '--body', body], { cwd: wt }).split('\n').pop();
+    return { ...out, outcome: 'done', url, pr: Number(url.match(/\d+$/)?.[0]) || undefined };
+  } catch (e) {
+    return { ...base, made, bad, outcome: 'failed', why: `${String(e.stderr || e.message || e).slice(0, 400)}${wt && made.length ? `（做好的 ${made.length} 章还在 ${wt}）` : ''}` };
+  } finally {
+    if (readJson(CURRENT, null)?.pid === process.pid) fs.rmSync(CURRENT, { force: true });
+  }
+}
+
+/** 今晚轮到补画面了没有。book 是今晚上新的结果，prState 是它的 PR 现在的状态 */
+export function filmTurn(runs, night, now, prState, win = FILM_WINDOW) {
+  if (!inWindow(now, win) || runs.some((r) => r.night === night && r.kind === 'films')) return 'no';
+  const book = runs.find((r) => r.night === night && r.kind !== 'films');
+  if (!book) return 'no';
+  // 新上的那部要先上线，画面才接得上；等到 04:00 还没合并就先补别的
+  if (book.outcome === 'done' && prState === 'OPEN' && now.getHours() < 4) return 'wait';
+  return 'go';
+}
+
 // ── 给面板的 tick ────────────────────────────────────────────────────────────
 
-const describe = (r) => r.outcome === 'done'
+const describeFilms = (r) => {
+  const n = r.made?.length ?? 0;
+  const use = Number.isFinite(r.usedFrom) ? `，周额度 ${r.usedFrom.toFixed(1)}% → ${r.usedTo.toFixed(1)}%` : '';
+  if (r.outcome === 'done') return `${r.night} 补了 ${n} 章画面：PR #${r.pr}（${r.made.map((m) => m.title).join('、')}${use}；停下是因为${r.stopWhy}）${r.bad.length ? `，没做成 ${r.bad.map((b) => b.id).join('、')}` : ''}`;
+  return `${r.night} ${r.outcome === 'skip' ? '没补画面' : '补画面没做成'}：${r.why}`;
+};
+const describe = (r) => r.kind === 'films' ? describeFilms(r) : r.outcome === 'done'
   ? `${r.night} 上了《${r.title}》：PR #${r.pr}${r.summary ? `（${r.summary}）` : ''}`
   : r.outcome === 'skip' ? `${r.night} 没开新的一份：${r.why}` : `${r.night} 没做成${r.title ? `《${r.title}》` : ''}：${r.why}`;
+
+function background(cmd, night) {
+  const child = spawn(process.execPath, [fileURLToPath(import.meta.url), cmd, '--night', night], { detached: true, stdio: 'ignore', cwd: repoRoot(), env: { ...process.env, SCRIPTURE_REPO: repoRoot() } });
+  child.unref();
+  return child.pid;
+}
+function bookPrState(runs, night) {
+  const pr = runs.find((r) => r.night === night && r.kind !== 'films')?.pr;
+  if (!pr || !inWindow(new Date(), FILM_WINDOW)) return null;
+  try { return JSON.parse(sh('gh', ['pr', 'view', String(pr), '-R', GH_REPO, '--json', 'state'])).state; } catch { return null; }
+}
 
 async function tick() {
   const lines = [];
@@ -199,7 +378,7 @@ async function tick() {
   // 1. 跑着的那份进程没了却没写结果 → 记中断
   const cur = readJson(CURRENT, null);
   if (cur && !alive(cur.pid)) {
-    appendRun({ night: cur.night, startedAt: cur.startedAt, item: cur.item, outcome: 'failed', why: '进程没了，也没写结果（机器睡眠或重启？）', worktree: cur.worktree, branch: cur.branch });
+    appendRun({ ...(cur.kind ? { kind: cur.kind } : {}), night: cur.night, startedAt: cur.startedAt, item: cur.item, outcome: 'failed', why: '进程没了，也没写结果（机器睡眠或重启？）', worktree: cur.worktree, branch: cur.branch });
     fs.rmSync(CURRENT, { force: true });
   }
   // 2. 没报过的结果报一次
@@ -216,11 +395,11 @@ async function tick() {
   // 3. 夜里时段、今晚还没开过、没有在跑的 → 后台开一份
   const night = nightKey();
   const live = readJson(CURRENT, null);
+  let turn = 'no';
   if (live && alive(live.pid)) lines.push(`正在做${live.item ? ` ${live.item}` : ''}（${live.startedAt.slice(11, 16)} UTC 开始）`);
-  else if (inWindow() && !runs.some((r) => r.night === night)) {
-    const child = spawn(process.execPath, [fileURLToPath(import.meta.url), 'run', '--night', night], { detached: true, stdio: 'ignore', cwd: repoRoot(), env: { ...process.env, SCRIPTURE_REPO: repoRoot() } });
-    child.unref();
-    lines.push(`开始做今晚的一份（pid ${child.pid}）`);
+  else if (inWindow() && !runs.some((r) => r.night === night && r.kind !== 'films')) lines.push(`开始做今晚的一份（pid ${background('run', night)}）`);
+  else if ((turn = filmTurn(runs, night, new Date(), bookPrState(runs, night))) !== 'no') {
+    lines.push(turn === 'wait' ? '新上的经书还没合并，合并后再补画面' : `开始补画面（pid ${background('films', night)}）`);
   } else if (!lines.length) lines.push(inWindow() ? '今晚已经做过' : `不在夜里时段（${WINDOW.join('–')}）`);
   return { failed, line: lines.join(' · ') };
 }
@@ -245,6 +424,13 @@ async function main() {
     process.exitCode = r.outcome === 'failed' ? 1 : 0;
     return;
   }
+  if (cmd === 'films') {
+    const r = await runFilms({ night: arg('--night'), max: arg('--max') ? Number(arg('--max')) : undefined });
+    appendRun(r);
+    console.log(describe(r));
+    process.exitCode = r.outcome === 'failed' ? 1 : 0;
+    return;
+  }
   if (cmd === 'tick') {
     const r = await tick();
     console.log(rest.includes('--json') ? JSON.stringify(r) : r.line);
@@ -257,7 +443,7 @@ async function main() {
     if (cur) console.log(`在跑：${cur.item ?? '(准备中)'}，pid ${cur.pid}${alive(cur.pid) ? '' : '（进程已经没了）'}`);
     return;
   }
-  console.log('用法：node scripts/daily-run.mjs plan | run [--item <id>] | tick [--json] | status');
+  console.log('用法：node scripts/daily-run.mjs plan | run [--item <id>] | films [--max <n>] | tick [--json] | status');
   process.exitCode = 2;
 }
 
