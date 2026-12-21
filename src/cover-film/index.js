@@ -23,6 +23,7 @@ export const COVERS = {
   'metta-sutta': { zh: '像母亲护着独子那样，善待每个生命', en: 'Care for all beings as a mother guards her only child' },
   'mangala-sutta': { zh: '吉祥不是兆头，是一步步做出来的', en: 'Blessing is not an omen: it is lived, step by step' },
   'ratana-sutta': { zh: '佛、法、僧三件宝，愿大家平安', en: 'By these three jewels, may all be well' },
+  'rhinoceros-sutta': { zh: '像犀牛那根独角一样，一个人走下去', en: 'Walk alone, like the horn of a rhinoceros' },
   dhammacakka: { zh: '不放纵，也不折磨自己，走中间那条路', en: 'Neither indulgence nor self-torment: take the middle way' },
   anattalakkhana: { zh: '身体和念头都留不住，都不是「我」', en: 'Body and thoughts all pass: none of them is “me”' },
   adittapariyaya: { zh: '眼耳鼻舌身心都在烧，火可以熄', en: 'Every sense is burning, and the fire can go out' },
