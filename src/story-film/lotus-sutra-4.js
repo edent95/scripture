@@ -155,7 +155,7 @@ const sets = (K) => {
     },
     house({ s, now, p, B }) {
       const f = cl(p.fire); sky(1 - 0.35 * f); if (f < 0.4) moon(352, 34, 1 - f * 2.4, 0);
-      const z = lerp(1, 1.36, p.near), cx = lerp(188, 146, p.near), cy = lerp(176, 170, p.near); g.save(); g.translate(200 - cx * z, 172 - cy * z); g.scale(z, z);
+      const z = lerp(0.9, 1.36, p.near), cx = lerp(188, 146, p.near), cy = lerp(176, 170, p.near); g.save(); g.translate(200 - cx * z, 172 - cy * z); g.scale(z, z);
       hills(206, L - 200, R + 200, 0.7); ground(216, f > 0.3 ? '#1a1a2e' : '#101a35'); tree(-70, 218, 90, 0.55); tree(-130, 218, 120, 0.6); huts(214, [[430, 34], [486, 40], [560, 34]], 0.9); palm(396, 216, 44, 0.6);
       manor(now, { fire: p.fire, door: p.run > 0.05 || B.rush ? 1 : 0.25 }); toys(now);
       if (B.rot) for (let n = 0; n < 9; n++) { const t = (now * 0.3 + n * 0.21) % 1; seg(60 + n * 24, 136 + t * 76, 63 + n * 24, 141 + t * 76, GOLD, 0.8 * Math.sin(Math.PI * t), 1); } // 一直往下掉草
@@ -169,7 +169,7 @@ const sets = (K) => {
       g.restore();
     },
     three({ s, now }) {
-      sky(0.8); hills(170, L, R, 0.7); ground(184, '#1a1a2e'); const q = g.createLinearGradient(L, 0, 60, 0); q.addColorStop(0.6, 'rgba(214,96,48,0.4)'); q.addColorStop(1, 'rgba(214,96,48,0)'); g.fillStyle = q; g.fillRect(L, -200, 60 - L, 700); // 左边是着火的门
+      sky(0.8); hills(170, L, R, 0.7); ground(184, '#1a1a2e'); const q = g.createRadialGradient(-20, 140, 20, -20, 140, 190); q.addColorStop(0, 'rgba(214,96,48,0.45)'); q.addColorStop(1, 'rgba(214,96,48,0)'); g.fillStyle = q; g.fillRect(-210, -60, 380, 400); // 左边是着火的门
       g.beginPath(); g.rect(-60, -100, 84, 310); fill('#18233f'); ink(PALE, 0.9, 1.4); g.beginPath(); g.moveTo(-34, 210); g.lineTo(-34, 96); g.arc(-10, 96, 24, Math.PI, TAU); g.lineTo(14, 210); g.closePath(); fill('#6a3222'); ink(GOLD, 1, 1.6); blaze(-32, 210, 12, 210, 58, 5, 1, now, 7); blaze(-60, -20, 24, -20, 36, 7, 1, now, 30);
       [['deer', 84, 206], ['goat', 196, 214], ['ox', 306, 206]].forEach(([h, x, y], n) => { const t = ramp(s, 0.3 + n * 1.1, 1.7 + n * 1.1); cart(x + (1 - t) * 90, y, 0.92, h, { roll: t * 3, a: t }); if (t > 0.9) ell(x, y + 2, 36, 4), fill('rgba(4,7,16,0.45)'); });
       for (let n = 0; n < 7; n++) kid(-24 + (n % 4) * 9, 196 - (n % 3) * 7 - Math.abs(Math.sin(now * 3 + n)) * 4); dad(52, 226, 1);
