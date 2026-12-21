@@ -504,3 +504,33 @@ test('故事版：只在有故事版的中文章节页出现，默认藏着；�
   const fake = { slug: 'fake-story', chapters: [{ no: 1, verses: [{ zh: '他说：「来，跟着我。」' }] }] };
   assert.equal(retellOf(fake, fake.chapters[0]), null);
 });
+
+test('故事版的画面：每一刻正好对上一段、先后一致；每一刻都画得出来、停得住；没配画面的章不载入播放器', async () => {
+  const { retellOf, filmOf } = await import('../scripts/build.mjs');
+  const { FILMS } = await import('../src/story-film/index.js');
+  const { loadBooks } = await import('../scripts/content.mjs');
+  const books = loadBooks();
+  // 假画布：收下所有画法；坐标出现 NaN 就报错
+  const ctx = new Proxy({}, { get: (o, k) => (k in o ? o[k] : (...a) => { for (const v of a) if (typeof v === 'number') assert.ok(Number.isFinite(v), `${String(k)} 收到 ${v}`); return { addColorStop() {} }; }), set: (o, k, v) => ((o[k] = v), true) });
+  for (const [id, beats] of Object.entries(FILMS)) {
+    const [, slug, no] = id.match(/^(.+)-(\d+)$/);
+    const b = books.find((x) => x.slug === slug);
+    const ch = b.chapters.find((c) => c.no === Number(no));
+    assert.equal(filmOf(b, ch, retellOf(b, ch)).marks.size, beats.length);
+    const html = readFileSync(join(OUT, `${slug}/${no}/index.html`), 'utf8');
+    assert.match(html, new RegExp(`class="retell-stage" data-film="${id}"`));
+    assert.match(html, /src="\/story-stage\.js"/);
+    assert.equal(html.split(' data-beat="').length - 1, beats.length);
+    const { createFilm } = await import(`../src/story-film/${id}.js`);
+    for (const still of [false, true]) {
+      const film = createFilm(ctx, { still });
+      for (const n of [...beats.keys(), 3, 0, beats.length - 1]) {
+        film.go(n);
+        for (let t = 0; t < beats[n].dur + 0.5; t += 0.25) { film.step(0.25); film.paint(390, 330); }
+        assert.equal(film.index, n);
+        assert.ok(film.held, `${id} 第 ${n} 刻停不住`);
+      }
+    }
+  }
+  assert.doesNotMatch(readFileSync(join(OUT, 'mark/1/index.html'), 'utf8'), /retell-stage|story-stage/);
+});

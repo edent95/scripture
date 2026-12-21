@@ -904,3 +904,12 @@ main { overflow-x: clip; }
 .retell-ref:hover { color: var(--ink); }
 /* 故事版开着时，白话 / 古译 / 原文三颗栏目开关管不到它，调暗并停用 */
 .retell-on .col-toggle [data-toggle] { opacity: 0.38; pointer-events: none; }
+
+/* 配了画面的故事版（src/story-stage.js）：画面固定在页头下面，字在下面滑，越往上越淡；工具条不再贴顶，把高度让给画面和字 */
+.retell-on:has(.retell-stage) .col-toggle { position: static; }
+.retell:has(.retell-stage) { padding-top: 0; scroll-margin-top: var(--header-h, 64px); }
+.retell-stage { position: sticky; top: var(--header-h, 64px); z-index: 2; height: clamp(200px, 40svh, 420px); margin: 0 0 26px; background: #0b1226; }
+.retell-stage canvas { display: block; width: 100%; height: 100%; }
+.retell-stage::before { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 54px; pointer-events: none; background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--paper) 45%, transparent) 55%, var(--paper)); }
+.retell-stage::after { content: ''; position: absolute; left: 0; right: 0; top: 100%; height: 84px; pointer-events: none; background: linear-gradient(to bottom, var(--paper), transparent); }
+@media (max-width: 760px) { .retell-stage { margin-inline: calc(var(--gutter) * -1); } }

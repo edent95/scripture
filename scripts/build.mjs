@@ -1,6 +1,7 @@
 // content/*.json + translations/en + src/ -> dist/：中文版（/…）与英文版（/en/…）两套静态页，外加 sitemap / robots / llms.txt。
 // 中文版收全部经书；英文版只收有英译的书，其余在英文首页列为「Chinese only for now」并链到中文页。
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
+import { FILMS } from '../src/story-film/index.js';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -769,22 +770,41 @@ export function checkScenes(b, ch, scenes) {
   }
 }
 
+/** 这一章故事版有没有「跟着字走的画面」；有就核对每一刻都只对上一段、先后一致，返回「第几幕第几段 → 第几刻」 */
+export function filmOf(b, ch, scenes) {
+  const id = `${b.slug}-${ch.no}`;
+  const beats = FILMS[id];
+  if (!beats) return null;
+  const paras = scenes.flatMap((sc, i) => sc.paras.map((p, j) => [`${i}.${j}`, p]));
+  const marks = new Map();
+  let last = -1;
+  beats.forEach((bt, n) => {
+    const hits = paras.flatMap(([, p], k) => (p.includes(bt.at) ? [k] : []));
+    if (hits.length !== 1 || hits[0] <= last) throw new Error(`${id} 第 ${n} 刻「${bt.at}」要正好对上一段、而且排在上一刻后面（现在对上 ${hits.length} 段）`);
+    last = hits[0];
+    marks.set(paras[last][0], n);
+  });
+  return { id, marks };
+}
+
 function retellHtml(b, ch, scenes) {
+  const film = filmOf(b, ch, scenes);
   const seen = hasNames(b) ? new Set() : null;
   const text = (sc, p) => (seen ? namesHtml(b, p, ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '), seen, esc) : esc(p));
   return `
-<article class="retell" id="retell" aria-label="故事版" hidden>
+<article class="retell" id="retell" aria-label="故事版" hidden>${film ? `
+  <div class="retell-stage" data-film="${film.id}" role="img" aria-label="跟着正文演的画面：读到哪一段，就演到哪里"><canvas aria-hidden="true"></canvas></div>` : ''}
   <p class="retell-note">故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。</p>${scenes
     .map(
-      (sc) => `
+      (sc, i) => `
   <section class="retell-scene">
-    <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p) => `
-    <p>${text(sc, p)}</p>`).join('')}
+    <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p, j) => `
+    <p${film?.marks.has(`${i}.${j}`) ? ` data-beat="${film.marks.get(`${i}.${j}`)}"` : ''}>${text(sc, p)}</p>`).join('')}
     <a class="retell-ref" href="#v${sc.from}" data-retell-off>对照第 ${sc.from}–${sc.to} 节 →</a>
   </section>`,
     )
     .join('')}
-</article>`;
+</article>${film ? '\n<script type="module" src="/story-stage.js"></script>' : ''}`;
 }
 
 function chapterPage(b, i, lang) {

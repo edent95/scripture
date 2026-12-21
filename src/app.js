@@ -386,8 +386,10 @@
     set(!on);
     // 贴在顶上的工具条在窄屏会折成两行，按它实际的底边留位置，开头那句说明才不会被盖住
     if (on) {
-      const bar = document.querySelector('.col-toggle');
-      scrollTo({ top: scrollY + article.getBoundingClientRect().top - (bar?.getBoundingClientRect().bottom ?? 0) - 12 });
+      // 有画面的故事版工具条不贴顶，量页头就好，而且画面紧贴着页头，不留缝
+      const film = article.querySelector('.retell-stage');
+      const bar = document.querySelector(film ? '.site-header' : '.col-toggle');
+      scrollTo({ top: scrollY + article.getBoundingClientRect().top - (bar?.getBoundingClientRect().bottom ?? 0) - (film ? 0 : 12) });
     }
   });
   for (const a of article.querySelectorAll('[data-retell-off]')) {
