@@ -255,12 +255,14 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .notes dt { margin-top: 10px; color: var(--ink); font-weight: 700; }
 .notes dd { margin: 2px 0 0; }
 .col.sa { color: var(--muted); }
-.deva { margin: 0; font-family: var(--deva); font-size: 1.1rem; line-height: 1.9; }
-/* 文言原文(道德经等):汉字,用正文同一款 MiSans,字放大一点、字距松一点 */
-.han { margin: 0; font-family: var(--sans); font-size: 1.2rem; line-height: 2; letter-spacing: 0.04em; }
-.book-page .han { color: color-mix(in srgb, var(--ink) 82%, var(--muted)); }
+/* 原文要低调（用户 2026-12-22 定）：字比白话小一号、用灰字，不放大、不加粗、不画线，眼睛先落在白话上。
+   灰字在白底上仍有 5:1，看得清。--o 是整体大小：白话收起来、只看原文时放回正文大小。 */
+.col.sa { --o: 1; }
+.col + .col.sa { margin-top: 12px; }
+.deva { margin: 0; font-family: var(--deva); font-size: calc(0.98rem * var(--o)); line-height: 1.8; }
+.han { margin: 0; font-family: var(--sans); font-size: calc(0.96rem * var(--o)); line-height: 1.85; letter-spacing: 0.02em; }
 .iast, .sa-name, h1 > span[lang$='-Latn'] { font-family: var(--latn); }
-.iast { margin: 6px 0 0; font-size: 0.92rem; font-style: italic; overflow-wrap: anywhere; }
+.iast { margin: 4px 0 0; font-size: calc(0.84rem * var(--o)); line-height: 1.7; font-style: italic; overflow-wrap: anywhere; }
 
 /* 英译:和白话同级的正文,左边一条主品牌色细线标出「这是另一种语言」 */
 .col.en { padding-left: 16px; border-left: 3px solid var(--primary); }
@@ -812,26 +814,15 @@ main { overflow-x: clip; }
 /* 古译:左边一道金线,译者名是一枚这本书颜色的小签 */
 .book-page .col.old { border-left: 2px solid var(--cover-foil); border-radius: 4px var(--radius-sm) var(--radius-sm) 4px; }
 .book-page .who { padding: 2px 9px; border-radius: 999px; background: var(--cover-bg); color: var(--cover-ink); letter-spacing: 0.08em; vertical-align: 2px; }
-/* 原文栏:上面一行「梵文 ———」小标,天城体稍大 */
-.col.sa[data-label]::before {
-  content: attr(data-label);
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 10px;
-  color: var(--muted);
-  font-size: 0.66rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  background: linear-gradient(var(--cover-foil, var(--line)), var(--cover-foil, var(--line))) right center / calc(100% - 5em) 1px no-repeat;
-  opacity: 0.85;
-}
-.book-page .deva { font-size: 1.16rem; color: color-mix(in srgb, var(--ink) 78%, var(--muted)); }
-/* 阿拉伯文原文:从右到左,字要大、行要松,读音符号才不挤 */
+/* 原文栏:一个小标，下面是灰字原文 */
+.col.sa[data-label]::before { content: attr(data-label); display: block; margin-bottom: 2px; color: var(--muted); font-size: 0.66rem; font-weight: 600; text-transform: uppercase; }
 /* 希腊文原文:MiSans 没有带气号、重音的希腊字母,用已经在加载的 Inter(转写那一行也是它) */
-.deva[lang='grc'], .book-page .deva[lang='grc'] { font-family: var(--latn); font-size: 1.14rem; line-height: 1.85; overflow-wrap: anywhere; }
-.deva[lang='he'], .book-page .deva[lang='he'] { direction: rtl; text-align: start; font-family: var(--hebrew); font-size: 1.5rem; line-height: 2.1; color: var(--ink); overflow-wrap: anywhere; }
-.deva[lang='ar'], .book-page .deva[lang='ar'] { direction: rtl; text-align: start; font-family: var(--arabic); font-size: 1.7rem; line-height: 2.5; color: var(--ink); overflow-wrap: anywhere; }
+.deva[lang='grc'] { font-family: var(--latn); font-size: calc(0.96rem * var(--o)); line-height: 1.75; overflow-wrap: anywhere; }
+/* 希伯来文、阿拉伯文:从右到左。这两种字同样字号看起来小很多,而且要认得出元音点和读音符号,所以字号比别的原文大 */
+.deva[lang='he'] { direction: rtl; text-align: start; font-family: var(--hebrew); font-size: calc(1.2rem * var(--o)); line-height: 1.95; overflow-wrap: anywhere; }
+.deva[lang='ar'] { direction: rtl; text-align: start; font-family: var(--arabic); font-size: calc(1.36rem * var(--o)); line-height: 2.3; overflow-wrap: anywhere; }
+/* 只看原文（把译文收起来）时，原文就是正文 */
+body[data-lang='zh'].hide-zh .col.sa, body[data-lang='en'].hide-en .col.sa { --o: 1.16; color: var(--ink); }
 /* 第一段的第一个字放大(只中文、英文正文) */
 .verse:first-child .zh-text::first-letter, body[data-lang='en'] .verse:first-child .en-text::first-letter {
   float: left;

@@ -9,10 +9,11 @@ import { BEATS as ruth3 } from './ruth-3.js';
 import { BEATS as ruth4 } from './ruth-4.js';
 import { BEATS as lotus4 } from './lotus-sutra-4.js';
 import { BEATS as exodus14 } from './exodus-14.js';
+import { BEATS as tao11 } from './tao-te-ching-11.js';
 import { BEATS as gita1 } from './bhagavad-gita-1.js';
 import { BEATS as zhuangzi3 } from './zhuangzi-3.js';
 
-export const FILMS = { 'jonah-1': jonah1, 'jonah-2': jonah2, 'jonah-3': jonah3, 'jonah-4': jonah4, 'ruth-1': ruth1, 'ruth-2': ruth2, 'ruth-3': ruth3, 'ruth-4': ruth4, 'lotus-sutra-4': lotus4, 'exodus-14': exodus14, 'bhagavad-gita-1': gita1, 'zhuangzi-3': zhuangzi3 };
+export const FILMS = { 'jonah-1': jonah1, 'jonah-2': jonah2, 'jonah-3': jonah3, 'jonah-4': jonah4, 'ruth-1': ruth1, 'ruth-2': ruth2, 'ruth-3': ruth3, 'ruth-4': ruth4, 'lotus-sutra-4': lotus4, 'exodus-14': exodus14, 'bhagavad-gita-1': gita1, 'zhuangzi-3': zhuangzi3, 'tao-te-ching-11': tao11 };
 
 // 首页「看故事」那一排卡（只有中文版首页）。href 点进去直接是故事版；pic 是卡上演的那一刻：[画面, 第几刻]。
 // 加一个故事就加一行，排在前面的先看到；构建时会核对画面和章节都在。
