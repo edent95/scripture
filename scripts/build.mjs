@@ -787,7 +787,7 @@ export function retellOf(b, ch) {
     const f = join(STORY_DIR, `${b.slug}.json`);
     storyCache.set(b.slug, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null);
   }
-  const scenes = storyCache.get(b.slug)?.chapters.find((c) => c.no === ch.no)?.scenes;
+  const scenes = storyCache.get(b.slug)?.chapters.find((c) => c.no === chNo(b, b.chapters.indexOf(ch)))?.scenes; // 章号照网址：没带章号的书（法华经）用第几页
   if (!scenes) return null;
   checkScenes(b, ch, scenes);
   return scenes;
@@ -821,7 +821,7 @@ export function checkScenes(b, ch, scenes) {
 
 /** 这一章故事版有没有「跟着字走的画面」；有就核对每一刻都只对上一段、先后一致，返回「第几幕第几段 → 第几刻」 */
 export function filmOf(b, ch, scenes) {
-  const id = `${b.slug}-${ch.no}`;
+  const id = `${b.slug}-${chNo(b, b.chapters.indexOf(ch))}`;
   const beats = FILMS[id];
   if (!beats) return null;
   const paras = scenes.flatMap((sc, i) => sc.paras.map((p, j) => [`${i}.${j}`, p]));
