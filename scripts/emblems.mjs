@@ -31,6 +31,7 @@ export const EMBLEMS = {
   'metta-sutta': ['rose:5,1', 'epi:10,3,3', 6],
   'mangala-sutta': ['rose:9,2', 'hypo:9,2,2', 6],
   'ratana-sutta': ['hypo:3,1,2', 'epi:6,1,2', 6], // 三宝
+  'rhinoceros-sutta': ['hypo:4,1,3', 'epi:1,1,2', 6], // 四方都自在;一根角
   dhammacakka: ['hypo:8,1,4', 'epi:8,3,2', 6], // 法轮八辐
   anattalakkhana: ['hypo:5,2,4', 'epi:5,1,2', 6], // 五蕴
   adittapariyaya: ['epi:6,5,4', 'hypo:12,1,3', 7], // 六根在燃烧

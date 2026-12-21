@@ -1,0 +1,418 @@
+{
+ "slug": "rhinoceros-sutta",
+ "title": "The Rhinoceros Horn",
+ "summary": "Forty-one short verses, nearly all closing with the same line: walk alone, like the horn of a rhinoceros. They say why someone who has left home to practice should leave company behind, since closeness brings attachment and attachment brings suffering. Yet a wise and good companion is worth walking with, and no one in the world is to be treated as an enemy.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一首很短的佛经，原文是巴利文，一种古印度语言；斯里兰卡、缅甸、泰国一带的佛教（南传佛教）的经典就是用它记下来的。经名 Khaggavisāṇa 是「犀牛角」。它收在《经集》里（第一品第三经，编号 Snp 1.3），共四十一首偈颂（有固定节拍、方便背诵的短诗），一段一首。一般认为它是佛经里很早的一部分：有一份写在桦树皮上的犍陀罗语（古代印度西北部的语言）抄本，大约是公元一世纪的东西，里面就有这首经。中文古代没有整部对应的译本。"
+  },
+  {
+   "q": "是谁在说话、对谁说",
+   "a": "经文没有交代。注释传统说，这些偈是许多位「独觉」各自说的，一人一首，后来由佛讲给弟子听。独觉（巴利文 paccekabuddha，也译辟支佛）是没有老师教、自己悟到真理，也不出来建立教团的人。所以有几段里的「我」是说偈的人自己，「你」是听的人。经文说「儿子和妻子」，因为当时设想的听众是要离家修行的男子；道理本身没有限定男女。"
+  },
+  {
+   "q": "为什么说「一个人走」",
+   "a": "说这话的背景是出家修行：离开家，没有财产，靠讨饭过活，住在树林里，一心要断掉烦恼。经文觉得，跟人来往密了就有依恋、有闲话、有分离的苦，会耽误这件事。它不是教人讨厌别人：第 1 段一开头就说不伤害任何生命，第 39 段说要培养慈心和悲心，跟整个世界都不作对。它也不是一概不要朋友：第 11、13、24 段说，遇到聪明、品行好、有学问的同伴，应该亲近；找不到，才一个人走。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "每段最后几乎都是同一句：「像犀牛那根独角一样，一个人走下去。」（只有第 11、12 段不同。）「走」说的是出家修行的生活：没有固定的家，四处走，独自过日子。印度犀牛只有一根角，不像牛羊有一对，所以拿来比独自一个。也有学者认为比的是犀牛这种动物，因为它平常单独活动；两种读法意思差不多。每段前面几句多半在说理由或样子：看到了什么坏处，或者像什么一样，然后接到这一句。段和段之间没有故事，也没有一定的先后，可以一段一段单独读。第 10 段和第 30 段都说出家，一段比作叶子落光的树，一段比作长满叶子的树：前一段说的是脱下旧的，后一段说的是披上新的。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在经里反复出现，先认一下。",
+   "terms": [
+    [
+     "依恋",
+     "心黏在某个人身上，舍不得、放不开。这首经认为它是苦的来源。"
+    ],
+    [
+     "感官的享受",
+     "好看的、好听的、好闻的、好吃的、摸着舒服的，这五样带来的快乐。"
+    ],
+    [
+     "在家人、出家人",
+     "在家人成家、有产业；出家人离开家，剃掉头发，靠讨饭过活，专心修行。"
+    ],
+    [
+     "绳结（结）",
+     "把人绑住、让人一次次投生受苦的烦恼。"
+    ],
+    [
+     "正念",
+     "心里清醒，知道自己正在做什么、想什么。"
+    ],
+    [
+     "禅定",
+     "把心安定在一处、不散乱的状态。"
+    ],
+    [
+     "解脱",
+     "不再被烦恼捆住。"
+    ],
+    [
+     "舍",
+     "心保持平稳，不偏向哪一边。这里不是「丢掉」的意思。"
+    ]
+   ]
+  },
+  {
+   "q": "这首经和本站别的书",
+   "a": "第 11、12 段也收在《法句经》第 328、329 颂，本站有全文，还能看到古代汉译怎么译这两首。《慈经》《吉祥经》《宝经》和这首经同在《经集》里。第 39 段说的慈心怎样培养，可以接着读《慈经》。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What this text is",
+   "a": "This is a short Buddhist discourse in Pali, an ancient Indian language in which the scriptures of the Buddhism of Sri Lanka, Burma and Thailand (Theravada Buddhism) were preserved. Its name, Khaggavisāṇa, means \"rhinoceros horn.\" It is in the collection called the Sutta Nipāta (chapter one, discourse three: Snp 1.3) and has forty-one verses, one to each section here. It is generally thought to be among the early Buddhist texts: a birch-bark manuscript in Gāndhārī, a language of the ancient northwest of India, contains it and dates from about the first century CE. There is no complete ancient Chinese translation."
+  },
+  {
+   "q": "Who is speaking, and to whom",
+   "a": "The text does not say. According to the commentaries, the verses were spoken one by one by many different \"solitary buddhas,\" and the Buddha later taught them to his disciples. A solitary buddha (paccekabuddha) is someone who finds the truth without a teacher and does not found a community. So the \"I\" and \"me\" in a few verses is the person speaking the verse. The text speaks of \"sons and wives\" because it pictures its hearers as men leaving home to practice; the point itself is not limited to men."
+  },
+  {
+   "q": "Why \"walk alone\"",
+   "a": "The setting is the life of someone who has left home to practice: no property, living on alms, staying in the forest, intent on ending what troubles the mind. In the view of these verses, close company brings attachment, chatter and the pain of parting, and gets in the way. This is not a lesson in disliking people: verse 1 opens with harming no living being, and verse 39 speaks of cultivating loving-kindness and compassion and being in conflict with no one in the world. Nor does it reject all friends: verses 11, 13 and 24 say that a wise, good, learned companion should be kept close, and that one walks alone when no such person is found."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "Almost every verse ends with the same line: \"walk alone, like the horn of a rhinoceros.\" (Only verses 11 and 12 differ.) \"Walk\" here means the life of someone who has left home to practice: no fixed house, moving about, living alone. The Indian rhinoceros has a single horn, unlike cattle with their pairs, so it stands for being by oneself. Some scholars think the comparison is with the animal, which usually lives alone; the meaning is much the same. The earlier lines of each verse mostly give a reason or a picture, some danger that has been seen or something to be like, and then lead into that line. There is no story and no fixed order from verse to verse, so each can be read by itself. Verses 10 and 30 both speak of leaving home, one with a tree that has lost its leaves and one with a tree thick with leaves: the first pictures taking off the old, the second putting on the new."
+  },
+  {
+   "q": "Common words",
+   "a": "These words come up again and again; get to know them first.",
+   "terms": [
+    [
+     "Affection",
+     "The feeling that glues one person to another and will not let go. These verses see it as a source of suffering."
+    ],
+    [
+     "Strands of sense pleasure",
+     "The enjoyment that comes through the five senses: pleasant sights, sounds, smells, tastes and touches."
+    ],
+    [
+     "Householder, one gone forth",
+     "A householder has a family and property. One who has gone forth has left home, shaved the head, and lives on alms in order to practice."
+    ],
+    [
+     "Fetters",
+     "The defilements that tie a person to being born and suffering again and again."
+    ],
+    [
+     "Mindful",
+     "Clearly aware of what one is doing and thinking."
+    ],
+    [
+     "Jhāna",
+     "A state in which the mind is settled and undistracted."
+    ],
+    [
+     "Liberation",
+     "No longer being bound by the defilements."
+    ],
+    [
+     "Equanimity",
+     "A mind that stays level and does not lean to either side."
+    ]
+   ]
+  },
+  {
+   "q": "How it relates to the other texts here",
+   "a": "Verses 11 and 12 are also verses 328 and 329 of the Dhammapada, which is on this site in full. The Discourse on Loving-kindness, the Discourse on Blessings and the Discourse on Jewels come from the same collection, the Sutta Nipāta. For how to cultivate the loving-kindness mentioned in verse 39, go on to the Discourse on Loving-kindness."
+  }
+ ],
+ "compare": [
+  "这首经最要紧的是每段结尾那一句 eko care khaggavisāṇakappo。英文写 walk alone, like the horn of a rhinoceros，白话写「像犀牛那根独角一样，一个人走下去」。原文这一句放在最后，前面几句常常是没有说完的分词句（「看清……」「放下……」），英文留着这种接法，白话有的地方断成两句。",
+  "第二个差别在补字。英文照巴利文字面译；白话在括号里补了原文没有点明的：在家人的标志是头发、胡子和衣服，金子做的是镯子，五盖是哪五样，最高的目标指涅槃，太阳的亲族指佛。这些照注释传统和通行的解释。",
+  "第三，版本。原文用 SuttaCentral 的底本，每段一首偈，共四十一段。不同版本有几处用字不同，影响意思的有两处：第 12 段结尾的大象，和第 30 段的树是叶子茂密还是落光，都写在那一段的注里。古代汉译没有整部对应的，所以不放古译栏；其中两首偈的古译可以在本站《法句经》第 328、329 颂看到。",
+  "译文与背景说明是 AI 写的，没有经过巴利文学者或僧人审阅。"
+ ],
+ "compareEn": [
+  "What matters most is the line that closes nearly every verse, eko care khaggavisāṇakappo. The English says \"walk alone, like the horn of a rhinoceros,\" the plain Chinese 像犀牛那根独角一样，一个人走下去 (xiàng xīniú nà gēn dújiǎo yíyàng, yí ge rén zǒu xiàqù, \"like the rhinoceros's single horn, keep walking on alone\"). In the Pali the lines before it are often unfinished phrases (\"seeing ...\", \"having given up ...\") that lead into it. The English keeps that run; the plain Chinese sometimes breaks it into two sentences.",
+  "The second difference is in what is added. The English follows the wording of the Pali. The plain Chinese adds in brackets what the Pali leaves unsaid: that the marks of a householder are hair, beard and clothes, that the golden things are bracelets, what the five hindrances are, that the highest goal is nibbāna, and that the Kinsman of the Sun is the Buddha. These follow the commentaries and common usage.",
+  "Third, the text. The Pali is that of the SuttaCentral edition, one verse to a section, forty-one in all. Editions differ in a few words; two of these affect the sense, the elephant at the end of verse 12 and whether the tree in verse 30 is thick with leaves or bare, and both are explained in the notes there. There is no complete ancient Chinese translation, so there is no classical Chinese column; old Chinese versions of two of the verses can be seen on this site at Dhammapada 328 and 329.",
+  "The translations and background notes were written by AI and have not been reviewed by a Pali scholar or a monk."
+ ],
+ "chapters": [
+  {
+   "title": "The Rhinoceros Horn",
+   "verses": [
+    {
+     "h": "7fa0b17d",
+     "en": "Having laid down the rod toward all beings, harming not a single one of them, do not wish for a son, let alone a companion: walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "khaggavisāṇakappo",
+       "note": "原文字面是「像犀牛角」，英文照译 like the horn of a rhinoceros；白话写「像犀牛那根独角一样」，补出「独」字，把比喻的意思点明。也有学者读成「像（独来独往的）犀牛」，两种读法说的都是独自一个。",
+       "en": "Literally \"like a rhinoceros horn.\" The English keeps this; the plain Chinese 像犀牛那根独角一样 (xiàng xīniú nà gēn dújiǎo yíyàng, \"like the rhinoceros's one single horn\") adds \"single\" to bring out the point of the comparison. Some scholars read the word as \"like a rhinoceros,\" an animal that lives alone. Either way the image is of being by oneself."
+      },
+      {
+       "w": "eko care",
+       "note": "care 可以是「走、游行」，也可以是「过日子、修行」。英文 walk 和白话「走下去」都取「走」，两个意思都包得住。",
+       "en": "Care can mean \"walk, wander\" and also \"live, practice.\" The English \"walk\" and the plain Chinese 走下去 (zǒu xiàqù, \"keep walking on\") both choose walking, which can carry both senses."
+      }
+     ]
+    },
+    {
+     "h": "52c567ba",
+     "en": "In one who keeps close company affections arise; following on affection, this suffering comes about. Seeing the danger born of affection, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "0ae90871",
+     "en": "Feeling for friends and dear ones, one lets the goal slip, the mind tied down. Seeing this peril in intimacy, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "hāpeti atthaṁ",
+       "note": "attha 可以是「目标」，也可以是「好处」。英文写 the goal，白话写「真正该做的事」，并在括号里补了「自己」；原文没说是谁的。",
+       "en": "Attha can be \"goal\" or \"benefit.\" The English says \"the goal\"; the plain Chinese says 真正该做的事 (zhēnzhèng gāi zuò de shì, \"what one really ought to do\") and adds in brackets that it is one's own. The Pali does not say whose."
+      }
+     ]
+    },
+    {
+     "h": "6b33fbfe",
+     "en": "Like a spreading bamboo all entangled is the longing for sons and wives. Like a bamboo shoot, not catching on anything, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "8e2d1197",
+     "en": "As a deer in the forest, untethered, goes wherever it wishes to graze, so a wise person, with an eye to freedom: walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "8a72e2bb",
+     "en": "Among companions one is always being called on, when resting, standing, walking, or traveling. With an eye to the freedom that others do not covet, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "anabhijjhitaṁ seritaṁ",
+       "note": "字面只是「不被贪图的自由」。英文写 that others do not covet；白话写「别人并不稀罕，你却要看重它」，把前后的转折说出来，并补了「独处的」。",
+       "en": "Literally just \"uncoveted freedom.\" The English says \"that others do not covet\"; the plain Chinese 别人并不稀罕，你却要看重它 (biérén bìng bù xīhan, nǐ què yào kànzhòng tā, \"others do not care for it, yet you should value it\") spells out the contrast and adds in brackets that it is the freedom of being alone."
+      }
+     ]
+    },
+    {
+     "h": "e4798640",
+     "en": "Among companions there is play and delight, and for one's children there is abundant love. Loathing separation from what is dear, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "piyavippayogaṁ vijigucchamāno",
+       "note": "原文只说「厌恶与所爱的分离」，读者容易以为是劝人留下来。白话加了括号里的一句，说明分离是迟早的事；英文照字面译。",
+       "en": "The Pali only says \"loathing separation from what is dear,\" which could sound like advice to stay. The plain Chinese adds a sentence in brackets saying these people must part some day; the English stays literal."
+      }
+     ]
+    },
+    {
+     "h": "93f8ae67",
+     "en": "At home in the four directions and hostile to none, content with whatever there is, enduring dangers without panic, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "60835dac",
+     "en": "Some are hard to please, even among those gone forth, and so too householders living at home. Being little concerned with the children of others, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "paraputtesu",
+       "note": "字面是「别人的儿子们」，说的其实是旁人。英文、白话都照字面留着「儿女」，注里说明。",
+       "en": "Literally \"in the sons of others,\" which here simply means other people. Both the English \"the children of others\" and the plain Chinese 别人家的儿女 (biérén jiā de érnǚ) keep the literal wording."
+      }
+     ]
+    },
+    {
+     "h": "e549fd8c",
+     "en": "Having put off the marks of a householder, like a koviḷāra tree whose leaves have fallen, a hero who has cut the bonds of home life: walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "a0e5d88c",
+     "en": "If you find a wise companion to walk with you, of good conduct and steady, overcoming all dangers, walk with him gladly and mindfully."
+    },
+    {
+     "h": "860e963d",
+     "en": "If you do not find a wise companion to walk with you, of good conduct and steady, then, like a king who has left a conquered kingdom, walk alone, like an elephant in the elephant forest.",
+     "cmp": [
+      {
+       "w": "mātaṅgaraññeva nāgo",
+       "note": "本站的底本在这一段用大象作比喻，和《法句经》第 329 颂一样；另一些版本在这里也作「像犀牛角」。英文、白话都照底本。",
+       "en": "In the edition used here this verse closes with an elephant, as in Dhammapada 329; some other editions have the rhinoceros horn here too. Both the English and the plain Chinese follow our edition."
+      }
+     ]
+    },
+    {
+     "h": "b7fd3a4a",
+     "en": "Surely we praise the blessing of companions: those better than oneself, or equal, should be kept company with. Not finding them, eating blamelessly, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "381077ee",
+     "en": "Seeing bright things of gold, finely finished by the smith's son, knocking together, two on one arm, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "suvaṇṇassa … duve bhujasmiṁ",
+       "note": "原文没有「镯子」这个词，白话放在括号里补出；英文照字面写 bright things of gold。「金匠的儿子」是巴利文说「金匠」的惯用法，英文留着字面，白话直接写「金匠」。",
+       "en": "The Pali has no word for bracelets; the plain Chinese supplies it in brackets, 镯子 (zhuózi), while the English keeps \"bright things of gold.\" \"The smith's son\" is the ordinary Pali way of saying \"a smith\": the English keeps it, the plain Chinese just says 金匠 (jīnjiàng, \"goldsmith\")."
+      }
+     ]
+    },
+    {
+     "h": "1294ad2c",
+     "en": "In the same way, with a second person there would be for me the chatter of talk, or clinging. Seeing this peril ahead, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "abhisajjanā",
+       "note": "可以读成「黏着」，也可以读成「冲撞、惹恼」。英文 clinging 和白话「互相牵缠」取前一种。",
+       "en": "This can be read as \"clinging\" or as \"giving offense, quarreling.\" The English \"clinging\" and the plain Chinese 互相牵缠 (hùxiāng qiānchán, \"getting entangled with each other\") take the first."
+      }
+     ]
+    },
+    {
+     "h": "cffdf3ce",
+     "en": "For sensual pleasures, varied, sweet, delightful, churn the mind with their many forms. Seeing the danger in the strands of sense pleasure, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "0395507d",
+     "en": "\"This to me is a calamity, a boil, a disaster, a sickness, a dart, a peril.\" Seeing this peril in the strands of sense pleasure, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "318daddd",
+     "en": "Cold and heat, hunger and thirst, wind and sun, gadflies and creeping things: having endured all of these, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "7a885167",
+     "en": "As a great elephant, its shoulders full-grown, lotus-marked, majestic, leaves the herds and lives in the forest as long as it likes, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "padumī",
+       "note": "字面是「有莲花的」。英文 lotus-marked 和白话「身上有莲花（似的斑点）」都取「身上有斑点」的读法；另一种读法是一种象的名字。",
+       "en": "Literally \"having the lotus.\" The English \"lotus-marked\" and the plain Chinese 身上有莲花（似的斑点） (shēnshang yǒu liánhuā shìde bāndiǎn, \"with lotus-like spots on its body\") both take it as spots on the skin; another reading takes it as the name of a breed of elephant."
+      }
+     ]
+    },
+    {
+     "h": "d4e551e3",
+     "en": "\"It is impossible that one who delights in company should touch even temporary liberation.\" Having heeded this word of the Kinsman of the Sun, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "yaṁ phassaye sāmayikaṁ vimuttiṁ",
+       "note": "原文没有「连……也」。英文 even 和白话「连」都是补出来的语气：暂时的尚且达不到，更不用说彻底的。白话又用括号说明「暂时的解脱」是什么。",
+       "en": "The Pali has no word for \"even.\" The English \"even\" and the plain Chinese 连 (lián, \"even\") are both supplied: if not the temporary kind, still less the final kind. The plain Chinese also explains \"temporary liberation\" in brackets."
+      }
+     ]
+    },
+    {
+     "h": "12fc9e59",
+     "en": "Having gone beyond the contortions of views, having reached the fixed course and gained the path, thinking, \"Knowledge has arisen in me; I am not to be led by others,\" walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "b00fa28b",
+     "en": "Without greed, without deceit, without thirst, not belittling others' merit, stains and delusion blown away, free of longing for anything in all the world, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "5d584f41",
+     "en": "Avoid a bad companion, who looks to what is harmful and is set in crooked ways. Do not of your own accord associate with one who is addicted and heedless: walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "9b2e69a5",
+     "en": "Keep company with one of much learning, who bears the Dhamma in mind, a noble friend of ready understanding. Having understood what is of benefit and removed doubt, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "atthāni",
+       "note": "attha 可以是「道理、意思」，也可以是「好处」。白话取「种种道理」，英文取 what is of benefit，两种都通。",
+       "en": "Attha can be \"meaning\" or \"benefit.\" The plain Chinese takes it as 种种道理 (zhǒngzhǒng dàolǐ, \"the various points of the teaching\"), the English as \"what is of benefit.\" Both are possible."
+      }
+     ]
+    },
+    {
+     "h": "1f952c8c",
+     "en": "Finding no satisfaction in the play, delight, and sensual happiness of the world, and not looking for them, abstaining from adornment, speaking the truth, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "38dc9c31",
+     "en": "Having given up son and wife, father and mother, wealth and grain and kinsfolk, and sensual pleasures to their full extent, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "4229da98",
+     "en": "\"This is a tie; the happiness here is slight, there is little sweetness, and the suffering here is greater; this is a hook.\" Knowing this, a thoughtful person: walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "9f302d61",
+     "en": "Having torn the fetters apart, like a water creature that has broken the net, like a fire not returning to what is burnt, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "b55545c2",
+     "en": "Eyes downcast, not footloose, senses guarded, mind protected, not leaking and not burning, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "anavassuto apariḍayhamāno",
+       "note": "两个词都是比喻，原文没有说漏的是什么、烧的是什么。英文照字面写 not leaking and not burning；白话补出「贪欲」和「烦恼的火」。",
+       "en": "Both words are images, and the Pali does not say what leaks or what burns. The English keeps them bare, \"not leaking and not burning\"; the plain Chinese supplies 贪欲 (tānyù, \"greed\") and, in brackets, 烦恼的火 (fánnǎo de huǒ, \"the fire of the defilements\")."
+      }
+     ]
+    },
+    {
+     "h": "5ad58db3",
+     "en": "Having laid aside the marks of a householder, like a pārichatta tree thick with leaves, having gone forth in the ochre robe, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "sañchannapatto",
+       "note": "底本作「叶子盖满的」，另一些版本作「叶子落光的」，和第 10 段一样。英文、白话都照底本。",
+       "en": "Our edition reads \"covered with leaves\"; some others read \"with leaves fallen,\" as in verse 10. The English and the plain Chinese both follow our edition."
+      }
+     ]
+    },
+    {
+     "h": "bf83ad34",
+     "en": "Making no greed for flavors, not craving, supporting no other, going for alms from house to house without skipping, the mind not tied to this family or that, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "01733be5",
+     "en": "Having abandoned the five hindrances of the mind, having driven out all its defilements, not dependent, having cut off the fault of affection, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "sinehadosaṁ",
+       "note": "dosa 可以是「过失」，也可以是「怨恨」。英文 the fault of affection 和白话「依恋这个毛病」取前一种；也可以读成「依恋和怨恨」。",
+       "en": "Dosa can be \"fault\" or \"hatred.\" The English \"the fault of affection\" and the plain Chinese 依恋这个毛病 (yīliàn zhège máobìng, \"the flaw of attachment\") take the first; it can also be read as \"affection and hatred.\""
+      }
+     ]
+    },
+    {
+     "h": "869cd72b",
+     "en": "Having turned the back on pleasure and pain, and before that on joy and sorrow, having gained equanimity, calm and pure, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "e633d306",
+     "en": "Energy roused for reaching the highest goal, mind not sluggish, not lazy in conduct, firm in stride, endowed with strength and power, walk alone, like the horn of a rhinoceros.",
+     "cmp": [
+      {
+       "w": "paramatthapattiyā",
+       "note": "原文只说「最高的目标」。英文照译 the highest goal；白话在括号里照注释补了「涅槃」。",
+       "en": "The Pali only says \"the highest goal.\" The English keeps that; the plain Chinese, following the commentary, adds 涅槃 (nièpán, \"nibbāna\") in brackets."
+      }
+     ]
+    },
+    {
+     "h": "7d0a39b4",
+     "en": "Not neglecting seclusion and jhāna, always living in keeping with the Dhamma in all things, having understood the danger in states of existence, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "155f72a1",
+     "en": "Aspiring to the ending of craving, heedful, no dullard, learned, mindful, having fathomed the Dhamma, assured, striving, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "9a02e401",
+     "en": "Like a lion, not startled at sounds, like the wind, not caught in a net, like a lotus, not wetted by water, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "fff49eb4",
+     "en": "As a lion, strong of tooth, king of beasts, goes about overpowering and mastering, resort to remote lodgings: walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "067cc6bb",
+     "en": "Cultivating at the right time loving-kindness, equanimity, compassion, liberation, and gladness, in conflict with no one in the whole world, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "0d64cf23",
+     "en": "Having abandoned greed, hatred, and delusion, having torn the fetters apart, not afraid at the ending of life, walk alone, like the horn of a rhinoceros."
+    },
+    {
+     "h": "9530e9f3",
+     "en": "People keep company and associate for the sake of some purpose; friends without a motive are hard to find today. Clever about their own gain, people are impure: walk alone, like the horn of a rhinoceros. The Discourse on the Rhinoceros Horn, the third."
+    }
+   ]
+  }
+ ]
+}

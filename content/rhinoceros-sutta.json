@@ -1,0 +1,671 @@
+{
+ "slug": "rhinoceros-sutta",
+ "order": 20,
+ "tradition": "theravada",
+ "origLang": "pi",
+ "title": "犀牛角经",
+ "sanskrit": "Khaggavisāṇasutta",
+ "summary": "四十一首短偈，几乎每首都用同一句收尾：像犀牛那根独角一样，一个人走下去。说的是出家修行的人为什么要离开热闹：来往密了就有依恋，有依恋就有苦。但它也说，遇到聪明正直的同伴，就高高兴兴一起走；对整个世界，都不要有敌意。",
+ "source": {
+  "orig": {
+   "name": "SuttaCentral（Mahāsaṅgīti）",
+   "en": "SuttaCentral (Mahāsaṅgīti)",
+   "url": "https://suttacentral.net/",
+   "license": "CC0"
+  }
+ },
+ "chapters": [
+  {
+   "title": "犀牛角经 · Khaggavisāṇasutta",
+   "verses": [
+    {
+     "zh": "对一切有生命的，都放下棍棒（不用暴力），一个也不伤害。连儿子都不要想着生，何况是找同伴呢。像犀牛那根独角一样（印度犀牛只有一根角），一个人走下去（离开家，独自修行）。",
+     "old": {
+      "notes": [
+       {
+        "w": "nidhāya daṇḍaṁ",
+        "note": "「放下棍棒」。daṇḍa 是棍子，也用来指处罚和一切暴力，所以这句说的是不再对任何生命动粗。"
+       },
+       {
+        "w": "khaggavisāṇakappo",
+        "note": "「像犀牛的角」。khagga 是犀牛，visāṇa 是角，kappo 是「像、类似」。印度犀牛只有一根角，拿它来比独自一个。也有学者把整个词读成「像犀牛」，因为犀牛平常单独活动。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“सब्बेसु भूतेसु निधाय दण्डं, अविहेठयं अञ्ञतरम्पि तेसं; न पुत्तमिच्छेय्य कुतो सहायं, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Sabbesu bhūtesu nidhāya daṇḍaṁ, Aviheṭhayaṁ aññatarampi tesaṁ; Na puttamiccheyya kuto sahāyaṁ, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "跟人来往密了，就会生出依恋；有了依恋，苦就跟着来。看清依恋带来的坏处，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "snehā",
+        "note": "「依恋、爱恋」。sneha 本来还有「油、黏的东西」的意思，这里说的是把人和人粘在一起的那种感情。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“संसग्गजातस्स भवन्ति स्नेहा, स्नेहन्वयं दुक्खमिदं पहोति; आदीनवं स्नेहजं पेक्खमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Saṁsaggajātassa bhavanti snehā, Snehanvayaṁ dukkhamidaṁ pahoti; Ādīnavaṁ snehajaṁ pekkhamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "一味替朋友和知心的人着想，心就被他们拴住，把（自己）真正该做的事耽误了。看清跟人亲密有这种危险，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "atthaṁ",
+        "note": "attha 是「好处、目标、要紧的事」。原文没说是谁的，这里照上下文补了「自己」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“मित्ते सुहज्जे अनुकम्पमानो, हापेति अत्थं पटिबद्धचित्तो; एतं भयं सन्थवे पेक्खमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Mitte suhajje anukampamāno, Hāpeti atthaṁ paṭibaddhacitto; Etaṁ bhayaṁ santhave pekkhamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "对儿子和妻子的牵挂，就像一大丛竹子，枝杈互相缠在一起。要像（刚冒出来的）竹笋，什么也不缠上；像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "vaṁsakkaḷīro",
+        "note": "「竹笋、嫩竹」。老竹子枝杈多，互相勾住；笋刚长出来，直直一根，跟谁都不勾连。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“वंसो विसालोव यथा विसत्तो, पुत्तेसु दारेसु च या अपेक्खा; वंसक्कळीरोव असज्जमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Vaṁso visālova yathā visatto, Puttesu dāresu ca yā apekkhā; Vaṁsakkaḷīrova asajjamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "就像林子里没有被拴住的鹿，想去哪里吃草就去哪里；明白的人看重这份自由，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "seritaṁ",
+        "note": "「自己做主、想怎样就怎样」，也就是自由，不由别人安排。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“मिगो अरञ्ञम्हि यथा अबद्धो, येनिच्छकं गच्छति गोचराय; विञ्ञू नरो सेरितं पेक्खमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Migo araññamhi yathā abaddho, Yenicchakaṁ gacchati gocarāya; Viññū naro seritaṁ pekkhamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "在同伴当中，不管歇着、站着、走路还是出远门，总有人来招呼你（要你做这做那）。这份（独处的）自由，别人并不稀罕，你却要看重它；像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "anabhijjhitaṁ",
+        "note": "「没有人贪图的」。这里解作：独自生活的自由，一般人并不想要。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“आमन्तना होति सहायमज्झे, वासे ठाने गमने चारिकाय; अनभिज्झितं सेरितं पेक्खमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Āmantanā hoti sahāyamajjhe, Vāse ṭhāne gamane cārikāya; Anabhijjhitaṁ seritaṁ pekkhamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "在同伴当中，有玩耍，有乐趣；对儿女，又有很深的爱。（可是这些人总有一天要分开。）不愿受跟心爱的人分离的苦，就像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "piyavippayogaṁ vijigucchamāno",
+        "note": "「厌恶跟心爱的人分离」。意思不是劝人舍不得走，而是说：既然相聚总要分离，就不再去结这样的缘。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“खिड्डा रती होति सहायमज्झे, पुत्तेसु च विपुलं होति पेमं; पियविप्पयोगं विजिगुच्छमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Khiḍḍā ratī hoti sahāyamajjhe, Puttesu ca vipulaṁ hoti pemaṁ; Piyavippayogaṁ vijigucchamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "四面八方哪里都能去，对谁都没有敌意，有什么就满足于什么；遇到种种危难都扛得住，不惊慌。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "cātuddiso",
+        "note": "「属于四方的」：不守着一个地方，走到哪里都自在。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“चातुद्दिसो अप्पटिघो च होति, सन्तुस्समानो इतरीतरेन; परिस्सयानं सहिता अछम्भी, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Cātuddiso appaṭigho ca hoti, Santussamāno itarītarena; Parissayānaṁ sahitā achambhī, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "有些人，你怎么做他都不满意：出家的人里有，住在家里的人里也有。（所以）别人家的儿女（也就是旁人）的事，少去操心；像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "dussaṅgahā",
+        "note": "「很难笼络、很难让他满意」。"
+       },
+       {
+        "w": "paraputtesu",
+        "note": "字面是「别人的儿子们」，也就是「别人」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“दुस्सङ्गहा पब्बजितापि एके, अथो गहट्ठा घरमावसन्ता; अप्पोस्सुक्को परपुत्तेसु हुत्वा, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Dussaṅgahā pabbajitāpi eke, Atho gahaṭṭhā gharamāvasantā; Appossukko paraputtesu hutvā, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "卸下在家人的标志（头发、胡子和平常的衣服），像叶子落光的羊蹄甲树一样；勇敢的人剪断家庭生活的捆绑，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "koviḷāro",
+        "note": "一种印度常见的开花树，一般认为是羊蹄甲（洋紫荆一类）。"
+       },
+       {
+        "w": "gihibyañjanāni",
+        "note": "「在家人的标志」。经文没有列出是哪些，注释说是头发、胡子、白衣、首饰等。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“ओरोपयित्वा गिहिब्यञ्जनानि, सञ्छिन्नपत्तो यथा कोविळारो; छेत्वान वीरो गिहिबन्धनानि, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Oropayitvā gihibyañjanāni, Sañchinnapatto yathā koviḷāro; Chetvāna vīro gihibandhanāni, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "要是能找到一个聪明的同伴，品行好、又稳重，能跟你一起走，（你）就满心欢喜、带着正念（心里清醒，知道自己在做什么）跟他一起走，克服一切危难。",
+     "old": {
+      "notes": [
+       {
+        "w": "这一段和下一段",
+        "note": "也收在《法句经》第 328、329 颂。这一段是全经唯一不劝人独行的：有好同伴，就一起走。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“सचे लभेथ निपकं सहायं, सद्धिं चरं साधुविहारिधीरं; अभिभुय्य सब्बानि परिस्सयानि, चरेय्य तेनत्तमनो सतीमा”.",
+      "tr": "“Sace labhetha nipakaṁ sahāyaṁ, Saddhiṁ caraṁ sādhuvihāridhīraṁ; Abhibhuyya sabbāni parissayāni, Careyya tenattamano satīmā”."
+     }
+    },
+    {
+     "zh": "要是找不到一个聪明的同伴，品行好、又稳重，能跟你一起走，那就像国王（舍得）放弃打下的国土，像大象独自在象林里那样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "mātaṅgaraññeva nāgo",
+        "note": "「像象林里的大象」。这一段的结尾和别段不同；有的版本在这里也写「像犀牛角一样」。本站照所用的底本。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“नो चे लभेथ निपकं सहायं, सद्धिं चरं साधुविहारिधीरं; राजाव रट्ठं विजितं पहाय, एको चरे मातङ्गरञ्ञेव नागो”.",
+      "tr": "“No ce labhetha nipakaṁ sahāyaṁ, Saddhiṁ caraṁ sādhuvihāridhīraṁ; Rājāva raṭṭhaṁ vijitaṁ pahāya, Eko care mātaṅgaraññeva nāgo”."
+     }
+    },
+    {
+     "zh": "有好同伴，这当然是我们称赞的事：比自己强的、跟自己差不多的同伴，都该亲近。找不到这样的人，就（自己过活，）吃的都是正当得来的食物，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "anavajjabhojī",
+        "note": "「吃没有过失的食物的人」：食物来得正当，不靠欺骗或不该用的办法得到。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“अद्धा पसंसाम सहायसम्पदं, सेट्ठा समा सेवितब्बा सहाया; एते अलद्धा अनवज्जभोजी, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Addhā pasaṁsāma sahāyasampadaṁ, Seṭṭhā samā sevitabbā sahāyā; Ete aladdhā anavajjabhojī, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "看看金匠精心打好的、亮闪闪的金（镯子）：两只戴在同一条手臂上，就会互相碰撞。（人和人凑在一起也是这样。）像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "suvaṇṇassa pabhassarāni",
+        "note": "字面是「金子做的、发亮的东西」。原文没有说出「镯子」，从「两只在手臂上」看得出来。"
+       },
+       {
+        "w": "kammāraputtena",
+        "note": "字面是「金匠的儿子」，巴利文里就是指干这一行的人。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“दिस्वा सुवण्णस्स पभस्सरानि, कम्मारपुत्तेन सुनिट्ठितानि; सङ्घट्टमानानि दुवे भुजस्मिं, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Disvā suvaṇṇassa pabhassarāni, Kammāraputtena suniṭṭhitāni; Saṅghaṭṭamānāni duve bhujasmiṁ, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "同样，我要是跟另一个人作伴，就免不了闲话不断，或者互相牵缠。看清以后会有这种危险，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "abhisajjanā",
+        "note": "这个词有两种读法：「黏着、牵缠」，或「冲撞、起口角」。白话取前一种。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“एवं दुतीयेन सहा ममस्स, वाचाभिलापो अभिसज्जना वा; एतं भयं आयतिं पेक्खमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Evaṁ dutīyena sahā mamassa, Vācābhilāpo abhisajjanā vā; Etaṁ bhayaṁ āyatiṁ pekkhamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "感官的享受花样很多，又甜又迷人，换着各种面貌来搅乱人心。看清这些享受的坏处，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "kāmaguṇesu",
+        "note": "「感官享受的种种」：好看的、好听的、好闻的、好吃的、摸着舒服的，共五样。"
+       },
+       {
+        "w": "mathenti",
+        "note": "「搅动」，像搅牛奶那样翻来覆去地搅。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“कामा हि चित्रा मधुरा मनोरमा, विरूपरूपेन मथेन्ति चित्तं; आदीनवं कामगुणेसु दिस्वा, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Kāmā hi citrā madhurā manoramā, Virūparūpena mathenti cittaṁ; Ādīnavaṁ kāmaguṇesu disvā, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "「这对我来说是灾难，是脓疮，是祸害，是病，是（扎在身上的）箭，是危险。」看清感官享受里有这样的危险，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "metaṁ",
+        "note": "「这对我」。me etaṁ 两个词连写。「这」指上一段说的感官享受。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“ईती च गण्डो च उपद्दवो च, रोगो च सल्लञ्च भयञ्च मेतं; एतं भयं कामगुणेसु दिस्वा, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Ītī ca gaṇḍo ca upaddavo ca, Rogo ca sallañca bhayañca metaṁ; Etaṁ bhayaṁ kāmaguṇesu disvā, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "冷和热，饿和渴，风吹和日晒，牛虻和蛇虫，把这一切都熬过去，像犀牛那根独角一样，一个人走下去。",
+     "sa": {
+      "text": "“सीतञ्च उण्हञ्च खुदं पिपासं, वातातपे डंससरीसपे च; सब्बानिपेतानि अभिसम्भवित्वा, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Sītañca uṇhañca khudaṁ pipāsaṁ, Vātātape ḍaṁsasarīsape ca; Sabbānipetāni abhisambhavitvā, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "像一头大象，肩背已经长得壮实，身上有莲花（似的斑点），高大不凡，离开了象群，在森林里爱住多久就住多久；像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "padumī",
+        "note": "字面是「有莲花的」。通常解作身上有莲花样的斑点；也有解作属于一种名叫「莲花」的象。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“नागोव यूथानि विवज्जयित्वा, सञ्जातखन्धो पदुमी उळारो; यथाभिरन्तं विहरं अरञ्ञे, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Nāgova yūthāni vivajjayitvā, Sañjātakhandho padumī uḷāro; Yathābhirantaṁ viharaṁ araññe, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "「喜欢扎堆的人，连暂时的解脱（打坐时心里一时没有烦恼）也不可能达到。」听了太阳的亲族（佛的称号）这句话，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "sāmayikaṁ vimuttiṁ",
+        "note": "「一时的解脱」：注释解作在深的禅定里，烦恼暂时不起来；出了定还会回来，和彻底的解脱不同。"
+       },
+       {
+        "w": "ādiccabandhussa",
+        "note": "「太阳的亲族」。佛的家族自称是太阳的后代，所以用来称呼佛。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“अट्ठानतं सङ्गणिकारतस्स, यं फस्सये सामयिकं विमुत्तिं; आदिच्चबन्धुस्स वचो निसम्म, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Aṭṭhānataṁ saṅgaṇikāratassa, Yaṁ phassaye sāmayikaṁ vimuttiṁ; Ādiccabandhussa vaco nisamma, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "跳出了各种主张的争执，走到了一定会觉悟、不会退回去的地步，得到了（通往觉悟的）路，（心里知道：）「我已经生出了智慧，不用别人来带。」像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "diṭṭhīvisūkāni",
+        "note": "「看法的扭曲、拉扯」。visūka 有「扭来扭去」的意思，也用来说戏耍。指死抱着各种主张争来争去。"
+       },
+       {
+        "w": "niyāmaṁ",
+        "note": "「确定的路程」：走到这里，就一定会觉悟，不会再退回去。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“दिट्ठीविसूकानि उपातिवत्तो, पत्तो नियामं पटिलद्धमग्गो; उप्पन्नञाणोम्हि अनञ्ञनेय्यो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Diṭṭhīvisūkāni upātivatto, Patto niyāmaṁ paṭiladdhamaggo; Uppannañāṇomhi anaññaneyyo, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "不贪心，不骗人，不渴求，不抹杀别人的好处；把（心里的）污垢和愚痴都吹干净，对整个世界什么也不盼求。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "niddhantakasāvamoho",
+        "note": "「污垢和愚痴都吹掉了」。niddhanta 原是金匠的说法：炼金银时把杂质吹掉。"
+       },
+       {
+        "w": "nimmakkho",
+        "note": "没有 makkha 的人。makkha 是见不得别人好、把别人的长处说得一文不值。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“निल्लोलुपो निक्कुहो निप्पिपासो, निम्मक्खो निद्धन्तकसावमोहो; निरासयो सब्बलोके भवित्वा, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Nillolupo nikkuho nippipāso, Nimmakkho niddhantakasāvamoho; Nirāsayo sabbaloke bhavitvā, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "坏同伴要避开：他一心盯着有害无益的事，一头扎在歪路上。也不要主动去亲近沉迷（享乐）、松懈放任的人。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "anatthadassiṁ",
+        "note": "「看着没有好处的事的人」，也可以解作「把没有好处的事指给别人看的人」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“पापं सहायं परिवज्जयेथ, अनत्थदस्सिं विसमे निविट्ठं; सयं न सेवे पसुतं पमत्तं, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Pāpaṁ sahāyaṁ parivajjayetha, Anatthadassiṁ visame niviṭṭhaṁ; Sayaṁ na seve pasutaṁ pamattaṁ, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "要亲近这样的朋友：听过学过很多，记得住（佛的）教导，品格高，领悟又快。（跟着他）弄明白种种道理，除掉疑惑，（然后）像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "dhammadharaṁ",
+        "note": "「记持法的人」。当时教导靠口传，要靠人背在心里。"
+       },
+       {
+        "w": "paṭibhānavantaṁ",
+        "note": "「领悟快、应答得上来的」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“बहुस्सुतं धम्मधरं भजेथ, मित्तं उळारं पटिभानवन्तं; अञ्ञाय अत्थानि विनेय्य कङ्खं, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Bahussutaṁ dhammadharaṁ bhajetha, Mittaṁ uḷāraṁ paṭibhānavantaṁ; Aññāya atthāni vineyya kaṅkhaṁ, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "世上的玩耍、乐趣和感官的快乐，不当一回事，也不去盼望；不打扮自己，只说真话。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "analaṅkaritvā",
+        "note": "有两种读法：「不觉得它们够好、不看重」，或「不装饰自己」。后面另有一句说不打扮，所以白话取前一种。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“खिड्डं रतिं कामसुखञ्च लोके, अनलङ्करित्वा अनपेक्खमानो; विभूसनट्ठाना विरतो सच्चवादी, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Khiḍḍaṁ ratiṁ kāmasukhañca loke, Analaṅkaritvā anapekkhamāno; Vibhūsanaṭṭhānā virato saccavādī, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "儿子和妻子，父亲和母亲，钱财、粮食和亲戚，还有种种感官的享受，有多少就放下多少。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "yathodhikāni",
+        "note": "「照各自的界限」。意思是有多少算多少，全部放下，不留一部分。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“पुत्तञ्च दारं पितरञ्च मातरं, धनानि धञ्ञानि च बन्धवानि; हित्वान कामानि यथोधिकानि, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Puttañca dāraṁ pitarañca mātaraṁ, Dhanāni dhaññāni ca bandhavāni; Hitvāna kāmāni yathodhikāni, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "「这（感官的享受）是捆住人的东西；里面的快乐很少，甜头不多，苦却更多；这是鱼钩。」聪明的人明白了这一点，像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "gaḷo",
+        "note": "「鱼钩」：上面有饵，看着好吃，咬了就脱不了身。"
+       },
+       {
+        "w": "eso",
+        "note": "「这」指什么，原文没有说；照前后文，指感官的享受。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“सङ्गो एसो परित्तमेत्थ सोख्यं, अप्पस्सादो दुक्खमेत्थ भिय्यो; गळो एसो इति ञत्वा मतीमा, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Saṅgo eso parittamettha sokhyaṁ, Appassādo dukkhamettha bhiyyo; Gaḷo eso iti ñatvā matīmā, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "把捆住人的绳结（让人一再投生的烦恼）都扯断，像水里的鱼冲破了网，像火一样，烧过的地方就不再回去。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "saṁyojanāni",
+        "note": "「结、束缚」。佛教用来称呼把人绑在一次又一次投生里的烦恼。"
+       },
+       {
+        "w": "salilambucārī",
+        "note": "「在水里走动的」，也就是鱼。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“सन्दालयित्वान संयोजनानि, जालंव भेत्वा सलिलम्बुचारी; अग्गीव दड्ढं अनिवत्तमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Sandālayitvāna saṁyojanāni, Jālaṁva bhetvā salilambucārī; Aggīva daḍḍhaṁ anivattamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "眼睛往下看（不东张西望），不到处闲逛；管好感官，守住自己的心；不让贪欲渗进来，也不被（烦恼的火）烧着。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "anavassuto",
+        "note": "「不漏、不渗」。把心比作屋顶或船，贪欲像水一样渗进来。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“ओक्खित्तचक्खु न च पादलोलो, गुत्तिन्द्रियो रक्खितमानसानो; अनवस्सुतो अपरिडय्हमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Okkhittacakkhu na ca pādalolo, Guttindriyo rakkhitamānasāno; Anavassuto apariḍayhamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "卸下在家人的标志，披上袈裟（出家人的衣服），像波利质多树（传说长在天上的大树）披满了叶子一样，离家而去。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "sañchannapatto",
+        "note": "「叶子盖满的」。原文的次序是先说树，再说袈裟；白话把树的比喻挪到袈裟后面，比的是哪一样看得更清楚。第 10 段用落光叶子的树比喻脱下俗人的样子，这一段用叶子茂密的树比喻披上袈裟。有的版本这里也写「叶子落光」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“ओहारयित्वा गिहिब्यञ्जनानि, सञ्छन्नपत्तो यथा पारिछत्तो; कासायवत्थो अभिनिक्खमित्वा, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Ohārayitvā gihibyañjanāni, Sañchannapatto yathā pārichatto; Kāsāyavattho abhinikkhamitvā, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "不贪图好味道，不嘴馋；不用养活别人，挨家挨户去讨饭，心不系在哪一家上。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "sapadānacārī",
+        "note": "「一家接一家地走」：乞食时按顺序来，不挑有钱的或饭菜好的人家。"
+       },
+       {
+        "w": "anaññaposī",
+        "note": "「不养活别人的人」：没有家眷要养。也有解作「不靠（固定的）别人养活」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“रसेसु गेधं अकरं अलोलो, अनञ्ञपोसी सपदानचारी; कुले कुले अप्पटिबद्धचित्तो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Rasesu gedhaṁ akaraṁ alolo, Anaññaposī sapadānacārī; Kule kule appaṭibaddhacitto, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "把遮住心的五样东西（五盖：贪欲、恶意、昏沉、焦躁、疑惑）丢掉，把心里一切污点都清除；（心里）什么也不依赖，把依恋这个毛病斩断。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "sinehadosaṁ",
+        "note": "「依恋的过失」。也可以拆成两样：「依恋和怨恨」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“पहाय पञ्चावरणानि चेतसो, उपक्किलेसे ब्यपनुज्ज सब्बे; अनिस्सितो छेत्व सिनेहदोसं, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Pahāya pañcāvaraṇāni cetaso, Upakkilese byapanujja sabbe; Anissito chetva sinehadosaṁ, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "把（身体的）乐和苦都抛到背后，（心里的）欢喜和忧愁更早就已经放下；得到了纯净的平静：不偏不倚（舍），安安定定。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "sukhaṁ dukkhañca … somanassadomanassaṁ",
+        "note": "前两个说身体的乐和苦，后两个说心里的欢喜和忧愁。原文没有点明「身体的」「心里的」，这是通行的解释。"
+       },
+       {
+        "w": "upekkhaṁ",
+        "note": "「舍」：心保持平稳，不被乐牵着走，也不被苦压倒。经文这里说的顺序，和讲深的禅定（第四禅）的固定说法一致。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“विपिट्ठिकत्वान सुखं दुखञ्च, पुब्बेव च सोमनस्सदोमनस्सं; लद्धानुपेक्खं समथं विसुद्धं, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Vipiṭṭhikatvāna sukhaṁ dukhañca, Pubbeva ca somanassadomanassaṁ; Laddhānupekkhaṁ samathaṁ visuddhaṁ, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "为了达到最高的目标（涅槃，烦恼熄灭）奋力去做，心不退缩，做事不懒散，脚步坚定，有体力也有毅力。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "paramattha",
+        "note": "「最高的目标」。注释解作涅槃；经文本身没有点名。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“आरद्धविरियो परमत्थपत्तिया, अलीनचित्तो अकुसीतवुत्ति; दळ्हनिक्कमो थामबलूपपन्नो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Āraddhaviriyo paramatthapattiyā, Alīnacitto akusītavutti; Daḷhanikkamo thāmabalūpapanno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "不丢下独处和禅定（把心安定在一处），在种种事情上总是照着（佛的）教导去做；看清一次次投生都有坏处（每一生都免不了苦）。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "bhavesu",
+        "note": "bhava 是「存在、生存」，指投生在各种世界里过的一生又一生。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“पटिसल्लानं झानमरिञ्चमानो, धम्मेसु निच्चं अनुधम्मचारी; आदीनवं सम्मसिता भवेसु, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Paṭisallānaṁ jhānamariñcamāno, Dhammesu niccaṁ anudhammacārī; Ādīnavaṁ sammasitā bhavesu, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "一心想断尽渴求（对种种东西放不下的贪恋），毫不松懈；不糊涂，学得多，有正念；把道理看透了，方向定了，又肯用力。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "aneḷamūgo",
+        "note": "字面是「不是流口水的哑巴」，当时的说法，意思是不愚钝。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“तण्हक्खयं पत्थयमप्पमत्तो, अनेळमूगो सुतवा सतीमा; सङ्खातधम्मो नियतो पधानवा, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Taṇhakkhayaṁ patthayamappamatto, Aneḷamūgo sutavā satīmā; Saṅkhātadhammo niyato padhānavā, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "像狮子，听到声响也不惊；像风，网兜不住；像莲花，水沾不湿。像犀牛那根独角一样，一个人走下去。",
+     "sa": {
+      "text": "“सीहोव सद्देसु असन्तसन्तो, वातोव जालम्हि असज्जमानो; पदुमंव तोयेन अलिप्पमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Sīhova saddesu asantasanto, Vātova jālamhi asajjamāno; Padumaṁva toyena alippamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "要去偏远的地方住，像牙齿有力的狮子，百兽之王，压倒（群兽），来去自如。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "pantāni senāsanāni",
+        "note": "「偏远的床位、住处」：树下、山洞、森林这类离村子远的地方。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“सीहो यथा दाठबली पसय्ह, राजा मिगानं अभिभुय्य चारी; सेवेथ पन्तानि सेनासनानि, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Sīho yathā dāṭhabalī pasayha, Rājā migānaṁ abhibhuyya cārī; Sevetha pantāni senāsanāni, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "在合适的时候，培养慈（愿人快乐）、舍（心不偏不倚）、悲（愿人离苦）、解脱（心不再被捆住）、喜（为别人的好事高兴）；跟整个世界都不作对。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "mettaṁ upekkhaṁ karuṇaṁ … muditañca",
+        "note": "慈、悲、喜、舍合称「四无量心」，是佛教常讲的四种心。经文在中间放了一个「解脱」，次序也和平常的不同，白话照原文的次序。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“मेत्तं उपेक्खं करुणं विमुत्तिं, आसेवमानो मुदितञ्च काले; सब्बेन लोकेन अविरुज्झमानो, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Mettaṁ upekkhaṁ karuṇaṁ vimuttiṁ, Āsevamāno muditañca kāle; Sabbena lokena avirujjhamāno, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "把贪欲、怨恨、愚痴都丢掉，把捆住人的绳结都扯断，命到尽头时也不惊慌。像犀牛那根独角一样，一个人走下去。",
+     "sa": {
+      "text": "“रागञ्च दोसञ्च पहाय मोहं, सन्दालयित्वान संयोजनानि; असन्तसं जीवितसङ्खयम्हि, एको चरे खग्गविसाणकप्पो”.",
+      "tr": "“Rāgañca dosañca pahāya mohaṁ, Sandālayitvāna saṁyojanāni; Asantasaṁ jīvitasaṅkhayamhi, Eko care khaggavisāṇakappo”."
+     }
+    },
+    {
+     "zh": "人们来亲近、来往，都是有所图的；不图什么的朋友，如今很难找。人只精于替自己打算，心地不干净。像犀牛那根独角一样，一个人走下去。",
+     "old": {
+      "notes": [
+       {
+        "w": "attaṭṭhapaññā",
+        "note": "「只在自己的好处上聪明」。"
+       },
+       {
+        "w": "Khaggavisāṇasuttaṁ tatiyaṁ",
+        "note": "经末的题记：「《犀牛角经》，第三」，说明它是这一品的第三部经。白话没有译。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "“भजन्ति सेवन्ति च कारणत्था, निक्कारणा दुल्लभा अज्ज मित्ता; अत्तट्ठपञ्ञा असुची मनुस्सा, एको चरे खग्गविसाणकप्पो”. खग्गविसाणसुत्तं ततियं.",
+      "tr": "“Bhajanti sevanti ca kāraṇatthā, Nikkāraṇā dullabhā ajja mittā; Attaṭṭhapaññā asucī manussā, Eko care khaggavisāṇakappo”. Khaggavisāṇasuttaṁ tatiyaṁ."
+     }
+    }
+   ]
+  }
+ ]
+}

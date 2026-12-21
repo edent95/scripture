@@ -1719,6 +1719,38 @@ function anapanasati(P, A) {
   return { frame: { seeds: false, rays: false }, body: water + reflect + breath + moon + dots };
 }
 
+/** 犀牛角经:草地尽头伏着犀牛的头,一根独角向上弯,角尖正好点在黄金点;角尖外一圈月亮似的金环慢慢亮起。
+ *  左右成对的草叶都被风吹弯,只有这根角不动 —— 「像犀牛那根独角一样,一个人走下去」。不画人 */
+function rhinoceros(P, A) {
+  const Y = (v) => f(GY + v);
+  const ground = `<path d="M-170 ${f(GY + 62)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(3)
+    .map((i) => `<path d="M${f(-140 + i * 24)} ${f(GY + 74 + i * 11)}H${f(140 - i * 24)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  // 头的侧影(朝左):厚唇、鼻梁上托着角、额头、耳朵、颈上两道皮褶,往右没入画框
+  const head = `M170 ${Y(-34)}C140 ${Y(-46)} 112 ${Y(-42)} 92 ${Y(-30)}C78 ${Y(-24)} 64 ${Y(-16)} 50 ${Y(-10)}C38 ${Y(-4)} 26 ${Y(2)} 14 ${Y(-2)}C0 ${Y(-8)} -14 ${Y(-8)} -24 ${Y(2)}C-34 ${Y(12)} -40 ${Y(26)} -36 ${Y(38)}C-32 ${Y(48)} -20 ${Y(50)} -8 ${Y(46)}C10 ${Y(48)} 30 ${Y(56)} 52 ${Y(56)}C66 ${Y(56)} 78 ${Y(60)} 88 ${Y(62)}H170Z`;
+  const ear = `M86 ${Y(-28)}C78 ${Y(-46)} 84 ${Y(-62)} 94 ${Y(-68)}C104 ${Y(-58)} 106 ${Y(-44)} 100 ${Y(-33)}Z`;
+  const detail = `M-36 ${Y(36)}C-26 ${Y(32)} -14 ${Y(34)} -4 ${Y(40)}M-26 ${Y(14)}C-22 ${Y(10)} -17 ${Y(12)} -18 ${Y(17)}M112 ${Y(-40)}C102 ${Y(-10)} 102 ${Y(26)} 116 ${Y(60)}M134 ${Y(-44)}C122 ${Y(-8)} 124 ${Y(30)} 140 ${Y(61)}M92 ${Y(-62)}C89 ${Y(-52)} 90 ${Y(-42)} 93 ${Y(-34)}`;
+  const eye = `<path d="M42 ${Y(12)}C47 ${Y(7)} 55 ${Y(7)} 60 ${Y(12)}C55 ${Y(16)} 47 ${Y(16)} 42 ${Y(12)}Z" stroke="${P.ink}" stroke-width="0.6"/><circle cx="51" cy="${Y(11.5)}" r="2.2" fill="${P.ink}" stroke="none"/>`;
+  // 角:根部坐在鼻梁上,向上弯,尖端 = 焦点 (0, FY)
+  const horn = `M-25 ${Y(3)}C-28 ${Y(-30)} -20 ${Y(-64)} 0 ${f(FY)}C-4 ${Y(-56)} 0 ${Y(-28)} 13 ${Y(-2)}C2 ${Y(-8)} -14 ${Y(-8)} -25 ${Y(3)}Z`;
+  const grain = range(4)
+    .map((i) => `M${f(-18 + i * 7)} ${Y(-6)}C${f(-20 + i * 6)} ${Y(-30)} ${f(-14 + i * 3.5)} ${Y(-54)} ${f(-6 + i * 1.2)} ${Y(-72)}`)
+    .join('');
+  const body = `<path d="${head}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.75"/><path d="${ear}" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.7"/><path d="${detail}" stroke="${P.ink}" stroke-width="0.5"/>${eye}` +
+    `<path d="${horn}" fill="${P.paper}" stroke="${P.foil}" stroke-width="1.1"/><path d="${grain}" stroke="${P.faint}" stroke-width="0.45"/>`;
+  const R = RADII[2];
+  const moon = `<circle cx="0" cy="${f(FY)}" r="${f(R)}" stroke="${P.foil}" stroke-width="0.8">${A ? '<animate attributeName="opacity" values="0.35;1;0.35" dur="9s" repeatCount="indefinite"/>' : ''}</circle><circle cx="0" cy="${f(FY)}" r="2.2" fill="${P.foil}" stroke="none"/>`;
+  // 草:两片一对,跟着风弯
+  const grass = [-128, -104, -82, -60]
+    .map((x, i) => {
+      const h = 26 + (i % 3) * 9;
+      const sway = A ? `<animateTransform attributeName="transform" type="rotate" values="-3;5;-3" dur="${f(5 + i * 0.6)}s" repeatCount="indefinite"/>` : '';
+      return `<g transform="translate(${x} ${f(GY + 62)})"><g>${sway}<path d="M0 0Q2 ${f(-h * 0.6)} 13 ${f(-h)}M0 0Q-3 ${f(-h * 0.5)} 4 ${f(-h * 0.8)}" stroke="${P.ink}" stroke-width="0.55"/></g></g>`;
+    })
+    .join('');
+  return { frame: { seeds: false, rays: false }, body: moon + ground + grass + body };
+}
+
 /** 燃烧经:地面上一排六盏火苗(眼、耳、鼻、舌、身、心),一直在晃、在烧;
  *  焦点是第七朵火,慢慢变小、熄掉,只剩一圈金色的环 —— 看清一切在燃烧、不再着迷,火就灭了。不画人 */
 function adittapariyaya(P, A) {
@@ -2449,6 +2481,7 @@ const SUBJECTS = {
   'metta-sutta': metta,
   'mangala-sutta': mangala,
   'ratana-sutta': ratana,
+  'rhinoceros-sutta': rhinoceros,
   dhammacakka,
   anattalakkhana,
   adittapariyaya,
