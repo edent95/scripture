@@ -335,6 +335,7 @@ test('边读边看：古兰经每一章都排好了画面，中英两页都有�
       assert.ok(html.includes('data-watch-start') && html.includes(`data-stops="1:${stops[0][1]}`) && html.indexOf('class="verse-stage') < html.indexOf('class="verses"'), `第 ${ch.no} 章 ${lang} 缺画面`);
     }
   });
+  assert.ok(readFileSync(join(OUT, 'verse-stage.js'), 'utf8').includes("classList.add('lit')") && readFileSync(join(OUT, 'styles.css'), 'utf8').includes('.watch-on .verse:not(.lit'), '字没有跟着亮');
   const { roadFilm, STOP_NAMES } = await import('../src/panel-film/film.js');
   const grad = { addColorStop() {} };
   const g = new Proxy({}, { get: (o, k) => o[k] ?? (/Gradient$/.test(k) ? () => grad : () => {}), set: (o, k, v) => ((o[k] = v), true) });

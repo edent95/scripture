@@ -4,6 +4,10 @@ import { TONES, tint } from './cover-film/tones.js';
 import { roadFilm } from './panel-film/film.js';
 const KEY = 'scripture.watch', stage = document.querySelector('.verse-stage'), buttons = document.querySelectorAll('[data-watch]');
 const starts = stage.dataset.stops.split(' ').map((x) => x.split(':')), verses = starts.map(([v]) => document.getElementById(`v${v}`));
+// 每一站管哪几节：画面走到哪一站，那几节的字就亮，别的暗下去
+const groups = starts.map(([v], i) => { const list = []; for (let n = Number(v); n < Number(starts[i + 1]?.[0] ?? Infinity); n++) { const el = document.getElementById(`v${n}`); if (!el) break; list.push(el); } return list; });
+let lit = -1;
+const light = (n) => { if (n === lit) return; groups[lit]?.forEach((el) => el.classList.remove('lit')); groups[n]?.forEach((el) => el.classList.add('lit')); lit = n; };
 const canvas = stage.querySelector('canvas'), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let g, film, W = 0, H = 0, ratio = 1, raf = 0, last = 0, rest = 0, timer = 0, near = false, on = false;
 try { on = localStorage.getItem(KEY) === '1'; } catch {}
@@ -18,7 +22,7 @@ const loop = (t) => { raf = requestAnimationFrame(loop); rest += Math.min(0.1, (
 const wake = () => {
   const run = on && near && !document.hidden;
   if (run && !film) { g = tint(canvas.getContext('2d'), TONES[stage.dataset.tone]); film = roadFilm(g, starts.map(([, name]) => name), { still }); }
-  if (run && !raf) { film.go(reading()); if (!size()) return; if (!still) { last = performance.now(); raf = requestAnimationFrame(loop); } }
+  if (run && !raf) { const n = reading(); film.go(n); light(n); if (!size()) return; if (!still) { last = performance.now(); raf = requestAnimationFrame(loop); } }
   if (!run && raf) { cancelAnimationFrame(raf); raf = 0; }
 };
 // 开关时，正在读的那一节留在原来的地方，不跳
@@ -32,6 +36,14 @@ buttons.forEach((b) => b.addEventListener('click', () => {
 new IntersectionObserver(([e]) => { near = e.isIntersecting; document.body.classList.toggle('watch-now', near && stage.getBoundingClientRect().top < 120); wake(); }, { rootMargin: '100px' }).observe(stage);
 new ResizeObserver(() => film && size()).observe(canvas);
 document.addEventListener('visibilitychange', wake);
-addEventListener('scroll', () => { document.body.classList.toggle('watch-now', near && stage.getBoundingClientRect().top < 120); clearTimeout(timer); timer = setTimeout(() => { if (!film || !on) return; const n = reading(); if (n !== film.index) { film.go(n); if (still) paint(0); } }, 90); }, { passive: true });
+// 边滑边跟：字马上跟；画面往下、往上一站也马上走，一下滑过好几站就等停稳了再到，不一路闪
+let tick = 0;
+function follow() {
+  tick = 0; if (!film || !on) return;
+  const n = reading(); light(n); clearTimeout(timer); if (n === film.index) return;
+  const go = () => { film.go(n); if (still) paint(0); };
+  if (Math.abs(n - film.index) === 1) go(); else timer = setTimeout(go, 110);
+}
+addEventListener('scroll', () => { document.body.classList.toggle('watch-now', near && stage.getBoundingClientRect().top < 120); if (!tick) tick = requestAnimationFrame(follow); }, { passive: true });
 apply();
 if (location.hash === '#watch') stage.scrollIntoView({ block: 'start', behavior: 'instant' });
