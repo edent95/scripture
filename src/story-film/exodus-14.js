@@ -79,7 +79,8 @@ const sets = (K) => {
   }
 
   /** 站在海底往东看：两面水墙从灭点往两边张开。open 0 = 平平的海，1 = 完全分开 */
-  function parted(now, open, day) {
+  function parted(now, open, day, half) {
+    const reach = Math.min(560, half * 1.12 + 40); // 看不见的水纹不画
     const o = ease(cl(open)), bot = lerp(0, 0.86, o), top = lerp(0, 0.74, o); // bot：墙脚往外走的斜率（x/y）；top：墙顶往上抬的斜率（y/x）
     // 海底
     const q = g.createLinearGradient(0, V[1], 0, 300); q.addColorStop(0, day > 0.3 ? '#7a6048' : '#3b3a4c'); q.addColorStop(1, day > 0.3 ? '#4a3d3a' : '#26283c'); g.fillStyle = q; g.fillRect(L, V[1], R - L, 600);
@@ -93,13 +94,13 @@ const sets = (K) => {
       const c = g.createLinearGradient(200, 0, 200 + e * 260, 0); c.addColorStop(0, day > 0.3 ? '#3b6a94' : '#24487a'); c.addColorStop(0.5, '#173158'); c.addColorStop(1, '#0e1f3e'); fill(c); g.save(); g.clip();
       // 水墙上的纹：从灭点往外散的一条条水流，越近越宽
       const a0 = Math.atan2(top, 1), a1 = -Math.atan2(1, bot); // 从墙顶到墙脚的角度
-      for (let n = 0; n < 34; n++) { const an = lerp(a0, a1, (n + 0.5) / 34), pts = []; for (let d = 8; d < 560; d += d < 80 ? 8 : 18) { const w = Math.sin(d * 0.045 - now * 2.2 + n * 1.3) * d * 0.012 + Math.sin(d * 0.017 + n * 2.1 + now * 0.7) * d * 0.016; pts.push([200 + e * (Math.cos(an) * d + Math.sin(an) * w), V[1] - Math.sin(an) * d + Math.cos(an) * w]); } path(pts); ink(n % 4 === 0 ? LAMP : PALE, (n % 4 === 0 ? 0.62 : 0.32) * cl(o * 1.7 - 0.05), n % 4 === 0 ? 1.1 : 0.7); }
-      if (o < 0.6) for (let n = 0; n < 17; n++) { const y = V[1] + 3 + n * n * 0.62; g.beginPath(); for (let x = 200; e * (X - x) > 0; x += e * 10) { const yy = y + Math.sin(x * (0.06 - n * 0.0018) + now * 1.2 + n * 1.9) * (1 + n * 0.26) - o * n * Math.abs(x - 200) * 0.05; x === 200 ? g.moveTo(x, yy) : g.lineTo(x, yy); } ink(n % 3 ? PALE : LAMP, (n % 3 ? 0.4 : 0.8) * (1 - o * 1.66), n % 3 ? 0.8 : 1.2); }
+      for (let n = 0; n < 34; n++) { const an = lerp(a0, a1, (n + 0.5) / 34), pts = []; for (let d = 8; d < reach; d += d < 80 ? 10 : 22) { const w = Math.sin(d * 0.045 - now * 2.2 + n * 1.3) * d * 0.012 + Math.sin(d * 0.017 + n * 2.1 + now * 0.7) * d * 0.016; pts.push([200 + e * (Math.cos(an) * d + Math.sin(an) * w), V[1] - Math.sin(an) * d + Math.cos(an) * w]); } path(pts); ink(n % 4 === 0 ? LAMP : PALE, (n % 4 === 0 ? 0.62 : 0.32) * cl(o * 1.7 - 0.05), n % 4 === 0 ? 1.1 : 0.7); }
+      if (o < 0.6) for (let n = 0; n < 17; n++) { const y = V[1] + 3 + n * n * 0.62; g.beginPath(); for (let x = 200; Math.abs(x - 200) < half + 20; x += e * 10) { const yy = y + Math.sin(x * (0.06 - n * 0.0018) + now * 1.2 + n * 1.9) * (1 + n * 0.26) - o * n * Math.abs(x - 200) * 0.05; x === 200 ? g.moveTo(x, yy) : g.lineTo(x, yy); } ink(n % 3 ? PALE : LAMP, (n % 3 ? 0.4 : 0.8) * (1 - o * 1.66), n % 3 ? 0.8 : 1.2); }
       // 竖着的水波，让墙看起来是立着的
-      if (o > 0.15) for (let n = 0; n < 15; n++) { const t = ((n + now * 0.12) % 15) / 15, d = 10 + t * t * 420, ya = V[1] - d * top, yb = V[1] + d / Math.max(0.2, bot) * 1; g.beginPath(); g.moveTo(200 + e * d, ya); g.bezierCurveTo(200 + e * (d - d * 0.09), lerp(ya, yb, 0.3), 200 + e * (d + d * 0.05), lerp(ya, yb, 0.6), 200 + e * (d - d * 0.04), Math.min(330, yb)); ink(LAMP, 0.2 * o, 0.9); }
+      if (o > 0.15) for (let n = 0; n < 15; n++) { const t = ((n + now * 0.12) % 15) / 15, d = 10 + t * t * 420; if (d > half + 30) continue; const ya = V[1] - d * top, yb = V[1] + d / Math.max(0.2, bot) * 1; g.beginPath(); g.moveTo(200 + e * d, ya); g.bezierCurveTo(200 + e * (d - d * 0.09), lerp(ya, yb, 0.3), 200 + e * (d + d * 0.05), lerp(ya, yb, 0.6), 200 + e * (d - d * 0.04), Math.min(330, yb)); ink(LAMP, 0.2 * o, 0.9); }
       g.restore(); path(edge); ink(LAMP, 1, 1.8);
       // 墙顶翻着的白浪与水点
-      if (o > 0.08) for (let n = 0; n < 30; n++) { const d = 14 + n * n * 0.62, x = 200 + e * d; if (x < L || x > R) continue; const y = topAt(x), r = (1.2 + d * 0.026) * (0.8 + 0.2 * Math.sin(now * 2 + n)); for (let m = 0; m < 3; m++) { g.beginPath(); g.arc(x - e * r * m * 0.8, y + r * 0.3, r * (1 - m * 0.22), e > 0 ? Math.PI * 0.9 : Math.PI * 1.1, e > 0 ? Math.PI * 2 : Math.PI * 2.1); ink(LAMP, 0.95 * o - m * 0.22, 1.1); } for (let m = 0; m < 3; m++) { const t = (now * 0.7 + n * 0.17 + m / 3) % 1; ell(x - e * t * r * 4.4, y - Math.sin(Math.PI * t) * r * 2 + t * t * r * 3.4, r * 0.16 + 0.4, r * 0.16 + 0.4); fill(`rgba(${LAMP},${0.85 * o * (1 - t)})`); } }
+      if (o > 0.08) for (let n = 0; n < 30; n++) { const d = 14 + n * n * 0.62, x = 200 + e * d; if (d > half + 20) break; const y = topAt(x), r = (1.2 + d * 0.026) * (0.8 + 0.2 * Math.sin(now * 2 + n)); for (let m = 0; m < 3; m++) { g.beginPath(); g.arc(x - e * r * m * 0.8, y + r * 0.3, r * (1 - m * 0.22), e > 0 ? Math.PI * 0.9 : Math.PI * 1.1, e > 0 ? Math.PI * 2 : Math.PI * 2.1); ink(LAMP, 0.95 * o - m * 0.22, 1.1); } for (let m = 0; m < 3; m++) { const t = (now * 0.7 + n * 0.17 + m / 3) % 1; ell(x - e * t * r * 4.4, y - Math.sin(Math.PI * t) * r * 2 + t * t * r * 3.4, r * 0.16 + 0.4, r * 0.16 + 0.4); fill(`rgba(${LAMP},${0.85 * o * (1 - t)})`); } }
       // 墙脚的水沫
       if (o > 0.08) for (let n = 0; n < 17; n++) { const y = V[1] + 6 + n * n * 0.66, x = 200 + e * (y - V[1]) * bot, r = 1 + (y - V[1]) * 0.03; ell(x + e * r, y, r * 1.7, r * 0.7, 0, Math.PI, TAU); ink(LAMP, 0.7 * o, 0.9); }
     }
@@ -163,11 +164,11 @@ const sets = (K) => {
       for (let r = 0; r < 3; r++) for (let n = 0; n < 5; n++) chariot(104 - n * 62 - (r % 2) * 28, 206 + r * 18, 0.46 + r * 0.08, n + Math.sin(now * 0.7) * 0.12); g.fillStyle = q;  for (let n = 0; n < 18; n++) foe(150 - n * 17, 204 + ((n * 7) % 4) * 11, 0.32 + 0.1 * Math.sin(now * 2 + n), 2.2);
       const w = g.createRadialGradient(262, 150, 10, 262, 150, 250); w.addColorStop(0, `rgba(${FIRE},0.5)`); w.addColorStop(1, `rgba(${FIRE},0)`); g.fillStyle = w; g.fillRect(0, -130, 560, 580); for (let n = 0; n < 7; n++) tent(268 + (n % 4) * 42 + (n > 3 ? 20 : 0), 206 + (n > 3 ? 19 : 0), 0.95, 0.8); for (let n = 0; n < 40; n++) folk(246 + RND[n] * 330, 216 + RND[n + 99] * 38, 0.95, 2.5); g.fillStyle = q; g.fillRect(L, -300, 215 - L, 1000); for (let n = 0; n < 18; n++) foe(142 - n * 17, 204 + RND[n] * 40, 0.34, 2.2); column(200, 216, 226, 32, now, 0.95); for (let n = 0; n < 13; n++) { const a = -0.62 + n * 0.1, l = 86 + 20 * Math.sin(now * 1.3 + n); seg(238, 132 + n * 5, 238 + Math.cos(a) * l, 132 + n * 5 + Math.sin(a) * l, GOLD, 0.42, 1); }
     },
-    sea({ s, now, p, B }) {
+    sea({ s, now, p, B, half }) {
       const d = p.dawn; sky(1 - d * 0.7); dawn(d); if (d < 0.1) moon(200, 36, 1 - d * 10, 0); if (d > 0.4) { light(200, 126, 12, GOLD, (d - 0.4) * 1.6); }
       if (p.wind > 0.3) clouds((p.wind - 0.3) * 0.8); // 对岸
       g.beginPath(); g.moveTo(L, V[1]); g.quadraticCurveTo(110, V[1] - 9, 200, V[1] - 7); g.quadraticCurveTo(300, V[1] - 10, R, V[1]); g.closePath(); fill('#1a2547'); ink(PALE, 0.8, 1);
-      parted(now, p.open, d);
+      parted(now, p.open, d, half);
       // 东风：从对岸那边迎面吹来
       if (p.wind > 0.02) for (let n = 0; n < 44; n++) { const t = (now * 0.5 + RND[n]) % 1, a = RND[n + 60] * TAU, d0 = 8 + t * t * 260, d1 = d0 * 1.16 + 6, ex = Math.cos(a) * 1.3, ey = Math.sin(a) * 0.72; g.beginPath(); g.moveTo(200 + ex * d0, V[1] - 14 + ey * d0); g.quadraticCurveTo(200 + ex * (d0 + d1) * 0.5 + 6 * Math.sin(n), V[1] - 14 + ey * (d0 + d1) * 0.5 + 5, 200 + ex * d1, V[1] - 14 + ey * d1); ink(n % 4 ? PALE : GOLD, p.wind * 0.75 * Math.sin(Math.PI * t), 0.7 + t); }
       if (B.moon) for (let n = 0; n < 9; n++) { const a = Math.PI * (1.12 + n * 0.095); ell(200 + Math.cos(a) * 150, 150 + Math.sin(a) * 124, 3.6, 3.6); ink(GOLD, 0.3 + 0.7 * ramp(s, 0.3 + n * 0.5, 0.9 + n * 0.5), 1); } // 一整夜
