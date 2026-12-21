@@ -16,6 +16,7 @@ export const STORIES = [
   { slug: 'jonah', no: 1, pic: ['jonah-1', 7], title: '往反方向逃的约拿', from: '约拿书 · 全 4 章', line: '叫他往东，他上了往西的船。' },
   { slug: 'lotus-sutra', no: 4, pic: ['lotus-sutra-4', 11], title: '着火的老房子', from: '法华经 · 譬喻品', line: '孩子还在里面玩，叫不出来。' },
   { slug: 'bhagavad-gita', no: 1, pic: ['bhagavad-gita-1', 11], title: '放下弓的阿周那', from: '薄伽梵歌 · 第一章', line: '对面全是他的亲人。' },
+  { slug: 'buddhacarita', no: 5, pic: ['buddhacarita-5', 24], title: '半夜出城的王子', from: '佛所行赞 · 第 5 章', line: '沉重的城门，自己无声地开了。' },
   { slug: 'zhuangzi', no: 3, pic: ['zhuangzi-3', 10], title: '庖丁解牛', from: '庄子 · 养生主', line: '一把刀用了十九年，还像新的。' },
   { slug: 'ruth', no: 1, pic: ['ruth-2', 5], title: '捡麦穗的路得', from: '路得记 · 全 4 章', line: '你到哪里去，我也到哪里去。' },
 ];
