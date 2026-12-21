@@ -502,7 +502,7 @@ function syncDialog(lang) {
     <button class="sync-main" type="button" data-sync-start>${esc(s.start)}</button>
     <form class="sync-join" data-sync-join>
       <label for="sync-input">${esc(s.have)}</label>
-      <div><input id="sync-input" data-sync-input autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX"><button type="submit">${esc(s.join)}</button></div>
+      <div><input id="sync-input" data-sync-input autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-…"><button type="submit">${esc(s.join)}</button></div>
       <p class="sync-error" data-sync-error role="alert" hidden>${esc(s.bad)}</p>
     </form>
   </div>
