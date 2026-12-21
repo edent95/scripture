@@ -107,8 +107,8 @@ const sets = ({ g, at, bale, city, clouds, ell, fill, hills, ink, jar, jonah, li
       for (let n = 0; n < 26; n++) { g.beginPath(); for (let x = L; x <= R; x += 16) { const y = -30 + n * 14 + Math.sin(x * 0.012 + n * 0.8) * 5; x === L ? g.moveTo(x, y) : g.lineTo(x, y); } ink(PALE, 0.1, 0.6); }
       for (let n = 0; n < 6; n++) {
         const y = 34 + n * 32, t = ramp(s, 0.2 + n * 0.35, 3.6 + n * 0.35), r = 9 + (n % 3) * 2, far = 96 + ((n * 47) % 70), pts = [];
-        for (let x = 420; x > far; x -= 6) pts.push([x, y]); for (let a = 0; a <= Math.PI; a += 0.25) pts.push([far - Math.sin(a) * r, y - r + Math.cos(a) * r]); for (let x = far; x < 430; x += 6) pts.push([x, y - 2 * r - Math.max(0, x - 250) * 0.0]);
-        const m = Math.floor((pts.length - 1) * t), turnAt = Math.round((420 - far) / 6);
+        for (let x = R; x > far; x -= 6) pts.push([x, y]); for (let a = 0; a <= Math.PI; a += 0.25) pts.push([far - Math.sin(a) * r, y - r + Math.cos(a) * r]); for (let x = far; x < R; x += 6) pts.push([x, y - 2 * r]);
+        const m = Math.floor((pts.length - 1) * t), turnAt = Math.round((R - far) / 6);
         for (let q = 0; q <= m; q += 2) { const [x, yy] = pts[q], back = q > turnAt + 6; ell(x, yy + (q % 4 ? 1.6 : -1.6), 2.6, 1.5); fill(`rgba(${back ? GOLD : '196,120,108'},${back ? 0.95 : 0.6})`); }
         light(...pts[m], 3.2, m > turnAt + 6 ? GOLD : LAMP, 1);
         // 走到掉头的地方，把手里的刀放下
