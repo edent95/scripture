@@ -45,8 +45,8 @@ test('补画面看额度：平时一晚一小份，用得比进度快就停，�
   const H = 3600_000; const now = Date.UTC(2026, 11, 22); const left = (h) => now + h * H;
   const room = (used, h, start) => filmRoom(films, { used, resetsAt: left(h) }, now, start);
   assert.equal(room(9, 100).ok, true);
-  assert.equal(room(9, 100).stop, 12);
-  assert.equal(room(12.1, 100, 9).ok, false); // 今晚的份额用完
+  assert.equal(room(9, 100).stop, 9 + films.nightPct);
+  assert.equal(room(9.1 + films.nightPct, 100, 9).ok, false); // 今晚的份额用完
   assert.equal(room(60, 100).ok, false); // 过了四成时间就用了 60%：留给用户
   assert.equal(room(71, 5).ok, true); // 快重置：剩下的不用也作废
   assert.equal(room(80, 5, 71).ok, true);
