@@ -1,7 +1,7 @@
 // content/*.json + translations/en + src/ -> dist/：中文版（/…）与英文版（/en/…）两套静态页，外加 sitemap / robots / llms.txt。
 // 中文版收全部经书；英文版只收有英译的书，其余在英文首页列为「Chinese only for now」并链到中文页。
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
-import { FILMS } from '../src/story-film/index.js';
+import { FILMS, STORIES } from '../src/story-film/index.js';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -562,6 +562,29 @@ function traditionSection([key, label, list], gi, books, lang) {
 </section>`;
 }
 
+/** 首页「看故事」：配了画面的故事版，一个故事一张会动的卡（src/story-cards.js 画），点进去直接是故事版。只有中文版 */
+function storyShelf(books) {
+  const cards = STORIES.map((x) => {
+    const b = books.find((y) => y.slug === x.slug);
+    const i = b?.chapters.findIndex((_, k) => chNo(b, k) === x.no) ?? -1;
+    if (i < 0 || !retellOf(b, b.chapters[i]) || !FILMS[x.pic[0]]?.[x.pic[1]]) throw new Error(`首页故事卡「${x.title}」对不上章节或画面`);
+    return `<li><a class="story-card" href="${chapterPath(b, i, 'zh')}#retell">
+      <span class="story-pic" data-film="${x.pic[0]}" data-beat="${x.pic[1]}" aria-hidden="true"></span>
+      <span class="story-from">${esc(x.from)}</span>
+      <span class="story-name">${esc(x.title)}</span>
+      <span class="story-line">${esc(x.line)}</span>
+    </a></li>`;
+  });
+  return `
+<section class="stories">
+  <h2>看故事<span>字往下滑，画面跟着演。</span></h2>
+  <ul class="story-list">
+    ${cards.join('\n    ')}
+  </ul>
+</section>
+<script type="module" src="/story-cards.js"></script>`;
+}
+
 function homePage(books, lang) {
   const t = T[lang];
   const shown = lang === 'en' ? books.filter(hasEn) : books;
@@ -584,6 +607,7 @@ function homePage(books, lang) {
   </div>
   ${emblemPicture('lotus', 'hero-emblem hero-scene', { kind: 'scenes' })}
 </section>
+${lang === 'zh' ? storyShelf(books) : ''}
 ${categoryNav(groups, shown.length, lang)}
 ${shelf('reading', t.shelfReading, t.shelfReadingSub)}
 ${groups
