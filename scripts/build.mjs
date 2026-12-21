@@ -564,11 +564,13 @@ function traditionSection([key, label, list], gi, books, lang) {
 
 /** 首页「看故事」：配了画面的故事版，一个故事一张会动的卡（src/story-cards.js 画），点进去直接是故事版。只有中文版 */
 function storyShelf(books) {
-  const cards = STORIES.map((x) => {
+  // 宽屏一行三张；剩一两张凑不满时，前面几张放大成一行两张，最后一行就不会空着
+  const big = [0, 4, 2][STORIES.length % 3];
+  const cards = STORIES.map((x, k0) => {
     const b = books.find((y) => y.slug === x.slug);
     const i = b?.chapters.findIndex((_, k) => chNo(b, k) === x.no) ?? -1;
     if (i < 0 || !retellOf(b, b.chapters[i]) || !FILMS[x.pic[0]]?.[x.pic[1]]) throw new Error(`首页故事卡「${x.title}」对不上章节或画面`);
-    return `<li><a class="story-card" href="${chapterPath(b, i, 'zh')}#retell">
+    return `<li${k0 < big ? ' class="big"' : ''}><a class="story-card" href="${chapterPath(b, i, 'zh')}#retell">
       <span class="story-pic" data-film="${x.pic[0]}" data-beat="${x.pic[1]}" aria-hidden="true"></span>
       <span class="story-from">${esc(x.from)}</span>
       <span class="story-name">${esc(x.title)}</span>

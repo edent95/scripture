@@ -967,9 +967,10 @@ main { overflow-x: clip; }
 }
 @media (prefers-reduced-motion: reduce) { body[data-ch] .col-toggle { transition: none; } }
 
-/* 首页「看故事」：一个故事一张会动的卡。手机横着滑、一张占屏幕八成；宽屏两列或四列。画面是图，字放在画面下面，不加框 */
+/* 首页「看故事」：一个故事一张会动的卡。手机横着滑、一张占屏幕八成；宽屏一行两大张或三张。画面是图，字放在画面下面，不加框 */
 .stories { padding-top: clamp(24px, 4vw, 56px); }
-.story-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px 20px; }
+.story-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; }
+@media (min-width: 900px) { .story-list { grid-template-columns: repeat(6, minmax(0, 1fr)); } .story-list > li { grid-column: span 2; } .story-list > .big { grid-column: span 3; } .big .story-pic { aspect-ratio: 16 / 9; } }
 .story-card { display: block; color: var(--ink); }
 .story-card:hover { text-decoration: none; }
 .story-pic { display: block; position: relative; aspect-ratio: 4 / 3; margin-bottom: 14px; border-radius: var(--radius-sm); overflow: hidden; background: linear-gradient(#070c1c, #1c2c50); }
