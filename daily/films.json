@@ -1,0 +1,15 @@
+{
+  "_readme": "每晚补画面的规矩（用户 2026-12-22 定：每一章都要有画面，按真实的 Claude 额度补，做完直接上线）。scripts/daily-run.mjs 在当晚的经书上新做完、上线以后才开始；先做当晚新上的那一部，再照 first 的顺序，然后其余的章从短到长。做过的不用标记：src/story-film/ 里有那一章的文件就算做了。first 写 slug 或 slug/章号。skip 是整部不做的书。nightPct：平时一晚最多用掉 Claude 周额度的百分之几；pace：已用超过「这一周过去的比例 × pace」就不做（留给用户自己用）；离重置不到 lastHours 小时时，用到 lastPct 为止（剩下的不用也作废）；maxPerNight：一晚最多几章。",
+  "nightPct": 3,
+  "pace": 0.9,
+  "lastHours": 12,
+  "lastPct": 90,
+  "maxPerNight": 10,
+  "skip": ["quran"],
+  "first": [
+    "heart-sutra", "tao-te-ching/1", "tao-te-ching/8", "metta-sutta", "adittapariyaya", "kalama-sutta", "genesis/1",
+    "tao-te-ching/2", "1corinthians/13", "zhuangzi/2", "zhuangzi/1", "dhammapada/1", "xiaojing/1", "zhongyong/1", "luke/15",
+    "mangala-sutta", "dhammacakka", "anattalakkhana", "daxue", "exodus/3", "1samuel/17", "daniel/6", "genesis/6", "genesis/7", "genesis/8",
+    "ratana-sutta", "diamond-sutra", "tao-te-ching", "xiaojing"
+  ]
+}
