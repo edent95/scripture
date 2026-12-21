@@ -8,6 +8,7 @@ import { validateBook, loadBooks, mergeEnglish, verseKey } from '../scripts/cont
 process.env.OUT_DIR = mkdtempSync(join(tmpdir(), 'scripture-dist-'));
 const OUT = process.env.OUT_DIR;
 const { build, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
+const { GROUPS, groupIndex } = await import('../scripts/groups.mjs');
 const { arTranslit } = await import('../scripts/ar-translit.mjs');
 const { grcTranslit } = await import('../scripts/grc-translit.mjs');
 const { heTranslit } = await import('../scripts/he-translit.mjs');
@@ -233,7 +234,29 @@ test('首页封面墙：每本书一张封面（线稿文件存在、墨色与�
     });
   }
   const js = readFileSync(join(OUT, 'app.js'), 'utf8');
-  assert.ok(js.indexOf("shelve('done'") < js.indexOf("'book-list feed'"), '要先搬书架再分列');
+  assert.ok(js.indexOf("dataset.shelved = 'done'") > 0 && js.indexOf("dataset.shelved = 'done'") < js.indexOf("'book-list feed'"), '要先标好在读 / 读完再分列');
+});
+
+test('首页分类：每本书只在一个小组里，分类条和小组的数目与实际书数一致，链接都指得到；没分组的新书会报错', () => {
+  const books = loadBooks();
+  const slugs = Object.values(GROUPS).flat().flatMap((g) => g.books);
+  assert.equal(new Set(slugs).size, slugs.length, '有书写进了两个小组');
+  assert.throws(() => groupIndex({ slug: 'no-such-book', tradition: 'chinese' }), /groups\.mjs/);
+  build();
+  for (const file of ['index.html', 'en/index.html']) {
+    const html = readFileSync(join(OUT, file), 'utf8');
+    assert.ok(html.includes(`<span>${books.length}</span></a>`), `${file} 「全部」的数目不对`);
+    for (const key of Object.keys(GROUPS)) {
+      const n = books.filter((b) => b.tradition === key).length;
+      const section = html.slice(html.indexOf(`<section class="tradition" id="${key}"`)).split('</section>')[0];
+      assert.equal(section.split('data-book="').length - 1, n, `${file} ${key} 书数不对`);
+      assert.match(html, new RegExp(`data-cat="${key}">[^<]+<span>${n}</span>`), `${file} 分类条 ${key} 数目不对`);
+      for (const [, id, count] of section.matchAll(/<a href="#([a-z]+-[a-z]+)">[^<]+<span>(\d+)</g)) {
+        const group = section.split(`<div class="sub-group" id="${id}">`)[1]?.split('</div>\n  <div class="sub-group"')[0];
+        assert.equal(group?.split('data-book="').length - 1, Number(count), `${file} ${id} 数目不对`);
+      }
+    }
+  }
 });
 
 test('书里面的设计：目录页和读经页用这本书在首页的同一张封面做横幅、同一组颜色；读经页有进度位和章末的下一章卡', () => {

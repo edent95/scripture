@@ -572,6 +572,35 @@ main { overflow-x: clip; }
   .book-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 .book-list.feed { grid-template-columns: repeat(var(--feed-cols, 2), minmax(0, 1fr)); }
+.book-list.feed[hidden], .sub-group[hidden], .see-all[hidden] { display: none; }
+
+/* 首页分类:一排胶囊,选中的是主品牌色;每一类标题下面是小组目录,点了才按小组摊开 */
+.cats { display: flex; flex-wrap: wrap; gap: 8px; padding-top: clamp(24px, 4vw, 48px); scroll-margin-top: var(--header-h, 64px); }
+.cats a, .see-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.cats a:hover, .see-all:hover { border-color: var(--primary); text-decoration: none; }
+.cats a span { color: var(--muted); font-size: 0.78rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.cats a[aria-current='true'] { background: var(--primary); border-color: var(--primary); color: var(--primary-text); }
+.cats a[aria-current='true'] span { color: inherit; }
+.sub-nav { display: flex; flex-wrap: wrap; gap: 0 22px; margin: -14px 0 18px; }
+.sub-nav a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 0.92rem; }
+.sub-nav a span { color: var(--muted); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+.sub-group { scroll-margin-top: calc(var(--header-h, 64px) + 20px); }
+.sub-group + .sub-group { margin-top: clamp(48px, 6vw, 84px); }
+.sub-title { margin: 0 0 20px; font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 700; line-height: 1.3; }
+.sub-title span { display: block; margin-top: 4px; color: var(--muted); font-size: 0.92rem; font-weight: 400; }
+.see-all { margin-top: 32px; }
+.tradition.is-open .kicker { display: none; }
 .feed-col { list-style: none; padding: 0; margin: 0; min-width: 0; display: flex; flex-direction: column; gap: clamp(30px, 4vw, 52px); }
 .book-list li { min-width: 0; }
 .feed-item { display: flex; flex-direction: column; align-items: flex-start; color: var(--ink); }

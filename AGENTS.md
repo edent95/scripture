@@ -8,7 +8,7 @@
 
 ## 结构
 
-- 内容来自个人面板书库的「梵文」（`sa-*.json`）、「巴利文」（`pi-*.json`）和「阿拉伯文」（`ar-*.json`）书架，现在 39 部，分六组：佛经（梵文）、巴利文经典、印度经典、中国经典、基督教经典（圣经）、伊斯兰经典（古兰经），书目见 README 和 `scripts/import-dashboard.mjs` 的 `BOOKS` 表。巴利文书的 `origLang` 是 `pi`（导入脚本按 `pi-` 前缀写入），页面上的「梵文」字样都会换成「巴利文」。阿拉伯文书是 `ar`：原文栏从右到左排、用 Amiri Quran 字体，「天城体」字样不出现。
+- 内容来自个人面板书库的「梵文」（`sa-*.json`）、「巴利文」（`pi-*.json`）和「阿拉伯文」（`ar-*.json`）书架，现在 39 部，分六组：佛经（梵文）、巴利文经典、印度经典、中国经典、圣经、伊斯兰经典（古兰经），书目见 README 和 `scripts/import-dashboard.mjs` 的 `BOOKS` 表。巴利文书的 `origLang` 是 `pi`（导入脚本按 `pi-` 前缀写入），页面上的「梵文」字样都会换成「巴利文」。阿拉伯文书是 `ar`：原文栏从右到左排、用 Amiri Quran 字体，「天城体」字样不出现。
 - `content/<slug>.json` 是**生成物**：`node scripts/import-dashboard.mjs [面板书库目录]` 从 `personal-dashboard/client/public/books/local/sa-*.json` 转过来（面板那边是 p 白话直译 → old 古译对照 → sa 梵文 的 prose 格式）。改内容去面板那边改，再重新导入；不要手改 content/。新增一部书：
   1. 在面板书库写 `<id>.json`（`sa-` 梵文 / `pi-` 巴利文），原文与古译一律从 GRETIL、SuttaCentral、CBETA 抓取逐字照抄，`sa.tr` 填罗马转写、`sa.text` 留空，跑 `node scripts/iast-to-deva.mjs <文件>` 机械生成天城体（巴利文书每次全部重生成，`’` 当引号不当 avagraha）；
   2. `node scripts/check-dashboard-book.mjs <文件>` 校验；
@@ -26,7 +26,7 @@
   - 封面与插画只用几何纹样，不画人物。
   - **一图看懂（一章一张大图）**：用户 2026-11-21 说白话还是看不懂，要「把古兰经变成重点内容再变成插画」「要有连贯性」，看了四格小图样板后选了「一章一张大图」。每章在译稿里写二到四行 `* 母题 | 中文重点 | English point`，`scripts/panels.mjs` 的 `sceneSvg` 把这几个母题画进同一张图：同一片夜空、同一条地平线、一条金色的路从第一站走到最后一站，路上每站的点数对应图下的第几条说明。连贯性靠全套共用同一批母题（秤 = 审判，园子 = 乐园，火 = 火狱，拱门里的灯 = 礼拜，册子 = 经文 / 行为记录……），补新章时先用已有的母题，实在没有才加新的。不画人、不画动物（只画痕迹：尘土、飞鸟的 V 形）、图里不写字；重点每条尽量不超过二十来个字。
 - **圣经分卷、分批做**（`grc-*.json`，2026-11-26 起；第一卷是《马可福音》16 章：先做第 1 章当样板，用户看过口气后铺开）：
-  1. 一卷一部书（`grc-mark` → `/mark/`），每章带章号 `no`，网址是 `/mark/<章号>/`。**带章号的书哪怕只收了一章也照多章书排**（`build.mjs` 的 `isSingle`），以后补别的章网址不变。分组是 `christianity`（基督教经典）。
+  1. 一卷一部书（`grc-mark` → `/mark/`），每章带章号 `no`，网址是 `/mark/<章号>/`。**带章号的书哪怕只收了一章也照多章书排**（`build.mjs` 的 `isSingle`），以后补别的章网址不变。分组是 `christianity`（页面上叫「圣经」，用户 2026-12-22 定）。
   2. 新约原文用 SBL Greek New Testament（https://github.com/LogosBible/SBLGNT ，CC BY 4.0，要署名）：`data/sblgnt/text/<卷>.txt`，只去掉校勘符号（U+2E00–2E05），经文不动（双方括号 ⟦ ⟧ 是底本自己的记号，标的是编者认为后加的文字，照录）。底本没有、和合本有的节（马可福音 7:16、9:44、9:46、11:26、15:28）留着节号，原文栏放「—」，白话写明底本没有，并在对照注里说明。罗马转写由 `scripts/grc-translit.mjs` 机械生成（规则写在文件开头，有测试）。旧约见第 12 点。
   3. 对照栏是 1919 年的官话和合译本（公有领域），取自维基文库《聖經 (和合本)》（那里录的是称「神」的版本）：去掉模板和串珠注，繁转简（OpenCC，仓库零依赖，所以在仓库外转好），旧式标点照录；几个异体字（汚、徧、痲、愼）由 `bible-add.mjs` 改成通行写法。**不收还在版权期的现代译本**（新译本、现代中文译本、思高本、和合本修订版、NIV 等），也不从它们转译。
   4. 白话从希腊文译，神名写「上帝」，人名地名跟和合本（用户 2026-11-26 定），只有「约旦河」「撒旦」用今天通行的写法。底本和和合本读法不一样的地方（如 1:1 没有「神的儿子」、1:41「动了怒」）照底本译，在那一节的「三语对照」写明。
@@ -54,6 +54,7 @@
 - **中英两版**：中文版在 `/…`，英文版在 `/en/…`，格式见下面「多语言规则」。
 - `scripts/build.mjs` 生成 `dist/`：首页、多章经书的目录页、每章一页（单章经书的章节页就是 `/<slug>/`，多章是 `/<slug>/<n>/`），加 `sitemap.xml`、`robots.txt`、`llms.txt`、`CNAME`、`404.html`。
 - **跨设备同步「连接我的设备」**（2026-12-22）：`src/sync.js`（联网与首页面板）、`src/sync-core.js`（合并规矩，纯计算）、`src/qr.js`（二维码）。几台设备用同一个 20 位连接码，进度存在 Firebase 项目 `eden-tan` 的 Realtime Database `scriptureSync/<码>`，规则在 Eden 仓库的 `database.rules.json`，改数据格式要两边一起改、规则单独部署（先问用户）。只传书的 slug、章、段、时间，不传别的；没连接过的设备不发任何请求。合并只增不减：读过的取最远，停在哪取最新。本地预览走 `scripts/serve.mjs` 里的内存替身（`/__sync`），不碰线上数据。写 `scripture.progress.v1` / `scripture.last.v1` 一律先重读再写（app.js 的 `update`），否则会盖掉同步进来的。
+- **首页分类**（2026-12-22 起）：书分两级，传统在 `content.mjs` 的 `TRADITIONS`，小组在 `scripts/groups.mjs`；全站书序 = 传统 → 小组 → `order`，封面编号、墨色和版式都按这个顺序取。加一部新书必须写进一个小组，否则构建报错。首页「全部」里每个传统只摆 6 本，点分类（`/#christianity`）或小组（`/#christianity-gospels`）才摊开；点进某一类时在读、读完的书也留在里面。逻辑在 `src/app.js`，没有 JS 时全部列出来。
 - `src/` 原样复制进 `dist/`（样式、三栏开关脚本、图标）。零依赖，不要为小事加 npm 包。
 - 图标：`src/favicon.svg` 是唯一的源(天城体顶线 + 三根竖笔，中间 Mint)。`favicon.ico`、`apple-touch-icon.png`、`icon-192.png`、`icon-512.png` 由 `node scripts/icons.mjs` 用本机 Chrome 生成并提交;改了 SVG 要重跑。`site.webmanifest` 引用 192/512。
 

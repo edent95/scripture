@@ -2,15 +2,16 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { compareBooks } from './groups.mjs';
 import { PANEL_ICONS } from './panels.mjs';
 
 export const TRADITIONS = {
-  buddhism: { zh: '佛经', en: 'Buddhist sūtras' },
-  theravada: { zh: '巴利文经典', en: 'Pali Canon' },
-  hinduism: { zh: '印度经典', en: 'Hindu classics' },
-  chinese: { zh: '中国经典', en: 'Chinese classics' },
-  christianity: { zh: '基督教经典', en: 'Christian scripture' },
-  islam: { zh: '伊斯兰经典', en: 'Islamic scripture' },
+  buddhism: { zh: '佛经', en: 'Buddhist sūtras', noteZh: '从梵文译的大乘佛经和论书', noteEn: 'Mahāyāna sūtras and treatises, from Sanskrit' },
+  theravada: { zh: '巴利文经典', en: 'Pali Canon', noteZh: '也是佛经，流传在斯里兰卡、泰国、缅甸', noteEn: 'The Buddhist texts of Sri Lanka, Thailand and Myanmar' },
+  hinduism: { zh: '印度经典', en: 'Hindu classics', noteZh: '印度教和瑜伽的根本典籍', noteEn: 'Root texts of Hinduism and yoga' },
+  chinese: { zh: '中国经典', en: 'Chinese classics', noteZh: '道家和儒家', noteEn: 'Daoist and Confucian' },
+  christianity: { zh: '圣经', en: 'The Bible', noteZh: '旧约和新约；旧约也是犹太教的经书', noteEn: 'The Old and New Testaments; the Old is also Jewish scripture' },
+  islam: { zh: '伊斯兰经典', en: 'Islamic scripture', noteZh: '一部古兰经，114 章', noteEn: 'One book, the Quran, in 114 chapters' },
 };
 
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -132,7 +133,7 @@ export function loadBooks(dir = join(ROOT, 'content'), enDir = join(ROOT, 'trans
   const books = readdirSync(dir)
     .filter((f) => f.endsWith('.json'))
     .map((f) => validateBook(JSON.parse(readFileSync(join(dir, f), 'utf8')), f))
-    .sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug));
+    .sort(compareBooks);
   for (const b of books) {
     const f = join(enDir, `${b.slug}.json`);
     if (existsSync(f)) mergeEnglish(b, JSON.parse(readFileSync(f, 'utf8')), `translations/en/${b.slug}.json`);
