@@ -44,6 +44,44 @@
    ]
   },
   {
+   "no": 8,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "What water is like",
+     "paras": [
+      "(Laozi wants to say what the best kind of character is, so he compares it to water.) The highest good is like water.",
+      "Water is good at helping the ten thousand things (everything there is).",
+      "Yet it does not contend with any of them.",
+      "It stays in the places most people dislike (water runs downhill and settles in the lowest spot), and so it is close to the Way (the root of all things)."
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Seven things, and how to do them",
+     "paras": [
+      "(From water he turns to people. Here are seven things, and what it means to do each one well.) In choosing where to live, be good at finding the right ground.",
+      "In your heart, be good at depth (still, like deep water).",
+      "In giving to others, be good at kindness.",
+      "In speaking, be good at keeping trust (what you say, you do).",
+      "In governing, be good at putting things in order.",
+      "In your work, be good at using ability.",
+      "In making a move, be good at timing."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Back to not contending",
+     "paras": [
+      "(At the end he comes back to water, and to what he said at the start: it “does not contend.”) Precisely because it does not contend, no blame falls on it."
+     ]
+    }
+   ]
+  },
+  {
    "no": 11,
    "scenes": [
     {
