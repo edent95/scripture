@@ -229,6 +229,7 @@ const EN_SEARCH_NAME = {
   'tao-te-ching': 'Tao Te Ching (Dao De Jing)',
   daxue: 'The Great Learning',
   zhongyong: 'The Doctrine of the Mean (Zhongyong)',
+  xiaojing: 'The Classic of Filial Piety',
   zhuangzi: 'Zhuangzi: The Inner Chapters',
   quran: 'Quran',
   genesis: 'Genesis (Book of Genesis)',
@@ -910,7 +911,7 @@ function retellHtml(b, ch, scenes) {
   <section class="retell-scene">
     <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p, j) => `
     <p${film?.marks.has(`${i}.${j}`) ? ` data-beat="${film.marks.get(`${i}.${j}`)}"` : ''}>${text(sc, p)}</p>`).join('')}
-    <a class="retell-ref" href="#v${sc.from}" data-retell-off>对照第 ${sc.from}–${sc.to} 节 →</a>
+    <a class="retell-ref" href="#v${sc.from}" data-retell-off>对照第 ${sc.from === sc.to ? sc.from : `${sc.from}–${sc.to}`} 节 →</a>
   </section>`,
     )
     .join('')}

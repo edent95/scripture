@@ -43,6 +43,7 @@ export const EMBLEMS = {
   'tao-te-ching': ['hypo:9,4,5', 'epi:6,1,1.6', 6], // 九九八十一章
   daxue: ['hypo:8,3,4', 'epi:4,1,2', 6], // 八条目;身、家、国、天下四层
   zhongyong: ['epi:5,1,1.4', 'hypo:9,2,3', 6], // 五达道;九经
+  xiaojing: ['hypo:5,1,2', 'epi:9,2,2', 6], // 五等人的孝;十八章 = 2 × 9
   zhuangzi: ['epi:7,3,2.2', 'hypo:7,2,4', 6], // 内篇七篇
   quran: ['hypo:8,3,5', 'epi:8,1,2', 6], // 八角星
   genesis: ['epi:7,2,3', 'hypo:6,1,3', 6], // 七天;六天造物
