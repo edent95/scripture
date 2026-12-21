@@ -12,14 +12,28 @@ export const seeded = (n) => { let s = n; return () => (s = (s * 16807) % 214748
 export const DUST = (() => { const r = seeded(77); return Array.from({ length: 170 }, () => { const x = L + r() * (R - L); return [x, 70 - (x - 200) * 0.2 + (r() + r() + r() - 1.5) * 46, 0.25 + r() * 0.35]; }); })();
 export const STARS = (() => { const r = seeded(7); return Array.from({ length: 150 }, () => [L + r() * (R - L), -120 + r() * 300, 0.4 + r() * 0.9, r() * TAU]); })();
 
+/** 光晕的贴图：一种颜色只画一次渐变，之后一直贴。一幕上百点光时省一大半；没有 DOM（测试）时返回 null，照旧现画 */
+const HALOS = new Map();
+function halo(c) {
+  if (typeof document === 'undefined') return null;
+  if (!HALOS.has(c)) {
+    const v = document.createElement('canvas'); v.width = v.height = 128;
+    const h = v.getContext('2d'), q = h.createRadialGradient(64, 64, 0, 64, 64, 64);
+    q.addColorStop(0, `rgba(${c},0.55)`); q.addColorStop(0.3, `rgba(${c},0.17)`); q.addColorStop(1, `rgba(${c},0)`);
+    h.fillStyle = q; h.fillRect(0, 0, 128, 128); HALOS.set(c, v);
+  }
+  return HALOS.get(c);
+}
+
 /**
  * 一章的放映员。beats 每一刻：at 是正文那一段里的几个字，set 布景，dur 演几秒，p 要变到的样子；start 每个布景的起始样子；
- * sets(kit) 返回 { 布景名: ({ s, now, p, B }) => 画 }：s 这一刻演了几秒（到 dur 停），now 一直走，B 是这一刻。
+ * sets(kit) 返回 { 布景名: ({ s, now, p, B, half }) => 画 }：s 这一刻演了几秒（到 dur 停），now 一直走，B 是这一刻。
  */
 export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = false } = {}) {
   let i = -1, s = 0, now = 0, phase = 0, cut = 1, from = {}, p = {};
   let x0 = L, x1 = R; // 看得见的左右边：海浪只画这一段，手机省一大半
   const b = () => BEATS[i];
+  const seen = (x, m) => x + m > x0 && x - m < x1; // 这一块在不在画面里
 
   // ── 画笔 ──
   const path = (pts) => { g.beginPath(); pts.forEach(([x, y], k) => (k ? g.lineTo(x, y) : g.moveTo(x, y))); };
@@ -30,9 +44,12 @@ export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = fals
   const at = (x, y, r, f) => { g.save(); g.translate(x, y); g.rotate(r); f(); g.restore(); };
   const light = (x, y, r, c, a) => {
     if (a <= 0.01) return;
+    const pic = halo(c);
+    if (pic) { const was = g.globalAlpha; g.globalAlpha = was * cl(a); g.drawImage(pic, x - r * 6, y - r * 6, r * 12, r * 12); g.globalAlpha = was; } else {
     const q = g.createRadialGradient(x, y, 0, x, y, r * 6);
     q.addColorStop(0, `rgba(${c},${0.55 * a})`); q.addColorStop(0.3, `rgba(${c},${0.17 * a})`); q.addColorStop(1, `rgba(${c},0)`);
     g.fillStyle = q; g.fillRect(x - r * 6, y - r * 6, r * 12, r * 12);
+    }
     g.beginPath(); g.arc(x, y, r, 0, TAU); fill(`rgba(${c === GOLD ? '255,226,158' : c === LAMP ? '232,240,255' : c},${a})`);
   };
   const jonah = (x, y, a = 1, r = 4) => light(x, y, r * (1 + 0.06 * Math.sin(now * 2.2)), GOLD, a);
@@ -120,7 +137,7 @@ export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = fals
   function clouds(a, part = 0) { // part：从中间往两边让开多远
     if (a <= 0.02) return;
     g.globalAlpha = cl(a);
-    for (const [x0, y, w, t] of CLOUDS) { const x = x0 + Math.sin(now * 0.12 + t) * 14 + (x0 < 200 ? -part : part); for (const [dx, dy, k] of [[-w * 0.95, 7, 0.58], [w * 0.95, 8, 0.52], [0, 0, 0.9]]) { ell(x + dx, y + dy, w * k, w * k * 0.56); fill('#0e1730'); for (let n = 0; n < 5; n++) { ell(x + dx, y + dy + n * 1.4, w * k * (1 - n * 0.17), w * k * 0.56 * (1 - n * 0.17), 0, n ? 0.25 : 0.1, Math.PI - (n ? 0.5 : 0.1)); ink(PALE, n ? 0.24 : 0.62, n ? 0.6 : 1); } } }
+    for (const [x0, y, w, t] of CLOUDS) { const x = x0 + Math.sin(now * 0.12 + t) * 14 + (x0 < 200 ? -part : part); if (!seen(x, w * 1.7)) continue; for (const [dx, dy, k] of [[-w * 0.95, 7, 0.58], [w * 0.95, 8, 0.52], [0, 0, 0.9]]) { ell(x + dx, y + dy, w * k, w * k * 0.56); fill('#0e1730'); for (let n = 0; n < 5; n++) { ell(x + dx, y + dy + n * 1.4, w * k * (1 - n * 0.17), w * k * 0.56 * (1 - n * 0.17), 0, n ? 0.25 : 0.1, Math.PI - (n ? 0.5 : 0.1)); ink(PALE, n ? 0.24 : 0.62, n ? 0.6 : 1); } } }
     g.globalAlpha = 1;
   }
   /** 月亮和水里的月光 */
@@ -193,7 +210,7 @@ export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = fals
       const z = Math.min(W / 400, H / 290);
       x0 = Math.max(L, 200 - W / 2 / z); x1 = Math.min(R, 200 + W / 2 / z);
       g.save(); g.translate(W / 2 - 200 * z, H - 290 * z); g.scale(z, z);
-      SETS[b().set]({ s, now, p, B: b() });
+      SETS[b().set]({ s, now, p, B: b(), half: W / 2 / z }); // half：从中间到看得见的边有多远
       g.restore();
       if (cut < 1) { g.fillStyle = `rgba(7,12,28,${1 - ease(cut)})`; g.fillRect(0, 0, W, H); }
     },

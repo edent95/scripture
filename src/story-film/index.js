@@ -8,5 +8,6 @@ import { BEATS as ruth2 } from './ruth-2.js';
 import { BEATS as ruth3 } from './ruth-3.js';
 import { BEATS as ruth4 } from './ruth-4.js';
 import { BEATS as lotus4 } from './lotus-sutra-4.js';
+import { BEATS as exodus14 } from './exodus-14.js';
 
-export const FILMS = { 'jonah-1': jonah1, 'jonah-2': jonah2, 'jonah-3': jonah3, 'jonah-4': jonah4, 'ruth-1': ruth1, 'ruth-2': ruth2, 'ruth-3': ruth3, 'ruth-4': ruth4, 'lotus-sutra-4': lotus4 };
+export const FILMS = { 'jonah-1': jonah1, 'jonah-2': jonah2, 'jonah-3': jonah3, 'jonah-4': jonah4, 'ruth-1': ruth1, 'ruth-2': ruth2, 'ruth-3': ruth3, 'ruth-4': ruth4, 'lotus-sutra-4': lotus4, 'exodus-14': exodus14 };
