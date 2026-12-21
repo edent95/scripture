@@ -295,6 +295,23 @@ test('同一个传统的封面同一种夜色，六种互不相同；品牌指�
   assert.ok(!readFileSync(join(OUT, 'sitemap.xml'), 'utf8').includes('/brand/'));
 });
 
+test('全站一套画风：首页首屏与 404 有自己的一幕，说明图能逐站点亮，旧的薄荷绿 / 橙 / 紫和莲花线稿不再出现', async () => {
+  build();
+  const read = (f) => readFileSync(join(OUT, f), 'utf8');
+  const grad = { addColorStop() {} };
+  const g = new Proxy({}, { get: (o, k) => o[k] ?? (/Gradient$/.test(k) ? () => grad : () => {}), set: (o, k, v) => ((o[k] = v), true) });
+  for (const [file, film] of [['index.html', 'home'], ['en/index.html', 'home'], ['404.html', 'lost']]) {
+    assert.ok(read(file).includes(`data-film="${film}"`) && !read(file).includes('hero-emblem'), `${file} 首屏不对`);
+    const f = (await import(`../src/cover-film/${film}.js`)).default(g);
+    for (let t = 0; t < f.dur + 1; t += 0.25) { f.step(0.25); f.paint(760, 500); }
+  }
+  const q = read('quran/112/index.html');
+  assert.ok(q.includes('/panel-stage.js') && q.split('class="pn"').length === 7 && q.includes('id="pn-wide"') && q.includes('id="pn-tall"'), '说明图的站不对');
+  const css = read('styles.css');
+  assert.doesNotMatch(css + read('favicon.svg'), /#7bdcb5|#f28c38|#7c5ce0|#c4b5fd/i, '还有旧颜色');
+  for (const c of ['.theme-toggle {', '.icon-moon {', '.progress {']) assert.ok(css.includes(c), `样式里少了 ${c}`);
+});
+
 test('书里面的设计：目录页和读经页用这本书在首页的同一张封面做横幅、同一组颜色；读经页有进度位和章末的下一章卡', () => {
   const books = loadBooks();
   build();

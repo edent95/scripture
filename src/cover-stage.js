@@ -23,7 +23,7 @@ const size = (c) => {
   return true;
 };
 // 横幅横着放：主角偏右，底下不留字的空；手机上居中
-const look = (c) => (c.banner ? { fit: BANNER, cx: c.el.clientWidth > 700 ? 0.63 : 0.5 } : {});
+const look = (c) => (c.banner ? { fit: BANNER, cx: c.el.clientWidth > 700 ? 0.63 : c.el.classList.contains('compact') ? 0.8 : 0.5 } : {});
 // 停住的那张图 = 最后一幕
 async function poster(c) {
   c.make ??= import(`./cover-film/${c.slug}.js`).then((m) => m.default);

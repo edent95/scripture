@@ -9,7 +9,8 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBooks, TRADITIONS } from './content.mjs';
 import { GROUPS } from './groups.mjs';
-import { bookTone, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
+import { bookTone, writeCovers } from './emblems.mjs';
+import { FOIL, INK, TONES } from '../src/cover-film/tones.js';
 import { sceneSvg } from './panels.mjs';
 import { brandPage } from './brand.mjs';
 import { hasNames, namesHtml } from './names.mjs';
@@ -623,6 +624,17 @@ function storyShelf(books, lang) {
 <script type="module" src="/story-cards.js"></script>`;
 }
 
+/** 首页首屏与 404：和书里的横幅同一个构件，画面是 src/cover-film/ 里不属于某一本书的那一幕 */
+function homeBanner(film, copy) {
+  const tone = TONES.buddhism;
+  return `<section class="book-banner film home" data-film="${film}" data-tone="buddhism" style="--cover-bg:${tone.bg};--cover-ink:${INK};--cover-foil:${FOIL};${nightVars(tone)}">
+  <canvas aria-hidden="true" width="0" height="0"></canvas>
+  <div class="banner-copy">
+    ${copy}
+  </div>
+</section>`;
+}
+
 function homePage(books, lang) {
   const t = T[lang];
   const shown = lang === 'en' ? books.filter(hasEn) : books;
@@ -632,20 +644,15 @@ function homePage(books, lang) {
   const pending = books.filter((b) => !hasEn(b));
   const intro =
     lang === 'en'
-      ? `<p class="kicker">Scripture / ${shown.length} classics in English</p>
+      ? `<p class="banner-kicker">Scripture / ${shown.length} classics in English</p>
     <h1>Read the scriptures straight from the original</h1>`
-      : `<p class="kicker">梵文 · 巴利文 · 文言 · 希腊文 · 阿拉伯文经典 / ${books.length} 部</p>
-    <h1>从原文直接读懂经书</h1>`;
+      : `<p class="banner-kicker">梵文 · 巴利文 · 文言 · 希腊文 · 阿拉伯文经典 / ${books.length} 部</p>
+    <h1>从原文直接<wbr>读懂经书</h1>`;
   const body = `
-<section class="hero hero--art">
-  <div class="hero-copy">
-    ${intro}
+${homeBanner('home', `${intro}
     <a class="resume" data-resume hidden></a>
-    <button class="sync-open" type="button" data-sync-open data-off="${esc(t.sync.open)}" data-on="${esc(t.sync.opened)}" hidden>${esc(t.sync.open)}</button>
-    <button class="sync-open" type="button" data-covers-toggle data-stop="${esc(t.coversStop)}" data-play="${esc(t.coversPlay)}" hidden></button>
-  </div>
-  ${emblemPicture('lotus', 'hero-emblem hero-scene', { kind: 'scenes' })}
-</section>
+    <div class="banner-tools"><button class="sync-open" type="button" data-sync-open data-off="${esc(t.sync.open)}" data-on="${esc(t.sync.opened)}" hidden>${esc(t.sync.open)}</button>
+    <button class="sync-open" type="button" data-covers-toggle data-stop="${esc(t.coversStop)}" data-play="${esc(t.coversPlay)}" hidden></button></div>`)}
 ${storyShelf(books, lang)}
 ${categoryNav(groups, shown.length, lang)}
 ${shelf('reading', t.shelfReading, t.shelfReadingSub)}
@@ -871,6 +878,7 @@ function storyHtml(ch, lang) {
   const text = (pt, k) => (lang === 'en' ? ch.enPoints[k] : pt.text);
   return `<section class="story" aria-label="${T[lang].storyLabel}">
   <p class="kicker">${T[lang].storyLabel}</p>
+  <script type="module" src="/panel-stage.js"></script>
   <figure>${sceneSvg(icons, 'wide')}${sceneSvg(icons, 'tall')}
   <figcaption><ol style="--n:${icons.length}">${ch.points.map((pt, k) => `<li><span class="story-no" aria-hidden="true">${k + 1}</span>${esc(text(pt, k))}</li>`).join('')}</ol></figcaption></figure>
 </section>\n`;
@@ -1098,7 +1106,6 @@ export function build() {
   BOOK_ORDER = books.map((b) => b.slug);
   rmSync(OUT, { recursive: true, force: true });
   cpSync(join(ROOT, 'src'), OUT, { recursive: true });
-  writeEmblems(OUT);
   writeCovers(OUT, books);
 
   const pages = [];
@@ -1140,7 +1147,7 @@ export function build() {
       title: `找不到这一页 · Page not found | ${T.zh.siteName}`,
       description: '找不到这一页。',
       noindex: true,
-      body: '<section class="hero"><h1>找不到这一页<span lang="en">Page not found</span></h1><p><a href="/">回到首页</a> · <a href="/en/" lang="en">Back to home</a></p></section>',
+      body: homeBanner('lost', '<h1>找不到这一页<span lang="en">Page not found</span></h1>\n    <p class="banner-tools"><a href="/">回到首页</a><a href="/en/" lang="en">Back to home</a></p>') + '\n<script type="module" src="/cover-stage.js"></script>',
     }),
   );
 

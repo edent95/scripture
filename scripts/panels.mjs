@@ -3,7 +3,7 @@
 // 连贯性靠两样:全套共用同一个世界(天、地、路、画框),全套共用同一批母题(秤永远是审判,园子永远是乐园,火永远是火狱……)。
 // 规矩(engraved-scenes 技能):不画人、不画人的剪影;动物也不画,只画它留下的痕迹(尘土、飞鸟的 V 形);图里不写字,
 // 第几个重点用路上的小点数表示(一点、两点、三点、四点),文字说明由页面写在图下面。
-// 画法:内联 SVG;颜色全走 CSS 类(.pi 墨线 / .pf 淡线 / .pg 金线),浅深色自动跟着变;
+// 画法:内联 SVG;颜色全走 CSS 类(.pi 月白线 / .pf 淡线 / .pg 金线),底是这本书的夜色,和封面同一套;
 // 动作只用 CSS 的 transform / opacity(类名 pa-*),「减少动效」时在 styles.css 里一律停掉。
 const f = (v) => (Math.abs(v) < 0.005 ? '0' : Number(v.toFixed(2)).toString());
 const range = (n) => Array.from({ length: n }, (_, i) => i);
@@ -166,7 +166,7 @@ const skyDots = (w, top, bottom) => range(Math.round(w / 9)).map((i) => {
   return circle('pf', x, y, i % 5 === 0 ? 0.9 : 0.5, ' fill="currentColor"');
 }).join('');
 /** 路上的站:菱形里 k 个小点,表示这是第 k 个重点 */
-const station = (x, y, k) => I(`M${x - 6} ${y}L${x} ${y - 6}L${x + 6} ${y}L${x} ${y + 6}Z`, ' fill="var(--paper)"') + range(k).map((j) => dot('pg', x + (j - (k - 1) / 2) * 2.6, y, 0.9)).join('');
+const station = (x, y, k) => I(`M${x - 6} ${y}L${x} ${y - 6}L${x + 6} ${y}L${x} ${y + 6}Z`, ' fill="var(--cover-bg, #101a33)"') + range(k).map((j) => dot('pg', x + (j - (k - 1) / 2) * 2.6, y, 0.9)).join('');
 
 /**
  * 一章一张大图。icons = 这一章几个重点的母题名(二到四个)。
@@ -217,11 +217,15 @@ export function sceneSvg(icons, layout = 'wide') {
   const last = road[n - 1];
   const dir = layout === 'tall' && slots[n - 1].r % 2 === 1 ? -1 : 1;
   d += `L${f(last[0] + 40 * dir)} ${f(last[1])}`;
-  out.push(p('pg pa-road', d, ' stroke-dasharray="0.1 4"'));
+  out.push(p('pg pa-road', d, ' stroke-dasharray="0.1 4"') + p('pn-trail', d));
   slots.forEach((s, i) => {
-    out.push(g('', ICONS[icons[i]](), ` transform="translate(${f(s.x)} ${f(s.y)})"`));
+    // 一站 = 光晕 + 图 + 站牌；src/panel-stage.js 在光走到 data-x / data-y 时把它点亮
+    const halo = `<circle cx="${f(s.x)}" cy="${f(s.y - 8)}" r="44" fill="url(#pn-${layout})"/>`;
+    out.push(`<g class="pn" data-x="${f(s.x)}" data-y="${f(s.y + GY + 34)}">` + halo + g('', ICONS[icons[i]](), ` transform="translate(${f(s.x)} ${f(s.y)})"`));
     out.push(F(`M${f(s.x)} ${f(s.y + GY + 6)}V${f(s.y + GY + 27)}`, ' stroke-dasharray="1 2.5"'));
-    out.push(station(s.x, s.y + GY + 34, i + 1));
+    out.push(station(s.x, s.y + GY + 34, i + 1) + '</g>');
   });
-  return `<svg class="scene-art scene-art--${layout}" viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${out.join('')}</svg>`;
+  const glow = `<g class="pn-light"><circle r="11" fill="url(#pn-${layout})"/><circle r="2.4" fill="#ffe29e"/></g>`;
+  const defs = `<defs><radialGradient id="pn-${layout}"><stop offset="0" stop-color="#e7bf6a" stop-opacity="0.34"/><stop offset="0.45" stop-color="#e7bf6a" stop-opacity="0.1"/><stop offset="1" stop-color="#e7bf6a" stop-opacity="0"/></radialGradient></defs>`;
+  return `<svg class="scene-art scene-art--${layout}" viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${defs}${out.join('')}${glow}</svg>`;
 }

@@ -10,7 +10,7 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
 const SRC = new URL('../src/', import.meta.url).pathname;
 const svg = readFileSync(join(SRC, 'favicon.svg'), 'utf8');
 // 主屏幕 / Android 图标由系统自己裁圆角，所以用满版方块(背景不留圆角、不透明)。
-const squareSvg = svg.replace('rx="8" fill="#1c1917"', 'rx="0" fill="#1c1917"');
+const squareSvg = svg.replace('rx="8" fill="#101a33"', 'rx="0" fill="#101a33"');
 
 const work = mkdtempSync(join(tmpdir(), 'scripture-icons-'));
 try {
