@@ -176,6 +176,18 @@ export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = fals
     palm(-106, 2, 34); palm(-118, 3, 25, 0.55); palm(104, 2, 30);
   }
 
+  /** 一匹跑着的马，头朝右，蹄子在 y=0。coat = [身子的颜色, 线, 缰绳与羽毛] */
+  function horse(x, y, k, t, a = 1, coat = ['#243257', LAMP, '226,104,80']) {
+    at(x, y - Math.abs(Math.sin(t)) * 3 * k, 0, () => {
+      g.scale(k, k); g.globalAlpha = a;
+      for (const [lx, ph, f] of [[-19, 0, 1], [-15, 0.7, 1], [15, 2.6, -1], [19, 3.3, -1]]) { const w = Math.sin(t + ph), kx = lx + w * 9, ky = -12 - Math.max(0, w) * 3, fx = kx + (f > 0 ? -2 : 3) + w * 9, fy = -Math.max(0, Math.cos(t + ph)) * 7; path([[lx, -24], [kx, ky], [fx, fy]]); ink(PALE, 1, 3); path([[lx, -24], [kx, ky], [fx, fy]]); ink('30,42,74', 1, 1.2); seg(fx - 1, fy, fx + 3, fy, GOLD, 0.95, 1.5); }
+      g.beginPath(); g.moveTo(-25, -35); g.quadraticCurveTo(-12, -42, 4, -38); g.quadraticCurveTo(16, -40, 23, -53); g.quadraticCurveTo(27, -61, 33, -61); g.lineTo(35, -66); g.lineTo(37, -60); g.quadraticCurveTo(46, -55, 50, -48); g.quadraticCurveTo(49, -44, 45, -45); g.quadraticCurveTo(38, -48, 35, -47); g.quadraticCurveTo(30, -38, 26, -30); g.quadraticCurveTo(20, -20, 4, -22); g.quadraticCurveTo(-10, -19, -21, -22); g.quadraticCurveTo(-31, -27, -25, -35); g.closePath(); fill(coat[0]); ink(coat[1], 1, 1.4);
+      for (let n = 0; n < 6; n++) { g.beginPath(); g.moveTo(-18 + n * 7, -36); g.quadraticCurveTo(-15 + n * 7, -29, -18 + n * 7, -23); ink(LAMP, 0.25, 0.6); } for (let n = 0; n < 6; n++) { const mx = 22 + n * 2, my = -51 - n * 1.7; g.beginPath(); g.moveTo(mx, my); g.quadraticCurveTo(mx - 7, my - 3, mx - 12, my + 3 + Math.sin(t + n) * 2); ink(LAMP, 0.85, 0.9); }
+      g.beginPath(); g.moveTo(-25, -34); g.bezierCurveTo(-34, -40, -40, -30, -46, -33 + Math.sin(t) * 3); ink(LAMP, 1, 2); g.beginPath(); g.moveTo(-25, -34); g.bezierCurveTo(-33, -34, -38, -26, -44, -26 + Math.sin(t) * 3); ink(LAMP, 0.8, 1); ell(39, -55, 1, 1); fill(`rgba(${GOLD},1)`); path([[34, -61], [41, -49]]); ink(coat[2], 1, 1.3); path([[8, -39], [12, -30], [10, -22]]); ink(coat[2], 1, 1.8); for (const d of [0, 3.4, 6.8]) { g.beginPath(); g.moveTo(35 - d * 0.3, -66); g.quadraticCurveTo(31 - d, -74, 27 - d, -74); ink(coat[2], 0.95, 1.3); } // 头上的羽毛
+      g.globalAlpha = 1;
+    });
+  }
+  const spokes = (x, y, r, roll, c = GOLD, a = 1) => { ring(x, y, r, c, a, 2); ring(x, y, r - 2.6, c, a * 0.6, 0.7); for (let n = 0; n < 6; n++) { const t = (n / 6) * TAU + roll; seg(x, y, x + Math.cos(t) * (r - 2), y + Math.sin(t) * (r - 2), c, a, 1.4); } ell(x, y, 2.4, 2.4); fill(`rgba(${c},${a})`); };
   /** 声音从上面落到 (x, y)：一圈圈弧线，不画来源 */
   const voice = (x, y, a = 1, c = GOLD) => { for (let n = 0; n < 5; n++) { const t = (now * 0.22 + n / 5) % 1; g.beginPath(); g.arc(x, y - 147, 20 + t * 125, Math.PI * 0.2, Math.PI * 0.8); ink(c, 0.6 * Math.sin(Math.PI * t) * a, 1.1); } };
   /** 从 (x, y) 往外喊出去的声音 */
@@ -185,7 +197,7 @@ export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = fals
   /** 天亮：a 从 0 夜到 1 日出，盖在夜空上 */
   const dawn = (a) => { if (a <= 0.01) return; const q = g.createLinearGradient(0, -100, 0, 230); q.addColorStop(0, `rgba(44,62,104,${0.7 * a})`); q.addColorStop(0.6, `rgba(120,96,96,${0.75 * a})`); q.addColorStop(1, `rgba(206,150,86,${0.8 * a})`); g.fillStyle = q; g.fillRect(L, -400, R - L, 1100); };
 
-  const SETS = sets({ g, voice, shout, rage, dawn, at, bale, clouds, coil, ell, fill, foam, hills, ink, jar, jonah, light, moon, palm, path, ring, sea, seg, ship, sky, water, wind, city });
+  const SETS = sets({ g, horse, spokes, voice, shout, rage, dawn, at, bale, clouds, coil, ell, fill, foam, hills, ink, jar, jonah, light, moon, palm, path, ring, sea, seg, ship, sky, water, wind, city });
   return {
     get index() { return i; },
     get held() { return i >= 0 && s >= b().dur; },

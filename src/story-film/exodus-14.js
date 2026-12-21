@@ -41,7 +41,7 @@ const RND = (() => { const r = seeded(61); return Array.from({ length: 400 }, ()
 const V = [200, 132]; // 海底那条路的灭点
 
 const sets = (K) => {
-  const { g, at, bale, clouds, ell, fill, hills: ridge, ink, jar, light, moon, palm, path, ring, sea: wave, seg, shout, sky, dawn, voice, water, foam } = K;
+  const { g, at, bale, clouds, ell, fill, hills: ridge, horse, ink, jar, light, moon, palm, path, ring, sea: wave, seg, shout, sky, spokes, dawn, voice, water, foam } = K;
   const hills = (y, ...a) => { ridge(y, ...a); g.fillStyle = '#121c38'; g.fillRect(L - 300, y - 0.5, R - L + 600, 60); };
   const ground = (y, c = '#1a2038') => { g.fillStyle = c; g.fillRect(L - 300, y, R - L + 600, 700); for (let n = 0; n < 11; n++) { g.beginPath(); for (let x = L - 300; x <= R + 300; x += 24) { const yy = y + n * (4 + n) + (n ? Math.sin(x * 0.02 + n * 1.7) * 2 : 0); x === L - 300 ? g.moveTo(x, yy) : g.lineTo(x, yy); } ink(PALE, n ? 0.16 : 0.8, n ? 0.6 : 1.1); } };
   const folk = (x, y, a = 1, r = 2.5) => light(x, y, r, LAMP, a), foe = (x, y, a = 1, r = 2.7) => light(x, y, r, RED, a);
@@ -60,18 +60,6 @@ const sets = (K) => {
     if (fire > 0.15) for (let n = 0; n < 9; n++) { const t = (now * 0.35 + n / 9) % 1, yy = y - t * h * 0.95, s1 = Math.sin(now * 2 + n * 2) * w * 0.3, r = h * 0.11 * Math.sin(Math.PI * t); g.beginPath(); g.moveTo(x + s1 - r * 0.4, yy + r * 0.8); g.quadraticCurveTo(x + s1 - r * 0.7, yy, x + s1 + Math.sin(now * 4 + n) * 3, yy - r * 1.3); g.quadraticCurveTo(x + s1 + r * 0.8, yy, x + s1 + r * 0.4, yy + r * 0.8); ink(n % 2 ? FIRE : GOLD, fire * 0.95 * Math.sin(Math.PI * t), 1.3); }
     g.globalAlpha = 1;
   }
-  /** 一匹跑着的马，头朝右，蹄子在 y=0 */
-  function horse(x, y, k, t, a = 1) {
-    at(x, y - Math.abs(Math.sin(t)) * 3 * k, 0, () => {
-      g.scale(k, k); g.globalAlpha = a;
-      for (const [lx, ph, f] of [[-19, 0, 1], [-15, 0.7, 1], [15, 2.6, -1], [19, 3.3, -1]]) { const w = Math.sin(t + ph), kx = lx + w * 9, ky = -12 - Math.max(0, w) * 3, fx = kx + (f > 0 ? -2 : 3) + w * 9, fy = -Math.max(0, Math.cos(t + ph)) * 7; path([[lx, -24], [kx, ky], [fx, fy]]); ink(PALE, 1, 3); path([[lx, -24], [kx, ky], [fx, fy]]); ink('30,42,74', 1, 1.2); seg(fx - 1, fy, fx + 3, fy, GOLD, 0.95, 1.5); }
-      g.beginPath(); g.moveTo(-25, -35); g.quadraticCurveTo(-12, -42, 4, -38); g.quadraticCurveTo(16, -40, 23, -53); g.quadraticCurveTo(27, -61, 33, -61); g.lineTo(35, -66); g.lineTo(37, -60); g.quadraticCurveTo(46, -55, 50, -48); g.quadraticCurveTo(49, -44, 45, -45); g.quadraticCurveTo(38, -48, 35, -47); g.quadraticCurveTo(30, -38, 26, -30); g.quadraticCurveTo(20, -20, 4, -22); g.quadraticCurveTo(-10, -19, -21, -22); g.quadraticCurveTo(-31, -27, -25, -35); g.closePath(); fill('#243257'); ink(LAMP, 1, 1.4);
-      for (let n = 0; n < 6; n++) { g.beginPath(); g.moveTo(-18 + n * 7, -36); g.quadraticCurveTo(-15 + n * 7, -29, -18 + n * 7, -23); ink(LAMP, 0.25, 0.6); } for (let n = 0; n < 6; n++) { const mx = 22 + n * 2, my = -51 - n * 1.7; g.beginPath(); g.moveTo(mx, my); g.quadraticCurveTo(mx - 7, my - 3, mx - 12, my + 3 + Math.sin(t + n) * 2); ink(LAMP, 0.85, 0.9); }
-      g.beginPath(); g.moveTo(-25, -34); g.bezierCurveTo(-34, -40, -40, -30, -46, -33 + Math.sin(t) * 3); ink(LAMP, 1, 2); g.beginPath(); g.moveTo(-25, -34); g.bezierCurveTo(-33, -34, -38, -26, -44, -26 + Math.sin(t) * 3); ink(LAMP, 0.8, 1); ell(39, -55, 1, 1); fill(`rgba(${GOLD},1)`); path([[34, -61], [41, -49]]); ink(RED, 1, 1.3); path([[8, -39], [12, -30], [10, -22]]); ink(RED, 1, 1.8); for (const d of [0, 3.4, 6.8]) { g.beginPath(); g.moveTo(35 - d * 0.3, -66); g.quadraticCurveTo(31 - d, -74, 27 - d, -74); ink(RED, 0.95, 1.3); } // 头上的羽毛
-      g.globalAlpha = 1;
-    });
-  }
-  const spokes = (x, y, r, roll, c = GOLD, a = 1) => { ring(x, y, r, c, a, 2); ring(x, y, r - 2.6, c, a * 0.6, 0.7); for (let n = 0; n < 6; n++) { const t = (n / 6) * TAU + roll; seg(x, y, x + Math.cos(t) * (r - 2), y + Math.sin(t) * (r - 2), c, a, 1.4); } ell(x, y, 2.4, 2.4); fill(`rgba(${c},${a})`); };
   /** 埃及战车：车厢在后，前面一匹马。wheel=0 时轮子已经掉了 */
   function chariot(x, y, k, t, { a = 1, king = 0, wheel = 1, still = 0 } = {}) {
     at(x, y, 0, () => { g.scale(k, k); g.globalAlpha = a; seg(-34, -20, 32, -32, GOLD, 1, 2); at(-46, -15, still * 0.2, () => { g.beginPath(); g.moveTo(-14, 0); g.lineTo(14, 0); g.lineTo(17, -26); g.quadraticCurveTo(12, -34, 4, -27); g.quadraticCurveTo(-6, -20, -14, 0); g.closePath(); fill(king ? '#6a3a2c' : '#33294a'); ink(GOLD, 1, 1.6); for (let n = 0; n < 4; n++) { g.beginPath(); g.moveTo(-7 + n * 5, -1); g.quadraticCurveTo(0 + n * 4, -13, 6 + n * 3, -23); ink(GOLD, 0.45, 0.7); } ell(6, -13, 4.4, 4.4); ink(GOLD, 0.95, 1); at(-10, -10, -0.5, () => { g.beginPath(); g.rect(-3, -14, 6, 17); fill('#22335a'); ink(GOLD, 0.95, 0.9); for (const q of [-1.6, 0.2, 1.8]) seg(q, -14, q, -20, PALE, 0.95, 0.8); }); }); if (wheel) spokes(-48, -11, 11, t * 0.6); foe(-43, -50, a, king ? 5 : 3.8); if (king) { path([[-49, -56], [-47, -67], [-40, -70], [-36, -57]]); g.closePath(); fill('#2a4a86'); ink(GOLD, 1, 1.1); } foe(-52, -46, a, 2.8); g.globalAlpha = 1; });
