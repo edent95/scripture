@@ -10,7 +10,7 @@ export const TRADITIONS = {
   theravada: { zh: '巴利文经典', en: 'Pali Canon', noteZh: '也是佛经，流传在斯里兰卡、泰国、缅甸', noteEn: 'The Buddhist texts of Sri Lanka, Thailand and Myanmar' },
   hinduism: { zh: '印度经典', en: 'Hindu classics', noteZh: '印度教和瑜伽的根本典籍', noteEn: 'Root texts of Hinduism and yoga' },
   chinese: { zh: '中国经典', en: 'Chinese classics', noteZh: '道家和儒家', noteEn: 'Daoist and Confucian' },
-  christianity: { zh: '基督教经典', en: 'Christian scripture', noteZh: '圣经的旧约和新约；旧约也是犹太教的经书', noteEn: 'The Old and New Testaments; the Old is also Jewish scripture' },
+  christianity: { zh: '圣经', en: 'The Bible', noteZh: '旧约和新约；旧约也是犹太教的经书', noteEn: 'The Old and New Testaments; the Old is also Jewish scripture' },
   islam: { zh: '伊斯兰经典', en: 'Islamic scripture', noteZh: '一部古兰经，114 章', noteEn: 'One book, the Quran, in 114 chapters' },
 };
 
