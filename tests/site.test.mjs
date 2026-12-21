@@ -510,8 +510,8 @@ test('人名、地名带英文：同名的人按英文版那一节挑，平常�
   assert.doesNotMatch(readFileSync(join(OUT, 'genesis/1/index.html'), 'utf8'), /data-names|class="nm/);
 });
 
-test('故事版：只在有故事版的中文章节页出现，默认藏着；每一幕接着上一幕盖满整章，引号里的话必须出自那几节白话', async () => {
-  const { retellOf } = await import('../scripts/build.mjs');
+test('故事版：只在有故事版的章节页出现（中英各看各的），默认藏着；每一幕接着上一幕盖满整章，引号里的话必须出自那几节白话', async () => {
+  const { retellOf, retellEnOf } = await import('../scripts/build.mjs');
   build();
   const mark = loadBooks().find((b) => b.slug === 'mark');
   const scenes = retellOf(mark, mark.chapters[0]);
@@ -523,7 +523,15 @@ test('故事版：只在有故事版的中文章节页出现，默认藏着；�
   assert.match(html, /故事版是改写，不是译文/);
   assert.equal(html.split('class="retell-scene"').length - 1, scenes.length);
   assert.equal(html.split('data-col="zh"').length - 1, mark.chapters[0].verses.length, '白话原样保留');
-  for (const p of ['romans/1/index.html', 'en/mark/1/index.html', 'en/heart-sutra/index.html']) assert.doesNotMatch(readFileSync(join(OUT, p), 'utf8'), /data-retell|class="retell/);
+  // 每本书各挑第一章没有故事版的来看；不写死章名，夜里补到哪一章都不用改这里
+  let without = 0;
+  for (const b of loadBooks()) for (const [dir, of] of [['', retellOf], ['en', retellEnOf]]) {
+    const i = b.chapters.findIndex((c) => !of(b, c));
+    if (i < 0) continue;
+    without++;
+    assert.doesNotMatch(readFileSync(join(OUT, dir, chapterPath(b, i), 'index.html'), 'utf8'), /data-retell|class="retell/, `${dir}${chapterPath(b, i)}`);
+  }
+  assert.ok(without > 0);
   // 编的台词会被拒绝
   const fake = { slug: 'fake-story', chapters: [{ no: 1, verses: [{ zh: '他说：「来，跟着我。」' }] }] };
   assert.equal(retellOf(fake, fake.chapters[0]), null);
@@ -580,9 +588,11 @@ test('英文故事版：和中文一幕对一幕、一段对一段，画面共�
   for (const f of readdirSync(new URL('../translations/story/en/', import.meta.url))) {
     const d = JSON.parse(readFileSync(new URL(`../translations/story/en/${f}`, import.meta.url), 'utf8'));
     for (const c of d.chapters) {
-      const en = readFileSync(join(OUT, `en/${d.slug}/${c.no}/index.html`), 'utf8');
+      const book = books.find((x) => x.slug === d.slug);
+      const path = chapterPath(book, book.chapters.findIndex((x, i) => chNo(book, i) === c.no)); // 单章的书没有 /1/ 这一层
+      const en = readFileSync(join(OUT, 'en', path, 'index.html'), 'utf8');
       assert.doesNotMatch(story(en), /[\u3400-\u9fff]/, `${d.slug} ${c.no}`);
-      assert.equal(marks(en), marks(readFileSync(join(OUT, `${d.slug}/${c.no}/index.html`), 'utf8')));
+      assert.equal(marks(en), marks(readFileSync(join(OUT, path, 'index.html'), 'utf8')));
     }
   }
   const b = books.find((x) => x.slug === 'jonah');

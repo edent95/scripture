@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { branchId, buildPrompt, filmRoom, filmTurn, inWindow, nightKey, pickNext } from '../scripts/daily-run.mjs';
+import { branchId, buildPrompt, checkStoryChapters, filmPaths, filmRoom, filmTurn, inWindow, nightKey, pickNext } from '../scripts/daily-run.mjs';
 import { allChapters, orderFilms } from '../scripts/film-next.mjs';
 
 const queue = JSON.parse(readFileSync(new URL('../daily/queue.json', import.meta.url), 'utf8'));
@@ -74,4 +74,16 @@ test('补画面的先后：新上的书 → 清单 → 从短到长；古兰经�
   assert.equal(q[4].id, 'tao-te-ching-1');
   assert.ok(!q.some((c) => c.slug === 'quran' || c.id === 'heart-sutra-1'));
   assert.ok(q.at(-1).verses >= q.at(-20).verses);
+});
+
+test('补画面：中英故事版都要交，别的章一个字不许变', () => {
+  assert.ok(filmPaths('ruth', 'ruth-1').includes('translations/story/en/ruth.json'));
+  const old = { chapters: [{ no: 1, scenes: ['a'] }] };
+  const two = { chapters: [...old.chapters, { no: 2, scenes: ['b'] }] };
+  checkStoryChapters(null, two, 2, '英文故事版');
+  checkStoryChapters(old, two, 2, '英文故事版');
+  assert.throws(() => checkStoryChapters(old, null, 2, '英文故事版'), /没有交英文故事版/);
+  assert.throws(() => checkStoryChapters(old, old, 2, '英文故事版'), /没有交英文故事版/);
+  assert.throws(() => checkStoryChapters(old, { chapters: [{ no: 1, scenes: ['x'] }, two.chapters[1]] }, 2, '英文故事版'), /动了第 1 章/);
+  assert.throws(() => checkStoryChapters(old, { chapters: [two.chapters[1]] }, 2, '英文故事版'), /动了第 1 章/);
 });

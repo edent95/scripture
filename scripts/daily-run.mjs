@@ -215,7 +215,13 @@ export function filmRoom(conf, { used, resetsAt }, now, start = used) {
 }
 
 /** 一章交回来的改动只许落在这几个文件 */
-export const filmPaths = (slug, id) => [`src/story-film/${id}.js`, `src/story-film/${slug}-kit.js`, `translations/story/${slug}.json`];
+export const filmPaths = (slug, id) => [`src/story-film/${id}.js`, `src/story-film/${slug}-kit.js`, `translations/story/${slug}.json`, `translations/story/en/${slug}.json`];
+
+/** 一份故事版（中文或英文）：这一章要在，别的章一个字不许变。不合格抛错 */
+export function checkStoryChapters(old, now, no, name) {
+  if (!now?.chapters?.some((x) => x.no === no)) throw new Error(`没有交${name}`);
+  for (const o of old?.chapters ?? []) if (o.no !== no && JSON.stringify(o) !== JSON.stringify(now.chapters.find((x) => x.no === o.no))) throw new Error(`动了第 ${o.no} 章的${name}`);
+}
 
 function readUsage() {
   const u = JSON.parse(sh('node', [path.join(PD, 'scripts/claude-usage-fetch.mjs'), '--print'], { timeout: 60_000 })).sevenDay ?? {};
@@ -230,11 +236,12 @@ function checkFilm(wt, c, before) {
   const extra = changed.filter((f) => !allow.includes(f));
   if (extra.length) throw new Error(`动了不该动的文件：${extra.slice(0, 3).join('、')}`);
   if (!changed.includes(allow[0])) throw new Error('没有交画面文件');
-  const story = JSON.parse(fs.readFileSync(path.join(wt, allow[2]), 'utf8'));
-  let old = { chapters: [] };
-  try { old = JSON.parse(sh('git', ['-C', wt, 'show', `HEAD:${allow[2]}`], { maxBuffer: 32 << 20 })); } catch { /* 这本书第一次有故事版 */ }
-  for (const o of old.chapters) if (o.no !== c.no && JSON.stringify(o) !== JSON.stringify(story.chapters.find((x) => x.no === o.no))) throw new Error(`动了第 ${o.no} 章的故事版`);
-  sh('node', ['scripts/check-story.mjs', allow[2]], { cwd: wt });
+  for (const [f, name, flag] of [[allow[2], '故事版', []], [allow[3], '英文故事版', ['--en']]]) {
+    let old = null;
+    try { old = JSON.parse(sh('git', ['-C', wt, 'show', `HEAD:${f}`], { maxBuffer: 32 << 20 })); } catch { /* 这本书第一次有 */ }
+    checkStoryChapters(old, readJson(path.join(wt, f), null), c.no, name);
+    sh('node', ['scripts/check-story.mjs', ...flag, f], { cwd: wt });
+  }
   sh('node', ['--test', '--test-name-pattern', '故事版', 'tests/site.test.mjs'], { cwd: wt, timeout: 600_000, maxBuffer: 32 << 20 });
   return changed;
 }
@@ -319,9 +326,9 @@ async function runFilms({ night, max }) {
     const learned = made.map((m) => String(m.learned ?? '')).filter((l) => /^\[(skill:[a-z0-9-]+|knowledge|rule|project)\] \S/.test(l));
     const entry = (ls) => [`### feat(film): 每晚补画面：${made.map((m) => m.title).join('、')}`,
       '- **why**: 用户 2026-12-22 定每一章都要有画面，按真实的 Claude 额度每晚补，做完直接上线。',
-      `- **what**: ${made.map((m) => `${m.id}（${m.beats} 刻）`).join('、')}：translations/story/ 的故事版与 src/story-film/ 的画面。`,
-      `- **ripples**: 这几章的中文页多了「故事版」按钮；以后改这几章故事版的正文要顺着改画面的 at。${bad.length ? `没做成：${bad.map((b) => b.id).join('、')}（失败两次后不再自动试）。` : ''}`,
-      `- **verified**: 每章过了 check-story 与故事版测试，会话逐格看过联络表并请子 agent 盲看：${made.map((m) => `${m.id}：${String(m.summary ?? '').replace(/\s+/g, ' ')}`).join('；')}。没有真人看过，没查真机。`,
+      `- **what**: ${made.map((m) => `${m.id}（${m.beats} 刻）`).join('、')}：translations/story/ 的中英故事版与 src/story-film/ 的画面。`,
+      `- **ripples**: 这几章的中英文页都多了故事版按钮；以后改中文正文要顺着改画面的 at，改分幕或段数要连英文一起改。${bad.length ? `没做成：${bad.map((b) => b.id).join('、')}（失败两次后不再自动试）。` : ''}`,
+      `- **verified**: 每章过了 check-story（中英各一次）与故事版测试，会话逐格看过联络表并请子 agent 盲看：${made.map((m) => `${m.id}：${String(m.summary ?? '').replace(/\s+/g, ' ')}`).join('；')}。没有真人看过，没查真机。`,
       `- **keywords**: 故事版, 画面, 每晚补画面, ${made.map((m) => m.id).join(', ')}`,
       ls.length ? `- **learned**:\n${ls.map((l) => `  - ${l.replace(/\s+/g, ' ')}`).join('\n')}` : '- **learned**: 无', ''].join('\n');
     const log = (ls) => sh('node', ['scripts/append-log.mjs'], { cwd: wt, input: entry(ls), stdio: ['pipe', 'pipe', 'pipe'] });

@@ -2,6 +2,48 @@
  "slug": "tao-te-ching",
  "chapters": [
   {
+   "no": 1,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "The Way that cannot be told",
+     "paras": [
+      "(This is how the book begins. Laozi wants to speak of what gives birth to heaven, earth and everything in them. He calls it the Way.)",
+      "The Way that can be told is not the constant Way.",
+      "The name that can be named is not the constant name."
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Without a name, and with one",
+     "paras": [
+      "While there is still no name, that is the beginning of heaven and earth.",
+      "Once there is a name, that is the mother of the ten thousand things (everything there is)."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "The subtlety and the boundaries",
+     "paras": [
+      "So, constantly without desire, one sees its subtlety.",
+      "Constantly with desire, one sees only its boundaries."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "The gate of all subtleties",
+     "paras": [
+      "These two (the nameless and the named) come from the same source and differ only in name. Together they are called the mysterious.",
+      "Mystery upon mystery: the gate of all subtleties."
+     ]
+    }
+   ]
+  },
+  {
    "no": 11,
    "scenes": [
     {
