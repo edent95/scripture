@@ -4,6 +4,8 @@
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { COVERS } from '../src/cover-film/index.js';
+import { FOIL, INK, TONES } from '../src/cover-film/tones.js';
 import { SCENE_NAMES, coverSceneSvg, sceneSvg } from './scenes.mjs';
 
 const Mandala = createRequire(import.meta.url)('./mandala-core.cjs');
@@ -131,12 +133,14 @@ export const COVER_TONES = [
   { bg: '#d9a441', ink: '#2c2010', foil: '#7a2a1c' },
 ];
 export const coverTone = (i) => COVER_TONES[i % COVER_TONES.length];
+// 封面会动的书(src/cover-film/)按传统取夜色,同一个传统一种;还没画的书照旧按序号轮
+export const bookTone = (book, i) => (COVERS[book.slug] ? { ...TONES[book.tradition], ink: INK, foil: FOIL } : coverTone(i));
 
-/** covers/<slug>.svg:keys 的顺序就是书的顺序,决定每本书的墨色 */
-export function writeCovers(outDir, keys) {
+/** covers/<slug>.svg:没有 JS 时封面与横幅用它;还没画动画的书也用它 */
+export function writeCovers(outDir, books) {
   const dir = join(outDir, 'covers');
   mkdirSync(dir, { recursive: true });
-  keys.forEach((key, i) => writeFileSync(join(dir, `${key}.svg`), coverSceneSvg(key, coverTone(i))));
+  books.forEach((b, i) => writeFileSync(join(dir, `${b.slug}.svg`), coverSceneSvg(b.slug, bookTone(b, i))));
 }
 
 /** 跟系统浅深色与「减少动效」走的 <picture>;still = 一律静止(小图) */

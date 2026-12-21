@@ -1,0 +1,7 @@
+// 门打开，光铺到路上，走夜路的人一个个进来。
+import { GOLD, LAMP, PALE, cl, lerp, ramp } from '../story-film/kit.js';
+import { cover } from './cover.js';
+export default cover(7, ({ g, ell, fill, hills, ink, light, path, seg, sky, box, ground, crowd }) => ({ s }) => {
+  sky(1); hills(226, -420, 820, 0.7); ground(232); const k = ramp(s, 0.6, 2.6); box(128, 104, 144, 128, '#1a2747', 1, GOLD, 2); path([[114, 106], [200, 54], [286, 106]]); g.closePath(); fill('#22345c'); ink(GOLD, 1, 2.1); for (let r = 0; r < 8; r++) for (let c = 0; c < 6; c++) seg(132 + c * 24 + (r % 2) * 12, 116 + r * 15, 146 + c * 24 + (r % 2) * 12, 116 + r * 15, PALE, 0.3, 0.8); for (const x of [148, 252]) { box(x - 10, 130, 20, 22, k > 0.5 ? 'rgba(255,214,130,0.75)' : '#0e1730'); seg(x, 130, x, 152, GOLD, 0.9, 1.1); }
+  path([[178, 232], [222, 232], [222 + 74 * k, 330], [178 - 74 * k, 330]]); g.closePath(); fill(`rgba(255,214,130,${0.3 * k})`); box(178, 152, 44, 80, `rgba(255,220,140,${0.1 + 0.85 * k})`, 1, GOLD, 1.8); { const w = lerp(44, 9, k); path([[178, 152], [178 + w, 152 - 8 * k], [178 + w, 232 + 12 * k], [178, 232]]); g.closePath(); fill('#2b3a63'); ink(GOLD, 1, 1.8); ell(178 + w * 0.8, 194, 1.8, 1.8); fill('#e7bf6a'); } light(200, 196, 13, GOLD, 0.6 * k); crowd(6, (n) => { const t = cl((s - 2 - n * 0.55) / 2.6), d = n % 2 ? 1 : -1; return [lerp(200 + d * 150, 200 + d * 7, t), lerp(262, 226, t * t), n < 4 ? 1 - cl(t * 8 - 7) * 0.4 : 1, LAMP]; }, LAMP, 4.4);
+});
