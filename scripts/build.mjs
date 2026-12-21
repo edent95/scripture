@@ -1,11 +1,12 @@
 // content/*.json + translations/en + src/ -> dist/：中文版（/…）与英文版（/en/…）两套静态页，外加 sitemap / robots / llms.txt。
 // 中文版收全部经书；英文版只收有英译的书，其余在英文首页列为「Chinese only for now」并链到中文页。
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
+import { FILMS } from '../src/story-film/index.js';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBooks, TRADITIONS } from './content.mjs';
-import { DIVIDER_SEEDS, coverTone, dividerMark, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
+import { coverTone, emblemPicture, writeCovers, writeEmblems } from './emblems.mjs';
 import { sceneSvg } from './panels.mjs';
 import { hasNames, namesHtml } from './names.mjs';
 
@@ -65,6 +66,15 @@ const T = {
     compareTitle: (o) => `英文、中文、${o}差在哪`,
     compareHint: '每段白话下面的「三语对照」，是这一段里具体的差别。',
     cmpLabel: (n) => `三语对照 ${n}`,
+    sync: {
+      open: '连接我的设备', opened: '我的设备已连接', close: '关上',
+      intro: '手机、平板、电脑连在一起，读到哪、读完了哪些书，每台都一样。不用注册。',
+      start: '从这台开始', have: '别的设备已经有连接码？', join: '连接', bad: '这个码不对，应该是 20 个字母和数字。',
+      invite: '要把这台设备连上吗？两边读过的进度会合在一起，不会丢。', accept: '连上',
+      ok: '已连接，进度同步好了', wait: '正在同步…', fail: '现在同步不了，进度先记在这台，下次打开再补',
+      qr: '连接用的二维码', how: '用另一台设备的相机扫这个码。如果你是从主屏幕图标打开经书的，就在那里点「连接我的设备」，输入下面的连接码：',
+      note: '拿到这个码的人能看到并改动你的阅读进度，只给自己的设备用。', copy: '复制链接', copied: '复制好了', leave: '这台不再同步',
+    },
     toDark: '换成深色',
     toLight: '换成浅色',
     shelfReading: '在读',
@@ -107,6 +117,15 @@ const T = {
     compareTitle: (o) => `Where English, Chinese and ${o} part ways`,
     compareHint: 'The “Three languages” note under a passage gives the specific differences in that passage.',
     cmpLabel: (n) => `Three languages ${n}`,
+    sync: {
+      open: 'Connect my devices', opened: 'My devices are connected', close: 'Close',
+      intro: 'Link your phone, tablet and computer, and each one knows where you stopped and which books you have finished. No sign-up.',
+      start: 'Start with this device', have: 'Already have a code from another device?', join: 'Connect', bad: 'That code does not look right. It should be 20 letters and digits.',
+      invite: 'Connect this device? What you have read on both sides is combined, and nothing is lost.', accept: 'Connect',
+      ok: 'Connected and up to date', wait: 'Syncing…', fail: 'Cannot sync right now. Your place is saved here and will be sent next time.',
+      qr: 'QR code for connecting', how: 'Scan this with the camera on your other device. If you open the site from a home screen icon, tap “Connect my devices” there and enter this code:',
+      note: 'Anyone with this code can see and change your reading progress, so keep it to your own devices.', copy: 'Copy link', copied: 'Copied', leave: 'Stop syncing this device',
+    },
     toDark: 'Switch to dark theme',
     toLight: 'Switch to light theme',
     shelfReading: 'Reading',
@@ -328,7 +347,6 @@ function primerSection(b, lang, open = 2) {
     <p class="kicker">${t.primerKicker}</p>
     <h2>${t.primerTitle}</h2>
     <p class="primer-meta">${t.primerMeta(items.length, minutes)}</p>
-    ${emblemPicture(b.slug, 'primer-emblem', { size: 260 }).replace('loading="eager"', 'loading="lazy"')}
   </header>
   <ol class="primer-list">
   ${items
@@ -414,6 +432,7 @@ ${body}
   <p><a href="${MAIN_SITE}/">Eden Tan</a> · <a href="/sitemap.xml">${t.sitemap}</a>${footer ? '' : ` · <a href="${LICENSE_URL}" rel="license">CC BY 4.0</a>`}</p>
 </footer>
 <script src="/app.js" defer></script>
+<script type="module" src="/sync.js"></script>
 </body>
 </html>
 `;
@@ -474,6 +493,35 @@ function shelf(key, label, sub = '') {
 </section>`;
 }
 
+// 连接我的设备：点了才开的面板，三种样子（没连接 / 扫码进来问一声 / 已连接）由 src/sync.js 切换
+function syncDialog(lang) {
+  const s = T[lang].sync;
+  return `<dialog class="sync" id="sync" aria-label="${esc(s.open)}">
+  <form method="dialog" class="sync-bar"><h2>${esc(s.open)}</h2><button class="guide-close" aria-label="${esc(s.close)}"><span aria-hidden="true">×</span></button></form>
+  <div data-sync-off>
+    <p>${esc(s.intro)}</p>
+    <button class="sync-main" type="button" data-sync-start>${esc(s.start)}</button>
+    <form class="sync-join" data-sync-join>
+      <label for="sync-input">${esc(s.have)}</label>
+      <div><input id="sync-input" data-sync-input autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-…"><button type="submit">${esc(s.join)}</button></div>
+      <p class="sync-error" data-sync-error role="alert" hidden>${esc(s.bad)}</p>
+    </form>
+  </div>
+  <div data-sync-invite hidden>
+    <p>${esc(s.invite)}</p>
+    <button class="sync-main" type="button" data-sync-accept>${esc(s.accept)}</button>
+  </div>
+  <div data-sync-on hidden>
+    <p class="sync-status" data-sync-status role="status" data-ok="${esc(s.ok)}" data-wait="${esc(s.wait)}" data-fail="${esc(s.fail)}"></p>
+    <div class="sync-qr" data-sync-qr data-label="${esc(s.qr)}"></div>
+    <p>${esc(s.how)}</p>
+    <p class="sync-code" data-sync-code></p>
+    <p class="sync-note">${esc(s.note)}</p>
+    <div class="sync-actions"><button type="button" data-sync-copy data-label="${esc(s.copy)}" data-done="${esc(s.copied)}">${esc(s.copy)}</button><button type="button" data-sync-leave>${esc(s.leave)}</button></div>
+  </div>
+</dialog>`;
+}
+
 function homePage(books, lang) {
   const t = T[lang];
   const shown = lang === 'en' ? books.filter(hasEn) : books;
@@ -492,13 +540,14 @@ function homePage(books, lang) {
   <div class="hero-copy">
     ${intro}
     <a class="resume" data-resume hidden></a>
+    <button class="sync-open" type="button" data-sync-open data-off="${esc(t.sync.open)}" data-on="${esc(t.sync.opened)}" hidden>${esc(t.sync.open)}</button>
   </div>
   ${emblemPicture('lotus', 'hero-emblem hero-scene', { kind: 'scenes' })}
 </section>
 ${shelf('reading', t.shelfReading, t.shelfReadingSub)}
 ${groups
   .map(
-    ([label, list], gi) => `${gi > 0 && DIVIDER_SEEDS[gi - 1] ? dividerMark(DIVIDER_SEEDS[gi - 1], 'emblem-divider--wide') : ''}
+    ([label, list], gi) => `
 <section class="tradition">
   <p class="kicker">${String(gi + 1).padStart(2, '0')}</p>
   <h2>${esc(lang === 'en' ? label.en : label.zh)}</h2>
@@ -522,7 +571,8 @@ ${groups
 </section>`
       : ''
   }
-${shelf('done', t.shelfDone)}`;
+${shelf('done', t.shelfDone)}
+${syncDialog(lang)}`;
   return layout({
     lang,
     path: homePath(lang),
@@ -586,7 +636,7 @@ ${bookBanner(b, lang, { heading: title(b, lang), sub: summary(b, lang), meta: `$
       return `<li><a href="${chapterPath(b, i, lang)}" data-book="${b.slug}" data-ch="${chNo(b, i) - 1}" data-verses="${ch.verses.length}"><span class="ch-no" aria-hidden="true">${String(chNo(b, i)).padStart(2, '0')}</span><strong>${esc(chTitle(ch, lang))}</strong><span>${t.verses(ch.verses.length)}</span></a></li>`;
     })
     .join('\n  ')}
-</ol>${hasEn(b) ? dividerMark(b.slug) : ''}${compareSection(b, lang)}${sourceNote(b, lang)}
+</ol>${compareSection(b, lang)}${sourceNote(b, lang)}
 </div>`;
   return layout({
     lang,
@@ -738,7 +788,7 @@ export function retellOf(b, ch) {
     const f = join(STORY_DIR, `${b.slug}.json`);
     storyCache.set(b.slug, existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null);
   }
-  const scenes = storyCache.get(b.slug)?.chapters.find((c) => c.no === ch.no)?.scenes;
+  const scenes = storyCache.get(b.slug)?.chapters.find((c) => c.no === chNo(b, b.chapters.indexOf(ch)))?.scenes; // 章号照网址：没带章号的书（法华经）用第几页
   if (!scenes) return null;
   checkScenes(b, ch, scenes);
   return scenes;
@@ -770,22 +820,42 @@ export function checkScenes(b, ch, scenes) {
   }
 }
 
+/** 这一章故事版有没有「跟着字走的画面」；有就核对每一刻都只对上一段、先后一致，返回「第几幕第几段 → 第几刻」 */
+export function filmOf(b, ch, scenes) {
+  const id = `${b.slug}-${chNo(b, b.chapters.indexOf(ch))}`;
+  const beats = FILMS[id];
+  if (!beats) return null;
+  const paras = scenes.flatMap((sc, i) => sc.paras.map((p, j) => [`${i}.${j}`, p]));
+  const marks = new Map();
+  let last = -1;
+  beats.forEach((bt, n) => {
+    const hits = paras.flatMap(([, p], k) => (p.includes(bt.at) ? [k] : []));
+    if (hits.length !== 1 || hits[0] <= last) throw new Error(`${id} 第 ${n} 刻「${bt.at}」要正好对上一段、而且排在上一刻后面（现在对上 ${hits.length} 段）`);
+    last = hits[0];
+    marks.set(paras[last][0], n);
+  });
+  return { id, marks };
+}
+
 function retellHtml(b, ch, scenes) {
+  const film = filmOf(b, ch, scenes);
   const seen = hasNames(b) ? new Set() : null;
   const text = (sc, p) => (seen ? namesHtml(b, p, ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '), seen, esc) : esc(p));
   return `
-<article class="retell" id="retell" aria-label="故事版" hidden>
+<article class="retell" id="retell" aria-label="故事版" hidden>${film ? `
+  <div class="retell-stage" data-film="${film.id}" role="img" aria-label="跟着正文演的画面：读到哪一段，就演到哪里"><canvas aria-hidden="true"></canvas></div>
+  <button type="button" class="retell-exit" aria-label="关掉故事版，回到白话"><span aria-hidden="true">×</span></button>` : ''}
   <p class="retell-note">故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。</p>${scenes
     .map(
-      (sc) => `
+      (sc, i) => `
   <section class="retell-scene">
-    <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p) => `
-    <p>${text(sc, p)}</p>`).join('')}
+    <h2 class="retell-title">${esc(sc.title)}</h2>${sc.paras.map((p, j) => `
+    <p${film?.marks.has(`${i}.${j}`) ? ` data-beat="${film.marks.get(`${i}.${j}`)}"` : ''}>${text(sc, p)}</p>`).join('')}
     <a class="retell-ref" href="#v${sc.from}" data-retell-off>对照第 ${sc.from}–${sc.to} 节 →</a>
   </section>`,
     )
     .join('')}
-</article>`;
+</article>${film ? '\n<script type="module" src="/story-stage.js"></script>' : ''}`;
 }
 
 function chapterPage(b, i, lang) {
@@ -846,9 +916,7 @@ ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wh
 <div class="read-grid">${scenes ? retellHtml(b, ch, scenes) : ''}
 <ol class="verses">${versesHtml}
 </ol>
-${emblemPicture(b.slug, 'page-emblem', { size: 420 }).replace('loading="eager"', 'loading="lazy"')}
 </div>${single ? compareSection(b, lang) : ''}${sourceNote(b, lang, ch)}
-<div class="colophon" aria-hidden="true">${emblemPicture(b.slug, 'colophon-emblem', { still: true, size: 96 })}</div>
 <nav class="pager">
   <a class="next-card"${end[3]} href="${end[2]}"><span class="next-kicker">${esc(end[0])}</span><span class="next-title">${esc(end[1])}</span></a>
   ${prev ? `<a class="prev-link" rel="prev" href="${chapterPath(b, i - 1, lang)}">← ${t.prevCh} · ${esc(chTitle(prev, lang))}</a>` : ''}

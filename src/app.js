@@ -84,6 +84,21 @@
   else addEventListener('resize', set);
 })();
 
+// 手机读经页全屏读：往下读时工具条收起来，往回滑 24px 就出来；工具条还没贴到顶时一直在原位（样式只在窄屏生效）
+(() => {
+  const bar = document.querySelector('body[data-ch] .col-toggle');
+  if (!bar) return;
+  let from = scrollY;
+  let away = false;
+  addEventListener('scroll', () => {
+    const y = Math.max(0, scrollY);
+    if ((y > from) === away) from = y; // 顺着同一个方向滑，起点跟着走
+    const stuck = bar.getBoundingClientRect().top <= 1 && y > 200;
+    const next = stuck && (away ? y > from - 24 : y > from + 24);
+    if (next !== away) { away = next; from = y; document.body.classList.toggle('bar-away', away); }
+  }, { passive: true });
+})();
+
 // 阅读进度，都记在本机、中英两版共用，读不到本机存储就什么都不标：
 // - scripture.progress.v1 { 书: { 章: 读到过的最远一段 } }：一段滚进屏幕上方七成就算读过，用来判断「读完」「读到一半」。
 // - scripture.last.v1 { 书: { ch, v, t } }：这本书上次停在哪一章哪一段（屏幕最上面那一段）和时间，用来「回到上次读的地方」。
@@ -119,7 +134,15 @@
     store = JSON.parse(localStorage.getItem(KEY) || '{}') || {};
     last = JSON.parse(localStorage.getItem(LAST) || '{}') || {};
   } catch { return; }
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch {} };
+  // 写之前先重读：别的标签页或同步（src/sync.js）可能刚写进新进度，不能拿这一页打开时的旧数据盖回去
+  const update = (key, change) => {
+    try {
+      const now = JSON.parse(localStorage.getItem(key) || '{}') || {};
+      change(now);
+      localStorage.setItem(key, JSON.stringify(now));
+      dispatchEvent(new Event('scripture:progress'));
+    } catch {}
+  };
   const seen = (book, ch) => store[book]?.[ch] ?? 0;
 
   // 章节页：记录
@@ -128,8 +151,9 @@
     const total = Number(verses);
     const mark = (n) => {
       if (n <= seen(book, ch)) return;
-      (store[book] ??= {})[ch] = Math.min(n, total);
-      save();
+      const v = Math.min(n, total);
+      (store[book] ??= {})[ch] = v;
+      update(KEY, (now) => { (now[book] ??= {})[ch] = Math.max(v, now[book]?.[ch] ?? 0); });
     };
     const items = [...document.querySelectorAll('.verse')];
     if ('IntersectionObserver' in window) {
@@ -163,7 +187,7 @@
       // 故事版开着时经文列表是藏起来的，量不到位置，不记
       if (!items.length || document.body.classList.contains('retell-on')) return;
       last[book] = { ch: Number(ch), v: here(), t: Date.now() };
-      try { localStorage.setItem(LAST, JSON.stringify(last)); } catch {}
+      update(LAST, (now) => { now[book] = last[book]; });
     };
     // 栏目开关右边写「第几段 / 共几段」，底边的进度线跟着走（经文区滚过了多少）
     const count = document.querySelector('.read-count');
@@ -386,8 +410,12 @@
     set(!on);
     // 贴在顶上的工具条在窄屏会折成两行，按它实际的底边留位置，开头那句说明才不会被盖住
     if (on) {
-      const bar = document.querySelector('.col-toggle');
-      scrollTo({ top: scrollY + article.getBoundingClientRect().top - (bar?.getBoundingClientRect().bottom ?? 0) - 12 });
+      // 有画面的故事版工具条不贴顶，量页头就好，而且画面紧贴着页头，不留缝
+      const film = article.querySelector('.retell-stage');
+      const bar = document.querySelector(film ? '.site-header' : '.col-toggle');
+      // 手机上页头不贴顶（全屏读），画面直接贴到屏幕最上面
+      const edge = film && getComputedStyle(bar).position !== 'sticky' ? 0 : bar?.getBoundingClientRect().bottom ?? 0;
+      scrollTo({ top: scrollY + article.getBoundingClientRect().top - edge - (film ? 0 : 12) });
     }
   });
   for (const a of article.querySelectorAll('[data-retell-off]')) {
