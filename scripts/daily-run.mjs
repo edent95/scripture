@@ -303,7 +303,7 @@ async function runFilms({ night, max }) {
         bad.push({ id: next.id, why: String(e.stdout || e.message || e).slice(-300) });
         row++;
         sh('git', ['-C', wt, 'add', '-A']);
-        fs.writeFileSync(logFile.replace(/\.json$/, '.patch'), sh('git', ['-C', wt, 'diff', '--cached', before], { maxBuffer: 64 << 20 }));
+        fs.writeFileSync(logFile.replace(/\.json$/, '.patch'), `${sh('git', ['-C', wt, 'diff', '--cached', before], { maxBuffer: 64 << 20 })}\n`); // sh 会去掉末尾换行，补回来 git apply 才认
         sh('git', ['-C', wt, 'reset', '-q', '--hard', before]);
       }
       const u = readUsage();
