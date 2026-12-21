@@ -272,11 +272,12 @@ test('每页页脚写明 CC BY 4.0 授权并链到协议，仓库有 LICENSE', (
   }
 });
 
-test('每部书的花纹章与首屏插画文件都生成了', () => {
+test('首屏插画文件都生成了；花纹章全站不出现（用户 2026-12-21 拿掉）', () => {
   const paths = build();
   for (const p of paths) {
     const html = readFileSync(join(OUT, p, 'index.html'), 'utf8');
     for (const [, src] of html.matchAll(/(?:src|srcset)="(\/(?:emblems|scenes)\/[^"]+)"/g)) assert.ok(existsSync(join(OUT, src)), `${p} 的图 ${src} 不存在`);
+    assert.doesNotMatch(html, /\/emblems\/|page-emblem|primer-emblem|colophon-emblem|emblem-divider/, `${p} 还有花纹章`);
   }
 });
 

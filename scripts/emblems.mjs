@@ -106,21 +106,7 @@ export const lintEmblems = () =>
 
 /** 写出 emblems/<key>-<light|dark>[-still].svg:会动的给大图,静止的给小图与「减少动效」 */
 export function writeEmblems(outDir) {
-  const dir = join(outDir, 'emblems');
-  mkdirSync(dir, { recursive: true });
-  for (const key of Object.keys(EMBLEMS)) {
-    for (const palette of ['light', 'dark']) {
-      for (const animate of [true, false]) {
-        const svg = Mandala.mandalaSvg(specOf(key), { palette, animate });
-        writeFileSync(join(dir, `${key}-${palette}${animate ? '' : '-still'}.svg`), svg);
-      }
-    }
-  }
-  // 分隔小章(两节之间,64 格的小图,不动):每部书一枚,和它的大章同一组曲线;首页分组之间的按组序号派生
-  const dividers = { ...Object.fromEntries(Object.keys(EMBLEMS).map((k) => [k, specOf(k)])), ...Object.fromEntries(DIVIDER_SEEDS.map((k) => [k, Mandala.specFromSeed(`scripture/${k}`)])) };
-  for (const [key, spec] of Object.entries(dividers)) {
-    for (const palette of ['light', 'dark']) writeFileSync(join(dir, `${key}-divider-${palette}.svg`), Mandala.dividerSvg(spec, { palette }));
-  }
+  // 花纹章从 2026-12-21 起全站不显示(用户定),文件也不再生成;EMBLEMS 表和画法留着,封面底色仍按书名从这个文件取
   // 主题插画(scripts/scenes.mjs):首页莲花 + 每部经书一张,和纹章同一套颜色与文件命名
   const sdir = join(outDir, 'scenes');
   mkdirSync(sdir, { recursive: true });

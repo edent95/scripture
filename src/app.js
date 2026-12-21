@@ -84,6 +84,21 @@
   else addEventListener('resize', set);
 })();
 
+// 手机读经页全屏读：往下读时工具条收起来，往回滑 24px 就出来；工具条还没贴到顶时一直在原位（样式只在窄屏生效）
+(() => {
+  const bar = document.querySelector('body[data-ch] .col-toggle');
+  if (!bar) return;
+  let from = scrollY;
+  let away = false;
+  addEventListener('scroll', () => {
+    const y = Math.max(0, scrollY);
+    if ((y > from) === away) from = y; // 顺着同一个方向滑，起点跟着走
+    const stuck = bar.getBoundingClientRect().top <= 1 && y > 200;
+    const next = stuck && (away ? y > from - 24 : y > from + 24);
+    if (next !== away) { away = next; from = y; document.body.classList.toggle('bar-away', away); }
+  }, { passive: true });
+})();
+
 // 阅读进度，都记在本机、中英两版共用，读不到本机存储就什么都不标：
 // - scripture.progress.v1 { 书: { 章: 读到过的最远一段 } }：一段滚进屏幕上方七成就算读过，用来判断「读完」「读到一半」。
 // - scripture.last.v1 { 书: { ch, v, t } }：这本书上次停在哪一章哪一段（屏幕最上面那一段）和时间，用来「回到上次读的地方」。
