@@ -169,6 +169,42 @@
    ]
   },
   {
+   "no": 5,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "The straw dog",
+     "paras": [
+      "(First, something from ancient times: the straw dog. It was a dog made of bundled straw. At a sacrifice it was set on the altar with great care.)",
+      "(When the ceremony was over, it was taken down and tossed aside. Nobody set it up out of love, and nobody threw it away out of hate. Its time had simply passed.)",
+      "Heaven and earth are not humane (they play no favorites). They treat the ten thousand things (everything there is) as straw dogs. (All things get the same. They come when it is their time and go when it is over. Heaven and earth give none of them special care.)",
+      "(The sage here means a person who lives by the Way.) The sage is not humane. He treats the people as straw dogs. (He does what heaven and earth do. He does not favor one person over another.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "The empty bellows",
+     "paras": [
+      "(Now a second thing: the bellows, a tool for blowing air into a fire. In ancient times it was a leather bag joined to a pipe. Press the bag and wind comes out of the pipe.)",
+      "The space between heaven and earth, is it not like a bellows? (Sky above, ground below, and the middle is empty.)",
+      "It is empty, yet it is never used up.",
+      "The more it moves, the more comes out."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Too much talk",
+     "paras": [
+      "(Last, he turns to people.) Much talk soon comes to an end.",
+      "Better to hold to the center. (The center is the inside: empty and still, like the inside of the bellows.)"
+     ]
+    }
+   ]
+  },
+  {
    "no": 8,
    "scenes": [
     {
