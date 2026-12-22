@@ -132,6 +132,43 @@
    ]
   },
   {
+   "no": 4,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Empty, and never filled",
+     "paras": [
+      "(In this chapter Laozi describes what the Way is like. The Way is the root of everything. He begins by comparing it to an empty vessel.) The Way is empty.",
+      "Yet however much it is used, it seems never to be filled. (No matter how much goes into it, it is never full.)",
+      "It is deep. (The word in the original means a deep pool of water.)",
+      "It seems to be the ancestor of the ten thousand things (everything there is). (Everything seems to have come out of it.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "No sharp edges, down in the dust",
+     "paras": [
+      "(Next come four things it does.) It blunts its sharpness. (What was pointed is worn round.)",
+      "It untangles its knots. (What was twisted into a lump comes loose.)",
+      "It softens its glare. (Light that was too harsh turns gentle.)",
+      "It merges with its dust. (It does not think the dust is beneath it. It stays down there with it.)",
+      "It is clear and deep, and it seems perhaps to exist. (Think of a pool that is very deep and very clear. You look down and there seems to be nothing there, and yet there seems to be something.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Whose child, he cannot say",
+     "paras": [
+      "(At the end Laozi speaks for himself.) I do not know whose child it is. (Everything comes from something. He cannot find what the Way came from.)",
+      "It seems to come before the Lord on High. (The Lord on High was the highest god that people of that time believed in.)"
+     ]
+    }
+   ]
+  },
+  {
    "no": 8,
    "scenes": [
     {
