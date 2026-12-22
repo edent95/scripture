@@ -386,3 +386,25 @@ ${stage}<header class="novel-hero">${{ street: () => streetArt(t.art), lamps: ()
 <dialog class="novel-verse" aria-labelledby="nv-ref"><p id="nv-ref"></p><blockquote></blockquote><div><a href="${chapterUrl}">${t.read} →</a><button type="button">${t.close}</button></div></dialog>
 <script src="/novel.js" defer></script>`;
 }
+
+/** 小说搬家后的跳转页：脚本先跳（带上 # 和 ? 后面的东西），没有脚本靠 meta refresh，再不行有一行链接可点。 */
+export const novelMovedPage = (no, lang) => {
+  const to = `https://lalilulaping.com/${lang === 'en' ? 'en/' : ''}${no}/`;
+  const t = lang === 'en'
+    ? { html: 'en', title: 'The Eightieth Door has moved', text: 'The novel now lives at' }
+    : { html: 'zh-Hans', title: '《第八十扇门》搬家了', text: '小说搬到了' };
+  return `<!doctype html>
+<html lang="${t.html}">
+<head>
+<meta charset="utf-8">
+<script>location.replace('${to}' + location.search + location.hash)</script>
+<meta http-equiv="refresh" content="0; url=${to}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${t.title}</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="${to}">
+</head>
+<body><p>${t.text} <a href="${to}">${to.replace('https://', '')}</a></p></body>
+</html>
+`;
+};
