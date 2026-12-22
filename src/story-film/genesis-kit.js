@@ -105,3 +105,50 @@ export function props(K) {
 
   return { air, beetle, bird, deer, eagle, fish, garden, ground, hatch, haze, jelly, land, lion, lizard, ox, person, plant, pool, shape, sheep, slim, snake, stork, sun };
 }
+
+// ── 造好了的方舟（第 7 章起共用；第 6 章造的过程在它自己的文件里）──
+// 照经文：一只长方的箱子，没有船头、桨和舵；长宽高 300 : 50 : 30；里外涂了沥青所以是黑的；透光的口在最上面一条，门在侧面。
+export const WOODC = '214,170,110';
+const AX = 36, AW = 110, AY = 216, AH = 66, VP = [462, 118];
+/** 近看那只方舟上的一点：t 沿着长的一面往后，u 沿着窄的一头，w 从底到顶 */
+export const arkP = (t, u, w) => { const q = 1 - 1 / (1 + 2.2 * t); return [lerp(AX + AW * u, VP[0], q), lerp(AY - AH * w, VP[1], q)]; };
+export function arks(K) {
+  const { g, fill, ink, path, seg } = K, P = arkP;
+  const quad = (pts, c) => { path(pts); g.closePath(); if (c) fill(c); };
+  const line = (a, b, c, al, w) => seg(a[0], a[1], b[0], b[1], c, al, w);
+  const glow = (x, y, rx, ry, a) => { if (a <= 0.01) return; g.save(); g.translate(x, y); g.scale(rx, ry); const q = g.createRadialGradient(0, 0, 0, 0, 0, 1); q.addColorStop(0, `rgba(${GOLD},${0.5 * a})`); q.addColorStop(0.5, `rgba(${GOLD},${0.2 * a})`); q.addColorStop(1, `rgba(${GOLD},0)`); g.fillStyle = q; g.fillRect(-1, -1, 2, 2); g.restore(); };
+  /** 近看的方舟，立在地上（窄的一头朝着我们，占 x 36–363、y 128–216）。open 口里的光；door 0 不画、1 开着搭了跳板、2 关上；shadow 地上的影子 */
+  const tevah = ({ open = 1, door = 0, shadow = 1 } = {}) => {
+    const N = 12, side = [P(0, 1, 1), P(1, 1, 1), P(1, 1, 0), P(0, 1, 0)], end = [P(0, 0, 1), P(0, 1, 1), P(0, 1, 0), P(0, 0, 0)];
+    if (shadow) { const was = g.globalAlpha; g.globalAlpha = was * 0.45; quad([P(0, -0.06, -0.02), P(0, 1.12, -0.08), P(1, 1.3, -0.12), P(1, 0, 0)], '#060a16'); g.globalAlpha = was; }
+    quad(end, '#0b0f1a'); ink(GOLD, 0.95, 1.5); for (let k = 1; k < 9; k++) line(P(0, 0, k / 9), P(0, 1, k / 9), k % 3 ? PALE : LAMP, k % 3 ? 0.2 : 0.36, 0.7);
+    quad([P(0, 0, 1), P(0, 1, 1), P(1, 1, 1), P(1, 0, 1)], '#141b2e'); quad(side, '#0b0f1a');
+    for (let k = 1; k < 9; k++) line(P(0, 1, k / 9), P(1, 1, k / 9), k % 3 ? PALE : LAMP, k % 3 ? 0.2 : 0.36, 0.7);
+    for (let i = 1; i < N; i++) line(P(i / N, 1, 0), P(i / N, 1, 1), PALE, 0.18, 0.6);
+    path([P(0, 1, 0), P(1, 1, 0)]); ink(GOLD, 0.95, 1.5); path([P(0, 0, 1), P(0, 1, 1), P(1, 1, 1)]); ink(GOLD, 0.95, 1.5); path([P(0, 0, 1), P(1, 0, 1)]); ink(GOLD, 0.7, 1); path([P(1, 0, 1), P(1, 1, 1), P(1, 1, 0)]); ink(GOLD, 0.95, 1.3);
+    if (open > 0.01) {
+      const [hx, hy] = P(0.3, 1, 0.92); glow(hx, hy, 210, 30, 0.7 * open);
+      for (let i = 0; i < N; i++) { const a = i / N + 0.014, b = (i + 1) / N - 0.014; quad([P(a, 1, 0.955), P(b, 1, 0.955), P(b, 1, 0.875), P(a, 1, 0.875)], `rgba(255,226,158,${0.95 * open})`); }
+      for (let n = 0; n < 4; n++) { const a = 0.05 + n * 0.235, b = a + 0.2; quad([P(0, a, 0.955), P(0, b, 0.955), P(0, b, 0.875), P(0, a, 0.875)], `rgba(255,226,158,${0.95 * open})`); }
+    }
+    if (door) {
+      const a = 0.115, b = 0.2, h = 0.44, A = P(a, 1, 0), B = P(b, 1, 0);
+      if (door === 1) { quad([A, B, [B[0] + 30, B[1] + 27], [A[0] + 16, A[1] + 30]], '#4a3826'); ink(WOODC, 1, 1.2); for (let n = 1; n < 6; n++) { const q = n / 6; seg(lerp(A[0], A[0] + 16, q), lerp(A[1], A[1] + 30, q), lerp(B[0], B[0] + 30, q), lerp(B[1], B[1] + 27, q), WOODC, 0.6, 0.8); } }
+      quad([P(a, 1, h), P(b, 1, h), B, A], door === 1 ? '#05070e' : '#0b0f1a'); ink(GOLD, door === 1 ? 1 : 0.8, door === 1 ? 1.6 : 1.1);
+      if (door === 1) quad([P(a + 0.012, 1, h - 0.05), P(b - 0.012, 1, h - 0.05), P(b - 0.012, 1, 0.02), P(a + 0.012, 1, 0.02)], `rgba(${GOLD},0.42)`);
+    }
+  };
+  /** 从侧面看的方舟（水上的几幕用）：x 中间，y 底，w 长；高是长的十分之一。lit 口里的光；door 0 不画、1 开着、2 关上 */
+  const box = (x, y, w, { lit = 1, door = 2 } = {}) => {
+    const h = w / 10, dx = w * 0.07, dy = -w * 0.045, x0 = x - w / 2, x1 = x + w / 2;
+    glow(x, y - h, w * 0.62, h * 1.5, 0.55 * lit);
+    quad([[x0, y - h], [x1, y - h], [x1 + dx, y - h + dy], [x0 + dx, y - h + dy]], '#141b2e'); ink(GOLD, 0.9, 1.1);
+    quad([[x1, y], [x1 + dx, y + dy], [x1 + dx, y - h + dy], [x1, y - h]], '#070a14'); ink(GOLD, 0.9, 1.1);
+    quad([[x0, y], [x1, y], [x1, y - h], [x0, y - h]], '#0b0f1a'); ink(GOLD, 1, 1.5);
+    for (let n = 1; n < 4; n++) seg(x0 + 1, y - (h * n) / 4.6, x1 - 1, y - (h * n) / 4.6, n % 2 ? PALE : LAMP, 0.22, 0.6);
+    for (let n = 1; n < 12; n++) seg(x0 + (w * n) / 12, y - h * 0.8, x0 + (w * n) / 12, y - 1, PALE, 0.14, 0.5);
+    for (let n = 0; n < 15; n++) { g.beginPath(); g.rect(x0 + (w * (n + 0.14)) / 15, y - h * 0.95, (w * 0.72) / 15, h * 0.13); fill(`rgba(255,226,158,${0.95 * lit})`); }
+    if (door) { g.beginPath(); g.rect(x0 + w * 0.16, y - h * 0.46, w * 0.042, h * 0.46); fill(door === 1 ? '#05070e' : '#0b0f1a'); ink(GOLD, door === 1 ? 1 : 0.75, 0.9); if (door === 1) { g.beginPath(); g.rect(x0 + w * 0.168, y - h * 0.4, w * 0.026, h * 0.4); fill(`rgba(${GOLD},0.45)`); } }
+  };
+  return { tevah, box, P };
+}
