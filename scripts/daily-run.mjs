@@ -16,7 +16,7 @@
  * 书单做完了、claude 不是订阅登录（这一条算失败，要人处理）。
  *
  * 补画面（用户 2026-12-22 定：每一章都要有画面，按真实额度补，做完直接上线）：当晚的上新做完、上线以后才开始，
- * 一章一个会话照 daily/film-brief.md 做，每章由脚本验过才提交，一晚合成一个 PR。先做哪章、用多少额度在 daily/films.json；
+ * 一章一个会话照 daily/film-brief.md 做，一轮几章同时做（films.json 的 parallel，各在一个临时 worktree），每章由脚本验过才搬回来提交，一晚合成一个 PR。先做哪章、用多少额度在 daily/films.json；
  * 额度每做完一章重读一次（面板 scripts/claude-usage-fetch.mjs，不花 token），读不到就不做。
  *
  * 状态只写在本机 ~/.local/state/scripture-daily/（不进仓库）：current.json 正在跑的一份，runs.jsonl 每份的结果，
@@ -214,6 +214,13 @@ export function filmRoom(conf, { used, resetsAt }, now, start = used) {
   return { ok: false, stop, why };
 }
 
+/** 一轮同时做的几章：照先后取，一本书一轮只取一章（同一本书的故事版与布景是同一个文件，同时改会撞） */
+export function pickRound(queue, n) {
+  const out = [];
+  for (const c of queue) if (out.length < n && !out.some((x) => x.slug === c.slug)) out.push(c);
+  return out;
+}
+
 /** 一章交回来的改动只许落在这几个文件 */
 export const filmPaths = (slug, id) => [`src/story-film/${id}.js`, `src/story-film/${slug}-kit.js`, `translations/story/${slug}.json`, `translations/story/en/${slug}.json`];
 
@@ -283,36 +290,55 @@ async function runFilms({ night, max }) {
     let used = first.used;
     let stopWhy = '';
     let row = 0;
-    while (made.length < (max ?? conf.maxPerNight)) {
+    const cap = max ?? conf.maxPerNight;
+    while (made.length < cap) {
       if (max === undefined && !inWindow(new Date(), FILM_WINDOW)) { stopWhy = '到早上了'; break; }
-      if (row >= 2) { stopWhy = '连着两章没做成'; break; }
-      const next = JSON.parse(sh('node', ['scripts/film-next.mjs', '--json', '--limit', '1', '--new', fresh, '--skip', [...giveUp, ...bad.map((b) => b.id)].join(',')], { cwd: wt })).next[0];
-      if (!next) { stopWhy = '全部做完了'; break; }
+      if (row >= 2) { stopWhy = '连着两轮一章都没做成'; break; }
+      const queue = JSON.parse(sh('node', ['scripts/film-next.mjs', '--json', '--limit', '60', '--new', fresh, '--skip', [...giveUp, ...bad.map((b) => b.id)].join(',')], { cwd: wt })).next;
+      const round = pickRound(queue, Math.min(conf.parallel ?? 1, cap - made.length));
+      if (!round.length) { stopWhy = '全部做完了'; break; }
       const before = sh('git', ['-C', wt, 'rev-parse', 'HEAD']);
-      const prompt = [brief.trim(), '', '## 这一章', '', '```json', JSON.stringify(next, null, 2), '```', '', `- 目录（所有改动都在这里）：${wt}`].join('\n');
-      const logFile = path.join(STATE, 'logs', `${base.night}-film-${next.id}.json`);
-      fs.mkdirSync(path.dirname(logFile), { recursive: true });
-      const code = await session(c, prompt, wt, logFile, FILM_TIMEOUT_MIN);
-      let text = '';
-      try { text = String(JSON.parse(fs.readFileSync(logFile, 'utf8')).result ?? ''); } catch { /* 没有结果 */ }
-      let reply = null;
-      try { reply = JSON.parse([...text.matchAll(/^`?FILM (\{.*\})`?\s*$/gm)].pop()[1]); } catch { /* 没按格式回 */ }
-      try {
-        if (code === 'timeout') throw new Error(`超过 ${FILM_TIMEOUT_MIN} 分钟`);
-        if (!reply?.ok) throw new Error(reply?.why || '会话没有交回结果');
-        const files = checkFilm(wt, next, before);
-        sh('git', ['-C', wt, 'add', '--', ...files]);
-        sh('git', ['-C', wt, 'commit', '-qm', `feat: ${next.title} 的故事版与画面`]);
-        made.push({ id: next.id, title: next.title, path: next.path, beats: reply.beats, summary: reply.summary, learned: reply.learned });
-        row = 0;
-      } catch (e) {
-        // 不合格的稿子留一份在本机日志，再把这个 worktree 退回上一章做完的样子
-        bad.push({ id: next.id, why: String(e.stdout || e.message || e).slice(-300) });
-        row++;
-        sh('git', ['-C', wt, 'add', '-A']);
-        fs.writeFileSync(logFile.replace(/\.json$/, '.patch'), `${sh('git', ['-C', wt, 'diff', '--cached', before], { maxBuffer: 64 << 20 })}\n`); // sh 会去掉末尾换行，补回来 git apply 才认
-        sh('git', ['-C', wt, 'reset', '-q', '--hard', before]);
+      // 一轮几章同时做：每章一个临时 worktree（不同的书，文件不会撞），做完逐章验、搬回主 worktree 提交
+      const jobs = round.map((next) => {
+        const dir = path.join(STATE, 'films-tmp', `${base.night}-${next.id}`);
+        fs.rmSync(dir, { recursive: true, force: true });
+        try { sh('git', ['-C', wt, 'worktree', 'prune']); } catch { /* 没有要清的 */ }
+        sh('git', ['-C', wt, 'worktree', 'add', '-q', '--detach', dir, before]);
+        if (fs.existsSync(path.join(wt, 'node_modules'))) sh('cp', ['-c', '-R', path.join(wt, 'node_modules'), dir], { timeout: 600_000 });
+        const prompt = [brief.trim(), '', '## 这一章', '', '```json', JSON.stringify(next, null, 2), '```', '', `- 目录（所有改动都在这里）：${dir}`].join('\n');
+        const logFile = path.join(STATE, 'logs', `${base.night}-film-${next.id}.json`);
+        fs.mkdirSync(path.dirname(logFile), { recursive: true });
+        return { next, dir, logFile, done: session(c, prompt, dir, logFile, FILM_TIMEOUT_MIN) };
+      });
+      let okRound = 0;
+      for (const j of jobs) {
+        const code = await j.done;
+        const { next, dir, logFile } = j;
+        let text = '';
+        try { text = String(JSON.parse(fs.readFileSync(logFile, 'utf8')).result ?? ''); } catch { /* 没有结果 */ }
+        let reply = null;
+        try { reply = JSON.parse([...text.matchAll(/^`?FILM (\{.*\})`?\s*$/gm)].pop()[1]); } catch { /* 没按格式回 */ }
+        try {
+          if (code === 'timeout') throw new Error(`超过 ${FILM_TIMEOUT_MIN} 分钟`);
+          if (!reply?.ok) throw new Error(reply?.why || '会话没有交回结果');
+          const files = checkFilm(dir, next, before);
+          for (const x of files) { fs.mkdirSync(path.dirname(path.join(wt, x)), { recursive: true }); fs.copyFileSync(path.join(dir, x), path.join(wt, x)); }
+          sh('git', ['-C', wt, 'add', '--', ...files]);
+          sh('git', ['-C', wt, 'commit', '-qm', `feat: ${next.title} 的故事版与画面`]);
+          made.push({ id: next.id, title: next.title, path: next.path, beats: reply.beats, summary: reply.summary, learned: reply.learned });
+          okRound++;
+        } catch (e) {
+          // 不合格的稿子留一份在本机日志
+          bad.push({ id: next.id, why: String(e.stdout || e.message || e).slice(-300) });
+          try {
+            sh('git', ['-C', dir, 'add', '-A', '--', '.', ':!node_modules']);
+            fs.writeFileSync(logFile.replace(/\.json$/, '.patch'), `${sh('git', ['-C', dir, 'diff', '--cached', before], { maxBuffer: 64 << 20 })}\n`); // sh 会去掉末尾换行，补回来 git apply 才认
+          } catch { /* 留不下也不碍事 */ }
+        } finally {
+          try { sh('git', ['-C', wt, 'worktree', 'remove', '--force', dir], { timeout: 600_000 }); } catch { fs.rmSync(dir, { recursive: true, force: true }); }
+        }
       }
+      row = okRound ? 0 : row + 1;
       const u = readUsage();
       room = filmRoom(conf, u, Date.now(), first.used);
       if (Number.isFinite(u.used)) used = u.used;

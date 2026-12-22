@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { branchId, buildPrompt, checkStoryChapters, filmPaths, filmRoom, filmTurn, inWindow, nightKey, pickNext } from '../scripts/daily-run.mjs';
+import { branchId, buildPrompt, checkStoryChapters, filmPaths, filmRoom, pickRound, filmTurn, inWindow, nightKey, pickNext } from '../scripts/daily-run.mjs';
 import { allChapters, orderFilms } from '../scripts/film-next.mjs';
 
 const queue = JSON.parse(readFileSync(new URL('../daily/queue.json', import.meta.url), 'utf8'));
@@ -86,4 +86,12 @@ test('补画面：中英故事版都要交，别的章一个字不许变', () =>
   assert.throws(() => checkStoryChapters(old, old, 2, '英文故事版'), /没有交英文故事版/);
   assert.throws(() => checkStoryChapters(old, { chapters: [{ no: 1, scenes: ['x'] }, two.chapters[1]] }, 2, '英文故事版'), /动了第 1 章/);
   assert.throws(() => checkStoryChapters(old, { chapters: [two.chapters[1]] }, 2, '英文故事版'), /动了第 1 章/);
+});
+
+test('补画面一轮同时做几章：照先后，一本书一轮只取一章', () => {
+  const q = [{ slug: 'a', id: 'a-1' }, { slug: 'a', id: 'a-2' }, { slug: 'b', id: 'b-1' }, { slug: 'c', id: 'c-1' }, { slug: 'd', id: 'd-1' }];
+  assert.deepEqual(pickRound(q, 3).map((c) => c.id), ['a-1', 'b-1', 'c-1']);
+  assert.deepEqual(pickRound(q, 1).map((c) => c.id), ['a-1']);
+  assert.deepEqual(pickRound([], 4), []);
+  assert.ok(films.parallel >= 1 && films.maxPerNight >= films.parallel);
 });
