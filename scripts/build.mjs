@@ -16,7 +16,7 @@ import { sceneSvg } from './panels.mjs';
 import { brandPage } from './brand.mjs';
 import { hasNames, namesHtml } from './names.mjs';
 
-import { NOVEL_CHAPTERS, NOVEL_UI, loadNovel, novelBody } from './novel.mjs';
+import { NOVEL_CHAPTERS, novelMovedPage } from './novel.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ?? join(ROOT, 'dist');
@@ -1153,15 +1153,10 @@ export function build() {
   }
   for (const [path, html] of pages) write(join(path, 'index.html'), html);
 
-  // 小说《第八十扇门》试读：用户看过定稿前不收录、不进 sitemap、站内没有入口
-  for (const { no, slug, parts } of NOVEL_CHAPTERS) {
-    const b = books.find((x) => x.slug === slug);
-    const alt = { zh: `/door-80/${no}/`, en: `/en/door-80/${no}/` };
-    for (const lang of ['zh', 'en']) {
-      const novel = loadNovel(no, lang, b, parts);
-      const ui = NOVEL_UI[lang];
-      write(join(alt[lang], 'index.html'), layout({ lang, path: alt[lang], alt, title: `${novel.title} · ${ui.series}`, description: novel.description, noindex: true, footer: ui.footer, body: novelBody(novel, no, lang, parts.map((c) => chapterPath(b, c, lang))) }));
-    }
+  // 小说《第八十扇门》2026-12-22 搬到 lalilulaping.com：旧网址每章留一页，自动跳到新站同一章（GitHub Pages 没有 301）
+  for (const { no } of NOVEL_CHAPTERS) {
+    write(`door-80/${no}/index.html`, novelMovedPage(no, 'zh'));
+    write(`en/door-80/${no}/index.html`, novelMovedPage(no, 'en'));
   }
 
   // 品牌指南：给做画面、写文字的人看，不收录、站内没有入口
