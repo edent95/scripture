@@ -418,6 +418,37 @@
      ]
     }
    ]
+  },
+  {
+   "no": 12,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Five things that muddle a person",
+     "paras": [
+      "(Start with the eyes. In those days people spoke of five colors: blue-green, red, yellow, white and black. Look at them one at a time, and each is perfectly clear.)",
+      "The five colors blind the eye. (There are too many, all crowded together, and the tree behind them can no longer be seen.)",
+      "(Next, the ears. The music of those days had five tones. The picture shows a row of bronze bells. Struck one by one, each note is easy to hear.)",
+      "The five tones deafen the ear. (All the bells clang at once. The sounds knot together, and no one can tell one from another.)",
+      "(Then the tongue. The five flavors are sour, bitter, sweet, hot and salty.) The five flavors spoil the palate. (Each one smothers the last, until they all blur into one gray haze and nothing has a taste.)",
+      "(Now hunting, a favorite pastime of the nobles of that age.) Galloping and hunting",
+      "drive the heart mad. (The picture draws the heart as a circle. The horses and the deer have run inside it, and they go round and round and cannot stop.)",
+      "(Last, treasure.) Goods hard to get make conduct go astray. (The picture uses walking as a comparison: someone is going along the road quite properly, sees a piece of jade, and their steps swerve off into the field.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "For the belly, not for the eye",
+     "paras": [
+      "(So what should one do? The sage here means a person who acts in keeping with the Way.) Therefore the sage is for the belly. (The belly does not ask for much. One bowl of rice, and it is full.)",
+      "He is not for the eye. (The eye sees one thing and wants the next, and it never has enough. Colors, bells, fine dishes, horses and jade all crowd around him, and he does not go after them.)",
+      "So he discards that. (That means all the things outside that set people running. He lets them go, and they grow distant and dim.)",
+      "And he takes this. (This means what he really needs. It is quiet outside now. There is rice in the bowl, and the tree can be seen clearly again.)"
+     ]
+    }
+   ]
   }
  ]
 }
