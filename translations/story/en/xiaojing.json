@@ -282,6 +282,63 @@
      ]
     }
    ]
+  },
+  {
+   "no": 7,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Zengzi hears it all, and marvels",
+     "paras": [
+      "(Confucius has now gone through all five kinds of people. From the king to the farmer, everyone has a part in filial piety, which means loving and respecting your parents.) His student Zengzi says: “How very great filial piety is!”"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Heaven, earth and people",
+     "paras": [
+      "Confucius answers: “Filial piety is the constancy of heaven.” (Constancy means never changing. Day after day the sun, the moon and the stars keep to their paths.)",
+      "It is “the rightness of earth.” (The earth brings things forth and feeds every living creature. That is simply how it should be.)",
+      "And it is “the conduct of the people.” (To love and respect your parents is simply how people should be, too. The chapter is called The Three Powers, and these are the three: heaven, earth and humankind.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Ruling the way heaven and earth do",
+     "paras": [
+      "“It is the constancy of heaven and earth, and the people take it as their rule.” They live by it.",
+      "(How does a wise king live by it?) He begins by “taking the brightness of heaven as the rule.” (The sun and moon shine day after day without fail, and he learns to be like them.)",
+      "He goes on by “following the benefits of the earth” (the grain and the timber that grow from the ground). In this way he “brings the world into accord.”",
+      "“Therefore the teaching succeeds without being stern.” (Teaching here means helping people to become good. They already have it in them to love their parents, and he only works along with that.)",
+      "His “government brings order without being severe.” (His orders do not need to be harsh.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "title": "The king goes first, and the people follow",
+     "paras": [
+      "The wise kings of old “saw that teaching could transform the people” and make them better. “Therefore they led the way with broad love” (love that takes in everyone).",
+      "And “none of the people abandoned their parents.”",
+      "The kings “set virtue and rightness before them, and the people rose to act on them.” (Rightness means what a person ought to do. No one had to push them.)",
+      "The kings “led the way with respect and yielding, and the people did not contend.” (To yield is to let others go first. To contend is to fight over things.)",
+      "The kings “guided them with ritual and music, and the people were in harmony.” (Ritual means the proper and courteous way of doing things together.)",
+      "The kings “showed them what they liked and disliked, and the people knew what was forbidden.”"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 7,
+     "title": "The people all look to you",
+     "paras": [
+      "(To close, Confucius quotes two lines of an old song, from the Book of Songs.) “Majestic are you, Grand Master Yin.” (Grand Master was a very high office. Yin was a minister of the Zhou kings.)",
+      "“The people all look to you.” (Whatever those above do, the people do after them.)"
+     ]
+    }
+   ]
   }
  ]
 }
