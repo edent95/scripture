@@ -1,0 +1,579 @@
+{
+ "slug": "lunyu",
+ "title": "The Analects",
+ "summary": "What Confucius and his students said, in short passages that mostly stand alone: how to learn, how to treat parents and friends, how to keep one’s word, and why those who govern must first behave rightly themselves. Twenty books in all, added in stages; Books 1 and 2 so far.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《论语》记的是孔子和学生们说过的话、做过的事，由他的学生和学生的学生整理成书，一般认为在战国时代（约公元前五到前三世纪）成形。全书二十篇，将近五百章，一万多字。它是儒家最重要的书；宋代以后和《大学》《中庸》《孟子》合称「四书」，是读书人考试做官必读的。本站分批做，现在收了第一、二篇。"
+  },
+  {
+   "q": "孔子是谁",
+   "a": "孔子（约公元前 551 到前 479 年）名丘，字仲尼，鲁国人，老家在今天的山东曲阜。他做过官，中年以后带着学生走了好几个国家，想找一位肯照他的想法治国的君主，没有成功，晚年回鲁国教书、整理古书。传统上说他前后有三千个学生。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "原文里的「子曰」就是「老师说」，「子」指孔子，白话都写成「孔子说」；学生口中的「夫子」也是指他。书里也有学生自己说的话，比如有子、曾子、子夏、子贡。同一个学生常有几个叫法：子贡名叫赐，子路名叫由，颜回有时只写「回」。老师叫学生用名，别人叫他用字。来提问的还有鲁国的国君和大臣，如哀公、季康子。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "孔子生活在春秋末年。名义上天下归周王管，实际上各国互相打仗，国内的大臣也常常架空国君，鲁国就由季孙、孟孙、叔孙三家掌权。孔子认为乱的根子是人不守本分、规矩坏了，所以他谈治国，总是先谈掌权的人自己做得正不正，也常拿早先的夏、商（殷）、周三代来比。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是每章都很短，彼此多半没有关系，也不交代是在什么场合说的，一章一章分开读就好；篇名只是取开头的两个字，不是主题。二是同一个问题，孔子对不同的人回答不一样：第二篇有四个人问孝，四个答案都不同，一般认为他是看着提问的人回答的。三是他常常只说结论，不讲理由。四是有些句子太短，两千多年来一直有几种读法，白话取通行的一种，别的写在那一段的「三语对照」里。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词几乎每一篇都会碰到，先认一下。",
+   "terms": [
+    [
+     "君子、小人",
+     "君子本来指贵族，孔子多用来指品德好的人；小人是反过来，品德差、只顾自己的人。"
+    ],
+    [
+     "仁",
+     "真心待人好。孔子认为这是做人最要紧的品德。"
+    ],
+    [
+     "礼",
+     "待人处事的规矩和仪式，从见面行礼、丧事祭祀到国家的制度都算。"
+    ],
+    [
+     "义",
+     "该做的、合乎道理的事。"
+    ],
+    [
+     "孝、弟",
+     "孝是好好对待父母；弟（后来写成「悌」）是敬重兄长。"
+    ],
+    [
+     "忠、信",
+     "忠是替人做事尽心尽力，不只是对君主；信是说话算数。"
+    ],
+    [
+     "道",
+     "该走的正路，做人和治国的正确办法。"
+    ],
+    [
+     "德",
+     "品德，也指好品德带给别人的影响力。"
+    ],
+    [
+     "学",
+     "不只是读书，更多是学怎么做人，学了就要去做。"
+    ],
+    [
+     "《诗》《书》",
+     "《诗》是《诗经》，古代的诗歌集；《书》是《尚书》，古代的政治文献。孔子常拿来教学生。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "从第一篇第一章开始就好，它也是全书最有名的一段。时间不多，可以先挑第二篇的第四章（孔子说自己的一生）、第五到第八章（四个人问孝），以及第十一、十五、十七章（怎样学习）。每次读几章，读到有感觉的停下来想一想，不用赶着读完。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "The Analects records what Confucius and his students said and did. It was put together by his students and their students, and is generally thought to have taken shape in the Warring States period, roughly the fifth to third centuries BCE. It has twenty books, close to five hundred short passages, and somewhat over ten thousand characters. It is the most important book of the Confucian school. From the Song dynasty on it was grouped with the Great Learning, the Doctrine of the Mean and the Mencius as the Four Books, which anyone hoping to pass the civil service examinations had to study. This site is adding it in stages; Books 1 and 2 are here so far."
+  },
+  {
+   "q": "Who was Confucius",
+   "a": "Confucius (about 551 to 479 BCE), personal name Qiu, courtesy name Zhongni, came from the state of Lu; his home was in today’s Qufu, Shandong. He held office for a time, and in middle age traveled with his students through several states looking for a ruler who would govern by his ideas. He did not find one, and in old age returned to Lu to teach and to put old texts in order. Tradition says he had three thousand students in all."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "\"The Master said\" always means Confucius, and when students say \"our Master\" they mean him too. Some passages are sayings of the students themselves, such as Youzi, Zengzi, Zixia and Zigong. One student may go by several names: Zigong is also Ci, Zilu is also You, and Yan Hui is sometimes just Hui. A teacher used a student’s personal name; others used the courtesy name. The people who come with questions also include the ruler and great officers of Lu, such as Duke Ai and Ji Kangzi."
+  },
+  {
+   "q": "The background",
+   "a": "Confucius lived at the end of the Spring and Autumn period. In name the king of Zhou ruled everything; in fact the states fought one another, and inside each state great families often held the real power. In Lu these were the Jisun, Mengsun and Shusun. Confucius thought the disorder came from people not keeping to their roles and from the decay of the old rules. So when he talks about governing he first asks whether those in power behave rightly, and he often looks back to the three earlier dynasties of Xia, Shang (also called Yin) and Zhou."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, each passage is very short, mostly unconnected with its neighbors, and seldom says what the occasion was, so read them one at a time. A book’s title is just its opening words, not its theme. Second, Confucius answers the same question differently for different people: in Book 2 four people ask about being filial and get four answers, and it is generally thought that he fitted the answer to the person. Third, he often gives a conclusion without the reasons. Fourth, some lines are so terse that they have been read in several ways for two thousand years; the translation takes a common reading and the notes give others."
+  },
+  {
+   "q": "Common words",
+   "a": "These words turn up in almost every book.",
+   "terms": [
+    [
+     "noble person, petty person (junzi, xiaoren)",
+     "Junzi first meant an aristocrat; Confucius mostly uses it for a person of good character. The petty person is the opposite, someone of poor character who thinks only of himself."
+    ],
+    [
+     "humaneness (ren)",
+     "Genuine goodness toward others, for Confucius the most important quality in a person."
+    ],
+    [
+     "ritual (li)",
+     "The rules and ceremonies of living with others, from greetings, funerals and sacrifices to the institutions of a state."
+    ],
+    [
+     "what is right (yi)",
+     "What one ought to do."
+    ],
+    [
+     "filial, respectful to elder brothers (xiao, ti)",
+     "Treating one’s parents well, and honoring one’s elder brothers."
+    ],
+    [
+     "doing one’s utmost, being true to one’s word (zhong, xin)",
+     "Zhong is giving one’s full effort for others, not only loyalty to a ruler; xin is keeping one’s word."
+    ],
+    [
+     "the Way (dao)",
+     "The right road: the right way to live and to govern."
+    ],
+    [
+     "virtue (de)",
+     "Good character, and the influence it has on others."
+    ],
+    [
+     "learning (xue)",
+     "Not only reading, but above all learning how to be a person, and acting on it."
+    ],
+    [
+     "the Odes, the Documents",
+     "The Odes is an ancient collection of poems, the Documents an ancient collection of political texts. Confucius often taught from them."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "The first passage of Book 1 is a good place, and the most famous in the whole work. If time is short, try Book 2, passage 4 (Confucius on his own life), passages 5 to 8 (four people ask about being filial), and passages 11, 15 and 17 (how to learn). Read a few at a time, stop at one that speaks to you, and do not hurry to finish."
+  }
+ ],
+ "compare": [
+  "「仁」没有现成的英文词。本站写 humaneness，取「人对人该有的好」；别处也常见 benevolence、goodness。白话保留「仁」，第一次出现时用括号说明是真心待人好。",
+  "「君子」原来指贵族，孔子用来指品德好的人。英文写 noble person，noble 这个词正好也兼有「贵族」和「高尚」两层意思；白话保留「君子」，因为今天的中文还在用。",
+  "「忠」和「信」今天容易读窄。「忠」在曾子那句话里是替任何人办事都尽心，不只是对君主，所以英文按上下文分成 do one’s utmost 和 loyal；「信」主要是说话算数。「弟」在这里读作「悌」，是敬重兄长；同一个字在「弟子」里又是「年轻人」或「学生」。",
+  "底本是维基文库《论语》的录文，繁体转成简体，异体字改成通行写法（如「愼」改「慎」、「吿」改「告」、「擧」改「举」），文字和标点没有改。录文标出异文的地方，取它正文显示的字。分章照录文：第一篇十六章，第二篇二十四章。",
+  "白话和英文都是本站从文言直译的，没有经过研究《论语》的学者审读。"
+ ],
+ "compareEn": [
+  "There is no ready English word for 仁 (rén). This site uses \"humaneness,\" the goodness one person owes another; \"benevolence\" and \"goodness\" are also common. The plain Chinese keeps the word 仁 and explains it at its first appearance as genuine goodness toward others.",
+  "君子 (jūnzǐ) first meant an aristocrat, and Confucius uses it for a person of good character. \"Noble person\" fits because \"noble\" also covers both rank and character. The plain Chinese simply keeps 君子, which is still in everyday use.",
+  "忠 (zhōng) and 信 (xìn) are easily read too narrowly today. In Zengzi’s saying 忠 is doing one’s best for anyone, not only for a ruler, so the English uses \"do one’s utmost\" or \"loyal\" according to context; 信 is mostly keeping one’s word. 弟 stands here for 悌 (tì), respect for elder brothers, while the same character in 弟子 (dìzǐ) means a young person or a student.",
+  "The base text is the transcription of the Analects on Chinese Wikisource, converted to simplified characters, with variant forms changed to the usual ones and no other change to wording or punctuation. Where the transcription marks a variant reading, the one displayed in its main text is used. The division into passages also follows it: sixteen in Book 1, twenty-four in Book 2.",
+  "The plain Chinese and the English were both translated directly from the classical text by this site and have not been reviewed by a scholar of the Analects."
+ ],
+ "chapters": [
+  {
+   "title": "Book 1 · To Learn",
+   "intro": "The title is simply the first words of the first passage. The sixteen passages stand on their own; the speakers are Confucius and his students Youzi, Zengzi, Zixia and Zigong. Most are about how to be a decent person: practice what you learn, honor your parents and elder brothers, keep your word, mend your faults, and do not fret when others fail to recognize you.",
+   "verses": [
+    {
+     "h": "2e6f8e40",
+     "en": "The Master said: \"To learn something and practice it at the right times, is that not a pleasure? To have friends come from far away, is that not a joy? To go unrecognized by others and not resent it, is that not to be a noble person?\"",
+     "cmp": [
+      {
+       "w": "时习",
+       "note": "「时」有「按时」「时常」两种读法；「习」有「温习」和「实际去做」两层意思。白话把两层都写出来，英文用 practice。",
+       "en": "时 (shí) is read as \"at the right times\" or as \"often\"; 习 (xí) covers both going over a lesson and putting it into practice. The Chinese spells out both senses; the English uses \"practice\" for both."
+      }
+     ]
+    },
+    {
+     "h": "89c51a81",
+     "en": "Youzi said: \"Few are those who are filial to their parents and respectful to their elder brothers and yet like to go against their superiors. And there has never been anyone who does not like to go against superiors and yet likes to stir up disorder. The noble person works at the root; when the root is established, the Way grows from it. Being filial and respectful to elder brothers, is that not the root of humaneness?\"",
+     "cmp": [
+      {
+       "w": "为仁之本",
+       "note": "一种读法是「（孝弟）是仁的根本」，一种把「为仁」读成「实行仁」，即「（孝弟）是实行仁的起点」。白话和英文取第一种。",
+       "en": "为仁之本 (wéi rén zhī běn) is read either as \"is the root of humaneness\" or, taking 为 as \"to practice,\" as \"is the starting point of practicing humaneness.\" Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "520627db",
+     "en": "The Master said: \"Clever words and an ingratiating face: seldom is there humaneness in these.\""
+    },
+    {
+     "h": "fae747e7",
+     "en": "Zengzi said: \"Every day I examine myself on three points: In planning for others, have I failed to do my utmost? In dealing with friends, have I failed to be true to my word? What has been handed down to me, have I failed to practice it?\"",
+     "cmp": [
+      {
+       "w": "三省",
+       "note": "「三」可以读成「三件事」，也可以读成「多次」。后面正好列了三件，白话和英文取「三件事」。",
+       "en": "三 (sān, \"three\") can mean \"on three points\" or \"many times.\" Three questions follow, so both versions take \"three points.\""
+      },
+      {
+       "w": "传不习乎",
+       "note": "也有人读成「我传授给别人的，自己有没有先练习过」。白话和英文取「老师传给我的」。",
+       "en": "Another reading: \"Do I pass on to others what I have not practiced myself?\" Both versions take it as what the teacher handed down."
+      }
+     ]
+    },
+    {
+     "h": "2b120012",
+     "en": "The Master said: \"In leading a state of a thousand chariots, attend to affairs with respect and be trustworthy; be sparing in expenditure and care for others; employ the common people at the proper seasons.\"",
+     "cmp": [
+      {
+       "w": "爱人",
+       "note": "有一种读法把「人」和后面的「民」分开：「人」指官员和有地位的人，「民」指百姓。白话写「官员和百姓」；英文写 others。",
+       "en": "Some readers separate 人 (rén) here, people of standing, from 民 (mín) in the next phrase, the common people. The Chinese says \"officials and common people\"; the English says \"others.\""
+      }
+     ]
+    },
+    {
+     "h": "e003ff2b",
+     "en": "The Master said: \"A young person at home should be filial, and away from home respectful to elders, careful and trustworthy, caring broadly for everyone and staying close to those who are humane. If there is strength left over after doing this, let it be used to study the writings.\""
+    },
+    {
+     "h": "edd0734f",
+     "en": "Zixia said: \"Someone who values worth over good looks, who can use all his strength in serving his parents, who can give his very life in serving his ruler, and who is true to his word with friends: even if people say he has never studied, I will certainly say that he has.\"",
+     "cmp": [
+      {
+       "w": "贤贤易色",
+       "note": "这四个字读法很多：看重贤德、看轻美貌（有人认为专讲怎么选妻子、怎么对待妻子）；或者「见到贤人，脸色就变得恭敬」；或者「用爱美色的那份心去爱贤德」。白话和英文取第一种。",
+       "en": "贤贤易色 (xián xián yì sè) has many readings: to value worth and think little of beauty (some take this to be about how one regards a wife); to change one’s expression to a respectful one on meeting a worthy person; or to love worth as one loves beauty. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "fdae1445",
+     "en": "The Master said: \"If a noble person is not serious, he will have no authority, and his learning will not be solid. Hold to doing your utmost and being true to your word. Do not make friends with those who are not your equals. When you are at fault, do not be afraid to change.\"",
+     "cmp": [
+      {
+       "w": "学则不固",
+       "note": "也有人读成「（多）学习，就不会固执闭塞」，「固」是死板不通的意思。白话和英文把「固」读成牢固。",
+       "en": "Also read as \"if he learns, he will not be rigid,\" with 固 (gù) as \"stubborn, narrow.\" Both versions take 固 as \"solid.\""
+      },
+      {
+       "w": "无友不如己者",
+       "note": "历来觉得这句难讲：人人都只找比自己强的，就没人能交上朋友了。所以有人读成「不要跟和自己志向不同的人交朋友」，也有人读成「没有哪个朋友是（样样）不如自己的」。白话和英文照字面。",
+       "en": "This line has long puzzled readers: if everyone sought only betters, no one could have a friend. Some read it as \"do not befriend those whose aims are unlike yours,\" others as \"no friend is your inferior (in every way).\" Both versions keep to the plain sense."
+      }
+     ]
+    },
+    {
+     "h": "8c5aa7ee",
+     "en": "Zengzi said: \"Be careful about the end of life and keep up remembrance of those long gone, and the virtue of the people will return to its fullness.\"",
+     "cmp": [
+      {
+       "w": "慎终追远",
+       "note": "原文只说「终」和「远」，没有点明是父母的丧事和祖先的祭祀；这是历来通行的解释。白话写明，英文贴字面。",
+       "en": "The original says only 终 (zhōng, \"the end\") and 远 (yuǎn, \"the distant\"). They are traditionally explained as the funerals of parents and the sacrifices to remote ancestors. The Chinese says so outright; the English stays close to the words."
+      }
+     ]
+    },
+    {
+     "h": "9cf9c852",
+     "en": "Ziqin asked Zigong: \"When our Master comes to a state, he always gets to hear about its government. Does he seek this out, or is it given to him?\" Zigong said: \"Our Master gets it by being gentle, kind, respectful, frugal and deferential. The way our Master seeks it, is it not different from the way others seek it?\""
+    },
+    {
+     "h": "66ce71bd",
+     "en": "The Master said: \"While the father is alive, observe the son’s intentions; when the father is dead, observe his conduct. If for three years he does not change from his father’s way, he may be called filial.\"",
+     "cmp": [
+      {
+       "w": "三年",
+       "note": "可以指父母去世后守丧的三年，也可以泛指很长的时间。白话两样都写了，英文照字面写 three years。",
+       "en": "三年 (sān nián) may be the three years of mourning for a parent, or simply \"a long time.\" The Chinese gives both; the English says \"three years.\""
+      },
+      {
+       "w": "父之道",
+       "note": "历来的解释多补一句：指父亲合理的做法，不是说错的也不能改。原文没有写这一层。",
+       "en": "Commentators often add that this means the father’s sound ways, not his mistakes. The original does not say so."
+      }
+     ]
+    },
+    {
+     "h": "0dbc7590",
+     "en": "Youzi said: \"In the practice of ritual, harmony is what is precious. In the way of the former kings this was the beauty, and in matters small and great they followed it. Yet there is something that will not work: to know harmony and be harmonious without regulating it by ritual, that too will not work.\"",
+     "cmp": [
+      {
+       "w": "小大由之。有所不行",
+       "note": "这里有两种断句。本站照维基文库录文，「小大由之」归上句，意思是大小事都这样做；另一种归下句，意思是「大小事都只照着和谐去做，就有行不通的地方」。",
+       "en": "There are two ways to punctuate. This site follows the Wikisource text, with \"in matters small and great they followed it\" closing the sentence before. The other way joins it to what follows: \"if matters small and great all go by harmony alone, some things will not work.\""
+      }
+     ]
+    },
+    {
+     "h": "8cb46c69",
+     "en": "Youzi said: \"When promises are close to what is right, one’s words can be made good. When respect is close to ritual, one keeps shame and disgrace at a distance. When those one relies on are people truly worth being close to, they can be depended on.\"",
+     "cmp": [
+      {
+       "w": "因不失其亲，亦可宗也",
+       "note": "这句意思不确定。「因」一般读成「依靠」；也有人读成「姻亲」，即结亲没有选错人家；「宗」可以是「靠得住」或「值得尊敬」。白话和英文取第一种。",
+       "en": "The sense of this line is uncertain. 因 (yīn) is usually read as \"to rely on,\" but also as \"marriage ties\"; 宗 (zōng) may be \"to depend on\" or \"to honor.\" Both versions take the first readings."
+      }
+     ]
+    },
+    {
+     "h": "5c0c8b63",
+     "en": "The Master said: \"A noble person does not seek a full stomach when eating or comfort in a dwelling, is quick in doing and careful in speaking, and goes to those who have the Way to be set right. Such a one may be said to love learning.\""
+    },
+    {
+     "h": "7789d768",
+     "en": "Zigong said: \"Poor yet not fawning, rich yet not arrogant: how would that be?\" The Master said: \"It will do. But it does not equal being poor yet joyful, or rich yet fond of ritual.\" Zigong said: \"The Odes say: 'As if cut, as if filed, as if carved, as if polished.' Is this what it means?\" The Master said: \"Ci, now I can begin to talk about the Odes with you! I tell you what has gone before, and you know what is to come.\"",
+     "cmp": [
+      {
+       "w": "贫而乐",
+       "note": "另有本子作「贫而乐道」，意思是「虽然穷，却乐于追求道」。本站照录文的「贫而乐」。",
+       "en": "Some texts have 贫而乐道 (pín ér lè dào), \"poor yet delighting in the Way.\" This site follows the transcription, which has only \"poor yet joyful.\""
+      },
+      {
+       "w": "如切如磋，如琢如磨",
+       "note": "一般说四个字分别是加工骨头、象牙、玉、石头的动作；也有人只分成骨角和玉石两组。白话按两组写。",
+       "en": "The four verbs are usually said to describe the working of bone, ivory, jade and stone in turn; some group them in two pairs, bone or horn and jade or stone. The Chinese follows the pairs."
+      }
+     ]
+    },
+    {
+     "h": "6e4a6fb6",
+     "en": "The Master said: \"Do not worry that others do not know you; worry that you do not know others.\""
+    }
+   ]
+  },
+  {
+   "title": "Book 2 · Governing",
+   "intro": "The title comes from the opening words and means governing a state. Most of the twenty-four passages are sayings of Confucius. He says that leading people by virtue and ritual works better than orders and punishments; four people ask him what filial piety is and get four different answers; he sums up his own life from fifteen to seventy; and he speaks about how to learn, how to judge people, and how to hold office.",
+   "verses": [
+    {
+     "h": "19204fd2",
+     "en": "The Master said: \"To govern by virtue is to be like the North Star: it stays in its place, and the multitude of stars turn toward it.\"",
+     "cmp": [
+      {
+       "w": "共",
+       "note": "「共」通「拱」，有「环绕」和「拱手朝向」两种读法。白话写「环绕」，英文写 turn toward。",
+       "en": "共 (gǒng) stands for 拱 and is read as \"to circle around\" or \"to face with folded hands.\" The Chinese has the stars circling; the English has them turning toward it."
+      }
+     ]
+    },
+    {
+     "h": "a2d37f73",
+     "en": "The Master said: \"The Odes are three hundred, and one phrase covers them all: 'In thought, no straying.'\"",
+     "cmp": [
+      {
+       "w": "思无邪",
+       "note": "这三个字本来是《诗经·鲁颂》里写马的一句，「思」在原诗里一般认为只是个没有意思的助词。孔子借来总评整部《诗经》，通行的解释把「思」读成「心思」。白话和英文照通行的解释。",
+       "en": "These three words, 思无邪 (sī wú xié), come from a poem about horses in the Odes, where 思 is usually thought to be an empty particle. Confucius borrows the line for the whole collection, and it is commonly read with 思 as \"thought.\" Both versions follow the common reading."
+      }
+     ]
+    },
+    {
+     "h": "eaa7487d",
+     "en": "The Master said: \"Lead them by orders and keep them in line by punishments, and the people will stay out of trouble but have no sense of shame. Lead them by virtue and keep them in line by ritual, and they will have a sense of shame and will come to what is right.\"",
+     "cmp": [
+      {
+       "w": "格",
+       "note": "「格」有「来（归附）」「端正」等读法。白话写「自己走上正路」，英文写 come to what is right，把两种意思合在一起。",
+       "en": "格 (gé) is read as \"to come (over to the ruler)\" or as \"to be upright.\" Both versions combine the two: the people come to what is right."
+      }
+     ]
+    },
+    {
+     "h": "73390984",
+     "en": "The Master said: \"At fifteen I set my mind on learning. At thirty I stood firm. At forty I had no doubts. At fifty I knew the mandate of Heaven. At sixty my ear was attuned. At seventy I could follow what my heart desired without overstepping the bounds.\"",
+     "cmp": [
+      {
+       "w": "立",
+       "note": "「立」只说「站住了」，没说靠什么站住。《论语》别处说「不学礼，无以立」，所以多解释成懂了礼、能立身处世。",
+       "en": "立 (lì) says only \"stood.\" Because the Analects says elsewhere that without learning ritual one has nothing to stand on, it is mostly explained as knowing ritual and so being able to hold one’s place in the world."
+      },
+      {
+       "w": "耳顺",
+       "note": "意思说法不一：一听就明白；或者听到不顺耳的话也不生气。白话把两层都写了，英文贴字面。",
+       "en": "耳顺 (ěr shùn, \"ear smooth\") is explained as understanding at once what one hears, or as not being upset by unwelcome words. The Chinese gives both; the English stays literal."
+      }
+     ]
+    },
+    {
+     "h": "4370babc",
+     "en": "Meng Yizi asked about being filial. The Master said: \"Do not go against it.\" Fan Chi was driving the carriage, and the Master told him: \"Mengsun asked me about being filial, and I answered: 'Do not go against it.'\" Fan Chi said: \"What did you mean?\" The Master said: \"While they are alive, serve them according to ritual; when they die, bury them according to ritual and sacrifice to them according to ritual.\"",
+     "cmp": [
+      {
+       "w": "无违",
+       "note": "原文没说「不要违背」什么，容易听成「不要违背父母」；从后面的解释看，指的是礼。英文补了一个 it，白话在后半段的括号里点明。",
+       "en": "The original has no object: 无违 (wú wéi), \"do not go against.\" It is easily heard as \"do not disobey your parents,\" but the explanation that follows shows that ritual is meant. The English adds \"it\"; the Chinese names ritual in brackets later on."
+      }
+     ]
+    },
+    {
+     "h": "d79f6e9b",
+     "en": "Meng Wubo asked about being filial. The Master said: \"Let your parents have no worry except over your falling ill.\"",
+     "cmp": [
+      {
+       "w": "唯其疾之忧",
+       "note": "「其」指谁有两种读法：指子女，就是父母只需担心孩子生病；指父母，就是子女要特别担心父母生病。白话和英文取第一种。",
+       "en": "The word 其 (qí, \"their\") can point to the child, so that illness is the only thing parents need worry about, or to the parents, so that a child should worry above all about the parents’ illness. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "db1ef33b",
+     "en": "Ziyou asked about being filial. The Master said: \"What is called filial nowadays is being able to provide food. But even dogs and horses are all given food. Without respect, what is the difference?\"",
+     "cmp": [
+      {
+       "w": "至于犬马，皆能有养",
+       "note": "也有人读成「连狗和马也能侍候人（看门、拉车）」，拿狗马比子女。白话和英文取「狗和马也有人养」。",
+       "en": "Also read as \"even dogs and horses can serve people,\" guarding and pulling, which compares the animals to the child. Both versions take it that dogs and horses, too, are fed."
+      }
+     ]
+    },
+    {
+     "h": "dddd6de3",
+     "en": "Zixia asked about being filial. The Master said: \"The look on one’s face is the hard part. When there is work, the young take on the toil; when there is wine and food, the elders are served. Is that alone to be considered filial?\"",
+     "cmp": [
+      {
+       "w": "色难",
+       "note": "一种读法是「（自己）保持和悦的脸色难」，一种是「看懂父母的脸色、顺着他们的心意难」。白话和英文取第一种。",
+       "en": "色难 (sè nán, \"the face is hard\") is read as the difficulty of keeping a pleasant look oneself, or the difficulty of reading and following one’s parents’ looks. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "9911e6d5",
+     "en": "The Master said: \"I can talk with Hui all day and he never disagrees, as if he were stupid. But when he has withdrawn and I look into what he does in private, it is enough to bring out what I said. Hui is not stupid.\"",
+     "cmp": [
+      {
+       "w": "退而省其私",
+       "note": "是谁「省」，有两种读法：孔子去观察颜回私下的言行；或颜回回去后自己反省。白话和英文取第一种。",
+       "en": "Who does the looking is read two ways: Confucius observes what Hui does in private, or Hui goes home and examines himself. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "a387e50a",
+     "en": "The Master said: \"See what he does, look at the path he takes, examine what he is at ease with. How can a person hide! How can a person hide!\"",
+     "cmp": [
+      {
+       "w": "视其所以，观其所由",
+       "note": "「所以」有「所做的事」「所用的方法」「所结交的人」几种读法，「所由」有「动机」「所走的路」两种读法。白话取「做的事」，把动机和做法都写出来；英文写 what he does、the path he takes。",
+       "en": "所以 (suǒ yǐ) is read as what he does, the means he uses, or the company he keeps; 所由 (suǒ yóu) as his motive or the path he follows. The Chinese gives both motive and manner for the second; the English says \"the path he takes.\""
+      }
+     ]
+    },
+    {
+     "h": "8adad555",
+     "en": "The Master said: \"One who keeps the old warm and comes to know the new can be a teacher.\"",
+     "cmp": [
+      {
+       "w": "温故而知新",
+       "note": "「温」本义是温热，用来比喻温习；英文保留这个比喻。也有人读成并列的两件事：既温习旧的，又学习新的。",
+       "en": "温 (wēn) literally means to warm up, here to go over what one has learned; the English keeps the image. Some read the phrase as two separate things: reviewing the old and also learning the new."
+      }
+     ]
+    },
+    {
+     "h": "a4d366ee",
+     "en": "The Master said: \"A noble person is not a vessel.\"",
+     "cmp": [
+      {
+       "w": "器",
+       "note": "器具各有一种固定用途，碗装饭，船载人。通行的解释是君子不该只会一样本事。英文贴字面，没有解释。",
+       "en": "A vessel, 器 (qì), has one fixed use: a bowl holds rice, a boat carries people. The usual explanation is that a noble person should not be limited to one skill. The English leaves this unexplained."
+      }
+     ]
+    },
+    {
+     "h": "1ab5dbe9",
+     "en": "Zigong asked about the noble person. The Master said: \"He first carries out his words, and only afterward says them.\""
+    },
+    {
+     "h": "47d12d1b",
+     "en": "The Master said: \"The noble person is open to all and does not form cliques; the petty person forms cliques and is not open to all.\""
+    },
+    {
+     "h": "95586915",
+     "en": "The Master said: \"To learn without thinking is to be lost; to think without learning is to be in danger.\"",
+     "cmp": [
+      {
+       "w": "殆",
+       "note": "「殆」有「危险」和「疑惑不定」两种读法。白话和英文取「危险」。",
+       "en": "殆 (dài) is read as \"in danger\" or as \"uncertain, full of doubt.\" Both versions take \"danger.\""
+      }
+     ]
+    },
+    {
+     "h": "acb38326",
+     "en": "The Master said: \"To apply oneself to strands that depart from the main one, this is harmful indeed.\"",
+     "cmp": [
+      {
+       "w": "攻乎异端，斯害也已",
+       "note": "读法很多。「攻」可以是「钻研」，也可以是「攻击」；「已」可以是语气词，也可以是「停止」。所以又有人读成「批判那些不正确的学说，祸害就可以消除了」，意思几乎相反。白话和英文取第一种。",
+       "en": "Much disputed. 攻 (gōng) may be \"to work at\" or \"to attack\"; 已 (yǐ) may be a particle or \"to stop.\" So some read nearly the opposite: \"attack wrong doctrines, and the harm will stop.\" Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "9925d5e5",
+     "en": "The Master said: \"You, shall I teach you what knowing is? To take what you know as known, and what you do not know as not known: that is knowing.\"",
+     "cmp": [
+      {
+       "w": "是知也",
+       "note": "「知」也可以读成「智」，那就是「这才是聪明」。白话和英文都读成「知道」。英文开头的 You 是子路的名字「由」的读音，不是「你」。",
+       "en": "知 (zhī) can also be read as 智 (zhì), \"wisdom\": \"that is wisdom.\" Both versions take \"knowing.\" The \"You\" that opens the English is a name, 由 (Yóu), the student also called Zilu, not the pronoun."
+      }
+     ]
+    },
+    {
+     "h": "289f9b98",
+     "en": "Zizhang was studying to seek an official’s salary. The Master said: \"Hear much, set aside what is doubtful, and speak cautiously about the rest, and you will seldom be at fault. See much, set aside what is unsafe, and act cautiously on the rest, and you will seldom have regrets. When your words are seldom at fault and your actions seldom regretted, a salary lies in that.\""
+    },
+    {
+     "h": "62f7fa30",
+     "en": "Duke Ai asked: \"What must be done so that the people will submit?\" Confucius replied: \"Raise up the straight and set them over the crooked, and the people will submit. Raise up the crooked and set them over the straight, and the people will not submit.\"",
+     "cmp": [
+      {
+       "w": "错",
+       "note": "「错」通「措」，是「放置」的意思。通行的读法是「放在……上面」，白话写成「管」；也有人读成「放到一边」，即用正直的人，把不正直的人搁置不用。",
+       "en": "错 (cuò) stands for 措, \"to place.\" The common reading is \"place over\"; some read \"set aside,\" that is, employ the straight and drop the crooked."
+      }
+     ]
+    },
+    {
+     "h": "ab0d54f4",
+     "en": "Ji Kangzi asked: \"How can the people be brought to be respectful and loyal and to encourage one another?\" The Master said: \"Face them with dignity, and they will be respectful. Be filial and kind, and they will be loyal. Raise up the good and teach those who are not able, and they will encourage one another.\"",
+     "cmp": [
+      {
+       "w": "以劝",
+       "note": "「以」在这里等于「和」；「劝」是「勉励、努力」，不是今天说的「劝说」。",
+       "en": "以 (yǐ) here simply means \"and\"; 劝 (quàn) means \"to encourage, to strive,\" not \"to persuade\" as in modern Chinese."
+      }
+     ]
+    },
+    {
+     "h": "8f856d93",
+     "en": "Someone said to Confucius: \"Why do you not take part in government, sir?\" The Master said: \"The Documents say: 'Filial, only be filial, and be a friend to your brothers.' To extend this to government is also to take part in government. Why must one take office to take part in government?\"",
+     "cmp": [
+      {
+       "w": "施于有政",
+       "note": "《尚书》的引文到哪里为止不确定：有人认为「施于有政」也是引文。原来的篇章早已失传，今本《尚书·君陈》里相近的句子一般认为是后人补作的。本站照录文，引到「友于兄弟」为止。",
+       "en": "It is uncertain where the quotation from the Documents ends; some include 施于有政 (shī yú yǒu zhèng), \"extend this to government.\" The original chapter is long lost, and the similar sentence in today’s Documents is generally thought to be a later forgery. This site follows the transcription and ends the quotation at \"brothers.\""
+      }
+     ]
+    },
+    {
+     "h": "86ff5f33",
+     "en": "The Master said: \"If a person is not trustworthy, I do not know how he can get by. A large cart without its yoke-pin, a small carriage without its collar-pin: how can they be made to go?\""
+    },
+    {
+     "h": "50697ee1",
+     "en": "Zizhang asked: \"Can ten generations ahead be known?\" The Master said: \"Yin followed the ritual of Xia, and what it took away and added can be known. Zhou followed the ritual of Yin, and what it took away and added can be known. Whoever may succeed Zhou, even a hundred generations ahead can be known.\"",
+     "cmp": [
+      {
+       "w": "世",
+       "note": "「世」可以是一代人（约三十年），也可以是一个朝代。白话写「代」，英文写 generations。",
+       "en": "世 (shì) may be a generation of about thirty years or a whole dynasty. The Chinese 代 (dài) keeps both senses open; the English says \"generations.\""
+      }
+     ]
+    },
+    {
+     "h": "508658b3",
+     "en": "The Master said: \"To sacrifice to spirits that are not one’s own is flattery. To see what is right and not do it is to lack courage.\"",
+     "cmp": [
+      {
+       "w": "鬼",
+       "note": "古时候「鬼」多指死去的祖先，不是今天说的吓人的鬼。",
+       "en": "鬼 (guǐ) in ancient times mostly meant dead ancestors, not the frightening ghosts of modern usage."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

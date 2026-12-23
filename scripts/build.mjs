@@ -251,6 +251,7 @@ const EN_SEARCH_NAME = {
   daxue: 'The Great Learning',
   zhongyong: 'The Doctrine of the Mean (Zhongyong)',
   xiaojing: 'The Classic of Filial Piety',
+  lunyu: 'The Analects of Confucius (Lunyu)',
   zhuangzi: 'Zhuangzi: The Inner Chapters',
   quran: 'Quran',
   genesis: 'Genesis (Book of Genesis)',
