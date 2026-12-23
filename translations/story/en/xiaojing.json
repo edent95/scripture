@@ -201,6 +201,58 @@
      ]
     }
    ]
+  },
+  {
+   "no": 5,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "It starts with how he serves his father",
+     "paras": [
+      "(Confucius goes on to the fourth kind of person.) These are the officers (the lowest rank of the nobility, who hold minor posts. Below them come the common people).",
+      "An officer “takes the way he serves his father to serve his mother, and the love is the same.” (To serve them is to be at their side and look after them.)",
+      "(When he leaves home to take up his post, there is a ruler above him.) “He takes the way he serves his father to serve his ruler, and the reverence is the same.” (Reverence means deep respect.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Where the love goes, and where the reverence goes",
+     "paras": [
+      "“So the mother receives his love and the ruler receives his reverence.”",
+      "And “the one who receives both is the father.”"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Taking the heart of home to work",
+     "paras": [
+      "“Therefore to serve the ruler with filial piety is loyalty.” (Filial piety means loving and respecting your parents.)",
+      "(At home he respects his older brothers. At work he treats people of higher rank or greater age the same way.) “To serve one’s seniors with reverence is obedience.”"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "Keeping up the offerings to his ancestors",
+     "paras": [
+      "Suppose “he does not fail in loyalty and obedience in serving those above him.”",
+      "Then “he can preserve his salary and position.” (The salary was his pay for holding office. In those days it was mostly grain.)",
+      "He can also “keep up his sacrifices.” (These are the offerings of food his family sets out to honor its ancestors.) “Such, in outline, is the filial piety of the officers.”"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "title": "Up early, to bed late",
+     "paras": [
+      "(To close, Confucius quotes a line of an old song, from the Book of Songs.) “Rise early and go to sleep late.” (In other words, work hard at what you do.)",
+      "“Do not disgrace those who gave you birth.” (That means your parents: do nothing that would bring shame on them.)"
+     ]
+    }
+   ]
   }
  ]
 }
