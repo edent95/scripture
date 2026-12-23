@@ -915,6 +915,56 @@
           ]
         }
       ]
+    },
+    {
+      "no": 25,
+      "scenes": [
+        {
+          "from": 1,
+          "to": 1,
+          "title": "Before heaven and earth",
+          "paras": [
+            "(Laozi wants to explain where everything comes from. He starts from a time when there was no sky yet, and no earth.) “There is a thing formed in chaos”. (Chaos here does not mean a mess. It means all in one, with no telling this part from that part. In the picture it is black all around. There is no sky and no earth, only this one cloud of golden light.)",
+            "It was “born before heaven and earth.” (At first there is no sky and no earth yet, only dashed lines where they will be. Later the stars come out, and the earth is there too, with hills and trees standing on it. The golden light was there long before them.)",
+            "It is “silent, empty”: it makes no sound and has no shape. (The picture compares it with a bird and a jar. The bird sings, and the curved lines are its voice. The jar has a shape, and you can see where its edges are. The golden light above sends out no curved lines at all. The dashed lines try to draw a ring around it, but large or small, none of them fits. It has no edge to be found.)",
+            "“It stands alone and does not change”. (The dashed line shows a high mountain as it used to be. Wind and rain beat on it for a very long time, until it was worn down to a low mound. The golden light leans on nothing, and it is still just as it was.)",
+            "It “moves everywhere and does not tire”. (It goes all the way around, and then around again. In the picture the golden light circles heaven and earth, across the sky, down under the ground and up into the sky once more, and it never stops.)",
+            "“It can be the mother of the world.” (The world here means everything there is. In the picture the rings of golden line are the mother. The mountain, the tree, the flowers, the bird, the fish and the people all come out of the light in the middle, as children come from their mother.)"
+          ]
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "title": "No name for it, so he calls it the Way",
+          "paras": [
+            "(After all this, what is it called?) “I do not know its name”. (The one speaking is Laozi, the small golden point on the ground in the picture. The tree has a name tag, and so does the jar. He holds up a wooden tag for the golden light too, but it is blank. He does not know what to carve on it.)",
+            "“I style it the Way”. (That is, he gives it something to be called by. The Way is the root of everything there is, and the Chinese word first meant a road. In the picture the golden light becomes a great road, running from the edge of the sky right up to us, and people are walking on it.)",
+            "“Forced to name it, I call it great.” (Forced means that he has no better word, so this one will have to do. How great is it? The picture keeps drawing back. The house grows small, then the mountains, until the whole earth is one little patch, and still there is no end to the golden light.)",
+            "“Great means passing on; passing on means going far”. (Passing on here means always flowing forward and never staying in one place. In the picture the golden light is like a river. It flows out from close by, winds this way and that, and slips behind the mountain, farther and farther away.)",
+            "“Going far means returning.” (At the farthest point it does not disappear. It rises from behind the mountain, travels across the sky, and comes back to the place where it set out.)"
+          ]
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "title": "Four great things",
+          "paras": [
+            "(Laozi now counts the things that are great.) “Thus the Way is great, heaven is great, earth is great, and the king too is great.” (Look at the picture from the outside in. The golden light with no edges is the Way. The big circle full of stars is heaven. Inside heaven lies the earth, and the purple light on the earth is the king.)",
+            "“Within the realm there are four greats, and the king is one of them.” (The realm here means the whole universe, and the king is the one who governs the world. Come a little closer: he is the purple light under the canopy, and his people are walking up to the terrace. He too is on the earth, under heaven, and inside the Way. In some old copies this line does not say that the king is great. It says that humans are great.)"
+          ]
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "title": "Each one learns from the next",
+          "paras": [
+            "(The last line tells us who learns from whom.) “Humans follow earth”. (To follow here is to learn by doing the same. The picture compares it to farming: wherever the land curves, the ridges between the fields curve with it. People go along with the shape of the land and plant their seedlings row by row.)",
+            "“Earth follows heaven”. (The picture puts two seasons side by side. On the left the sky turns warm, and the earth turns green, the tree puts out leaves and the flowers open. On the right the sky turns cold and snow falls, and the earth turns white. On each side the sky changes first, and the earth changes after it.)",
+            "“Heaven follows the Way”. (In the picture the curved lines are the paths the stars have traveled. All the stars in the sky are circling the golden light in the middle. The Way is always moving, so heaven keeps on turning too.)",
+            "“The Way follows what is so of itself.” (This means simply being what it already is, with no one to teach it. In the picture a golden line climbs from a person to the earth, from the earth to heaven, and from heaven to the Way. Above that there is nothing more. The Way has no one else to learn from. It is just there, shining by itself.)"
+          ]
+        }
+      ]
     }
   ]
 }
