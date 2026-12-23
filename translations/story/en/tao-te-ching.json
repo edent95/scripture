@@ -845,6 +845,45 @@
      ]
     }
    ]
-  }
- ]
+  },
+    {
+      "no": 23,
+      "scenes": [
+        {
+          "from": 1,
+          "to": 1,
+          "title": "No gale lasts all morning",
+          "paras": [
+            "(This chapter begins with talking.) “Speaking little is natural.” (Natural means being the way you already are, with no one pushing. In the picture the moon rises by itself and the flowers open by themselves, and nobody says a word. The golden light under the tree is a person who lives by the Way. He says just one thing, and that is the golden bead that drops into the pond. The ripples spread, and the pond is still again.)",
+            "“Thus a whirlwind does not last the whole morning”, (The dashed line is the path the sun has to climb in one morning. When it reaches the top, it is noon. The sun is only partway up when the wind stops. The bent trees stand straight again, and all that is left is a ground covered with leaves.)",
+            "“a downpour does not last the whole day.” (This time the dashed line is the path of the sun through a whole day. However hard it rains, the clouds break up before the sun goes down, and only a few puddles are left.)",
+            "“Who makes these? Heaven and earth.” (The picture steps back for a wide view, with the sky above and the land below. Rain pours down from the sky and wind whirls up from the land. The houses and trees are caught in between, so small that you can hardly see them.)",
+            "“If even heaven and earth cannot make them last, how much less can humans?” (The storm has passed and the stars are out. Someone on the ground is shouting, and the orange rings are the voice. The dashed rings show where it used to reach. At first it carried a long way, then less and less, until only a little is left close by.)"
+          ]
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "title": "You become one with what you follow",
+          "paras": [
+            "So it is with people who follow the Way in what they do: “one of the Way is one with the Way”. (The Way is the root of everything there is. To be one with it is to be joined so closely that you cannot be pulled apart. In the picture the golden light with no edges, far off, is the Way. Someone walks down the road toward it, growing brighter with every step, and in the end the two are the same light.)",
+            "“One of virtue is one with virtue”. (Virtue here is what the Way looks like once it is inside each thing. It makes a tree grow as a tree and a flower open as a flower. In the picture it is the golden light within them. As this person walks along, one thing after another lights up, and then a light comes on inside the person too.)",
+            "“One of loss is one with loss.” (This is someone who has lost both the Way and virtue. In the picture, golden sparks drop away as this person walks, and they never turn back to pick them up. In the end only an empty ring is left, just like the things all around, which are now no more than dashed lines.)"
+          ]
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "title": "Go toward it, and it comes to meet you",
+          "paras": [
+            "(So far, people have been moving toward these things. Now Laozi turns it around: these things come for people too.) “One with the Way, the Way is glad to have him”. (The golden light does not wait in the distance. It flows down the road until it reaches him, and takes him in.)",
+            "“One with virtue, virtue is glad to have him”. (The tree, the flowers, the jar and the house each send out a thread from the golden light inside them, and every thread joins to him.)",
+            "“One with loss, loss is glad to have him.” (Lose enough, and emptiness comes looking for you. In the picture, the house, the tree and the jars that are now only dashed lines, and a crowd of empty rings, all close in until he is shut in at the very center.)",
+            "(The last line is about those in charge.) “Where trust is insufficient,” (that is, when a ruler cannot be relied on. In the picture the purple light is the ruler, and the beads are his words. They are bright gold on the outside. People catch them and open them up, and there is nothing inside.)",
+            "“there is distrust.” (Some of the people stop believing him. He goes on talking, and the empty beads pile up on the ground, but no one catches them any more. They have all turned and walked away. The chapter began with saying little, and it ends with this: what you do say has to be true.)"
+          ]
+        }
+      ]
+    }
+  ]
 }
