@@ -42,6 +42,7 @@ export const COVERS = {
   daxue: { zh: '先修好自己，再推到家、国、天下', en: 'Set yourself right first, then home, state and world' },
   zhongyong: { zh: '不多不少，刚刚好', en: 'Not too much, not too little: just right' },
   xiaojing: { zh: '爱惜自己，敬爱父母，再推到天下', en: 'Care for yourself, honour your parents, then the world' },
+  lunyu: { zh: '像北极星，自己站稳，众星自然围过来', en: 'Be like the North Star: hold your place, and the others turn to you' },
   // christianity
   genesis: { zh: '世界和人，是怎么开始的', en: 'How the world and its people began' },
   exodus: { zh: '海分开一条路，他们走出了埃及', en: 'The sea opens, and they walk out of Egypt' },

@@ -1611,6 +1611,33 @@ function xiaojing(P, A) {
   return { frame: { seeds: false, spiral: false }, body: earthLines + steps + pillars + beam + roof + table + bowl + steam };
 }
 
+/** 论语:「为政以德,譬如北辰,居其所,而众星共之」—— 焦点是不动的北极星,四圈星轨绕着它慢慢转;
+ *  地上摊开一卷竹简(学生们记下来的话)。不画人 */
+function lunyu(P, A) {
+  const land = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 22)} ${f(GY + 12 + i * 11)}H${f(150 - i * 22)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  const pt = (r, a) => `${f(r * Math.cos(a))} ${f(FY + r * Math.sin(a))}`;
+  const orbits = [RADII[1], RADII[2], 48, RADII[3], 78]
+    .map((r, i) => {
+      const n = 3 + i;
+      const arcs = range(n)
+        .map((k) => {
+          const a = (k / n) * 2 * Math.PI + i * GOLDEN_ANGLE * (Math.PI / 180), b = a + 0.62;
+          return `<path d="M${pt(r, a)}A${f(r)} ${f(r)} 0 0 1 ${pt(r, b)}" stroke="${P.ink}" stroke-width="0.6"/><circle cx="${pt(r, b).split(' ')[0]}" cy="${pt(r, b).split(' ')[1]}" r="1.7" fill="${P.foil}" stroke="none"/>`;
+        })
+        .join('');
+      return `<g>${arcs}${A ? `<animateTransform attributeName="transform" type="rotate" from="0 0 ${f(FY)}" to="360 0 ${f(FY)}" dur="${60 + i * 12}s" repeatCount="indefinite"/>` : ''}</g>`;
+    })
+    .join('');
+  const star = `<path d="M0 ${f(FY - 15)}L2.6 ${f(FY - 2.6)}L15 ${f(FY)}L2.6 ${f(FY + 2.6)}L0 ${f(FY + 15)}L-2.6 ${f(FY + 2.6)}L-15 ${f(FY)}L-2.6 ${f(FY - 2.6)}Z" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><circle cx="0" cy="${f(FY)}" r="2.2" fill="${P.foil}" stroke="none"/>`;
+  const slips = range(14)
+    .map((i) => `<path d="M${f(-63 + i * 9)} ${f(GY + 18)}h7.4v46h-7.4z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.55"/><path d="M${f(-59.3 + i * 9)} ${f(GY + 30)}v${f(12 + ((i * 7) % 13))}" stroke="${P.faint}" stroke-width="0.6" stroke-dasharray="2.4 1.8"/>`)
+    .join('');
+  const cords = [25, 57].map((d) => `<path d="M-66 ${f(GY + d)}H66" stroke="${P.foil}" stroke-width="0.7"/>`).join('');
+  return { frame: { seeds: false, spiral: false }, body: land + orbits + star + slips + cords };
+}
+
 /** 宝经:三颗切面宝石排成三角(佛、法、僧),轮流亮起;地上一根深埋的城门石柱(因陀罗柱),
  *  四面的风一道道吹过,石柱不动 —— 「看透圣谛的人像城门石柱,四面的风吹不动」。不画人 */
 function ratana(P, A) {
@@ -2495,6 +2522,7 @@ const SUBJECTS = {
   daxue,
   zhongyong,
   xiaojing,
+  lunyu,
   zhuangzi,
   quran,
   genesis,
