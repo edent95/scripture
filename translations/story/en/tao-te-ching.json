@@ -620,6 +620,43 @@
      ]
     }
    ]
+  },
+  {
+   "no": 17,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Four kinds of ruler",
+     "paras": [
+      "(This chapter is about rulers. Laozi ranks them in four grades, from best to worst. Here is the first.) With the highest, “those below know only that he exists”. (In the picture the golden light is the best ruler, who lives in a house on a hill far away. The pale blue lights are the people. They know that someone is up there, but they have no need to keep watching him. Each of them is busy in their own field.)",
+      "With the next, “they love and praise him”. (From here down, the ruler is a purple light. He stands on a high platform in the middle of everyone. They have all put down their work and crowded round to look at him and cheer.)",
+      "With the next, “they fear him”. (It is the same platform. The red spikes show how frightening he is. Everyone is hiding behind the houses, and the lamps in the windows have gone out.)",
+      "With the next, “they despise him”. (He is still up there shouting, but no one listens. They turn away and go wherever they were going, without looking back.)",
+      "(Put the four side by side and they are like a staircase, each step lower than the last. On the highest step the ruler is the hardest to notice, and the people are busy with their own lives.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Words that do not hold",
+     "paras": [
+      "(Laozi goes on to explain something.) “Where trust is insufficient,” (that is, when a ruler cannot be relied on. The picture makes a comparison: he says every family will get a full jar of rice. The dashed line is what he said. The little bit at the bottom is what he really gave.)",
+      "“there is distrust.” (Some of the people stop believing him. In the picture, belief is a set of threads that join him to everyone else. When his words do not hold, the threads snap, one after another, until only a few are left.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "We are like this of ourselves",
+     "paras": [
+      "(So what does the best ruler do?) He is “unhurried”. (He does not rush to manage this and that. It is like sitting under a tree and watching the river flow along by itself.)",
+      "He “values his words”, and does not speak lightly. (In the picture his words are golden beads, kept safe in a jar. Only when he has thought it through does he take one out. It is like a drop falling into a pond: the ripples spread, ring after ring, and reach everyone on the bank.)",
+      "(He says little, and people still get things done. The picture uses a water channel as a comparison: the people dig it themselves, one stretch after another, and lead the river to their fields.) Then “the work is done and things are accomplished”. (Wherever the water goes, the crops grow.)",
+      "The people all say, “We are like this of ourselves.” (No one feels that they were made to do it. In the picture the jars are full of grain, and each person shines with a little golden light of their own. Far away, the lamp is still lit in the house on the hill. He does not come out to say that it was his doing.)"
+     ]
+    }
+   ]
   }
  ]
 }
