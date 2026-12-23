@@ -155,6 +155,52 @@
      ]
     }
    ]
+  },
+  {
+   "no": 4,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Three things he will not be careless about",
+     "paras": [
+      "(Confucius goes on to the third kind of person.) These are the ministers and great officers (they work under the king or under a feudal lord).",
+      "First, what he wears. (In those days there were rules about which clothes went with which rank.) He “does not dare to wear clothes that are not the proper clothes of the former kings,” the ones that suit his own place. (The former kings are the wise kings of old.)",
+      "Next, what he says. He does not dare “to speak words that are not the proper words of the former kings” (words that keep to the rules of right behavior they left behind).",
+      "And then, what he does. He does not dare “to do deeds that are not the virtuous deeds of the former kings.”"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Every word can be said, every deed can be done",
+     "paras": [
+      "“Therefore he says nothing against the rules,”",
+      "and he “does nothing against the Way” (the right path).",
+      "(All he says and does already keeps to the rules.) So “his mouth has no words to pick over, and his person has no actions to pick over.” Any of his words can be spoken, and any of his deeds can be done."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Keeping the temple of his ancestors",
+     "paras": [
+      "“His words may fill the world without a fault of speech.” However far they travel, no one can find a wrong one among them.",
+      "“His actions may fill the world without resentment or hatred.” However far they are known, no one holds them against him.",
+      "“When these three are complete, he can keep his ancestral temple.” (The three are his clothes, his words and his actions. The temple is where his family honors its ancestors and makes offerings to them.)",
+      "(As long as he keeps his office, the offerings will not come to an end.) “Such, in outline, is the filial piety of the ministers and great officers.”"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "From dawn to night",
+     "paras": [
+      "(To close, Confucius quotes a line of an old song, from the Book of Songs.) “Never slack from dawn to night,”",
+      "(and who is all this work for?) It is done “in the service of the One Man.” (The One Man is the king.)"
+     ]
+    }
+   ]
   }
  ]
 }
