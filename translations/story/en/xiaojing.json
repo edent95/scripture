@@ -253,6 +253,35 @@
      ]
     }
    ]
+  },
+  {
+   "no": 6,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Working the land to feed their parents",
+     "paras": [
+      "(Confucius goes on to the fifth kind of person, and the last.) These are the common people (they hold no office, and most of them live by farming).",
+      "“They use the way of heaven.” (That is, they follow the seasons. They sow in spring, tend what grows in summer, reap in autumn, and store the grain in winter.)",
+      "They “distinguish the benefits of the land.” (High ground is dry and low ground is wet, so they work out which crop suits which soil.)",
+      "They “are careful in their conduct.” (They think before they act, and keep out of trouble.)",
+      "They are “sparing in their spending.” (They use what they need and put the rest away.)",
+      "And they do all this “so as to support their fathers and mothers.” (To support them is to see that they have food and clothes, and to look after them.)",
+      "“This is the filial piety of the common people.” (Filial piety means loving and respecting your parents. It takes no high office and no great wealth.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "From the king to the farmer, everyone can do it",
+     "paras": [
+      "(That was the last of the five. Now Confucius sums up.) “Therefore, from the Son of Heaven down to the common people,” filial piety is one and the same. (The Son of Heaven is the king who rules the whole world.)",
+      "It “has no end and no beginning.” (Whether you stand high or low, you can do it at any time. There is no day when it starts, and no day when it is finished.)",
+      "Is there anyone who cannot do it? That “has never been the case.” (So there is no need to worry about falling short.)"
+     ]
+    }
+   ]
   }
  ]
 }
