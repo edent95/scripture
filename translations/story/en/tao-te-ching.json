@@ -205,6 +205,61 @@
    ]
   },
   {
+   "no": 6,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "The valley and the mother",
+     "paras": [
+      "(Picture a valley: high mountains on both sides, and empty space between them.)",
+      "The spirit of the valley does not die. (The valley is empty, and you can see nothing in it. Plants there grow and wither, but its spirit is always there.)",
+      "It is called the mysterious female. (Mysterious here means dark and deep. The female is the one who gives birth. Put together, the words mean a deep, dark mother.)",
+      "(When a mother gives birth, the child comes out through a gate. So Laozi goes on to speak of the gate of the mysterious female.)",
+      "That gate is called the root of heaven and earth. (Heaven and earth both come out through it, the way a plant grows up from its root.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Never used up",
+     "paras": [
+      "It goes on unbroken. (The word in the original brings silk floss to mind. Pull a thread from the floss and it comes out fine and long, and it does not break.)",
+      "It seems to endure. (You cannot see it clearly enough to say that it is there. Yet it never goes away, so you cannot say that it is not.)",
+      "Use it and it is never exhausted. (Everything in heaven and earth comes from it. However much is taken, there is no less of it.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Why heaven and earth last",
+     "paras": [
+      "(Look up at the sky, then down at the ground. Plants grow and wither. Houses go up and fall down. Sky and ground are still there.) Heaven endures, earth lasts.",
+      "Heaven and earth can endure and last because they do not live for themselves. (Light comes down from the sky, and things grow up out of the soil. All of it goes to the living things in between. None of it is kept back.)",
+      "Therefore they can live long. (Down on the ground, one generation takes the place of another. The sky is still turning, and the earth is still there.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Last, and so first",
+     "paras": [
+      "(From heaven and earth Laozi turns to people. The sage here means a person who lives by the Way.) Therefore the sage puts himself last. (Think of a group walking down a road. He lets the others go ahead and walks at the very back.)",
+      "Yet he finds himself first. (He did not push his way there. Chapter 66 of this book says that people everywhere are glad to push such a person forward.)",
+      "He puts himself outside. (That is, he does not dwell on his own gain or his own safety. The wall in the picture is only a comparison: everyone else is inside it, and he has put himself outside.)",
+      "Yet he finds himself preserved. (He keeps the others in his heart, and they look after him too.)",
+      "Is it not because he has no self-interest? (With self-interest, everything bends back toward oneself. Without it, the heart goes out to others.)",
+      "Therefore he can fulfill his self. (He asked for nothing for himself, and in the end he is the one made whole.)"
+     ]
+    }
+   ]
+  },
+  {
    "no": 8,
    "scenes": [
     {
@@ -238,6 +293,85 @@
      "title": "Back to not contending",
      "paras": [
       "(At the end he comes back to water, and to what he said at the start: it “does not contend.”) Precisely because it does not contend, no blame falls on it."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Too full, too sharp",
+     "paras": [
+      "(This chapter is about knowing when to stop. Start with a bowl held in the hands. The water is already at the brim, and still more is being poured in.) You hold it and go on filling it to the brim. (One small move and it spills.)",
+      "That is not as good as stopping. (Stop before it is full and leave a little space. Then you can carry it without spilling.)",
+      "(Now a knife. Someone hammers it and grinds it, always wanting it a little sharper.) You hammer it to a sharp point.",
+      "An edge like that cannot be kept for long. (The thinner the edge is ground, the more easily it chips.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Treasure no one can keep, trouble you bring on yourself",
+     "paras": [
+      "(From the bowl and the knife he turns to wealth. Here is a hall, with gold and jade piling higher and higher.) Gold and jade fill the hall.",
+      "Yet no one can guard them. (In the picture the treasure turns to sand and runs out of the hall. That is only a comparison: however closely you watch it, it slips away in the end.)",
+      "(Next, the owner of such things.) Someone is rich and honored, and grows proud. (He thinks he stands above other people, and there are thorns in all he says and does.)",
+      "He leaves himself a disaster. (No one else handed it to him. He brought it on himself, like thorns that turn around and prick the one who grew them.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "When it is done, step back",
+     "paras": [
+      "(So what should one do? The picture uses a bridge as a comparison: a person has just finished building one.) The work is done.",
+      "Then withdraw. (The bridge is left for everyone to walk on. He does not stand at the end of it, waiting to be thanked.)",
+      "This is the Way of heaven (how heaven itself works). (Look at the sun: it climbs to its highest point, and then it goes down in the west.)",
+      "(The moon does the same: once it is full, it slowly wanes. Heshang Gong, who wrote an early commentary on this book, also used the sun and the moon to explain this line.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "First, three questions for yourself",
+     "paras": [
+      "(This chapter asks six questions in a row, and every one of them means: can you do it? The first is about the soul and the body. The picture shows them as two strands, gold for the soul and pale blue for the body.) Bring soul and body together, and embrace the One (the Way, the root of all things).",
+      "Can you keep them from parting? (The body sits here while the mind has already run far away, and the two strands come apart. Can you gather them back into one?)",
+      "(The second is about the breath, and the energy that goes with it. Most days it drifts here and there, hurried and tangled.) Gather the breath until it is soft.",
+      "Can you be like an infant? (A baby is soft all over. When it sleeps, each breath goes in and out, light and even.)",
+      "(The third is about the heart, which he calls a dark mirror.) Wipe that mirror clean. Can you make it spotless? (Mirrors in those days were made of bronze. Left alone they grew dull, and they had to be wiped often to give a clear image.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Then, how you treat people and things",
+     "paras": [
+      "(The fourth is for those in charge.) You love the state and govern the people. Can you do it without scheming? (Scheming is like secretly holding a string tied to every person. In the picture the strings come loose one by one and fall to the ground.)",
+      "(The fifth is about the senses: eyes, ears, nose and mouth. He calls them the gates of heaven, because everything outside comes in through them.) The gates open and close.",
+      "Can you keep soft and still, as the female does? (The picture shows a mother bird sitting on her nest. Whether the gate opens or closes, she stays quiet.)",
+      "(The sixth asks: and once you see everything clearly, what then?) Your understanding is clear and reaches in all four directions.",
+      "Can you be without action? (This means not forcing things and not meddling. The picture uses a seedling as a comparison: it grows slowly, and you reach out to pull it taller, then draw your hand back. The seedling grows up by itself.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Giving life without owning",
+     "paras": [
+      "(The six questions are done. The chapter ends with how the Way treats all things, and how anyone who follows it should act.) It gives birth to them and rears them.",
+      "It gives birth without possessing. (It does not draw a circle around them and call them its own.)",
+      "It acts without relying on what it has done. (The picture uses a water channel as a comparison: once it is dug, the water runs to the fields, and the one who dug it walks away. He does not stand there waiting for praise.)",
+      "It lets them grow without ruling them. (It does not use stakes and ropes to tie every tree into the same shape.)",
+      "This is called profound virtue. (It feeds all things from somewhere very deep and does not show itself, so they may never know.)"
      ]
     }
    ]
@@ -284,6 +418,729 @@
      ]
     }
    ]
+  },
+  {
+   "no": 12,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Five things that muddle a person",
+     "paras": [
+      "(Start with the eyes. In those days people spoke of five colors: blue-green, red, yellow, white and black. Look at them one at a time, and each is perfectly clear.)",
+      "The five colors blind the eye. (There are too many, all crowded together, and the tree behind them can no longer be seen.)",
+      "(Next, the ears. The music of those days had five tones. The picture shows a row of bronze bells. Struck one by one, each note is easy to hear.)",
+      "The five tones deafen the ear. (All the bells clang at once. The sounds knot together, and no one can tell one from another.)",
+      "(Then the tongue. The five flavors are sour, bitter, sweet, hot and salty.) The five flavors spoil the palate. (Each one smothers the last, until they all blur into one gray haze and nothing has a taste.)",
+      "(Now hunting, a favorite pastime of the nobles of that age.) Galloping and hunting",
+      "drive the heart mad. (The picture draws the heart as a circle. The horses and the deer have run inside it, and they go round and round and cannot stop.)",
+      "(Last, treasure.) Goods hard to get make conduct go astray. (The picture uses walking as a comparison: someone is going along the road quite properly, sees a piece of jade, and their steps swerve off into the field.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "For the belly, not for the eye",
+     "paras": [
+      "(So what should one do? The sage here means a person who acts in keeping with the Way.) Therefore the sage is for the belly. (The belly does not ask for much. One bowl of rice, and it is full.)",
+      "He is not for the eye. (The eye sees one thing and wants the next, and it never has enough. Colors, bells, fine dishes, horses and jade all crowd around him, and he does not go after them.)",
+      "So he discards that. (That means all the things outside that set people running. He lets them go, and they grow distant and dim.)",
+      "And he takes this. (This means what he really needs. It is quiet outside now. There is rice in the bowl, and the tree can be seen clearly again.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Two sayings to start with",
+     "paras": [
+      "(This chapter explains two sayings. Here is the first. Favor means being noticed and raised up by someone above you. Disgrace means losing face. One person is up high, the other is down low.) Favor and disgrace alike are startling. (In the picture, the jagged ring that trembles is the startled heart. Both people have exactly the same one.)",
+      "(Here is the second.) Prize great trouble as you prize your own body. (The picture uses a balance as a comparison: on one side the body, drawn as a round shell, and on the other trouble, drawn as a ball of red thorns. The two weigh the same.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Why favor is startling too",
+     "paras": [
+      "(He explains the first saying. It is easy to see why disgrace shakes a person. But why would favor?) Favor is a lowly thing. (The picture uses a hanging board as a comparison: one person sits on it, and the rope is in the hands of someone on the high terrace. Going up or coming down is not the sitter’s choice.)",
+      "Gaining it is startling. (Lifted so high all at once, the heart hangs in the air.)",
+      "Losing it is startling. (The hand above lets go, and the person is back on the ground.)",
+      "This is what it means to say that favor and disgrace alike are startling. (It is like a road that keeps rising and falling. At the top the heart is startled, and at the bottom it is startled again.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Where trouble lands",
+     "paras": [
+      "(Now he explains the second saying. The “I” here could be any of us.) The reason I have great trouble is that I have a body. (Cold, hunger, illness, injury: each needs a body to land on. In the picture the red thorns stick all over the round shell.)",
+      "When I have no body, what trouble do I have? (The thorns find nothing to stick in, and pass straight through. He is not telling anyone to throw the body away. What comes next is about prizing it and loving it.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "Who can be given the world",
+     "paras": [
+      "(Last, he turns to the world. No one has to be taught to prize their own body.) So look for one who prizes the world as they prize their own body. (In the picture the shell opens wide, until the hills, the trees, the houses and the people are all safe inside it.)",
+      "The world may be lodged with such a person. (To lodge something is to leave what matters to you in someone’s keeping.)",
+      "(He says it once more, and this time the word is love.) Look for one who loves the world as they love their own body. (A cold wind blows outside. This person shelters what is inside, and the lamps in the houses come on one by one.)",
+      "The world may be entrusted to such a person. (Some read these two lines another way: only someone who puts their own body above the world can be given the world. Here we follow the translation on this site.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Not seen, not heard, not touched",
+     "paras": [
+      "(This chapter is about the Way, the root of everything there is. What is it like? Start with the eyes.) People look at it and do not see it, so it is called “the invisible” (it has no color). (In the picture, the gaze falls on a tree and the tree can be seen. Then it falls on the place where the Way is, and there is only an empty dashed circle. The circle means: nothing can be found here.)",
+      "(Now try the ears.) People listen to it and do not hear it, so it is called “the inaudible” (it has no sound). (The bell on the left rings, and the sound arrives in waves. The lines from the empty circle on the right are flat. There is no sound at all.)",
+      "(Now reach out a hand.) People grasp at it and do not catch it, so it is called “the subtle” (it has no body). (In the picture, the lines reaching out are like fingers. They meet a pot and hold it. They reach into the empty circle, close, and are still empty.)",
+      "(Then why not keep asking until it is clear?) “These three cannot be questioned to the end.” (It is like letting ropes down three deep wells. However much rope you let out, it never touches the bottom.)",
+      "So “they merge into one”. (Not seen, not heard, not touched: all three are about the same thing. In the picture the three wells go down and down, and turn out to open into one and the same light.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "A shape without shape",
+     "paras": [
+      "(When the moon shines on a stone, the top is bright and the underside is dark. The Way is not like that.) “Above, it is not bright; below, it is not dark.” (It is the same all over. You cannot tell one side from another.)",
+      "It goes on without end, and “it cannot be named”. (The picture makes a comparison: the Way is like a long rope with no ends, and a name is like a wooden tag. The tree has a tag with a tree carved on it, and the house has one with a house. No one knows what to carve on a tag for the rope, and when a tag is hung there, it slides off.)",
+      "Then it goes back to having no form at all. (A moment ago it was like a rope. Now it has come apart, and there is no form left.)",
+      "“This is called the shape without shape, the image without a thing; it is called the elusive and vague.” (It seems to be there, and it seems not to be. The picture compares it to a mist: it looks like a mountain, or a pot, or a tree, and before you can see it clearly it has scattered again.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Holding on to the ancient Way",
+     "paras": [
+      "“Meet it and you do not see its head.” (Walk toward where it comes from. You walk and walk, and there is still more of it ahead.)",
+      "“Follow it and you do not see its back.” (Walk the way it is going, and you never reach the end of it either. Step far back and look again: it runs out of sight on both sides.)",
+      "(It cannot be seen and it cannot be caught. So what use is it?) “Hold to the Way of old to master the things of today.” (The Chinese word for “master” first meant driving a carriage, with the reins in your hands. In the picture a cart, a pot, a tree and a house are all leaning over. One by one the golden lines reach them, and they stand steady.)",
+      "To know the beginning, far back in ancient times, (in the picture we walk back from today, step by step: the houses are gone, then the trees, then the hills, until only the first light is left,)",
+      "this “is called the thread of the Way”. (The thread is what holds all the rest together. The picture shows it as the main rope of a fishing net. Pull that one rope, and every mesh of the net opens.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Too deep to see to the bottom",
+     "paras": [
+      "(This chapter is about a kind of person who lived long ago, people who lived by the Way, the root of everything there is.) “Those of old who were good at being men of service” (people of learning and good character) were subtle and wondrous, and their understanding reached everywhere. They were “too deep to be known”. (It is like standing at the edge of the water and looking down. You look and look, and never see the bottom. In the picture the golden light is one of them, and the white lights on the banks are people trying to see how deep it goes.)",
+      "Because no one can see all the way into them, he says, “I can only force myself to describe them.” (There is no way to say it directly, so he has to compare. Seven comparisons follow, one after another.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Seven comparisons",
+     "paras": [
+      "(First, a river in winter. The water is cold and you cannot see your footing, so you feel ahead before each step.) He is “hesitant, as if crossing a river in winter”.",
+      "(Second, the neighboring states. There is one on every side, and each has to be watched.) He is “wary, as if fearing the neighbors on all sides”.",
+      "(Third, a visit to someone else’s home. You bow before you sit down, and you sit up straight.) He is “reserved, like a guest”.",
+      "(Fourth, ice. It was one hard sheet, and now it is slowly coming loose.) He is “loosening, like ice about to melt”.",
+      "(Fifth, wood.) He is “solid, like the uncarved block” (a log no one has cut into anything). (The dashed lines in the picture are a bowl and a wheel. The log could have been made into these, but it was not. It is still whole, just as it was.)",
+      "(Sixth, a valley. There are mountains on both sides and open space between, with room for the clouds to pass through.) He is “open, like a valley”.",
+      "(Seventh, muddy water. The mud and the water are mixed, and you cannot tell where one stops and the other starts.) He is “murky, like muddy water”."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Slowly clear, slowly alive",
+     "paras": [
+      "(From muddy water, Laozi goes on to ask two questions. Here is the first.) “Who can be murky and, by stillness, slowly become clear?” (Stop stirring it, and the mud sinks to the bottom by itself.)",
+      "(The second goes the other way.) “Who can be at rest and, by long movement, slowly come to life?” (Think of a seed in the ground. Nothing seems to happen, yet day by day it is growing.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "Not wanting to be full",
+     "paras": [
+      "Someone who keeps to this Way (the root of everything there is) “does not wish to be full”. (There are two jars in the picture. One is already full and the water is still pouring, so it spills over. The other stops while there is still some empty space inside.)",
+      "“Precisely because he is not full, he can be worn and not newly made.” (He is content with what is old, and does not chase after something new. The picture uses a house as a comparison. The dashed lines are a big new house, and he does not build it. When the old house breaks he patches it, and lives there in peace.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Growing empty, growing still",
+     "paras": [
+      "(This chapter is about how to understand all living things. Laozi says to begin with your own heart.) “Reach the utmost emptiness.” (The circle in the picture is a heart. The tangled orange lines are the things it cannot put down. One by one they drift away, until the circle is empty.)",
+      "“Hold stillness firmly.” (Think of a sheet of water. Leave it alone and the ripples die down, ring after ring, until it lies as flat as a mirror and shows the stars overhead.)",
+      "“The ten thousand things arise together, and I watch their return.” (“The ten thousand things” means everything there is, and “I” is Laozi. Once the heart is still, it sees clearly: the plants all grow tall together, put out leaves and bloom. Then the flowers fade, and the leaves drop back to the ground.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Back to the root",
+     "paras": [
+      "(Where do they return to?) “Things flourish in profusion, and each returns to its root.” (The picture cuts the ground open so we can look inside. The golden light is the life in each plant. When the leaves have fallen it travels down the stem, the tree’s light to the tree’s root and the flower’s light to the flower’s root.)",
+      "“Returning to the root is called stillness.” (Above the ground a strong wind blows, and the branches never stop swaying. Down in the soil, the root does not move at all.)",
+      "This is called going back to what life was at the start. (Look back from a full-grown tree. Before that it was a young tree, before that a sprout, and before that a single seed.)",
+      "Going back to that start “is called the constant” (the pattern that never changes). (Buds in spring, full leaf in summer, falling leaves in autumn, back to the root in winter, and then buds again. It turns like this every year, and that much never changes.)",
+      "“Knowing the constant is called clarity.” (It is winter, and snow has fallen. There seems to be nothing left on the ground. Someone who understands knows that the roots are still alive under the snow and that spring will come back. This person keeps the seeds safe in a jar, and waits.)",
+      "“Not knowing the constant, one acts recklessly and meets disaster.” (The picture makes a comparison: someone pays no attention to the season and scatters the seeds in deep snow. Every seed freezes, and the jar is empty. What will there be to eat next year? The red thorns are the trouble this person has brought on themselves.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Step by step, to what lasts",
+     "paras": [
+      "(What does a person become, once they know the constant? Laozi takes it one step at a time.) Someone who knows the constant has room for everything. (Here is the emptied heart from the beginning. Because it is empty, there is space in it for the tall and the short, the straight and the crooked.)",
+      "Someone with room for everything can be fair to all. (The picture compares it to sharing out water: some of the people are big and some are small, and every bowl is filled to the same height.)",
+      "Someone who is fair to all is complete. (Complete here means that no one is left out. In the picture a golden line joins the people one by one. Even the one who had gone farthest is brought back, and the circle is whole.)",
+      "Someone who is complete is “like heaven”, and whoever is like heaven “is with the Way” (the root of everything there is). (The sky covers all that is on the earth, and it leaves nothing out either. In the picture the circle on the ground rises and becomes one with the circle in the sky. Then its edge softens and spreads into one great golden light, on the sky and on the earth.)",
+      "“With the Way, one lasts; to the end of one’s life one is not in danger.” (The road of a whole life is long. It goes through spring, and it goes through deep snow too. Someone who walks it by following the Way is safe on every stretch.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Four kinds of ruler",
+     "paras": [
+      "(This chapter is about rulers. Laozi ranks them in four grades, from best to worst. Here is the first.) With the highest, “those below know only that he exists”. (In the picture the golden light is the best ruler, who lives in a house on a hill far away. The pale blue lights are the people. They know that someone is up there, but they have no need to keep watching him. Each of them is busy in their own field.)",
+      "With the next, “they love and praise him”. (From here down, the ruler is a purple light. He stands on a high platform in the middle of everyone. They have all put down their work and crowded round to look at him and cheer.)",
+      "With the next, “they fear him”. (It is the same platform. The red spikes show how frightening he is. Everyone is hiding behind the houses, and the lamps in the windows have gone out.)",
+      "With the next, “they despise him”. (He is still up there shouting, but no one listens. They turn away and go wherever they were going, without looking back.)",
+      "(Put the four side by side and they are like a staircase, each step lower than the last. On the highest step the ruler is the hardest to notice, and the people are busy with their own lives.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Words that do not hold",
+     "paras": [
+      "(Laozi goes on to explain something.) “Where trust is insufficient,” (that is, when a ruler cannot be relied on. The picture makes a comparison: he says every family will get a full jar of rice. The dashed line is what he said. The little bit at the bottom is what he really gave.)",
+      "“there is distrust.” (Some of the people stop believing him. In the picture, belief is a set of threads that join him to everyone else. When his words do not hold, the threads snap, one after another, until only a few are left.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "We are like this of ourselves",
+     "paras": [
+      "(So what does the best ruler do?) He is “unhurried”. (He does not rush to manage this and that. It is like sitting under a tree and watching the river flow along by itself.)",
+      "He “values his words”, and does not speak lightly. (In the picture his words are golden beads, kept safe in a jar. Only when he has thought it through does he take one out. It is like a drop falling into a pond: the ripples spread, ring after ring, and reach everyone on the bank.)",
+      "(He says little, and people still get things done. The picture uses a water channel as a comparison: the people dig it themselves, one stretch after another, and lead the river to their fields.) Then “the work is done and things are accomplished”. (Wherever the water goes, the crops grow.)",
+      "The people all say, “We are like this of ourselves.” (No one feels that they were made to do it. In the picture the jars are full of grain, and each person shines with a little golden light of their own. Far away, the lamp is still lit in the house on the hill. He does not come out to say that it was his doing.)"
+     ]
+    }
+   ]
+  },
+  { "no": 18, "scenes": [
+   { "from": 1, "to": 1, "title": "The road goes dark, and a lamp stands out", "paras": [
+    "(The great Way is the root of everything there is. The picture shows it as a broad road shining with gold. While the great Way is there, everyone simply walks along it. Giving each other a hand is an ordinary thing, and no one makes a point of it.)",
+    "(Then comes a time) “When the great Way is abandoned”. (In the picture the gold goes out of the road. The surface cracks, weeds grow over it, and the people drift apart.)",
+    "Only then “there are humaneness and righteousness”. (Humaneness is being good to others. Righteousness is doing what ought to be done. The road is dark, and someone carries a small lamp over to a person who has fallen behind. The lamp is so easy to see because everything around it is dark.)",
+    "(The second thing is about being clever.) “When wisdom and cleverness appear” (the picture compares it to a jar of rice. Full used to mean full. Then someone starts to scheme: what if there were a board inside the jar? The dashed lines are the idea in his head),",
+    "“there is great hypocrisy”. (Here are two jars of rice, and from the outside they look just the same. Cut them open and look. The left one is full. The right one has only a thin layer on top of a board, and below that it is empty.)"
+   ] },
+   { "from": 2, "to": 2, "title": "A family falls out, a country falls apart", "paras": [
+    "(The third thing is about family. When a family gets along, they sit round the table and eat. No one stops to point out who is a good child or who is a loving parent.)",
+    "“When the six relations are not in harmony” (the six relations are the closest family, usually listed as parents and children, brothers, husband and wife. In the picture they have all left the table. They turn their backs on one another, each in a separate corner),",
+    "“there are filial piety and parental kindness”. (Filial piety is children being good to their parents, and parental kindness is parents being good to their children. In the picture, on the left, someone carries a lamp over to keep an old parent company. On the right, a parent carries a lamp to the youngest child. The others have turned away, so these two lamps stand out.)",
+    "(The fourth thing is about the country.) “When the state is in darkness and disorder” (black clouds press down, the city wall has fallen in, the gate is leaning, and people are running away),",
+    "“there are loyal ministers”. (A loyal minister is an official who gives his whole heart to his country. Everyone is running out. He alone comes back with his lamp, and props up the gate before it falls. If the gate had been sound all along, who would have noticed him?)",
+    "(Now put these things side by side. The picture makes a comparison: while the great Way is there, everything is bright. There may be lamps burning on the road, by the house and at the city gate, but no one pays them any attention.)",
+    "(When the great Way fades, these little lamps begin to show. Humaneness and righteousness, good children, loving parents and loyal ministers are like these lamps. Laozi does not say that the lamps are bad. He is asking us to notice something: they stand out so clearly because it has already grown dark.)"
+   ] }
+  ] },
+  { "no": 19, "scenes": [
+   { "from": 1, "to": 1, "title": "Three things to put down", "paras": [
+    "(This chapter asks the people in charge to put down three things. The first is cleverness. The picture compares it to bringing water to a field. The purple light is the man in charge. He has one bright idea after another, and he bends a straight channel back and forth until only a trickle reaches the field. In the whole plot, a single plant is alive.)",
+    "“Cut off sageliness, discard wisdom”. (The sageliness meant here is thinking yourself brilliant and being full of schemes. In the picture the twists and turns are taken out, and the water runs straight into the field again. The man in charge steps back and leaves it alone.)",
+    "“And the people benefit a hundredfold”. (In the picture, the field that had one plant now has a hundred.)",
+    "“Cut off humaneness, discard righteousness”. (This is the second thing. Humaneness is being good to others, and righteousness is doing what ought to be done. Both are good in themselves. The usual explanation is that Laozi wants people to drop the kind that is put on for show. In the picture, people stand on a high platform holding up their lamps, waiting to be praised, while in the houses on either side an old parent and a child sit alone. Then the light shining on the platform goes out, and the platform is taken away.)",
+    "“And the people return to filial piety and kindness”. (Filial piety is being good to your parents. With no one standing by to praise them, they carry their lamps home. On the left, someone goes to sit with an old parent. On the right, someone goes to sit with a child.)",
+    "“Cut off cleverness, discard profit”. (This is the third thing. Cleverness here is the skill of making rare and fancy objects, and profit is money and gain. In the picture, treasures glitter on a shelf, and the three orange lights outside are thieves with their eyes on them. Then the treasures are taken away, and only ordinary bowls and jars are left.)",
+    "“And there will be no thieves or robbers”. (There is nothing worth stealing. The orange lights turn back into the blue-white of ordinary people, and each goes home. This house no longer needs to bar its door.)"
+   ] },
+   { "from": 2, "to": 2, "title": "Putting things down is not enough", "paras": [
+    "“These three, as rules, are not enough”. (In the picture, three wooden boards show the three things, each with a line struck through it to say no. The people below know what they should not do, but not where they should go, so they look this way and that.)",
+    "“So let there be something to hold to”. (That means a place the heart can go back to and lean on. In the picture a golden light comes up in the middle, and everyone gathers round. Two things lie in the light: a roll of white silk and a piece of wood.)",
+    "“Show the plainness of raw silk”. (Raw silk is silk that has not been dyed. In the picture a length of white silk is hanging up. The dashed flowers are a pattern someone thought of dyeing onto it. The vats of dye are right there, but it is never done. The flowers fade, and the white silk stays white.)",
+    "“Embrace the uncarved block”. (The uncarved block is wood that no one has cut into shape. The silk is drawn aside, and behind it is a plain log. The chisel and the axe lie on the ground, unused. The silk and the wood both stand for the way a thing is to begin with: no dressing up on the outside, no carving on the inside.)",
+    "“Have little self”. (That is, think less about yourself alone. In the picture someone has put a fence around all the jars and keeps them close. Then the fence is gone, the jars are shared out, and he keeps two.)",
+    "“And few desires”. (The dashed shapes are all the things he wants: a big house, a fine cup, a pile of pearls, a piece of jade, new clothes. One by one they fade, until only the house is left. In front of him is a bowl of hot rice. Laozi says few. He does not say none at all.)"
+   ] }
+  ] },
+  {
+   "no": 20,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Put down learning, compare a little less",
+     "paras": [
+      "(In this chapter Laozi talks about himself. He starts with learning. The usual explanation is that he means the rules of manners and rank, the kind that teach people to sort everyone into high and low, right and wrong. In the picture the golden light is Laozi, and around him hang rolls of bamboo strips, which is what books were written on in those days. The tangled orange lines are the worries that come with all that learning.) “Cut off learning and there is no worry.” (Roll by roll the strips are put away on the ground, and the tangle comes loose.)",
+      "(He gives two examples. The first is how you answer someone.) A respectful “yes, sir” and a careless “yeah”: “how far apart are they?” (In the picture someone on the right calls out, and two people on the left answer. The upper answer is proper and neat, the lower one is offhand. Lay the two sounds on top of each other and there is not much between them. Yet a person trained in manners can fret for a long time over that small gap.)",
+      "“Good and evil, how far apart are they?” (The second example is harder. The picture makes a comparison: it is bright on the left and dark on the right, and in between one turns into the other little by little. Someone with stakes and a rope tries to mark a border. It is wrong here, and when it is moved over there it is wrong again. Laozi does not say that good and evil are the same. He is asking whether you can really draw that line so clearly.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "What others fear, he fears too",
+     "paras": [
+      "“What people fear, one cannot but fear.” (Putting down learning does not mean caring about nothing. The picture makes a comparison: the bridge is broken, there is a deep gorge below, and everyone has stopped at the edge. Laozi walks up and stops as well. He does not rush ahead.)",
+      "“Vast, it has no end!” (He means the truth he is speaking of. The picture draws back from the edge, and the people grow smaller and smaller. Ridge after ridge of mountains runs out to the sky, and still there is no end in sight.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Everyone is merry, and he is quiet",
+     "paras": [
+      "(Next, Laozi sets himself beside everyone else.) “The multitude are merry, as if enjoying a great feast.” (The multitude means people in general. The feast named in the original was the grandest kind there was, with beef, mutton and pork all served. In the picture three bronze cauldrons are steaming, and the people around them are too happy to sit still.)",
+      "They are merry “as if climbing a terrace in spring”. (The trees are in flower. One after another, people go up the high terrace to look out at the spring.)",
+      "“I alone am still, showing no sign, like an infant that has not yet smiled.” (A newborn baby does not know how to smile yet. In the picture he is the golden light in the basket. Grown-ups on both sides shake little drums to amuse him, and he just goes on shining quietly.)",
+      "He is “weary, as if with nowhere to return”. (Night has fallen. The others have all gone home, and the houses light up one by one. He alone is still walking slowly along the road, and none of these houses is the one he is going to.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "The heart of a fool",
+     "paras": [
+      "“The multitude all have more than enough, while I alone seem to lack.” (In the picture the other people’s jars are too full. Rice is heaped above the rims and spilled on the ground. He has just one jar, and when it is cut open to show the inside, it is empty.)",
+      "“Mine is the heart of a fool! Muddled.” (The big circles in the picture are hearts. Other people’s hearts are divided into boxes, with each thing sorted into its place. His has no boxes, only a golden mist that slowly turns. The usual explanation is that when he calls himself a fool, he means that he does not sort and does not calculate. He does not mean that he is really stupid.)",
+      "“Ordinary people are bright; I alone am dim.” (On the left the lamps are lit, and you can see it all: the houses, the trees, the road. On the right a fog has come in. He is inside it, and everything there is a blur.)",
+      "“Ordinary people are sharp; I alone am dull.” (Dull here means that he keeps quiet and does not fuss over small things. In the picture the people on the left weigh rice on a scale, adding it grain by grain and counting every grain. On the right he does not weigh and does not count. To him a bowl of rice is a bowl of rice.)"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 5,
+     "title": "Fed by the mother",
+     "paras": [
+      "He is “calm like the sea”. (It is night, and the waves slowly settle. The golden light rests deep in the water and does not move at all.)",
+      "And he is “drifting as if without end”. (The original compares him to a wind that cannot stop. The wind gets up. The golden light leaves the water and goes wherever the wind goes, here and there, never settling in one place.)",
+      "“The multitude all have their uses, while I alone am stubborn and rustic.” (Rustic means rough and plain, like someone from the backcountry. The picture compares it to building a house. The other timbers have all been cut straight and square. Some become posts and some become beams, and each has its use. Laozi is like the rough log lying to one side, crooked and never cut, that no one comes to use.)",
+      "“I alone differ from others, and I value being fed by the mother.” (The mother stands for the Way, the root of everything there is. All things come from it, as a child comes from its mother. In the picture the golden circles, one inside another, are the mother, the Way. Light flows down from there and into him. The others have turned their backs, each busy with their own fun. This is what he stays close to.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Virtue follows the Way",
+     "paras": [
+      "(The Way is the root of everything there is. It cannot be seen or touched. When it comes into each thing, it makes a tree grow as a tree and lets a bird fly, and that is called virtue. In the picture the golden light with no edges, high above, is the Way. The light that comes on inside each thing is its virtue.)",
+      "“The bearing of great virtue follows the Way alone.” (Bearing means the way it looks and carries itself. The picture makes a comparison: wherever the golden light flows, all the grass in the field bends toward it. The grass follows nothing else, only the Way.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Something in the haze",
+     "paras": [
+      "(So what does the Way look like?) “The Way as a thing is elusive, vague.” (It seems to be there, and it seems not to be. In the picture a thick fog has come in, and there may be a light inside it. Just as you are about to see it clearly, it fades again.)",
+      "It is vague and elusive, “yet within it there is an image”. (An image here is a rough outline, just enough to make out. In the picture, specks of light in the fog slowly draw together and show the shadow of a mountain.)",
+      "It is elusive and vague, “yet within it there is a thing”. (A thing means that something is really there. The fog sinks, and the mountain stands out, with rocks and pine trees on it. The mountain is only a comparison. What Laozi is saying is that the Way looks like nothing at all, and yet there is something in it.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "A spark in the darkest place",
+     "paras": [
+      "It is dim and dark, “yet within it there is an essence”. (The essence is the little spark that makes things live. The picture compares it to a seed. Go down into the soil, and the deeper you go, the darker it gets. In the darkest place a seed lies buried, with a golden light inside.)",
+      "“This essence is very real.” (Cut the seed open and look. A tiny root and tiny leaves are already in there. Nobody made them up.)",
+      "“Within it there is something trustworthy.” (Trustworthy means that it can be put to the test. While a seed is in the ground, you cannot tell from outside what it holds. When it puts down roots and sends up a shoot, you know that the life inside was real.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "From today back to the beginning",
+     "paras": [
+      "“From now back to antiquity, its name has not departed.” (Antiquity means the far, far past. The picture goes from today, on the right, to long ago, on the left. Today’s house has its lamps lit. Of an earlier one only broken walls are left, and of one earlier still only a few stones. The dashed lines show how they used to look. House after house has come and gone, but the golden line above has never broken. It stands for the name of the Way.)",
+      "By it one can see “the beginnings of all things”. (In the picture, trace the big tree back and you find a seed. Trace the flying bird back and you find an egg. Trace the river back and you find a drop of spring water. Trace them back further still, and they all come to one and the same golden light.)",
+      "(At the end Laozi asks a question of his own.) “How do I know what the beginnings of all things are like?” (In the picture the golden point on the ground is Laozi. The tree, the house, the jar, the hill and the bird around him all follow dashed lines upward, looking for where they began. All they find is an empty circle, with nothing to be seen inside.)",
+      "“By this.” (The usual explanation is that “this” means the Way. In the picture the empty circle lights up: the Way was there all along. The dashed lines turn to gold, a light comes on inside each thing, and Laozi is joined to it too. Understand the Way, and you understand how all things begin.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Six sayings that sound backwards",
+     "paras": [
+      "(The chapter opens with six short sayings, and every one of them sounds backwards.) “Bent, then whole”. (The picture makes a comparison with bamboo and a tree. A great wind comes. The tree stands stiff, and it breaks. The bamboo bows low, and not one joint of it snaps.)",
+      "“Crooked, then straight”. (Crooked here means pressed down, with no room to stretch. In the picture a young shoot is caught under a stone. First it bends and works its way out from underneath, and then it grows straight up.)",
+      "“Hollow, then full”. (Water runs downhill. High ground cannot keep it, but it flows into a low hollow by itself and fills it up.)",
+      "“Worn, then new”. (In the picture the leaves on the tree are yellow and torn. One by one they fall, until none are left. Now there is room on the branches, and fresh green leaves come out.)",
+      "“Little, then gain”. (That is, take a little and you really get it. The blue-white light in the picture is an ordinary person. Many things are laid out on the ground. He picks one jar and takes it home, and that jar is truly his.)",
+      "“Much, then confusion”. (Someone else wants all of it. He looks at this, then at that. The orange lines are his thoughts, pulled every which way until they are one big tangle. In the end he has not picked up a single thing.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Holding on to just one",
+     "paras": [
+      "(With so many things around, which one should you hold on to?) “Therefore the sage embraces the One”. (The sage is a person who lives by the Way, and in the picture he is the golden light. The Way is the root of everything there is. There is only one, so it is called the One. All kinds of things circle around him, but he holds just a single golden thread, and at the other end of it is the Way.)",
+      "And he “is the model for all under heaven”. (A model is someone others can follow, and “all under heaven” means the whole world. In the picture people see how he lives, and one after another they take hold of a golden thread of their own.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Four things he does not do, and not contending",
+     "paras": [
+      "(Next comes how the sage behaves. In the picture, the person on the left does just the opposite, and the golden light on the right is the sage.) “He does not display himself, so he is clear”. (Clear means easy for others to see. The person on the left has turned every lamp on himself, and the glare is so strong that you cannot make him out. The sage’s light falls on what is around him. You can see the road, the tree and the house, and so you see him too.)",
+      "“He does not assert himself, so he is distinguished”. (To assert yourself here is to think that only you are right. Distinguished means that everyone knows who he is. The orange rings are the voice of the person on the left, who just keeps talking, and the others walk away. On the right the sage listens. The blue-white arcs are what other people say to him, and they gather round.)",
+      "“He does not boast, so he has merit”. (Merit is the credit for good work. The picture makes a comparison: the sage has dug a well. He does not praise himself for it, and he steps aside. Everyone comes for water, and in each jar there is a spark of gold. That is his merit.)",
+      "“He does not pride himself, so he endures”. (The person on the left piles stone upon stone under his feet, wanting to be higher than anyone. The higher it gets, the more it sways, and in the end it all comes down. The sage stays on level ground. The moon sets, the day breaks, and he is still there.)",
+      "“Precisely because he does not contend”, (To contend is to fight to win, as in a tug of war. In the picture both sides grip the rope and pull it tight, and neither will let go. The sage is off to the side. He has not taken hold of the rope.)",
+      "“no one under heaven can contend with him”. (Someone throws the rope down in front of him and wants a match. He does not pick it up. With nobody at the other end, the rope just lies limp on the ground. You cannot have a tug of war with only one person.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "Not empty words",
+     "paras": [
+      "(At the end Laozi goes back to the very first saying. It turns out to be older than he is, handed down from people long before him.) “What the ancients called ‘bent, then whole’, how could it be empty words!” (The picture goes back to the bamboo. The wind has stopped, and the bent stems stand up straight again, every one of them unharmed. Beside them the stiff tree lies broken on the ground.)",
+      "“Truly, wholeness, and all return to it.” (That is, he really is kept whole, and all things come to him. In the picture the golden light rests in the lowest place. Rivers run down from every side, birds fly in and people come walking, until they are all around him. This line has long been read in more than one way. Another reading is that he truly keeps himself whole and goes back to the source.)"
+     ]
+    }
+   ]
+  },
+    {
+      "no": 23,
+      "scenes": [
+        {
+          "from": 1,
+          "to": 1,
+          "title": "No gale lasts all morning",
+          "paras": [
+            "(This chapter begins with talking.) “Speaking little is natural.” (Natural means being the way you already are, with no one pushing. In the picture the moon rises by itself and the flowers open by themselves, and nobody says a word. The golden light under the tree is a person who lives by the Way. He says just one thing, and that is the golden bead that drops into the pond. The ripples spread, and the pond is still again.)",
+            "“Thus a whirlwind does not last the whole morning”, (The dashed line is the path the sun has to climb in one morning. When it reaches the top, it is noon. The sun is only partway up when the wind stops. The bent trees stand straight again, and all that is left is a ground covered with leaves.)",
+            "“a downpour does not last the whole day.” (This time the dashed line is the path of the sun through a whole day. However hard it rains, the clouds break up before the sun goes down, and only a few puddles are left.)",
+            "“Who makes these? Heaven and earth.” (The picture steps back for a wide view, with the sky above and the land below. Rain pours down from the sky and wind whirls up from the land. The houses and trees are caught in between, so small that you can hardly see them.)",
+            "“If even heaven and earth cannot make them last, how much less can humans?” (The storm has passed and the stars are out. Someone on the ground is shouting, and the orange rings are the voice. The dashed rings show where it used to reach. At first it carried a long way, then less and less, until only a little is left close by.)"
+          ]
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "title": "You become one with what you follow",
+          "paras": [
+            "So it is with people who follow the Way in what they do: “one of the Way is one with the Way”. (The Way is the root of everything there is. To be one with it is to be joined so closely that you cannot be pulled apart. In the picture the golden light with no edges, far off, is the Way. Someone walks down the road toward it, growing brighter with every step, and in the end the two are the same light.)",
+            "“One of virtue is one with virtue”. (Virtue here is what the Way looks like once it is inside each thing. It makes a tree grow as a tree and a flower open as a flower. In the picture it is the golden light within them. As this person walks along, one thing after another lights up, and then a light comes on inside the person too.)",
+            "“One of loss is one with loss.” (This is someone who has lost both the Way and virtue. In the picture, golden sparks drop away as this person walks, and they never turn back to pick them up. In the end only an empty ring is left, just like the things all around, which are now no more than dashed lines.)"
+          ]
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "title": "Go toward it, and it comes to meet you",
+          "paras": [
+            "(So far, people have been moving toward these things. Now Laozi turns it around: these things come for people too.) “One with the Way, the Way is glad to have him”. (The golden light does not wait in the distance. It flows down the road until it reaches him, and takes him in.)",
+            "“One with virtue, virtue is glad to have him”. (The tree, the flowers, the jar and the house each send out a thread from the golden light inside them, and every thread joins to him.)",
+            "“One with loss, loss is glad to have him.” (Lose enough, and emptiness comes looking for you. In the picture, the house, the tree and the jars that are now only dashed lines, and a crowd of empty rings, all close in until he is shut in at the very center.)",
+            "(The last line is about those in charge.) “Where trust is insufficient,” (that is, when a ruler cannot be relied on. In the picture the purple light is the ruler, and the beads are his words. They are bright gold on the outside. People catch them and open them up, and there is nothing inside.)",
+            "“there is distrust.” (Some of the people stop believing him. He goes on talking, and the empty beads pile up on the ground, but no one catches them any more. They have all turned and walked away. The chapter began with saying little, and it ends with this: what you do say has to be true.)"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 24,
+      "scenes": [
+        {
+          "from": 1,
+          "to": 1,
+          "title": "Try too hard and it fails",
+          "paras": [
+            "(This chapter starts with two things about feet and goes on to four bad habits. The lesson is the same in all of them: push too hard, and it does not work.) “One on tiptoe does not stand”. (The blue-white lights in the picture are two ordinary people, with their footprints under them. The one on the right has both feet flat on the ground. The one on the left wants to be taller than others and lifts his heels. Only his toes touch the ground. He sways a few times and falls. The dashed line shows where he stood.)",
+            "“One who straddles does not walk”. (To straddle here is to take giant strides, and the saying means that you will not get far that way. Two people are on the same road, going to the house with the lamp lit. The one above takes huge strides, and after only a few he is worn out and stops halfway. The one below takes small steps, with footprints close together, and he is the one who gets there.)",
+            "“One who displays himself is not clear”. (Clear means easy for others to see. The picture makes a comparison: this person is afraid of not being noticed, so he hangs up a banner in front of himself, then another, and another. The dashed lines are the eyes of people looking his way. When all the banners are up, they hide him completely.)",
+            "“One who asserts himself is not distinguished”. (To assert yourself here is to think that only you are right. Distinguished means that everyone knows who you are. In the picture the blue-white arcs are what other people say. He does not want to hear it, so he closes the windows and the door one by one. Their words cannot get in, and his light cannot get out. Now nobody outside knows who is in there.)",
+            "“One who boasts has no merit”. (Merit is the credit for good work. He has planted a whole field, and on every seedling there is a spark of gold. That is his merit. The orange rings are his boasting. Each time he boasts, another patch of gold goes out, leaving only small dashed circles, and by the end there is none left.)",
+            "“One who prides himself does not endure.” (That is, he does not last. The picture makes a comparison: this person puffs himself up like a great ball, as if to see whether he or the moon is bigger. The bigger he swells, the thinner the skin gets, and all at once it bursts. The dashed line shows how big he was. The moon is still in the sky, and he is back to his own small size.)"
+          ]
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "title": "Leftover food and useless growths",
+          "paras": [
+            "“From the standpoint of the Way”, (the Way is the root of everything there is. In the picture it is the golden light with no edges, high above. It shines down on all six of those habits: the raised heels, the giant strides, the banners that hide a person, the house shut tight, the boasting voice and the puffed-up ball.)",
+            "“they are called leftover food” (When you have had enough of a bowl of hot rice, you stop. The bit left at the bottom goes cold and dry, and nobody wants to eat it any more.)",
+            "“and superfluous growths.” (Superfluous means more than is needed. A growth like this is an extra lump of flesh on the body, no use at all and always in the way. The picture compares it to a tree with a big lump swelling out of its trunk. The dashed line shows the trunk as it was. Without the lump the tree would be perfectly fine. Some people read these words as “superfluous” actions instead.)",
+            "“Things perhaps detest them”. (That is, people most likely cannot stand them. In the middle of the picture are the leftover rice and the tree with the lump. People come closer, take a look, and turn and walk away to both sides, and all the footprints point outward. A wide space is left empty, and nobody wants to go there.)",
+            "“Therefore one who has the Way does not dwell in them.” (One who has the Way is a person who lives by it, and in the picture this is the golden light. The six habits come up one after another, and not one of them is taken. They drop to the ground, and only dashed lines are left.)",
+            "(At the end we come back to the feet. There is no tiptoe here and there are no giant strides, just one small step after another, and every footprint is whole. The moon goes down and the day breaks. The golden light has already come a long way, and it is still walking.)"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 25,
+      "scenes": [
+        {
+          "from": 1,
+          "to": 1,
+          "title": "Before heaven and earth",
+          "paras": [
+            "(Laozi wants to explain where everything comes from. He starts from a time when there was no sky yet, and no earth.) “There is a thing formed in chaos”. (Chaos here does not mean a mess. It means all in one, with no telling this part from that part. In the picture it is black all around. There is no sky and no earth, only this one cloud of golden light.)",
+            "It was “born before heaven and earth.” (At first there is no sky and no earth yet, only dashed lines where they will be. Later the stars come out, and the earth is there too, with hills and trees standing on it. The golden light was there long before them.)",
+            "It is “silent, empty”: it makes no sound and has no shape. (The picture compares it with a bird and a jar. The bird sings, and the curved lines are its voice. The jar has a shape, and you can see where its edges are. The golden light above sends out no curved lines at all. The dashed lines try to draw a ring around it, but large or small, none of them fits. It has no edge to be found.)",
+            "“It stands alone and does not change”. (The dashed line shows a high mountain as it used to be. Wind and rain beat on it for a very long time, until it was worn down to a low mound. The golden light leans on nothing, and it is still just as it was.)",
+            "It “moves everywhere and does not tire”. (It goes all the way around, and then around again. In the picture the golden light circles heaven and earth, across the sky, down under the ground and up into the sky once more, and it never stops.)",
+            "“It can be the mother of the world.” (The world here means everything there is. In the picture the rings of golden line are the mother. The mountain, the tree, the flowers, the bird, the fish and the people all come out of the light in the middle, as children come from their mother.)"
+          ]
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "title": "No name for it, so he calls it the Way",
+          "paras": [
+            "(After all this, what is it called?) “I do not know its name”. (The one speaking is Laozi, the small golden point on the ground in the picture. The tree has a name tag, and so does the jar. He holds up a wooden tag for the golden light too, but it is blank. He does not know what to carve on it.)",
+            "“I style it the Way”. (That is, he gives it something to be called by. The Way is the root of everything there is, and the Chinese word first meant a road. In the picture the golden light becomes a great road, running from the edge of the sky right up to us, and people are walking on it.)",
+            "“Forced to name it, I call it great.” (Forced means that he has no better word, so this one will have to do. How great is it? The picture keeps drawing back. The house grows small, then the mountains, until the whole earth is one little patch, and still there is no end to the golden light.)",
+            "“Great means passing on; passing on means going far”. (Passing on here means always flowing forward and never staying in one place. In the picture the golden light is like a river. It flows out from close by, winds this way and that, and slips behind the mountain, farther and farther away.)",
+            "“Going far means returning.” (At the farthest point it does not disappear. It rises from behind the mountain, travels across the sky, and comes back to the place where it set out.)"
+          ]
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "title": "Four great things",
+          "paras": [
+            "(Laozi now counts the things that are great.) “Thus the Way is great, heaven is great, earth is great, and the king too is great.” (Look at the picture from the outside in. The golden light with no edges is the Way. The big circle full of stars is heaven. Inside heaven lies the earth, and the purple light on the earth is the king.)",
+            "“Within the realm there are four greats, and the king is one of them.” (The realm here means the whole universe, and the king is the one who governs the world. Come a little closer: he is the purple light under the canopy, and his people are walking up to the terrace. He too is on the earth, under heaven, and inside the Way. In some old copies this line does not say that the king is great. It says that humans are great.)"
+          ]
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "title": "Each one learns from the next",
+          "paras": [
+            "(The last line tells us who learns from whom.) “Humans follow earth”. (To follow here is to learn by doing the same. The picture compares it to farming: wherever the land curves, the ridges between the fields curve with it. People go along with the shape of the land and plant their seedlings row by row.)",
+            "“Earth follows heaven”. (The picture puts two seasons side by side. On the left the sky turns warm, and the earth turns green, the tree puts out leaves and the flowers open. On the right the sky turns cold and snow falls, and the earth turns white. On each side the sky changes first, and the earth changes after it.)",
+            "“Heaven follows the Way”. (In the picture the curved lines are the paths the stars have traveled. All the stars in the sky are circling the golden light in the middle. The Way is always moving, so heaven keeps on turning too.)",
+            "“The Way follows what is so of itself.” (This means simply being what it already is, with no one to teach it. In the picture a golden line climbs from a person to the earth, from the earth to heaven, and from heaven to the Way. Above that there is nothing more. The Way has no one else to learn from. It is just there, shining by itself.)"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 26,
+      "scenes": [
+        {
+          "from": 1,
+          "to": 1,
+          "title": "Weight below, stillness in the middle",
+          "paras": [
+            "(This chapter is about two things, being steady and being still. Laozi begins with what each of them holds in place.) “The heavy is the root of the light”. (Light here means not heavy. Look at the tree in the picture. Its leaves weigh almost nothing, and they toss about in every wind. Its roots are thick and heavy, deep in the soil, and they do not move at all. However hard it blows, the tree stays up, because of the roots below. On the right is a clump of grass that has lost its roots. The wind comes and rolls it away.)",
+            "“Stillness is the lord of restlessness.” (To be restless is to be in a hurry, unable to sit still. The lord is the one in charge. In the picture, orange sparks dash about and bump into each other, while the point of gold in the middle never moves. Little by little the sparks begin to follow it, and soon they are circling around it, ring after ring, in good order.)"
+          ]
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "title": "All day long, never far from the cart",
+          "paras": [
+            "“Therefore the sage travels all day”. (The sage here means someone who lives by the Way. In the picture this is the point of gold on the road. The dashed line is the path of the sun. It comes up on the left and goes down on the right, and the sage has been walking from morning until evening too. Behind comes an ox cart, rolling slowly along.)",
+            "He does it “without leaving the baggage carts.” (Baggage is the food and gear for the journey, and there is a lot of it to pull. The picture lifts the cover off the cart. Inside are grain, a water jar, quilts and a cooking pot. Everything to eat, to drink and to sleep under is in this one cart. It is slow, but the sage does not leave it and run on ahead.)",
+            "“Though there are splendid sights”, (these are places full of beauty and bustle. In the picture tall towers stand beside the road, hung with lamps, with flowers all around. The blue-white points are other travelers, crowding in to look. The point of gold and the ox cart are still on the road below.)",
+            "“he rests at ease”. (To be at ease is to stay calm inside. The two big circles in the picture are the hearts of two people. In the one on the left, the lamps and towers sway and shake until everything is a muddle. The one on the right is the sage. The same lamps and towers shine in here too, but this heart is like water with no wind on it, perfectly level.)",
+            "The sage stays “above them.” (That is, the fine sights have no hold here. The bright lamps are left behind and grow smaller and smaller. The sage and the ox cart are still on the road, with a whole sky of stars overhead.)"
+          ]
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "title": "The ruler who could not sit still",
+          "paras": [
+            "(Now Laozi has a question for the rulers of great states.) “How can a lord of ten thousand chariots” (a chariot is a horse-drawn cart used in war. In those days people measured a state by how many chariots it had. In the picture they stand row behind row, all the way to the edge of the sky. The purple glow under the canopy, high on the terrace, is the ruler.)",
+            "“treat himself lightly before the world?” (To act lightly is to rush in without thinking. The picture makes a comparison. The world has all these fields and all these houses, and they all depend on him. Yet he jumps into a chariot and charges off, and people on the road have to leap aside. The ox cart with the food was left behind long ago.)",
+            "“Light, and the root is lost”. (Here is the tree from the beginning again. This time there are no roots in the soil, and the dashed lines show where they used to be. The wind is the same as before, but now one gust knocks the tree down.)",
+            "“Restless, and the lord is lost.” (Here are the circling points again. This time the one in charge in the middle is that ruler, but he is the first who cannot sit still, and he runs all over the place. The dashed circle is where he used to be. With the middle empty, the others crash into each other again, and nobody knows whom to follow.)",
+            "(At the end we come back to the road. It is morning, and the sage has set out again, neither fast nor slow. There is a long way still to go, and the heavy ox cart follows right behind.)"
+          ]
+        }
+      ]
+    },
+    {
+      "no": 27,
+      "scenes": [
+        {
+          "from": 1,
+          "to": 1,
+          "title": "Five skills that leave no trace",
+          "paras": [
+            "(Laozi begins with five skills. The people who do them best need no tools and leave no trace.) “Good walking leaves no wheel tracks or footprints”. (On the upper road in the picture, an ox cart and a walker have gone by, and behind them are two ruts and a line of footprints. On the lower road the point of gold has come just as far, and the ground behind it is still smooth.)",
+            "“Good speech has no flaw to blame”. (The picture turns spoken words into beads. Some of the beads from the upper speaker are cracked, and the listeners spot them at once. The beads from the point of gold below are all round and whole. The listeners check them one by one and cannot find a crack.)",
+            "“Good counting uses no counting rods”. (Counting rods were little sticks that people used long ago for doing sums. Both sides of the picture have the same number of jars. The person on the left lays down one stick for each jar, and is only about halfway through. The point of gold on the right takes one look, and all twelve jars are there in mind. The circle is that mind.)",
+            "“Good closing uses no bolt, yet cannot be opened”. (A bolt is the wooden bar that slides across the back of a door, so that no one outside can push it open. This door has none. The dashed lines show where it would go. The point of gold shuts the door from inside. The people outside all push together, and it does not move at all.)",
+            "“Good tying uses no cord, yet cannot be undone.” (In the picture the point of gold gathers scattered firewood into one tight bundle. The dashed lines show where the cord would go, but nothing is there. People at both ends pull as hard as they can, and not one stick comes loose.)"
+          ]
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "title": "No one left behind, nothing thrown away",
+          "paras": [
+            "(What does the sage do with such skill? The sage here means someone who lives by the Way, the point of gold in the picture.) “Therefore the sage is always good at saving people”. (One person has fallen into a pit, one is stuck on top of a high rock, and one is caught in the water. The point of gold goes to find them, one after another, and brings them all back to level ground. The dashed circles show where they were trapped, and the thin dashed line is the path the point of gold took.)",
+            "“So no one is cast away”. (To be cast away is to be given up on and left behind. In the picture everyone is sitting in a ring around a fire, but one place is still empty. The point of gold does not sit down. It goes back first for the one who has fallen far behind. When that last person sits down, the ring is full.)",
+            "The sage is “always good at saving things”. (Things here means everything in the world. In the picture, seedlings that were drooping from thirst are watered and stand up again. A tree about to fall is propped up with a pole. A fish trapped in a tiny puddle is carried back to the big pond.)",
+            "“So nothing is cast away.” (The picture takes three old things as examples. A cracked jar cannot hold water, but flowers can grow in it. A wheel with broken spokes cannot go on the road, but a vine can climb it. A crooked branch cannot be a pillar, but a lamp can hang from it. In the right place, each of them is useful.)",
+            "“This is called following the light.” (One word in the old Chinese text can mean either to follow or to hide, so some read this line as hidden light. The picture shows that second reading. The point of gold draws in its own light and wraps itself in a gray-blue cloak, so that no one will notice. The big dashed circle shows how far that light used to reach. But the people it helped, the tree it saved and the jar with the flowers all have a spark of gold inside.)"
+          ]
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "title": "The teacher and the lesson",
+          "paras": [
+            "(Laozi goes on: those who do well and those who do not both need each other.) “Thus the good person is the teacher of the not-good”. (The one who is not good is the orange point in the picture. Two people are building walls. The wall on the right has come out crooked. The orange point looks over at the wall made by the point of gold and sets the bricks straight, row by row, to match. Now the wall is straight, and the light that was orange is orange no more.)",
+            "“The not-good person is the material of the good.” (Material here means something to learn from: you see where another person went wrong, and it reminds you to take care. In the picture the orange point steps onto an old wooden bridge, breaks a plank and drops into the shallow water. The point of gold first helps the other one ashore, then puts in a new plank, and only then walks across. The dashed line is the way the orange point was pulled ashore.)",
+            "“Not to honor one's teacher, not to cherish one's material”, (here comes someone else. On the left are the point of gold and the straight wall, and this person does not look. On the right is the bridge with the missing plank, and this person does not look there either. The patch of light in front shows where the eyes are turned. This one just keeps walking.)",
+            "“though clever, is to be greatly lost.” (In the picture the walker has gone into the woods, still sure of being right. But look at the footprints on the ground. They go around and around, and they are still beside the same tree stump. Far off on the hill the golden light has been shining all along, and the walker never looks up at it.)",
+            "“This is called the essential mystery.” (It is a truth that matters most and runs very deep. In the picture two people face each other. Golden light flows across from the good one, and that is what is taught. Little by little the other light stops being orange. Blue-white light flows back again, and that is the reminder the good one receives. Behind them the purple rings grow darker toward the middle. The longer you look, the deeper they go, and so does this truth.)"
+          ]
+        }
+      ]
+    },
+  {
+   "no": 28,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Knowing strength, staying soft",
+     "paras": [
+      "(This chapter says one thing three times over. Each time it is: I know this side, but I stay on the other. The first time, it is about the strong and the soft.) “Know the male”, (the old Chinese words for male and female used here first meant a male bird and a female bird. In the picture a rooster stands on a high rock, stretches his neck and crows. The point of gold is someone who lives by the Way. It looks up at him, and knows what strength looks like.)",
+      "“keep to the female”, (the point of gold does not climb up to see who can stand taller. It goes over to the low straw nest and stays beside the hen. She does not crow or compete. She sits quietly and keeps the eggs under her warm.)",
+      "“and be the ravine of the world.” (A ravine is the lowest place between mountains, where a stream runs. In the picture, water comes down from the heights, one stream after another, and all of it flows to the bottom, where the point of gold is. No one has to pull it there. That is the lowest place, so the water comes by itself.)",
+      "“Being the ravine of the world, constant virtue does not leave”. (Virtue here means the Way at work inside each thing, and constant means it lasts forever. In the picture it is the specks of gold falling from the sky. On the sharp peaks they cannot stay, and they slide off. Down in the ravine they come to rest, and more and more of them gather.)",
+      "“And one returns to being an infant.” (The footprints in the picture get smaller and smaller, until they reach a bamboo basket. The little light in the basket is the same person, newly born. A baby is soft all over and does not try to be stronger than anyone.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Knowing the light, staying in the dark",
+     "paras": [
+      "(The second time, it is about bright and dark.) “Know the white”, (white here means what is bright. In the picture a tall tower is hung with lanterns. Everyone crowds into the brightest spot, hoping to be seen. The point of gold has stood under the lanterns too, and knows what brightness is like.)",
+      "“keep to the black”, (black here means what is dim. The point of gold walks out from under the lanterns to a hillside with no lamps, and makes its own light smaller too. On the side where the lanterns blaze, you can hardly see a star. On the dark side, the whole sky is full of them.)",
+      "“and be the model for the world.” (A model is an example that others can follow. In the picture people have to cross a river at night, and there are only stones to step on. The point of gold goes first, one steady step at a time. It does not call to anyone. The others watch which stone it steps on, and step on the same one.)",
+      "“Being the model for the world, constant virtue does not err”. (To err is to go wrong. The picture uses the Big Dipper as an example: seven stars in the northern sky that make the shape of a ladle. They turn around the star in the middle. After one full circle they are back in their old place, drawn in dashed lines, and not one of them has gone astray.)",
+      "“And one returns to the limitless.” (The limitless has no edge and no end. It is how things were at the very beginning. In the picture the courtyard wall fades away, then the squares of the fields, and then even the line between earth and sky. In the end there is only light, and whichever way you look, you cannot see an edge.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Knowing glory, taking the place no one wants",
+     "paras": [
+      "(The third time, it is about glory and disgrace.) “Know glory”, (in the picture a beam of light falls on a high platform. Whoever stands there, everyone looks up at them. The point of gold has stood there too, and knows how grand it feels.)",
+      "“keep to disgrace”, (disgrace means being looked down on. Here is one way to picture it. The point of gold comes down from the platform and starts digging out a ditch that is blocked with brown mud. It is dirty, tiring work, and the others turn their backs. It keeps on digging, bit by bit, until the ditch is clear and the water runs again.)",
+      "“and be the valley of the world”. (A valley is wide and low, with open space in the middle, so there is room for everything. In the picture a river flows in, trees grow up, and people come to build houses and settle down.)",
+      "“Then constant virtue is sufficient”. (Sufficient means there is plenty and nothing is missing. In the picture golden light rises slowly from the valley floor until it is nearly as high as the mountains. The valley can hold so much because it is low and empty.)",
+      "“And one returns to the uncarved block.” (The uncarved block is a log no one has cut into anything. The log in the picture was covered with red paint, patterns and pieces of gold. Bit by bit they drop off, and the wood shows as it really is.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "One whole log",
+     "paras": [
+      "(Laozi has more to say about this log.) “When the uncarved block is broken up it becomes vessels”. (Vessels here means things made for use. In the picture the wood comes apart and turns into a bowl, a ladle, a bucket, a stool, a chest and a wheel. Each one is useful, but a bowl can only be a bowl, and a wheel can only be a wheel. The dashed lines in the middle show the log as it used to be.)",
+      "“When the sage uses it, he becomes the head of the officials.” (It is the uncarved block. In the picture the blue-white lights are the officials. Each one looks after one tool and has one job. The sage stays with the whole log in the middle, so every one of them is linked to him. Some people read this line another way: the sage makes use of all the different kinds of people, and puts leaders over them.)",
+      "“Therefore great tailoring does not cut.” (Tailoring here stands for ruling: the best way to rule does not cut things apart. The picture shows the world as one big cloth, with mountains, a river and villages on it. The orange dashed lines are where someone wanted to cut. The point of gold puts the knife down, and the lines fade. The cloth is still in one piece. The river runs from one end to the other, and people can walk all the way across.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Trying to take the world",
+     "paras": [
+      "(The world here means every place and everyone under the sky. People in old China thought of the land as having seas on all four sides, so the picture shows the world as one piece of land in the middle of the sea, with mountains, a river and homes on it.) “Those who wish to take the world”, (the orange point is someone who wants to seize it. It stands on a high cliff, looks out over the land, and throws rope after rope, until they have caught the mountains, the river and the homes.)",
+      "“and act upon it”, (that is, make it over to suit themselves. The orange dashed lines show what this one wants: mountains all the same height in a neat row, and a river that runs straight. It pulls hard on the ropes to drag the mountains and the river toward the lines.)",
+      "“I see that they cannot succeed.” (I is Laozi, who is speaking. In the picture that is the point of gold on the rock at the right. One by one the ropes snap. The mountains spring back, some high and some low. The river springs back too, as winding as before.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "A bowl that must not be forced",
+     "paras": [
+      "(Why can't it be done? Laozi compares the world to something.) “The world is a sacred vessel; it cannot be acted upon.” (A vessel is a thing like a bowl or a jar. Sacred means it is precious and must be treated with respect, not pushed around. The picture puts the world inside a great bowl. The mountains, the river and the homes are all in there, and golden light shines out from within.)",
+      "“Whoever acts on it ruins it”. (The orange dashed lines make a square. The orange point thinks the bowl ought to be square, so it ties a rope to the handle and pulls with all its might. The bowl does not turn square. It cracks, and a big piece breaks off. Water runs out over the ground, and the lamps inside go dark.)",
+      "“Whoever grasps it loses it.” (Now it is someone else. This one is afraid that others will take the bowl, and winds rope around it, again and again, until it is tied up tight. But the lights inside drift out over the rim, a few at a time, and settle by the homes far away. In the end, all this person is holding on to is an empty bowl.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Everything has its own way of being",
+     "paras": [
+      "(Laozi goes on: the things of this world were never all alike.) “Thus among things some go ahead and some follow”. (The picture uses ducks. The big duck swims in front and the ducklings come after, with the last one trailing a little behind.)",
+      "“Some breathe gently and some blow hard”. (Here are two fires. The one on the left is only a spark, just lit in some dry grass, and it needs a gentle breath to help it grow. The one on the right is in a big stove, and it takes hard blowing to make it roar.)",
+      "“Some are strong and some are weak”. (The tree on the left is thick and tall. The tree on the right has one thin stem and a few leaves. They grow in the same ground, under the same sky.)",
+      "“Some are broken and some fall to ruin.” (On the left a tree has lost a big branch, but it is still alive. On the right a wall has come down, and its bricks lie all over the ground. Things come in so many different ways, and no one can make them all the same.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "Taking away only what is too much",
+     "paras": [
+      "(So what does the sage do, the person who lives by the Way? The sage does not change what things are, and only takes away what has gone too far. Laozi names three kinds, and the picture gives an example of each. The sage is the point of gold.) “Therefore the sage avoids the extreme”. (The fire under the pot is too big. The flames reach up to the rim, and the soup keeps boiling over. The point of gold does not put the fire out. It only pulls away some of the wood. The fire gets smaller, and the soup stays in the pot.)",
+      "The sage “avoids the extravagant”. (To be extravagant is to spend too much and use too much. In the picture one person's house is hung full of lamps, while all the homes nearby are dark. The point of gold leaves just one lamp there and sends the others over, one after another, until there is light in every window.)",
+      "The sage “avoids the excessive.” (Excessive means more than is needed. In the picture the water in the field is so deep that the young plants are drowned under it. The point of gold lifts the little gate and lets the extra water run off into the ditch. Once the water is shallow, the plants stand up by themselves. The sage did not pull them up, or set them in neat rows, but only let out the water that was too much.)"
+     ]
+    }
+   ]
   }
- ]
+  ]
 }
