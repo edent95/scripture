@@ -71,6 +71,44 @@
      ]
     }
    ]
+  },
+  {
+   "no": 2,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Love your own parents, and think of everyone else’s",
+     "paras": [
+      "(Confucius goes on. People stand at different ranks, some high and some low, and he takes five of them in turn to say what being a good son or daughter means for each.) He starts at the very top, with the Son of Heaven (the king who rules the whole world).",
+      "The Son of Heaven has a father and mother too. Suppose, says Confucius, he is “one who loves his parents.”",
+      "(Then it will come to him that people everywhere love their own parents just as much.)",
+      "And so he “does not dare to hate others” (or their fathers and mothers).",
+      "Suppose he is “one who reveres his parents.”",
+      "Then he “does not dare to slight others” (or their fathers and mothers; to slight people is to be cold to them, as if they did not matter)."
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "The whole world follows his example",
+     "paras": [
+      "“His love and reverence are carried to the full in serving his parents.”",
+      "Then “the teaching of his virtue reaches the common people.” (They watch him, and learn to be good to their own parents.)",
+      "In every direction, all the way to the four seas, people take him as their “pattern.”",
+      "This, more or less, “is the filial piety of the Son of Heaven.”"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "One person’s goodness, millions helped",
+     "paras": [
+      "(To close, Confucius quotes an old book. The line comes from The Punishments of Fu, a chapter in the Book of Documents.) It speaks of a time “when the One Man has goodness.” (The One Man is the king.)",
+      "Then “the millions of the people rely on it,” and their lives are better for it."
+     ]
+    }
+   ]
   }
  ]
 }
