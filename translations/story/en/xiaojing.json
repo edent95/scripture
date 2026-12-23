@@ -109,6 +109,52 @@
      ]
     }
    ]
+  },
+  {
+   "no": 3,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "High without falling, full without spilling",
+     "paras": [
+      "(Confucius goes on to the second kind of person.) These are the feudal lords (the king has given each of them land, and each rules a state of his own. They stand high, and they are rich).",
+      "He begins with rank. Suppose a lord “is above others and not arrogant.”",
+      "Then, however high he stands, he “is high without being in danger” of a fall.",
+      "Next comes wealth. Suppose he “is restrained in spending” (he uses what is needed and no more).",
+      "Suppose he is also “careful of the rules” (the rules already laid down for how things are done).",
+      "Then, however full his storehouses are, he “is full without spilling over,” the way water spills. (His wealth may be great, but it will not be squandered.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 2,
+     "title": "Keeping it for long",
+     "paras": [
+      "“To be high without danger is the way to keep rank for long.”",
+      "“To be full without spilling over is the way to keep wealth for long.”"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "title": "Keeping the state his ancestors left him",
+     "paras": [
+      "Only when “wealth and rank do not leave his person can he preserve his altars of soil and grain.” (That means his state, handed down to him by his ancestors, one generation after another. Every state built altars of earth to the gods of soil and grain, so old books call the state by that name.)",
+      "Only then can he also “keep his people in harmony.”",
+      "“Such, in outline, is the filial piety of the feudal lords.” (What his ancestors placed in his hands, he has not lost.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 4,
+     "title": "As if on thin ice",
+     "paras": [
+      "(To close, Confucius quotes a few lines of an old song, from the Book of Songs.) “Trembling and cautious, as if at the edge of a deep abyss,”",
+      "“as if treading on thin ice.” (Keeping a state takes this much care.)"
+     ]
+    }
+   ]
   }
  ]
 }
