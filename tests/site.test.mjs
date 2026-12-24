@@ -646,7 +646,15 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
   })));
   for (const r of got) assert.equal(r.error, undefined);
   assert.equal(got.reduce((s, r) => s + r.done, 0), ids.length);
-  assert.doesNotMatch(readFileSync(join(OUT, 'mark/1/index.html'), 'utf8'), /retell-stage|story-stage/);
+  // 没配画面的章：每本书挑第一章没有画面的来看；不写死章名，补到哪一章都不用改这里
+  let without = 0;
+  for (const b of books) {
+    const i = b.chapters.findIndex((_, i) => !FILMS[`${b.slug}-${chNo(b, i)}`]);
+    if (i < 0) continue;
+    without++;
+    assert.doesNotMatch(readFileSync(join(OUT, chapterPath(b, i), 'index.html'), 'utf8'), /class="retell-stage"|story-stage\.js/, chapterPath(b, i)); // 古兰经「边读边看」借用 retell-stage 这个样式名，不算
+  }
+  assert.ok(without > 0);
 });
 
 test('首页「看故事」：一个故事一张卡，链接都点得进故事版；英文首页只排有英文故事版的', async () => {
