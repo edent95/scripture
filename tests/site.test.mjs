@@ -642,7 +642,8 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
     assert.equal(html.split(' data-beat="').length - 1, beats.length);
   }
   // 每一刻真的画一遍：章多，分给几个 worker 同时跑，检查写在 film-worker.mjs
-  const ids = Object.keys(FILMS), k = Math.max(2, Math.min(8, availableParallelism())); // 主线程只是在等，不用给它留核；CI 是 4 核，原来只开 2 路
+  const { filmsToCheck } = await import('./film-scope.mjs');
+  const ids = filmsToCheck(Object.keys(FILMS)), k = Math.max(2, Math.min(8, availableParallelism())); // 主线程只是在等，不用给它留核；CI 是 4 核，原来只开 2 路
   const got = await Promise.all(Array.from({ length: k }, (_, w) => new Promise((ok, no) => {
     const x = new Worker(new URL('./film-worker.mjs', import.meta.url), { workerData: ids.filter((_, i) => i % k === w) });
     x.on('message', ok); x.on('error', no); x.on('exit', (c) => no(new Error(`worker 退出 ${c}`)));
@@ -658,6 +659,19 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
     assert.doesNotMatch(readFileSync(join(OUT, chapterPath(b, i), 'index.html'), 'utf8'), /class="retell-stage"|story-stage\.js/, chapterPath(b, i)); // 古兰经「边读边看」借用 retell-stage 这个样式名，不算
   }
   assert.ok(without > 0);
+});
+
+test('画面检查的范围：只查改过的画面和用到它们的章；检查本身改了、没给基准或基准读不到就全查', async () => {
+  const { scopeFilms, filmsToCheck } = await import('./film-scope.mjs');
+  const ids = ['a-1', 'a-2', 'b-1', 'c-1'];
+  const imports = { 'kit.js': [], 'a-kit.js': ['kit.js'], 'a-1.js': ['a-kit.js'], 'a-2.js': ['a-1.js'], 'b-1.js': ['kit.js'], 'c-1.js': ['kit.js', 'b-1.js'] };
+  assert.deepEqual(scopeFilms(ids, ['README.md', 'scripts/build.mjs'], imports), []);
+  assert.deepEqual(scopeFilms(ids, ['src/story-film/b-1.js'], imports), ['b-1', 'c-1']);
+  assert.deepEqual(scopeFilms(ids, ['src/story-film/a-kit.js'], imports), ['a-1', 'a-2']);
+  assert.deepEqual(scopeFilms(ids, ['src/story-film/kit.js'], imports), ids);
+  assert.deepEqual(scopeFilms(ids, ['tests/film-worker.mjs'], imports), ids);
+  assert.deepEqual(filmsToCheck(ids, ''), ids);
+  assert.deepEqual(filmsToCheck(ids, 'no-such-ref-0000'), ids);
 });
 
 test('首页「看故事」：一个故事一张卡，链接都点得进故事版；英文首页只排有英文故事版的', async () => {
