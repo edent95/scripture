@@ -96,7 +96,8 @@ Object.assign(START, { say: { yes: 0 }, vessels: { fill: 0 }, body: { join: 0 },
 const FOLK = crowd(47, 26, 150), NEAR = crowd(31, 12, 0, 240, 262, 40, 360);
 // 身体的各部分在哪里：[什么, x, y, 大小, 转多少, 左右翻]；当中一点金光在 HEART
 const HEART = [200, 134];
-const PARTS = [['eye', 160, 48, 0.95, 0, 1], ['ear', 244, 48, 0.95, 0, 1], ['hand', 76, 128, 1.05, -0.5, 1], ['hand', 324, 128, 1.05, 0.5, -1], ['foot', 152, 220, 1.05, 0, -1], ['foot', 250, 220, 1.05, 0, 1]];
+// 故意不照身体的上下排（灯铃在上、凉鞋在下会拼成一个人形）；双数在左、单数在右，分裂那一刻要用
+const PARTS = [['eye', 80, 122, 0.95, 0, 1], ['ear', 318, 138, 0.95, 0, 1], ['hand', 136, 212, 1.05, -0.9, 1], ['hand', 268, 46, 1.05, 0.9, -1], ['foot', 146, 58, 1.05, 0, -1], ['foot', 250, 220, 1.05, 0, 1]];
 
 const sets = (K) => {
   const { g, at, ell, fill, ink, jar, light, palm, path, ring, seg, shout, sky, voice } = K, V = tools(K);
@@ -235,7 +236,7 @@ const sets = (K) => {
     },
     apart({ now, p }) {
       const H = 254; sky(0.85); ground(H); const f = p.ft, e = p.er, pull = 1 + 0.05 * Math.sin(now * 2.4);
-      const o = (n) => (n === 4 ? [-92 * f * pull, 8 * f] : n === 1 ? [104 * e * pull, -8 * e] : [0, 0]);
+      const o = (n) => (n === 4 ? [-92 * f * pull, 8 * f] : n === 1 ? [48 * e * pull, -14 * e] : [0, 0]);
       haze(...HEART, 130, 0.5); veins(() => 1, now, { off: o });
       // 走开的那一个暗下去、转过身；线拉得老长，没有断
       parts((n) => { const away = n === 4 ? f : n === 1 ? e : 0, like = n === 2 ? f : n === 0 ? e : 0; return { dx: o(n)[0], dy: o(n)[1], hz: like * 0.8 + 0.12, c: away > 0.5 ? LAMP : CLAY, body: away > 0.5 ? '#26304f' : MUD, z: 1 + like * 0.16 }; });
