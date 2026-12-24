@@ -85,7 +85,7 @@
     },
     {
      "h": "31b38c7e",
-     "en": "But Hannah answered, \"No, my lord, I am a woman hard of spirit. I have drunk neither wine nor strong drink, but I have been pouring out my soul before the LORD."
+     "en": "But Hannah answered, \"No, my lord, I am a woman of troubled spirit. I have drunk neither wine nor strong drink, but I have been pouring out my soul before the LORD."
     },
     {
      "h": "caf26b8a",
@@ -811,7 +811,7 @@
     },
     {
      "h": "9e4bc40d",
-     "en": "And the golden mice, according to the number of all the cities of the Philistines belonging to the five lords, both fortified cities and unwalled villages. The great Abel, on which they set down the ark of the LORD, is a witness to this day in the field of Joshua of Beth-shemesh.",
+     "en": "And the golden mice, according to the number of all the cities of the Philistines belonging to the five lords, both fortified cities and unwalled villages, as far as the great Abel, on which they set down the ark of the LORD; (it is) to this day in the field of Joshua of Beth-shemesh.",
      "cmp": [
       {
        "w": "abel hagdolah",
@@ -1247,7 +1247,7 @@
     },
     {
      "h": "8f234c1a",
-     "en": "After that you shall come to Gibeath-elohim, where there is a garrison of the Philistines. And there, as you come to the town, you will meet a group of prophets coming down from the high place with harp, tambourine, flute, and lyre before them, prophesying.",
+     "en": "After that you shall come to Gibeath-elohim (the hill of God), where there is a garrison of the Philistines. And there, as you come to the town, you will meet a group of prophets coming down from the high place with harp, tambourine, flute, and lyre before them, prophesying.",
      "cmp": [
       {
        "w": "hitnabbe",
@@ -1857,12 +1857,12 @@
     },
     {
      "h": "bab34747",
-     "en": "And there was a panic in the camp, in the field, and among all the people; the garrison and even the raiders trembled; the earth quaked, and it became a very great panic.",
+     "en": "And there was a panic in the camp, in the field, and among all the people; the garrison and even the raiders trembled; the earth quaked, and it became a panic from God.",
      "cmp": [
       {
        "w": "charedat elohim",
-       "note": "字面是「上帝的惊惶」。可以读成上帝使他们惊惶，也可以读成「极大的惊惶」（用神名表示程度）。这里取前一种，英文用了后一种较平常的说法。",
-       "en": "Literally \"a trembling of God.\" It can mean a terror sent by God, or simply \"a very great terror,\" with God's name used to intensify. The Chinese takes the first sense; the English uses the second, plainer wording."
+       "note": "字面是「上帝的惊惶」。可以读成上帝使他们惊惶，也可以读成「极大的惊惶」（用神名表示程度）。这里取前一种，英文也是。",
+       "en": "Literally \"a trembling of God.\" It can mean a terror sent by God, or simply \"a very great terror,\" with God's name used to intensify. Both the Chinese and the English take the first sense."
       }
      ]
     },
@@ -1891,7 +1891,7 @@
     },
     {
      "h": "0cd533f7",
-     "en": "Then Saul and all the people who were with him shouted and went into the battle, and behold, every Philistine's sword was against his fellow, and there was very great confusion."
+     "en": "Then Saul and all the people who were with him assembled and went into the battle, and behold, every Philistine's sword was against his fellow, and there was very great confusion."
     },
     {
      "h": "de4567d0",
@@ -2264,7 +2264,7 @@
   {
    "title": "Chapter 16 · Samuel anoints David; an evil spirit troubles Saul",
    "no": 16,
-   "intro": "The LORD sends Samuel to Bethlehem to anoint one of Jesse's sons as king. Seven sons pass before him and none is chosen; Samuel anoints the youngest, David, who is out with the sheep. The LORD's spirit leaves Saul, and a troubling spirit torments him. His servants find David, who plays the lyre to soothe him.",
+   "intro": "The LORD sends Samuel to Bethlehem to anoint one of Jesse's sons as king. Seven sons pass before him and none is chosen; Samuel anoints the youngest, David, who is out with the sheep. The LORD's spirit leaves Saul, and an evil spirit torments him. His servants find David, who plays the lyre to soothe him.",
    "verses": [
     {
      "h": "8d0e3842",
@@ -2334,7 +2334,7 @@
     },
     {
      "h": "23710bdc",
-     "en": "Now the Spirit of the LORD departed from Saul, and a harmful spirit from the LORD tormented him.",
+     "en": "Now the Spirit of the LORD departed from Saul, and an evil spirit from the LORD tormented him.",
      "cmp": [
       {
        "w": "ruach ra'ah",
@@ -2345,11 +2345,11 @@
     },
     {
      "h": "a3bca27e",
-     "en": "And Saul's servants said to him, \"Behold now, a harmful spirit from God is tormenting you."
+     "en": "And Saul's servants said to him, \"Behold now, an evil spirit from God is tormenting you."
     },
     {
      "h": "605ba740",
-     "en": "Let our lord now command your servants who are before you to seek out a man who is skillful in playing the lyre, and when the harmful spirit from God is upon you, he will play it with his hand, and you will be well.\""
+     "en": "Let our lord now command your servants who are before you to seek out a man who is skillful in playing the lyre, and when the evil spirit from God is upon you, he will play it with his hand, and you will be well.\""
     },
     {
      "h": "c7fab0be",
@@ -2377,12 +2377,12 @@
     },
     {
      "h": "df7e25fd",
-     "en": "And whenever the spirit from God was upon Saul, David took the lyre and played it with his hand. So Saul was refreshed and was well, and the harmful spirit departed from him.",
+     "en": "And whenever the spirit from God was upon Saul, David took the lyre and played it with his hand. So Saul was refreshed and was well, and the evil spirit departed from him.",
      "cmp": [
       {
        "w": "ruach elohim",
        "note": "这一节开头只写「上帝的灵」，句末才点明是恶的灵。照原文，两处都是同一个灵，这里在开头加括号说明。",
-       "en": "The verse begins with only \"the spirit of God\" and says \"the harmful spirit\" only at the end. It is the same spirit in both places, so the Chinese adds a short bracket at the start."
+       "en": "The verse begins with only \"the spirit of God\" and says \"the evil spirit\" only at the end. It is the same spirit in both places, so the Chinese adds a short bracket at the start."
       }
      ]
     }
@@ -2992,7 +2992,7 @@
     },
     {
      "h": "f60eacb6",
-     "en": "Saul sent messengers to take David, and they saw the company of the prophets prophesying, with Samuel standing as head over them, and the spirit of God came upon the messengers of Saul, and they also prophesied.",
+     "en": "Saul sent messengers to take David, and they saw the company of the prophets prophesying, with Samuel standing as head over them, and the Spirit of God came upon the messengers of Saul, and they also prophesied.",
      "cmp": [
       {
        "w": "nibbe'im",
@@ -3011,7 +3011,7 @@
     },
     {
      "h": "f151f854",
-     "en": "He went there to Naioth in Ramah, and the spirit of God came upon him also, and he went on, prophesying, until he came to Naioth in Ramah."
+     "en": "He went there to Naioth in Ramah, and the Spirit of God came upon him also, and he went on, prophesying, until he came to Naioth in Ramah."
     },
     {
      "h": "5199a5d2",
@@ -3712,7 +3712,7 @@
     },
     {
      "h": "f1efc727",
-     "en": "He came to the sheepfolds by the road, where there was a cave, and Saul went in to cover his feet. David and his men were sitting in the innermost parts of the cave.",
+     "en": "He came to the sheepfolds by the road, where there was a cave, and Saul went in to cover his feet (to relieve himself). David and his men were sitting in the innermost parts of the cave.",
      "cmp": [
       {
        "w": "haseikh et-raglav",
@@ -3742,12 +3742,12 @@
     },
     {
      "h": "4eff2fb7",
-     "en": "David tore his men apart with these words and did not let them rise against Saul. And Saul rose up out of the cave and went on his way.",
+     "en": "David held his men back with these words and did not let them rise against Saul. And Saul rose up out of the cave and went on his way.",
      "cmp": [
       {
        "w": "vayshasse'",
        "note": "这个动词字面是「撕开」，指用话把人的火气撕开、压住。和合本译「拦住」。",
-       "en": "The verb literally means \"tore\" or \"rent,\" here to rip the heat out of his men with words."
+       "en": "The verb literally means \"tore\" or \"rent\"; here David uses words to break his men's anger and hold them back."
       }
      ]
     },
@@ -4270,7 +4270,7 @@
     },
     {
      "h": "adb5bf2f",
-     "en": "Achish said, \"Where did you raid today?\" David said, \"The Negeb of Judah, and the Negeb of the Jerahmeelites, and the Negeb of the Kenites.\"",
+     "en": "Achish said, \"Where did you raid today?\" David said, \"The Negev of Judah, and the Negev of the Jerahmeelites, and the Negev of the Kenites.\"",
      "cmp": [
       {
        "w": "al peshattem",
@@ -4318,7 +4318,7 @@
     },
     {
      "h": "01991251",
-     "en": "Now Samuel had died, and all Israel had mourned for him and buried him in Ramah, his own city. And Saul had put the mediums and the wizards out of the land."
+     "en": "Now Samuel had died, and all Israel had mourned for him and buried him in Ramah, his own city. And Saul had put the mediums and the spiritists out of the land."
     },
     {
      "h": "75f8e885",
@@ -4349,7 +4349,7 @@
     },
     {
      "h": "81c64268",
-     "en": "The woman said to him, \"Look, you know what Saul has done, how he has cut off the mediums and the wizards from the land. Why then are you laying a snare for my life to bring about my death?\""
+     "en": "The woman said to him, \"Look, you know what Saul has done, how he has cut off the mediums and the spiritists from the land. Why then are you laying a snare for my life to bring about my death?\""
     },
     {
      "h": "14f5aea5",
@@ -4510,11 +4510,11 @@
    "verses": [
     {
      "h": "a0b31512",
-     "en": "On the third day, when David and his men came to Ziklag, the Amalekites had raided the Negeb and Ziklag. They had struck Ziklag and burned it with fire."
+     "en": "On the third day, when David and his men came to Ziklag, the Amalekites had raided the Negev and Ziklag. They had struck Ziklag and burned it with fire."
     },
     {
      "h": "351a1988",
-     "en": "They had taken captive the women and all who were in it, both small and great. They killed none of them, but carried them off and went their way."
+     "en": "They had taken captive the women who were in it, both small and great. They killed none of them, but carried them off and went their way."
     },
     {
      "h": "a801f5f5",
@@ -4569,7 +4569,7 @@
     },
     {
      "h": "ffa24d2a",
-     "en": "We had raided the Negeb of the Cherethites and the territory that belongs to Judah and the Negeb of Caleb, and we burned Ziklag with fire.\""
+     "en": "We had raided the Negev of the Cherethites and the territory that belongs to Judah and the Negev of Caleb, and we burned Ziklag with fire.\""
     },
     {
      "h": "3de67765",
@@ -4635,7 +4635,7 @@
     },
     {
      "h": "eac50982",
-     "en": "It went to those in Bethel, in Ramoth of the Negeb, in Jattir,"
+     "en": "It went to those in Bethel, in Ramoth of the Negev, in Jattir,"
     },
     {
      "h": "10dd69bf",

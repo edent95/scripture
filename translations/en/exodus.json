@@ -76,7 +76,7 @@
     },
     {
      "h": "daa69bfa",
-     "en": "So they set over them officers of forced labor to oppress them with their burdens, and they built store cities for Pharaoh, Pithom and Raamses."
+     "en": "So they set over them officers of forced labor to oppress them with their burdens, and they built store cities for Pharaoh, Pithom and Rameses."
     },
     {
      "h": "b6cc3312",
@@ -1975,12 +1975,12 @@
     },
     {
      "h": "ad118de2",
-     "en": "Today you are going out, in the month of Aviv.",
+     "en": "Today you are going out, in the month of Abib.",
      "cmp": [
       {
        "w": "aviv",
        "note": "「亚笔」的意思是刚抽穗的青麦穗，这个月就是大麦抽穗的月份。它是第 12 章说的正月，后来改叫尼散月。",
-       "en": "Aviv means fresh ears of grain; it is the month when the barley comes into ear. This is the first month of chapter 12, later called Nisan."
+       "en": "Abib means fresh ears of grain; it is the month when the barley comes into ear. This is the first month of chapter 12, later called Nisan."
       }
      ]
     },
@@ -3048,7 +3048,7 @@
     },
     {
      "h": "153eba69",
-     "en": "but the seventh day is a sabbath to the LORD your God. You shall not do any work, you or your son or your daughter, your male slave or your female slave or your livestock, or the foreigner who is within your gates."
+     "en": "but the seventh day is a sabbath to the LORD your God. You shall not do any work, you or your son or your daughter, your male slave or your female slave or your livestock, or the sojourner who is within your gates."
     },
     {
      "h": "d9d1fedd",
@@ -3351,7 +3351,7 @@
   {
    "title": "Chapter 22 · Theft, Compensation and the Protection of the Weak",
    "no": 22,
-   "intro": "The rulings the LORD gives Moses continue. The first half deals with compensation: thieves, livestock grazing another field, fire, and goods or animals lost or damaged while held in trust or borrowed; also the bride-price owed for seducing a virgin. The second half is a series of commands: death for sorcery, bestiality and sacrifice to other gods; no oppression of foreigners, widows, orphans or the poor.",
+   "intro": "The rulings the LORD gives Moses continue. The first half deals with compensation: thieves, livestock grazing another field, fire, and goods or animals lost or damaged while held in trust or borrowed; also the bride-price owed for seducing a virgin. The second half is a series of commands: death for sorcery, bestiality and sacrifice to other gods; no oppression of sojourners, widows, orphans or the poor.",
    "verses": [
     {
      "h": "311bf1f3",
@@ -3466,7 +3466,7 @@
     },
     {
      "h": "b33b9a8d",
-     "en": "You shall not wrong a foreigner or oppress him, for you were foreigners in the land of Egypt."
+     "en": "You shall not wrong a sojourner or oppress him, for you were sojourners in the land of Egypt."
     },
     {
      "h": "2f409819",
@@ -3527,7 +3527,7 @@
   {
    "title": "Chapter 23 · Justice, Three Festivals and the Promise of the Land",
    "no": 23,
-   "intro": "The rulings the LORD gives Moses end here. First, conduct in lawsuits: no false testimony, no following the crowd, no favoring or cheating the poor, no bribes. Then the seventh-year rest for the land, the seventh-day rest, and three yearly festivals. Finally the LORD promises a messenger to bring them into Canaan and drive out its peoples little by little; they must not worship the gods of those peoples.",
+   "intro": "The rulings the LORD gives Moses end here. First, conduct in lawsuits: no false testimony, no following the crowd, no favoring or cheating the poor, no bribes. Then the seventh-year rest for the land, the seventh-day rest, and three yearly festivals. Finally the LORD promises an angel to bring them into Canaan and drive out its peoples little by little; they must not worship the gods of those peoples.",
    "verses": [
     {
      "h": "187bfe76",
@@ -3570,7 +3570,7 @@
     },
     {
      "h": "bcf71e51",
-     "en": "You shall not oppress a foreigner; you yourselves know the heart of a foreigner, for you were foreigners in the land of Egypt."
+     "en": "You shall not oppress a sojourner; you yourselves know the heart of a sojourner, for you were sojourners in the land of Egypt."
     },
     {
      "h": "87c5bf53",
@@ -3582,7 +3582,7 @@
     },
     {
      "h": "32136e3e",
-     "en": "Six days you shall do your work, and on the seventh day you shall cease, so that your ox and your donkey may rest, and the son of your female slave and the foreigner may be refreshed."
+     "en": "Six days you shall do your work, and on the seventh day you shall cease, so that your ox and your donkey may rest, and the son of your female slave and the sojourner may be refreshed."
     },
     {
      "h": "b2236a8b",
@@ -3635,7 +3635,7 @@
     },
     {
      "h": "8442c557",
-     "en": "See, I am sending a messenger before you to guard you on the way and to bring you to the place that I have prepared."
+     "en": "See, I am sending an angel before you to guard you on the way and to bring you to the place that I have prepared."
     },
     {
      "h": "5366928c",
@@ -3647,7 +3647,7 @@
     },
     {
      "h": "5e320b17",
-     "en": "For my messenger will go before you and bring you to the Amorites and the Hittites and the Perizzites and the Canaanites, the Hivites and the Jebusites, and I will wipe them out."
+     "en": "For my angel will go before you and bring you to the Amorites and the Hittites and the Perizzites and the Canaanites, the Hivites and the Jebusites, and I will wipe them out."
     },
     {
      "h": "07279f1f",
@@ -4038,7 +4038,7 @@
   {
    "title": "Chapter 26 · The Tabernacle: Curtains, Frames and the Veil",
    "no": 26,
-   "intro": "The LORD goes on to tell Moses how to make the tabernacle itself. Ten linen curtains woven with cherubim form the inner layer, covered by a goat-hair tent and two layers of skins. The walls are gold-covered boards set in silver bases with crossbars. A veil divides the Holy Place from the Most Holy Place: the ark goes innermost, the table and lampstand outside, a screen at the entrance.",
+   "intro": "The LORD goes on to tell Moses how to make the tabernacle itself. Ten linen curtains woven with cherubim form the inner layer, covered by a goat-hair tent and two layers of skins. The walls are gold-covered frames set in silver bases with crossbars. A veil divides the Holy Place from the Most Holy Place: the ark goes innermost, the table and lampstand outside, a screen at the entrance.",
    "verses": [
     {
      "h": "adad98ee",
@@ -4105,46 +4105,46 @@
     },
     {
      "h": "bded3899",
-     "en": "You shall make the boards for the tabernacle of acacia wood, standing upright.",
+     "en": "You shall make the frames for the tabernacle of acacia wood, standing upright.",
      "cmp": [
       {
        "w": "qerashim",
        "note": "这个词传统上理解成一块块实心的厚木板。也有学者认为是用木条拼成的空心框架，这样从里面才看得见织着基路伯的幔子。本站照传统译「板」。",
-       "en": "Traditionally understood as solid planks. Some scholars think they were open frames made of rails, through which the cherubim curtains would be visible from inside. The translation keeps the traditional \"boards.\""
+       "en": "Traditionally understood as solid planks. Some scholars think they were open frames made of rails, through which the cherubim curtains would be visible from inside. The Chinese column keeps the traditional \"boards\"; the English says \"frames,\" as in chapter 36."
       }
      ]
     },
     {
      "h": "5a1f2cd1",
-     "en": "Ten cubits shall be the length of a board, and a cubit and a half the width of each board."
+     "en": "Ten cubits shall be the length of a frame, and a cubit and a half the width of each frame."
     },
     {
      "h": "60b3e6e4",
-     "en": "Each board shall have two tenons, set side by side; so you shall do for all the boards of the tabernacle."
+     "en": "Each frame shall have two tenons, set side by side; so you shall do for all the frames of the tabernacle."
     },
     {
      "h": "f051bd3b",
-     "en": "You shall make the boards for the tabernacle: twenty boards for the south side, southward."
+     "en": "You shall make the frames for the tabernacle: twenty frames for the south side, southward."
     },
     {
      "h": "0b246de0",
-     "en": "And forty bases of silver you shall make under the twenty boards: two bases under one board for its two tenons, and two bases under the next board for its two tenons."
+     "en": "And forty bases of silver you shall make under the twenty frames: two bases under one frame for its two tenons, and two bases under the next frame for its two tenons."
     },
     {
      "h": "679cbba3",
-     "en": "And for the second side of the tabernacle, on the north side, twenty boards,"
+     "en": "And for the second side of the tabernacle, on the north side, twenty frames,"
     },
     {
      "h": "0a639c61",
-     "en": "and their forty bases of silver: two bases under one board and two bases under the next board."
+     "en": "and their forty bases of silver: two bases under one frame and two bases under the next frame."
     },
     {
      "h": "91c365aa",
-     "en": "And for the rear of the tabernacle, westward, you shall make six boards."
+     "en": "And for the rear of the tabernacle, westward, you shall make six frames."
     },
     {
      "h": "0116ac00",
-     "en": "And two boards you shall make for the corners of the tabernacle at the rear."
+     "en": "And two frames you shall make for the corners of the tabernacle at the rear."
     },
     {
      "h": "d2551479",
@@ -4153,29 +4153,29 @@
       {
        "w": "to'amim, tammim",
        "note": "这一节讲两块拐角的板怎样做，原文很难，具体的构造历来说法不一。大意是这两块板从下到上都和相邻的板合紧，在顶上用一个环固定。和合本写成「下半截要双的、上半截要整的」。",
-       "en": "This verse describes the two corner boards; the Hebrew is difficult and the construction has been explained in several ways. The general sense is that these boards fit tightly to the adjoining ones from bottom to top and are secured at the top by a ring."
+       "en": "This verse describes the two corner frames; the Hebrew is difficult and the construction has been explained in several ways. The general sense is that these frames fit tightly to the adjoining ones from bottom to top and are secured at the top by a ring."
       }
      ]
     },
     {
      "h": "66eb4ca5",
-     "en": "So there shall be eight boards with their bases of silver, sixteen bases: two bases under one board and two bases under the next board."
+     "en": "So there shall be eight frames with their bases of silver, sixteen bases: two bases under one frame and two bases under the next frame."
     },
     {
      "h": "5bd2140e",
-     "en": "You shall make bars of acacia wood: five for the boards of the one side of the tabernacle,"
+     "en": "You shall make bars of acacia wood: five for the frames of the one side of the tabernacle,"
     },
     {
      "h": "158c28ab",
-     "en": "and five bars for the boards of the other side of the tabernacle, and five bars for the boards of the side of the tabernacle at the rear, westward."
+     "en": "and five bars for the frames of the other side of the tabernacle, and five bars for the frames of the side of the tabernacle at the rear, westward."
     },
     {
      "h": "648a032e",
-     "en": "The middle bar, halfway up the boards, shall run from end to end."
+     "en": "The middle bar, halfway up the frames, shall run from end to end."
     },
     {
      "h": "b7f38ff4",
-     "en": "You shall overlay the boards with gold, and make their rings of gold as holders for the bars, and you shall overlay the bars with gold."
+     "en": "You shall overlay the frames with gold, and make their rings of gold as holders for the bars, and you shall overlay the bars with gold."
     },
     {
      "h": "4681f04b",
@@ -5152,7 +5152,7 @@
       {
        "w": "vayyinnafash",
        "note": "「缓了一口气」这个词出自「气息、性命」，是歇下来恢复精神的意思；同一个词在第 23 章第 12 节用在歇工的奴仆和寄居的人身上。",
-       "en": "\"Was refreshed\" comes from the word for breath or life: to catch one's breath. The same verb is used in 23:12 of the slave and the foreigner resting from work."
+       "en": "\"Was refreshed\" comes from the word for breath or life: to catch one's breath. The same verb is used in 23:12 of the slave and the sojourner resting from work."
       }
      ]
     },
@@ -5575,7 +5575,7 @@
     },
     {
      "h": "2936d721",
-     "en": "Rather, you shall tear down their altars and break their pillars and cut down their Asherah poles."
+     "en": "Rather, you shall tear down their altars and break their standing stones and cut down their Asherah poles."
     },
     {
      "h": "7ccae2d7",
@@ -5774,7 +5774,7 @@
     },
     {
      "h": "3a98eb78",
-     "en": "the ark and its poles, the cover, and the curtain of the screen;"
+     "en": "the ark and its poles, the cover, and the veil of the screen;"
     },
     {
      "h": "df8413f7",
@@ -5821,7 +5821,7 @@
     },
     {
      "h": "86cb49a3",
-     "en": "The men came along with the women; all who were willing of heart brought brooches, earrings, rings and pendants, all kinds of gold objects, every man who offered an offering of gold to the LORD.",
+     "en": "The men came along with the women; all who were willing of heart brought brooches, earrings, rings and pendants, all kinds of gold objects, every man who offered a wave offering of gold to the LORD.",
      "cmp": [
       {
        "w": "al hanashim",
@@ -5894,7 +5894,7 @@
   {
    "title": "Chapter 36 · More Than Enough, and the Tabernacle Is Begun",
    "no": 36,
-   "intro": "The craftsmen collect the materials and begin, but the people keep bringing more each morning until Moses orders them to stop. The chapter then records, item by item, how the tabernacle was made: ten embroidered curtains, the goats' hair tent, two coverings of skins, gilded frames and bars, the inner curtain and the screen for the entrance. It follows the instructions of chapter 26.",
+   "intro": "The craftsmen collect the materials and begin, but the people keep bringing more each morning until Moses orders them to stop. The chapter then records, item by item, how the tabernacle was made: ten embroidered curtains, the goats' hair tent, two coverings of skins, gilded frames and bars, the veil and the screen for the entrance. It follows the instructions of chapter 26.",
    "verses": [
     {
      "h": "978b0e99",
@@ -6062,12 +6062,12 @@
     },
     {
      "h": "4fa900df",
-     "en": "He made the curtain of blue, purple and scarlet yarn and fine twisted linen; the work of a skilled designer he made it, with cherubim.",
+     "en": "He made the veil of blue, purple and scarlet yarn and fine twisted linen; the work of a skilled designer he made it, with cherubim.",
      "cmp": [
       {
        "w": "parokhet",
        "note": "这里的「幔子」和前面围成帐幕的「幔子」在原文是两个词。这一个专指挂在帐幕里面、把最里间隔开的那一幅。和合本两处都译「幔子」，本站照用。",
-       "en": "The \"curtain\" here is a different Hebrew word from the \"curtains\" that form the tabernacle above. This one is the single veil hung inside to screen off the innermost room. The Chinese uses the same word, mànzi, for both."
+       "en": "The \"veil\" here is a different Hebrew word from the \"curtains\" that form the tabernacle above. This one is the single cloth hung inside to screen off the innermost room. The Chinese uses the same word, mànzi, for both."
       }
      ]
     },
@@ -6384,7 +6384,7 @@
     },
     {
      "h": "b4005a4d",
-     "en": "All the gold that was used for the work, in all the work of the holy place, the gold of the offering, was twenty-nine talents and seven hundred and thirty shekels, by the shekel of the sanctuary."
+     "en": "All the gold that was used for the work, in all the work of the holy place, the gold of the wave offering, was twenty-nine talents and seven hundred and thirty shekels, by the shekel of the sanctuary."
     },
     {
      "h": "aed2b6a0",
@@ -6403,7 +6403,7 @@
     },
     {
      "h": "250a04f9",
-     "en": "The hundred talents of silver were for casting the bases of the holy place and the bases of the curtain: a hundred bases for the hundred talents, a talent for a base."
+     "en": "The hundred talents of silver were for casting the bases of the holy place and the bases of the veil: a hundred bases for the hundred talents, a talent for a base."
     },
     {
      "h": "fe2762d7",
@@ -6411,7 +6411,7 @@
     },
     {
      "h": "d328bc46",
-     "en": "The bronze of the offering was seventy talents and two thousand four hundred shekels."
+     "en": "The bronze of the wave offering was seventy talents and two thousand four hundred shekels."
     },
     {
      "h": "7045107b",
@@ -6559,7 +6559,7 @@
     },
     {
      "h": "bb7b1f1b",
-     "en": "and the turban of fine linen, and the ornamental headdresses of fine linen, and the linen undergarments of fine twisted linen,"
+     "en": "and the turban of fine linen, and the ornamental caps of fine linen, and the linen undergarments of fine twisted linen,"
     },
     {
      "h": "ea9acbdd",
@@ -6597,7 +6597,7 @@
     },
     {
      "h": "718c6c7d",
-     "en": "the covering of rams' skins dyed red and the covering of tahash skin, and the curtain of the screen;"
+     "en": "the covering of rams' skins dyed red and the covering of tahash skin, and the veil of the screen;"
     },
     {
      "h": "48c92ada",
@@ -6673,7 +6673,7 @@
     },
     {
      "h": "84c50d4e",
-     "en": "You shall put there the ark of the testimony, and screen the ark with the curtain."
+     "en": "You shall put there the ark of the testimony, and screen the ark with the veil."
     },
     {
      "h": "a3bca556",
@@ -6766,11 +6766,11 @@
     },
     {
      "h": "c66d7fa8",
-     "en": "He brought the ark into the tabernacle and set up the curtain of the screen, and screened the ark of the testimony, as the LORD had commanded Moses."
+     "en": "He brought the ark into the tabernacle and set up the veil of the screen, and screened the ark of the testimony, as the LORD had commanded Moses."
     },
     {
      "h": "f8a6a63a",
-     "en": "He put the table in the tent of meeting, on the north side of the tabernacle, outside the curtain,"
+     "en": "He put the table in the tent of meeting, on the north side of the tabernacle, outside the veil,"
     },
     {
      "h": "0625c37f",
@@ -6786,7 +6786,7 @@
     },
     {
      "h": "a7c08bc5",
-     "en": "He put the golden altar in the tent of meeting before the curtain,"
+     "en": "He put the golden altar in the tent of meeting before the veil,"
     },
     {
      "h": "3dd5bcaf",

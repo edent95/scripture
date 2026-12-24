@@ -371,7 +371,7 @@
       {
        "w": "chattat",
        "note": "「赎罪祭」和「罪」在原文是同一个词。这种祭的血抹在坛上、弹在幔子前，所以不少学者认为它的用意是洁净圣所，把它叫作「洁净祭」。白话沿用和合本的叫法。",
-       "en": "\"Sin offering\" and \"sin\" are the same Hebrew word. Because its blood is put on the altar and sprinkled before the curtain, many scholars think its purpose is to cleanse the sanctuary and call it the \"purification offering.\" The translation keeps the traditional name."
+       "en": "\"Sin offering\" and \"sin\" are the same Hebrew word. Because its blood is put on the altar and sprinkled before the veil, many scholars think its purpose is to cleanse the sanctuary and call it the \"purification offering.\" The translation keeps the traditional name."
       }
      ]
     },
@@ -385,7 +385,7 @@
     },
     {
      "h": "48065520",
-     "en": "The priest shall dip his finger in the blood and sprinkle some of the blood seven times before the LORD, in front of the curtain of the sanctuary."
+     "en": "The priest shall dip his finger in the blood and sprinkle some of the blood seven times before the LORD, in front of the veil of the sanctuary."
     },
     {
      "h": "bcf7e93d",
@@ -436,7 +436,7 @@
     },
     {
      "h": "c0769be3",
-     "en": "The priest shall dip his finger in the blood and sprinkle it seven times before the LORD, in front of the curtain."
+     "en": "The priest shall dip his finger in the blood and sprinkle it seven times before the LORD, in front of the veil."
     },
     {
      "h": "653b6785",
@@ -1311,7 +1311,7 @@
       {
        "w": "esh zara",
        "note": "「外来的火」到底错在哪里，原文没有说。历来的猜测有：火不是从坛上取的；香不合规定；时候或地方不对；他们喝了酒（因为第 9 节接着就禁酒）。本站只照字面译。",
-       "en": "The text does not say what made the fire \"strange.\" Guesses include: the coals were not taken from the altar; the incense was not the prescribed kind; the time or place was wrong; they had been drinking (since verse 9 goes on to forbid wine). The translation keeps to the wording."
+       "en": "Literally \"strange\" or \"foreign\" fire. The text does not say what was wrong with it. Guesses include: the coals were not taken from the altar; the incense was not the prescribed kind; the time or place was wrong; they had been drinking (since verse 9 goes on to forbid wine). The Chinese column keeps the literal wording."
       }
      ]
     },
@@ -2525,7 +2525,7 @@
   {
    "title": "Chapter 16 · The Day of Atonement",
    "no": 16,
-   "intro": "The rite for the one day a year when atonement is made. Aaron the high priest bathes, puts on linen, and carries the blood of a bull and a goat behind the curtain to make atonement for himself, the people and the tent. He lays the people's sins on a live goat, which is sent into the wilderness. On that day everyone must afflict themselves and do no work.",
+   "intro": "The rite for the one day a year when atonement is made. Aaron the high priest bathes, puts on linen, and carries the blood of a bull and a goat behind the veil to make atonement for himself, the people and the tent. He lays the people's sins on a live goat, which is sent into the wilderness. On that day everyone must afflict themselves and do no work.",
    "verses": [
     {
      "h": "7c2292b3",
@@ -2533,7 +2533,7 @@
     },
     {
      "h": "c1d80806",
-     "en": "The LORD said to Moses, \"Tell Aaron your brother not to come at just any time into the holy place inside the curtain, before the atonement cover that is on the ark, so that he may not die; for I appear in the cloud over the atonement cover.",
+     "en": "The LORD said to Moses, \"Tell Aaron your brother not to come at just any time into the holy place inside the veil, before the atonement cover that is on the ark, so that he may not die; for I appear in the cloud over the atonement cover.",
      "cmp": [
       {
        "w": "kapporet",
@@ -2543,7 +2543,7 @@
       {
        "w": "haqqodesh",
        "note": "「圣所」在这一章专指幔子里面最里头的那一间，别处叫「至圣所」。",
-       "en": "\"The holy place\" in this chapter means the innermost room behind the curtain, elsewhere called the Most Holy Place."
+       "en": "\"The holy place\" in this chapter means the innermost room behind the veil, elsewhere called the Most Holy Place."
       }
      ]
     },
@@ -2592,7 +2592,7 @@
     },
     {
      "h": "97d18389",
-     "en": "He shall take a censer full of burning coals from the altar before the LORD, and two handfuls of finely ground fragrant incense, and bring it inside the curtain."
+     "en": "He shall take a censer full of burning coals from the altar before the LORD, and two handfuls of finely ground fragrant incense, and bring it inside the veil."
     },
     {
      "h": "596b5d93",
@@ -2604,7 +2604,7 @@
     },
     {
      "h": "2ff4dbc3",
-     "en": "Then he shall slaughter the goat of the sin offering that is for the people and bring its blood inside the curtain, and do with its blood as he did with the blood of the bull, sprinkling it on the atonement cover and before the atonement cover."
+     "en": "Then he shall slaughter the goat of the sin offering that is for the people and bring its blood inside the veil, and do with its blood as he did with the blood of the bull, sprinkling it on the atonement cover and before the atonement cover."
     },
     {
      "h": "333a44f6",
@@ -2674,7 +2674,7 @@
     },
     {
      "h": "3fa3a185",
-     "en": "It shall be a statute forever for you: in the seventh month, on the tenth day of the month, you shall afflict yourselves and do no work at all, neither the native nor the stranger who lives among you.",
+     "en": "It shall be a statute forever for you: in the seventh month, on the tenth day of the month, you shall afflict yourselves and do no work at all, neither the native nor the sojourner who lives among you.",
      "cmp": [
       {
        "w": "te'annu et-nafshotekhem",
@@ -2722,7 +2722,7 @@
   {
    "title": "Chapter 17 · Slaughter at the Tent; No Eating of Blood",
    "no": 17,
-   "intro": "Rules about slaughter and blood. Every ox, sheep or goat an Israelite slaughters must be brought to the tent and offered to the LORD, not sacrificed in the open field to goat-demons. Neither Israelite nor foreigner may eat blood, for the life is in the blood, and blood is given for atonement on the altar. The blood of game must be poured out and covered with earth.",
+   "intro": "Rules about slaughter and blood. Every ox, sheep or goat an Israelite slaughters must be brought to the tent and offered to the LORD, not sacrificed in the open field to goat-demons. Neither Israelite nor sojourner may eat blood, for the life is in the blood, and blood is given for atonement on the altar. The blood of game must be poured out and covered with earth.",
    "verses": [
     {
      "h": "74faa9c8",
@@ -2734,7 +2734,7 @@
     },
     {
      "h": "76ed85be",
-     "en": "Any man of the house of Israel who slaughters an ox or a lamb or a goat in the camp, or who slaughters it outside the camp,",
+     "en": "Any man of the house of Israel who slaughters an ox or a sheep or a goat in the camp, or who slaughters it outside the camp,",
      "cmp": [
       {
        "w": "yishchat",
@@ -2775,7 +2775,7 @@
     },
     {
      "h": "1f246b4d",
-     "en": "And you shall say to them: Any man of the house of Israel, or of the strangers who live among them, who offers a burnt offering or a sacrifice"
+     "en": "And you shall say to them: Any man of the house of Israel, or of the sojourners who live among them, who offers a burnt offering or a sacrifice"
     },
     {
      "h": "14959711",
@@ -2783,7 +2783,7 @@
     },
     {
      "h": "a2f7d4a1",
-     "en": "Any man of the house of Israel, or of the strangers who live among them, who eats any blood, I will set my face against the person who eats the blood and will cut him off from among his people."
+     "en": "Any man of the house of Israel, or of the sojourners who live among them, who eats any blood, I will set my face against the person who eats the blood and will cut him off from among his people."
     },
     {
      "h": "87f990a6",
@@ -2798,11 +2798,11 @@
     },
     {
      "h": "e1f6bf62",
-     "en": "Therefore I have said to the people of Israel: No person among you shall eat blood, and the stranger who lives among you shall not eat blood."
+     "en": "Therefore I have said to the people of Israel: No person among you shall eat blood, and the sojourner who lives among you shall not eat blood."
     },
     {
      "h": "388a084c",
-     "en": "Any man of the people of Israel, or of the strangers who live among them, who hunts down an animal or a bird that may be eaten shall pour out its blood and cover it with earth."
+     "en": "Any man of the people of Israel, or of the sojourners who live among them, who hunts down an animal or a bird that may be eaten shall pour out its blood and cover it with earth."
     },
     {
      "h": "cdee7781",
@@ -2810,7 +2810,7 @@
     },
     {
      "h": "f8d86cd0",
-     "en": "Every person who eats what has died of itself or what has been torn by beasts, whether native or stranger, shall wash his clothes and bathe in water and be unclean until the evening; then he shall be clean."
+     "en": "Every person who eats what has died of itself or what has been torn by beasts, whether native or sojourner, shall wash his clothes and bathe in water and be unclean until the evening; then he shall be clean."
     },
     {
      "h": "4f404c42",
@@ -2981,7 +2981,7 @@
     },
     {
      "h": "cd2af7db",
-     "en": "But you shall keep my statutes and my judgments and do none of these abominations, neither the native nor the stranger who lives among you,"
+     "en": "But you shall keep my statutes and my judgments and do none of these abominations, neither the native nor the sojourner who lives among you,"
     },
     {
      "h": "62b97573",
@@ -3011,7 +3011,7 @@
   {
    "title": "Chapter 19 · You Shall Be Holy: Rules for Daily Life",
    "no": 19,
-   "intro": "Opening with \"You shall be holy, for I am holy,\" the chapter gives a long run of everyday rules: revere parents, keep the sabbath, make no idols, leave part of the harvest for the poor, do not steal or deceive, pay wages on time, judge fairly, bear no grudge, love your neighbor as yourself, treat the foreigner well, use honest scales. Every few rules end with \"I am the LORD.\"",
+   "intro": "Opening with \"You shall be holy, for I am holy,\" the chapter gives a long run of everyday rules: revere parents, keep the sabbath, make no idols, leave part of the harvest for the poor, do not steal or deceive, pay wages on time, judge fairly, bear no grudge, love your neighbor as yourself, treat the sojourner well, use honest scales. Every few rules end with \"I am the LORD.\"",
    "verses": [
     {
      "h": "67dbf060",
@@ -3065,7 +3065,7 @@
     },
     {
      "h": "03a5916a",
-     "en": "You shall not strip your vineyard bare, and you shall not gather the fallen grapes of your vineyard; you shall leave them for the poor and for the stranger. I am the LORD your God."
+     "en": "You shall not strip your vineyard bare, and you shall not gather the fallen grapes of your vineyard; you shall leave them for the poor and for the sojourner. I am the LORD your God."
     },
     {
      "h": "42963ccf",
@@ -3109,13 +3109,13 @@
       {
        "w": "ve'ahavta lere'akha kamokha",
        "note": "「邻人」在这一节和「你本族的人」并排，指的是同胞；第 34 节用同样的话说到寄居在他们中间的人。新约《马太福音》22:39、《罗马书》13:9 等处引了这一句。",
-       "en": "\"Neighbor\" here stands parallel to \"the children of your people,\" that is, fellow Israelites; verse 34 uses the same words of the foreigner living among them. Matthew 22:39, Romans 13:9 and other New Testament passages quote this line."
+       "en": "\"Neighbor\" here stands parallel to \"the children of your people,\" that is, fellow Israelites; verse 34 uses the same words of the sojourner living among them. Matthew 22:39, Romans 13:9 and other New Testament passages quote this line."
       }
      ]
     },
     {
      "h": "37313b98",
-     "en": "You shall keep my statutes. You shall not let your cattle breed with a different kind; you shall not sow your field with two kinds of seed; and a garment of two kinds of material mixed together shall not come upon you.",
+     "en": "You shall keep my statutes. You shall not let your livestock breed with a different kind; you shall not sow your field with two kinds of seed; and a garment of two kinds of material mixed together shall not come upon you.",
      "cmp": [
       {
        "w": "sha'atnez",
@@ -3199,11 +3199,11 @@
     },
     {
      "h": "6682f25b",
-     "en": "When a stranger lives with you in your land, you shall not wrong him."
+     "en": "When a sojourner lives with you in your land, you shall not wrong him."
     },
     {
      "h": "a78cba00",
-     "en": "The stranger who lives with you shall be to you as a native among you, and you shall love him as yourself, for you were strangers in the land of Egypt. I am the LORD your God."
+     "en": "The sojourner who lives with you shall be to you as a native among you, and you shall love him as yourself, for you were sojourners in the land of Egypt. I am the LORD your God."
     },
     {
      "h": "1b164660",
@@ -3230,7 +3230,7 @@
     },
     {
      "h": "37f5e989",
-     "en": "\"Say to the people of Israel: Any man of the people of Israel, or of the strangers who live in Israel, who gives any of his offspring to Molech shall surely be put to death; the people of the land shall stone him with stones.",
+     "en": "\"Say to the people of Israel: Any man of the people of Israel, or of the sojourners who live in Israel, who gives any of his offspring to Molech shall surely be put to death; the people of the land shall stone him with stones.",
      "cmp": [
       {
        "w": "lammolekh",
@@ -3520,7 +3520,7 @@
     },
     {
      "h": "74f1f1ff",
-     "en": "But he shall not go in to the curtain and shall not come near the altar, because he has a defect, so that he does not profane my sanctuaries; for I am the LORD who makes them holy.'\"",
+     "en": "But he shall not go in to the veil and shall not come near the altar, because he has a defect, so that he does not profane my sanctuaries; for I am the LORD who makes them holy.'\"",
      "cmp": [
       {
        "w": "meqaddesham",
@@ -3592,7 +3592,7 @@
     },
     {
      "h": "3ae0282d",
-     "en": "No outsider shall eat a holy thing; a guest staying with a priest or a hired worker shall not eat a holy thing.",
+     "en": "No outsider shall eat a holy thing; a temporary resident staying with a priest or a hired worker shall not eat a holy thing.",
      "cmp": [
       {
        "w": "zar",
@@ -3638,7 +3638,7 @@
     },
     {
      "h": "1918a9c5",
-     "en": "\"Speak to Aaron and to his sons and to all the people of Israel and say to them: 'Any man of the house of Israel or of the foreigners living in Israel who presents his offering, whether for any of their vows or for any of their freewill offerings that they present to the LORD as a burnt offering,"
+     "en": "\"Speak to Aaron and to his sons and to all the people of Israel and say to them: 'Any man of the house of Israel or of the sojourners living in Israel who presents his offering, whether for any of their vows or for any of their freewill offerings that they present to the LORD as a burnt offering,"
     },
     {
      "h": "947f900b",
@@ -3785,12 +3785,12 @@
     },
     {
      "h": "5f768dc3",
-     "en": "Its grain offering shall be two tenths of fine flour mixed with oil, a fire offering to the LORD, a pleasing aroma; and its drink offering shall be of wine, a quarter of a hin.",
+     "en": "Its grain offering shall be two tenths (of an ephah) of fine flour mixed with oil, a fire offering to the LORD, a pleasing aroma; and its drink offering shall be of wine, a quarter of a hin.",
      "cmp": [
       {
        "w": "shene esronim",
-       "note": "原文只说「十分之二」，没有写单位，指的是十分之二伊法。白话补上了单位和换算，英文照字面。",
-       "en": "The Hebrew says only \"two tenths\" without a unit; two tenths of an ephah is meant. The plain-Chinese column supplies the unit and a rough modern equivalent; the English is literal."
+       "note": "原文只说「十分之二」，没有写单位，指的是十分之二伊法。白话补上了单位和换算，英文在括号里补了单位。",
+       "en": "The Hebrew says only \"two tenths\" without a unit; two tenths of an ephah is meant. The plain-Chinese column supplies the unit and a rough modern equivalent; the English supplies the unit in brackets."
       }
      ]
     },
@@ -3815,7 +3815,7 @@
     },
     {
      "h": "f6d75c46",
-     "en": "From your dwelling places you shall bring two loaves of bread as a wave offering, made of two tenths of fine flour; they shall be baked with leaven, as firstfruits to the LORD."
+     "en": "From your dwelling places you shall bring two loaves of bread as a wave offering, made of two tenths (of an ephah) of fine flour; they shall be baked with leaven, as firstfruits to the LORD."
     },
     {
      "h": "ad28f85e",
@@ -3835,7 +3835,7 @@
     },
     {
      "h": "e269dc25",
-     "en": "When you reap the harvest of your land, you shall not reap your field right to its edge, and you shall not gather the gleanings of your harvest; you shall leave them for the poor and for the foreigner. I am the LORD your God.'\""
+     "en": "When you reap the harvest of your land, you shall not reap your field right to its edge, and you shall not gather the gleanings of your harvest; you shall leave them for the poor and for the sojourner. I am the LORD your God.'\""
     },
     {
      "h": "74faa9c8",
@@ -3963,12 +3963,12 @@
     },
     {
      "h": "0b26a321",
-     "en": "Outside the curtain of the testimony, in the tent of meeting, Aaron shall tend it from evening to morning before the LORD regularly. It is a permanent rule throughout your generations.",
+     "en": "Outside the veil of the testimony, in the tent of meeting, Aaron shall tend it from evening to morning before the LORD regularly. It is a permanent rule throughout your generations.",
      "cmp": [
       {
        "w": "parokhet ha'edut",
        "note": "原文是「见证的幔子」。「见证」指放在约柜里、刻着十条诫命的两块石版；这道幔子把放约柜的最里面一间隔开。和合本译「法柜的幔子」。",
-       "en": "Literally \"the curtain of the testimony.\" \"Testimony\" is the two stone tablets of the ten commandments kept in the ark; this curtain screens off the innermost room where the ark stands."
+       "en": "Literally \"the veil of the testimony.\" \"Testimony\" is the two stone tablets of the ten commandments kept in the ark; this veil screens off the innermost room where the ark stands."
       }
      ]
     },
@@ -3985,7 +3985,7 @@
     },
     {
      "h": "8babacbd",
-     "en": "You shall take fine flour and bake twelve loaves of it; two tenths shall be in each loaf."
+     "en": "You shall take fine flour and bake twelve loaves of it; two tenths (of an ephah) shall be in each loaf."
     },
     {
      "h": "f7d3cd39",
@@ -4043,7 +4043,7 @@
     },
     {
      "h": "c20be601",
-     "en": "And whoever blasphemes the name of the LORD shall surely be put to death; the whole congregation shall surely stone him. The foreigner as well as the native, when he blasphemes the Name, shall be put to death."
+     "en": "And whoever blasphemes the name of the LORD shall surely be put to death; the whole congregation shall surely stone him. The sojourner as well as the native, when he blasphemes the Name, shall be put to death."
     },
     {
      "h": "639b9d9e",
@@ -4074,7 +4074,7 @@
     },
     {
      "h": "630e3fd0",
-     "en": "You shall have one rule; it shall be the same for the foreigner as for the native; for I am the LORD your God.'\""
+     "en": "You shall have one rule; it shall be the same for the sojourner as for the native; for I am the LORD your God.'\""
     },
     {
      "h": "df054650",
@@ -4109,12 +4109,12 @@
     },
     {
      "h": "bdafad09",
-     "en": "The Sabbath of the land shall be food for you: for you and for your male slave and for your female slave, and for your hired worker and for the sojourner who lives with you,",
+     "en": "The Sabbath of the land shall be food for you: for you and for your male slave and for your female slave, and for your hired worker and for the temporary resident who lives with you,",
      "cmp": [
       {
        "w": "shabbat ha'arets",
        "note": "原文是「地的安息要给你们当食物」，意思是地在歇着的这一年自己长出来的东西。上一节说不可收割，这一节说可以吃；通行的理解是不可像平常那样当作自己的收成收割、储藏，但主人、奴仆、暂住的人和牲畜都可以随吃随取。",
-       "en": "Literally \"the Sabbath of the land shall be food for you,\" meaning what the land yields of itself while it rests. The previous verse forbids reaping and this one allows eating; the usual understanding is that the owner may not harvest and store it as his own crop, but owner, slaves, outsiders and animals may all take what they need to eat."
+       "en": "Literally \"the Sabbath of the land shall be food for you,\" meaning what the land yields of itself while it rests. The previous verse forbids reaping and this one allows eating; the usual understanding is that the owner may not harvest and store it as his own crop, but owner, slaves, temporary residents and animals may all take what they need to eat."
       }
      ]
     },
@@ -4196,7 +4196,7 @@
     },
     {
      "h": "bdef114e",
-     "en": "The land shall not be sold permanently, for the land is mine; for you are foreigners and sojourners with me."
+     "en": "The land shall not be sold permanently, for the land is mine; for you are sojourners and temporary residents with me."
     },
     {
      "h": "da07d594",
@@ -4265,12 +4265,12 @@
     },
     {
      "h": "e899a1f6",
-     "en": "If your brother becomes poor and his hand falters beside you, you shall support him, as a foreigner and a sojourner, and he shall live beside you.",
+     "en": "If your brother becomes poor and his hand falters beside you, you shall support him, as a sojourner and a temporary resident, and he shall live beside you.",
      "cmp": [
       {
        "w": "ger vetoshav",
        "note": "「寄居的人和暂住的人」夹在句子中间，可以读成「你要扶持他，像扶持寄居的人、暂住的人那样」，也可以读成「让他像暂住的人一样住在你那里」。白话取前一种。",
-       "en": "The words \"a foreigner and a sojourner\" sit loosely in the sentence: either \"support him as you would a foreigner or sojourner,\" or \"let him live with you as a sojourner would.\" The first is followed here."
+       "en": "The two words, ger (sojourner) and toshav (temporary resident), sit loosely in the sentence: either \"support him as you would a sojourner or temporary resident,\" or \"let him live with you as a temporary resident would.\" The first is followed here."
       }
      ]
     },
@@ -4292,7 +4292,7 @@
     },
     {
      "h": "78a0d82c",
-     "en": "He shall be with you as a hired worker, as a sojourner; he shall work with you until the year of jubilee."
+     "en": "He shall be with you as a hired worker, as a temporary resident; he shall work with you until the year of jubilee."
     },
     {
      "h": "1f9284a5",
@@ -4319,7 +4319,7 @@
     },
     {
      "h": "65a21690",
-     "en": "And also from the children of the sojourners who live with you, from them you may buy, and from their clans that are with you, whom they have fathered in your land; and they may be your property."
+     "en": "And also from the children of the temporary residents who live with you, from them you may buy, and from their clans that are with you, whom they have fathered in your land; and they may be your property."
     },
     {
      "h": "838c8f3a",
@@ -4327,7 +4327,7 @@
     },
     {
      "h": "9b694ca4",
-     "en": "If the hand of a foreigner or sojourner beside you reaches wealth, and your brother beside him becomes poor and sells himself to the foreigner or sojourner beside you, or to an offshoot of a foreigner's clan,"
+     "en": "If the hand of a sojourner or temporary resident beside you reaches wealth, and your brother beside him becomes poor and sells himself to the sojourner or temporary resident beside you, or to an offshoot of a sojourner's clan,"
     },
     {
      "h": "091f9ca6",
@@ -4875,7 +4875,7 @@
     ],
     [
      "Tent of meeting",
-     "The large tent where Israel worshiped God in the wilderness, made to be taken down and carried. It stood in a court that held the altar for burning offerings; inside, a curtain divided it into two rooms."
+     "The large tent where Israel worshiped God in the wilderness, made to be taken down and carried. It stood in a court that held the altar for burning offerings; inside, a veil divided it into two rooms."
     ],
     [
      "Priest",
