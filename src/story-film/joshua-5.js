@@ -15,7 +15,7 @@ export const BEATS = [
   { at: '今天我把埃及的羞辱', set: 'roll', dur: 7.5, p: {} },
   { at: '正月十四日傍晚', set: 'feast', dur: 7.5, p: {} },
   { at: '他们吃了那地的出产', set: 'grain', dur: 7, p: {} },
-  { at: '就从那天起，吗哪停了', set: 'manna', dur: 8, p: {} },
+  { at: '第二天，吗哪停了', set: 'manna', dur: 8, p: {} },
   { at: '约书亚在耶利哥的时候', set: 'drawn', dur: 7.5, p: {} },
   { at: '我是耶和华军队的统帅', set: 'army', dur: 7.5, p: {} },
   { at: '我的主对仆人有什么话说', set: 'bow', dur: 7, p: {} },

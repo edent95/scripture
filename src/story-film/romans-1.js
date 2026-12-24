@@ -167,12 +167,13 @@ const sets = (K0) => {
       for (let n = 0; n < 12; n++) { const q = ramp(s, 1.4 + n * 0.22, 3.6 + n * 0.22), x0 = 134 + ((n * 0.618) % 1) * 132, y0 = 236 + (n % 3) * 8, [t] = Q[n % 4], x1 = t + [-20, 4, 24][Math.floor(n / 4)], y1 = 244 + (n % 3) * 5; light(lerp(x0, x1, q), lerp(y0, y1, q), 6.2, LAMP, 1); } far(now, 0.4);
     },
     letgo({ s, now }) {
-      // 他们原在光里；光自己伸出去，把他们送到暗的那一边，在那里松开，收回来一截
+      // 他们原在光里；光自己伸出去，把他们送到暗的那一边，在那里松开，光收尽，只留一道点痕
       sky(1); hills(166, L, R); ground(168); sun(76, 124, 13, now); haze(96, 206, 120, 0.4); gloom(326, 206, 104, 1, now); gloom(470, 200, 120, 1, now);
-      const u = ramp(s, 1, 5), off = ramp(s, 5.2, 6.8), C = (q) => [lerp(84, 312, q), 128 + 90 * q * q - Math.sin(q * Math.PI) * 18], end = lerp(lerp(0.3, 1, u), 0.66, off);
+      const u = ramp(s, 1, 5), off = ramp(s, 5.2, 6.8), C = (q) => [lerp(84, 312, q), 128 + 90 * q * q - Math.sin(q * Math.PI) * 18], end = lerp(0.3, 1, u), beam = 1 - off;
       const W = (v) => 11 * Math.pow(Math.sin(Math.PI * Math.pow(v, 0.7)), 0.8) + 0.6, up = [], down = [];
-      for (let m = 0; m <= 40; m++) { const v = m / 40, [x, y] = C(v * end), w = W(v) + Math.sin(v * 8 - now * 1.6) * 1.2 * Math.sin(Math.PI * v); if (m % 5 === 0) haze(x, y, 34, 0.4); up.push([x, y - w]); down.unshift([x, y + w]); }
-      path([...up, ...down]); g.closePath(); fill('rgba(255,222,140,0.62)'); path(Array.from({ length: 41 }, (_, m) => C((m / 40) * end))); ink('255,246,214', 0.9, 2.6);
+      for (let m = 0; m <= 40; m++) { const v = m / 40, [x, y] = C(v * end), w = W(v) + Math.sin(v * 8 - now * 1.6) * 1.2 * Math.sin(Math.PI * v); if (m % 5 === 0) haze(x, y, 34, 0.4 * beam); up.push([x, y - w]); down.unshift([x, y + w]); }
+      path([...up, ...down]); g.closePath(); fill(`rgba(255,222,140,${0.62 * beam})`); path(Array.from({ length: 41 }, (_, m) => C((m / 40) * end))); ink('255,246,214', 0.9 * beam, 2.6);
+      for (let m = 2; m < 13; m++) { const [x, y] = C(m / 14); g.globalAlpha = 0.8 * off; g.beginPath(); g.arc(x, y, 1.7, 0, 7); g.fillStyle = 'rgb(255,222,140)'; g.fill(); g.globalAlpha = 1; } // 松开以后只留一道点痕：是从光这边交过去的
       const [X, Y] = C(lerp(0.3, 1, u)), k = ramp(u, 0.45, 0.95);
       [[-22, 6], [-6, -10], [12, 8], [26, -8], [-10, 24], [34, 18], [8, 32], [50, 2]].forEach(([a, b], n) => { const x = X + a * lerp(0.7, 1.15, u), y = Y + 8 + b * lerp(0.7, 1.15, u) + Math.sin(now * 1.3 + n * 2) * 1.2; one(x, y, LAMP, 5.6, 1 - k); one(x, y, RED, 5.6, 0.9 * k); });
     },

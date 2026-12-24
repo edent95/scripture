@@ -13,7 +13,7 @@ export const BEATS = [
   { at: '楼阁全由各种香构成', set: 'land', dur: 8, p: { on: 1 } },
   { at: '饭的香气飘到数不清的世界', set: 'meal', dur: 7.5, p: { on: 1 } },
   { at: '把食物取来', set: 'who', dur: 7, p: { on: 1 } },
-  { at: '不要轻视还没学成的人', set: 'learner', dur: 7, p: { on: 1 } },
+  { at: '不要轻视未学的人', set: 'learner', dur: 7, p: { on: 1 } },
   { at: '变化出一位菩萨', set: 'made', dur: 7.5, p: { on: 1 } },
   { at: '再求一点吃剩的饭', set: 'errand', dur: 7.5, p: { on: 1 } },
   { at: '大家却看不见他是怎么走的', set: 'gone', dur: 6.5, p: { on: 1 } },

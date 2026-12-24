@@ -23,7 +23,7 @@ export const BEATS = [
   { at: '他一定要交聘礼', set: 'bride', dur: 7, p: { on: 1 } },
   { at: '行巫术的女人', set: 'magic', dur: 7, p: { on: 1 } },
   { at: '向别的神献祭', set: 'other', dur: 7, p: { on: 1 } },
-  { at: '寄居的人（从外族来的）', set: 'stranger', dur: 7.5, p: { on: 1 } },
+  { at: '寄居的人，你不可亏待他', set: 'stranger', dur: 7.5, p: { on: 1 } },
   { at: '任何寡妇和孤儿', set: 'widow', dur: 7, p: { on: 1 } },
   { at: '他的怒气就要发作', set: 'wrath', dur: 7.5, p: { on: 1 } },
   { at: '不可向他取利息', set: 'loan', dur: 7.5, p: { on: 1 } },

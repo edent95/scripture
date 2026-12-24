@@ -223,13 +223,14 @@ const sets = (K0) => {
     weapons({ s, now }) {
       sky(1); hills(166, 0.7); ground(168); for (const [x, z] of [[-300, 1.7], [-140, 1.4], [44, 1.5], [366, 1.4], [520, 1.7], [690, 1.5]]) tree(x, 178, z, now, 0.9, x & 1); tufts(184, 280, 50); const k = ramp(s, 0.3, 2.4), c = ramp(s, 2.6, 6.2);
       deer(lerp(-50, 108, c), 226, 1.15, c < 0.97 ? now * 5 : 0, c > 0.97 ? 0.6 : 0, 1); deer(lerp(470, 296, c), 220, 1.05, c < 0.97 ? now * 5 : 0, 0, -1); bird(lerp(120, 178, c), lerp(20, 226, c), 1.2, now, c < 0.95 ? 1 : 0, 1);
-      // 一把宽刃的短剑、一根木杖，放到地上
-      at(200, lerp(120, 252, k * k), lerp(-1, 0.1, k), () => { shape([[-6, -6], [40, -13, 74, -7], [92, 0], [74, 7], [40, 13, -6, 6]]); g.closePath(); fill('#93a3c8'); ink('240,246,255', 1, 1.8); seg(0, 0, 82, 0, '60,80,130', 0.9, 1.4); g.beginPath(); g.rect(-12, -13, 7, 26); fill('#c9973f'); ink('255,232,176', 1, 1.2); g.beginPath(); g.rect(-38, -4, 26, 8); fill(W); ink(WE, 1, 1.3); }); at(196, lerp(130, 262, k * k), lerp(0.9, -0.09, k), () => { g.beginPath(); g.roundRect(-90, -4, 180, 8, 4); fill(W); ink(WE, 1, 1.6); });
+      // 三根打人的木棍，一根接一根放到地上
+      const club = (x, y0, y1, r0, r1, h, q) => at(x, lerp(y0, y1, q * q), lerp(r0, r1, q), () => { path([[-h, -3.4], [h * 0.5, -5], [h, -6.4], [h + 4, 0], [h, 6.4], [h * 0.5, 5], [-h, 3.4]]); g.closePath(); fill(W); ink(WE, 1, 1.6); for (const [a, b, v] of [[-0.8, -0.1, -1], [0.05, 0.8, 1.4], [-0.4, 0.3, 1.6]]) seg(h * a, v, h * b, v, WE, 0.45, 0.9); ell(h * 0.42, -1.5, 3.4, 1.9); ink(WE, 0.8, 0.9); });
+      club(204, 112, 244, -1, 0.07, 72, k); club(188, 122, 257, 0.9, -0.1, 84, ramp(s, 0.6, 2.7)); club(224, 104, 268, -0.6, 0.03, 66, ramp(s, 0.9, 3));
       mind(200, 160, 13, now, { gold: 0.4 + 0.6 * k }); rays(200, 160, 22, 42, now, ramp(s, 2.4, 5));
     },
     spears({ s, now }) {
       sky(0.6); hills(200, 0.6); ground(202); const X = 200, Y = 170, k = ramp(s, 0.3, 2.4), q = ramp(s, 2.6, 6.4); glow(X, Y, 60 + 90 * q, 50 + 70 * q, GOLD, 0.6);
-      for (let n = 0; n < 8; n++) { const a = (n / 8) * TAU + 0.39, r = lerp(210, 122, k), x = X + Math.cos(a) * r * 1.15, y = Y + Math.sin(a) * r * 0.62, t = Math.atan2(Y - y, X - x), j = Math.sin(now * 7 + n) * 1.5; at(x + Math.cos(t) * j, y + Math.sin(t) * j - 3, t, () => { seg(-34, 0, 44, 0, WE, 1, 4.4); path([[72, 0], [54, -9], [42, 0], [54, 9]]); g.closePath(); fill('#c9d4ee'); ink('255,255,255', 1, 1.5); seg(44, 0, 68, 0, '70,90,140', 1, 1.2); for (const e of [38, 41]) seg(e, -4, e, 4, RED, 1, 2); }); glow(x, y, 26, 24, RED, 0.7); light(x, y, 9, RED, 1); }
+      for (let n = 0; n < 8; n++) { const a = (n / 8) * TAU + 0.39 + [0.1, -0.16, 0.2, -0.08, 0.14, -0.2, 0.06, -0.14][n], r = lerp(210, [128, 112, 134, 118, 126, 140, 116, 132][n], k), x = X + Math.cos(a) * r * 1.15, y = Y + Math.sin(a) * r * 0.62, t = Math.atan2(Y - y, X - x) + [0.14, -0.2, 0.1, 0.12, -0.1, 0.2, -0.12, 0.16][n], j = Math.sin(now * 7 + n) * 1.5; at(x + Math.cos(t) * j, y + Math.sin(t) * j - 3, t, () => { path([[-30, -2.6], [30, -4], [58, -5.6], [62, 0], [58, 5.6], [30, 4], [-30, 2.6]]); g.closePath(); fill(W); ink(WE, 1, 1.5); seg(16, -1, 52, -1.4, WE, 0.5, 0.9); ell(38, 1.4, 3, 1.6); ink(WE, 0.8, 0.8); }); glow(x, y, 26, 24, RED, 0.7); light(x, y, 9, RED, 1); }
       mind(X, Y, 14, now, { gold: 1 }); rays(X, Y, 23, 34 + 14 * q, now, 0.4 + 0.6 * q, GOLD, 24); 
     },
     four4({ s, now }) {

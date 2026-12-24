@@ -51,7 +51,7 @@ export const BEATS = [
   { at: '希伯所有子孙的祖先', set: 'line', dur: 7.5, p: { on: 1 } },
   { at: '闪的儿子是以拦', set: 'five', dur: 8, p: { on: 1 } },
   { at: '亚法撒生了沙拉', set: 'five', dur: 6.5, p: { on: 1, heir: 1 } },
-  { at: '地（上的人）分开了', set: 'split', dur: 7.5, p: { on: 1 } },
+  { at: '地分开了', set: 'split', dur: 7.5, p: { on: 1 } },
   { at: '约坍生了十三个儿子', set: 'thirteen', dur: 8, p: { on: 1 } },
   { at: '直到东边的山地', set: 'east', dur: 7.5, p: { on: 1 } },
   { at: '地上的各国就是从这些人分出去的', set: 'all', dur: 8.5, p: { on: 1 } },

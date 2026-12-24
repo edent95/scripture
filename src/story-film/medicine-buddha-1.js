@@ -50,7 +50,7 @@ export const BEATS = [
   { at: '讲到一劫都用完了', set: 'eon', dur: 7, p: { on: 1 } },
   { at: '四方一片黑暗', set: 'bed', dur: 7, p: { on: 1 } },
   { at: '清清楚楚记录下来', set: 'yama', dur: 7.5, p: { on: 1 } },
-  { at: '像从梦里醒来一样', set: 'back', dur: 7, p: { on: 1 } },
+  { at: '像做梦一样认得自己', set: 'back', dur: 7, p: { on: 1 } },
   { at: '一共四十九盏', set: 'lamps', dur: 7.5, p: { on: 1 } },
   { at: '还要做五色的幡', set: 'flags', dur: 6.5, p: { on: 1 } },
   { at: '把关押的人放出来', set: 'omen', dur: 7, p: { on: 1 } },

@@ -347,14 +347,16 @@ const sets = (K) => {
       seg(X - 3, Y - 4, X, Y - 15, GOLD, 0.95 * bow, 1.4); seg(X + 3, Y - 4, X, Y - 15, GOLD, 0.95 * bow, 1.4);
       me(X, Y, now);
     },
-    // 16：正念回到门口站住，围着的那几团红退远了；正知（青白的光）就来了，进了屋，窗亮了。它出去走了一下，又回来
+    // 16：正念回到门口站住，围着的那几团红退远了；正知（青白的光）就来了，进了屋，窗亮了，来了就不再走开
     watch({ s, now }) {
-      const back = ramp(s, 0.4, 2.2), flee = ramp(s, 1.8, 4.2), come = ramp(s, 2.4, 3.9), inside = ramp(s, 3.8, 4.3), out = ramp(s, 4.8, 5.6) * (1 - ramp(s, 5.8, 6.8)), gy = 220, hx = 214, win = inside * (1 - 0.8 * out);
+      const back = ramp(s, 0.4, 2.2), flee = ramp(s, 1.8, 4.2), come = ramp(s, 2.4, 3.9), inside = ramp(s, 3.8, 4.3), stay = ramp(s, 4.3, 5.6), gy = 220, hx = 214, win = inside;
       sky(1); hills(gy - 2, L, R, 0.45); ground(gy); village(gy, now); palm(322, gy, 40);
       home(hx, gy, 1.5, win); orb(hx, gy - 80, 9, now); glow(hx + 34, gy - 34, 30, 30, AQUA, 0.4 * win); glow(hx, gy - 14, 16, 22, AQUA, 0.3 * win);
       [[hx - 52, gy + 18, -1], [hx + 58, gy + 10, 1], [hx - 86, gy + 30, -1], [hx + 96, gy + 26, 1], [hx + 18, gy + 32, 1]].forEach(([tx, ty, e], n) => { const q = ramp(flee * 1.3 - n * 0.06, 0, 1), x = tx + e * (150 + n * 30) * q + (n === 4 ? 150 * q : 0); dash([2, 3], () => seg(tx, ty, x, ty, RED, 0.3 * q, 0.7)); blob(x, ty, 7.5 * (1 - 0.3 * q), 1 - 0.45 * q); });
       keeper(lerp(-36, hx - 34, back), gy - 6, now); g.beginPath(); g.arc(hx - 34, gy - 6, 13, -1, 1); ink(GOLD, 0.7 * ramp(back, 0.9, 1), 1);
-      { const x = out > 0.01 ? hx + 62 * out : lerp(440, hx, come), y = gy - 9 - Math.sin(Math.PI * (out > 0.01 ? out : come)) * 6, a = Math.max(1 - inside, cl(out * 4)); dash([2, 3], () => seg(hx + 12, gy + 4, hx + 12 + 62 * ramp(s, 4.8, 5.6), gy + 4, AQUA, 0.5 * ramp(s, 4.8, 5.2), 0.8)); pt(x, y, 3.4, AQUA, a, now); ring(x, y, 7, AQUA, 0.6 * a, 0.8); }
+      // 它来的脚印只有进门的，没有出门的；它停在窗里，一直亮着
+      dash([2, 3], () => seg(lerp(440, hx + 12, come), gy + 4, 440, gy + 4, AQUA, 0.6, 0.9));
+      { const x = lerp(lerp(440, hx, come), hx + 34, stay), y = lerp(gy - 9 - Math.sin(Math.PI * come) * 6, gy - 34, stay); glow(x, y, 20 + 50 * stay, 20 + 50 * stay, AQUA, 0.45 * stay); pt(x, y, 3.4 + 1.2 * stay, stay > 0.5 ? '240,252,255' : AQUA, 1, now); ring(x, y, 7, AQUA, 0.6 * (1 - stay), 0.8); }
     },
     // 17：好看的花、吃的、宝石、远处的声音，都在招他；他的五种感官（围着他的五个小点）先伸出线去，又一根根收回来。他像旁边那截木头一样立着不动
     wood({ s, now }) {
