@@ -1,5 +1,5 @@
 // 《孝经》第 2 章的画面：天子怎样爱父母、敬父母，又怎样从自己家里一直影响到天下。没有情节，只画经文说的关系。
-// 天子 = 紫光，外面绕着父母给的橙线；父母 = 橙（自己的、别人的都一样）；百姓 = 蓝白；爱、敬、德行 = 金光；厌恶 = 红刺。
+// 天子 = 紫光；父母 = 橙（自己的、别人的都一样）；百姓 = 蓝白；爱、敬、德行 = 金光；厌恶 = 红刺。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { KING, LAND, ORA, RED, WALL, props } from './xiaojing-kit.js';
 
@@ -35,9 +35,9 @@ const YARDS = (() => { const got = []; PEOPLE.forEach(([x, y, r], n) => { if (r 
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, light, path, ring, seg, sky } = K;
-  const { glow, ground, dim, bez, part, tree, hut, hall, mat } = props(K);
-  /** 天子：紫光要看得出是紫的，所以橙线比别人的疏、淡，绕在外面 */
-  const king = (x, y, r, now, gold = 0) => { light(x, y, r * 1.7, KING, 1); if (gold > 0.01) light(x, y, r * 0.9, GOLD, gold); const N = r > 4 ? 5 : 2; for (let n = 0; n < N; n++) { ell(x, y, r * 2.35, r * (0.55 + 0.5 * (n % 3)), (n * Math.PI) / N + now * 0.12); ink(ORA, 0.8, r > 4 ? 1 : 0.7); } };
+  const { glow, ground, dim, bez, part, aura, who, tree, hut, hall, mat } = props(K);
+  /** 天子：紫光 */
+  const king = (x, y, r, now, gold = 0) => who(x, y, r * 1.15, now, { c: KING, gold });
   const old = (x, y, r = 6.6, a = 1) => { light(x - r * 1.6, y, r, ORA, a); light(x + r * 1.6, y + r * 0.12, r * 0.88, ORA, a); };
   /** 两头翘起一点的大屋顶，(x, y) 是檐口中点 */
   const roof = (x, y, w, h) => { g.beginPath(); g.moveTo(x - w, y); g.quadraticCurveTo(x - w * 0.76, y - h * 0.24, x - w * 0.6, y - h); g.lineTo(x + w * 0.6, y - h); g.quadraticCurveTo(x + w * 0.76, y - h * 0.24, x + w, y); g.closePath(); fill(WALL); ink(PALE, 0.95, 1.4); const N = Math.round(w / 6); for (let n = 1; n < N; n++) seg(lerp(x - w * 0.6, x + w * 0.6, n / N), y - h + 1, lerp(x - w * 0.97, x + w * 0.97, n / N), y - 1, PALE, 0.26, 0.6); seg(x - w * 0.62, y - h, x + w * 0.62, y - h, GOLD, 0.9, 2.2); };
@@ -107,8 +107,8 @@ const sets = (K) => {
 
     bow({ s, now }) {
       const k = ramp(s, 0.6, 4), P = bez(56, 134, 118, 124, 130, 236, 30); palace(now, k, 1); glow(238, 186, 120, 84, GOLD, 0.25 + 0.4 * k);
-      for (let n = 0; n < 3; n++) { g.beginPath(); g.arc(238, 196, 34 + n * 13, Math.PI * 1.08, Math.PI * 1.92); ink(GOLD, k * (0.95 - n * 0.26), 1.7 - n * 0.3); }
-      old(238, 193, 8.2); const [x, y] = trail(P, k); ell(x, 248, 22, 4.5); ink(GOLD, 0.9 * ramp(k, 0.9, 1), 1.4); king(x, y, 7, now);
+      aura(238, 196, 32, k);
+      old(238, 193, 8.2); const [x, y] = trail(P, k); glow(x, 248, 31, 8.5, GOLD, 0.8 * ramp(k, 0.9, 1)); king(x, y, 7, now);
     },
 
     slight({ s, now }) {
@@ -118,7 +118,7 @@ const sets = (K) => {
       // 本来要从人家头上高高地过去，停住，下来，比两位老人还低
       const A = bez(-60, 104, 60, 92, 168, 110, 26), B = bez(168, 110, 206, 124, 184, 240, 26); let [x, y] = trail(A, k1); if (k2 > 0) [x, y] = trail(B, k2);
       dim(1 - k2, () => { for (let n = -2; n <= 2; n++) seg(x - 24 - Math.abs(n) * 5, y + n * 5, x - 74 + Math.abs(n) * 8, y + n * 5 - 1, KING, 0.75, 1.4); }); // 高高地、快快地过去
-      if (k2 > 0.02) { for (let n = 0; n < 3; n++) { g.beginPath(); g.arc(270, 208, 27 + n * 8, Math.PI * 1.08, Math.PI * 1.92); ink(GOLD, k2 * (0.95 - n * 0.26), 1.6 - n * 0.3); } ell(x, 252, 22, 4); ink(GOLD, 0.9 * ramp(k2, 0.9, 1), 1.4); }
+      if (k2 > 0.02) { aura(270, 208, 27, k2); glow(x, 252, 31, 8.5, GOLD, 0.8 * ramp(k2, 0.9, 1)); }
       king(x, y, 7, now);
     },
 
@@ -129,7 +129,7 @@ const sets = (K) => {
       [148, 129, 110].forEach((x, n) => { const t = ramp(s, 0.5 + n * 0.8, 1.5 + n * 0.8); if (t <= 0.01) return; at(lerp(60, x, t), 244 - Math.sin(Math.PI * t) * 14, 0, () => { g.beginPath(); g.moveTo(-8, -8); g.quadraticCurveTo(-5, 0, 0, 0); g.quadraticCurveTo(5, 0, 8, -8); g.closePath(); fill('#5b4334'); ink(ORA, 1, 1.2); for (const e of [-1, 1]) { g.beginPath(); for (let q = 0; q < 8; q++) g.lineTo(e * 3 + Math.sin(q * 0.8 + now * 2 + e + x) * 1.6, -11 - q * 1.6); ink(LAMP, 0.65, 0.8); } }); });
       const kx = lerp(36, 84, walk), ky = 212;
       for (let n = 0; n < 5; n++) { const P = bez(kx + 6, ky - 4, 150, 150 - n * 14, 218 + n * 5, 184 - n * 2, 26); path(part(P, k * 1.4 - n * 0.1)); if (k > 0.03) ink(n % 2 ? '255,240,206' : GOLD, 0.95 - n * 0.12, 1.7 - n * 0.18); const [a, b] = P[Math.floor(((now * 0.25 + n * 0.27) % 1) * 26)]; light(a, b, 1.7, GOLD, ramp(k, 0.8, 1) * 0.95); }
-      for (let n = 0; n < 5; n++) { g.beginPath(); g.arc(238, 200, 40 + n * 13, Math.PI * 1.04, Math.PI * 1.96); ink(GOLD, ramp(k, 0.3 + n * 0.1, 0.6 + n * 0.1) * (0.95 - n * 0.16), 1.8 - n * 0.2); }
+      aura(238, 200, 34, ramp(k, 0.3, 0.9));
       old(238, 193, 8.2); king(kx, ky, 7.2, now, 0.45 * k);
     },
 

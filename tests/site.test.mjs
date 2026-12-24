@@ -3,7 +3,8 @@ import { TONES } from '../src/cover-film/tones.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, mkdtempSync, readFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { availableParallelism, tmpdir } from 'node:os';
+import { Worker } from 'node:worker_threads';
 import { join } from 'node:path';
 import { validateBook, loadBooks, mergeEnglish, verseKey } from '../scripts/content.mjs';
 
@@ -627,8 +628,6 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
   const { FILMS } = await import('../src/story-film/index.js');
   const { loadBooks } = await import('../scripts/content.mjs');
   const books = loadBooks();
-  // 假画布：收下所有画法；坐标出现 NaN 就报错
-  const ctx = new Proxy({}, { get: (o, k) => (k in o ? o[k] : (...a) => { for (const v of a) if (typeof v === 'number') assert.ok(Number.isFinite(v), `${String(k)} 收到 ${v}`); return { addColorStop() {} }; }), set: (o, k, v) => ((o[k] = v), true) });
   for (const [id, beats] of Object.entries(FILMS)) {
     const [, slug, no] = id.match(/^(.+)-(\d+)$/);
     const b = books.find((x) => x.slug === slug);
@@ -638,17 +637,15 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
     assert.match(html, new RegExp(`class="retell-stage" data-film="${id}"`));
     assert.match(html, /src="\/story-stage\.js"/);
     assert.equal(html.split(' data-beat="').length - 1, beats.length);
-    const { createFilm } = await import(`../src/story-film/${id}.js`);
-    for (const still of [false, true]) {
-      const film = createFilm(ctx, { still });
-      for (const n of [...beats.keys(), 3, 0, beats.length - 1]) {
-        film.go(n);
-        for (let t = 0; t < beats[n].dur + 0.5; t += 0.25) { film.step(0.25); film.paint(390, 330); }
-        assert.equal(film.index, n);
-        assert.ok(film.held, `${id} 第 ${n} 刻停不住`);
-      }
-    }
   }
+  // 每一刻真的画一遍：章多，分给几个 worker 同时跑，检查写在 film-worker.mjs
+  const ids = Object.keys(FILMS), k = Math.max(2, Math.min(8, availableParallelism() - 2));
+  const got = await Promise.all(Array.from({ length: k }, (_, w) => new Promise((ok, no) => {
+    const x = new Worker(new URL('./film-worker.mjs', import.meta.url), { workerData: ids.filter((_, i) => i % k === w) });
+    x.on('message', ok); x.on('error', no); x.on('exit', (c) => no(new Error(`worker 退出 ${c}`)));
+  })));
+  for (const r of got) assert.equal(r.error, undefined);
+  assert.equal(got.reduce((s, r) => s + r.done, 0), ids.length);
   assert.doesNotMatch(readFileSync(join(OUT, 'mark/1/index.html'), 'utf8'), /retell-stage|story-stage/);
 });
 

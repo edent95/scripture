@@ -1,5 +1,5 @@
 // 《孝经》第 6 章的画面：普通百姓顺着四季种地、看地种庄稼、小心做事、省着用，养活父母；从天子到百姓，孝都一样，没有头尾，谁都做得到。没有情节，只画经文说的事。
-// 种地的百姓 = 蓝白光，外面绕着父母给的橙线，心里一点金 = 孝；父母 = 橙。五等人沿用第 5 章：天子 紫、诸侯 青、卿大夫 嫩绿、士 蓝、百姓 蓝白。
+// 种地的百姓 = 蓝白光，心里一点金 = 孝；父母 = 橙。五等人沿用第 5 章：天子 紫、诸侯 青、卿大夫 嫩绿、士 蓝、百姓 蓝白。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { KING, LAND, LEAF, ORA, WALL, props } from './xiaojing-kit.js';
 
@@ -33,11 +33,9 @@ const HIDDEN = new Set(CROWD.flatMap(([x, y], n) => ([...HOUSES].some((m) => { i
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
-  const { glow, ground, dim, bez, part, tree, hut, hall, mat } = props(K);
+  const { glow, ground, dim, bez, part, who, tree, hut, hall, mat } = props(K);
   const rect = (x, y, w, h, c, line = PALE, a = 0.85, lw = 1.1) => { g.beginPath(); g.rect(x, y, w, h); fill(c); if (a > 0) ink(line, a, lw); };
   const dash = (f, d = [4, 5]) => { g.setLineDash?.(d); f(); g.setLineDash?.([]); };
-  /** 一个人：自己颜色的光，外面一层父母给的橙线，心里那份孝 gold 有多亮 */
-  const who = (x, y, r, now, { c = LAMP, a = 1, gold = 0 } = {}) => { light(x, y, r * 1.4, c, a); if (gold > 0.01) { ell(x, y, r * 0.62, r * 0.62); fill(`rgba(255,196,72,${gold * a})`); } const N = r > 4 ? 5 : 2; for (let n = 0; n < N; n++) { ell(x, y, r * 2.2, r * (0.55 + 0.5 * (n % 3)), (n * Math.PI) / N + now * 0.12); ink(ORA, 0.85 * a, r > 4 ? 1.1 : 0.7); } };
   const elders = (x, y, r, a = 1, gap = 2.6) => { light(x - r * gap * 0.5, y, r, ORA, a); light(x + r * gap * 0.5, y + r * 0.12, r * 0.92, ORA, a); };
   const flow = (P, k, now, a = 0.9, w = 1.4, c = GOLD) => { if (k <= 0.03 || a <= 0.01) return; path(part(P, k)); ink(c, a, w); if (k > 0.95) { const u = (now * 0.25 + P[0][0] * 0.013 + P[P.length >> 1][1] * 0.02) % 1; light(...P[Math.floor((u + 1) % 1 * (P.length - 1))], 1.6, c, 0.95 * a); } };
   /** 孝：从孩子弯过去、落到父母身上的几道金线 */
@@ -89,7 +87,7 @@ const sets = (K) => {
       { const k = T[1]; glow(166, 62, 60, 60, GOLD, 0.7 * k); light(166, 62, 10, GOLD, k); for (let n = 0; n < 12; n++) { const t = (n / 12) * TAU + now * 0.1; seg(166 + Math.cos(t) * 17, 62 + Math.sin(t) * 17, 166 + Math.cos(t) * 24, 62 + Math.sin(t) * 24, GOLD, 0.9 * k, 1.4); } }
       sprout(zone(0), T[0]); millet(zone(1), now, { h: 32 * T[1], ear: 0 }); { const cut = zone(2).filter(([x, y]) => x < 246 || y < 195); millet(cut, now, { h: 32 * T[2], c: RIPE, ear: 1.1 }); for (const [x, y, k] of [[262, 212, 0.7], [284, 210, 0.75], [274, 232, 0.95]]) if (T[2] > 0.3) sheaf(x, y, k * T[2]); }
       if (T[3] > 0.01) { for (const [x, y, k] of zone(3)) { ell(x, y, 11 * k, 3 * k); fill(`rgba(${SNOW},${0.8 * T[3]})`); } dim(0.25 + 0.75 * T[3], () => { barn(366, 210, 1.05, T[3]); for (const x of [528, 676]) barn(x, 210, 1.05, T[3]); }); g.globalAlpha = T[3]; for (const x of [366, 528, 676]) { path([[x - 20, 210 - 43], [x, 210 - 64], [x + 20, 210 - 43]]); ink(SNOW, 0.95, 4); } g.globalAlpha = 1; for (let n = 0; n < 60; n++) { const y = (RND[n] * 160 + now * 9) % 150, x = 306 + RND[n + 100] * 510 + Math.sin(now + n) * 3; ell(x, 30 + y, 1.2, 1.2); fill(`rgba(${SNOW},${0.75 * T[3]})`); } }
-      const k = cl((s - 0.2) / 6.2), x = lerp(28, 338, k), y = 249; seg(L, y + 8, R, y + 8, PALE, 0.35, 1); for (let n = 0; n < 32; n++) { const q = 28 + n * 10; if (q < x - 12) { ell(q, y + 5, 1.5, 1.2); fill(`rgba(${GOLD},0.9)`); } } who(x, y, 6.4, now, { gold: 0.6 });
+      const k = cl((s - 0.2) / 6.2), x = lerp(28, 338, k), y = 249; seg(L, y + 8, R, y + 8, PALE, 0.35, 1); for (let n = 0; n < 32; n++) { const q = 28 + n * 10; if (q < x - 12) { ell(q, y + 5, 1.5, 1.2); fill(`rgba(${GOLD},0.9)`); } } who(x, y, 6.8, now, { gold: 0.6 });
     },
 
     soil({ s, now }) {
