@@ -19,7 +19,7 @@ export const BEATS = [
   { at: '我认为智者就是我自己', set: 'four', dur: 6, p: { on: 1, self: 1 } },
   { at: '经过许多次出生', set: 'births', dur: 7.5, p: { on: 1 } },
   { at: '我都让他对那个神的信心坚定不移', set: 'gods', dur: 6.5, p: { on: 1, end: 0 } },
-  { at: '只是这样得来的果报', set: 'gods', dur: 6.5, p: { on: 1, end: 1 } },
+  { at: '所得的果报是有尽头的', set: 'gods', dur: 6.5, p: { on: 1, end: 1 } },
   { at: '可是没有人知道我', set: 'know', dur: 6.5, p: { on: 1 } },
   { at: '一头是贪爱，一头是憎恶', set: 'two', dur: 7, p: { on: 1 } },
   { at: '想要脱离衰老和死亡的人', set: 'last', dur: 6.5, p: { on: 1 } },

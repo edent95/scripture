@@ -25,6 +25,7 @@ jobs:
       # 线上那一版的每页指纹:没变的页沿用旧 lastmod,变了的交 IndexNow。抓不到(第一次)就全站当新页。
       - name: Fetch the live page index
         run: curl -fsS --retry 3 --retry-all-errors "https://scripture.eden-tan.com/page-index.json?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/prev-page-index.json" || echo "no previous page index"
+      - run: npm ci --ignore-scripts
       - run: npm test
       - run: npm run build
         env:

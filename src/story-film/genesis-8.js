@@ -96,7 +96,7 @@ const sets = (K) => {
       if (p.blow > 0.01) {
         const lo = 200 - half - 150, hi = 200 + half + 40;
         for (let n = 0; n < 34; n++) { const t = (now * 0.16 + n * 0.6180339) % 1, wx = lerp(L - 100, R, t), wy = 70 + ((n * 37) % 9) * 9; if (wx < lo || wx > hi) continue; const pts = []; for (let q = 0; q <= 1.001; q += 0.1) pts.push([wx + q * 92, wy + Math.sin(q * 5 + n) * 4]); const [ex, ey] = pts.at(-1); for (let q = 0.3; q < 5; q += 0.3) pts.push([ex + Math.sin(q) * (6 - q * 1.1), ey - 6 + Math.cos(q) * (6 - q * 1.1)]); path(pts); ink(n % 3 ? PALE : LAMP, p.blow * (n % 3 ? 0.6 : 0.85), n % 2 ? 0.8 : 1.3); }
-        see(p.blow, () => { for (let dx = lo; dx < hi; dx += 14) seg(dx, 150, dx + 7, 150, PALE, 0.6, 0.9); for (const mx of [44, 356]) { for (let my = 156; my < base - 4; my += 6) { ell(mx, my, 1.8, 1.8); fill('rgba(255,226,158,0.95)'); } path([[mx - 7, base - 10], [mx, base - 1], [mx + 7, base - 10]]); ink('255,226,158', 1, 2); } });
+        see(p.blow, () => { for (let dx = lo; dx < hi; dx += 14) seg(dx, 150, dx + 7, 150, PALE, 0.6, 0.9); for (let m = 1; m < 4; m++) { const y0 = lerp(150, base, m / 4); if (y0 < base - 3) for (const [q0, q1] of [[lo, 74], [326, hi]]) for (let dx = q0; dx < q1; dx += 14) seg(dx + m * 4, y0, dx + m * 4 + 7, y0, PALE, 0.5 - m * 0.1, 0.8); } });
       }
     },
     shut({ now, p }) {
@@ -263,7 +263,7 @@ const sets = (K) => {
         (x, y) => { for (let n = -3; n <= 3; n++) { seg(x - 4 + n * 0.6, y + 1, x - 4 + n * 3.2, y - 12, GOLD, 0.95, 1.1); seg(x - 4 + n * 0.6, y + 1, x - 4 + n * 2.4, y + 12, GOLD, 0.8, 1); ell(x - 4 + n * 3.2, y - 13, 1.2, 2); fill(`rgba(${GOLD},0.95)`); } seg(x - 8, y + 1, x, y + 1, WOODC, 1, 2.2); g.beginPath(); g.arc(x + 9, y - 4, 8, -2.5, 0.7); ink(LAMP, 1, 1.8); seg(x + 15, y + 1.5, x + 12, y + 10, WOODC, 1, 2); },
         (x, y) => { seg(x, y + 12, x, y - 3, PALE, 0.95, 1.6); for (const [dx, dy, e] of [[-9, -11, 0], [8, -12, 0], [-6, -2, 4], [7, -3, 5]]) seg(x, y - 3 + e, x + dx, y + dy + e, PALE, 0.9, 1.1); seg(x - 12, y + 12, x + 12, y + 12, '255,255,255', 0.9, 1.4); for (let n = 0; n < 6; n++) { const t = (now * 0.3 + n * 0.37) % 1, fx = x - 12 + ((n * 0.6180339) % 1) * 24 + Math.sin(now + n) * 1.5, fy = lerp(y - 15, y + 11, t); for (let q = 0; q < 3; q++) seg(fx + Math.cos(q * 1.047) * 1.9, fy + Math.sin(q * 1.047) * 1.9, fx - Math.cos(q * 1.047) * 1.9, fy - Math.sin(q * 1.047) * 1.9, '255,255,255', 0.95, 0.7); } },
       ];
-      ICON.forEach((f, i) => { const a = a0 + (i * TAU) / 4, e = ease(cl(k * 2.6 - i * 0.45)); if (e <= 0.01) return; const x = CX + Math.cos(a) * R1, y = CY + Math.sin(a) * R1; see(e, () => { ell(x, y, 22, 22); fill('rgba(12,20,42,0.9)'); ring(x, y, 22, PALE, 0.35, 0.7); at(x, y, 0, () => { g.scale(1.25, 1.25); f(0, 0); }); const m = a + 0.36, n = a + TAU / 4 - 0.36; g.beginPath(); g.arc(CX, CY, R1, m, n); ink(GOLD, 0.7, 1.1); const hx = CX + Math.cos(n) * R1, hy = CY + Math.sin(n) * R1; path([[hx + Math.cos(n - 0.9) * 6, hy + Math.sin(n - 0.9) * 6], [hx, hy], [hx + Math.cos(n - 2.3) * 6, hy + Math.sin(n - 2.3) * 6]]); ink(GOLD, 0.8, 1.1); }); });
+      ICON.forEach((f, i) => { const a = a0 + (i * TAU) / 4, e = ease(cl(k * 2.6 - i * 0.45)); if (e <= 0.01) return; const x = CX + Math.cos(a) * R1, y = CY + Math.sin(a) * R1; see(e, () => { ell(x, y, 22, 22); fill('rgba(12,20,42,0.9)'); ring(x, y, 22, PALE, 0.35, 0.7); at(x, y, 0, () => { g.scale(1.25, 1.25); f(0, 0); }); }); });
     },
   };
 };

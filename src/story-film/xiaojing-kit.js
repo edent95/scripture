@@ -1,6 +1,6 @@
-// 《孝经》各章共用的布景件（第 2 章起；画法和第 1 章一样）：树、民居、宫室、席子、绕着橙线的儿女。画笔与规矩见 kit.js。
-// 谁是哪种光：孔子 = 金；做儿女的、百姓 = 蓝白；父母、祖先 = 橙；天子 = 紫。孝、德行 = 金光。儿女身上那层橙线是父母给的身体。
-import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp } from './kit.js';
+// 《孝经》各章共用的布景件：树、民居、宫室、席子、人的光、贴着人的一圈敬意。画笔与规矩见 kit.js。
+// 谁是哪种光：孔子 = 金；做儿女的、百姓 = 蓝白；父母、祖先 = 橙；天子 = 紫。孝、德行 = 金光。人就是一点干净的光，身上什么都不穿、下面什么都不托；守丧的麻衣叠好放在旁边（第 18 章）。
+import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp } from './kit.js';
 
 export const ORA = '244,164,96', KING = '190,150,240', RED = '226,104,80', LEAF = '150,206,186', LAND = '#111a33', WALL = '#1b2747';
 
@@ -10,11 +10,10 @@ export const props = ({ g, at, ell, fill, ink, light, path, seg }) => {
   const dim = (a, f) => { if (a <= 0.01) return; const was = g.globalAlpha; g.globalAlpha = was * cl(a); f(); g.globalAlpha = was; };
   const bez = (x0, y0, cx, cy, x1, y1, n = 24) => Array.from({ length: n + 1 }, (_, m) => { const t = m / n, u = 1 - t; return [u * u * x0 + 2 * u * t * cx + t * t * x1, u * u * y0 + 2 * u * t * cy + t * t * y1]; });
   const part = (pts, k) => pts.slice(0, Math.max(2, Math.round(cl(k) * pts.length)));
-  /** 做儿女的一个人：一点光，外面一层父母给的橙线。c 是他自己的颜色（天子紫，别人蓝白），gold 德行有多亮 */
-  const child = (x, y, r, now, { a = 1, gold = 0, c = LAMP, k = 1 } = {}) => {
-    light(x, y, r * 1.25, c, a * (1 - gold)); light(x, y, r * 1.25, GOLD, a * gold);
-    for (let n = 0; n < 7; n++) { const on = cl(k * 7 - n); if (on <= 0) continue; g.beginPath(); g.ellipse(x, y, r * 1.85, r * (0.3 + 0.42 * (n % 3)), n * 1.31 + now * 0.12, 0, TAU * on); ink(ORA, a * 0.9, 1); }
-  };
+  /** 一个人：自己颜色的一点光，心里那份孝 gold 有多亮 */
+  const who = (x, y, r, now, { c = LAMP, a = 1, gold = 0 } = {}) => { if (a <= 0.01) return; light(x, y, r * 1.4, c, a); if (gold > 0.01) for (let n = 0; n < 2; n++) glow(x, y, r * 1.35, r * 1.35, '255,172,44', gold * a); };
+  /** 敬：贴着那个人的一圈柔光，慢慢亮起来，没有一道道的线 */
+  const aura = (x, y, r, k, a = 1, c = GOLD) => { const A = cl(k) * a; if (A <= 0.01) return; const Q = r * 1.7; g.save(); g.translate(x, y); g.scale(Q, Q); const q = g.createRadialGradient(0, 0, 0, 0, 0, 1); q.addColorStop(0, `rgba(${c},${0.12 * A})`); q.addColorStop(0.36, `rgba(${c},${0.26 * A})`); q.addColorStop(0.58, `rgba(${c},${0.62 * A})`); q.addColorStop(0.78, `rgba(${c},${0.26 * A})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(-1, -1, 2, 2); g.restore(); };
   /** 一棵小树，底在原点 */
   const tree = (x, y, k, now, a = 1) => { if (k <= 0.02) return; at(x, y, 0, () => { g.scale(k, k); dim(a, () => { seg(0, 0, 0, -26, PALE, 0.9, 2.4); const w = Math.sin(now * 0.8 + x) * 0.8; for (const [dx, dy, r] of [[-10, -28, 9], [10, -29, 9.5], [0, -39, 12.5]]) { ell(dx + w, dy, r, r * 0.92); fill('#1b3548'); ink(LEAF, 0.85, 1); g.beginPath(); g.arc(dx + w, dy, r * 0.6, 0.2, 1.9); ink(LEAF, 0.4, 0.7); } }); }); };
   /** 民居：土墙、草顶、亮着的窗 */
@@ -28,5 +27,5 @@ export const props = ({ g, at, ell, fill, ink, light, path, seg }) => {
   }); });
   /** 席子：斜斜铺开的一块，有编纹和包边 */
   const mat = (x, y, w, c = GOLD) => { const P = [[x - w, y - 7], [x + w, y - 7], [x + w + 8, y + 7], [x - w - 8, y + 7]]; path(P); g.closePath(); fill('#2a3350'); ink(c, 0.85, 1.2); g.save(); path(P); g.closePath(); g.clip(); for (let n = -9; n < 18; n++) { seg(x - w + n * 8, y - 8, x - w + n * 8 - 14, y + 8, PALE, 0.22, 0.6); seg(x - w + n * 8 - 14, y - 8, x - w + n * 8, y + 8, PALE, 0.22, 0.6); } g.restore(); };
-  return { glow, ground, dim, bez, part, child, tree, hut, hall, mat };
+  return { glow, ground, dim, bez, part, who, aura, tree, hut, hall, mat };
 };

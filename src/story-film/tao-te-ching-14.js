@@ -2,6 +2,7 @@
 // 和第 1 到 13 章同一套说法：看得见的东西 = 蓝白线，道 = 没有边的金光（不画成一个点，一个点 = 一个人）；照着道做事的人是金光点，别人是蓝白光点；找不到 = 虚线的空圈（第 4 章）。
 // 这一章自己的说法：前三刻左边都是找得到的东西（树、钟、罐子），右边都是同一个空圈；道拉长了看，就是一根没有头尾的金绳、金色的长流。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '看它看不见', set: 'see', dur: 7, p: {} },
@@ -41,6 +42,7 @@ const FOG = (() => { const q = seeded(1433); return Array.from({ length: 420 }, 
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, light, moon, path, ring, seg, sky } = K;
+  const { cottage, shrub } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.32 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 700); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.35) => { for (const [x, v, h] of TUFTS) { if (Math.abs(x - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
@@ -48,18 +50,8 @@ const sets = (K) => {
   const sage = (x, y, r, now) => { haze(x, y, r * 6, 0.5); light(x, y, r * (1 + 0.05 * Math.sin(now * 1.8)), GOLD, 1); };
   /** 找不到东西的地方：虚线的空圈，慢慢转 */
   const none = (x, y, r, a, now, c = GOLD) => { if (a <= 0.01) return; for (let n = 0; n < 16; n++) { const t = (n / 16) * TAU + now * 0.1; g.beginPath(); g.arc(x, y, r, t, t + 0.22); ink(c, a, 2); } };
-  const tree = (x, y, z, { lit = 1, tilt = 0 } = {}) => at(x, y, tilt, () => {
-    g.scale(z, z); for (const e of [-1, 1]) { g.beginPath(); g.moveTo(e * 5, 0); g.quadraticCurveTo(e * 2.5, -10, e * 2.6, -34); ink(PALE, 0.35 + 0.6 * lit, 1.3); }
-    for (const e of [-1, 1]) seg(0, -28, e * 12, -44, PALE, 0.3 + 0.6 * lit, 1.4);
-    for (const [a, b, r] of [[-15, -46, 13], [15, -47, 13], [-7, -62, 14], [9, -63, 13], [0, -50, 14]]) { ell(a, b, r, r * 0.9); fill(lit > 0.5 ? '#1f4552' : '#182a45'); ink(LEAF, 0.25 + 0.7 * lit, 1.1); for (const k of [0.68, 0.38]) { g.beginPath(); g.arc(a, b, r * k, 0.2, 2); ink(LEAF, 0.15 + 0.35 * lit, 0.7); } }
-  });
-  const house = (x, y, z, { lit = 1, tilt = 0, a = 1 } = {}) => at(x, y, tilt, () => {
-    g.scale(z, z); g.globalAlpha = a;
-    g.beginPath(); g.rect(-24, -30, 48, 30); fill('#222d4a'); ink(PALE, 0.4 + 0.55 * lit, 1.3); for (const h of [-24, -18, -12, -6]) seg(-22, h, 22, h, PALE, 0.2, 0.5);
-    path([[-33, -29], [-19, -50], [19, -50], [33, -29]]); g.closePath(); fill('#17223f'); ink(PALE, 0.4 + 0.6 * lit, 1.4); for (let n = -5; n <= 5; n++) seg(n * 3.6, -49, n * 6, -30, PALE, 0.35, 0.6);
-    for (const [wx, w, h, b] of [[-11, 11, 10, -22], [10, 12, 21, -21]]) { g.beginPath(); g.rect(wx - w / 2, b, w, h); fill(`rgba(255,220,146,${0.12 + 0.8 * lit})`); ink(GOLD, 0.5 + 0.45 * lit, 0.9); seg(wx, b, wx, b + h, '23,34,63', 0.8, 0.8); }
-    g.globalAlpha = 1;
-  });
+  const tree = (x, y, z, { lit = 1, tilt = 0 } = {}) => at(x, y, tilt, () => { g.scale(z * 1.2, z * 1.2); shrub(1, 0.3 + 0.7 * lit); });
+  const house = (x, y, z, { lit = 1, tilt = 0, a = 1 } = {}) => at(x, y, tilt, () => { g.scale(z * 1.07, z * 1.07); g.globalAlpha = a; cottage(lit); g.globalAlpha = 1; });
   /** 一辆木头车，两根车辕朝右 */
   const cart = (x, y, z, { lit = 1, tilt = 0, roll = 0 } = {}) => at(x, y, tilt, () => {
     g.scale(z, z); const a = 0.4 + 0.55 * lit;
@@ -218,16 +210,15 @@ const sets = (K) => {
     },
     // 渔网的总绳一拉起来，网眼就都张开了
     net({ s, now, half }) {
-      const H = 240, A = 84, Z = 366, k = ramp(s, 0.6, 5), top = 58, sag = lerp(172, 7, k), P = [36, H - 12]; sky(1); hills(H, L, R, 0.8); ground(H); tufts(H + 12, 298, half, 0.3); haze(225, 150, 170, 0.32 * k);
-      const ry = (x) => { const t = (x - A) / (Z - A); return top + sag * 4 * t * (1 - t); };
-      for (const x of [A, Z]) { g.beginPath(); g.rect(x - 4, top - 6, 8, H - top + 6); fill(WOOD); ink(PALE, 0.95, 1.3); for (let y = top + 14; y < H - 8; y += 22) seg(x - 3, y, x + 3, y + 2, PALE, 0.4, 0.7); }
-      const C = 14, N = 9, node = (i, j) => { const u = (i + (j % 2) * 0.5) / C, full = lerp(A + 8, Z - 8, cl(u, 0, 1)), x = lerp(225 + (u - 0.5) * 96 + Math.sin(i * 2.3 + j * 1.9) * 9, full, k), y = ry(x) + (j / N) * 146 * lerp(0.3, 1, k) + Math.sin(now * 1.1 + i * 0.5 + j * 0.3) * 1.6 * k; return [x, Math.min(y, H - 1 - 9 * (1 - k) * Math.abs(Math.sin(i * 1.7 + j * 2.9)))]; };
+      const H = 240, X = 226, k = ramp(s, 0.6, 5), top = lerp(178, 78, k), P = [36, H - 12]; sky(1); hills(H, L, R, 0.8); ground(H); tufts(H + 12, 298, half, 0.3); haze(X, 160, 170, 0.32 * k);
+      // 一根木杆，伸出一条横臂，总绳从上面绕过去
+      for (const [a, b, c, d, w] of [[92, H + 2, 92, 36, 8], [84, 44, X + 10, 44, 6], [92, 84, 138, 46, 4]]) { seg(a, b, c, d, PALE, 0.95, w + 2.4); seg(a, b, c, d, '50,64,104', 1, w); }
+      const C = 14, N = 9, node = (i, j) => { const u = ((i + (j % 2) * 0.5) / C - 0.5) * 2, v = j / N, w = lerp(30 + 26 * v, 9 + 112 * v ** 0.85, k), x = X + u * w + Math.sin(i * 2.3 + j * 1.9) * 6 * (1 - k), y = top + 9 + v * 132 * lerp(0.42, 1, k) + (1 - u * u) * 14 * v * k + Math.sin(now * 1.1 + i * 0.5 + j * 0.3) * 1.6 * k; return [x, Math.min(y, H - 1 - 9 * (1 - k) * Math.abs(Math.sin(i * 1.7 + j * 2.9)))]; };
       g.beginPath(); for (let j = 0; j < N; j++) for (let i = 0; i <= C; i++) { const o = j % 2, a = node(i, j); for (const m of [o ? i : i - 1, o ? i + 1 : i]) { if (m < 0 || m > C - (o ? 0 : 1) || (o && i === C)) continue; const b = node(m, j + 1); g.moveTo(...a); g.lineTo(...b); } } ink(LAMP, 0.9, 1.1);
-      for (let j = 1; j <= N; j++) for (let i = 0; i <= C - (j % 2); i++) { const [x, y] = node(i, j); ell(x, y, 1.6, 1.6); fill(`rgba(255,226,158,${0.4 + 0.6 * k})`); }
+      for (let j = 1; j <= N; j++) for (let i = 0; i <= C - (j % 2); i++) { const [x, y] = node(i, j); ell(x, y, 1.5, 1.5); fill(`rgba(255,226,158,${0.4 + 0.6 * k})`); }
       { const low = []; for (let i = 0; i < C; i++) low.push(node(i, N)); path(low); ink(LAMP, 0.95, 1.6); for (const [x, y] of low) { ell(x, y + 3.5, 2.6, 3.4); fill(WOOD); ink(PALE, 0.95, 1); } }
-      // 总绳：从人手里上去，绕过木杆，横过整张网
-      const main = [[P[0], P[1]], [A, top]]; for (let x = A; x <= Z; x += 4) main.push([x, ry(x)]); main.push([Z, top], [Z + 20, H - 8]); path(main); ink(GOLD, 0.2, 11); path(main); ink('255,226,158', 1, 3.2); for (const x of [A, Z]) { ell(x, top, 6, 6); fill(WOOD); ink(GOLD, 1, 1.6); }
-      seg(Z + 21, H - 14, Z + 18, H + 5, '92,112,166', 1, 5); ring(Z + 20, H - 8, 3.4, GOLD, 1, 1.6); // 另一头拴在木桩上
+      // 总绳：从人手里上去，绕过横臂，垂下来系住网的顶
+      const main = [P, [92, 38], [X, 38], [X, top + 8]]; path(main); ink(GOLD, 0.2, 11); path(main); ink('255,226,158', 1, 3.2); ell(X, top + 8, 9, 4); fill(WOOD); ink(GOLD, 1, 1.8);
       sage(...P, 8, now);
     },
   };

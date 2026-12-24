@@ -1,6 +1,7 @@
 // 《道德经》第 19 章的画面：弯来弯去的水渠拆直了，一棵庄稼变成一百棵；高台撤了，提灯的人回家；宝贝收走了，墙外的人也散了；三块划掉的木牌，大家东张西望，再围到金光旁边；没染的白绸，绸子后面没雕的原木；圈在身边的罐子分出去；虚线的念头一个个淡掉。没有情节，只画经文说的「放下什么，回来什么」。
 // 和第 1 到 18 章同一套说法：看得见的东西 = 蓝白线，百姓 = 蓝白光点，管事的人 = 紫光（第 17 章），硬加上去的、动歪脑筋的 = 橙色（第 10、18 章），被捧起来 = 从上面照下来的一束暖白光（第 3 章），仁义孝慈 = 手里的小油灯（第 18 章），虚线 = 只在心里、没有去做的（第 14、15、17 章），道 = 金光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '第一样是聪明', set: 'field', dur: 7, p: { knot: 1 } },
@@ -41,6 +42,7 @@ const LOSTMID = (() => { const q = seeded(1931); const ang = ([x, y]) => (Math.a
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
+  const { cottage, thatch, rammed } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.32 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 700); seg(L, y, R, y, PALE, a, 1.2); };
   const blade = (x, y, h, c, a) => { for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), c, a, 0.8); };
@@ -54,23 +56,22 @@ const sets = (K) => {
       g.beginPath(); g.moveTo(-10, -1); g.quadraticCurveTo(-7, 6, 0, 6); g.quadraticCurveTo(7, 6, 10, -1); g.closePath(); fill('#3a3350'); ink(GOLD, 1, 1.3); seg(0, 6, 0, 10, GOLD, 1, 2); seg(-5, 10.5, 5, 10.5, GOLD, 1, 1.4);
       const w = Math.sin(now * 7) * 0.9 + Math.sin(now * 11) * 0.5; g.beginPath(); g.moveTo(-3.4, -2); g.bezierCurveTo(-5, -8, w - 1, -11, w, -17); g.bezierCurveTo(w + 1.5, -11, 5, -8, 3.4, -2); g.closePath(); fill('rgba(255,206,112,1)'); ell(0, -4.6, 1.7, 3); fill('rgba(255,250,226,1)'); g.globalAlpha = 1; });
   };
-  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); g.beginPath(); g.rect(-24, -30, 48, 30); fill('#26335a'); ink(PALE, 0.95, 1.3); for (const h of [-23, -15, -7]) seg(-23, h, 23, h, PALE, 0.2, 0.5); path([[-33, -29], [-18, -50], [18, -50], [33, -29]]); g.closePath(); fill('#17223f'); ink(PALE, 1, 1.4); for (let n = -5; n <= 5; n++) seg(n * 3.4, -49, n * 6, -30, PALE, 0.35, 0.6);
-    for (const [wx, w, h, b] of [[-11, 11, 9, -21], [10, 11, 21, -21]]) { g.beginPath(); g.rect(wx - w / 2, b, w, h); fill('#080e1e'); g.globalAlpha = cl(lit); fill('rgba(255,220,146,0.88)'); g.globalAlpha = 1; ink(lit > 0.3 ? GOLD : PALE, 0.8, 0.9); } });
+  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z * 1.07, z * 1.07); cottage(lit); });
   const tree = (x, y, z, now = 0, hue = LEAF) => at(x, y, 0, () => { g.scale(z, z); const b = (px, py) => px + Math.sin(now * 0.8 + x) * 1.5 * (Math.max(0, -py) / 100) ** 1.5; for (const l of TREE.limbs) { g.beginPath(); g.moveTo(b(l[0], l[1]), l[1]); g.quadraticCurveTo(b(l[2], l[3]), l[3], b(l[4], l[5]), l[5]); ink(BARK, 0.95, l[6]); } for (const [lx, ly, o, r] of TREE.leaves) { ell(b(lx, ly), ly, 5.4, 3, r); fill(`rgba(${hue},${0.45 + 0.4 * o})`); } });
   const dash = (f) => { g.setLineDash?.([4.5, 3.6]); f(); g.setLineDash?.([]); };
   /** 平常的罐子，底在原点，高约 30 */
   const jarp = (x, y, z, a = 1) => at(x, y, 0, () => { g.scale(z, z); g.globalAlpha = cl(a); g.beginPath(); g.moveTo(-7, -30); g.bezierCurveTo(-6, -25, -15, -22, -15, -13); g.bezierCurveTo(-15, -5, -10, -1, -8, 0); g.lineTo(8, 0); g.bezierCurveTo(10, -1, 15, -5, 15, -13); g.bezierCurveTo(15, -22, 6, -25, 7, -30); g.closePath(); fill('#2a3a66'); ink(LAMP, 1, 1.5); seg(-13.5, -18, 13.5, -18, PALE, 0.6, 1); seg(-8, -30, 8, -30, LAMP, 1, 2); g.globalAlpha = 1; });
-  const bowl = (x, y, z, a = 1, full = 0) => at(x, y, 0, () => { g.scale(z, z); g.globalAlpha = cl(a); if (full) { ell(0, -9, 10, 6, 0, Math.PI, TAU); fill(`rgba(${RICE},1)`); } g.beginPath(); g.moveTo(-12, -9); g.quadraticCurveTo(-10, 0, -4, 0); g.lineTo(4, 0); g.quadraticCurveTo(10, 0, 12, -9); g.closePath(); fill('#2a3a66'); ink(LAMP, 1, 1.5); g.globalAlpha = 1; });
-  /** 稀奇的宝贝：高脚杯、玉璧、一堆珠子；只有轮廓时给虚线用 */
-  const cup = () => { g.beginPath(); g.moveTo(-12, -40); g.quadraticCurveTo(-11, -20, -2.5, -17); g.lineTo(-2.5, -6); g.lineTo(-9, 0); g.lineTo(9, 0); g.lineTo(2.5, -6); g.lineTo(2.5, -17); g.quadraticCurveTo(11, -20, 12, -40); g.closePath(); };
+  const bowl = (x, y, z, a = 1, full = 0) => at(x, y, 0, () => { g.scale(z, z); g.globalAlpha = cl(a); if (full) { ell(0, -9, 10, 6, 0, Math.PI, TAU); fill(`rgba(${RICE},1)`); } g.beginPath(); g.moveTo(-12, -9); g.quadraticCurveTo(-10, 0, -4, 0); g.lineTo(4, 0); g.quadraticCurveTo(10, 0, 12, -9); g.closePath(); fill('#6b4a3c'); ink('226,182,140', 1, 1.5); g.globalAlpha = 1; });
+  /** 稀奇的宝贝：带盖的铜豆、玉璧、一堆珠子；只有轮廓时给虚线用 */
+  const cup = () => { g.beginPath(); g.moveTo(-3, -40); g.lineTo(3, -40); g.lineTo(3, -37); g.quadraticCurveTo(16, -36, 16, -30); g.quadraticCurveTo(15, -19, 4.5, -17); g.lineTo(4.5, -8); g.lineTo(11, 0); g.lineTo(-11, 0); g.lineTo(-4.5, -8); g.lineTo(-4.5, -17); g.quadraticCurveTo(-15, -19, -16, -30); g.quadraticCurveTo(-16, -36, -3, -37); g.closePath(); };
   const spark = (x, y, r, a) => { for (let n = 0; n < 8; n++) { const t = (n / 8) * TAU, k = n % 2 ? 0.7 : 1; seg(x + Math.cos(t) * r * 0.72, y + Math.sin(t) * r * 0.72, x + Math.cos(t) * r * (0.75 + 0.32 * k), y + Math.sin(t) * r * (0.75 + 0.32 * k), WHITE, a, 1.2); } };
   const treasure = (k, x, y, z, a = 1) => { if (a <= 0.01) return; at(x, y, 0, () => { g.scale(z, z); g.globalAlpha = cl(a);
-    if (k === 0) { cup(); fill('#c99a4c'); ink('255,232,170', 1, 1.5); for (const h of [-34, -28]) seg(-10.5, h, 10.5, h, '120,80,40', 0.8, 1); for (const d of [-6, 0, 6]) { ell(d, -31, 1.6, 1.6); fill('rgba(236,104,84,1)'); } }
+    if (k === 0) { cup(); fill('#c99a4c'); ink('255,232,170', 1, 1.5); seg(-15.5, -30.5, 15.5, -30.5, '120,80,40', 0.9, 1.3); for (const d of [-7, 0, 7]) { ell(d, -25.5, 1.6, 1.6); fill('rgba(236,104,84,1)'); } }
     if (k === 1) { ell(0, -18, 17, 17); fill('#7fc0a4'); ink('222,255,240', 1, 1.5); for (const r of [13, 9.5]) { ell(0, -18, r, r); ink('40,92,80', 0.8, 0.9); } ell(0, -18, 5.5, 5.5); fill('#141d3a'); ink('222,255,240', 1, 1.2); }
     if (k === 2) for (const [px, py] of [[-13, -4.5], [-4.4, -4.5], [4.4, -4.5], [13, -4.5], [-8.7, -12], [0, -12], [8.7, -12], [-4.3, -19.5], [4.3, -19.5], [0, -27]]) { ell(px, py, 4.5, 4.5); fill('#ffe9b8'); ink('190,140,70', 1, 0.9); }
     g.globalAlpha = 1; }); };
   /** 剖开的小屋，底在原点，宽 88 */
-  const room = (x, y, lit) => at(x, y, 0, () => { g.beginPath(); g.rect(-40, -58, 80, 58); fill('#141d3a'); if (lit > 0.01) haze(0, -14, 40, 0.8 * lit); ink(PALE, 0.95, 1.6); g.beginPath(); g.moveTo(-54, -56); g.quadraticCurveTo(-36, -64, -28, -86); g.lineTo(28, -86); g.quadraticCurveTo(36, -64, 54, -56); g.closePath(); fill('#17223f'); ink(PALE, 1, 1.5); for (let n = -6; n <= 6; n++) seg(n * 4.2, -85, n * 7.2, -58, PALE, 0.33, 0.7); seg(-31, -87, 31, -87, GOLD, 1, 2); });
+  const room = (x, y, lit) => at(x, y, 0, () => { g.beginPath(); g.rect(-40, -58, 80, 58); fill('#3a2f33'); ink('226,182,140', 0.9, 1.6); if (lit > 0.01) haze(0, -14, 40, 0.8 * lit); thatch(-54, 54, -28, 28, -56, -86); });
   const near = (x, half, m = 60) => Math.abs(x - 200) < half + m;
   const wood = (x0, x1, y, r) => {
     const shape = () => { g.beginPath(); g.moveTo(x0, y - r); g.lineTo(x1, y - r); g.lineTo(x1, y + r); g.lineTo(x0, y + r); g.ellipse(x0, y, r * 0.4, r, 0, Math.PI / 2, Math.PI * 1.5); g.closePath(); };
@@ -122,7 +123,7 @@ const sets = (K) => {
       const top = H + 26 - 62 * up;
       // 光柱与台
       if (up > 0.01) { const q = g.createLinearGradient(0, -60, 0, top); q.addColorStop(0, `rgba(${WHITE},0)`); q.addColorStop(1, `rgba(${WHITE},${0.6 * up})`); path([[172, -80], [228, -80], [262, top], [138, top]]); g.closePath(); g.fillStyle = q; g.fill(); }
-      if (up > 0.03) for (let n = 0; n < 3; n++) { const w = 62 + n * 9, h = (62 * up) / 3; g.beginPath(); g.rect(200 - w, top + n * h, w * 2, h); fill(['#3a4a7c', '#30406e', '#273560'][n]); ink(LAMP, 0.95, 1.3); for (let x = 200 - w + 13; x < 200 + w; x += 16) seg(x, top + n * h, x, top + (n + 1) * h, PALE, 0.25, 0.7); }
+      if (up > 0.03) rammed(200, top + 62 * up, top, 160, 146);
       // 屋里的老人和孩子
       gaze(46, H - 9, 0, 28, 0.5 + 0.4 * arrive); folk(46, H - 10, 9, 0.75 + 0.25 * arrive); gaze(356, H - 7, Math.PI, 28, 0.5 + 0.4 * arrive); folk(356, H - 8, 5.6, 0.75 + 0.25 * arrive);
       // 台上五个提灯的人
@@ -137,8 +138,8 @@ const sets = (K) => {
       for (const [x, z] of [[-150, 1.1], [-290, 1.1], [620, 1.1], [745, 1]]) if (near(x, half)) tree(x, F, z, now);
       const HOMES = [[318, 196, 0.9], [374, 204, 1], [470, 214, 1.2]]; for (const [x, y, z] of HOMES) house(x, y, z, 0.12 + 0.88 * ramp(calm, 0.6, 1)); if (near(-70, half)) house(-70, F, 1.3);
       // 剖开的大屋
-      const X0 = 34, X1 = 232; g.beginPath(); g.rect(X0, 104, X1 - X0, F - 104); fill('#141d3a'); haze(126, 158, 120, 0.75 * (1 - plain)); haze(126, 200, 90, 0.35 * plain); ink(PALE, 0.95, 1.6);
-      g.beginPath(); g.moveTo(8, 108); g.quadraticCurveTo(48, 94, 70, 54); g.lineTo(196, 54); g.quadraticCurveTo(218, 94, 258, 108); g.closePath(); fill('#17223f'); ink(PALE, 1, 1.7); for (let n = -8; n <= 8; n++) seg(133 + n * 7.4, 56, 133 + n * 14, 105, PALE, 0.32, 0.8); seg(66, 53, 200, 53, GOLD, 1, 2.4);
+      const X0 = 34, X1 = 232; g.beginPath(); g.rect(X0, 104, X1 - X0, F - 104); fill('#3a2f33'); haze(126, 158, 120, 0.75 * (1 - plain)); haze(126, 200, 90, 0.35 * plain); g.beginPath(); g.rect(X0, 104, X1 - X0, F - 104); ink('226,182,140', 0.95, 1.6); for (let y = 104 + 10; y < F - 3; y += 11) seg(X0 + 2, y, X1 - 2, y + 0.8, '226,182,140', 0.22, 0.8);
+      thatch(8, 258, 70, 196, 108, 54);
       // 架子
       for (const y of [176, 206]) { g.beginPath(); g.rect(52, y, 148, 5); fill('#5a4650'); ink(BARK, 1, 1.1); } for (const x of [54, 198]) seg(x, 130, x, F, BARK, 1, 3);
       const glow = 1 - plain; [[0, 80], [1, 126], [2, 172]].forEach(([k, x], n) => { const up = 26 * ramp(plain, 0, 1); treasure(k, x, 176 - up, 1, 1 - ramp(plain, 0.15, 0.7)); if (glow > 0.3) spark(x, 156 - up, 27 + Math.sin(now * 2.4 + n * 2) * 2, (glow - 0.3) * 1.4); });
@@ -204,7 +205,7 @@ const sets = (K) => {
       const H = 212; sky(1); hills(H - 8, L, R, 0.9); ground(H - 8, 0.6); tufts(H + 4, 288, half); for (const [x, z] of [[-60, 1.2], [470, 1.25], [-220, 1.1], [620, 1.15], [-360, 1.1], [760, 1.1]]) if (near(x, half)) tree(x, H + 4, z, now);
       const M = [184, 232], calm = ramp(s, 5.4, 7.4), P = '255,206,160', th = (n) => 1 - ramp(s, 1.6 + n * 0.72, 2.6 + n * 0.72);
       const THINK = [[52, 160, () => { path([[-26, 22], [-26, -2], [26, -2], [26, 22]]); g.closePath(); ink(P, 1, 1.8); path([[-37, -2], [-20, -24], [20, -24], [37, -2]]); g.closePath(); ink(P, 1, 1.8); path([[-7, 22], [-7, 6], [7, 6], [7, 22]]); ink(P, 1, 1.6); }], [98, 78, () => { at(0, 25, 0, () => { g.scale(1.25, 1.25); cup(); ink(P, 1, 1.5); }); }], [200, 46, () => { for (const [x, y] of [[-20, 24], [0, 24], [20, 24], [-10, 3], [10, 3], [0, -18]]) { ell(x, y - 7, 8.6, 8.6); ink(P, 1, 1.6); } }], [302, 78, () => { ell(0, 0, 25, 25); ink(P, 1, 1.8); ell(0, 0, 8, 8); ink(P, 1, 1.6); }], [348, 160, () => { path([[-7, -34], [7, -34], [40, -26], [40, -4], [14, -10], [20, 32], [-20, 32], [-14, -10], [-40, -4], [-40, -26]]); g.closePath(); ink(P, 1, 1.8); path([[-7, -34], [9, -9]]); ink(P, 1, 1.6); path([[7, -34], [-13, -6]]); ink(P, 1, 1.6); seg(-15, -4, 15, -4, P, 1, 1.4); seg(-16, 2, 16, 2, P, 1, 1.4); }]];
-      THINK.forEach(([x, y, f], n) => { const a = n ? th([4, 1, 3, 0, 2][n]) : 1; if (a <= 0.01) return; g.globalAlpha = a; haze(x, y, 58, 0.32, SLY); at(x, y + Math.sin(now + n * 2) * 3, 0, () => dash(f)); const dx = x - M[0], dy = y - M[1], d = Math.hypot(dx, dy); for (const [q, r] of [[24, 2.4], [40, 3.2], [58, 4.2]]) if (d > q + 40) ring(M[0] + (dx / d) * q, M[1] + (dy / d) * q, r, P, 0.95, 1.3); g.globalAlpha = 1; });
+      THINK.forEach(([x, y, f], n) => { const a = n ? th([4, 1, 3, 0, 2][n]) : 1; if (a <= 0.01) return; g.globalAlpha = a; haze(x, y, 58, 0.32, SLY); at(x, y + Math.sin(now + n * 2) * 3, 0, () => dash(f)); const dx = x - M[0], dy = y - M[1], d = Math.hypot(dx, dy); gaze(M[0], M[1], Math.atan2(dy, dx), Math.max(20, d - 20), 0.55, P); g.globalAlpha = 1; });
       haze(200, 232, 130, 0.75 * calm); ell(200, 246, 62, 11); fill('#4b4338'); ink('222,196,142', 1, 1.6); for (let n = 1; n < 4; n++) { ell(200, 246, 62 - n * 14, 11 - n * 2.6); ink('222,196,142', 0.5, 0.9); }
       bowl(226, 247, 1.35, 1, 1); if (calm > 0.01) for (const d of [-4, 4]) { path(Array.from({ length: 8 }, (_, m) => [226 + d + Math.sin(m * 0.9 + now * 2 + d) * 1.8, 228 - m * 3.4])); ink(LAMP, 0.7 * calm, 1.1); }
       haze(...M, 44, 0.6 * (1 - calm), SLY); light(...M, 9, mix(SLY, LAMP, calm), 1);

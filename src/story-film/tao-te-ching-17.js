@@ -2,6 +2,7 @@
 // 和第 1 到 16 章同一套说法：看得见的东西 = 蓝白线；照着道做事的人是金光点，百姓是蓝白光点；祸患、威吓 = 红色的尖刺（第 9、13、16 章）；虚线 = 说了却没有的（第 14、15 章）。
 // 这一章自己的说法：后三等的统治者 = 紫光，站在高台的伞盖下；百姓往哪里看 = 从光点照出去的一小片光（第 14 章的目光）；相信 = 连着两边的线；话 = 金色的珠子。最后一刻回到第一刻的村子，每个人身上多了自己的金光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '百姓只知道有他', set: 'village', dur: 7, p: {} },
@@ -46,6 +47,7 @@ const TREE = (() => {
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
+  const { cottage, thatch, rammed } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.32 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 700); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.3) => { for (const [x, v, h] of TUFTS) { if (Math.abs(x - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
@@ -56,8 +58,7 @@ const sets = (K) => {
   /** 尖刺：r0 往外 r1，绕着 (x, y) 一圈 */
   const spikes = (x, y, r0, r1, a, now, n = 14) => { if (a <= 0.01) return; haze(x, y, r1 * 1.7, 0.7 * a, RED); for (let m = 0; m < n; m++) { const t = (m / n) * TAU + 0.11, w = 0.1, q = r1 * (0.88 + 0.12 * Math.sin(now * 3 + m * 1.9)); path([[x + Math.cos(t - w) * r0, y + Math.sin(t - w) * r0], [x + Math.cos(t) * q, y + Math.sin(t) * q], [x + Math.cos(t + w) * r0, y + Math.sin(t + w) * r0]]); g.closePath(); fill(`rgba(${RED},${0.9 * a})`); } };
   /** 屋子，底在原点，宽约 62。lit 窗里的灯 */
-  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); g.beginPath(); g.rect(-24, -30, 48, 30); fill('#26335a'); ink(PALE, 0.95, 1.3); for (const h of [-23, -15, -7]) seg(-23, h, 23, h, PALE, 0.2, 0.5); path([[-33, -29], [-18, -50], [18, -50], [33, -29]]); g.closePath(); fill('#17223f'); ink(PALE, 1, 1.4); for (let n = -5; n <= 5; n++) seg(n * 3.4, -49, n * 6, -30, PALE, 0.35, 0.6);
-    for (const [wx, w, h, b] of [[-11, 11, 9, -21], [10, 11, 21, -21]]) { g.beginPath(); g.rect(wx - w / 2, b, w, h); fill('#080e1e'); g.globalAlpha = cl(lit); fill('rgba(255,220,146,0.88)'); g.globalAlpha = 1; ink(lit > 0.3 ? GOLD : PALE, 0.8, 0.9); } seg(-11, -21, -11, -12, '20,28,50', 0.8, 0.9); });
+  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z * 1.07, z * 1.07); cottage(lit); });
   const tree = (x, y, z, now = 0, hue = LEAF) => at(x, y, 0, () => { g.scale(z, z); const b = (px, py) => px + Math.sin(now * 0.8 + x) * 1.5 * (Math.max(0, -py) / 100) ** 1.5; for (const l of TREE.limbs) { g.beginPath(); g.moveTo(b(l[0], l[1]), l[1]); g.quadraticCurveTo(b(l[2], l[3]), l[3], b(l[4], l[5]), l[5]); ink(BARK, 0.95, l[6]); } for (const [lx, ly, o, r] of TREE.leaves) { ell(b(lx, ly), ly, 5.4, 3, r); fill(`rgba(${hue},${0.45 + 0.4 * o})`); } });
   /** 剖开看的罐子，底在原点，高 62 */
   const pot = (inside, a = 1) => {
@@ -118,8 +119,8 @@ const sets = (K) => {
       for (const [x, z] of HOMES) if (Math.abs(x - 200) < half + 45) house(x, H + 1, z * 1.12, 1 - ramp(fear, 0.3, 0.8));
       if (fear > 0.02) haze(...K0, 250, 0.32 * fear, RED);
       // 台子、台阶、伞盖
-      for (let n = 0; n < 4; n++) { const w = 108 - n * 18, y = H + 4 - n * 9; g.beginPath(); g.rect(200 - w / 2, y - 9, w, 9); fill('#22305a'); ink(PALE, 0.9, 1.2); for (let q = 9; q < w; q += 12) seg(200 - w / 2 + q + (n % 2) * 4, y - 8, 200 - w / 2 + q + (n % 2) * 4, y - 1, PALE, 0.25, 0.6); }
-      at(222, H - 32, 0.32 * scorn, () => { seg(0, 0, 0, -76, PALE, 1, 2); g.beginPath(); g.moveTo(-46, -64); g.quadraticCurveTo(-24, -90, 0, -92); g.quadraticCurveTo(24, -90, 46, -64); g.closePath(); fill('#2f2850'); ink(KING, 0.95, 1.5); for (let n = -3; n <= 3; n++) { g.beginPath(); g.moveTo(0, -92); g.quadraticCurveTo(n * 9, -84, n * 13, -64); ink(KING, 0.4, 0.8); } for (let n = -7; n <= 7; n++) { const w = Math.sin(now * 2 + n) * 1; seg(n * 6.2, -64, n * 6.2 + w, -55 - (n % 2 ? 0 : 3), KING, 0.8, 1); } });
+      rammed(200, H + 4, H - 14, 116, 110); rammed(200, H - 14, H - 32, 92, 86);
+      at(222, H - 32, 0.32 * scorn, () => { seg(0, 0, 0, -76, PALE, 1, 2); g.beginPath(); g.moveTo(-46, -64); g.quadraticCurveTo(-24, -90, 0, -92); g.quadraticCurveTo(24, -90, 46, -64); g.closePath(); fill('#2f2850'); ink(KING, 0.95, 1.5); for (let n = -3; n <= 3; n++) { g.beginPath(); g.moveTo(0, -92); g.quadraticCurveTo(n * 9, -84, n * 13, -64); ink(KING, 0.4, 0.8); } seg(-46, -64, 46, -64, KING, 1, 2); });
       spikes(...K0, 15, 62, fear, now);
       if (scorn > 0.05) for (let n = 0; n < 3; n++) { const t = (now * 0.35 + n / 3) % 1; for (const e of [0, Math.PI]) { g.beginPath(); g.arc(...K0, 14 + t * 42, e - 0.6, e + 0.6); ink(KING, 0.9 * (1 - t) * scorn, 1.5); } }
       haze(...K0, 50, 0.6 * (1 - 0.7 * scorn), KING); light(...K0, 9.5, KING, 1 - 0.35 * scorn);

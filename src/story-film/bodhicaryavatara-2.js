@@ -347,7 +347,7 @@ const sets = (K) => {
       seg(338, 218, 338, 176, PALE, 0.8, 1.2); ell(338, 174, 7, 2.6); fill('#1a2747'); ink(GOLD, 0.9, 0.9); flame(338, 172, 2.6, 10, ORA, 1, now); glow(338, 166, 22, 22, ORA, 0.4);
       // 床
       path([[132, 198], [128, 172], [139, 172], [141, 198]]); g.closePath(); fill(WALL); ink(PALE, 0.85, 1); g.beginPath(); g.rect(132, 197, 138, 6); fill(WALL); ink(PALE, 0.9, 1.1); for (const x of [137, 265]) { g.beginPath(); g.rect(x - 3, 203, 6, 15); fill(WALL); ink(PALE, 0.8, 0.9); } for (let n = 0; n < 17; n++) seg(136 + n * 8, 198, 140 + n * 8, 202, PALE, 0.25, 0.5);
-      g.beginPath(); g.rect(178, 191, 88, 6); fill('#1c2a4e'); ink(PALE, 0.85, 1); for (let n = 0; n < 8; n++) seg(186 + n * 10, 192, 184 + n * 10, 196, PALE, 0.3, 0.6);
+      for (const y of [185, 191]) { g.beginPath(); g.rect(236, y, 30, 6); fill('#1c2a4e'); ink(PALE, 0.85, 1); }
       // 亲人
       [[86, 214, ORA], [100, 176, ORA], [150, 150, LAMP], [206, 140, LAMP], [262, 150, LAMP], [300, 178, VIO], [306, 214, LAMP]].forEach(([x, y, c], n) => { const pts = curve(x, y, (x + X) / 2, (y + Y) / 2 - 8, X, Y, 20), cut = part(pts, 0.6 * lean); g.setLineDash?.([3, 3]); path(cut); ink(c, 0.7, 0.9); g.setLineDash?.([]); const [ex, ey] = cut[cut.length - 1]; if (lean > 0.5) ring(ex, ey, 2, c, 0.8, 0.8); const an = Math.atan2(Y - y, X - x); g.beginPath(); g.arc(x, y, 8, an - 0.7, an + 0.7); ink(c, 0.8, 1); pt(x, y, 4, c, 0.95, now + n); });
       // 痛：只在他身上

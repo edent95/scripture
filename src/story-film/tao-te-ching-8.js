@@ -1,6 +1,7 @@
 // 《道德经》第 8 章的画面：水，和照着做的七件事。没有情节，只画经文说的关系。
 // 和第 1、11 章同一套说法：水和看得见的东西 = 蓝白线，道 = 金光。后半章做事的那个人也是金光，别人是蓝白光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '最好的品性像水', set: 'river', dur: 5.5, p: { run: 1 } },
@@ -50,6 +51,7 @@ const CURRENT = Array.from({ length: 25 }, (_, n) => { const y0 = -118 + n * 10;
 
 const sets = (K) => {
   const { g, at, bale, ell, fill, hills, horse, ink, jar, light, path, ring, sea, seg, sky, spokes, water } = K;
+  const { cottage, shrub } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.3 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const wideHaze = (x, y, r, a, w, c) => { g.save(); g.translate(x, y); g.scale(w, 1); haze(0, 0, r, a, c); g.restore(); };
   /** 地：h(x) 是地面的高低，下面跟着几道排线 */
@@ -62,15 +64,11 @@ const sets = (K) => {
   const rock = (x, y, w, h) => { pebble(x, y, w, h); g.save(); g.clip(); for (let n = 0; n < 12; n++) { g.beginPath(); g.moveTo(x + w * (0.1 + n * 0.09), y - h * 1.05); g.quadraticCurveTo(x + w * (0.32 + n * 0.07), y - h * 0.4, x + w * (0.02 + n * 0.1), y + w * 0.4); ink(PALE, 0.32, 0.7); } g.restore(); pebble(x, y, w, h, 'rgba(0,0,0,0)'); ink(PALE, 0.95, 1.5); g.beginPath(); g.moveTo(x - w * 0.45, y - h * 0.9); g.quadraticCurveTo(x - w * 0.2, y - h * 0.5, x - w * 0.4, y - h * 0.15); ink(PALE, 0.5, 0.9); };
 
   const PLANT = {
-    tree: (now, t) => { seg(0, 0, 0, -24, PALE, 0.9, 2.2); const w = Math.sin(now * 0.8 + t) * 0.8; for (const [x, y, r] of [[-9, -27, 9], [9, -28, 9], [0, -37, 12]]) { ell(x + w, y, r, r * 0.92); fill('#1b3548'); ink(LEAF, 0.85, 1); g.beginPath(); g.arc(x + w, y, r * 0.62, 0.2, 1.9); ink(LEAF, 0.4, 0.7); } },
+    tree: (now, t) => { g.save(); g.scale(0.79, 0.79); shrub(t, 1, Math.sin(now * 0.8 + t)); g.restore(); },
     grass: (now, t) => { for (let n = -3; n <= 3; n++) { const w = Math.sin(now * 1.2 + t + n * 0.4) * 1.5; g.beginPath(); g.moveTo(n * 1.4, 0); g.quadraticCurveTo(n * 2, -9, n * 4 + w, -17 + Math.abs(n) * 2.4); ink(LEAF, 0.85, 1.1); } },
     flower: (now, t) => { const w = Math.sin(now + t) * 1.2; for (const [x, h] of [[-6, 13], [0, 20], [7, 15]]) { g.beginPath(); g.moveTo(x * 0.3, 0); g.quadraticCurveTo(x * 0.4, -h * 0.6, x + w, -h); ink(LEAF, 0.8, 0.9); for (let n = 0; n < 5; n++) { const a = (n / 5) * TAU + t; ell(x + w + Math.cos(a) * 2.3, -h + Math.sin(a) * 2.3, 1.7, 1.7); fill('rgba(232,240,255,0.9)'); } } },
   };
-  const house = (lit = 1, a = 1) => { // 底在原点，宽约 60
-    g.globalAlpha = a; path([[-26, 0], [-26, -30], [26, -30], [26, 0]]); g.closePath(); fill('#222d4a'); ink(PALE, 0.95, 1.4); for (let y = -25; y < 0; y += 5) seg(-25, y, 25, y, PALE, 0.18, 0.5);
-    path([[-35, -28], [-20, -46], [20, -46], [35, -28]]); g.closePath(); fill(BODY); ink(PALE, 0.95, 1.4); for (let n = 1; n < 12; n++) seg(lerp(-20, 20, n / 12), -46, lerp(-34, 34, n / 12), -29, PALE, 0.32, 0.6);
-    for (const [x, y, w, h] of [[-5, -18, 10, 18], [-20, -20, 9, 8], [11, -20, 9, 8]]) { g.beginPath(); g.rect(x, y, w, h); fill(lit > 0.02 ? `rgba(255,214,136,${0.15 + 0.8 * lit})` : '#080d1c'); ink(GOLD, 0.8, 0.9); } g.globalAlpha = 1;
-  };
+  const house = (lit = 1, a = 1) => { g.save(); g.globalAlpha = a; g.scale(1.08, 1.08); cottage(lit); g.restore(); }; // 底在原点，宽约 60
   const LOWLAND = slope([[-420, 70], [-150, 84], [30, 96], [80, 104], [165, 226], [200, 236], [235, 226], [320, 104], [370, 94], [560, 82], [820, 66]]);
   const SITE = slope([[-420, 40], [-60, 60], [40, 84], [130, 200], [160, 206], [262, 206], [322, 300], [340, 420], [820, 430]]);
   const BANK = slope([[-420, 176], [96, 180], [128, 330], [272, 330], [304, 180], [820, 176]]);

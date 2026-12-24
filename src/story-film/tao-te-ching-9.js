@@ -2,6 +2,7 @@
 // 和第 1 到 8、11 章同一套说法：看得见的东西 = 蓝白线，空着的地方 = 金光；做成事就退下的人是金光，别人是蓝白光；被搅动的心 = 橙色（第 3 章同一个颜色）。
 // 这一章自己的说法：骄傲 = 从自己往外扎的橙色尖刺，祸患 = 同一根刺掉过头来，变红，扎向自己。金子画成圆饼，玉画成中间有孔的玉璧（当时的样子）。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '还要把它装满', set: 'bowl', dur: 6.5, p: { level: 1, pour: 1 } },
@@ -39,10 +40,11 @@ const TREES = [[330, 1.05], [372, 0.8], [-92, 1.1], [-138, 0.8], [-190, 1], [-30
 
 const sets = (K) => {
   const { g, at, dawn, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
+  const { thatch, rammed, shrub } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c === GOLD ? '255,226,158' : c},${cl(0.9 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.42 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 600); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, move = 0) => { for (const [x, v, h] of TUFTS) { const X = L + ((((x - L - move) % (R - L)) + (R - L)) % (R - L)); if (Math.abs(X - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(X, y, X + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, 0.4, 0.7); } };
-  const tree = (x, y, z) => at(x, y, 0, () => { g.scale(z, z); seg(0, 0, 0, -24, PALE, 0.8, 2.2); seg(0, -14, 7, -24, PALE, 0.7, 1.2); seg(0, -12, -7, -22, PALE, 0.7, 1.2); for (const [dx, dy, r] of [[-9, -27, 8], [9, -28, 8], [0, -36, 10], [0, -25, 7]]) { ell(dx, dy, r, r * 0.82); fill('#1d3550'); ink(PALE, 0.7, 0.9); g.beginPath(); g.arc(dx, dy, r * 0.55, 0.4, 2.4); ink(PALE, 0.3, 0.6); } });
+  const tree = (x, y, z) => at(x, y, 0, () => { g.scale(z * 0.76, z * 0.76); shrub(x / 7, 0.85); });
 
   // ── 碗，剖开看：底在原点，口在 -84 ──
   const outer = () => { g.beginPath(); g.moveTo(-26, 0); g.lineTo(-21, -10); g.bezierCurveTo(-58, -16, -72, -48, -74, -84); g.lineTo(74, -84); g.bezierCurveTo(72, -48, 58, -16, 21, -10); g.lineTo(26, 0); g.closePath(); };
@@ -145,7 +147,7 @@ const sets = (K) => {
       if (gone > 0.02) for (let n = 0; n < 420; n++) { const [kind, x, y, , , e] = HOARD[(n * 7) % HOARD.length], t = (now * 0.13 + n * 0.6180339) % 1, dir = Math.sign(e), X = x + dir * t * (150 + 130 * Math.abs(e)), Y = lerp(y, F - 20 + (n % 9) * 3.6, ease(t * 1.8)) + Math.sin(t * 7 + n) * 5 + t * 14; g.fillStyle = `rgba(${kind === 'jade' ? JADE : GOLD},${gone * Math.sin(Math.PI * t) * 0.95})`; g.fillRect(X, Y, 2.4, 2.4); }
       for (const x of [80, 140, 260, 320]) { g.beginPath(); g.rect(x - 4.5, 100, 9, F - 100); fill('#2a3a60'); ink(PALE, 0.95, 1.2); seg(x - 1.5, 104, x - 1.5, F - 3, PALE, 0.35, 0.6); g.beginPath(); g.rect(x - 7, F - 5, 14, 5); fill('#2a3a60'); ink(PALE, 0.9, 1); g.beginPath(); g.rect(x - 10, 98, 20, 6); fill('#2a3a60'); ink(PALE, 0.9, 1); }
       // 屋顶
-      g.beginPath(); g.moveTo(40, 100); g.quadraticCurveTo(96, 86, 122, 48); g.lineTo(278, 48); g.quadraticCurveTo(304, 86, 360, 100); g.closePath(); fill('#1a2545'); ink(PALE, 0.95, 1.5); for (let n = 1; n < 26; n++) { const k = n / 26, a = lerp(122, 278, k), b = lerp(40, 360, k); g.beginPath(); g.moveTo(a, 49); g.quadraticCurveTo(lerp(a, b, 0.32), 86, b, 99); ink(PALE, 0.28, 0.7); } g.beginPath(); g.roundRect(114, 42, 172, 7, 3); fill('#2a3a60'); ink(PALE, 0.95, 1.2);
+      thatch(40, 360, 118, 282, 100, 47);
       // 守着的人：左右来回跑
       const v = lerp(0.7, 2, gone), x = 200 + Math.sin(now * v) * lerp(30, 118, gone); light(x, F + 27, 5.4, LAMP, 1);
       if (gone > 0.05) for (let n = 1; n < 6; n++) { const q = 200 + Math.sin((now - n * 0.09) * v) * 118; ell(q, F + 27, 3.4 - n * 0.5, 3.4 - n * 0.5); fill(`rgba(${LAMP},${gone * (0.42 - n * 0.07)})`); }
@@ -154,7 +156,7 @@ const sets = (K) => {
     // 高台上的一个人：越来越大，刺往外扎，别人都退开；然后同一根刺掉过头来，扎向他自己
     proud({ now, p, half }) {
       const { puff, turn } = p, X = 200, Y = 136; sky(0.8); hills(220, L, R, 0.7); ground(222); tufts(232, 296, half);
-      for (let n = 0; n < 4; n++) { const w = 118 - n * 24, y = 222 - n * 18; g.beginPath(); g.rect(X - w, y - 14, w * 2, 18); fill(n % 2 ? '#1c2846' : '#212e50'); ink(PALE, 0.85, 1.2); for (let x = -w + 10; x < w; x += 16) seg(X + x + (n % 2) * 6, y - 11, X + x + (n % 2) * 6, y + 1, PALE, 0.16, 0.6); }
+      rammed(X, 226, 190, 236, 222); rammed(X, 190, 154, 168, 156);
       for (const [k, x, y] of [['gold', 176, 151], ['gold', 164, 150], ['jade', 171, 143], ['gold', 226, 151], ['jade', 238, 149], ['gold', 230, 143]]) goods(k, x, y, 0.85, 1);
       for (const [e, d, y, t] of CROWD) { const x = X + e * (d + puff * 48); if (Math.abs(x - X) < half + 30) light(x, y + Math.sin(now * 1.4 + t), 3.4, LAMP, 0.95); }
       const len = puff * (1 + 0.05 * Math.sin(now * 2.3)), mix = (a, b) => a.split(',').map((v, n) => Math.round(lerp(+v, +b.split(',')[n], turn))).join(','), c = mix(WARM, RED), r = lerp(lerp(5, 13, puff), 6.5, turn);

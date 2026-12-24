@@ -265,7 +265,7 @@ const sets = (K0) => {
       const k = ramp(s, 1.8, 5), b = 1 - k; sky(1); hills(214, 0.8); ground(216); const x = 130, y = lerp(112, 206, k);
       for (let n = 0; n < 5; n++) { const pts = []; for (let q = L; q <= R; q += 6) pts.push([q, 70 + n * 26 + Math.sin(q * 0.03 + now * 2 + n) * 12 * b]); path(pts); ink(PALE, 0.26 * b, 1); }
       dim(b, () => { glow(x, y, 120, 110, '170,150,230', 0.45); for (let n = 0; n < 34; n++) { const t = (n / 34) * TAU, q = (n % 2 ? 62 : 80) * (0.95 + 0.05 * Math.sin(now * 3 + n)) * lerp(0.4, 1, b); seg(x + Math.cos(t) * 24, y + Math.sin(t) * 24, x + Math.cos(t) * q, y + Math.sin(t) * q, '190,170,240', 0.9, 1.4); } for (const r of [30, 42, 54]) ring(x, y, r * lerp(0.4, 1, b), '190,170,240', 0.85, 1.2); });
-      shape([[232, 216], [240, 184, 262, 182], [326, 182], [346, 184, 352, 216]]); g.closePath(); fill('#1a2747'); ink(PALE, 0.9, 1.3); for (const y1 of [194, 205]) seg(240, y1, 344, y1, PALE, 0.25, 0.7); for (const [q, r] of [[268, 6], [306, 6]]) { glow(q, 164, 50, 42, SAGE, 0.35 * lerp(0.4, 1, k)); light(q, 164, r, SAGE, lerp(0.55, 1, k)); ring(q, 164, 13, SAGE, 0.8, 1.2); }
+      shape([[232, 216], [240, 184, 262, 182], [326, 182], [346, 184, 352, 216]]); g.closePath(); fill('#1a2747'); ink(PALE, 0.9, 1.3); for (const y1 of [194, 205]) seg(240, y1, 344, y1, PALE, 0.25, 0.7); for (const [q, r] of [[292, 8.5]]) { glow(q, 164, 50, 42, SAGE, 0.35 * lerp(0.4, 1, k)); light(q, 164, r, SAGE, lerp(0.55, 1, k)); ring(q, 164, 13, SAGE, 0.8, 1.2); }
       if (k > 0.96) for (const q of [98, 162]) flower(q, 222, 6, PINK, ramp(s, 5, 6)); me(x, y + 6 * ramp(s, 5, 6.2), now, k, lerp(1.4, 1, k));
     },
 

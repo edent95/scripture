@@ -2,6 +2,7 @@
 // 和第 1 到 25 章同一套说法：照着道做事的人 = 金光点，别人 = 蓝白光点；王 = 紫光，在高台的伞盖下（第 17、23、25 章）；急躁、心被搅动 = 橙色（第 3、12、13 章）；心 = 一个圆圈（第 3、20 章）；虚线 = 已经没有的、本来的样子（第 14、15 章）。
 // 这一章自己的说法：重 = 土里的根、装满东西的牛车；失去根本、失去主宰，用开头那两幅画再演一次，这次少了底下的根、中间的那一点。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '重是轻的根本', set: 'root', dur: 7.5, p: {} },
@@ -40,6 +41,7 @@ const FLECKS = (() => { const q = seeded(2639); return Array.from({ length: 34 }
 
 const sets = (K) => {
   const { g, at, dawn, ell, fill, hills, horse, ink, jar, light, moon, path, ring, seg, sky, spokes } = K;
+  const { cottage, shrub, rammed, thatch } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD, wide = 1) => { if (a <= 0.01 || r <= 0.5) return; g.save(); g.translate(x, y); g.scale(wide, 1); const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, `rgba(${c === GOLD ? WARM : c},${cl(0.8 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.34 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
   const ground = (y, a = 0.8, c = LAND) => { g.fillStyle = c; g.fillRect(L, y, R - L, 700); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.35) => { for (const [x, v, h] of TUFTS) { if (Math.abs(x - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
@@ -47,8 +49,8 @@ const sets = (K) => {
   const man = (x, y, r = 5, a = 1, c = LAMP) => light(x, y, r, c, a);
   const sage = (x, y, r, now) => { haze(x, y, r * 5, 0.55); light(x, y, r * (1 + 0.05 * Math.sin(now * 1.8)), GOLD, 1); };
   const shape = (pts, f, c, a = 1, w = 1.4) => { path(pts); g.closePath(); fill(f); ink(c, a, w); };
-  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); g.beginPath(); g.rect(-22, -28, 44, 28); fill('#26335a'); ink(PALE, 0.95, 1.3); shape([[-31, -27], [-17, -47], [17, -47], [31, -27]], '#17223f', PALE); for (let n = -5; n <= 5; n++) seg(n * 3.2, -46, n * 5.6, -28, PALE, 0.35, 0.6); for (const [wx, w, h, b] of [[-10, 10, 9, -20], [9, 11, 20, -20]]) { g.beginPath(); g.rect(wx - w / 2, b, w, h); fill(`rgba(255,220,146,${0.2 + 0.65 * lit})`); ink(GOLD, 0.9, 0.9); } });
-  const bush = (x, y, z) => at(x, y, 0, () => { g.scale(z, z); seg(0, 0, 0, -26, LEAF, 0.9, 3); for (const [cx, cy, r] of [[-11, -34, 13], [11, -34, 13], [0, -48, 14]]) { ell(cx, cy, r, r * 0.9); fill('#1c3a4a'); ink(LEAF, 0.9, 1.1); g.beginPath(); g.arc(cx, cy, r * 0.6, 0.4, 2.4); ink(LEAF, 0.5, 0.7); } });
+  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); cottage(lit); });
+  const bush = (x, y, z) => at(x, y, 0, () => { g.scale(z, z); shrub(z * 10); });
   const flower = (x, y, z, now) => at(x, y, 0, () => { g.scale(z, z); const w = Math.sin(now + x) * 1.4; for (const [fx, h] of [[-9, 20], [0, 29], [9, 22]]) { g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(fx * 0.3, -h * 0.7, fx + w, -h); ink(LEAF, 0.95, 1.4); for (let n = 0; n < 6; n++) { const t = (n / 6) * TAU; ell(fx + w + Math.cos(t) * 4.2, -h + Math.sin(t) * 4.2, 3.2, 2.3, t); fill(`rgba(${PINK},0.95)`); } ell(fx + w, -h, 2.3, 2.3); fill(`rgba(${GOLD},1)`); } });
 
   /** 树，底在 (x, y)。blow 风多大，tilt 倒了多少 */
@@ -97,20 +99,18 @@ const sets = (K) => {
   const chariot = (x, y, z, t, roll, { king = 0, tilt = 0, now = 0, a = 1 } = {}) => {
     horse(x + 66 * z, y - 5 * z, z * 0.72, t + 1.1, a, ['#1c2947', PALE, '226,104,80']); horse(x + 58 * z, y, z * 0.74, t, a);
     at(x, y, tilt, () => { g.scale(z, z); seg(8, -20, 62, -27, GOLD, 1, 2);
-      if (king) { seg(-2, -30, -2, -92, GOLD, 1, 1.8); g.beginPath(); g.moveTo(-34, -80); g.quadraticCurveTo(-18, -98, -2, -100); g.quadraticCurveTo(14, -98, 30, -80); g.closePath(); fill('#4a3a72'); ink(KING, 1, 1.6); for (let n = -3; n <= 3; n++) seg(-2 + n * 9.4, -80, -2 + n * 9.4 - 4 - Math.sin(now * 6 + n), -72, KING, 0.9, 1.1); haze(0, -56, 34, 0.7, KING); light(0, -56, 8, KING, 1); } else { light(-2, -45, 6, LAMP, 1); { seg(-15, -30, -15, -78, PALE, 1, 1.4); g.beginPath(); g.moveTo(-15, -78); g.quadraticCurveTo(-26, -82, -36, -76); g.lineTo(-33, -69); g.quadraticCurveTo(-25, -72, -15, -65); g.closePath(); fill('#7a3a44'); ink('226,120,104', 1, 1.1); } }
+      if (king) { seg(-2, -30, -2, -92, GOLD, 1, 1.8); g.beginPath(); g.moveTo(-34, -80); g.quadraticCurveTo(-18, -98, -2, -100); g.quadraticCurveTo(14, -98, 30, -80); g.closePath(); fill('#4a3a72'); ink(KING, 1, 1.6); seg(-34, -80, 30, -80, KING, 1, 1.8); haze(0, -56, 34, 0.7, KING); light(0, -56, 8, KING, 1); } else { light(-2, -45, 6, LAMP, 1); { seg(-15, -30, -15, -78, PALE, 1, 1.4); g.beginPath(); g.moveTo(-15, -78); g.quadraticCurveTo(-26, -82, -36, -76); g.lineTo(-33, -69); g.quadraticCurveTo(-25, -72, -15, -65); g.closePath(); fill('#7a3a44'); ink('226,120,104', 1, 1.1); } }
       path([[-21, -20], [19, -20], [21, -40], [15, -40], [12, -32], [-19, -32]]); g.closePath(); fill('#4a3f58'); ink(GOLD, 1, 1.5); for (let q = -15; q < 13; q += 6) seg(q, -31, q, -21, GOLD, 0.45, 0.8);
       ell(0, -14, 14, 14); fill('rgba(17,24,48,0.6)'); spokes(0, -14, 14, roll, GOLD, 1); });
   };
   /** 高楼：一层比一层小，檐下挂灯。lit 亮了多少，wob 晃多少 */
+  /** 高台上的宫室：夯土台，上面一层层木柱敞屋，平直的草顶。floors 几层 */
   const tower = (x, y, z, floors, lit, now, wob = 0) => at(x, y, 0, () => {
-    g.scale(z, z); let Y = 0; for (let f = 0; f < floors; f++) { const w = 42 - f * 7, h = 26 - f * 1.6, d = wob * Math.sin(now * 5 + f * 1.4 + x) * (3 + f * 2.4);
-      g.beginPath(); g.rect(d - w, Y - h, w * 2, h); fill('#3a2f4c'); ink(GOLD, 0.95, 1.2); const N = 5 - (f >> 1); for (let n = 0; n < N; n++) { const wx = d - w + ((n + 0.5) * w * 2) / N; g.beginPath(); g.rect(wx - 4, Y - h * 0.72, 8, h * 0.6); fill(`rgba(255,214,130,${0.12 + 0.85 * lit})`); ink(GOLD, 0.8, 0.7); }
-      Y -= h; g.beginPath(); g.moveTo(d - w - 15, Y + 3); g.quadraticCurveTo(d - w - 2, Y - 2, d - w + 5, Y - 11); g.lineTo(d + w - 5, Y - 11); g.quadraticCurveTo(d + w + 2, Y - 2, d + w + 15, Y + 3); g.closePath(); fill('#6a3038'); ink('240,150,120', 1, 1.3); for (let n = -4; n <= 4; n++) seg(d + n * w * 0.18, Y - 10, d + n * w * 0.25, Y + 1, '240,150,120', 0.4, 0.7);
-      for (const e of [-1, 1]) { const lx = d + e * (w + 13), ly = Y + 12 + Math.sin(now * 1.4 + f + e) * 0.8; seg(lx, Y + 3, lx, ly - 4, GOLD, 0.9, 0.8); haze(lx, ly, 15, 0.7 * lit, HOT); ell(lx, ly, 4, 5); fill(`rgba(${lit > 0.3 ? '255,170,100' : '90,60,60'},1)`); ink(WARM, 0.4 + 0.6 * lit, 0.8); }
-      Y -= 11; }
-    seg(0, Y, 0, Y - 12, GOLD, 1, 1.4);
+    g.scale(z, z); let Y = 0; for (let f = 0; f < floors; f++) { const w = 46 - f * 5, h = 26 - f * 1.6, d = wob * Math.sin(now * 5 + f * 1.4 + x) * (3 + f * 2.4);
+      if (f === 0) rammed(d, 0, -h - 9, w * 2 + 26, w * 2 + 16); else { g.beginPath(); g.rect(d - w, Y - h, w * 2, h); fill('#2b2030'); g.fillStyle = `rgba(255,204,124,${0.06 + 0.72 * lit})`; g.fillRect(d - w, Y - h, w * 2, h); for (let n = 0; n < 6; n++) { const px = d - w + (n * w * 2) / 5; seg(px, Y, px, Y - h, '170,92,76', 1, 3.2); } seg(d - w, Y - 7, d + w, Y - 7, '170,92,76', 0.8, 1.2); }
+      Y -= h; if (f === 0) { Y -= 9; continue; } thatch(d - w - 14, d + w + 14, d - w + 8, d + w - 8, Y + 4, Y - 11, { u: 0.8 }); Y -= 9; }
   });
-  const palace = (x, y, z, lit, now, wob = 0) => at(x, y, 0, () => { g.scale(z, z); haze(0, -60, 150, 0.45 * lit, HOT, 1.3); tower(-88, 0, 0.8, 3, lit, now, wob); tower(88, 0, 0.8, 3, lit, now + 2, wob); tower(0, 0, 1.05, 4, lit, now + 1, wob); });
+  const palace = (x, y, z, lit, now, wob = 0) => at(x, y, 0, () => { g.scale(z, z); haze(0, -60, 150, 0.45 * lit, HOT, 1.3); tower(-88, 0, 0.85, 2, lit, now, wob); tower(88, 0, 0.85, 2, lit, now + 2, wob); tower(0, 0, 1.3, 3, lit, now + 1, wob); });
   const sun = (x, y, r, a = 1) => { haze(x, y, r * 6, 0.75 * a, HOT); haze(x, y, r * 3, 0.7 * a); ell(x, y, r, r); fill(`rgba(255,216,140,${a})`); ink(WARM, a, 1.4); };
   /** 白天的天色 */
   const daylight = (a) => { if (a <= 0.01) return; const q = g.createLinearGradient(0, -100, 0, 220); q.addColorStop(0, `rgba(58,92,150,${0.85 * a})`); q.addColorStop(1, `rgba(128,164,204,${0.75 * a})`); g.fillStyle = q; g.fillRect(L, -400, R - L, 1100); };
@@ -190,7 +190,7 @@ const sets = (K) => {
       const H = 110; sky(0.85); hills(H, L, R, 0.8); ground(H); const k = ramp(s, 0.2, 5.6);
       // 天边：小得只看得见旗子和光
       for (let m = 0; m < 5; m++) { const y = H + 6 + m * 5.6, q = ramp(k, 0.98 - m * 0.05 - 0.2, 1 - m * 0.05), gap = 13 + m * 3; if (q > 0.01) for (let x = L + (m % 2) * 5; x < R; x += gap) { if (Math.abs(x - 200) > half + 10 || (Math.abs(x - 200) < 52)) continue; const h = 8 + m * 1.2; seg(x, y, x, y - h, PALE, 0.8 * q, 0.8); path([[x, y - h], [x - 4 - m * 0.4, y - h + 1.6], [x, y - h + 3.4]]); g.closePath(); fill(`rgba(226,120,104,${q})`); ell(x + 2, y - 1, 1.1 + m * 0.15, 1.1 + m * 0.15); fill(`rgba(${LAMP},${0.95 * q})`); } }
-      for (let n = 0; n < 4; n++) { const w = 104 - n * 18; g.beginPath(); g.rect(200 - w / 2, H + 26 - n * 9, w, 9); fill('#2c3963'); ink(LAMP, 0.95, 1.2); } const Y = H - 1; seg(200, Y, 200, Y - 66, LAMP, 1, 2); g.beginPath(); g.moveTo(154, Y - 54); g.quadraticCurveTo(176, Y - 80, 200, Y - 82); g.quadraticCurveTo(224, Y - 80, 246, Y - 54); g.closePath(); fill('#4a3a72'); ink(KING, 1, 1.7); for (let n = -7; n <= 7; n++) seg(200 + n * 6.2, Y - 54, 200 + n * 6.2 + Math.sin(now * 2 + n), Y - 46, KING, 0.9, 1); haze(200, Y - 18, 50, 0.75, KING); light(200, Y - 18, 9.5, KING, 1);
+      rammed(200, H + 26, H + 8, 116, 110); rammed(200, H + 8, H - 10, 92, 86); const Y = H - 1; seg(200, Y, 200, Y - 66, LAMP, 1, 2); g.beginPath(); g.moveTo(154, Y - 54); g.quadraticCurveTo(176, Y - 80, 200, Y - 82); g.quadraticCurveTo(224, Y - 80, 246, Y - 54); g.closePath(); fill('#4a3a72'); ink(KING, 1, 1.7); seg(154, Y - 54, 246, Y - 54, KING, 1, 2); haze(200, Y - 18, 50, 0.75, KING); light(200, Y - 18, 9.5, KING, 1);
       [[162, 0.3], [186, 0.42], [218, 0.58], [262, 0.8]].forEach(([y, z], m) => { const q = ramp(k, (3 - m) * 0.2, (3 - m) * 0.2 + 0.22), gap = 122 * z; if (q <= 0.01) return; g.save(); g.globalAlpha = q; for (let x = 200 - gap * 0.75 - Math.ceil(620 / gap) * gap + (m % 2) * gap * 0.4; x < R; x += gap) if (Math.abs(x + 30 * z - 200) < half + 60 * z) chariot(x, y, z, 1.57, 0.3 + m, { a: q }); g.restore(); });
     },
     // 坐上车就往前冲；牛车丢在后面，路边的人赶紧躲开

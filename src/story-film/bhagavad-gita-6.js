@@ -13,7 +13,7 @@ export const BEATS = [
   { at: '把土块、石头、金子一样看待', set: 'level', dur: 6, p: { on: 1 } },
   { at: '黑天讲得很具体', set: 'seat', dur: 6.5, p: { make: 1, sit: 0 } },
   { at: '身体、头和颈保持端正', set: 'seat', dur: 5.5, p: { make: 1, sit: 1 } },
-  { at: '修行不是折磨自己', set: 'measure', dur: 6.5, p: { on: 1 } },
+  { at: '吃得太多的人修不成瑜伽', set: 'measure', dur: 6.5, p: { on: 1 } },
   { at: '就像没有风的地方，灯火不会摇曳', set: 'lamp', dur: 6, p: { still: 1 } },
   { at: '和痛苦脱开，这就叫瑜伽', set: 'unyoke', dur: 6, p: { off: 1 } },
   { at: '一点一点地静止下来', set: 'stray', dur: 8, p: { home: 1 } },
@@ -22,7 +22,7 @@ export const BEATS = [
   { at: '就像控制风一样难', set: 'wind', dur: 6, p: { tame: 0 } },
   { at: '黑天没有否认', set: 'wind', dur: 7, p: { tame: 1 } },
   { at: '会不会像被撕碎的云一样消散', set: 'cloud', dur: 6, p: { tear: 1, keep: 0 } },
-  { at: '黑天回答得很温和', set: 'cloud', dur: 6, p: { tear: 1, keep: 1 } },
+  { at: '他都不会毁灭', set: 'cloud', dur: 6, p: { tear: 1, keep: 1 } },
   { at: '在行善者的世界住上无数年', set: 'reborn', dur: 7.5, p: { on: 1 } },
   { at: '前世练过的不会丢', set: 'lives', dur: 8, p: { on: 1 } },
   { at: '瑜伽士胜过苦行的人', set: 'talk', dur: 6, p: { row: 0, give: 1 } },
@@ -74,7 +74,7 @@ const sets = (K) => {
   const coins = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); for (let n = 0; n < 4; n++) { ell(0, 6 - n * 4, 10, 4); fill('#8a6a2a'); ink(GOLD, 1, 1); } });
   const gem = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); path([[-9, -3], [-5, -9], [5, -9], [9, -3], [0, 9]]); g.closePath(); fill('#7a3a56'); ink(GOLD, 1, 1.1); path([[-9, -3], [9, -3]]); ink(GOLD, 0.8, 0.8); path([[-4, -3], [0, 9], [4, -3]]); ink(GOLD, 0.8, 0.8); });
   const flower = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); for (let n = 0; n < 7; n++) at(0, 0, (n / 7) * TAU, () => { ell(0, -7, 3, 6); fill('#a86a86'); ink(GOLD, 0.9, 0.8); }); ell(0, 0, 3, 3); fill(`rgba(${GOLD},1)`); });
-  const crownlet = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); path([[-10, 7], [-12, -7], [-5, 0], [0, -10], [5, 0], [12, -7], [10, 7]]); g.closePath(); fill('#8a6a2a'); ink(GOLD, 1, 1.1); });
+  const crownlet = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); path([[-10, 7], [-10.8, -1.4], [10.8, -1.4], [10, 7]]); g.closePath(); fill('#8a6a2a'); ink(GOLD, 1, 1.1); });
   /** 一只碗，碗口在 y。rice 装多满：0 空，1 刚好，2 堆出来 */
   const bowl = (x, y, k, rice) => at(x, y, 0, () => { g.scale(k, k); if (rice > 0.05) { const h = rice > 1 ? 34 : 9 * rice; g.beginPath(); g.moveTo(-26, 1); g.quadraticCurveTo(-14, -h * 1.5, 0, -h * 1.5); g.quadraticCurveTo(14, -h * 1.5, 26, 1); g.closePath(); fill('#e6dcc4'); ink(GOLD, 0.9, 1); for (let n = 0; n < (rice > 1 ? 34 : 14); n++) { const u = RND[n] * 2 - 1, v = RND[n + 60]; ell(u * 19 * (1 - v * 0.6), -v * h * 1.2, 1.9, 1, u); ink('150,130,96', 0.9, 0.7); } } g.beginPath(); g.moveTo(-30, 0); g.quadraticCurveTo(-25, 25, -9, 27); g.lineTo(9, 27); g.quadraticCurveTo(25, 25, 30, 0); g.closePath(); fill('#5a3a40'); ink(GOLD, 1, 1.6); ell(0, 0, 30, 5.6, 0, 0, rice > 0.05 ? Math.PI : TAU); if (rice <= 0.05) fill('#1c1626'); ink(GOLD, 1, 1.2); for (let n = -3; n <= 3; n++) { ell(n * 6.6, 12 - n * n * 0.3, 1.8, 1.8); ink(GOLD, 0.8, 0.8); } if (rice > 1) for (let n = 0; n < 12; n++) { ell(-34 + (n * 61) % 71, 26 + (n % 3) * 3, 2, 1.1, n); fill('#e6dcc4'); } });
 

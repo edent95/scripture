@@ -3,6 +3,7 @@
 // 四种情绪：喜 = 粉，怒 = 红，哀 = 蓝，乐 = 绿。藏起来的念头 = 橙红的小火星。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { props } from './genesis-kit.js';
+import { THATCH, tools } from './zhongyong-2.js';
 
 export const BEATS = [
   { at: '上天赋予人的', set: 'give', dur: 6, p: {} },
@@ -53,13 +54,13 @@ const sets = (K) => {
   const one = (x, y, r, heart = 1, a = 1) => { light(x, y, r, LAMP, a * lerp(0.35, 0.85, heart)); if (heart > 0.02) { light(x, y, r * 0.55, GOLD, a * heart); ring(x, y, r * 1.75, GOLD, a * heart * 0.7, 0.9); } };
   const sage = (x, y, r, now, a = 1) => light(x, y, r * (1 + 0.05 * Math.sin(now * 2.2)), GOLD, a);
   const tree = (x, y, k, now, a = 1) => { if (k <= 0.02) return; at(x, y, 0, () => { g.scale(k, k); dim(a, () => { seg(0, 0, 0, -26, PALE, 0.9, 2.4); const w = Math.sin(now * 0.8 + x) * 0.8; for (const [dx, dy, r] of [[-10, -28, 9], [10, -29, 9.5], [0, -39, 12.5]]) { ell(dx + w, dy, r, r * 0.92); fill('#1b3548'); ink(LEAF, 0.85, 1); g.beginPath(); g.arc(dx + w, dy, r * 0.6, 0.2, 1.9); ink(LEAF, 0.4, 0.7); } }); }); };
-  const hut = (x, y, k, lit = 1, a = 1) => at(x, y, 0, () => { g.scale(k, k); dim(a, () => { path([[-24, 0], [-24, -26], [24, -26], [24, 0]]); g.closePath(); fill('#222d4a'); ink(PALE, 0.9, 1.2); for (let q = -21; q < 0; q += 5) seg(-23, q, 23, q, PALE, 0.16, 0.5); path([[-33, -24], [-17, -43], [17, -43], [33, -24]]); g.closePath(); fill(WALL); ink(PALE, 0.95, 1.3); for (let n = 1; n < 11; n++) seg(lerp(-17, 17, n / 11), -43, lerp(-32, 32, n / 11), -25, PALE, 0.34, 0.6); for (const [hx, hy, w, h] of [[-5, -17, 10, 17], [-19, -18, 8, 8], [11, -18, 8, 8]]) { g.beginPath(); g.rect(hx, hy, w, h); fill(lit > 0.02 ? `rgba(255,214,136,${0.12 + 0.8 * lit})` : '#080d1c'); ink(GOLD, 0.35 + 0.45 * lit, 0.8); } }); });
+  const { hut } = tools(K); // 和第 2 章起同一种草顶屋
   const stone = (x, y, r) => { g.beginPath(); g.moveTo(x - r, y); g.lineTo(x - r * 0.75, y - r * 0.8); g.lineTo(x - r * 0.1, y - r * 1.15); g.lineTo(x + r * 0.7, y - r * 0.8); g.lineTo(x + r, y); g.closePath(); fill('#2b3a62'); ink(PALE, 0.95, 1.2); seg(x - r * 0.1, y - r * 1.1, x + r * 0.15, y - r * 0.4, PALE, 0.5, 0.8); };
   const tuft = (x, y, k, now, a = 0.75) => { for (const e of [-1, -0.4, 0.3, 1]) { const w = Math.sin(now * 1.2 + x + e) * 1.2 * k; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + e * 2 * k, y - 6 * k, x + e * 6 * k + w, y - 11 * k); ink(LEAF, a, 0.9); } };
   /** 屋里：后墙、窗、关着的门。两头连出去是院墙 */
   const chamber = (F, now) => {
     sky(0.7); hills(F - 8, L, R, 0.5); ground(F); g.beginPath(); g.rect(L, F - 58, R - L, 58); fill('#131b34'); seg(L, F - 58, R, F - 58, PALE, 0.7, 1.3); for (let y = F - 50, m = 0; y < F; y += 9, m++) { seg(L, y, R, y, PALE, 0.15, 0.6); for (let x = L + (m % 2) * 14; x < R; x += 28) seg(x, y, x, y + 9, PALE, 0.1, 0.6); }
-    g.beginPath(); g.rect(20, 62, 360, F - 62); fill('#0e152c'); path([[-14, 64], [54, 14], [346, 14], [414, 64]]); g.closePath(); fill(WALL); ink(PALE, 0.9, 1.4); for (let n = 1; n < 34; n++) seg(lerp(54, 346, n / 34), 15, lerp(-8, 408, n / 34), 63, PALE, 0.24, 0.6); for (const x of [20, 380]) { g.beginPath(); g.rect(x - 4, 64, 8, F - 64); fill('#26345a'); ink(PALE, 0.75, 1); } seg(20, 70, 380, 70, GOLD, 0.5, 1.1);
+    g.beginPath(); g.rect(20, 62, 360, F - 62); fill('#0e152c'); path([[-14, 64], [54, 14], [346, 14], [414, 64]]); g.closePath(); fill('#3d3629'); ink(THATCH, 0.95, 1.4); for (let n = 0; n <= 60; n++) seg(lerp(55, 345, n / 60), 15, lerp(-12, 412, n / 60), 66 - (n % 3) * 1.5, THATCH, 0.34, 0.7); seg(50, 13, 350, 13, THATCH, 1, 3.4); for (const x of [20, 380]) { g.beginPath(); g.rect(x - 4, 64, 8, F - 64); fill('#26345a'); ink(PALE, 0.75, 1); } seg(20, 70, 380, 70, GOLD, 0.5, 1.1);
     for (const e of [-1, 1]) { g.beginPath(); g.rect(e < 0 ? 320 : 344, F - 98, 24, 98); fill('#1d2848'); ink(PALE, 0.75, 1.1); } for (let n = 0; n < 5; n++) seg(323, F - 90 + n * 9, 365, F - 90 + n * 9, PALE, 0.3, 0.7); seg(332, F - 42, 356, F - 42, GOLD, 0.9, 2.4); // 门闩着
     path([[16, F], [384, F], [418, F + 40], [-18, F + 40]]); g.closePath(); fill('#151e3a'); ink(PALE, 0.5, 1); for (let n = 1; n < 12; n++) seg(lerp(16, 384, n / 12), F, lerp(-18, 418, n / 12), F + 40, PALE, 0.16, 0.6);
   };
@@ -123,8 +124,8 @@ const sets = (K) => {
       g.fillStyle = '#0a1022'; g.fillRect(230, G, 142, 500); g.fillStyle = '#23436f'; g.fillRect(230, 246, 142, 400); for (let n = 0; n < 8; n++) { const x = 250 + mod(n * 37 + now * 9, 104); seg(x, 250 + n * 6, x + 15, 250 + n * 6, LAMP, 0.6, 1); } seg(246, 246, 354, 246, LAMP, 0.8, 1.2);
       for (const [B, e] of [[LB, L], [RB, R]]) { path([[e, G], ...B, [B[6][0], 700], [e, 700]]); g.closePath(); fill(LAND); path([[e, G], ...B]); ink(PALE, 0.85, 1.3); for (let n = 1; n < 6; n++) { const y = G + n * n * 3; seg(e, y, B[Math.min(6, n + 1)][0] + (e < 0 ? -8 : 8), y, PALE, 0.18, 0.6); } }
       g.beginPath(); g.roundRect(222, G - 6, 160, 8, 4); fill('#4a3b2c'); ink('214,178,130', 0.95, 1.2); for (let n = 0; n < 9; n++) seg(230 + n * 17, G - 2, 240 + n * 17, G - 2, '214,178,130', 0.5, 0.8);
-      // 左边是村口：灯笼照着，好多人看着
-      for (const x of [-380, -270, -160, -50, 40, 138]) { path([[x - 6, G - 82], [x + 6, G - 82], [x + 48, G + 18], [x - 48, G + 18]]); g.closePath(); const q = g.createLinearGradient(0, G - 82, 0, G + 18); q.addColorStop(0, 'rgba(244,190,110,0.42)'); q.addColorStop(1, 'rgba(244,190,110,0.1)'); g.fillStyle = q; g.fill(); seg(x, G, x, G - 98, PALE, 0.85, 2); seg(x - 9, G - 98, x + 9, G - 98, PALE, 0.85, 1.6); ell(x, G - 86, 8, 10); fill('#8a5a30'); ink('255,214,136', 1, 1.2); glow(x, G - 86, 40, 40, '244,190,110', 0.7); }
+      // 左边是村口：木墩上点着陶灯盏，好多人看着
+      for (const x of [-380, -270, -160, -50, 40, 138]) { const y = G + 9, fl = Math.sin(now * 6 + x); glow(x, y - 27, 58, 44, '244,190,110', 0.6); g.beginPath(); g.rect(x - 9, y - 13, 18, 13); fill('#54402c'); ink('214,178,130', 0.95, 1.2); ell(x, y - 13, 9, 2.8); fill('#6b5238'); ink('214,178,130', 0.95, 1.1); path([[x - 9, y - 21], [x - 5, y - 14.5], [x + 5, y - 14.5], [x + 9, y - 21]]); g.closePath(); fill('#4a3a30'); ink('244,164,96', 0.95, 1.2); ell(x, y - 21, 9, 2.4); fill('#2a1e18'); ink('244,164,96', 0.95, 1.1); g.beginPath(); g.moveTo(x - 3, y - 21); g.quadraticCurveTo(x - 4.4, y - 27, x + fl * 0.8, y - 34 + fl); g.quadraticCurveTo(x + 4.6, y - 26, x + 3, y - 21); g.closePath(); fill('#ffd68a'); }
       for (const [x, k] of [[90, 1], [-6, 0.95], [-106, 1.1], [-214, 0.95], [-326, 1.05]]) hut(x, G + 1, k, 1); FOLK.forEach(([x, y, r], n) => { if (x < 168) one(x, y + 14, r * 0.92, 1, 0.95); }); for (let n = 0; n < 7; n++) one(12 + n * 24 + RND[n][0] * 9, G + 22 + RND[n][1] * 34, 4.2, 1);
       for (const [x, k] of [[404, 1.2], [480, 1.5], [570, 1.1], [660, 1.6], [760, 1.2]]) tree(x, G + 1, k, now, 0.4);
       // 走出灯光，过独木，步子一点没变
@@ -138,7 +139,7 @@ const sets = (K) => {
       for (let n = 0; n < 5; n++) { const t = mod(now * 0.16 + n / 5, 1), r = 14 + t * 78; g.beginPath(); g.arc(50, G - 12, r, -1.05, 0.05); ink(LAMP, 0.85 * (1 - t), 1.4); }
       // 屋子完整、门闩着，屋里只有他一个。碗歪着在晃，他过去轻轻放正，再回到席上，把自己放低、收稳
       const X = 272, T = G - 96, set = ramp(s, 1.5, 3), back = ramp(s, 3.3, 5.2), low = ramp(s, 4.4, 6.4);
-      g.beginPath(); g.rect(X - 92, T, 184, G - T); fill('#0e152c'); glow(X, G - 26, 96, 58, GOLD, 0.2); path([[X - 118, T + 2], [X - 74, T - 48], [X + 74, T - 48], [X + 118, T + 2]]); g.closePath(); fill(WALL); ink(PALE, 0.95, 1.4); for (let n = 1; n < 26; n++) seg(lerp(X - 74, X + 74, n / 26), T - 47, lerp(X - 113, X + 113, n / 26), T + 1, PALE, 0.28, 0.6); seg(X - 76, T - 48, X + 76, T - 48, PALE, 0.95, 2.4);
+      g.beginPath(); g.rect(X - 92, T, 184, G - T); fill('#0e152c'); glow(X, G - 26, 96, 58, GOLD, 0.2); path([[X - 118, T + 2], [X - 74, T - 48], [X + 74, T - 48], [X + 118, T + 2]]); g.closePath(); fill('#3d3629'); ink(THATCH, 0.95, 1.4); for (let n = 0; n <= 40; n++) seg(lerp(X - 74, X + 74, n / 40), T - 47, lerp(X - 116, X + 116, n / 40), T + 4 - (n % 3) * 1.5, THATCH, 0.34, 0.7); seg(X - 76, T - 48, X + 76, T - 48, THATCH, 1, 3);
       for (const e of [-1, 1]) { g.beginPath(); g.rect(X + e * 92 - 4, T + 2, 8, G - T - 2); fill('#26345a'); ink(PALE, 0.8, 1); }
       for (const e of [0, 1]) { g.beginPath(); g.rect(X - 84 + e * 19, G - 68, 19, 68); fill('#1d2848'); ink(PALE, 0.8, 1.1); for (let n = 0; n < 4; n++) seg(X - 81 + e * 19, G - 61 + n * 7, X - 68 + e * 19, G - 61 + n * 7, PALE, 0.35, 0.7); } seg(X - 76, G - 28, X - 54, G - 28, GOLD, 0.95, 2.6);
       path([[X - 88, G], [X + 88, G], [X + 100, G + 22], [X - 100, G + 22]]); g.closePath(); fill('#151e3a'); ink(PALE, 0.5, 1); path([[X - 26, G + 4], [X + 22, G + 4], [X + 28, G + 16], [X - 32, G + 16]]); g.closePath(); fill('#2a3350'); ink(GOLD, 0.85, 1.1);

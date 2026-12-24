@@ -2,6 +2,7 @@
 // 和第 1 到 21 章同一套说法：看得见的东西 = 蓝白线；道 = 没有边的金光；圣人（照着道做事的人）= 金光点，别人 = 蓝白光点；乱了的心、骄傲 = 橙色（第 3、9、12 章）；草木 = 青绿。
 // 这一章自己的说法：守住一 = 一根从自己通到道的金线；争 = 两头拉紧的绳子。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '硬挺着的树断了', set: 'bend', dur: 7, p: {} },
@@ -36,6 +37,7 @@ const TANGLE = (() => { const q = seeded(2217), f = Array.from({ length: 6 }, ()
 
 const sets = (K) => {
   const { g, at, bale, coil, dawn, ell, fill, hills, ink, jar, light, moon, path, ring, seg, sky } = K;
+  const { cottage, shrub } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD, wide = 1) => { if (a <= 0.01 || r <= 0.5) return; g.save(); g.translate(x, y); g.scale(wide, 1); const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, `rgba(${c === GOLD ? WARM : c},${cl(0.8 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.34 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 700); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.35) => { for (const [x, v, h] of TUFTS) { if (Math.abs(x - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
@@ -48,12 +50,8 @@ const sets = (K) => {
   const flow = (P, k) => { const out = []; const N = P.length - 1, end = cl(k) * N, pt = (t) => { const i = Math.min(N - 1, Math.floor(t)), u = t - i, p = [P[Math.max(0, i - 1)], P[i], P[i + 1], P[Math.min(N, i + 2)]]; return [0, 1].map((d) => 0.5 * (2 * p[1][d] + (p[2][d] - p[0][d]) * u + (2 * p[0][d] - 5 * p[1][d] + 4 * p[2][d] - p[3][d]) * u * u + (3 * p[1][d] - p[0][d] - 3 * p[2][d] + p[3][d]) * u ** 3)); }; for (let t = 0; t < end; t += 0.08) out.push(pt(t)); out.push(pt(end)); return out; };
   const leaf = (x, y, a, len, k = 1, c = LEAF, body = '#28555a') => { if (k <= 0.02) return; at(x, y, a, () => { const l = len * k, w = l * 0.3; g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(l * 0.45, -w, l, 0); g.quadraticCurveTo(l * 0.45, w, 0, 0); g.closePath(); fill(body); ink(c, 1, 0.9); seg(0, 0, l * 0.8, 0, c, 0.5, 0.5); }); };
 
-  const house = (x, y, z, lit = 1) => at(x, y, 0, () => {
-    g.scale(z, z); g.beginPath(); g.rect(-26, -32, 52, 32); fill('#222d4a'); ink(LAMP, 0.9, 1.3);
-    path([[-37, -32], [-21, -56], [21, -56], [37, -32]]); g.closePath(); fill('#17223f'); ink(LAMP, 0.95, 1.4); for (let n = -6; n <= 6; n++) seg(n * 3.3, -55, n * 5.6, -33, PALE, 0.4, 0.7);
-    for (const [wx, w, h, b] of [[-13, 13, 12, -23], [10, 12, 25, -25]]) { haze(wx, b + h / 2, 20, 0.3 * lit); g.beginPath(); g.rect(wx - w / 2, b, w, h); fill(lit > 0.02 ? `rgba(255,220,146,${0.85 * lit})` : '#0b1226'); ink(GOLD, 0.35 + 0.6 * lit, 1); seg(wx, b, wx, b + h, '23,34,63', 0.8, 0.8); }
-  });
-  const bush = (x, y, z, a = 1) => at(x, y, 0, () => { g.scale(z, z); g.globalAlpha = a; seg(0, 0, 0, -26, LEAF, 0.9, 3); for (const [cx, cy, r] of [[-11, -34, 13], [11, -34, 13], [0, -48, 14]]) { ell(cx, cy, r, r * 0.9); fill('#1c3a4a'); ink(LEAF, 0.9, 1.1); g.beginPath(); g.arc(cx, cy, r * 0.6, 0.4, 2.4); ink(LEAF, 0.5, 0.7); } g.globalAlpha = 1; });
+  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z * 1.17, z * 1.17); if (lit > 0.02) haze(8, -9, 20, 0.35 * lit); cottage(lit); });
+  const bush = (x, y, z, a = 1) => at(x, y, 0, () => { g.scale(z, z); g.globalAlpha = a; shrub(x / 7); g.globalAlpha = 1; });
   const bowl = (x, y, w) => { g.beginPath(); g.moveTo(x - w / 2, y - w * 0.42); g.quadraticCurveTo(x - w * 0.36, y, x, y); g.quadraticCurveTo(x + w * 0.36, y, x + w / 2, y - w * 0.42); g.closePath(); fill('#26325a'); ink(CLAY, 0.95, 1.1); ell(x, y - w * 0.42, w / 2, w * 0.12); fill('#101a33'); ink(CLAY, 0.95, 1); };
   const cloth = (x, y, w) => { g.beginPath(); g.roundRect(x - w / 2, y - w * 0.36, w, w * 0.36, w * 0.17); fill('#33406c'); ink(LAMP, 0.9, 1); ell(x + w / 2 - w * 0.17, y - w * 0.18, w * 0.17, w * 0.17); ink(LAMP, 0.9, 0.9); ell(x + w / 2 - w * 0.17, y - w * 0.18, w * 0.08, w * 0.08); ink(LAMP, 0.7, 0.7); };
   const jade = (x, y, r) => { ell(x, y - r, r, r); fill('#24504e'); ink(LEAF, 0.95, 1.2); ell(x, y - r, r * 0.36, r * 0.36); fill(LAND); ink(LEAF, 0.9, 0.9); };

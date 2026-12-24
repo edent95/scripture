@@ -60,13 +60,13 @@ const sets = ({ g, at, bale, city, clouds, ell, fill, hills, ink, jar, jonah, li
     },
     cloth({ s, now }) {
       sky(0.7); hills(200, L, R, 0.7); ground(200);
-      // 从最大的到最小的：一排光，一个比一个小，依次披上粗麻布
+      // 从最大的到最小的：一排光，一个比一个小，身前依次落下一块粗麻布，光也暗下来
       for (let n = 0; n < 9; n++) { const k = 1.5 - n * 0.125, x = 30 + n * 45 - n * n * 0.8, y = 206, t = ramp(s, 0.4 + n * 0.45, 1.5 + n * 0.45), h = 42 * k;
-        light(x, y - h * 0.62, 5 * k, LAMP, 1 - 0.45 * t);
-        g.save(); g.globalAlpha = t; g.translate(0, -(1 - t) * 34);
-        g.beginPath(); g.moveTo(x - 4 * k, y - h); g.quadraticCurveTo(x, y - h - 5 * k, x + 4 * k, y - h); g.quadraticCurveTo(x + 11 * k, y - h * 0.5, x + 16 * k, y); for (let q = 0; q < 8; q++) g.lineTo(x + 16 * k - (q + 0.5) * 4 * k, y + (q % 2 ? 0 : 4 * k)); g.lineTo(x - 16 * k, y); g.quadraticCurveTo(x - 11 * k, y - h * 0.5, x - 4 * k, y - h); g.closePath(); fill('rgba(52,46,48,0.9)'); ink('176,152,120', 0.95, 1.2);
-        g.clip(); for (let q = -9; q < 18; q++) { seg(x + q * 4.2 * k - 18 * k, y - h - 6, x + q * 4.2 * k + 8 * k, y + 6, '176,152,120', 0.32, 0.6); seg(x - q * 4.2 * k + 18 * k, y - h - 6, x - q * 4.2 * k - 8 * k, y + 6, '176,152,120', 0.32, 0.6); }
-        g.restore(); }
+        const Y = y + 16, w = 13.5 * k, d = 13 * k, P = (e, f) => [x + e * w + f * 4 * k, Y + f * d * 0.5];
+        g.save(); g.globalAlpha = t; g.translate(0, -(1 - t) * 40);
+        path([P(-1, -1), P(1, -1), P(1, 1), ...Array.from({ length: 13 }, (_, q) => { const [a, c] = P(1 - (q + 0.5) / 6.5, 1); return [a, c + (q % 2 ? 0 : 3 * k)]; }), P(-1, 1)]); g.closePath(); fill('#453c3a'); ink('176,152,120', 0.95, 1.2);
+        for (let q = 1; q < 9; q++) seg(...P(-1 + q / 4.5, -1), ...P(-1 + q / 4.5, 1), '176,152,120', 0.5, 0.7); for (let q = 1; q < 5; q++) seg(...P(-1, -1 + q / 2.5), ...P(1, -1 + q / 2.5), '176,152,120', 0.5, 0.7);
+        g.restore(); light(x, y - 12 * k, 5 * k, LAMP, 1 - 0.45 * t); }
       for (let n = 0; n < 7; n++) seg(L, 246 + n * 7, R, 246 + n * 7, PALE, 0.08 + 0.02 * Math.sin(now + n), 0.6);
     },
     throne({ s, now }) {

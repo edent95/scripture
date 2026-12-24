@@ -49,7 +49,7 @@ const sets = (K) => {
   const { g, at, bale, dawn, ell, fill, hills, ink, jar, light, moon, palm, path, ring, seg, sky } = K;
   const { ground, haze, lion, shape } = props(K);
   const gold = (x, y, a = 1, r = 5) => light(x, y, r, GOLD, a), foe = (x, y, a = 1, r = 3.4) => light(x, y, r, FOE, a), folk = (x, y, a = 1, r = 2.8) => light(x, y, r, LAMP, a);
-  const crown = (x, y, k, c = GOLD, a = 1) => at(x, y, 0, () => { g.scale(k, k); g.globalAlpha = cl(a); path([[-13, 0], [-16, -14], [-7, -6], [0, -19], [7, -6], [16, -14], [13, 0]]); g.closePath(); fill('#5a4526'); ink(c, 1, 1.7); seg(-12, -3.4, 12, -3.4, c, 0.8, 0.9); for (const [u, v] of [[-16, -15], [0, -20], [16, -15]]) { ell(u, v, 2, 2); fill('rgb(255,226,158)'); } });
+  const crown = (x, y, k, c = GOLD, a = 1) => at(x, y, 0, () => { g.scale(k, k); g.globalAlpha = cl(a); path([[-13, 0], [-13.8, -8.4], [13.8, -8.4], [13, 0]]); g.closePath(); fill('#5a4526'); ink(c, 1, 1.7); seg(-12, -3.4, 12, -3.4, c, 0.8, 0.9); for (const [u, v] of [[-7.5, -6], [0, -6], [7.5, -6]]) { ell(u, v, 2, 2); fill('rgb(255,226,158)'); } });
   const king = (x, y, a = 1, r = 6) => { if (a <= 0.01) return; light(x, y, r, KING, a); crown(x, y - r - 3.5, r / 11, GOLD, a); };
   const rings = (x, y, a, c = GOLD, n = 3, r0 = 11, now = 0) => { for (let m = 0; m < n; m++) ring(x, y, r0 + m * 7 + Math.sin(now * 1.4 + m), c, a * (0.7 - m * (0.55 / n)), 1.1); };
   const gone = (x, y, a = 1, r = 4) => { ring(x, y, r, PALE, 0.7 * a, 1.1); ring(x, y, r * 1.8, PALE, 0.22 * a, 0.7); };

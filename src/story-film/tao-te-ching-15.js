@@ -63,11 +63,11 @@ const sets = (K) => {
   const town = (x, y, z, c, lit) => at(x, y, 0, () => {
     g.scale(z, z);
     ell(0, -4, 42, 21); fill('#1a2648'); ink(c, 0.5 + 0.4 * lit, 1.3);
-    for (const [a, b, k] of [[-20, -3, 0.95], [20, -3, 0.95], [0, -8, 1.35]]) { path([[a - 9 * k, b + 9 * k], [a - 9 * k, b - 4 * k], [a + 9 * k, b - 4 * k], [a + 9 * k, b + 9 * k]]); g.closePath(); fill('#2b3b66'); ink(PALE, 0.6 + 0.4 * lit, 1); path([[a - 13 * k, b - 3 * k], [a, b - 13 * k], [a + 13 * k, b - 3 * k]]); g.closePath(); fill('#17223f'); ink(PALE, 0.6 + 0.4 * lit, 1.1); g.beginPath(); g.rect(a - 2.4 * k, b, 4.8 * k, 6 * k); fill(`rgba(255,220,146,${0.25 + 0.7 * lit})`); }
-    // 前面一道城墙：垛口、砖缝、城门
+    for (const [a, b, k] of [[-20, -3, 0.95], [20, -3, 0.95], [0, -8, 1.35]]) { path([[a - 9 * k, b + 9 * k], [a - 9 * k, b - 4 * k], [a + 9 * k, b - 4 * k], [a + 9 * k, b + 9 * k]]); g.closePath(); fill('#4a3b3d'); ink('226,182,140', 0.6 + 0.4 * lit, 1); path([[a - 13 * k, b - 3 * k], [a, b - 13 * k], [a + 13 * k, b - 3 * k]]); g.closePath(); fill('#5a4a30'); ink('222,190,120', 0.55 + 0.35 * lit, 1.1); for (const m of [-2, -1, 0, 1, 2]) seg(a + m * 1.2 * k, b - 11 * k, a + m * 4.4 * k, b - 3.6 * k, '222,190,120', 0.45, 0.7); g.beginPath(); g.rect(a - 2.4 * k, b, 4.8 * k, 6 * k); fill(`rgba(255,220,146,${0.25 + 0.7 * lit})`); }
+    // 前面一道城墙：垛口、一层层的夯土、城门
     const top = []; for (let n = 0; n <= 20; n++) { const x = -42 + n * 4.2, y = -4 + 21 * Math.sqrt(Math.max(0, 1 - (x / 42) ** 2)) - 7; top.push([x, y - (n % 2 ? 4 : 0)], [Math.min(42, x + 4.2), y - (n % 2 ? 4 : 0)]); }
-    path(top); g.lineTo(42, 4); g.quadraticCurveTo(38, 27, 0, 28); g.quadraticCurveTo(-38, 27, -42, 4); g.closePath(); fill('#1f2c50'); ink(c, 0.6 + 0.4 * lit, 1.4);
-    for (const h of [15, 20]) seg(-24, h, 24, h, c, 0.25, 0.7); g.beginPath(); g.moveTo(-6, 28); g.lineTo(-6, 19); g.arc(0, 19, 6, Math.PI, TAU); g.lineTo(6, 28); g.closePath(); fill('#070c1a'); ink(c, 0.9, 1.1);
+    path(top); g.lineTo(42, 4); g.quadraticCurveTo(38, 27, 0, 28); g.quadraticCurveTo(-38, 27, -42, 4); g.closePath(); fill('#4a3b3d'); ink(c, 0.6 + 0.4 * lit, 1.4);
+    for (const h of [15, 20]) seg(-24, h, 24, h, c, 0.25, 0.7); g.beginPath(); g.moveTo(-6, 28); g.lineTo(-6, 14); g.lineTo(6, 14); g.lineTo(6, 28); g.closePath(); fill('#070c1a'); ink(c, 0.9, 1.1);
   });
 
   /** 大罐子的外形，底在 (0, 0)，高 112，口宽 44 */
@@ -140,8 +140,8 @@ const sets = (K) => {
     // 到别人家做客：在门口停一停，行礼，坐端正
     guest({ s, now, half }) {
       const F = 206; shade(-60, F, '#0d1630', '#25345c'); g.fillRect(L, -400, R - L, 700);
-      for (let x = 200 - 124 * 5; x <= 820; x += 124) { if (Math.abs(x - 200) > half + 80) continue; // 格子窗
-        g.beginPath(); g.rect(x - 38, 66, 76, 84); fill('#38507f'); ink(PALE, 0.8, 1.3); for (let n = 1; n < 6; n++) seg(x - 38 + n * 12.7, 66, x - 38 + n * 12.7, 150, PALE, 0.4, 0.8); for (let n = 1; n < 6; n++) seg(x - 38, 66 + n * 14, x + 38, 66 + n * 14, PALE, 0.4, 0.8);
+      for (let x = 200 - 124 * 5; x <= 820; x += 124) { if (Math.abs(x - 200) > half + 80) continue; // 垂下来的竹帘
+        g.beginPath(); g.rect(x - 38, 66, 76, 84); fill('#6b5836'); ink('226,204,146', 0.8, 1.3); for (let n = 1; n < 17; n++) seg(x - 37, 66 + n * 4.9, x + 37, 66 + n * 4.9, '226,204,146', 0.42, 0.8); for (const d of [-22, 22]) seg(x + d, 66, x + d, 150, '122,66,52', 0.9, 1.4); seg(x - 41, 65, x + 41, 65, '226,204,146', 1, 3);
         g.beginPath(); g.rect(x + 55, 30, 14, F - 30); fill('#5a4038'); ink(GRAIN, 0.8, 1.2); g.beginPath(); g.rect(x + 51, F - 7, 22, 8); fill('#33446f'); ink(PALE, 0.8, 1); }
       g.fillStyle = '#4a3632'; g.fillRect(L, 26, R - L, 18); seg(L, 26, R, 26, GRAIN, 0.8, 1.2); seg(L, 44, R, 44, GRAIN, 0.8, 1.2); for (let x = L; x < R; x += 31) { ell(x, 35, 4, 4); ink(GRAIN, 0.6, 0.9); }
       g.fillStyle = '#1a2545'; g.fillRect(L, F, R - L, 500); seg(L, F, R, F, PALE, 0.9, 1.3); for (let n = 1; n < 7; n++) seg(L, F + n * n * 2.6, R, F + n * n * 2.6, PALE, 0.2, 0.7);
@@ -271,14 +271,14 @@ const sets = (K) => {
       if (ghost > 0) { dashes([[52, 94], [52, H], [348, H], [348, 94]], ghost, P, 1.9); dashes([[28, 94], [84, 44], [316, 44], [372, 94], [28, 94]], ghost, P, 1.9); dashes([[104, 44], [140, 10], [260, 10], [296, 44]], ghost, P, 1.9); for (const x of [92, 308]) dashes([[x, 94], [x, H]], ghost * 0.8, P, 1.6); }
       wide(196, 176, 110, 0.35 + 0.45 * warm, 1.4);
       // 墙有点歪，土坯露了出来
-      path([[120, H], [124, 138], [272, 134], [270, H]]); g.closePath(); fill('#3d3a50'); ink(GRAIN, 1, 1.6); g.save(); g.clip(); for (let n = 0; n < 10; n++) { seg(110, 142 + n * 9, 280, 140 + n * 9, GRAIN, 0.17, 0.7); for (let m = 0; m < 9; m++) seg(118 + m * 20 + (n % 2) * 10, 142 + n * 9, 118 + m * 20 + (n % 2) * 10, 150 + n * 9, GRAIN, 0.15, 0.7); } g.restore();
+      path([[120, H], [124, 138], [272, 134], [270, H]]); g.closePath(); fill('#4a3b3d'); ink(GRAIN, 1, 1.6); g.save(); g.clip(); for (let n = 0; n < 10; n++) { seg(110, 142 + n * 9, 280, 140 + n * 9, GRAIN, 0.24, 0.8); } g.restore();
       path([[252, 136], [245, 150], [251, 160], [243, 174]]); ink('14,18,34', 1, 2.4); path([[142, 206], [148, 194], [143, 184]]); ink('14,18,34', 1, 2.2);
       // 茅草顶，缺了一块
       path([[98, 144], [140, 92], [168, 88], [214, 91], [252, 87], [296, 141], [250, 146], [198, 142], [150, 147]]); g.closePath(); fill('#5c5140'); ink('226,204,146', 1, 1.7); g.save(); g.clip(); for (let n = 0; n < 60; n++) { const x = 92 + n * 3.5, t = (x - 196) * 0.38; seg(196 + (x - 196) * 0.62, 88, x + t * 0.2, 148, '226,204,146', n % 3 ? 0.35 : 0.6, 0.9); } for (const y of [104, 122]) { path(Array.from({ length: 22 }, (_, k) => [95 + k * 10, y + Math.sin(k * 1.9) * 2.5])); ink('66,54,40', 0.8, 1.2); } g.restore();
       for (let n = 0; n < 34; n++) seg(100 + n * 5.8, 142, 98 + n * 5.9, 150 + (n * 7) % 5, '226,204,146', 0.8, 1);
       path([[222, 104], [246, 106], [250, 124], [228, 127], [217, 116]]); g.closePath(); fill('#0a1020'); ink('226,204,146', 0.9, 1.2);
       // 门和窗，里面亮着
-      g.beginPath(); g.rect(178, 158, 34, H - 158); fill(`rgba(255,214,136,${0.5 + 0.25 * warm})`); ink(GRAIN, 1, 1.6); g.beginPath(); g.rect(138, 160, 24, 20); fill(`rgba(255,214,136,${0.45 + 0.45 * warm})`); ink(GRAIN, 1, 1.4); seg(150, 160, 150, 180, '77,61,56', 1, 1.6); seg(138, 170, 162, 170, '77,61,56', 1, 1.6);
+      g.beginPath(); g.rect(178, 158, 34, H - 158); fill(`rgba(255,214,136,${0.5 + 0.25 * warm})`); ink(GRAIN, 1, 1.6); path([[141, 177], [140, 165], [148, 160], [157, 163], [160, 173], [153, 179]]); g.closePath(); fill(`rgba(255,214,136,${0.45 + 0.45 * warm})`); ink(GRAIN, 1, 1.4);
       const patch = (x, y, w, h, r, k, c) => { if (k > 0.01) at(x, y - 22 * (1 - k), r, () => { g.globalAlpha = k; g.beginPath(); g.rect(-w / 2, -h / 2, w, h); fill(c); ink(GOLD, 1, 1.5); for (let n = 0; n <= 4; n++) { const u = -w / 2 + (n * w) / 4; for (const e of [-1, 1]) seg(u, e * (h / 2 - 3), u, e * (h / 2 + 3), GOLD, 1, 1.2); } g.globalAlpha = 1; }); };
       patch(234, 115, 42, 28, 0.08, p1, '#8a7650'); patch(247, 163, 22, 30, -0.05, p2, '#59547a');
       seg(290, H, 268, 146, GRAIN, 1, 3.4); // 撑着墙的木头

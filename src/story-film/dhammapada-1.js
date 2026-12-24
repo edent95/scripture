@@ -18,7 +18,7 @@ export const BEATS = [
   { at: '争吵就此平息', set: 'mortal', dur: 6, p: { end: 0.56, quiet: 1 } },
   { at: '他只盯着美好可爱的一面', set: 'sense', dur: 7, p: { pull: 1 } },
   { at: '就像大风吹倒一棵弱树', set: 'tree', dur: 6.5, p: {} },
-  { at: '他也看得到不美好的一面', set: 'sense', dur: 6.5, p: { hold: 1 } },
+  { at: '他观照不美好的一面过日子', set: 'sense', dur: 6.5, p: { hold: 1 } },
   { at: '就像风吹不动石头山', set: 'rock', dur: 6, p: {} },
   { at: '有的人心里的污浊还没吐掉', set: 'robe', dur: 7, p: { in: 1 } },
   { at: '谁把心里的污浊吐干净了', set: 'robe', dur: 7, p: { in: 1, clean: 1 } },

@@ -1,6 +1,7 @@
-// 《出埃及记》第 3 章故事版的画面：荆棘里的火。摩西 = 金光（带一根牧羊的杖），以色列人 = 蓝白光，长老 = 稍大的蓝白光，埃及人 = 红光，法老 = 大一点的红光戴王冠。
+// 《出埃及记》第 3 章故事版的画面：荆棘里的火。摩西 = 金光（带一根素木杖），以色列人 = 蓝白光，长老 = 稍大的蓝白光，埃及人 = 红光，法老 = 大一点的红光戴王冠。
 // 上帝说话只画荆棘里的那团火和它的光，不画样子；那团火的颜色一直是橙里带白，和别的灯不一样。埃及在左（西），何烈山在右（东）。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, seeded, makeFilm } from './kit.js';
+import { goatTent, pharaohLight, woodStaff } from './exodus-1.js';
 
 const RED = '226,104,80', FIRE = '240,150,80', CORE = '255,236,196', LEAF = '142,200,170', SILVER = '214,224,240';
 export const BEATS = [
@@ -58,11 +59,11 @@ const sets = (K) => {
   const ground = (y, c = '#1a2038') => { g.fillStyle = c; g.fillRect(L - 300, y, R - L + 600, 700); for (let n = 0; n < 11; n++) { g.beginPath(); for (let x = L - 300; x <= R + 300; x += 24) { const yy = y + n * (4 + n) + (n ? Math.sin(x * 0.02 + n * 1.7) * 2 : 0); x === L - 300 ? g.moveTo(x, yy) : g.lineTo(x, yy); } ink(PALE, n ? 0.16 : 0.8, n ? 0.6 : 1.1); } };
   const folk = (x, y, a = 1, r = 2.5) => light(x, y, r, LAMP, a), foe = (x, y, a = 1, r = 2.7) => light(x, y, r, RED, a);
   const glow = (x, y, r, a, c = FIRE) => { if (a <= 0) return; const q = g.createRadialGradient(x, y, 2, x, y, r); q.addColorStop(0, `rgba(${c},${a})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
-  /** 摩西：一点金光，旁边一根牧羊的杖（和第 14 章同一根） */
-  const staff = (x, y, k = 1, tilt = 0.05) => at(x + 7 * k, y + 4 * k, tilt, () => { g.beginPath(); g.moveTo(0, 7 * k); g.lineTo(0, -21 * k); g.bezierCurveTo(0, -29 * k, 9 * k, -29 * k, 8 * k, -21 * k); ink(GOLD, 1, 1.9 * k); });
+  /** 摩西：一点金光，旁边一根素木杖（和第 14 章同一根） */
+  const staff = (x, y, k = 1, tilt = 0.05) => at(x + 7 * k, y + 4 * k, tilt, () => woodStaff(K, 7 * k, -27 * k, 1.9 * k));
   const moses = (x, y, k = 1, a = 1) => { g.globalAlpha = a; staff(x, y, k); g.globalAlpha = 1; light(x, y, 4.6 * k, GOLD, a); };
-  const pharaoh = (x, y, k = 1, a = 1) => { light(x, y, 6 * k, RED, a); g.globalAlpha = a; path([[x - 9 * k, y - 8 * k], [x - 6 * k, y - 22 * k], [x + 3 * k, y - 26 * k], [x + 9 * k, y - 9 * k]]); g.closePath(); fill('#2a4a86'); ink(GOLD, 1, 1.2); g.globalAlpha = 1; };
-  const tent = (x, y, k = 1, lit = 0.5, a = 1) => { g.globalAlpha = a; path([[x - 17 * k, y], [x, y - 20 * k], [x + 17 * k, y]]); g.closePath(); fill('#1d2948'); ink(GOLD, 0.9, 1.1); for (let n = 1; n < 6; n++) seg(x, y - 20 * k, x - 17 * k + n * 5.7 * k, y, GOLD, 0.3, 0.5); path([[x - 4 * k, y], [x, y - 11 * k], [x + 4 * k, y]]); g.closePath(); fill(`rgba(${GOLD},${lit})`); g.globalAlpha = 1; };
+  const pharaoh = (x, y, k = 1, a = 1, crown) => pharaohLight(K, x, y, k, a, crown);
+  const tent = (x, y, k = 1, lit = 0.5, a = 1) => { g.globalAlpha = a; goatTent(K, x, y, k, lit); g.globalAlpha = 1; };
   /** 绵羊，头朝 dir（1 右 −1 左），脚在 y */
   const sheep = (x, y, k, now, t = 0, dir = 1, walk = 0) => at(x, y, 0, () => { g.scale(k * dir, k); for (const [lx, ph] of [[-6, 0], [-3, 2], [4, 3.4], [7, 1.2]]) seg(lx, -6, lx + Math.sin(now * 6 + t + ph) * 2.4 * walk, 0, PALE, 0.95, 1.5); const low = (1 - walk) * (0.5 + 0.5 * Math.sin(now * 0.5 + t)) * 5; g.beginPath(); for (let n = 0; n <= 11; n++) { const a = (n / 11) * TAU, q = 1 + 0.09 * Math.cos(n * Math.PI); n ? g.quadraticCurveTo(Math.cos(a - 0.28) * 12.6, -11 + Math.sin(a - 0.28) * 8, Math.cos(a) * 11 * q, -11 + Math.sin(a) * 6.8 * q) : g.moveTo(11, -11); } g.closePath(); fill('#3a4768'); ink(LAMP, 0.95, 1.1); for (const [a, b] of [[-6, -12], [-1, -14], [4, -12], [-3, -9], [2, -9]]) { g.beginPath(); g.arc(a, b, 2.2, 0.4, 3.6); ink(LAMP, 0.55, 0.7); } ell(13.5, -13 + low, 4.2, 3, 0.5); fill('#22304f'); ink(LAMP, 1, 1); seg(11, -15 + low, 8.6, -13 + low, LAMP, 0.95, 1.6); });
   /** 山：一座石头山，山脊往下的褶子和背光面的排线。a 浓淡 */
@@ -90,7 +91,7 @@ const sets = (K) => {
   const dotted = (P, t, c, a = 0.9, r = 1.7) => { const m = t * (P.length - 1); for (let q = 0; q <= m; q += 0.12) { const n = Math.min(P.length - 2, Math.floor(q)), f = q - n; ell(lerp(P[n][0], P[n + 1][0], f), lerp(P[n][1], P[n + 1][1], f), r, r); fill(`rgba(${c},${a})`); } };
   const along = (P, t) => { const m = cl(t) * (P.length - 1), n = Math.min(P.length - 2, Math.floor(m)); return [lerp(P[n][0], P[n + 1][0], m - n), lerp(P[n][1], P[n + 1][1], m - n)]; };
   /** 一只杯子 / 一串项链 / 一件衣服：埃及人交出来的东西 */
-  const cup = (x, y, k, c) => at(x, y, 0, () => { g.scale(k, k); g.beginPath(); g.moveTo(-6, -14); g.quadraticCurveTo(-6, -4, -1.4, -3); g.lineTo(-1.4, 0); g.lineTo(-5, 2); g.lineTo(5, 2); g.lineTo(1.4, 0); g.lineTo(1.4, -3); g.quadraticCurveTo(6, -4, 6, -14); g.closePath(); fill(c === GOLD ? '#6a5226' : '#4c5670'); ink(c, 1, 1.4); seg(-5, -10, 5, -10, c, 0.8, 0.8); });
+  const cup = (x, y, k, c) => at(x, y, 0, () => { g.scale(k, k); g.beginPath(); g.moveTo(-8, -10); g.quadraticCurveTo(-8, 1, 0, 1.4); g.quadraticCurveTo(8, 1, 8, -10); g.closePath(); fill(c === GOLD ? '#6a5226' : '#4c5670'); ink(c, 1, 1.4); ell(0, -10, 8, 2.2); fill('#1c1a2a'); ink(c, 1, 1); seg(-7, -5, 7, -5, c, 0.7, 0.8); });
   const collar = (x, y, k, c) => at(x, y, 0, () => { g.scale(k, k); for (let n = 0; n < 3; n++) { g.beginPath(); g.arc(0, -9, 5 + n * 2.6, 0.12, Math.PI - 0.12); ink(c, 1, 1.5); } for (let n = 0; n < 7; n++) { const a = 0.3 + n * 0.42; ell(Math.cos(a) * 12.4, -9 + Math.sin(a) * 12.4, 1.3, 1.3); fill(`rgba(${c},1)`); } });
   const cloth = (x, y, k, c = '#6a3f62') => at(x, y, 0, () => { g.scale(k, k); for (let n = 0; n < 3; n++) { const v = -3 - n * 5.4, w = 13 - n * 0.8; g.beginPath(); g.moveTo(-w, v); g.lineTo(w - 2, v); g.quadraticCurveTo(w + 2.4, v - 2.6, w - 2, v - 5.2); g.lineTo(-w, v - 5.2); g.closePath(); fill(n === 1 ? '#3f4c86' : c); ink(LAMP, 0.95, 1); seg(-w + 4, v - 5, -w + 4, v, GOLD, 1, 1.1); seg(-w + 7, v - 5, -w + 7, v, GOLD, 1, 1.1); for (let m = 0; m < 3; m++) seg(-w, v - 0.8 - m * 1.8, -w - 4, v - 0.4 - m * 1.8, GOLD, 0.95, 0.8); } });
 
@@ -221,7 +222,7 @@ const sets = (K) => {
     },
     gate({ s, now, p, B }) {
       // 从埃及城里往外看：大门关着，法老站在门前。后来那团光从上面打下来，门开了
-      const o = p.open, st = B.strike ? ramp(s, 0.6, 2.4) : 0; sky(0.65); dawn(0.28 + 0.2 * o); pyramid(-120, 200, 0.7); pyramid(520, 200, 0.7); ground(200, '#231f33'); g.fillStyle = '#20253f'; g.fillRect(L, 128, R - L, 76); seg(L, 128, R, 128, GOLD, 0.9, 1.4); for (let y = 138, m = 0; y < 204; y += 10, m++) { seg(L, y, R, y, GOLD, 0.2, 0.6); for (let x = L + (m % 2) * 11; x < R; x += 22) seg(x, y, x, y + 10, GOLD, 0.16, 0.6); }
+      const o = p.open, st = B.strike ? ramp(s, 0.6, 2.4) : 0; sky(0.65); dawn(0.28 + 0.2 * o); pyramid(-120, 200, 0.7); pyramid(520, 200, 0.7); ground(200, '#231f33'); g.fillStyle = '#20253f'; g.fillRect(L, 128, R - L, 76); seg(L, 128, R, 128, GOLD, 0.9, 1.4); for (let y = 138, m = 0; y < 204; y += 10, m++) { seg(L, y, R, y, GOLD, 0.2, 0.6); for (let x = L + (m % 2) * 11; x < R; x += 22) seg(x, y, x, y + 10, GOLD, 0.06, 0.6); }
       const shake = st > 0 && s < 4 ? Math.sin(now * 40) * 1.4 * (1 - ramp(s, 2.6, 4)) : 0; at(shake, 0, 0, () => pylon(200, 204, 1.15, 1 + ramp(o, 0.45, 1))); if (o > 0.5) glow(200, 160, 60, (o - 0.5) * 1.3, '236,190,130');
       if (st > 0) { for (let n = 0; n < 9; n++) { const x0 = 200 + (n - 4) * 13, x1 = 200 + (n - 4) * 34; seg(x0, -90, lerp(x0, x1, st), lerp(-90, 198, st), n % 2 ? GOLD : CORE, 0.75 * (1 - ramp(s, 4, 6.4) * 0.65), n % 2 ? 1.4 : 2.6); } glow(200, lerp(-90, 40, st), 190, 0.75); for (let n = 0; n < 24; n++) { const t = cl((s - 2 - RND[n] * 0.8) / 1.5); if (t > 0 && t < 1) { ell(200 + (RND[n + 9] - 0.5) * 260 * (0.4 + t), 190 - Math.sin(t * Math.PI) * 60 * RND[n + 30], 2.6, 2); fill(`rgba(${GOLD},${1 - t})`); } } }
       const kx = lerp(200, 104, ramp(o, 0.3, 0.75)); foe(kx - 24, 212, 1, 3.8); foe(kx + 24, 212, 1, 3.8); pharaoh(kx, 208, 1.35); if (o < 0.3) for (let n = 0; n < 3; n++) ring(kx, 208, 15 + n * 7, RED, (0.3 - o) * 3 * (0.85 - n * 0.2), 1.2);
@@ -229,7 +230,7 @@ const sets = (K) => {
     },
     gifts({ s, now }) {
       // 埃及人的家门口：东西从红光手里到蓝白光手里
-      sky(0.8); dawn(0.3); pyramid(486, 180, 0.7); ground(184, '#26233a'); const D = [[34, 0], [148, 1], [262, 2], [-86, 3], [382, 4], [496, 1]]; for (const [x, i] of D) { house(x, 190, 92, 88, 0); g.beginPath(); g.rect(x + 33, 134, 27, 56); fill('#5a3a2a'); ink(GOLD, 1, 1.5); glow(x + 46, 160, 48, 0.35, '236,160,110'); g.beginPath(); g.rect(x + 9, 122, 13, 13); fill(`rgba(${GOLD},0.6)`); ink(GOLD, 0.9, 1); jar(x + 78, 192, 20, 0.8);
+      sky(0.8); dawn(0.3); pyramid(486, 180, 0.7); ground(184, '#26233a'); const D = [[34, 0], [148, 1], [262, 2], [-86, 3], [382, 4], [496, 1]]; for (const [x, i] of D) { house(x, 190, 92, 88, 0); g.beginPath(); g.rect(x + 33, 134, 27, 56); fill('#5a3a2a'); ink(GOLD, 1, 1.5); glow(x + 46, 160, 48, 0.35, '236,160,110'); g.beginPath(); g.rect(x + 14, 112, 4, 7); fill(`rgba(${GOLD},0.6)`); ink(GOLD, 0.9, 1); jar(x + 78, 192, 20, 0.8);
         const t = ramp(s, 0.6 + (i % 3) * 0.7, 2.8 + (i % 3) * 0.7), ex = x + 46, hx = x + 46; light(ex, 172, 5.6, RED, 1); ring(ex, 172, 10, '240,170,130', 0.7 * t, 1.2); light(hx - 12, 228, 5.6, LAMP, 1); const y = lerp(186, 216, t); if (t > 0.01) { glow(hx + 10, y - 6, 26, 0.45, GOLD); if (i % 3 === 0) cup(hx + 14, y + 4, 1.9, SILVER); else if (i % 3 === 1) collar(hx + 14, y, 1.6, GOLD); else cloth(hx + 16, y, 1.45); } }
       for (let n = 0; n < 5; n++) { const x = 12 + n * 92; const a = ramp(s, 3.2 + n * 0.2, 4.4 + n * 0.2); light(x, 242, 2.8, LAMP, 0.9 * a); }
     },

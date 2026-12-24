@@ -2,6 +2,7 @@
 // 和第 1 到 11 章同一套说法：圣人是金光，别人是蓝白光；被搅动的心 = 橙色和缠着的乱线（第 3 章），心 = 一个圆圈（第 3 章），玉画成玉璧（第 9 章）。
 // 这一章自己的说法：第一刻那棵树 = 本来看得清的东西。颜色一多它就被遮住，最后一刻它又清清楚楚。五色五味用同一组五个颜色（酸青、苦红、甜黄、辣白、咸黑，古人就是这样配的）。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '先说眼睛', set: 'silk', dur: 6, p: { on: 1 } },
@@ -37,6 +38,7 @@ const GRAINS = (() => { const q = seeded(41); return Array.from({ length: 60 }, 
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, horse, ink, light, path, ring, seg, sky } = K;
+  const { shrub } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.3 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 600); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.35) => { for (const [x, v, h] of TUFTS) { if (Math.abs(x - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
@@ -47,7 +49,7 @@ const sets = (K) => {
   const glint = (x, y, r, a, now, t = 0) => { if (a <= 0.01) return; const q = r * (0.8 + 0.2 * Math.sin(now * 2.2 + t)); seg(x - q, y, x + q, y, FAIR, a, 0.9); seg(x, y - q, x, y + q, FAIR, a, 0.9); };
 
   /** 树，根在原点，高约 48（和第 2 章同一棵） */
-  const tree = (now, t = 0, leaf = 0.9) => { seg(0, 0, 0, -24, PALE, 0.9, 2.2); seg(0, -14, -7, -22, PALE, 0.8, 1.2); seg(0, -17, 7, -24, PALE, 0.8, 1.2); const w = Math.sin(now * 0.8 + t) * 0.7; for (const [x, y, r] of [[-9, -27, 9], [9, -28, 9], [0, -37, 12]]) { ell(x + w, y, r, r * 0.92); fill('#1f4250'); ink(LEAF, leaf, 1); for (const e of [0.72, 0.45]) { g.beginPath(); g.arc(x + w, y, r * e, 0.2, 1.9); ink(LEAF, leaf * 0.5, 0.6); } } };
+  const tree = (now, t = 0, leaf = 0.9) => { g.save(); g.scale(0.79, 0.79); shrub(t, leaf / 0.9, Math.sin(now * 0.8 + t)); g.restore(); };
   /** 一条布，从 (x, y) 垂下来 */
   const cloth = (x, y, w, h, c, now, t, sway = 1) => {
     const [bg, line] = FIVE[c], side = (e) => { const out = []; for (let k = 0; k <= 1.001; k += 0.1) out.push([x + e * w / 2 + Math.sin(k * 3.4 + now * 1.3 + t) * 7 * k * sway, y + h * k]); return out; };
@@ -168,7 +170,6 @@ const sets = (K) => {
       const dear = ramp(s, 1.2, 3), go = lerp(0, 0.38, ramp(s, 0, 2.6)) + 0.62 * ramp(s, 2.8, 7.2), hot = ramp(s, 2.6, 5), V = 128; sky(0.85); hills(V, L, R, 0.8); ground(V);
       const wide = (y) => lerp(5, 34, (y - V) / 150);
       path([[200 - wide(V), V], [200 + wide(V), V], [200 + wide(330), 330], [200 - wide(330), 330]]); g.closePath(); fill('#2a3654'); for (const e of [-1, 1]) seg(200 + e * wide(V), V, 200 + e * wide(330), 330, LAMP, 0.85, 1.3);
-      for (let n = 0; n < 9; n++) { const a = V + 4 + 170 * (n / 9) ** 1.5, b = a + 3 + n * 1.4; seg(200, a, 200, b, LAMP, 0.4, 1); }
       const J = [308, 154];
       beam(J[0], 196, 32, dear);
       const last = Math.round(go * 40);

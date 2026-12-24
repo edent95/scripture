@@ -64,7 +64,7 @@ const sets = (K) => {
   /** 坐垫：烦恼在他心里「住得安安稳稳」 */
   const cushion = (x, y, a = 1) => { ell(x, y + 8, 12, 3.4); fill('#22345c'); ink(PALE, 0.8 * a, 0.8); g.beginPath(); g.ellipse(x, y + 8, 8, 2, 0, 0, Math.PI); ink(PALE, 0.4 * a, 0.6); };
   /** 床：脚在 (x, y)，床头在左 */
-  const bed = (x, y, w, c, a = 1) => { seg(x - w / 2, y - 12, x + w / 2, y - 12, c, a, 1.8); seg(x - w / 2, y - 15, x + w / 2, y - 15, c, 0.5 * a, 0.7); for (const e of [-1, 1]) seg(x + e * (w / 2 - 4), y - 12, x + e * (w / 2 - 4), y, c, a, 1.6); seg(x - w / 2, y - 12, x - w / 2, y - 30, c, a, 1.8); seg(x + w / 2, y - 12, x + w / 2, y - 20, c, a, 1.6); ell(x - w / 2 + 13, y - 18, 9, 3); fill('#22345c'); ink(c, 0.8 * a, 0.8); };
+  const bed = (x, y, w, c, a = 1) => { seg(x - w / 2, y - 12, x + w / 2, y - 12, c, a, 1.8); seg(x - w / 2, y - 15, x + w / 2, y - 15, c, 0.5 * a, 0.7); for (const e of [-1, 1]) seg(x + e * (w / 2 - 4), y - 12, x + e * (w / 2 - 4), y, c, a, 1.6); seg(x - w / 2, y - 12, x - w / 2, y - 30, c, a, 1.8); seg(x + w / 2, y - 12, x + w / 2, y - 20, c, a, 1.6); for (const v of [0, 4]) { g.beginPath(); g.rect(x + w / 2 - 28, y - 24 + v, 22, 4); fill('#22345c'); ink(c, 0.8 * a, 0.8); } };
   /** 矛：从 (x, y) 朝 t 方向伸出去 len */
   const spear = (x, y, t, len, c, a = 1) => { const ex = x + Math.cos(t) * len, ey = y + Math.sin(t) * len; seg(x, y, ex, ey, c, 0.9 * a, 1.1); path([[ex + Math.cos(t) * 5, ey + Math.sin(t) * 5], [ex + Math.cos(t + 2.4) * 3, ey + Math.sin(t + 2.4) * 3], [ex + Math.cos(t - 2.4) * 3, ey + Math.sin(t - 2.4) * 3]]); g.closePath(); fill(`rgba(${c},${cl(a)})`); };
   /** 一小座有墙的城：墙脚中点在 (x, y) */
@@ -480,7 +480,6 @@ const sets = (K) => {
       g.beginPath(); g.rect(62, 116, 276, 110); fill('#0e1730'); ink(PALE, 0.75, 1.1);
       g.save(); g.beginPath(); g.rect(63, 117, 274, 108); g.clip(); glow(dx, dy, 150, 110, WHITE, 0.2); g.restore();
       bed(238, 224, 128, PALE);
-      path(curve(px + 10, py + 1, 254, py - 7, 296, py + 6, 14)); ink(LAMP, 0.6, 1); path(curve(px + 10, py + 5, 254, py - 1, 296, py + 9, 14)); ink(LAMP, 0.3, 0.7);
       // 医生的嘱咐
       high(dx, dy, 5, 1, now); { const pts = curve(dx + 9, dy + 3, 160, 150, px - 4, py - 7, 16); dash([2.5, 3], () => { path(part(pts, say * 1.2)); ink(WHITE, 0.85, 1.1); }); flowing(pts, now, WHITE, cl(say * 1.2) * (1 - 0.5 * heal), 1.5, 3, 0.35); }
       // 小几和药

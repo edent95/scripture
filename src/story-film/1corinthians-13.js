@@ -2,6 +2,7 @@
 // 从头到尾同一套说法：爱 = 金光；人（保罗说的「我」、众人）= 蓝白光；没有爱的人 = 中间空着一个黑洞；
 // 发怒、恶、不义 = 红；信 = 蓝白，望 = 青；面对面的那一位只画一团很大的白光，不画样子。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { cursive, rollEnd } from './1corinthians-1.js';
 
 export const BEATS = [
   { at: '这是一封信里的一段', set: 'letter', dur: 6.5, p: {} },
@@ -49,7 +50,7 @@ const sets = (K) => {
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 600); for (let n = 0; n < 7; n++) seg(L, y + n * n * 2.8, R, y + n * n * 2.8, PALE, n ? 0.2 - n * 0.024 : a, n ? 0.6 : 1.2); };
   const fade = (a, f) => { if (a <= 0.01) return; g.save(); g.globalAlpha = cl(a); f(); g.restore(); };
   /** 没有爱的「我」：蓝白光，中间是空的。gone 1 = 只剩一圈 */
-  const hollow = (x, y, r = 9, gone = 0) => { light(x, y, r, LAMP, 1 - gone); ell(x, y, r * lerp(0.56, 0.97, gone), r * lerp(0.56, 0.97, gone)); fill('#060a16'); ring(x, y, r, LAMP, 0.85, 1.3); };
+  const hollow = (x, y, r = 9, gone = 0) => { haze(x, y, r * 2.4, 0.5 * (1 - gone), LAMP); for (let n = 0; n < 6; n++) { const a = (n / 6) * TAU + 0.3; g.beginPath(); g.arc(x, y, r, a, a + (n % 2 ? 0.45 : 0.75)); ink(LAMP, lerp(1, 0.55, gone), 2.2); } }; // 空的光：只剩断断续续的一圈边，中间什么也没有
   const love = (x, y, r, now, a = 1) => { haze(x, y, r * 7, 0.45 * a); light(x, y, r * (1 + 0.05 * Math.sin(now * 2)), GOLD, a); };
   const loaf = (x, y, z = 1, a = 1) => at(x, y, 0, () => { g.scale(z, z); g.globalAlpha = a; ell(0, -4, 9, 5.4); fill('#6d4a2c'); ink('240,196,140', 0.95, 1.1); for (const d of [-4, 0, 4]) seg(d - 1.2, -7.4, d + 1.2, -3, '240,196,140', 0.8, 0.8); g.globalAlpha = 1; });
   /** 一卷摊开的纸草：中心在 (x, y)，open 摊开多少，write 写了多少行 */
@@ -60,9 +61,9 @@ const sets = (K) => {
     g.save(); g.beginPath(); g.rect(x - W, y - h / 2, W * 2, h); g.clip();
     if (kind === 1) { const S = [[-0.32, 0.2], [-0.16, -0.2], [0.02, 0.02], [0.17, -0.28], [0.34, 0.1], [0.06, 0.33]]; path(S.slice(0, 5).map(([a1, b]) => [x + a1 * w, y + b * h])); ink(GOLD, 0.7, 0.9); S.forEach(([a1, b]) => { ell(x + a1 * w, y + b * h, 2.6, 2.6); fill(`rgba(${FAIR},1)`); }); }
     else if (kind === 2) { for (let n = 0; n < 4; n++) ring(x, y, h * (0.1 + n * 0.1), n % 2 ? LAMP : GOLD, 0.8, 1); for (let n = 0; n < 12; n++) { const t = (n / 12) * TAU; seg(x + Math.cos(t) * h * 0.1, y + Math.sin(t) * h * 0.1, x + Math.cos(t) * h * 0.4, y + Math.sin(t) * h * 0.4, GOLD, 0.55, 0.8); } }
-    else { const rows = Math.max(3, Math.floor((h - 14) / 11)), pad = w * 0.12; for (let n = 0; n < rows; n++) for (const [a1, b1, t] of LINES[n % 12]) { if ((n + a1) / rows > write) continue; const x0 = x - w / 2 + pad + a1 * (w - pad * 2), x1 = x - w / 2 + pad + b1 * (w - pad * 2), yy = y - h / 2 + 12 + n * 11; path([[x0, yy + 2], [lerp(x0, x1, 0.35), yy - 2.4 * t - 0.6], [lerp(x0, x1, 0.65), yy + 2.2 * t], [x1, yy - 1]]); ink(LAMP, 0.9, 1.1); } }
+    else { const rows = Math.max(3, Math.floor((h - 14) / 11)), pad = w * 0.12; for (let n = 0; n < rows; n++) for (const [a1, b1, t] of LINES[n % 12]) { if ((n + a1) / rows > write) continue; const x0 = x - w / 2 + pad + a1 * (w - pad * 2), x1 = x - w / 2 + pad + b1 * (w - pad * 2), yy = y - h / 2 + 12 + n * 11; g.beginPath(); cursive(g, x0, yy + 1, x1 - x0, n * 3 + a1 * 11, 1.35); ink(LAMP, 0.9, 1); } }
     g.restore();
-    for (const e of [-1, 1]) { const r = lerp(7, 4.5, k); g.beginPath(); g.roundRect(x + e * W - r, y - h / 2 - 4, r * 2, h + 8, r); fill('#4a4460'); ink(FAIR, 0.95, 1.2); seg(x + e * W - r * 0.3, y - h / 2, x + e * W - r * 0.3, y + h / 2, FAIR, 0.35, 0.7); for (const q of [-1, 1]) { ell(x + e * W, y + q * (h / 2 + 6), 2.4, 3); fill(`rgba(${GOLD},0.95)`); } }
+    rollEnd(K, x + W, y, h, lerp(7.5, 5.5, k), '#5a5070');
   });
   /** 一股说话声：从 a 到 b 的波浪线 */
   const strand = (ax, ay, bx, by, k, now, c, a, amp, f, w = 1.6) => { const d = Math.hypot(bx - ax, by - ay), nx = -(by - ay) / d, ny = (bx - ax) / d, pts = []; for (let m = 0; m <= 44; m++) { const t = (m / 44) * k, e = Math.sin(Math.PI * cl(t)) ** 0.6 * amp * Math.sin(t * d * f - now * 3.2); pts.push([lerp(ax, bx, t) + nx * e, lerp(ay, by, t) + ny * e]); } path(pts); ink(c, a * 0.2, w * 3.4); path(pts); ink(c, a, w); };
@@ -165,8 +166,7 @@ const sets = (K) => {
       N.forEach(([x, big], n) => {
         const lean = (x < 284 ? -1 : 1) * 7 * st, r = 5.5, X = x + lean, Y = H - 12;
         if (big && pf > 0.01) { // 吹胀了：皮很薄，里面是空的
-          const q = lerp(r, 58 + Math.sin(now * 1.8 + n) * 2, pf), cy = H - 8 - q; haze(x, cy, q * 1.5, 0.3 * pf, LAMP); ell(x, cy, q, q); fill(`rgba(20,32,62,${0.75 * pf})`); ink(LAMP, 0.95, 1.5); ring(x, cy, q - 4, LAMP, 0.3 * pf, 0.8); g.beginPath(); g.arc(x, cy, q * 0.78, 3.5, 4.4); ink(FAIR, 0.9 * pf, 2.4); g.beginPath(); g.arc(x, cy, q * 0.78, 0.5, 1.1); ink(FAIR, 0.5 * pf, 1.4); light(x, cy, 3, LAMP, 1);
-          shout(x, cy, 0.9 * pf, 104, LAMP);
+          const q = lerp(r, 58 + Math.sin(now * 1.8 + n) * 2, pf), cy = H - 8 - q; haze(x, cy, q * 1.5, 0.3 * pf, LAMP); ell(x, cy, q, q); fill(`rgba(20,32,62,${0.75 * pf})`); ink(LAMP, 0.95, 1.5); g.beginPath(); g.arc(x, cy, q * 0.78, 3.5, 4.4); ink(FAIR, 0.9 * pf, 2.4); g.beginPath(); g.arc(x, cy, q * 0.78, 0.5, 1.1); ink(FAIR, 0.5 * pf, 1.4); light(x, cy + q * 0.84, 3, LAMP, 1);
           return;
         }
         light(X, Y, r, LAMP, 1 - st); light(X, Y, r, RED, 0.9 * st); if (st > 0.5) rage(X, Y, (st - 0.5) * 1.1);

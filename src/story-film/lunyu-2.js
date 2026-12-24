@@ -126,9 +126,9 @@ const sets = (K) => {
     rites({ s, now }) {
       const F = 216, Y = F + 20, k = [0, 1, 2].map((n) => ramp(s, 0.2 + n * 2.1, 2 + n * 2.1)), run = lerp(-20, 420, cl(s / 6.6)); stage(now, F); glow(200, Y, 240, 30, GOLD, 0.35);
       // 活着、去世、以后：同一条直线（礼）一路穿过去
-      dim(0.2 + 0.8 * k[0], () => { home(66, F, 46, 66); desk(66, F - 15, 26, 15); bowl(58, F - 15, 6, 0.9, 1, now); bowl(74, F - 15, 6, 0.9, 1, now); for (const x of [48, 84]) light(x, F - 36, 7.5, ORA, 1); });
-      dim(0.2 + 0.8 * k[1], () => { tree(252, F + 2, 1, now); g.beginPath(); g.moveTo(158, F); g.bezierCurveTo(164, F - 52, 236, F - 52, 242, F); g.closePath(); fill('#3a3440'); ink('206,184,146', 1, 1.6); for (let n = 1; n < 5; n++) { g.beginPath(); g.moveTo(160 + n * 5, F - n * 7); g.quadraticCurveTo(200, F - 14 - n * 8.6, 240 - n * 5, F - n * 7); ink('206,184,146', 0.4, 0.8); } for (const x of [190, 210]) { const y = F - 56 + Math.sin(now + x) * 1.5; glow(x, y, 26, 26, ORA, 0.5); ring(x, y, 7.5, ORA, 1, 1.8); } });
-      dim(0.2 + 0.8 * k[2], () => { desk(334, F - 26, 46, 26); for (let n = 0; n < 4; n++) bowl(304 + n * 20, F - 26, 7.5, 0.9, 1, now); jar(282, F + 1, 24, 1); jar(386, F + 1, 24, 1); for (const x of [320, 348]) { const y = F - 78 + Math.sin(now + x) * 1.5; glow(x, y, 32, 32, ORA, 0.6); ring(x, y, 9.5, ORA, 1, 1.9); seg(x, y + 12, x, F - 44, ORA, 0.4, 0.8); } });
+      dim(0.2 + 0.8 * k[0], () => { home(66, F, 46, 66); desk(66, F - 15, 26, 15); bowl(58, F - 15, 6, 0.9, 1, now); bowl(74, F - 15, 6, 0.9, 1, now); light(50, F - 42, 8.4, ORA, 1); light(80, F - 31, 6.6, ORA, 1); });
+      dim(0.2 + 0.8 * k[1], () => { tree(252, F + 2, 1, now); g.beginPath(); g.moveTo(158, F); g.bezierCurveTo(164, F - 52, 236, F - 52, 242, F); g.closePath(); fill('#3a3440'); ink('206,184,146', 1, 1.6); for (let n = 1; n < 5; n++) { g.beginPath(); g.moveTo(160 + n * 5, F - n * 7); g.quadraticCurveTo(200, F - 14 - n * 8.6, 240 - n * 5, F - n * 7); ink('206,184,146', 0.4, 0.8); } for (const x of [188, 214]) { const y = F - (x < 200 ? 64 : 50) + Math.sin(now + x) * 1.5; glow(x, y, 26, 26, ORA, 0.5); ring(x, y, 7.5, ORA, 1, 1.8); } });
+      dim(0.2 + 0.8 * k[2], () => { desk(334, F - 26, 46, 26); for (let n = 0; n < 4; n++) bowl(304 + n * 20, F - 26, 7.5, 0.9, 1, now); jar(282, F + 1, 24, 1); jar(386, F + 1, 24, 1); for (const x of [318, 350]) { const y = F - (x < 330 ? 88 : 68) + Math.sin(now + x) * 1.5; glow(x, y, 32, 32, ORA, 0.6); ring(x, y, 9.5, ORA, 1, 1.9); seg(x, y + 12, x, F - 44, ORA, 0.4, 0.8); } });
       seg(L, Y, R, Y, PALE, 0.35, 1); seg(L, Y, run, Y, GOLD, 1, 3); [66, 200, 334].forEach((x, n) => { person(x, Y - Math.sin(now * 1.2 + n) ** 2 * 3 * k[n], 8, k[n], 0.25 + 0.75 * k[n]); ring(x, Y, 14, GOLD, k[n], 1.3); });
     },
 
@@ -141,7 +141,7 @@ const sets = (K) => {
     },
 
     feed({ s, now }) {
-      const F = 214, same = ramp(s, 0.3, 2.6), res = ramp(s, 4, 6.4); stage(now, F); home(76, F, 52, 88); desk(58, F - 20, 30, 20); for (const x of [40, 72]) light(x, F - 44, 9, ORA, 0.65 + 0.35 * res);
+      const F = 214, same = ramp(s, 0.3, 2.6), res = ramp(s, 4, 6.4); stage(now, F); home(76, F, 52, 88); desk(58, F - 20, 30, 20); for (const [x, h, r] of [[42, 52, 10], [72, 38, 7.8]]) light(x, F - h, r, ORA, 0.65 + 0.35 * res);
       // 右边是棚子：狗和马也有人喂，槽里的东西一样是满的
       for (const x of [250, 378]) seg(x, F, x, F - 88, PALE, 0.95, 4); path([[238, F - 84], [262, F - 108], [368, F - 108], [392, F - 84]]); g.closePath(); fill('#1b2747'); ink(PALE, 0.95, 1.4); for (let n = 1; n < 18; n++) seg(lerp(262, 368, n / 18), F - 107, lerp(240, 390, n / 18), F - 85, PALE, 0.3, 0.7);
       horse(306, F, 0.96, 1.57); g.beginPath(); g.moveTo(344, F - 22); g.lineTo(376, F - 22); g.lineTo(371, F - 6); g.lineTo(349, F - 6); g.closePath(); fill('#3a3524'); ink(GOLD, 1, 1.2); ell(360, F - 22, 15 * same, 6 * same, 0, Math.PI, TAU); fill('#e6d3a0'); dog(250, F + 26, 1.05, now); bowl(296, F + 26, 9, 0.9 * same, 0, now);
@@ -156,7 +156,7 @@ const sets = (K) => {
       // 活做了，酒饭也先给父母了：样样都在
       desk(104, F - 26, 64, 28); for (const x of [62, 90]) bowl(x, F - 26, 10, 0.9, 1, now); jar(128, F - 26, 28, 1); jar(150, F - 26, 24, 1); for (let r = 0; r < 3; r++) for (let n = 0; n < 5 - r; n++) { ell(330 + n * 15 + r * 7.5, F - 1 - r * 13, 7, 6.5); fill('#4a3a34'); ink('206,184,146', 0.9, 1.1); ell(330 + n * 15 + r * 7.5, F - 1 - r * 13, 3.4, 3); ink('206,184,146', 0.5, 0.7); }
       glow(X, Y, 90, 90, COLD, 0.4 * (1 - w)); glow(X - 60 * w, Y, 260 * w, 170 * w, GOLD, 0.7 * w);
-      for (const [x, y] of [[74, 128], [118, 128]]) { light(x, y, 13, ORA, 0.4 + 0.6 * w); ring(x, y, 22, GOLD, w, 1.4); }
+      for (const [x, y, r] of [[72, 112, 14], [122, 142, 11]]) { light(x, y, r, ORA, 0.4 + 0.6 * w); ring(x, y, r + 8, GOLD, w, 1.4); }
       // 脸色：从又冷又硬，变成又暖又软
       for (let n = 0; n < 18; n++) { const t = (n / 18) * TAU, r = 30 + (n % 2) * 9; if (w < 0.98) seg(X + Math.cos(t) * 25, Y + Math.sin(t) * 25, X + Math.cos(t) * r, Y + Math.sin(t) * r, COLD, 0.9 * (1 - w), 1.8); }
       for (let n = 0; n < 3; n++) ring(X, Y, 29 + n * 9 + Math.sin(now * 1.2 - n) * 1.5, GOLD, w * (0.85 - n * 0.25), 2);
@@ -213,7 +213,7 @@ const sets = (K) => {
       // 左边：一个连着所有人；右边：几圈人把自己关起来，圈外的人进不去
       glow(X, Y, 120, 90, GOLD, 0.5 * k); for (let n = 0; n < 16; n++) { const t = (n / 16) * TAU + RND[n][0] * 0.25, r = n % 2 ? 1 : 0.62, x = X + Math.cos(t) * 88 * r, y = Y + Math.sin(t) * 60 * r; path(part(bez(X, Y, (X + x) / 2, (Y + y) / 2 - 8, x, y, 12), k)); ink(GOLD, 0.95, 1.4); person(x, y, 5.6, cl(k * 2 - 1)); ring(x, y, 10, GOLD, cl(k * 2 - 1) * 0.8, 1); } sage(X, Y, 10, now);
       for (let x = 100; x < 262; x += 11) if (x > 0) seg(202, x + 10, 202, x + 15, PALE, 0.35, 1);
-      for (const [n, [x, y, r, m]] of [[262, 148, 27, 5], [346, 158, 30, 6], [292, 218, 32, 6]].entries()) { const q = cl(c * 1.6 - n * 0.25); for (let i = 0; i < m; i++) { const t = (i / m) * TAU + now * 0.1, z = lerp(r * 1.25, r * 0.55, q); light(x + Math.cos(t) * z, y + Math.sin(t) * z * 0.72, 5.2, LAMP, 1); } glow(x, y, r * 1.3, r, RED, 0.35 * q); for (const e of [0, 4]) { ell(x, y, r + e, (r + e) * 0.74, 0, -1.57, -1.57 + TAU * q); ink(RED, 1 - e * 0.13, 2.2 - e * 0.25); } for (let i = 0; i < 16; i++) { const t = (i / 16) * TAU; if (i / 16 < q) seg(x + Math.cos(t) * (r + 4), y + Math.sin(t) * (r + 4) * 0.74, x + Math.cos(t) * (r + 9), y + Math.sin(t) * (r + 9) * 0.74, RED, 0.8, 1.3); } }
+      for (const [n, [x, y, r, m]] of [[262, 148, 27, 5], [346, 158, 30, 6], [292, 218, 32, 6]].entries()) { const q = cl(c * 1.6 - n * 0.25); for (let i = 0; i < m; i++) { const t = (i / m) * TAU + now * 0.1, z = lerp(r * 1.25, r * 0.55, q); light(x + Math.cos(t) * z, y + Math.sin(t) * z * 0.72, 5.2, LAMP, 1); } glow(x, y, r * 1.3, r, RED, 0.35 * q); for (const e of [0, 4]) { ell(x, y, r + e, (r + e) * 0.74, 0, -1.57, -1.57 + TAU * q); ink(RED, 1 - e * 0.13, 2.2 - e * 0.25); } }
       for (const [x, y] of [[222, 186], [370, 214], [236, 240], [346, 254], [306, 118]]) light(x, y, 4.6, LAMP, 0.55);
     },
 
@@ -273,7 +273,7 @@ const sets = (K) => {
       xs.forEach((x, n) => { // 上面一层是他自己做的，下面一层是百姓跟着做的
         dim(0.22 + 0.78 * k[n], () => { ell(x, 88, 56, 52); fill('#131c37'); ink(k[n] > 0.5 ? GOLD : PALE, 0.9, 1.4); glow(x, 88, 56, 52, GOLD, 0.35 * k[n]);
           if (n === 0) { mat(x, 112, 28); he(x, 92); seg(x, 72, x, 50, GOLD, k[n], 2); for (const e of [-1, 1]) seg(x + e * 32, 112, x + e * 32, 62, GOLD, 0.8, 1.6); } // 庄重：坐得正
-          if (n === 1) { he(x, 96); for (const e of [-1, 1]) { light(x + e * 12, 60, 8, ORA, 1); path(bez(x, 96, x + e * 22, 80, x + e * 12, 60, 10)); ink(GOLD, 1, 1.5); light(x + e * 30, 116, 4.4, LAMP, 1); path(bez(x, 96, x + e * 20, 98, x + e * 30, 116, 10)); ink(GOLD, 1, 1.5); } } // 孝顺父母、疼爱晚辈
+          if (n === 1) { he(x, 96); for (const e of [-1, 1]) { const u = x + e * 16, v = e < 0 ? 54 : 70; light(u, v, e < 0 ? 8.6 : 6.8, ORA, 1); path(bez(x, 96, x + e * 24, 84, u, v, 10)); ink(GOLD, 1, 1.5); light(x + e * 30, 116, 4.4, LAMP, 1); path(bez(x, 96, x + e * 20, 98, x + e * 30, 116, 10)); ink(GOLD, 1, 1.5); } } // 孝顺父母、疼爱晚辈
           if (n === 2) { he(x - 20, 98); const u = lerp(102, 60, k[n]); path(bez(x - 20, 98, x - 8, u - 4, x + 10, u, 10)); ink(GOLD, 1, 1.5); light(x + 10, u, 6.5, GOLD, 1); ring(x + 10, u, 11, GOLD, 1, 1.1); person(x + 30, 112, 6, k[n], 0.6 + 0.4 * k[n]); path(bez(x - 20, 98, x + 6, 98, x + 30, 112, 10)); ink(GOLD, 1, 1.5); } }); // 提拔好的，教导不够的
         for (let m = 0; m < 3; m++) { const t = mod(now * 0.45 + m / 3, 1); if (k[n] > 0.5) { const y = 146 + t * 36; path([[x - 9, y - 6], [x, y], [x + 9, y - 6]]); ink(GOLD, Math.sin(Math.PI * t), 2); } }
         const P = Array.from({ length: 10 }, (_, m) => [x + ((m % 5) - 2) * 21 + (m > 4 ? 7 : 0) - 3, F + 50 + (m > 4 ? 24 : 0)]); if (n === 2 && q[n] > 0.01) for (let m = 0; m < 10; m++) { if (m % 5 < 4) { path(bez(...P[m], (P[m][0] + P[m + 1][0]) / 2, P[m][1] - 9, ...P[m + 1], 8)); ink(GOLD, q[n], 1.5); } if (m < 5) seg(...P[m], ...P[m + 5], GOLD, 0.7 * q[n], 1.2); }
@@ -285,7 +285,7 @@ const sets = (K) => {
       // 从一个家里开始，一家家亮过去，最后亮到宫里
       g.save(); g.beginPath(); g.rect(L, -200, R - L, F + 200); g.clip(); for (let n = 0; n < 4; n++) { const q = r - n * 34; if (q > 40) { g.beginPath(); g.arc(74, F, q, Math.PI, TAU); ink(GOLD, (0.7 - n * 0.15) * (1 - 0.5 * k), 1.6); } } glow(74, F, 90 + r, 90 + r * 0.6, GOLD, 0.35); g.restore();
       for (const [x, y, z] of [[164, F - 26, 0.62], [222, F - 30, 0.62], [272, F - 34, 0.5]]) hut(x, y, z, lit(x)); for (const [x, y, z] of [[186, F + 6, 0.95], [246, F + 8, 0.95]]) hut(x, y, z, lit(x)); hall(334, F, 0.72); glow(334, F - 23, 70, 56, KING, 0.5); glow(334, F - 26, 100, 80, GOLD, 0.7 * lit(330)); light(334, F - 23, 8, KING, 1); heart(334, F - 23, 9, lit(330)); ring(334, F - 23, 15, GOLD, lit(330), 1.4); if (lit(330) > 0) rays(334, F - 23, 18, 24, 14, GOLD, lit(330), now * 0.12);
-      home(74, F, 50, 78); for (const x of [46, 68]) light(x, F - 46, 8, ORA, 1); light(110, F - 14, 7, LAMP, 1); ring(110, F - 14, 12.5, LAMP, 0.7, 1); const y = F - 14; for (const [a, b, h] of [[46, F - 46, F - 40], [68, F - 46, F - 34], [110, y, F - 40]]) { path(bez(78, y, (78 + a) / 2 + 3, h, a, b, 12)); ink(GOLD, 0.95, 1.6); } sage(78, y, 7.5, now);
+      home(74, F, 50, 78); light(44, F - 54, 8.6, ORA, 1); light(68, F - 42, 6.8, ORA, 1); light(110, F - 14, 7, LAMP, 1); ring(110, F - 14, 12.5, LAMP, 0.7, 1); const y = F - 14; for (const [a, b, h] of [[44, F - 54, F - 40], [68, F - 42, F - 34], [110, y, F - 40]]) { path(bez(78, y, (78 + a) / 2 + 3, h, a, b, 12)); ink(GOLD, 0.95, 1.6); } sage(78, y, 7.5, now);
       for (const [n, x] of [[0, 150], [1, 196], [2, 250], [3, 282], [4, 376]]) person(x, F + 24 + (n % 2) * 6, 6, lit(x));
     },
 
@@ -311,9 +311,9 @@ const sets = (K) => {
     alien({ s, now }) {
       const F = 222, go = ramp(s, 0.4, 3), k = ramp(s, 2.8, 5.4), X = lerp(118, 232, go); stage(now, F, [[-80, 1.6], [-210, 1.9], [-340, 1.5], [500, 1.6], [620, 1.9], [750, 1.5]]);
       // 左边自家的祭桌空着、暗着；他端着东西，绕到别人家的祭桌前面去讨好
-      home(66, F, 47, 82); desk(66, F - 22, 34, 22); for (const x of [52, 80]) { ring(x, F - 52, 8.5, ORA, 0.75, 1.7); glow(x, F - 52, 22, 22, ORA, 0.25); }
-      home(312, F, 66, 98); desk(312, F - 26, 48, 26); for (const x of [290, 334]) { ring(x, F - 74, 11, COLD, 1, 2); ring(x, F - 74, 7, COLD, 0.6, 1); } for (let n = 0; n < 5; n++) if (k > n / 6) bowl(276 + n * 18, F - 26, 8, 0.95, 1, now);
-      if (k > 0.01) { glow(X, F - 14, 80 * k, 70 * k, PINK, 0.7 * k); for (let m = 0; m < 5; m++) { const P = Array.from({ length: 30 }, (_, n) => { const u = n / 29; return [lerp(X, m % 2 ? 334 : 290, u), lerp(F - 14, F - 74, u) - Math.sin(Math.PI * u) * (14 + m * 11) + Math.sin(u * 13 - now * 3 + m) * 4 * Math.sin(Math.PI * u)]; }); path(part(P, k)); ink(PINK, 0.9, 1.5); flow(P, now + m * 0.7, k, PINK, 1, 2.4); } }
+      home(66, F, 47, 82); desk(66, F - 22, 34, 22); for (const [x, h, r] of [[52, 58, 9], [80, 44, 7]]) { ring(x, F - h, r, ORA, 0.75, 1.7); glow(x, F - h, 22, 22, ORA, 0.25); }
+      home(312, F, 66, 98); desk(312, F - 26, 48, 26); ring(312, F - 70, 13, COLD, 1, 2); ring(312, F - 70, 8, COLD, 0.6, 1); for (let n = 0; n < 5; n++) if (k > n / 6) bowl(276 + n * 18, F - 26, 8, 0.95, 1, now);
+      if (k > 0.01) { glow(X, F - 14, 80 * k, 70 * k, PINK, 0.7 * k); for (let m = 0; m < 5; m++) { const P = Array.from({ length: 30 }, (_, n) => { const u = n / 29; return [lerp(X, m % 2 ? 322 : 304, u), lerp(F - 14, F - 70, u) - Math.sin(Math.PI * u) * (14 + m * 11) + Math.sin(u * 13 - now * 3 + m) * 4 * Math.sin(Math.PI * u)]; }); path(part(P, k)); ink(PINK, 0.9, 1.5); flow(P, now + m * 0.7, k, PINK, 1, 2.4); } }
       const y = F - 12 + Math.sin(now * 3) ** 2 * 6 * k; light(X, y, 9, LAMP, 1); ell(X, y, 5, 5); fill('#0a1022'); ring(X, y, 15, PINK, 0.4 + 0.6 * k, 1.5); if (go < 0.99) for (const e of [-9, 9]) bowl(X + e, y - 14, 7, 0.9, 0, now);
     },
 

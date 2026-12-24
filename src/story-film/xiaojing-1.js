@@ -1,7 +1,8 @@
 // 《孝经》第 1 章的画面：一间屋子里的一问一答，和孔子讲的「孝」从头到尾是什么样子。
 // 谁是哪种光：孔子 = 金；曾子和经文里说的「我们」（做儿女的）= 蓝白；父母、祖先 = 橙；君王 = 紫。孝 = 金光。
-// 身体是父母给的：儿女那点光外面有一层橙色的线，从父母那里来，一路都不许断。
+// 身体是父母给的：两边父母的光流到中间，聚成孩子那一点光，一路都不许伤到。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { props } from './xiaojing-kit.js';
 
 export const BEATS = [
   { at: '陪坐在旁边', set: 'room', dur: 5, p: {} },
@@ -45,11 +46,9 @@ const sets = (K) => {
   const dim = (a, f) => { if (a <= 0.01) return; const was = g.globalAlpha; g.globalAlpha = was * cl(a); f(); g.globalAlpha = was; };
   const bez = (x0, y0, cx, cy, x1, y1, n = 24) => Array.from({ length: n + 1 }, (_, m) => { const t = m / n, u = 1 - t; return [u * u * x0 + 2 * u * t * cx + t * t * x1, u * u * y0 + 2 * u * t * cy + t * t * y1]; });
   const part = (pts, k) => pts.slice(0, Math.max(2, Math.round(cl(k) * pts.length)));
-  /** 儿女：蓝白的光，外面一层父母给的橙线，像绕起来的线团。k 绕了多少，gold 德行有多亮 */
-  const child = (x, y, r, now, { k = 1, a = 1, gold = 0 } = {}) => {
-    light(x, y, r * 1.25, LAMP, a * (1 - gold)); light(x, y, r * 1.25, GOLD, a * gold);
-    const N = 7; for (let n = 0; n < N; n++) { const on = cl(k * N - n); if (on <= 0) continue; g.beginPath(); g.ellipse(x, y, r * 1.85, r * (0.3 + 0.42 * (n % 3)), n * 1.31 + now * 0.12, 0, TAU * on); ink(ORA, a * 0.9, 1); }
-  };
+  /** 儿女：一点蓝白的光。gold 德行有多亮 */
+  const { who, aura } = props(K);
+  const child = (x, y, r, now, { gold = 0 } = {}) => { who(x, y, r, now, { gold: gold * 0.9 }); };
   /** 一棵小树，底在原点 */
   const tree = (x, y, k, now, a = 1) => { if (k <= 0.02) return; at(x, y, 0, () => { g.scale(k, k); dim(a, () => { seg(0, 0, 0, -26, PALE, 0.9, 2.4); const w = Math.sin(now * 0.8 + x) * 0.8; for (const [dx, dy, r] of [[-10, -28, 9], [10, -29, 9.5], [0, -39, 12.5]]) { ell(dx + w, dy, r, r * 0.92); fill('#1b3548'); ink(LEAF, 0.85, 1); g.beginPath(); g.arc(dx + w, dy, r * 0.6, 0.2, 1.9); ink(LEAF, 0.4, 0.7); } }); }); };
   /** 民居：土墙、草顶、亮着的窗 */
@@ -111,10 +110,10 @@ const sets = (K) => {
       if (W > 2) for (let n = 0; n < 5; n++) { const r = W - n * 34; if (r > 8) { ell(200, 158, r, r / 2.1); ink(GOLD, 0.75 - n * 0.14, n ? 0.9 : 1.8); } }
       glow(200, 150, 60 + W, 40 + W / 2, GOLD, 0.3 * ramp(s, 1.6, 3));
       FOLK.forEach(([x, y, r, t], n) => { if (n % 3 === 0) hut(x + 13, y - 5, r * 0.17, reach(x, y), 0.95); });
-      // 先是各乱各的，一碰就起火星；光过去，心就平顺下来
+      // 先是各乱各的，来回乱撞拖着残影；光过去，心就平顺下来
       FOLK.forEach(([x, y, r, t]) => {
         const k = reach(x, y), m = 1 - k, a = x + m * Math.sin(now * 5.2 + t) * 5, b = y + m * Math.cos(now * 6.1 + t * 2) * 3.4;
-        if (m > 0.02) { g.beginPath(); for (let q = 0; q <= 12; q++) { const u = (q / 12) * TAU, z = r * (q % 2 ? 1.7 : 3.4); q ? g.lineTo(a + Math.cos(u + now) * z, b + Math.sin(u + now) * z * 0.8) : g.moveTo(a + Math.cos(u + now) * z, b + Math.sin(u + now) * z * 0.8); } ink(RED, 0.9 * m, 1.1); }
+        if (m > 0.02) for (const q of [1, 2]) { const u = now - q * 0.16; light(x + m * Math.sin(u * 5.2 + t) * 5, y + m * Math.cos(u * 6.1 + t * 2) * 3.4, r * 0.8, RED, (0.4 / q) * m); }
         light(a, b, r, RED, 0.75 * m); light(a, b, r, LAMP, k); if (k > 0.1) ring(a, b, r * 2.3, GOLD, 0.65 * k, 0.9);
       });
       hall(200, 172, 0.72); glow(200, 142, 50, 40, KING, 0.5); light(200, 143, 6.5, KING, 1); ring(200, 143, 12 + Math.sin(now * 1.7), GOLD, 0.9 * ramp(s, 0.8, 1.8), 1.2);
@@ -127,8 +126,8 @@ const sets = (K) => {
       ground(D); hall(72, U, 0.5); hall(328, U, 0.5); for (const x of [-60, -190, -320, 470, 600, 730]) hall(x, U, 0.5); for (const [x, k] of [[36, 0.8], [368, 0.8], [-50, 0.9], [-150, 0.75], [-250, 0.95], [-350, 0.8], [450, 0.9], [550, 0.8], [650, 0.95], [760, 0.8]]) hut(x, D + 6, k, 0.3 + 0.7 * calm);
       // 台阶
       path([[182, U], [218, U], [244, D + 4], [156, D + 4]]); g.closePath(); fill('#1f2b4c'); ink(PALE, 0.8, 1.2); for (let n = 1; n < 11; n++) { const q = n / 11; seg(lerp(182, 156, q), lerp(U, D + 4, q), lerp(218, 244, q), lerp(U, D + 4, q), GOLD, 0.2 + 0.7 * calm, 1.1); } glow(200, 176, 62, 62, GOLD, 0.45 * calm);
-      // 怨恨：上下之间一道烧着的红线，两边都往后躲
-      const hot = 1 - calm; if (hot > 0.02) for (let m = 0; m < 3; m++) { const pts = []; for (let x = L; x <= R; x += 9) pts.push([x, 174 + (RND[(Math.round((x - L) / 9) * 3 + m * 40) % 400][0] - 0.5) * 34 + Math.sin(now * 5 + x * 0.3 + m) * 4]); path(pts); ink(RED, hot * (0.95 - m * 0.25), 2 - m * 0.4); } glow(200, 174, 620, 46, RED, 0.35 * hot);
+      // 怨恨：上下之间隔着一道红雾，两边都往后躲；后来雾慢慢散开、淡掉
+      const hot = 1 - calm; for (let n = 0; n < 44; n++) { const [a, b, c, d] = RND[n + 60], gone = ramp(s, 1.6 + c * 1.8, 3.8 + c * 1.6); glow(L + (n + a) * 28.2 + Math.sin(now * 0.5 + d * 9) * 7 + (a - 0.5) * 70 * gone, 174 + (b - 0.5) * 24 - 16 * gone, (40 + c * 26) * (1 + 0.8 * gone), (15 + d * 9) * (1 + 0.9 * gone), n % 3 ? RED : '196,84,92', 0.62 * (1 - gone)); }
       const top = [[112, 0], [150, 0], [252, 0], [290, 0], [20, 0], [382, 0]], low = [[88, 6], [124, 14], [276, 8], [312, 16], [6, 12], [392, 12], [100, 32], [298, 34]];
       top.forEach(([x], n) => light(x + (x < 200 ? -1 : 1) * 8 * hot + Math.sin(now * 9 + n) * hot * 1.6, U - 9 - 4 * hot, 4.6, KING, 1)); low.forEach(([x, dy], n) => light(x + (x < 200 ? -1 : 1) * 8 * hot + Math.sin(now * 8 + n * 2) * hot * 1.6, D + 10 + dy + 4 * hot, 4, LAMP, 1));
       for (let n = 0; n < 20; n++) { const x = n < 10 ? -10 - n * 41 : 420 + (n - 10) * 41; light(x, U - 9, 3.8, KING, 0.9); light(x + 14, D + 18 + (n % 3) * 8, 3.6, LAMP, 0.9); }
@@ -161,10 +160,9 @@ const sets = (K) => {
       g.beginPath(); g.rect(34, 60, 332, F - 60); fill('#151d37'); path([[2, 62], [70, 14], [330, 14], [398, 62]]); g.closePath(); fill(WALL); ink(PALE, 0.95, 1.4); for (let n = 1; n < 32; n++) seg(lerp(70, 330, n / 32), 15, lerp(8, 392, n / 32), 61, PALE, 0.26, 0.6); for (const x of [34, 366]) { g.beginPath(); g.rect(x - 4, 62, 8, F - 62); fill('#26345a'); ink(PALE, 0.8, 1); } seg(34, 68, 366, 68, GOLD, 0.6, 1.2);
       g.beginPath(); g.rect(126, F - 36, 148, 12); fill('#3a3524'); ink(GOLD, 0.95, 1.2); for (const x of [132, 268]) seg(x, F - 24, x, F, GOLD, 0.9, 3); g.beginPath(); g.moveTo(132, F - 36); g.quadraticCurveTo(200, F - 54, 268, F - 36); g.closePath(); fill('#2a3a62'); ink(PALE, 0.9, 1.1); for (let n = 0; n < 7; n++) { g.beginPath(); g.moveTo(146 + n * 18, F - 38); g.quadraticCurveTo(150 + n * 17, F - 46, 156 + n * 15, F - 47); ink(PALE, 0.3, 0.7); }
       const k = ramp(s, 0.8, 5.6), X = 200, Y = 160; glow(X, Y, 150, 110, ORA, 0.16 + 0.24 * k);
-      // 父亲和母亲各抽出线来，一圈一圈绕成孩子的身体
-      for (const e of [-1, 1]) for (let n = 0; n < 7; n++) { const P = bez(X + e * 104, 108, X + e * (66 - Math.abs(n - 3) * 5), 60 + n * 24, X + e * 20 * Math.cos((n - 3) * 0.42), Y + 20 * Math.sin((n - 3) * 0.42), 30), q = cl(k * 2 - n * 0.09); if (q > 0.02) { path(part(P, q)); ink(ORA, 0.85 - 0.25 * ramp(s, 5.6, 7), 1.1); const [a, b] = P[Math.floor(((now * 0.4 + n * 0.29) % 1) * q * (P.length - 1))]; ell(a, b, 1.7, 1.7); fill('rgba(255,214,160,0.95)'); } }
-      light(X, Y, 14 * ramp(k, 0.1, 1), LAMP, 0.85 * ramp(k, 0.05, 0.6));
-      for (let n = 0; n < 12; n++) { const q = cl(k * 14 - n - 1.5); if (q > 0) { g.beginPath(); g.ellipse(X, Y, 23, 23 * (0.12 + 0.28 * (n % 3)), n * 0.92 + now * 0.1, 0, TAU * q); ink(ORA, 0.95, 1.2); } }
+      // 父亲和母亲的光一股一股流到中间，聚成孩子那一点光
+      for (const e of [-1, 1]) for (let n = 0; n < 4; n++) { const P = bez(X + e * 100, 108, X + e * (74 - n * 9), 84 + n * 26, X + e * 3, Y, 40), q = cl(k * 2.2 - n * 0.14); if (q <= 0.02) continue; path(part(P, q)); ink(ORA, 0.32, 3.4); path(part(P, q)); ink(ORA, 0.8, 1.1); for (let m = 0; m < 5; m++) { const u = (now * 0.24 + n * 0.23 + m / 5) % 1; if (u < q) light(...P[Math.floor(u * 40)], lerp(3, 1.8, u), '255,206,150', 0.95); } }
+      const w = ramp(k, 0.4, 1); glow(X, Y, 30 + 40 * w, 30 + 40 * w, ORA, 0.5 * w); light(X, Y, 19 * w, LAMP, ramp(k, 0.4, 0.7)); glow(X, Y, 11 * w, 11 * w, ORA, 0.8 * w);
       for (const e of [-1, 1]) { glow(X + e * 104, 108, 56, 56, ORA, 0.4); light(X + e * 104, 108, e < 0 ? 9.5 : 8.4, ORA, 1); }
     },
 
@@ -172,12 +170,12 @@ const sets = (K) => {
       const F = (x) => 232 + Math.sin(x * 0.02) * 6; sky(0.8); moon(56, 44, 0.8); hills(222, L, R, 0.6); { const pts = []; for (let x = L; x <= R; x += 6) pts.push([x, F(x)]); path(pts); g.lineTo(R, 700); g.lineTo(L, 700); g.closePath(); fill(LAND); for (let n = 0; n < 5; n++) { path(pts.map(([x, y]) => [x, y + n * n * 3])); ink(PALE, n ? 0.18 : 0.75, n ? 0.6 : 1.2); } }
       for (const [x, h] of [[104, 92], [250, 112], [-46, 100], [-180, 84], [-310, 108], [396, 90], [520, 108], [650, 88], [770, 104]]) for (const [e, k, w] of [[-1, 1, 44], [1, 0.94, 46], [-1, 0.62, 58], [1, 0.58, 62], [1, 1.04, 16]]) bramble(x + e * 5, 240, x + e * 4, 236 - h * 1.5 * k, x + e * w, 232 - h * 0.62 * k, now);
       for (const [x, r] of [[30, 12], [182, 9], [332, 14], [-90, 16], [470, 13], [600, 18]]) { g.beginPath(); g.moveTo(x - r, F(x)); g.lineTo(x - r * 0.6, F(x) - r); g.lineTo(x + r * 0.3, F(x) - r * 1.2); g.lineTo(x + r, F(x)); g.closePath(); fill('#25335a'); ink(PALE, 0.85, 1.1); }
-      // 快碰到刺了，马上缩回来，慢慢绕过去；身上那层线一根也没断
+      // 快碰到刺了，马上缩回来，慢慢绕过去；一点没伤到
       const W = [[-20, 190], [32, 184], [44, 104], [104, 84], [166, 118], [180, 180], [196, 110], [250, 72], [312, 120], [330, 190]], sp = (t) => { const m = cl(t) * (W.length - 1), i = Math.min(W.length - 2, Math.floor(m)), f = m - i, a = W[Math.max(0, i - 1)], b = W[i], c = W[i + 1], d = W[Math.min(W.length - 1, i + 2)]; return [0, 1].map((q) => 0.5 * (2 * b[q] + (c[q] - a[q]) * f + (2 * a[q] - 5 * b[q] + 4 * c[q] - d[q]) * f * f + (3 * b[q] - a[q] - 3 * c[q] + d[q]) * f ** 3)); };
       const t = s < 2.4 ? 0.125 * ease(s / 2) : s < 3.1 ? 0.125 - 0.03 * ramp(s, 2.4, 2.8) : lerp(0.095, 0.56, ramp(s, 3.1, 7)), tr = []; for (let q = 0; q <= t; q += 0.012) tr.push(sp(q));
       for (let n = 0; n < tr.length; n += 2) { ell(...tr[n], 1.5, 1.5); fill(`rgba(${GOLD},0.85)`); }
       const [x, y] = sp(t), near = ramp(s, 1.6, 2.3) * (1 - ramp(s, 3, 3.8)); glow(x, y, 60, 60, ORA, 0.4); if (near > 0.02) for (let n = 0; n < 7; n++) { const a = -0.9 + n * 0.3; seg(x + Math.cos(a) * 24, y + Math.sin(a) * 24, x + Math.cos(a) * 31, y + Math.sin(a) * 31, RED, near, 1.6); }
-      child(x, y, 7.5 - near * 1.5, now);
+      child(x, y, 7.5 - near * 0.8, now);
     },
 
     road({ s, now }) {
@@ -191,20 +189,20 @@ const sets = (K) => {
       path([[200 - w(Y) * 0.55, Y + 8], [200 + w(Y) * 0.55, Y + 8], [200 + w(300) * 0.55, 300], [200 - w(300) * 0.55, 300]]); g.closePath(); { const q = g.createLinearGradient(0, Y, 0, 300); q.addColorStop(0, `rgba(${GOLD},0.75)`); q.addColorStop(1, `rgba(${GOLD},0.2)`); g.fillStyle = q; g.fill(); }
       for (const [x, y, z] of [[96, 146, 0.8], [306, 140, 0.7], [44, 196, 1.3], [352, 188, 1.2], [-60, 160, 1], [-170, 190, 1.5], [-300, 170, 1.3], [470, 158, 1], [580, 196, 1.5], [710, 172, 1.3]]) tree(x, y, z, now);
       // 站得住：不左不右，端端正正
-      const r = lerp(10, 8.5, k); glow(200, Y - 16, 80, 80, GOLD, 0.35 + 0.35 * k); ell(200, Y + 2, r * 2.2, r * 0.62); fill(`rgba(${GOLD},0.35)`); ink(GOLD, 1, 1.6); child(200, Y - 16, r, now, { gold: k * 0.9 });
+      const r = lerp(10, 8.5, k); glow(200, Y - 16, 80, 80, GOLD, 0.35 + 0.35 * k); glow(200, Y + 2, r * 3.2, r, GOLD, 0.85); child(200, Y - 16, r, now, { gold: k * 0.9 });
     },
 
     name({ s, now }) {
       const G = 216, k = ramp(s, 1, 5.4), W = 760 * k ** 1.3, back = ramp(s, 5.2, 7.2); sky(1); hills(G - 4, L, R, 0.9); ground(G);
-      // 右边是一代一代的后人；声名像一圈圈水波，走到哪里哪里亮
-      const X = 190, Y = 200; for (let n = 0; n < 7; n++) { const r = W - n * 26; if (r > 12) { g.beginPath(); g.arc(X, Y, r, -1.15, 0.36); ink(GOLD, 0.85 - n * 0.11, n ? 1 : 1.9); } }
+      // 右边是一代一代的后人；声名像一片光贴着地漫过去，走到哪里哪里亮
+      const X = 190, Y = 200; if (W > 4) { glow(X + W * 0.5, G + 8, W * 0.62, 46, GOLD, 0.55); seg(X + 24, G, X + W, G, GOLD, 0.9, 2); light(X + W, G, 3, GOLD, 1); }
       const HOMES = []; for (let n = 0, x = 254; x < R; n++) { HOMES.push([x, G + 4, lerp(0.86, 0.62, Math.min(1, n / 5)), n]); x += lerp(56, 46, Math.min(1, n / 5)); }
       for (const [x, y, z, n] of HOMES) { const on = cl((W - (x - X)) / 34); hut(x, y, z, on, 0.55 + 0.45 * on); tree(x + 27, y + 1, 0.4 + (n % 3) * 0.12, now, 0.6 + 0.4 * on); glow(x, y - 14, 34, 30, GOLD, 0.5 * on); for (let m = 0; m < 2; m++) light(x - 10 + m * 17, y + 18 + ((n + m) % 2) * 9, 3.4, LAMP, 0.35 + 0.65 * on); }
       // 左边：父母，跟着亮了
       for (const [x, z] of [[-50, 1.4], [-140, 1.7], [-240, 1.4], [-350, 1.7]]) tree(x, G + 3, z, now); hut(28, G + 2, 1.5, 0.35 + 0.65 * back);
-      if (back > 0.01) { glow(84, 200, 130 * back, 100 * back, GOLD, 0.65 * back); for (let n = 0; n < 5; n++) { const r = lerp(8, 92, back) - n * 15; if (r > 6) { g.beginPath(); g.arc(X, Y, r, Math.PI - 0.5, Math.PI + 0.5); ink(GOLD, 0.8 - n * 0.15, 1.3); } } }
-      for (const [x, r] of [[82, 6.8], [108, 6]]) { light(x, 214, r * lerp(0.75, 1.4, back), ORA, lerp(0.55, 1, back)); for (let n = 0; n < 10; n++) { const a = (n / 10) * TAU + now * 0.1; if (back > 0.02) seg(x + Math.cos(a) * 12, 214 + Math.sin(a) * 12, x + Math.cos(a) * (15 + (n % 2) * 3), 214 + Math.sin(a) * (15 + (n % 2) * 3), GOLD, back, 1); } }
-      glow(X, Y, 70, 70, GOLD, 0.6); ell(X, Y + 21, 22, 6); fill(`rgba(${GOLD},0.35)`); ink(GOLD, 1, 1.6); child(X, Y, 9, now, { gold: 0.9 });
+      if (back > 0.01) { glow(95, 208, 90, 60, GOLD, 0.4 * back); const P = bez(X - 14, Y, 150, 168, 114, 204, 30); path(part(P, back * 1.4)); ink(GOLD, 0.85, 1.6); for (let m = 0; m < 3; m++) { const u = (now * 0.3 + m / 3) % 1; if (u < back) light(...P[Math.floor(u * 30)], 1.8, GOLD, 0.95); } aura(95, 212, 29, ramp(back, 0.4, 1)); }
+      for (const [x, r] of [[82, 6.8], [108, 6]]) { light(x, 214, r * lerp(0.75, 1.4, back), ORA, lerp(0.55, 1, back)); }
+      glow(X, Y, 70, 70, GOLD, 0.6); glow(X, Y + 21, 32, 9, GOLD, 0.85); child(X, Y, 9, now, { gold: 0.9 });
     },
 
     steps({ s, now, p }) {
@@ -226,7 +224,7 @@ const sets = (K) => {
         const mx = v <= 1 ? lerp(24, 92, serve) : v <= 2 ? lerp(92, 296, ease(t)) : lerp(296, 506, ramp(v, 2, 2.75)), my = v <= 1 ? G - 24 : v <= 2 ? lerp(G - 24, G - 30, t) : lerp(G - 30, G - 38, ramp(v, 2.5, 2.75)), done = v > 1 ? mx : 0;
         if (done) { seg(92, G + 14, done, G + 14, GOLD, 0.95, 2 / Math.sqrt(z)); for (const x of [92, 296]) if (x <= done) { ell(x, G + 14, 4.5, 3); fill(`rgba(${GOLD},1)`); } }
         if (st > 0.01) { glow(506, G - 32, 130 * st, 130 * st, GOLD, 0.75 * st); for (let n = 0; n < 3; n++) ring(506, G - 38, 32 + n * 13 + Math.sin(now * 1.3 + n) * 1.5, GOLD, st * (0.75 - n * 0.22), 1.4); ell(506, G - 10, 30, 7); ink(GOLD, st, 2.4); }
-        child(mx, my, lerp(5.6, 13, st), now, { gold: st * 0.9 }); if (serve < 0.98) bowl(mx + 17, my + 10);
+        child(mx, my, lerp(6.7, 13, st), now, { gold: st * 0.9 }); if (serve < 0.98) bowl(mx + 17, my + 10);
       });
     },
 
@@ -238,7 +236,7 @@ const sets = (K) => {
         if (p.grow > 0.02 && n < 6) { const q = 1 - ((now * 0.3 + n * 0.17 + i * 0.09) % 1), [bx, by] = P[Math.round(q * 14)]; light(bx, by, lerp(2.4, 1.3, n / 6), GOLD, p.grow * cl(4 * Math.sin(Math.PI * q))); }
         light(x, y, r, ORA, a * lerp(1, 0.6, n / 6)); });
       const [x, y] = KIN[0][0]; glow(x, y, 70 + 130 * p.grow, 60 + 50 * p.grow, GOLD, 0.75 * p.grow); if (p.grow > 0.02) { for (let n = 0; n < 3; n++) { ell(x, G + 8, (22 + n * 24) * p.grow, (5 + n * 4) * p.grow); ink(GOLD, 0.9 - n * 0.25, 1.3); } for (let n = 0; n < 16; n++) { const t = (n / 16) * TAU + now * 0.08; seg(x + Math.cos(t) * 23, y + Math.sin(t) * 23, x + Math.cos(t) * (29 + (n % 2) * 6), y + Math.sin(t) * (29 + (n % 2) * 6), GOLD, 0.9 * p.grow, 1.2); } }
-      child(x, y, lerp(6, 9.5, p.grow), now, { gold: p.grow });
+      child(x, y, lerp(6.7, 9.5, p.grow), now, { gold: p.grow });
     },
   };
 };

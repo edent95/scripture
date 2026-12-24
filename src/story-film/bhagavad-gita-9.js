@@ -24,7 +24,7 @@ export const BEATS = [
   { at: '都把它当作献给我的供品', set: 'offer', dur: 7, p: { on: 1 } },
   { at: '我对一切众生都一样', set: 'same', dur: 7, p: { on: 1 } },
   { at: '行为极恶的人', set: 'turn', dur: 7, p: { on: 1 } },
-  { at: '出身也拦不住人', set: 'steps', dur: 7, p: { on: 1 } },
+  { at: '即使是出身卑贱的人', set: 'steps', dur: 7, p: { on: 1 } },
   { at: '你就会来到我这里', set: 'cabin', dur: 6.5, p: { say: 0, come: 1 } },
 ];
 const ON = { on: 0 };

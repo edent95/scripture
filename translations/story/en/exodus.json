@@ -2,6 +2,161 @@
  "slug": "exodus",
  "chapters": [
   {
+   "no": 1,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "Seventy people come to Egypt",
+     "paras": [
+      "Jacob came to Egypt with his whole family. (He was also called Israel, and the Israelites are his descendants. There had been a famine at home, and his son Joseph, a high official in Egypt, had sent for them.)",
+      "The sons who came with him were Reuben, Simeon, Levi, Judah, Issachar, Zebulun, Benjamin, Dan, Naphtali, Gad and Asher. “Each came with his household.”",
+      "Counting everyone descended from Jacob, there were seventy. Joseph was already in Egypt."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "title": "The land was full of them",
+     "paras": [
+      "Then Joseph died, and his brothers died, and so did everyone of that generation.",
+      "But the Israelites had many children, more in every generation. They grew very strong, “and the land was filled with them.”"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 10,
+     "title": "A king who did not know Joseph",
+     "paras": [
+      "Then Egypt had a new king, one who did not know Joseph. (Joseph had once saved Egypt from a great famine.)",
+      "He said to his people, “Look, the people of the Israelites are more numerous and stronger than we are.”",
+      "What he feared was war: “They too will join those who hate us and fight against us and go up from the land.” So he wanted a shrewd plan to keep their numbers down."
+     ]
+    },
+    {
+     "from": 11,
+     "to": 14,
+     "title": "Worked without mercy",
+     "paras": [
+      "So the Egyptians set officers of forced labor over them and wore them down with heavy loads.",
+      "They built two cities for Pharaoh to store his grain in, Pithom and Raamses. (Pharaoh was the title of the king of Egypt.)",
+      "But the more they were oppressed, the more of them there were, and the farther they spread. The Egyptians came to dread the sight of them.",
+      "So the Egyptians drove them harder. They had to mix mud and make bricks. (Most houses and walls in Egypt were built of mud brick, clay mixed with straw and dried in the sun.)",
+      "They were given every kind of work in the fields as well. Their lives were bitter."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 17,
+     "title": "Two midwives",
+     "paras": [
+      "Then the king of Egypt spoke to two Hebrew midwives. One was named Shiphrah and the other Puah. (Hebrew is another name for an Israelite.)",
+      "When they were at a birth, they were to look at the birthstool (the seat a woman used when giving birth): “If it is a son, put him to death, and if it is a daughter, she shall live.”",
+      "But the midwives feared God (they held him in awe), and they did not do what the king had told them. They let the boys live."
+     ]
+    },
+    {
+     "from": 18,
+     "to": 21,
+     "title": "Before the midwife comes",
+     "paras": [
+      "The king called them in and asked, “Why have you done this thing and let the boys live?”",
+      "They said that Hebrew women were not like Egyptian women: “They are vigorous, and before the midwife comes to them they have given birth.”",
+      "God was good to the midwives, and the people went on growing in number and strength.",
+      "And because they feared God, he gave them homes and families of their own."
+     ]
+    },
+    {
+     "from": 22,
+     "to": 22,
+     "title": "An order to the whole country",
+     "paras": [
+      "Then Pharaoh gave an order to all his people about the Hebrew babies: “Every son that is born you shall throw into the Nile, and every daughter you shall let live.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "A child she could not hide",
+     "paras": [
+      "A man and a woman of the house of Levi were married, and she had a son. She saw that he was a fine child, and she hid him for three months. (Levi was one of the families of Israel. The king of Egypt had ordered every Israelite baby boy thrown into the Nile.)",
+      "When she could not hide him any longer, she took a chest woven of papyrus, coated it with bitumen and pitch to keep the water out, and laid the child inside. (Papyrus is a tall reed that grows along the Nile.)",
+      "She set the chest among the reeds at the edge of the Nile.",
+      "His sister stood some way off, to see what would become of him."
+     ]
+    },
+    {
+     "from": 5,
+     "to": 10,
+     "title": "Drawn out of the water",
+     "paras": [
+      "Pharaoh’s daughter came down to the river to bathe, while her young women walked along the bank. (Pharaoh was the king of Egypt.) She noticed the chest among the reeds and sent her maid to get it.",
+      "She opened it, and there was a baby boy, crying. She felt sorry for him and said, “This is one of the Hebrews’ children.” (Hebrews is another name for the Israelites.)",
+      "The child’s sister came up and asked whether she should call a Hebrew woman to nurse him. Pharaoh’s daughter said, “Go.” So the girl went and brought the child’s own mother.",
+      "Pharaoh’s daughter told the woman, “Take this child away and nurse him for me, and I will give you your wages.” So the mother carried her own son home and nursed him.",
+      "When the child was older, his mother brought him to Pharaoh’s daughter, and he became her son. She named him Moses (it sounds like the Hebrew for drawing out), and said, “Because I drew him out of the water.”"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 14,
+     "title": "The thing is known",
+     "paras": [
+      "When Moses was grown, he went out one day to his own people and saw the loads they carried. And he saw an Egyptian beating a Hebrew.",
+      "He looked this way and that. There was no one around. He killed the Egyptian and buried him in the sand.",
+      "The next day he went out again and found two Hebrews fighting. He said to the one in the wrong, “Why do you strike your companion?”",
+      "The man said, “Who made you a ruler and judge over us? Do you mean to kill me as you killed the Egyptian?” Moses was afraid. “Surely the thing is known.”"
+     ]
+    },
+    {
+     "from": 15,
+     "to": 15,
+     "title": "Escape to Midian",
+     "paras": [
+      "Pharaoh heard about it and wanted to kill Moses. Moses ran.",
+      "He got as far as Midian, and there he sat down beside a well. (Midian is usually placed in the northwest of Arabia, across the wilderness from Egypt.)"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 20,
+     "title": "Seven sisters at the well",
+     "paras": [
+      "The priest of Midian had seven daughters. (A priest offers sacrifices to a god for other people.) They came to draw water and fill the troughs for their father’s flock.",
+      "Some shepherds came and began to drive them away.",
+      "But Moses got up and came to their rescue, and then he drew water for their sheep.",
+      "At home their father Reuel asked, “Why have you come back so soon today?” They told him that an Egyptian had rescued them, and “he even drew water for us and watered the flock.”",
+      "“And where is he? Why did you leave the man? Call him, and let him eat bread.”"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 22,
+     "title": "A stranger in the land",
+     "paras": [
+      "Moses agreed to stay with them, and Reuel gave him his daughter Zipporah as his wife.",
+      "Zipporah had a son, and Moses named him Gershom (it sounds like the Hebrew for a stranger there), because, he said, “I have been a sojourner in a foreign land.”"
+     ]
+    },
+    {
+     "from": 23,
+     "to": 25,
+     "title": "God heard",
+     "paras": [
+      "A long time passed, and the king of Egypt died.",
+      "The Israelites were still slaving. They groaned and cried out, and their cry for help went up to God.",
+      "God heard their groaning and remembered the covenant he had made with Abraham, Isaac and Jacob. (These three were the ancestors of the Israelites. A covenant is a solemn agreement that neither side may break.)",
+      "God saw the Israelites, and God knew."
+     ]
+    }
+   ]
+  },
+  {
    "no": 3,
    "scenes": [
     {
@@ -82,6 +237,789 @@
    ]
   },
   {
+   "no": 4,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "The staff becomes a snake",
+     "paras": [
+      "Moses was still standing in the wilderness in front of the burning bush. God wanted him to go back to Egypt and lead the Israelites out. He said, “But they will not believe me or listen to my voice.” He was afraid they would say the LORD had never appeared to him. (The LORD stands for the name of God.)",
+      "The LORD asked, “What is that in your hand?” He said, “A staff.” “Throw it on the ground.” As soon as it hit the ground it became a snake, and Moses ran from it.",
+      "The LORD said, “Stretch out your hand and grasp it by the tail.” He caught hold of it, and in his palm it was a staff again. This was so the Israelites would believe that the God of their fathers really had appeared to Moses."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 9,
+     "title": "Two more signs",
+     "paras": [
+      "Then the LORD told him to put his hand inside his cloak. When he drew it out, it was diseased, “white as snow.”",
+      "He was told to put it back. He did, and when he drew it out again the hand was healed, like the rest of his skin.",
+      "And if they would not believe either of these signs, there was a third: “You shall take some water from the Nile and pour it on the dry ground.” The water would turn to blood. (A sign here is a wonder that shows God’s power and proves who sent him.)"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 12,
+     "title": "Slow of speech",
+     "paras": [
+      "Moses said, “Please, my Lord, I am not a man of words.” “I am heavy of mouth and heavy of tongue.”",
+      "The LORD said, “Who gave a mouth to man? Or who makes him mute or deaf, or seeing or blind? Is it not I, the LORD?” “Now go, and I will be with your mouth and teach you what you shall speak.”"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 17,
+     "title": "Your brother Aaron",
+     "paras": [
+      "Still Moses held back: “Please, my Lord, send by the hand of whomever you will send.” (He meant: send someone else.)",
+      "At this the LORD was angry with Moses. Moses had a brother, Aaron, he said, who could speak well. “Behold, he is coming out to meet you, and when he sees you he will be glad in his heart.”",
+      "Moses would give Aaron the words, and Aaron would speak them to the people: “He shall be a mouth for you, and you shall be as God to him.” (Aaron would get his words from Moses, the way a prophet gets them from God.) And Moses was to take the staff in his hand."
+     ]
+    },
+    {
+     "from": 18,
+     "to": 20,
+     "title": "Back to Egypt",
+     "paras": [
+      "Moses went back to his father-in-law Jethro and said he wanted to return to Egypt, to see whether his people were still alive. Jethro said, “Go in peace.”",
+      "The LORD told him that the men who had wanted him dead were dead themselves. So Moses set his wife and sons on a donkey, took the staff of God in his hand, and started for Egypt."
+     ]
+    },
+    {
+     "from": 21,
+     "to": 23,
+     "title": "What to say to Pharaoh",
+     "paras": [
+      "The LORD told him to do all those wonders in front of Pharaoh, the king of Egypt. “But I will harden his heart, and he will not let the people go.”",
+      "Moses was to tell Pharaoh that Israel was the LORD’s firstborn son: “Let my son go, that he may serve me. But you have refused to let him go. Behold, I am going to kill your son, your firstborn.”"
+     ]
+    },
+    {
+     "from": 24,
+     "to": 26,
+     "title": "A night on the road",
+     "paras": [
+      "At the place where they stopped for the night, the LORD met him and sought to put him to death. (The text does not say why. This passage is very hard to understand, and readers have explained it in several ways.)",
+      "His wife Zipporah picked up a flint (a stone chipped to a sharp edge) and circumcised her son. She touched his feet with the skin she had cut away and said, “Truly you are a bridegroom of blood to me.” (Circumcision removes the foreskin of a boy, as a mark of the covenant.)",
+      "Then the LORD let him alone."
+     ]
+    },
+    {
+     "from": 27,
+     "to": 28,
+     "title": "The brothers meet",
+     "paras": [
+      "The LORD told Aaron to go out into the wilderness to meet Moses. Aaron found him at the mountain of God and kissed him.",
+      "Moses told Aaron everything the LORD had said, and all about the signs."
+     ]
+    },
+    {
+     "from": 29,
+     "to": 31,
+     "title": "The people believe",
+     "paras": [
+      "Together they went and gathered all the elders of the Israelites. (Elders were the older men who led each family.)",
+      "Aaron told them everything the LORD had said, and did the signs in front of the people.",
+      "And the people believed. When they heard that the LORD had seen their affliction, they bowed down and worshiped."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "Let my people go",
+     "paras": [
+      "Moses and his brother Aaron went to see Pharaoh, the king of Egypt. They said, “Thus says the LORD, the God of Israel: ‘Let my people go, that they may hold a feast to me in the wilderness.’” (A feast here is a festival of worship. The Israelites were forced laborers in Egypt.)",
+      "Pharaoh said, “Who is the LORD, that I should listen to his voice and let Israel go? I do not know the LORD, and moreover I will not let Israel go.”",
+      "They told him the God of the Hebrews (another name for the Israelites) had met with them. “Please let us go a three days’ journey into the wilderness and sacrifice to the LORD our God.” Otherwise, they said, he might strike them with disease or war."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "title": "Back to work",
+     "paras": [
+      "The king said, “Moses and Aaron, why do you take the people away from their work? Go to your burdens!” There were so many of them now, he said, and these two would have them rest!"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 9,
+     "title": "No more straw",
+     "paras": [
+      "That same day Pharaoh gave orders to the taskmasters and foremen. The people were to get no more straw for their bricks. “Let them go and gather straw for themselves.” (Chopped straw mixed into the mud makes a brick hold together. The taskmasters were Egyptians, the foremen Israelites.)",
+      "The number of bricks would stay the same: “You shall not reduce it.” He said, “Let the work be heavy on the men, so that they labor at it and pay no attention to lying words.”"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 14,
+     "title": "Searching for stubble",
+     "paras": [
+      "So the people scattered all over Egypt, gathering stubble to use for straw. (Stubble is the short stalks left standing after the harvest.)",
+      "The taskmasters kept pressing them: “Finish your work, each day’s task on its day, as when there was straw.”",
+      "When the count fell short, the Israelite foremen were beaten. “Why have you not finished your quota of bricks, as before, either yesterday or today?”"
+     ]
+    },
+    {
+     "from": 15,
+     "to": 19,
+     "title": "The foremen go to Pharaoh",
+     "paras": [
+      "The foremen went and cried out to Pharaoh, “Why do you treat your servants this way? No straw is given to your servants, yet they say to us, ‘Make bricks!’” They were the ones being beaten, they said, but the fault lay with his own people.",
+      "He said, “Lazy, that is what you are, lazy!” “Now go and work. No straw will be given to you, but you shall deliver the full number of bricks.”",
+      "Not one brick would be taken off the daily count. The foremen saw that they were in trouble."
+     ]
+    },
+    {
+     "from": 20,
+     "to": 21,
+     "title": "A sword in their hand",
+     "paras": [
+      "As they came out from Pharaoh they met Moses and Aaron, who were waiting for them. They said, “May the LORD look upon you and judge!”",
+      "These two, they said, had made them stink in the eyes of Pharaoh and his servants, “putting a sword in their hand to kill us.” (To stink in someone’s eyes is to be hated by them.)"
+     ]
+    },
+    {
+     "from": 22,
+     "to": 23,
+     "title": "Why did you send me?",
+     "paras": [
+      "Moses went back to the LORD and said, “My Lord, why have you done evil to this people? Why did you ever send me?”",
+      "Ever since he had gone to Pharaoh, he said, Pharaoh had only harmed the people, “and you have not rescued your people at all.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Now you shall see",
+     "paras": [
+      "(Moses had gone to Pharaoh and asked him to let the Israelites go. Pharaoh refused and made their work even harder, and Moses asked the LORD why.) The LORD answered, “Now you shall see what I will do to Pharaoh.” (Pharaoh was the title of the king of Egypt.)",
+      "The day would come when Pharaoh would be forced to give way: “by a strong hand he will let them go, and by a strong hand he will drive them out of his land.”"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 5,
+     "title": "He remembered his promise",
+     "paras": [
+      "God said, “I am the LORD.” He had appeared to Abraham, Isaac and Jacob as God Almighty, “but by my name the LORD I did not make myself known to them.” (These three, a father, his son and his grandson, are the ancestors of the Israelites.)",
+      "He had made a covenant with them (a solemn promise that cannot be taken back), to give them the land of Canaan, where they were living only as foreigners. (Canaan lay west of the Jordan River, roughly today’s Israel and Palestine.)",
+      "“Moreover I have heard the groaning of the Israelites, whom the Egyptians are holding in bondage, and I have remembered my covenant.”"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "title": "A message for the people",
+     "paras": [
+      "He told Moses to say to the Israelites, “I will bring you out from under the burdens of the Egyptians, and I will rescue you from their bondage.”",
+      "“I will redeem you with an outstretched arm and with great acts of judgment.” (To redeem people is to win them back from someone who holds them, and set them free.)",
+      "“I will take you as my people, and I will be your God.”",
+      "“I will bring you into the land,” he said, the land he had sworn to give to their three ancestors. It would be their own."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 12,
+     "title": "No one would listen",
+     "paras": [
+      "Moses told the Israelites all this. But they would not listen to him, “because of shortness of breath and because of hard labor.”",
+      "The LORD said to Moses, “Go in, speak to Pharaoh king of Egypt, that he let the Israelites go out of his land.”",
+      "Moses answered, “The Israelites have not listened to me; how then will Pharaoh listen to me, I who am of uncircumcised lips?” (He meant that he was a poor speaker.)"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 19,
+     "title": "Whose sons they were",
+     "paras": [
+      "The LORD gave Moses and his brother Aaron their orders. They were to go to the Israelites and to Pharaoh, and bring the Israelites out of Egypt.",
+      "(Here the account stops to say what family these two came from, beginning with the sons of Jacob, who was also called Israel.) Reuben, the firstborn, had four sons. Simeon had six. Each son became the head of a clan.",
+      "Then came Levi. He had three sons, Gershon, Kohath and Merari, and he lived one hundred thirty-seven years.",
+      "Those three had sons of their own: Gershon two, Kohath four and Merari two. Kohath lived one hundred thirty-three years."
+     ]
+    },
+    {
+     "from": 20,
+     "to": 25,
+     "title": "The family of Aaron and Moses",
+     "paras": [
+      "Kohath’s son Amram married Jochebed, his father’s sister, “and she bore him Aaron and Moses.” Amram lived one hundred thirty-seven years.",
+      "Two of Amram’s brothers, Izhar and Uzziel, had three sons each. The first of Izhar’s sons was Korah, and Korah had three sons too.",
+      "Aaron married Elisheba, and they had four sons: Nadab, Abihu, Eleazar and Ithamar.",
+      "Eleazar married one of the daughters of Putiel, and they had a son, Phinehas. (Aaron’s descendants later served as priests, generation after generation. Priests offered sacrifices to God for the people.)"
+     ]
+    },
+    {
+     "from": 26,
+     "to": 30,
+     "title": "These are the two",
+     "paras": [
+      "It was this Aaron and this Moses to whom the LORD said, “Bring the Israelites out of the land of Egypt by their hosts.” (Hosts means large groups, set in order.) They were the ones who spoke to Pharaoh.",
+      "(The story now picks up where it left off.) In Egypt the LORD said to Moses, “I am the LORD. Speak to Pharaoh king of Egypt all that I speak to you.”",
+      "Moses gave the same answer as before: “I am of uncircumcised lips; how will Pharaoh listen to me?”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "Aaron will speak for Moses",
+     "paras": [
+      "The LORD said to Moses, “See, I have made you God to Pharaoh, and Aaron your brother shall be your prophet.” (A prophet passes on what God says. In the same way Moses would give the words to Aaron, and Aaron would say them to Pharaoh, the king of Egypt.)",
+      "“But I will harden Pharaoh’s heart, and I will multiply my signs and my wonders in the land of Egypt.” (A hard heart is one that will not give way. Signs and wonders are acts that show God’s power.)",
+      "Pharaoh would not listen. The LORD would lay his hand on Egypt and bring the Israelites out “by great acts of judgment.”",
+      "And then, he said, “the Egyptians shall know that I am the LORD.”"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "title": "Two old men",
+     "paras": [
+      "Moses and Aaron did as they were told. “Moses was eighty years old and Aaron eighty-three years old when they spoke to Pharaoh.”"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 13,
+     "title": "The staff becomes a serpent",
+     "paras": [
+      "The LORD told them beforehand what to do. If Pharaoh asked them to “show a wonder,” Aaron was to throw his staff down in front of him.",
+      "So the two of them went to Pharaoh. Aaron threw down his staff before Pharaoh and his servants, “and it became a serpent.”",
+      "Pharaoh called in his own wise men and sorcerers. These magicians of Egypt each threw down a staff, and those became serpents too.",
+      "“But Aaron’s staff swallowed up their staffs.”",
+      "“Yet Pharaoh’s heart was hardened, and he did not listen to them, as the LORD had said.”"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 19,
+     "title": "In the morning, by the river",
+     "paras": [
+      "The LORD said to Moses, “Go to Pharaoh in the morning, as he is going out to the water.” Moses was to stand on the bank of the Nile and wait for him, holding the staff that had turned into a snake.",
+      "This was the message: “Let my people go, that they may serve me in the wilderness.” But until now Pharaoh had not listened.",
+      "So the LORD said, “With the staff that is in my hand I will strike the water that is in the Nile, and it shall be turned to blood.” The fish would die, the river would stink, and no one would be able to drink from it.",
+      "Aaron was to take his staff and stretch out his hand over all the waters of Egypt. Rivers, canals and ponds would turn to blood, “even in vessels of wood and in vessels of stone.”"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 21,
+     "title": "The Nile turns to blood",
+     "paras": [
+      "They did so. The staff was lifted up and struck the water, before the eyes of Pharaoh and his servants, “and all the water that was in the Nile was turned to blood.”",
+      "The fish died, the river stank, and no one could drink its water. “There was blood throughout all the land of Egypt.”"
+     ]
+    },
+    {
+     "from": 22,
+     "to": 25,
+     "title": "He did not take it to heart",
+     "paras": [
+      "But the magicians of Egypt “did the same by their secret arts.” So Pharaoh’s heart stayed hard, and he would not listen to Moses and Aaron.",
+      "“Pharaoh turned and went into his house, and he did not take even this to heart.”",
+      "The river water could not be drunk, so all the Egyptians dug in the ground around the Nile, looking for water.",
+      "Seven full days went by after the LORD had struck the Nile."
+     ]
+    },
+    {
+     "from": 26,
+     "to": 29,
+     "title": "Next, the frogs",
+     "paras": [
+      "The LORD sent Moses in to Pharaoh again to say, “Let my people go, that they may serve me.”",
+      "If he refused, “the Nile shall swarm with frogs,” and they would go “into your house and into your bedroom and onto your bed.”",
+      "They would get into the houses of his servants and his people, and even into the ovens and the kneading bowls.",
+      "“The frogs shall come up on you and on your people and on all your servants.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "Frogs all over Egypt",
+     "paras": [
+      "The LORD told Moses to say to Aaron, “Stretch out your hand with your staff over the rivers, over the canals and over the ponds.”",
+      "Aaron stretched out his hand over the waters of Egypt, “and the frogs came up and covered the land of Egypt.”",
+      "Pharaoh’s magicians did the same by their secret arts. They too made frogs come up on the land.",
+      "Pharaoh, the king of Egypt, called for Moses and Aaron. “Plead with the LORD to take the frogs away from me and from my people, and I will let the people go.”"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "title": "You choose the time",
+     "paras": [
+      "Moses let Pharaoh pick the time. “For what time shall I plead for you and for your servants and for your people?” After that, there would be frogs only in the Nile.",
+      "Pharaoh said, “Tomorrow.” Moses said, “Let it be as you say, so that you may know that there is no one like the LORD our God.”"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 11,
+     "title": "Heaps upon heaps",
+     "paras": [
+      "Moses and Aaron left Pharaoh, and Moses cried out to the LORD about the frogs.",
+      "The LORD did what Moses asked. “The frogs died out of the houses, out of the courtyards and out of the fields.”",
+      "People piled the dead frogs up “in heaps upon heaps, and the land stank.”",
+      "But when Pharaoh saw that the trouble had eased, “he made his heart heavy” and would not listen to them. (A heavy heart here means a stubborn one.)"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 15,
+     "title": "The dust becomes gnats",
+     "paras": [
+      "Then the LORD told Moses to say to Aaron, “Stretch out your staff and strike the dust of the earth.”",
+      "Aaron struck the dust, and there were gnats on people and on animals. “All the dust of the earth became gnats throughout all the land of Egypt.”",
+      "The magicians tried to do the same by their secret arts, “but they could not.”",
+      "So the magicians said to Pharaoh, “This is the finger of God.” (They meant that God himself had done this, and it was no magic trick.)",
+      "But Pharaoh’s heart stayed hard. He did not listen to them, “as the LORD had said.”"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 19,
+     "title": "Goshen is set apart",
+     "paras": [
+      "The LORD told Moses to get up early and stand before Pharaoh as he went out to the water, and say to him, “Let my people go, that they may serve me.”",
+      "If he would not, swarms of flies would come. “The houses of the Egyptians shall be filled with swarms of flies, and also the ground on which they stand.”",
+      "“But on that day I will set apart the land of Goshen, where my people dwell, so that no swarms of flies shall be there.” (Goshen, where the Israelites lived, was in the eastern part of the Nile Delta.)"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 23,
+     "title": "Sacrifice here, then",
+     "paras": [
+      "And the LORD did so. “Dense swarms of flies came into the house of Pharaoh and into the houses of his servants,” and all through Egypt the land was ruined.",
+      "Pharaoh called for Moses and Aaron and said, “Go, sacrifice to your God within the land.” (He wanted them to stay inside Egypt.)",
+      "Moses said that would not be right. The Egyptians loathed the kind of sacrifice the Israelites offered. If they offered it in front of them, “will they not stone us?”",
+      "“We must go a three days’ journey into the wilderness,” he said, and sacrifice to the LORD there."
+     ]
+    },
+    {
+     "from": 24,
+     "to": 28,
+     "title": "He went back on it again",
+     "paras": [
+      "Pharaoh said, “I will let you go to sacrifice to the LORD your God in the wilderness; only you shall not go very far away. Plead for me.”",
+      "Moses agreed to plead with the LORD, and said that the flies would be gone tomorrow. “Only let not Pharaoh deal falsely again,” he added.",
+      "Moses went out and pleaded with the LORD. The LORD did what he asked and took the flies away; “not one remained.”",
+      "“But Pharaoh made his heart heavy this time also, and he did not let the people go.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "The animals will suffer too",
+     "paras": [
+      "The LORD told Moses to go in to Pharaoh, the king of Egypt, once more and say, “Let my people go, that they may serve me.”",
+      "If Pharaoh still held on to them, “the hand of the LORD will be on your livestock that are in the field.” A deadly disease would strike the horses, donkeys, camels, cattle and sheep.",
+      "But the LORD would keep the animals of Israel apart from the animals of Egypt. “Nothing shall die of all that belongs to the Israelites.”"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "title": "Not one of them died",
+     "paras": [
+      "The LORD set a time. “Tomorrow the LORD will do this thing in the land.”",
+      "The next day it happened: “all the livestock of Egypt died.”",
+      "Pharaoh sent people to look at the animals of the Israelites. It was true: “not even one of the livestock of Israel had died.”",
+      "“But the heart of Pharaoh was heavy, and he did not let the people go.” (A heavy heart here means a stubborn one.)"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 12,
+     "title": "A handful of soot",
+     "paras": [
+      "The LORD told Moses and his brother Aaron to scoop up handfuls of soot from a kiln. (A kiln is a large oven for baking pottery.)",
+      "They stood before Pharaoh with the soot, “and Moses threw it toward the sky.”",
+      "It became fine dust, drifting over all the land of Egypt. Painful boils broke out “in sores on man and beast.”",
+      "Even Pharaoh’s magicians were covered with them. They “could not stand before Moses because of the boils.”",
+      "“But the LORD hardened the heart of Pharaoh,” and he still did not listen to them."
+     ]
+    },
+    {
+     "from": 13,
+     "to": 17,
+     "title": "Why you are still standing",
+     "paras": [
+      "The LORD told Moses to get up early and say to Pharaoh, “For this time I am sending all my plagues upon your own heart and on your servants and on your people.”",
+      "“For by now I could have stretched out my hand and struck you and your people with pestilence, and you would have been wiped off the earth.” He had let Pharaoh stand to show him his power, “and so that my name may be declared in all the earth.”",
+      "“You are still exalting yourself against my people and will not let them go.”"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 21,
+     "title": "Inside, or out in the field",
+     "paras": [
+      "“Behold, about this time tomorrow I will rain down very heavy hail.” Egypt had not seen such hail since the day it was founded.",
+      "The LORD told Pharaoh to have everyone and every animal brought in from the fields, because the hail would kill any left outside. Some of Pharaoh’s servants feared the word of the LORD, and made their slaves and animals “flee into the houses.”",
+      "Others “did not take the word of the LORD to heart” and left their slaves and animals in the field."
+     ]
+    },
+    {
+     "from": 22,
+     "to": 26,
+     "title": "Hail and fire",
+     "paras": [
+      "The LORD told Moses to stretch out his hand toward the sky. “So Moses stretched out his staff toward the sky.”",
+      "“The LORD sent thunder and hail, and fire ran down to the earth.” Fire kept flashing in the middle of the hail, and it was very heavy.",
+      "The hail struck down everything in the open, both people and animals. It struck every plant “and shattered every tree of the field.”",
+      "“Only in the land of Goshen, where the Israelites were, there was no hail.” (Goshen was in the eastern part of the Nile Delta.)"
+     ]
+    },
+    {
+     "from": 27,
+     "to": 30,
+     "title": "This time I have sinned",
+     "paras": [
+      "Pharaoh sent for Moses and Aaron. “This time I have sinned. The LORD is in the right, and I and my people are in the wrong.”",
+      "He asked them to plead with the LORD, for there had been enough thunder and hail. “I will let you go, and you shall stay no longer.”",
+      "Moses said that once he was out of the city he would spread out his hands to the LORD in prayer, and the thunder and hail would stop. “But as for you and your servants, I know that you do not yet fear the LORD God.”"
+     ]
+    },
+    {
+     "from": 31,
+     "to": 35,
+     "title": "The thunder stops, the heart hardens",
+     "paras": [
+      "The flax and the barley in the fields were ruined, “for the barley was in the ear and the flax was in bud.” (Flax was grown to make linen cloth.)",
+      "But the wheat and the emmer, another kind of wheat, were not harmed, “for they ripen late.”",
+      "Moses left Pharaoh, went out of the city “and spread out his hands to the LORD, and the thunder and the hail ceased, and rain no longer poured on the earth.”",
+      "When Pharaoh saw that it had all stopped, “he sinned yet again and made his heart heavy, he and his servants.” He did not let the Israelites go, just as the LORD had said."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "A story for your grandchildren",
+     "paras": [
+      "The LORD sent Moses in to Pharaoh, the king of Egypt, again. “I have made his heart heavy, and the heart of his servants, so that I may set these signs of mine among them.” (Signs are acts that show God’s power.)",
+      "It was also so that Moses could tell “in the ears of your son and your son's son how I have made sport of the Egyptians, and my signs that I have set among them, and you shall know that I am the LORD.”"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 6,
+     "title": "The locusts are coming",
+     "paras": [
+      "Moses and his brother Aaron went in and gave Pharaoh God’s words: “How long will you refuse to humble yourself before me? Let my people go.”",
+      "If he still refused, locusts would come tomorrow. “They shall cover the eye of the land, so that no one will be able to see the land.” They would eat whatever the hail had left.",
+      "They would fill the palace, the houses of his servants and every house in Egypt, something that “neither your fathers nor your fathers’ fathers have seen.” Then Moses turned and went out."
+     ]
+    },
+    {
+     "from": 7,
+     "to": 11,
+     "title": "Only the men may go",
+     "paras": [
+      "Pharaoh’s servants urged him to let the people go. “Do you not yet know that Egypt is ruined?”",
+      "So Moses and Aaron were brought back. “Go, serve the LORD your God,” Pharaoh said. “But who exactly are the ones going?” (To serve God here means to worship him.)",
+      "Moses said, “We will go with our young and with our old; with our sons and with our daughters, with our flocks and with our herds we will go.” They were going to hold a festival for the LORD.",
+      "Pharaoh would not let the children go too, and accused them of planning something evil. “Not so! Go, you men, and serve the LORD.”",
+      "And the two of them “were driven out from Pharaoh’s presence.”"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 15,
+     "title": "The east wind brings the locusts",
+     "paras": [
+      "The LORD told Moses to stretch out his hand and call up the locusts. “So Moses stretched out his staff over the land of Egypt.”",
+      "The LORD drove an east wind over the land all day and all night. “When it was morning, the east wind had brought the locusts.”",
+      "They settled everywhere in Egypt, more than anyone had ever seen. “They covered the eye of the whole land, so that the land was darkened.”",
+      "They ate every plant and all the fruit that the hail had left. “Nothing green was left on tree or plant of the field in all the land of Egypt.”"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 20,
+     "title": "The west wind takes them away",
+     "paras": [
+      "Pharaoh hurried to call Moses and Aaron. “I have sinned against the LORD your God and against you.” He asked them to forgive his sin “just this once.”",
+      "Moses went out from Pharaoh “and pleaded with the LORD.”",
+      "The LORD turned the wind into a very strong west wind, “and it lifted the locusts and drove them into the Sea of Reeds.” (This sea is often called the Red Sea.) Not one locust was left in Egypt.",
+      "“But the LORD hardened Pharaoh’s heart, and he did not let the Israelites go.”"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 23,
+     "title": "Three days of darkness",
+     "paras": [
+      "The LORD told Moses to stretch out his hand toward the sky, “that there may be darkness over the land of Egypt, a darkness that can be felt.”",
+      "Moses did, and for three days all Egypt was pitch dark. “They did not see one another, and no one rose from his place for three days.”",
+      "“But all the Israelites had light where they lived.”"
+     ]
+    },
+    {
+     "from": 24,
+     "to": 29,
+     "title": "Never see my face again",
+     "paras": [
+      "Pharaoh called Moses again. This time the children could go too, he said; “only your flocks and your herds shall be left behind.”",
+      "Moses said they needed the animals for sacrifices, and would not know which ones to offer until they got there. “Our livestock too shall go with us; not a hoof shall be left behind.”",
+      "“But the LORD hardened Pharaoh’s heart, and he was not willing to let them go.”",
+      "Pharaoh said, “Get away from me! Take care never to see my face again, for on the day you see my face you shall die.”",
+      "Moses said, “As you have said: I will not see your face again.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "One last plague",
+     "paras": [
+      "The LORD said to Moses, “One more plague I will bring upon Pharaoh and upon Egypt; after that he will let you go from here.” (Pharaoh was the king of Egypt.)",
+      "When that time came, Pharaoh would do more than let them go. “He will drive you out from here altogether.”",
+      "The LORD told Moses to have the people ask, “each man of his neighbor and each woman of her neighbor, for objects of silver and objects of gold.”",
+      "The LORD made the Egyptians look kindly on the people. And in the eyes of Pharaoh’s servants and of the people, Moses “was very great in the land of Egypt.”"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "title": "About midnight",
+     "paras": [
+      "Moses said to Pharaoh, “Thus says the LORD: ‘About midnight I will go out into the midst of Egypt.’”",
+      "“Every firstborn in the land of Egypt shall die, from the firstborn of Pharaoh who sits on his throne.” (The firstborn is the first son born in a family.)",
+      "It would reach even “the firstborn of the slave girl who is behind the millstones,” and every firstborn of the animals.",
+      "“There shall be a great cry in all the land of Egypt, such as has never been and will never be again.”"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "title": "Not even a dog will growl",
+     "paras": [
+      "But among the Israelites it would be quiet. Against people or animals, “not a dog shall sharpen its tongue.” Then Pharaoh would know that the LORD makes a distinction between Egypt and Israel.",
+      "“And all these servants of yours shall come down to me and bow down to me,” Moses said. They would beg him to leave, and take all his people with him.",
+      "“And he went out from Pharaoh in burning anger.”"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 10,
+     "title": "He still will not let them go",
+     "paras": [
+      "The LORD said to Moses, “Pharaoh will not listen to you, so that my wonders may be multiplied in the land of Egypt.”",
+      "Moses and his brother Aaron did all these wonders before Pharaoh. “But the LORD hardened Pharaoh’s heart,” and he did not let the Israelites go out of his land."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "Counting from this month",
+     "paras": [
+      "The Israelites were still slaves in Egypt. The LORD said to Moses and his brother Aaron, “This month shall be for you the beginning of months; it shall be the first of the months of the year for you.” (This was around March or April, when the barley comes into ear.)",
+      "On the tenth of the month each family was to take a lamb, “a lamb for a household.”",
+      "If a family was too small to finish a lamb, they were to share one with their nearest neighbor, counting how much each person could eat.",
+      "“Your lamb shall be without blemish, a male a year old.” It could be a sheep or a goat."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 11,
+     "title": "How to eat that night",
+     "paras": [
+      "They were to keep the lamb until the fourteenth of the month. At twilight that day all the people were to slaughter their lambs.",
+      "They were to take some of the blood and put it “on the two doorposts and on the lintel” of the houses where they ate. (The lintel is the beam across the top of a doorway.)",
+      "“They shall eat the flesh that night, roasted with fire; with unleavened bread and bitter herbs they shall eat it.” (Unleavened bread is made from dough that has not risen.)",
+      "They must not eat it raw or boiled. “You shall let none of it remain until morning; whatever remains of it until morning you shall burn with fire.”",
+      "“And this is how you shall eat it: your loins girded, your sandals on your feet, and your staff in your hand; and you shall eat it in haste. It is the LORD’s Passover.” (To gird your loins is to tie up your robe with a belt, ready to move.)"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 14,
+     "title": "I will see it and pass over",
+     "paras": [
+      "“I will pass through the land of Egypt that night, and I will strike every firstborn in the land of Egypt, from man to beast.”",
+      "“On all the gods of Egypt I will execute judgments. I am the LORD.”",
+      "The blood on the doors would be a sign. “I will see the blood and pass over you.” The plague that destroyed would not touch them.",
+      "“This day shall be a memorial for you.” They were to keep it in every generation."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 20,
+     "title": "Seven days without leaven",
+     "paras": [
+      "“Seven days you shall eat unleavened bread. On the very first day you shall remove leaven from your houses.” (Leaven is a bit of old dough that makes new dough rise.)",
+      "They were to eat it from the evening of the fourteenth to the evening of the twenty-first. On the first day and on the seventh they would gather to worship. No work was to be done on those days, except preparing food.",
+      "Anyone who ate something leavened in those seven days, foreigner or native, would be cut off from Israel. (That is, no longer counted as one of them.)"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 28,
+     "title": "A bunch of hyssop",
+     "paras": [
+      "Moses called all the elders of Israel, the heads of the families. “Go and take for yourselves animals from the flock for your clans, and slaughter the Passover.”",
+      "“Take a bunch of hyssop and dip it in the blood that is in the basin, and touch the lintel and the two doorposts with some of the blood that is in the basin.” (Hyssop is a small bushy plant.)",
+      "“None of you shall go out of the door of his house until morning.”",
+      "The LORD would go through Egypt to strike the Egyptians. When he saw the blood, “the LORD will pass over the door and will not allow the destroyer to enter your houses to strike.”",
+      "They were to keep this in the land the LORD would give them, too. Their children would ask, “What is this service to you?” And the parents would say that the LORD “passed over the houses of the Israelites in Egypt when he struck the Egyptians, and he spared our houses.”",
+      "The people bowed their heads and worshiped. Then they went and did just what the LORD had commanded Moses and Aaron."
+     ]
+    },
+    {
+     "from": 29,
+     "to": 30,
+     "title": "Midnight",
+     "paras": [
+      "At midnight the LORD struck every firstborn in Egypt, “from the firstborn of Pharaoh who sits on his throne to the firstborn of the captive who was in the dungeon, and every firstborn of the livestock.” (Pharaoh was the king of Egypt.)",
+      "Pharaoh got up in the night, and so did all his servants and all the Egyptians. “There was a great cry in Egypt, for there was not a house where there was not someone dead.”"
+     ]
+    },
+    {
+     "from": 31,
+     "to": 36,
+     "title": "Out in the night",
+     "paras": [
+      "That same night Pharaoh called Moses and Aaron. “Rise, go out from among my people, both you and the Israelites.”",
+      "“Take your flocks and your herds too, as you have said, and go; and bless me also.”",
+      "The Egyptians hurried the people out of the land. “We are all dead men,” they said.",
+      "The people picked up their dough before it had risen, “their kneading bowls wrapped in their cloaks on their shoulders.”",
+      "They had also done as Moses said, and asked the Egyptians for silver, gold and clothing. The LORD made the Egyptians look kindly on them, and they gave what was asked. “Thus they stripped the Egyptians.”"
+     ]
+    },
+    {
+     "from": 37,
+     "to": 42,
+     "title": "After four hundred and thirty years",
+     "paras": [
+      "The Israelites set out from Rameses to Succoth, both in the northeast of Egypt, “about six hundred thousand men on foot, besides the little ones.”",
+      "“A mixed multitude also went up with them.” (These were people who were not Israelites.) There were flocks and herds too, a great many animals.",
+      "They baked the dough they had brought out of Egypt into flat, unleavened cakes. They had been driven out and could not wait, and they had packed no food for the road.",
+      "“The time that the Israelites lived in Egypt was four hundred and thirty years.” At the end of those years, on that very day, they all went out.",
+      "“It was a night of watching for the LORD,” as he brought them out of Egypt. So on this night the Israelites, in every generation, keep watch for him."
+     ]
+    },
+    {
+     "from": 43,
+     "to": 51,
+     "title": "One house, one law",
+     "paras": [
+      "The LORD also gave rules for the Passover. No foreigner was to eat of it, and no temporary resident or hired worker. A slave bought with silver could eat of it once he had been circumcised. (Circumcision is cutting off the foreskin. It was the sign of the covenant.)",
+      "“In one house it shall be eaten; you shall not take any of the flesh outside the house, and you shall not break a bone of it.”",
+      "If a foreigner living with them wished to keep the Passover, all the males of his house had to be circumcised first, and then “he shall be like a native of the land.” “There shall be one law for the native and for the sojourner who lives among you.”",
+      "All the Israelites did so. “On that very day the LORD brought the Israelites out of the land of Egypt by their hosts.” (Hosts here means people in ranks, like an army.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "The firstborn belong to God",
+     "paras": [
+      "The Israelites had just left Egypt. The LORD said to Moses, “Consecrate to me every firstborn” among the Israelites, “of man and of beast; it is mine.” (To consecrate is to set apart for God alone.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 10,
+     "title": "Remember this day",
+     "paras": [
+      "Moses said to the people, “Remember this day on which you came out of Egypt, out of the house of slaves, for by strength of hand the LORD brought you out from here.” (It was the month of Aviv, around March or April.)",
+      "One day the LORD would bring them into Canaan, “which he swore to your fathers to give you, a land flowing with milk and honey.” There they were to keep this service in this same month.",
+      "For seven days they would eat only unleavened bread, and nothing leavened was to be seen “in all your territory.” The seventh day would be a festival to the LORD.",
+      "“You shall tell your son on that day, saying, ‘It is because of what the LORD did for me when I came out of Egypt.’”",
+      "“It shall be for you a sign on your hand and a memorial between your eyes, so that the teaching of the LORD may be in your mouth.” They were to keep it every year at its time."
+     ]
+    },
+    {
+     "from": 11,
+     "to": 16,
+     "title": "Redeemed with a lamb",
+     "paras": [
+      "In that land, the first male offspring of every animal would belong to the LORD. “Every firstborn of a donkey you shall redeem with a lamb, and if you do not redeem it, you shall break its neck.” (To redeem it is to give a lamb in its place.)",
+      "“Every firstborn of man among your sons you shall redeem.”",
+      "When a son asked what this meant, his father was to tell him that “when Pharaoh stubbornly refused to let us go, the LORD killed every firstborn in the land of Egypt, from the firstborn of man to the firstborn of beast.” (Pharaoh was the king of Egypt.)",
+      "That is why the firstborn males of the animals were sacrificed to the LORD, and every firstborn son was redeemed. “It shall be a sign on your hand and a band between your eyes.”"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 18,
+     "title": "Not the short way",
+     "paras": [
+      "When Pharaoh let the people go, there was a short way, through the land of the Philistines. God did not lead them that way. He said, “Lest the people change their minds when they see war, and return to Egypt.”",
+      "“So God led the people around by the way of the wilderness toward the Sea of Reeds.” (Many Bibles call it the Red Sea.) The Israelites left Egypt in ranks, like an army."
+     ]
+    },
+    {
+     "from": 19,
+     "to": 19,
+     "title": "The bones of Joseph",
+     "paras": [
+      "Moses took the bones of Joseph with him. (Joseph was the son of Jacob. Long before, he had governed Egypt for its king, and he died there.)",
+      "Joseph had made the Israelites swear a solemn oath. “God will surely visit you, and you shall carry my bones up from here with you.”"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 22,
+     "title": "Cloud by day, fire by night",
+     "paras": [
+      "They set out from Succoth and camped at Etham, on the edge of the wilderness.",
+      "The LORD went before them “by day in a pillar of cloud to lead them along the way.”",
+      "He went “by night in a pillar of fire to give them light, that they might travel by day and by night.”",
+      "“The pillar of cloud by day and the pillar of fire by night did not depart from before the people.”"
+     ]
+    }
+   ]
+  },
+  {
    "no": 14,
    "scenes": [
     {
@@ -91,7 +1029,7 @@
      "paras": [
       "The Israelites had just left Egypt and were at the edge of the wilderness. The LORD spoke to Moses.",
       "“Tell the Israelites to turn back and camp before Pi-hahiroth, between Migdol and the sea; you shall camp opposite Baal-zephon, by the sea.” (These places were on Egypt’s eastern border. No one is sure exactly where.)",
-      "Pharaoh, the king of Egypt, would think they were wandering, shut in by the wilderness, and he would come after them. The Israelites did as they were told."
+      "Pharaoh, the king of Egypt, would think they were wandering, shut in by the wilderness. “I will harden Pharaoh's heart, and he will pursue them, and I will gain glory through Pharaoh and all his army, and the Egyptians shall know that I am the LORD.” The Israelites did as they were told."
      ]
     },
     {
@@ -155,7 +1093,7 @@
      "paras": [
       "The LORD said to Moses, “Stretch out your hand over the sea, that the waters may come back upon the Egyptians, upon their chariots and upon their horsemen.”",
       "Moses stretched out his hand over the sea, and as morning broke, the sea came back to its full flow.",
-      "The Egyptians were fleeing straight into it. The water returned and covered the chariots and the horsemen, Pharaoh’s whole army. Not one of them was left."
+      "The Egyptians were fleeing straight into it, “and the LORD shook the Egyptians off into the midst of the sea.” The water returned and covered the chariots and the horsemen, Pharaoh’s whole army. Not one of them was left."
      ]
     },
     {
@@ -166,6 +1104,1790 @@
       "But the Israelites had walked through the sea on dry ground, with the water like a wall on their right and on their left.",
       "That day the LORD saved Israel from the Egyptians. Israel saw the Egyptians lying dead on the seashore.",
       "When the people saw the great power the LORD had used, they feared the LORD, and they believed in him and in his servant Moses."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "The song by the sea",
+     "paras": [
+      "Safe across the sea, Moses and the Israelites sang to the LORD, “I will sing to the LORD, for he has triumphed gloriously; horse and its rider he has hurled into the sea.”",
+      "“The LORD is my strength and my song, and he has become my salvation.” He is my God, and “my father’s God,” and I will praise him."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 8,
+     "title": "Like a stone, like stubble",
+     "paras": [
+      "“The LORD is a man of war.” The chariots and the army of Pharaoh, king of Egypt, he has cast into the sea. “The deeps cover them; they went down into the depths like a stone.”",
+      "“Your right hand, O LORD, shatters the enemy.” (The right hand is a way of speaking of his power.)",
+      "You overthrow those who rise against you; “you send out your burning anger, and it consumes them like stubble.” (Stubble is the dry stalks left after the harvest.)",
+      "“At the blast of your nostrils the waters piled up; the flowing waters stood up like a heap; the deeps congealed in the heart of the sea.” (The song pictures the great wind on the sea as the breath of God.)"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 12,
+     "title": "The enemy said, I will pursue",
+     "paras": [
+      "The enemy said, “I will pursue, I will overtake, I will divide the spoil.” They would draw the sword and destroy Israel with their own hand.",
+      "“You blew with your breath, and the sea covered them; they sank like lead in the mighty waters.”",
+      "“Who is like you among the gods, O LORD?” Who is like you in holiness and majesty, “doing wonders”?",
+      "“You stretched out your right hand; the earth swallowed them.”"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 18,
+     "title": "You will bring them in",
+     "paras": [
+      "“In your steadfast love you have led the people whom you redeemed; in your strength you have guided them to your holy dwelling.”",
+      "“The peoples have heard; they tremble.” Philistia by the coast, the chiefs of Edom, and the leaders of Moab were all afraid, and “all the inhabitants of Canaan have melted away.” (These were the peoples on the way ahead.)",
+      "“They are still as a stone, until your people pass by.”",
+      "“You will bring them in and plant them on the mountain of your inheritance,” the place you made for your dwelling, the sanctuary your hands established. (A sanctuary is a place for worshipping God.)",
+      "“The LORD will reign forever and ever.”"
+     ]
+    },
+    {
+     "from": 19,
+     "to": 21,
+     "title": "Miriam’s drum",
+     "paras": [
+      "Pharaoh’s horses, chariots and horsemen went into the sea, and the water came back over them, “but the Israelites walked on dry ground through the midst of the sea.”",
+      "Miriam the prophetess “took a drum in her hand.” (She was the sister of Aaron and Moses. A prophetess is a woman who speaks for God.)",
+      "All the women went out after her “with drums and with dancing.” Miriam led the singing: “Sing to the LORD, for he has triumphed gloriously.”"
+     ]
+    },
+    {
+     "from": 22,
+     "to": 26,
+     "title": "The bitter water of Marah",
+     "paras": [
+      "Moses led Israel on from the Sea of Reeds into the wilderness of Shur. “They went three days in the wilderness and found no water.” (Many Bibles call this sea the Red Sea.)",
+      "“They came to Marah, but they could not drink the water of Marah because it was bitter.” (Marah means bitter.)",
+      "The people grumbled against Moses, saying, “What shall we drink?”",
+      "Moses cried out to the LORD, and the LORD showed him a piece of wood. “He threw it into the water, and the water became sweet.”",
+      "There the LORD gave them a rule, and there he tested them. If they would listen to him and keep his commandments, he would put on them none of the diseases he had put on the Egyptians, “for I am the LORD, your healer.”"
+     ]
+    },
+    {
+     "from": 27,
+     "to": 27,
+     "title": "The springs and palms of Elim",
+     "paras": [
+      "Then they came to Elim, “where there were twelve springs of water and seventy palm trees, and they camped there by the water.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "Nothing to eat",
+     "paras": [
+      "It was a month since they had left Egypt. The Israelites moved on from Elim, a place with springs and palm trees, and came to the wilderness of Sin, “which is between Elim and Sinai.” (Sin is only a place name here.)",
+      "There was no food. Everyone grumbled against Moses and his brother Aaron.",
+      "They said, “If only we had died by the hand of the LORD in the land of Egypt, when we sat by the pots of meat, when we ate bread to the full!”",
+      "“For you have brought us out into this wilderness to kill this whole assembly with hunger.”"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "title": "Bread like rain",
+     "paras": [
+      "The LORD said to Moses, “See, I am about to rain bread from heaven for you.”",
+      "Every day the people were to go out and gather “a day’s portion.” It was a test, to see whether they would do as he taught them. On the sixth day, what they brought in would be twice as much."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 12,
+     "title": "Glory in the cloud",
+     "paras": [
+      "Moses and Aaron told the Israelites that by evening they would know who had brought them out of Egypt. “What are we? Your grumblings are not against us but against the LORD.”",
+      "Aaron called all the people to come near before the LORD. While he was still speaking they turned toward the wilderness, and there “the glory of the LORD appeared in the cloud.” (Glory here means the brightness of God’s presence.)",
+      "The LORD said to Moses, “I have heard the grumblings of the Israelites. Speak to them, saying, ‘At twilight you shall eat meat, and in the morning you shall be filled with bread, and you shall know that I am the LORD your God.’”"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 15,
+     "title": "What is it?",
+     "paras": [
+      "That evening quail flew up and covered the camp.",
+      "In the morning a layer of dew lay all around the camp.",
+      "When the dew was gone, the ground was covered with something thin and flaky, “fine as frost on the ground.”",
+      "The Israelites saw it and said to one another, “What is it?” Moses said, “It is the bread that the LORD has given you to eat.”"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 21,
+     "title": "Not too much, not too little",
+     "paras": [
+      "The LORD had told them each to gather as much as they could eat, an omer a head (about two liters), and to bring some for the others in their tent. So they did.",
+      "Some gathered more, some less. But when they measured it with an omer, “whoever gathered much had nothing left over, and whoever gathered little had no lack.”",
+      "Moses said, “Let no one leave any of it until morning.” Some did not listen. What they kept bred worms and stank, and Moses was angry with them.",
+      "So they went out every morning. When the sun grew hot, whatever was left on the ground melted."
+     ]
+    },
+    {
+     "from": 22,
+     "to": 30,
+     "title": "Nothing on the seventh day",
+     "paras": [
+      "On the sixth day they gathered double, two omers for each person. The leaders all came and told Moses.",
+      "Moses said, “Tomorrow is a day of complete rest, a holy sabbath to the LORD. Bake what you will bake and boil what you will boil, and all that is left over lay aside for yourselves to be kept until morning.” (The sabbath is the seventh day of each week, when no one works.)",
+      "This time they kept it until morning, and “it did not stink, and there were no worms in it.” Moses said, “Eat it today, for today is a sabbath to the LORD; today you will not find it in the field.”",
+      "Even so, on the seventh day some people went out to gather, “and they found none.”",
+      "The LORD said to Moses, “How long will you refuse to keep my commandments and my teachings?” On the sixth day he had already given them food for two days, so on the seventh everyone was to stay where they were. And the people rested on the seventh day."
+     ]
+    },
+    {
+     "from": 31,
+     "to": 36,
+     "title": "Forty years",
+     "paras": [
+      "The house of Israel called it manna. (In Hebrew the name sounds much like their question, what is it.) It was like coriander seed, and white, “and its taste was like wafers made with honey.”",
+      "Moses told Aaron to fill a jar with an omer of manna and set it before the LORD, “to be kept throughout your generations,” so that people born later could see what they had eaten in the wilderness. (The text says the jar was put in front of “the Testimony,” two stone tablets that did not exist yet. It is telling the end of the story early.)",
+      "The Israelites “ate the manna forty years,” until they came to the border of the land of Canaan. (Canaan is roughly today’s Israel and Palestine. An omer is a tenth of an ephah, and an ephah is about 22 liters.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "No water",
+     "paras": [
+      "At the command of the LORD, the Israelites left the wilderness of Sin. They moved on stage by stage and camped at Rephidim, “but there was no water for the people to drink.”",
+      "The people quarreled with Moses. “Give us water to drink.” Moses said, “Why do you quarrel with me? Why do you test the LORD?” (To test God is to demand that he prove himself.)",
+      "They were so thirsty that they grumbled again: “Why did you bring us up out of Egypt, to kill me and my children and my livestock with thirst?”"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 7,
+     "title": "Striking the rock",
+     "paras": [
+      "Moses cried out to the LORD, “What shall I do with this people? A little more and they will stone me.”",
+      "The LORD told him to go on ahead of the people with some of the elders, the heads of the families. “Take in your hand your staff with which you struck the Nile, and go.”",
+      "“See, I will stand before you there on the rock at Horeb, and you shall strike the rock, and water will come out of it, and the people will drink.” (Horeb is another name for Mount Sinai.)",
+      "“And Moses did so in the sight of the elders of Israel.”",
+      "He gave the place two names, Massah and Meribah (they mean testing and quarreling). For there the people had quarreled, and had tested the LORD by saying, “Is the LORD among us or not?”"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 13,
+     "title": "Raised hands",
+     "paras": [
+      "Then the Amalekites came and fought with Israel at Rephidim. (They were a people who lived on the move in the southern wilderness.)",
+      "Moses said to Joshua, his helper, “Choose men for us, and go out and fight with Amalek. Tomorrow I will stand on the top of the hill with the staff of God in my hand.”",
+      "Joshua led the men out to fight, while Moses, his brother Aaron, and Hur went up to the top of the hill.",
+      "“Whenever Moses held up his hand, Israel prevailed.”",
+      "“Whenever he lowered his hand, Amalek prevailed.”",
+      "But his hands grew heavy. So they brought a stone for him to sit on, and Aaron and Hur held up his hands, “one on one side and one on the other.” His hands stayed steady until the sun went down.",
+      "And Joshua overcame Amalek with the sword."
+     ]
+    },
+    {
+     "from": 14,
+     "to": 16,
+     "title": "An altar",
+     "paras": [
+      "The LORD said to Moses, “Write this as a memorial in a scroll and recite it in the ears of Joshua, that I will utterly blot out the memory of Amalek from under heaven.”",
+      "Moses built an altar and called it “The LORD Is My Banner.” (An altar is a platform of stones or earth where offerings are made to God.)",
+      "He said, “For a hand is upon the throne of the LORD! The LORD will have war with Amalek from generation to generation.” (The Hebrew of the first half is very hard to understand, and it has been read in several ways.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "The news reaches Midian",
+     "paras": [
+      "Moses’ father-in-law, Jethro, was the priest of Midian. (Midian was in northwest Arabia. A priest was the one who led the offerings.) He heard of everything God had done for Moses and for Israel, and how the LORD had brought them out of Egypt.",
+      "Moses had earlier sent his wife Zipporah away. So Jethro took her and her two sons and set out to find him.",
+      "One son was named Gershom (the name sounds like the Hebrew for a stranger there), because Moses had said, “I have been a sojourner in a foreign land.” The other was Eliezer (my God is help), for “the God of my father was my help and delivered me from the sword of Pharaoh.” (Pharaoh was the king of Egypt.)"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 8,
+     "title": "Together again",
+     "paras": [
+      "Moses was camped at the mountain of God. (This is Mount Sinai.) Jethro sent word ahead to him: “I, your father-in-law Jethro, am coming to you, with your wife and her two sons with her.”",
+      "Moses went out to meet his father-in-law “and bowed down and kissed him.” They asked how the other was, and went into the tent.",
+      "Moses told him everything: what the LORD had done to Pharaoh and the Egyptians, all the hardship they had met on the way, and how the LORD had saved them."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 12,
+     "title": "Now I know",
+     "paras": [
+      "Jethro was full of joy at what he heard. He said, “Blessed be the LORD, who has delivered you from the hand of the Egyptians and from the hand of Pharaoh.”",
+      "“Now I know that the LORD is greater than all the gods.”",
+      "He brought a burnt offering and other sacrifices to God. (In a burnt offering the whole animal is burned on the altar.) Moses’ brother Aaron and all the elders of Israel, the heads of the families, came “to eat bread with Moses’ father-in-law before God.”"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 16,
+     "title": "From morning until evening",
+     "paras": [
+      "The next day Moses sat down to judge the people, hearing both sides of each quarrel and deciding who was right. They stood around him from morning until evening.",
+      "Jethro saw it all and said, “What is this that you are doing for the people? Why do you sit alone, while all the people stand around you from morning until evening?”",
+      "Moses said, “Because the people come to me to inquire of God. When they have a matter, it comes to me, and I judge between one person and another, and I make known the statutes of God and his teachings.” (Statutes are fixed rules.)"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 23,
+     "title": "You cannot do it alone",
+     "paras": [
+      "His father-in-law said, “What you are doing is not good. You will surely wear yourself out, both you and this people who are with you, for the thing is too heavy for you; you cannot do it alone.”",
+      "He gave Moses some advice. Moses should stand before God for the people and bring their matters to him. He should teach them the rules, “and make known to them the way in which they must walk and the work they must do.”",
+      "And he should look for able people among them, those “who fear God, men of truth, who hate unjust gain.”",
+      "Put them in charge of a thousand, a hundred, fifty, or ten, and let them judge the people at all times. “Every great matter they shall bring to you, but every small matter they shall judge themselves. So make it lighter for yourself, and they will bear it with you.” If God commanded this too, Moses would be able to endure, and all the people would go home in peace."
+     ]
+    },
+    {
+     "from": 24,
+     "to": 27,
+     "title": "Sharing the work",
+     "paras": [
+      "Moses listened to his father-in-law. He chose able men from all Israel and made them leaders of the people.",
+      "From then on they judged the people at all times; “the hard matters they brought to Moses, but every small matter they judged themselves.”",
+      "Later Moses saw his father-in-law off, “and he went away to his own land.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "At Sinai",
+     "paras": [
+      "In the third month after leaving Egypt, the Israelites set out from Rephidim, their last camp, and came to the wilderness of Sinai.",
+      "“Israel camped there in front of the mountain.”"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 8,
+     "title": "On eagles’ wings",
+     "paras": [
+      "Moses went up to God. The LORD called to him from the mountain and gave him words for the Israelites.",
+      "“You yourselves have seen what I did to the Egyptians, and how I carried you on eagles’ wings and brought you to myself.”",
+      "“If you will truly listen to my voice and keep my covenant, you shall be my treasured possession out of all the peoples, for all the earth is mine.” (A covenant is a solemn agreement that neither side may break.)",
+      "“You shall be to me a kingdom of priests and a holy nation.” (Priests made offerings at the altar for the people. Holy means set apart for God.)",
+      "Moses went back, called the elders, and set all these words before them. The people answered together, “All that the LORD has spoken we will do.” And Moses carried their answer back to the LORD."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 15,
+     "title": "Three days to get ready",
+     "paras": [
+      "The LORD said to Moses, “See, I am coming to you in a thick cloud, so that the people may hear when I speak with you and may also trust you forever.”",
+      "Moses was to consecrate the people (make them ready to come before God) and have them wash their clothes. “Let them be ready for the third day,” for on that day the LORD would come down on Mount Sinai where they could all see.",
+      "Moses was also to mark a boundary all around. No one was to go up the mountain or touch its edge. “Whoever touches the mountain shall surely be put to death.” They were to be stoned or shot; “whether animal or man, he shall not live.” “When the ram’s horn sounds a long blast, they may go up on the mountain.”",
+      "Moses went down, and the people washed their clothes. He told them, “Be ready for the third day.” (Until then, husbands and wives were not to sleep together.)"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 20,
+     "title": "The third morning",
+     "paras": [
+      "On the third day, when morning came, “there were thunders and lightnings and a heavy cloud on the mountain, and a very loud blast of a horn.” Everyone in the camp trembled.",
+      "Moses brought the people out of the camp to meet God, “and they took their stand at the foot of the mountain.”",
+      "Mount Sinai was all in smoke, “because the LORD had come down on it in fire.” The smoke went up as if from a kiln (a big oven for firing bricks and pots), and the whole mountain shook hard.",
+      "The sound of the horn grew louder and louder. “Moses would speak, and God would answer him with a voice.”",
+      "The LORD came down to the top of the mountain and called Moses, “and Moses went up.”"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 25,
+     "title": "Do not break through",
+     "paras": [
+      "The LORD said to Moses, “Go down and warn the people, so that they do not break through to the LORD to look, and many of them fall.” Even the priests who came near to him had to consecrate themselves, “so that the LORD does not break out against them.”",
+      "Moses said the people could not come up, for the LORD himself had warned them: “Set bounds around the mountain and consecrate it.”",
+      "The LORD said, “Go, get down; then you shall come up, you and Aaron with you.” (Aaron was Moses’ brother.) But the priests and the people were not to break through. So Moses went down to the people and told them."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "The voice from the mountain",
+     "paras": [
+      "(Moses had come down and was with the people. Cloud, fire and the sound of the horn were still on the mountaintop.) Then God spoke all the words that follow.",
+      "“I am the LORD your God, who brought you out of the land of Egypt, out of the house of slaves.” (In these commandments “you” means every single Israelite.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 6,
+     "title": "No other",
+     "paras": [
+      "“You shall have no other gods before me.”",
+      "“You shall not make for yourself a carved image”. Nothing that flies in the sky, walks on the earth or swims in the water may be copied for worship. (The peoples around them often carved figures and bowed to them.)",
+      "“You shall not bow down to them or serve them”. God calls himself a jealous God: he will not share his people with other gods. He is “visiting the iniquity of fathers on children, on the third and on the fourth generation of those who hate me,” “but showing steadfast love to thousands, to those who love me and keep my commandments.”"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 11,
+     "title": "His name and his day",
+     "paras": [
+      "“You shall not take the name of the LORD your God in vain”. (For example, by swearing in his name to something that is a lie.) The LORD will not let such a person off as guiltless.",
+      "“Remember the sabbath day, to keep it holy.” Work for six days, and stop on the seventh. On that day “you shall not do any work,” and neither shall your children, your slaves, your animals or the foreigner living in your town.",
+      "“For in six days the LORD made the heavens and the earth, the sea, and all that is in them, and rested on the seventh day.” That is why he blessed this day."
+     ]
+    },
+    {
+     "from": 12,
+     "to": 17,
+     "title": "Between one person and another",
+     "paras": [
+      "“Honor your father and your mother,” so that you may live long on the land God is giving you.",
+      "“You shall not murder.”",
+      "“You shall not commit adultery.” (That is, sleep with someone else’s wife or husband.)",
+      "“You shall not steal.”",
+      "“You shall not give false testimony against your neighbor.” (Testimony is what you tell the judges you saw.)",
+      "“You shall not covet your neighbor’s house”. Do not long to have his wife, his slaves, his ox or his donkey, “or anything that is your neighbor’s.”"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 21,
+     "title": "At a distance",
+     "paras": [
+      "All the people saw the thunder and lightning, the sound of the horn and the smoking mountain. They trembled and stood far off.",
+      "They said to Moses, “You speak with us, and we will listen; but do not let God speak with us, or we will die.”",
+      "Moses said, “Do not be afraid, for God has come in order to test you, and so that the fear of him may be before you, that you may not sin.”",
+      "The people stayed where they were, far away, “while Moses drew near to the thick darkness where God was.”"
+     ]
+    },
+    {
+     "from": 22,
+     "to": 26,
+     "title": "An altar of earth",
+     "paras": [
+      "The LORD told Moses what to say to the Israelites: “You yourselves have seen that I spoke with you from heaven.”",
+      "“Gods of silver and gods of gold you shall not make for yourselves.”",
+      "“An altar of earth you shall make for me,” and on it you shall offer your sheep and your oxen. (An altar is a raised place where offerings are burned for God.) “In every place where I cause my name to be remembered, I will come to you and bless you.”",
+      "If the altar is made of stone, “you shall not build it of cut stones”. Once a blade has touched the stone, it is no longer clean.",
+      "“And you shall not go up by steps to my altar,” so that no one’s nakedness is seen. (People wore long robes, and those below could look up.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 6,
+     "title": "The seventh year",
+     "paras": [
+      "(Moses was still in the cloud on the mountain, and God went on speaking to him.) “These are the rulings that you shall set before them”. (Rulings are rules for judging cases. Each one deals with something that could happen in daily life.)",
+      "Someone who buys a Hebrew slave may keep him for six years, “and in the seventh he shall go out free, for nothing.” (The Hebrews are the Israelites. In those days people who could not pay their debts might sell themselves as slaves.)",
+      "If he came alone, he leaves alone. If he came with a wife, she leaves with him. But if his master gave him the wife, “the wife and her children shall belong to her master, and he shall go out alone.”",
+      "The slave may say plainly, “I love my master, my wife and my children; I will not go out free”. Then his master brings him before God, to the doorpost, and pierces his ear with an awl, a pointed tool. After that “he shall serve him forever.”"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 11,
+     "title": "A daughter who was sold",
+     "paras": [
+      "If a man sells his daughter as a slave, “she shall not go out as the male slaves go out.” If her master chose her for himself and then is not pleased with her, he must let her be bought back. He has broken faith with her, so “he has no right to sell her to a foreign people”.",
+      "If he gives her to his son, she must be treated as a daughter. Even if he takes another wife, he may not cut down her food, her clothing or their nights together. If he fails in these three, “she shall go out for nothing, without payment.”"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 17,
+     "title": "A human life",
+     "paras": [
+      "“Whoever strikes a man so that he dies shall surely be put to death.” But if he did not plan it, God says, “I will appoint for you a place to which he may flee.”",
+      "If someone plans a murder and carries it out by a trick, “you shall take him from my altar to die.” (An altar is where offerings are burned for God. People sometimes ran to one for safety.)",
+      "“Whoever strikes his father or his mother shall surely be put to death.” “Whoever curses his father or his mother shall surely be put to death.”",
+      "“Whoever steals a person, whether he has sold him or he is found in his possession, shall surely be put to death.”"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 27,
+     "title": "When someone is hurt",
+     "paras": [
+      "Two men quarrel. One hits the other with a stone or his fist, and the injured man has to stay in bed. If he later gets up and walks outside with a staff, the one who hit him goes clear; “only he shall pay for his lost time and shall see that he is fully healed.”",
+      "If a man beats his slave with a rod and the slave dies on the spot, “he shall surely be avenged.” If the slave lives on for a day or two, he is not avenged, “for he is his money.”",
+      "Men are fighting and knock into a pregnant woman. Her child comes out, but there is no other harm. The man must still be fined. The husband names the sum, and he pays what the judges decide.",
+      "“But if there is harm, then you shall give life for life, eye for eye, tooth for tooth, hand for hand, foot for foot”. Burns, wounds and bruises are matched in the same way, like for like.",
+      "If a master destroys his slave’s eye, “he shall let him go free on account of his eye.” If he knocks out a tooth, the slave goes free for the tooth. This holds for men and women alike."
+     ]
+    },
+    {
+     "from": 28,
+     "to": 32,
+     "title": "The ox that gores",
+     "paras": [
+      "If an ox gores someone to death, “the ox shall surely be stoned, and its flesh shall not be eaten; but the owner of the ox shall be clear.”",
+      "But suppose the ox has done this before, and its owner was warned “but has not kept it in”. If it kills someone, the ox is stoned and the owner too is put to death. If a ransom is asked of him instead, he pays the whole sum to save his life.",
+      "If it gores someone’s son or daughter, the same rule applies. If it gores a slave, “he shall give thirty shekels of silver to their master, and the ox shall be stoned.” (A shekel was about 11 grams.)"
+     ]
+    },
+    {
+     "from": 33,
+     "to": 37,
+     "title": "Pits, oxen and sheep",
+     "paras": [
+      "A man digs a pit and leaves it uncovered, and someone’s ox or donkey falls in. “The owner of the pit shall make it good; he shall pay silver to its owner, and the dead animal shall be his.”",
+      "If one man’s ox kills his neighbor’s ox, “they shall sell the live ox and divide its price, and the dead one also they shall divide.”",
+      "But if everyone knew the ox was dangerous and its owner did not keep it in, “he shall surely pay ox for ox, and the dead one shall be his.”",
+      "If someone steals an ox or a sheep and slaughters it or sells it, “he shall pay five oxen for the ox and four sheep for the sheep.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "The thief in the wall",
+     "paras": [
+      "(God goes on giving Moses rules for judging cases. Houses had mud-brick walls, and a thief would dig a hole to get in.) If a thief is caught digging in at night and is killed, “there is no bloodguilt for him.” (No one is guilty of murder.)",
+      "“If the sun has risen on him,” it is different. Anyone who kills the thief in daylight is guilty of his blood.",
+      "“He shall surely make restitution” (pay back what he took). If he has nothing, he is sold as a slave to pay for it. If the stolen ox, donkey or sheep is found with him still alive, “he shall pay double.”"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "title": "Field and fire",
+     "paras": [
+      "If a man lets his animals loose to eat in someone else’s field, “he shall make restitution from the best of his own field and the best of his own vineyard.”",
+      "Someone lights a fire. It catches in the thorns and burns up the stacked grain and the grain still standing. “The one who started the fire shall surely make restitution.”"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "title": "Left with a neighbor",
+     "paras": [
+      "A man leaves silver or goods with his neighbor to keep, and they are stolen from the neighbor’s house. “If the thief is found, he shall pay double.”",
+      "“If the thief is not found, the owner of the house shall come near to God,” to show whether he took it himself.",
+      "Two people quarrel over one thing, perhaps an ox, perhaps a garment. One points and says, “This is it”. Both bring their case before God, and “the one whom God condemns shall pay double to his neighbor.”"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 14,
+     "title": "Kept and borrowed",
+     "paras": [
+      "Someone is looking after another man’s animal, and it dies, is hurt or is driven away, and nobody saw. He must swear by the LORD that he did not take it. The owner accepts his oath, “and he shall not make restitution.”",
+      "If the animal was stolen from him, he pays. If a wild animal tore it, “he shall bring it as evidence; he shall not make restitution for what was torn.”",
+      "If a man borrows an animal and it is hurt or dies while its owner is away, “he shall surely make restitution.” If the owner was there, he does not pay. If it was hired, the loss is covered by the hire."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 19,
+     "title": "Some heavy rules",
+     "paras": [
+      "If a man seduces a girl who is not promised to anyone and sleeps with her, “he shall surely pay the bride-price for her to be his wife.” (The bride-price was what a man gave the father of the bride.) If her father refuses to give her, he must still weigh out the same silver.",
+      "“You shall not let a sorceress live.” “Whoever lies with an animal shall surely be put to death.”",
+      "“Whoever sacrifices to the gods, except to the LORD alone, shall be devoted to destruction.”"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 23,
+     "title": "Foreigners, widows and orphans",
+     "paras": [
+      "“You shall not wrong a foreigner or oppress him, for you were foreigners in the land of Egypt.”",
+      "“You shall not mistreat any widow or orphan.” (With no husband or father, they had no one to stand up for them.) If one of them cries out to him, God says, “I will surely hear his cry”.",
+      "God says that his anger would burn against those who do this. He would kill them with the sword, “and your wives shall become widows and your children orphans.”"
+     ]
+    },
+    {
+     "from": 24,
+     "to": 26,
+     "title": "The cloak held in pledge",
+     "paras": [
+      "When you lend money to the poor beside you, “you shall not be like a creditor to him; you shall not lay interest on him.”",
+      "“If you ever take your neighbor’s cloak in pledge, you shall return it to him before the sun goes down”. (A pledge is something handed over until a loan is paid.)",
+      "“For it is his only covering, it is his cloak for his skin; in what else shall he sleep? And when he cries out to me, I will hear, for I am gracious.”"
+     ]
+    },
+    {
+     "from": 27,
+     "to": 30,
+     "title": "What belongs to God",
+     "paras": [
+      "“You shall not revile God, nor curse a leader of your people.”",
+      "“You shall not delay to offer from your fullness and from your pressings. The firstborn of your sons you shall give to me.” (That means the harvest, and the juice pressed from the fruit. The family gave something to buy the son back, as chapter 13 says.)",
+      "The firstborn of oxen and sheep are given too: “seven days it shall be with its mother; on the eighth day you shall give it to me.”",
+      "“You shall be holy people to me”. (Holy means set apart for God.) Meat torn by wild animals in the field is not to be eaten; “you shall throw it to the dogs.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 9,
+     "title": "Fair judgment",
+     "paras": [
+      "(On Mount Sinai the LORD was still giving Moses rules to pass on to the Israelites.) “You shall not spread a false report. You shall not join hands with a wicked man to be a malicious witness.”",
+      "“You shall not follow the many to do evil.” And when you give evidence, do not lean the way the crowd leans and bend justice.",
+      "When a poor man has a case, do not favor him, and do not cheat him either: “You shall not pervert the justice due to your poor in his dispute.”",
+      "If you find your enemy’s ox or donkey wandering, “you shall surely bring it back to him.”",
+      "If the donkey of someone who hates you has gone down under its load, do not walk away. “You shall surely release it with him.”",
+      "Keep away from lies, “and do not kill the innocent and the righteous, for I will not acquit the guilty.” “You shall not take a bribe, for a bribe blinds the clear-sighted and twists the words of the righteous.”",
+      "Do not oppress a foreigner living among you. “You yourselves know the heart of a foreigner, for you were foreigners in the land of Egypt.”"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 13,
+     "title": "The seventh year and the seventh day",
+     "paras": [
+      "For six years sow the land and gather what it yields. “But the seventh year you shall let it rest and lie fallow.”",
+      "That year, whatever grows by itself is for the poor to eat; “and what they leave, the wild animals may eat.” Vineyards and olive groves are to be treated the same way.",
+      "Work for six days and stop on the seventh, “so that your ox and your donkey may rest,” and so that a slave woman’s son and the foreigner can catch their breath. (Households at that time kept slaves.)",
+      "Keep all of this carefully. As for the names of other gods, “it shall not be heard from your mouth.”"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 19,
+     "title": "Three festivals a year",
+     "paras": [
+      "“Three times a year you shall keep a festival to me.” First comes the Festival of Unleavened Bread. “Seven days you shall eat unleavened bread,” flat bread made without yeast, in the month of Abib (when the barley comes into ear, around March or April), because in that month they came out of Egypt.",
+      "Second is the Festival of Harvest, when the first of what was sown in the fields is ripe.",
+      "Third is the Festival of Ingathering at the end of the year, “when you gather in your labor from the field.” (Grapes and olives come in at this season.)",
+      "On these three occasions “all your males shall appear before the Lord,” the LORD, and no one is to come empty-handed.",
+      "The blood of a sacrifice is not to be offered with anything leavened, and the fat of a festival offering is not to be kept until morning. “The best of the firstfruits of your ground you shall bring to the house of the LORD your God.”",
+      "“You shall not boil a young goat in its mother’s milk.”"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 26,
+     "title": "The messenger ahead",
+     "paras": [
+      "Then came a promise. “See, I am sending a messenger before you to guard you on the way and to bring you to the place that I have prepared.” (The messenger is an angel.)",
+      "They were to listen to him and not rebel, “for he will not pardon your transgression, for my name is in him.” And if they truly listened, “then I will be an enemy to your enemies and an adversary to your adversaries.”",
+      "The messenger would lead them to Canaan, where several peoples lived, and the LORD said he would wipe them out. Israel was not to bow to their gods, but to “smash their standing stones to pieces” (stones set up for worship).",
+      "They were to serve the LORD, “and he will bless your bread and your water.” Sickness would be taken away, and no woman would miscarry or be childless. “I will fill out the number of your days.”"
+     ]
+    },
+    {
+     "from": 27,
+     "to": 33,
+     "title": "Little by little",
+     "paras": [
+      "The LORD said he would throw the peoples ahead of them into confusion: “I will make all your enemies turn their backs to you.”",
+      "“I will send the hornet before you,” he said, to drive them out.",
+      "But not all in one year, or the land would go to waste and the wild animals would multiply. “Little by little I will drive them out from before you, until you have increased and take possession of the land.”",
+      "The borders were set too: “from the Sea of Reeds to the Sea of the Philistines, and from the wilderness to the River.” (That is, to the Mediterranean on one side and the Euphrates on the other.)",
+      "“You shall make no covenant with them or with their gods.” (A covenant is a solemn agreement that neither side may break.) “They shall not live in your land, or they will make you sin against me.” If they served those gods, “it will surely be a snare to you.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "Only Moses may come near",
+     "paras": [
+      "The LORD told Moses, “Come up to the LORD,” together with his brother Aaron, Aaron’s two sons Nadab and Abihu, and seventy elders (the heads of the families). They were to “bow down from a distance.”",
+      "“Moses alone shall come near to the LORD, but they shall not come near, and the people shall not come up with him.”",
+      "First Moses told the people everything the LORD had said. They answered with one voice, “All the words that the LORD has spoken we will do.”"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 8,
+     "title": "The blood of the covenant",
+     "paras": [
+      "“Moses wrote down all the words of the LORD.” (Books then were scrolls, written in ink with a reed.)",
+      "Early in the morning he built an altar at the foot of the mountain and set up “twelve standing stones,” one for each tribe of Israel (the families that came from the twelve sons of their ancestor Jacob).",
+      "He sent young men to make the offerings. Some animals were burned whole on the altar; others were shared as a meal afterward. (This was how people worshiped and sealed agreements in those days.)",
+      "The blood was divided in two. “Moses took half of the blood and put it in basins, and half of the blood he threw against the altar.”",
+      "Then he took the book of the covenant and read it aloud. (A covenant is a solemn agreement that neither side may break.) They said, “All that the LORD has spoken we will do, and we will obey.”",
+      "Moses threw the blood from the basins on the people and said, “See, the blood of the covenant that the LORD has made with you in accordance with all these words.”"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "title": "Clear as the sky",
+     "paras": [
+      "Then Moses, Aaron, Nadab, Abihu, and the seventy elders went up the mountain.",
+      "“They saw the God of Israel, and under his feet there was something like a pavement of sapphire, like the very sky for clearness.” (The text describes only what was under his feet, not how he looked.)",
+      "He did them no harm. “They beheld God, and they ate and drank.”"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 14,
+     "title": "The stone tablets",
+     "paras": [
+      "The LORD said to Moses, “Come up to me on the mountain and stay there.” He would give him tablets of stone with the law and the commandment, which he himself had written to teach the people.",
+      "“So Moses rose with Joshua his attendant,” and set off up the mountain of God.",
+      "To the elders he said, “Wait here for us until we return to you.” Anyone with a dispute could go to Aaron and Hur (another leader of the people)."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 18,
+     "title": "Forty days and forty nights",
+     "paras": [
+      "Moses went up, and the cloud covered the mountain. “The glory of the LORD settled on Mount Sinai, and the cloud covered it six days.” (The glory is the brightness that showed God was there.)",
+      "“On the seventh day he called to Moses out of the cloud.”",
+      "To the Israelites watching from below, it was “like a devouring fire on the top of the mountain.”",
+      "“Moses entered the cloud and went up on the mountain.”",
+      "“And Moses was on the mountain forty days and forty nights.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 7,
+     "title": "Whoever is willing",
+     "paras": [
+      "(Moses was in the cloud on Mount Sinai.) The LORD told him to have the Israelites bring a contribution: “from everyone whose heart moves him you shall take my contribution.”",
+      "This is what they could bring: “gold, silver and bronze.”",
+      "Yarn dyed “blue, purple and scarlet,” fine linen, and goats’ hair.",
+      "Rams’ skins dyed red, fine leather, and acacia wood. (Acacia is a hard wood that grows in the wilderness.)",
+      "Oil for the lamps, spices for the anointing oil and the incense, and onyx and other stones to be set on the priest’s vestments."
+     ]
+    },
+    {
+     "from": 8,
+     "to": 9,
+     "title": "That I may dwell among them",
+     "paras": [
+      "The LORD said, “let them make me a sanctuary, that I may dwell among them.” (A sanctuary is a place set apart for God.)",
+      "The sanctuary was to be a tabernacle, a great tent for worship. The tent and everything in it had to follow the pattern the LORD showed: “so you shall make it.”"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 16,
+     "title": "The ark",
+     "paras": [
+      "First came a chest, called the ark, made of acacia wood: “two and a half cubits its length, a cubit and a half its width, and a cubit and a half its height.” (A cubit is from elbow to fingertip, about half a meter.)",
+      "“You shall overlay it with pure gold; inside and outside you shall overlay it,” with a gold molding all around.",
+      "Four gold rings went on its four feet, and two poles covered with gold went through the rings to carry it. “The poles shall remain in the rings of the ark; they shall not be removed from it.”",
+      "And what goes inside? “You shall put into the ark the testimony that I will give you.” (The testimony is the stone tablets with the words of the covenant.)"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 22,
+     "title": "Between the wings",
+     "paras": [
+      "The ark needed a cover, a slab of pure gold, “two and a half cubits its length, and a cubit and a half its width,” the same size as the ark.",
+      "At its two ends stood two cherubim (winged heavenly beings), hammered from the same gold as the cover and facing each other. They were to “spread their wings upward, covering the cover with their wings.” (The picture shows only the wings.)",
+      "“There I will meet with you,” the LORD said. From above the cover, from between the two cherubim, he would tell Moses all his commands."
+     ]
+    },
+    {
+     "from": 23,
+     "to": 30,
+     "title": "The table",
+     "paras": [
+      "Second came a table, also of acacia wood covered with pure gold, “two cubits its length, a cubit its width, and a cubit and a half its height.”",
+      "It had a frame a handbreadth wide around it and a gold ring at each of the four legs. “The rings shall be close to the frame, as holders for the poles to carry the table.”",
+      "Its plates, dishes, jars and bowls were to be made “of pure gold” as well. (The jars and bowls were for pouring out wine to God.)",
+      "“You shall set the bread of the Presence on the table before me always.” (This is bread laid out before God. A later book gives the number: twelve loaves.)"
+     ]
+    },
+    {
+     "from": 31,
+     "to": 40,
+     "title": "The lampstand",
+     "paras": [
+      "Third came the lampstand. It was not to be joined together from parts. It was to be “a single hammered piece of pure gold.”",
+      "It had a stem in the middle, and “six branches shall go out from its sides,” three on one side and three on the other.",
+      "Each branch had three cups “shaped like almond blossoms,” each with its calyx (the green cup under a flower) and petals. The stem itself had four.",
+      "“You shall make its lamps, seven of them, and the lamps shall be set up so as to give light on the space in front of it.” (There were no candles then. A lamp was a small bowl of oil with a wick.)",
+      "The tongs for the wicks and the trays for the burnt ends were pure gold too. The lampstand and all its tools together took a talent of pure gold. (A talent is about 34 kilograms.)",
+      "“See that you make them according to their pattern, which is being shown to you on the mountain.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 6,
+     "title": "Ten curtains with woven wings",
+     "paras": [
+      "(Moses was still on Mount Sinai. The Israelites would worship God in the wilderness, so they needed a great tent that could be taken down and carried.) The LORD went on to tell him how the tabernacle itself was to be made.",
+      "First came the innermost layer: ten curtains “of fine twisted linen and blue, purple and scarlet yarn.”",
+      "A skilled weaver was to work cherubim into them. (Cherubim are winged creatures of heaven.)",
+      "“The length of each curtain shall be twenty-eight cubits, and the width of each curtain four cubits.” All ten were the same size. (A cubit is about half a meter, so each one was about 14 meters long and 2 meters wide.)",
+      "Five of them were joined into one wide piece, and the other five into another.",
+      "Along the two edges that would meet, there were to be fifty blue loops on each side, and “the loops shall be opposite one another.”",
+      "Then fifty gold clasps would hook the loops together, “so that the tabernacle becomes one whole.”"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 13,
+     "title": "A tent of goat hair",
+     "paras": [
+      "Another layer went over the top, woven from goat hair. This one had eleven curtains, one more than the layer inside, and each was thirty cubits long, two cubits longer.",
+      "Five were joined in one set and six in the other. The extra one was to be folded: “you shall double over the sixth curtain at the front of the tent.”",
+      "These two sets had fifty loops each as well, but this time the fifty clasps were bronze. They made the tent one whole.",
+      "At the back there was still half a curtain to spare. It was to “hang over the back of the tabernacle.”",
+      "On the left and the right there was one cubit extra too. It would hang down “on this side and on that side, to cover it.”"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 14,
+     "title": "Two more layers of skins",
+     "paras": [
+      "Over the goat hair went a covering of “rams’ skins dyed red.”",
+      "And on top of everything went a covering of fine leather. (No one is sure today which kind of skin the old word means.)"
+     ]
+    },
+    {
+     "from": 15,
+     "to": 25,
+     "title": "Forty-eight boards in silver bases",
+     "paras": [
+      "The curtains needed something to hold them up. The LORD told Moses to make upright boards of acacia, each ten cubits long and a cubit and a half wide. (Acacia is a hard wood that grows in the desert.)",
+      "Each board had two tenons at the bottom, and they went into two silver bases. (A tenon is a tongue of wood. The base has a hole that holds it.)",
+      "On the south side stood twenty boards, with forty silver bases under them.",
+      "On the north side there were twenty more boards and forty more bases.",
+      "At the back, on the west, there were six boards.",
+      "Each of the two back corners got one more board, joined firmly at the bottom and the top. “So there shall be eight boards with their bases of silver, sixteen bases.” (No boards stood on the east. That was the entrance.)"
+     ]
+    },
+    {
+     "from": 26,
+     "to": 30,
+     "title": "Bars and gold",
+     "paras": [
+      "Bars would hold the boards together: five on the south, five on the north and five on the west.",
+      "The middle one ran halfway up the boards, “from end to end.”",
+      "The boards were to be covered with gold, and so were the bars. The rings that held the bars were gold too.",
+      "The LORD said, “Then you shall set up the tabernacle according to its plan, which you were shown on the mountain.”"
+     ]
+    },
+    {
+     "from": 31,
+     "to": 35,
+     "title": "A veil makes two rooms",
+     "paras": [
+      "Inside the tabernacle there was to be a veil, again of blue, purple and scarlet yarn and fine linen, again with cherubim woven in.",
+      "It hung on four pillars covered with gold, and the pillars stood on four silver bases.",
+      "The veil hung right under the row of gold clasps, and behind it went the ark. (The ark was a chest for the stone tablets with the words of the covenant.) The veil would “separate for you the Holy Place from the Most Holy Place.” (The Most Holy Place is the inner room. The Holy Place is the outer one.)",
+      "The cover was to be placed on the ark. (It was one solid slab of gold, with a cherub spreading its wings at each end, as the chapter before this one explains.)",
+      "Two things stood in the outer room: the table on the north side and the lampstand on the south side, facing each other."
+     ]
+    },
+    {
+     "from": 36,
+     "to": 37,
+     "title": "The screen at the door",
+     "paras": [
+      "Last came the entrance. On the east there was to be a screen, made with the same kinds of yarn, “the work of an embroiderer.”",
+      "Five pillars covered with gold would hold it up. The pillars inside stood on silver, but these five stood on bronze."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 8,
+     "title": "An altar covered with bronze",
+     "paras": [
+      "(Moses was still on Mount Sinai, hearing from the LORD how to make the tabernacle. The inside was finished, and this chapter moves outdoors.) First came an altar of acacia wood, “five cubits long and five cubits wide,” square, and three cubits high. (An altar is a stand where offerings to God are burned. A cubit is about half a meter, so it stood about a meter and a half high.)",
+      "At each of its four corners a horn pointed upward, made in one piece with the altar.",
+      "The whole altar was covered with bronze.",
+      "Everything used with it was bronze as well: pots for the ashes, shovels, basins, forks and firepans. (The basins held the blood of the animals. The firepans held burning coals.)",
+      "Next came a bronze grating, like a net, with a bronze ring at each of its four corners.",
+      "It went under the ledge of the altar, “so that the net reaches halfway up the altar.” (The ledge was a rim that ran around the outside.)",
+      "The carrying poles were acacia too, covered with bronze. They slid through the rings, and the altar could be carried away.",
+      "“You shall make it hollow, of boards.” It was to be made just as Moses had been shown on the mountain."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 13,
+     "title": "A court a hundred cubits long",
+     "paras": [
+      "Around the tabernacle there was to be a court. On the south side it had hangings of fine linen, “a hundred cubits long for the one side.” (That is about 50 meters.)",
+      "Twenty pillars held them up. Each stood on a bronze base, and its hooks and bands were silver. (A band is a ring around the pillar.)",
+      "The north side was the same: a hundred cubits, with twenty pillars.",
+      "The west side was half as long: fifty cubits, with ten pillars.",
+      "The east side, toward the sunrise, was fifty cubits too."
+     ]
+    },
+    {
+     "from": 14,
+     "to": 19,
+     "title": "A gate to the east",
+     "paras": [
+      "The east side was not closed all the way. On each side of the gate hung fifteen cubits of linen, on three pillars.",
+      "The twenty cubits in the middle were the gate. It had an embroidered screen “of blue and purple and scarlet yarn and fine twined linen,” and four pillars to hold it.",
+      "Now the court was complete: a hundred cubits long, fifty wide, with hangings five cubits high. (That is about two and a half meters, too high to see over.)",
+      "The tabernacle and the court also needed many pegs, driven into the ground to hold them steady. All of them “shall be of bronze.”"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 21,
+     "title": "A lamp from evening to morning",
+     "paras": [
+      "The LORD also told Moses to command the people of Israel to bring him “pure oil of beaten olives for the light.”",
+      "The lamp stood in the tent of meeting, outside the veil. (The tent of meeting is this same tabernacle. Behind the veil were the two stone tablets with the commandments.) Aaron and his sons were to tend it “from evening to morning.” (Aaron was the brother of Moses.)",
+      "“It shall be a statute forever throughout their generations, from the people of Israel.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "Holy garments for Aaron",
+     "paras": [
+      "(The tabernacle and its court had been explained. Now someone had to serve there. The LORD was still speaking to Moses on the mountain.) He told Moses to bring Aaron and his four sons out from among the people of Israel, “to serve me as priest.” (Aaron was the brother of Moses. A priest brought the people’s offerings to the altar.)",
+      "A priest needed a priest’s clothes. “You shall make holy garments for Aaron your brother, for glory and for beauty.”",
+      "Skilled workers were to make them. The LORD said he had filled these people with a spirit of wisdom.",
+      "There would be a breastpiece, an ephod, a robe, a tunic, a turban and a sash. (An ephod was worn over the robe, something like a vest.)",
+      "The materials were gold, yarn in blue, purple and scarlet, and fine linen."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 14,
+     "title": "The ephod and two onyx stones",
+     "paras": [
+      "First came the ephod. Gold and colored yarn were woven together in it, “the work of a skilled designer.”",
+      "It had two shoulder pieces, attached at its two ends, to join it together.",
+      "The band that fastened it was woven the same way and was “of one piece with it.”",
+      "Then two onyx stones were to be engraved with the names of the twelve sons of Israel (that is, Jacob), six on each stone, “in the order of their birth.”",
+      "The stones were set in gold and placed on the two shoulder pieces. In this way Aaron would “bear their names before the LORD on his two shoulders for remembrance.”",
+      "There were also two chains of pure gold, “twisted like cords,” and they were attached to the gold settings."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 21,
+     "title": "Twelve stones",
+     "paras": [
+      "Next came the breastpiece of judgment, woven like the ephod. “It shall be square and doubled, a span its length and a span its width.” (A span is an open hand, from the tip of the thumb to the tip of the little finger, a little over 20 centimeters.)",
+      "It held four rows of stones, three in a row. The first two rows had stones such as carnelian, sapphire and diamond. (No one is sure today what several of these stones were, so the colors in the pictures are only a guess.)",
+      "The last two rows had stones such as amethyst, beryl and jasper. Every one was set in gold.",
+      "Each of the twelve stones was engraved with one name, “for the twelve tribes.” (The descendants of each son became a tribe.)"
+     ]
+    },
+    {
+     "from": 22,
+     "to": 30,
+     "title": "Names over his heart",
+     "paras": [
+      "The breastpiece had two gold rings at the top. The two gold chains went through them, and their other ends were fastened to the settings on the shoulders. So the breastpiece hung in front.",
+      "It had two more gold rings below. A blue cord tied them to rings on the ephod, so that it would “not come loose from the ephod.”",
+      "So whenever Aaron went into the holy place, he would carry the twelve names “on his heart.” (The holy place was inside the tabernacle, where only priests could go.)",
+      "Two more things were to be put in the breastpiece, the Urim and the Thummim. (They were used to ask God for a decision. No one wrote down what they looked like.)"
+     ]
+    },
+    {
+     "from": 31,
+     "to": 35,
+     "title": "A blue robe that rings",
+     "paras": [
+      "With the ephod went a robe, “all of blue.”",
+      "It had an opening for the head in the middle, with a woven edge around it, “so that it may not be torn.”",
+      "Around the hem hung pomegranates made of blue, purple and scarlet yarn, with gold bells between them, “a golden bell and a pomegranate.”",
+      "When Aaron went into the holy place and when he came out, “its sound shall be heard,” “so that he does not die.”"
+     ]
+    },
+    {
+     "from": 36,
+     "to": 38,
+     "title": "The gold plate on his forehead",
+     "paras": [
+      "Then came a plate of pure gold, engraved like a seal with the words “Holy to the LORD.”",
+      "A blue cord held it on the front of the turban.",
+      "If there was any guilt in the holy gifts the people of Israel brought, “Aaron shall bear the guilt.” The plate was always to be on his forehead, so that the people would be accepted before the LORD."
+     ]
+    },
+    {
+     "from": 39,
+     "to": 43,
+     "title": "The sons of Aaron",
+     "paras": [
+      "The tunic was fine linen in a checkered weave. The turban was fine linen too, and the sash was embroidered.",
+      "Aaron’s sons were to have tunics, sashes and caps as well, “for glory and for beauty.”",
+      "Moses was to dress them, “anoint them,” and put the work into their hands. (Oil was poured on the head to show that a person had been chosen for a task.)",
+      "There were also linen undergarments to cover their nakedness, “from the hips to the thighs.”",
+      "They had to wear these when they went into the tent of meeting or came near the altar to serve, so that they would not bear guilt and die. (The tent of meeting is the same tabernacle.) It was “a statute forever for him and for his offspring after him.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 9,
+     "title": "Washed, dressed, anointed",
+     "paras": [
+      "(Moses was still on Mount Sinai, hearing how to make the tabernacle and the holy garments. This chapter tells how Aaron, his brother, and Aaron’s sons were to become priests, the people who bring offerings to the altar.) First, Moses was to take “one young bull and two rams without blemish.”",
+      "He also needed three kinds of bread made without yeast: plain bread, cakes mixed with oil, and thin wafers spread with oil. All were “of fine wheat flour” and went into one basket.",
+      "Moses was to bring Aaron and his sons to the entrance of the tent of meeting “and wash them with water.” (The tent of meeting is the tabernacle, where Israel worshiped God.)",
+      "Then he was to dress Aaron in the holy garments: the tunic, the robe, the ephod and the breastpiece, tied with the woven band. (The ephod was worn over the robe, something like a vest.)",
+      "The turban went on his head, with “the holy crown on the turban.” (The holy crown is the engraved gold plate from the last chapter.)",
+      "Next Moses was to take the anointing oil and “pour it on his head.” (Pouring oil on someone showed that this person had been chosen for a task.)",
+      "Aaron’s sons were to be given tunics, sashes and caps. The priesthood would be theirs “by a statute forever.”"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 14,
+     "title": "The bull",
+     "paras": [
+      "The bull was brought in front of the tent, and Aaron and his sons were to “lay their hands on the head of the bull.”",
+      "There, at the entrance, it was to be slaughtered. With his finger Moses was to put some of the blood “on the horns of the altar.” The rest was poured out at its base. (The altar was the stand where offerings were burned. Its horns were the raised points at the corners.)",
+      "The fat around the inner parts, the lobe of the liver and the two kidneys were to go up “into smoke on the altar.”",
+      "The meat, the skin and the dung did not stay there. They were to be burned “with fire outside the camp.” “It is a sin offering,” given to take away sin and uncleanness."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 18,
+     "title": "The first ram",
+     "paras": [
+      "Then one of the rams was brought, and Aaron and his sons laid their hands on its head too.",
+      "After it was slaughtered, its blood was to be dashed “against the altar all around.”",
+      "The ram was cut into pieces. Its inner parts and legs were washed and laid with the pieces and the head.",
+      "Nothing of this one was kept back: “turn the whole ram into smoke on the altar.” It was a burnt offering, “a pleasing aroma,” given to the LORD."
+     ]
+    },
+    {
+     "from": 19,
+     "to": 28,
+     "title": "The second ram",
+     "paras": [
+      "The second ram was treated the same way at first. But this time some of the blood was put on the right ear lobes of Aaron and his sons, “on the thumbs of their right hands and on the big toes of their right feet.”",
+      "Some blood from the altar and some anointing oil were sprinkled on them and on their garments. So the men and the garments became holy. (Holy means set apart for God.)",
+      "This was “a ram of ordination,” the one that put the priests’ work into their hands. Its fat, its fat tail and its right thigh were taken, along with one of each kind of bread from the basket.",
+      "All of it was laid on the palms of Aaron and his sons, to be waved “as a wave offering before the LORD.” (They moved it back and forth to show that they were giving it to him.)",
+      "Then Moses was to take it from their hands and burn it on the altar, on top of the burnt offering.",
+      "The breast of the ram was waved too, and that was Moses’ share. In later days, when the people of Israel brought peace offerings, the breast and the thigh would go to Aaron’s family “as a perpetual due.” (A peace offering was a meal that everyone shared after part of it had been given to God.)"
+     ]
+    },
+    {
+     "from": 29,
+     "to": 37,
+     "title": "Seven days",
+     "paras": [
+      "Aaron’s holy garments “shall be for his sons after him.” The son who took his place as priest was to wear them for seven days.",
+      "The meat of the ordination ram was to be boiled in a holy place. Aaron and his sons were to eat it “at the entrance of the tent of meeting,” with the bread from the basket. No one else could eat it.",
+      "If any meat or bread was left in the morning, “you shall burn what remains with fire.”",
+      "This was to go on for seven days. “Every day you shall offer a bull.” The altar was to be purified and anointed with oil.",
+      "After the seven days the altar would be most holy. “Whatever touches the altar shall become holy.”"
+     ]
+    },
+    {
+     "from": 38,
+     "to": 42,
+     "title": "One in the morning, one at twilight",
+     "paras": [
+      "From then on, two lambs a year old were to be offered every day without a break. “The one lamb you shall offer in the morning, and the other lamb you shall offer at twilight.”",
+      "With each lamb came about two liters of fine flour mixed with about a liter of oil from beaten olives. About a liter of wine was poured out as an offering.",
+      "This was to go on through all their generations, at the entrance of the tent. The LORD called it the place “where I will meet with you, to speak to you there.”"
+     ]
+    },
+    {
+     "from": 43,
+     "to": 46,
+     "title": "To live among them",
+     "paras": [
+      "The place “shall be sanctified by my glory.” The LORD himself would make the tent holy, and the altar, and Aaron and his sons.",
+      "“I will dwell among the people of Israel and will be their God.”",
+      "Then they would know that he was the LORD their God, the one who had brought them out of Egypt so “that I might dwell among them.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 30,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "A small altar for incense",
+     "paras": [
+      "(Moses was still on Mount Sinai, and the LORD was telling him what the tabernacle would need.) There was to be one more altar, a small one of acacia wood, only for burning incense. “A cubit shall be its length and a cubit its width; it shall be square, and two cubits shall be its height.” (A cubit is about half a meter, so it stood about waist high.)",
+      "Its top, its sides and its four horns were to be covered with pure gold, with “a molding of gold around it.”",
+      "Two gold rings went under the molding, one on each side. Poles covered with gold slid through them, so the altar could be carried."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 10,
+     "title": "Incense morning and evening",
+     "paras": [
+      "It was to stand in front of the veil. Behind the veil was the ark, the chest that held the two stone tablets, with its cover of pure gold, the mercy seat. The LORD called it the place “where I will meet with you.”",
+      "Aaron, the brother of Moses, was to burn fragrant incense there. “Every morning when he dresses the lamps he shall burn it.”",
+      "When Aaron lit the lamps at twilight, he was to burn it again. It was to be “a regular incense offering” through all their generations.",
+      "No other kind of incense was allowed on this altar. Animals, flour and wine were not to be offered on it either. (Those belonged to the large altar out in the court.)",
+      "Once a year Aaron was to put blood from the sin offering on the horns of this altar, to “make atonement for it.” (To make atonement is to take away sin and uncleanness.)"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 16,
+     "title": "Half a shekel of silver",
+     "paras": [
+      "The LORD also told Moses that whenever the people of Israel were counted, each one was to “give a ransom for his life,” so that no plague would come on them.",
+      "Each one gave “half a shekel.” (A shekel was about eleven grams, so this was less than six grams of silver. There were no coins yet. Silver was cut into bits and weighed on a balance.)",
+      "Everyone twenty years old and upward was to pay. “The rich shall not give more, and the poor shall not give less, than the half shekel.”",
+      "The silver was to be used “for the service of the tent of meeting,” and it would be a remembrance for the people before the LORD. (The tent of meeting is the tabernacle, where Israel worshiped God.)"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 21,
+     "title": "The basin",
+     "paras": [
+      "There was also to be “a basin of bronze, with its stand of bronze, for washing.”",
+      "It was to stand between the tent and the altar, with water in it. (This altar is the large one in the court, where offerings were burned.)",
+      "Before Aaron and his sons went into the tent, or came near the altar to serve, they had to “wash their hands and their feet, so that they do not die.”"
+     ]
+    },
+    {
+     "from": 22,
+     "to": 33,
+     "title": "The holy anointing oil",
+     "paras": [
+      "Next came the recipe for the anointing oil. It began with “liquid myrrh five hundred shekels.” (Myrrh is a fragrant resin that seeps out of the bark of a tree. Five hundred shekels is about five and a half kilograms.)",
+      "Then came two hundred and fifty shekels each of cinnamon and fragrant cane, and five hundred of cassia. (Cinnamon and cassia are the bark of fragrant trees. The cane is a sweet-smelling reed.)",
+      "Olive oil was added, a hin of it, about four liters. It was all blended, “the work of a perfumer; it shall be a holy anointing oil.”",
+      "With this oil Moses was to anoint the tent, the ark, the table, the lampstand, the altar of incense, the large altar and the basin. “You shall consecrate them, and they shall be most holy.” (To consecrate is to set something apart for God.)",
+      "“You shall anoint Aaron and his sons and consecrate them, to serve me as priests.” (Priests brought the people’s offerings to the altar.)",
+      "This oil “shall not be poured on the body of an ordinary person,” and no one was to make another oil like it. Anyone who did “shall be cut off from his people.” (That person would no longer belong to the people.)"
+     ]
+    },
+    {
+     "from": 34,
+     "to": 38,
+     "title": "The holy incense",
+     "paras": [
+      "The incense had a recipe too: “stacte and onycha and galbanum,” with pure frankincense, all in equal parts. (Today we can only guess at the first three: two resins and something taken from a seashell.)",
+      "They were blended the way a perfumer would do it, “salted, pure, holy.”",
+      "Some of it was to be beaten “very fine” and placed in the tent of meeting, in front of the ark with the stone tablets.",
+      "No one was to make this incense for themselves either. “Whoever makes any like it to smell it shall be cut off from his people.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "Bezalel",
+     "paras": [
+      "(On Mount Sinai the LORD had now told Moses about the tabernacle and everything in it.) Then he said who would make it all. “I have called by name Bezalel the son of Uri, son of Hur, of the tribe of Judah.” (Judah was one of the twelve tribes of Israel.)",
+      "“I have filled him with the spirit of God, with wisdom, with understanding, with knowledge, and with all kinds of craftsmanship.”",
+      "He could “devise designs, to work in gold and in silver and in bronze.”",
+      "He was also skilled “in cutting stones for setting, and in carving wood.”"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 11,
+     "title": "Many hands",
+     "paras": [
+      "The LORD also appointed Oholiab, of the tribe of Dan, to work with him. There were many other skilled people too. “In the heart of all who are wise of heart I have put wisdom.”",
+      "They were to make the tent of meeting, where Israel would worship God, and what stood inside it: the ark for the stone tablets with its gold cover, the table for the bread, the pure gold lampstand and the altar of incense.",
+      "They were to make what stood outside in the court as well: the large altar for burnt offerings with its tools, and the bronze basin with its stand, where the priests washed.",
+      "There were also the holy garments for Aaron the priest and his sons, the anointing oil and the fragrant incense. “According to all that I have commanded you, they shall do.”"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 17,
+     "title": "The Sabbath",
+     "paras": [
+      "The LORD told Moses to say to the people, “Above all you shall keep my Sabbaths, for this is a sign between me and you throughout your generations.”",
+      "“Six days shall work be done, but the seventh day is a Sabbath of complete rest, holy to the LORD.”",
+      "“Everyone who profanes it shall surely be put to death; whoever does any work on it, that person shall be cut off from among his people.” (To be cut off is to be removed and no longer belong to the people.)",
+      "Israel was to keep it through every generation, “as a covenant forever.” (A covenant is a solemn agreement.) “For in six days the LORD made the heavens and the earth, and on the seventh day he rested and was refreshed.”"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 18,
+     "title": "The two tablets",
+     "paras": [
+      "When the LORD had finished speaking with Moses on Mount Sinai, he gave him “the two tablets of the testimony.” (The commandments were written on them.)",
+      "They were “tablets of stone, written with the finger of God.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 32,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 6,
+     "title": "The golden calf",
+     "paras": [
+      "Moses had gone up Mount Sinai, and he was slow to come back. The people gathered around Aaron, his brother, and said, “Up, make us gods who shall go before us.” As for Moses, who had brought them out of Egypt, “we do not know what has become of him.”",
+      "Aaron told them to take the gold rings from the ears of their wives, sons, and daughters. So they all took off their earrings and brought them to him.",
+      "Aaron took the gold “and fashioned it with a graving tool and made it a molten calf.” (Molten means the gold was melted and poured into a mold.)",
+      "And they said, “These are your gods, O Israel, who brought you up out of the land of Egypt!”",
+      "When Aaron saw this, he built an altar in front of the calf (a platform for burning offerings to a god) and announced, “Tomorrow shall be a feast to the LORD.” (The LORD stands for God’s own name.)",
+      "Early the next morning they made their offerings on the altar. “And the people sat down to eat and drink and rose up to play.”"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 14,
+     "title": "Moses pleads on the mountain",
+     "paras": [
+      "Moses was still up on the mountain. The LORD said to him, “Go down, for your people, whom you brought up out of the land of Egypt, have corrupted themselves. They have turned aside quickly from the way that I commanded them.”",
+      "The LORD called them a stiff-necked people (stubborn, unwilling to listen). “Now therefore let me alone, that my anger may burn against them and I may consume them; and I will make of you a great nation.”",
+      "But Moses pleaded with him. These were the people he had brought out of Egypt “with great power and with a mighty hand.” Why let the Egyptians say that he led them out only to kill them in the mountains? “Turn from your burning anger and relent from this disaster against your people.”",
+      "He asked God to remember Abraham, Isaac, and Israel, the forefathers of the people. God had sworn to them, “I will multiply your offspring like the stars of heaven,” and had promised them all this land.",
+      "“And the LORD relented.” He did not bring on his people the disaster he had spoken of."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 20,
+     "title": "The broken tablets",
+     "paras": [
+      "Moses turned and went down the mountain with the two tablets in his hand (slabs of stone with the commandments cut into them). There was writing on both sides. “The tablets were the work of God, and the writing was the writing of God, engraved on the tablets.”",
+      "Joshua, Moses’ helper, had been waiting partway up. He heard the people shouting and said, “There is a noise of war in the camp.” Moses said it was neither victory nor defeat: “the sound of singing is what I hear.”",
+      "When Moses came near the camp and saw the calf and the dancing, his anger burned. “He threw the tablets out of his hands and shattered them at the foot of the mountain.”",
+      "He took the calf they had made “and burned it with fire and ground it to powder.”",
+      "He scattered the gold dust on the water “and made the people of Israel drink it.”"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 24,
+     "title": "What Aaron said",
+     "paras": [
+      "Moses said to Aaron, “What did this people do to you, that you have brought such a great sin upon them?” Aaron answered, “Let not the anger of my lord burn. You know the people, that they are set on evil.”",
+      "Aaron said the people had asked him for gods, so he had told them to take off their gold. “They gave it to me, and I threw it into the fire, and out came this calf.”"
+     ]
+    },
+    {
+     "from": 25,
+     "to": 29,
+     "title": "At the gate of the camp",
+     "paras": [
+      "Moses saw that the people were out of control, for Aaron had let them run wild, and their enemies laughed at them. He stood in the gate of the camp and said, “Who is for the LORD? Come to me!” All the sons of Levi gathered around him. (Moses and Aaron came from that tribe too.)",
+      "He told them this was the word of the LORD, the God of Israel: each man was to strap on his sword, go back and forth through the camp from gate to gate, and kill his brother, his friend, and his neighbor. The sons of Levi did as Moses said, “and that day about three thousand men of the people fell.”",
+      "Moses said, “Fill your hand today for the LORD, each one at the cost of his son and of his brother, so that he may bestow a blessing on you today.” (To fill the hand meant to be given over to God’s service.)"
+     ]
+    },
+    {
+     "from": 30,
+     "to": 35,
+     "title": "Up the mountain again",
+     "paras": [
+      "The next day Moses said to the people, “You have sinned a great sin. And now I will go up to the LORD; perhaps I can make atonement for your sin.” (Atonement means making things right, so that a wrong can be forgiven.)",
+      "Moses went back to the LORD and said, “Alas, this people has sinned a great sin; they have made for themselves gods of gold.” He begged him to forgive their sin. “And if not, please blot me out of your book that you have written.”",
+      "The LORD said, “Whoever has sinned against me, him I will blot out of my book.” He told Moses to go and lead the people to the place he had spoken of: “my angel shall go before you.” Yet a day would come when he would hold them to account for this sin.",
+      "“And the LORD struck the people with a plague, because they made the calf, the one that Aaron made.” (The text does not say what the plague was.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 33,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 6,
+     "title": "Bad news",
+     "paras": [
+      "The LORD told Moses to go up from there with the people, to the land he had sworn to give to Abraham, Isaac, and Jacob (the forefathers of Israel). “I will send an angel before you,” he said, and he would drive out the peoples who lived there.",
+      "It was a land flowing with milk and honey (rich soil, plenty of food). “But I will not go up among you, for you are a stiff-necked people, lest I consume you on the way.” (Stiff-necked means stubborn, unwilling to listen.)",
+      "“When the people heard this bad news, they mourned.” The LORD said, “If for a single moment I should go up among you, I would consume you.” He told them to take off their ornaments. So from Mount Horeb onward (another name for Mount Sinai), they wore them no more."
+     ]
+    },
+    {
+     "from": 7,
+     "to": 11,
+     "title": "The tent outside the camp",
+     "paras": [
+      "Moses used to take a tent and pitch it outside the camp, a long way off. He called it “the tent of meeting.” Anyone who wanted to ask the LORD something would go out there.",
+      "Whenever Moses went out to the tent, all the people would get up, “and each would stand at the door of his tent and watch Moses until he had gone into the tent.”",
+      "When Moses went in, “the pillar of cloud would descend and stand at the entrance of the tent.” (The pillar was a tall column of cloud, a sign that the LORD was there.)",
+      "When the people saw the pillar standing there, they “would rise up and bow down, each at the door of his tent.”",
+      "“Thus the LORD used to speak to Moses face to face, as a man speaks to his friend.”",
+      "Then Moses would go back to the camp. But his helper, young Joshua, “would not depart from the tent.”"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 17,
+     "title": "Come with us yourself",
+     "paras": [
+      "Moses said to the LORD, you tell me to bring this people up, “but you have not let me know whom you will send with me.” If I have truly found favor with you, “please show me your ways.” And remember that this nation is your people.",
+      "The LORD said, “My presence will go, and I will give you rest.”",
+      "Moses said, “If your presence is not going, do not bring us up from here.” Only your going with us makes us different from every other people on earth.",
+      "The LORD said, “This very thing that you have spoken I will do, for you have found favor in my eyes, and I know you by name.”"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 23,
+     "title": "The cleft in the rock",
+     "paras": [
+      "Moses said, “Please show me your glory.”",
+      "The LORD said, “I will make all my goodness pass before you,” and he would proclaim his own name, the LORD, in front of Moses. “I will be gracious to whom I will be gracious, and will show mercy on whom I will show mercy.”",
+      "But he said, “You cannot see my face, for no human shall see me and live.”",
+      "The LORD said there was a place near him: “you shall stand on the rock.” As his glory passed by, “I will put you in a cleft of the rock, and I will cover you with my hand until I have passed by.” (A cleft is a deep crack.)",
+      "“Then I will take away my hand, and you shall see my back, but my face shall not be seen.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 34,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "Two new tablets",
+     "paras": [
+      "The LORD said to Moses, “Cut for yourself two tablets of stone like the first.” Moses had broken the first pair on his way down the mountain. The words that were on them would be written again.",
+      "In the morning he was to climb Mount Sinai and wait at the top. “No one shall come up with you, and let no one be seen anywhere on the mountain.” Not even flocks or herds could graze opposite it.",
+      "So Moses cut the tablets. He “rose early in the morning and went up Mount Sinai, as the LORD had commanded him, and took in his hand two tablets of stone.”"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 9,
+     "title": "The name spoken aloud",
+     "paras": [
+      "“The LORD descended in the cloud and stood with him there, and proclaimed the name of the LORD.”",
+      "The LORD passed in front of him and proclaimed, “The LORD, the LORD, a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness.” (Steadfast love is love that keeps its promise and does not change.)",
+      "He is the one “keeping steadfast love for thousands, forgiving iniquity and transgression and sin.” Yet he will by no means clear the guilty. He visits the fathers’ wrongs on their children and grandchildren, “to the third and the fourth generation.”",
+      "“Moses made haste to bow his head toward the earth and worshiped.” He said, “Please let the Lord go in the midst of us, for it is a stiff-necked people, and pardon our iniquity and our sin, and take us for your inheritance.” (Stiff-necked means stubborn, unwilling to listen.)"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 17,
+     "title": "The covenant again",
+     "paras": [
+      "The LORD said, “Behold, I am making a covenant. Before all your people I will do wonders such as have not been done in all the earth.” (A covenant is a solemn agreement that neither side may break.)",
+      "He would drive out the peoples who lived in the land. But Israel must not “make a covenant with the inhabitants of the land to which you are going, lest it become a snare in your midst.”",
+      "“Rather, you shall tear down their altars and break their pillars and cut down their Asherah poles.” (The stone pillars and wooden poles were used to worship other gods. Asherah was a goddess of that land.)",
+      "“You shall worship no other god, for the LORD, whose name is Jealous, is a jealous God.” Otherwise, when the people of the land whored after their gods and sacrificed to them, they would invite you, and you would eat of the sacrifice. You would take their daughters for your sons, and the daughters would “make your sons whore after their gods.” (The Hebrew speaks of worshiping other gods as whoring.) “You shall not make for yourself any gods of cast metal.”"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 26,
+     "title": "Days to keep",
+     "paras": [
+      "Then came some rules. “You shall keep the Feast of Unleavened Bread.” For seven days in the month of Abib (around March or April) they were to eat bread made without yeast, because that was the month they came out of Egypt.",
+      "“All that opens the womb is mine,” the LORD said: every firstborn, of cattle and of sheep. A firstborn donkey was to be redeemed with a lamb, or else its neck must be broken. Firstborn sons were always to be redeemed. (To redeem is to give something else in exchange.)",
+      "“Six days you shall work, but on the seventh day you shall rest. In plowing time and in harvest you shall rest.”",
+      "They were to keep the Feast of Weeks when the first wheat was cut, and the Feast of Ingathering at the turn of the year, when the crops were stored. “Three times in the year shall all your males appear before the Lord, the LORD, the God of Israel.” While they were away, no one would covet their land.",
+      "The blood of a sacrifice was not to be offered with anything leavened. Nothing from the Passover sacrifice (the feast that recalls leaving Egypt) was to be left until morning. The best of the first crops were to go to the house of God. “You shall not boil a young goat in its mother’s milk.”"
+     ]
+    },
+    {
+     "from": 27,
+     "to": 28,
+     "title": "Forty days and forty nights",
+     "paras": [
+      "The LORD told Moses to write these words down. Moses was there forty days and forty nights. “He neither ate bread nor drank water. And he wrote on the tablets the words of the covenant, the ten words.” (These are usually called the Ten Commandments.)"
+     ]
+    },
+    {
+     "from": 29,
+     "to": 35,
+     "title": "The shining face",
+     "paras": [
+      "Moses came down the mountain with the two tablets in his hand. He “did not know that the skin of his face shone because he had been talking with him.”",
+      "Aaron, his brother, and all the people of Israel saw him, “and they were afraid to come near him.”",
+      "“But Moses called to them, and Aaron and all the leaders of the congregation returned to him.” Then all the people came near, and he told them everything the LORD had said to him on the mountain.",
+      "“When Moses had finished speaking with them, he put a veil over his face.”",
+      "From then on, whenever he went in before the LORD, “he would remove the veil until he came out.” Then he would tell the people what he had been commanded, and put the veil on again until the next time he went in."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 35,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "First, the day to stop",
+     "paras": [
+      "(Moses had come down from Mount Sinai again, with two stone tablets written anew. On the mountain God had told him to make a great tent that could be carried from place to place. The LORD is the name of God.) Moses called all the Israelites together.",
+      "And the first thing he spoke about was not working. “Six days work may be done,” he said, but the seventh day was the Sabbath, a day of complete rest. “Whoever does work on it shall be put to death.”",
+      "On that day they were not even to light a fire in their tents."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 9,
+     "title": "Whoever is willing",
+     "paras": [
+      "Only then did he come to the work itself. Where would everything come from? From the people themselves, said Moses. “Everyone whose heart is willing shall bring it, the LORD’s contribution.”",
+      "What was needed was gold, silver and bronze, yarn of blue, purple and scarlet, fine linen and goat hair.",
+      "There should also be rams’ skins dyed red, fine leather, acacia wood (a hard wood of the desert), oil for the lamps, spices, and onyx and other precious stones."
+     ]
+    },
+    {
+     "from": 10,
+     "to": 19,
+     "title": "A long, long list",
+     "paras": [
+      "Someone would have to make it all. Moses called for everyone with skill to “come and make all that the LORD has commanded.”",
+      "Then he read out one thing after another. First came the tabernacle itself, the great tent: its coverings, its frames and bars, its pillars and bases.",
+      "Inside it would stand the ark, the chest for the two stone tablets, hidden behind a curtain. In the outer room there would be a table, a lampstand and a small altar for incense, and a screen would hang at the entrance.",
+      "Outside there would be an altar for the offerings, a basin for washing, a court with hangings all around it, and pegs and cords.",
+      "Last of all came the holy garments for Aaron, and the clothes for his sons. (Aaron was the brother of Moses. As high priest he would make the offerings for the people.)"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 29,
+     "title": "They left, and they came back",
+     "paras": [
+      "When the list was finished, the whole crowd “went out from Moses’ presence.”",
+      "Then, one after another, they came back, and they had something in their hands. They were “everyone whose heart stirred him and everyone whose spirit made him willing.”",
+      "The men came along with the women. They brought brooches, earrings, rings and pendants, and all of it was gold.",
+      "Those who had yarn, linen or skins at home brought yarn, linen or skins. Those who had silver or bronze brought that. Those who had acacia wood carried it in.",
+      "Every woman with the skill “spun with her hands.” Together they brought the blue, purple and scarlet yarn and the linen they had made.",
+      "Other women had the skill to spin goat hair, and they spun that.",
+      "The leaders brought onyx and other precious stones, and spices and oil as well.",
+      "“Every man and woman whose heart made them willing” brought a freewill gift to the LORD."
+     ]
+    },
+    {
+     "from": 30,
+     "to": 35,
+     "title": "Bezalel and Oholiab",
+     "paras": [
+      "Moses said to the people, “See, the LORD has called by name Bezalel.” He came from the tribe of Judah. (The Israelites were made up of twelve tribes, twelve great families.)",
+      "God had “filled him with the spirit of God, with wisdom, with understanding, with knowledge.” He could draw up designs. He could work in gold, silver and bronze, cut precious stones and carve wood.",
+      "He had one more gift: he could teach. Oholiab, of the tribe of Dan, could teach as well, and he would work beside him.",
+      "Engraving, designing, embroidering, weaving: God had filled them with the wisdom “to do every kind of work.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 36,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "They take the materials and begin",
+     "paras": [
+      "(Moses had not finished speaking.) Bezalel, Oholiab and everyone else with skill, he said, “shall work according to all that the LORD has commanded.” (The LORD is the name of God.) He called together all who were willing to do the work.",
+      "They took everything the people had given, there in front of Moses, and carried it off to begin.",
+      "But “the people still brought him freewill offerings morning after morning.” Day after day, someone came with something more."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 7,
+     "title": "Too much! Bring no more",
+     "paras": [
+      "The craftsmen put down what they were doing, and all of them came to Moses.",
+      "“The people are bringing much more than enough for the service of the work that the LORD has commanded to be done,” they said.",
+      "So Moses sent word through the camp: “Let no man or woman do any more work for the contribution for the holy place.” (The holy place is the tabernacle they were making.) Only then did the people stop.",
+      "“The material they had was enough to do all the work, and more than enough.”"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 13,
+     "title": "Ten curtains become one",
+     "paras": [
+      "(From here on, the words are almost the same as in chapter 26. There, on the mountain, God said how it should be made. Here, people really make it.) First they wove ten curtains from fine linen and from blue, purple and scarlet yarn, with cherubim worked into them. (Cherubim are winged creatures of heaven.)",
+      "“The length of each curtain was twenty-eight cubits and the width of each curtain four cubits.” All ten were the same size, just as they had been told. (A cubit is about half a meter, so each curtain was about 14 meters long.)",
+      "Five were joined into one set, and five into another. Along the edge of each set they sewed fifty blue loops, and “the loops were opposite one another.”",
+      "Then they made fifty gold clasps and hooked the loops together, “so the tabernacle became one whole.”"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 19,
+     "title": "A tent of goat hair, and two layers of skins",
+     "paras": [
+      "The tent that went over it was woven from goat hair. There were eleven curtains this time, each thirty cubits long and four cubits wide.",
+      "Five were joined in one set and six in the other, and this time the fifty clasps were bronze.",
+      "Two layers of skins would go on top: first rams’ skins dyed red, and above them fine leather."
+     ]
+    },
+    {
+     "from": 20,
+     "to": 34,
+     "title": "Forty-eight frames",
+     "paras": [
+      "The upright frames were made of acacia wood. “Ten cubits was the length of a frame, and a cubit and a half the width of each frame.” (Ten cubits is about five meters.)",
+      "At the bottom of each frame they left two tenons, tongues of wood that would fit into silver bases. Every frame needed two bases, and all of them were cast in silver. (To cast is to melt metal and pour it into a mold.)",
+      "There were twenty frames for the south side, twenty for the north, six for the back and two more for the corners. That made forty-eight frames and ninety-six silver bases.",
+      "They made bars to hold the standing frames in line, five for each side. The middle bar was the longest. It ran “from end to end.”",
+      "Then the frames were covered with gold, and the bars too, and the rings that held the bars were made of gold."
+     ]
+    },
+    {
+     "from": 35,
+     "to": 38,
+     "title": "The curtain inside, the screen at the door",
+     "paras": [
+      "One more curtain would hang inside the tabernacle and close off the innermost room. It was made of the same blue, purple and scarlet yarn and fine linen, and it had cherubim too.",
+      "Four pillars covered with gold would hold it, standing on four silver bases.",
+      "The screen for the entrance was “the work of an embroiderer.” It had five pillars. Their tops were covered with gold, and their bases were bronze.",
+      "(Now every part of the tabernacle was ready, but it had not yet been set up. That comes in chapter 40.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 37,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "A chest for the tablets",
+     "paras": [
+      "(The parts of the tabernacle were ready. Now came the things that would stand inside. God had described these on the mountain too, one by one, in chapters 25 and 30.) Bezalel made the ark of acacia wood: “two and a half cubits was its length, a cubit and a half its width, and a cubit and a half its height.” (The ark was a wooden chest for the two stone tablets with the ten commandments. A cubit is about half a meter.)",
+      "“He overlaid it with pure gold inside and out,” and put a molding of gold all around it.",
+      "He cast four gold rings and fixed them to its four feet, two on each side.",
+      "He made two poles of wood covered with gold and slid them through the rings. That was how the ark would be carried on the road."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 9,
+     "title": "Wings on a golden cover",
+     "paras": [
+      "There was no wood in the cover of the ark. It was pure gold, as long and as wide as the ark itself.",
+      "Out of its two ends he hammered two cherubim, “of one piece with the cover.” (Cherubim are winged creatures of heaven.)",
+      "“The cherubim spread out their wings above, covering the cover with their wings.” They faced each other, and their faces were turned toward the cover."
+     ]
+    },
+    {
+     "from": 10,
+     "to": 16,
+     "title": "The table for the bread",
+     "paras": [
+      "He made a table of acacia wood too, two cubits long, one cubit wide and a cubit and a half high. He covered it with pure gold and gave it a gold molding. (Bread would be set out on it before God.)",
+      "Around the table he put “a rim a handbreadth wide,” and the rim had a gold molding of its own. (That is about eight centimeters.)",
+      "Each of the four legs got a gold ring, close to the rim. Two poles covered with gold went through the rings, so the table could be carried as well.",
+      "The dishes, ladles and bowls for the table were pure gold, and so were the jars for drink offerings. (A drink offering is wine poured out for God.)"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 24,
+     "title": "One piece of gold becomes a lampstand",
+     "paras": [
+      "The lampstand had no wood inside. It was “one hammered piece of pure gold.” Together with its tools it took a whole talent of gold. (That is about 34 kilograms.)",
+      "Six branches went out from its sides, three on one side and three on the other.",
+      "The cups on it were “shaped like almond blossoms,” three on every branch and four on the shaft, with knobs and flowers.",
+      "He made seven lamps for it, and tongs and trays for the wicks and ashes, all of pure gold."
+     ]
+    },
+    {
+     "from": 25,
+     "to": 29,
+     "title": "A small altar, and a perfumer’s work",
+     "paras": [
+      "Last came the small altar for incense. It was acacia wood, one cubit square and two cubits high, and the horns at its four corners were of one piece with it.",
+      "This altar was covered with pure gold too. It had a gold molding, two gold rings and two poles.",
+      "He also made the holy anointing oil and the pure incense, “the work of a perfumer.” (The oil was put on people and things to show that they belonged to God.)",
+      "(The ark, the table, the lampstand and the altar of incense were finished, all four of them. The Bible tells how each one was made again from the beginning, and it matches what was said on the mountain.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 38,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 7,
+     "title": "The altar gets made",
+     "paras": [
+      "(In chapter 27, up on the mountain, the LORD told Moses what the altar and the court should look like. Now the craftsmen set to work, led by a man named Bezalel.) First he made the altar of burnt offering from acacia wood. It was five cubits long and five cubits wide, “square, and three cubits its height.” (A burnt offering is an animal burned up whole for God. A cubit is about half a meter.)",
+      "At the four corners he made horns that curved upward, in one piece with the altar. Then he covered the wood with bronze.",
+      "The pots, shovels, basins, forks and firepans for the altar came next. “All its utensils he made of bronze.”",
+      "He made a bronze net for the altar, and cast four rings on its four corners.",
+      "The carrying poles were acacia covered with bronze, and they slid through the rings on the sides. The altar was built of boards and was hollow inside."
+     ]
+    },
+    {
+     "from": 8,
+     "to": 8,
+     "title": "The women’s mirrors",
+     "paras": [
+      "The priests needed a bronze basin for washing their hands and feet. The bronze for it came “from the mirrors of the women who served at the entrance of the tent of meeting.” (The tent of meeting is the great tent where Israel worshiped God. Mirrors in those days were sheets of polished bronze.)",
+      "From the bronze of these mirrors he made the basin and its stand."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 20,
+     "title": "Cloth and pillars for the court",
+     "paras": [
+      "Next came the court. The south side needed hangings a hundred cubits long, (about 50 meters,) of fine twisted linen, with twenty pillars.",
+      "Each pillar had a bronze base. The hooks and bands were silver, and the linen hung from the hooks. (A band is a ring around the pillar.)",
+      "The north side took a hundred cubits as well, the west side fifty, and the east side, “toward the sunrise,” fifty.",
+      "In the middle of the east side a space was left for the gate. The hangings on each side of it were fifteen cubits long, with three pillars each.",
+      "The screen for the gate was embroidered in blue, purple and scarlet yarn and fine linen.",
+      "It was twenty cubits long and five cubits high, and it hung on four pillars.",
+      "Then there were the pegs that go into the ground and hold the ropes tight. All of them “were of bronze.”"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 23,
+     "title": "Who counted, who worked",
+     "paras": [
+      "Moses ordered a count of everything that had been used. The Levites did it, with Ithamar in charge. (The Levites looked after the tent of meeting. Ithamar was a son of Aaron the priest.)",
+      "The man who did the work was Bezalel. He “made all that the LORD had commanded Moses.”",
+      "With him was Oholiab, who could engrave, draw up designs, and embroider in yarn of several colors."
+     ]
+    },
+    {
+     "from": 24,
+     "to": 31,
+     "title": "Gold, silver and bronze",
+     "paras": [
+      "The gold came to twenty-nine talents and seven hundred and thirty shekels. (Talents and shekels are weights. A talent is about 34 kilograms, so this was close to a ton of gold.)",
+      "The silver came to a hundred talents and one thousand seven hundred and seventy-five shekels, more than three tons.",
+      "It had come in one person at a time. Everyone twenty years old or more gave half a shekel, (a small piece weighing five or six grams,) “for six hundred and three thousand five hundred and fifty men.”",
+      "The hundred talents of silver made exactly a hundred bases, “a talent for a base.” (The boards of the tabernacle and the pillars of the curtain stood on them.)",
+      "The one thousand seven hundred and seventy-five shekels left over became hooks for the pillars, coverings for their tops, and bands.",
+      "The bronze came to seventy talents and two thousand four hundred shekels, more than two tons.",
+      "It became the altar and its net, all the tools of the altar, the bases for the entrance and for the court all around, and every one of the pegs."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 39,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 7,
+     "title": "Gold woven into cloth",
+     "paras": [
+      "(Chapter 28 described what the clothes of the high priest should look like. Now they were really being made.) First came the blue, purple and scarlet yarn for the holy garments of Aaron. (Aaron was the brother of Moses and was to be high priest. Yarn had to be dyed before it could be woven.)",
+      "The first piece was the ephod. (The high priest wore it on the outside, something like a vest.) For it “they hammered out sheets of gold.”",
+      "Then the sheets were cut into threads and woven in with the colored yarn and the fine linen.",
+      "The ephod had two shoulder pieces joined to it. The band that tied it around the body was made of the same materials in the same way.",
+      "They also took onyx stones and cut into them the names of the sons of Israel, “like the engravings of a seal.”",
+      "The stones were set in gold and fixed on the two shoulder pieces, “as stones of remembrance for the children of Israel.”"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 21,
+     "title": "Twelve stones for the chest",
+     "paras": [
+      "The second piece was the breastpiece. (This was a square pouch set with stones, which hung on the high priest’s chest.) It was made of the same cloth as the ephod, folded double, a span long and a span wide. (A span is the width of a spread hand, a little over 20 centimeters.)",
+      "On it they set four rows of stones, three to a row, each in its own gold mounting.",
+      "Each stone was engraved with one name, twelve in all, “for the twelve tribes.” (The tribes were the twelve great families of Israel.)",
+      "They twisted two chains “of corded work, of pure gold,” like rope.",
+      "One end of each chain went through a gold ring on the breastpiece. The other end was fixed to the gold mounting on the shoulder.",
+      "On its inner edge the breastpiece had two more gold rings. A blue cord tied them to the ephod, so that it “would not come loose from the ephod.”"
+     ]
+    },
+    {
+     "from": 22,
+     "to": 26,
+     "title": "A robe all of blue",
+     "paras": [
+      "Under the ephod went a robe, “the work of a weaver, all of blue.”",
+      "The opening for the head was in the middle, with a binding all around it “so that it would not tear.”",
+      "Along the hem hung pomegranates twisted from yarn of three colors, with bells of pure gold between them: “a bell and a pomegranate, a bell and a pomegranate,” all the way around."
+     ]
+    },
+    {
+     "from": 27,
+     "to": 31,
+     "title": "White linen and a gold plate",
+     "paras": [
+      "Aaron and his sons all had tunics woven of fine linen.",
+      "There were linen turbans and undergarments too, and an embroidered sash.",
+      "Last of all they made a plate of pure gold and engraved on it: “Holy to the LORD.” (Holy here means set apart for God alone.)",
+      "A blue cord was tied to it, to fasten it on the turban. (From the first piece to this one, each time something was finished the text says that it was made “as the LORD had commanded Moses.”)"
+     ]
+    },
+    {
+     "from": 32,
+     "to": 41,
+     "title": "Everything is brought to Moses",
+     "paras": [
+      "“So all the work of the tabernacle of the tent of meeting was finished.”",
+      "They brought what they had made to Moses. First came the tent that covers the tabernacle, with its clasps, frames, bars, pillars and bases.",
+      "Next came the rams’ skins dyed red, the covering of fine leather, and the curtain that hides the innermost room.",
+      "Then came the ark with its carrying poles and its cover. (The ark was the chest made to hold the two stone tablets with the commandments.)",
+      "The table arrived with the bread of the Presence, and the lampstand of pure gold with oil for its lamps. (This bread was laid out before God.)",
+      "After them came the golden altar, the anointing oil, the fragrant incense, and the screen for the entrance. (The golden altar was for burning incense.)",
+      "The bronze altar was carried in with its grating, and the basin with its stand.",
+      "The hangings of the court came with their pillars and bases, the screen for the gate, and the cords and pegs.",
+      "Last came the holy garments for Aaron, and the clothes his sons would wear when they served."
+     ]
+    },
+    {
+     "from": 42,
+     "to": 43,
+     "title": "Moses looks at every piece",
+     "paras": [
+      "Moses looked over all the work. “As the LORD had commanded, so they had done.”",
+      "“And Moses blessed them.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 40,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 8,
+     "title": "The first day of the first month",
+     "paras": [
+      "(Everything for the tabernacle had been made, but it was not yet standing.) The LORD told Moses to set it up “on the first day of the first month.” (The tabernacle, also called the tent of meeting, was the tent where God would live among the people.)",
+      "The ark was to go in the innermost place, with the curtain to hide it. The table, the lampstand and the golden altar for incense were to go in as well, and a screen was to hang at the entrance.",
+      "The altar for sacrifices was to stand outside, with the basin between it and the tent. Last of all, Moses was to “set up the court all around.”"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 15,
+     "title": "The anointing oil",
+     "paras": [
+      "When all was in place, he was to put anointing oil on the tabernacle and everything in it, “and it shall be holy.” (Holy means set apart for God.)",
+      "The altar and the basin outside were to be anointed in the same way.",
+      "Then he was to bring Aaron and his sons to the entrance of the tent “and wash them with water.” (Aaron was the brother of Moses.)",
+      "Aaron was to be dressed in the holy garments and anointed, and so become priest. (A priest offered sacrifices at the altar for the people.)",
+      "His sons were to be dressed in tunics and anointed too. They would be priests “throughout their generations.”"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 21,
+     "title": "The tabernacle goes up",
+     "paras": [
+      "Moses did all this. On the first day of the second year, “the tabernacle was set up.” (It was not yet a full year since they had left Egypt.)",
+      "First he laid the bases. Then he “set up its frames, put in its bars and raised its pillars.”",
+      "He spread the tent over the tabernacle, and put its covering on top.",
+      "He put the two stone tablets into the ark, set the carrying poles in place, and laid the cover on top. (The tablets were carved with the commandments God had given.)",
+      "He brought the ark into the tabernacle, hung the curtain, “and screened the ark of the testimony.”"
+     ]
+    },
+    {
+     "from": 22,
+     "to": 33,
+     "title": "Each thing in its place",
+     "paras": [
+      "The table went on the north side, outside the curtain. He set out the bread on it in order.",
+      "The lampstand went on the south side, opposite the table. There he “set up the lamps before the LORD.”",
+      "The golden altar went in front of the curtain. He “burned fragrant incense on it.”",
+      "He hung the screen at the entrance of the tabernacle.",
+      "Outside stood the altar for sacrifices. On it he offered the burnt offering and the grain offering. (In a burnt offering the whole animal was burned. A grain offering was made with flour.)",
+      "Between the tent and the altar he put the basin, “and put water in it for washing.”",
+      "Moses, Aaron and his sons “washed their hands and their feet” with this water. They washed every time they went into the tent or came near the altar.",
+      "He set up the court all around and hung the screen at its gate. “So Moses finished the work.”"
+     ]
+    },
+    {
+     "from": 34,
+     "to": 35,
+     "title": "Glory fills the tabernacle",
+     "paras": [
+      "“Then the cloud covered the tent of meeting.”",
+      "The glory of the LORD filled the tabernacle. (The glory is the brightness that shows when God is present.)",
+      "“Moses was not able to enter the tent of meeting,” because the cloud had settled on it and the glory filled it."
+     ]
+    },
+    {
+     "from": 36,
+     "to": 38,
+     "title": "The cloud leads the way",
+     "paras": [
+      "From then on, whenever the cloud rose from over the tabernacle, the children of Israel “would set out.”",
+      "If the cloud did not rise, they did not leave “until the day it was taken up.”",
+      "By day the cloud rested over the tabernacle.",
+      "By night, “fire was in it.”",
+      "The cloud and the fire were there “before the eyes of all the house of Israel.”",
+      "(The book of Exodus ends here.)"
      ]
     }
    ]
