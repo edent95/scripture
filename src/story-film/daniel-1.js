@@ -17,7 +17,7 @@ export function court(K) {
   const king = (x, y, a = 1, r = 6.5) => { if (a <= 0.01) return; light(x, y, r, KING, a); crown(x, y - r - 3.5, r / 11, GOLD, a); };
   const gone = (x, y, a = 1, r = 4) => { ring(x, y, r, PALE, 0.8 * a, 1.2); ring(x, y, r * 1.8, PALE, 0.25 * a, 0.7); };
   const rings = (x, y, a, now, c = GOLD, n = 3, r0 = 12) => { for (let m = 0; m < n; m++) ring(x, y, r0 + m * 7 + Math.sin(now * 1.4 + m), c, a * (0.7 - m * (0.55 / n)), 1.1); };
-  const wave = (x, y, dir, now, c, a = 1, n = 4, far = 60, wide = 0.7) => { for (let m = 0; m < n; m++) { const q = (now * 0.32 + m / n) % 1; g.beginPath(); g.arc(x, y, 9 + q * far, dir - wide, dir + wide); ink(c, 0.95 * Math.sin(Math.PI * Math.min(1, q + 0.15)) * a, 1.4); } };
+  const wave = (x, y, dir, now, c, a = 1, n = 4, far = 60, wide = 0.7) => { if (a <= 0.01) return; if (Math.abs(Math.sin(dir)) > 0.8) { for (let m = 0; m < n * 6; m++) { const q = (now * 0.32 * 0.7 + m * 0.618) % 1, e = dir + (((m * 7) % 11) / 5 - 1) * Math.min(wide, 0.8) * 0.8, d = 12 + q * far; ell(x + Math.cos(e) * d, y + Math.sin(e) * d, 1.9 - q * 0.6, 1.9 - q * 0.6); fill(`rgba(${c},${0.95 * a * Math.sin(Math.PI * Math.min(1, q + 0.1))})`); } return; } /* 往上往下的声音画成散开的细点，不画叠弧 */ for (let m = 0; m < n; m++) { const q = (now * 0.32 + m / n) % 1; g.beginPath(); g.arc(x, y, 9 + q * far, dir - wide, dir + wide); ink(c, 0.95 * Math.sin(Math.PI * Math.min(1, q + 0.15)) * a, 1.4); } };
   /** 四个犹大年轻人：第 who 个是但以理 */
   const four = (P, a = 1, k = 1) => P.forEach(([x, y], n) => (n ? pal(x, y, a, 5 * k) : gold(x, y, a, 6.2 * k)));
   /** 从上面来的光，没有样子 */

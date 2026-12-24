@@ -130,8 +130,8 @@ const sets = (K) => {
       sky(1); hills(88); terrace(98, 176); const dur = D('five'), eye = (x, y, r = 6) => light(x, y, r, LAMP, 1);
       scenes(s, dur, [
         [70, 160, 1, (t) => { mango(24, -22, 15); const x = lerp(-34, 4, t); eye(x, -22); if (t > 0.9) for (const e of [-1, 0, 1]) seg(7, -22 + e * 9 - 10, 11, -22 + e * 14 - 16, LAMP, 1, 1.5); }], // 触：碰到
-        [200, 160, 1, (t) => { mango(34, -22, 13); eye(-32, -22); path([[-24, -24], [lerp(-24, 34, t), lerp(-24, -38, t)], [lerp(-24, 34, t), lerp(-20, -4, t)], [-24, -20]]); g.closePath(); fill(`rgba(${LAMP},0.28)`); ink(LAMP, 0.7, 0.9); }], // 作意：转过去
-        [330, 160, 1, (t) => { eye(0, -22, 7); for (let n = 0; n < 3; n++) ring(0, -22, (12 + n * 8) * t, n % 2 ? PINK : LAMP, 0.95 - n * 0.2, 1.5); blossom(-34, -6, 9, 0, PINK); seg(26, 0, 38, -26, RED, 1, 2); for (const v of [-8, -16]) seg(29 - v * 0.4, v, 40 - v * 0.4, v - 5, RED, 1, 1.4); }], // 受
+        [200, 160, 1, (t) => { mango(34, -22, 13); eye(-32, -22); { const P = Array.from({ length: 25 }, (_, n) => [lerp(-25, 21, (n / 24) * t), -22 - Math.sin((n / 24) * Math.PI) * 9 * t]); path(P); ink(LAMP, 0.2, 6); path(P); ink(LAMP, 0.95, 1.8); if (t > 0.9) light(34, -24, 6, LAMP, 0.4 * (t - 0.9) * 10); mango(34, -22, 13); } }], // 作意：转过去
+        [330, 160, 1, (t) => { light(-9, -20, 11, PINK, 0.75 * t); light(10, -22, 11, RED, 0.6 * t); eye(0, -22, 7); blossom(-34, -6, 9, 0, PINK); seg(26, 0, 38, -26, RED, 1, 2); for (const v of [-8, -16]) seg(29 - v * 0.4, v, 40 - v * 0.4, v - 5, RED, 1, 1.4); }], // 受
         [126, 250, 1.08, (t) => { mango(30, -22, 13); eye(-34, -22); g.beginPath(); g.arc(30, -20, 23, -Math.PI / 2, -Math.PI / 2 + TAU * t); ink(LAMP, 1, 2.2); dotted((k) => [lerp(-24, 6, k), -22], 5, LAMP, 0.9, 1.3); }], // 想：圈出来认住
         [270, 250, 1.08, (t) => { mango(40, -22, 13); for (let n = 0; n < 5; n++) light(-44 + n * 12 * t, -18, 2 + n * 0.3, LAMP, 0.25 + n * 0.08); eye(lerp(-44, 16, t), -22); for (let n = 0; n < 5 * t; n++) { ell(-46 + n * 11, -4 + (n % 2) * 4, 2.6, 1.4); fill(`rgba(${LAMP},0.8)`); } }], // 思：推着动身
       ], 1.24, 26);

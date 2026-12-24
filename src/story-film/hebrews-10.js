@@ -3,8 +3,8 @@
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { CORE, SAND } from './exodus-1.js';
 import { covenantProps } from './exodus-24.js';
-import { BLOOD, RND, WARM, WRITER, hebKit, scatter, skinRoll } from './hebrews-8.js';
-import { goldRoom, skyVeil } from './hebrews-9.js';
+import { BLOOD, RND, WARM, WRITER, hebKit, scatter } from './hebrews-8.js';
+import { goldRoom, markRoll, marks, skyVeil } from './hebrews-9.js';
 
 export const BEATS = [
   { at: '只有将来美事的影子', set: 'shade', dur: 7.5, p: {} },
@@ -40,7 +40,10 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, { x: 0 }]));
 const CROWD = scatter(26, -400, 800, 228, 270, 121, 24), LOW = scatter(14, 40, 360, 232, 264, 45, 24), FOE = '226,96,78';
 
 const sets = (K) => {
-  const { g, at, ell, fill, ink, path, ring, seg, sky, light } = K, H = hebKit(K), S = { ...covenantProps(K), scroll: skinRoll(K) }, { T, C, L1, P, jesus, priest, folk, dusk, heaven, skyTent, sanctum, write, heart } = H, { altar, bowl, fade, glow, near, prints, quad, sheep, shrine, view } = T;
+  const { g, at, ell, fill, ink, path, ring, seg, sky, light } = K, H = hebKit(K), S = { ...covenantProps(K), scroll: markRoll(K) }, { T, C, L1, P, jesus, priest, folk, dusk, heaven, skyTent, sanctum } = H, { altar, bowl, fade, glow, near, prints, quad, sheep, shrine, view } = T;
+  /** 一片字（从右往左写）；heart 是一个人的光里写进了字，q 写了几成 */
+  const write = (x, y, w, h, q, c = WARM, a = 1, { rows = 5, seed = 0, lw = 1.3 } = {}) => { if (q <= 0.01) return; const dy = h / rows; g.save(); g.translate(x - w / 2, y + h / 2); g.scale(-1, 1); g.beginPath(); marks(g, w, rows, dy, q, Math.min(dy * 0.2, 2.3), seed + 3); ink(c, a, lw); g.restore(); };
+  const heart = (x, y, r, q, now, seed = 0) => { glow(x, y, r * 3.6, 0.6, LAMP); glow(x, y, r * 3.4, 0.9 * q, GOLD); for (const c of [1.75, 1.45]) { glow(x, y, r * c, 1 - q, '214,228,255'); glow(x, y, r * c, q, '255,232,176'); } write(x + r * 0.7, y - r * 0.62, r * 1.36, r * 1.34, q, '92,48,20', 1, { rows: 5, seed, lw: Math.max(1.1, r / 20) }); };
   const step = (now, on, n = 0) => (on ? Math.abs(Math.sin(now * 5 + n)) * 2 : 0);
   const basin = (x, y, k, full = 1) => { bowl(x, y, k, 0); if (full > 0.02) { ell(x, y + 2 * k, 43 * k * (0.5 + 0.5 * full), 9 * k * full); fill('#6e1f2a'); ink(BLOOD, 1, 1.2); } };
   /** 一块泥板，上面记着的 q 几成 */

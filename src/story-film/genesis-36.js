@@ -12,8 +12,8 @@ export const ESAU = '240,96,78', JACOB = '255,176,84', HORI = '140,216,158', ROC
 const WIVES = ['250,206,150', '160,232,206', '210,180,248'], MIDIAN = '206,160,140';
 export const RND = (() => { const q = seeded(3607); return Array.from({ length: 900 }, q); })();
 
-/** 一座红砂岩的样子：几个直壁圆顶挤在一起。[横 -0.5 到 0.5, 高 0 到 1] */
-const growCrag = (seed) => { const q = seeded(seed), D = [[(q() - 0.5) * 0.2, 0.2 + q() * 0.06, 1]]; for (let n = 0; n < 5; n++) { const e = n % 2 ? 1 : -1, r = 0.1 + q() * 0.08; D.push([e * (0.14 + n * 0.055 + q() * 0.05), r, 0.86 - n * 0.12 - q() * 0.1]); } const P = []; for (let n = 0; n <= 56; n++) { const u = n / 56 - 0.5; let v = 0.34 + 0.1 * Math.sin(u * 13 + seed); for (const [c, r, h] of D) { const d = Math.abs((u - c) / r); if (d < 1) v = Math.max(v, h * (1 - d ** 3.2) ** 0.62); } v = Math.min(v, (0.5 - Math.abs(u)) * 4.2); P.push([u, v]); } return { P, cracks: Array.from({ length: 11 }, () => [(q() - 0.5) * 0.8, 0.16 + q() * 0.5, 0.12 + q() * 0.22]) }; };
+/** 一座红砂岩的样子：几块平顶、斜肩、有棱角的石台挤在一起。[横 -0.5 到 0.5, 高 0 到 1] */
+const growCrag = (seed) => { const q = seeded(seed), D = [[(q() - 0.5) * 0.2, 0.2 + q() * 0.06, 1]]; for (let n = 0; n < 5; n++) { const e = n % 2 ? 1 : -1, r = 0.1 + q() * 0.08; D.push([e * (0.14 + n * 0.055 + q() * 0.05), r, 0.86 - n * 0.12 - q() * 0.1]); } const P = []; for (let n = 0; n <= 56; n++) { const u = n / 56 - 0.5; let v = 0.34 + 0.1 * Math.sin(u * 13 + seed); for (const [c, r, h] of D) { const d = Math.abs((u - c) / r); if (d < 1.25) v = Math.max(v, Math.min(h - 0.07 * ((u - c) / r + 1) * (seed % 2 ? 1 : 0.5), h * (1.25 - d) / 0.55)); } v = Math.min(v, (0.5 - Math.abs(u)) * 4.2); P.push([u, v]); } return { P, cracks: Array.from({ length: 11 }, () => [(q() - 0.5) * 0.8, 0.16 + q() * 0.5, 0.12 + q() * 0.22]) }; };
 const CRAGS = [361, 3622, 36333, 4041, 515].map(growCrag);
 
 export function kin(K) {

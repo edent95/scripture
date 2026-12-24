@@ -138,7 +138,7 @@ const sets = (K) => {
     jars({ s, now, half }) {
       const H = 204, say = ramp(s, 0.4, 3), give = ramp(s, 3.6, 6); sky(1); hills(H, L, R, 0.9); ground(H); tufts(H + 10, 288, half);
       for (const [x, z] of [[-70, 1], [-190, 1.1], [476, 1.1], [600, 1], [-320, 1], [720, 1.1]]) if (Math.abs(x - 200) < half + 45) house(x, H + 1, z);
-      for (let n = 0; n < 4; n++) { const t = (now * 0.3 + n / 4) % 1; g.beginPath(); g.arc(46, 150, 14 + t * 46, -0.5, 0.5); ink(KING, 0.9 * (1 - t) * (1 - 0.6 * give), 1.6); } haze(46, 150, 48, 0.6, KING); light(46, 150, 9.5, KING, 1); g.beginPath(); g.rect(20, 164, 52, 42); fill('#22305a'); ink(PALE, 0.9, 1.2); for (const y of [174, 184, 194]) seg(21, y, 71, y, PALE, 0.25, 0.6);
+      for (let n = 0; n < 9; n++) { const t = (now * 0.16 + n / 9) % 1; ell(lerp(62, 104, t), 146 - Math.sin(t * 1.5) * 30 + Math.sin(t * 9 + n) * 2, 1.9, 1.9); fill(`rgba(222,192,252,${0.95 * Math.sin(Math.PI * t) * ramp(s, 0.2, 1.2)})`); } haze(46, 150, 48, 0.6, KING); light(46, 150, 9.5, KING, 1); g.beginPath(); g.rect(20, 164, 52, 42); fill('#22305a'); ink(PALE, 0.9, 1.2); for (const y of [174, 184, 194]) seg(21, y, 71, y, PALE, 0.25, 0.6);
       [142, 238, 334].forEach((x, n) => {
         // 他说的：半空中一只满满的罐子，只有虚线
         const k = ramp(say, n * 0.2, 0.6 + n * 0.2);

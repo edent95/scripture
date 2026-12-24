@@ -1,5 +1,5 @@
 // 《使徒行传》第 2 章故事版的画面：五旬节的风和火舌、各人的家乡话、彼得站起来讲、那一天的三千人、在一起过日子。
-// 光的说法照第 1 章（acts-1.js 开头）：彼得 橙，约翰 蓝白带细环，信的人 蓝白，耶稣 金。圣灵只画风和光点；火舌落在每盏光的右上方，不碰着光。
+// 光的说法照第 1 章（acts-1.js 开头）：彼得 橙，约翰 蓝白带柔光，信的人 蓝白，耶稣 金。圣灵只画风和光点；火舌落在每盏光的右上方，不碰着光。
 // 讲道里说到的事（十字架、松开的绳子、大卫的坟、宝座）照他说的画，不画人。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
 import { HOLY, KING, MARY, PETER, RND, STONE, actsProps, scatter } from './acts-1.js';

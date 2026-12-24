@@ -22,6 +22,12 @@ export const BEATS = [
 ];
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 START.meat = { gone: 0 };
+// 三只鼎，腹上各铸着里面盛的那一种：牛（一对弯角、高肩）、羊（卷角、一身卷毛）、猪（长嘴、圆肚、卷尾）
+const BEAST = [
+  [[-13, -4], [-10, -7], [-7, -7.5], [-3, -9.5], [3, -7.5], [10, -8], [12, -6], [12, 5], [9.5, 5], [9, -0.5], [-1, 0], [-1.6, 5], [-4, 5], [-5, -1], [-8, -1.5], [-12, -1.5]],
+  [[-12, -5], [-9, -8], [-6, -7], [-3.5, -7.4], [-1, -8.4], [1.5, -7.2], [4, -8.4], [6.5, -7], [9, -7], [10.5, -4], [9.5, -1], [9, 5], [7, 5], [6.5, 0], [-2, 0], [-2.6, 5], [-4.6, 5], [-5, -1.5], [-8, -3], [-11, -3]],
+  [[-14, -1], [-14, -3], [-9, -5.5], [-7.6, -8.4], [-5.6, -6.2], [0, -8], [6, -7.4], [10, -4.6], [10.4, -1], [8.6, 1], [8.2, 5], [6, 5], [5.4, 1.8], [-3, 1.8], [-3.6, 5], [-5.8, 5], [-6.4, 0.6], [-9, -0.4]],
+];
 // 鼎里切好的肉块：牛肉深、羊肉浅、猪肉带一层肥
 const MEAT = [
   [['#7c4238', [[-13, -21], [-12, -33], [0, -36], [3, -21]]], ['#8c4c40', [[0, -21], [2, -31], [12, -29], [13, -21]]]],
@@ -121,10 +127,12 @@ const sets = (K) => {
     },
 
     meat({ s, now, p, B }) {
+      const caul = (x, y, n) => at(x, y, 0, () => { for (const e of [-1, 0, 1]) seg(e * 12, -9, e * 14, 0, GOLD, 1, 3.2); for (const e of [-1, 1]) { path([[e * 18, -31], [e * 18, -39], [e * 11, -39], [e * 11, -31]]); ink(GOLD, 1, 1.5); } g.beginPath(); g.moveTo(-23, -31); g.lineTo(23, -31); g.bezierCurveTo(24, -12, 14, -6, 0, -6); g.bezierCurveTo(-14, -6, -24, -12, -23, -31); g.closePath(); fill('#46522f'); ink(GOLD, 1, 1.5); seg(-22, -28.4, 22, -28.4, GOLD, 0.6, 0.8);
+        at(0, -16, 0, () => { poly(BEAST[n], '#f0cf86', '255,240,200', 1, 0.6); if (n === 0) for (const e of [0, 2.6]) { g.beginPath(); g.moveTo(-10 + e, -6.6); g.quadraticCurveTo(-13 + e * 1.6, -10, -9.4 + e, -11.4); ink('255,240,200', 1, 1.4); } if (n === 1) { g.beginPath(); g.arc(-8, -6.6, 2.6, -2.4, 2.6); ink('90,70,40', 1, 1.3); } if (n === 2) { g.beginPath(); g.arc(12, -5, 1.8, 2.6, 7.6); ink('255,240,200', 1, 1.1); } }); });
       const F = 208, G = !!B.p.gone, k = G ? 1 : ramp(s, 0.4, 3.4), d = G ? ramp(s, 2.6, 6) : 0; land(F - 14, SIDE, now); room(now, { F, w: 158, h: 130, win: false, warm: 0.42 * (1 - 0.8 * d) });
       // 父母面前三只大鼎，装着牛、羊、猪三种肉，天天这样丰盛。孩子身上却还带着那三样红的东西；他出了事，人不在了，父母对着一桌好菜，没了依靠
-      dais(222, F - 24, 52, 1, 24); mat(222, F - 28, 42); elders(222, F - 44, 10, lerp(1, 0.5, d), 3); table(222, F + 26, 178, 16, GOLD); [160, 222, 284].forEach((x, n) => { const q = G ? 1 : ramp(s, 0.2 + n * 0.8, 1.6 + n * 0.8), y = F + 10; dim(q, () => { for (const [c, P] of MEAT[n]) { poly(P.map(([a, b]) => [x + a, y + b]), c, ORA, 1, 1.2); if (n) seg(x + P[0][0] + 2, y + P[0][1] - 5, x + P.at(-1)[0] - 2, y + P.at(-1)[1] - 5, n > 1 ? '255,226,206' : ORA, 0.8, n > 1 ? 2 : 1); } for (const e of [-8, 1, 9]) { const S = []; for (let u = 0; u <= 10; u++) S.push([x + e + Math.sin(u * 0.7 - now * 2 + e) * (0.6 + u * 0.24), y - 40 - u * 2.4]); path(S); ink(LAMP, 0.6, 1.1); } ding(x, y, 13.5, 1); }); });
-      const x = lerp(84, -70, p.gone), y = F + 16; if (G) { steps(76, Math.max(-60, x + 14), y + 14, 0.9, RED); g.setLineDash?.([4, 5]); ring(84, y, 11, PALE, d, 1.6); g.setLineDash?.([]); } mat(84, y + 14, 18, G ? PALE : GOLD); if (x > -60) { who(x, y, 8, now, { gold: 0.2 * k }); ring(x, y, 21, RED, k, 1.8); for (let n = 0; n < 3; n++) { const t = now * 0.7 + (n / 3) * TAU; light(x + Math.cos(t) * 29, y + Math.sin(t) * 11, 3.6, RED, k); } }
+      dais(222, F - 24, 52, 1, 36); mat(222, F - 40, 42); elders(222, F - 56, 10, lerp(1, 0.5, d), 3); table(222, F + 26, 196, 16, GOLD); [156, 222, 288].forEach((x, n) => { const q = G ? 1 : ramp(s, 0.2 + n * 0.8, 1.6 + n * 0.8), y = F + 10; dim(q, () => { for (const [c, P] of MEAT[n]) { poly(P.map(([a, b]) => [x + a * 1.25, y + b - 9]), c, ORA, 1, 1.2); if (n) seg(x + P[0][0] + 2, y + P[0][1] - 14, x + P.at(-1)[0] - 2, y + P.at(-1)[1] - 14, n > 1 ? '255,226,206' : ORA, 0.8, n > 1 ? 2 : 1); } for (const e of [-8, 1, 9]) { const S = []; for (let u = 0; u <= 10; u++) S.push([x + e + Math.sin(u * 0.7 - now * 2 + e) * (0.6 + u * 0.24), y - 50 - u * 2.4]); path(S); ink(LAMP, 0.6, 1.1); } caul(x, y, n); }); });
+      const x = lerp(84, -70, p.gone), y = F + 16; if (G) { steps(76, Math.max(-60, x + 14), y + 14, 0.9, RED); g.setLineDash?.([4, 5]); ring(84, y, 11, PALE, d, 1.6); g.setLineDash?.([]); } mat(84, y + 14, 18, G ? PALE : GOLD); if (x > -60) { who(x, y, 8, now, { gold: 0.2 * k }); for (let n = 0; n < 3; n++) { const t = now * 0.7 + (n / 3) * TAU; light(x + Math.cos(t) * 29, y + Math.sin(t) * 11, 3.6, RED, k); } }
     },
   };
 };

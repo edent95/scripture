@@ -1,5 +1,5 @@
 // 《以斯帖记》第 1 章故事版的画面：书珊城的王宫、花园里的筵席、不肯来的王后、写进法令的一道命令。
-// 光（全书一致）：以斯帖 = 金；末底改 = 青绿；亚哈随鲁王 = 紫，上面一顶波斯王的直筒冠；哈曼 = 暗红；瓦实提 = 玫粉。
+// 光（全书一致）：以斯帖 = 金；末底改 = 青绿；亚哈随鲁王 = 紫，上面浮一道窄金环；哈曼 = 暗红；瓦实提 = 玫粉。
 // 太监、侍从 = 橙；波斯和玛代的首领、智者 = 淡紫蓝；犹大人 = 蓝白；别的人 = 沙白；宫女、被选的女孩 = 淡粉；哈曼的妻子和朋友 = 土红；仇敌 = 红。
 // 全书没有写上帝的名字，画面里也没有从天上来的光。公用的王宫布景是下面的 susa(K)，以后各章从这里 import。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
@@ -16,14 +16,14 @@ export function susa(K) {
   const C = court(K), { box, crenels, flame, haze, rosettes, shape, wedge } = C;
   const one = (x, y, c, r = 5, a = 1) => light(x, y, r, c, a);
   const fade = (a, f) => { if (a <= 0.01) return; const was = g.globalAlpha; g.globalAlpha = was * cl(a); f(); g.globalAlpha = was; };
-  /** 波斯王的冠：直筒，顶上一圈阶梯形的齿；h 高矮（王后的矮一半） */
-  const crown = (x, y, k, a = 1, h = 13) => fade(a, () => at(x, y, 0, () => { g.scale(k, k); path([[-10, 0], [-11.5, -h], [11.5, -h], [10, 0]]); g.closePath(); fill('#7a5a26'); ink('255,226,158', 1, 1.3); if (h <= 6) for (let n = 0; n < 8; n++) { const u = -11.3 + n * 2.9; path([[u, -h], [u + 1.1, -h - 4 - (n === 3 || n === 4 ? 1.4 : 0)], [u + 2.3, -h]]); g.closePath(); fill('#c08a36'); ink('255,226,158', 1, 0.7); } else for (let n = 0; n < 4; n++) { const u = -11.5 + n * 6.2; path([[u, -h], [u, -h - 2.6], [u + 1.2, -h - 2.6], [u + 1.2, -h - 5], [u + 3.2, -h - 5], [u + 3.2, -h - 2.6], [u + 4.4, -h - 2.6], [u + 4.4, -h]]); g.closePath(); fill('#a87c34'); ink('255,226,158', 1, 0.8); } seg(-10.4, -3, 10.4, -3, '255,240,200', 0.9, 1); if (h > 9) for (let n = -4; n < 4; n++) seg(n * 2.4, -h * 0.72, n * 2.4 + 2.4, -h * (n % 2 ? 0.42 : 0.42), '255,240,200', 0.7, 0.8); }));
-  const king = (x, y, r = 8, a = 1) => { if (a <= 0.01) return; light(x, y, r, AHAS, a); crown(x, y - r - 2.5, r / 9.5, a); };
+  /** 冠：一道窄金环，浮在光上面，和光隔开一点（和 nehemiah-1.js 的一致）。(x, y) 是环底前沿，k = 1 时宽 18 */
+  const crown = (x, y, k, a = 1) => fade(a, () => at(x, y, 0, () => { const w = 9 * k, d = 2.5 * k, h = 2.3 * k, v = -d; ell(0, v - h, w, d); ink('190,140,66', 1, 0.76 * k); g.beginPath(); g.ellipse(0, v - h, w, d, 0, Math.PI, 0, true); g.lineTo(w, v); g.ellipse(0, v, w, d, 0, 0, Math.PI); g.closePath(); fill('#c08a36'); ink('255,226,158', 1, 0.76 * k); for (const q of [-0.5, 0, 0.5]) { ell(q * w * 1.2, v - h / 2 + d * Math.sqrt(1 - q * q * 1.44), 0.66 * k, 0.66 * k); fill('rgb(255,246,220)'); } }));
+  const king = (x, y, r = 8, a = 1) => { if (a <= 0.01) return; light(x, y, r, AHAS, a); crown(x, y - r * 1.49, r / 9.5, a); };
   /** 以斯帖；cr 冠冕戴上几成 */
-  const esther = (x, y, r = 8, a = 1, cr = 1) => { if (a <= 0.01) return; light(x, y, r, ESTHER, a); if (cr > 0) crown(x, y - r - 2.5, r / 11, a * cr, 6); };
+  const esther = (x, y, r = 8, a = 1, cr = 1) => { if (a <= 0.01) return; light(x, y, r, ESTHER, a); if (cr > 0) crown(x, y - r * 1.49, r / 11, a * cr); };
   const mord = (x, y, r = 8, a = 1) => light(x, y, r, MORD, a);
   const haman = (x, y, r = 8, a = 1) => light(x, y, r, HAMAN, a);
-  const vashti = (x, y, r = 8, a = 1, cr = 1) => { light(x, y, r, VASHTI, a); if (cr > 0) crown(x, y - r - 2.5, r / 11, a * cr, 6); };
+  const vashti = (x, y, r = 8, a = 1, cr = 1) => { light(x, y, r, VASHTI, a); if (cr > 0) crown(x, y - r * 1.49, r / 11, a * cr); };
   /** 一群散开的光；从第 s 个随机数起 */
   const crowd = (n, x0, x1, y0, y1, c = FOLK, a = 1, r = 3, s = 0, now = 0) => { for (let m = 0; m < n; m++) light(lerp(x0, x1, (m + 0.15 + RND[(s + m * 2) % 900] * 0.7) / n) + Math.sin(now * 0.8 + m * 2) * 0.8, lerp(y0, y1, RND[(s + m * 2 + 1) % 900]), r * (0.85 + RND[(s + m * 3) % 900] * 0.35), c, a); };
   const steps = (f, t, c, k = 1, gap = 0.06) => { for (let q = 0.02; q <= t - 0.02; q += gap) { const [x, y] = f(q), [u, v] = f(q + 0.01), d = Math.atan2(v - y, u - x), e = Math.round(q / gap) % 2 ? 1 : -1; ell(x - Math.sin(d) * 3 * e * k, y + Math.cos(d) * 3 * e * k, 2.6 * k, 1.4 * k, d); fill(`rgba(${c},0.75)`); } };
@@ -189,7 +189,7 @@ const sets = (K) => {
     },
     show({ now, s }) {
       hall({ cols: [-360, -250, -140, -30, 24, 376, 430, 540, 650, 760] }); throne(92, 212, 0.86); king(92, seatY(212, 0.86), 9); const t = ramp(s, 0.6, 3); box(330, 88, 60, 118, '#3a2440', GOLD, 1, 2); box(322, 76, 76, 12, '#6a4a2e', GOLD, 1, 1.4); haze(360, 150, 40, 70, 1, VASHTI); vashti(360, 178, 8, 0.9, 0); wave(104, 148, 0, now, AHAS, 1, 5, 230, 0.22); // 王要的样子：场中间留着一个高台，冠冕摆着，等她从那扇门出来；人都朝那里看
-      for (let n = 0; n < 3; n++) box(236 - 46 + n * 10, 216 - n * 8, 92 - n * 20, 8, ['#36406e', '#414d80', '#505d94'][n], GOLD, 1, 1.2); haze(236, 172, 66, 60, 0.9 * t); crown(236, lerp(150, 198, t), 1.8, 1, 6); for (let q = 0.06; q < t; q += 0.12) { ell(lerp(346, 268, q), lerp(206, 214, q), 2.6, 1.6); fill(`rgba(${VASHTI},0.9)`); } for (let n = 0; n < 34; n++) { const q = Math.PI * (0.04 + 0.92 * RND[n * 2 + 5]), r = 1 + RND[n * 2 + 6] * 0.55, x = 236 + Math.cos(q) * 118 * r, y = 236 + Math.sin(q) * 32 * r, u = ramp(s, 1 + RND[n], 3 + RND[n]); one(lerp(x + (x - 236) * 0.35, x, u), y, n % 4 ? FOLK : LORD, 3.8); if (n % 3 === 0) { const d = Math.atan2(200 - y, 236 - x); wave(x, y, d, now + n, FOLK, 0.7 * u, 1, 40, 0.3); } }
+      for (let n = 0; n < 3; n++) box(236 - 46 + n * 10, 216 - n * 8, 92 - n * 20, 8, ['#36406e', '#414d80', '#505d94'][n], GOLD, 1, 1.2); haze(236, 172, 66, 60, 0.9 * t); crown(236, lerp(150, 198, t), 1.8); for (let q = 0.06; q < t; q += 0.12) { ell(lerp(346, 268, q), lerp(206, 214, q), 2.6, 1.6); fill(`rgba(${VASHTI},0.9)`); } for (let n = 0; n < 34; n++) { const q = Math.PI * (0.04 + 0.92 * RND[n * 2 + 5]), r = 1 + RND[n * 2 + 6] * 0.55, x = 236 + Math.cos(q) * 118 * r, y = 236 + Math.sin(q) * 32 * r, u = ramp(s, 1 + RND[n], 3 + RND[n]); one(lerp(x + (x - 236) * 0.35, x, u), y, n % 4 ? FOLK : LORD, 3.8); if (n % 3 === 0) { const d = Math.atan2(200 - y, 236 - x); wave(x, y, d, now + n, FOLK, 0.7 * u, 1, 40, 0.3); } }
     },
     refuse({ now, s }) {
       hall({ cols: [-360, -250, -140, -30, 26, 200, 430, 540, 650, 760] }); const t = ramp(s, 2.6, 5); // 右边是王后的屋子；七个太监站在外头，帘子放下来
@@ -197,7 +197,7 @@ const sets = (K) => {
     },
     wrath({ now, s }) {
       hall({ cols: [-360, -250, -140, -30, 34, 366, 430, 540, 650, 760] }); const t = ramp(s, 0.4, 4.4); haze(200, 146, lerp(110, 230, t), lerp(90, 170, t), 1.1 * t, '232,92,60'); // 近看王的这点光：里面起了火，越烧越大
-      const G = g.createRadialGradient(200, 146, 4, 200, 146, 50); G.addColorStop(0, 'rgba(214,180,246,1)'); G.addColorStop(1, 'rgba(120,74,170,0.96)'); ell(200, 146, 48, 48); fill(G); ink(AHAS, 1, 2); crown(200, 94, 3.1); g.save(); ell(200, 146, 47, 47); g.clip(); for (let n = 0; n < 9; n++) { const q = (n - 4) / 4, h = (24 + 62 * (1 - q * q)) * t * (0.84 + 0.16 * Math.sin(now * 5 + n * 1.9)); if (h > 3) { shape([[200 + q * 40 - 15, 200], [200 + q * 40 - 15, 200 - h * 0.5, 200 + q * 40 + Math.sin(now * 6 + n) * 4, 200 - h], [200 + q * 40 + 15, 200 - h * 0.5, 200 + q * 40 + 15, 200]]); g.closePath(); fill(n % 2 ? 'rgba(236,110,60,0.92)' : 'rgba(250,170,80,0.9)'); } } g.restore(); for (let n = 0; n < 20; n++) { const q = (n / 20) * TAU, r = 58 + 14 * t * Math.abs(Math.sin(now * 3 + n * 1.7)); seg(200 + Math.cos(q) * 55, 146 + Math.sin(q) * 55, 200 + Math.cos(q) * r, 146 + Math.sin(q) * r, '240,110,70', 0.95 * t, 2); }
+      const G = g.createRadialGradient(200, 146, 4, 200, 146, 50); G.addColorStop(0, 'rgba(214,180,246,1)'); G.addColorStop(1, 'rgba(120,74,170,0.96)'); ell(200, 146, 48, 48); fill(G); ink(AHAS, 1, 2); crown(200, 84, 3.1); g.save(); ell(200, 146, 47, 47); g.clip(); for (let n = 0; n < 9; n++) { const q = (n - 4) / 4, h = (24 + 62 * (1 - q * q)) * t * (0.84 + 0.16 * Math.sin(now * 5 + n * 1.9)); if (h > 3) { shape([[200 + q * 40 - 15, 200], [200 + q * 40 - 15, 200 - h * 0.5, 200 + q * 40 + Math.sin(now * 6 + n) * 4, 200 - h], [200 + q * 40 + 15, 200 - h * 0.5, 200 + q * 40 + 15, 200]]); g.closePath(); fill(n % 2 ? 'rgba(236,110,60,0.92)' : 'rgba(250,170,80,0.9)'); } } g.restore(); for (let n = 0; n < 20; n++) { const q = (n / 20) * TAU, r = 58 + 14 * t * Math.abs(Math.sin(now * 3 + n * 1.7)); seg(200 + Math.cos(q) * 55, 146 + Math.sin(q) * 55, 200 + Math.cos(q) * r, 146 + Math.sin(q) * r, '240,110,70', 0.95 * t, 2); }
       at(306, 252, 1.5 * ramp(s, 1, 1.8), () => cup(4, 0, 6, 1.2, 'gold', 0)); shape([[322, 256], [350, 250, 372, 258], [350, 266, 322, 258]]); g.closePath(); fill(`rgba(143,36,70,${ramp(s, 1.6, 3)})`); for (let n = 0; n < 18; n++) { const e = n % 2 ? 1 : -1; one(200 + e * lerp(60 + (n >> 1) * 14, 96 + (n >> 1) * 18, t), 250 + RND[n] * 24, FOLK, 3.4); }
     },
     seven({ now, s }) {
@@ -205,7 +205,7 @@ const sets = (K) => {
       crowd(16, -140, 10, 244, 280, FOLK, 0.7, 2.8, 60, now); crowd(16, 390, 540, 244, 280, FOLK, 0.7, 2.8, 120, now);
     },
     law({ now, s }) {
-      hall({ FY: 190, cols: [-360, -250, -140, -30, 24, 376, 430, 540, 650, 760] }); const t = ramp(s, 0.3, 3); king(200, 62, 10); wave(200, 66, Math.PI / 2, now, AHAS, 1, 4, 54, 0.6); haze(200, 160, 170, 80, 0.8); scroll(200, 160, 250, 84, { open: lerp(0.12, 1, t), t: 1, rows: 6 }); for (let n = 0; n < 7; n++) one(74 + n * 42, 238 + Math.abs(n - 3) * -4, LORD, 7.4); { const u = ramp(s, 3, 6.4) * 5.999, r = Math.floor(u), x = lerp(312, 88, u - r); one(x, 132 + r * 11.4, LORD, 5, ramp(s, 2.8, 3.4)); seg(x + 4, 137 + r * 11.4, 312, 137 + r * 11.4, '120,60,200', 0.6, 1.4); } // 一行一行地查
+      hall({ FY: 190, cols: [-360, -250, -140, -30, 24, 376, 430, 540, 650, 760] }); const t = ramp(s, 0.3, 3); king(200, 62, 10); for (let m = 0; m < 12; m++) { const q = (now * 0.16 + m / 12) % 1; ell(200 + (RND[m * 3] - 0.5) * lerp(8, 54, q), lerp(76, 112, q), 1.6, 1.6); fill(`rgba(${AHAS},${0.9 * Math.sin(Math.PI * q)})`); } haze(200, 160, 170, 80, 0.8); scroll(200, 160, 250, 84, { open: lerp(0.12, 1, t), t: 1, rows: 6 }); for (let n = 0; n < 7; n++) one(74 + n * 42, 238 + Math.abs(n - 3) * -4, LORD, 7.4); { const u = ramp(s, 3, 6.4) * 5.999, r = Math.floor(u), x = lerp(312, 88, u - r); one(x, 132 + r * 11.4, LORD, 5, ramp(s, 2.8, 3.4)); seg(x + 4, 137 + r * 11.4, 312, 137 + r * 11.4, '120,60,200', 0.6, 1.4); } // 一行一行地查
     },
     spread({ now, s }) {
       night(104); const t = ramp(s, 0.4, 7) * 3.2; one(200, 96, VASHTI, 8); ring(200, 96, 14, VASHTI, 0.9, 1.4); // 一件事像水纹一样传开：先到王，再到首领，再到各省
@@ -216,11 +216,11 @@ const sets = (K) => {
       if (B.p.turn) wave(200, 84, Math.PI / 2, now, VASHTI, 1, 6, 170, 1.1); else { letter(200, 96, 1.7); wave(200, 100, Math.PI / 2, now, AHAS, 1, 5, 170, 1.1); }
     },
     decree({ now, s }) {
-      hall({ FY: 200, cols: [-360, -250, -140, -30, 14, 386, 430, 540, 650, 760] }); const t = ramp(s, 0.2, 4), st = ramp(s, 4.4, 5.2) - ramp(s, 5.6, 6.6); haze(200, 150, 190, 100, 0.7); scroll(200, 118, 250, 104, { t, rows: 8 }); { const n = t * 8, r = Math.min(7, Math.floor(n)), x = 306 - (n - r) * 206, y = 78 + r * 11; if (t < 1) { S.reed(x, y, 0.62); one(x + 24, y - 34, LORD, 5); } } bulla(150, 186, 1.7 * ramp(s, 5.1, 5.3)); signet(150, lerp(252, 222, st), 1.15, 0, ramp(s, 4, 4.5)); king(330, 232, 9); one(286, 240, LORD, 7); vashti(70, 262, 6, 0.8, 0); crown(222, 268, 1.5, 1, 6); wave(278, 238, 0, now, LORD, 1 - t, 3, 40, 0.5);
+      hall({ FY: 200, cols: [-360, -250, -140, -30, 14, 386, 430, 540, 650, 760] }); const t = ramp(s, 0.2, 4), st = ramp(s, 4.4, 5.2) - ramp(s, 5.6, 6.6); haze(200, 150, 190, 100, 0.7); scroll(200, 118, 250, 104, { t, rows: 8 }); { const n = t * 8, r = Math.min(7, Math.floor(n)), x = 306 - (n - r) * 206, y = 78 + r * 11; if (t < 1) { S.reed(x, y, 0.62); one(x + 24, y - 34, LORD, 5); } } bulla(150, 186, 1.7 * ramp(s, 5.1, 5.3)); signet(150, lerp(252, 222, st), 1.15, 0, ramp(s, 4, 4.5)); king(330, 232, 9); one(286, 240, LORD, 7); vashti(70, 262, 6, 0.8, 0); crown(222, 268, 1.5); wave(278, 238, 0, now, LORD, 1 - t, 3, 40, 0.5);
     },
     leave({ now, s }) {
       night(196, 0.15); town(196, L, 96, 0.9, 0.5, 60); town(196, 330, R, 0.9, 0.5, 90); gate(206, 206, 1.05, { open: 1 }); const t = ramp(s, 0.6, 6); steps((q) => [lerp(206, 70, q), lerp(214, 262, q)], t, VASHTI, 1.2, 0.07); vashti(lerp(206, 70, t), lerp(200, 248, t), lerp(9, 7.5, t), lerp(1, 0.75, t), 0); // 冠冕留在门里的垫子上
-      box(266, 252, 44, 8, '#7c2f3a', GOLD, 1, 1.2); for (const e of [272, 304]) seg(e, 260, e, 272, '255,226,158', 1, 2.4); haze(288, 240, 36, 26, 0.8); crown(288, 251, 1.5, 1, 6);
+      box(266, 252, 44, 8, '#7c2f3a', GOLD, 1, 1.2); for (const e of [272, 304]) seg(e, 260, e, 272, '255,226,158', 1, 2.4); haze(288, 240, 36, 26, 0.8); crown(288, 251, 1.5);
     },
     letters({ now, s }) {
       night(150, 0.4); palaceFar(200, 154, 0.5, now); g.fillStyle = '#2a3158'; g.fillRect(L, 152, R - L, 500); for (const e of [-1, 1]) { shape([[200, 152], [200 + e * 90, 186, 200 + e * 420, 216]]); ink('196,170,130', 0.35, 14); } const t = ramp(s, 0, 7.6); [[1, 236, 0.9, 0], [-1, 268, 1.05, 0.12], [1, 292, 1.1, 0.3]].forEach(([d, y, k, o]) => { const x = 200 + d * lerp(-60, 118, cl(t * 1.15 - o)); dust(x, y - 6, k, now, d); courier(x, y - 6, k * 0.95, now, d); });

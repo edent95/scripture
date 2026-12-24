@@ -117,7 +117,7 @@ const sets = (K) => {
         if (rb > 0.01) { const cx = gx + 104, cy = lerp(196, 228, rb), w = lerp(18, 58, rb); for (const e of [-1, 1]) foe(cx + e * 72, 226, rb, 5); fade(cl(rb * 2), () => { path([[cx - w * 0.84, cy - 15], [cx + w, cy - 15], [cx + w * 0.84, cy + 15], [cx - w, cy + 15]]); g.closePath(); fill('#7a2f52'); ink('255,226,158', 1, 1.8); for (const q of [-0.6, -0.2, 0.2, 0.6]) seg(cx + q * w * 1.08, cy - 14, cx + q * w * 0.96, cy + 14, '255,190,206', 0.4, 1); for (const q of [-10.5, 10.5]) seg(cx - w * (0.92 + q * 0.005), cy + q, cx + w * (0.92 - q * 0.005), cy + q, GOLD, 1, 1.4); }); for (let n = 0; n < 8; n++) foe(cx - 40 + n * 13, 256 - Math.max(0, Math.sin(now * 4 + n)) * 4, rb, 3.6); }
         gold(gx, gy, 7, 1, now, p.ask > 0.5 ? 1 : 3);
         // 问了又问：一道道弧到他跟前就没有了；他静静的
-        if (p.ask > 0.02) { for (let n = 0; n < 7; n++) { const q = (now * 0.26 + n / 7) % 1, d = lerp(16, 92, q), a = Math.atan2(gy - hy, gx - hx); g.beginPath(); g.arc(hx, hy, d, a - 0.42, a + 0.42); ink(KING, 1.2 * p.ask * Math.sin(Math.PI * cl(q * 1.06)), 1.8); } haze(gx, gy, 44, 34, p.ask); }
+        if (p.ask > 0.02) { for (let n = 0; n < 18; n++) { const q = (now * 0.26 + n * 0.618) % 1, d = lerp(16, 92, q), a = Math.atan2(gy - hy, gx - hx) + (((n * 0.755) % 1) - 0.5) * 0.7; ell(hx + Math.cos(a) * d, hy + Math.sin(a) * d, 1.9, 1.9); fill(`rgba(${KING},${cl(p.ask) * Math.sin(Math.PI * q)})`); } haze(gx, gy, 44, 34, p.ask); }
       });
     },
     friends({ s, now }) {
@@ -133,7 +133,7 @@ const sets = (K) => {
         const rd = p.red; for (let n = 0; n < 150; n++) { const [a, b, c] = RND[n + 20], x = L + ((a * 1240 + n * 97) % 1240), y = 212 + b * 54 + c * 6, hop = rd * 4 * Math.max(0, Math.sin(now * 5 + n)); if (n % 6 === 0) priest(x, y - hop, 1, 3.8); else light(x, y - hop, 2.7 + c * 0.7, rd > 0.2 && c < rd * 0.8 ? '244,176,160' : LAMP, 1); if (rd > 0.1 && n % 7 === 0) say(x, y - hop, -Math.PI / 2, now * 1.4 + n, FOE, cl(rd * 1.4), 30 + rd * 40, 8, 0.5); }
         // 喊声：从人群里一层层往上涌；占了上风时盖过台子
         if (rd > 0.02) for (let m = 0; m < 7; m++) { const q = (now * 0.24 + m / 7) % 1, h = q * lerp(20, 150, rd), pts = []; for (let x = L; x <= R; x += 7) pts.push([x, 214 - h - Math.abs(Math.sin(x * 0.045 + m * 1.9)) * (7 + 17 * rd) * (0.5 + q)]); path(pts); ink(FOE, (0.45 + 0.6 * rd) * Math.sin(Math.PI * cl(q + 0.06)), 1.1 + rd * 1.3); } if (rd > 0.8) haze(130, 160, 200, 70, (rd - 0.8) * 3.4, FOE);
-        if (p.say > 0.01) { const m = p.third > 0.5 ? 6 : 4; for (let n = 0; n < m; n++) { const q = (now * 0.2 + n / m) % 1; g.beginPath(); g.arc(kx, ky, 14 + q * 84, 0.15, 1.35); ink('224,200,255', p.say * Math.sin(Math.PI * cl(q + 0.08)), 2); } }
+        if (p.say > 0.01) { const m = p.third > 0.5 ? 6 : 4; for (let n = 0; n < m * 4; n++) { const q = (now * 0.2 + n * 0.618) % 1, t = 0.2 + ((n * 0.755) % 1) * 1.1, d = 14 + q * 84; ell(kx + Math.cos(t) * d, ky + Math.sin(t) * d, 2, 2); fill(`rgba(224,200,255,${cl(p.say) * Math.sin(Math.PI * q)})`); } }
       });
     },
     riot({ s, now }) {
@@ -154,7 +154,7 @@ const sets = (K) => {
         for (const e of [22, 40]) { foe(gx + e, gy - 6 + (e % 4) * 3, 1, 4.4); spear(gx + e + 5, gy + 10, 48, 0.06); } gold(gx, gy, 7, 1, now, 3); if (p.turn > 0.01) { haze(gx - 100, gy + 4, 130 * p.turn, 44 * p.turn, p.turn); say(gx, gy, Math.PI, now, GOLD, p.turn, 90, 15, 0.45); }
         // 西门从乡下来，十字架放到他身上，跟在后面
         const k = ramp(ld, 0.1, 0.6), sx = lerp(330, 180, k), sy = lerp(168, 203, k), m = ramp(ld, 0.4, 1); cross(lerp(222, 146, m), lerp(216, 226, m), 78, 1, lerp(-1.1, 0.95, m)); light(sx, sy, 6.4, SIMON, 1); if (ld > 0.7) ring(sx, sy, 11, SIMON, (ld - 0.7) * 3, 1.3);
-        for (let n = 0; n < 40; n++) { const [a, b, c] = RND[n + 80], x = 122 - (n % 14) * 15 - a * 9, y = 192 + Math.floor(n / 14) * 13 + b * 6, f = n % 3 === 0 ? p.weep : 0; folk(x, y + f * Math.abs(Math.sin(now * 4 + n)) * 2.6, 1, f > 0 ? 4 : 3); if (f > 0.05) { for (let q0 = 0; q0 < 2; q0++) { const q = (now * 0.5 + q0 / 2 + c) % 1; ell(x + (q0 ? 3 : -3), y + 5 + q * 13, 1.2, 2); fill(`rgba(170,210,250,${f * (1 - q)})`); } g.beginPath(); g.arc(x, y, 7 + 2 * Math.abs(Math.sin(now * 4 + n)), Math.PI * 1.15, Math.PI * 1.85); ink('190,214,250', f * 0.9, 1.4); } }
+        for (let n = 0; n < 40; n++) { const [a, b, c] = RND[n + 80], x = 122 - (n % 14) * 15 - a * 9, y = 192 + Math.floor(n / 14) * 13 + b * 6, f = n % 3 === 0 ? p.weep : 0; folk(x, y + f * Math.abs(Math.sin(now * 4 + n)) * 2.6, 1, f > 0 ? 4 : 3); if (f > 0.05) { for (let q0 = 0; q0 < 2; q0++) { const q = (now * 0.5 + q0 / 2 + c) % 1; ell(x + (q0 ? 3 : -3), y + 5 + q * 13, 1.2, 2); fill(`rgba(170,210,250,${f * (1 - q)})`); } haze(x, y, 13 + 7 * Math.abs(Math.sin(now * 4 + n)), 13 + 7 * Math.abs(Math.sin(now * 4 + n)), 0.9 * f, '190,214,250'); } }
       });
     },
     hills({ s, now }) {

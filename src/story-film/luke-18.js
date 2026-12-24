@@ -20,7 +20,9 @@ const START = { ...Object.fromEntries(BEATS.map((x) => [x.set, {}])), cliff: { u
 
 const sets = (K) => {
   const T = tools(K), { lamp, temple } = more(K, T);
-  const { g, at, bale, coin, crowd, dawn, day, ell, fade, far, fill, folk, gaze, gold, ground, haze, heap, house, ink, jar, jesus, light, loaf, mat, moon, path, phar, plant, pool, prints, purse, ring, rings, road, robe, rolled, room, sack, say, scroll, seek, seg, shape, sky, tomb } = T;
+  const { g, at, bale, coin, crowd, dawn, day, ell, fade, far, fill, folk, gaze, gold, ground, haze, heap, house, ink, jar, jesus, light, loaf, mat, moon, path, phar, plant, pool, prints, purse, ring, rings, road, robe, rolled, room, sack, scroll, seek, seg, shape, sky, tomb } = T;
+  /** 说话：一把小光点往那边飘，不画弧 */
+  const say = (x, y, dir, c, a, now, reach = 34, w = 0.62) => { if (a > 0.01) for (let m = 0; m < 11; m++) { const q = (now * 0.3 + m * 0.618) % 1, t = dir + (((m * 0.755) % 1) - 0.5) * 2 * w * 0.8, d = 11 + q * reach, r = 2.1 - q * 0.6; ell(x + Math.cos(t) * d, y + Math.sin(t) * d, r, r); fill(`rgba(${c},${0.95 * Math.min(1, a) * Math.sin(Math.PI * q)})`); } };
   const teal = (x, y, a = 1, r = 6) => light(x, y, r, TEAL, a), gone = (x, y, r, a = 1) => { g.setLineDash([3, 3]); ring(x, y, r, PALE, a, 1.4); g.setLineDash([]); };
   const bowl = (x, y, k, full = 0) => at(x, y, 0, () => { g.scale(k, k); shape([[-19, -18], [-17, 0, 0, 0], [17, 0, 19, -18]]); g.closePath(); fill('#5a4028'); ink(GOLD, 1, 1.5); ell(0, -18, 19, 5); fill('#0a0c16'); ink(GOLD, 1, 1.5); if (full) for (const [a, c] of [[-8, -20], [6, -21], [-1, -25]]) loaf(a, c, 8); });
   /** 襁褓里的婴儿：布包成一小卷，上头一点小光 */
@@ -69,11 +71,11 @@ const sets = (K) => {
       room(200); // 七天里两天的碗是空的；十份里拿出一份
       seg(L, 100, R, 100, WOOD, 1, 4); for (let n = 0; n < 7; n++) { const k = ramp(s, 0.4 + n * 0.25, 1 + n * 0.25), no = n === 1 || n === 4; fade(0.15 + 0.85 * k, () => bowl(50 + n * 50, 98, 0.95, !no)); if (no && k > 0.8) { path([[50 + n * 50 - 21, 107], [50 + n * 50 + 21, 107]]); ink(PHAR, 1, 3); } }
       for (let n = 0; n < 10; n++) { const k = ramp(s, 2.6 + n * 0.16, 3.2 + n * 0.16), last = n === 9, u = last ? ramp(s, 4.4, 6) : 0; if (k > 0) fade(k, () => { if (last && u > 0.4) haze(lerp(322, 350, u), 178, 40, 40, 1.4 * u); sack(44 + n * 29 + 38 * u, 194 - 6 * u, 1); }); }
-      phar(200, 236, 1, 9); for (let n = 0; n < 4; n++) { const q = (now * 0.24 + n / 4) % 1; for (const e of [-1, 1]) { g.beginPath(); g.arc(200, 236, 16 + (1 - q) * 46, e > 0 ? -0.7 : Math.PI - 0.3, e > 0 ? 0.3 : Math.PI + 0.7); ink(PHAR, 0.9 * Math.sin(Math.PI * q), 1.6); } } // 话绕着自己转
+      phar(200, 236, 1, 9); for (let n = 0; n < 22; n++) { const t = n * 0.95 + now * 0.5, q = (now * 0.12 + n * 0.618) % 1, d = lerp(62, 14, q); ell(200 + Math.cos(t) * d, 236 + Math.sin(t) * d * 0.4, 1.9, 1.9); fill(`rgba(${PHAR},${0.95 * Math.sin(Math.PI * q)})`); } // 话绕着自己转
     },
     afar({ s, now }) {
       sky(0.9); far(160, 0.5); ground(166, '#1a2340'); for (let n = 0; n < 8; n++) { seg(L, 172 + n * 15, R, 172 + n * 15, PALE, 0.3, 0.9); for (let x = L + (n % 2) * 24; x < R; x += 48) seg(x, 172 + n * 15, x, 187 + n * 15, PALE, 0.2, 0.7); } temple(296, 172, 1.05, now); phar(296, 186, 1, 7); say(296, 186, -Math.PI / 2, PHAR, 1, now, 44, 0.5);
-      const y = lerp(224, 240, ramp(s, 0.4, 2.4)); ell(62, 251, 24, 5); fill('rgba(4,7,16,0.6)'); haze(62, y, 60, 44, 0.8, LAMP); light(62, y, 6.4, LAMP, 0.85); for (let n = 0; n < 3; n++) { const q = 1 - ((now * 0.7 + n / 3) % 1); ring(62, y, 8 + q * 22, LAMP, 0.95 * (1 - q), 1.7); } gaze(62, y + 4, 108, 262, LAMP, 1, 7); // 一下一下往自己心口捶，眼睛看着地
+      const y = lerp(224, 240, ramp(s, 0.4, 2.4)); ell(62, 251, 24, 5); fill('rgba(4,7,16,0.6)'); haze(62, y, 60, 44, 0.8, LAMP); light(62, y, 6.4, LAMP, 0.85); for (let n = 0; n < 16; n++) { const q = (now * 0.6 + (n % 2) * 0.5) % 1, t = n * 0.393 + 0.2, d = lerp(27, 10, q), e = d + 5; seg(62 + Math.cos(t) * d, y + Math.sin(t) * d, 62 + Math.cos(t) * e, y + Math.sin(t) * e, LAMP, 0.9 * Math.sin(Math.PI * q), 1.5); } gaze(62, y + 4, 108, 262, LAMP, 1, 7); // 一下一下往自己心口捶，眼睛看着地
     },
     levels({ s, now }) {
       sky(1); far(196, 0.5); ground(202, '#161f3b'); const k = ramp(s, 1, 5.4), A = lerp(96, 214, k), B = lerp(228, 104, k); haze(296, B - 20, 140 * k, 110 * k, 1.4); const block = (x, y) => { g.beginPath(); g.rect(x - 52, y, 104, 320 - y); fill('#2a3558'); ink(PALE, 1, 1.5); seg(x - 57, y, x + 57, y, GOLD, 1, 3); for (let q = y + 13, m = 0; q < 300; q += 13, m++) { seg(x - 52, q, x + 52, q, PALE, 0.25, 0.7); for (let u = x - 52 + (m % 2) * 13; u < x + 52; u += 26) seg(u, q - 13, u, q, PALE, 0.2, 0.6); } }; block(104, A); block(296, B);
@@ -89,7 +91,7 @@ const sets = (K) => {
     },
     enter({ s, now }) {
       sky(1); far(168, 0.5); ground(174, '#161f3b'); gate(250, 190, 58, 92); { const q = g.createLinearGradient(250, 190, 150, 270); q.addColorStop(0, 'rgba(246,206,128,0.6)'); q.addColorStop(1, 'rgba(246,206,128,0)'); path([[222, 190], [278, 190], [250, 280], [110, 280]]); g.closePath(); fill(q); }
-      for (let n = 0; n < 8; n++) { const t = ramp(s, 0.3 + n * 0.45, 3 + n * 0.45), x = lerp(60 + (n % 4) * 26, 232 + (n % 4) * 12, t), y = lerp(236 + (n % 3) * 12, 182 - (n % 3) * 6, t) - Math.abs(Math.sin(s * 4 + n)) * 7 * (1 - t); light(x, y, lerp(3.6, 3, t), n % 2 ? '255,250,236' : LAMP, 1); } const u = ramp(s, 1, 4), X = lerp(400, 338, u); light(X, 218, 8, LAMP, 0.7); for (let n = 0; n < 3; n++) { g.beginPath(); g.arc(X, 218, 15 + n * 5, Math.PI * 0.75, Math.PI * 1.25); ink(LAMP, u * (0.9 - n * 0.25), 2.4 - n * 0.5); }
+      for (let n = 0; n < 8; n++) { const t = ramp(s, 0.3 + n * 0.45, 3 + n * 0.45), x = lerp(60 + (n % 4) * 26, 232 + (n % 4) * 12, t), y = lerp(236 + (n % 3) * 12, 182 - (n % 3) * 6, t) - Math.abs(Math.sin(s * 4 + n)) * 7 * (1 - t); light(x, y, lerp(3.6, 3, t), n % 2 ? '255,250,236' : LAMP, 1); } const u = ramp(s, 1, 4), X = lerp(400, 338, u); light(X, 218, 8, LAMP, 0.7); seg(X - 20, 194, X - 20, 236, LAMP, 0.9 * u, 3);
     },
     ruler({ s, now }) {
       day(0.55); far(146); ground(152, '#1b2542'); house(316, 174, 1.35, now); robe(206, 108, 0.62, '#2f6a86', '180,220,236'); for (const x of [184, 228]) seg(x, 104, x, 172, WOOD, 1, 2.4); jesus(96, 204, now); for (let n = 0; n < 6; n++) { const t = Math.PI * (0.55 + n * 0.18); folk(96 + Math.cos(t) * 64, 206 + Math.sin(t) * 34, 1, 3.8); }

@@ -52,9 +52,10 @@ export function haran(K) {
   /** 一条走出来的土路。P 折点，w0 起点宽，w1 终点宽；回传沿路走的函数 */
   const road = (P, w0, w1, c = '#5c4a3a') => { const F = H.along(P), N = 30, l = [], r = []; for (let n = 0; n <= N; n++) { const u = n / N, a = F(Math.max(0, u - 0.06)), b = F(Math.min(1, u + 0.06)), x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2, w = lerp(w0, w1, u), d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; l.push([x - ((b[1] - a[1]) / d) * w, y + ((b[0] - a[0]) / d) * w]); r.push([x + ((b[1] - a[1]) / d) * w, y - ((b[0] - a[0]) / d) * w]); } path([...l, ...r.reverse()]); g.closePath(); fill(c); path(l); ink(CLAY, 0.8, 1.1); path(r); ink(CLAY, 0.8, 1.1); return F; };
   /** 俯伏：光贴着地，下面一片压扁的亮，头上一道低低的弧 */
-  const prone = (x, y, now, k, c, r = 7) => { haze(x, y + r * 0.6 * k, r * 9, r * lerp(5, 2.4, k), 1.1, c); K.light(x, y + 3 * k, r * (1 - 0.1 * k), c, 1); for (let n = 0; n < 2; n++) { g.beginPath(); g.ellipse(x, y + 5 * k, r * (2 + n * 0.8), r * lerp(2 + n * 0.8, 1.5 + n * 0.5, k), 0, Math.PI, TAU); ink(c, 0.8 - n * 0.3, 1.2); } };
+  const prone = (x, y, now, k, c, r = 7) => { haze(x, y + r * 0.6 * k, r * 9, r * lerp(5, 2.4, k), 1.1, c); K.light(x, y + 3 * k, r * (1 - 0.1 * k), c, 1); };
   /** 光朝着 dir 说出去的弧 */
-  const say = (x, y, now, c, a, dir = 0, reach = 56) => H.talk(x, y, 0, now, c, a, reach, dir, 0.5);
+  /** 说话：一把小光点往那边飘，不画弧 */
+  const say = (x, y, now, c, a, dir = 0, reach = 56) => { if (a > 0.01) for (let m = 0; m < 11; m++) { const q = (now * 0.3 + m * 0.618) % 1, t = dir + (((m * 0.755) % 1) - 0.5) * 2 * 0.42, d = 14 + q * reach, r = 2.1 - q * 0.6; ell(x + Math.cos(t) * d, y + Math.sin(t) * d, r, r); fill(`rgba(${c},${0.95 * Math.min(1, a) * Math.sin(Math.PI * q)})`); } };
   /** 拿鹤城外的野地 */
   const plainOf = (now, { day = 0.3, y = 170, soil = '#373338', city = 1, cx = 330, z = 0.62, night = 0 } = {}) => { if (night) sky(1); else air(day, y + 40); hills(y, L, R, 0.6); ground(y, soil, 0.6); garden(y, 292 - y, 1, now, (x, u) => u > 0.1 && x > -30 && x < 430, 0.5); if (city) H.town(cx, y + 14, z); };
   return { ...H, ...A, bangle, camel, city: H.town, folded, indoors, laban, lamp, nose, pitcher, plainOf, pour, prone, rebekah, road, sack, say, servant, straw, vessel, well };
@@ -100,7 +101,7 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
 const sets = (K) => {
   const { g, at, dawn, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
   const A = haran(K), { abe, air, along, bangle, bend, bowl, cake, camel, camp, city, donkey, fire, folded, folk, garden, glory, ground, haze, house, indoors, isaac, laban, lamp, longTent, nose, ox, pitcher, plainOf, plant, pour, prone, rebekah, river, road, sack, say, see, servant, shape, sheep, steps, straw, sun, tent, trail, vessel, village, well, who } = A;
-  const maid = (x, y, a = 1, r = 3.4) => light(x, y, r, MAID, a), beam = (x, y, w, a, top = 40) => { if (a > 0.01) for (let n = 0; n < 9; n++) seg(x - w * 0.3 + (n * w * 0.6) / 8, top + ((n * 7) % 5) * 5, x - w / 2 + (n * w) / 8, y, '255,240,204', 0.34 * a, 1.2); };
+  const maid = (x, y, a = 1, r = 3.4) => light(x, y, r, MAID, a), /** 从天上到他身上的光：散开的光点，慢慢落 */ beam = (x, y, w, a, top = 40, now = 0) => { if (a > 0.01) for (let n = 0; n < 34; n++) { const q = (now * 0.09 + RND[n + 40]) % 1; ell(x + (RND[n + 90] - 0.5) * w * lerp(1.7, 0.7, q), lerp(top, y - 6, q), 1.6, 2); fill(`rgba(255,240,204,${0.85 * a * Math.sin(Math.PI * q)})`); } };
   const walkway = (x0, y0, x1, y1, k, c, gap = 11) => { const st = [], N = Math.max(2, Math.floor(Math.hypot(x1 - x0, y1 - y0) / gap)); for (let n = 0; n < N; n++) st.push([lerp(x0, x1, n / N), lerp(y0, y1, n / N)]); steps(st, k, c, 0.85); };
   /** 十匹骆驼在井的左边，两排 */
   const TEN = [[-34, 208], [6, 206], [46, 208], [86, 206], [126, 209], [-58, 242], [-16, 244], [26, 242], [68, 245], [110, 243]];
@@ -125,7 +126,7 @@ const sets = (K) => {
     back({ now, p }) {
       // 路口：以撒的光顺着路往外走了几步；主人拦在前面，他又走回帐前。地上留着去了又回来的脚印
       const k = p.on, u = k < 0.42 ? ease(k / 0.42) : 1 - ease(cl((k - 0.5) / 0.45)), x = lerp(136, 244, u), home = cl((k - 0.5) / 0.45), s = ease(cl(k * 3 - 1)); camp(now, { day: 0.26, y: 164, far: 0, soil: '#30343a' }); road([[820, 168], [560, 170], [430, 180], [340, 200], [230, 236], [60, 262], [-420, 300]], 3, 20); city(434, 176, 0.24, 1, 0.8); longTent(84, 214, 160, { door: 0.35 }); walkway(140, 252, 244, 232, k < 0.42 ? u : 1, ISAAC); if (home > 0) walkway(248, 246, 146, 266, ease(home), ISAAC);
-      for (let n = 0; n < 3; n++) { ell(284, 226, 13 + n * 8, 26 + n * 9, 0.3, Math.PI * 0.62, Math.PI * 1.38); ink('255,226,158', s * (0.95 - n * 0.25), 2.2 - n * 0.4); } abe(lerp(206, 292, s), lerp(206, 224, s), now, 1, 7.6); servant(330, 238, now, 1, 6.4); isaac(x, lerp(246, 222, u), now, 1, 6);
+      seg(272, 196, 264, 250, '255,226,158', s, 3); /* 一根手杖横在路上 */ abe(lerp(206, 292, s), lerp(206, 224, s), now, 1, 7.6); servant(330, 238, now, 1, 6.4); isaac(x, lerp(246, 222, u), now, 1, 6);
     },
     angel({ now, p }) {
       // 夜路弯弯地通到天边；一团光走在最前面，走过的一段路跟着亮；老仆人在后面跟
@@ -142,7 +143,7 @@ const sets = (K) => {
     },
     pray({ now, p }) {
       // 天色暗了，井边只有他：光伏低，祷告一圈圈往上；上面慢慢亮起来
-      const k = p.on; plainOf(now, { night: 1, cx: 352, z: 0.42, soil: '#2b2b36' }); glory(200, 10, ease(cl(k * 1.4 - 0.2)), now, 78); beam(182, 236, 80, ease(cl(k * 2 - 1)), 60); for (const [x, y] of [[20, 224], [62, 246], [106, 226]]) camel(x, y, 0.5, { kneel: 1, load: 1 }); well(268, 262, 1.25, now); prone(182, 246, now, ease(cl(k * 2)), SERVANT, 7.6); say(182, 238, now, SERVANT, 1, -Math.PI / 2, 120);
+      const k = p.on; plainOf(now, { night: 1, cx: 352, z: 0.42, soil: '#2b2b36' }); glory(200, 10, ease(cl(k * 1.4 - 0.2)), now, 78); beam(182, 236, 80, ease(cl(k * 2 - 1)), 60, now); for (const [x, y] of [[20, 224], [62, 246], [106, 226]]) camel(x, y, 0.5, { kneel: 1, load: 1 }); well(268, 262, 1.25, now); prone(182, 246, now, ease(cl(k * 2)), SERVANT, 7.6); say(182, 238, now, SERVANT, 1, -Math.PI / 2, 120);
     },
     sign({ now, p }) {
       // 他在井边想着的事，浮在上面的一团亮里：水瓶斜下来，水给人喝；同一只瓶子的水，又给骆驼喝；然后两点光（淡粉、蓝白）挨到一起
@@ -189,7 +190,7 @@ const sets = (K) => {
     },
     praise({ now, p }) {
       // 井边他伏在地上，上面的光照下来；她手上戴着金环，顺着路往家里跑，家里的窗都亮着
-      const k = p.on, r = ease(cl(k * 1.3 - 0.2)); plainOf(now, { night: 1, y: 164, city: 0, soil: '#2b2b36' }); haze(330, 176, 90, 50, 0.6, '255,196,116'); house(300, 194, 34, 28, 0.9); house(378, 192, 36, 30, 0.9); house(340, 200, 56, 40, 1); glory(104, 26, 1, now, 74); beam(104, 238, 84, ease(cl(k * 2)), 70); for (const [x, y] of [[8, 220], [40, 206]]) camel(x, y, 0.48); well(176, 262, 0.95, now); prone(104, 246, now, ease(cl(k * 2)), SERVANT, 8); const x = lerp(196, 326, r), y = lerp(244, 206, r); walkway(196, 256, 326, 214, r, REBEKAH); rebekah(x, y, now, 1, lerp(7.4, 5.4, r)); bangle(x - 11, y + 5, 5); bangle(x + 11, y + 5, 5);
+      const k = p.on, r = ease(cl(k * 1.3 - 0.2)); plainOf(now, { night: 1, y: 164, city: 0, soil: '#2b2b36' }); haze(330, 176, 90, 50, 0.6, '255,196,116'); house(300, 194, 34, 28, 0.9); house(378, 192, 36, 30, 0.9); house(340, 200, 56, 40, 1); glory(104, 26, 1, now, 74); beam(104, 238, 84, ease(cl(k * 2)), 70, now); for (const [x, y] of [[8, 220], [40, 206]]) camel(x, y, 0.48); well(176, 262, 0.95, now); prone(104, 246, now, ease(cl(k * 2)), SERVANT, 8); const x = lerp(196, 326, r), y = lerp(244, 206, r); walkway(196, 256, 326, 214, r, REBEKAH); rebekah(x, y, now, 1, lerp(7.4, 5.4, r)); bangle(x - 11, y + 5, 5); bangle(x + 11, y + 5, 5);
     },
     laban({ now, p }) {
       // 橙色的光从亮着的门里跑出来，跑到井边；地上的灯光从门口一直铺到那人脚前
@@ -222,7 +223,7 @@ const sets = (K) => {
     },
     yes({ now, p }) {
       // 两位家人往两边让开，中间露出她；她身后的门敞开，外面的光照进来，照到她身上
-      const k = p.on, m = ease(cl(k * 1.6)), b = ease(cl(k * 2 - 0.7)); indoors(now, { lx: 200, ly: 180, lit: 0.6, floor: 214 }); g.beginPath(); g.rect(160, 124, 80, 90); fill('#141d38'); g.save(); g.beginPath(); g.rect(160, 124, 80, 90); g.clip(); glory(200, 150, b, now, 58); g.restore(); g.beginPath(); g.rect(160, 124, 80, 90); ink(WOODC, 1, 3.4); g.beginPath(); g.rect(150, 116, 100, 9); fill('#5a3f28'); ink(WOODC, 1, 1.4); path([[160, 214], [240, 214], [288, 284], [112, 284]]); g.closePath(); fill(`rgba(255,236,190,${0.3 * b})`); haze(200, 236, 110, 40, 1.1 * b); rebekah(200, 230, now, 1, lerp(5, 9.4, b)); laban(lerp(186, 292, m), lerp(234, 236, m), now, 1, 8.4); who(BETHUEL, lerp(214, 328, m), lerp(238, 246, m), now, 1, 7.4, 1); walkway(214, 256, 286, 252, m, LABAN); servant(94, 244, now, 1, 8); walkway(110, 258, 178, 250, b, SERVANT);
+      const k = p.on, m = ease(cl(k * 1.6)), b = ease(cl(k * 2 - 0.7)); indoors(now, { lx: 200, ly: 180, lit: 0.6, floor: 214 }); g.beginPath(); g.rect(160, 124, 80, 90); fill('#141d38'); g.save(); g.beginPath(); g.rect(160, 124, 80, 90); g.clip(); glory(200, 150, b, now, 58); g.restore(); g.beginPath(); g.rect(160, 124, 80, 90); ink(WOODC, 1, 3.4); g.beginPath(); g.rect(150, 116, 100, 9); fill('#5a3f28'); ink(WOODC, 1, 1.4); haze(200, 226, 90, 34, 1.3 * b, '255,236,190'); haze(200, 246, 150, 50, 1.1 * b, '255,226,160'); rebekah(200, 230, now, 1, lerp(5, 9.4, b)); laban(lerp(186, 292, m), lerp(234, 236, m), now, 1, 8.4); who(BETHUEL, lerp(214, 328, m), lerp(238, 246, m), now, 1, 7.4, 1); walkway(214, 256, 286, 252, m, LABAN); servant(94, 244, now, 1, 8); walkway(110, 258, 178, 250, b, SERVANT);
     },
     gifts({ now, p }) {
       // 礼物一件件摆出来：银的瓶碗、金的瓶碗、一叠叠长布；他先伏在地上，再送

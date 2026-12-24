@@ -58,6 +58,8 @@ const sets = (K) => {
   /** 听得懂的话：一颗颗光点画着弧线飞到听的人那里（一束弯线从光底下长出来会看成腿） */
   const say = (ax, ay, bx, by, lift, now, a, c = GOLD, n = 9) => { for (let m = 0; m < n; m++) { const t = (now * 0.18 + m / n) % 1; if (t > a) continue; ell(lerp(ax, bx, t), lerp(ay, by, t) - Math.sin(Math.PI * t) * lift, 1.9, 1.9); fill(`rgba(${c},${0.55 + 0.45 * Math.sin(Math.PI * t)})`); } };
 
+  /** 话：一串小光点从说的人那里抛过去，落到听的人身上；h 抛多高，k 传到几成 */
+  const drift = (ax, ay, bx, by, h, k, now, sd = 0) => { if (k <= 0.01) return; for (let n = 0; n < 9; n++) { const t = (((now * 0.22 + n / 9 + sd * 0.137) % 1) + 1) % 1; if (t > k) continue; ell(lerp(ax, bx, t) + Math.sin(n * 2.4) * 2, lerp(ay, by, t) - 4 * h * t * (1 - t), 1.9, 1.9); fill(`rgba(${GOLD},${0.95 * k * Math.min(1, t * 6, (1 - t) * 6)})`); } };
   return {
     chase({ s, now }) {
       const H = 210; land(H, 1); const k = ease(s / 6.5), gx = lerp(214, 312, k);
@@ -69,8 +71,8 @@ const sets = (K) => {
       const H = 218; hall(H); const d = B.p.down ? ramp(p.down, 0, 0.5) : 0, k = B.p.down ? 1 : ramp(s, 0.4, 2.8); glow(200, 46, 12, now, 1); rays(200, 46, 20, 32, 0.7, now, 16);
       fade(1 - d, () => babble(200, 158, 200, 62, k, now, 1, 9)); one(200, 170, 10, LAMP);
       const P = [[70, 236], [112, 252], [156, 240], [244, 240], [288, 252], [330, 236]], e = B.p.down ? p.down : 0;
-      if (B.p.down) thread(200, 62, 200, 160, 0, d, GOLD, 0.95, 2.4);
-      P.forEach(([x, y], n) => { const q = ramp(e, 0.35 + (n % 3) * 0.1, 0.75 + (n % 3) * 0.1); strand(200, 180, x, y - 8, q, now, GOLD, 0.95, 4, 0.2, 1.8); one(x, y, 6, LAMP, lerp(0.3, 1, q)); haze(x, y, 30, 0.4 * q); });
+      if (B.p.down) drift(200, 66, 200, 162, 0, d, now, 5);
+      P.forEach(([x, y], n) => { const q = ramp(e, 0.35 + (n % 3) * 0.1, 0.75 + (n % 3) * 0.1); drift(200, 170, x, y - 6, 40, q, now, n); one(x, y, 6, LAMP, lerp(0.3, 1, q)); haze(x, y, 30, 0.4 * q); });
     },
     build({ s, now }) {
       const H = 232; land(H, 0.85); const a = ramp(s, 0.3, 3), b = cl((s - 1.6) / 5);
@@ -213,7 +215,7 @@ const sets = (K) => {
     pass({ s, now }) {
       const H = 214; hall(H); const X = [84, 200, 316], st = cl((s - 0.8) / 6) * 2, at0 = Math.min(2, Math.floor(st)), f = ease(cl((st - at0) * 1.6)), pos = Math.min(2, at0 + f), fx = pos < 1 ? lerp(84, 200, pos) : lerp(200, 316, pos - 1), fy = 118 - Math.sin(Math.PI * (pos % 1)) * 34;
       // 话像一盏火，传给下一个人，前一个就静下来
-      X.forEach((x, n) => { const a = cl(1 - Math.abs(pos - n) * 1.6); stone(x, H + 2, 56, 30); one(x, 168, lerp(7.5, 11, a), LAMP, lerp(0.45, 1, a)); [[-34, 250], [0, 260], [34, 250]].forEach(([d, y]) => { strand(x, 178, x + d, y - 7, a, now, GOLD, 0.95 * a, 3.6, 0.2, 1.8); one(x + d, y, 5.5, LAMP, pos >= n - 0.4 ? 1 : 0.4); }); });
+      X.forEach((x, n) => { const a = cl(1 - Math.abs(pos - n) * 1.6); stone(x, H + 2, 56, 30); one(x, 168, lerp(7.5, 11, a), LAMP, lerp(0.45, 1, a)); [[-34, 250], [0, 260], [34, 250]].forEach(([d, y]) => { haze(x + d, y, 30, 0.6 * a); one(x + d, y, lerp(5.5, 6.6, a), a > 0.5 ? '255,226,166' : LAMP, pos >= n - 0.4 ? 1 : 0.4); }); });
       haze(fx, fy + 14, 60, 0.8); flame(fx, fy + 30, 36, 10, now * 4, '248,186,84', 1); flame(fx, fy + 30, 20, 5, now * 5, '255,240,200', 1);
     },
     calm({ s, now }) {

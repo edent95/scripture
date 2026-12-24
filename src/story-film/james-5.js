@@ -33,7 +33,10 @@ const START = { ...Object.fromEntries(BEATS.map((b) => [b.set, { x: 0 }])), oil:
 const GREEN = '96,170,140';
 
 const sets = (K0) => {
-  const J = kit4(K0), { g, at, ell, fill, hills, ink, jar, palm, path, ring, seg, sky, light, haze, fade, poly, box, ground, god, james, man, fall, hop, steps, blob, M, V, D } = J;
+  const J = kit4(K0), { g, at, ell, fill, hills, ink, jar, palm, path, ring, seg, sky, light, haze, fade, poly, box, ground, god, james, man, fall, hop, steps, blob, M: M0, V, D } = J;
+  /** 往上去的声音：散开的细点 */
+  const rise = (x, y, now, c, a, far, wide = 0.5, n = 24, r = 2) => { if (a <= 0.01) return; for (let m = 0; m < n; m++) { const q = (now * 0.2 + m * 0.618) % 1, e = (((m * 7) % 11) / 5 - 1) * wide, d = 14 + q * far; ell(x + Math.sin(e) * d + Math.sin(now + m) * 3, y - Math.cos(e) * d, r - q * r * 0.35, r - q * r * 0.35); fill(`rgba(${c},${0.95 * a * Math.sin(Math.PI * Math.min(1, q + 0.08))})`); } };
+  const M = { ...M0, say: (x, y, dir, c, a, now, far, n) => (Math.sin(dir) < -0.8 ? rise(x, y, now, c, a, far, 0.5, n * 4, 1.6) : M0.say(x, y, dir, c, a, now, far, n)) };
   const red = (x, y, r, a = 1) => { haze(x, y, r * 4, 0.6 * a, RED); man(x, y, r); light(x, y, 0.1 + r * 0.7 * a, RED, a); };
   const tears = (x, y, now, a = 1, n = 2) => { for (let m = 0; m < n; m++) { const t = (now * 0.6 + m / n) % 1; ell(x + (m % 2 ? 4 : -4), y + 6 + t * 20, 1.6, 3); fill(`rgba(170,206,255,${a * (1 - t)})`); } };
   /** 雨：x0–x1 之间，落到 y1 */
@@ -70,7 +73,7 @@ const sets = (K0) => {
     ears({ s, now }) {
       sky(1); const H = 222, k = ramp(s, 0.4, 4.4), a = ramp(s, 4, 6.8); god(200, 4, 62, now); hills(H - 14, L, R, 0.7); ground(H - 10);
       // 做工的人一起喊，声音往上走，穿过夜空，一直到金光里；天上成千上万的光一齐亮了
-      for (let r = 0; r < 4; r++) for (let n = 0; n < 24; n++) { const x = -396 + n * 52 + (r % 2) * 26, y = 66 - r * 26 + Math.abs(x - 200) * 0.05, b = 0.35 + 0.65 * a; haze(x, y, 14, 0.7 * a); ell(x, y, 2.8, 2.8); fill(`rgba(255,232,176,${b})`); } for (let n = 0; n < 8; n++) { const t = (now * 0.2 + n / 8) % 1; if (t < k * 1.05) { g.beginPath(); g.ellipse(200, lerp(H - 20, 20, t), lerp(110, 36, t), lerp(26, 10, t), 0, Math.PI * 1.1, Math.PI * 1.9); ink('255,226,158', 0.95 * Math.sin(Math.PI * (0.1 + 0.88 * t)), 2.4); } }
+      for (let r = 0; r < 4; r++) for (let n = 0; n < 24; n++) { const x = -396 + n * 52 + (r % 2) * 26, y = 66 - r * 26 + Math.abs(x - 200) * 0.05, b = 0.35 + 0.65 * a; haze(x, y, 14, 0.7 * a); ell(x, y, 2.8, 2.8); fill(`rgba(255,232,176,${b})`); } for (let n = 0; n < 84; n++) { const t = (now * 0.12 + RND[n + 120][0]) % 1, x0 = 96 + (n % 7) * 34.7; if (t < k * 1.05) { ell(lerp(x0, 200 + (x0 - 200) * 0.25, t) + Math.sin(t * 7 + n) * 5, lerp(H + 4, 18, t), 2.1, 2.1); fill(`rgba(255,226,158,${0.95 * Math.sin(Math.PI * (0.1 + 0.88 * t))})`); } }
       [[96, 230], [130, 244], [166, 230], [200, 246], [236, 230], [270, 244], [304, 230]].forEach(([x, y], n) => { haze(x, y, 26, 0.5 * a); man(x, y - Math.abs(Math.sin(now * 3 + n)) * 3, 7.6); }); M.sheaf(50, H + 4, 1, 1); M.sheaf(352, H + 4, 1, 1);
     },
     fat({ s, now }) {
@@ -82,7 +85,7 @@ const sets = (K0) => {
     righteous({ s, now }) {
       sky(0.7); const H = 214, k = ramp(s, 0.6, 3), d = ramp(s, 3.6, 5.6); hills(H - 14, L, R, 0.7); ground(H - 10); J.bema(320, H + 6, 1.15, RED); red(320, H - 84, 11); M.say(320, H - 84, Math.PI - 0.2, RED, k, now, 130, 5);
       // 审判座上的人指着他定罪，刀围上来。他站着，没有拔刀，金圈灭了；倒下的地方，血一样的光往上喊
-      [[84, 230, 1.1], [70, 200, 1.5], [186, 230, -1.1], [200, 200, -1.5]].forEach(([x, y, r], n) => { const X = lerp(x + (x < 130 ? -50 : 50), x, k); red(X, y, 8); J.sword(X + (x < 130 ? 10 : -10), y, r * (0.6 + 0.4 * k), 0.95); }); const y = lerp(H - 6, H + 22, d); haze(136, y, 60, 0.9 * (1 - d)); man(136, y, 12, 1 - 0.65 * d); J.whole(136, y, 19, 1 - d); if (d > 0.3) { ring(136, y, 12, LAMP, 0.9, 1.5); ell(136, H + 36, 34 * d, 6 * d); fill('#5a1018'); ink(RED, 1, 1.4); for (let n = 0; n < 5; n++) { const t = (now * 0.3 + n / 5) % 1; g.beginPath(); g.arc(136, y, 18 + t * 150, -Math.PI / 2 - 0.36, -Math.PI / 2 + 0.36); ink('255,226,158', 0.95 * d * (1 - t), 2.2); } }
+      [[84, 230, 1.1], [70, 200, 1.5], [186, 230, -1.1], [200, 200, -1.5]].forEach(([x, y, r], n) => { const X = lerp(x + (x < 130 ? -50 : 50), x, k); red(X, y, 8); J.sword(X + (x < 130 ? 10 : -10), y, r * (0.6 + 0.4 * k), 0.95); }); const y = lerp(H - 6, H + 22, d); haze(136, y, 60, 0.9 * (1 - d)); man(136, y, 12, 1 - 0.65 * d); J.whole(136, y, 19, 1 - d); if (d > 0.3) { ring(136, y, 12, LAMP, 0.9, 1.5); ell(136, H + 36, 34 * d, 6 * d); fill('#5a1018'); ink(RED, 1, 1.4); rise(136, y, now, '255,226,158', d, 160, 0.34, 34, 2.2); }
     },
     farm({ s, now }) {
       const r1 = ramp(s, 0.8, 1.6) * (1 - ramp(s, 3, 3.8)), gr = ramp(s, 1.8, 5), r2 = ramp(s, 5, 5.8) * (1 - ramp(s, 7.4, 8.2)), rp = ramp(s, 6, 8.6); sky(0.8); hills(150, L, R, 0.8); g.fillStyle = '#2a2430'; g.fillRect(L, 148, R - L, 500); seg(L, 148, R, 148, PALE, 0.7, 1.2); for (let n = 0; n < 6; n++) seg(L, 168 + n * 18, R, 168 + n * 18, CLAY, 0.45, 1.5);
@@ -128,7 +131,7 @@ const sets = (K0) => {
     sing({ s, now }) {
       sky(1); const H = 214, k = ramp(s, 0.2, 2.6); god(200, -22, 50, now); K0.dawn(0.3); hills(H - 14, L, R, 0.8); ground(H - 10); for (let n = 0; n < 46; n++) { const [p, q] = RND[n + 330], x = L + p * (R - L); if (Math.abs(x - 200) > 70) J.flower(x, H + 6 + q * 42, 16 + q * 10, now, 0, n); } D.tree(60, H + 2, 0.86, now); D.tree(346, H + 2, 0.8, now, 20);
       // 花开着的地方，一个人放声唱；声音一圈圈往上开，跳起来，把旁边的人也带得唱了
-      for (let n = 0; n < 7; n++) { const t = (now * 0.24 + n / 7) % 1; g.beginPath(); g.arc(200, H - 10, 18 + t * 170, -Math.PI / 2 - 0.62, -Math.PI / 2 + 0.62); ink(n % 2 ? '255,226,158' : JAMES, 0.95 * k * Math.sin(Math.PI * (0.08 + 0.9 * t)), 2.6); } [[136, 20, 1.4], [168, 34, 2.2], [234, 34, 3], [266, 20, 3.8]].forEach(([x, y, d], n) => { const a = ramp(s, d, d + 1); man(x, H + y - Math.abs(Math.sin(now * 3.4 + n)) * 9 * a, 7.4, 0.6 + 0.4 * a); if (a > 0) M.say(x, H + y, -Math.PI / 2, GOLD, a, now + n * 0.3, 40, 3); }); haze(200, H - 10, 70, 0.9); man(200, H - 10 - Math.abs(Math.sin(now * 3.4)) * 12 * k, 12);
+      rise(200, H - 10, now, '255,226,158', k, 175, 0.8, 44, 2.6); rise(200, H - 10, now + 1.7, JAMES, k, 160, 0.7, 30, 2.4); [[136, 20, 1.4], [168, 34, 2.2], [234, 34, 3], [266, 20, 3.8]].forEach(([x, y, d], n) => { const a = ramp(s, d, d + 1); man(x, H + y - Math.abs(Math.sin(now * 3.4 + n)) * 9 * a, 7.4, 0.6 + 0.4 * a); if (a > 0) M.say(x, H + y, -Math.PI / 2, GOLD, a, now + n * 0.3, 40, 3); }); haze(200, H - 10, 70, 0.9); man(200, H - 10 - Math.abs(Math.sin(now * 3.4)) * 12 * k, 12);
     },
     oil({ s, now, B }) {
       const up = !!B.p.rise, FY = 192, k = up ? 1 : ramp(s, 0.4, 2.8), o = up ? 1 : ramp(s, 3, 5.4), r = up ? ramp(s, 1.2, 4.4) : 0, c = up ? ramp(s, 3.6, 6.4) : 0; V.room(now, { FY }); J.lamp(330, 104, 1, now, 1); if (up) { haze(200, 70, 150, r); fall(140, 260, 20, FY + 10, now, r, 60); }

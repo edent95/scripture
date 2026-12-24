@@ -46,19 +46,18 @@ Object.assign(START, { call: { in: 0, ask: 0 }, door: { calm: 0 }, time: { give:
 
 /** 五种料：[底色, 线, 暗线] */
 export const METAL = { gold: ['#c08f34', '255,234,166', '110,74,22'], silver: ['#8693b4', '240,246,255', '58,68,98'], bronze: ['#96552e', '255,196,140', '84,40,18'], iron: ['#39425a', '178,192,218', '16,22,36'], clay: ['#a87450', '246,212,172', '96,58,34'] };
-/** 五种料叠成的一座方尖碑，上窄下宽，没有头也没有手脚：底在 y=0，尖在 y=-204 */
+/** 五种料一截一截叠成的一座方柱，每一截都比上面宽一级，没有头也没有手脚：底在 y=0，尖在 y=-204 */
 const PARTS = [
-  ['gold', [[-17, -160], [-13, -194], [0, -206], [13, -194], [17, -160]]],
-  ['silver', [[-18, -160], [18, -160], [23, -110], [-23, -110]]],
-  ['bronze', [[-24, -110], [24, -110], [30, -58], [-30, -58]]],
-  ['iron', [[-31, -58], [-3, -58], [-3, -13], [-35, -13]]],
-  ['iron', [[31, -58], [3, -58], [3, -13], [35, -13]]],
+  ['gold', [[-14, -160], [-14, -192], [0, -206], [14, -192], [14, -160]]],
+  ['silver', [[-20, -160], [20, -160], [20, -110], [-20, -110]]],
+  ['bronze', [[-27, -110], [27, -110], [27, -58], [-27, -58]]],
+  ['iron', [[-34, -58], [34, -58], [34, -13], [-34, -13]]],
 ];
 /** 铁泥相杂的一块基座；e 左右 */
 export function metals(K) {
   const { g, at, fill, ink, path, seg } = K, { haze } = props(K);
   const poly = (P) => { path(P); g.closePath(); };
-  const base = (e, m) => { const F = () => poly([[e * 2, -13], [e * 37, -13], [e * 41, 0], [e * 2, 0]]); F(); fill(METAL[m ?? 'clay'][0]); if (!m) { g.save(); F(); g.clip(); for (const P of [[[2, -14], [11, -14], [8, -6], [13, 1], [2, 1]], [[20, -14], [28, -14], [31, 1], [24, 1]], [[36, -9], [42, -8], [42, 1], [37, 1]]]) { poly(P.map(([x, y]) => [e * x, y])); fill(METAL.iron[0]); ink(METAL.iron[1], 1, 0.8); } g.restore(); } F(); ink(METAL[m ?? 'clay'][1], 1, 1.2); };
+  const base = (e, m) => { const F = () => poly([[0, -13], [e * 42, -13], [e * 42, 0], [0, 0]]); F(); fill(METAL[m ?? 'clay'][0]); if (!m) { g.save(); F(); g.clip(); for (const P of [[[2, -14], [11, -14], [8, -6], [13, 1], [2, 1]], [[20, -14], [28, -14], [31, 1], [24, 1]], [[36, -9], [42, -8], [42, 1], [37, 1]]]) { poly(P.map(([x, y]) => [e * x, y])); fill(METAL.iron[0]); ink(METAL.iron[1], 1, 0.8); } g.restore(); } F(); ink(METAL[m ?? 'clay'][1], 1, 1.2); };
   /** 大像。lit(n) 每一段多亮（0 金 1 银 2 铜 3 铁 4 铁泥相杂的座）；all 指定整座是一种料 */
   const statue = (x, y, k, { lit = () => 1, all = null, now = 0, glow = 1, a = 1 } = {}) => at(x, y, 0, () => {
     const was = g.globalAlpha; g.globalAlpha = was * a; g.scale(k, k); if (glow) haze(0, -104, 130, 150, glow * 0.8, all ? '255,214,130' : '230,226,226');
@@ -93,7 +92,7 @@ const sets = (K) => {
     },
     call({ s, now, p, B }) {
       hall(); throne(200, 118, 0.85); haze(200, 104, 100, 90, 0.6, KING); king(200, 104, 1, 8.5); const k = p.in, q = p.ask; g.save(); g.translate(0, lerp(80, 0, k)); g.globalAlpha = 1; sages(226, 1, k, now); g.restore();
-      if (B.p.ask) { g.globalAlpha = 1; for (const x of SAGE) wave(x, 206, -Math.PI / 2 + (200 - x) * 0.003, now + x, LAMP, q, 3, 40, 0.6); g.globalAlpha = q; fog(200, 24, 74, 38, now); g.globalAlpha = 1; } else for (let n = 0; n < 3; n++) wave(200, 110, Math.PI * (0.2 + n * 0.3), now, KING, 1, 3, 70, 0.4); // 梦是什么样子，谁也看不见
+      if (B.p.ask) { g.globalAlpha = 1; for (const x of SAGE) wave(x, 206, -Math.PI / 2 + (200 - x) * 0.003, now + x, LAMP, q, 3, 40, 0.6); g.globalAlpha = q; fog(200, 24, 74, 38, now); g.globalAlpha = 1; } else for (let n = 0; n < 3; n++) wave(200, 110, Math.PI * (0.35 + n * 0.15), now, KING, 1, 3, 70, 0.4); // 梦是什么样子，谁也看不见
     },
     ruin({ s, now }) {
       night(180); zig(200, 186, 0.75); king(200, 40, 1, 8); haze(200, 40, 80, 60, 0.7, KING); // 一排房子，一座座塌成土堆
@@ -149,7 +148,7 @@ const sets = (K) => {
     },
     deep({ s, now, p }) {
       const k = p.down; sky(1); g.fillStyle = '#2a2440'; g.fillRect(L, 26, R - L, 700); seg(L, 26, R, 26, SAND, 1, 1.8); for (let n = 0; n < 6; n++) { const y = 26 + n * 46, pts = []; for (let x = L; x <= R; x += 12) pts.push([x, y + Math.sin(x * 0.012 + n * 2) * 7]); path(pts); g.lineTo(R, 700); g.lineTo(L, 700); g.closePath(); fill(['#262241', '#1f1d3a', '#181832', '#121329', '#0c0d20', '#080917'][n]); ink(SAND, 0.4 - n * 0.04, 1); } // 光照到最深处，藏着的都看得见
-      const Y = lerp(20, 262, k); path([[176, -300], [224, -300], [200 + lerp(24, 150, k), Y], [200 - lerp(24, 150, k), Y]]); g.closePath(); { const q = g.createLinearGradient(0, -80, 0, 262); q.addColorStop(0, 'rgba(255,240,200,0.7)'); q.addColorStop(1, 'rgba(255,226,158,0.16)'); fill(q); } haze(200, Y - 10, 150, 60, 0.9);
+      const Y = lerp(20, 262, k); haze(200, -30, 260, 130, 0.9); haze(200, Y * 0.5, 190, Y * 0.62 + 20, 0.7); haze(200, Y - 10, 170, 70, 0.9); /* 软边的柔光 */
       const see = (y, f) => { const a = cl((Y - y) / 40); g.globalAlpha = lerp(0.1, 1, a); f(); g.globalAlpha = 1; }; see(96, () => { jar(172, 98, 40, 1); vessel(1, 222, 98, 1.2); }); see(150, () => { tablet(148, 142, 0.55, { rows: 4 }); at(240, 152, 0, () => { for (let m = 0; m < 5; m++) { path([[-26 + m * 12, 0], [-20 + m * 12, -16 - (m % 2) * 9], [-12 + m * 12, 0]]); g.closePath(); fill('#5f86b8'); ink(LAMP, 1, 1.2); } }); }); see(210, () => { for (const [x, r] of [[110, 0.3], [160, -0.4], [286, 0.5]]) at(x, 214, r, () => { shape([[-18, 0], [-6, -10, 10, 0], [18, -8], [18, 8], [10, 0], [-6, 10, -18, 0]]); ink(LAMP, 1, 1.5); seg(-6, -4, -6, 4, LAMP, 0.8, 1); }); at(226, 212, 0, () => { box(-22, -20, 44, 20, '#5a3a26', GOLD, 1, 1.5); seg(-22, -12, 22, -12, GOLD, 1, 1.2); box(-3, -14, 6, 6, '#d6a545', GOLD, 1, 1); }); }); gold(120, 16, 1, 7); for (const x of [98, 84, 70]) pal(x, 17, 1, 5);
     },
     dash({ s, now }) {
@@ -164,7 +163,7 @@ const sets = (K) => {
     },
     image({ s, now, p, B }) {
       plainOf(); const k = p.up, m = B.scan ? s : -1; for (let n = 0; n < 30; n++) { const t = Math.PI * (1 + (n + 0.5) / 30); seg(200 + Math.cos(t) * 80, 110 + Math.sin(t) * 80, 200 + Math.cos(t) * (120 + (n % 2) * 60) * 1.2, 110 + Math.sin(t) * (120 + (n % 2) * 60), '255,236,190', 0.45 * k * (0.8 + 0.2 * Math.sin(now * 2 + n)), 1.4); } haze(200, 100, 190 * k, 170 * k, 1.1 * k, '255,236,200');
-      const f = (n) => (m < 0 ? 1 : cl((m - 0.3 - n * 1.25) * 1.4)); statue(200, 238, 1.24, { now, a: k, lit: f }); if (m >= 0) [['gold', 6], ['silver', 60], ['bronze', 134], ['iron', 190], ['clay', 230]].forEach(([c, y], n) => { const a = f(n); if (a <= 0) return; g.globalAlpha = a; const x = 318; seg(200 + [20, 28, 37, 44, 50][n], y, x - 14, y, METAL[c][1], 0.8, 1); if (n === 4) { box(x - 12, y - 9, 13, 18, METAL.iron[0], METAL.iron[1], 1, 1.4); box(x + 1, y - 9, 13, 18, METAL.clay[0], METAL.clay[1], 1, 1.4); } else { path([[x - 15, y + 9], [x - 10, y - 8], [x + 10, y - 8], [x + 15, y + 9]]); g.closePath(); fill(METAL[c][0]); ink(METAL[c][1], 1, 1.6); seg(x - 9, y - 4, x + 9, y - 4, METAL[c][1], 0.7, 1); } g.globalAlpha = 1; }); // 一段一种料
+      const f = (n) => (m < 0 ? 1 : cl((m - 0.3 - n * 1.25) * 1.4)); statue(200, 238, 1.24, { now, a: k, lit: f }); if (m >= 0) [['gold', 6], ['silver', 60], ['bronze', 134], ['iron', 190], ['clay', 230]].forEach(([c, y], n) => { const a = f(n); if (a <= 0) return; g.globalAlpha = a; const x = 318; seg(200 + [17, 25, 33, 42, 52][n], y, x - 14, y, METAL[c][1], 0.8, 1); if (n === 4) { box(x - 12, y - 9, 13, 18, METAL.iron[0], METAL.iron[1], 1, 1.4); box(x + 1, y - 9, 13, 18, METAL.clay[0], METAL.clay[1], 1, 1.4); } else { path([[x - 15, y + 9], [x - 10, y - 8], [x + 10, y - 8], [x + 15, y + 9]]); g.closePath(); fill(METAL[c][0]); ink(METAL[c][1], 1, 1.6); seg(x - 9, y - 4, x + 9, y - 4, METAL[c][1], 0.7, 1); } g.globalAlpha = 1; }); // 一段一种料
       king(66, 240, 1, 6.5); ring(66, 240, 12 + Math.sin(now * 9) * 1.5, KING, 0.7, 1.1);
     },
     strike({ s, now }) {
@@ -195,7 +194,7 @@ const sets = (K) => {
       const hx = X[cur], hy = lerp(212, 100, up) - (s >= 5.7 ? 0 : 0); at(hx, hy, 0.24 * up, () => { seg(0, -34, 0, -150, '110,80,50', 1, 11); seg(-3, -34, -3, -150, '196,156,104', 1, 2); box(-40, -42, 80, 42, METAL.iron[0], METAL.iron[1], 1, 2.6); for (let q = -34; q < 38; q += 9) seg(q, -4, q + 6, -38, METAL.iron[1], 0.4, 1); box(-40, -42, 80, 8, '#4a5674', METAL.iron[1], 1, 1.4); }); if (up < 0.12 || s >= 5.7) for (let n = 0; n < 10; n++) { const a = Math.PI * (1 + n / 9); seg(hx + Math.cos(a) * 46, 212 + Math.sin(a) * 14, hx + Math.cos(a) * 68, 212 + Math.sin(a) * 30, '255,238,196', s >= 5.7 ? 0.5 : 1, 1.8); }
     },
     feet({ s, now }) {
-      plainOf(); haze(200, 150, 190, 120, 0.6, '230,226,226'); const k = ramp(s, 0.4, 3), c = ramp(s, 3.4, 5.6); g.save(); g.translate(0, 0); for (const e of [-1, 1]) at(200 + e * 90, 236, 0, () => { box(-34, -240, 68, 150, METAL.iron[0], METAL.iron[1], 1, 2.4); for (let q = 0; q < 9; q++) seg(-30, -100 - q * 17, 30, -112 - q * 17, METAL.iron[1], 0.3, 1); { path([[-50, -92], [50, -92], [74, -24], [-74, -24]]); g.closePath(); g.save(); g.scale(1, 1); fill(METAL.clay[0]); g.clip(); for (const P of [[[-40, -96], [4, -96], [-10, -62], [-52, -46]], [[20, -70], [60, -52], [52, -20], [16, -30]], [[-88, -36], [-50, -34], [-44, -20], [-88, -20]]]) { path(P); g.closePath(); fill(METAL.iron[0]); ink(METAL.iron[1], 1, 1.8); } g.restore(); path([[-50, -92], [50, -92], [74, -24], [-74, -24]]); g.closePath(); ink(METAL.clay[1], 1, 2.2); for (let q = 0; q < 5; q++) { const m = (q + (e > 0)) % 2 ? 'iron' : 'clay'; box(-78 + q * 31.2, -24, 31.2, 24, METAL[m][0], METAL[m][1], 1, 2); } } // 泥的那几处裂开，铁的那几处不动
+      plainOf(); haze(200, 150, 190, 120, 0.6, '230,226,226'); const k = ramp(s, 0.4, 3), c = ramp(s, 3.4, 5.6); g.save(); for (const e of [1]) at(200, 236, 0, () => { g.scale(1.5, 1); /* 同一座像的最下面两截，近看 */ box(-29, -300, 58, 60, METAL.bronze[0], METAL.bronze[1], 1, 2.4); box(-34, -240, 68, 150, METAL.iron[0], METAL.iron[1], 1, 2.4); for (let q = 0; q < 9; q++) seg(-30, -100 - q * 17, 30, -112 - q * 17, METAL.iron[1], 0.3, 1); { path([[-50, -92], [50, -92], [74, -24], [-74, -24]]); g.closePath(); g.save(); g.scale(1, 1); fill(METAL.clay[0]); g.clip(); for (const P of [[[-40, -96], [4, -96], [-10, -62], [-52, -46]], [[20, -70], [60, -52], [52, -20], [16, -30]], [[-88, -36], [-50, -34], [-44, -20], [-88, -20]]]) { path(P); g.closePath(); fill(METAL.iron[0]); ink(METAL.iron[1], 1, 1.8); } g.restore(); path([[-50, -92], [50, -92], [74, -24], [-74, -24]]); g.closePath(); ink(METAL.clay[1], 1, 2.2); for (let q = 0; q < 10; q++) { const m = q % 2 ? 'iron' : 'clay'; box(-78 + q * 15.6, -24, 15.6, 24, METAL[m][0], METAL[m][1], 1, 2); } } // 泥的那几处裂开，铁的那几处不动
         if (c > 0) { g.save(); g.scale(e, 1); for (const [x, y, l] of [[12, -66, 34], [-24, -44, 24], [e > 0 ? 0 : 0, -26, 24], [e > 0 ? 62 : -62, -26, 22]]) { path([[x, y], [x + 5, y + l * 0.35 * c], [x - 4, y + l * 0.6 * c], [x + 3, y + l * c]]); ink('40,20,14', 1, 2.8); path([[x + 1.5, y], [x + 6.5, y + l * 0.35 * c], [x - 2.5, y + l * 0.6 * c], [x + 4.5, y + l * c]]); ink('255,226,190', 0.8, 0.9); } for (let q = 0; q < 6; q++) { const [a, b, d] = RND[q + 220]; bit(-60 + a * 120, 238 - (1 - c) * 26 + b * 6, 'clay', 2 + d * 3, a * 5, c); } g.restore(); } }); g.restore(); g.fillStyle = '#1a1f3c'; g.fillRect(L, 238, R - L, 300); seg(L, 238, R, 238, LAMP, 0.9, 1.6); king(200, 262, 1, 6);
     },
     apart({ s, now }) {
@@ -209,7 +208,7 @@ const sets = (K) => {
     },
     match({ s, now }) {
       room(222); haze(110, 120, 120, 130, 0.7); statue(106, 220, 0.98, { now, glow: 0.8 }); // 梦里的每一段，都对得上一句讲解
-      ['gold', 'silver', 'bronze', 'iron', 'clay'].forEach((m, n) => { const y = [38, 78, 126, 172, 212][n], k = ramp(s, 0.3 + n * 0.9, 1.6 + n * 0.9), x0 = 106 + [16, 42, 30, 26, 30][n]; if (k <= 0) return; seg(x0, y, lerp(x0, 250, k), y, METAL[m][1], 1, 1.8); ell(x0, y, 3, 3); fill(`rgb(${METAL[m][1]})`); if (k > 0.5) { const a = (k - 0.5) * 2; g.globalAlpha = a; box(250, y - 16, 104, 32, '#b98a5c', METAL[m][1], 1, 2); for (let q = 0; q < 14; q++) C.wedge(262 + (q % 7) * 13, y - 7 + Math.floor(q / 7) * 13, RND[q + n * 14][0] < 0.4 ? -Math.PI / 2 : 0, '74,46,28', 1, 1.1); g.globalAlpha = 1; } }); gold(220, 246, 1, 7); king(180, 246, 1, 6);
+      ['gold', 'silver', 'bronze', 'iron', 'clay'].forEach((m, n) => { const y = [38, 78, 126, 172, 212][n], k = ramp(s, 0.3 + n * 0.9, 1.6 + n * 0.9), x0 = 106 + [14, 20, 27, 33, 41][n]; if (k <= 0) return; seg(x0, y, lerp(x0, 250, k), y, METAL[m][1], 1, 1.8); ell(x0, y, 3, 3); fill(`rgb(${METAL[m][1]})`); if (k > 0.5) { const a = (k - 0.5) * 2; g.globalAlpha = a; box(250, y - 16, 104, 32, '#b98a5c', METAL[m][1], 1, 2); for (let q = 0; q < 14; q++) C.wedge(262 + (q % 7) * 13, y - 7 + Math.floor(q / 7) * 13, RND[q + n * 14][0] < 0.4 ? -Math.PI / 2 : 0, '74,46,28', 1, 1.1); g.globalAlpha = 1; } }); gold(220, 246, 1, 7); king(180, 246, 1, 6);
     },
     bow({ s, now, p }) {
       hall(); const k = p.low; throne(98, 128, 0.85); haze(98, 116, 70, 70, 0.4, KING); haze(260, 196, 110, 90, 0.8); gold(268, 200, 1, 11); rings(268, 200, 1, now); const t = cl(k * 1.5), x = lerp(98, 200, t), y = lerp(112, 238, k); light(x, y, lerp(9, 7, k), KING, 1); crown(lerp(98, 232, k), lerp(99, 246, k) - Math.sin(Math.PI * k) * 20, 0.9); // 王座空着；王俯下去，冠放在地上

@@ -131,9 +131,12 @@ const sets = (K) => {
       // 左边是钟，一口口挂在架子上；右边是唱的人
       seg(10, 82, 136, 82, PALE, 0.95, 3.4); seg(10, 88, 136, 88, PALE, 0.4, 0.8); for (const x of [14, 132]) { seg(x, 78, x, H, PALE, 0.95, 3); seg(x - 11, H + 2, x + 11, H + 2, PALE, 0.95, 3); }
       for (let n = 0; n < 2; n++) { const x = 94 - n * 51, z = n ? 0.84 : 1.12; at(x, 82, n ? swing * 0.4 : swing, () => { g.scale(z, z); seg(0, 0, 0, 14, PALE, 0.9, 1.6); g.beginPath(); g.moveTo(-13, 14); g.lineTo(13, 14); g.lineTo(23, 66); g.quadraticCurveTo(0, 54, -23, 66); g.closePath(); fill('#22345c'); ink(LAMP, n ? 0.65 : 1, 1.7); for (const q of [24, 34, 44]) { const w = 13 + (q - 14) * 0.17; seg(-w, q, w, q, LAMP, 0.45, 0.8); if (q < 44) for (let m = -2; m <= 2; m++) if (m) { ell(m * 5.6, q + 5, 1.5, 1.5); fill(`rgba(${LAMP},0.8)`); } } }); }
-      // 两边的声音一圈一圈传过去，在中间交到一处
-      const a = 100, b = 338, far = lerp(30, 158, meet); haze(219, Y, 100, 0.35 * ramp(meet, 0.7, 1), FAIR);
-      for (const [x, dir, c] of [[a, 0, LAMP], [b, Math.PI, WARM]]) for (let n = 0; n < 8; n++) { const r = 26 + ((now * 15 + n * 18) % 144), q = cl((far - r) / 22) * cl((r - 26) / 12) * (1 - r / 210); if (q <= 0.01) continue; g.beginPath(); g.arc(x, Y, r, dir - 0.42, dir + 0.42); ink(c, 0.18 * q, 7); g.beginPath(); g.arc(x, Y, r, dir - 0.42, dir + 0.42); ink(c, q, 2.2); }
+      // 两边的声音像几缕丝，一起一伏地飘过去，在中间织到一处
+      const b = 338, go = lerp(0.12, 1, meet); haze(236, Y, 84, 0.4 * ramp(meet, 0.7, 1), FAIR);
+      for (const [x0, x1, c, w] of [[146, 306, LAMP, 1], [328, 168, WARM, -1]]) for (let n = 0; n < 3; n++) {
+        const X = lerp(x0, x1, go), pts = Array.from({ length: 45 }, (_, m) => { const u = m / 44, x = lerp(x0, X, u); return [x, Y + (n - 1) * 15 * (1 - 0.35 * u) + Math.sin(x * 0.075 - w * now * 2.6 + n * 1.3) * (3 + 11 * Math.sin(Math.PI * cl(u * go)))]; }), q = g.createLinearGradient(x0, 0, X, 0);
+        q.addColorStop(0, `rgba(${c},0.15)`); q.addColorStop(0.2, `rgba(${c},${n === 1 ? 1 : 0.75})`); q.addColorStop(0.75, `rgba(${c},${n === 1 ? 0.95 : 0.7})`); q.addColorStop(1, `rgba(${c},0)`); path(pts); ink(c, 0.1, 6); path(pts); g.strokeStyle = q; g.lineWidth = n === 1 ? 2.4 : 1.6; g.stroke();
+      }
       light(b + 8, Y, 7.5, WARM, 1);
     },
     follow({ s, now }) {

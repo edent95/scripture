@@ -5,7 +5,8 @@ import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './k
 import { yardWall } from './hebrews-1.js';
 import { CORE, SAND } from './exodus-1.js';
 import { covenantProps } from './exodus-24.js';
-import { BLOOD, RND, WARM, WRITER, hebKit, scatter, skinRoll } from './hebrews-8.js';
+import { rollEnd } from './1corinthians-1.js';
+import { BLOOD, RND, WARM, WRITER, hebKit, scatter } from './hebrews-8.js';
 
 /** 天上的幔子：一幅幅金光的布，part 从中间往两边让开几成，后面是没有边的光 */
 export const skyVeil = (H, K, now, part, k = 1) => {
@@ -14,6 +15,11 @@ export const skyVeil = (H, K, now, part, k = 1) => {
   quad([[L, 226], [R, 226], [R, 500], [L, 500]], `rgba(120,88,58,${0.75 * k})`, WARM, 0.8 * k, 1.3); for (let n = -9; n < 10; n++) seg(200 + n * 34, 226, 200 + n * 74, 330, WARM, 0.35 * k, 1);
 };
 export const goldRoom = (H, K, y, lit = 0.8) => { const { g, seg } = K, { quad } = H.T; g.fillStyle = '#17121f'; g.fillRect(L - 300, -300, R - L + 600, 900); for (let n = -9; n < 17; n++) quad([[n * 52, y], [n * 52 + 50, y], [n * 52 + 50, -80], [n * 52, -80]], n % 2 ? '#6b4a24' : '#7a5529', GOLD, 0.35 + 0.3 * lit, 1.1); for (const v of [50, 124]) { seg(L, y - v, R, y - v, '70,44,18', 1, 7); seg(L, y - v, R, y - v, GOLD, 0.5 + 0.3 * lit, 4); } g.fillStyle = `rgba(14,10,24,${0.6 * (1 - lit)})`; g.fillRect(L - 300, -300, R - L + 600, 900); quad([[L - 60, y], [R + 60, y], [R + 60, 420], [L - 60, 420]], '#2a2130', SAND, 0.5, 1.2); };
+
+/** 看得出是一行行的字、认不出是哪个字母：一笔一笔分开的短划和点，互不相连 */
+export const marks = (g, w, rows, dy, k, z, m = 0) => { for (let r = 0; r < rows; r++) { const y = (r - (rows - 1) / 2) * dy; let u = -w / 2 + RND[(m + r * 7) % 60] * 3 * z, n = m + r * 13; const end = w / 2 - RND[(m + r * 11) % 60] * w * 0.14; while (u < end) { if ((r + (u + w / 2) / w) / rows > k) return; const a = RND[n % 60], b = RND[(n * 3 + 7) % 60], v = (1.6 + a * 2.6) * z; if (b < 0.5) { g.moveTo(u, y + (a - 0.5) * 1.4 * z); g.quadraticCurveTo(u + v * 0.5, y - (0.9 - a) * 1.6 * z, u + v, y + (0.5 - a) * z); u += v; } else if (b < 0.82) { g.moveTo(u + z, y - 1.5 * z); g.quadraticCurveTo(u + 1.3 * z, y + 0.4 * z, u + (0.2 + a * 0.6) * z, y + 1.6 * z); u += 1.4 * z; } else { g.moveTo(u, y + z); g.lineTo(u + 0.5 * z, y + z); u += 0.6 * z; } u += (1.7 + (n % 5 === 0 ? 2.4 : 0)) * z; n++; } } };
+/** 展开的皮卷：样子照第 8 章，字换成上面那种短划 */
+export const markRoll = (K) => (x, y, k, done = 1, a = 0) => K.at(x, y, a, () => { const { g, fill, ink } = K, w = 66; g.scale(k, k); g.beginPath(); g.moveTo(-w, -32); g.quadraticCurveTo(0, -35, w, -32); g.quadraticCurveTo(w + 2, 0, w, 32); g.quadraticCurveTo(0, 29, -w, 32); g.closePath(); fill('#c9ae82'); ink('250,232,196', 1, 1.4); g.save(); g.scale(-1, 1); g.translate(-3, -0.5); g.beginPath(); marks(g, 112, 7, 7.6, done, 1.05, 40); ink('58,36,28', 0.95, 1.1); g.restore(); rollEnd(K, -w, 0, 65, 6.5, '#b89a70'); });
 
 export const BEATS = [
   { at: '属于这世界的圣所', set: 'court', dur: 7, p: {} },
@@ -46,7 +52,7 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, { x: 0 }]));
 const CROWD = scatter(30, -400, 800, 226, 270, 91, 22), SIDE = scatter(16, 214, 380, 206, 266, 17, 20);
 
 const sets = (K) => {
-  const { g, at, ell, fill, ink, path, ring, seg, sky } = K, light = K.light, H = hebKit(K), S = { ...covenantProps(K), scroll: skinRoll(K) }, { T, C, L1, P, jesus, priest, folk, dusk, heaven, skyTent, sanctum } = H, { altar, ark, blood, bowl, court, courtView, fade, glow, incense, lampstand, laver, moses, near, prints, quad, shrine, table, view } = T;
+  const { g, at, ell, fill, ink, path, ring, seg, sky } = K, light = K.light, H = hebKit(K), S = { ...covenantProps(K), scroll: markRoll(K) }, { T, C, L1, P, jesus, priest, folk, dusk, heaven, skyTent, sanctum } = H, { altar, ark, blood, bowl, court, courtView, fade, glow, incense, lampstand, laver, moses, near, prints, quad, shrine, table, view } = T;
   const step = (now, on, n = 0) => (on ? Math.abs(Math.sin(now * 5 + n)) * 2 : 0);
   /** 陶盆里的暗红：口中间在 (x, y) */
   const basin = (x, y, k, full = 1) => { bowl(x, y, k, 0); if (full > 0.02) { ell(x, y + 2 * k, 43 * k * (0.5 + 0.5 * full), 9 * k * full); fill('#6e1f2a'); ink(BLOOD, 1, 1.2); } };

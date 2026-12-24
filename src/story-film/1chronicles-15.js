@@ -79,7 +79,7 @@ const sets = (K) => {
       sky(1); land(156); S.tentTop(338, 160, 1.3, now, 1); haze(200, 236, 190, 40, 0.5); [0, 1, 2, 3, 4].forEach((n) => { const x = 62 + n * 69, a = ramp(s, 0.4 + n * 0.7, 1.8 + n * 0.7); fade(0.3 + 0.7 * a, () => { if (n % 4 === 0) S.harp(x, 260, 0.82, now, a); else if (n === 2) S.cymbals(x, 238, 1.05, 0.5 + 0.5 * Math.sin(s * 5)); else S.lyre(x, 260, 0.86, now, a); }); S.airs(x, 214, now + n * 0.4, ramp(s, 1.6 + n * 0.7, 2.6 + n * 0.7), -1.57, GOLD, 26); one(lerp(200, x - 28, a), lerp(176, 240, a), SIX[n][0], 8, 1, now); }); dav(200, 176, 13, now, { crown: 1 });
     },
     bronze({ now, s }) {
-      const h = (n) => 0.5 + 0.5 * Math.sin(s * 5 - n * 0.6); sky(1); land(196); [78, 200, 322].forEach((x, n) => { const y = 172 + (n % 2) * -14; haze(x, y, 80, 70, 0.8 * (1 - h(n))); S.cymbals(x, y, 2.5, h(n)); for (let m = 0; m < 3; m++) for (const e of [-1, 1]) { const q = (s * 0.8 - n * 0.1 + m / 3) % 1; if (q > 0) { g.beginPath(); g.arc(x, y, 44 + q * 30, e > 0 ? -0.5 : Math.PI - 0.5, e > 0 ? 0.5 : Math.PI + 0.5); ink(GOLD, 0.8 * Math.sin(Math.PI * q), 1.6); } } one(x + 46, y + 72, SIX[n][0], 11, 1, now); });
+      const h = (n) => 0.5 + 0.5 * Math.sin(s * 5 - n * 0.6); sky(1); land(196); [78, 200, 322].forEach((x, n) => { const y = 172 + (n % 2) * -14; haze(x, y, 80, 70, 0.8 * (1 - h(n))); S.cymbals(x, y, 2.5, h(n)); for (let m = 0; m < 26; m++) { const q = (now * 0.45 + RND[m + n * 26]) % 1, d = -Math.PI * (0.08 + 0.84 * RND[m + n * 26 + 100]), u = 34 + q * 44; ell(x + Math.cos(d) * u, y + Math.sin(d) * u, 1.9, 1.9); fill(`rgba(${GOLD},${0.9 * Math.sin(Math.PI * q)})`); } one(x + 46, y + 72, SIX[n][0], 11, 1, now); });
     },
     strings({ now, s }) {
       // 上排八架瑟，声音往高处；下排六张琴，声音贴着地

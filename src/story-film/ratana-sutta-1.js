@@ -155,14 +155,11 @@ const sets = (K0) => {
       const X = 252, Y = 160, calm = ramp(s, 0.6, 4.2), got = ramp(s, 4.2, 4.9); sky(1); hills(200, 0.7); ground(202);
       seat(66, 186, 28); buddha(66, 160, now, 1.05); say(84, 160, 0, 0.85, 80, GOLD, now, 0.4);
       glow(X, Y, 130, 110, GOLD, 0.34 * got);
-      for (let n = 0; n < 5; n++) {
-        const r = 17 + n * 11, wob = (1 - calm) * (4 + n * 2.2), ox = (1 - calm) * Math.sin(now * 2.1 + n * 1.7) * 5, oy = (1 - calm) * Math.cos(now * 1.7 + n) * 4, pts = [];
-        for (let q = 0; q <= 60; q++) { const t = (q / 60) * TAU, rr = r + wob * Math.sin(3 * t + now * 3 + n) + wob * 0.6 * Math.sin(5 * t - now * 2.3 + n * 2); pts.push([X + ox + Math.cos(t) * rr, Y + oy + Math.sin(t) * rr * 0.92]); }
-        path(pts); g.closePath(); ink(LAMP, (0.8 - n * 0.11) * (1 - got), 1.1); path(pts); g.closePath(); ink(GOLD, (0.9 - n * 0.12) * got, 1.2);
-      }
+      for (let n = 0; n < 24; n++) { const t = (n / 24) * TAU, r = n % 2 ? 30 : 42; seg(X + Math.cos(t) * 16, Y + Math.sin(t) * 16, X + Math.cos(t) * r, Y + Math.sin(t) * r, GOLD, 0.8 * got, 1.2); }
       light(X + (1 - calm) * Math.sin(now * 4) * 2.5, Y, 6.4, LAMP, 1 - got); light(X, Y, 7, GOLD, got);
-      // 底下一汪水：波纹平了
-      const pts = []; for (let x = 176; x <= 328; x += 4) pts.push([x, 236 + (1 - calm) * 3.2 * Math.sin(x * 0.21 + now * 4)]); ell(252, 238, 78, 9); fill('#27477a'); path(pts); ink(got > 0.5 ? GOLD : LAMP, 0.9, 1.2); for (const d of [-5, 5]) seg(196 + Math.abs(d) * 3, 238 + d * 0.9, 308 - Math.abs(d) * 3, 238 + d * 0.9, LAMP, 0.3, 0.6);
+      // 底下一汪水：波浪一道道平下来（以前是圈套圈，像眼睛）
+      ell(X, 230, 104, 25); fill('#27477a'); ink(got > 0.5 ? GOLD : LAMP, 0.9, 1.2);
+      for (let n = 0; n < 5; n++) { const v = 214 + n * 8, w = 100 * Math.sqrt(Math.max(0, 1 - ((v - 230) / 25) ** 2)) - 7, pts = []; for (let x = -w; x <= w; x += 4) pts.push([X + x, v + (1 - calm) * 3.4 * Math.sin(x * 0.17 + now * 4 + n * 1.3)]); path(pts); ink(LAMP, 0.75 - 0.4 * calm, 1.1); if (got > 0) seg(X - 16 + n * 2, v, X + 16 - n * 2, v, GOLD, 0.9 * got, 1.8); }
     },
 
     // 四级台阶，每一级两个人：一个正在往上走，一个已经坐定。有人在台阶下放一碗饭，旁边长出一棵结满果子的树
@@ -260,7 +257,7 @@ const sets = (K0) => {
       const ex = X0 + 7 * W;
       const n = Math.min(6, Math.floor(q)), u = cl(q - n), loose = 1 - ramp(s, 5.8, 6.4);
       const x = lerp(X0 + (n + u) * W + Math.sin(now * 3.1) * 3.5 * loose, ex + 16, end), y = lerp(G - Math.sin(Math.PI * u) * 36 - 8 + Math.cos(now * 2.3) * 3 * loose, G - 62, ease(end));
-      glow(x, y, 70, 60, GOLD, 0.4 * end); monk(x, y, 5.2); ring(x, y, 13.5, GOLD, end, 1.5); ring(x, y, 19 + Math.sin(now * 1.3), GOLD, 0.45 * end, 0.9);
+      glow(x, y, 70, 60, GOLD, 0.4 * end); monk(x, y, 5.2); ring(x, y, 13.5, GOLD, end, 1.5);
     },
 
     // 三根红绳拴着他。他一看清，三根同时断，落在地上
@@ -294,7 +291,7 @@ const sets = (K0) => {
     // 六根红刺摆在他面前。他没有伸手；它们一根根褪成灰的，倒下去
     six({ s, now }) {
       const G = 212, X = 200, Y = 122; sky(1); hills(G - 2, 0.6); ground(G);
-      glow(X, Y, 84, 72, GOLD, 0.3); monk(X, Y, 5.8); ring(X, Y, 14, GOLD, 0.9, 1.4); ring(X, Y, 20 + Math.sin(now * 1.3), GOLD, 0.4, 0.8);
+      glow(X, Y, 84, 72, GOLD, 0.3); monk(X, Y, 5.8); ring(X, Y, 14, GOLD, 0.9, 1.4);
       for (let n = 0; n < 6; n++) {
         const t = ramp(s, 0.8 + n * 0.75, 2 + n * 0.75), bx = 62 + n * 55, by = G + 12 + (n % 2) * 12, sg = bx < 200 ? 1 : -1, pts = [[bx, by]];
         for (let q = 1; q <= 7; q++) { const th = -Math.PI / 2 + sg * (0.22 + (q / 7) * (0.25 + t * 1.75)) + Math.sin(now * 1.5 + n + q * 0.4) * 0.03 * (1 - t), [px, py] = pts.at(-1); pts.push([px + Math.cos(th) * 9, Math.min(by + 2, py + Math.sin(th) * 9)]); }
