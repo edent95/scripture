@@ -121,7 +121,7 @@ export function makeFilm(g, { beats: BEATS, start: START, sets }, { still = fals
     }
   }
 
-  const ell = (x, y, rx, ry, rot = 0, a = 0, b = TAU) => { g.beginPath(); g.ellipse(x, y, rx, ry, rot, a, b); };
+  const ell = (x, y, rx, ry, rot = 0, a = 0, b = TAU) => { g.beginPath(); g.ellipse(x, y, Math.max(0, rx), Math.max(0, ry), rot, a, b); }; // 从无到有时半径可能算成负的，浏览器会报错
   /** 陶罐，底在 (x, y)，高 h */
   const jar = (x, y, h, a = 0.85) => at(x, y, 0, () => { g.beginPath(); g.moveTo(-h * 0.16, -h); g.lineTo(h * 0.16, -h); g.lineTo(h * 0.12, -h * 0.82); g.bezierCurveTo(h * 0.5, -h * 0.66, h * 0.36, -h * 0.2, h * 0.1, 0); g.lineTo(-h * 0.1, 0); g.bezierCurveTo(-h * 0.36, -h * 0.2, -h * 0.5, -h * 0.66, -h * 0.12, -h * 0.82); g.closePath(); fill('#1a2747'); ink(GOLD, a, 0.9); for (const k of [0.62, 0.52]) seg(-h * 0.31, -h * k, h * 0.31, -h * k, GOLD, a * 0.55, 0.6); g.beginPath(); g.arc(-h * 0.2, -h * 0.8, h * 0.11, 1.6, 4.9); ink(GOLD, a * 0.8, 0.8); g.beginPath(); g.arc(h * 0.2, -h * 0.8, h * 0.11, -1.8, 1.5); ink(GOLD, a * 0.8, 0.8); });
   /** 捆好的货包 */
