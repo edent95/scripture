@@ -321,6 +321,7 @@ const LATIN_TAIL = /\s*(?:·\s*)?[A-Za-z\u00C0-\u024F\u1E00-\u1EFF][A-Za-z\u00C0
 const chName = (ch, lang) => (lang === 'en' ? ch.en.replace(/^Chapter \d+\s*·\s*/, '') : ch.title.replace(LATIN_TAIL, '') || ch.title);
 export const titleWidth = (s) => [...s].reduce((n, c) => n + (/[⺀-鿿　-〿＀-￯]/.test(c) ? 2 : 1), 0);
 const fit60 = (cands) => cands.find((c) => titleWidth(c) <= 60) ?? cands[cands.length - 1];
+const SEARCH_ORDER_TITLE = new Set(['tao-te-ching']);
 export function chapterTitle(b, i, lang) {
   const ch = b.chapters[i];
   const name = chName(ch, lang);
@@ -336,6 +337,9 @@ export function chapterTitle(b, i, lang) {
     const clipped = titleWidth(short) <= room ? short : `${short.slice(0, room - 1).replace(/[\s,]+\S*$/, '')}…`;
     return fit60([`${name} — ${key} (${orig(b, 'en')} & English)`, `${name} — ${key}`, `${short} — ${key}`, `${short.split(/,\s*/)[0]} — ${key}`, `${clipped} — ${key}`]);
   }
+  // 试行（2026-12-24，只有道德经）：照大家搜的顺序写「道德经 第八章 上善若水 原文」。改前 28 天 81 章合计 2710 次展示、0 次点击，排名多在 5 到 8。
+  // 复盘看 2027-01-22 前后的点击；有效再铺到别的书，无效退回章名在前。
+  if (SEARCH_ORDER_TITLE.has(b.slug)) return `${b.title} ${name.replace(/\s*·\s*/, ' ')} 原文与白话翻译`;
   const head = `${name} · ${b.title}`;
   return fit60([`${head} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang, ch)}`, `${head} ${orig(b, 'zh')}原文 · 白话直译`, head]);
 }
