@@ -5,6 +5,7 @@ import { COVERS } from '../src/cover-film/index.js';
 import { FILMS, STORIES } from '../src/story-film/index.js';
 import { loadPrevious, pageIndex } from './page-index.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadBooks, TRADITIONS } from './content.mjs';
@@ -1134,6 +1135,32 @@ function write(rel, content) {
   writeFileSync(file, content);
 }
 
+/**
+ * 每一章的画面打成一个小文件：画面互相借零件（帐棚、圣殿、牛羊……），原样载入时有的章要连带下载几十个文件、几百 KB。
+ * 没装 esbuild（没跑过 npm ci）或本机预览（SKIP_FILM_BUNDLE=1）时跳过，页面照样能看，只是载入多一些。
+ */
+function bundleFilms() {
+  if (process.env.SKIP_FILM_BUNDLE) return;
+  let esbuild;
+  try {
+    esbuild = createRequire(import.meta.url)('esbuild');
+  } catch {
+    if (process.env.CI) throw new Error('CI 里没有 esbuild：先跑 npm ci');
+    return;
+  }
+  const dir = join(ROOT, 'src/story-film');
+  esbuild.buildSync({
+    entryPoints: Object.keys(FILMS).map((id) => join(dir, `${id}.js`)),
+    outdir: join(OUT, 'story-film'),
+    bundle: true,
+    minify: true,
+    format: 'esm',
+    target: 'es2020',
+    charset: 'utf8',
+    logLevel: 'error',
+  });
+}
+
 let BOOK_ORDER = [];
 
 export function build() {
@@ -1141,6 +1168,7 @@ export function build() {
   BOOK_ORDER = books.map((b) => b.slug);
   rmSync(OUT, { recursive: true, force: true });
   cpSync(join(ROOT, 'src'), OUT, { recursive: true });
+  bundleFilms();
   writeCovers(OUT, books);
 
   const pages = [];

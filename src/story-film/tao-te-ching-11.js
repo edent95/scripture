@@ -1,6 +1,7 @@
 // 《道德经》第 11 章的画面：车轮、陶罐、屋子。没有情节的章的样板：只画经文举的东西，不加人、不加事。
 // 从头到尾同一套说法：看得见的部分（有）= 蓝白线，空着的部分（无）= 金光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '正中间那块圆木叫车毂', set: 'wheel', dur: 4.5, p: { hub: 1 } },
@@ -16,10 +17,11 @@ export const BEATS = [
 ];
 const START = { wheel: { hub: 0, sp: 0, air: 0, roll: 0 }, pot: { up: 0, air: 0, water: 0 }, house: { open: 0, air: 0 }, three: { have: 0, air: 0 } };
 
-const CLAY = '#5b4334', WOOD = '#22304f', WALL = '#222d4a';
+const CLAY = '#5b4334', WOOD = '#22304f', CLAYLINE = '226,182,140', WALL = '#4a3b3d';
 
 const sets = (K) => {
   const { g, at, ell, fill, ink, light, path, ring, seg, sky, hills } = K;
+  const { thatch } = taoFolk(K);
   let turn = 0, was = 0;
   const spin = (now, v) => { turn += cl(now - was, 0, 0.1) * v; was = now; return turn; };
   const ground = (y) => { g.fillStyle = '#111a33'; g.fillRect(L, y, R - L, 500); seg(L, y, R, y, PALE, 0.75, 1.2); for (let n = 1; n < 6; n++) seg(L, y + n * n * 2.6, R, y + n * n * 2.6, PALE, 0.2 - n * 0.025, 0.6); };
@@ -61,14 +63,13 @@ const sets = (K) => {
   };
 
   /** 屋子：底在原点，宽 170。open 门窗凿开了多少 */
-  const holes = (o) => { g.beginPath(); const dw = 17 * o, dh = 66 * o; if (o <= 0.01) return; g.moveTo(-dw, 0); g.lineTo(-dw, -dh + dw); g.arc(0, -dh + dw, dw, Math.PI, TAU); g.lineTo(dw, 0); g.closePath(); for (const e of [-1, 1]) g.rect(e * 52 - 14 * o, -50 - 13 * o, 28 * o, 26 * o); };
+  const holes = (o) => { g.beginPath(); if (o <= 0.01) return; const quad = (cx, pts) => pts.forEach(([x, y], n) => (n ? g.lineTo(cx + x * o, y * o + (cx ? -52 * (1 - o) : 0)) : g.moveTo(cx + x * o, y * o + (cx ? -52 * (1 - o) : 0)))); quad(0, [[-18, 0], [-16.5, -51], [16, -53], [18, 0]]); g.closePath(); quad(-52, [[-13, -42], [-11, -59], [3, -63], [12, -55], [10, -42], [-2, -39]]); g.closePath(); quad(52, [[-8, -44], [-9, -56], [1, -61], [9, -54], [7, -43]]); g.closePath(); }; // 一个低门洞，两个不一样大的小窗洞
   const house = ({ open = 1, have = 0.8, void_ = 0, now = 0 }) => {
-    path([[-84, 0], [-80, -88], [80, -88], [84, 0]]); g.closePath(); fill(WALL); ink(PALE, have, 1.8);
-    for (let y = -80, m = 0; y < 0; y += 8, m++) for (let x = -76 + (m % 2) * 9; x < 72; x += 18) seg(x, y, x + 11, y, PALE, 0.22 * have, 0.7);
-    path([[-100, -84], [-62, -124], [62, -124], [100, -84]]); g.closePath(); fill('#1a2442'); ink(PALE, have, 1.8); for (let n = 0; n < 23; n++) { const k = n / 22; seg(lerp(-60, 60, k), -123, lerp(-96, 96, k), -85, PALE, 0.32 * have, 0.7); } seg(-62, -124, 62, -124, PALE, have, 2.6);
+    path([[-84, 0], [-80, -88], [80, -88], [84, 0]]); g.closePath(); fill(WALL); ink(CLAYLINE, have, 1.8);
+    for (let y = -80, m = 0; y < 0; y += 9, m++) { const x = Math.sin(m * 2.4) * 40; seg(-80, y, x - 5, y + 0.8, CLAYLINE, 0.34 * have, 0.8); seg(x + 5, y + 0.3, 80, y, CLAYLINE, 0.34 * have, 0.8); }
+    thatch(-100, 100, -58, 58, -82, -124, { a: have });
     if (open <= 0.01) return;
     holes(open); fill('#080d1c'); g.save(); holes(open); g.clip(); air(0, -34, 84, 62, void_, now); g.restore(); holes(open); ink(GOLD, 0.6 + 0.4 * void_, 1.5);
-    if (open > 0.9) for (const e of [-1, 1]) { seg(e * 52, -63, e * 52, -37, GOLD, 0.7, 1); seg(e * 52 - 14, -50, e * 52 + 14, -50, GOLD, 0.7, 1); }
     // 光从门里铺到地上
     if (void_ > 0.01) { path([[-17, 0], [17, 0], [48, 40], [-48, 40]]); g.closePath(); const q = g.createLinearGradient(0, 0, 0, 40); q.addColorStop(0, `rgba(${GOLD},${0.5 * void_})`); q.addColorStop(1, `rgba(${GOLD},0)`); g.fillStyle = q; g.fill(); }
   };

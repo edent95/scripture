@@ -35,11 +35,9 @@ const TREES = [[-50, 1.7], [-140, 1.4], [-250, 1.8], [-370, 1.4], [452, 1.7], [5
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, moon, path, ring, seg, sky } = K;
-  const { glow, ground, dim, bez, part, tree, hut, hall, mat } = props(K);
+  const { glow, ground, dim, bez, part, aura, who, tree, hut, hall, mat } = props(K);
   const rect = (x, y, w, h, c, line = PALE, a = 0.85, lw = 1.1) => { g.beginPath(); g.rect(x, y, w, h); fill(c); if (a > 0) ink(line, a, lw); };
   const plain = (H) => { g.fillStyle = LAND; g.fillRect(L, H, R - L, 600); seg(L, H, R, H, PALE, 0.7, 1); for (let n = 1; n < 8; n++) seg(L, H + n * n * 2.5, R, H + n * n * 2.5, PALE, 0.12, 0.6); };
-  /** 一个人：自己颜色的光，外面一层父母给的橙线，心里那份孝 gold 有多亮 */
-  const who = (x, y, r, now, { c = LAMP, a = 1, gold = 0 } = {}) => { light(x, y, r * 1.4, c, a); if (gold > 0.01) { ell(x, y, r * 0.66, r * 0.66); fill(`rgba(255,190,60,${gold * a})`); } const N = r > 4 ? 5 : 2; for (let n = 0; n < N; n++) { ell(x, y, r * 2.2, r * (0.55 + 0.5 * (n % 3)), (n * Math.PI) / N + now * 0.12); ink(ORA, 0.85 * a, r > 4 ? 1.1 : 0.7); } };
   const king = (x, y, r, now, gold = 0) => who(x, y, r, now, { c: KING, gold });
   const elders = (x, y, r, a = 1, gap = 2.6) => { light(x - r * gap * 0.5, y, r, ORA, a); light(x + r * gap * 0.5, y + r * 0.12, r * 0.92, ORA, a); };
   const flow = (P, k, now, a = 0.9, w = 1.4, c = GOLD) => { if (k <= 0.03 || a <= 0.01) return; path(part(P, k)); ink(c, a, w); if (k > 0.95) { const u = (now * 0.25 + P[0][0] * 0.013 + P[P.length >> 1][1] * 0.02) % 1; light(...P[Math.floor((u + 1) % 1 * (P.length - 1))], 1.6, c, 0.95 * a); } };
@@ -173,7 +171,7 @@ const sets = (K) => {
     defer({ s, now }) {
       const F = 200, k = ramp(s, 0.8, 3), tug = 1 - ramp(s, 3, 4.4), give = ramp(s, 4.2, 6.6); sky(1); hills(F - 34, L, R, 1); plain(F - 34);
       // 高处：君王从中间的座位退到一边、低下来，把座位让给客人
-      hall(200, F - 26, 1.35); glow(200, 124, 60, 34, GOLD, 0.6 * k); mat(200, 140, 17); light(lerp(258, 200, k), lerp(142, 124, k), 6.6, MIN, 1); if (k > 0.05) for (let n = 0; n < 2; n++) { g.beginPath(); g.arc(200, 128, 15 + n * 7, Math.PI * 1.06, Math.PI * 1.94); ink(GOLD, k * (0.95 - n * 0.3), 1.5); } king(lerp(200, 146, k), lerp(124, 142, k), 6, now, 0.9 * k); if (k > 0.05) { ell(146, 153, 16, 3.4); ink(GOLD, k, 1.3); }
+      hall(200, F - 26, 1.35); glow(200, 124, 60, 34, GOLD, 0.6 * k); mat(200, 140, 17); light(lerp(258, 200, k), lerp(142, 124, k), 6.6, MIN, 1); aura(200, 124, 15, k); king(lerp(200, 146, k), lerp(124, 142, k), 6, now, 0.9 * k); if (k > 0.05) { glow(146, 153, 22, 6.5, GOLD, 0.8 * k); }
       // 百姓：两边抢一碗饭，扯来扯去；后来都松手，把碗往对方那边推
       for (const X of [200, 58, 342, -84, 484, -226, 626, -368, 768]) { const big = X === 200 ? 1 : 0.78, y = 232 + (X === 200 ? 4 : 0), w = Math.sin(now * 7 + X) * 7 * tug, a = lerp(24, 38, give) * big; rect(X - 19 * big, y + 7, 38 * big, 4, WOOD, WOODLINE, 0.95, 1); for (const e of [-1, 1]) seg(X + e * 15 * big, y + 11, X + e * 15 * big, y + 22, WOODLINE, 0.95, 2); if (tug > 0.02) for (const e of [-1, 1]) for (let n = -1; n <= 1; n++) seg(X + e * 9 + w, y - 4 + n * 3, X + e * a + w * 0.4, y + n * 5, RED, tug, 1.8); glow(X, y, 56 * big, 34, GOLD, 0.55 * give);
         for (const e of [-1, 1]) { if (give > 0.02) { flow(bez(X + e * a, y - 4, X + e * 8, y - 34 - (e > 0 ? 9 : 0), X - e * a, y - 6, 22), give, now, 0.95, 1.5); } if (tug > 0.05) for (let n = 0; n < 9; n++) { const t = (n / 9) * TAU + now; seg(X + e * a + w * 0.4 + Math.cos(t) * 13, y + Math.sin(t) * 13, X + e * a + w * 0.4 + Math.cos(t) * 18, y + Math.sin(t) * 18, RED, 0.9 * tug, 1.2); } who(X + e * a + w * 0.4, y, 6.4 * big, now, { gold: give }); } bowl(X + w, y + 7, 8.5 * big, w * 0.03); }
@@ -192,7 +190,7 @@ const sets = (K) => {
     },
 
     like({ s, now }) {
-      const F = 176, g1 = ramp(s, 0.4, 2), r1 = ramp(s, 1.6, 3.2), go = ramp(s, 3.4, 7); sky(1); hills(F - 6, L, R, 1); ground(F); for (const [x, z] of TREES) tree(x, F + 3, z, now); hall(200, F + 2, 0.9); king(200, F - 26, 6.4, now, 0.7);
+      const F = 176, g1 = ramp(s, 0.4, 2), r1 = ramp(s, 1.6, 3.2), go = ramp(s, 3.4, 7); sky(1); hills(F - 6, L, R, 1); ground(F); for (const [x, z] of TREES) tree(x, F + 3, z, now); hall(200, F + 2, 0.9); king(200, F - 26, 6.8, now, 0.7);
       // 他喜欢的照成金色：孩子照顾父母；他厌恶的照成红色：两个人争抢
       path([[196, F - 24], [34, 190], [150, 212]]); g.closePath(); fill(`rgba(${GOLD},${0.2 * g1})`); path([[204, F - 24], [366, 190], [250, 212]]); g.closePath(); fill(`rgba(${RED},${0.2 * r1})`);
       ell(92, 204, 66 , 24); fill(`rgba(${GOLD},${0.2 * g1})`); ell(92, 204, 66, 24); ink(GOLD, 0.35 + 0.65 * g1, 1.8); ell(308, 204, 66, 24); fill(`rgba(${RED},${0.2 * r1})`); ell(308, 204, 66, 24); ink(RED, 0.35 + 0.65 * r1, 1.8);

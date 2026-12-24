@@ -17,7 +17,7 @@ export const BEATS = [
 // 起始样子：road 一开始他走在最前面；wall 一开始他和大家都在墙里；heart 一开始每根线都绕回自己。演的是这些变了
 const START = { world: { stand: 0, give: 0 }, ages: { long: 0 }, road: { back: 0, lead: 0 }, wall: { out: 0, safe: 0 }, heart: { open: 0, full: 0 } };
 
-const SOIL = '206,172,132', BODY = '#18233f', LAND = '#111a33', THATCH = '#2a3654', LEAF = '150,206,186';
+const SOIL = '206,172,132', BODY = '#4a3b3d', LAND = '#111a33', THATCH = '#5a4a30', LEAF = '150,206,186';
 
 // 绕着一点转的星：[离那一点多远, 角度, 大小, 弧线长一点还是短一点]
 const POLE = [214, 34];
@@ -80,7 +80,7 @@ const sets = (K) => {
       for (let n = 0; n < 7; n++) {
         const u = 0.42 + n * 0.085, e = n % 2 ? 1 : -1, len = (17 - n * 1.3) * up, by = -h * u, ex = e * len + sw, ey = by - len * lerp(0.75, 0.4, dry); if (n === 6) { seg(0, -h * 0.7, sw, -h * 1.06, LAMP, k * 0.8, 0.9); }
         seg(0, by, ex, ey, LAMP, k * 0.8, 0.9);
-        for (let m = 0; m < 3; m++) { const f = ramp(t, 0.54 + ((n * 3 + m) % 7) * 0.022, 0.72 + ((n * 3 + m) % 7) * 0.022), px = lerp(0, ex, 0.55 + m * 0.24), py = lerp(by, ey, 0.55 + m * 0.24) - 2, r = 5 * up * (1 - 0.35 * f); ell(px + Math.sin(f * 6 + n) * 5 * f, lerp(py, -1, f * f), r, r * lerp(0.8, 0.3, f)); fill(f > 0.05 ? `rgba(44,52,78,${k})` : `rgba(38,66,92,${k})`); ink(glow > 0.02 ? LEAF : LAMP, k * lerp(0.85, 0.4, f), 0.8); }
+        for (let m = 0; m < 3; m++) { const f = ramp(t, 0.54 + ((n * 3 + m) % 7) * 0.022, 0.72 + ((n * 3 + m) % 7) * 0.022), px = lerp(0, ex, 0.55 + m * 0.24), py = lerp(by, ey, 0.55 + m * 0.24) - 2, r = 5 * up * (1 - 0.35 * f); for (let j = 0; j < 4; j++) { const q = n * 5.3 + m * 2.1 + j * 1.7; ell(px + Math.sin(f * 6 + n) * 5 * f + Math.cos(q) * r * 0.75, lerp(py, -1, f * f) + Math.sin(q) * r * lerp(0.75, 0.2, f), r * 0.72, r * 0.36, q % 3); fill(`rgba(${f > 0.05 ? '196,150,96' : LEAF},${k * lerp(glow > 0.02 ? 0.95 : 0.45 + 0.12 * j, 0.5, f)})`); } }
       }
       g.globalAlpha = 1;
     });
@@ -90,14 +90,14 @@ const sets = (K) => {
     const up = ramp(t, 0, 0.14), roof = ramp(t, 0.12, 0.26), old = ramp(t, 0.55, 0.78), fall = ramp(t, 0.76, 0.9), k = ramp(t, 0, 0.04) * (1 - ramp(t, 0.93, 1)); if (k <= 0.02) return;
     at(x, y, 0, () => {
       g.scale(z, z); g.globalAlpha = k; const h = 20 * up * (1 - 0.62 * fall), lean = 5 * old + 7 * fall, w = 19, sag = 3 * old + 6 * fall;
-      path([[-w, 0], [-w + lean, -h], [w + lean, -h * (1 - 0.35 * fall)], [w, 0]]); g.closePath(); fill(BODY); ink(LAMP, 0.9, 1.1);
+      path([[-w, 0], [-w + lean, -h], [w + lean, -h * (1 - 0.35 * fall)], [w, 0]]); g.closePath(); fill(BODY); ink('226,182,140', 0.8, 1.1);
       for (let n = 1; n < 4; n++) seg(-w + lean * n * 0.25, -h * n * 0.25, w + lean * n * 0.25, -h * n * 0.25 * (1 - 0.35 * fall), PALE, 0.28, 0.5);
       if (h > 9) { path([[-5, 0], [-5 + lean * 0.6, -h * 0.66], [5 + lean * 0.6, -h * 0.66], [5, 0]]); g.closePath(); fill(old > 0.3 ? '#070b18' : `rgba(${GOLD},${0.75 * roof})`); ink(LAMP, 0.8, 0.8); }
       if (old > 0.3) path([[9, -1], [11, -h * 0.4], [8.5, -h * 0.7]]), ink(PALE, 0.7 * old, 0.8);
       if (roof > 0.02) {
         const a = [-w - 6 + lean, -h + 2 + fall * 3], b = [w + 6 + lean, -h * (1 - 0.35 * fall) + 2 + fall * 5], T = [lean, -h - 17 * roof * (1 - 0.6 * fall)];
-        g.beginPath(); g.moveTo(...a); g.lineTo(T[0] - 5, T[1]); g.quadraticCurveTo(T[0], T[1] + sag, T[0] + 5, T[1] + sag * 0.4); g.lineTo(...b); g.closePath(); fill(THATCH); ink(LAMP, 0.95, 1.1);
-        for (let n = 0; n < 11; n++) { if (old > 0.4 && n % 4 === 2) continue; const u = n / 10; seg(lerp(T[0] - 4, T[0] + 4, u), T[1] + sag * 0.5 + 1, lerp(a[0], b[0], u), lerp(a[1], b[1], u) + (n % 2) * 2, PALE, 0.42, 0.6); }
+        g.beginPath(); g.moveTo(...a); g.lineTo(T[0] - 5, T[1]); g.quadraticCurveTo(T[0], T[1] + sag, T[0] + 5, T[1] + sag * 0.4); g.lineTo(...b); g.closePath(); fill(THATCH); ink('222,190,120', 0.9, 1.1);
+        for (let n = 0; n < 11; n++) { if (old > 0.4 && n % 4 === 2) continue; const u = n / 10; seg(lerp(T[0] - 4, T[0] + 4, u), T[1] + sag * 0.5 + 1, lerp(a[0], b[0], u), lerp(a[1], b[1], u) + (n % 2) * 2, '222,190,120', 0.5, 0.7); }
       }
       g.globalAlpha = 1;
     });

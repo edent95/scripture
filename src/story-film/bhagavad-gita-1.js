@@ -9,7 +9,7 @@ export const BEATS = [
   { at: '全胜被赐予天眼', set: 'hall', dur: 5, p: { ask: 1, see: 1 } },
   { at: '难敌（持国的长子', set: 'rows', dur: 5, p: { on: 1 }, point: 1 },
   { at: '他先数对面的英雄', set: 'rows', dur: 6, p: { on: 1, count: 1 } },
-  { at: '可是他心里并不踏实', set: 'weigh', dur: 5, p: { on: 1 } },
+  { at: '他还说：', set: 'weigh', dur: 5, p: { on: 1 } },
   { at: '毗湿摩是俱卢族最年长的长辈', set: 'conch', dur: 5.5, p: { on: 1 } },
   { at: '大鼓、小鼓、铜鼓、牛角号', set: 'drums', dur: 5, p: { on: 1 } },
   { at: '一辆套着白马的大战车上', set: 'car', dur: 6, p: { on: 1 } },
@@ -58,7 +58,7 @@ const sets = (K) => {
     },
     rows({ s, now, p, B }) {
       sky(0.5); dawn(0.4); hills(120, L, R, 0.9); ground(132, '#231f2e'); host(-1, 1, now, LAMP, 146, 6); for (let r = 0; r < 3; r++) for (let n = 0; n < 8; n++) light(262 + n * 24 + r * 9, 176 + r * 24, 2.8, RED, 0.9);
-      const x = 300, y = 206; light(x, y, 6.6, RED, 1); path([[x - 8, y - 8], [x - 9, y - 18], [x - 4, y - 13], [x, y - 21], [x + 4, y - 13], [x + 9, y - 18], [x + 8, y - 8]]); g.closePath(); fill('#7a3a2a'); ink(GOLD, 1, 1.2); light(344, 210, 5.4, SILVER, 1); seg(351, 218, 351, 190, GOLD, 0.95, 1.6); // 德罗纳拄着杖
+      const x = 300, y = 206; light(x, y, 6.6, RED, 1); path([[x - 8, y - 8], [x - 8.8, y - 14.5], [x + 8.8, y - 14.5], [x + 8, y - 8]]); g.closePath(); fill('#7a3a2a'); ink(GOLD, 1, 1.2); light(344, 210, 5.4, SILVER, 1); seg(351, 218, 351, 190, GOLD, 0.95, 1.6); // 德罗纳拄着杖
       if (B.point) dots(x - 10, y - 4, 118, 172, ramp(s, 0.6, 2.8), RED, 44);
       if (p.count > 0.02) { for (let n = 0; n < 7; n++) { const t = ramp(s, 0.2 + n * 0.34, 0.9 + n * 0.34), a = 158 - n * 23, b = 158 + (n % 3) * 22; ring(a, b, 10, GOLD, t, 1.3); flag(a, b - 4, 30, LAMP, now + n, 0, t); } for (let n = 0; n < 5; n++) { const t = ramp(s, 2.8 + n * 0.45, 3.6 + n * 0.45), a = 262 + n * 32, b = 172 - (n % 2) * 9; if (t > 0) { flag(a, b, 40, RED, now + n, 0, 1.1 * t); light(a, b + 5, 4.6, n === 1 ? SILVER : RED, t); ring(a, b + 5, 11, GOLD, t, 1.2); } } }
     },
@@ -75,7 +75,7 @@ const sets = (K) => {
       const drum = (x, y, w, h, ph, f = 5.2) => { const k = hit(f, ph); g.beginPath(); g.moveTo(x - w, y - h); g.quadraticCurveTo(x - w * 1.24, y - h * 0.5, x - w * 0.72, y); g.lineTo(x + w * 0.72, y); g.quadraticCurveTo(x + w * 1.24, y - h * 0.5, x + w, y - h); g.closePath(); fill('#5a3428'); ink(GOLD, 1, 1.6); for (let n = 0; n < 7; n++) path([[x - w + (n * w) / 3.5, y - h], [x - w * 0.8 + ((n + 0.5) * w * 1.6) / 7, y - h * 0.12], [x - w + ((n + 1) * w) / 3.5, y - h]]), ink(GOLD, 0.7, 0.9); ell(x, y - h, w, w * 0.26 + k * 1.6); fill('#d8c39a'); ink(GOLD, 1, 1.5); for (let n = 1; n < 4; n++) { ell(x, y - h, w * n * 0.27, w * n * 0.07); ink('120,92,60', 0.7, 0.8); } for (let n = 0; n < 3; n++) { const q = (now * (f / TAU) + ph / TAU + n * 0.24) % 1; ell(x, y - h - 4 - q * 26, w * (0.5 + q), w * 0.24 * (0.5 + q), 0, Math.PI, TAU); ink(GOLD, 0.8 * (1 - q), 1.2); } for (const e of [-1, 1]) at(x + e * w * 0.95, y - h - 24, e * (0.6 + k * 0.5), () => { seg(0, 0, -e * 5, 25, GOLD, 1, 2); ell(-e * 5, 26, 3, 3); fill('#e8d8b0'); ink(GOLD, 1, 0.8); }); };
       drum(200, 238, 48, 66, 0); drum(108, 232, 25, 36, 1.4, 7); drum(292, 232, 25, 36, 2.8, 7); drum(-20, 236, 38, 54, 0.8); drum(430, 236, 38, 54, 2);
       for (const [x, e] of [[44, 1], [356, -1]]) at(x, 116, 0, () => { g.scale(e, 1); g.beginPath(); g.moveTo(-40, 34); g.bezierCurveTo(-14, 34, 14, 14, 20, -24); g.lineTo(38, -30); g.bezierCurveTo(36, 18, 4, 44, -40, 40); g.closePath(); fill('#7a5a3a'); ink(GOLD, 1, 1.6); ell(29, -28, 11, 5, -0.3); fill('#2a1c1c'); ink(GOLD, 1, 1.3); for (let n = 0; n < 4; n++) seg(-28 + n * 13, 34 - n * n * 2.4, -25 + n * 14, 41 - n * n * 2.6, GOLD, 0.9, 1.3); waves(30, -34, -Math.PI / 2 + 0.2, now, GOLD, 1, 110); }); // 牛角号
-      for (const x of [152, 248]) { ell(x, 116, 17, 17); fill('#a8752e'); ink(GOLD, 1, 1.6); ring(x, 116, 10, GOLD, 0.8, 1); ell(x, 116, 4, 4); fill(`rgba(${GOLD},1)`); for (let n = 0; n < 3; n++) { const q = (now * 0.9 + n / 3 + x) % 1; ring(x, 116, 18 + q * 28, GOLD, 0.6 * (1 - q), 1); } }
+      for (const [x, y] of [[214, 104], [190, 122]]) { ell(x, y, 17, 17); fill('#a8752e'); ink(GOLD, 1, 1.6); ring(x, y, 10, GOLD, 0.8, 1); ell(x, y, 4, 4); fill(`rgba(${GOLD},1)`); for (let n = 0; n < 3; n++) { const q = (now * 0.9 + n / 3 + x) % 1; ring(x, y, 18 + q * 28, GOLD, 0.6 * (1 - q), 1); } }
     },
     car({ s, now }) { sky(0.4); dawn(0.7); hills(170, L, R, 0.9); ground(214, '#231f2e'); const t = ramp(s, 0, 2.6), x = lerp(-120, 146, t); chariot(x, 236, 1.24, t < 0.99 ? now * 8 : Math.sin(now) * 0.14, now); const b = ramp(s, 2.8, 4); if (b > 0.02) { shell(x - 6, 150, 0.36, -0.5, SILVER, b); shell(x + 42, 160, 0.36, -0.4, SILVER, b); waves(x + 16, 140, -0.5, now, GOLD, b, 240); waves(x + 64, 150, -0.4, now, KRISHNA, b, 230); } },
     bow({ s, now, p, B }) {

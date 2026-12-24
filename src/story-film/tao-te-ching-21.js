@@ -2,6 +2,7 @@
 // 和第 1 到 20 章同一套说法：看得见的东西 = 蓝白线，道 = 没有边的金光，说话的「我」= 金光点（第 16、20 章），找不到东西的地方 = 虚线的空圈（第 4、14 章），虚线 = 已经没有的（第 14、15 章），幽深 = 越往里越暗的紫圈（第 1、6 章）。
 // 这一章自己的说法：德 = 东西里面亮起来的金光；精气 = 种子里的那点金光；道的名字 = 一根从今天通到远古、没有断过的金线。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '它落到每一样东西身上', set: 'gift', dur: 7, p: {} },
@@ -36,6 +37,7 @@ const PINES = (() => { const q = seeded(2137), out = []; for (let n = 0; n < 34;
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
+  const { hutLine, treeLine, hutMarks, treeMarks, cottage } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD, wide = 1) => { if (a <= 0.01 || r <= 0.5) return; g.save(); g.translate(x, y); g.scale(wide, 1); const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, `rgba(${c === GOLD ? WARM : c},${cl(0.8 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.34 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 700); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.35) => { for (const [x, v, h] of TUFTS) { if (Math.abs(x - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
@@ -44,15 +46,15 @@ const sets = (K) => {
 
   const SHAPES = {
     hill: () => { path([[-46, 0], [-26, -26], [-17, -20], [0, -50], [15, -27], [25, -33], [46, 0]]); g.closePath(); },
-    tree: () => { g.beginPath(); g.moveTo(-3, 0); g.lineTo(-2.4, -22); g.bezierCurveTo(-24, -20, -26, -42, -14, -46); g.bezierCurveTo(-14, -64, 14, -64, 14, -46); g.bezierCurveTo(26, -42, 24, -20, 2.4, -22); g.lineTo(3, 0); g.closePath(); },
-    house: () => { path([[-22, 0], [-22, -24], [-31, -24], [-17, -44], [17, -44], [31, -24], [22, -24], [22, 0]]); g.closePath(); },
+    tree: () => { g.save(); g.scale(1.18, 1.18); treeLine(); g.restore(); },
+    house: hutLine,
     jar: () => { g.beginPath(); g.moveTo(-7, -40); g.lineTo(7, -40); g.lineTo(5, -33); g.bezierCurveTo(21, -27, 16, -8, 6, 0); g.lineTo(-6, 0); g.bezierCurveTo(-16, -8, -21, -27, -5, -33); g.closePath(); },
     bird: () => { g.beginPath(); g.moveTo(-32, 5); g.quadraticCurveTo(-12, 11, 6, 8); g.quadraticCurveTo(20, 5, 23, -1); g.lineTo(31, -2); g.lineTo(23, -6); g.quadraticCurveTo(15, -11, 6, -4); g.quadraticCurveTo(-2, -28, -20, -34); g.quadraticCurveTo(-16, -16, -10, -2); g.quadraticCurveTo(-20, 0, -32, 5); g.closePath(); },
   };
   const DETAIL = {
     hill: () => { for (let n = 0; n < 4; n++) seg(-3 - n * 6, -42 + n * 10, -9 - n * 6, -32 + n * 10, PALE, 0.4, 0.7); },
-    tree: () => { for (const [x, y, r] of [[-9, -36, 8], [9, -36, 8], [0, -49, 8]]) { g.beginPath(); g.arc(x, y, r, 0.3, 2.4); ink(LEAF, 0.6, 0.8); } },
-    house: () => { seg(-31, -24, 31, -24, LAMP, 0.7, 0.9); for (let n = -4; n <= 4; n++) seg(n * 3.6, -43, n * 6.4, -25, PALE, 0.35, 0.6); g.beginPath(); g.rect(-5, -16, 10, 16); ink(LAMP, 0.7, 0.9); },
+    tree: () => { g.save(); g.scale(1.18, 1.18); treeMarks(); g.restore(); },
+    house: hutMarks,
     jar: () => { seg(-13, -24, 13, -24, PALE, 0.5, 0.7); seg(-14, -20, 14, -20, PALE, 0.5, 0.7); },
     bird: () => { g.beginPath(); g.moveTo(-14, -26); g.quadraticCurveTo(-7, -18, 0, -5); ink(PALE, 0.5, 0.7); ell(21, -4, 0.9, 0.9); fill(`rgba(${LAMP},1)`); },
   };
@@ -102,8 +104,7 @@ const sets = (K) => {
     g.scale(z, z);
     const out = [[-28, 0], [-28, -34], [-40, -34], [-23, -60], [23, -60], [40, -34], [28, -34], [28, 0]];
     if (age === 0) {
-      path(out); g.closePath(); fill('#222d4a'); path([[-40, -34], [-23, -60], [23, -60], [40, -34]]); g.closePath(); fill('#17223f'); ink(LAMP, 1, 1.5); for (let n = -6; n <= 6; n++) seg(n * 3.6, -59, n * 6, -35, PALE, 0.4, 0.7); path([[-28, -34], [-28, 0], [28, 0], [28, -34]]); ink(LAMP, 1, 1.5);
-      for (const [wx, w, h, b] of [[-14, 14, 13, -25], [11, 13, 26, -26]]) { haze(wx, b + h / 2, 22, 0.35); g.beginPath(); g.rect(wx - w / 2, b, w, h); fill(`rgba(255,220,146,${0.85 + 0.08 * Math.sin(now * 2)})`); ink(GOLD, 1, 1); seg(wx, b, wx, b + h, '23,34,63', 0.8, 0.9); }
+      haze(11, -13, 30, 0.35); g.save(); g.scale(1.26, 1.26); cottage(1); g.restore();
       return;
     }
     g.setLineDash([3, 4]); path(out); ink(LAMP, 0.6, 1.1); g.setLineDash([]);

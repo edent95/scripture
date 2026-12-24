@@ -2,6 +2,7 @@
 // 和第 1、2、3、4、8、11 章同一套说法：看得见的东西 = 蓝白线，空着的地方 = 金光；圣人（照着道做事的人）是金光，百姓是蓝白光；风是蓝白线。
 // 这一章自己的说法：草狗和「时候过了」的东西 = 草黄色的线；火（祭台的灯、炉火）= 暖橙色。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '恭恭敬敬地摆上去', set: 'altar', dur: 7, p: { made: 1, lit: 1 } },
@@ -36,6 +37,7 @@ const RAYS = (() => { const q = seeded(929), N = 21; return Array.from({ length:
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
+  const { hutLine, treeLine, hutMarks, treeMarks } = taoFolk(K);
   /** 没有边的光 */
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c === GOLD ? '255,226,158' : c},${cl(0.9 * a)})`); q.addColorStop(0.3, `rgba(${c},${cl(0.42 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const band = (x, y, r, a, wide = 4) => { g.save(); g.translate(x, y); g.scale(wide, 1); haze(0, 0, r, a); g.restore(); };
@@ -70,15 +72,15 @@ const sets = (K) => {
   // ── 万物 ──
   const SHAPES = {
     hill: () => { path([[-62, 0], [-34, -30], [-22, -23], [0, -52], [20, -28], [32, -35], [62, 0]]); g.closePath(); },
-    tree: () => { g.beginPath(); g.rect(-2.5, -17, 5, 17); g.moveTo(15, -32); g.arc(0, -32, 15, 0, TAU); },
-    house: () => { path([[-22, 0], [-22, -22], [-29, -22], [0, -43], [29, -22], [22, -22], [22, 0]]); g.closePath(); },
+    tree: treeLine,
+    house: hutLine,
     jar: () => { const h = 34; g.beginPath(); g.moveTo(-h * 0.16, -h); g.lineTo(h * 0.16, -h); g.lineTo(h * 0.12, -h * 0.82); g.bezierCurveTo(h * 0.5, -h * 0.66, h * 0.36, -h * 0.2, h * 0.1, 0); g.lineTo(-h * 0.1, 0); g.bezierCurveTo(-h * 0.36, -h * 0.2, -h * 0.5, -h * 0.66, -h * 0.12, -h * 0.82); g.closePath(); },
     bird: () => { g.beginPath(); g.moveTo(-13, 0); g.quadraticCurveTo(-6, -9, 0, -1); g.quadraticCurveTo(6, -9, 13, 0); g.quadraticCurveTo(6, -4, 0, 3); g.quadraticCurveTo(-6, -4, -13, 0); g.closePath(); },
   };
   const DETAIL = {
     hill: () => { for (let n = 1; n < 5; n++) seg(-50 + n * 9, -n * 3, -8 + n * 3, -44 + n * 9, PALE, 0.25, 0.6); seg(0, -52, 8, -20, PALE, 0.3, 0.6); },
-    tree: () => { for (let n = 0; n < 4; n++) { g.beginPath(); g.arc(0, -32, 15 - n * 3.4, 0.5, 2.3); ink(PALE, 0.3, 0.6); } },
-    house: () => { g.beginPath(); g.rect(-5, -14, 10, 14); ink(PALE, 0.6, 0.8); for (let n = 1; n < 4; n++) seg(-n * 7, -43 + n * 7, n * 7, -43 + n * 7, PALE, 0.25, 0.6); },
+    tree: treeMarks,
+    house: hutMarks,
     jar: () => { for (const k of [0.62, 0.5]) seg(-10, -34 * k, 10, -34 * k, PALE, 0.4, 0.6); },
     bird: () => {},
   };

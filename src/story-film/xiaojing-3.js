@@ -1,5 +1,5 @@
 // 《孝经》第 3 章的画面：诸侯怎样站得高不跌下来、装得满不漫出去，把祖先传下来的国家守住。没有情节，只画经文说的关系。
-// 诸侯 = 青光，外面绕着父母给的橙线；天子 = 紫；祖先 = 橙；百姓 = 蓝白；不骄傲、守得住 = 金光；骄傲 = 自己胀大、往外扎的红刺（第 2 章厌恶的红刺同一个颜色）。
+// 诸侯 = 青光；天子 = 紫；祖先 = 橙；百姓 = 蓝白；不骄傲、守得住 = 金光；骄傲 = 自己胀大、往外扎的红刺（第 2 章厌恶的红刺同一个颜色）。
 // 高台 = 地位，仓库 = 财富，土坛 = 社稷。这三样从头到尾同一个样子。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { KING, LAND, LEAF, ORA, RED, WALL, props } from './xiaojing-kit.js';
@@ -35,11 +35,11 @@ const FOLK = Array.from({ length: 18 }, (_, n) => { const t = (n / 18) * TAU + (
 
 const sets = (K) => {
   const { g, at, bale, ell, fill, hills, ink, jar, light, path, ring, seg, sky } = K;
-  const { glow, ground, dim, bez, part, tree, hut, hall, mat } = props(K);
+  const { glow, ground, dim, bez, part, who, tree, hut, hall, mat } = props(K);
   const rect = (x, y, w, h, c, line = PALE, a = 0.85, lw = 1.1) => { g.beginPath(); g.rect(x, y, w, h); fill(c); if (a > 0) ink(line, a, lw); };
   const plain = (H, a = 0.13) => { g.fillStyle = LAND; g.fillRect(L, H, R - L, 600); seg(L, H, R, H, PALE, 0.7, 1); for (let n = 1; n < 9; n++) seg(L, H + n * n * 2.4, R, H + n * n * 2.4, PALE, a, 0.6); };
-  /** 诸侯：青光，外面一层父母给的橙线 */
-  const lord = (x, y, r, now, a = 1) => { light(x, y, r * 1.5, LORD, a); const N = r > 4 ? 5 : 2; for (let n = 0; n < N; n++) { ell(x, y, r * 2.25, r * (0.55 + 0.5 * (n % 3)), (n * Math.PI) / N + now * 0.12); ink(ORA, 0.8 * a, r > 4 ? 1 : 0.7); } };
+  /** 诸侯：青光 */
+  const lord = (x, y, r, now, a = 1) => who(x, y, r * 1.07, now, { c: LORD, a });
   /** 沿着一串点流过去的光 */
   const flow = (P, k, now, a = 0.85, w = 1.3, c = GOLD) => { if (k <= 0.03) return; path(part(P, k)); ink(c, a, w); if (k > 0.95) { const [x, y] = P[Math.floor(((now * 0.25 + P[0][0] * 0.013) % 1 + 1) % 1 * (P.length - 1))]; light(x, y, 1.6, c, 0.95); } };
   const roof = (x, y, w, h) => { g.beginPath(); g.moveTo(x - w, y); g.quadraticCurveTo(x - w * 0.76, y - h * 0.24, x - w * 0.6, y - h); g.lineTo(x + w * 0.6, y - h); g.quadraticCurveTo(x + w * 0.76, y - h * 0.24, x + w, y); g.closePath(); fill(WALL); ink(PALE, 0.95, 1.3); const N = Math.max(5, Math.round(w / 6)); for (let n = 1; n < N; n++) seg(lerp(x - w * 0.6, x + w * 0.6, n / N), y - h + 1, lerp(x - w * 0.97, x + w * 0.97, n / N), y - 1, PALE, 0.26, 0.6); seg(x - w * 0.62, y - h, x + w * 0.62, y - h, GOLD, 0.9, 2); };

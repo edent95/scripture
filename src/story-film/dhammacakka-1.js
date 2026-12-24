@@ -316,7 +316,7 @@ const sets = (K0) => {
     // 五个人里，一个已经是金光。轮子一路转出去，越走越远，印子留在地上，两边的人一处处亮起来
     onward({ s, now }) {
       const H = 128, k = ramp(s, 0.3, 6.8); sky(1); hills(H, 0.95); ground(H + 1); glow(256, H, 200, 60, GOLD, 0.5 * k); const w = road(256, H + 2, 150, 330, 2.4, 40, { bend: 66, edge: PALE, a: 0.55 }), u = lerp(0.72, 0.06, k);
-      for (let q = 1; q > u; q -= 0.012) { const [x, y, r] = w(q), [x1, y1, r1] = w(Math.max(0, q - 0.012)); for (const d of [-0.13, 0.13]) seg(x + d * r, y, x1 + d * r1, y1, GOLD, 0.95, 0.8 + q * 1.2); }
+      for (let q = 1, m = 0; q > u; q *= 0.93, m++) { const [x, y, r] = w(q); ell(x + (m % 2 ? 0.16 : -0.16) * r, y, 1 + q * 4.4, 0.6 + q * 2); fill(`rgba(${GOLD},0.95)`); } // 一左一右的脚印，不画成马路中线
       for (let n = 0; n < 22; n++) { const q = 0.05 + RND[n][0] * 0.6, [x, y, r] = w(q), d = n % 2 ? 1 : -1, X = x + d * (r + 14 + RND[n][1] * 120 * (0.35 + q)), a = ramp(1 - u, 1 - q - 0.02, 1 - q + 0.12); light(X, y, 1.4 + q * 4, LAMP, lerp(0.25, 1, a)); ring(X, y, 4 + q * 9, GOLD, 0.95 * a, 1.1); if (n % 4 === 0) hut(X + d * (12 + q * 26), y + 2, 14 + q * 34, 16 + q * 40, a, now, n); }
       const [x, y, r] = w(u), z = lerp(4.5, 30, u / 0.72); wheel(x, y - z, z, -k * 14); 
       // 近处的五个人

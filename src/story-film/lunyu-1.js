@@ -114,7 +114,7 @@ const sets = (K) => {
     serve({ s, now }) {
       const G = 226, calm = ramp(s, 2.6, 5.6), t = ramp(s, 0.6, 2.8); sky(1); hills(G - 6, L, R, 0.9); ground(G); for (const [x, k] of [[-60, 1.5], [-180, 1.9], [-310, 1.5], [440, 1.4], [560, 1.8], [700, 1.5]]) tree(x, G + 3, k, now);
       // 左边是家：给父母端饭，哥哥在旁边。右边是宫室：门外作乱的红线自己退了
-      home(104, G, 88, 92); desk(68, G - 22, 30, 22); bowl(56, G - 22, 7, 0.9, 1, now); for (const x of [46, 74]) light(x, G - 48, 7.5, ORA, 1); light(166, G - 14, 6.5, LAMP, 1); ring(166, G - 14, 12, LAMP, 0.7, 1);
+      home(104, G, 88, 92); desk(68, G - 22, 30, 22); bowl(56, G - 22, 7, 0.9, 1, now); light(46, G - 54, 8.5, ORA, 1); light(74, G - 42, 6.6, ORA, 1); light(166, G - 14, 6.5, LAMP, 1); ring(166, G - 14, 12, LAMP, 0.7, 1);
       const x = lerp(150, 104, t), y = G - 26 - Math.sin(Math.PI * t) * 8 + 8 * ramp(s, 2.8, 3.6); { const q = bez(x, y, 90, y - 34, 60, G - 48); path(q); ink(GOLD, 0.9 * t, 1.5); const w = bez(x, y, 136, y - 26, 166, G - 14); path(w); ink(GOLD, 0.9 * t, 1.5); }
       light(x, y, 6, LAMP, 1); light(x, y, 3.6 * t, GOLD, t); bowl(x - 13, y + 4, 6, 0.9 * (1 - 0.4 * t), 1, now);
       hall(304, G, 0.92); glow(304, G - 28, 50, 40, KING, 0.5); light(304, G - 28, 7, KING, 1); rays(304, G - 28, 13, 18, 12, GOLD, 0.8 * calm, now * 0.1);
@@ -195,7 +195,7 @@ const sets = (K) => {
 
     learned({ s, now }) {
       const X = 200, Y = 172, F = 236, k = [0, 1, 2].map((n) => ramp(s, 0.4 + n * 1.3, 1.9 + n * 1.3)), all = ramp(s, 4.6, 6.8); sky(1); hills(F - 6, L, R, 0.8); ground(F); for (const [x, z] of [[-90, 1.6], [-220, 1.9], [-350, 1.5], [490, 1.6], [620, 1.9], [750, 1.5]]) tree(x, F + 3, z, now);
-      for (const [a, b, w] of [[64, 150, 62], [200, 92, 72], [346, 150, 58]]) { path([[a - w, b], [a + w, b], [a + w * 0.7, b + 9], [a + w * 0.2, b + 15], [a - w * 0.6, b + 11]]); g.closePath(); fill('#1a2544'); ink(PALE, 0.75, 1.1); } home(64, 150, 40, 48); for (const x of [50, 76]) light(x, 134, 6, ORA, 1); hall(200, 92, 0.72); light(200, 70, 6, KING, 1); hut(346, 150, 1.4, 0.9); light(312, 142, 6, LAMP, 1);
+      for (const [a, b, w] of [[64, 150, 62], [200, 92, 72], [346, 150, 58]]) { path([[a - w, b], [a + w, b], [a + w * 0.7, b + 9], [a + w * 0.2, b + 15], [a - w * 0.6, b + 11]]); g.closePath(); fill('#1a2544'); ink(PALE, 0.75, 1.1); } home(64, 150, 40, 48); light(50, 130, 6.6, ORA, 1); light(76, 138, 5.4, ORA, 1); hall(200, 92, 0.72); light(200, 70, 6, KING, 1); hut(346, 150, 1.4, 0.9); light(312, 142, 6, LAMP, 1);
       [[66, 140, 100, 190], [200, 78, 178, 122], [312, 142, 270, 180]].forEach(([a, b, c, d], n) => { const Q = bez(X, Y, c, d, a, b); if (k[n] > 0.02) { path(part(Q, k[n])); ink(GOLD, 0.95, 2.6); const [u, v] = Q[Math.floor(mod(now * 0.4 + n / 3, 1) * k[n] * 30)]; light(u, v, 2.2, GOLD, 1); } });
       // 一卷没打开过的竹简；可是他身边亮起了一圈一样的简片
       g.beginPath(); g.roundRect(X - 26, F - 4, 52, 15, 7); fill('#38342a'); ink(PALE, 0.9, 1.2); for (let n = 1; n < 9; n++) seg(X - 24 + n * 5.4, F - 3, X - 24 + n * 5.4, F + 10, PALE, 0.35, 0.7); for (const e of [-1, 1]) seg(X + e * 13, F - 4, X + e * 13, F + 11, RED, 0.9, 1.8);

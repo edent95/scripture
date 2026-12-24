@@ -2753,8 +2753,8 @@
      "cmp": [
       {
        "w": "sukhaṃ hi dharmasya vadanti mūlam",
-       "note": "此处原文作 sukham（乐），字面是「乐是法之根」，与上文不合；依上下文应读作 duḥkham（苦）：「苦是法的根」。白话译成「乐的根是法」，颠倒了主语和属格。",
-       "en": "The text as given reads sukham, “happiness is the root of dharma,” which does not fit the argument; the sense requires duḥkham, “pain is the root of dharma (merit),” and this translation follows that. The plain Chinese, “dharma is the root of happiness,” reverses the grammar."
+       "note": "此处原文作 sukham（乐），字面是「乐是法之根」，与上文不合；依上下文应读作 duḥkham（苦）：「苦是法的根」。白话照原文字面译「乐是法的根」。",
+       "en": "The text as given reads sukham, “happiness is the root of dharma,” which does not fit the argument; the sense requires duḥkham, “pain is the root of dharma (merit),” and this translation follows that. The plain Chinese keeps the letter of the text: “happiness is the root of dharma.”"
       }
      ]
     },

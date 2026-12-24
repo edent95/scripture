@@ -1,5 +1,5 @@
 // 《孝经》第 4 章的画面：大臣穿的、说的、做的都照先王留下的规矩，才守得住祖先的宗庙。没有情节，只画经文说的关系。
-// 卿大夫 = 嫩绿光，外面绕着父母给的橙线；天子、先王 = 紫；诸侯 = 青；祖先 = 橙；百姓 = 蓝白；合规矩 = 金光；不合规矩 = 红。
+// 卿大夫 = 嫩绿光；天子、先王 = 紫；诸侯 = 青；祖先 = 橙；百姓 = 蓝白；合规矩 = 金光；不合规矩 = 红。
 // 三样东西从头到尾同一个样子：衣服 = 一件交领长衣，一句话 = 一片写着墨记的竹简（先王的话就是写在竹简上留下来的），一件事 = 一对脚印。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { KING, LAND, ORA, RED, WALL, props } from './xiaojing-kit.js';
@@ -29,11 +29,11 @@ const VILLAGE = (() => { const r = seeded(97), out = []; for (let t = 0; t < 900
 
 const sets = (K) => {
   const { g, at, dawn, ell, fill, hills, ink, jar, light, moon, path, ring, seg, sky } = K;
-  const { glow, ground, dim, bez, part, tree, hut, hall, mat } = props(K);
+  const { glow, ground, dim, bez, part, who: person, tree, hut, hall, mat } = props(K);
   const rect = (x, y, w, h, c, line = PALE, a = 0.85, lw = 1.1) => { g.beginPath(); g.rect(x, y, w, h); fill(c); if (a > 0) ink(line, a, lw); };
   const plain = (H) => { g.fillStyle = LAND; g.fillRect(L, H, R - L, 600); seg(L, H, R, H, PALE, 0.7, 1); for (let n = 1; n < 9; n++) seg(L, H + n * n * 2.4, R, H + n * n * 2.4, PALE, 0.13, 0.6); };
-  /** 有品级的人：自己颜色的光，外面一层父母给的橙线 */
-  const who = (x, y, r, now, c = MIN, a = 1) => { light(x, y, r * 1.5, c, a); const N = r > 4 ? 5 : 2; for (let n = 0; n < N; n++) { ell(x, y, r * 2.25, r * (0.55 + 0.5 * (n % 3)), (n * Math.PI) / N + now * 0.12); ink(ORA, 0.8 * a, r > 4 ? 1 : 0.7); } };
+  /** 有品级的人：自己颜色的光 */
+  const who = (x, y, r, now, c = MIN, a = 1) => person(x, y, r * 1.07, now, { c, a });
   /** 沿着一串点流过去的光 */
   const flow = (P, k, now, a = 0.85, w = 1.3, c = GOLD) => { if (k <= 0.03) return; path(part(P, k)); ink(c, a, w); if (k > 0.95) { const [x, y] = P[Math.floor((((now * 0.25 + P[0][0] * 0.013) % 1) + 1) % 1 * (P.length - 1))]; light(x, y, 1.6, c, 0.95); } };
   /** 一句话：一片竹简，上面一行短短的墨记。(x, y) 是正中，rot 歪多少 */
@@ -90,7 +90,7 @@ const sets = (K) => {
       });
       // 经过天子、诸侯的衣服都不拿，停在自己那一件下面，穿上
       for (let n = 0; n < 10; n++) { const x = 8 + n * 19; if (x < Math.max(walk - 10, on * 200)) { ell(x, 250, 1.6, 1.2); fill(`rgba(${MIN},0.75)`); } }
-      who(walk, lerp(240, 172, on), 6.6, now); if (on > 0.02) for (let n = 0; n < 2; n++) { ell(200, 163, (60 + n * 8) * on, (70 + n * 8) * on); ink(GOLD, on * (0.9 - n * 0.4), 1.6 - n * 0.6); }
+      if (on < 0.6) who(walk - 40 * on, 240, 6.6, now); else light(walk - 40 * on, 240, 9.4, MIN, 1); if (on > 0.02) for (let n = 0; n < 2; n++) { ell(200, 163, (60 + n * 8) * on, (70 + n * 8) * on); ink(GOLD, on * (0.9 - n * 0.4), 1.6 - n * 0.6); }
     },
 
     slips({ s, now }) {

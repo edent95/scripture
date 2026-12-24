@@ -139,7 +139,7 @@
      "to": 30,
      "title": "The center of the ring",
      "paras": [
-      "Everyone carries opinions that have already set. That is how the Confucians and the Mohists (the two schools that argued hardest at the time) went at each other: what one side called wrong, the other called right, and what one called right, the other called wrong.",
+      "Everyone carries opinions that have already set. If we take these as our teacher, “the fool has one too.” That is how the Confucians and the Mohists (the two schools that argued hardest at the time) went at each other: what one side called wrong, the other called right, and what one called right, the other called wrong.",
       "Yet “that” and “this” are born together. That side has its right and wrong, and this side has its right and wrong.",
       "Stand in the middle, like a door pivot set in the center of its ring, and you can answer every turn without end. This is called the pivot of the Way.",
       "A thin stalk and a thick pillar, a person covered in sores and the beautiful Xi Shi: the Way runs through them all and makes them one."
@@ -171,7 +171,7 @@
      "paras": [
       "Nie Que asked Wang Ni (both said to be wise men from the time of the ancient king Yao) whether there was anything all creatures agreed was right. Wang Ni said, “How would I know that?”",
       "People who sleep in the damp wake with aching backs. Is it so for a loach? People up in a tree tremble with fear. Is it so for a monkey? Which of them knows the right place to live?",
-      "Mao Qiang and Lady Li (famous beauties of old) are what people call beautiful. But when fish see them they dive deep, when birds see them they fly high, and when deer see them they run away."
+      "Mao Qiang and Lady Li (famous beauties of old) are what people call beautiful. But when fish see them they dive deep, when birds see them they fly high, and when deer see them they run away. “The starting points of kindness and right conduct, the paths of right and wrong, are hopelessly tangled. How could I know how to tell them apart?”"
      ]
     },
     {
@@ -179,11 +179,11 @@
      "to": 59,
      "title": "One great dream",
      "paras": [
-      "Ququezi asked Changwuzi what a sage is like. Changwuzi said he would answer with some wild words: the sage stands beside the sun and moon, holds space and time under his arm, and is one with all things.",
+      "Ququezi asked Changwuzi what a sage is like. Changwuzi said these words would have puzzled the Yellow Emperor, so how could Confucius understand them? He would answer with some wild words: the sage stands beside the sun and moon, holds space and time under his arm, and is one with all things.",
       "“How do I know that loving life is not a delusion? How do I know that hating death is not like a child lost from home who does not know the way back?”",
       "When Lady Li was first taken to the state of Jin, she wept until her robe was soaked. Then she came to the palace, slept in a fine bed and ate good meat, and she regretted her tears.",
       "Someone who drinks wine in a dream may wake up weeping. Someone who weeps in a dream may go out hunting in the morning. While we are dreaming, we do not know it is a dream.",
-      "“And there is a great awakening, after which we know this is a great dream.”"
+      "“And there is a great awakening, after which we know this is a great dream. But fools think they are awake and are sure they know it.” “Qiu (Confucius) and you are both dreaming, and when I say you are dreaming, I am dreaming too.”"
      ]
     },
     {
@@ -226,7 +226,7 @@
      "title": "A life with a limit",
      "paras": [
       "Our life has a limit, but knowledge has none. To chase what has no limit with a life that does is dangerous.",
-      "Follow the open channel down the middle and make it your rule. Then you can protect your body, keep your life whole, and live out your years."
+      "“In doing good, stay away from fame; in doing bad, stay away from punishment.” Follow the open channel down the middle and make it your rule. Then you can protect your body, keep your life whole, care for your parents, and live out your years."
      ]
     },
     {
@@ -278,7 +278,7 @@
      "to": 12,
      "title": "One foot, and a pheasant outside the cage",
      "paras": [
-      "Three short stories follow. Gongwen Xuan (a man of the state of Song) saw that the Commander of the Right had only one foot, and was startled. Was he born that way, or had people done it to him? He thought it over and answered himself: it was Heaven, not man.",
+      "Three short stories follow. Gongwen Xuan (a man of the state of Song) saw that the Commander of the Right had only one foot, and was startled. Was he born that way, or had people cut it off as a punishment? He thought it over and answered himself: “It is Heaven, not man. When Heaven gave him life, it made him one-footed.”",
       "The marsh pheasant walks ten steps for one peck of food and a hundred steps for one drink, yet it does not ask to be kept in a cage."
      ]
     },
@@ -287,10 +287,546 @@
      "to": 16,
      "title": "The wood burns out, the fire passes on",
      "paras": [
-      "Lao Dan (Laozi) died. His friend Qin Shi went to mourn him, cried out three times and left. The disciples asked whether it was right to mourn so briefly.",
+      "Lao Dan (Laozi) died. His friend Qin Shi went to mourn him, cried out three times and left. The disciples asked whether it was right to mourn so briefly. It was, he said. Of the old and young who were weeping there so bitterly, he said: “This is to flee from Heaven and go against what is real”. The ancients called it “the punishment for fleeing from Heaven.”",
       "Qin Shi said, “When your master came, it was his time; when he left, he followed along. Be at peace with the time and settled in following along, and grief and joy cannot enter.”",
       "“The ancients called this the Lord’s untying of the bonds.” (Holding on to life and dreading death is like hanging upside down, tied up. When you understand, the rope comes loose.)",
       "The fat burns out as firewood, but the fire passes on, and no one knows its end."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "Yan Hui sets out for Wei",
+     "paras": [
+      "Yan Hui (the student Confucius loved best) came to say goodbye. “Where are you going?” his teacher asked. “To Wei.”",
+      "The lord of Wei was in his prime. He did as he pleased and saw none of his own faults. He spent his people’s lives so lightly that the dead lay like weeds across a marsh.",
+      "Yan Hui had heard his teacher say that you may leave a well-run state, but should go to one in disorder: “at the doctor’s gate there are many sick.” He wanted to try."
+     ]
+    },
+    {
+     "from": 2,
+     "to": 4,
+     "title": "You will only be punished",
+     "paras": [
+      "Confucius sighed. “You will most likely go and only be punished!” The Way, he said, does not want to be mixed. Mixed, it becomes many; many turns to trouble, trouble to worry, and worry is past saving.",
+      "Fame, he went on, is what people crush each other with, and cleverness is a tool for fighting. “Both are weapons of ill omen.”",
+      "If he does not yet know you, and you force talk of goodness and rules on him, he will think you are using his ugliness to show off your beauty. “One who harms people is sure to be harmed in return. You will most likely be harmed!”"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "title": "Fighting fire with fire",
+     "paras": [
+      "Open your mouth, and he will press his advantage to win. Your eyes will be dazzled, your face will soften, and in the end your mind will give in too. “This is to fight fire with fire and flood with water.” Speak deep words without being trusted, “and you are sure to die in front of the tyrant!”",
+      "Long ago Jie and Zhou (the last tyrants of the Xia and Shang dynasties) killed Guan Longfeng and Prince Bi Gan. Both were good ministers who cared for the people, and their rulers got rid of them for that very goodness.",
+      "Even Yao and Yu (sage kings of old) had to attack small states that never stopped fighting and never stopped wanting more, and those states “became ruins full of ghosts, and their rulers were put to death.” People set on fame and gain are too much even for a sage, “and how much less you!”"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 12,
+     "title": "Three plans, none good enough",
+     "paras": [
+      "Yan Hui asked whether it would do to be upright, humble, diligent and single-minded. No, said Confucius. That lord’s moods are never steady. Ordinary people dare not cross him, and he presses down whatever they try to tell him.",
+      "Then, said Yan Hui, I will be straight inside, knowing that the Son of Heaven (the king) and I are both children of Heaven. “This is what is called being a companion of Heaven.”",
+      "Outside I will bend. I will hold up the tablet (carried at court), kneel and bow, and do what everyone does. “This is what is called being a companion of men.”",
+      "And I will speak in the words of the ancients. However blunt they are, I did not make them up. “This is what is called being a companion of the ancients.” “Will that do?”",
+      "Still no, said Confucius. You have too many methods. They may keep you out of trouble, but they will not change him. “You are still taking your own mind as your teacher.”"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 14,
+     "title": "The fasting of the mind",
+     "paras": [
+      "Yan Hui had nothing more to offer. Fast, said Confucius. But my family is poor, said Yan Hui. “I have not drunk wine or eaten strong-smelling food for several months. Can this be counted as fasting?” That, said Confucius, is fasting for a sacrifice, not the fasting of the mind.",
+      "“Do not listen with your ears, listen with your mind. Do not listen with your mind, listen with your qi.” (Qi here is the open, empty state left when thoughts are cleared away.)",
+      "The ears stop at sounds. The mind stops at matching things to its own ideas. Qi is empty and can receive whatever comes. “The Way gathers only in emptiness.”"
+     ]
+    },
+    {
+     "from": 15,
+     "to": 17,
+     "title": "Light in the empty room",
+     "paras": [
+      "Before he could do this, said Yan Hui, there really was a Hui. Now there has never been one. “Can this be called emptiness?” “That is all of it!” said Confucius.",
+      "Now you can walk about inside his cage and not be moved by fame. If he can hear you, speak. If he cannot, stop.",
+      "Look at that empty space: “in the empty room brightness is born,” and good fortune comes to rest where it is still.",
+      "If the mind will not stop, “this is called galloping while sitting”: the body sits, and the mind races about outside."
+     ]
+    },
+    {
+     "from": 18,
+     "to": 21,
+     "title": "Orders at dawn, ice water by night",
+     "paras": [
+      "Zigao, Duke of She (a high officer of Chu), was to go as envoy to Qi, and he came to Confucius afraid. “This morning I received my orders, and this evening I am drinking ice. Am I burning inside?” If he failed he would be punished; if he succeeded the strain would make him ill. He could not bear both.",
+      "Confucius said there are two great rules no one escapes. One is fate: a child loves its parents, and that cannot be untied from the heart.",
+      "The other is duty: a subject serves his lord, and wherever you go there is a lord. When something cannot be helped, be at peace with it, act on the facts, and forget yourself."
+     ]
+    },
+    {
+     "from": 22,
+     "to": 25,
+     "title": "The one who carries words",
+     "paras": [
+      "When two states are far apart, someone has to carry the words. When both are pleased, the praise overflows; when both are angry, the blame overflows. No one believes overflowing words, and the one who carried them is in danger.",
+      "It is so with everything. “Those who drink wine by the ceremony begin in order and often end in disorder.”",
+      "“Words are wind and waves.” Wind and waves are easily stirred up, and what is lost in the carrying easily turns to danger.",
+      "So do not change the orders, and do not force the thing through. “Just ride along with things and let your mind wander,” and go along with what cannot be helped."
+     ]
+    },
+    {
+     "from": 26,
+     "to": 31,
+     "title": "The mantis, the tiger and the horse",
+     "paras": [
+      "Yan He (a worthy man of Lu) was to become tutor to the heir of Wei, who was cruel by nature. Let him run wild, and the state would suffer. Hold him in, and Yan He himself would suffer. He went to ask Qu Boyu (an officer of Wei).",
+      "First set yourself right, said Qu Boyu. Go along with him on the outside, but do not fall in with him. Keep harmony inside, but do not let it show. Lead him on little by little, to where there is no fault.",
+      "“Do you not know the praying mantis? It angrily raises its arms to block the wheel of a carriage, not knowing that it is not up to the task.” Parade your fine points at the prince and offend him, and you are close to this.",
+      "A tiger keeper does not dare feed it anything alive, or anything whole, for fear of rousing its rage. He knows when it is hungry and when it is full. The tiger fawns on the one who feeds it, “because he goes along with it.”",
+      "A man who loves his horse catches its dung in a basket and its urine in a clam shell. Then a gadfly settles on it, and he slaps at the wrong moment. The horse takes fright and breaks its bit. He meant it as love, and the love did harm."
+     ]
+    },
+    {
+     "from": 32,
+     "to": 33,
+     "title": "The useless tree",
+     "paras": [
+      "A carpenter named Shi was on his way to Qi when he came to an oak at the altar of the earth god. It was big enough to give shade to oxen, and people came to look at it like a market crowd.",
+      "Carpenter Shi did not look back “and walked on without stopping.” His apprentice ran after him. He had never seen such fine timber. Why would the master not even look?",
+      "“It is waste wood,” said the carpenter. A boat made of it would sink, a coffin would soon rot, a pillar would be eaten by worms. “It is a tree that is no timber and has no use, and that is how it could live so long.”"
+     ]
+    },
+    {
+     "from": 34,
+     "to": 36,
+     "title": "The oak speaks in a dream",
+     "paras": [
+      "That night the oak came to him in a dream. Would you compare me with the useful trees? Pear, orange, pomelo: “when the fruit is ripe they are stripped.” “Big limbs are broken, small limbs are torn.”",
+      "“I have sought to be of no use for a long time.” “Only now have I got it, and it is of great use to me. If I had been of some use, could I have grown this big?” “You, a waste man close to death, how would you know about a waste tree?”",
+      "When he woke, his apprentice asked why, if it wanted to be of no use, it served as the altar tree. It is only lodging there, said the carpenter. If it were not an altar tree, it might well have been cut down."
+     ]
+    },
+    {
+     "from": 37,
+     "to": 39,
+     "title": "The trouble of being good timber",
+     "paras": [
+      "Ziqi of Nanbo (a man who lived in retreat) saw another great tree on the hill of Shang. A thousand carriages with four horses each could shelter in its shade.",
+      "He looked up: the branches were twisted and could not be beams. He looked down: the grain of the roots was split and could not be coffins. “This is truly a tree that is no timber, and so it has reached this size.”",
+      "At Jingshi in the state of Song, good trees grow well. A little thick, and they are cut for posts to tether monkeys. Thicker, and they are cut for ridge beams. Thicker still, and they are cut for coffins. “This is the trouble of being timber.”",
+      "In those days animals, and even people, were thrown into the river as offerings. Oxen with white foreheads, pigs with upturned snouts and people with piles could not be offered to the river. The shamans called them unlucky. The spirit man (the highest kind of person) calls them greatly lucky, because they lived."
+     ]
+    },
+    {
+     "from": 40,
+     "to": 40,
+     "title": "Crooked Shu",
+     "paras": [
+      "There was a man called Crooked Shu, whose body was badly twisted: “his chin was hidden in his navel, his shoulders were higher than his crown”. By sewing and washing he fed himself, and by winnowing and sifting grain he earned enough to feed ten.",
+      "When the authorities called up soldiers, he walked among the crowd waving his arms. When they gave out grain to the sick, he got three measures (a great deal of it) and ten bundles of firewood. If one whose body is crooked can finish the years Heaven gave him, “how much more one whose virtue is crooked!”"
+     ]
+    },
+    {
+     "from": 41,
+     "to": 43,
+     "title": "The song of the madman of Chu",
+     "paras": [
+      "Confucius went to Chu. Jieyu, a hermit who passed for mad, wandered up to his gate and sang: “Phoenix, phoenix, how has your virtue declined! The age to come cannot be waited for; the age gone by cannot be chased.” (The phoenix stands for Confucius.) “In times like these, one only just avoids punishment.”",
+      "“Good fortune is lighter than a feather, and no one knows how to carry it. Disaster is heavier than the earth, and no one knows how to avoid it. Enough, enough, of coming to people with virtue!”",
+      "“Thorns, thorns, do not hurt my way! My way is crooked; do not hurt my feet!” (The thorns stand for a dangerous world.)",
+      "The trees on the mountain bring the axe on themselves. Grease gives light, and so it burns itself up. Cinnamon can be eaten, so the tree is cut down. Lacquer can be used, so the tree is slashed.",
+      "“Everyone knows the use of the useful, but no one knows the use of the useless.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "The teacher who does not teach",
+     "paras": [
+      "In Lu there was a man named Wang Tai, who had lost a foot (cut off as a punishment). As many people followed him as followed Confucius.",
+      "Chang Ji (a student of Confucius) found it strange. The man stands and does not teach, sits and does not discuss, yet “they go to him empty and come back full.” What kind of man is this?",
+      "“That gentleman is a sage,” said Confucius. I just have not gone to him yet. Why only the state of Lu? “I will lead the whole world to follow him.”"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "title": "Like a clod of earth dropped off",
+     "paras": [
+      "What is so special about his mind? asked Chang Ji. Death and life are great matters, said Confucius, yet they cannot change him. “Though heaven and earth should overturn and fall, he would not be lost with them.”",
+      "Look at how things differ, and even liver and gall, side by side, are as far apart as the states of Chu and Yue. “Seen from where they are the same, the ten thousand things are all one.”",
+      "He sees that all things are one, and does not see what he has lost. “He sees the loss of his foot as if it were a clod of earth dropped off.”"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "title": "Still water",
+     "paras": [
+      "He only works on himself, said Chang Ji. Why do others gather around him? “No one uses running water as a mirror; people use still water as a mirror,” said Confucius. (Wang Tai’s mind is like still water.)",
+      "Of all that the earth gives life to, “only the pine and cypress stand out, green in winter and summer.” Shun (a sage king of old) was like that too: he set himself right, and so set others right.",
+      "A brave warrior who wants a name will charge alone into a great army. How much more can a man do whose mind holds heaven and earth! People follow him of their own accord. Why would he make it his business?"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 13,
+     "title": "On the same mat",
+     "paras": [
+      "Shentu Jia had also lost a foot. He and Zichan (chief minister of Zheng) sat on the same mat and studied under the same master. Zichan was ashamed to be seen with him. “If I go out first, you stay; if you go out first, I stay.”",
+      "Is there really a chief minister like this in our master’s school? asked Shentu Jia. “When the mirror is bright, dust does not settle on it; when dust settles, it is not bright.” You study with our master, and still you say such things? Zichan said: “You are already like this, and you still compete with Yao in goodness! Weigh your virtue: is it not enough to make you look back at yourself?”",
+      "To live is “to wander within range of Yi’s bow, right in the middle.” Not to be hit is fate. (Yi was the great archer of legend. That you have both your feet is only luck.)",
+      "Many people laugh at me, and I swell with anger. “But when I go to our master’s place, it drains away and I come back to myself.” I have studied there for nineteen years, and the missing foot has never mattered.",
+      "You and I are friends inside the body (in virtue), and you look for me outside it (in how I look). Zichan was ashamed. His face changed, and he said, “Do not speak of it any more!”"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 16,
+     "title": "The man who came on his heels",
+     "paras": [
+      "Another man had lost the front of his feet. His name was Shushan No-Toes, and he came walking on his heels to see Confucius. You were careless and met with this trouble, said Confucius. “Though you come now, how can it be in time?”",
+      "I come, said No-Toes, because I still have something more precious than a foot. “There is nothing that heaven does not cover, and nothing that earth does not carry. I took you, Master, to be heaven and earth. How could I know that you would be like this!”",
+      "Confucius admitted his fault and asked him in, but No-Toes left. He told Lao Dan (Laozi) that Confucius still hoped for a name, and did not know that the perfect man “takes this as fetters and cuffs on himself.”",
+      "Why not let him “see death and life as one line,” asked Lao Dan, and so untie him? “Heaven has punished him; how can he be untied?” said No-Toes."
+     ]
+    },
+    {
+     "from": 17,
+     "to": 18,
+     "title": "Ai Taituo, the ugly man",
+     "paras": [
+      "Duke Ai of Lu asked Confucius about an ugly man of Wei called Ai Taituo. He had no position and no wealth, and only went along with what others said. Yet men and women gathered in front of him and could not leave.",
+      "“I summoned him and looked: he was indeed ugly enough to startle the world.” But before a year was out I trusted him, and I handed the state to him. He was vague, as if declining.",
+      "“In no time he left me and went away. I grieved as though I had lost something,” as though no one was left in this state to be happy with. What kind of man is this?"
+     ]
+    },
+    {
+     "from": 19,
+     "to": 20,
+     "title": "The piglets run away",
+     "paras": [
+      "Once in Chu, said Confucius, I saw piglets nursing at their dead mother. After a short while they blinked, “and all left her and ran.” What they loved was not her body, but what moved her body (the spirit).",
+      "A man whose foot has been cut off has no reason to love his shoes. What they were for is gone.",
+      "Ai Taituo is trusted before he speaks and loved without having done anything. “He must be one whose powers are whole and whose virtue takes no form.”"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 23,
+     "title": "Spring inside",
+     "paras": [
+      "What does it mean for one’s powers to be whole? Death and life, poverty and wealth, blame and praise, cold and heat: these are the changes of things, said Confucius. “Day and night they alternate before us.” They must not be let into the house of the spirit.",
+      "Keep the heart in harmony, easy and open, “and be like spring with all things.”",
+      "What does it mean for virtue to take no form? “Level is the fullness of water at rest.” It keeps itself inside and does not stir outside, and so it can be the standard. When virtue does not show itself off, people cannot leave it.",
+      "Later Duke Ai said that he had sat on his throne and thought he understood everything. Now he saw it differently. “Confucius and I are not lord and subject; we are friends in virtue, that is all!”"
+     ]
+    },
+    {
+     "from": 24,
+     "to": 26,
+     "title": "When looks are forgotten",
+     "paras": [
+      "One man was lame, bent and had no lips. Another had a growth on his neck as big as a jar. Two rulers talked with them and liked them so much that people with whole bodies began to look odd. “Where virtue stands out, the form is forgotten.”",
+      "The sage does not scheme, does not chop things apart, does not sell. What use has he for cleverness or glue? “To be fed by Heaven is to be given food by Heaven.”",
+      "He has the form of a man, and so he lives among people. “Tiny and small, that by which he belongs to men! Huge and great, he alone completes his Heaven!”"
+     ]
+    },
+    {
+     "from": 27,
+     "to": 29,
+     "title": "Can a person be without feelings?",
+     "paras": [
+      "Huizi (Zhuangzi’s friend, who loved to argue) asked him, “If a man is without feelings, how can he be called a man?”",
+      "What I mean, said Zhuangzi, “is that a man does not let likes and dislikes get in and harm his person,” but always goes by what is natural.",
+      "Now you put your spirit outside and wear yourself out. You lean on a tree and moan; you slump on your dry wutong wood and doze. “Heaven chose your form for you,” and you use it to sing about “hard and white”! (Whether a stone’s hardness and its whiteness can be separated was a favorite debate.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "What Heaven does, what man does",
+     "paras": [
+      "To know what Heaven (nature) does, and what man does, is to have reached the limit.",
+      "Even so, there is a trouble. How do I know that what I call Heaven is not man, and what I call man is not Heaven? “There must first be a true man, and only then is there true knowing.” (A true man is one with nothing false in him.)"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "title": "The true men of old",
+     "paras": [
+      "What is a true man? He could miss and not regret it, or hit the mark and not be pleased with himself. He “could climb high and not tremble, enter water and not get wet, enter fire and not feel heat.”",
+      "He slept without dreaming and woke without care, and his breathing was deep. “The true man breathes with his heels; the crowd breathe with their throats.”",
+      "He did not know how to delight in life, or how to hate death. He came out without rejoicing and went in without resisting. “They went in an easy flash and came in an easy flash, and that was all.”"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 12,
+     "title": "Like the seasons",
+     "paras": [
+      "He was chill like autumn and warm like spring. His joy and anger ran through the four seasons, “and no one knows where his limit is.”",
+      "Eight men of old were famous for being pure or loyal, and most of them died for it. They suited others and did not suit themselves. They were not true men.",
+      "True men “took punishment as the body, ritual as the wings”. The true man acts when a thing cannot be avoided. He is like anyone with feet walking up a small hill: step by step he arrives, and people really think he has worked hard at walking.",
+      "Say that Heaven and man are one, and they are one. Say that they are not, and still they are one. “Heaven and man do not overcome each other.”"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 15,
+     "title": "Fish in the rivers and lakes",
+     "paras": [
+      "Death and life are fate. They take turns forever, like night and day. In such things man can have no part.",
+      "“When the spring dries up, the fish are left together on the land. They breathe moisture on each other and wet each other with spit.”",
+      "“It would be better if they forgot each other in the rivers and lakes.” Rather than argue over who is good and who is bad, it would be better to forget both and melt into the Way. (The Way is where all things come from and how they move.)",
+      "“The Great Clod carries me with a form, labors me with life, eases me with old age, and rests me with death.” (The Great Clod is the earth.)"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 17,
+     "title": "The boat carried off at midnight",
+     "paras": [
+      "You hide a boat in a ravine and a mountain in a marsh, and you think they are safe. “But in the middle of the night a strong one puts them on his back and runs off, and those in the dark do not know it.” (The strong one stands for change itself.)",
+      "“But if you hide the world in the world, there is nowhere for it to get away to.” (Hold on to nothing, and nothing can be lost.)"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 20,
+     "title": "Before heaven and earth",
+     "paras": [
+      "The Way is real, but it has no form. It can be gotten but not seen. “Before there were heaven and earth, from of old it was there.” It gave birth to heaven and to earth.",
+      "“The Dipper got it and from of old has never strayed. The sun and moon got it and from of old have never rested.” Kings and gods of legend got it too: one climbed to the clouds, one lived on a mountain, one took his place among the stars."
+     ]
+    },
+    {
+     "from": 21,
+     "to": 26,
+     "title": "Taught step by step",
+     "paras": [
+      "Zikui of Nanbo asked Nü Yu (who had found the Way), “You are old in years, and yet your color is like a child’s. Why is this?” “I have heard the Way,” she said.",
+      "She had taught a man named Buliang Yi. After three days he could put the world outside himself. After seven days he could put things outside. After nine days he could put life itself outside.",
+      "“When he had put life outside, he could be clear as the dawn. Clear as the dawn, he could see the single one.”",
+      "The Way sends everything off and welcomes everything in. “Its name is Peace in Turmoil.” It is through turmoil that the peace is made.",
+      "Where did she hear it? She gave a string of names. It came from writing, and writing had it from reciting. Further back came seeing clearly, whispering, doing and singing, then dark stillness, then vast emptiness, and last of all “Doubtful-Beginning” (as if there were a start, though no one can be sure)."
+     ]
+    },
+    {
+     "from": 27,
+     "to": 31,
+     "title": "Even if I become a rooster",
+     "paras": [
+      "Zisi, Ziyu, Zili and Zilai were talking. Whoever knows that death and life, survival and ruin, are one body, I will be his friend! The four looked at each other and laughed, and so they became friends.",
+      "Before long Ziyu fell ill, and his body was bent out of shape. But his mind was at ease. He limped over to look at himself in a well and said, “Oh! The maker of things is going to make me all crooked like this too!” (The maker of things is nature.)",
+      "Do you hate it? asked Zisi. Why should I? he said. If my left arm turns into a rooster, “I will use it to keep watch on the night.” If my right arm turns into a crossbow pellet, I will get a bird for roasting. If my rump turns into wheels and my spirit into a horse, I will ride it.",
+      "“To get life is a matter of time; to lose it is to follow along.” This is what the ancients called “the untying of the bonds.” (Those who cling to life and dread death are like people hung upside down.)"
+     ]
+    },
+    {
+     "from": 32,
+     "to": 34,
+     "title": "The great furnace",
+     "paras": [
+      "Then Zilai fell ill too and was about to die. His wife and children stood around him and wept. Zili came to see him and told them, “Do not startle his changing.”",
+      "He leaned on the door and said to Zilai, “How great is the maker of changes! What will it make of you next?” “Will it make you into a rat’s liver? Will it make you into a bug’s arm?”",
+      "Zilai said, a great smith is casting metal, and the metal leaps up and says, “I must be made into a Moye!” (Moye was a famous sword.) The smith would surely think it metal of ill omen.",
+      "Once I take “heaven and earth as a great furnace and the maker of changes as a great smith, where could I go that would not do?” He fell sound asleep, and then all at once he woke."
+     ]
+    },
+    {
+     "from": 35,
+     "to": 43,
+     "title": "Singing to a friend",
+     "paras": [
+      "Zisanghu, Meng Zifan and Ziqinzhang became friends too. “Who can climb to heaven and roam in the mists, go round and round in the limitless,” they said, and forget life and death without ever coming to an end?",
+      "Zisanghu died, and Confucius sent Zigong (his student) to help with the burial. One friend was composing a tune and the other was playing the zither, and they sang, “Oh come, Sanghu! You have gone back to what is true for you, and we are still here as men!”",
+      "Is that proper? asked Zigong. The two laughed. Zigong went back and told Confucius, who said, “They roam outside the bounds, and I roam inside the bounds.” “They take life as a wart stuck on, a tumor hanging down, and death as a boil burst, a sore drained.”",
+      "“Fish forget each other in the rivers and lakes; people forget each other in the arts of the Way.” (All are at ease, and no one needs looking after.)"
+     ]
+    },
+    {
+     "from": 44,
+     "to": 47,
+     "title": "The man without tears",
+     "paras": [
+      "Yan Hui asked Confucius about Mengsun Cai (a man of Lu). When his mother died he wept without tears and did not grieve in mourning, and yet he was known as good at mourning. Why?",
+      "In his eyes, said Confucius, the body changes but the mind is not harmed. “There is a change of lodging but no real death.” When others weep, he weeps too. “You and I, are we not in a dream from which we have not yet begun to wake?”",
+      "“You dream that you are a bird and soar up to heaven; you dream that you are a fish and sink into the deep.” And we who are talking now, are we awake or dreaming?"
+     ]
+    },
+    {
+     "from": 48,
+     "to": 51,
+     "title": "Mending the scars",
+     "paras": [
+      "Yi’erzi came to see Xu You (a hermit of legend). Yao (a sage king) has already tattooed your face with kindness and right conduct, said Xu You, and cut off your nose with right and wrong. How will you roam on the free and easy path? (Both were punishments then; here they are a figure of speech.)",
+      "How do I know, said Yi’erzi, that the maker of things “will not heal my tattoo and mend my nose, and let me ride on what is whole and follow you, sir?”",
+      "That cannot be known, said Xu You, but let me tell you the outline. “My teacher! My teacher!” It carries heaven and earth, and carves and shapes all forms, and is not skillful. This is where I roam. (The teacher is the Way.)"
+     ]
+    },
+    {
+     "from": 52,
+     "to": 54,
+     "title": "Sitting and forgetting",
+     "paras": [
+      "“I have made progress,” said Yan Hui. “I have forgotten kindness and right conduct.” “Good, but not yet there,” said Confucius.",
+      "Another day he came again and said he had forgotten ritual and music. Still not there, said Confucius.",
+      "Another day he said, “I sit and forget.” “I let my limbs and body fall away, drive out hearing and sight, leave form, put away knowing, and become the same as the Great Thoroughfare.”",
+      "Confucius was startled. “Are you really so worthy? I ask leave to follow after you.”"
+     ]
+    },
+    {
+     "from": 55,
+     "to": 56,
+     "title": "A song in the rain",
+     "paras": [
+      "Ziyu and Zisang were friends. (This is a separate story.) “It rained without stopping for ten days.” Ziyu thought that Zisang might be in a bad way, so he wrapped up some rice and went to feed him.",
+      "At the gate it was as if someone was singing, as if someone was weeping. Zisang was playing the zither: “Father? Mother? Heaven? Man?” His voice could hardly hold up.",
+      "Why do you sing like this? asked Ziyu. I was thinking about who has made me so poor, said Zisang. Would my father and mother want it? “Heaven covers without partiality and earth carries without partiality.” Would they make me alone poor?",
+      "“I look for what did it and cannot find it. And yet I have come to this extreme. It is fate!”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "Four times he did not know",
+     "paras": [
+      "Nie Que asked Wang Ni about the Way. Four times he asked, and four times Wang Ni did not know. Nie Que leaped for joy and ran to tell Master Puyi. (All three are wise men of legend. Nie Que had seen that not knowing is the wiser answer.)",
+      "Master Puyi said that Shun (a sage king of old, called the lord of Yu) still carried kindness in his heart in order to win people over. He did win them, but he never got free of dividing the world into others and himself.",
+      "The lord of Tai, an even earlier ruler, was different. He slept slow and easy and woke wide and content. At one time he took himself for a horse, at another he took himself for an ox. He never fell into that kind of dividing."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "title": "A mosquito carrying a mountain",
+     "paras": [
+      "Jian Wu went to see Jieyu, a hermit who pretended to be mad, and repeated what his teacher Rizhong Shi had told him: “a ruler of men brings out from himself the standards, the forms, the rules and the measures, and who will dare not to listen and be changed by them?”",
+      "Jieyu said, “This is a virtue of deceit.” To govern the world that way is like wading into the sea to dig a river. (There is water everywhere. How could a river ever be dug?)",
+      "It is also like making one mosquito carry a mountain on its back. It cannot be done.",
+      "“When the sage governs, does he govern the outside? He is right himself and then he acts, and makes sure that each can do its own business, and that is all.”",
+      "“Birds fly high to keep clear of the harm of arrows on strings, and the little mouse digs deep under the spirit mound to keep clear of being smoked or dug out.” Do people know less than these two small creatures? (When rules press down on them, they too will find a way to hide.)"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "title": "Riding a bird beyond the sky",
+     "paras": [
+      "Tiangen (an invented name) came to the River Liao and happened to meet a man without a name. He asked him, “May I ask about governing the world?”",
+      "The man without a name said, “Go away, you vulgar man! What an unpleasant thing to ask!” He was about to keep company with the maker of things. When he tired of that, he would ride a bird so light and faint it was hardly there, fly out beyond up, down and the four directions, and roam where there is nothing at all.",
+      "Tiangen asked again. The man without a name said, “Let your mind roam in the plain, join your breath with the still, follow how things are of themselves, and leave no room for the private self, and the world will be governed.”"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 10,
+     "title": "Tied up by their own talents",
+     "paras": [
+      "Yang Ziju asked Lao Dan (Laozi) about a man who is quick and strong, sees through things clearly, and never tires of studying the Way. Can he be compared to an enlightened king? Lao Dan said that beside the sage, such a man is like a petty clerk running errands, or an artisan tied to his skill. His body is worn out and his mind is never at ease.",
+      "“It is the markings of the tiger and leopard that bring on the hunt; it is the quickness of the monkey, and the dog that catches the yak, that bring on the leash.”",
+      "Ashamed, Yang Ziju asked how an enlightened king governs, then. Lao Dan said, “his merit covers the world and seems not to come from himself. His changes reach the ten thousand things and the people do not depend on him.” No one can name him, yet all things find their own joy."
+     ]
+    },
+    {
+     "from": 11,
+     "to": 12,
+     "title": "Ji Xian the fortune-teller",
+     "paras": [
+      "In the state of Zheng there was a shaman called Ji Xian. He could tell whether people would live or die, and when, down to the year, the month and the day, like a spirit. When the people of Zheng saw him, they dropped what they were doing and ran (they were afraid to hear the day of their death). But Liezi (a student of the Way) saw him and was enchanted.",
+      "Liezi went back and told his teacher Huzi, “At first I thought your Way, Master, was the highest. But there is one that is higher still.” Huzi said that he had only taught him the outside of the Way, and not yet what is real in it. “With a crowd of hens and no rooster, what eggs will you have?” (Such eggs never hatch.)",
+      "“You take the Way and match yourself against the world, and you must want to be believed; that is why you let this man read your face. Try bringing him here, and let me show myself to him.”"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 13,
+     "title": "First visit: wet ashes",
+     "paras": [
+      "The next day Ji Xian looked at Huzi, came out, and said to Liezi, “Ah! Your master is dead! He will not live! He has not ten days to count! I saw something strange in him; I saw wet ashes.”",
+      "Liezi went in, his tears wetting the front of his robe, and told Huzi. Huzi said, “Just now I showed him the pattern of the earth, sprouting without a stir and without a stop. He probably saw me with the workings of my virtue shut. Try bringing him again.”"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 14,
+     "title": "Second visit: a thread of life",
+     "paras": [
+      "The next day Ji Xian came again. When he went out he said, “What luck that your master met me! He is getting better! He is altogether alive! I saw the balance shifting in what was shut.”",
+      "When Huzi heard this he said, “Just now I showed him the soil of Heaven. Name and substance do not enter, and the workings come up from the heels.” (He had let him see the life that moves between heaven and earth. Fame and gain could not get into his heart, and a single thread of life was rising from his heels.) Then he told Liezi to bring the man again."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 15,
+     "title": "Third visit: no clear reading",
+     "paras": [
+      "The third time, Ji Xian came out and said, “Your master is not the same from one moment to the next, and I have nothing by which to read him. Let him try to be even, and I will read him again.”",
+      "Huzi said, “Just now I showed him the great emptiness where nothing wins. He probably saw me with the workings of my breath in balance.” (Neither moving nor being still had the upper hand.)",
+      "He gave a comparison: “Where the whale circles is an abyss; where still water gathers is an abyss; where flowing water gathers is an abyss. The abyss has nine names, and here are three of them. Try bringing him again.”"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 17,
+     "title": "Fourth visit: he runs",
+     "paras": [
+      "The fourth time, before Ji Xian had even come to a stand, he panicked and ran. Huzi said, “Go after him!” Liezi could not catch up. He came back and said, “He is gone, he is lost, I could not catch up with him.”",
+      "Huzi said, “Just now I showed him what has not yet begun to come out of my source. With him I was empty and went winding along. He did not know who or what I was.” At one moment he looked like grass bending over in the wind, at the next like waves flowing, “and that is why he fled.”"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 18,
+     "title": "Three years at home",
+     "paras": [
+      "After this Liezi felt that he had never begun to learn anything. He went home and did not go out for three years. He cooked for his wife at the stove, and he fed the pigs as if he were serving people a meal (to him neither was high or low). He took no sides in anything.",
+      "He gave up carving and polishing and went back to being plain. Like a clod of earth he stood there alone. The world was in a tangle, but he kept himself whole, and he was like this to the end of his life."
+     ]
+    },
+    {
+     "from": 19,
+     "to": 19,
+     "title": "A mind like a mirror",
+     "paras": [
+      "(These are the author’s own words.) Do not sit on a name. Do not be a storehouse of schemes. Do not take every task on yourself. Do not let cleverness be your master. Live out in full what Heaven gave you, and do not think that you have gained anything. Just be empty, that is all.",
+      "The perfect man uses his mind like a mirror. When things go, he does not see them off; when things come, he does not go to welcome them. It answers whatever comes, and stores nothing. So he can bear up under things and not be hurt."
+     ]
+    },
+    {
+     "from": 20,
+     "to": 20,
+     "title": "Hundun and the seven holes",
+     "paras": [
+      "The emperor of the South Sea was called Shu, and the emperor of the North Sea was called Hu (together the two names mean in a flash). The emperor of the center was called Hundun (a single blended whole, not yet divided). Shu and Hu often met in the land of Hundun, and Hundun treated them very well.",
+      "Shu and Hu talked over how to repay his kindness. They said, “All men have seven holes for seeing, hearing, eating and breathing. He alone has none. Let us try boring them.” (The seven are the two eyes, the two ears, the two nostrils and the mouth.)",
+      "Each day they bored one hole. The first day, the second day, the third day...",
+      "On the seventh day all seven holes were there, and Hundun died."
      ]
     }
    ]

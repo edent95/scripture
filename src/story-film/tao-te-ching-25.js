@@ -2,6 +2,7 @@
 // 和第 1 到 24 章同一套说法：看得见的东西 = 蓝白线；道 = 没有边的金光；说话的「我」= 金光点（第 16、20、21 章），别人 = 蓝白光点；王 = 紫光，站在高台上（第 17、19、23 章）；母亲 = 一层层的金圈（第 6、20 章）；名字 = 木牌（第 14 章）；虚线 = 还没有的、已经没有的（第 14、15 章）。
 // 这一章自己的说法：没有天地 = 全黑，一颗星也没有；效法 = 前一样先动，后一样跟着动。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '有一样东西浑然而成', set: 'whole', dur: 7, p: {} },
@@ -38,6 +39,7 @@ const PEAK = [[-150, 0], [-118, -34], [-96, -52], [-74, -96], [-56, -108], [-30,
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, light, path, ring, seg, sky } = K;
+  const { cottage, rammed } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD, wide = 1) => { if (a <= 0.01 || r <= 0.5) return; g.save(); g.translate(x, y); g.scale(wide, 1); const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, `rgba(${c === GOLD ? WARM : c},${cl(0.8 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.34 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
   /** 道：没有边的金光。外面几层很淡很大，里面有慢慢流动的细线 */
   const dao = (x, y, r, a, now) => { haze(x, y, r * 2.6, 0.3 * a, GOLD, 1.5); haze(x, y, r * 1.5, 0.5 * a, GOLD, 1.25); haze(x, y, r, 0.85 * a * (0.95 + 0.05 * Math.sin(now * 1.4))); };
@@ -57,7 +59,7 @@ const sets = (K) => {
     if (snow > 0.01) for (const [x0, y0, x1, y1, w] of TREE.limbs) if (w < 4) seg(b(x0, y0), y0 - w * 0.6 - 0.6, b(x1, y1), y1 - w * 0.6 - 0.6, SNOW, snow, 1.7);
     if (leaf > 0.02) for (const [lx, ly, t, o] of TREE.leaves) { const k = ease(leaf * 1.5 - o * 0.5); ell(b(lx, ly), ly, 6.2 * k, 3.8 * k, t); fill(`rgba(${hue},${0.5 + 0.4 * o})`); }
   });
-  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); g.beginPath(); g.rect(-22, -28, 44, 28); fill('#26335a'); ink(PALE, 0.95, 1.3); for (const h of [-21, -14, -7]) seg(-21, h, 21, h, PALE, 0.2, 0.5); shape([[-31, -27], [-17, -47], [17, -47], [31, -27]], '#17223f', PALE); for (let n = -5; n <= 5; n++) seg(n * 3.2, -46, n * 5.6, -28, PALE, 0.35, 0.6); for (const [wx, w, h, b] of [[-10, 10, 9, -20], [9, 11, 20, -20]]) { g.beginPath(); g.rect(wx - w / 2, b, w, h); fill(`rgba(255,220,146,${0.85 * lit})`); ink(GOLD, 0.9, 0.9); } });
+  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); cottage(lit); });
   const mount = (x, y, z, c = '#1a2747', lit = 1) => at(x, y, 0, () => { g.scale(z, z); shape([[-62, 0], [-38, -34], [-28, -28], [-4, -68], [10, -46], [22, -54], [62, 0]], c, LAMP, 0.95 * lit); for (let n = 0; n < 6; n++) { seg(-6 - n * 5.4, -58 + n * 9, -13 - n * 5.4, -46 + n * 9, PALE, 0.45, 0.8); seg(20 + n * 5, -44 + n * 7, 14 + n * 5, -34 + n * 7, PALE, 0.3, 0.8); } });
   const flower = (x, y, z, up = 1, now = 0, c = '236,200,226') => at(x, y, 0, () => { if (up <= 0.02) return; g.scale(z * up, z * up); const w = Math.sin(now + x) * 1.4; for (const [fx, h] of [[-9, 24], [0, 35], [9, 27]]) { g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(fx * 0.3, -h * 0.7, fx + w, -h); ink(LEAF, 0.95, 1.4); for (let n = 0; n < 6; n++) { const t = (n / 6) * TAU; ell(fx + w + Math.cos(t) * 4.2, -h + Math.sin(t) * 4.2, 3.2, 2.3, t); fill(`rgba(${c},0.95)`); } ell(fx + w, -h, 2.3, 2.3); fill(`rgba(${GOLD},1)`); } });
   /** 飞着的鸟，头朝右 */
@@ -192,7 +194,7 @@ const sets = (K) => {
           mount(-66, -4, 0.62); mount(70, -4, 0.55); ell(0, 0, 104, 15); fill('#1f3352'); ink(LAMP, 1, 1.5); tree(-40, 0, 0.32, { now }); tree(92, 2, 0.26, { now }); house(-80, 5, 0.42); house(44, 1, 0.42); g.globalAlpha = 1;
         });
         if (w > 0.01) at(0, 47, 0, () => {
-          g.globalAlpha = w; for (let n = 0; n < 3; n++) { const q = 24 - n * 6; g.beginPath(); g.rect(-q, -6 - n * 6, q * 2, 6); fill('#33416c'); ink(LAMP, 1, 1); } g.globalAlpha = 1; seg(9, -24, 9, -50, LAMP, w, 1.4); g.beginPath(); g.moveTo(-15, -44); g.quadraticCurveTo(0, -62, 15, -44); g.closePath(); g.globalAlpha = w; fill('#4a3a72'); g.globalAlpha = 1; ink(KING, w, 1.5); for (let n = -2; n <= 2; n++) seg(n * 6.4, -44, n * 6.4, -40, KING, w, 1); light(0, -31, 5.4, KING, w);
+          g.globalAlpha = w; rammed(0, 0, -9, 54, 50); rammed(0, -9, -18, 38, 34); g.globalAlpha = 1; seg(9, -24, 9, -50, LAMP, w, 1.4); g.beginPath(); g.moveTo(-15, -44); g.quadraticCurveTo(0, -62, 15, -44); g.closePath(); g.globalAlpha = w; fill('#4a3a72'); g.globalAlpha = 1; ink(KING, w, 1.5); light(0, -31, 5.4, KING, w);
           if (near > 0.01) for (const [x, y, r] of [[-34, 4, 2.6], [-22, 8, 3], [-8, 10, 2.5], [6, 9, 3.1], [20, 8, 2.6], [33, 4, 2.9], [-52, 5, 2.4], [54, 6, 2.4]]) { const u = ramp(s, 1 + Math.abs(x) * 0.02, 4 + Math.abs(x) * 0.03); man(lerp(x < 0 ? -92 : 92, x, u), lerp(1, y, u) - Math.abs(Math.sin(u * 14)) * 1.2, r, cl(near * 4)); }
         });
       });

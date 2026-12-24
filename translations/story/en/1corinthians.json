@@ -2,6 +2,832 @@
  "slug": "1corinthians",
  "chapters": [
   {
+   "no": 1,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "A letter to Corinth",
+     "paras": [
+      "(This is how the letter opens. The writer is Paul, called through the will of God to be an apostle of Christ Jesus, someone sent out to carry the good news. Sosthenes, a brother in the faith, puts his name to it too.)",
+      "The letter goes to the church of God in Corinth, a great port city in southern Greece. (Church here means the people who believe in Jesus, not a building.) They have been set apart in Christ Jesus and called to be saints. (Saints means everyone who belongs to God.)",
+      "It is also for all who call on the name of the Lord Jesus Christ, in every place. He is their Lord and ours.",
+      "Grace to you, God’s kindness freely given, and peace, from God our Father and the Lord Jesus Christ."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 9,
+     "title": "Lacking nothing",
+     "paras": [
+      "(Paul begins by telling the believers in Corinth what he is thankful for.) I thank my God always for you, because of the grace he gave you in Christ Jesus.",
+      "In him you were made rich in everything, in all speech and all knowledge, just as the testimony about Christ was confirmed among you. So you lack no gift. (A gift here is an ability God gives freely.)",
+      "And you are waiting for our Lord Jesus Christ to be revealed.",
+      "He will also keep you firm to the end, blameless in his day, the day he comes again. God is faithful. He called you to share in the life of his Son."
+     ]
+    },
+    {
+     "from": 10,
+     "to": 17,
+     "title": "Whose side are you on?",
+     "paras": [
+      "(The thanks are over, and Paul comes to the trouble.) Brothers, my fellow believers, I urge you in the name of our Lord Jesus Christ: all of you, agree in what you say, and let there be no divisions among you. Be knit together in the same mind and the same judgment.",
+      "Chloe’s people have told me that there are quarrels among you. (Chloe was a woman; these were people of her household.)",
+      "Each of you says, “I am of Paul,” “I am of Apollos,” “I am of Cephas,” “I am of Christ.” (Apollos came to teach them after Paul. Cephas is Peter.)",
+      "Is Christ divided?",
+      "Was Paul crucified for you? (The cross was what the Romans used to put criminals to death.)",
+      "Or were you baptized, dipped in the water, into the name of Paul? I give thanks that I baptized only Crispus and Gaius, and the household of Stephanas. Beyond that, I do not know whether there was anyone else. So no one can say that you were baptized into my name.",
+      "For Christ did not send me to baptize but to proclaim the gospel, the good news. And not with clever speech, so that the cross of Christ would not be emptied."
+     ]
+    },
+    {
+     "from": 18,
+     "to": 25,
+     "title": "Foolishness or power",
+     "paras": [
+      "(Paul goes on to speak to them of the cross.) To those who are perishing, the word of the cross is foolishness. To us who are being saved, it is the power of God.",
+      "It is written in the scriptures: “I will destroy the wisdom of the wise, and the understanding of the understanding I will set aside.”",
+      "Where is the wise one? Where is the scribe, the scholar of the Jewish law? Where is the debater of this age? Has not God made the wisdom of the world foolish?",
+      "In the wisdom of God, the world, through its wisdom, did not come to know God. So God was pleased to save those who believe through this foolishness that we proclaim.",
+      "Jews ask for signs, and Greeks look for wisdom.",
+      "But we proclaim Christ crucified. To Jews he is a stumbling block. To Gentiles, people who are not Jews, he is foolishness.",
+      "But to those who are called, both Jews and Greeks, Christ is the power of God and the wisdom of God.",
+      "For the foolishness of God is wiser than humans, and the weakness of God is stronger than humans."
+     ]
+    },
+    {
+     "from": 26,
+     "to": 31,
+     "title": "Who was chosen",
+     "paras": [
+      "(Paul asks his readers to look at themselves.) Brothers, consider your calling. By human standards, not many of you were wise, not many were powerful, not many were of noble birth.",
+      "But God chose the foolish things of the world to shame the wise, and the weak things of the world to shame the strong.",
+      "He chose the lowborn and the despised, the things that are not, to bring to nothing the things that are. So no one at all may boast before God.",
+      "It is because of God that you are in Christ Jesus. He became for us wisdom from God. He became righteousness, being counted right before God, and holiness, and redemption, the price paid to set a person free.",
+      "So, as it is written: “Let the one who boasts boast in the Lord.”"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "Not by fine speech",
+     "paras": [
+      "(Paul is writing to the believers in Corinth, about the time he first went there.) Brothers, my fellow believers, when I came to you to announce the testimony of God, I did not come with superior speech or wisdom.",
+      "I had made up my mind to know nothing among you except Jesus Christ, and him crucified. (The cross was what the Romans used to put criminals to death.)",
+      "While I was with you I was weak, and afraid, and trembling.",
+      "What I said and what I proclaimed did not win you over with wisdom. It was shown to be true by the Spirit of God and by power.",
+      "That way your faith would not stand on the wisdom of humans, but on the power of God."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 9,
+     "title": "A wisdom kept hidden",
+     "paras": [
+      "(Paul tells them that he too speaks of wisdom, but of another kind.) Among the mature we do speak wisdom. But it is not the wisdom of this age, or of the rulers of this age, who are being brought to nothing.",
+      "What we speak is God’s wisdom, in a mystery, something long hidden that God has now uncovered.",
+      "God settled on it before the ages began, for our glory.",
+      "None of the rulers of this age knew it. If they had, they would not have crucified the Lord of glory.",
+      "As it is written in the scriptures: “What eye has not seen and ear has not heard and has not come up into the human heart, what God has prepared for those who love him.”"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 13,
+     "title": "The Spirit makes it known",
+     "paras": [
+      "(Then how did Paul and the others come to know it? He explains to his readers.) God has revealed it to us through the Spirit.",
+      "For the Spirit searches all things, even the depths of God.",
+      "Who knows what is in a person, except that person’s own spirit within? In the same way, no one knows the things of God except the Spirit of God.",
+      "What we received is not the spirit of the world but the Spirit that comes from God, so that we may know what God has freely given us.",
+      "And when we speak of these things, we do not use words taught by human wisdom, but words taught by the Spirit, explaining spiritual things in spiritual terms."
+     ]
+    },
+    {
+     "from": 14,
+     "to": 16,
+     "title": "Who can make it out",
+     "paras": [
+      "(Paul tells them there are two kinds of hearers.) A natural person, one who lives only by human nature, does not accept the things of the Spirit of God. To him they are foolishness. He cannot understand them, because it takes the Spirit to examine them.",
+      "The spiritual person examines all things, yet he himself is examined by no one.",
+      "(Paul quotes a line of scripture.) “Who has known the mind of the Lord, that he will instruct him?”",
+      "But we have the mind of Christ."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "Still on milk",
+     "paras": [
+      "(Paul is writing to the believers in Corinth, about how he first taught them.) Brothers, my fellow believers, I could not speak to you as spiritual people, people who belong to the Spirit of God. I had to speak to you as people of flesh, people who rely on themselves, as infants in Christ.",
+      "I gave you milk to drink, not solid food, because you were not ready for it. Even now you are still not ready.",
+      "For you are still of the flesh. There is jealousy and strife among you. Are you not of the flesh, living the way everyone else does?",
+      "One says, “I am of Paul,” and another, “I am of Apollos.” (Apollos came to teach them after Paul.) Are you not just ordinary people?"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 9,
+     "title": "One plants, one waters",
+     "paras": [
+      "(Paul uses farming to tell them who he and Apollos are.) What is Apollos? And what is Paul? Servants, through whom you came to believe. Each did the work the Lord gave him.",
+      "I planted.",
+      "Apollos watered.",
+      "But it was God who made it grow. So the one who plants is nothing, and the one who waters is nothing. What matters is God, who gives the growth.",
+      "The one who plants and the one who waters are one. Yet each will receive his own wage for his own labor.",
+      "For we are God’s fellow workers. You are God’s field, God’s building."
+     ]
+    },
+    {
+     "from": 10,
+     "to": 15,
+     "title": "Tested by fire",
+     "paras": [
+      "(Paul changes the picture and talks to them about building a house.) By the grace God gave me, his kindness freely given, I laid a foundation like a skilled master builder. Someone else is building on it. Let each one take care how he builds.",
+      "No one can lay any foundation other than the one already laid. That foundation is Jesus Christ.",
+      "On it, one builds with gold, silver, precious stones. Another builds with wood, hay, straw.",
+      "Each one’s work will be shown for what it is. The Day, when the Lord comes to judge, is revealed in fire, and the fire will test what sort of work each one has done.",
+      "If what someone built on the foundation remains, he will receive his wage.",
+      "If someone’s work is burned up, he will suffer loss. He himself will be saved, but like a man who has come through fire."
+     ]
+    },
+    {
+     "from": 16,
+     "to": 17,
+     "title": "You are the temple",
+     "paras": [
+      "(Paul puts a question to his readers. The word you here means all of them together.) Do you not know that you are God’s temple, and that the Spirit of God dwells in you?",
+      "If anyone destroys God’s temple, God will destroy him. For God’s temple is holy, and that temple is you."
+     ]
+    },
+    {
+     "from": 18,
+     "to": 23,
+     "title": "All things are yours",
+     "paras": [
+      "(Paul comes back to wisdom.) Let no one fool himself. If anyone among you thinks he is wise in this age, let him become a fool, so that he may become wise.",
+      "For the wisdom of this world is foolishness in God’s eyes. It is written in the scriptures: “He is the one who catches the wise in their craftiness.”",
+      "And again: “The Lord knows the reasonings of the wise, that they are futile.”",
+      "So let no one boast about people. For all things are yours: Paul, and Apollos, and Cephas, who is Peter,",
+      "and the world, and life, and death, and things present, and things to come. All of it is yours.",
+      "And you belong to Christ, and Christ belongs to God."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "The steward and his judge",
+     "paras": [
+      "(Paul tells the believers in Corinth how they should look at him and those who work with him.) Think of us as attendants of Christ, and as stewards of the mysteries of God, things once hidden that God has now uncovered.",
+      "What is asked of a steward is that he be found faithful.",
+      "To be examined by you, or by any human court, is a very small thing to me. I do not even examine myself.",
+      "I am not aware of anything against myself, but that does not make me right before God. The one who examines me is the Lord.",
+      "So do not judge anything before the time, before the Lord comes.",
+      "When he comes he will bring to light the things hidden in the dark, and show what people intend in their hearts. Then each one will receive his praise from God."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "title": "What do you have that was not given?",
+     "paras": [
+      "(Paul uses himself and Apollos as an example for them. Apollos came to teach them after Paul.) Brothers, my fellow believers, I applied these things to myself and Apollos for your sake, so that you may learn from us not to go beyond what is written, and so that none of you will be puffed up, raising one of us and putting down the other.",
+      "Who makes you different from anyone else? What do you have that you did not receive? And if you received it, why boast as though you had not?",
+      "(What follows is irony.) Already you are filled! Already you are rich! You have become kings without us! I wish you really were kings, so that we could be kings along with you."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 13,
+     "title": "Last of all",
+     "paras": [
+      "(Paul tells them what life is like for the apostles, those sent out with the good news.) I think God has put us apostles on show last of all, like men sentenced to death. We have become a spectacle to the world, to angels and to humans.",
+      "We are fools for Christ’s sake, but you are so sensible in Christ. We are weak, but you are strong. You are honored, but we are looked down on.",
+      "To this very hour we go hungry and thirsty. We are poorly clothed, beaten, homeless.",
+      "We work hard with our own hands. (The book of Acts says that Paul’s trade was making tents.)",
+      "When we are reviled, we bless. When we are persecuted, we endure. When we are slandered, we answer kindly.",
+      "Until now we have been treated as the refuse of the world, the scum of all things."
+     ]
+    },
+    {
+     "from": 14,
+     "to": 17,
+     "title": "Like a father",
+     "paras": [
+      "(Here Paul’s tone changes. He speaks like a father to his children.) I do not write this to shame you, but to warn you as my own beloved children.",
+      "You may have ten thousand guardians in Christ, but not many fathers. (A guardian was the servant who looked after the children of a rich house.) In Christ Jesus I became your father, through the gospel, the good news.",
+      "So I urge you: do as I do.",
+      "That is why I sent you Timothy, a younger man who works with me. He is my beloved and faithful child in the Lord. He will remind you of my ways in Christ Jesus, what I teach everywhere, in every church, wherever believers gather."
+     ]
+    },
+    {
+     "from": 18,
+     "to": 21,
+     "title": "I will come to you soon",
+     "paras": [
+      "(Last, Paul tells them that he is coming too.) Some have become puffed up, as if I were not coming to you.",
+      "But I will come to you soon, if the Lord wills.",
+      "Then I will find out not how these puffed-up people talk, but what power they have. For the kingdom of God, where God himself is king, is not a matter of talk but of power.",
+      "What do you want? Shall I come to you with a rod, or in love and a spirit of gentleness?"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 2,
+     "title": "News from across the sea",
+     "paras": [
+      "(This is part of a letter. Paul is writing from Ephesus. The letter goes across the sea, to the followers of Jesus in the city of Corinth. People have come from there with news. The “I” below is Paul, and “you” means the believers in Corinth.) It is actually reported that there is sexual immorality among you.",
+      "It is of a kind not found even among the Gentiles (people who are not Jews): someone has his father’s wife. (Most readers take this to mean his stepmother.)",
+      "And you are puffed up!",
+      "Should you not rather have mourned, so that the one who did this would be removed from among you?"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "title": "Absent, yet present",
+     "paras": [
+      "(Paul goes on to tell them how he judges the matter.) As for me, I am absent in body but present in spirit. I have already judged the one who did this, as though I were there.",
+      "When you are assembled in the name of our Lord Jesus, my spirit is there too, with the power of our Lord Jesus.",
+      "Then you are to hand such a person over to Satan (the devil, who draws people into evil), for the destruction of the flesh,",
+      "so that the spirit may be saved in the day of the Lord (the day when the Lord comes again)."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "title": "A little leaven",
+     "paras": [
+      "(Paul compares this to making bread.) Your boasting is not good. Do you not know that a little leaven (old dough that makes new dough rise) leavens the whole lump?",
+      "Clean out the old leaven so that you may be a new lump, just as you are unleavened. (Before Passover, Jews clear all the old leaven out of the house. During the feast they eat only bread that has not risen.)",
+      "For Christ (the savior God chose), our Passover lamb, has been sacrificed. (Passover remembers the escape from Egypt. On that night each family killed a lamb and put its blood on the door frame.)",
+      "So let us keep the feast. Not with old leaven, nor with the leaven of malice and wickedness, but with the unleavened bread of sincerity and truth."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "title": "Whom not to mix with",
+     "paras": [
+      "(Paul had written to them once before. That letter has not survived. It seems some of them misread it, so he makes it clear.) I wrote to you in the letter not to mix with sexually immoral people.",
+      "I did not at all mean the immoral of this world, or the greedy and swindlers, or idolaters (people who worship images made by human hands). For that, you would have to go out of the world.",
+      "What I now write is about anyone called a brother (a fellow believer) who is sexually immoral, or greedy, or an idolater, or a reviler, or a drunkard, or a swindler.",
+      "Do not mix with him. Do not even eat with such a person."
+     ]
+    },
+    {
+     "from": 12,
+     "to": 13,
+     "title": "Inside and outside",
+     "paras": [
+      "(Last, he tells them whom they are to judge and whom they are not.) What have I to do with judging those outside? Is it not those inside that you judge?",
+      "Those outside, God judges.",
+      "“Remove the wicked one from among yourselves.” (He is quoting Deuteronomy, in the Old Testament.)"
+     ]
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 6,
+     "title": "Brother against brother",
+     "paras": [
+      "(Paul turns to another matter. In the public square of Corinth stood a platform where officials heard cases. Believers with a quarrel were going there too.) When one of you has a matter against another, how does he dare to go to law before the unrighteous,",
+      "and not before the saints (those who belong to God, meaning all who believe)?",
+      "Do you not know that the saints will judge the world?",
+      "And if the world is judged by you, are you unworthy of the smallest cases?",
+      "Do you not know that we will judge angels (God’s messengers)? How much more the matters of this life!",
+      "So when you have cases about this life, do you seat as judges those who are of no account in the church (the gathered believers)?",
+      "I say this to your shame. Is there not one wise person among you who can decide between his brothers (fellow believers)?",
+      "Instead, brother goes to law against brother, and that before unbelievers!"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "title": "Rather be wronged",
+     "paras": [
+      "To have lawsuits with one another is already a complete defeat for you.",
+      "Why not rather be wronged? Why not rather be defrauded?",
+      "But you yourselves wrong and defraud others, and your own brothers at that!"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "title": "You were washed",
+     "paras": [
+      "(Paul goes on to remind them.) Do you not know that the unrighteous will not inherit the kingdom of God (where God himself is king)?",
+      "Do not be deceived: neither the sexually immoral, nor idolaters (those who worship images made by human hands), nor adulterers, nor men kept as lovers by other men, nor men who lie with males,",
+      "nor thieves, nor the greedy, nor drunkards, nor revilers, nor swindlers will inherit the kingdom of God.",
+      "And such were some of you. But in the name of the Lord Jesus and in the Spirit of our God, you were washed.",
+      "You were sanctified (set apart as belonging to God). You were justified (counted as right before God)."
+     ]
+    },
+    {
+     "from": 12,
+     "to": 14,
+     "title": "“All things are permitted for me”",
+     "paras": [
+      "(The words in quotation marks are usually taken to be the Corinthians’ own sayings. Paul repeats each one, then adds to it.) “All things are permitted for me,” but not all things are beneficial.",
+      "“All things are permitted for me,” but I will not be mastered by anything.",
+      "“Food is for the stomach and the stomach for food,” but God will do away with both.",
+      "The body, however, is not for sexual immorality but for the Lord, and the Lord is for the body.",
+      "God raised the Lord, and he will raise us up too through his power."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 20,
+     "title": "Whose body it is",
+     "paras": [
+      "(Paul goes on about the body.) Do you not know that your bodies are members of Christ (parts of his body, as hands and feet are parts of ours)?",
+      "Shall I then take the members of Christ and make them members of a prostitute? By no means!",
+      "Do you not know that the one who is joined to a prostitute is one body with her? For it says, “The two will become one flesh.” (The words are from Genesis, about husband and wife.)",
+      "But the one who is joined to the Lord is one spirit with him.",
+      "Flee sexual immorality.",
+      "Every sin a person commits (whatever goes against God) is outside the body. But the one who commits sexual immorality sins against his own body.",
+      "Do you not know that your body is a temple of the Holy Spirit (the Spirit of God)? The Spirit is in you, and you have him from God.",
+      "You are not your own, for you were bought with a price.",
+      "So glorify God in your body."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 7,
+     "title": "What they wrote to ask",
+     "paras": [
+      "(The believers in Corinth had written to Paul with questions. Their letter is lost. From here on he answers them one by one, beginning with marriage.) Now concerning the things you wrote about: it is good for a man not to touch a woman.",
+      "But because of sexual immorality, let each man have his own wife, and each woman her own husband.",
+      "Let the husband give his wife what is owed (this means the marriage bed), and the wife her husband. The wife does not have authority over her own body, but the husband does. In the same way the husband does not have authority over his own body, but the wife does.",
+      "Do not deprive one another, except by agreement and for a time, to devote yourselves to prayer. Then be together again, so that Satan (the devil) may not tempt you because of your lack of self-control.",
+      "I say this as a concession, not a command. I wish that all people were as I am (Paul was living unmarried). But each has his own gift from God, one in this way and another in that."
+     ]
+    },
+    {
+     "from": 8,
+     "to": 11,
+     "title": "The unmarried and the married",
+     "paras": [
+      "(Paul now speaks to different people in turn, first the single, then the married.) To the unmarried and the widows I say: it is good for them if they remain as I am.",
+      "But if they do not have self-control, let them marry, for it is better to marry than to burn.",
+      "To the married I give this charge (not I, but the Lord): a wife should not separate from her husband.",
+      "If she does separate, let her remain unmarried, or else be reconciled to her husband. And a husband should not divorce his wife."
+     ]
+    },
+    {
+     "from": 12,
+     "to": 16,
+     "title": "When only one believes",
+     "paras": [
+      "(In some couples only one had come to believe in Jesus. Paul makes clear that what follows is his own word, not a command of the Lord.) If a brother (a fellow believer) has an unbelieving wife, and she consents to live with him, let him not divorce her. If a woman has an unbelieving husband, and he consents to live with her, let her not divorce him.",
+      "For the unbelieving husband is made holy in the wife, and the unbelieving wife is made holy in the brother. Otherwise your children would be unclean, but now they are holy.",
+      "But if the unbelieving one leaves, let him leave. The brother or the sister is not bound in such cases. God has called us in peace.",
+      "For how do you know, wife, whether you will save your husband? Or how do you know, husband, whether you will save your wife?"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 24,
+     "title": "As you were when called",
+     "paras": [
+      "(Paul widens the subject beyond marriage. To be called means that God calls a person to believe.) As the Lord has apportioned to each, as God has called each, so let him live. This is what I direct in all the churches (the communities of believers).",
+      "If someone was already circumcised when called (circumcision is the mark that Jewish men carry), let him not undo it. If someone was not, let him not seek it. Circumcision is nothing and uncircumcision is nothing. What matters is keeping the commandments of God.",
+      "Let each remain as he was when he was called. Were you called as a slave? Do not let it trouble you. But if you are able to become free, make use of the chance.",
+      "For the one who was a slave when called in the Lord is the Lord’s freedman. In the same way, the one who was free when called is the slave of Christ (the savior God chose).",
+      "You were bought with a price. Do not become slaves of humans. Brothers, let each one remain with God in the state in which he was called."
+     ]
+    },
+    {
+     "from": 25,
+     "to": 28,
+     "title": "Concerning virgins",
+     "paras": [
+      "(This is another thing they had asked about.) Concerning virgins (young women not yet married) I have no command of the Lord, but I give my opinion as one who, by the Lord’s mercy, can be trusted. Because of the present distress, I think it is good for a person to remain as he is.",
+      "Are you bound to a wife? Do not seek release. Are you free from a wife? Do not seek a wife.",
+      "But if you do marry, you have not sinned, and if the virgin marries, she has not sinned. Yet such people will have trouble in the flesh, and I would spare you that."
+     ]
+    },
+    {
+     "from": 29,
+     "to": 31,
+     "title": "The time is short",
+     "paras": [
+      "(Paul gives the reason for his advice.) This I say, brothers: the time has been shortened.",
+      "From now on, let those who have wives be as though they had none, those who weep as though not weeping, those who rejoice as though not rejoicing, and those who buy as though not possessing.",
+      "Let those who use the world be as though not using it to the full. For the form of this world is passing away."
+     ]
+    },
+    {
+     "from": 32,
+     "to": 35,
+     "title": "Where the heart goes",
+     "paras": [
+      "(Paul wants them to be free from anxieties.) The unmarried man is anxious about the things of the Lord, how he may please the Lord.",
+      "But the married man is anxious about the things of the world, how he may please his wife, and he is divided.",
+      "The unmarried woman and the virgin are anxious about the things of the Lord, so that they may be holy in body and in spirit. But the married woman is anxious about the things of the world, how she may please her husband.",
+      "I say this for your own benefit, not to throw a noose on you. I want what is seemly, and an undistracted devotion to the Lord."
+     ]
+    },
+    {
+     "from": 36,
+     "to": 40,
+     "title": "To marry or not",
+     "paras": [
+      "(Some men were engaged but unsure whether to go through with the marriage.) If anyone thinks he is behaving improperly toward his virgin (the woman promised to him), if she is past her prime and so it has to be, let him do what he wishes. He does not sin. Let them marry.",
+      "But if he stands firm in his heart, under no necessity and master of his own will, and has decided to keep her as she is, he will do well. So the one who marries his virgin does well, and the one who does not marry will do better.",
+      "A wife is bound for as long as her husband lives. If he dies, she is free to marry whom she wishes, only in the Lord.",
+      "But in my opinion she is more blessed if she remains as she is. And I think that I too have the Spirit of God."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "Knowledge and love",
+     "paras": [
+      "(This is another question from the letter the believers in Corinth sent. Meat in the market and at feasts had often been offered first in a temple. Could followers of Jesus eat it? Paul answers them.) Now concerning food offered to idols (images made by human hands): we know that “we all have knowledge.” (These words are usually taken to be the Corinthians’ own.)",
+      "Knowledge puffs up, but love builds up. (The Greek word is the one used for building a house.)",
+      "If anyone thinks he has come to know something, he does not yet know it as he ought to.",
+      "But if anyone loves God, this one is known by God."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "title": "Only one",
+     "paras": [
+      "So, concerning the eating of food offered to idols, we know that “an idol is nothing in the world,”",
+      "and that “there is no God but one.” There may be so-called gods, in heaven or on earth, and indeed there are many gods and many lords.",
+      "Yet for us there is one God, the Father. All things are from him, and we are for him.",
+      "And there is one Lord, Jesus Christ (the savior God chose). All things are through him, and we are through him."
+     ]
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "title": "Not everyone can shrug it off",
+     "paras": [
+      "(Then he turns to those who are uneasy about it.) But this knowledge is not in everyone. Some have been so used to the idol until now that they still eat the food as something offered to an idol. Their conscience (the part of us that tells right from wrong) is weak, and it is defiled.",
+      "But food will not bring us before God. If we eat, we have no more. If we do not eat, we have no less."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 12,
+     "title": "A stumbling block",
+     "paras": [
+      "(Paul speaks to those who feel free to eat.) But watch out that this right of yours does not become a stumbling block to the weak.",
+      "For suppose someone sees you, who have knowledge, at table in an idol’s temple.",
+      "Since his conscience is weak, will he not be emboldened to eat food offered to idols?",
+      "And so the weak one is destroyed by your knowledge, the brother (fellow believer) for whom Christ died.",
+      "When you sin against the brothers in this way and wound their weak conscience, you sin against Christ."
+     ]
+    },
+    {
+     "from": 13,
+     "to": 13,
+     "title": "I will never eat meat again",
+     "paras": [
+      "(Last, Paul says what he himself will do.) Therefore, if food causes my brother to stumble (to lose his faith), I will never eat meat again, so that I may not cause my brother to stumble."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "Paul answers his examiners",
+     "paras": [
+      "(This is part of a letter. Paul wrote it to the followers of Jesus in the city of Corinth. He has just told them that a person may have the right to do something and still choose not to, for the sake of others. Some people have been questioning him, so he answers with his own life as the example. The “I” below is Paul himself.) Am I not free?",
+      "Am I not an apostle (someone sent out to carry the good news)? Have I not seen Jesus our Lord?",
+      "Are you not the result of my work in the Lord? Even if I am no apostle to others, I am one to you, because you are the seal that proves it. That is my answer to those who examine me."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 7,
+     "title": "What a worker may expect",
+     "paras": [
+      "Do we not have the right to eat and drink?",
+      "Do we not have the right to travel with a believing wife, as the other apostles do, and the Lord’s own brothers, and Cephas (that is, Peter)?",
+      "Or are Barnabas and I the only ones with no right to stop working? (Barnabas was Paul’s companion in earlier years. Paul knew how to make tents, and he supported himself by that trade as he travelled.)",
+      "Who serves as a soldier and pays his own way?",
+      "Who plants a vineyard and never eats its fruit?",
+      "Who looks after a flock and never drinks its milk?"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 14,
+     "title": "The ox, the farmer, the temple servant",
+     "paras": [
+      "Is this only a human way of looking at it? Does the law not say the same? (The law is the set of rules God gave through Moses.) In the law of Moses it is written, “You shall not muzzle an ox while it is threshing.”",
+      "Is it for oxen that God is concerned? No, it was written for us. The one who plows should plow in hope, and the one who threshes should thresh in the hope of a share.",
+      "We sowed spiritual seed among you, things that belong to God’s Spirit. Is it too much if we reap from you some of what keeps a body alive?",
+      "If others have this right among you, should we not have it even more? But we never used it. We put up with everything, so that nothing would stand in the way of the good news of Christ (the savior God chose).",
+      "Do you not know that those who serve in the temple eat what comes from the temple, and those who tend the altar share what is on the altar? In the same way, the Lord directed that those who proclaim the good news should get their living from it."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 18,
+     "title": "A wage of taking no wage",
+     "paras": [
+      "But I have used none of these. Nor am I writing so that you will start doing this for me. I would rather die than… (He breaks off in the middle of the sentence.) No one is going to make my boast an empty one.",
+      "Proclaiming the good news gives me nothing to boast about, because I have no choice. Woe to me if I do not proclaim it!",
+      "If I did this by my own choice, I would have a wage. If it is not my choice, then it is a steward’s duty that has been entrusted to me. (A steward in those days was usually a slave who looked after the master’s goods.)",
+      "Then what is my wage? It is this: when I proclaim the good news, people receive it free of charge, and I do not make full use of the rights it gives me."
+     ]
+    },
+    {
+     "from": 19,
+     "to": 23,
+     "title": "All things to all people",
+     "paras": [
+      "I am free, and no one is my master. Yet I made myself a slave to everyone, to win more of them.",
+      "With Jews I became like a Jew. With those under the law (people bound by the Jewish law) I became like one under the law, though I am not under it myself. I did it to win them.",
+      "With those outside the law (people of other nations) I became like one outside it, to win them. Yet I am not without God’s law. I live within the law of Christ.",
+      "With the weak I became weak, to win the weak.",
+      "I have become all things to all people, so that one way or another I might save some. I do it all for the good news, so that I too may have a share in it."
+     ]
+    },
+    {
+     "from": 24,
+     "to": 27,
+     "title": "Running and boxing",
+     "paras": [
+      "(Great games were held near Corinth every two years, so people there knew about contests.) Do you not know that in a stadium all the runners run, but only one receives the prize? Run in such a way that you win it.",
+      "Everyone who competes keeps strict control in all things. They do it for a wreath that withers (a crown woven of leaves).",
+      "We do it for one that never withers.",
+      "So I do not run without a goal.",
+      "I do not box as if I were hitting the air.",
+      "I am hard on my own body and make it obey me. Otherwise I might preach to others and then be disqualified myself."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "The ancestors in the wilderness",
+     "paras": [
+      "(This is Paul’s letter to the followers of Jesus in Corinth, a city full of statues and temples of many gods. They are discussing whether to eat food that was offered to idols. Paul begins with something that happened long ago.) Brothers and sisters, I want you to know this. Our ancestors, the Israelites who came out of Egypt, were all under the cloud (the pillar of cloud God used to lead them).",
+      "They all passed through the sea (the Red Sea). In the cloud and in the sea they were all baptized into Moses, the man who led them out. (To be baptized is to be dipped in water as a sign of belonging.)",
+      "They all ate the same spiritual food, food that came from God’s Spirit. (There was no grain in the wilderness. Every morning they gathered manna from the ground, white and thin like frost.)",
+      "They all drank the same spiritual drink. It came from a spiritual rock that followed them, and that rock was Christ (the savior God chose).",
+      "But with most of them God was not pleased, and they died in the wilderness."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 13,
+     "title": "Written down as a warning",
+     "paras": [
+      "These things became an example for us, so that we would not crave what is evil as they did. (In the wilderness they longed for the pots of meat they had left in Egypt.)",
+      "Do not worship idols (gods made by human hands), as some of them did. As it is written, “The people sat down to eat and drink, and rose up to play.” (That was the time they cast a golden calf and worshiped it.)",
+      "Let us not commit sexual immorality, as some of them did. Twenty-three thousand fell in a single day.",
+      "Let us not put Christ to the test, as some of them did, and snakes killed them.",
+      "And do not grumble, as some of them grumbled, and the destroyer (an angel of death) destroyed them.",
+      "These things happened to them as an example. They were written down to warn us, for the end of the ages has come upon us.",
+      "So if you think you are standing firm, watch out that you do not fall.",
+      "No testing has come to you except what is common to people. God is faithful. He will not let you be tested beyond what you can bear. When the testing comes he will also make a way out, so that you can endure it."
+     ]
+    },
+    {
+     "from": 14,
+     "to": 22,
+     "title": "Two tables",
+     "paras": [
+      "So, my dear friends, run from the worship of idols. I am speaking to you as sensible people. Judge for yourselves what I say.",
+      "(When they met, they drank from one cup and ate from one loaf.) The cup of blessing that we bless: is it not a sharing in the blood of Christ?",
+      "The bread that we break: is it not a sharing in the body of Christ? There is one loaf, and we all share it. So we, though many, are one body.",
+      "Look at the people of Israel. Are not those who eat the sacrifices sharers in the altar?",
+      "What am I saying, then? That food offered to an idol is anything? Or that an idol is anything?",
+      "No. I am saying that what they sacrifice, they sacrifice to demons and not to God. I do not want you to become sharers with demons.",
+      "You cannot drink the cup of the Lord and the cup of demons too. You cannot share the table of the Lord and the table of demons too.",
+      "Do we want to provoke the Lord to jealousy? Are we stronger than he is?"
+     ]
+    },
+    {
+     "from": 23,
+     "to": 30,
+     "title": "Permitted, but is it good?",
+     "paras": [
+      "“All things are permitted,” but not everything is good for us. “All things are permitted,” but not everything builds people up. (The Greek word is the one for building a house.) No one should seek his own good, but the good of others.",
+      "(Meat left over from temple sacrifices was often sold in the market.) Eat anything sold in the meat market. You need not ask questions for the sake of conscience.",
+      "For “the earth is the Lord’s, and its fullness.”",
+      "If someone who does not believe invites you to a meal and you want to go, eat whatever is put in front of you. Again, you need not ask questions for the sake of conscience.",
+      "But if someone tells you, “This was offered in sacrifice,” do not eat it, for the sake of the one who told you, and for conscience.",
+      "I do not mean your own conscience, but the other person’s. Why should my freedom be judged by someone else’s conscience? If I take my food with thanks, why should I be spoken against for something I gave thanks for?"
+     ]
+    },
+    {
+     "from": 31,
+     "to": 33,
+     "title": "No stone to trip over",
+     "paras": [
+      "So whether you eat or drink, or whatever you do, do it all for the glory of God.",
+      "Do not make anyone stumble, whether Jews, or Greeks, or the church of God (the community of those who follow Jesus).",
+      "That is what I do. I try to please everyone in everything. I do not seek my own benefit but the benefit of many, so that they may be saved (rescued by God and not lost)."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "What was handed down",
+     "paras": [
+      "(This is Paul’s letter to the followers of Jesus in Corinth. This chapter is about two things in their meetings: first, whether to cover the head, and then the supper they share.) Follow my example, just as I follow the example of Christ (the savior God chose).",
+      "I praise you, because you remember me in everything and hold on to the teachings just as I handed them on to you.",
+      "But I want you to know this: the head of every man is Christ, the head of a woman is the man, and the head of Christ is God."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 10,
+     "title": "Covering the head",
+     "paras": [
+      "(This is about those who pray aloud or speak for God in the meeting.) Any man who prays or prophesies (speaks on God’s behalf) with something on his head dishonors his head.",
+      "Any woman who prays or prophesies with her head uncovered dishonors her head. It is exactly the same as having her head shaved.",
+      "If a woman does not cover herself, let her have her hair cut off as well. If it is shameful for a woman to have her hair cut off or shaved, let her cover her head.",
+      "A man ought not to cover his head, since he is the image and glory of God. But the woman is the glory of man.",
+      "For man did not come from woman, but woman from man. And man was not created for the sake of woman, but woman for the sake of man. (He is thinking of Genesis 2, where the man is made first and the woman is made from him.)",
+      "For this reason, because of the angels (God’s messengers), a woman ought to have “authority on her head.” (The Greek only says authority. Most readers take it to mean the head covering. The text does not explain why angels are mentioned.)"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 16,
+     "title": "Neither without the other",
+     "paras": [
+      "Yet in the Lord, woman is not apart from man, and man is not apart from woman. Just as the woman came from the man, so the man is born through the woman. And everything comes from God.",
+      "Judge for yourselves: is it fitting for a woman to pray to God with her head uncovered?",
+      "Does not nature itself teach you that long hair dishonors a man, but is a woman’s glory? Her hair is given to her as a covering.",
+      "If anyone wants to argue about this, we have no such custom, and neither do the churches of God (the communities of those who follow Jesus)."
+     ]
+    },
+    {
+     "from": 17,
+     "to": 22,
+     "title": "Together, yet each eating alone",
+     "paras": [
+      "In what I say next I do not praise you, because your meetings do more harm than good.",
+      "First, I hear that when you meet as a church there are divisions among you, and I partly believe it.",
+      "There have to be factions among you, so that it becomes clear which of you have stood the test.",
+      "So when you come together, it is not the Lord’s supper that you eat (the meal in memory of Jesus). Each of you goes ahead with your own food. One goes hungry and another gets drunk.",
+      "Do you not have homes to eat and drink in? Or do you look down on the church of God and shame those who have nothing? What shall I say to you? Shall I praise you? In this I do not praise you."
+     ]
+    },
+    {
+     "from": 23,
+     "to": 26,
+     "title": "That night",
+     "paras": [
+      "(Paul tells them again where that supper came from.) What I received from the Lord I also handed on to you: on the night when he was handed over, the Lord Jesus took bread.",
+      "He gave thanks, broke it and said, “This is my body, which is for you; do this in remembrance of me.”",
+      "After supper he took the cup in the same way and said, “This cup is the new covenant in my blood; do this, as often as you drink it, in remembrance of me.” (A covenant is a solemn agreement, here between God and people.)",
+      "For every time you eat this bread and drink this cup, you proclaim the Lord’s death, until he comes."
+     ]
+    },
+    {
+     "from": 27,
+     "to": 34,
+     "title": "Wait for one another",
+     "paras": [
+      "So whoever eats the Lord’s bread or drinks his cup in an unworthy way will have to answer for the body and the blood of the Lord.",
+      "A person should examine himself first, and only then eat the bread and drink the cup.",
+      "Whoever eats and drinks without discerning the body eats and drinks judgment on himself. That is why many of you are weak and sick, and quite a few have fallen asleep (have died).",
+      "If we judged ourselves rightly, we would not be judged. When the Lord judges us, he is disciplining us, so that we will not be condemned along with the world.",
+      "So, my brothers and sisters, when you come together to eat, wait for one another.",
+      "If anyone is hungry, let him eat at home, so that your meeting does not bring judgment on you.",
+      "The rest I will set in order when I come."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 3,
+     "title": "Who is behind the words",
+     "paras": [
+      "(This is part of a letter. Paul is answering the followers of Jesus in the city of Corinth. The subject now is the gifts, abilities that God’s Spirit gives freely. Here “I” is Paul, and “you” are the people who get the letter.) Now about spiritual things, brothers: I do not want you to be unaware.",
+      "You know how it was when you were Gentiles (people who are not Jews). However you were led, you were led astray to the mute idols (images of gods made by people).",
+      "So I tell you this. No one speaking by the Spirit of God says, “Jesus is accursed.”",
+      "And no one can say, “Jesus is Lord,” except by the Holy Spirit (the Spirit of God)."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 11,
+     "title": "One Spirit, many gifts",
+     "paras": [
+      "(Paul explains to them that people receive different abilities, but from one source.) There are varieties of gifts, but the same Spirit.",
+      "There are varieties of services, and the same Lord. There are varieties of workings, but it is the same God who works all things in all.",
+      "The Spirit shows itself in each person, and it is given for the good of all.",
+      "One person is given a word of wisdom through the Spirit. Another is given a word of knowledge by the same Spirit. Another is given faith.",
+      "Another is given gifts of healings. Another can do works of power.",
+      "Another can prophesy (speak on God’s behalf). Another can tell one spirit from another.",
+      "Another can speak in various tongues (speech that no one understands, or the languages of other lands). And another can interpret them.",
+      "All of this is the work of one and the same Spirit, who gives to each person as he wills."
+     ]
+    },
+    {
+     "from": 12,
+     "to": 14,
+     "title": "Many members, one body",
+     "paras": [
+      "(Paul asks them to think of their own bodies. The members are its parts: hands, feet, eyes, ears.) The body is one and has many members. They are many, and still they are one body. So also is Christ (the savior whom God appointed).",
+      "Whether we were Jews or Greeks, slaves or free, in one Spirit we were all baptized (a rite of going under the water) into one body.",
+      "And we were all given the one Spirit to drink. For the body is not one member but many."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 20,
+     "title": "The foot says, I am not a hand",
+     "paras": [
+      "(Paul lets the parts of the body speak, for the Corinthians to hear. In the picture the tongs are the hand, the sandal is the foot, the oil lamp is the eye, and the bell is the ear.) Suppose the foot says, “Because I am not a hand, I am not of the body.” It still belongs to the body.",
+      "Suppose the ear says, “Because I am not an eye, I am not of the body.” It too still belongs to the body.",
+      "If the whole body were an eye, where would the hearing be?",
+      "If the whole body were hearing, where would the sense of smell be?",
+      "But in fact God has placed the members in the body, each one of them, as he willed. If they were all one member, where would the body be? There are many members, yet one body."
+     ]
+    },
+    {
+     "from": 21,
+     "to": 26,
+     "title": "I have no need of you",
+     "paras": [
+      "(Paul goes on to tell them that no part can do without the others.) The eye cannot say to the hand, “I have no need of you.”",
+      "Nor can the head say to the feet, “I have no need of you.”",
+      "Quite the opposite. The members of the body that seem to be weaker are the ones it cannot do without.",
+      "The parts we think less honorable are the ones we dress with greater honor. The parts we do not show are treated with greater modesty. The parts we do show have no need of this.",
+      "God has put the body together so that the part that lacks is given greater honor. He did this so that there would be no division in the body, and the members would care for one another alike.",
+      "If one member suffers, all the members suffer with it.",
+      "If one member is honored, all the members rejoice with it."
+     ]
+    },
+    {
+     "from": 27,
+     "to": 31,
+     "title": "You are that body",
+     "paras": [
+      "(The comparison is done, and Paul speaks to his readers directly.) You are the body of Christ, and each of you is a member of it.",
+      "In the church (the community of those who follow Jesus) God has placed first apostles (people sent out with the good news), second prophets (people who speak on God’s behalf), third teachers.",
+      "Then come those who do works of power, those with gifts of healings, those who help, those who manage things, and those who speak in various tongues.",
+      "Are all apostles? Are all prophets? Are all teachers? Do all of them do works of power, or heal, or speak in tongues, or interpret?",
+      "Be zealous for the greater gifts. And now I will show you a way that is better still."
+     ]
+    }
+   ]
+  },
+  {
    "no": 13,
    "scenes": [
     {
@@ -25,12 +851,12 @@
      "paras": [
       "(So much for life without love. Now Paul says, line by line, what love is like.) Love is patient.",
       "Love is kind.",
-      "Love does not envy. (When someone else shines brighter, it does not turn sour.)",
+      "Love does not envy.",
       "Love does not boast and is not puffed up.",
-      "Love does not behave improperly and does not seek its own good. (Earlier in this letter Paul said that when these people met to eat, some went ahead with their own supper while others stayed hungry.)",
+      "Love does not behave improperly and does not seek its own good.",
       "Love is not easily provoked.",
-      "It does not keep account of evil. (The Greek word comes from bookkeeping: love does not write down, one by one, the wrongs others have done.)",
-      "Love does not rejoice at unrighteousness, but rejoices with the truth. (Unrighteousness is what is unfair, like tampering with the scales in a sale.)",
+      "It does not keep account of evil. (The Greek word comes from bookkeeping.)",
+      "Love does not rejoice at unrighteousness, but rejoices with the truth.",
       "Love bears all things, believes all things, hopes all things, endures all things."
      ]
     },
@@ -64,6 +890,232 @@
      "paras": [
       "But now faith, hope and love remain, these three.",
       "And the greatest of these is love."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 5,
+     "title": "So that others can understand",
+     "paras": [
+      "(Paul goes on writing to the followers of Jesus in Corinth. He has just spoken of love. Now he turns to how they speak when they meet, and compares two gifts, abilities that God gives freely. One is prophecy, speaking on God’s behalf. The other is speaking in tongues, which is speech that no one understands, or the languages of other lands.) Pursue love. Be zealous for spiritual things too, and most of all for prophecy.",
+      "Someone who speaks in a tongue is not speaking to people but to God, for no one understands. In the Spirit he speaks mysteries (things once hidden that God has now uncovered).",
+      "Someone who prophesies does speak to people. He builds them up, encourages them and consoles them.",
+      "The one who speaks in a tongue builds up himself. The one who prophesies builds up the church (the community of those who follow Jesus).",
+      "I would like you all to speak in tongues, but I would like it even more if you prophesied. The one who prophesies is greater than the one who speaks in tongues, unless he interprets what he said, so that the church is built up."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 12,
+     "title": "A trumpet no one can read",
+     "paras": [
+      "(Paul uses himself as an example for them, and then musical instruments.) Brothers, suppose I come to you and only speak in tongues. What good will I do you, unless I bring you a revelation, or knowledge, or prophecy, or teaching?",
+      "Think of a flute or a harp. If the notes are not distinct, how will anyone know what is being played?",
+      "And if the trumpet gives an unclear sound, who will get ready for battle? (Armies in those days moved at the sound of the trumpet.)",
+      "It is the same with you. If what you say cannot be understood, how will anyone know what is being said? You will be speaking into the air.",
+      "There may be ever so many languages in the world, and none is without meaning. But if I do not know what the words mean, I am a foreigner to the one speaking, and he is a foreigner to me.",
+      "So it is with you. Since you are zealous for the things of the Spirit, try to have plenty of what builds up the church."
+     ]
+    },
+    {
+     "from": 13,
+     "to": 19,
+     "title": "Five words and ten thousand",
+     "paras": [
+      "(Paul speaks as “I” to teach them how to pray when they meet.) The one who speaks in a tongue should pray that he may interpret it. For if I pray in a tongue, my spirit prays, but my mind bears no fruit.",
+      "What then? I will pray with the spirit, and I will pray with the mind also. I will sing with the spirit, and I will sing with the mind also.",
+      "Otherwise, if you give praise with the spirit, take the person in the outsider’s seat, who does not know what you are saying. How can he say the “Amen” (a word of agreement) when you give thanks? You give thanks well enough, but the other person is not built up.",
+      "I thank God that I speak in tongues more than all of you. But in church I would rather speak five words with my mind, to teach others, than ten thousand words in a tongue."
+     ]
+    },
+    {
+     "from": 20,
+     "to": 25,
+     "title": "A stranger comes in",
+     "paras": [
+      "(Paul turns to urge them.) Brothers, do not be children in your thinking. When it comes to evil, be infants. But in your thinking be mature.",
+      "In the law (here it means the Jewish scriptures in general) it is written that the Lord will speak to this people by those of other tongues and by the lips of others. “And not even so will they listen to me.”",
+      "So tongues are a sign for unbelievers, not for those who believe. Prophecy is for those who believe, not for unbelievers.",
+      "Suppose the whole church comes together and all speak in tongues, and outsiders or unbelievers come in. Will they not say that you are out of your minds?",
+      "But suppose all prophesy, and an unbeliever or an outsider comes in. He is convicted by all and examined by all, and the hidden things of his heart come to light.",
+      "Then he will fall on his face and worship God, declaring, “God is really among you.”"
+     ]
+    },
+    {
+     "from": 26,
+     "to": 33,
+     "title": "One at a time",
+     "paras": [
+      "(Paul sets out rules for their meetings. There were no church buildings yet, and people met in one another’s homes.) Brothers, when you come together, each one has something: a psalm, a teaching, a revelation, a tongue, an interpretation. Let everything be done to build people up.",
+      "If anyone speaks in a tongue, let there be two, or three at most, taking turns. And let one person interpret.",
+      "If there is no interpreter, let him be silent in church, and speak to himself and to God.",
+      "Prophets too (those who speak on God’s behalf): let two or three speak, and let the others weigh what they say. If a revelation comes to someone else sitting there, the first should stop. You can all prophesy one by one, so that everyone learns and everyone is encouraged.",
+      "The spirits of prophets are subject to prophets, for God is not a God of disorder but of peace. It is so in all the churches of the saints (the people who belong to God)."
+     ]
+    },
+    {
+     "from": 34,
+     "to": 40,
+     "title": "In order",
+     "paras": [
+      "Let women be silent in the churches, for they are not allowed to speak. They must be in subjection, just as the law says too. If they want to learn anything, let them ask their own husbands at home, for it is shameful for a woman to speak in church.",
+      "Did the word of God go out from you? Or did it reach you alone?",
+      "If anyone thinks he is a prophet, or spiritual, let him recognize that what I am writing to you is the Lord’s. If anyone does not recognize this, he is not recognized.",
+      "So then, my brothers, be zealous to prophesy, and do not forbid speaking in tongues. But let everything be done decently and in order."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 11,
+     "title": "What was handed on",
+     "paras": [
+      "(Paul goes on writing to the followers of Jesus in Corinth. Some of them say that the dead do not come back to life. Before he answers, he starts from what they all believe.) Now, brothers, I make known to you the gospel (the good news) that I proclaimed to you. You received it, you stand in it, and through it you are being saved, if you hold on to the word I proclaimed to you, unless you believed in vain.",
+      "I handed on to you, among the first things, what I also received: that Christ (the savior whom God appointed, that is, Jesus) died for our sins according to the scriptures (the Old Testament),",
+      "and that he was buried,",
+      "and that he has been raised from the dead on the third day according to the scriptures,",
+      "and that he appeared to Cephas (that is, Peter), then to the twelve (the disciples Jesus had chosen). Then he appeared to more than five hundred brothers at one time. Most of them are still alive, though some have fallen asleep (died).",
+      "Then he appeared to James (the brother of Jesus), then to all the apostles (people sent out with the good news). Last of all he appeared to me also, as to one untimely born.",
+      "For I am the least of the apostles. I am not fit to be called an apostle, because I persecuted the church of God (the community of those who follow Jesus).",
+      "But by the grace of God (his kindness, freely given) I am what I am, and his grace to me was not empty. I labored more than all of them, yet it was not I, but the grace of God that is with me. Whether it was I or they, this is what we proclaim, and this is what you believed."
+     ]
+    },
+    {
+     "from": 12,
+     "to": 19,
+     "title": "If the dead are not raised",
+     "paras": [
+      "(Paul now questions those who do not believe it.) If we proclaim that Christ has been raised from the dead, how can some among you say that there is no resurrection of the dead? If there is none, then Christ has not been raised either.",
+      "And if Christ has not been raised, then our proclamation is empty, and your faith is empty. We even turn out to be false witnesses about God, because we testified that he raised Christ, and he did not raise him if the dead really are not raised.",
+      "If Christ has not been raised, your faith is futile, and you are still in your sins. Then those who have fallen asleep in Christ have perished too.",
+      "If it is only for this life that we have hoped in Christ, we are of all people most to be pitied."
+     ]
+    },
+    {
+     "from": 20,
+     "to": 28,
+     "title": "The first of the harvest",
+     "paras": [
+      "(Enough of what if. Paul turns and tells them what is so.) But now Christ has been raised from the dead, the firstfruits of those who have fallen asleep. (Firstfruits are the first of the crop to be gathered. The whole field is still to come.)",
+      "Death came through a man, and through a man also came the resurrection of the dead. In Adam (the first man God made) all die. In the same way, in Christ all will be made alive.",
+      "But each comes in his own order: Christ the firstfruits, then, when he comes, those who belong to him.",
+      "Then comes the end, when he hands over the kingdom to God the Father, after he has abolished every rule and every authority and power.",
+      "For he must reign until all the enemies have been put under his feet. The last enemy to be abolished is death. Scripture says that God put all things in subjection under his feet. When it says all things, it is clear that the one who put them there is not included.",
+      "And when all things are subjected to him, the Son (that is, Christ) will himself be subjected to the one who subjected all things to him, so that God may be all in all."
+     ]
+    },
+    {
+     "from": 29,
+     "to": 34,
+     "title": "Why live in danger",
+     "paras": [
+      "(Paul puts a few more questions to them, and then speaks of himself.) Otherwise, what will those do who are baptized on behalf of the dead? (Baptism is a rite of going under the water. What this practice was, no one today can say for sure.)",
+      "And why are we in danger every hour? I die every day. I swear it by the pride I have in you in Christ Jesus our Lord. If in merely human terms I fought with wild beasts at Ephesus (a great city on the coast of what is now Turkey), what is the gain to me? (Most readers take the beasts to mean fierce enemies.)",
+      "If the dead are not raised, “let us eat and drink, for tomorrow we die.”",
+      "Do not be deceived: “Bad company corrupts good morals.” Sober up, and do not sin. Some have no knowledge of God. I say this to your shame."
+     ]
+    },
+    {
+     "from": 35,
+     "to": 44,
+     "title": "What is sown and what grows",
+     "paras": [
+      "(Paul asks the next question for them, and then answers it.) But someone will say, “How are the dead raised? And with what kind of body do they come?”",
+      "Foolish one! What you sow does not come to life unless it dies. And what you sow is not the body that will be, but only a bare grain, perhaps of wheat or of something else.",
+      "But God gives it a body as he willed, and to each kind of seed its own body.",
+      "Not all flesh is the same. There is one kind for humans, another for animals, another for birds, and another for fish.",
+      "There are heavenly bodies, and there are earthly bodies. The glory of the heavenly is one thing, and the glory of the earthly is another. The sun has one glory, the moon another, and the stars another. Even star differs from star in glory.",
+      "So it is with the resurrection of the dead. What is sown decays, and what is raised does not. It is sown in dishonor, it is raised in glory. It is sown in weakness, it is raised in power.",
+      "It is sown a natural body (one that lives by ordinary life), it is raised a spiritual body (one that belongs to God’s Spirit). If there is a natural body, there is also a spiritual one."
+     ]
+    },
+    {
+     "from": 45,
+     "to": 49,
+     "title": "Of dust and of heaven",
+     "paras": [
+      "(Paul sets two men side by side for them.) It is written in the scriptures, “The first man, Adam, became a living soul.” The last Adam (that is, Christ) became a life-giving spirit.",
+      "The spiritual is not first. The natural is first, and then the spiritual. The first man was from the earth, made of dust. The second man is from heaven. Those who are of dust are like the one of dust, and those who are of heaven are like the one of heaven. We have borne the image of the one of dust, and we shall also bear the image of the heavenly one."
+     ]
+    },
+    {
+     "from": 50,
+     "to": 58,
+     "title": "Where, O death, is your sting?",
+     "paras": [
+      "(Paul is near the end of his answer, and he tells them something no one had known.) Brothers, flesh and blood cannot inherit the kingdom of God, and what decays cannot inherit what does not. Look, I tell you a mystery: we shall not all sleep, but we shall all be changed,",
+      "in a moment, in the blink of an eye, at the last trumpet. The trumpet will sound, the dead will be raised so that they never decay, and we shall be changed.",
+      "For what decays must put on what never decays, and what dies must put on what never dies.",
+      "Then the word that is written will come to pass: “Death was swallowed up in victory.”",
+      "“Where, O death, is your victory? Where, O death, is your sting?” The sting of death is sin, and the power of sin is the law (the rules God gave through Moses).",
+      "But thanks be to God, who gives us the victory through our Lord Jesus Christ.",
+      "So then, my beloved brothers, be steadfast, immovable, always abounding in the work of the Lord, knowing that your labor is not empty in the Lord."
+     ]
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 4,
+     "title": "Money set aside for Jerusalem",
+     "paras": [
+      "(This is the last part of the letter. The teaching is done. Paul, writing from Ephesus, has some practical matters to settle with the followers of Jesus in Corinth.) About the collection for the saints (the people who belong to God, here the believers in Jerusalem): do as I directed the churches of Galatia (a region in what is now central Turkey).",
+      "On the first day of every week (Sunday), let each of you put something aside at home, according to how you have prospered, so that there will be no collections when I come.",
+      "When I arrive, I will send whomever you approve, with letters, to carry your gift to Jerusalem. If it is right for me to go as well, they will go with me."
+     ]
+    },
+    {
+     "from": 5,
+     "to": 9,
+     "title": "An open door",
+     "paras": [
+      "(Paul tells them his travel plans.) I will come to you after I have passed through Macedonia (a region in northern Greece).",
+      "Perhaps I will stay with you for a while, or even spend the winter (the sea was rough in winter, and most ships stayed in harbor), so that you may send me on my way wherever I go. I do not want to see you now just in passing. I hope to stay with you for some time, if the Lord permits.",
+      "But I will remain in Ephesus (a great city on the coast of what is now Turkey) until Pentecost (a Jewish festival fifty days after Passover), for a door has opened to me, great and effective, and there are many adversaries."
+     ]
+    },
+    {
+     "from": 10,
+     "to": 12,
+     "title": "Timothy and Apollos",
+     "paras": [
+      "(Next he speaks of two companions.) If Timothy (who works alongside Paul) comes, see that he has nothing to fear among you, for he does the work of the Lord, as I do. Let no one despise him. Send him on his way in peace, so that he may come to me, for I am waiting for him with the brothers.",
+      "As for our brother Apollos (a preacher the Corinthians knew well), I strongly urged him to come to you with the brothers. He was not at all willing to come now, but he will come when he has opportunity."
+     ]
+    },
+    {
+     "from": 13,
+     "to": 18,
+     "title": "Stand firm, and do it in love",
+     "paras": [
+      "(Before he closes, Paul gives them a few short words of advice.) Be watchful, stand firm in the faith, act like men, be strong.",
+      "Let all that you do be done in love.",
+      "You know the household of Stephanas (a believer in Corinth). They are the firstfruits of Achaia (the first in that southern province of Greece to believe), and they devoted themselves to service for the saints. I urge you to be subject to such people, and to everyone who works and labors with them.",
+      "I rejoice that Stephanas, Fortunatus and Achaicus have come, because they have made up for your absence. They refreshed my spirit and yours. Recognize such people."
+     ]
+    },
+    {
+     "from": 19,
+     "to": 24,
+     "title": "A greeting in his own hand",
+     "paras": [
+      "(Last come the greetings. The senders are on one side of the sea, and the readers are on the other.) The churches of Asia (a province in what is now western Turkey) greet you.",
+      "Aquila and Prisca (a husband and wife), together with the church in their house, greet you warmly in the Lord. All the brothers greet you. Greet one another with a holy kiss (the usual greeting of the time).",
+      "The greeting is in my own hand, Paul’s. (Most likely he had spoken the rest aloud while someone else wrote it down.)",
+      "If anyone does not love the Lord, let him be accursed. Marana tha! (This is Aramaic, the language of Jesus and his first disciples. It means Our Lord, come.)",
+      "The grace of the Lord Jesus (his kindness, freely given) be with you. My love be with you all in Christ Jesus."
      ]
     }
    ]

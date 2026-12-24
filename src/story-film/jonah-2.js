@@ -83,7 +83,7 @@ const sets = ({ g, at, bale, city, clouds, dawn, ell, fill, foam, hills, ink, jo
       if (B.call) { shout(jx, p.y, 1 - 0.6 * ramp(s, 2.4, 4), 150); voice(jx, p.y - 4, ramp(s, 2.4, 4)); }
       jonah(jx, p.y, p.gold, 4.4);
       // 海草从底下长上来，缠住
-      if (p.weed > 0.02) { for (let n = 0; n < 50; n++) { const x = L + n * 25; strand(x, 320, (70 + (n * 37) % 50) * p.weed, (k) => Math.sin(k * 5 + now * 0.8 + n) * 7, 0.55, 1); } for (let n = 0; n < 6; n++) { const e = n % 2 ? 1 : -1; strand(jx + e * (12 + n * 5), 320, (320 - p.y + 18) * p.weed, (k) => -e * (12 + n * 5) * k * k * 1.1 + Math.sin(k * 7 + n + now * 0.7) * 9 * (0.4 + k), 0.9, 1.4); } for (let n = 0; n < 4; n++) { ell(jx, p.y - 7 + n * 5, 13 - n, 5, 0.25 - n * 0.16, 0, TAU * cl(p.weed * 1.3 - n * 0.1)); ink('140,190,168', 0.9, 1.3); } }
+      if (p.weed > 0.02) { for (let n = 0; n < 50; n++) { const x = L + n * 25; strand(x, 320, (70 + (n * 37) % 50) * p.weed, (k) => Math.sin(k * 5 + now * 0.8 + n) * 7, 0.55, 1); } for (let n = 0; n < 6; n++) { const e = n % 2 ? 1 : -1; const o = e * (22 + n * 17), h = 320 - p.y + 26 + (n * 29) % 70; strand(jx + o, 320, h * p.weed, (k) => -o * k * (h / (320 - p.y)) + Math.sin(k * 7 + n + now * 0.7) * 8, 0.9, 1.4); } /* 从两边斜着长上来，在光那里交缠，再伸过去 */ for (let n = 0; n < 3; n++) { ell(jx, p.y, 13 + n * 2, 5 + n, 0.7 - n * 0.75, 0, TAU * cl(p.weed * 1.3 - n * 0.1)); ink('140,190,168', 0.9, 1.3); } }
       // 地的门闩：一根根合上
       if (p.bars > 0.02) for (let n = 0; n < 4; n++) { const t = cl(p.bars * 1.9 - n * 0.3), y = 122 + n * 17; for (const e of [-1, 1]) { const x = 200 + e * lerp(190, 0, t); g.beginPath(); g.rect(e < 0 ? x - 78 : x, y, 78, 7); fill('#1c2541'); ink(GOLD, 0.95 * cl(p.bars * 3), 1.1); for (let m = 0; m < 5; m++) { ell(x + e * (9 + m * 15), y + 3.5, 1.1, 1.1); fill(`rgba(${GOLD},${0.8 * cl(p.bars * 3)})`); } } if (t > 0.95) { g.beginPath(); g.rect(194, y - 3, 12, 13); fill('#26304f'); ink(GOLD, 1, 1.2); } }
       for (const [x, t0, r, w] of BUBBLES) { const t = (t0 + now * 0.05) % 1; ell(x + Math.sin(now + w) * 4, 300 - t * 330, r, r); ink(LAMP, 0.4 * Math.sin(Math.PI * t), 0.7); }
@@ -114,10 +114,10 @@ const sets = ({ g, at, bale, city, clouds, dawn, ell, fill, foam, hills, ink, jo
       // 几座空心的石像：没有脸，只有一层壳，慢慢裂开、变淡；围着它们的小光转身就散了
       [[-120, 0.8], [-10, 0.75], [92, 1], [200, 1.3], [308, 1], [420, 0.8], [520, 0.7]].forEach(([x, k], n) => at(x, 204, 0, () => {
         g.scale(k, k); g.globalAlpha = 1 - 0.55 * p.gone;
-        g.beginPath(); g.rect(-22, -9, 44, 9); fill('#17233f'); ink(PALE, 0.8, 1.1); g.beginPath(); g.rect(-17, -16, 34, 7); fill('#17233f'); ink(PALE, 0.8, 1);
-        g.beginPath(); g.moveTo(-13, -16); g.lineTo(-15, -62); g.quadraticCurveTo(-14, -84, 0, -86); g.quadraticCurveTo(14, -84, 15, -62); g.lineTo(13, -16); g.closePath(); fill('#141e39'); ink(PALE, 0.9, 1.4);
-        g.beginPath(); g.moveTo(-8, -18); g.lineTo(-9, -60); g.quadraticCurveTo(-8, -77, 0, -78); g.quadraticCurveTo(8, -77, 9, -60); g.lineTo(8, -18); g.closePath(); fill('#05070f'); ink(PALE, 0.5, 0.8);
-        for (let q = 0; q < 6; q++) seg(-14.5, -58 + q * 7, -9, -58 + q * 7, PALE, 0.35, 0.6);
+        path([[-27, 0], [-24, -9], [-10, -14], [9, -12], [23, -10], [28, 0]]); g.closePath(); fill('#17233f'); ink(PALE, 0.8, 1.1);
+        path([[-15, -11], [-19, -44], [-13, -74], [-3, -92], [7, -84], [16, -58], [19, -30], [15, -11]]); g.closePath(); fill('#141e39'); ink(PALE, 0.9, 1.4);
+        path([[-9, -14], [-12, -44], [-7, -70], [-2, -80], [4, -75], [10, -55], [12, -30], [9, -14]]); g.closePath(); fill('#05070f'); ink(PALE, 0.5, 0.8);
+        for (let q = 0; q < 6; q++) seg(-17.5, -52 + q * 7, -11.5, -51 + q * 7, PALE, 0.35, 0.6);
         g.beginPath(); g.moveTo(5, -86); g.lineTo(1, -72 + 0); g.lineTo(8, -58); g.lineTo(2, -58 + 34 * p.gone); g.lineTo(9, -58 + 42 * p.gone); ink(GOLD, 0.8 * p.gone, 1.1);
         g.globalAlpha = 1;
         for (const e of [-1, 1]) light(e * lerp(30, 34, p.gone), -5, 2.4, LAMP, 0.85 - 0.6 * p.gone + 0.05 * Math.sin(now * 2 + n + e));

@@ -55,7 +55,7 @@ const P = (t, u, w) => { const q = 1 - 1 / (1 + 2.2 * t); return [lerp(AX + AW *
 const TREES = [[-330, 196, 1.5], [-236, 222, 1.9], [-128, 192, 1.5], [-40, 210, 1.7], [428, 186, 1.3], [496, 224, 1.9], [584, 194, 1.5], [704, 214, 1.8]];
 
 const sets = (K) => {
-  const { g, at, bale, ell, fill, hills, ink, jar, light, palm, path, rage, ring, seg, sky, voice, water } = K;
+  const { g, at, bale, ell, fill, hills, ink, jar, light, palm, path, ring, seg, sky, voice, water } = K;
   const { air, beetle, bird, deer, garden, ground, haze, lion, lizard, ox, person, plant, sheep, snake, stork, sun } = props(K);
   const veil = (c, a) => { if (a <= 0.01) return; g.fillStyle = `rgba(${c},${cl(a)})`; g.fillRect(L - 300, -500, R - L + 600, 1300); };
   const see = (a, f) => { if (a <= 0.01) return; const was = g.globalAlpha; g.globalAlpha = was * cl(a); f(); g.globalAlpha = was; };
@@ -64,6 +64,8 @@ const sets = (K) => {
   /** 上帝：没有样子、没有圆面的一团金光 */
   const glory = (x, y, k, now, r = 100) => { if (k <= 0.01) return; haze(x, y, r * 2.7, r * 1.3, 1.5 * k); haze(x, y, r * 0.9, r * 0.6, 1.5 * k, '255,240,204'); for (let n = 0; n < 40; n++) { const a = (n / 40) * TAU, q = r * 0.34 + 4 * Math.sin(now + n * 1.7), b = r * (n % 2 ? 0.78 : 1.04) + 4 * Math.sin(now * 0.8 + n); seg(x + Math.cos(a) * q, y + Math.sin(a) * q * 0.8, x + Math.cos(a) * b, y + Math.sin(a) * b * 0.8, '255,232,176', 0.5 * k, 0.9); } };
   /** 地上的人：n 来了几成，bad 变坏了几成（金变红） */
+  /** 发狠的念头：红光上面冒两缕暗红的烟（不画尖刺） */
+  const rage = (x, y, k) => { if (k <= 0.02) return; for (const e of [-1, 1]) { g.beginPath(); for (let q = 0; q <= 1.01; q += 0.1) g.lineTo(x + e * (2 + q * 3) + Math.sin(q * 6 + e + x) * 2, y - 5 - q * 13 * k); ink('176,58,46', 0.8 * k, 1.5); } };
   const crowd = (y0, H, n, bad, now, skip) => { for (const o of FOLK) { const k = cl((n * 1.3 - o.d) * 4); if (k <= 0.01 || skip?.(o)) continue; const x = o.x, y = y0 + 12 + o.u * H, r = (2.1 + o.u * 2.2) * k, b = cl((bad * 1.4 - o.d) * 3.5); light(x, y, r, GOLD, k * (1 - b)); light(x, y, r, RED, k * b * 0.95); if (b > 0.9 && o.t > 6.4) rage(x, y, 0.7); } };
   const stump = (x, y, k = 1) => at(x, y, 0, () => { g.scale(k, k); g.beginPath(); g.rect(-7, -9, 14, 9); fill('#3a2d1e'); ink(WOODC, 0.9, 1); ell(0, -9, 7, 2.6); fill('#6a5234'); ink(WOODC, 1, 1); ell(0, -9, 3.6, 1.3); ink(WOODC, 0.6, 0.6); });
   const log = (x, y, len, k = 1) => at(x, y, -0.1, () => { g.beginPath(); g.rect(0, -5 * k, len, 10 * k); fill('#4a3826'); ink(WOODC, 0.95, 1); seg(5, -1.5 * k, len - 4, -1.5 * k, WOODC, 0.35, 0.6); seg(5, 2 * k, len - 9, 2 * k, WOODC, 0.25, 0.6); ell(0, 0, 3.2 * k, 5 * k); fill('#6a5234'); ink(WOODC, 1, 1); ell(0, 0, 1.4 * k, 2.3 * k); ink(WOODC, 0.6, 0.6); });
@@ -123,11 +125,11 @@ const sets = (K) => {
       if (p.take > 0.01) for (const o of FOLK) { if (!o.girl || o.t > 5.2 || o.u > 0.76) continue; const e = o.t < 2.3 ? -1 : 1, k = ease(cl(p.take * 1.7 - o.d * 0.7)), y = 132 + 12 + o.u * 140, r = 2.3 + o.u * 2.4, x = o.x + e * lerp(74, r * 2 + 2.5, k); if (k <= 0.01) continue; light(x, y, r * 1.35, SONS, cl(k * 3)); ring(x, y, r * 2.1, SONS, 0.7 * cl(k * 3), 0.9); if (k > 0.85) { ell(o.x + e * (r + 1.2), y, r * 4, r * 2.6); ink(SONS, (k - 0.85) * 6, 1.3); } }
     },
     breath({ s, now }) {
-      // 一个人，一圈 120 格一格格数完；里面的气息（灵）往上离开，光只剩一圈
+      // 一个人，下面石板上 120 道刻痕一道道数完；里面的气息（灵）往上离开，光只剩一圈
       air(0.12, 250); hills(246, L, R, 0.6); ground(246, '#141d38'); for (const o of ROW) if (Math.abs(o.x - 200) > 104) light(o.x, 256 + o.y, o.r, GOLD, 0.7);
-      const k = ramp(s, 0.5, 4.5), up = ramp(s, 4.3, 7), cx = 200, cy = 158, N = 120; haze(cx, cy, 130, 120, 0.45);
-      for (let n = 0; n < N; n++) { const a = -Math.PI / 2 + (n / N) * TAU, on = n < k * N, big = n % 10 === 0, r0 = 70, r1 = r0 + (big ? 13 : 7); seg(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0, cx + Math.cos(a) * r1, cy + Math.sin(a) * r1, on ? GOLD : PALE, on ? 0.95 : 0.24, on ? (big ? 1.8 : 1.1) : 0.7); }
-      if (k > 0.01 && k < 1) { const a = -Math.PI / 2 + k * TAU; light(cx + Math.cos(a) * 76, cy + Math.sin(a) * 76, 2.6, GOLD, 1); }
+      const k = ramp(s, 0.5, 4.5), up = ramp(s, 4.3, 7), cx = 200, cy = 140, N = 120; haze(cx, cy, 130, 120, 0.45);
+      // 一年一道刻痕，十道一组，刻在下面两块长石板上
+      for (const e of [0, 1]) { const y0 = 212 + e * 20; g.beginPath(); g.rect(46, y0 - 8, 308, 17); fill('#20284a'); ink(PALE, 0.5, 1); for (let n = 0; n < 60; n++) { const m = e * 60 + n, on = m < k * N, x = 58 + n * 4.6 + Math.floor(n / 10) * 3.4; seg(x, y0 - 4.6, x + 0.6, y0 + 5, on ? GOLD : PALE, on ? 0.95 : 0.24, on ? 1.5 : 0.8); } }
       const by = cy - up * 118;
       if (up > 0.02) for (let m = 1; m < 12; m++) { const q = m / 12; if (q < up) { ell(cx + Math.sin(q * 9 + now) * 3, cy - q * 124, 1.2, 1.2); fill(`rgba(255,226,158,${0.5 * (1 - (up - q))})`); } }
       for (let n = 0; n < 8; n++) { const rx = 9 + n * 5, ry = 4 + n * 2, t0 = now * (1.1 - n * 0.04) + n * 2.45, pts = []; for (let q = 0; q <= 1.001; q += 0.05) { const t = t0 + q * 3.6; pts.push([cx + Math.cos(t) * rx, by - n * 0.8 + Math.sin(t) * ry]); } path(pts); ink(n % 3 ? '255,226,158' : LAMP, 0.9 - n * 0.06, n % 2 ? 0.9 : 1.5); }
@@ -245,11 +247,11 @@ const sets = (K) => {
       water(0, 9, 0.13, lerp(312, 112, p.rise));
     },
     pact({ now, p }) {
-      // 约：两股线从上面的光拧到挪亚这里，中间打一个结
+      // 约：一条光带从上面的光一直铺到挪亚这里，再把他围住
       const k = p.on, y0 = 78, y1 = 228; air(0.2, 230); hills(222, L, R, 0.7); ground(222, '#18223c'); garden(222, 60, 1, now, (x) => Math.abs(x - 200) < 60, 0.45);
-      glory(200, 44, 1, now, 80); const end = lerp(y0, y1, k);
-      for (const e of [-1, 1]) { const pts = []; for (let y = y0; y <= end; y += 1.5) pts.push([200 + e * Math.sin((y - y0) * 0.3) * 3.6, y]); if (pts.length > 1) { path(pts); ink(e < 0 ? '255,240,204' : GOLD, 0.95, 2.4); } }
-      if (k > 0.5) { const q = cl((k - 0.5) * 2.4), my = 152; haze(200, my, 40 * q, 30 * q, 0.9 * q); for (const e of [-1, 1]) { ell(200 + e * 13, my, 13 * q, 7 * q, e * 0.5); ink(GOLD, q, 2.2); } ell(200, my, 4.6 * q, 4.6 * q); fill(`rgba(255,226,158,${q})`); }
+      glory(200, 44, 1, now, 80); const q = cl(k * 1.7), w = cl(k * 2.4 - 1.4), end = lerp(y0, y1 - 14, q), X = (y) => 200 + Math.sin((y - y0) * 0.028) * 16 * (1 - (y - y0) / (y1 - y0));
+      for (const [d, c, lw] of [[0, 'rgba(255,214,130,0.3)', 11], [-5.5, 'rgba(255,240,204,0.95)', 1.6], [5.5, 'rgba(255,240,204,0.95)', 1.6]]) { const pts = []; for (let y = y0; y <= end; y += 3) pts.push([X(y) + d, y]); if (pts.length > 1) { path(pts); g.strokeStyle = c; g.lineWidth = lw; g.stroke(); } } for (let n = 0; n < 9; n++) { const t = (now * 0.2 + n / 9) % 1, y = lerp(y0, y1 - 14, t); if (y < end) { ell(X(y), y, 1.9, 1.9); fill(`rgba(255,248,224,${Math.sin(Math.PI * t)})`); } }
+      if (w > 0.01) for (const r of [20, 31]) { g.beginPath(); g.ellipse(200, 238, r * 1.5, r * 0.62, 0, -Math.PI / 2 - Math.PI * w, -Math.PI / 2 + Math.PI * w); ink('255,240,204', 0.95, 1.6); }
       haze(200, 238, 70, 40, 0.5 + 0.5 * k); person(200, 238, now, 1, 6.2, 0.4 + 0.6 * k);
     },
     door({ now, p }) {

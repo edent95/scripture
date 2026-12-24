@@ -2,6 +2,7 @@
 // 和第 1 到 28 章同一套说法：天下 = 海中间的一块地（第 13 章）；照着道做事的人（和说话的「我」）= 金光点，别人 = 蓝白光点；硬加上去的、硬来的人 = 橙色（第 10、19、28 章）；往哪里看 = 从光点照出去的一小片光（第 17 章）；神圣 = 东西里面的金光（第 21 章）。
 // 这一章自己的说法：天下是器物 = 那块地装在一只大碗里；摆弄 = 橙色的绳子；他想要的样子 = 橙色虚线。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '想要夺取天下', set: 'isle', dur: 6.5, p: { rope: 1 } },
@@ -37,15 +38,16 @@ const GONE = (() => { const q = seeded(2923); return Array.from({ length: 34 }, 
 const REEDS = (() => { const q = seeded(2929); return Array.from({ length: 74 }, (_, n) => { const near = n < 22, e = n % 2 ? 1 : -1; return [near ? 200 + e * (150 + q() * 60) : 200 + e * (215 + q() * 400), 142 + q() * 12, 34 + q() * 34, q() * TAU, q() < 0.4]; }); })();
 // 前面的小鸭 → 后面的小鸭：[离母鸭多远, 上下, 大小, 相位]
 const CHICKS = [[72, 7, 0.44, 0.4], [112, 1, 0.42, 2.1], [146, 10, 0.44, 3.6], [190, 5, 0.38, 5]];
-// 塌墙的砖：第几行（从下往上）、第几块；掉不掉、掉到哪
-const BRICKS = (() => { const q = seeded(2939), out = []; for (let r = 0; r < 10; r++) for (let n = 0; n < 8; n++) { const x = 238 + n * 18 + (r % 2) * 9, keep = r < 9.4 - Math.abs(n - 0.4) * 1.15 - (n > 4 ? 1.6 : 0) + (n % 3) * 0.4; out.push([x, 236 - r * 10, keep, 270 + q() * 120, 238 + q() * 14, (q() - 0.5) * 2.4, q()]); } return out; })();
+// 塌墙的土块：第几行（从下往上）、第几块；掉不掉、掉到哪
+const BRICKS = (() => { const q = seeded(2939), out = []; for (let r = 0; r < 10; r++) for (let n = 0; n < 8; n++) { const x = 240 + n * 18 + (r % 3) * 1.5, keep = r < 9.4 - Math.abs(n - 0.4) * 1.15 - (n > 4 ? 1.6 : 0) + (n % 3) * 0.4; out.push([x, 236 - r * 10, keep, 270 + q() * 120, 238 + q() * 14, (q() - 0.5) * 2.4, q()]); } return out; })();
 // 屋子里的灯：[x, y] → 送去哪一家 [x, y, 大小]。第一盏留下
-const HALL = [[104, 176], [48, 138], [66, 148], [86, 140], [122, 141], [142, 148], [160, 138], [46, 168], [70, 176], [138, 176], [162, 168], [58, 194], [150, 194]];
+const HALL = [[104, 176], [46, 148], [66, 148], [86, 148], [122, 148], [142, 148], [162, 148], [46, 176], [72, 176], [136, 176], [162, 176], [54, 204], [154, 204]];
 const DARK = [null, [-60, 218, 0.8], [-150, 226, 0.86], [236, 196, 0.56], [282, 206, 0.62], [326, 194, 0.55], [366, 208, 0.62], [-250, 218, 0.8], [258, 234, 0.78], [342, 238, 0.82], [450, 214, 0.72], [540, 226, 0.84], [650, 216, 0.78]];
 const RICE = (() => { const q = seeded(2953), out = []; for (let x = L; x < 276; x += 16) out.push([x + q() * 5, 46 + q() * 14, q() * TAU, q() - 0.5]); return out; })();
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, moon, path, seg, sky, dawn } = K;
+  const { cottage, shrub, thatch } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD, wide = 1) => { if (a <= 0.01 || r <= 0.5) return; g.save(); g.translate(x, y); g.scale(wide, 1); const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, `rgba(${c === GOLD ? WARM : c},${cl(0.8 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.34 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
   const ground = (y, a = 0.8, c = LAND) => { g.fillStyle = c; g.fillRect(L, y, R - L, 700); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.35) => { for (const [x, v, h] of TUFTS) { if (Math.abs(x - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
@@ -53,8 +55,8 @@ const sets = (K) => {
   const man = (x, y, r = 5, a = 1, c = LAMP) => light(x, y, r, c, a);
   const sage = (x, y, r, now, a = 1) => { haze(x, y, r * 5, 0.55 * a); light(x, y, r * (1 + 0.05 * Math.sin(now * 1.8)), GOLD, 1); };
   const shape = (pts, f, c, a = 1, w = 1.4) => { path(pts); g.closePath(); fill(f); ink(c, a, w); };
-  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); g.beginPath(); g.rect(-22, -28, 44, 28); fill('#26335a'); ink(PALE, 0.95, 1.3); shape([[-31, -27], [-17, -47], [17, -47], [31, -27]], '#17223f', PALE); for (let n = -5; n <= 5; n++) seg(n * 3.2, -46, n * 5.6, -28, PALE, 0.35, 0.6); for (const [wx, w, h, b] of [[-10, 10, 9, -20], [9, 11, 20, -20]]) { g.beginPath(); g.rect(wx - w / 2, b, w, h); fill(`rgba(255,220,146,${0.06 + 0.8 * lit})`); ink(GOLD, 0.35 + 0.55 * lit, 0.9); } });
-  const bush = (x, y, z) => at(x, y, 0, () => { g.scale(z, z); seg(0, 0, 0, -26, LEAF, 0.9, 3); for (const [cx, cy, r] of [[-11, -34, 13], [11, -34, 13], [0, -48, 14]]) { ell(cx, cy, r, r * 0.9); fill('#1c3a4a'); ink(LEAF, 0.9, 1.1); } });
+  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); cottage(lit); });
+  const bush = (x, y, z) => at(x, y, 0, () => { g.scale(z, z); shrub(x / 7); });
   const sides = (y, z = 1.2) => { for (const [x, n] of [[-330, 0], [-210, 1], [-90, 0], [492, 0], [610, 1], [735, 0]]) (n ? house : bush)(x, y, z); };
   const tree = (x, y, z, now, sway = 1.6) => at(x, y, 0, () => { g.scale(z, z); const w = Math.sin(now * 0.9 + x) * sway; for (const [x0, y0, x1, y1, d] of TREE.limbs) seg(x0 + (w * -y0) / 90, y0, x1 + (w * -y1) / 90, y1, BARK, 1, d); for (const [lx, ly, t, o] of TREE.leaves) { ell(lx + (w * -ly) / 90, ly, 6.4, 3.8, t + Math.sin(now + o * 20) * 0.1); fill(`rgba(${LEAF},${0.5 + 0.45 * o})`); } });
   /** 往哪里看：从光点照出去的一小片光 */
@@ -172,7 +174,7 @@ const sets = (K) => {
       const bx = 107, by = 178; seg(bx, by, bx + 22, by - 13, BARK, 1, 9); if (k > 0) shape([[bx + 18, by - 18], [bx + 30, by - 21], [bx + 24, by - 15], [bx + 32, by - 12], [bx + 23, by - 8]], '#e8c9a0', WARM, 1, 1);
       at(lerp(bx + 22, 128, d), lerp(by - 13, 240, d), lerp(1.0, 1.52, d), () => { g.scale(0.66 * lerp(1, 0.42, d), 0.66 * lerp(1, 1.1, d)); for (const [x0, y0, x1, y1, w] of TREE.limbs) seg(x0, y0, x1, y1, BARK, 1, w * 1.15); for (const [lx, ly, t, o] of TREE.leaves) { ell(lx, ly, 6.4, 3.8, t); fill(`rgba(${LEAF},${0.45 + 0.4 * o})`); } });
       // 塌掉的墙
-      ell(316, 240, 84, 8); fill('rgba(4,8,20,0.5)'); for (const [x, y, keep, tx, ty, r, o] of BRICKS) { const f = keep ? 0 : ramp(s, 1.8 + o * 1.6, 3 + o * 1.8); at(lerp(x, tx, f), lerp(y, ty, f * f), r * f, () => { g.beginPath(); g.rect(-8.5, -9.5, 17, 9.5); fill('#4a3a3c'); ink(CLAY, 0.95, 1); }); } { const u = ramp(s, 2.4, 3.4) * (1 - ramp(s, 4.6, 7)); for (let n = 0; n < 6; n++) haze(264 + n * 24, 236 - (n % 2) * 8, 26, 0.3 * u, CLAY); }
+      ell(316, 240, 84, 8); fill('rgba(4,8,20,0.5)'); for (const [x, y, keep, tx, ty, r, o] of BRICKS) { const f = keep ? 0 : ramp(s, 1.8 + o * 1.6, 3 + o * 1.8); at(lerp(x, tx, f), lerp(y, ty, f * f), r * f, () => { if (f > 0) { shape([[-8, -1], [-6, -8], [1, -10], [8, -6], [7, 0], [-2, 1]], '#54433f', CLAY, 0.95, 1); return; } g.beginPath(); g.rect(-9.4, -10.2, 18.8, 10.4); fill(Math.round(y / 10) % 2 ? '#4f4042' : '#4b3c3f'); seg(-9.4, -0.4, 9.4, -0.4 + (o - 0.5), CLAY, 0.5, 0.9); }); } { const u = ramp(s, 2.4, 3.4) * (1 - ramp(s, 4.6, 7)); for (let n = 0; n < 6; n++) haze(264 + n * 24, 236 - (n % 2) * 8, 26, 0.3 * u, CLAY); }
     },
     fire: ({ s, now, half }) => {
       sky(); hills(218, L, R, 0.7); ground(218); tufts(252, 290, half); sides(226); const k = ramp(s, 1.6, 5.4), over = 1 - ramp(s, 2.6, 5), cx = 236;
@@ -192,8 +194,9 @@ const sets = (K) => {
       sky(); hills(196, L, R, 0.8); ground(196); tufts(216, 290, half); const F = (n) => (n ? ramp(s, 1 + n * 0.22, 3.4 + n * 0.24) : 0);
       for (const n of [3, 5, 4, 6, 10, 12, 1, 7, 11, 2, 8, 9]) { const [x, y, z] = DARK[n], lit = ramp(s, 3.2 + n * 0.24, 3.9 + n * 0.24); house(x, y, z, lit); haze(x + 2, y - 12 * z, 34 * z, 0.6 * lit); }
       // 左边的大屋子，正面敞开
-      const left = 1 - ramp(s, 1.2, 5.6); haze(104, 166, 150, 0.12 + 0.55 * left, GOLD, 1.1); g.beginPath(); g.rect(30, 128, 148, 100); fill('#1d2a4e'); g.fillStyle = `rgba(255,214,140,${0.06 + 0.3 * left})`; g.fillRect(30, 128, 148, 100); shape([[8, 128], [36, 88], [172, 88], [200, 128]], '#202d54', GOLD, 1, 1.8); for (let n = -8; n <= 8; n++) seg(104 + n * 8, 89, 104 + n * 11.2, 127, PALE, 0.4, 0.8); for (const x of [30, 178]) { g.beginPath(); g.rect(x - 4, 128, 8, 100); fill('#3a2f3f'); ink(GOLD, 0.95, 1.2); } g.beginPath(); g.rect(18, 228, 172, 9); fill('#2a3760'); ink(PALE, 0.9, 1.2);
-      man(88, 218, 5.5); HALL.forEach(([x, y], n) => { const f = F(n), to = DARK[n], lx = to ? lerp(x, to[0] + 9 * to[2], f) : x, ly = (to ? lerp(y, to[1] - 14 * to[2], f) : y) - Math.sin(Math.PI * f) * 56; if (f < 0.02) seg(x, 128, x, y - 8, GOLD, 0.45, 0.8); if (f > 0.995) return; haze(lx, ly, 17, 0.7); g.beginPath(); g.roundRect(lx - 4.5, ly - 7, 9, 13, 3); fill('#ffdf98'); ink(HOT, 1, 1.2); seg(lx - 3.4, ly - 8, lx + 3.4, ly - 8, GOLD, 1, 1.6); });
+      const left = 1 - ramp(s, 1.2, 5.6); haze(104, 166, 150, 0.12 + 0.55 * left, GOLD, 1.1); g.beginPath(); g.rect(30, 128, 148, 100); fill('#46383a'); g.fillStyle = `rgba(255,214,140,${0.06 + 0.3 * left})`; g.fillRect(30, 128, 148, 100); thatch(8, 200, 36, 172, 128, 88); for (const x of [30, 178]) { g.beginPath(); g.rect(x - 4, 128, 8, 100); fill('#3a2f3f'); ink(GOLD, 0.95, 1.2); } g.beginPath(); g.rect(18, 228, 172, 9); fill('#2a3760'); ink(PALE, 0.9, 1.2);
+      for (const y of [154, 182, 210]) { g.beginPath(); g.rect(35, y, 138, 4); fill('#5b4538'); ink(CLAY, 0.9, 1); }
+      man(88, 220, 5.5); HALL.forEach(([x, y], n) => { const f = F(n), to = DARK[n], lx = to ? lerp(x, to[0] + 9 * to[2], f) : x, ly = (to ? lerp(y, to[1] - 14 * to[2], f) : y) - Math.sin(Math.PI * f) * 56; if (f > 0.995) return; haze(lx, ly - 4, 17, 0.7); shape([[lx - 5, ly + 6], [lx - 1.4, ly + 2], [lx - 1.4, ly - 1], [lx - 7, ly - 4], [lx + 7, ly - 4], [lx + 1.4, ly - 1], [lx + 1.4, ly + 2], [lx + 5, ly + 6]], '#7a4a3a', CLAY, 1, 1); shape([[lx - 2.4, ly - 4], [lx + Math.sin(now * 7 + n) * 0.8, ly - 13], [lx + 2.4, ly - 4]], '#ffdf98', HOT, 1, 0.8); });
       sage(lerp(196, 214, ease(s / 2)), 214, 6, now);
     },
     paddy: ({ s, now, half }) => {

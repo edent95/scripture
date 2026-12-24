@@ -207,14 +207,14 @@ const sets = (K0) => {
       const xa = L + Math.floor((Math.max(L, 200 - half - 30) - L) / 16) * 16, xb = Math.min(R, 200 + half + 30);
       sky(0.9); hills(G - 54, 0.5);
       g.beginPath(); g.rect(L, G - 62, R - L, 62); fill('#111b34'); seg(L, G - 62, R, G - 62, GOLD, 0.85, 1.2);
-      for (let x = xa; x < xb; x += 16) { g.beginPath(); g.rect(x, G - 68, 8, 6); fill('#111b34'); ink(GOLD, 0.6, 0.7); }
+      seg(xa, G - 66, xb, G - 66, GOLD, 0.45, 0.8); for (let x = xa; x < xb; x += 16) seg(x, G - 66, x, G - 62, GOLD, 0.45, 0.7); // 墙头一道木栏
       for (let y = G - 54, r = 0; y < G; y += 8, r++) { seg(xa, y, xb, y, GOLD, 0.2, 0.5); for (let x = xa + (r % 2) * 8; x < xb; x += 16) seg(x, y, x, y + 8, GOLD, 0.16, 0.5); }
       for (const x of [130, 270]) {
-        g.beginPath(); g.rect(x - 19, G - 106, 38, 106); fill('#15203d'); ink(GOLD, 0.85, 1.1); for (let y = G - 96; y < G - 6; y += 9) seg(x - 16, y, x + 16, y, GOLD, 0.2, 0.5); for (const q of [-19, -6, 7]) { g.beginPath(); g.rect(x + q, G - 112, 8, 6); ink(GOLD, 0.7, 0.7); }
+        g.beginPath(); g.rect(x - 19, G - 106, 38, 106); fill('#15203d'); ink(GOLD, 0.85, 1.1); for (let y = G - 96; y < G - 6; y += 9) seg(x - 16, y, x + 16, y, GOLD, 0.2, 0.5); g.beginPath(); g.rect(x - 24, G - 110, 48, 5); fill('#1c2948'); ink(GOLD, 0.8, 0.9);
         g.beginPath(); g.rect(x - 3, G - 84, 6, 10); fill(`rgba(${GOLD},0.6)`);
         seg(x, G - 112, x, G - 136, PALE, 0.9, 1.1); const fx = Math.abs(bend) > 0.08 ? bend * 20 : 3, fy = Math.abs(bend) > 0.08 ? Math.sin(now * 9) * 2 * w : 9; path([[x, G - 136], [x + fx, G - 131 + fy], [x, G - 126]]); g.closePath(); fill(`rgba(${RED},0.5)`); ink(RED, 1, 1); // 门楼上的旗
       }
-      g.beginPath(); g.moveTo(156, G); g.lineTo(156, G - 36); g.arc(200, G - 36, 44, Math.PI, TAU); g.lineTo(244, G); g.closePath(); fill('#060a16'); ink(GOLD, 0.85, 1.2); g.beginPath(); g.arc(200, G - 36, 49, Math.PI, TAU); ink(GOLD, 0.45, 0.7);
+      g.beginPath(); g.rect(156, G - 76, 88, 76); fill('#060a16'); ink(GOLD, 0.85, 1.2); for (const [y, w2] of [[G - 84, 54], [G - 94, 50]]) { g.beginPath(); g.rect(200 - w2, y, w2 * 2, 6); fill('#1c2948'); ink(GOLD, 0.8, 0.9); } for (const q of [-36, -12, 12, 36]) seg(200 + q, G - 88, 200 + q, G - 84, GOLD, 0.7, 1); // 平的木过梁，两道横木
       for (const d of [-1, 1]) { shape([[200 + d * 44, G], [200 + d * 44, G - 60], [200 + d * 31, G - 50], [200 + d * 31, G - 2]]); g.closePath(); fill('#1a2747'); ink(PALE, 0.7, 0.9); for (let y = G - 44; y < G - 4; y += 10) seg(200 + d * 43, y - 2, 200 + d * 32, y, PALE, 0.3, 0.6); } // 开着的两扇门
       for (const [x, y] of [[186, G - 30], [204, G - 40], [216, G - 26]]) { g.beginPath(); g.rect(x, y, 2.4, 3.4); fill(`rgba(${GOLD},0.55)`); } // 门洞里远处的窗
       ground(G);

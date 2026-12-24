@@ -1,0 +1,43 @@
+// 《列王纪上》第 4 章故事版的画面：所罗门的大臣，和按月供粮的十二个官员。
+// 光照第 1 章：所罗门 = 浓金加额带，比拿雅 = 亮蓝；十二个官员 = 青绿。管一个地方就是那块地上的屋子亮起来。
+import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { BENAIAH, NATHAN, STONE, WOOD, ZADOK, reign } from './1kings-1.js';
+
+export const OFFICER = '132,226,188';
+const RND = (() => { const r = seeded(4404); return Array.from({ length: 1400 }, () => r()); })();
+export const BEATS = [
+  { at: '有记录大事的史官', set: 'court', dur: 8, p: {} },
+  { at: '统领军队', set: 'friend', dur: 7.5, p: {} },
+  { at: '管服劳役的人', set: 'labor', dur: 8, p: {} },
+  { at: '每个人每年负责供给一个月', set: 'months', dur: 10, p: {} },
+  { at: '各管一块地方', set: 'land', dur: 8.5, p: {} },
+  { at: '有六十座大城', set: 'sixty', dur: 8, p: {} },
+  { at: '那里唯一的官员', set: 'gilead', dur: 8, p: {} },
+  { at: '他们吃喝快乐', set: 'sand', dur: 9, p: {} },
+];
+const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
+
+const sets = (K) => {
+  const { g, at, ell, fill, ink, path, ring, seg, sky } = K;
+  const S = reign(K), { box, bowl, cedar, chamber, city, crown, curve, day, donkey, dots, fade, haze, hideRoll, hill, house, jar, land, loaf, olive, one, ox, prints, quad, road, sack, shape, sheep, sol, spear, table, throne, who, wheat } = S;
+  /** 泥版或陶片上的几行字 */
+  const sherd = (x, y, k, q) => at(x, y, -0.1, () => { g.scale(k, k); path([[-24, -16], [16, -20], [27, -6], [20, 17], [-14, 20], [-28, 6]]); g.closePath(); fill('#8a5a40'); ink('240,196,150', 1, 1.4); for (let r = 0; r < 4; r++) { const w = 34 * cl(q * 4 - r); if (w > 1) for (let u = 0; u < w; u += 7) seg(-17 + u, -9 + r * 7, -17 + Math.min(w, u + 4.5), -9.6 + r * 7, '40,24,20', 1, 2); } });
+  return {
+    court({ now, s }) { chamber(now, { FY: 196, lampX: null, dark: 0.1 }); throne(200, 216, 1.16); sol(200, 151, 14, now); const t = [0, 1, 2].map((n) => ramp(s, 0.3 + n * 2, 2 + n * 2)); who(64, 204, 11, now, ZADOK, lerp(0.4, 1, t[0])); bowl(64, 246, 1, 1); S.smoke(64, 240, 34, now, t[0], 0.7); who(312, 190, 11, now, OFFICER, lerp(0.4, 1, t[1])); hideRoll(316, 232, 64, 38, t[1]); who(140, 246, 10, now, LAMP, lerp(0.4, 1, t[2])); sherd(110, 262, 0.9, t[2]); },
+    friend({ now, s }) { day(0.4); land(156); cedar(290, 200, 0.94, now, { stair: 0 }); const t = ramp(s, 0.3, 3.4), k = ramp(s, 3.6, 6.4); for (let n = 0; n < 24; n++) { const x = -34 + (n % 8) * 20, y = 206 + Math.floor(n / 8) * 24, q = ramp(t, (n % 8) / 12, (n % 8) / 12 + 0.3); spear(x + 7, y + 10, 40, lerp(0.35, 1, q)); one(x, y, LAMP, 5, lerp(0.4, 1, q), now); } who(148, 228, 12, now, BENAIAH); sol(292, 230, 13, now); who(lerp(384, 326, k), 232, 11, now, NATHAN); haze(308, 230, 60, 40, 0.9 * k); },
+    labor({ now, s }) { day(0.4); land(150); cedar(80, 192, 0.8, now, { stair: 0 }); who(132, 200, 10, now, OFFICER); const t = ramp(s, 0.2, 7); road((q) => [lerp(L, R, q), 246], 18, 18); const X = lerp(330, 178, t); quad([[X - 44, 248], [X - 38, 212], [X + 34, 210], [X + 42, 248]], '#5c6686', STONE, 1, 1.6); seg(X - 20, 212, X - 24, 247, STONE, 0.4, 1); for (let n = 0; n < 7; n++) { const q = ((n / 7) * 110 + (X * 1) % 15.7); ell(X - 50 + q, 252, 5, 5); fill('#7a5634'); ink(WOOD, 1, 1); } for (let n = 0; n < 10; n++) { const x = X - 74 - (n % 5) * 17, y = 236 + (n > 4 ? 14 : 0); one(x, y - Math.abs(Math.sin(now * 3 + n)) * 2, LAMP, 5, 1, now); } seg(X - 146, 240, X - 42, 230, WOOD, 0.9, 1.6); seg(X - 146, 254, X - 42, 242, WOOD, 0.9, 1.6); },
+    // 十二处仓房排成一圈半月，每个月有一处的粮送进王宫
+    months({ now, s }) { sky(0.8); land(130); cedar(200, 176, 0.86, now, { stair: 0 }); const m = ramp(s, 0.4, 9) * 12; for (let n = 0; n < 12; n++) { const a = Math.PI * (1.04 - (n / 11) * 1.08), x = 200 + Math.cos(a) * 166, y = 168 + Math.sin(a) * 86, q = cl(m - n), on = q > 0 ? 1 : 0.35; fade(lerp(0.45, 1, cl(q * 3)), () => { sack(x - 7, y, 0.62); sack(x + 8, y + 1, 0.62); jar(x + 1, y + 2, 13, 0.9); }); one(x + (x < 200 ? -18 : 18), y - 5, OFFICER, 5.4, on, now); if (q > 0 && q < 1) { const u = q; donkey(lerp(x, 200, u), lerp(y, 190, u) + 4, 0.36, x < 200 ? 1 : -1, now, { walk: 1 }); } dots((u) => [lerp(x, 200, 0.12 + u * 0.68), lerp(y - 4, 184, 0.12 + u * 0.68)], q, OFFICER, 9, 1.3); } haze(200, 160, 70, 50, 0.9 * ramp(s, 1, 9)); },
+    // 从南往北望：左边是海，中间是山地，右边是约旦河
+    land({ now, s }) { sky(0.6); g.fillStyle = '#26364a'; g.fillRect(L, 96, R - L, 1000); path([[L, 96], [150, 96], [120, 130], [104, 170], [66, 220], [40, 330], [L, 330]]); g.closePath(); fill('#1d4a70'); path([[150, 96], [120, 130], [104, 170], [66, 220], [40, 330]]); ink('240,220,170', 0.9, 1.6); for (let n = 0; n < 26; n++) { const y = 104 + n * 8, x = lerp(-60, 30, RND[n]) + ((now * 5) % 20); seg(x, y, x + 20, y, '150,206,240', 0.35, 1); } path([[262, 96], [270, 120], [262, 146], [282, 176], [274, 210], [296, 246], [292, 330]]); ink('110,190,230', 1, 4); ell(264, 122, 8, 6); fill('#3a86b0'); for (let n = 0; n < 15; n++) { const v = n / 15, y = 106 + v * v * 140, x = lerp(196, 170, v) + (RND[n + 40] - 0.5) * 60 * (0.5 + v), w = lerp(12, 40, v); shape([[x - w, y + w * 0.3], [x - w * 0.4, y - w * 0.42, x, y - w * 0.44], [x + w * 0.4, y - w * 0.42, x + w, y + w * 0.3]]); g.closePath(); fill('#34465a'); ink('180,200,190', 0.55, 1); }
+      const D = [[204, 104], [168, 112], [236, 118], [146, 132], [204, 136], [306, 126], [176, 162], [124, 176], [318, 168], [226, 190], [140, 222], [212, 240]]; D.forEach(([x, y], n) => { const q = ramp(s, 0.4 + n * 0.5, 1.1 + n * 0.5), z = lerp(0.2, 0.46, (y - 96) / 150); haze(x, y - 8, 90 * z, 60 * z, 0.9 * q, OFFICER); house(x, y, z, now, { lit: q, stair: 0 }); one(x + 62 * z, y - 8 * z, OFFICER, 13 * z, lerp(0.25, 1, q), now); }); const k = ramp(s, 6.4, 7.8); for (const [x, y] of [D[7], D[1]]) one(x - 14, y - 2, '255,192,164', 3.8, k, now); },
+    sixty({ now, s }) { day(0.3); g.fillStyle = '#2b3348'; g.fillRect(L, 96, R - L, 1000); seg(L, 96, R, 96, PALE, 0.6, 1.2); const t = ramp(s, 0.2, 4.4) * 60; for (let r = 0; r < 4; r++) for (let n = 0; n < 15; n++) { const i = r * 15 + n, z = 0.5 + r * 0.17, x = 200 + (n - 7) * 38 * z + (r % 2) * 9, y = 112 + r * 23, q = cl(t - i); fade(lerp(0.3, 1, q), () => { box(x - 13 * z, y - 9 * z, 26 * z, 9 * z, '#4a5474', STONE, 1, 0.9); for (const e of [-12, 8]) box(x + e * z, y - 13 * z, 5 * z, 13 * z, '#5c6686', STONE, 1, 0.8); ell(x, y - 4 * z, 1.7 * z, 2.6 * z); fill(`rgba(255,214,140,${q})`); }); }
+      S.stones(L, 104, 268, 5, 15, 3); S.stones(296, R, 268, 5, 15, 8); const k = ramp(s, 4, 6.4); for (const e of [-1, 1]) { const x = e < 0 ? 110 : 202; box(x, 192, 88, 78, '#6a4630', WOOD, 1, 1.8); for (let n = 1; n < 5; n++) seg(x + n * 17.6, 192, x + n * 17.6, 270, WOOD, 0.5, 1.2); } for (const x of [140, 184, 210, 256]) box(x, 222, 9, 26, '#8a5430', '255,190,120', 1, 1.2); box(lerp(-130, 126, k), 229, 148, 11, '#c07c42', '255,226,170', 1, 1.6); },
+    gilead({ now, s }) { day(0.5); land(140); hill(300, 96, 210, 230, '#2e4a48'); hill(60, 128, 170, 226, '#26344e'); const t = ramp(s, 0.3, 3), k = ramp(s, 2.6, 6.4); for (const [x, y] of [[230, 120], [352, 92]]) { ring(x, y, 9, FOE2, 0.95 * lerp(1, 0.2, t), 1.7); crown(x, y - 11, 1, 0.8 * (1 - t)); } for (let n = 0; n < 7; n++) sheep(226 + n * 26, 176 + (n % 3) * 20, 0.6, now + n, 1); olive(366, 226, 0.7, now); S.oak(212, 236, 0.6, now); const P = curve([40, 206], [120, 250], [200, 220], [296, 142]); prints(P, k, OFFICER, 1.1, 0.05); const [x, y] = P(k); who(x, y - 14, 11, now, OFFICER); haze(300, 150, 120, 60, 0.7 * ramp(s, 5.6, 7), OFFICER); },
+    // 海边的沙，一粒粒亮成了人
+    sand({ now, s }) { day(0.7); g.fillStyle = '#1d4a70'; g.fillRect(L, 120, R - L, 60); for (let n = 0; n < 40; n++) { const x = L + RND[n] * (R - L), y = 126 + RND[n + 40] * 42; seg(x, y, x + 24, y, '170,216,246', 0.4 + 0.3 * Math.sin(now + n), 1.1); } const E = (x) => 176 + Math.sin(x * 0.03 + 1) * 5 + Math.sin(now * 0.8 + x * 0.02) * 2; const Q = []; for (let x = L; x <= R; x += 12) Q.push([x, E(x)]); path([...Q, [R, 700], [L, 700]]); g.closePath(); fill('#6a5a48'); path(Q); ink('236,244,255', 0.95, 2.4); const t = ramp(s, 0.4, 5.6); for (let n = 0; n < 1300; n++) { const x = L + ((n * 0.61803) % 1) * (R - L), v = (n * 0.7548) % 1, y = E(x) + 6 + v * 116, q = ramp(t, RND[n] * 0.7, RND[n] * 0.7 + 0.3), big = RND[(n * 7 + 3) % 1400] < 0.2; ell(x, y, big ? lerp(1.1, 3.8, q) : 1.1, big ? lerp(1.1, 3.8, q) : 1.1); fill(big ? `rgba(${LAMP},${lerp(0.4, 1, q)})` : 'rgba(240,214,160,0.55)'); } const k = ramp(s, 4.6, 7.4); fade(k, () => { table(110, 238, 74, now, 6); table(296, 240, 74, now, 6); }); haze(200, 220, 260, 70, 0.6 * k); },
+  };
+};
+const FOE2 = '206,150,130';
+
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);

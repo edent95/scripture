@@ -2,6 +2,7 @@
 // 和第 1 到 12 章同一套说法：照着道做事的人（和说话的「我」）是金光，别人是蓝白光；被抬高、被看中 = 从上面照下来的一束暖白光（第 3 章）；心被搅动 = 橙色（第 3 章）；祸患 = 红色的尖刺（第 9 章）；身体 = 蓝白线（第 10 章）。
 // 这一章自己的说法：心惊 = 围着那点光的一圈橙色锯齿，得宠受辱都是同一圈；身体 = 光外面的一层蓝白圆壳；天下 = 海中间的一块地（古人说四海之内），爱惜天下 = 那层壳张开，把整块地都护在里面。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '受辱，是丢了脸面', set: 'both', dur: 7, p: { on: 1 } },
@@ -25,11 +26,12 @@ const TUFTS = (() => { const q = seeded(1301); return Array.from({ length: 150 }
 const CROWD = (() => { const q = seeded(1319), out = []; for (let n = 0; n < 74; n++) { const x = L + q() * (R - L), v = q(); out.push([x, v, q() * TAU]); } return out.filter(([x]) => Math.abs(x - 200) > 52).sort((a, b) => a[1] - b[1]); })();
 const HOMES = (() => { const q = seeded(1327), out = []; for (let x = L + 20; x < R; x += 46 + q() * 34) out.push([x, 0.75 + q() * 0.4, q()]); return out; })();
 // 尖刺：[从哪个方向来, 偏多少, 先后, 长短]
-const THORNS = (() => { const q = seeded(1361); return Array.from({ length: 13 }, (_, n) => [(n / 13) * TAU + (q() - 0.5) * 0.3, (q() - 0.5) * 34, q(), 34 + q() * 16]); })();
+const THORNS = (() => { const q = seeded(1361); return Array.from({ length: 13 }, (_, n) => [(n / 13) * TAU + (q() - 0.5) * 0.62, (q() - 0.5) * 34, q(), 40 + (n % 3) * 26 + q() * 18]); })();
 const MOTES = (() => { const q = seeded(1367); return Array.from({ length: 90 }, (_, n) => [(n / 90) * TAU, q(), q() * TAU]); })();
 
 const sets = (K) => {
   const { g, at, dawn, ell, fill, hills, ink, light, path, ring, seg, sky, water } = K;
+  const { cottage, shrub, rammed, thatch } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.3 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 600); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.35, skip = () => false) => { for (const [x, v, h] of TUFTS) { const y = lerp(y0, y1, v); if (Math.abs(x - 200) > half + 10 || skip(x, y)) continue; for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
@@ -48,13 +50,8 @@ const sets = (K) => {
   const shell = (x, y, r, a = 1, w = 1.8) => { if (a <= 0.01) return; g.beginPath(); g.arc(x, y, r, 0, TAU); g.globalAlpha = 0.16 * a; fill(`rgb(${LAMP})`); g.globalAlpha = 1; ring(x, y, r, LAMP, a, w); ring(x, y, r * 0.9, PALE, 0.5 * a, 0.8); for (let n = 0; n < 40; n++) { const t = (n / 40) * TAU; seg(x + Math.cos(t) * r * 0.9, y + Math.sin(t) * r * 0.9, x + Math.cos(t + 0.06) * r, y + Math.sin(t + 0.06) * r, PALE, 0.45 * a, 0.7); } };
   /** 一根尖刺，尖头在 (x, y)，朝 dir 扎 */
   const thorn = (x, y, dir, len, a) => { if (a <= 0.01) return; at(x, y, dir, () => { path([[0, 0], [-len, -4.4], [-len * 0.86, 0], [-len, 4.4]]); g.closePath(); g.globalAlpha = a; fill('#6a2a30'); g.globalAlpha = 1; ink(RED, a, 1.3); seg(-2, 0, -len * 0.86, 0, RED, 0.6 * a, 0.7); }); };
-  const tree = (x, y, z, lean = 0, leaf = 0.9) => at(x, y, 0, () => { g.scale(z, z); g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(0, -12, lean * 6, -24); ink(PALE, 0.9, 2); for (const [a, b, r] of [[-8, -26, 8], [8, -27, 8], [0, -36, 11]]) { ell(a + lean * (6 + (-b - 20) * 0.4), b, r, r * 0.92); fill('#1f4250'); ink(LEAF, leaf, 1); g.beginPath(); g.arc(a + lean * (6 + (-b - 20) * 0.4), b, r * 0.6, 0.2, 1.9); ink(LEAF, leaf * 0.5, 0.7); } });
-  const house = (x, y, z, lit) => at(x, y, 0, () => {
-    g.scale(z, z); if (lit > 0.01) haze(0, -9, 32, 0.6 * lit);
-    g.beginPath(); g.rect(-13, -17, 26, 17); fill('#222d4a'); ink(PALE, 0.9, 1.1); for (const y of [-12.5, -4]) seg(-11, y, 11, y, PALE, 0.2, 0.5);
-    path([[-18, -16], [-10, -28], [10, -28], [18, -16]]); g.closePath(); fill('#17223f'); ink(PALE, 0.95, 1.2); for (let n = -3; n <= 3; n++) seg(n * 3, -27, n * 5, -17, PALE, 0.35, 0.6);
-    for (const [wx, w, h] of [[-7, 5.5, 6], [6, 7, 11]]) { g.beginPath(); g.rect(wx - w / 2, h > 8 ? -h : -13, w, h); fill('#080d1c'); if (lit > 0.01) { g.globalAlpha = cl(lit); fill('#ffdc92'); g.globalAlpha = 1; } ink(GOLD, 0.45 + 0.5 * lit, 0.8); }
-  });
+  const tree = (x, y, z, lean = 0, leaf = 0.9) => at(x, y, 0, () => { g.scale(z * 0.76, z * 0.76); g.transform(1, 0, -lean * 0.16, 1, 0, 0); shrub(x, leaf / 0.9); }); // lean 被风吹得多歪
+  const house = (x, y, z, lit) => at(x, y, 0, () => { g.scale(z * 0.59, z * 0.59); if (lit > 0.01) haze(0, -15, 54, 0.6 * lit); cottage(lit); });
   /** 天下：一块地，底线在 y=0，半宽 104。lit(n) 第 n 间屋子的灯，lean 被风吹得多歪 */
   const isle = (now, lit, lean = 0) => {
     const lw = Math.sin(now * 0.9) * 0.05;
@@ -87,7 +84,7 @@ const sets = (K) => {
       const H = 206, A = [112, H - 76], B = [288, H + 36], a = ramp(s, 0.7, 2.2), b = ramp(s, 2.4, 4); sky(0.9); hills(H, L, R, 0.8); ground(H);
       tufts(H + 12, 296, half, 0.35, (x) => Math.abs(x - 288) < 56);
       beam(A[0], H - 66, 34, a);
-      for (let n = 0; n < 4; n++) { const w = 82 - n * 13, y = H - n * 16; g.beginPath(); g.rect(A[0] - w / 2, y - 16, w, 16); fill(WOOD); ink(LAMP, 0.85, 1.2); for (let q = 6; q < w - 3; q += 9) seg(A[0] - w / 2 + q, y - 12, A[0] - w / 2 + q, y - 4, PALE, 0.3, 0.6); }
+      rammed(A[0], H, H - 32, 90, 84); rammed(A[0], H - 32, H - 64, 66, 60);
       path([[240, H], [251, H + 56], [325, H + 56], [336, H]]); fill('#070b18'); ink(PALE, 0.95, 1.4); for (let n = 1; n < 5; n++) for (const e of [-1, 1]) seg(288 + e * (48 - n * 2.4), H + n * 11, 288 + e * (54 - n * 2), H + n * 11 + 4, PALE, 0.4, 0.8);
       seg(240, H, 336, H, '7,11,24', 1, 2.4);
       for (const [x, y] of [[44, H + 20], [66, H + 33], [150, H + 26], [174, H + 14], [226, H - 6], [349, H - 5], [366, H + 2], [-60, H + 22], [-130, H + 34], [-220, H + 18], [-310, H + 30], [450, H + 24], [530, H + 14], [610, H + 32], [720, H + 20]]) folk(x, y, 0, 3.6);
@@ -111,8 +108,8 @@ const sets = (K) => {
         sway = Math.sin(now * 1.3) * 2.2 * p.up, G = [326, T - 11]; sky(0.9); hills(H, L, R, 0.7); ground(H); tufts(H + 12, 298, half, 0.35, (x) => x > 280);
       beam(X, y, 36, p.beam);
       // 高台
-      g.beginPath(); g.rect(290, T, R - 290, 600); fill('#1a2544'); ink(LAMP, 0.95, 1.5); for (let r = 0; r < 17; r++) { const yy = T + 12 + r * 12; seg(290, yy, R, yy, PALE, 0.24, 0.6); for (let x = 300 + (r % 2) * 12; x < Math.min(R, 200 + half + 26); x += 24) seg(x, yy - 12, x, yy, PALE, 0.2, 0.6); } g.beginPath(); g.rect(282, T - 5, R - 282, 7); fill('#33446f'); ink(LAMP, 1, 1.3);
-      for (let x = 372; x < R; x += 62) { g.beginPath(); g.rect(x, T - 62, 8, 57); fill(WOOD); ink(PALE, 0.75, 1); } path([[352, T - 60], [372, T - 80], [R, T - 80], [R, T - 60]]); g.closePath(); fill('#17223f'); ink(PALE, 0.85, 1.2); for (let x = 372; x < Math.min(R, 200 + half + 20); x += 11) seg(x, T - 78, x - 6, T - 62, PALE, 0.35, 0.7);
+      g.beginPath(); g.rect(290, T, R - 290, 600); fill('#4a3b3d'); ink('226,182,140', 0.95, 1.5); for (let r = 0; r < 17; r++) seg(292, T + 12 + r * 12, R, T + 12 + r * 12 + (r % 2), '226,182,140', 0.28, 0.8); g.beginPath(); g.rect(282, T - 5, R - 282, 7); fill('#5d4a48'); ink('226,182,140', 1, 1.3);
+      for (let x = 372; x < R; x += 62) { g.beginPath(); g.rect(x, T - 62, 8, 57); fill(WOOD); ink(PALE, 0.75, 1); } thatch(352, 860, 372, 860, T - 58, T - 80);
       // 伸出来的木架，绳子绕过去
       const Y = 34; seg(300, T - 5, 300, Y - 8, '51,68,111', 1, 7); seg(300, T - 5, 300, Y - 8, PALE, 0.7, 1); seg(304, Y, X - 10, Y, '51,68,111', 1, 6); seg(304, Y - 3, X - 10, Y - 3, LAMP, 0.95, 1.1); seg(304, Y + 3, X - 10, Y + 3, LAMP, 0.6, 1); seg(300, Y + 32, 262, Y + 3, PALE, 0.9, 1.8);
       ring(X, Y + 8, 6, LAMP, 1, 1.6); ring(300, Y + 8, 6, LAMP, 1, 1.6);
@@ -142,7 +139,7 @@ const sets = (K) => {
       if (go > 0.01) for (const [t, q, w] of MOTES) { const r = Q + go * (4 + q * 46) + Math.sin(now * 0.8 + w) * 2; ell(X + Math.cos(t) * r, Y + Math.sin(t) * r, 1.3, 1.3); fill(`rgba(${LAMP},${cl(go * 4) * lerp(1, 0.45 - q * 0.2, go)})`); }
       THORNS.forEach(([t, off, o, len], n) => {
         const k = ramp(p.hit, o * 0.55, o * 0.55 + 0.45), c = Math.cos(t), d = Math.sin(t);
-        const far = lerp(lerp(330, Q - 7, k), -250, ease(go)); // 先扎住，壳一散就直直穿过去
+        const far = lerp(lerp(330, Q - 6 - o * 16, k), -250, ease(go)); // 先扎住，壳一散就直直穿过去
         const a = cl(k * 3) * (1 - ramp(go, 0.55, 0.95)), side = off * go; thorn(X + c * far - d * side, Y + d * far + c * side, t + Math.PI, len, a);
         if (k > 0.9 && go < 0.5) { const hx = X + c * Q, hy = Y + d * Q; haze(hx, hy, 15, 0.8 * (1 - go * 2), RED); }
         // 之后再来的，也都从空处穿过去

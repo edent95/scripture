@@ -1,5 +1,5 @@
 // 《孝经》第 5 章的画面：士怎样把侍奉父亲的爱和敬，用到母亲、君主身上，又怎样带去做官，守住祖先的祭祀。没有情节，只画经文说的关系。
-// 士 = 蓝光，外面绕着父母给的橙线；父亲 = 橙，母亲 = 浅桃（旁边一架织机），祖先 = 橙；君主 = 紫；比他官位高、年纪大的人 = 嫩绿；百姓 = 蓝白。
+// 士 = 蓝光；父亲 = 橙，母亲 = 浅桃（旁边一架织机），祖先 = 橙；君主 = 紫；比他官位高、年纪大的人 = 嫩绿；百姓 = 蓝白。
 // 爱 = 从他身上流过去的一束金线；敬 = 他低下来，对方上面立起一层层金弧（和第 2 章一样）。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { KING, LAND, ORA, WALL, props } from './xiaojing-kit.js';
@@ -26,19 +26,19 @@ const TREES = [[-50, 1.7], [-140, 1.4], [-250, 1.8], [-370, 1.4], [452, 1.7], [5
 
 const sets = (K) => {
   const { g, at, dawn, ell, fill, hills, ink, light, moon, path, ring, seg, sky } = K;
-  const { glow, ground, dim, bez, part, tree, hut, hall, mat } = props(K);
+  const { glow, ground, dim, bez, part, aura, who: person, tree, hut, hall, mat } = props(K);
   const rect = (x, y, w, h, c, line = PALE, a = 0.85, lw = 1.1) => { g.beginPath(); g.rect(x, y, w, h); fill(c); if (a > 0) ink(line, a, lw); };
   const plain = (H) => { g.fillStyle = LAND; g.fillRect(L, H, R - L, 600); seg(L, H, R, H, PALE, 0.7, 1); for (let n = 1; n < 9; n++) seg(L, H + n * n * 2.4, R, H + n * n * 2.4, PALE, 0.13, 0.6); };
-  /** 士：蓝光，外面一层父母给的橙线。gold 心里那份孝有多亮 */
-  const who = (x, y, r, now, a = 1, gold = 0) => { light(x, y, r * 1.5, SHI, a); if (gold > 0.01) light(x, y, r * 0.6, GOLD, gold * a); const N = r > 4 ? 5 : 2; for (let n = 0; n < N; n++) { ell(x, y, r * 2.25, r * (0.55 + 0.5 * (n % 3)), (n * Math.PI) / N + now * 0.12); ink(ORA, 0.85 * a, r > 4 ? 1.1 : 0.7); } };
+  /** 士：蓝光。gold 心里那份孝有多亮 */
+  const who = (x, y, r, now, a = 1, gold = 0) => person(x, y, r * 1.07, now, { c: SHI, a, gold });
   /** 沿着一串点流过去的光 */
   const flow = (P, k, now, a = 0.85, w = 1.3, c = GOLD) => { if (k <= 0.03 || a <= 0.01) return; path(part(P, k)); ink(c, a, w); if (k > 0.95) { const [x, y] = P[Math.floor((((now * 0.25 + P[0][0] * 0.013 + P[12][1] * 0.02) % 1) + 1) % 1 * (P.length - 1))]; light(x, y, 1.6, c, 0.95 * a); } };
   /** 爱：四道金线从 (x0,y0) 流到 (x1,y1) */
   const love = (x0, y0, x1, y1, k, now, a = 1, z = 1) => { for (let n = 0; n < 4; n++) { const e = Math.sign(x1 - x0) || 1; flow(bez(x0 + e * 5, y0 - 6, (x0 + x1) / 2 - e * 10 * z, Math.min(y0, y1) - (26 + n * 20) * z, x1 + e * (n * 3 - 4), y1 - 8, 26), k, now, a * (0.95 - n * 0.12), 1.5); } };
   /** 敬：对方上面立起来的三层金弧 */
-  const dome = (x, y, k, r = 24, a = 1) => { for (let n = 0; n < 3; n++) { const q = cl(k * 3 - n * 0.7); if (q <= 0.02) continue; g.beginPath(); g.arc(x, y, r + n * r * 0.36, -Math.PI / 2 - 1.25 * q, -Math.PI / 2 + 1.25 * q); ink(GOLD, a * (1 - n * 0.24), 2 - n * 0.4); } };
+  const dome = (x, y, k, r = 24, a = 1) => aura(x, y, r, k, a);
   /** 他低下来的时候，脚下的一圈 */
-  const low = (x, y, a) => { ell(x, y, 21, 5); ink(GOLD, 0.95 * a, 1.5); };
+  const low = (x, y, a) => { glow(x, y, 30, 8.5, GOLD, 0.8 * a); };
   const roof = (x, y, w, h) => { g.beginPath(); g.moveTo(x - w, y); g.quadraticCurveTo(x - w * 0.76, y - h * 0.24, x - w * 0.6, y - h); g.lineTo(x + w * 0.6, y - h); g.quadraticCurveTo(x + w * 0.76, y - h * 0.24, x + w, y); g.closePath(); fill(WALL); ink(PALE, 0.95, 1.4); const N = Math.round(w / 6); for (let n = 1; n < N; n++) seg(lerp(x - w * 0.6, x + w * 0.6, n / N), y - h + 1, lerp(x - w * 0.97, x + w * 0.97, n / N), y - 1, PALE, 0.26, 0.6); seg(x - w * 0.62, y - h, x + w * 0.62, y - h, WOODLINE, 0.9, 2.2); };
   const lamp = (x, y, now, a = 1, h = 44) => { seg(x, y, x, y - h, GOLD, 0.95, 2); ell(x, y + 1, 10, 3.2); fill('#3a3524'); ink(GOLD, 0.9, 1); ell(x, y - h - 1, 9, 2.8); fill('#3a3524'); ink(GOLD, 0.95, 1); if (a > 0.02) { glow(x, y - h - 8, 60, 50, ORA, 0.5 * a); light(x, y - h - 8 + Math.sin(now * 7) * 0.4, 2.6, ORA, 0.95 * a); } };
   /** 织机：斜斜的架子，绷着经线，下面一截织好的布。底边中点在 (x, y) */
@@ -135,7 +135,7 @@ const sets = (K) => {
       const pts = []; for (let x = L; x <= R; x += 8) pts.push([x, Y(x) + 10]); path(pts); ink(PALE, 0.6, 27); path(pts); ink('38,50,92', 1, 24.5);
       // 在家：走在哥哥后面。出门：走在官位高、年纪大的人后面，踩着同一条路
       hall(322, 158, 0.72); hut(44, 190, 1.5, 1); const bx = 104, me = lerp(58, 188, go), lead = (n) => 246 + n * 55 + Math.min(0, (go - 1) * 60);
-      glow(bx, Y(bx) - 6, 40, 34, GOLD, 0.35 * a); light(bx, Y(bx) - 7, 8.4, '176,208,255', 1); for (let n = 0; n < 5; n++) { ell(bx, Y(bx) - 7, 15, 15 * (0.25 + 0.22 * (n % 3)), (n * Math.PI) / 5 + now * 0.12); ink(ORA, 0.85, 1); } dome(bx, Y(bx) - 6, a, 19, 0.95);
+      glow(bx, Y(bx) - 6, 40, 34, GOLD, 0.35 * a); person(bx, Y(bx) - 7, 6.6, now, { c: '176,208,255' }); dome(bx, Y(bx) - 6, a, 19, 0.95);
       path(pts.filter(([x]) => x > 58 && x < lead(2) - 6)); g.setLineDash?.([2, 6]); ink(GOLD, 0.8 * ramp(s, 1.8, 3), 2); g.setLineDash?.([]);
       for (let n = 0; n < 3; n++) { const x = lead(n), y = Y(x) - 9 - n * 2; glow(x, y, 44, 36, GOLD, 0.5 * b); light(x, y, 7.6 + n * 0.9, MIN, 0.95); dome(x, y + 1, cl(b * 2 - n * 0.4), 15 + n * 1.6, 0.95); }
       const hop = Math.sin(Math.PI * go) * 26; who(me, Y(me) + 4 + (go > 0 && go < 1 ? hop * 0.7 : 0), 6.8, now, 1, 0.5); low(me, Y(me) + 17 + hop * 0.7, 0.5 + 0.5 * b);
@@ -147,7 +147,7 @@ const sets = (K) => {
       const P = [[X(0) + 12, 250]]; for (let n = 1; n <= N; n++) P.push([X(n) - 8, YY(n - 1)], [X(n) - 8, YY(n)]); path([...P, [R, top], [R, 250], [X(0) + 12, 250]]); g.closePath(); fill('#1c2850'); path([...P, [R, top]]); ink(PALE, 0.95, 1.5); for (let n = 1; n <= N; n++) { for (let q = YY(n) + 11; q < 250; q += 11) seg(X(n) - 8, q, n === N ? R : X(n + 1) - 8, q, PALE, 0.13, 0.6); if (n <= i) { seg(X(n) - 7, YY(n), n === N ? 242 : X(n + 1) - 8, YY(n), GOLD, 0.95, 2.2); } }
       // 忠诚（圆圈）和顺从（一层层的弧）一左一右跟着他；中途飘开过，橙线牵着，又回来了，一样都没掉
       const slip = Math.sin(Math.PI * ramp(s, 1.4, 4.6)), A = [x - 24 - slip * 20, y - 24 + slip * 16 + Math.sin(now * 1.6) * 1.5], B = [x + 22 + slip * 6, y - 26 - slip * 24 + Math.sin(now * 1.6 + 1.4) * 1.5];
-      for (const [q, z] of [A, B]) { glow(q, z, 40, 36, GOLD, 0.7); const C = bez(x, y - 4, (x + q) / 2, lerp(y, z, 0.5) + 9, q, z, 16); path(C); ink(GOLD, 1, 1.8); light(q, z, 5.6, GOLD, 1); } ring(...A, 11, GOLD, 1, 1.7); for (let n = 0; n < 2; n++) { g.beginPath(); g.arc(B[0], B[1] + 2, 11 + n * 5, -Math.PI * 0.88, -Math.PI * 0.12); ink(GOLD, 1 - n * 0.3, 1.7); }
+      for (const [q, z] of [A, B]) { glow(q, z, 40, 36, GOLD, 0.7); const C = bez(x, y - 4, (x + q) / 2, lerp(y, z, 0.5) + 9, q, z, 16); path(C); ink(GOLD, 1, 1.8); light(q, z, 5.6, GOLD, 1); } ring(...A, 11, GOLD, 1, 1.7); aura(...B, 12, 1);
       who(x, y, 7.6, now, 1, 0.35);
     },
 

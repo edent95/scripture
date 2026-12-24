@@ -87,7 +87,7 @@ const sets = (K) => {
           if (n === 3) { for (let q = 0; q < 12; q++) { const w = (q / 12) * TAU; seg(a + Math.cos(w) * 5, b + Math.sin(w) * 5, a + Math.cos(w) * (q % 2 ? 12 : 17), b + Math.sin(w) * (q % 2 ? 12 : 17), GOLD, 0.95, 1.2); } }
           g.globalAlpha = 1; dots(x + 8, 192, a + (x - a) * 0.17, b + (192 - b) * 0.22, t, GOLD, 0); });
       }
-      if (e > 0.02) for (const d of [-1, 1]) { const w = x + d * 34; g.globalAlpha = e; g.beginPath(); g.moveTo(w - 17, 206); g.lineTo(w - 17, 166); g.arc(w, 166, 17, Math.PI, TAU); g.lineTo(w + 17, 206); g.closePath(); fill('#1a2747'); ink(PALE, 0.95, 1.4); for (let q = 0; q < 6; q++) seg(w - 13, 168 + q * 6, w + 13, 168 + q * 6, PALE, 0.2, 0.6); g.beginPath(); g.moveTo(w - 27, 207); g.quadraticCurveTo(w, 196, w + 27, 207); ink(PALE, 0.7, 1); g.globalAlpha = 1; } // 葬在一处的两块石头
+      if (e > 0.02) { g.globalAlpha = e; path([[x - 96, 206], [x - 82, 176], [x - 52, 154], [x - 14, 144], [x + 30, 149], [x + 66, 168], [x + 88, 188], [x + 96, 206]]); g.closePath(); fill('#1a2747'); ink(PALE, 0.95, 1.4); for (const [a, b, c, d] of [[-70, 186, -56, 166], [-46, 178, -34, 158], [36, 160, 48, 176], [58, 172, 70, 192], [-84, 200, -76, 188]]) seg(x + a, b, x + c, d, PALE, 0.35, 0.8); g.beginPath(); g.rect(x - 20, 172, 28, 34); fill('#070b18'); ink(PALE, 0.9, 1.3); path([[x + 14, 206], [x + 11, 188], [x + 20, 173], [x + 35, 171], [x + 46, 184], [x + 45, 206]]); g.closePath(); fill('#2a3a62'); ink(PALE, 0.95, 1.3); g.globalAlpha = 1; } // 葬在一处：山边一座石洞墓，旁边是挡门的石头
       for (let n = 0; n < 4; n++) ring(x + 1, 214, 18 + n * 6 + Math.sin(now + n), GOLD, 0.7 - n * 0.15, 1.1);
       naomi(x - 7, 214); ruth(x + 9, 214);
     },

@@ -2,6 +2,7 @@
 // 和第 1 到 15 章同一套说法：看得见的东西 = 蓝白线；照着道做事的人（和说话的「我」）是金光点，别人是蓝白光点；道 = 没有边的金光；心 = 一个圆圈，被搅动 = 橙色的乱线（第 3、12 章）；祸患 = 红色的尖刺（第 9、13 章）。
 // 这一章自己的说法：草木的生命 = 一点金光，活着时在枝叶里，回去时沿着茎退到根里；四季都看同一种树：嫩绿、满树、橙黄、光枝加雪。开头那颗空了的心，讲包容时再出来装东西。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '让心空虚到极点', set: 'heart', dur: 7, p: {} },
@@ -51,6 +52,7 @@ const KNOTS = (() => { const q = seeded(1627); return Array.from({ length: 9 }, 
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, light, path, ring, seg, sky } = K;
+  const { cottage, clump } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.32 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const wide = (x, y, r, a, w, c) => { g.save(); g.translate(x, y); g.scale(w, 1); haze(0, 0, r, a, c); g.restore(); };
   const shade = (y0, y1, a, b) => { const q = g.createLinearGradient(0, y0, 0, y1); q.addColorStop(0, a); q.addColorStop(1, b); g.fillStyle = q; };
@@ -91,7 +93,7 @@ const sets = (K) => {
   const grass = (x, y, z, { up = 1, wilt = 0, now = 0, t = 0, dry = AUT } = {}) => at(x, y, 0, () => { if (up <= 0.02) return; g.scale(z * up, z * up); for (let n = -4; n <= 4; n++) { const h = 30 - Math.abs(n) * 2.2 + ((n * 7 + 40) % 5), d = n * 3.2 + Math.sin(now * 1.1 + t + n) * 1.6; g.beginPath(); g.moveTo(n * 1.1, 0); g.quadraticCurveTo(n * 1.4, -h * 0.65, d + wilt * (n < 0 ? -12 : 12), -h * (1 - 0.62 * wilt)); ink(mix(LEAF, dry, wilt), 0.9, 1.4); } });
   const sprout = (x, y, z, now = 0, a = 1) => at(x, y, 0, () => { g.globalAlpha = a; g.scale(z, z); g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(-1.5, -10, 0, -19); ink(FRESH, 1, 2); const w = Math.sin(now * 1.2) * 0.06; for (const e of [-1, 1]) { g.beginPath(); g.moveTo(0, -18); g.quadraticCurveTo(e * 5, -29, e * 15, -26 + w * 20); g.quadraticCurveTo(e * 10, -17, 0, -18); fill(`rgba(${FRESH},0.8)`); ink(FRESH, 1, 0.9); } g.globalAlpha = 1; });
   const seed = (x, y, z, c = '236,206,150', a = 1, rot = 0.5) => at(x, y, rot, () => { g.globalAlpha = a; g.scale(z, z); g.beginPath(); g.moveTo(-8, 0); g.quadraticCurveTo(-3, -6.5, 8, 0); g.quadraticCurveTo(-3, 6.5, -8, 0); g.closePath(); fill(`rgb(${mix(c, '30,34,54', 0.35)})`); ink(c, 1, 1.4); g.beginPath(); g.moveTo(-6, 0); g.quadraticCurveTo(0, -1.5, 6, 0); ink(c, 0.7, 0.8); g.globalAlpha = 1; });
-  const house = (x, y, z) => at(x, y, 0, () => { g.scale(z, z); g.beginPath(); g.rect(-22, -28, 44, 28); fill('#26335a'); ink(PALE, 0.95, 1.3); for (const h of [-21, -14, -7]) seg(-21, h, 21, h, PALE, 0.2, 0.5); path([[-31, -27], [-17, -47], [17, -47], [31, -27]]); g.closePath(); fill('#17223f'); ink(PALE, 1, 1.4); for (let n = -5; n <= 5; n++) seg(n * 3.2, -46, n * 5.6, -28, PALE, 0.35, 0.6); for (const [wx, w, h, b] of [[-10, 10, 9, -20], [9, 11, 20, -20]]) { g.beginPath(); g.rect(wx - w / 2, b, w, h); fill('rgba(255,220,146,0.85)'); ink(GOLD, 0.9, 0.9); } });
+  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z, z); cottage(lit); });
   const stone = (x, y, z) => at(x, y, 0, () => { g.scale(z, z); g.beginPath(); g.moveTo(-17, 0); g.quadraticCurveTo(-19, -12, -8, -16); g.quadraticCurveTo(4, -22, 13, -12); g.quadraticCurveTo(20, -5, 17, 0); g.closePath(); fill('#2b385e'); ink(PALE, 0.95, 1.3); for (const k of [0, 1, 2]) { g.beginPath(); g.moveTo(4 + k * 3.5, -14 + k * 3); g.quadraticCurveTo(10 + k * 2, -8, 9 + k * 2.5, -1); ink(PALE, 0.35, 0.7); } });
   /** 剖开看的罐子，底在原点，高 62。inside 画里面装的东西；lid 盖着盖子 */
   const pot = (inside, lid = 0) => {
@@ -119,7 +121,7 @@ const sets = (K) => {
       ell(...C, r, r); fill('#0d1631'); haze(...C, r, 0.8);
       g.save(); ell(...C, r, r); g.clip(); g.globalAlpha = o; g.fillStyle = '#16213f'; g.fillRect(60, H, 280, 100); seg(60, H, 340, H, PALE, 0.9, 1.2); for (let n = 1; n < 6; n++) seg(60, H + n * n * 2.4, 340, H + n * n * 2.4, PALE, 0.2, 0.6); g.globalAlpha = 1; g.restore();
       // [先后, 画在哪, 从哪边来, 怎么画]
-      const IN = [[0, 150, -1, (x) => tree(x, H, 0.98, { now })], [1, 262, 1, (x) => house(x, H, 0.95)], [2, 216, 1, (x) => at(x, H, 0, () => { g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(-14, -12, 16, -22, 1, -38); g.bezierCurveTo(-7, -46, -14, -48, -19, -45); ink(BARK, 1, 3.4); for (const [a, b, q] of [[-20, -48, 9], [-8, -54, 10], [4, -45, 8]]) { ell(a, b, q, q * 0.75); fill('rgba(70,124,122,0.95)'); ink(LEAF, 0.95, 1.1); } })], [3, 124, -1, (x) => stone(x, H + 9, 0.85)], [4, 184, -1, (x) => flower(x, H + 14, 0.75, { now })], [5, 246, 1, (x) => jar(x, H + 33, 25, 1)], [6, 156, -1, (x) => folk(x, H + 24, 7)], [7, 206, 1, (x) => folk(x, H + 30, 4)]];
+      const IN = [[0, 150, -1, (x) => tree(x, H, 0.98, { now })], [1, 262, 1, (x) => house(x, H, 0.95)], [2, 216, 1, (x) => at(x, H, 0, () => { g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(-14, -12, 16, -22, 1, -38); g.bezierCurveTo(-7, -46, -14, -48, -19, -45); ink(BARK, 1, 3.4); for (const [a, b, q] of [[-20, -48, 9], [-8, -54, 10], [4, -45, 8]]) clump(a, b, q, a + 40); })], [3, 124, -1, (x) => stone(x, H + 9, 0.85)], [4, 184, -1, (x) => flower(x, H + 14, 0.75, { now })], [5, 246, 1, (x) => jar(x, H + 33, 25, 1)], [6, 156, -1, (x) => folk(x, H + 24, 7)], [7, 206, 1, (x) => folk(x, H + 30, 4)]];
       for (const [n, x, d, draw] of IN) { const k = ramp(s, 0.6 + n * 0.45, 2.7 + n * 0.45); if (k > 0.01) { g.globalAlpha = 1; draw(x + d * (1 - k) * (half + 60)); } }
       ring(...C, r, LAMP, 1, 2.4); ring(...C, r + 5, GOLD, 0.6, 0.9); ring(...C, r - 4.5, PALE, 0.35, 0.7);
     },

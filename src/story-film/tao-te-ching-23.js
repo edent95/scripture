@@ -2,6 +2,7 @@
 // 和第 1 到 22 章同一套说法：看得见的东西 = 蓝白线；道 = 没有边的金光；德 = 东西里面亮起来的金光（第 21 章）；照着道做事的人 = 金光点，别人 = 蓝白光点；管事的人 = 紫光（第 17、19 章）；话 = 金色的珠子（第 17 章）；喊出来的声音 = 橙色的圈（第 22 章）；虚线 = 还没有的、已经没有的（第 14、15 章）。
 // 这一章自己的说法：长不长久 = 太阳在虚线上走了多远；失 = 只剩一圈的空圈。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
+import { taoFolk } from './tao-te-ching-1.js';
 
 export const BEATS = [
   { at: '少说话才合乎自然', set: 'quiet', dur: 7.5, p: {} },
@@ -35,6 +36,7 @@ const FAR = (() => { const q = seeded(2319), out = []; for (let x = L; x < R; x 
 
 const sets = (K) => {
   const { g, at, clouds, ell, fill, hills, ink, light, moon, path, ring, seg, sky } = K;
+  const { cottage, thatch, rammed } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD, wide = 1) => { if (a <= 0.01 || r <= 0.5) return; g.save(); g.translate(x, y); g.scale(wide, 1); const q = g.createRadialGradient(0, 0, 0, 0, 0, r); q.addColorStop(0, `rgba(${c === GOLD ? WARM : c},${cl(0.8 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.34 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(-r, -r, r * 2, r * 2); g.restore(); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 700); seg(L, y, R, y, PALE, a, 1.2); };
   const tufts = (y0, y1, half, a = 0.35, lean = 0) => { for (const [x, v, h] of TUFTS) { if (Math.abs(x - 200) > half + 10) continue; const y = lerp(y0, y1, v); for (const d of [-0.5, 0, 0.5]) seg(x, y, x + (d + lean) * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.8); } };
@@ -51,11 +53,7 @@ const sets = (K) => {
     const go = (b, px, py) => { const f = Math.sin(b.t * 5) * odd * (b.d < 4) + Math.sin(now * (1 + lean * 7) + b.t) * (0.015 + 0.05 * lean) * (5 - b.d), a = lerp(b.a, 0.12, lean * [0.72, 0.62, 0.5, 0.36, 0.2][b.d]) + f, X = px + Math.cos(a) * b.len, Y = py + Math.sin(a) * b.len; seg(px, py, X, Y, CLAY, 1, b.w + 1.6); seg(px, py, X, Y, '58,48,66', 1, Math.max(0.4, b.w - 0.6)); for (const [u, e, len] of b.leaves) tips.push([lerp(px, X, u), lerp(py, Y, u), a + e * (1 - 0.7 * lean), len]); for (const k of b.kids) go(k, X, Y); };
     go(TREE, 0, 0); for (const t of tips) leaf(...t);
   });
-  const house = (x, y, z, lit = 1) => at(x, y, 0, () => {
-    g.scale(z, z); g.beginPath(); g.rect(-26, -32, 52, 32); fill('#222d4a'); ink(LAMP, 0.9, 1.3);
-    path([[-37, -32], [-21, -56], [21, -56], [37, -32]]); g.closePath(); fill('#17223f'); ink(LAMP, 0.95, 1.4); for (let n = -6; n <= 6; n++) seg(n * 3.3, -55, n * 5.6, -33, PALE, 0.4, 0.7);
-    for (const [wx, w, h, b] of [[-13, 13, 12, -23], [10, 12, 25, -25]]) { haze(wx, b + h / 2, 20, 0.3 * lit); g.beginPath(); g.rect(wx - w / 2, b, w, h); fill('#0b1226'); if (lit > 0.02) fill(`rgba(255,220,146,${0.85 * lit})`); ink(GOLD, 0.35 + 0.6 * lit, 1); seg(wx, b, wx, b + h, '23,34,63', 0.8, 0.8); }
-  });
+  const house = (x, y, z, lit = 1) => at(x, y, 0, () => { g.scale(z * 1.17, z * 1.17); if (lit > 0.02) haze(8, -9, 20, 0.35 * lit); cottage(lit); });
   /** 大罐子，底在原点，高 64 */
   const potLine = () => { g.beginPath(); g.moveTo(-13, -60); g.bezierCurveTo(-11, -50, -29, -44, -28, -26); g.bezierCurveTo(-27, -9, -18, -3, -14, 0); g.lineTo(14, 0); g.bezierCurveTo(18, -3, 27, -9, 28, -26); g.bezierCurveTo(29, -44, 11, -50, 13, -60); g.closePath(); };
   const pot = (x, y, z, lit = 0) => at(x, y, 0, () => { g.scale(z, z); potLine(); fill('#2a3154'); g.save(); potLine(); g.clip(); haze(0, -25, 40, 1.1 * lit); g.restore(); potLine(); ink(CLAY, 1, 1.5); for (const h of [-38, -33]) { g.beginPath(); g.moveTo(-26, h); g.quadraticCurveTo(0, h + 5, 26, h); ink(CLAY, 0.6, 0.9); } ell(0, -60, 13.5, 3.4); fill('#0d1428'); ink(CLAY, 1, 1.2); });
@@ -190,8 +188,8 @@ const sets = (K) => {
       const go = p.gone, me = B.p.gone, H = 166; sky(1); hills(H, L, R, 0.9); ground(H); tufts(H + 10, 292, half);
       for (const [X, z] of [[250, 0.85], [336, 0.9], [-90, 1.1], [-220, 1.15], [470, 1.1], [600, 1.15], [740, 1.1]]) if (near(X, half)) house(X, H + 12, z); for (const X of [-150, 530, 680]) if (near(X, half)) tree(X, H + 16, 1, now);
       // 高台
-      const X = 62, Y = 118; for (const [w, y0, h] of [[92, 212, 24], [68, 188, 24], [46, 164, 24]]) { g.beginPath(); g.rect(X - w / 2, y0, w, h); fill('#26325a'); ink(LAMP, 0.95, 1.3); for (let q = 8; q < w; q += 10) seg(X - w / 2 + q, y0 + 3, X - w / 2 + q, y0 + h - 3, PALE, 0.25, 0.7); }
-      for (const e of [-1, 1]) seg(X + e * 19, 164, X + e * 19, 92, KING, 0.9, 2); path([[X - 34, 94], [X, 70], [X + 34, 94]]); g.closePath(); fill('#3a2f5c'); ink(KING, 1, 1.6); for (let n = -3; n <= 3; n++) seg(X + n * 3, 74, X + n * 9, 93, KING, 0.4, 0.7);
+      const X = 62, Y = 118; rammed(X, 236, 200, 98, 92); rammed(X, 200, 164, 74, 68);
+      for (const e of [-1, 1]) seg(X + e * 19, 164, X + e * 19, 92, KING, 0.9, 2); seg(X - 27, 95, X + 27, 95, KING, 1, 4); thatch(X - 36, X + 36, X - 22, X + 22, 94, 74);
       const bead = (x, y, r = 9) => { haze(x, y, r * 2.4, 0.7); ell(x, y, r, r); fill('#f0c870'); ink('255,244,210', 1, 1.3); ell(x - r * 0.35, y - r * 0.35, r * 0.22, r * 0.22); fill('rgba(255,252,236,0.95)'); };
       /** 打开的珠子：两半金壳，里面是黑的 */
       const husk = (x, y, k, r = 14) => { for (const e of [-1, 1]) at(x + e * r * 0.95 * k, y, e * 0.5 * k, () => { g.beginPath(); g.arc(0, 0, r, e > 0 ? -Math.PI / 2 : Math.PI / 2, e > 0 ? Math.PI / 2 : Math.PI * 1.5); g.closePath(); fill('#c99a48'); ink('255,236,180', 1, 1.4); ell(0, 0, r * 0.44, r * 0.88); fill('#060a16'); ink('255,236,180', 0.9, 1); }); };

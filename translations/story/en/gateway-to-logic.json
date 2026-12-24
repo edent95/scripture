@@ -1,0 +1,172 @@
+{
+ "slug": "gateway-to-logic",
+ "chapters": [
+  {
+   "no": 1,
+   "scenes": [
+    {
+     "from": 1,
+     "to": 1,
+     "title": "For others, and for yourself",
+     "paras": [
+      "(This is a beginner’s book of debate from ancient India, about fourteen or fifteen hundred years old. Schools often argued in public then, and making a point clearly was a serious skill.) The book teaches two sets of skills. The first is proof and refutation. They “are for making others understand.”",
+      "The second is seeing or hearing a thing directly, and working things out by reasoning. They “are for understanding oneself.”",
+      "Each of these has a look-alike that cannot be trusted. Learning to spot the look-alikes takes up most of the book."
+     ]
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "title": "Say what you want to prove",
+     "paras": [
+      "A proof says three things: a claim, a reason and an example. When all three are said, a point the questioners did not yet understand “is made clear to them.”",
+      "First, the claim. It takes something both sides agree exists, and says something about it that both sides understand. For example: “Sound is impermanent.” (Impermanent means that it breaks, fades or ends.)",
+      "Someone else may want to prove the very opposite: “Sound is permanent.” (Permanent means always there and never changing. Most of the examples in this book ask which of the two sound is. In the pictures, things that break are on the right bank, things that never change are on the left, and the planks across the water are the reason.)"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "title": "Three tests for a reason",
+     "paras": [
+      "A reason has to pass three tests. First, it must really be true of the thing you are talking about. (Say that sound is impermanent because it is produced. Sound does come only after someone strikes or shouts.)",
+      "Second, it must be found among the things on the same side as the claim. (The book calls these similar cases.) A pot breaks, and a pot is also produced.",
+      "Third, nothing on the opposite side may have it. The opposite side holds what is permanent, “like space.” (Space here means plain emptiness. People then agreed that it never changes.) Nobody ever made it.",
+      "Only a reason that passes all three will hold. “Being produced” is one. “Arising immediately after an effort” is another. Either can be used to prove that sound is impermanent."
+     ]
+    },
+    {
+     "from": 7,
+     "to": 9,
+     "title": "One example each way",
+     "paras": [
+      "There are two kinds of example. One shows the reason and the claim together: “Whatever is produced is seen to be impermanent, like a pot and the like.”",
+      "The other shows both of them missing: “Whatever is permanent is seen to be unproduced, like space.”",
+      "Calling something unproduced only says that nobody produced it. It does not name some extra thing. (In the same way, the absence of existence is simply called non-existence.)",
+      "Put together, this is a whole proof. The claim: “Sound is impermanent.” The reason: “Because it is produced.” Then the example, stated both ways. “These alone are called the three members” of an argument."
+     ]
+    },
+    {
+     "from": 10,
+     "to": 13,
+     "title": "Claims that fail at once",
+     "paras": [
+      "Some claims fall the moment they are spoken. The first kind goes against what everyone hears for themselves: “Sound is not heard.”",
+      "The second goes against reasoning: “A pot is permanent.”",
+      "The third goes against the speaker’s own books. The Vaisheshika school of ancient India taught that sound is impermanent. Yet one of its people sets out to prove, “Sound is permanent.”",
+      "The fourth goes against what everybody accepts: “A human skull is pure,” because it is part of a living being, like a conch or an oyster shell.",
+      "The fifth defeats itself: “My mother is barren.”",
+      "In the sixth, the other side does not accept what is being said about the thing. A Buddhist tells someone of the Samkhya school, “Sound is perishable.” But the Samkhya hold that nothing is ever truly destroyed.",
+      "In the seventh, the other side does not accept that the thing exists at all. A Samkhya tells a Buddhist, “The self is conscious.” But Buddhists accept no such self. (The eighth kind has both faults together.)",
+      "The ninth is something everyone already knows: “Sound is heard.” Of these nine, some deny what is plainly so, some can never get through to the other side, and some “make the proof pointless.”"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 16,
+     "title": "Reasons that are not true to begin with",
+     "paras": [
+      "Even when the claim is fine, the reason can go wrong. False reasons come in three groups: those that are not established, those that settle nothing, and those that prove the opposite. The first group has four kinds. In one, neither side accepts the reason. To prove that sound is impermanent, someone says, “because it is visible.”",
+      "In another, only one side rejects it. Some people hold that sound is there all along, and that beating a drum only brings it out. Tell them “because it is produced,” and they will not agree.",
+      "In the third, the reason itself is still unclear. There is something white in the distance. Nobody knows if it is vapor or smoke, yet it is offered as proof of a fire.",
+      "In the fourth, the reason has nothing to rest on. You say, “Space is a substance, because it is the basis of qualities.” (That is, space is a real thing, because it holds up qualities of its own.) But you are talking to someone who does not believe there is any space."
+     ]
+    },
+    {
+     "from": 17,
+     "to": 19,
+     "title": "A reason that points both ways, or neither",
+     "paras": [
+      "The second group settles nothing. It has six kinds. In the first, both sides have the reason: “Sound is permanent, because it can be known.” But a pot can be known, and so can space. Is sound impermanent like a pot, or permanent like space? It is still not settled.",
+      "In the second, neither side has it: sound is permanent “because it is heard.” We do not hear a pot, and we do not hear space. And there is nothing that is neither permanent nor impermanent, so the doubt remains: which kind of thing is it that can be heard?"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 22,
+     "title": "Only some of them have it",
+     "paras": [
+      "In the third, only part of its own side has the reason, while the whole opposite side has it. “Sound does not arise immediately after an effort, because it is impermanent.” Lightning and space need nobody’s effort. Lightning is gone in a flash, so it is impermanent, but space is not. On the opposite side, every pot is impermanent. So is sound like lightning, or like a pot?",
+      "The fourth turns this around: “Sound arises immediately after an effort, because it is impermanent.” Now every pot on its own side is impermanent. But lightning, on the opposite side, is impermanent too. So we still cannot be sure.",
+      "In the fifth, only part of each side has it: “Sound is permanent, because it has no physical form.” Among the things that last, space has no form, but an atom does. (By atoms, people then meant the smallest grains of matter.) Among the things that break, pleasure has no form, but a pot does. So this too settles nothing."
+     ]
+    },
+    {
+     "from": 23,
+     "to": 23,
+     "title": "Two reasons, opposite conclusions",
+     "paras": [
+      "In the sixth, two opposite proofs both stand. One person says that sound is impermanent because it is produced, like a pot. Another says that sound is permanent because it is heard, like “soundness.” (That is what all sounds share, and they hold that it never changes.) “Both lead to doubt, so the two together count as one inconclusive reason.”"
+     ]
+    },
+    {
+     "from": 24,
+     "to": 28,
+     "title": "Reasons that prove the opposite",
+     "paras": [
+      "The third group does the reverse of what was wanted: the reason proves the other side right. In the first kind someone says, “Sound is permanent, because it is produced.” But everything produced is on the side of things that break. The reason is found only on the opposite side, so it proves the opposite.",
+      "The second kind overturns something hidden in the claim. “The eyes and other senses serve something else, because they are composite, like the parts of beds, seats and the like.” (This is a Samkhya argument. The legs and cords of a bed are put together for someone to use. In the same way, they want to say, eyes and body are there for a self, and that self is not put together out of parts.)",
+      "But the person who uses a bed also has a body made of parts. Follow the example through, and that self “is composite” too.",
+      "The third kind overturns the very thing the claim is about. (The Vaisheshika held that things exist because they all share one thing, which they called existence.) They argue that existence is not a substance, not an action and not a quality. By the same reasoning, “existence is non-existence.”",
+      "The fourth uses the same reason again. What is special about existence is that it gives us the idea “it exists.” But by the same reasoning, it can be shown to give us the idea “it does not exist.”"
+     ]
+    },
+    {
+     "from": 29,
+     "to": 33,
+     "title": "When the example does not fit",
+     "paras": [
+      "Examples can fail as well. “Sound is permanent, because it has no physical form, like an atom.” An atom was held to be permanent, so that part is fine. But “atoms have physical form.” What the reason says is not found in the example.",
+      "Try a thought instead. A thought has no form, so that part is fine. But “thoughts are impermanent.” What the claim says is not found in the example.",
+      "Say “like a pot,” and both are missing: a pot has form, and it is impermanent. Say “like space” to someone who does not believe in space, and the example itself does not exist.",
+      "In the fourth, both parts are laid out but never joined. Someone says, “In a pot we see both being produced and impermanence.” They do not say that whatever is produced is impermanent.",
+      "In the fifth, it is said backwards. It should be “Whatever is produced is seen to be impermanent.” Instead they say, “Whatever is impermanent is seen to be produced.”"
+     ]
+    },
+    {
+     "from": 34,
+     "to": 39,
+     "title": "When the contrasting example fails",
+     "paras": [
+      "The example by contrast can fail in five ways too. (In an example by contrast, both what the reason says and what the claim says should be absent.) To prove that sound is permanent because it has no physical form, someone brings up the atom again. An atom has form, so what the reason says is excluded. But an atom is permanent, so what the claim says is not excluded.",
+      "Try an action instead. Actions are impermanent, so the permanence in the claim is excluded. But “actions have no physical form,” so what the reason says is not excluded.",
+      "Try space. “Space is both permanent and without physical form.” Neither one is excluded.",
+      "In the fourth, someone only says, “In a pot we see physical form and impermanence.” They never say that whatever is impermanent has physical form.",
+      "In the fifth, it is backwards again. It should be “Whatever is impermanent is seen to have physical form.” Instead they say, “Whatever has physical form is seen to be impermanent.”",
+      "False claims, false reasons and false examples all make false proofs."
+     ]
+    },
+    {
+     "from": 40,
+     "to": 43,
+     "title": "How you come to know",
+     "paras": [
+      "(Now for the other set of skills, understanding things yourself.) “There are only two means of knowing: perception and inference.” Perception is knowing directly. (You see a flower, say.) The color is right there, before the mind has given it a name or thought about what kind of thing it is.",
+      "It is called perception “because it occurs with respect to each sense”: color for the eye, sound for the ear.",
+      "The second is inference, which is reasoning. From a sign, you know something you cannot see. (Smoke rises behind a hill. The hill hides the fire, and still you know:) “There is fire here.” The sign has to pass the same three tests as before.",
+      "Once you know, you already have the result. You do not wait for something else to come of it: “that knowledge itself is the result.”"
+     ]
+    },
+    {
+     "from": 44,
+     "to": 45,
+     "title": "How you can fool yourself",
+     "paras": [
+      "These two have look-alikes as well. Once the mind says it is “a pot” or “a cloth,” you are no longer knowing it directly. Such knowledge does not take the object’s “own unique character” as its object.",
+      "False inference starts out from a false reason. This is how a person who has not learned to reason goes wrong."
+     ]
+    },
+    {
+     "from": 46,
+     "to": 48,
+     "title": "Refuting, and only trying to",
+     "paras": [
+      "Last comes refutation. If the other side’s proof really has a fault, you point it out, and make the questioners see it. That “is refutation.”",
+      "To claim a fault where there is none is false refutation. Such words “do not refute the other’s position.”",
+      "Here the book ends. The author says he has only set out what the terms mean, “just to point the direction.” Which arguments hold and which do not has been carefully worked through elsewhere."
+     ]
+    }
+   ]
+  }
+ ]
+}

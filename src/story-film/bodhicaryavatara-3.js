@@ -65,7 +65,7 @@ const sets = (K) => {
   /** 高处一排如来的光；kids：下面一排小金光是他们的孩子（菩萨） */
   const host = (now, y = 46, a = 1, kids = 0) => { if (a <= 0.01) return; for (let n = -6; n <= 6; n++) high(200 + n * 62, y + n * n * 1.5, 4.2, a, now, n); if (kids > 0.01) for (let n = -6; n <= 5; n++) pt(231 + n * 62, y + 40 + (n + 0.5) ** 2 * 1.3, 2.7, GOLD, 0.92 * a * kids, now + n); };
   /** 床：脚在 (x, y)，床头在左 */
-  const bed = (x, y, w, c, a = 1) => { seg(x - w / 2, y - 12, x + w / 2, y - 12, c, a, 1.8); seg(x - w / 2, y - 15, x + w / 2, y - 15, c, 0.5 * a, 0.7); for (const e of [-1, 1]) seg(x + e * (w / 2 - 4), y - 12, x + e * (w / 2 - 4), y, c, a, 1.6); seg(x - w / 2, y - 12, x - w / 2, y - 30, c, a, 1.8); seg(x + w / 2, y - 12, x + w / 2, y - 20, c, a, 1.6); ell(x - w / 2 + 13, y - 18, 9, 3); fill('#22345c'); ink(c, 0.8 * a, 0.8); };
+  const bed = (x, y, w, c, a = 1) => { seg(x - w / 2, y - 12, x + w / 2, y - 12, c, a, 1.8); seg(x - w / 2, y - 15, x + w / 2, y - 15, c, 0.5 * a, 0.7); for (const e of [-1, 1]) seg(x + e * (w / 2 - 4), y - 12, x + e * (w / 2 - 4), y, c, a, 1.6); seg(x - w / 2, y - 12, x - w / 2, y - 30, c, a, 1.8); seg(x + w / 2, y - 12, x + w / 2, y - 20, c, a, 1.6); for (const v of [0, 4]) { g.beginPath(); g.rect(x + w / 2 - 28, y - 24 + v, 22, 4); fill('#22345c'); ink(c, 0.8 * a, 0.8); } };
   /** 大树：树脚在 (x, y)，k=1 时高约 126 */
   const bigTree = (x, y, k, c, a, now, gems = false) => { if (a <= 0.01 || k <= 0.02) return; at(x, y, 0, () => { g.scale(k, k); g.globalAlpha = cl(a);
     g.beginPath(); g.moveTo(-7, 0); g.quadraticCurveTo(-3, -30, -5, -58); g.lineTo(5, -58); g.quadraticCurveTo(3, -30, 8, 0); g.closePath(); fill('#3b3014'); ink(c, 0.9, 1.1);
@@ -150,7 +150,6 @@ const sets = (K) => {
       path([[62, 122], [200, 76], [338, 122]]); g.closePath(); fill('#1f2c4d'); ink(PALE, 0.9, 1.2); for (let n = -6; n <= 6; n++) seg(200 + n * 4, 80, 200 + n * 20, 120, PALE, 0.25, 0.6);
       g.beginPath(); g.rect(80, 122, 240, 104); fill('#101930'); ink(PALE, 0.75, 1.1);
       bed(204, 224, 124, PALE);
-      path(curve(px + 10, py + 1, 220, py - 7, 262, py + 6, 14)); ink(LAMP, 0.6, 1); path(curve(px + 10, py + 5, 220, py - 1, 262, py + 9, 14)); ink(LAMP, 0.3, 0.7);
       glow(px, py, 18, 18, RED, 0.55 * (1 - heal)); rage(px, py, 0.7 * (1 - heal));
       mix(px, py, 4, '196,150,150', LAMP, heal, 0.6 + 0.4 * heal, now);
       // 药：小几上的一碗
@@ -251,7 +250,7 @@ const sets = (K) => {
       pt(140, 206, 3.4, LAMP, 0.4 + 0.55 * a, now); g.beginPath(); g.rect(126, 214, 12, 3); fill(`rgba(${FOOD},${0.3 + 0.6 * a})`);
       // 床
       bed(278, 224, 96, PALE, 1 - b); bed(278, 224, 96, GOLD, b); glow(278, 206, 56 * b, 20 * b, GOLD, 0.3 * b);
-      path(curve(250, 199, 286, 193, 318, 206, 12)); ink(LAMP, 0.55 * b, 1); pt(244, 199, 3.2, LAMP, 0.3 + 0.5 * b, now + 3); ring(244, 199, 7 + 2 * Math.sin(now * 0.8), LAMP, 0.35 * b, 0.6);
+      pt(268, 199, 3.2, LAMP, 0.3 + 0.5 * b, now + 3); ring(268, 199, 7 + 2 * Math.sin(now * 0.8), LAMP, 0.35 * b, 0.6);
       // 仆人
       pt(176, 200, 3.6, LAMP, 0.9, now + 5); g.globalAlpha = c; jar(214, 226, 17); g.globalAlpha = 1;
       pt(200, 214, 3.4, GOLD, c, now + 1); g.beginPath(); g.arc(200, 216, 8, Math.PI * 1.15, Math.PI * 1.85); ink(GOLD, 0.8 * c, 1); bowl(187, 211, 0.75, c, AQUA); thread(200, 212, 178, 203, c, GOLD, 0.5, 0.7, 6);
