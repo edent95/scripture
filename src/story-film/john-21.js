@@ -14,7 +14,7 @@ export const BEATS = [
   b('我们也跟你一起去', 'launch', 7),
   b('什么也没有打到', 'night', 8),
   b('耶稣站在岸上', 'dawn', 7),
-  b('你们有吃的吗', 'dawn', 6.5, { ask: 1 }),
+  b('你们有吃的吗', 'dawn', 6.5, { ask: 1, z: 1 }),
   b('把网撒在船的右边', 'cast', 7),
   b('鱼多得网都拉不上来了', 'cast', 7.5, { full: 1 }),
   b('是主！', 'lord', 6.5),
@@ -23,7 +23,7 @@ export const BEATS = [
   b('那里有一堆炭火', 'fire', 7),
   b('一共一百五十三条', 'haul', 9),
   b('来吃早饭吧', 'meal', 6.5),
-  b('拿起饼给他们', 'meal', 7.5, { give: 1 }),
+  b('拿起饼给他们', 'meal', 7.5, { give: 1, z: 1 }),
   b('这已经是第三次了', 'third', 7.5),
   b('你爱我比这些更深吗', 'love', 7, { n: 1 }),
   b('你喂养我的小羊', 'lambs', 7),
@@ -35,16 +35,18 @@ export const BEATS = [
   b('但到你老了', 'gird', 8.5),
   b('使上帝得荣耀', 'follow', 7),
   b('那个门徒跟在后面', 'behind', 6.5),
-  b('这个人将来怎样呢', 'behind', 6, { ask: 1 }),
+  b('这个人将来怎样呢', 'behind', 6, { ask: 1, z: 1 }),
   b('跟你有什么相干？你跟从我吧', 'behind', 7, { ask: 1, own: 1 }),
   b('在一同信的弟兄中间传开了', 'rumour', 7),
   b('并且写下这些事的', 'write', 7.5),
   b('就连这世界也装不下', 'world', 9),
 ];
 const START = Object.fromEntries(BEATS.map((q) => [q.set, {}]));
-Object.assign(START, { dawn: { ask: 0 }, cast: { full: 0 }, meal: { give: 0 }, love: { n: 0 }, behind: { ask: 0, own: 0 } });
+Object.assign(START, { dawn: { ask: 0, z: 0 }, cast: { full: 0 }, meal: { give: 0, z: 0 }, love: { n: 0 }, behind: { ask: 0, own: 0, z: 0 } });
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, ell, fill, ink, light, path, ring, seg, sky } = K;
   const T = passionProps(K), { beams, bend, boat, box, coals, cross, curve, dis, fade, far, fish, flowers, ground, haze, house, jerusalem, lake, lamb, lamp, loaf, loved, net, night, olive, one, prints, quad, road, room, rooster, rope, say, scroll, shape, sheep, stone, sun, tomb, tufts, village, wall } = T;
   const gold = (x, y, now, r = 11, a = 1) => { haze(x, y, r * 11, r * 8, a); one(x, y, GOLD, r, a, now); for (const q of [7, 15]) ring(x, y, r + q, GOLD, 0.55 * a, 1.1); };
@@ -79,7 +81,7 @@ const sets = (K) => {
       const k = ramp(s, 0, 7.6), c = (s * 0.42) % 1, up = s > 7.2 ? 1 : Math.sin(Math.PI * c); sky(1); K.moon(lerp(40, 366, k), 84 - Math.sin(Math.PI * k) * 52, 1); lake(150, 330, now); boat(168, 212, 1.5, now); crew(168, 208, 1.4, now); const nx = 296, y0 = 186, y1 = lerp(292, 226, up); for (const e of [-1, 1]) { shape([[236, 184], [264, 172, nx + e * 30, y0 + 6]]); ink(LINEN, 0.9, 1.4); } g.save(); shape([[nx - 32, y0 + 6], [nx, y0 - 2, nx + 32, y0 + 6], [nx + 40, (y0 + y1) / 2, nx + 14, y1], [nx, y1 + 8, nx - 14, y1], [nx - 40, (y0 + y1) / 2, nx - 32, y0 + 6]]); g.closePath(); ink('236,216,170', 1, 1.6); g.clip(); for (let n = -8; n < 12; n++) { seg(nx - 70 + n * 11, y0 - 10, nx - 20 + n * 11, y1 + 10, '236,216,170', 0.7, 0.9); seg(nx + 70 - n * 11, y0 - 10, nx + 20 - n * 11, y1 + 10, '236,216,170', 0.7, 0.9); } g.restore(); for (let n = 0; n < 5; n++) { const q = (now * 0.8 + n / 5) % 1; ell(nx - 12 + n * 6, y1 + 8 + q * 14, 1.4, 2.2); fill(`rgba(170,210,250,${(1 - q) * up})`); }
     },
     dawn({ s, now, p, B }) {
-      const k = B.p.ask ? 1 : ramp(s, 0.2, 5.6), q = p.ask; water(150, now, 0.35 + 0.4 * k); beach(170, -1, 184); const jx = 74, jy = 200; haze(jx, jy, 130 * k, 80 * k, 0.9 * k); one(jx, jy, GOLD, 9, k * 0.85, now); haze(jx, jy, 40, 34, (1 - q) * k * 0.7, '170,190,226'); ring(jx, jy, 17, '190,206,236', 0.5 * k, 1.2); boat(308, 208, 1.05, now); crew(308, 205, 1, now); if (q > 0.01) { for (let n = 0; n < 16; n++) { const u = (now * 0.16 + n / 16) % 1; ell(lerp(jx + 16, 250, u), lerp(jy - 4, 184, u) - Math.sin(Math.PI * u) * 22, 2.2, 2.2); fill(`rgba(${GOLD},${q * Math.sin(Math.PI * u)})`); } const w = ramp(s, 2.6, 4.6); fade(q * w, () => { haze(262, 176, 46, 34, 0.8); at(242, 190, -0.75, () => { g.scale(0.62, 0.62); shape([[-32, -14], [-28, 14, 0, 16], [28, 14, 32, -14]]); g.closePath(); fill('#6e5232'); ink('236,196,140', 1, 1.6); for (const y of [-6, 1, 8]) seg(-30 + (y + 6) * 0.3, y, 30 - (y + 6) * 0.3, y, '236,196,140', 0.5, 1); ell(0, -14, 32, 8); fill('#1a120c'); ink('236,196,140', 1, 1.6); }); }); } // 空空的鱼篓
+      push(p.z, 286, 190, 1.85); const k = B.p.ask ? 1 : ramp(s, 0.2, 5.6), q = p.ask; water(150, now, 0.35 + 0.4 * k); beach(170, -1, 184); const jx = 74, jy = 200; haze(jx, jy, 130 * k, 80 * k, 0.9 * k); one(jx, jy, GOLD, 9, k * 0.85, now); haze(jx, jy, 40, 34, (1 - q) * k * 0.7, '170,190,226'); ring(jx, jy, 17, '190,206,236', 0.5 * k, 1.2); boat(308, 208, 1.05, now); crew(308, 205, 1, now); if (q > 0.01) { for (let n = 0; n < 16; n++) { const u = (now * 0.16 + n / 16) % 1; ell(lerp(jx + 16, 250, u), lerp(jy - 4, 184, u) - Math.sin(Math.PI * u) * 22, 2.2, 2.2); fill(`rgba(${GOLD},${q * Math.sin(Math.PI * u)})`); } const w = ramp(s, 2.6, 4.6); fade(q * w, () => { haze(262, 176, 46, 34, 0.8); at(242, 190, -0.75, () => { g.scale(0.62, 0.62); shape([[-32, -14], [-28, 14, 0, 16], [28, 14, 32, -14]]); g.closePath(); fill('#6e5232'); ink('236,196,140', 1, 1.6); for (const y of [-6, 1, 8]) seg(-30 + (y + 6) * 0.3, y, 30 - (y + 6) * 0.3, y, '236,196,140', 0.5, 1); ell(0, -14, 32, 8); fill('#1a120c'); ink('236,196,140', 1, 1.6); }); }); } // 空空的鱼篓
     },
     cast({ s, now, p, B }) {
       const f = B.p.full ? ramp(s, 0.2, 5.4) : 0, k = B.p.full ? 1 : ramp(s, 0.8, 3.2), tilt = f * 0.1, dp = B.p.full ? 1 : ramp(s, 3, 5.4); water(136, now, 0.7); const bx = 120, by = 196; haze(-20, 150, 90, 50, 0.8); one(-14, 146, GOLD, 5, 0.9, now);
@@ -104,7 +106,7 @@ const sets = (K) => {
       const t = ramp(s, 0, 2.6), k = ramp(s, 1.6, 7.8) * 153; water(84, now, 1); shape([[L, 122], [60, 112, 220, 118], [340, 122, R, 114], [R, 700], [L, 700]]); g.closePath(); fill('#4a4454'); ink('236,206,160', 0.9, 1.5); boat(330, 116, 0.8, now, { dry: 1 }); const x = 208, y = lerp(150, 200, t), z = lerp(0.6, 1, t); haze(x, y, 230, 110, 0.5); const S = () => { shape([[x - 176 * z, y + 4], [x - 160 * z, y - 58 * z, x - 20, y - 62 * z], [x + 150 * z, y - 62 * z, x + 176 * z, y - 6], [x + 176 * z, y + 52 * z, x + 40, y + 62 * z], [x - 150 * z, y + 66 * z, x - 176 * z, y + 4]]); g.closePath(); }; S(); fill('rgba(34,30,40,0.85)'); SPOT.forEach(([a, c, r], n) => { const lit = n < k; fishlet(x + a * z, y + c * z, 1.04 * z, r, n, Math.sin(now * 2 + n) * 0.8); if (lit && k < 153) { ell(x + a * z, y + c * z, 3, 2); fill('rgba(255,226,150,0.55)'); } if (lit && k >= 153) { ell(x + a * z, y + c * z, 2, 1.3); fill('rgba(255,236,180,0.35)'); } }); g.save(); S(); g.clip(); for (let n = -14; n < 15; n++) { seg(x + n * 27 - 50, y - 70, x + n * 27 + 50, y + 70, '236,216,170', 0.42, 0.9); seg(x + n * 27 + 50, y - 70, x + n * 27 - 50, y + 70, '236,216,170', 0.42, 0.9); } g.restore(); S(); ink('236,216,170', 1, 1.8); for (let n = 0; n < 34; n++) { const q = (n / 34) * TAU; ell(x + Math.cos(q) * 174 * z, y - 1 + Math.sin(q) * 61 * z, 4 + (n % 3), 3.2); fill('#8a8478'); ink(STONE, 0.9, 0.8); } rope(bend([x - 174 * z, y + 4], [x - 190, y + 14], [x - 192, y - 18]), 3.4); pet(x - 186, y - 30, now, 1, 8.4); for (let n = 1; n < 7; n++) who(n, 60 + n * 42, 128 + (n % 2) * 7, now, 1, 5); // 彼得拉着网绳
     },
     meal({ s, now, p, B }) {
-      sky(0.25); K.dawn(0.9); far(112, 0.8); lake(112, 160, now); shape([[L, 156], [60, 146, 220, 152], [340, 156, R, 148], [R, 700], [L, 700]]); g.closePath(); fill('#4a4454'); ink('236,206,160', 0.9, 1.5); boat(368, 148, 0.7, now, { dry: 1 }); breakfast(200, 228, 1.1, now, 0.9); const C = [[92, 206], [70, 234], [108, 260], [160, 274], [262, 272], [318, 252], [330, 218]]; const gx = 206, gy = 176; gold(gx, gy, now, 12); C.forEach(([x, y], n) => { const q = B.p.give ? 1 : ramp(s, 0.4 + n * 0.3, 2.8 + n * 0.3), X = lerp(x < 200 ? x - 120 : x + 120, x, q), g1 = B.p.give ? ramp(s, 0.4 + n * 0.7, 1.9 + n * 0.7) : 0; haze(X, y, 34, 28, 0.6 + g1 * 0.4, g1 > 0.5 ? GOLD : COAL); who(n, X, y, now, 1, 6.4); if (g1 > 0) { const a = lerp(gx, X + (x < 200 ? 28 : -28), g1), c = lerp(gy + 14, y + 9, g1) - Math.sin(Math.PI * g1) * 26; loaf(a, c + 4, 10); fish(a - 1, c - 1, 0.27, now); } }); if (!B.p.give) for (const d of [Math.PI * 0.8, Math.PI * 0.2]) say(gx, gy, d, now, GOLD, ramp(s, 0.2, 2), 80, 20, 0.4);
+      push(p.z, 204, 218, 1.4); sky(0.25); K.dawn(0.9); far(112, 0.8); lake(112, 160, now); shape([[L, 156], [60, 146, 220, 152], [340, 156, R, 148], [R, 700], [L, 700]]); g.closePath(); fill('#4a4454'); ink('236,206,160', 0.9, 1.5); boat(368, 148, 0.7, now, { dry: 1 }); breakfast(200, 228, 1.1, now, 0.9); const C = [[92, 206], [70, 234], [108, 260], [160, 274], [262, 272], [318, 252], [330, 218]]; const gx = 206, gy = 176; gold(gx, gy, now, 12); C.forEach(([x, y], n) => { const q = B.p.give ? 1 : ramp(s, 0.4 + n * 0.3, 2.8 + n * 0.3), X = lerp(x < 200 ? x - 120 : x + 120, x, q), g1 = B.p.give ? ramp(s, 0.4 + n * 0.7, 1.9 + n * 0.7) : 0; haze(X, y, 34, 28, 0.6 + g1 * 0.4, g1 > 0.5 ? GOLD : COAL); who(n, X, y, now, 1, 6.4); if (g1 > 0) { const a = lerp(gx, X + (x < 200 ? 28 : -28), g1), c = lerp(gy + 14, y + 9, g1) - Math.sin(Math.PI * g1) * 26; loaf(a, c + 4, 10); fish(a - 1, c - 1, 0.27, now); } }); if (!B.p.give) for (const d of [Math.PI * 0.8, Math.PI * 0.2]) say(gx, gy, d, now, GOLD, ramp(s, 0.2, 2), 80, 20, 0.4);
     },
     third({ s, now }) {
       // 三次：关着门的屋子；八天以后，多马也在；湖边
@@ -136,7 +138,7 @@ const sets = (K) => {
       const t = ramp(s, 0, 6.6), P = curve([-30, 262], [120, 196], [210, 270], [372, 168]), [x, y] = P(0.22 + t * 0.62), [u, v] = P(0.02 + t * 0.64); sky(0.15); K.dawn(1); haze(372, 120, 260, 150, 0.6 + 0.5 * t); far(120, 0.8); lake(120, 160, now); shape([[L, 158], [60, 148, 220, 154], [340, 158, R, 150], [R, 700], [L, 700]]); g.closePath(); fill('#4a4454'); ink('236,206,160', 0.9, 1.5); road(P, 26, 10); coals(56, 200, 0.7, now, 0.7); net(-20, 214, 0.8); prints(P, 0.22 + t * 0.62, GOLD, 1.4); gold(x, y - 9, now, 12); haze(u, v - 7, 50, 40, 0.8, JOHN); pet(u, v - 7, now, 1, 9);
     },
     behind({ s, now, p, B }) {
-      const a = B.p.ask ? 1 : ramp(s, 0.4, 5), w = p.own, P = curve([-80, 262], [90, 210], [210, 262], [400, 176]); sky(0.15); K.dawn(1); far(120, 0.8); lake(120, 160, now); shape([[L, 158], [60, 148, 220, 154], [340, 158, R, 150], [R, 700], [L, 700]]); g.closePath(); fill('#4a4454'); ink('236,206,160', 0.9, 1.5); road(P, 26, 10); const m = w * ramp(s, 1.6, 6.4), J = P(0.76 + m * 0.12), E = P(0.52 + m * 0.2), D = P(lerp(0.05, 0.3, a)); prints(P, 0.76 + m * 0.12, GOLD, 1.3); gold(J[0], J[1] - 9, now, 11); haze(E[0], E[1] - 8, 50, 40, 0.8, JOHN); pet(E[0], E[1] - 8, now, 1, 9); loved(D[0], D[1] - 8, now, 1, 8); prints((u) => P(u * lerp(0.05, 0.28, a)), 1, LAMP, 1.1, 0.12); if (!B.p.ask && a > 0.7) { g.beginPath(); g.arc(E[0], E[1] - 8, 17, Math.PI - 0.6, Math.PI + 0.7); ink(JOHN, (a - 0.7) * 3, 2.2); } const q = p.ask * (1 - w); if (q > 0.01) { say(E[0], E[1] - 8, -0.35, now, JOHN, q, 80, 14, 0.36); for (let n = 0; n < 12; n++) { const u = (n + ((now * 0.6) % 1)) / 12; ell(lerp(E[0] - 14, D[0] + 14, u), lerp(E[1] - 12, D[1] - 14, u) - Math.sin(Math.PI * u) * 24, 1.9, 1.9); fill(`rgba(${JOHN},${q * Math.sin(Math.PI * u)})`); } } if (w > 0.01) { haze(D[0], D[1] - 8, 60 * w, 46 * w, w); for (let n = 0; n < 12; n++) { const u = (n + ((now * 0.6) % 1)) / 12; ell(lerp(J[0] - 16, E[0] + 14, u), lerp(J[1] - 14, E[1] - 14, u) - Math.sin(Math.PI * u) * 26, 2.2, 2.2); fill(`rgba(${GOLD},${w * Math.sin(Math.PI * u)})`); } }
+      push(p.z, 168, 218, 1.55); const a = B.p.ask ? 1 : ramp(s, 0.4, 5), w = p.own, P = curve([-80, 262], [90, 210], [210, 262], [400, 176]); sky(0.15); K.dawn(1); far(120, 0.8); lake(120, 160, now); shape([[L, 158], [60, 148, 220, 154], [340, 158, R, 150], [R, 700], [L, 700]]); g.closePath(); fill('#4a4454'); ink('236,206,160', 0.9, 1.5); road(P, 26, 10); const m = w * ramp(s, 1.6, 6.4), J = P(0.76 + m * 0.12), E = P(0.52 + m * 0.2), D = P(lerp(0.05, 0.3, a)); prints(P, 0.76 + m * 0.12, GOLD, 1.3); gold(J[0], J[1] - 9, now, 11); haze(E[0], E[1] - 8, 50, 40, 0.8, JOHN); pet(E[0], E[1] - 8, now, 1, 9); loved(D[0], D[1] - 8, now, 1, 8); prints((u) => P(u * lerp(0.05, 0.28, a)), 1, LAMP, 1.1, 0.12); if (!B.p.ask && a > 0.7) { g.beginPath(); g.arc(E[0], E[1] - 8, 17, Math.PI - 0.6, Math.PI + 0.7); ink(JOHN, (a - 0.7) * 3, 2.2); } const q = p.ask * (1 - w); if (q > 0.01) { say(E[0], E[1] - 8, -0.35, now, JOHN, q, 80, 14, 0.36); for (let n = 0; n < 12; n++) { const u = (n + ((now * 0.6) % 1)) / 12; ell(lerp(E[0] - 14, D[0] + 14, u), lerp(E[1] - 12, D[1] - 14, u) - Math.sin(Math.PI * u) * 24, 1.9, 1.9); fill(`rgba(${JOHN},${q * Math.sin(Math.PI * u)})`); } } if (w > 0.01) { haze(D[0], D[1] - 8, 60 * w, 46 * w, w); for (let n = 0; n < 12; n++) { const u = (n + ((now * 0.6) % 1)) / 12; ell(lerp(J[0] - 16, E[0] + 14, u), lerp(J[1] - 14, E[1] - 14, u) - Math.sin(Math.PI * u) * 26, 2.2, 2.2); fill(`rgba(${GOLD},${w * Math.sin(Math.PI * u)})`); } }
     },
     rumour({ s, now }) {
       // 一句话从一处传到一处，越传越远

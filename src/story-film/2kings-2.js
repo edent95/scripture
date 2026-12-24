@@ -71,7 +71,7 @@ const sets = (K) => {
   const wood = (now) => { for (const [x, y, k] of [[262, 176, 1.3], [306, 184, 1.5], [350, 178, 1.4], [398, 188, 1.6], [446, 180, 1.4], [500, 190, 1.7], [560, 182, 1.5], [620, 192, 1.7], [690, 186, 1.6], [284, 200, 1.2], [334, 208, 1.4], [384, 212, 1.5]]) W.oak(x, y, k * 0.8, now); };
   return {
     gilgal({ now, s }) {
-      day(0.6); haze(330, 130, 130, 70, 0.8, '255,190,120'); wild(150); for (let n = 0; n < 12; n++) { const t = (n / 12) * 6.283 + 0.2, x = 110 + Math.cos(t) * 74, y = 204 + Math.sin(t) * 22, h = 15 + RND[n] * 9 + Math.sin(t) * 3; shape([[x - 7, y], [x - 9, y - h * 0.7, x - 5, y - h], [x + 1, y - h - 3, x + 6, y - h + 2], [x + 9, y - h * 0.5, x + 7, y]]); g.closePath(); fill('#4d5573'); ink(STONE, 0.95, 1.2); }
+      day(0.6); haze(330, 130, 130, 70, 0.8, '255,190,120'); wild(150); for (let n = 0; n < 12; n++) { const t = (n / 12) * 6.283 + 0.2, x = 110 + Math.cos(t) * 74, y = 204 + Math.sin(t) * 22, h = 6 + RND[n] * 6 + Math.sin(t) * 1.5, w = 9 + RND[n + 20] * 6, e = n % 2 ? 1 : -1; shape([[x - w * e, y], [x - w * 0.9 * e, y - h * 0.5], [x - w * 0.3 * e, y - h], [x + w * 0.4 * e, y - h * 0.8], [x + w * e, y - h * 0.3], [x + w * 0.8 * e, y + 2]]); g.closePath(); fill('#4d5573'); ink(STONE, 0.95, 1.2); }
       whirl(312, 26, 140, 5, 40, now, ramp(s, 0.4, 3)); const P = curve([120, 214], [160, 250], [220, 256], [306, 240]), t = ramp(s, 1.4, 6.6), [x, y] = P(t), [u, v] = P(cl(t - 0.13)); prints(P, t, GOLD, 1.1, 0.07); eli(x, y - 8, 12, now); elisha(u - 16 * (1 - t), v - 6, 11, now);
     },
     stay({ now, s }) {

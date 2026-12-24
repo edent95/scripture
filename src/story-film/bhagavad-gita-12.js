@@ -41,9 +41,9 @@ const sets = (K) => {
       sky(0.6); dawn(0.45); onCar();
       const t = ramp(s, 0.4, 2.2), u = ramp(s, 1.8, 3.8);
       for (const [e, k] of [[-1, t], [1, u]]) {
-        const x = 200 + e * 72, y = 62; if (k < 0.02) continue;
-        ell(x, y, 62 * k, 46 * k); fill('rgba(12,20,46,0.94)'); ink(e < 0 ? KRISHNA : PALE, 0.9 * k, 1.5); for (let n = 0; n < 4; n++) { const q = (n + 1) / 5.4; ell(lerp(152, x + (e < 0 ? 0 : -30), q), lerp(198, y + 46, q), 1.6 + n * 0.8, 1.6 + n * 0.8); ink(GOLD, 0.9 * k, 1); }
-        g.save(); ell(x, y, 60 * k, 44 * k); g.clip(); if (e < 0) { glow(x + 18, y - 4, 60, KRISHNA, 0.7); krishna(x + 18, y - 4, 1, 8.5); halo(x + 18, y - 4, now, 1, 3, 9); } else mist(x + 16, y - 4, 46, now, 1.9); for (let n = 0; n < 5; n++) light(x - 40 + (n % 2) * 9, y - 20 + n * 10, 2.7, HOT, 1); g.restore();
+        const x = e < 0 ? 122 : 292, y = e < 0 ? 40 : 92, z = e < 0 ? 1.1 : 0.72; if (k < 0.02) continue; // 一大一小、一高一低
+        glow(x, y, 84 * z * k, '12,20,46', 1); for (let n = 0; n < 4; n++) { const q = (n + 1) / 5.4; ell(lerp(152, x, q), lerp(198, y + 40 * z, q), 1.6 + n * 0.8, 1.6 + n * 0.8); ink(GOLD, 0.9 * k, 1); }
+        g.save(); g.translate(x, y); g.scale(z, z); g.translate(-x, -y); g.globalAlpha = k; if (e < 0) { glow(x + 18, y - 4, 60, KRISHNA, 0.7); krishna(x + 18, y - 4, 1, 8.5); halo(x + 18, y - 4, now, 1, 3, 9); } else mist(x + 16, y - 4, 46, now, 1.9); for (let n = 0; n < 5; n++) light(x - 40 + (n % 2) * 9, y - 20 + n * 10, 2.7, HOT, 1); g.restore();
       }
       arjuna(150, 212, 1, 8.5); krishna(276, 178, 1, 9); halo(276, 178, now, 0.7, 3);
     },
@@ -63,8 +63,8 @@ const sets = (K) => {
     },
     ocean({ s, now, p, half }) {
       sky(0.5); const X = 200, Y = 34, t = ramp(s, 1, 5.4); glow(X, Y, 190, KRISHNA, 0.75); water(0, 2, p.storm); foam(1, p.storm);
-      path([[X - 9, Y], [X + 9, Y], [X + 120, 236], [X - 120, 236]]); g.closePath(); const q = g.createLinearGradient(0, Y, 0, 236); q.addColorStop(0, `rgba(${KRISHNA},0.6)`); q.addColorStop(1, `rgba(${KRISHNA},0.05)`); g.globalAlpha = ramp(s, 0.2, 1.6); fill(q); g.globalAlpha = 1;
-      for (let n = 0; n < 15; n++) { const u = cl(t * 1.7 - (n / 15) * 0.8) * (0.42 + RND[n + 8] * 0.5), x0 = 200 + (n - 7) * 15 + RND[n] * 8, y0 = sea(x0, 2, p.storm) + 8, x = lerp(x0, X + (n - 7) * 5, u), y = lerp(y0, Y + 34, u); if (u > 0.03) { seg(x, y, x0, y0, KRISHNA, 0.3, 0.9); ring(x, y, 8, KRISHNA, 0.8, 1); for (let m = 0; m < 3; m++) { ell(x + (m - 1) * 3, y + 9 + ((now * 26 + m * 7 + n * 5) % 18), 0.9, 1.6); fill(`rgba(${LAMP},0.75)`); } } light(x, y, 3.7, GOLD, 1); }
+      glow(X, 214, 170, KRISHNA, 0.4 * ramp(s, 0.2, 1.6)); // 海面一片柔光；光只伸下细线，不打光柱
+      for (let n = 0; n < 15; n++) { const u = cl(t * 1.7 - (n / 15) * 0.8) * (0.42 + RND[n + 8] * 0.5), x0 = 200 + (n - 7) * 15 + RND[n] * 8, y0 = sea(x0, 2, p.storm) + 8, x = lerp(x0, X + (n - 7) * 5, u), y = lerp(y0, Y + 34, u); if (u > 0.03) { seg(X + (n - 7) * 1.2, Y + 12, x, y - 6, KRISHNA, 0.55, 0.9); ring(x, y, 8, KRISHNA, 0.8, 1); for (let m = 0; m < 3; m++) { ell(x + (m - 1) * 3, y + 9 + ((now * 26 + m * 7 + n * 5) % 18), 0.9, 1.6); fill(`rgba(${LAMP},0.75)`); } } light(x, y, 3.7, GOLD, 1); }
       water(3, 7, p.storm); foam(4, p.storm); for (let n = 0; n < 26; n++) { const x = L + n * 48 + RND[n] * 30; if (Math.abs(x - 200) < 110 || Math.abs(x - 200) > half + 10) continue; light(x, sea(x, 3, p.storm) + 5, 3, PALE, 0.45 + 0.4 * Math.max(0, Math.sin(now * 0.8 + n))); } krishna(X, Y, 1, 13); halo(X, Y, now, 1, 4, 11);
     },
     dwell({ s, now }) {
@@ -73,12 +73,13 @@ const sets = (K) => {
       ell(X, Y, 88, 88); fill('#173a70'); glow(X, Y, 88, SILVER, 0.45); for (let n = 0; n < 6; n++) ring(X, Y, 88 - n * 11 + Math.sin(now + n) * 0.8, n % 2 ? SILVER : KRISHNA, 0.95 - n * 0.13, n ? 1 : 2.4); const x = lerp(34, X, t), y = lerp(222, Y, t); g.beginPath(); g.moveTo(34, 222); g.quadraticCurveTo(lerp(34, 80, t), lerp(222, 196, t), x, y); ink(GOLD, 0.75, 1.3); glow(X, Y, 60, HOT, 0.6 * t); arjuna(x, y, 1, 10); ring(x, y, 17, SILVER, t, 1.3);
     },
     loops({ s, now }) {
-      sky(0.8); hills(236, L, R, 0.4); const X = 200, Y = 126, t = ramp(s, 0.2, 6.6); glow(X, Y, 180, KRISHNA, 0.6); halo(X, Y, now, 0.9, 3, 9);
-      // 心跑开，带回来；又跑开，又带回来：一圈比一圈近
-      const N = 7, P = (u) => { const k = Math.floor(Math.min(N - 0.001, u * N)), f = u * N - k, d = [172, 142, 114, 90, 68, 48, 32][k], a = k * 2.4 + 0.5 + (f - 0.5) * 1.15, r = Math.sin(f * Math.PI) * d; return [X + Math.cos(a) * r * 1.08, Y + Math.sin(a) * r * 0.74]; };
-      for (let k = 0; k < N; k++) { if (t * N < k) break; g.beginPath(); for (let q = 0; q <= 40; q++) g.lineTo(...P(Math.max(0, Math.min(t, (k + q / 40) / N - 1e-6)))); ink([PALE, PALE, LAMP, SILVER, HOT, HOT, GOLD][k], 0.55 + k * 0.07, 1.1 + k * 0.16); }
-      for (let k = 0; k < N; k++) for (const f of k < 4 ? [0.28, 0.5, 0.72] : [0.5]) if (t * N > k + f) { const [px, py] = P((k + f) / N), [qx, qy] = P((k + f + 0.03) / N); light(px, py, f === 0.5 ? 4 : 2.2, HOT, 0.75); at((px + qx) / 2, (py + qy) / 2, Math.atan2(qy - py, qx - px), () => { path([[4, -4], [10, 0], [4, 4]]); ink(HOT, 0.8, 1.2); }); } // 跑到哪里，又从哪里回头
-      krishna(X, Y, 1, 12); const [x, y] = P(Math.min(t, 0.9999)), e = ramp(t, 0.96, 1); arjuna(lerp(x, X + 19, e), lerp(y, Y + 12, e), 1, 7.5);
+      sky(0.8); hills(150, L, R, 0.7); ground(160, '#141b34'); const X = 304, Y = 146, t = ramp(s, 0.2, 6.6); glow(X, Y, 170, KRISHNA, 0.6); halo(X, Y, now, 0.9, 3, 9);
+      // 同一条路：心跑开，带回来；又跑开，又带回来，一次比一次近，脚印越踩越深
+      const D = [1, 0.84, 0.68, 0.53, 0.39, 0.27, 0.16], N = D.length, Q = (w) => [lerp(290, 18, w) + Math.sin(w * 5.4) * 16, 168 + 92 * w ** 1.25 + Math.sin(w * 9) * 7 * w], W = (u) => Math.sin((u * N - Math.floor(u * N)) * Math.PI) * D[Math.min(N - 1, Math.floor(u * N))];
+      for (const e of [-1, 1]) { path(Array.from({ length: 34 }, (_, q) => { const w = (q / 33) * 1.5, [x, y] = Q(w); return [x, y + e * (5 + w * 9)]; })); ink(PALE, 0.5, 1.1); }
+      for (let m = 0; m < 40; m++) { const w = 0.03 + m * 0.025, [x, y] = Q(w); let c = 0; for (let k = 0; k < N; k++) if (w < D[k]) c += t * N > k + Math.asin(w / D[k]) / Math.PI ? (t * N > k + 1 - Math.asin(w / D[k]) / Math.PI ? 2 : 1) : 0; if (c) { ell(x, y + (m % 2 ? 3.4 : -3.4) * (0.7 + w * 0.6), 2.4 + c * 0.14 + w * 1.4, 1.3 + c * 0.06 + w * 0.7); fill(`rgba(${HOT},${0.2 + 0.055 * c})`); } }
+      for (let k = 0; k < N; k++) if (t * N > k + 0.5) { const [x, y] = Q(D[k]); light(x, y - 5, 3.2, HOT, 0.5 + k * 0.06); } // 每次跑到哪里又回头
+      krishna(X, Y, 1, 12); const [x, y] = Q(W(Math.min(t, 0.9999))), e = ramp(t, 0.96, 1); arjuna(lerp(x, X - 24, e), lerp(y - 5, Y + 14, e), 1, 7.5);
     },
     field({ s, now, half }) {
       sky(0.5); dawn(0.75); const V = [200, 128], t = ramp(s, 0.4, 6); hills(V[1], L, R, 0.9); g.fillStyle = '#33272e'; g.fillRect(L - 300, V[1], R - L + 600, 500); glow(200, 62, 190, KRISHNA, 0.65); krishna(200, 62, 1, 11); halo(200, 62, now, 1, 4, 11);

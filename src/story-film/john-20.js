@@ -33,16 +33,18 @@ export const BEATS = [
   b('我绝不信', 'doubt', 7, { say: 1, nail: 1 }),
   b('过了八天', 'eight', 8),
   b('站在他们当中，说', 'thomas', 6, { here: 1 }),
-  b('不要不信，要信', 'thomas', 7, { here: 1, come: 1 }),
+  b('不要不信，要信', 'thomas', 7, { here: 1, come: 1, z: 1 }),
   b('我的主，我的上帝', 'thomas', 6.5, { here: 1, come: 1, lord: 1 }),
   b('那些没有看见就信的人有福了', 'unseen', 8),
   b('没有记在这本书里', 'signs', 7),
   b('就因他的名得到生命', 'life', 8),
 ];
 const START = Object.fromEntries(BEATS.map((q) => [q.set, {}]));
-Object.assign(START, { inside: { peep: 0, peter: 0, trust: 0 }, garden: { turn: 0, tools: 0, name: 0, near: 0 }, room: { shut: 0, here: 0 }, doubt: { say: 0, nail: 0 }, thomas: { here: 0, come: 0, lord: 0 } });
+Object.assign(START, { inside: { peep: 0, peter: 0, trust: 0 }, garden: { turn: 0, tools: 0, name: 0, near: 0 }, room: { shut: 0, here: 0 }, doubt: { say: 0, nail: 0 }, thomas: { here: 0, come: 0, lord: 0, z: 0 } });
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, ell, fill, ink, light, path, ring, seg, sky } = K;
   const T = passionProps(K), { angel, beams, bend, boat, box, coals, cross, curve, day, dis, fade, far, fish, flowers, ground, haze, house, jerusalem, lamb, lamp, loaf, loved, night, olive, one, prints, quad, road, room, rope, say, scroll, shape, stoneJar, strip, sun, tomb, tufts, wom } = T;
   const gold = (x, y, now, r = 11, a = 1) => { haze(x, y, r * 11, r * 8, a); one(x, y, GOLD, r, a, now); for (const q of [7, 15]) ring(x, y, r + q, GOLD, 0.55 * a, 1.1); };
@@ -134,7 +136,7 @@ const sets = (K) => {
       const k = ramp(s, 0.2, 7.2) * 8, n = Math.min(7, Math.floor(k)), f = k >= 8 ? 1 : k - n, u = n === 7 ? Math.min(f, 0.5) : f, a = Math.sin(Math.PI * u); sky(1 - 0.7 * a); K.dawn(0.2 + 0.7 * a); if (a > 0.02) sun(lerp(-40, 440, u), 150 - a * 124, 12, now, cl(a * 4)); far(156, 0.8); ground(164, '#1a2240'); house(200, 226, 2.1, now, { stair: 1, lit: 1 - a * 0.5, up: 1 }); for (let m = 0; m < 8; m++) { const q = cl(k - m), x = 74 + m * 36; if (q > 0.02) { haze(x, 248, 26 * q, 20 * q, q); K.light(x, 250, 5 * q, GOLD, q); } } thom(lerp(384, 226, ramp(s, 3, 7.4)), lerp(240, 230, ramp(s, 3, 7.4)), now, 1, 7);
     },
     thomas({ s, now, p, B }) {
-      upper(now, 1, 1); const h = B.p.come ? 1 : ramp(s, 0.4, 3), c = B.p.lord ? 1 : B.p.come ? ramp(s, 1, 5) : 0, l = B.p.lord ? ramp(s, 0.6, 4.6) : 0, x = 196, y = 206; eleven(now, { push: 0.3, warm: h * 0.7 }); haze(x, y, 190 * h, 130 * h, h); gold(x, y, now, 4 + 10 * h, h); beams(x, y, B.p.come ? 0.7 : h * 0.7, 22, 42, 20);
+      push(p.z, 232, 214, 1.9); upper(now, 1, 1); const h = B.p.come ? 1 : ramp(s, 0.4, 3), c = B.p.lord ? 1 : B.p.come ? ramp(s, 1, 5) : 0, l = B.p.lord ? ramp(s, 0.6, 4.6) : 0, x = 196, y = 206; eleven(now, { push: 0.3, warm: h * 0.7 }); haze(x, y, 190 * h, 130 * h, h); gold(x, y, now, 4 + 10 * h, h); beams(x, y, B.p.come ? 0.7 : h * 0.7, 22, 42, 20);
       if (p.come > 0.01) for (const [a, d, r, z] of [[-40, -14, 0.5, 8], [40, -20, -0.4, 8], [14, 24, 0.7, 11]]) { haze(x + a, y + d, 26, 22, p.come, HOLY); at(x + a, y + d, r, () => { shape([[0, -z], [4, -3, 3, 1], [3, 4, 0, z], [-4, 3, -3, -1], [-3, -4, 0, -z]]); g.closePath(); fill(`rgba(255,250,240,${p.come})`); ink('150,104,44', p.come, 1.2); }); }
       const tx = lerp(352, 256, c) , ty = lerp(226, 222, c) + l * 24; haze(tx, ty, 60, 46, 0.7, THOMAS); thom(tx, ty, now, 1, 8.6); if (l > 0.01) { haze(tx, ty, 80 * l, 60 * l, 1.2 * l); light(tx, ty, 9 * l + 0.1, GOLD, l); say(tx, ty, Math.PI + 0.45, now, GOLD, l, 44, 14, 0.4); } if (c > 0.01 && l < 0.5) prints((u) => [lerp(360, tx + 8, u), 240], 1, THOMAS, 1.1, 0.13);
     },

@@ -85,7 +85,7 @@ export const BEATS = [
   { at: '摩西八十岁，亚伦八十三岁', set: 'years', dur: 7, p: { on: 1 } },
   { at: '你们行一件奇事吧', set: 'plan', dur: 6.5, p: { on: 1 } },
   { at: '手杖就变成了一条大蛇', set: 'snake', dur: 7, p: { a: 1, b: 0, c: 0 } },
-  { at: '各人扔下自己的手杖', set: 'snake', dur: 7, p: { a: 1, b: 1, c: 0 } },
+  { at: '各人扔下自己的手杖', set: 'snake', dur: 7, p: { a: 1, b: 1, c: 0, cu: 1 } },
   { at: '把他们的手杖吞了下去', set: 'snake', dur: 7.5, p: { a: 1, b: 1, c: 1 } },
   { at: '法老的心硬着，不听他们', set: 'heart', dur: 6.5, p: { hard: 1 }, layers: 1 },
   { at: '他会出来到水边', set: 'bank', dur: 7, p: { come: 1, ask: 0 } },
@@ -229,4 +229,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { snake: [1.7, 235, 225, 140] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

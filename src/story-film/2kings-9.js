@@ -77,7 +77,7 @@ export const BEATS = [
   { at: '用车把他送回耶路撒冷', set: 'home', dur: 7.5, p: {} },
   { at: '在眼睛四周涂上黑粉', set: 'paint', dur: 7, p: {} },
   { at: '耶户进了城门', set: 'zimri', dur: 7, p: {} },
-  { at: '谁跟我站在一边', set: 'who', dur: 6.5, p: {} },
+  { at: '谁跟我站在一边', set: 'who', dur: 6.5, p: { cu: 1 } },
   { at: '把她扔下来', set: 'down', dur: 7, p: {} },
   { at: '耶户进去，吃了喝了', set: 'meal', dur: 6.5, p: {} },
   { at: '他们去埋她', set: 'search', dur: 7, p: {} },
@@ -126,4 +126,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { who: [1.35, 235, 130, 125] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

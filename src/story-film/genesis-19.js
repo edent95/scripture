@@ -24,7 +24,7 @@ export const BEATS = [
   { at: '天刚亮', set: 'urge', dur: 6.5, p: { on: 1 } },
   { at: '他还在拖延', set: 'lead', dur: 7.5, p: { on: 1 } },
   { at: '不要回头看，也不要', set: 'flee', dur: 7, p: { run: 1 } },
-  { at: '又是个小地方', set: 'flee', dur: 6.5, p: { run: 1, small: 1 } },
+  { at: '又是个小地方', set: 'flee', dur: 6.5, p: { run: 1, small: 1, zoom: 1.75, zx: 272, zy: 220 } },
   { at: '所以那城叫作琐珥', set: 'zoar', dur: 7, p: { on: 1 } },
   { at: '太阳出来照在地上', set: 'sunrise', dur: 7, p: { on: 1 } },
   { at: '像下雨一样', set: 'rain', dur: 8, p: { on: 1 } },
@@ -37,8 +37,10 @@ export const BEATS = [
   { at: '连着两夜', set: 'nights', dur: 8, p: { on: 1 } },
   { at: '大女儿的儿子叫摩押', set: 'sons', dur: 8, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.room = { food: 0 }; START.door = { out: 0, push: 0 }; START.flee = { run: 0, small: 0 };
+START.room = { food: 0 }; START.door = { out: 0, push: 0 }; START.flee = { run: 0, small: 0, ...FULL };
 
 const RND = (() => { const q = seeded(1920); return Array.from({ length: 700 }, q); })();
 /** 围在房子外面的人 */
@@ -47,6 +49,7 @@ const CROWD = (() => { const q = seeded(404), out = []; for (let n = 0; n < 4000
 const SALTS = (() => { const q = seeded(26), out = []; for (let n = 0; n < 46; n++) { const u = n / 46, w = lerp(36, 17, u ** 0.9) * (0.8 + q() * 0.4); out.push([(q() - 0.5) * w * 0.9 + u * u * 26, -u * 78, w * (0.42 + q() * 0.3), q() * 3, 5 + Math.floor(q() * 3)]); } return out; })();
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { at, coil, ell, fill, g, hills, ink, jar, light, moon, path, ring, seg, sky } = K;
   const A = plain(K), { abe, air, bowed, bowl, cake, chuckle, folk, fire, glory, ground, guest, haze, house, lot, overlook, see, shape, slope, steps, sun, tent, town, veil, who } = A;
   const wife = (x, y, now, a = 1, r = 5.6) => who(WIFE, x, y, now, a, r, 1), girl = (x, y, now, a = 1, r = 4.4) => who(GIRL, x, y, now, a, r, 1), red = (x, y, now, a = 1, r = 4) => light(x, y, r * (1 + 0.07 * Math.sin(now * 3 + x)), RED, a);
@@ -117,7 +120,7 @@ const sets = (K) => {
     },
     joke({ now, p }) {
       // 夜里另一家门口：罗得急着说，门里两点光只是笑，一动不动
-      const k = p.on, a = ease(cl(k * 2.2 - 0.6)); street(now, 176); house(282, 232, 128, 104, 0.9); haze(282, 214, 60, 46, 0.9, '255,206,132'); trail((u) => [lerp(20, 130, u), 252 + Math.sin(u * 7) * 3], cl(k * 2), LOT, 10); const x = lerp(30, 150, ease(cl(k * 2))); lot(x, 236, now, 1, 7.6); for (let n = 0; n < 4; n++) { const t = (now * 0.6 + n / 4) % 1; g.beginPath(); g.arc(x, 236, 16 + t * 66, -0.4, 0.4); ink(LOT, (1 - t) * a, 2); } who(FOLKC, 258, 238, now, 1, 6, 1); who(FOLKC, 302, 238, now, 1, 6, 1); chuckle(258, 238, now, a, FOLKC); chuckle(302, 238, now, a, FOLKC); haze(80, 96, 200, 60, 0.5 * k, RED);
+      const k = p.on, a = ease(cl(k * 2.2 - 0.6)); street(now, 176); house(282, 232, 128, 104, 0.9); haze(282, 214, 60, 46, 0.9, '255,206,132'); trail((u) => [lerp(20, 130, u), 252 + Math.sin(u * 7) * 3], cl(k * 2), LOT, 10); const x = lerp(30, 150, ease(cl(k * 2))); lot(x, 236, now, 1, 7.6); for (let n = 0; n < 4; n++) { const t = (now * 0.6 + n / 4) % 1; g.beginPath(); g.arc(x, 236, 16 + t * 66, -0.4, 0.4); ink(LOT, (1 - t) * a, 2); } who(FOLKC, 268, 228, now, 1, 5, 1); who(FOLKC, 312, 252, now, 1, 6.6, 1); chuckle(268, 228, now, a, FOLKC); chuckle(312, 252, now, a, FOLKC); haze(80, 96, 200, 60, 0.5 * k, RED);
     },
     urge({ now, p }) {
       // 天边刚发白：罗得家门口，两团光一前一后催着，一家四点光还在门里
@@ -130,7 +133,9 @@ const sets = (K) => {
     },
     flee({ now, p }) {
       // 平原上四点光往右边的山跑；山还远，近处一座小小的城亮起来
+      zoomIn(p);
       const r = ease(p.run), s = ease(p.small); plainRun(now, 0.5); town(52, 206, 0.32, now, { lit: 0.3, reds: 0.7 }); guest(96, 224, now, 1, 1); for (let n = 0; n < 4; n++) { const t = (now * 0.5 + n / 4) % 1; g.beginPath(); g.arc(96, 224, 22 + t * 60, -0.4, 0.36); ink(VISIT, (1 - t) * (1 - 0.6 * s), 1.9); } const X = (o) => lerp(118, 226, r) - o; for (let n = 0; n < 16; n++) if (n / 16 < r) { ell(120 + n * 6.6, 262 + (n % 2) * 4, 2.8, 1.4); fill(`rgba(${LOT},0.7)`); } for (let n = 0; n < 12; n++) { const u = n / 12; ell(lerp(250, 366, u), lerp(248, 178, u), 2, 1.2); fill(`rgba(${GOLD},${0.7 * r * (1 - 0.75 * s)})`); } zoar(300, 226, 0.8, 0.25 + 0.7 * s); if (s > 0.01) { haze(302, 218, 70 * s, 40 * s, 1.1 * s, '255,214,140'); for (let n = 0; n < 9; n++) { const u = n / 9; ell(lerp(244, 282, u), lerp(248, 234, u), 2, 1.2); fill(`rgba(${LOT},${s})`); } } lot(X(0), 246, now, 1, 7); wife(X(26), 252, now); girl(X(12), 262, now); girl(X(38), 264, now);
+      g.restore();
     },
     zoar({ now, p }) {
       // 近看这座小城：几间泥屋，一圈金光把它护住；四点光正往门口跑

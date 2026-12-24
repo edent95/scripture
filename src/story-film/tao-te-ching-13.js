@@ -1,5 +1,5 @@
 // 《道德经》第 13 章的画面：得宠和受辱一样让人心惊，祸患都落在身体上，像爱惜身体那样爱惜天下的人接过天下。没有情节，只画经文说的关系。
-// 和第 1 到 12 章同一套说法：照着道做事的人（和说话的「我」）是金光，别人是蓝白光；被抬高、被看中 = 从上面照下来的一束暖白光（第 3 章）；心被搅动 = 橙色（第 3 章）；祸患 = 红色的尖刺（第 9 章）；身体 = 蓝白线（第 10 章）。
+// 和第 1 到 12 章同一套说法：照着道做事的人（和说话的「我」）是金光，别人是蓝白光；被抬高、被看中 = 身上一团暖白的柔光（第 3 章）；心被搅动 = 橙色（第 3 章）；祸患 = 红色的尖刺（第 9 章）；身体 = 蓝白线（第 10 章）。
 // 这一章自己的说法：心惊 = 围着那点光的一圈橙色锯齿，得宠受辱都是同一圈；身体 = 光外面的一层蓝白圆壳；天下 = 海中间的一块地（古人说四海之内），爱惜天下 = 那层壳张开，把整块地都护在里面。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { taoFolk } from './tao-te-ching-1.js';
@@ -37,7 +37,6 @@ const sets = (K) => {
   const tufts = (y0, y1, half, a = 0.35, skip = () => false) => { for (const [x, v, h] of TUFTS) { const y = lerp(y0, y1, v); if (Math.abs(x - 200) > half + 10 || skip(x, y)) continue; for (const d of [-0.5, 0, 0.5]) seg(x, y, x + d * h, y - h * (1 - Math.abs(d) * 0.5), PALE, a, 0.7); } };
   /** 一个人：hot 0 是蓝白，1 是橙；dull 越大越暗 */
   const folk = (x, y, hot = 0, r = 5.5, dull = 0) => { const a = 1 - dull * 0.45; light(x, y, r, LAMP, (1 - cl(hot)) * a); light(x, y, r, WARM, cl(hot) * a); };
-  const beam = (x, y, w, a) => { if (a <= 0.01) return; path([[x - 8, -190], [x + 8, -190], [x + w, y], [x - w, y]]); g.closePath(); const q = g.createLinearGradient(0, -150, 0, y); q.addColorStop(0, `rgba(${FAIR},0.04)`); q.addColorStop(1, `rgba(${FAIR},${0.42 * a})`); g.fillStyle = q; g.fill(); };
   /** 心惊：一圈抖着的锯齿，外面再迸出短线 */
   const startle = (x, y, r, a, now) => {
     if (a <= 0.01) return;
@@ -83,7 +82,7 @@ const sets = (K) => {
     both({ s, now, p, half }) {
       const H = 206, A = [112, H - 76], B = [288, H + 36], a = ramp(s, 0.7, 2.2), b = ramp(s, 2.4, 4); sky(0.9); hills(H, L, R, 0.8); ground(H);
       tufts(H + 12, 296, half, 0.35, (x) => Math.abs(x - 288) < 56);
-      beam(A[0], H - 66, 34, a);
+      haze(A[0], A[1], 84, 0.95 * a, FAIR);
       rammed(A[0], H, H - 32, 90, 84); rammed(A[0], H - 32, H - 64, 66, 60);
       path([[240, H], [251, H + 56], [325, H + 56], [336, H]]); fill('#070b18'); ink(PALE, 0.95, 1.4); for (let n = 1; n < 5; n++) for (const e of [-1, 1]) seg(288 + e * (48 - n * 2.4), H + n * 11, 288 + e * (54 - n * 2), H + n * 11 + 4, PALE, 0.4, 0.8);
       seg(240, H, 336, H, '7,11,24', 1, 2.4);
@@ -98,7 +97,7 @@ const sets = (K) => {
       for (const e of [-1, 1]) {
         const x = X + Math.cos(t) * W * e, y0 = Y + Math.sin(t) * W * e, y = y0 + 122; for (const d of [-38, 0, 38]) seg(x, y0, x + d, y, PALE, d ? 0.85 : 0.35, 0.9);
         const cy = y - 30;
-        if (e < 0) { haze(x, cy, 62, 0.5); shell(x, cy, 26); light(x, cy, 7, GOLD, 1); } else { haze(x, cy, 58, 0.6, RED); for (let n = 0; n < 16; n++) { const q = (n / 16) * TAU + 0.1; thorn(x + Math.cos(q) * (n % 2 ? 31 : 26), cy + Math.sin(q) * (n % 2 ? 31 : 26), q, n % 2 ? 24 : 19, 1); } ell(x, cy, 10, 10); fill('#6a2a30'); ink(RED, 1, 1.4); }
+        if (e < 0) { haze(x, cy, 62, 0.5); shell(x, cy, 26); light(x, cy, 7, GOLD, 1); } else { haze(x, cy, 58, 0.6, RED); for (const [x0, y0, x1, y1, x2, y2] of [[-29, 24, -20, -26, 22, 6], [-31, 8, 6, -30, 27, 23], [-16, 27, 34, 10, 2, -24], [-26, -4, 4, 34, 30, -8]]) { const P = (u) => [x + (1 - u) ** 2 * x0 + 2 * u * (1 - u) * x1 + u * u * x2, cy + (1 - u) ** 2 * y0 + 2 * u * (1 - u) * y1 + u * u * y2], pts = []; for (let u = 0; u <= 1.001; u += 0.1) pts.push(P(u)); path(pts); ink('106,42,48', 1, 4.4); path(pts); ink(RED, 1, 1.5); for (let m = 1; m < 7; m++) { const [a, b] = P(m / 7), [c, d] = P(m / 7 + 0.05), q = Math.atan2(d - b, c - a) + (m % 2 ? 1 : -1) * 1.15; thorn(a + Math.cos(q) * 12, b + Math.sin(q) * 12, q, 12, 1); } } } // 一团红刺：几根带刺的枝子缠在一起
         g.beginPath(); g.moveTo(x - 40, y); g.quadraticCurveTo(x, y + 22, x + 40, y); g.closePath(); fill('#33446f'); ink(LAMP, 1, 1.4); g.beginPath(); g.moveTo(x - 30, y + 5); g.quadraticCurveTo(x, y + 17, x + 30, y + 5); ink(PALE, 0.45, 0.7);
       }
     },
@@ -106,7 +105,7 @@ const sets = (K) => {
     grace({ s, now, p, B, half }) {
       const H = 240, X = 138, T = 92, tug = B.p.tug ? Math.sin((s * Math.PI) / 3) ** 2 : 0, y = lerp(H - 5, 128, p.up) - 46 * tug, // 绳子一拉一放，人跟着一上一下
         sway = Math.sin(now * 1.3) * 2.2 * p.up, G = [326, T - 11]; sky(0.9); hills(H, L, R, 0.7); ground(H); tufts(H + 12, 298, half, 0.35, (x) => x > 280);
-      beam(X, y, 36, p.beam);
+      haze(X, y - 12, 78, 0.95 * p.beam, FAIR);
       // 高台
       g.beginPath(); g.rect(290, T, R - 290, 600); fill('#4a3b3d'); ink('226,182,140', 0.95, 1.5); for (let r = 0; r < 17; r++) seg(292, T + 12 + r * 12, R, T + 12 + r * 12 + (r % 2), '226,182,140', 0.28, 0.8); g.beginPath(); g.rect(282, T - 5, R - 282, 7); fill('#5d4a48'); ink('226,182,140', 1, 1.3);
       for (let x = 372; x < R; x += 62) { g.beginPath(); g.rect(x, T - 62, 8, 57); fill(WOOD); ink(PALE, 0.75, 1); } thatch(352, 860, 372, 860, T - 58, T - 80);
@@ -125,11 +124,11 @@ const sets = (K) => {
     wave({ s, now, half }) {
       const D = 120, Y = (x) => 158 - 48 * Math.cos(((x - 80) / D) * Math.PI); sky(0.9); hills(206, L, R, 0.6);
       const pts = []; for (let x = L; x <= R; x += 5) pts.push([x, Y(x)]);
-      for (let x = 80 - D * 4; x < R; x += D * 2) if (Math.abs(x - 200) < half + 50) beam(x, Y(x), 30, ramp(s, 0.2, 1.6));
+      for (let x = 80 - D * 4; x < R; x += D * 4) if (Math.abs(x - 200) < half + 50) haze(x, Y(x) - 17, 62, 0.8 * ramp(s, 0.2, 1.6), FAIR);
       path(pts); g.lineTo(R, 700); g.lineTo(L, 700); g.closePath(); fill(LAND); path(pts); ink(LAMP, 1, 1.7); for (let n = 1; n < 7; n++) { path(pts.map(([x, y]) => [x, y + n * 7 + n * n])); ink(PALE, 0.32 - n * 0.04, 0.7); }
       // 走一段、停一停：每次停下来不是在顶上就是在底下，那一圈心惊都一样
       const u = Math.min(2.999, (s / 8) * 3), step = Math.floor(u) + ramp(u % 1, 0.3, 0.75), hot = Math.abs(Math.cos(step * Math.PI)) ** 3;
-      for (let n = -8; n < 7; n++) { const x = 80 + (n + step) * D; if (Math.abs(x - 200) > half + 40 || x < L || x > R) continue; startle(x, Y(x) - 17, 13, hot, now); folk(x, Y(x) - 17, hot, 6); }
+      for (let n = -8; n < 7; n++) { const x = 80 + (n + step) * D; if ((n + 12) % 4 !== 1 && (n + 12) % 4 !== 2) continue; if (Math.abs(x - 200) > half + 40 || x < L || x > R) continue; startle(x, Y(x) - 17, 13, hot, now); folk(x, Y(x) - 17, hot, 6); }
     },
     // 祸患都扎在身体这层壳上；壳没有了，就没有地方可扎
     body({ s, now, p, half }) {

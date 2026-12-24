@@ -119,9 +119,9 @@ const sets = (K) => {
       for (const [x, y] of [[84, 186], [90, 214], [86, 242]]) one(x, y, 6, LAMP); [[326, 184], [350, 194], [322, 212], [346, 224], [374, 206], [370, 238]].forEach(([x, y], n) => one(x, y, 6.5, LAMP, lerp(0.35, 1, ramp(s, 3.4 + n * 0.3, 4.6 + n * 0.3))));
     },
     house({ s, now }) {
-      const H = 234; land(H, 0.7); g.beginPath(); g.rect(52, 78, 296, H - 74); fill('#241f33'); ink(CLAY, 1, 2.2); g.beginPath(); g.rect(42, 66, 316, 13); fill('#4a3428'); ink(CLAY, 1, 1.7); for (let n = 0; n < 15; n++) seg(52 + n * 21, 66, 52 + n * 21, 79, CLAY, 0.6, 1); for (const x of [90, 310]) { g.beginPath(); g.rect(x - 13, 102, 26, 24); fill('#0b1430'); ink(CLAY, 1, 1.5); stoneWin(K, x, 114, 26, 24); } haze(200, 160, 170, 0.6, PAUL); seg(200, 79, 200, 108, PALE, 0.8, 1.2); lamp(208, 124, 1, now);
-      // 主人夫妻两个在当中；大家两个两个走近，碰一碰，亮一下
-      one(184, 176, 10, '255,220,180'); one(216, 176, 10, '236,170,196'); [[92, 214, 0], [156, 238, 1], [246, 238, 2], [308, 214, 3]].forEach(([x, y, n]) => { const q = ramp(s, 0.6 + n * 1.1, 2 + n * 1.1), d = lerp(24, 7.5, q); haze(x, y, 44, 0.9 * q); one(x - d, y, 7, LAMP); one(x + d, y, 7, LAMP); if (q > 0.7) light(x, y, 4, GOLD, (q - 0.7) * 3.3); }); wide(0.45);
+      const H = 234; land(H, 0.7); g.beginPath(); g.rect(52, 78, 296, H - 74); fill('#241f33'); ink(CLAY, 1, 2.2); g.beginPath(); g.rect(42, 66, 316, 13); fill('#4a3428'); ink(CLAY, 1, 1.7); for (let n = 0; n < 15; n++) seg(52 + n * 21, 66, 52 + n * 21, 79, CLAY, 0.6, 1); for (const x of [310]) { g.beginPath(); g.rect(x - 13, 102, 26, 24); fill('#0b1430'); ink(CLAY, 1, 1.5); stoneWin(K, x, 114, 26, 24); } haze(200, 160, 170, 0.6, PAUL); seg(200, 79, 200, 108, PALE, 0.8, 1.2); lamp(208, 124, 1, now);
+      // 主人夫妻两个在当中；大家两个两个走近，光点在中间来回
+      one(178, 188, 10, '255,220,180'); one(214, 170, 9, '236,170,196'); [[92, 214, 0], [156, 238, 1], [246, 238, 2], [308, 214, 3]].forEach(([x, y, n]) => { const q = ramp(s, 0.6 + n * 1.1, 2 + n * 1.1), d = lerp(26, 18, q), e = n % 2 ? 5 : -5; haze(x, y, 44, 0.8 * q); one(x - d, y - e, 7, LAMP); one(x + d, y + e, 6, LAMP); for (let m = 0; m < 6; m++) { const t = (now * 0.25 + m / 6) % 1; ell(lerp(x - d + 5, x + d - 5, t), lerp(y - e, y + e, t) - Math.sin(Math.PI * t) * 15, 1.7, 1.7); fill(`rgba(${GOLD},${q})`); } }); wide(0.45);
     },
     pen({ s, now }) {
       const H = 246; sky(0.5); ground(H); haze(330, 200, 160, 0.6, PAUL); scroll(186, 118, 260, 168, ramp(s, 0, 1), 0.72, 1); lamp(352, H + 4, 1.05, now);

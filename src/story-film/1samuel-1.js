@@ -114,7 +114,7 @@ export const BEATS = [
   { at: '毗尼拿有孩子，哈拿没有孩子', set: 'two', dur: 6, p: {} },
   { at: '到示罗向万军之耶和华', set: 'up', dur: 7, p: {} },
   { at: '给哈拿的却是双倍的一份', set: 'meal', dur: 6.5, p: { give: 1 } },
-  { at: '毗尼拿就一再激怒她', set: 'meal', dur: 6.5, p: { give: 1, vex: 1 } },
+  { at: '毗尼拿就一再激怒她', set: 'meal', dur: 6.5, p: { give: 1, vex: 1, cu: 1 } },
   { at: '不是比十个儿子还好吗', set: 'ten', dur: 6.5, p: {} },
   { at: '以利正坐在椅子上', set: 'door', dur: 6, p: { come: 1 } },
   { at: '哭得很伤心', set: 'door', dur: 6, p: { come: 1, z: 1, cry: 1 } },
@@ -161,8 +161,8 @@ const sets = (K) => {
     },
     meal({ now, s, p, B }) {
       day(0.35); land(150); tabernacle(214, 158, 0.72, now, { open: 0.5 }); stoneAltar(330, 166, 0.62, now, { smoke: 0.8, fire: 1 }); quad([[20, 262], [66, 196], [334, 196], [382, 262]], '#5a4a34', '226,190,132', 1, 1.3); for (let n = 1; n < 16; n++) seg(20 + n * 22.6, 262, 66 + n * 16.7, 196, '226,190,132', 0.22, 0.7);
-      const v = p.vex, gv = (n) => ramp(p.give * 7, n * 0.7, n * 0.7 + 1.4); one(188, 200, ELKANAH, 7, 1, now); one(96, 212, PENINNAH, 7, 1, now); bowl(96, 236, 0.8, 1, gv(0)); for (let n = 0; n < 5; n++) { const x = 62 + n * 27, y = 244 + (n % 2) * 9; kid(lerp(x + 14, 262 + n * 15, v), lerp(y - 10, 216 - Math.sin((n / 4) * Math.PI) * 20, v), now, n); bowl(x, y + 8, 0.52, 1, gv(1 + n * 0.7)); }
-      const hx = lerp(312, 336, v), hy = lerp(210, 220, v); one(hx, hy, HANNAH, 7, 1 - v * 0.5, now); bowl(278, 238, 1.25, 1, gv(4)); bowl(320, 246, 1.25, 1, gv(5)); haze(299, 236, 60, 34, 0.7 * gv(5) * (1 - v)); if (v > 0.02) { say(130, 212, 0.04, now, PENINNAH, v, 130, 14, 0.24); tears(hx, hy, 258, now, v); }
+      const v = p.vex, gv = (n) => ramp(p.give * 7, n * 0.7, n * 0.7 + 1.4); one(188, 200, ELKANAH, 7, 1, now); one(lerp(96, 226, v), 212, PENINNAH, 7, 1, now); bowl(96, 236, 0.8, 1, gv(0)); for (let n = 0; n < 5; n++) { const x = 62 + n * 27, y = 244 + (n % 2) * 9; kid(lerp(x + 14, 262 + n * 15, v), lerp(y - 10, 216 - Math.sin((n / 4) * Math.PI) * 20, v), now, n); bowl(x, y + 8, 0.52, 1, gv(1 + n * 0.7)); }
+      const hx = lerp(312, 336, v), hy = lerp(210, 220, v); one(hx, hy, HANNAH, 7, 1 - v * 0.5, now); bowl(278, 238, 1.25, 1, gv(4)); bowl(320, 246, 1.25, 1, gv(5)); haze(299, 236, 60, 34, 0.7 * gv(5) * (1 - v)); if (v > 0.02) { say(lerp(130, 240, v), 212, 0.04, now, PENINNAH, v, lerp(130, 80, v), 14, 0.24); tears(hx, hy, 258, now, v); }
     },
     ten({ now, s }) {
       day(0.2); land(176); tabernacle(330, 178, 0.5, now, { open: 0.4, fence: 0 }); const t = ramp(s, 0.2, 2.6); one(286, 226, HANNAH, 8.5, lerp(0.5, 0.75, t), now); tears(286, 226, 256, now, 1 - t * 0.7); const ex = lerp(130, 246, t); one(ex, 222, ELKANAH, 9.5, 1, now); prints((q) => [lerp(110, ex, q), 240], 1, ELKANAH, 1, 0.12); say(ex, 222, 0.06, now, ELKANAH, t, 26, 13);
@@ -228,4 +228,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { meal: [1.7, 290, 215, 140] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

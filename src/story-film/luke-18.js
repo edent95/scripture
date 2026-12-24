@@ -34,10 +34,12 @@ const sets = (K) => {
   const spear = (x, y, h, a) => at(x, y, a, () => { seg(0, 0, 0, -h, WOOD, 1, 2.2); path([[-3.6, -h], [0, -h - 14], [3.6, -h]]); g.closePath(); fill('#8b97bd'); ink(LAMP, 1, 1.1); });
   /** 耶利哥路边：枣椰树、房子、一条横着的路 */
   const jericho = (now, dim = 0) => { day(0.6); far(140); ground(146, '#1d2542'); for (const [x, y, k] of [[-120, 170, 0.7], [26, 164, 0.62], [346, 164, 0.62], [476, 170, 0.7]]) house(x, y, k, now + x); for (const [x, y, k] of [[88, 172, 1.4], [270, 168, 1.2], [410, 178, 1.5], [-46, 180, 1.5], [556, 182, 1.6]]) plant('palm', x, y, k, now); g.fillStyle = 'rgba(86,78,88,0.7)'; g.fillRect(L, 186, R - L, 40); for (const y of [186, 226]) seg(L, y, R, y, GOLD, 0.5, 1); if (dim) { g.fillStyle = `rgba(5,7,16,${dim})`; g.fillRect(L, -400, R - L, 1100); } };
+  /** 声音：一串小光粒从 (x, y) 飘到 (x2, y2)，越远越淡（以前是一叠弧线，看着像信号图标） */
+  const motes = (x, y, x2, y2, c, a, now, n = 7, z = 1.7) => { if (a <= 0.01) return; for (let m = 0; m < n; m++) { const q = (now * 0.3 + m / n) % 1, w = Math.sin(q * 7 + x) * 2.4; ell(lerp(x, x2, q) + w, lerp(y, y2, q) + w * 0.4, z * (1 - q * 0.4), z * (1 - q * 0.4)); fill(`rgba(${c},${a * cl(q * 6) * (1 - q * 0.75)})`); } };
   return {
     pray({ s, now }) {
       sky(1); dawn(0.4 + 0.4 * Math.sin(now * 0.8)); far(158, 0.6); ground(164, '#161f3b'); house(80, 182, 0.9, now); house(332, 184, 0.8, now); jesus(200, 196, now); // 夜里白天，一直祷告
-      for (let n = 0; n < 9; n++) { const t = Math.PI * (-0.02 + n * 0.13), x = 200 + Math.cos(t) * 116, y = 200 + Math.sin(t) * 44; folk(x, y, 1, 4); say(x, y - 2, -Math.PI / 2, GOLD, 0.95, now * 0.7 + n * 0.3, 46, 0.36); }
+      for (let n = 0; n < 9; n++) { const t = Math.PI * (-0.02 + n * 0.13), x = 200 + Math.cos(t) * 116, y = 200 + Math.sin(t) * 44; folk(x, y, 1, 4); motes(x, y - 7, x, y - 46, GOLD, 0.95, now * 0.7 + n * 0.3, 5, 1.5); }
     },
     judge({ s, now }) {
       day(0.5); far(150); ground(156, '#1a2340'); // 城门口，法官坐在石座上
@@ -52,7 +54,7 @@ const sets = (K) => {
     },
     cry({ s, now }) {
       sky(1); { const q = g.createLinearGradient(110, 0, 330, 0); q.addColorStop(0, 'rgba(176,132,96,0)'); q.addColorStop(1, 'rgba(176,132,96,0.8)'); g.fillStyle = q; g.fillRect(L, -400, R - L, 700); } far(170, 0.6); ground(176, '#18213c'); moon(74, 62, 1); T.sun(326, 62, 15, now); // 左边是夜，右边是昼
-      crowd(200, 236, 170, 22, 26, now); for (let n = 0; n < 11; n++) { const x = 40 + n * 32, y = 212 + (n % 3) * 12; folk(x, y, 1, 4); say(x, y, -Math.PI / 2, n < 5 ? LAMP : GOLD, 1, now + n * 0.37, 40, 0.4); }
+      crowd(200, 236, 170, 22, 26, now); for (let n = 0; n < 11; n++) { const x = 40 + n * 32, y = 212 + (n % 3) * 12; folk(x, y, 1, 4); motes(x, y - 8, x + (200 - x) * 0.1, y - 66 - (n * 7 % 4) * 7, n < 5 ? LAMP : GOLD, 1, now + n * 0.37, 7); }
       const k = ramp(s, 2.4, 4.4); if (k > 0) { haze(200, 200, 260 * k, 90 * k, 1.5 * k); haze(200, lerp(-60, 150, k), 90, 130, 1.1 * k); }
     },
     faith({ s, now }) {
@@ -156,22 +158,22 @@ const sets = (K) => {
     },
     hear({ s, now }) {
       g.fillStyle = '#05070f'; g.fillRect(L, -400, R - L, 1100); // 他那边是黑的，只有声音和脚步
-      const k = ramp(s, 0.2, 4.6); light(200, 238, 6.6, LAMP, 0.55); ring(200, 238, 13, PALE, 0.6, 1.2); for (let n = 0; n < 60; n++) { const [a, c] = RND[n + 5], x = -260 + a * 860, y = 126 + c * 46, on = cl(k * 1.8 - ((x + 260) / 860) * 0.8); if (on > 0) { ell(x, y, 5, 2.4); fill(`rgba(${LAMP},${0.7 * on})`); ell(x + 10, y + 6, 5, 2.4); fill(`rgba(${LAMP},${0.5 * on})`); } } for (let n = 0; n < 5; n++) { const x = 40 + n * 80; say(x, 160, Math.atan2(78, 200 - x), LAMP, k * 0.9, now + n * 0.5, 46, 0.45); }
+      const k = ramp(s, 0.2, 4.6); light(200, 238, 6.6, LAMP, 0.55); ring(200, 238, 13, PALE, 0.6, 1.2); for (let n = 0; n < 60; n++) { const [a, c] = RND[n + 5], x = -260 + a * 860, y = 126 + c * 46, on = cl(k * 1.8 - ((x + 260) / 860) * 0.8); if (on > 0) { ell(x, y, 5, 2.4); fill(`rgba(${LAMP},${0.7 * on})`); ell(x + 10, y + 6, 5, 2.4); fill(`rgba(${LAMP},${0.5 * on})`); } } for (let n = 0; n < 5; n++) { const x = 40 + n * 80; motes(x, 176, lerp(x, 200, 0.8), 224, LAMP, k * 0.9, now + n * 0.5, 8); }
     },
     shout({ s, now }) {
       g.save(); g.translate(60, 262); g.scale(1.3, 1.3); g.translate(-60, -262);
-      jericho(now, 0.25); const k = ramp(s, 0.4, 2); for (let n = 0; n < 12; n++) folk(96 + n * 22 + s * 4, 198 + (n % 3) * 8, 1, 4); const x = lerp(232, 256, ramp(s, 0, 6)); gold(x, 204, 1, 6.4); rings(x, 204, 1, GOLD, 3, 13, now); mat(70, 256, 70); light(74, 238, 7, LAMP, 0.65); for (let n = 0; n < 5; n++) { const q = (now * 0.36 + n / 5) % 1; g.beginPath(); g.arc(74, 238, 12 + q * 190, -0.62, 0.02); ink(LAMP, 0.95 * (1 - q) * k, 2); } g.restore();
+      jericho(now, 0.25); const k = ramp(s, 0.4, 2); for (let n = 0; n < 12; n++) folk(96 + n * 22 + s * 4, 198 + (n % 3) * 8, 1, 4); const x = lerp(232, 256, ramp(s, 0, 6)); gold(x, 204, 1, 6.4); rings(x, 204, 1, GOLD, 3, 13, now); mat(70, 256, 70); light(74, 238, 7, LAMP, 0.65); for (let n = 0; n < 4; n++) motes(86, 235, x - 16, 196 + n * 6, LAMP, k, now + n * 0.77, 11, 1.8); g.restore();
     },
     louder({ s, now }) {
       g.save(); g.translate(200, 262); g.scale(1.3, 1.3); g.translate(-200, -262);
-      jericho(now, 0.25); const k = ramp(s, 1.8, 4), stop = ramp(s, 3.4, 5.4); mat(196, 262, 76); for (let n = 0; n < 7; n++) { const x = 126 + n * 24, y = 214 + Math.abs(n - 3) * 5; folk(x, y, lerp(1, 0.8, k), 4.6); say(x, y, Math.atan2(246 - y, 200 - x), LAMP, 1 - k * 0.6, now + n * 0.2, 18, 0.4); } // 前面的人叫他别出声，他的声音盖过去
-      light(200, 246, 7.4, LAMP, 0.8); for (let n = 0; n < 7; n++) { const q = (now * 0.4 + n / 7) % 1; g.beginPath(); g.arc(200, 246, 14 + q * 230, -Math.PI * 0.94, -Math.PI * 0.06); ink(LAMP, 1.2 * (1 - q) * k, lerp(1.4, 3, k)); } const x = lerp(286, 306, ramp(s, 0, 3)); gold(x, 194, 1, 6.6); rings(x, 194, 0.5 + 0.5 * stop, GOLD, 4, 13, now); g.restore();
+      jericho(now, 0.25); const k = ramp(s, 1.8, 4), stop = ramp(s, 3.4, 5.4); mat(196, 262, 76); for (let n = 0; n < 7; n++) { const x = 126 + n * 24, y = 214 + Math.abs(n - 3) * 5; folk(x, y, lerp(1, 0.8, k), 4.6); motes(x, y + 6, lerp(x, 200, 0.6), lerp(y, 246, 0.6), LAMP, 1 - k * 0.6, now + n * 0.2, 3, 1.2); } // 前面的人叫他别出声，他的声音盖过去
+      light(200, 246, 7.4, LAMP, 0.8); const x = lerp(286, 306, ramp(s, 0, 3)); for (let n = 0; n < 9; n++) { const t = -2.75 + n * 0.29, z = 54 + (n * 17 % 23); motes(200 + Math.cos(t) * 14, 246 + Math.sin(t) * 14, 200 + Math.cos(t) * z * 1.5, 246 + Math.sin(t) * z, LAMP, 0.7 * k, now + n * 0.43, 5, 1.6); } for (let n = 0; n < 6; n++) motes(212, 240, x - 14, 186 + n * 5, n % 2 ? LAMP : '255,240,204', k, now * 1.2 + RND[n + 40][0], 10, 2); gold(x, 194, 1, 6.6); rings(x, 194, 0.5 + 0.5 * stop, GOLD, 4, 13, now); g.restore();
     },
     near({ s, now }) {
       jericho(now, 0.12); const t = ramp(s, 0.2, 3), x = lerp(60, 166, t), y = lerp(238, 214, t); mat(50, 258, 64); prints((q) => [lerp(60, 166, q), lerp(252, 226, q)], t, LAMP, 1, 0.09); light(x, y, 7, LAMP, 0.65); ring(x, y, 13, PALE, 0.7, 1.2); for (const e of [-1, 1]) if (t < 1) folk(x + e * 15, y + 4, 1 - t, 4); jesus(244, 208, now); say(244, 208, Math.PI, GOLD, ramp(s, 2.4, 3.6), now, 50, 0.45); for (let n = 0; n < 14; n++) { const a = -1.3 + n * 0.2; folk(222 + Math.cos(a) * 128 + (n % 2) * 12, 210 + Math.sin(a) * 40, 1, 3.8); }
     },
     see({ s, now }) {
-      const k = ramp(s, 0.8, 3.4); jericho(now, 0.78 * (1 - k)); haze(140, 214, 260 * k, 150 * k, 1.2 * k); if (k > 0.3) for (let n = 0; n < 24; n++) plant('flower', -400 + n * 52, 240 + (n * 29 % 24), 0.7 * k, now, n); const t = ramp(s, 3.4, 7.6), jx = lerp(214, 300, t), x = lerp(140, 230, t); mat(56, 256, 60); jesus(jx, 204, now); prints((q) => [lerp(140, 230, q), 226], t, LAMP, 1, 0.09); light(x, 210, lerp(6, 9.4, k), LAMP, lerp(0.5, 1, k)); rings(x, 210, k, LAMP, 3, 17, now); say(x, 210, -Math.PI / 2, LAMP, ramp(s, 4, 5), now, 60, 0.6); for (let n = 0; n < 16; n++) { const X = 20 + n * 25, y = 244 + (n % 2) * 12 - Math.abs(Math.sin(now * 3 + n)) * 5 * t; folk(X, y, 0.4 + 0.6 * k, 4); if (n % 3 === 0) say(X, y, -Math.PI / 2, GOLD, t, now + n * 0.3, 30, 0.4); }
+      const k = ramp(s, 0.8, 3.4); jericho(now, 0.78 * (1 - k)); haze(140, 214, 260 * k, 150 * k, 1.2 * k); if (k > 0.3) for (let n = 0; n < 24; n++) plant('flower', -400 + n * 52, 240 + (n * 29 % 24), 0.7 * k, now, n); const t = ramp(s, 3.4, 7.6), jx = lerp(214, 300, t), x = lerp(140, 230, t); mat(56, 256, 60); jesus(jx, 204, now); prints((q) => [lerp(140, 230, q), 226], t, LAMP, 1, 0.09); light(x, 210, lerp(6, 9.4, k), LAMP, lerp(0.5, 1, k)); rings(x, 210, k, LAMP, 3, 17, now); for (const e of [-9, 0, 9]) motes(x + e, 194, x + e * 2, 132 + Math.abs(e), LAMP, ramp(s, 4, 5), now + e, 7); for (let n = 0; n < 16; n++) { const X = 20 + n * 25, y = 244 + (n % 2) * 12 - Math.abs(Math.sin(now * 3 + n)) * 5 * t; folk(X, y, 0.4 + 0.6 * k, 4); if (n % 3 === 0) motes(X, y - 7, X, y - 42, GOLD, t, now + n * 0.3, 5, 1.5); }
     },
   };
 };

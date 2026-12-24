@@ -28,14 +28,14 @@ export const BEATS = [
   { at: '从犹太和耶路撒冷来的', set: 'inside', dur: 6.5, p: {} },
   { at: '找不到路抬进去', set: 'outside', dur: 6.5, p: {} },
   { at: '正落在人群当中', set: 'inside', dur: 8, p: { open: 1, low: 1 } },
-  { at: '看见他们的信心', set: 'inside', dur: 6, p: { open: 1, low: 1, free: 1 } },
-  { at: '说亵渎话的是谁', set: 'inside', dur: 6, p: { open: 1, low: 1, free: 1, mutter: 1 } },
+  { at: '看见他们的信心', set: 'inside', dur: 6, p: { open: 1, low: 1, free: 1, bed: 1 } },
+  { at: '说亵渎话的是谁', set: 'inside', dur: 6, p: { open: 1, low: 1, free: 1, mutter: 1, foe: 1 } },
   { at: '哪一样更容易', set: 'inside', dur: 6.5, p: { open: 1, low: 1, free: 1, mutter: 1, know: 1 } },
   { at: '我吩咐你：起来', set: 'inside', dur: 6, p: { open: 1, low: 1, free: 1, rise: 1 } },
   { at: '拿起他躺过的东西', set: 'walk', dur: 7, p: {} },
   { at: '不可思议的事', set: 'awe', dur: 6.5, p: {} },
   { at: '坐在收税的地方', set: 'booth', dur: 6, p: { come: 1 } },
-  { at: '跟从我', set: 'booth', dur: 5, p: { come: 1, call: 1 } },
+  { at: '跟从我', set: 'booth', dur: 5, p: { come: 1, call: 1, z: 1 } },
   { at: '利未就撇下一切', set: 'booth', dur: 6.5, p: { come: 1, call: 1, go: 1 } },
   { at: '摆了盛大的宴席', set: 'feast', dur: 6.5, p: {} },
   { at: '和税吏、罪人一起吃喝', set: 'feast', dur: 6, p: { grum: 1 } },
@@ -49,7 +49,7 @@ export const BEATS = [
   { at: '没有人喝了陈酒', set: 'old', dur: 7, p: {} },
 ];
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
-Object.assign(START, { shore: { crowd: 0 }, deep: { go: 0, net: 0, fish: 0 }, leper: { bow: 0, touch: 0, well: 0 }, inside: { open: 0, low: 0, free: 0, mutter: 0, know: 0, rise: 0 }, booth: { come: 0, call: 0, go: 0 }, feast: { grum: 0 }, wedding: { gone: 0 } });
+Object.assign(START, { shore: { crowd: 0 }, deep: { go: 0, net: 0, fish: 0 }, leper: { bow: 0, touch: 0, well: 0 }, inside: { bed: 0, foe: 0, open: 0, low: 0, free: 0, mutter: 0, know: 0, rise: 0 }, booth: { z: 0, come: 0, call: 0, go: 0 }, feast: { grum: 0 }, wedding: { gone: 0 } });
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, path, ring, seg, sky } = K;
@@ -85,6 +85,8 @@ const sets = (K) => {
   /** 收税的棚子：布篷、桌子、钱、记账的陶片 */
   const stall = () => { for (const x of [206, 382]) seg(x, 222, x, 92, WOOD, 1, 4); shape([[192, 90], [294, 84], [396, 90], [399, 100], [346, 105, 294, 100], [240, 107, 189, 100]]); g.closePath(); fill('#5c4a42'); ink('226,196,160', 1, 1.3); for (let n = 1; n < 11; n++) seg(190 + n * 19, 89 - Math.sin((n / 11) * Math.PI) * 4, 190 + n * 19, 101, '226,196,160', 0.4, 0.9); box(218, 206, 154, 9, '#6a4e34', WOOD, 1, 1.4); for (const x of [226, 356]) box(x, 215, 7, 34, '#5a422c', WOOD, 1, 1); for (let m = 0; m < 3; m++) for (let n = 0; n < 4 - m; n++) coin(306 + n * 14 + m * 7, 203 - m * 5, 6.4); for (let n = 0; n < 3; n++) { const x = 230 + n * 20; quad([[x + 2, 205], [x, 196], [x + 10, 193], [x + 18, 197], [x + 17, 205]], '#8a5c44', '236,196,160', 1, 1); for (let m = 0; m < 2; m++) seg(x + 4, 198 + m * 3, x + 14, 198 + m * 3, '40,26,24', 0.9, 1); } };
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     shore({ s, now }) {
       day(0.6); far(118, 0.9); stream(124, 190, now); shoreline(190); for (let n = 0; n < 5; n++) stone(-20 + n * 110, 196, 0.6, n + 20); boat(286, 186, 0.62, now, { oar: 0, dry: 1 }); boat(382, 192, 0.66, now, { oar: 0, dry: 1 });
@@ -157,6 +159,7 @@ const sets = (K) => {
       sky(1); K.moon(318, 52, 0.9); wild(188, '#182040'); stones(200, 80, 44, 24); for (const x of [36, -60]) village(x, 177, 0.24, 0.8, now, 3); const P = curve([24, 196], [70, 280], [130, 204], [206, 214]), t = ramp(s, 0, 4.4), [x, y] = P(t), k = ramp(s, 3.6, 6.6); prints(P, t, GOLD, 1); olive(276, 226, 1.3, now); stone(232, 232, 1.8, 3); descend(x, y - 4, k * 0.85, now, HOLY, -140, 90); one(x, y - 6, GOLD, 8, 1, now); rings(x, y - 6, 0.7 + 0.3 * k, GOLD, 3, 14, now);
     },
     inside({ now, p, B }) {
+      { const k = p.bed + p.foe; if (k > 0) { const mix = (a, b) => (p.bed * a + p.foe * b) / k; near(k, mix(204, 316), mix(150, 202), mix(1.42, 1.9), 200, mix(116, 165)); } } // 说信心时要看得到屋顶那四个人和小床，议论时看文士那一边
       day(0.35); hills(60, L, R, 0.7); const X = 206, RY = 62, o = p.open; g.fillStyle = '#1a2342'; g.fillRect(L, RY, R - L, 600); for (let y = RY + 14, m = 0; y < 206; y += 15, m++) { seg(L, y, R, y, STONE, 0.13, 0.6); for (let x = L + (m % 2) * 20; x < R; x += 40) seg(x, y, x, Math.min(206, y + 15), STONE, 0.1, 0.6); } g.fillStyle = '#2a2a40'; g.fillRect(L, 206, R - L, 500); seg(L, 206, R, 206, STONE, 0.9, 1.2); for (let n = 1; n < 7; n++) seg(L, 206 + n * (6 + n), R, 206 + n * (6 + n), STONE, 0.15, 0.7);
       // 屋顶：木梁、泥和瓦片，中间被揭开一块
       const w = 34 * o; for (const e of [-1, 1]) { const a = X + e * w, z = e < 0 ? L : R; box(Math.min(a, z), RY - 12, Math.abs(z - a), 14, '#4a3c38', STONE, 1, 1.2); for (let x = a + e * 9; x > L && x < R; x += e * 17) box(x - 8, RY - 17, 16, 5, '#7a5444', '226,176,140', 1, 0.8); for (let x = a + e * 14; x > L && x < R; x += e * 36) box(x - 5, RY + 2, 10, 8, '#4a3826', WOOD, 0.9, 1); }
@@ -185,11 +188,13 @@ const sets = (K) => {
       sky(0.85); ground(214, '#1c2440'); const k = ramp(s, 0.6, 4.6); haze(200, -30, 330, 190, k); for (let n = 0; n < 46; n++) { const [a, b, c] = RND[n + 210], x = 14 + (n / 46) * 372 + a * 8, y = 222 + b * 36, h = (60 + c * 96) * k, q = g.createLinearGradient(0, y, 0, y - h - 7); q.addColorStop(0, `rgba(${GOLD},0.75)`); q.addColorStop(1, `rgba(${GOLD},0)`); path([[x, y - 6], [x + Math.sin(now * 0.8 + n) * 5, y - 6 - h]]); g.strokeStyle = q; g.lineWidth = 1.5; g.stroke(); one(x, y - Math.abs(Math.sin(now * 2.4 + n)) * 4 * k, n % 9 === 8 ? PHAR : LAMP, 3.9, 1, now); } for (let n = 0; n < 22; n++) folk(n % 2 ? -14 - RND[n][0] * 390 : 408 + RND[n][0] * 390, 222 + RND[n][1] * 36, 1, 3.8); for (let n = 0; n < 4; n++) { const q = (now * 0.16 + n / 4) % 1; g.beginPath(); g.arc(200, 236, 40 + q * 190, Math.PI * 1.12, Math.PI * 1.88); ink(HOLY, 0.7 * Math.sin(Math.PI * q) * k, 1.3); }
     },
     booth({ now, p, B }) {
+      near(p.z, 230, 204, 1.7);
       day(0.45); far(138, 0.8); ground(144, '#1f2541'); village(80, 154, 0.3, 0.8, now, 2); const P = curve([-30, 236], [60, 262], [110, 224], [160, 216]); road((q) => [lerp(L, R, q), 250 + Math.sin(q * 12) * 4], 26, 26, 0.7); stall(); const c = lerp(0.2, 1, p.come), go = p.go, [gx0, gy0] = P(c), gx = lerp(gx0, 40, go), gy = lerp(gy0, 240, go);
       if (!B.p.go) prints(P, c, GOLD, 1); else prints((q) => [lerp(294, 104, q), 246 + Math.sin(q * 5) * 3], go, LAMP, 1.1, 0.05); one(lerp(294, 92, go), lerp(182, 232, Math.min(1, go * 2)), LAMP, 7, 1, now); one(gx, gy - 4, GOLD, 8.4, 1, now); rings(gx, gy - 4, 0.8, GOLD, 3, 14, now); if (B.p.call && !B.p.go) say(gx, gy - 4, -0.2, now, GOLD, p.call, 100, 14, 0.35);
       if (go > 0.3) for (const [x, y] of [[258, 240], [276, 252], [240, 254]]) coin(x, y, 5.6, 0.42, go); for (let n = 0; n < 4; n++) folk([20, 360, 384, 398][n], [186, 252, 244, 258][n], 0.9, 3.3);
     },
     feast({ s, now, p, B }) {
+      near(p.grum, 272, 186, 1.6);
       room(now, { door: 356, open: 0.5 }); for (const x of [70, 286]) { lamp(x, 102, now, 1, 1.2); box(x - 14, 109, 28, 4, '#5a4430', WOOD, 1, 1); } box(166, 84, 24, 32, '#0c1226', STONE, 0.9, 1.6); haze(180, 200, 220, 90, 0.8); const cx = 178, cy = 214; spread(cx, cy, 104, 27);
       // 围着席面侧躺着吃：一人一个靠枕
       const N = 17; for (let n = 0; n < N; n++) { const t = (n / N) * TAU - Math.PI / 2, x = cx + Math.cos(t) * 134, y = cy + Math.sin(t) * 42, k = ramp(s, 0.1 + n * 0.1, 1.6 + n * 0.1); ell(x + Math.cos(t) * 7, y + 5, 12, 5); fill(['#6e4a5e', '#4a5a7e', '#7a5a3e'][n % 3]); ink(STONE, 0.7, 0.9); if (n === 0) { one(x, y - 3, GOLD, 8.6, 1, now); rings(x, y - 3, 0.9, GOLD, 3, 14, now); } else one(x, y - 3, n === 2 ? JOHN : LAMP, n === 1 ? 6.4 : [2, 3, 15, 16].includes(n) ? 5.6 : 4.2, B.p.grum ? 1 : k, now); }

@@ -53,7 +53,7 @@ export const BEATS = [
   { at: '全地的人都是从他们分散开来的', set: 'spread', dur: 8, p: { on: 1 } },
   { at: '栽种葡萄园', set: 'yard', dur: 7.5, p: { grow: 1 } },
   { at: '他喝了酒，喝醉了', set: 'tent', dur: 7, p: { low: 1 } },
-  { at: '到外面告诉他的两个兄弟', set: 'tent', dur: 7.5, p: { low: 1, ham: 1 }, tell: 1 },
+  { at: '到外面告诉他的两个兄弟', set: 'tent', dur: 7.5, p: { low: 1, ham: 1, zoom: 1.8, zx: 318, zy: 205 }, tell: 1 },
   { at: '倒退着走进去', set: 'tent', dur: 7.5, p: { low: 1, ham: 1, back: 1 } },
   { at: '盖住了父亲光着的身子', set: 'tent', dur: 7, p: { low: 1, ham: 1, back: 1, cover: 1 } },
   { at: '挪亚酒醒了', set: 'tent', dur: 7, p: { low: 0, ham: 1, back: 1, cover: 1, wake: 1 } },
@@ -62,15 +62,18 @@ export const BEATS = [
   { at: '愿上帝使雅弗宽广', set: 'home', dur: 8, p: { shem: 0.6, wide: 1, come: 1 } },
   { at: '又活了三百五十年', set: 'years', dur: 8, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = {
   bless: { fill: 0, fear: 0 }, food: { meat: 0 }, blood: { drain: 0 }, reckon: { seek: 0 }, image: { like: 0 }, pact: { line: 0, beasts: 0 }, tide: { on: 0 }, hang: { on: 0 }, cloud: { over: 0, rem: 0 }, ages: { on: 0 },
-  sons: { on: 0 }, spread: { on: 0 }, yard: { grow: 0 }, tent: { low: 0, ham: 0, back: 0, cover: 0, wake: 0 }, curse: { on: 0 }, home: { shem: 0, wide: 0, come: 0 }, years: { on: 0 },
+  sons: { on: 0 }, spread: { on: 0 }, yard: { grow: 0 }, tent: { low: 0, ham: 0, back: 0, cover: 0, wake: 0, ...FULL }, curse: { on: 0 }, home: { shem: 0, wide: 0, come: 0 }, years: { on: 0 },
 };
 
 // 住满这地的人：[x, 远近 u, 离挪亚多远]
 const FOLK = (() => { const q = seeded(919), out = []; for (let n = 0; n < 130; n++) { const u = q(), x = L + q() * (R - L); if (Math.abs(x - 200) < 42 && u > 0.45) continue; out.push([x, u, Math.hypot(x - 200, (u - 0.7) * 120)]); } return out.sort((a, b) => a[1] - b[1]); })();
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, clouds, dawn, ell, fill, hills, ink, jar, light, path, ring, seg, sky, voice } = K, C = clan(K);
   const { air, along, basket, bird, cloth, deer, field, fish, garden, glory, gone, ground, haze, iris, land, lion, longTent, ox, person, plant, prints, quad, say, see, shape, sheep, slim, son, stork, sun, tent, trail, vine } = C, { box: arkBox } = arks(K);
   const flip = (x, y, f) => at(x, y, 0, () => { g.scale(-1, 1); f(); });
@@ -206,6 +209,7 @@ const sets = (K) => {
     tent({ s, now, p, B }) {
       // 夜里，近看挪亚的帐棚：黑羊毛织的顶，前面敞开。里面一罐酒、一只杯子。挪亚的光喝着喝着歪下去、暗下去，外衣滑落在地上（光着身子只画到这里）。
       // 含的光到帐口，又出去跟两个兄弟说；两个兄弟把外衣搭在中间倒着走进来，脚印的脚尖都朝外；外衣盖上。最后天亮，挪亚的光又亮起来，帐口含的脚印也看得见了
+      zoomIn(p);
       const low = ease(p.low), wk = p.wake, bk = ease(p.back), cv = ease(p.cover), GY = 230;
       sky(1 - wk); dawn(wk); if (wk > 0.02) sun(332, 184, 11, now, wk);
       hills(186, L, R, 0.9); g.fillStyle = '#2c2a38'; g.fillRect(L - 300, 186, R - L + 600, 500); for (let n = 0; n < 8; n++) seg(L, 186 + n * (5 + n), R, 186 + n * (5 + n), PALE, n ? 0.14 : 0.7, n ? 0.6 : 1.1);
@@ -222,6 +226,7 @@ const sets = (K) => {
       if (p.ham > 0.001) { const hx = B.tell ? (s < 2.2 ? lerp(400, 246, ramp(s, 0, 1.5)) : lerp(246, 300, ramp(s, 2.6, 4.4))) : 300; if (wk > 0.02) for (let n = 0; n < 8; n++) { ell(246 + n * 12, 226 + (n % 2 ? 3 : -3), 3.6, 1.9); fill(`rgba(${HAM},${wk})`); } son(bk > 0.01 ? lerp(300, 380, bk) : hx, 212, HAM, now, 5); if (B.tell && s > 4) say(300, 212, 0.1, now, HAM, ramp(s, 4, 4.8), 34, 9, 0.6); }
       const two = (x0, x1, y) => { son(x0, y, SHEM, now, 5); son(x1, y, JAPH, now, 5); };
       if (bk < 0.01) two(334, 372, 214); else { if (cv < 0.01) cloth(px(-44), 199, px(8), 199, 7, 27, now); for (let n = 0; n < 11; n++) { const x = 232 + n * 12; if (x < px(8) + 6 || x > 356) continue; const e = n % 2 ? 3 : -3; ell(x, 236 + e, 3.8, 1.8); fill('rgba(255,236,200,0.8)'); ell(x + 4.6, 236 + e, 1.2, 1.2); fill('rgba(255,236,200,0.8)'); } two(px(-44), px(8), 196); if (cv > 0.4) for (const d of [-44, 8]) trail((u) => [px(d) + 10 + u * 46, 196 - 3 * u], ramp(cv, 0.4, 1), LAMP, 0.7, 7, 1.1); }
+      g.restore();
     },
     curse({ now, p }) {
       // 坡上是兄弟们亮着灯的帐棚；迦南那一点小光本来站在含旁边，黑影落到他身上，他一直往低处走，头上顶起一大罐水，在坡底给别人打水

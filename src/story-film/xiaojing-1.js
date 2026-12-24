@@ -47,7 +47,7 @@ const sets = (K) => {
   const bez = (x0, y0, cx, cy, x1, y1, n = 24) => Array.from({ length: n + 1 }, (_, m) => { const t = m / n, u = 1 - t; return [u * u * x0 + 2 * u * t * cx + t * t * x1, u * u * y0 + 2 * u * t * cy + t * t * y1]; });
   const part = (pts, k) => pts.slice(0, Math.max(2, Math.round(cl(k) * pts.length)));
   /** 儿女：一点蓝白的光。gold 德行有多亮 */
-  const { who, aura } = props(K);
+  const { who } = props(K);
   const child = (x, y, r, now, { gold = 0 } = {}) => { who(x, y, r, now, { gold: gold * 0.9 }); };
   /** 一棵小树，底在原点 */
   const tree = (x, y, k, now, a = 1) => { if (k <= 0.02) return; at(x, y, 0, () => { g.scale(k, k); dim(a, () => { seg(0, 0, 0, -26, PALE, 0.9, 2.4); const w = Math.sin(now * 0.8 + x) * 0.8; for (const [dx, dy, r] of [[-10, -28, 9], [10, -29, 9.5], [0, -39, 12.5]]) { ell(dx + w, dy, r, r * 0.92); fill('#1b3548'); ink(LEAF, 0.85, 1); g.beginPath(); g.arc(dx + w, dy, r * 0.6, 0.2, 1.9); ink(LEAF, 0.4, 0.7); } }); }); };
@@ -200,8 +200,8 @@ const sets = (K) => {
       for (const [x, y, z, n] of HOMES) { const on = cl((W - (x - X)) / 34); hut(x, y, z, on, 0.55 + 0.45 * on); tree(x + 27, y + 1, 0.4 + (n % 3) * 0.12, now, 0.6 + 0.4 * on); glow(x, y - 14, 34, 30, GOLD, 0.5 * on); for (let m = 0; m < 2; m++) light(x - 10 + m * 17, y + 18 + ((n + m) % 2) * 9, 3.4, LAMP, 0.35 + 0.65 * on); }
       // 左边：父母，跟着亮了
       for (const [x, z] of [[-50, 1.4], [-140, 1.7], [-240, 1.4], [-350, 1.7]]) tree(x, G + 3, z, now); hut(28, G + 2, 1.5, 0.35 + 0.65 * back);
-      if (back > 0.01) { glow(95, 208, 90, 60, GOLD, 0.4 * back); const P = bez(X - 14, Y, 150, 168, 114, 204, 30); path(part(P, back * 1.4)); ink(GOLD, 0.85, 1.6); for (let m = 0; m < 3; m++) { const u = (now * 0.3 + m / 3) % 1; if (u < back) light(...P[Math.floor(u * 30)], 1.8, GOLD, 0.95); } aura(95, 212, 29, ramp(back, 0.4, 1)); }
-      for (const [x, r] of [[82, 6.8], [108, 6]]) { light(x, 214, r * lerp(0.75, 1.4, back), ORA, lerp(0.55, 1, back)); }
+      if (back > 0.01) { glow(95, 208, 90, 60, GOLD, 0.4 * back); const P = bez(X - 14, Y, 150, 168, 114, 204, 30); path(part(P, back * 1.4)); ink(GOLD, 0.85, 1.6); for (let m = 0; m < 3; m++) { const u = (now * 0.3 + m / 3) % 1; if (u < back) light(...P[Math.floor(u * 30)], 1.8, GOLD, 0.95); } glow(95, 212, 74, 34, GOLD, 0.8 * ramp(back, 0.4, 1)); }
+      for (const [x, r] of [[79, 6.8], [111, 5.6]]) { light(x, x < 90 ? 206 : 218, r * lerp(0.75, 1.4, back), ORA, lerp(0.55, 1, back)); }
       glow(X, Y, 70, 70, GOLD, 0.6); glow(X, Y + 21, 32, 9, GOLD, 0.85); child(X, Y, 9, now, { gold: 0.9 });
     },
 

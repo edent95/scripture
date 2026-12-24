@@ -188,10 +188,10 @@ const sets = (K) => {
         for (const [x, y, r, o] of MOTES) if (Math.abs(x - 200) < half + 20) { ell(x + Math.sin(now * 0.3 + o) * 9, y + Math.cos(now * 0.25 + o * 2) * 7, r, r); fill(`rgba(255,240,200,${all * (0.45 + 0.35 * Math.sin(now + o))})`); } }
       sage(200, 206 - 50 * ramp(s, 4, 7), 8, now);
     },
-    // 高台上的一束光；next：他走下来，挖通堵着烂泥的水沟，别人背过身去
+    // 站上高台，光就大起来，旗子两边挂着，大家都抬头看；next：他走下来，挖通堵着烂泥的水沟，别人背过身去
     glory({ s, now, B, half }) {
       const k = B.p.next, a = k ? 99 : s, t = k ? s : 0, H = 152, X = 200; sky(0.7); hills(H, L, R, 0.8); ground(H); tufts(H + 8, 216, half, 0.3); sides(186, 1.3);
-      const lit = ramp(a, 2.4, 4) * lerp(1, 0.3, ramp(t, 1, 3)); { const q = g.createLinearGradient(0, -60, 0, 120); q.addColorStop(0, `rgba(255,244,214,${0.1 * lit})`); q.addColorStop(1, `rgba(255,236,190,${0.62 * lit})`); path([[X - 16, -80], [X + 16, -80], [X + 58, 116], [X - 58, 116]]); g.closePath(); g.fillStyle = q; g.fill(); }
+      const lit = ramp(a, 2.4, 4) * lerp(1, 0.3, ramp(t, 1, 3)); haze(X, 78, 150, 0.62 * lit, WARM, 1.25); haze(X, 100, 70, 0.6 * lit, WARM);
       rammed(X, 186, 150, 186, 174); rammed(X, 150, 114, 140, 128);
       for (let n = 0; n < 12; n++) seg(X - 17, 116 + n * 6, X + 17, 116 + n * 6, WARM, 0.8, 1.3); for (const e of [-1, 1]) { seg(X + e * 17, 114, X + e * 17, 186, CLAY, 1, 1.6); seg(X + e * 46, 114, X + e * 46, 62, CLAY, 1, 2.2); seg(X + e * 42, 63, X + e * 66, 63, CLAY, 1, 2); { const sw = Math.sin(now * 1.8 + e) * 2; path([[X + e * 49, 64], [X + e * 63, 64], [X + e * 63 + sw, 104], [X + e * 56 + sw, 97], [X + e * 49 + sw, 104]]); g.closePath(); fill('#8e3f4c'); ink(RED, 1, 1.4); } }
       // 水沟：左边的水被烂泥堵住；挖通以后一直流到右边
@@ -200,7 +200,7 @@ const sets = (K) => {
       for (let n = 0; n < 26; n++) { const mx = 178 + (n % 9) * 11 + (n % 2) * 4, my = y0 + 2 + Math.floor(n / 9) * 7, q = cl((cut * 1.25 - (n / 26)) * 5), bx = 274 + (n % 13) * 7.6 + (n > 12 ? 4 : 0), by = 231 - Math.floor(n / 13) * 5; if (k || a) { ell(lerp(mx, bx, q), lerp(my, by, q) - Math.sin(q * Math.PI) * 26, 9, 5.6); fill('#6d5140'); ink(CLAY, 0.85, 1); } }
       const away = ramp(t, 1.8, 3.4), up = (x, y) => Math.atan2(100 - y, X - x);
       CROWD.forEach(([x, y, o], n) => { if (Math.abs(x - 200) > half + 20) return; const side = x < 200 ? -1 : 1, px = x + (Math.abs(x - 200) < 60 ? side * 30 : 0) + side * 14 * away, py = y - 8 + Math.sin(now * 1.8 + o) * 1.4, r = up(px, py); gaze(px, py, k ? lerp(r, r < -Math.PI / 2 ? -0.42 : -2.72, away) : r, 40, ramp(a, 3, 4.4) * 0.95, LAMP, 0.26); man(px, py, 5.6); });
-      const down = ramp(t, 0.4, 3), dig = cut > 0.01 && cut < 0.99 ? Math.sin(now * 7) * 3 : 0, sy = lerp(lerp(206, 100, ramp(a, 0.3, 3)), 224, down); sage(X + lerp(0, 32, ramp(t, 2.4, 3.6)) + dig, sy + dig * 0.5, 9, now);
+      const down = ramp(t, 0.4, 3); if (down > 0.3) dashed(() => { ell(X, 100, 9, 9); ink(WARM, 0.7 * ramp(down, 0.3, 1), 1.4); }, [3, 3]); const dig = cut > 0.01 && cut < 0.99 ? Math.sin(now * 7) * 3 : 0, sy = lerp(lerp(206, 100, ramp(a, 0.3, 3)), 224, down); sage(X + lerp(0, 32, ramp(t, 2.4, 3.6)) + dig, sy + dig * 0.5, 9, now);
       if (k && down > 0.95) { const sx = X + 48 + dig; seg(sx - 4, 216 + dig, sx + 9, 240 + dig, CLAY, 1, 2.6); shape([[sx + 5, 238 + dig], [sx + 14, 235 + dig], [sx + 16, 248 + dig], [sx + 10, 250 + dig]], '#8c98bc', LAMP, 1, 1.1); }
     },
     // 又宽又低的山谷，什么都住得下；next：金光从谷底涨上来

@@ -98,8 +98,9 @@ const sets = (K) => {
     // 宁可吃亏：左边那个松了手，整件外袍、钱袋都让他拿去
     give({ s, now }) {
       const H = 222; sky(0.9); hills(H - 6, L, R, 0.6); ground(H - 4); town(H); const k = ramp(s, 1.4, 4.6);
-      const x = 108; haze(x, 170, 80 + 30 * k, 0.4 + 0.3 * k, LAMP); light(x, 170, 12, LAMP, 1); light(304, 170, 11, LAMP, 0.9);
-      if (k < 0.12) robe(x + 14, 292, 168, 0, now, 0.8); else at(lerp(200, 296, k), lerp(170, 196, k), 0, () => { g.beginPath(); g.moveTo(-26, 0); g.quadraticCurveTo(0, 9, 26, 0); g.lineTo(36, 40); for (let n = 1; n < 7; n++) g.lineTo(36 - n * 12, 40 + (n % 2 ? 5 : 0)); g.closePath(); fill('#33446f'); ink(LAMP, 1, 1.4); for (const q of [-16, -6, 6, 16]) seg(q, 6, q * 1.3, 40, LAMP, 0.45, 0.8); });
+      const x = 108; haze(x, 170, 80 + 30 * k, 0.4 + 0.3 * k, LAMP); light(x, 170, 12, LAMP, 1); light(lerp(304, 356, k), lerp(170, 182, k), 11, LAMP, 0.9);
+      const f = ramp(k, 0.55, 1); // 外衣让出去，叠好平放在地上；光在旁边，隔开一段
+      if (k < 0.12) robe(x + 14, 292, 168, 0, now, 0.8); else at(lerp(200, 296, k), lerp(170, 236, k), 0, () => { const w = lerp(34, 27, k), h = lerp(40, 14, k); fade(1 - f, () => { g.beginPath(); g.rect(-w, 0, w * 2, h); fill('#33446f'); ink(LAMP, 1, 1.4); for (const q of [-0.6, -0.2, 0.2, 0.6]) seg(q * w, 3, q * w, h, LAMP, 0.45, 0.8); }); fade(f, () => { for (let n = 0; n < 3; n++) { g.beginPath(); g.roundRect(-27 + (n % 2) * 1.5, 9 - n * 6, 54 - n * 2, 6, 2.6); fill(n % 2 ? '#3b4e7e' : '#33446f'); ink(LAMP, 1, 1.3); } }); });
       const m = ramp(s, 3, 5.8); purse(lerp(112, 240, m), 244 - Math.sin(Math.PI * m) * 34, 1.2); for (let n = 1; n < 7; n++) { ell(lerp(112, 240, m) - n * 11, 238 - Math.sin(Math.PI * m) * 30, 1.3, 1.3); fill(`rgba(${LAMP},${(1 - Math.abs(2 * m - 1)) * 0.6})`); }
       ell(112, 246, 18, 4); ink(LAMP, 0.7 * m, 1.1);
     },
@@ -177,10 +178,10 @@ const sets = (K) => {
     // 两股绳绞成一股：先是和红的，再是和金的
     cord({ s, now, B }) {
       const H = 232, gd = !!B.p.gold; sky(gd ? 1 : 0.7); hills(H - 6, L, R, 0.6); ground(H - 4); const k = ramp(s, 0.6, 5), c = gd ? GOLD : RED, Y = 108; if (gd) haze(200, Y, 180, 0.6 * k); else curtain(356, H + 4, 56, 70, now, 0.8);
-      const xe = lerp(76, 330, k), pts = (d) => { const o = []; for (let q = 0; q <= 100; q++) { const x = 40 + q * 3, z = cl((x - xe) / 60), wv = Math.sin(x * 0.1) * 7; o.push([x, Y + d * lerp(wv, 46, ease(z))]); } return o; };
+      const xe = lerp(76, 330, k), pts = (d) => { const o = [], y0 = Y + Math.sin(((xe - 40) / 304) * Math.PI) * 26 * ((xe - 40) / 298); for (let x = xe; x <= 340; x += 3) { const z = ease(cl((x - xe) / 60)); o.push([x, lerp(y0 + d * 3, Y + d * 46, z)]); } return o; };
+      const rope = Math.min(xe, 338), sag = (x) => Y + Math.sin(((x - 40) / 304) * Math.PI) * 26 * ((rope - 40) / 298); for (const e of [-7, -3, 1, 5, 9]) { g.beginPath(); g.moveTo(48, sag(48)); g.quadraticCurveTo(40, sag(48) + e * 0.4, 28 - Math.abs(e), sag(48) + e * 1.9 + 4); ink(e % 2 && e > 0 ? c : LAMP, 0.85, 1.5); } for (let x = 46, n = 0; x < rope; x += 8.5, n++) { const r = Math.atan2(sag(x + 4) - sag(x - 4), 8); ell(x, sag(x), 10, 5, r + 0.62); fill(gd ? (n % 2 ? '#b98a3c' : '#98a8d0') : n % 2 ? '#a84a3c' : '#98a8d0'); ink('20,26,48', 1, 1.3); at(x, sag(x), r + 0.62, () => seg(-6, -1.4, 6, -1.4, n % 2 ? c : LAMP, 0.7, 0.9)); } // 两股拧成一根实心的绳
       for (const [d, col] of [[-1, LAMP], [1, c]]) { path(pts(d)); ink(col, 0.22, 10); path(pts(d)); ink(col, 1, 4.4); }
       const e = ease(cl((340 - xe) / 60)), one = 1 - cl(e * 4); fade(1 - one, () => { light(344, Y - 46 * e, 11, LAMP, 1); light(344, Y + 46 * e, 11, c, 1); }); if (one > 0) { haze(344, Y, 80, 0.9 * one, c); light(344, Y, 15, c, one); ring(344, Y, 17, LAMP, one, 3); }
-      ell(38, Y, 5, 5); fill(`rgba(${LAMP},1)`);
     },
     // 夜里从挂着红灯的帘子那边，一路跑开
     flee({ s, now }) {

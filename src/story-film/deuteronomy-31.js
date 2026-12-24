@@ -1,6 +1,6 @@
 // 《申命记》第 31 章故事版的画面：摩西不能过河、约书亚当着众人接过去、七年念一次的律法、云柱停在会幕门口、写下一首歌、书卷放在约柜旁边。
 // 光色照第 1、23 章：摩西 金加杖，约书亚 天蓝，百姓 蓝白，祭司与利未人 米白，外族人 浅陶色；十二支派用 TRIBE。上帝没有样子，只有光和云柱。
-// 歌 = 从光里散开的短弧和一粒粒金光，不画音符。
+// 歌 = 从光里飘出来的一粒粒金光，不画音符，也不画一叠弧线（像 Wi-Fi）。
 import { GOLD, L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { GUEST, JOSHUA, LEAF, PRIEST, SAND, TRIBE, WOOD, late } from './deuteronomy-23.js';
 
@@ -28,8 +28,8 @@ const sets = (K) => {
   const { at, ell, fill, g, ink, light, path, seg, sky } = K, W = late(K), { M, J, X, beam, bend, dusk, fade, glow, one, quad, shape, sheet } = W;
   /** 会幕：和出埃及记、约书亚记同一座 */
   const tent = (x, y, k, now) => { glow(x, y - 20, 120 * k, 0.35, GOLD); J.tabernacle(x, y, k, now, { fence: 0, glow: 1 }); };
-  /** 唱出来的声音：短弧一道道散开，中间夹着小金光 */
-  const sing = (x, y, now, a, reach = 120) => { if (a <= 0) return; for (let n = 0; n < 5; n++) { const t = (now * 0.2 + n / 5) % 1; for (const e of [-0.85, 0, 0.85]) { g.beginPath(); g.arc(x, y, 18 + t * reach, -Math.PI / 2 + e - 0.26, -Math.PI / 2 + e + 0.26); ink(GOLD, 0.75 * a * Math.sin(Math.PI * t), 1.5); } } for (let n = 0; n < 26; n++) { const t = (now * 0.16 + RND[n + 700]) % 1, q = -Math.PI / 2 + (RND[n + 740] - 0.5) * 2.4; ell(x + Math.cos(q) * (14 + t * reach), y + Math.sin(q) * (14 + t * reach), 2, 2); fill(`rgba(255,226,150,${a * Math.sin(Math.PI * t)})`); } };
+  /** 唱出来的声音：一粒粒小金光往上往外飘 */
+  const sing = (x, y, now, a, reach = 120) => { if (a <= 0) return; glow(x, y - 20, reach, 0.4 * a, GOLD); for (let n = 0; n < 60; n++) { const t = (now * 0.16 + RND[n + 700]) % 1, q = -Math.PI / 2 + (RND[n + 780] - 0.5) * 2.6; ell(x + Math.cos(q) * (14 + t * reach), y + Math.sin(q) * (14 + t * reach), 2, 2); fill(`rgba(255,226,150,${a * Math.sin(Math.PI * t)})`); } };
   return {
     river({ s, now }) {
       // 摩西一个人慢慢走到河边，停住；对岸的灯亮着，他的脚印到水边就没有了
@@ -40,8 +40,8 @@ const sets = (K) => {
       const k = ramp(s, 0.4, 4.6), x = 200, y = lerp(206, 124, k); M.plains(now, { k: 0.2 }); beam(x, y, now, 0.9, 36); glow(x, y, 120, 0.9, GOLD); glow(x, y, 40, 1, '255,238,200'); for (let n = 0; n < 40; n++) { const t = RND[n], v = lerp(206, 126, t); if (v > y) { ell(200 + (RND[n + 50] - 0.5) * lerp(44, 14, t), v, 2, 1.4); fill('rgba(255,226,150,0.9)'); } } one(200, lerp(262, 226, ramp(s, 2.4, 6)), JOSHUA, 8, 1, now); for (let n = 0; n < 100; n++) { const u = -150 + RND[n + 90] * 700, v = 238 + RND[n + 200] * 26; light(lerp(u, 200 + (u - 200) * 0.72, ramp(s, 3, 7)), v, 4, LAMP, 1); } M.moses(112, 218, 1.4);
     },
     brave({ s, now }) {
-      // 夜里一片微微发抖的光；大的光从上面盖下来，围着他们，抖着的都稳住、亮了
-      const k = ramp(s, 0.6, 4.4); J.day(0.05); J.ridge(150, 44, { seed: 7 }); X.earth(150, '#2c2636', SAND, 0.4); glow(200, 190, 230, 0.8 * k, GOLD); beam(200, 220, now, k, 130); for (let n = 0; n < 90; n++) { const t = RND[n] * TAU, d = Math.sqrt(RND[n + 100]), j = (1 - k) * 4; light(200 + Math.cos(t) * 170 * d + Math.sin(now * 14 + n) * j, 216 + Math.sin(t) * 36 * d + Math.cos(now * 13 + n) * j, 4.4, LAMP, lerp(0.4, 1, k)); }
+      // 夜里一片微微发抖的光；一粒粒金光落下来，停在每一个人旁边，抖着的都稳住、亮了
+      const k = ramp(s, 0.6, 4.4); J.day(0.05); J.ridge(150, 44, { seed: 7 }); X.earth(150, '#2c2636', SAND, 0.4); glow(200, 214, 300, 0.5 * k, GOLD); for (let n = 0; n < 90; n++) { const t = RND[n] * TAU, d = Math.sqrt(RND[n + 100]), q = cl(k * 1.5 - RND[n + 200] * 0.5); if (q <= 0) continue; const u = 200 + Math.cos(t) * 170 * d, v = 216 + Math.sin(t) * 36 * d; ell(u + 7, lerp(v - 90, v - 5, q), 2.1, 2.1); fill(`rgba(255,220,130,${q})`); } for (let n = 0; n < 90; n++) { const t = RND[n] * TAU, d = Math.sqrt(RND[n + 100]), j = (1 - k) * 4; light(200 + Math.cos(t) * 170 * d + Math.sin(now * 14 + n) * j, 216 + Math.sin(t) * 36 * d + Math.cos(now * 13 + n) * j, 4.4, LAMP, lerp(0.4, 1, k)); }
     },
     joshua({ s, now }) {
       // 众人围成半圈；天蓝的那点从人群里走出来，站到摩西旁边，摩西的金光分了一些过去，染上它
@@ -68,8 +68,8 @@ const sets = (K) => {
       const k = ramp(s, 0.4, 4.6); J.day(0.12); glow(200, 40, 200, 1 - 0.85 * k, GOLD); glow(200, 40, 70, 1 - k, '255,240,206'); for (const [x, y, w, d] of [[90, 40, 150, 0], [310, 40, 150, 0], [200, 56, 170, 1], [-80, 44, 170, 0], [480, 44, 170, 0]]) X.cloud(x + (x < 200 ? -1 : x > 200 ? 1 : 0) * 180 * (1 - k), y - (d ? 130 * (1 - k) : 0), w, 44, now, 0.1, 1); J.ridge(156, 40, { seed: 2 }); X.earth(156, '#26222e', SAND, 0.3); for (const [x, y, z] of [[80, 206, 1], [210, 196, 0.9], [330, 208, 1]]) M.hamlet(x, y, z, '255,206,122', 1 - 0.85 * k); for (const [x, y] of [[50, 240], [140, 248], [226, 236], [300, 250], [364, 240]]) one(x, y, LAMP, 6.4, 1 - 0.5 * k, now);
     },
     song({ s, now }) {
-      // 歌从摩西那里传开，先是大的光跟着唱，再是后面的小光；整片人群都亮起短短的声弧
-      const k = ramp(s, 0.2, 6.4); M.plains(now, { k: 0.22 }); glow(200, 196, 100, 0.5, GOLD); M.moses(200, 194, 1.7); sing(200, 194, now, ramp(s, 0, 1), 130); for (let n = 0; n < 110; n++) { const x = -160 + RND[n] * 720, y = 218 + RND[n + 120] * 44, d = Math.abs(x - 200) / 360, q = cl(k * 2 - d * 1.3), r = n % 3 === 1 ? 2.9 : 4.4; light(x, y, r, q > 0.5 ? '255,238,196' : LAMP, lerp(0.55, 1, q)); if (q > 0.5 && n % 4 === 1) for (let m = 0; m < 2; m++) { const t = (now * 0.4 + m / 2 + RND[n + 240]) % 1; g.beginPath(); g.arc(x, y, 7 + t * 15, -2.2, -0.95); ink(GOLD, 0.8 * Math.sin(Math.PI * t), 1.2); } }
+      // 歌从摩西那里传开，先是大的光跟着唱，再是后面的小光；整片人群都飘起小小的金光
+      const k = ramp(s, 0.2, 6.4); M.plains(now, { k: 0.22 }); glow(200, 196, 100, 0.5, GOLD); M.moses(200, 194, 1.7); sing(200, 194, now, ramp(s, 0, 1), 130); for (let n = 0; n < 110; n++) { const x = -160 + RND[n] * 720, y = 218 + RND[n + 120] * 44, d = Math.abs(x - 200) / 360, q = cl(k * 2 - d * 1.3), r = n % 3 === 1 ? 2.9 : 4.4; light(x, y, r, q > 0.5 ? '255,238,196' : LAMP, lerp(0.55, 1, q)); if (q > 0.5 && n % 4 === 1) for (let m = 0; m < 2; m++) { const t = (now * 0.4 + m / 2 + RND[n + 240]) % 1; ell(x + (m ? 5 : -4) + Math.sin(t * 5 + n) * 3, y - 6 - t * 18, 1.5, 1.5); fill(`rgba(255,226,150,${0.9 * Math.sin(Math.PI * t)})`); } }
     },
     charge({ s, now }) {
       // 会幕门前只剩天蓝的那一点；上面的光落在它身上，它前面一条路伸向河对岸

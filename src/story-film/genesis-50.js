@@ -38,14 +38,17 @@ export const BEATS = [
   { at: '我会供养你们和你们的孩子', set: 'feast', dur: 7.5, p: { on: 1 } },
   { at: '以法莲的第三代子孙', set: 'knees', dur: 8, p: { on: 1 } },
   { at: '但上帝一定会眷顾你们', set: 'promise', dur: 8, p: { on: 1 } },
-  { at: '把我的骸骨从这里带上去', set: 'promise', dur: 8, p: { on: 1, oath: 1 } },
+  { at: '把我的骸骨从这里带上去', set: 'promise', dur: 8, p: { on: 1, oath: 1, zoom: 1.45, zx: 258, zy: 195 } },
   { at: '把他放进棺材里', set: 'coffin', dur: 8, p: { on: 1 } },
   { at: '《创世记》到这里就完了', set: 'light', dur: 8, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.court = { on: 0, yes: 0 }; START.place = { bow: 0, step: 0 }; START.promise = { on: 0, oath: 0 };
+START.court = { on: 0, yes: 0 }; START.place = { bow: 0, step: 0 }; START.promise = { on: 0, oath: 0, ...FULL };
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, horse, ink, light, moon, palm, path, ring, seg, sky } = K;
   const T = parting(K), V = house43(K), { A, J, bed, bedroom, box, coffer, curve, earth, fade, far, field, glory, glow, hall, haze, lamp, loaves, lord, manor, nile, pot, prints, pylon, quad, rest, say, shape, sheep, son, stand, storeCity, straw, sun, throne, tomb } = T;
   const dot = (x, y, r = 2.6, c = LAMP, a = 1) => light(x, y, r, c, a);
@@ -156,11 +159,13 @@ const sets = (K) => {
     },
     promise({ s, now, p, B }) {
       // 左边是约瑟躺着的屋子，兄弟们围着；右边一条路通到迦南的山，山上三圈光是亚伯拉罕、以撒、雅各。后来路上多了一口长箱，往山那边去
+      zoomIn(p);
       const o1 = B.p.oath, k = o1 ? 1 : ramp(s, 0.6, 6.6); sky(1); hills(140, L, R, 1); glow(330, 96, 150, 0.45 * k, GOLD); glory(330, -6, 0.7 * k, now, 46); for (const [x, w, h] of [[286, 120, 46], [440, 160, 54], [350, 130, 62]]) { shape([[x - w / 2, 142], [x - w * 0.2, 142 - h * 1.2, x, 142 - h], [x + w * 0.24, 142 - h * 0.8, x + w / 2, 142]]); g.closePath(); fill('#2c3654'); ink(PALE, 0.9, 1.2); } [[274, 74, GOLD], [330, 54, ISAAC], [384, 74, JACOB]].forEach(([x, y, c], n) => { const a = o1 ? 1 : ramp(s, 2.6 + n * 0.9, 4 + n * 0.9); rest(x, y, c, 9, a); glow(x, y, 30, 0.4 * a, c); }); earth(142, '#2d2b38', SAND, 0.5);
       const Q = curve([176, 244], [270, 250], [366, 210], [326, 148]); prints(Q, k, GOLD, 1.5, 0.04);
       g.fillStyle = '#241d2a'; g.fillRect(L - 300, 84, 168 - L + 300, 160); for (let y = 92, m = 0; y < 226; y += 13, m++) for (let x = L + (m % 2) * 16, c = 0; x < 136; x += 32, c++) if (RND[(m * 37 + c * 13) % 900] < 0.35) box(x, y, 32, 13, null, SAND, 0.2, 0.7); quad([[L - 300, 84], [L - 300, 74], [176, 74], [168, 84]], '#5a4030', WOOD, 1, 1.4); seg(168, 84, 168, 238, WOOD, 1, 5); g.fillStyle = '#2f2630'; g.fillRect(L - 300, 238, 170 - L + 300, 600); seg(L, 238, 168, 238, SAND, 1, 1.4); glow(70, 170, 130, 0.28, GOLD);
       bed(74, 246, 0.84); lord(76, 196, now, 1.2); [[136, 178], [156, 186], [140, 200], [158, 210], [144, 222], [158, 236], [20, 254], [48, 260], [76, 254], [104, 260], [132, 253]].forEach(([x, y], m) => { son(BRO[m], x, y, now, { k: 0.95 }); const t = o1 ? ramp(s, 0.2 + m * 0.24, 1 + m * 0.24) : 0; if (t > 0.01) ring(x, y, 9.5, GOLD, 0.95 * t, 1.4); });
       if (o1) { const t = ramp(s, 2.6, 7.6), [x, y] = Q(lerp(0.2, 0.86, t)), z = lerp(0.74, 0.46, t); fade(ramp(s, 2, 3), () => { glow(x, y - 12 * z, 70 * z, 0.5, GOLD); coffer(x, y - 6 * z, z, { poles: 1 }); for (let n = 0; n < 6; n++) dot(x + (n < 3 ? -1 : 1) * (74 + (n % 3) * 9) * z, y - 10 * z + (n % 3) * 5 * z, 5 * z, LAMP); }); }
+      g.restore();
     },
     coffin({ s, now }) {
       // 安静的屋子：盖子慢慢合上；兄弟们的后人站着，灯低下去

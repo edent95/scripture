@@ -157,6 +157,8 @@ const sets = (K) => {
   const bank = (now, y0 = 172, y1 = 262) => { hills(y0 - 6, L - 200, R + 200, 0.8); g.fillStyle = '#1a2542'; g.fillRect(L, y0 - 7, R - L, 20); for (let n = 0; n < 24; n++) { const [a, , c] = RND[n + 200]; reeds(L + a * (R - L), y0 + 1, 0.55 + c * 0.35, now); } stream(y0, y1, now); g.fillStyle = '#202944'; g.fillRect(L, y1, R - L, 400); seg(L, y1, R, y1, STONE, 0.7, 1.1); };
   const front = (now, y = 270) => { for (const x of [-330, -230, -140, -46, 14, 392, 452, 540, 640, 760]) reeds(x, y, 1.15, now); };
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     roster({ s, now }) {
       sky(0.8); hills(150, L, R, 0.7); ground(156, '#17203c');
@@ -304,7 +306,7 @@ const sets = (K) => {
       const h = lerp(270, 344, ramp(s, 3.8, 6.2)); for (let x = 268, n = 0; x < h - 8; x += 11, n++) { ell(x, 240 + (n % 2) * 4, 2.4, 1.4); fill(`rgba(${KING},0.7)`); } one(h, 226, KING, 7.6, 1, now); crown(h, 217, 1.05); box(316, 104, 7, 30, '#5a422c', WOOD, 1, 1); fire(319.5, 106, 8, 24, now);
     },
     river({ s, now, p, B }) {
-      const o = p.open; day(0.42); haze(200, -40, 330 * o, 190 * o, o); if (o > 0.02) descend(200, 200, o * 0.92, now, HOLY, -160, 130); clouds(0.95, o * 170); bank(now, 182, 262);
+      near(p.voice, 200, 172, 1.55); const o = p.open; day(0.42); haze(200, -40, 330 * o, 190 * o, o); if (o > 0.02) descend(200, 200, o * 0.92, now, HOLY, -160, 130); clouds(0.95, o * 170); bank(now, 182, 262);
       const t = p.in, x = lerp(330, 200, t), y = lerp(176, 214, t); for (let n = 0; n < 24; n++) { const [a, b, c] = RND[n + 230], fx = n % 2 ? 16 + a * 124 : 262 + a * 126, fy = 196 + b * 56; wet(fx, fy, now, 0.85, LAMP, 0.8); folk(fx, fy, 1, 2.8 + c * 0.6); }
       one(160, 206, JOHN, 7, 1, now); wet(160, 206, now, 1.1, JOHN); wet(x, y, now, 1.6, GOLD, t); one(x, y - 2, GOLD, 8.6, 1, now); rings(x, y - 2, 0.6 + 0.4 * o, GOLD, 3, 14, now);
       if (o > 0.02) dove(200, lerp(-60, 148, cl(o * 1.15)), lerp(0.5, 1.05, o), now, cl(o * 2)); if (p.voice > 0.02) for (let n = 0; n < 7; n++) { const q = (now * 0.17 + n / 7) % 1; g.beginPath(); g.arc(200, 196, 178 - q * 158, Math.PI * 1.16, Math.PI * 1.84); ink(HOLY, 0.9 * Math.sin(Math.PI * q) * p.voice, 1.9); }

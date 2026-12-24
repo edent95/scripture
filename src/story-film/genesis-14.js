@@ -32,15 +32,17 @@ export const BEATS = [
   { at: '到沙微谷迎接他', set: 'vale', dur: 7.5, p: { on: 1 } },
   { at: '拿出饼和酒来', set: 'bread', dur: 8.5, p: { on: 1 } },
   { at: '他给亚伯兰祝福', set: 'bless', dur: 8, p: { on: 1 } },
-  { at: '交在了你手里', set: 'bless', dur: 7.5, p: { on: 1, foe: 1 } },
+  { at: '交在了你手里', set: 'bless', dur: 7.5, p: { on: 1, foe: 1, zoom: 1.6, zx: 232, zy: 212 } },
   { at: '十分之一给了他', set: 'tenth', dur: 7.5, p: { on: 1 } },
   { at: '人给我，财物你自己拿去', set: 'offer', dur: 7.5, p: { on: 1 } },
   { at: '举手起誓', set: 'oath', dur: 7.5, p: { on: 1 } },
   { at: '哪怕一根线、一根鞋带', set: 'thread', dur: 8, p: { on: 1 } },
   { at: '让他们拿他们的那一份', set: 'share', dur: 8, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.bless = { on: 0, foe: 0 };
+START.bless = { on: 0, foe: 0, ...FULL };
 
 /** 王、矛队、一堆财物：第 14 章自己用，也可以拿去 */
 export const war14 = (K) => {
@@ -61,6 +63,7 @@ export const war14 = (K) => {
 };
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, ink, light, moon, palm, path, ring, seg, sky } = K, C = war14(K);
   const { abram, along, arcs, bend, cap, citadel, day, donkey, earth, fire, glory, glow, gone, goods, grove, haze, king, longTent, lot, oak, ox, plant, pot, prints, puffs, quad, range, river, road, rock, salem, saltSea, see, shape, sheep, shrub, smoke, spear, tongue, town, trail, troop, village } = C;
   const HILLS = [[60, 260, 54], [350, 280, 62], [-190, 270, 50], [590, 280, 60]];
@@ -173,9 +176,11 @@ const sets = (K) => {
     },
     bless({ now, p }) {
       // 撒冷王说祝福的话，满天的星和整片地都亮起来，金光落到亚伯兰身上。第二刻：亚伯兰脚边，敌人的矛一支支倒下，横在地上；感谢的弧线往天上去
+      zoomIn(p);
       const k = p.on, f = p.foe; sky(1); glory(200, 24, 0.5 + 0.5 * k, now, 50); range(170, [[60, 270, 66], [344, 280, 74], [-190, 270, 60], [590, 280, 66]], '#2c4450', '150,200,190', 0.8); citadel(342, 104, 0.42); earth(172, '#34483c', GREEN, 0.6); for (let n = 0; n < 40; n++) plant(n % 3 ? 'grass' : 'flower', L + n * 31 + RND[n] * 14, 182 + RND[n + 90] * 90, 0.55 * ease(cl(k * 2 - RND[n + 10])), now, n); for (let n = 0; n < 46; n++) { const x = L + RND[n + 130] * (R - L), y = 6 + RND[n + 170] * 88, r = (2 + RND[n + 40] * 3) * ease(cl(k * 2 - RND[n + 300])); if (r < 0.05 || (Math.abs(x - 200) < 80 && y < 70)) continue; seg(x - r, y, x + r, y, LAMP, 0.9, 0.9); seg(x, y - r, x, y + r, LAMP, 0.9, 0.9); ell(x, y, 1.1, 1.1); fill(`rgba(${LAMP},${cl(r)})`); }
       haze(262, 226, 80 * k, 54 * k, 1.1 * k); for (let n = 0; n < 14; n++) { const u = (n / 14 + now * 0.07) % 1; ell(lerp(212, 262, u) + ((n % 3) - 1) * 7, lerp(70, 214, u), 1.7, 1.7); fill(`rgba(255,232,176,${k * Math.sin(Math.PI * u)})`); } arcs(148, 220, now, SALEM, k * (1 - f), 74, 0, 0.4); arcs(140, 214, now, SALEM, f, 130, -Math.PI / 2 + 0.3, 0.4); salem(136, 226, now, 1.15); abram(262, 226, now, 7.4);
       if (f > 0.01) for (let n = 0; n < 6; n++) { const x = 300 + n * 16, t = ramp(f, n * 0.09, 0.4 + n * 0.09); spear(x - 14 * t, 262 + (n % 3) * 6, 42, cl(f * 6), (n % 2 ? -1.42 : 1.42) * t + (1 - t) * 0.04); light(x - 6, 262 - 14 * (1 - t), 3.4, EAST, cl(f * 5) * (1 - t)); }
+      g.restore();
     },
     tenth({ now, p }) {
       // 夺回来的东西分成十堆，一样大。其中一堆亮起来，从亚伯兰这边挪到撒冷王那边

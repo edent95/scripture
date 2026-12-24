@@ -8,7 +8,7 @@ import { RED, arks, props } from './genesis-kit.js';
 export const BEATS = [
   { at: '在我面前是义人', set: 'call', dur: 6.5, p: { on: 1 } },
   { at: '每样带七对，公的和母的', set: 'count', dur: 6.5, p: { seven: 1 } },
-  { at: '每样带一对', set: 'count', dur: 5.5, p: { seven: 1, one: 1 } },
+  { at: '每样带一对', set: 'count', dur: 5.5, p: { seven: 1, one: 1, zoom: 1.7, zx: 322, zy: 220 } },
   { at: '天上的飞鸟也要', set: 'count', dur: 6, p: { seven: 1, one: 1, birds: 1 } },
   { at: '再过七天', set: 'week', dur: 6.5, p: { show: 1 } },
   { at: '吩咐他的一切做了', set: 'lead', dur: 7, p: { go: 1 } },
@@ -34,8 +34,10 @@ export const BEATS = [
   { at: '只留下挪亚', set: 'left', dur: 7, p: { on: 1 } },
   { at: '一百五十天', set: 'left', dur: 7.5, p: { on: 1, days: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = {
-  call: { on: 0 }, count: { seven: 0, one: 0, birds: 0 }, week: { show: 0 }, lead: { go: 0 }, age: { x: 0 }, board: { fam: 0, pairs: 0 }, date: { x: 0 }, deep: { burst: 0, gates: 0 }, rain: { x: 0 },
+  call: { on: 0 }, count: { seven: 0, one: 0, birds: 0, ...FULL }, week: { show: 0 }, lead: { go: 0 }, age: { x: 0 }, board: { fam: 0, pairs: 0 }, date: { x: 0 }, deep: { burst: 0, gates: 0 }, rain: { x: 0 },
   door: { fam: 0, kinds: 0, pairs: 0, shut: 0 }, lift: { up: 0 }, float: { go: 0 }, peaks: { rise: 0 }, fifteen: { x: 0 }, under: { dead: 0, breath: 0, wipe: 0 }, left: { on: 0, days: 0 },
 };
 
@@ -50,6 +52,7 @@ const WLEN = WAY.slice(1).map((b, n) => Math.hypot(b[0] - WAY[n][0], b[1] - WAY[
 const way = (q) => { let d = cl(q) * WSUM; for (let n = 0; n < WLEN.length; n++) { if (d <= WLEN[n] || n === WLEN.length - 1) { const k = Math.min(1, d / WLEN[n]); return [lerp(WAY[n][0], WAY[n + 1][0], k), lerp(WAY[n][1], WAY[n + 1][1], k)]; } d -= WLEN[n]; } return WAY.at(-1); };
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, clouds, ell, fill, foam, hills, ink, light, path, ring, sea, seg, voice, water } = K;
   const { air, beetle, bird, deer, garden, ground, haze, lion, lizard, ox, person, plant, sheep, snake, stork } = props(K);
   const { tevah, box } = arks(K);
@@ -88,12 +91,14 @@ const sets = (K) => {
     },
     count({ now, p }) {
       // 数一数：左边七对（洁净的，画成羊），右边只有一对（不洁净的，画成狮子）；后来天上飞来七对鸟。上面的短线是对数
+      zoomIn(p);
       air(0.42, 180); hills(140, L, R, 0.8); ground(140, '#1e2a44'); garden(140, 150, 1, now, (x) => x > -16 && x < 416, 0.5);
       const marks = (x, y, n, k) => { for (let i = 0; i < n; i++) { const a = ease(cl(k * (n > 1 ? 2.2 : 1.4) - i * 0.17)); if (a > 0.01) seg(x + (i - (n - 1) / 2) * 9, y, x + (i - (n - 1) / 2) * 9, y - 10 * a, '255,226,158', a, 2); } };
       [[58, 198], [126, 198], [194, 198], [262, 198], [92, 244], [160, 244], [228, 244]].forEach(([x, y], i) => { const a = ease(cl(p.seven * 2.2 - i * 0.17)); see(a, () => two(sheep, x - (1 - a) * 130, y, 0.42, a < 0.99 ? now * 4 : 0.6 + i)); });
       marks(160, 168, 7, p.seven);
       if (p.one > 0.01) { for (let y = 168; y < 262; y += 7) seg(288, y, 288, y + 3, PALE, 0.5 * p.one, 0.9); const a = ease(cl(p.one * 1.4)); see(a, () => { const lx = 366 + (1 - a) * 110; lion(lx - 44, 234, 0.3, now + 1.4); lion(lx, 242, 0.33, now); }); marks(346, 190, 1, p.one); }
       if (p.birds > 0.01) { for (let n = 0; n < 7; n++) { const a = ease(cl(p.birds * 2.2 - n * 0.17)), x = 50 + n * 51 - (1 - a) * 170, y = 96 + (n % 2) * 24 - (n % 3) * 4; see(a, () => { bird(x - 17, y + 9, 0.7, now * 5 + n + 2); bird(x, y, 0.8, now * 5 + n); }); } marks(200, 62, 7, p.birds); }
+      g.restore();
     },
     week({ s, now, p, B, half }) {
       // 七天：天上七个圈。头一回只是说「再过七天」，圈是空的，后面跟着还没来的雨；第二回七个圈一个个亮满，雨来了，水漫到地上

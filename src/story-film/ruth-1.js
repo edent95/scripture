@@ -6,13 +6,13 @@ export const BEATS = [
   { at: '那地方闹了饥荒', set: 'famine', dur: 4, p: { dry: 1 } },
   { at: '到摩押地', set: 'trek', dur: 6, p: { x: 330 }, away: 1 },
   { at: '后来以利米勒死了', set: 'moab', dur: 3.5, p: { d1: 1 } },
-  { at: '各娶了一个摩押女子为妻', set: 'moab', dur: 4, p: { d1: 1, wives: 1 } },
+  { at: '各娶了一个摩押女子为妻', set: 'moab', dur: 4, p: { d1: 1, wives: 1, z: 1 } },
   { at: '玛伦和基连两个人也死了', set: 'moab', dur: 4.5, p: { d1: 1, wives: 1, d2: 1 } },
   { at: '看顾了自己的百姓', set: 'trek', dur: 6, p: { x: 190, corn: 1 }, home: 1 },
   { at: '各人回自己母亲的家', set: 'fork', dur: 4, p: { side: 1 } },
   { at: '我们要和你一起回到', set: 'fork', dur: 3.5, p: { side: 1, near: 1 } },
   { at: '为什么要跟我去呢', set: 'fork', dur: 3.5, p: { side: 1, near: 0.5, low: 0.4 } },
-  { at: '我比你们苦得多', set: 'fork', dur: 4, p: { side: 1, near: 0.5, low: 1 }, bitter: 1 },
+  { at: '我比你们苦得多', set: 'fork', dur: 4, p: { side: 1, near: 0.5, low: 1, z: 1 }, bitter: 1 },
   { at: '路得却紧紧跟着她', set: 'fork', dur: 5, p: { side: 1, near: 1, low: 0.4, part: 1 } },
   { at: '回她的本族和她所拜的神', set: 'fork', dur: 3.5, p: { side: 1, near: 1, low: 0.4, part: 1.25 }, point: 1 },
   { at: '你到哪里去，我也到哪里去', set: 'vow', dur: 7, p: { on: 1 }, four: 1 },
@@ -23,9 +23,11 @@ export const BEATS = [
   { at: '我出去的时候是满满的', set: 'empty', dur: 6, p: { on: 1 } },
   { at: '正是开始割大麦的时候', set: 'barley', dur: 5, p: { on: 1 } },
 ];
-const START = { famine: { dry: 0.4 }, trek: { x: 70, corn: 0 }, moab: { d1: 0, wives: 0, d2: 0 }, fork: { side: 0.3, near: 0, low: 0, part: 0, go: 0 }, vow: { on: 0, end: 0 }, gate: { x: 390, stir: 0, bitter: 0 }, empty: { on: 0 }, barley: { on: 0 } };
+const START = { famine: { dry: 0.4 }, trek: { x: 70, corn: 0 }, moab: { d1: 0, wives: 0, d2: 0, z: 0 }, fork: { side: 0.3, near: 0, low: 0, part: 0, go: 0, z: 0 }, vow: { on: 0, end: 0 }, gate: { x: 390, stir: 0, bitter: 0 }, empty: { on: 0 }, barley: { on: 0 } };
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, bale, clouds, ell, fill, ink, jar, light, moon, palm, path, ring, seg } = K;
   const { ruth, naomi, ground, day, town, ear, field, gone, dots, steps, sheaf, hills } = props(K);
   /** 往外滴的苦：一条条往下坠的短线 */
@@ -49,7 +51,7 @@ const sets = (K) => {
       else { steps(338, p.x, 214, GOLD); naomi(p.x, 205); ruth(p.x + 16, 205); light(p.x + 32, 205, 4, ORPAH, 1); }
     },
     moab({ now, p }) {
-      day(0.12); moon(318, 42, 1, 0); hills(188, L, R, 0.9); ground(196);
+      push(p.z, 206, 196, 1.8); day(0.12); moon(318, 42, 1, 0); hills(188, L, R, 0.9); ground(196);
       palm(66, 200, 54, 0.75); palm(86, 200, 38, 0.6); palm(346, 199, 44, 0.7);
       // 摩押的家：一座平顶屋
       g.beginPath(); g.rect(120, 126, 164, 74); fill('#17223f'); ink(PALE, 0.9, 1.3); seg(114, 126, 290, 126, PALE, 1, 2.6); for (let y = 133; y < 198; y += 7) seg(122, y, 282, y, PALE, 0.14, 0.5); for (let n = 0; n < 8; n++) { ell(130 + n * 21, 132, 2.4, 2.4); fill('#2a3658'); ink(GOLD, 0.7, 0.8); }
@@ -61,16 +63,17 @@ const sets = (K) => {
       for (let n = 0; n < 10; n++) { const a = p.wives; ell(128 + n * 16, 238, 2, 2); ink(GOLD, 0.35 + 0.5 * a, 0.9); if (a * 10 > n) { ell(128 + n * 16, 238, 2, 2); fill(`rgba(${GOLD},0.8)`); } } // 十年
     },
     fork({ s, now, p, B }) {
-      day(0.2); moon(200, 36, 1, 0); hills(170, L, R, 1); ground(184);
+      push(p.z, 200, 212, 2.2); day(0.2); moon(200, 36, 1, 0); hills(170, L, R, 1); ground(184);
       at(-6, 186, 0, () => { g.scale(0.44, 0.44); town(1, now); }); for (const x of [396, 418]) palm(x, 187, 30, 0.7); path([[360, 188], [376, 170], [392, 188]]); g.closePath(); fill('#1a2747'); ink(GOLD, 0.8, 1);
       // 路从下面上来，分成左右两条：左边回犹大，右边回摩押
       const road = (e) => { for (const d of [-7, 7]) { g.beginPath(); g.moveTo(200 + d * 2.4, 330); g.bezierCurveTo(200 + d * 1.8, 250, 200 + e * 40 + d, 214 + d * 0.6, 200 + e * 190, 191 + d * 0.35); ink(GOLD, 0.6 * p.side, 1.1); } for (let n = 0; n < 9; n++) { const t = n / 9; ell(200 + e * (30 + 160 * t), 212 - 20 * t, 2.4, 1); fill(`rgba(${GOLD},0.35)`); } }; road(-1); road(1);
       g.beginPath(); g.rect(197, 176, 6, 28); fill('#22304f'); ink(PALE, 0.8, 1); ell(200, 175, 7, 5); fill('#22304f'); ink(PALE, 0.8, 1); // 路口一块石柱
       const nx = 176 - p.go * 62, ny = 222 - p.go * 17 + p.low * 3, gap = lerp(34, 13, p.near), out = p.part;
       if (p.near > 0.6) for (let n = 0; n < 3; n++) ring(nx + 7, ny, 15 + n * 6, GOLD, (p.near - 0.6) * (1.4 - n * 0.4), 1);
+      if (p.z > 0.01) { g.fillStyle = `rgba(6,9,20,${0.5 * p.z})`; g.fillRect(L, -400, R - L, 1100); } // 说到苦，四周暗下去
       if (B.bitter) drips(nx, ny, 1, now);
-      naomi(nx, ny, 1 - 0.45 * p.low); ruth(nx + gap, ny + 1);
-      const ox = nx + gap * 2 + out * 110, oy = ny - out * 22; light(ox, oy, 4 - out * 1.1, ORPAH, 1 - Math.max(0, out - 0.6) * 0.7); if (out > 0.05) steps(nx + gap * 2, ox, ny + 9 - out * 5, ORPAH, 0.8);
+      naomi(nx, ny, 1 - 0.45 * p.low); ruth(nx + gap, ny + 1 + p.near * 9);
+      const ox = nx + gap * 2 + out * 110, oy = ny - out * 22 + 18 * p.near * (1 - out); light(ox, oy, 4 - out * 1.1, ORPAH, 1 - Math.max(0, out - 0.6) * 0.7); if (out > 0.05) steps(nx + gap * 2, ox, ny + 9 - out * 5, ORPAH, 0.8);
       if (B.point) dots(nx, ny - 8, ox - 8, oy - 4, ramp(s, 0.4, 2), LAMP, 22);
       if (p.go > 0.05) { steps(190, nx + 20, 226, GOLD); }
     },
@@ -89,7 +92,7 @@ const sets = (K) => {
       }
       if (e > 0.02) { g.globalAlpha = e; path([[x - 96, 206], [x - 82, 176], [x - 52, 154], [x - 14, 144], [x + 30, 149], [x + 66, 168], [x + 88, 188], [x + 96, 206]]); g.closePath(); fill('#1a2747'); ink(PALE, 0.95, 1.4); for (const [a, b, c, d] of [[-70, 186, -56, 166], [-46, 178, -34, 158], [36, 160, 48, 176], [58, 172, 70, 192], [-84, 200, -76, 188]]) seg(x + a, b, x + c, d, PALE, 0.35, 0.8); g.beginPath(); g.rect(x - 20, 172, 28, 34); fill('#070b18'); ink(PALE, 0.9, 1.3); path([[x + 14, 206], [x + 11, 188], [x + 20, 173], [x + 35, 171], [x + 46, 184], [x + 45, 206]]); g.closePath(); fill('#2a3a62'); ink(PALE, 0.95, 1.3); g.globalAlpha = 1; } // 葬在一处：山边一座石洞墓，旁边是挡门的石头
       for (let n = 0; n < 4; n++) ring(x + 1, 214, 18 + n * 6 + Math.sin(now + n), GOLD, 0.7 - n * 0.15, 1.1);
-      naomi(x - 7, 214); ruth(x + 9, 214);
+      naomi(x - 6, 206); ruth(x + 6, 222); // 一高一低，圈里两点并排像眼睛
     },
     gate({ s, now, p }) {
       day(0.3); hills(180, L, R, 0.8); at(180, 196, 0, () => { g.scale(1.25, 1.25); town(0.35 + 0.65 * p.stir, now); }); ground(198);

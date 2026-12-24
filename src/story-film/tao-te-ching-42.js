@@ -20,6 +20,8 @@ export const BEATS = [
   { at: '强横的人不得好死', set: 'brute', dur: 8, p: {} },
   { at: '当作教导的开头', set: 'slips', dur: 7.5, p: {} },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, { next: 0 }]));
 START.sprout = { one: 0, two: 0, three: 0 };
 
@@ -123,7 +125,7 @@ const sets = (K) => {
   const leaf = (x, y, rot, len, k, c, line) => { if (k <= 0.01) return; at(x, y, rot, () => { g.scale(k, k); g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(len * 0.3, -len * 0.34, len * 0.75, -len * 0.3, len, 0); g.bezierCurveTo(len * 0.75, len * 0.16, len * 0.3, len * 0.2, 0, 0); g.closePath(); fill(c); ink(line, 1, 1.8); seg(4, 0, len * 0.9, 0, line, 0.7, 1); for (let n = 1; n < 6; n++) { const x = (len * n) / 6.5; seg(x, 0, x + len * 0.1, -len * 0.15 * Math.sin((n / 6) * 3), line, 0.5, 0.8); seg(x, 0, x + len * 0.1, len * 0.09 * Math.sin((n / 6) * 3), line, 0.5, 0.8); } }); };
   return {
     // 道 → 一 → 二 → 三：同一棵芽
-    sprout: ({ now, p, half }) => {
+    sprout: ({ now, p, half }) => { g.save(); push(g, p.three, 1.45, 200, 104);
       sky(); hills(206, L, R, 0.6 * p.one); const G = 206, X = 200;
       { const q = g.createLinearGradient(0, G, 0, 300); q.addColorStop(0, '#2b2632'); q.addColorStop(1, '#151423'); g.fillStyle = q; g.fillRect(L, G, R - L, 600); seg(L, G, R, G, CLAY, 0.7, 1.4); } tufts(214, 300, half, 0.16);
       haze(X, 262, 118 + 8 * Math.sin(now * 0.9), 0.95, GOLD, 1.7); haze(X, 262, 60, 0.7, GOLD, 1.4);
@@ -132,7 +134,7 @@ const sets = (K) => {
       for (const [d, l] of [[-1, 26], [0.3, 30], [1, 24]]) { g.beginPath(); g.moveTo(X, 254); g.quadraticCurveTo(X + d * 14, 260, X + d * l * p.one, 254 + 22 * p.one); ink(GOLD, 0.8 * p.one, 1.5); }
       if (p.two < 0.5) { ell(tip[0], tip[1] - 5, 5 * p.one * (1 - p.two), 10 * p.one * (1 - p.two)); fill('#4f8a62'); ink(FRESH, p.one, 1.6); }
       haze(tip[0] + 44, tip[1] - 22, 62, 0.4 * p.two); leaf(...tip, Math.PI + 0.42, 74, p.two, '#254a72', BLUE); g.save(); g.translate(tip[0], 0); g.scale(-1, 1); g.translate(-tip[0], 0); leaf(tip[0], tip[1], Math.PI + 0.42, 74, p.two, '#8a8f3e', WARM); g.restore();
-      if (p.three > 0.01) { const y = tip[1] - 62 * p.three; g.beginPath(); g.moveTo(...tip); g.quadraticCurveTo(tip[0] + 3, tip[1] - 30 * p.three, tip[0] + w, y); ink(FRESH, 1, 3); leaf(tip[0] + w, y + 2, -Math.PI / 2, 46, p.three, '#3f7a56', FRESH); }
+      if (p.three > 0.01) { const y = tip[1] - 62 * p.three; g.beginPath(); g.moveTo(...tip); g.quadraticCurveTo(tip[0] + 3, tip[1] - 30 * p.three, tip[0] + w, y); ink(FRESH, 1, 3); leaf(tip[0] + w, y + 2, -Math.PI / 2, 46, p.three, '#3f7a56', FRESH); } g.restore();
     },
     world: ({ s, now, half }) => {
       sky(); dawn(0.35 * ramp(s, 1, 6)); hills(206, L, R, ramp(s, 0, 3)); ground(206); tufts(222, 296, half); haze(200, 236, 170, 0.6, GOLD, 1.8);

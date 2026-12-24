@@ -7,12 +7,12 @@ const RED = '226,104,80', FIRE = '240,150,80';
 export const BEATS = [
   { at: '耶和华（上帝的名字）对摩西说话', set: 'camp', dur: 4.5, p: { on: 1 }, voice: 1 },
   { at: '叫他们掉头回去', set: 'map', dur: 6, p: { on: 1 } },
-  { at: '会以为他们在旷野里乱转', set: 'map', dur: 4.5, p: { on: 1, look: 1 } },
+  { at: '会以为他们在旷野里乱转', set: 'map', dur: 4.5, p: { on: 1, look: 1, cu: 1 } },
   { at: '法老和他的臣仆变了心', set: 'palace', dur: 5, p: { on: 1 } },
   { at: '带了六百辆精选的战车', set: 'ride', dur: 6, p: { on: 1 } },
   { at: '在海边追上了正在安营', set: 'shore', dur: 5, p: { army: 0.6, pillar: 0, night: 0.35 } },
   { at: '以色列人抬眼一看', set: 'shore', dur: 5, p: { army: 1, pillar: 0, night: 0.45, fear: 1 } },
-  { at: '难道是因为埃及没有坟地', set: 'shore', dur: 4.5, p: { army: 1, pillar: 0, night: 0.55, fear: 1 }, blame: 1 },
+  { at: '难道是因为埃及没有坟地', set: 'shore', dur: 4.5, p: { army: 1, pillar: 0, night: 0.55, fear: 1, cu: 1 }, blame: 1 },
   { at: '不要怕，站稳了', set: 'shore', dur: 5, p: { army: 1, pillar: 0, night: 0.65, fear: 0.3 }, calm: 1 },
   { at: '你们只管安静', set: 'shore', dur: 4.5, p: { army: 1, pillar: 0, night: 0.75, fear: 0 }, hush: 1 },
   { at: '你为什么向我呼求', set: 'shore', dur: 4, p: { army: 1, pillar: 0, night: 0.85, fear: 0 }, voice: 1 },
@@ -32,7 +32,7 @@ export const BEATS = [
   { at: '埃及人正迎着水逃', set: 'sea', dur: 6.5, p: { open: 0, wind: 0, walk: 1.2, dawn: 0.55, chase: 0.3, flee: 1, drown: 1 }, crash: 1 },
   { at: '以色列人却走在海中间', set: 'cross', dur: 6, p: { on: 1 } },
   { at: '看见埃及人死在海边', set: 'after', dur: 6, p: { sun: 0.6 } },
-  { at: '也信了耶和华和他的仆人摩西', set: 'after', dur: 5.5, p: { sun: 1, trust: 1 } },
+  { at: '也信了耶和华和他的仆人摩西', set: 'after', dur: 5.5, p: { sun: 1, trust: 1, cu: 1 } },
 ];
 const START = {
   camp: { on: 0 }, map: { on: 0, look: 0 }, palace: { on: 0 }, ride: { on: 0 }, shore: { army: 0, pillar: 0, night: 0.25, fear: 0 }, staff: { up: 0, open: 0.05, day: 0 },
@@ -193,4 +193,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { map: [1.8, 240, 155, 120], shore: [1.9, 220, 205, 130], after: [1.7, 310, 195, 140] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

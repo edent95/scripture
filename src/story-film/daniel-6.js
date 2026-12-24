@@ -23,7 +23,7 @@ export const BEATS = [
   { at: '一直想办法，直到日落', set: 'dusk', dur: 7, p: { sun: 1 }, pace: 1 },
   { at: '那些人又拥到王面前', set: 'dusk', dur: 5, p: { sun: 1, foe: 1 } },
   { at: '扔进了狮子坑。', set: 'pit', dur: 5.5, p: { dan: 1 } },
-  { at: '他会救你', set: 'pit', dur: 5, p: { dan: 1 }, call: 1 },
+  { at: '他会救你', set: 'pit', dur: 5, p: { dan: 1, z: 1 }, call: 1 },
   { at: '拿来一块石头', set: 'mouth', dur: 5, p: { stone: 1 } },
   { at: '贵族们的印把它封住', set: 'mouth', dur: 6, p: { stone: 1, seal: 1 } },
   { at: '他也睡不着', set: 'night', dur: 7, p: {} },
@@ -38,7 +38,7 @@ export const BEATS = [
   { at: '脱离狮子的爪', set: 'paw', dur: 6.5, p: {} },
   { at: '和波斯人古列在位', set: 'reigns', dur: 8, p: {} },
 ];
-const PIT = { dan: 0, stone: 0, dark: 0, day: 0 };
+const PIT = { z: 0, dan: 0, stone: 0, dark: 0, day: 0 };
 const START = { throne: {}, realm: { net: 0, rise: 0 }, desk: { look: 0, law: 0 }, hall: { foe: 0 }, ban: {}, seal: {}, upper: { home: 0 }, street: {}, court: { doc: 0, tell: 0 }, dusk: { sun: 0, foe: 0 }, pit: PIT, mouth: { stone: 0, seal: 0 }, night: {}, dash: {}, pitdawn: { dan: 1, stone: 1, dark: 1, day: 1 }, lions: {}, pitup: { dan: 1, stone: 0, dark: 0.1, day: 1 }, pitend: PIT, letters: {}, living: {}, paw: {}, reigns: {} };
 
 const RND = (() => { const r = seeded(627); return Array.from({ length: 260 }, () => [r(), r(), r(), r()]); })();
@@ -100,7 +100,10 @@ const sets = (K) => {
 
   /** 狮子坑的剖面：地面在 y=100，坑口窄、下面宽 */
   const CAVE = [[176, 100], [172, 128], [150, 146, 104, 158], [70, 176, 72, 214], [70, 250, 92, 252], [312, 252], [334, 250, 332, 214], [332, 172, 298, 158], [252, 146, 228, 128], [224, 100]];
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   const pit = ({ s, now, p, B }) => {
+    near(p.z ?? 0, 228, 155, 1.5, 200, 140);
     if (p.day > 0.02) { sky(1 - p.day * 0.8); dawn(p.day * 0.85); if (p.day > 0.5) sun(-60, 74, 13, p.day); } else sky(1); hills(98, L, R, 0.7);
     g.fillStyle = '#2a2433'; g.fillRect(L, 99, R - L, 600); for (let n = 0; n < 120; n++) { const [a, b, c] = RND[n], x = L + a * (R - L), y = 112 + b * 168; ell(x, y, 5 + c * 9, 3 + c * 4, (a - 0.5) * 0.6); ink(SAND, 0.2, 0.8); } seg(L, 100, R, 100, SAND, 1, 1.8); for (let n = 0; n < 70; n++) { const x = L + n * 18; if (Math.abs(x - 200) > 36) seg(x, 100, x + 3, 95, '150,206,186', 0.5, 0.9); }
     shape(CAVE); g.closePath(); g.save(); g.clip(); const lit = 1 - p.dark, q = g.createLinearGradient(0, 100, 0, 252); q.addColorStop(0, '#1a1c34'); q.addColorStop(1, '#0a0b18'); g.fillStyle = q; g.fillRect(60, 98, 290, 160); if (p.stone < 0.5) { path([[180, 100], [222, 100], [270, 252], [130, 252]]); g.closePath(); fill(`rgba(${p.day > 0.5 ? GOLD : LAMP},${0.13 * lit})`); }

@@ -52,7 +52,9 @@ const FLOCK = (() => { const r = seeded(61), out = []; for (let gap = 1; out.len
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, light, moon, path, ring, seg, sky } = K;
   const { sheep, ox } = props(K);
-  const { altar, angel, box, colonnade, crown, curve, day, fade, far, ground, haze, house, jerusalem, lamp, mat, olive, one, prints, quad, rings, road, rolled, room, say, scroll, shape, swaddled, temple, tufts, village } = lukeProps(K);
+  const { altar, angel, box, colonnade, crown, curve, day, fade, far, ground, haze, house, jerusalem, lamp, mat, olive, one, prints, quad, rings, road, rolled, room, say, shape, swaddled, temple, tufts, village } = lukeProps(K);
+  /** 摊开的皮卷：两端自己卷起来，和皮一样高，没有木轴 */
+  const hide = (x, y, w, h, rows = 3) => { quad([[x - w / 2, y - h / 2], [x + w / 2, y - h / 2 + 0.8], [x + w / 2, y + h / 2], [x - w / 2, y + h / 2 - 0.8]], '#cbb98f', '255,240,204', 1, 1.2); for (let r = 0; r < rows; r++) for (let q = x - w / 2 + 9, n = 0; q < x + w / 2 - 12; n++) { const d = 4 + ((n * 5 + r * 3) % 4) * 2.4, v = y - h / 2 + ((r + 0.7) * h) / (rows + 0.4); seg(q, v, Math.min(q + d, x + w / 2 - 9), v, '82,58,36', 0.95, 1.4); q += d + 3; } for (const e of [-1, 1]) { const u = x + (e * w) / 2; quad([[u - 4, y - h / 2], [u + 4, y - h / 2], [u + 3.4, y + h / 2], [u - 3.4, y + h / 2]], '#b8a375', '255,240,204', 1, 1); seg(u - e, y - h / 2 + 3, u - e, y + h / 2 - 2, '110,84,52', 0.6, 0.8); ell(u, y - h / 2, 4, 1.7); fill('#e0cf9f'); ink('110,84,52', 1, 0.8); ell(u - e * 0.6, y - h / 2, 1.9, 0.8); ink('110,84,52', 1, 0.7); } };
   const folk = (x, y, a = 1, r = 2.9) => light(x, y, r, LAMP, a);
   const flip = (x, y, dir, f) => { g.save(); g.translate(x, y); g.scale(dir, 1); f(); g.restore(); };
   const lamb = (x, y, k, dir, t, eat = 0) => flip(x, y, dir, () => sheep(0, 0, k, t, eat));
@@ -218,7 +220,7 @@ const sets = (K) => {
     learn({ s, now, p }) {
       const z = lerp(1, 1.28, p.z); g.save(); g.translate(lerp(0, 200 - 176 * z, p.z), lerp(0, 160 - 196 * z, p.z)); g.scale(z, z); porch(now); haze(200, 214, 190, 70, 1); mat(200, 254, 96);
       const N = 9; for (let n = 0; n < N; n++) { const t = Math.PI * (0.94 + (n / (N - 1)) * 1.12), x = 200 + Math.cos(t) * 112, y = 226 + Math.sin(t) * 36; one(x, y, TEACH, 6.4, 1, now); const turn = (now * 0.5 + n * 0.37) % 2; if (turn < 1) say(x, y, Math.atan2(224 - y, 200 - x), now + n, TEACH, Math.sin(Math.PI * turn) * (1 - p.mom * 0.8), 24, 10, 0.4); else for (let m = 0; m < 5; m++) { const a = Math.PI * (1.15 + m * 0.175); seg(x + Math.cos(a) * 10, y + Math.sin(a) * 10, x + Math.cos(a) * 15, y + Math.sin(a) * 15, TEACH, 0.8 * Math.sin(Math.PI * (turn - 1)), 1.1); } }
-      scroll(200, 256, 74, 22, 1, 1, 3); const x = 200, y = 218; one(x, y, GOLD, 8.4, 1, now); for (const a of [-0.35, -1.57, -2.8]) say(x, y, a, now + a, GOLD, 1 - p.mom * 0.6, 44, 14, 0.42); rings(x, y, 0.7, GOLD, 1, 14, now); if (p.mom > 0.01) { const k = p.mom; one(lerp(-40, 116, k), 256, MARY, 7.8, k, now); one(lerp(-70, 86, k), 246, JOSEPH, 7.8, k, now); prints((q) => [lerp(-60, 78, q), 264], k, MARY, 1.1, 0.08); say(lerp(-40, 116, k), 254, -0.35, now, MARY, k, 40, 12, 0.45); } g.restore();
+      hide(200, 256, 74, 22); const x = 200, y = 218; one(x, y, GOLD, 8.4, 1, now); for (const a of [-0.35, -1.57, -2.8]) say(x, y, a, now + a, GOLD, 1 - p.mom * 0.6, 44, 14, 0.42); rings(x, y, 0.7, GOLD, 1, 14, now); if (p.mom > 0.01) { const k = p.mom; one(lerp(-40, 116, k), 256, MARY, 7.8, k, now); one(lerp(-70, 86, k), 246, JOSEPH, 7.8, k, now); prints((q) => [lerp(-60, 78, q), 264], k, MARY, 1.1, 0.08); say(lerp(-40, 116, k), 254, -0.35, now, MARY, k, 40, 12, 0.45); } g.restore();
     },
     father({ s, now }) {
       // 他父的家：整座殿亮起来，光和他是同一个颜色

@@ -55,7 +55,7 @@ export const BEATS = [
   { at: '耶稣进了迦百农', set: 'cap', dur: 7, p: {} },
   { at: '我的仆人瘫痪了', set: 'servant', dur: 7, p: {} },
   { at: '我去治好他', set: 'roof', dur: 5.5, p: { go: 1 } },
-  { at: '我不配让你进到我的屋檐下', set: 'roof', dur: 7, p: { go: 1, stop: 1 } },
+  { at: '我不配让你进到我的屋檐下', set: 'roof', dur: 7, p: { go: 1, stop: 1, z: 1.55, cx: 238, cy: 206 } },
   { at: '我手下也有兵', set: 'orders', dur: 8.5, p: {} },
   { at: '这么大的信心', set: 'faith', dur: 6.5, p: {} },
   { at: '会有许多人从东方、西方来', set: 'feast', dur: 7.5, p: {} },
@@ -65,7 +65,7 @@ export const BEATS = [
   { at: '彼得的岳母发着烧', set: 'fever', dur: 6.5, p: {} },
   { at: '她便起来招待他', set: 'fever', dur: 8, p: { up: 1 } },
   { at: '到了傍晚，人们把许多', set: 'eve', dur: 7.5, p: { cast: 1 } },
-  { at: '治好了所有生病的人', set: 'eve', dur: 6.5, p: { cast: 1, well: 1 } },
+  { at: '治好了所有生病的人', set: 'eve', dur: 6.5, p: { cast: 1, well: 1, z: 1.55, cx: 122, cy: 216 } },
   { at: '担当了我们的疾病', set: 'isaiah', dur: 7.5, p: {} },
   { at: '吩咐渡到湖对岸去', set: 'order', dur: 6.5, p: {} },
   { at: '你无论到哪里去', set: 'follow', dur: 7, p: {} },
@@ -88,11 +88,13 @@ export const BEATS = [
   { at: '放猪的人逃走了', set: 'report', dur: 7.5, p: {} },
   { at: '全城的人都出来迎见耶稣', set: 'beg', dur: 7.5, p: {} },
 ];
+const CAM = { z: 1, cx: 200, cy: 145 };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
-Object.assign(START, { clean: { touch: 0, well: 0 }, servant: { well: 0 }, roof: { go: 0, stop: 0 }, fever: { up: 0 }, eve: { cast: 0, well: 0 }, bury: { follow: 0 }, gale: { st: 0.35, wake: 0, up: 0, still: 0 }, herd: { ask: 0, go: 0, rush: 0 } });
+Object.assign(START, { clean: { touch: 0, well: 0 }, servant: { well: 0 }, roof: { go: 0, stop: 0, ...CAM }, fever: { up: 0 }, eve: { cast: 0, well: 0, ...CAM }, bury: { follow: 0 }, gale: { st: 0.35, wake: 0, up: 0, still: 0 }, herd: { ask: 0, go: 0, rush: 0 } });
 
 const sets = (K) => {
   const { g, at, clouds, ell, fill, foam, hills, ink, jar, moon, path, ring, sea, seg, sky, water, wind } = K, M = mattProps(K);
+  const aim = (p) => { g.save(); g.translate(200 - p.cx * p.z, 145 - p.cy * p.z); g.scale(p.z, p.z); }; // 镜头：几倍、对着哪里；画完要 g.restore()
   const { T, S, X, altar, beach, boat, box, cent, curve, day, fade, far, fire, fox, gate, gold, ground, haze, hearth, house, ill, lamp, loaf, mat, mob, olive, one, piglet, plain, prints, quad, rings, road, room, sail2, say, scroll, shade, shape, slope, spread, stone, stones, stream, temple, tomb, town, train, tufts, village, wild2, word } = M;
   // 猪：台地在左边，悬崖在 EDGE，右边是湖
   const EDGE = 206, HERD = Array.from({ length: 130 }, (_, n) => { const [a, b] = RND[n + 60]; return [-400 + ((a + n * 0.618) % 1) * 590, b]; }).sort((a, b) => a[1] - b[1]);
@@ -130,9 +132,10 @@ const sets = (K) => {
       const tr = (1 - w) * (s < 4.4 ? Math.max(0, Math.sin((s - 1.4) * 1.05)) * 34 : 0), k = w > 0.02 ? ramp(s, 1.2, 6.2) : 0, x = lerp(196, 326, k), y = lerp(214 - tr, 216, w) + Math.sin(now * 23) * 0.9 * (1 - w); if (w < 0.98) { for (let n = 0; n < 4; n++) { const q = (now * 0.4 + n / 4) % 1; haze(196 + (RND[n][0] - 0.5) * 70, 222, 50 * (1 - q) + 10, 26 * (1 - q) + 6, 0.45 * (1 - w) * Math.sin(Math.PI * q), SICK); } }
       if (k > 0) prints((q) => [lerp(196, 326, q), 246 - q * 14], k, LAMP, 1.2, 0.1); one(x, y, LAMP, lerp(6, 9.5, w), lerp(s < 4.4 ? 0.75 : 0.42, 1, w), now); if (w > 0.1) rings(x, y, w, LAMP, 3, 15, now);
     },
-    roof({ s, now, p }) {
+    roof({ s, now, p }) { aim(p);
       day(0.4); far(122, 0.7); plain(150); village(-170, 178, 0.7, 0.6, now, 1); house(312, 226, 1.36, now, { lit: 0.5 }); road((q) => [lerp(-60, 300, q), 254], 26, 26, 0.7); const x = lerp(36, 128, p.go), a = p.stop; train((q) => [lerp(-160, x, q), 256], 1, now, { gap: 0.026, wide: 22 }); prints((q) => [lerp(36, x, q), 260], p.go, GOLD, 1.2, 0.14); haze(x, 246, 90, 60, 0.9); gold(x, 246, now, 11, 3);
       const cx = lerp(104, 232, a > 0.01 ? a : 0) + (a < 0.01 ? 36 * p.go + 14 : 14 * (1 - a) + 36 * (1 - a)), cy = 246 + a * 8; cent(cx, cy, now, 9); if (a > 0.3) { word(x + 16, 236, 312, 200, now, 0, GOLD); say(cx, cy, Math.PI, now, FOE, a, 40, 16); ell(cx, 266, 26 * a, 4 * a); ink(FOE, a, 1.3); word(x + 14, 238, 306, 206, now, ramp(s, 3, 5), GOLD, 74, 12); }
+      g.restore();
     },
     orders({ s, now }) {
       day(0.35); far(110, 0.7); plain(128); for (const x of [-250, -120, 430, 560]) { quad([[x - 50, 150], [x - 32, 104], [x + 32, 104], [x + 50, 150]], '#4c3a40', STONE, 0.9, 1.3); seg(x, 104, x, 150, STONE, 0.5, 1); }
@@ -166,10 +169,11 @@ const sets = (K) => {
       const gx = u > 0.02 ? 116 : lerp(44, 116, ramp(s, 0.8, 6)), gy = 218; prints((q) => [lerp(40, 116, q), 236], cl((gx - 44) / 72), GOLD, 1.2, 0.16); if (k > 0) prints(Q, k, MARY, 1.1, 0.07); haze(gx, gy, 70, 50, 0.8); gold(gx, gy, now, 11, 3); if (u < 0.5) haze(168, 212, 50, 30, 0.6 * ramp(s, 4.6, 6.2)); for (const [a, b] of [[58, 250], [84, 262]]) one(a, b, a === 58 ? JOHN : LAMP, 7, 1, now);
       one(x, y + Math.sin(now * 9) * (1 - u) * 0.8, MARY, lerp(7, 9, u), lerp(0.75, 1, u), now); if (u > 0.4) rings(x, y, u, MARY, 2, 14, now); if (k > 0.45) { S.bowl(x + 20 * -1, y - 2, 11); for (let n = 0; n < 2; n++) { const q = (now * 0.5 + n / 2) % 1; ell(x - 22 + n * 5, y - 6 - q * 16, 2, 3); fill(`rgba(214,226,250,${0.6 * (1 - q)})`); } }
     },
-    eve({ s, now, p, B }) {
+    eve({ s, now, p, B }) { aim(p);
       sky(0.7); K.dawn(0.6); haze(-80, 150, 330, 90, 1, '240,150,90'); X.sun(-60, 146, 16, now, 0.8); far(150, 0.8); plain(158, '#292a40'); house(306, 226, 1.4, now, { up: 1 }); house(480, 214, 1, now, {}); const c = p.cast, w = p.well; gold(242, 232, now, 11, 3); haze(242, 232, 100, 66, 0.9); one(262, 246, JOHN, 7, 1, now);
-      const N = 13; for (let n = 0; n < N; n++) { const [a, b] = RND[n + 14], x1 = 194 - n * 17 - a * 8, y = 214 + (n % 4) * 17, x = lerp(x1 - 230, x1, w > 0.01 ? 1 : ramp(s, 0, 2.6 + a)), sick = n % 2; if (sick) { mat(x, y + 8, 15); const h = B.p.well ? ramp(s, 0.2 + n * 0.36, 1.4 + n * 0.36) : w; ill(x, y, 5.6, now, h); if (h > 0.4) rings(x, y, h, LAMP, 1, 10, now); } else { one(x, y, LAMP, 5.6, 1, now); const f = w > 0.01 ? 1 : ramp(s, 3 + n * 0.18, 5 + n * 0.18); if (f < 0.99) shade(x - f * 160 + 6, y - 12 - f * 130 - f * f * 30, 0.62 * (1 - f * 0.4), now + n, 1 - f); } }
+      const N = 13; for (let n = 0; n < N; n++) { const [a, b] = RND[n + 14], x1 = 194 - n * 17 - a * 8, y = 214 + (n % 4) * 17, x = lerp(x1 - 230, x1, w > 0.01 ? 1 : ramp(s, 0, 2.6 + a)), sick = n % 2; if (sick) { mat(x, y + 8, 15); const h = B.p.well ? ramp(s, 0.2 + n * 0.36, 1.4 + n * 0.36) : w; ill(x - 6 * h, y - 8 * h, 5.6, now, h); haze(x - 6 * h, y - 8 * h, 24, 20, h); } else { one(x, y, LAMP, 5.6, 1, now); const f = w > 0.01 ? 1 : ramp(s, 3 + n * 0.18, 5 + n * 0.18); if (f < 0.99) shade(x - f * 160 + 6, y - 12 - f * 130 - f * f * 30, 0.62 * (1 - f * 0.4), now + n, 1 - f); } }
       if (c > 0.1 && w < 0.5) for (let n = 0; n < 3; n++) say(242, 232, Math.PI + 0.1, now + n * 0.24, GOLD, ramp(s, 2.2, 3.4), 110, 16, 0.42); mob(-150, 236, 100, 40, 24, now, { r: 4.6 });
+      g.restore();
     },
     isaiah({ s, now }) {
       sky(0.8); K.dawn(0.25); far(150, 0.7); plain(166); scroll(200, 86, 190, 66, ramp(s, 0, 3.6), 1, 3); const k = ramp(s, 1.4, 6.6), gx = lerp(206, 276, k); haze(gx, 216, 110, 70, 0.9); let got = 0; for (let n = 0; n < 14; n++) { const [a, b, c] = RND[n + 44], x = 24 + (n % 7) * 23 + a * 8, y = 212 + Math.floor(n / 7) * 36 + b * 10, q = ramp(s, 1.2 + n * 0.22, 3 + n * 0.22), u = q; got += q; one(x, y, LAMP, 5.6, lerp(0.5, 1, q), now); const bx = lerp(x + 2, gx - 18 - b * 24, u), by = lerp(y - 9, 204 + a * 34, u) - Math.sin(u * Math.PI) * 34; ell(bx, by, 6.4, 5); fill('#5d5668'); ink(SICK, 1, 1.2); ell(bx - 1.6, by - 1, 1.5, 1.2); fill('#36303f'); } gold(gx, 226, now, 13, 3); prints((q) => [lerp(206, 276, q), 250], k, GOLD, 1.3, 0.14);
@@ -212,12 +216,12 @@ const sets = (K) => {
       for (const [a, b, k] of [[312, 168, 0.62], [374, 158, 0.66], [342, 220, 0.86], [470, 190, 0.8], [600, 180, 0.9]]) tomb(a, b, k); for (let n = 0; n < 6; n++) seg(x - 70 * t - n * 9, y + 6 + n * 3, x - 30 - n * 14, y + 7 + n * 3, LAMP, 0.55 - n * 0.08, 1.1); boat(x, y, lerp(0.42, 0.98, t), Math.sin(now) * 0.02, { sail: 1 - ramp(s, 3.6, 6), people: sail2(-50, 0.7, now, {}) });
     },
     two({ s, now }) {
-      sky(0.75); K.dawn(0.15); slope([[L, 88], [-180, 70], [-40, 92], [80, 66], [160, 98], [200, 110], [250, 96], [330, 62], [470, 84], [640, 60], [R, 80]], '#2c2e46', STONE, 60, 100, 70); plain(186, '#2b2836'); tomb(78, 190, 1.35, 1); tomb(318, 190, 1.35, 1); tomb(-90, 190, 1, 1); tomb(478, 190, 1, 1); road(curve([204, 188], [160, 214], [250, 236], [196, 312]), 14, 56, 0.95);
+      sky(0.75); K.dawn(0.15); slope([[L, 88], [-180, 70], [-40, 92], [80, 66], [160, 98], [200, 110], [250, 96], [330, 62], [470, 84], [640, 60], [R, 80]], '#2c2e46', STONE, 60, 100, 70); plain(186, '#2b2836'); tomb(78, 190, 1.35, 1); tomb(330, 158, 0.78, 1); tomb(-90, 190, 1, 1); tomb(478, 190, 1, 1); road(curve([204, 188], [160, 214], [250, 236], [196, 312]), 14, 56, 0.95);
       // 路上的人走到这里，掉头就跑
-      const a = ramp(s, 1.2, 4), b = ramp(s, 3, 6.4); for (let n = 0; n < 4; n++) { const q = ramp(s, 0, 2.2), y = lerp(300 + n * 5, 236 + n * 9, q) + b * 90, x = 188 + n * 9; one(x, y, LAMP, 6, y < 292 ? 1 : 0, now); } const hop = Math.abs(Math.sin(s * 6)) * 5; wild2(lerp(78, 142, a), lerp(172, 208, a) - hop * a, 9, now, 1, 0); wild2(lerp(318, 254, a), lerp(172, 236, a) - (5 - hop) * a, 9, now, 1, 3); if (a > 0.6) for (const [x, y, d] of [[142, 208, 1.1], [254, 236, 2]]) say(x, y, d, now, FOE, 1, 44, 18, 0.5);
+      const a = ramp(s, 1.2, 4), b = ramp(s, 3, 6.4); for (let n = 0; n < 4; n++) { const q = ramp(s, 0, 2.2), y = lerp(300 + n * 5, 236 + n * 9, q) + b * 90, x = 188 + n * 9; one(x, y, LAMP, 6, y < 292 ? 1 : 0, now); } const hop = Math.abs(Math.sin(s * 6)) * 5; wild2(lerp(78, 142, a), lerp(172, 208, a) - hop * a, 9, now, 1, 0); wild2(lerp(330, 254, a), lerp(148, 236, a) - (5 - hop) * a, 9, now, 1, 3); if (a > 0.6) for (const [x, y, d] of [[142, 208, 1.1], [254, 236, 2]]) say(x, y, d, now, FOE, 1, 44, 18, 0.5);
     },
     cry({ s, now }) {
-      day(0.32); far(112, 0.6); plain(140, '#2d2a3a'); for (const [x, k] of [[330, 0.8], [394, 0.9], [510, 1], [650, 0.9]]) tomb(x, 156, k); stones(170, 110, 80, 12, 0.8); const k = ramp(s, 0, 3), b = Math.sin(now * 7) * 2; haze(98, 212, 130, 84, 1); mob(26, 240, 40, 26, 10, now, { r: 6 }); gold(98, 212, now, 14, 4); wild2(lerp(350, 226, k) + b, 190, 11, now, 1, 0); wild2(lerp(390, 262, k) - b, 246, 11, now, 1, 3); for (const [x, y, d] of [[218, 188, Math.PI - 0.16], [250, 244, Math.PI + 0.2]]) for (let n = 0; n < 2; n++) say(x, y, d, now + n * 0.4, FOE, k, 84, 24, 0.5);
+      day(0.32); far(112, 0.6); plain(140, '#2d2a3a'); for (const [x, k] of [[330, 0.8], [406, 0.5], [510, 1], [650, 0.9]]) tomb(x, 156, k); stones(170, 110, 80, 12, 0.8); const k = ramp(s, 0, 3), b = Math.sin(now * 7) * 2; haze(98, 212, 130, 84, 1); mob(26, 240, 40, 26, 10, now, { r: 6 }); gold(98, 212, now, 14, 4); wild2(lerp(350, 226, k) + b, 190, 11, now, 1, 0); wild2(lerp(390, 262, k) - b, 246, 11, now, 1, 3); for (const [x, y, d] of [[218, 188, Math.PI - 0.16], [250, 244, Math.PI + 0.2]]) for (let n = 0; n < 2; n++) say(x, y, d, now + n * 0.4, FOE, k, 84, 24, 0.5);
     },
     herd({ s, now, p, B }) {
       day(0.5); far(94, 0.6); stream(104, 292, now); const run = B.run ? s : -1, wet = run > 0 ? ramp(run, 1, 6) : 0;

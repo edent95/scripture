@@ -17,7 +17,7 @@ export const BEATS = [
   { at: '这一面长一百肘', set: 'court', dur: 6, p: { s: 1, n: 0, w: 0, e: 0 } },
   { at: '撑帷幔的柱子有二十根', set: 'post', dur: 7, p: { on: 1 } },
   { at: '北面也一样，一百肘', set: 'court', dur: 5.5, p: { s: 1, n: 1, w: 0, e: 0 }, had: 1 },
-  { at: '西面窄一半，五十肘', set: 'court', dur: 5, p: { s: 1, n: 1, w: 1, e: 0 } },
+  { at: '西面窄一半，五十肘', set: 'court', dur: 5, p: { s: 1, n: 1, w: 1, e: 0, cu: 1 } },
   { at: '东面是日出的方向', set: 'court', dur: 6.5, p: { s: 1, n: 1, w: 1, e: 1 } },
   { at: '院门两边各挂十五肘帷幔', set: 'gate', dur: 6, p: { sides: 1, door: 0 } },
   { at: '中间留出二十肘做院门', set: 'gate', dur: 6, p: { sides: 1, door: 1 } },
@@ -71,4 +71,8 @@ const sets = (K) => {
     ever: ({ s, now }) => { sky(1); K.dawn(0.1); T.far(120, 0.6); earth(120, '#262038', SAND, 0.5); const V = T.frontView({ x: 306, y: 238, k: 15.5 }); shrine(V, now, {}); for (let Y = 1; Y < 10; Y += 1.5) seg(...V(29.5, Y, 1), ...V(29.5, Y, 9.8), GOLD, 0.3, 1); T.lampstand(near({ x: 306, y: 232, k: 46 }), 0, 0, now, { lit: 7 }); for (let r = 0; r < 5; r++) { const k = ramp(s, r * 1.1, r * 1.1 + 1.6); if (k <= 0) continue; const z = 1 - r * 0.17, y = 246 - r * 27, x0 = 172 - r * 22; for (let n = 0; n < 5 - (r > 3 ? 1 : 0); n++) { const x = x0 - n * 34 * z - (1 - k) * 60 + RND[r * 5 + n] * 7, yy = y + (RND[r * 5 + n + 30] - 0.5) * 6; fade(k, () => { light(x, yy - 9 * z, 4.8 * z, LAMP, 1); pot(x + 11 * z, yy + 4 * z, 17 * z); }); } } },
   };
 };
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { court: [1.9, 120, 150, 130] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

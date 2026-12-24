@@ -1,5 +1,5 @@
 // 《撒母耳记下》第 12 章故事版的画面：小母羊羔的比喻，「你就是那个人」，孩子病死，所罗门出生，拉巴城被攻取。
-// 光：大卫 金加王冠，拿单 = 暖白金外面一圈细光，拔示巴 淡粉，孩子 = 一点很小的浅金；比喻里的富人 = 琥珀色，穷人 = 灰蓝，行路的人 = 浅绿。乌利亚只剩陶土色的一圈（第 11 章来的）。
+// 光：大卫 金加王冠，拿单 = 暖白金外面一大团柔光，拔示巴 淡粉，孩子 = 一点很小的浅金；比喻里的富人 = 琥珀色，穷人 = 灰蓝，行路的人 = 浅绿。乌利亚只剩陶土色的一圈（第 11 章来的）。
 // 上帝不画样子，只有从上面来的金光。「你就是那个人」这一刻，富人的光正好落在大卫身上，然后两人之间什么都不动。孩子病和死只画那一点光越来越弱、灭掉。
 // 方位：大卫家里的几刻，大卫在左；拉巴城在右。
 import { GOLD, L, LAMP, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
@@ -52,13 +52,13 @@ const sets = (K) => {
   const FLOCK = Array.from({ length: 17 }, (_, n) => [18 + (n % 6) * 28 + RND[n] * 12, 224 + Math.floor(n / 6) * 19 + RND[n + 20] * 7, 0.46 + Math.floor(n / 6) * 0.06]);
   const flock = (now, a = 1) => fade(a, () => FLOCK.forEach(([x, y, k], n) => sheep(x, y, k, n, n % 3 ? 0.3 : 1)));
   /** 两个人面对面的那间屋子 */
-  const hall = (now, dark = 0) => { cedarRoom(now, { lampX: 200, dark }); seat(100, 254, 1.5); };
+  const hall = (now, dark = 0) => { cedarRoom(now, { lampX: 200, dark }); seat(70, 254, 1.4); };
   /** 装油的角 */
   const horn = (x, y, k, rot) => at(x, y, rot, () => { g.scale(k, k); shape([[0, 0], [-16, -14, -14, -34], [-8, -50, 8, -54], [2, -38, 6, -22], [8, -8, 0, 0]]); g.closePath(); fill('#6d5230'); ink(GOLD, 1, 1.6); for (const v of [12, 22, 32]) seg(-13, -v, 5, -v - 3, GOLD, 0.45, 1); });
   const sunDisc = (x, y, r, a) => { haze(x, y, r * 7, r * 6, 1.2 * a, '255,206,130'); ell(x, y, r, r); fill(`rgba(255,226,160,${a})`); };
   return {
     two({ now, s }) {
-      const t = ramp(s, 0.4, 2.6), k = ramp(s, 2.2, 5.6); parable(now); fade(1 - t, () => cedarRoom(now, { lampX: 200 })); fade(1 - t, () => { seat(100, 254, 1.5); dav(100, 196, 14, now); }); haze(96, 210, 130, 70, 0.8 * k, RICH); nathan(lerp(270, 212, t), lerp(226, 254, t), lerp(13, 9, t), now); man(96, 228, RICH, 12.5, now, k); man(330, 218, POOR, 8, now, k); // 拿单讲一个故事，屋子化开，看见那座城
+      const t = ramp(s, 0.4, 2.6), k = ramp(s, 2.2, 5.6); parable(now); fade(1 - t, () => cedarRoom(now, { lampX: 200 })); fade(1 - t, () => { seat(70, 254, 1.4); dav(132, 224, 14, now); }); haze(96, 210, 130, 70, 0.8 * k, RICH); nathan(lerp(270, 212, t), lerp(226, 254, t), lerp(13, 9, t), now); man(96, 228, RICH, 12.5, now, k); man(330, 218, POOR, 8, now, k); // 拿单讲一个故事，屋子化开，看见那座城
     },
     one({ now, s }) {
       const t = ramp(s, 0, 2.6), k = ramp(s, 2.6, 5.6); parable(now); flock(now, t); man(168, 214, RICH, 11, now); man(318, 224, POOR, 9, now); haze(346, 236, 50, 36, 1.1 * k); sheep(lerp(384, 346, k), 246, 0.6, 3, 0, now);
@@ -70,10 +70,10 @@ const sets = (K) => {
       const t = ramp(s, 0, 2), k = ramp(s, 2, 6.6), P = curve([338, 246], [290, 268], [230, 262], [176, 246]), [x, y] = P(k); parable(now); flock(now); man(lerp(-20, 64, t), 216, GUEST, 9, now); man(120, 212, RICH, 11.5, now); man(334, 222, POOR, 9, now, 1 - 0.45 * k); prints(P, k, STONE, 1, 0.08); one(x + 16, y - 14, RICH, 6, cl(k * 6), now); sheep(x, y, 0.6, 3, 0); haze(x, y - 8, 40, 30, 0.9); tears(334, 230, 254, now, ramp(s, 4.6, 6.4));
     },
     wrath({ now, s }) {
-      const t = ramp(s, 0.4, 3); cedarRoom(now, { lampX: 330 }); seat(100, 254, 1.5); haze(100, 196, 60 + 90 * t + 8 * Math.sin(now * 6) * t, 50 + 60 * t, 1 * t, FOE); for (let n = 0; n < 3; n++) { const q = (now * 0.5 + n / 3) % 1; ring(100, 196, 24 + q * 60, '255,130,90', 0.7 * (1 - q) * t, 2); } dav(100, lerp(196, 186, t), 14 + 3 * t, now); nathan(284, 222, 13, now); man(216, 120, RICH, 11, now); sheep(248, 130, 0.6, 3, 0); dots((q) => [lerp(126, 200, q), lerp(174, 128, q)], t, FOE, 8, 2.3); // 他的怒气冲着故事里那个富人
+      const t = ramp(s, 0.4, 3); cedarRoom(now, { lampX: 330 }); seat(66, 254, 1.35); haze(134, 218, 60 + 90 * t + 8 * Math.sin(now * 6) * t, 50 + 60 * t, 1 * t, FOE); haze(134, 218, 70 * t + 1, 58 * t + 1, 1.2 * t, FOE); dav(134, lerp(224, 216, t), 14 + 3 * t, now); nathan(284, 222, 13, now); man(216, 120, RICH, 11, now); sheep(248, 130, 0.6, 3, 0); dots((q) => [lerp(150, 206, q), lerp(188, 132, q)], t, FOE, 8, 2.3); // 他的怒气冲着故事里那个富人
     },
     you({ now, s }) {
-      const t = ramp(s, 0.2, 2.6); cedarRoom(now, { lampX: 330, dark: 0.7 }); seat(100, 254, 1.5); haze(100, 196, 90, 70, 0.5); one(284, 222, NATHAN, 13, 1, 0); ring(284, 222, 20.8, NATHAN, 0.75, 1.1); const x = lerp(216, 100, t), y = lerp(120, 196, t); one(100, 196, GOLD, 14, 1, 0); haze(x, y, lerp(56, 90, t), lerp(46, 74, t), 1, RICH); one(x, y, RICH, lerp(11, 14, t), 1, 0); crown(100, 196 - 16.8, 14 / 8.5, 1); sheep(lerp(248, 152, t), lerp(130, 250, t), lerp(0.6, 0.8, t), 3, 0); // 故事里那个富人的光落在大卫身上，变成他自己的颜色，羊羔站在他跟前；然后什么都不动
+      const t = ramp(s, 0.2, 2.6); cedarRoom(now, { lampX: 330, dark: 0.7 }); seat(66, 254, 1.35); haze(134, 222, 90, 70, 0.5); haze(284, 222, 84, 70, 0.6, NATHAN); one(284, 222, NATHAN, 13, 1, 0); const x = lerp(216, 134, t), y = lerp(120, 222, t); one(134, 222, GOLD, 14, 1, 0); haze(x, y, lerp(56, 90, t), lerp(46, 74, t), 1, RICH); one(x, y, RICH, lerp(11, 14, t), 1, 0); crown(134, 222 - 16.8, 14 / 8.5, 1); sheep(lerp(248, 196, t), lerp(130, 250, t), lerp(0.6, 0.8, t), 3, 0); // 故事里那个富人的光落在大卫身上，变成他自己的颜色，羊羔站在他跟前；然后什么都不动
     },
     gave({ now, s }) {
       const a = ramp(s, 0.2, 1.8), b = ramp(s, 1.8, 4), c = ramp(s, 4, 6.8); sky(0.9); land(170); above(200, 0.7 + 0.5 * c, now, 0); city(314, 216, 0.5, now, { lit: c, glow: c }); horn(84, 176, 0.9, 2.3 - 0.25 * a); for (let n = 0; n < 5; n++) { const q = (now * 0.6 + n / 5) % 1; ell(72, lerp(182, 212, q), 2, 3.6); fill(`rgba(${OIL},${a * (1 - q * 0.4)})`); } one(70, 222, GOLD, 8, a, now); haze(70, 220, 40, 34, a); if (b > 0) dots((q) => [lerp(82, 124, q), 238], b, GOLD, 5, 1.6); fade(b, () => { man(150, 214, SAUL, 11, now); crown(150, 214 - 13.2, 11 / 8.5, 1); spear(166, 240, 52, 1, 0.5); dots(curve([120, 238], [160, 276], [196, 262], [216, 240]), b, GOLD, 9, 1.9); one(222, 234, GOLD, 9, b, now); }); fade(c, () => dav(314, 236, 12, now));
@@ -88,10 +88,10 @@ const sets = (K) => {
       const t = ramp(s, 1.4, 6); sky(1 - t); if (t > 0.02) fade(t, () => day(1)); land(166); sunDisc(262, lerp(196, 84, t), 21, t); g.fillStyle = '#16203e'; g.fillRect(L, 166, R - L, 400); land(166); cedar(70, 214, 0.62, now, { lit: 0.3 + 0.3 * t, stair: 0 }); for (let n = 0; n < 46; n++) { const x = 146 + (n % 12) * 22 + RND[n] * 13, y = 196 + Math.floor(n / 12) * 20 + RND[n + 60] * 9; one(x, y, LAMP, 4.6, 0.15 + 0.85 * cl(t * 1.6 - RND[n + 120] * 0.5), now); } dav(44, 232, 11, now, { a: 0.5 + 0.5 * t }); bath(72, 238, 9, now, 0.35 + 0.65 * t); gone(104, 246, 8, 0.3 + 0.7 * t); // 屋角暗地里的，太阳一出来全以色列都看见
     },
     sinned({ now, s }) {
-      const t = ramp(s, 0.4, 3.6); hall(now, 0.4); dav(lerp(100, 164, t), lerp(196, 252, t), lerp(14, 10.5, t), now, { a: lerp(1, 0.75, t), king: 1 - t }); fade(t, () => { crown(100, 206, 1.6, 1); }); nathan(284, 222, 13, now); { const X = lerp(100, 164, t), Y = lerp(196, 252, t); haze(X, Y, 70, 50, 0.9, RICH); one(X, Y, RICH, lerp(14, 10.5, t), 1, now); } // 冠放在座上，他自己到了地上
+      const t = ramp(s, 0.4, 3.6); hall(now, 0.4); dav(lerp(132, 164, t), lerp(224, 252, t), lerp(14, 10.5, t), now, { a: lerp(1, 0.75, t), king: 1 - t }); fade(t, () => { crown(70, 206, 1.6, 1); }); nathan(284, 222, 13, now); { const X = lerp(132, 164, t), Y = lerp(224, 252, t); haze(X, Y, 70, 50, 0.9, RICH); one(X, Y, RICH, lerp(14, 10.5, t), 1, now); } // 冠放在座上，他自己到了地上
     },
     away({ now, s }) {
-      const t = ramp(s, 1, 6); hall(now, 0.2); above(190, 0.9 * t, now, 0); crown(100, 206, 1.6, 1); dav(164, lerp(252, 240, t), lerp(10.5, 13, t), now, { a: lerp(0.75, 1, t), king: 0 }); nathan(284, 222, 13, now); const x = lerp(164, 372, t), y = lerp(252, 74, t), a = 1 - ramp(t, 0.55, 1); haze(x, y, 70, 50, 0.9 * a, RICH); one(x, y, RICH, 10.5, a, now); // 罪的颜色从他身上离开，越来越远，不见了
+      const t = ramp(s, 1, 6); hall(now, 0.2); above(190, 0.9 * t, now, 0); crown(70, 206, 1.6, 1); dav(164, lerp(252, 240, t), lerp(10.5, 13, t), now, { a: lerp(0.75, 1, t), king: 0 }); nathan(284, 222, 13, now); const x = lerp(164, 372, t), y = lerp(252, 74, t), a = 1 - ramp(t, 0.55, 1); haze(x, y, 70, 50, 0.9 * a, RICH); one(x, y, RICH, 10.5, a, now); // 罪的颜色从他身上离开，越来越远，不见了
     },
     ill({ now, s }) {
       const t = ramp(s, 0.4, 6.4); cedarRoom(now, { door: 338, open: 0.6, lampX: 60, dark: 0.3 }); nathan(lerp(300, 346, t), lerp(224, 192, t), lerp(12, 9, t), now, 1 - 0.6 * t); mat(176, 254, 80, 1); child(176, 244, now, lerp(1, 0.38, t), 7); bath(122, 226, 11, now); dav(222, 218, 12.5, now);

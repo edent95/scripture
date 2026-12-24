@@ -82,12 +82,10 @@ const sets = ({ g, at, bale, city, clouds, ell, fill, hills, ink, jar, jonah, li
       g.beginPath(); g.rect(168, 134, 64, 10); fill('#22335a'); ink(GOLD, 1, 1.2); for (const x of [168, 224]) { g.beginPath(); g.rect(x, 116, 8, 51); fill('#22335a'); ink(GOLD, 0.95, 1.1); }
       // 灰堆
       g.beginPath(); g.moveTo(244, 222); g.quadraticCurveTo(272, 200, 292, 206); g.quadraticCurveTo(318, 202, 344, 222); g.closePath(); fill('#2a2d38'); ink('168,166,170', 0.8, 1); for (let n = 0; n < 60; n++) { ell(252 + ((n * 47) % 84), 220 - ((n * 13) % 13) * (1 - Math.abs(((n * 47) % 84) - 42) / 50), 0.9, 0.7); fill('rgba(190,188,192,0.6)'); }
-      // 站起来 → 脱下朝服 → 披上麻布 → 坐在灰里
-      const up = ramp(s, 0.4, 1.4), off = ramp(s, 1.7, 2.7), down = ramp(s, 3, 4.8), sit = ramp(s, 4.9, 5.7), x = lerp(200, 294, down), y = lerp(lerp(124, 108, up), 186, down) + sit * 12;
-      const robe = (rx, ry, a) => { if (a <= 0.02) return; g.globalAlpha = a; g.beginPath(); g.moveTo(rx - 5, ry - 6); g.lineTo(rx + 5, ry - 6); g.quadraticCurveTo(rx + 14, ry + 14, rx + 19, ry + 32); g.lineTo(rx - 19, ry + 32); g.quadraticCurveTo(rx - 14, ry + 14, rx - 5, ry - 6); g.closePath(); fill('#5a3140'); ink(GOLD, 1, 1.3); for (let n = -2; n <= 2; n++) seg(rx + n * 2, ry, rx + n * 7, ry + 30, GOLD, 0.6, 0.7); seg(rx - 17, ry + 27, rx + 17, ry + 27, GOLD, 0.9, 1.2); g.globalAlpha = 1; };
-      if (off < 0.98) robe(x, y, 1 - off);
-      if (off > 0.02) { g.globalAlpha = off; g.beginPath(); g.moveTo(178, 134); g.quadraticCurveTo(200, 124, 224, 135); g.quadraticCurveTo(236, 152, 230, 168); g.quadraticCurveTo(214, 158, 204, 170); g.quadraticCurveTo(190, 156, 178, 134); g.closePath(); fill('#5a3140'); ink(GOLD, 1, 1.2); for (let n = 0; n < 4; n++) { g.beginPath(); g.moveTo(184 + n * 9, 133); g.quadraticCurveTo(198 + n * 7, 146, 204 + n * 7, 162); ink(GOLD, 0.5, 0.7); } g.globalAlpha = 1; } // 朝服搭在宝座上
-      const sack = ramp(s, 2.8, 3.8); if (sack > 0.02) { g.globalAlpha = sack; g.beginPath(); g.moveTo(x - 4, y - 5); g.lineTo(x + 4, y - 5); g.lineTo(x + 15 + sit * 3, y + 24 - sit * 7); g.lineTo(x - 15 - sit * 3, y + 24 - sit * 7); g.closePath(); fill('#3a3436'); ink('176,152,120', 0.95, 1.2); for (let n = -3; n <= 3; n++) seg(x + n, y - 2, x + n * 4.4, y + 22 - sit * 7, '176,152,120', 0.5, 0.6); g.globalAlpha = 1; }
+      // 站起来 → 脱下朝服 → 一块麻布铺在灰上 → 坐在灰里
+      const up = ramp(s, 0.4, 1.4), off = ramp(s, 1.7, 2.7), down = ramp(s, 3, 4.8), sit = ramp(s, 4.9, 5.7), x = lerp(200, 262, down), y = lerp(lerp(140, 130, up), 200, down) + sit * 12;
+      if (off > 0.02) { g.globalAlpha = off; g.beginPath(); g.moveTo(212, 122); g.quadraticCurveTo(226, 110, 241, 119); g.quadraticCurveTo(247, 142, 243, 163); g.quadraticCurveTo(236, 156, 230, 164); g.quadraticCurveTo(222, 156, 217, 160); g.quadraticCurveTo(218, 138, 212, 122); g.closePath(); fill('#5a3140'); ink(GOLD, 1, 1.2); for (let n = 0; n < 3; n++) { g.beginPath(); g.moveTo(219 + n * 7, 118); g.quadraticCurveTo(225 + n * 6, 136, 223 + n * 7, 156); ink(GOLD, 0.5, 0.7); } g.globalAlpha = 1; } // 朝服搭在宝座的扶手上
+      const sack = ramp(s, 2.8, 3.8); if (sack > 0.02) { g.globalAlpha = sack; path([[286, 208], [312, 204], [338, 213], [322, 221], [290, 218]]); g.closePath(); fill('#4a4038'); ink('176,152,120', 0.95, 1.2); for (let n = 1; n < 6; n++) seg(286 + n * 8.5, 207.5 + (n > 3 ? (n - 3) * 1.6 : 0), 288 + n * 6.4, 218.4 + n * 0.4, '176,152,120', 0.5, 0.6); for (let n = 1; n < 3; n++) seg(287 + n, 208 + n * 3.4, 337 - n * 5, 212.5 + n * 2.7, '176,152,120', 0.4, 0.6); g.globalAlpha = 1; }
       light(x, y - 11, 5.4, LAMP, 1 - 0.3 * sit);
     },
     fast({ s, now, p }) {
@@ -120,7 +118,8 @@ const sets = ({ g, at, bale, city, clouds, ell, fill, hills, ink, jar, jonah, li
       sky(1 - p.cloud * 0.9); if (p.cloud < 0.5) moon(318, 40, cl(1 - p.cloud * 2), 0); hills(204, L, R, 0.8);
       // 悬在城上的灾祸：压低的云，里面有暗红的线；散开以后就没有了
       if (p.cloud > 0.02) { g.save(); g.translate(0, 26 * p.cloud); clouds(p.cloud * 1.3, p.open * 92); for (let n = 0; n < 13; n++) { const x0 = -40 + n * 40, x = x0 + (x0 < 200 ? -92 : 92) * p.open, pts = []; for (let k = 0; k <= 1.001; k += 0.1) pts.push([x + Math.sin(k * 7 + n + now) * 5, 14 + k * (24 + (n % 3) * 9)]); path(pts); ink('206,112,96', 0.62 * p.cloud, 1.3); } g.restore(); }
-      if (p.open > 0.02) { const q = g.createLinearGradient(0, -40, 0, 200); q.addColorStop(0, `rgba(${GOLD},${0.32 * p.open})`); q.addColorStop(1, `rgba(${GOLD},0)`); path([[186, -120], [214, -120], [lerp(210, 316, p.open), 204], [lerp(190, 84, p.open), 204]]); g.closePath(); fill(q); }
+      // 云开了一道口，城上方亮起一片柔光
+      if (p.open > 0.02) at(200, 92, 0, () => { g.scale(1, 0.56); const q = g.createRadialGradient(0, 0, 0, 0, 0, 190), a = 0.5 * p.open * p.open; q.addColorStop(0, `rgba(${GOLD},${a})`); q.addColorStop(0.5, `rgba(${GOLD},${a * 0.4})`); q.addColorStop(1, `rgba(${GOLD},0)`); g.fillStyle = q; g.fillRect(-190, -190, 380, 380); });
       at(200, 206, 0, () => { g.scale(1.12, 1.12); city({ lit: p.lit }); });
       for (const [x, k] of [[-40, 0.6], [440, 0.62]]) at(x, 206, 0, () => { g.scale(k, k); g.globalAlpha = 0.55; city({ lit: p.lit }); g.globalAlpha = 1; });
       ground(206);

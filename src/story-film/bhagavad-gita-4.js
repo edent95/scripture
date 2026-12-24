@@ -90,7 +90,7 @@ const sets = (K) => {
     age({ s, now }) {
       sky(0.7); hills(206, L, R, 0.6); ground(216); // 一道弧 = 一次出生：太阳的在很久以前，黑天的就在眼前；从这里往回数，数不到那么远
       for (const [x, r, c, t] of [[62, 74, GOLD, 1], [330, 27, KRISHNA, ramp(s, 0.4, 1.6)]]) { g.beginPath(); g.arc(x, 216, r, Math.PI, TAU); ink(c, 0.95 * t, 1.8); g.beginPath(); g.arc(x, 216, r - 6, Math.PI, TAU); ink(c, 0.4 * t, 0.9); } sun(62, 142, 22, now); krishna(330, 189, 1, 9); arjuna(258, 206, 1, 8); say(264, 196, 316, 186, s, GOLD, 14, 0);
-      for (let n = 0; n < 24; n++) { const x = 288 - n * 6.4, t = ramp(s, 1.6 + n * 0.1, 2.2 + n * 0.1); seg(x, 226, x, n % 5 ? 232 : 238, GOLD, t * (1 - n / 25), 1.3); } const t = ramp(s, 2, 4.4); for (let n = 0; n < 26 * t; n++) { const u = n / 25; ell(lerp(324, 178, u), 168 - Math.sin(u * Math.PI * 0.62) * 70, 1.9, 1.9); fill(`rgba(${GOLD},${(1 - u) ** 0.7})`); }
+      for (let n = 0; n < 15; n++) { const x = 296 - n * 5 - n * n * 0.62, t = ramp(s, 1.6 + n * 0.15, 2.2 + n * 0.15); ell(x, 230, 2.1, 1.5); fill(`rgba(${GOLD},${t * (1 - n / 16)})`); } const t = ramp(s, 2, 4.4); for (let n = 0; n < 26 * t; n++) { const u = n / 25; ell(lerp(324, 178, u), 168 - Math.sin(u * Math.PI * 0.62) * 70, 1.9, 1.9); fill(`rgba(${GOLD},${(1 - u) ** 0.7})`); }
     },
     births({ s, now }) {
       sky(0.75); for (const [y, c, all] of [[128, KRISHNA, 1], [226, GOLD, 0]]) {
@@ -125,10 +125,10 @@ const sets = (K) => {
       const t = ramp(s, 1.6, 4.8); arjuna(lerp(74, X(0.8), t), lerp(236, Y(0.8) - 4, t), 1, 9); dots(74, 240, X(0.8), Y(0.8), t, GOLD, 0);
     },
     see({ s, now }) {
-      sky(0.7); hills(228, L, R, 0.5); ground(236); const k = ramp(s, 0.4, 2.6), A = [106, 130], C = [294, 130]; // 左：外面忙，里面静。右：外面静，里面忙
-      for (let n = 0; n < 30; n++) { const r = 34 + (n % 6) * 7.4, a = now * (1.7 - (n % 6) * 0.16) + n * 2.4; g.beginPath(); g.arc(...A, r, a, a + 0.75); ink(n % 3 ? RAJAS : GOLD, 0.95, 1.7); const x = A[0] + Math.cos(a + 0.75) * r, y = A[1] + Math.sin(a + 0.75) * r; ell(x, y, 2, 2); fill(`rgba(${GOLD},1)`); } ell(...A, 27, 27); fill('#0d1630'); ring(...A, 27, SELF, 0.9 * k, 1.3); flame(A[0], A[1] + 14, 32, SELF, k);
-      for (let n = 0; n < 5; n++) ring(...C, 76 - n * 4.5, LAMP, 0.85 - n * 0.15, 1.1); ell(...C, 44, 44); fill('#0d1630'); ring(...C, 44, LAMP, 0.8, 1.2); for (let n = 0; n < 22; n++) { const r = 9 + (n % 6) * 5, a = -now * (3.4 - (n % 5) * 0.3) + n * 1.9; g.beginPath(); g.arc(...C, r, a, a + 0.8); ink(n % 3 ? RED : RAJAS, k, 1.8); } light(...C, 4, RED, k);
-      light(200, 206, 8, SILVER, 1); for (let n = 0; n < 3; n++) ring(200, 206, 15 + n * 7, SILVER, ramp(s, 3.2, 5) * (0.7 - n * 0.2), 1);
+      sky(0.7); hills(228, L, R, 0.5); ground(236); const k = ramp(s, 0.4, 2.6), A = [0, 0], C = [0, 0]; // 一大一小、一高一低，不然像两只眼睛。左：外面忙，里面静。右：外面静，里面忙
+      at(122, 112, 0, () => { g.scale(1.12, 1.12); for (let n = 0; n < 30; n++) { const r = 34 + (n % 6) * 7.4, a = now * (1.7 - (n % 6) * 0.16) + n * 2.4; g.beginPath(); g.arc(...A, r, a, a + 0.75); ink(n % 3 ? RAJAS : GOLD, 0.95, 1.7); const x = A[0] + Math.cos(a + 0.75) * r, y = A[1] + Math.sin(a + 0.75) * r; ell(x, y, 2, 2); fill(`rgba(${GOLD},1)`); } ell(...A, 27, 27); fill('#0d1630'); ring(...A, 27, SELF, 0.9 * k, 1.3); flame(A[0], A[1] + 14, 32, SELF, k); });
+      at(316, 172, 0, () => { g.scale(0.66, 0.66); for (let n = 0; n < 5; n++) ring(...C, 76 - n * 4.5, LAMP, 0.85 - n * 0.15, 1.1); ell(...C, 44, 44); fill('#0d1630'); ring(...C, 44, LAMP, 0.8, 1.2); for (let n = 0; n < 22; n++) { const r = 9 + (n % 6) * 5, a = -now * (3.4 - (n % 5) * 0.3) + n * 1.9; g.beginPath(); g.arc(...C, r, a, a + 0.8); ink(n % 3 ? RED : RAJAS, k, 2.4); } });
+      light(56, 224, 8, SILVER, 1); for (let n = 0; n < 3; n++) ring(56, 224, 15 + n * 7, SILVER, ramp(s, 3.2, 5) * (0.7 - n * 0.2), 1);
     },
     fruit({ s, now }) {
       sky(0.8); hills(222, L, R, 0.6); ground(232, '#182236'); const cut = (n) => ramp(s, 2 + n * 0.3, 2.9 + n * 0.3), F = fruitTree(236, 232, 1.32, now), H = [88, 196]; // 线一根根松开，果子留在树上，手上的活照做

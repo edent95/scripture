@@ -22,7 +22,7 @@ export const BEATS = [
   b('就不是凯撒的朋友', 'caesar', 7),
   b('坐上了审判席', 'seat', 7, { sit: 1 }),
   b('看，你们的王', 'seat', 6, { sit: 1, king: 1 }),
-  b('除掉他！除掉他', 'seat', 6, { sit: 1, king: 1, roar: 1 }),
+  b('除掉他！除掉他', 'seat', 6, { sit: 1, king: 1, roar: 1, z: 1 }),
   b('除了凯撒，我们没有王', 'seat', 6.5, { sit: 1, king: 1, wreath: 1 }),
   b('他们就把耶稣带走了', 'taken', 6.5),
   b('自己背着十字架', 'carry', 7.5),
@@ -35,7 +35,7 @@ export const BEATS = [
   b('从上到下整片织成', 'tunic', 7),
   b('抽签看归谁吧', 'lots', 6.5),
   b('站在耶稣十字架旁边的', 'near', 7),
-  b('妇人，看，你的儿子', 'near', 6.5, { son: 1 }),
+  b('妇人，看，你的儿子', 'near', 6.5, { son: 1, z: 1 }),
   b('看，你的母亲', 'near', 6, { son: 1, mother: 1 }),
   b('接到了自己家里', 'home', 7),
   b('我渴了', 'thirst', 6.5),
@@ -54,7 +54,7 @@ export const BEATS = [
   b('园子里有一座新墓', 'tomb', 8),
 ];
 const START = Object.fromEntries(BEATS.map((q) => [q.set, {}]));
-Object.assign(START, { robe: { on: 0, hail: 0 }, front: { out: 0, man: 0, roar: 0, law: 0 }, ask: { fear: 0, power: 0, above: 0 }, seat: { sit: 0, king: 0, roar: 0, wreath: 0 }, skull: { up: 0 }, board: { put: 0, read: 0 }, write: { ask: 0, stay: 0 }, near: { son: 0, mother: 0 }, done: { full: 0, gone: 0 } });
+Object.assign(START, { robe: { on: 0, hail: 0 }, front: { out: 0, man: 0, roar: 0, law: 0 }, ask: { fear: 0, power: 0, above: 0 }, seat: { sit: 0, king: 0, roar: 0, wreath: 0, z: 0 }, skull: { up: 0 }, board: { put: 0, read: 0 }, write: { ask: 0, stay: 0 }, near: { son: 0, mother: 0, z: 0 }, done: { full: 0, gone: 0 } });
 
 /** 第 20 章也用：荆棘圈、紫袍、三个木架、细麻布条、香料、园子里的墓 */
 export function passionProps(K) {
@@ -92,6 +92,8 @@ export function passionProps(K) {
 }
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, ell, fill, ink, light, path, ring, seg, sky } = K;
   const T = passionProps(K), { P3, bend, bound, box, robeFlat, club, court, cross, crown, curve, day, fade, far, flowers, foe, folded, gloomy, ground, haze, hill, hillH, house, jerusalem, jesus, lamb, lamp, laurel, loved, olive, one, palace, plate, priest, prints, quad, road, robe, room, rope, ruler, sack, say, scroll, shape, spear, steps, stool, stone, strip, sun, thorns, three, tomb, tufts, wall, wom } = T;
   const gold = (x, y, now, r = 9, a = 1) => { haze(x, y, r * 8, r * 6, a); one(x, y, GOLD, r, a, now); for (const q of [6, 13]) ring(x, y, r + q, GOLD, 0.55 * a, 1.1); };
@@ -132,7 +134,7 @@ const sets = (K) => {
       const k = ramp(s, 0.6, 5.6); day(0.6); far(136); ground(142, '#1e2744'); palace(120, 158, 0.85); wall(-120, 158, 380, 40, '#39425f', 12); box(-128, 151, 396, 9, '#4a5170', STONE, 1, 1.3); g.fillStyle = `rgba(6,6,18,${0.35 * k})`; g.fillRect(L, -300, R - L, 1000); laurel(300, lerp(170, 70, k), lerp(0.5, 1.55, k), ramp(s, 0.2, 2)); for (let n = 0; n < 9; n++) { const u = (now * 0.18 + n / 9) % 1; ell(lerp(256, 146, u), lerp(84, 134, u), 2.2, 2.2); fill(`rgba(232,196,110,${k * Math.sin(Math.PI * u)})`); } ruler(136 + Math.sin(now * 13) * 0.8 * k, 138, lerp(8.6, 6.4, k)); bound(66, 127, now, 8.6, 1, 1); crowd(now, 0.9, 216, 84, 300, 110);
     },
     seat({ s, now, p, B }) {
-      const o = B.p.king ? 1 : ramp(s, 0.6, 4.6); day(1); sun(204, 30, 13, now, p.king); palace(66, 150, 0.72); far(130, 0.6); g.fillStyle = '#3a4160'; g.fillRect(L, 150, R - L, 500); seg(L, 150, R, 150, STONE, 0.9, 1.3); // 铺石地：大块的石板
+      push(p.z, 238, 202, 1.5); const o = B.p.king ? 1 : ramp(s, 0.6, 4.6); day(1); sun(204, 30, 13, now, p.king); palace(66, 150, 0.72); far(130, 0.6); g.fillStyle = '#3a4160'; g.fillRect(L, 150, R - L, 500); seg(L, 150, R, 150, STONE, 0.9, 1.3); // 铺石地：大块的石板
       for (let r = 0; r < 7; r++) { const y0 = 150 + r * r * 2.4 + r * 6, y1 = 150 + (r + 1) ** 2 * 2.4 + (r + 1) * 6; seg(L, y1, R, y1, STONE, 0.4, 1); const z = 1 + r * 0.4; for (let n = -16; n < 17; n++) { const x = 200 + (n + (r % 2) * 0.5) * 40 * z; seg(x, y0, 200 + (x - 200) * 1.07, y1, STONE, 0.4, 1); } } steps(66, 172, 118); stool(102, 172, 1.8); const V = curve([34, 172], [40, 226], [150, 226], [160, 157]); prints(V, o, '205,162,250', 1, 0.2);
       { const [vx, vy] = V(o); ruler(vx, vy, 8.6); } const jx = lerp(250, 284, o), jy = 164; if (p.king > 0.02) haze(jx, jy, 150, 90, p.king * (1 - p.wreath * 0.6)); mocked(jx, jy - 6, 0.8, now, 46); if (p.king > 0.02 && p.roar < 0.02 && p.wreath < 0.02) say(160, 157, 0.1, now, '205,162,250', p.king, 76, 15, 0.4); { const pr = p.roar * (B.p.wreath ? 1 - p.wreath : ramp(s, 0.4, 5)); if (pr > 0.02) haze(jx, jy, 110, 80, pr, FOE); crowd(now, p.roar * (1 - p.wreath), 226 - pr * 18, 84, 250, 168); } if (p.wreath > 0.02) { const q = ramp(s, 0.2, 4); laurel(344, lerp(150, 78, q), 1.25, p.wreath); for (let n = 0; n < 12; n++) { const u = (now * 0.2 + n / 12) % 1, a = 200 + (n % 4) * 56; ell(lerp(a, 344, u), lerp(222, 118, u), 2, 2); fill(`rgba(${PHAR},${p.wreath * Math.sin(Math.PI * u)})`); } }
     },
@@ -168,7 +170,7 @@ const sets = (K) => {
       folded(200, 126, 1.25, '#b9ad90', LINEN); ell(200, 214, 74, 20); fill('#141b34'); ink(STONE, 0.8, 1.2); const u = ramp(s, 1.4, 2.4); at(lerp(200, 132, u), lerp(190 + (s < 1.4 ? Math.sin(now * 14) * 2 : 0), 204, u), lerp(0, 1.15, u), () => { shape([[-20, -10], [-18, 8, 0, 9], [18, 8, 20, -10]]); g.closePath(); fill('#7a5236'); ink('236,176,120', 1, 1.4); ell(0, -10, 20, 5); fill('#2a1a14'); ink('236,176,120', 1, 1.3); }); ['#dfe7fb', '#c99a6a', '#8fa2cc', '#e6cf98'].forEach((c, n) => { const q = cl((s - 1.8 - n * 0.3) / 1.8); if (q <= 0) return; const x = lerp(146, 178 + n * 22, q), y = lerp(200, 210 + (n % 2) * 10, q) - Math.abs(Math.sin(q * Math.PI * 2)) * 30 * (1 - q); path([[x - 6, y + 1], [x - 3, y - 5], [x + 4, y - 4], [x + 6, y + 2], [x, y + 5]]); g.closePath(); fill(c); ink('30,30,50', 1, 1); }); [[70, 186], [96, 236], [304, 236], [330, 186]].forEach(([x, y], n) => { const w = n === 3 ? ramp(s, 4.4, 6.2) : 0; if (w) haze(x, y, 50, 40, w, FOE); foe(x, y - 4 * Math.max(0, Math.sin(now * 3 + n)), 1, 7.4 + w * 2); });
     },
     near({ s, now, p, B }) {
-      const x = 200, y = 92, go = B.p.son ? 1 : 0; gloomy(0.5); far(200, 0.5); ground(206, '#19203c'); near(x, y, 212); shape([[166, 214], [180, 196, 200, 198], [222, 196, 236, 214]]); g.closePath(); fill('#39425f'); ink(STONE, 1, 1.3); haze(x, y, 190, 130, 1); gold(x, y, now, 13); const W = [[122, 206, 0], [94, 218, 1], [70, 208, 2], [48, 222, 3]]; W.forEach(([a, c, n]) => { const q = go ? 1 : ramp(s, 0.2 + n * 0.7, 2.6 + n * 0.7), X = lerp(a - 150, a, q), Y = c + 8; n ? wom(X, Y, now, 1, 6.4) : mary(lerp(X, 178, B.p.mother ? ramp(s, 1.4, 5.2) : 0), Y + (B.p.mother ? ramp(s, 1.4, 5.2) * 24 : 0), now, 1, 8); if (q < 1) prints((u) => [lerp(X - 60, X - 8, u), Y + 10], 1, n ? WOMAN : MARY, 0.9, 0.18); }); const lk = go ? 1 : ramp(s, 3.4, 5.6), mo = B.p.mother ? ramp(s, 1.4, 5.2) : 0, mx = lerp(122, 178, mo), lx = lerp(lerp(330, 270, lk), 222, mo); loved(lx, 216 + mo * 22, now, lk, 7);
+      push(p.z, 198, 142, 1.2); const x = 200, y = 92, go = B.p.son ? 1 : 0; gloomy(0.5); far(200, 0.5); ground(206, '#19203c'); near(x, y, 212); shape([[166, 214], [180, 196, 200, 198], [222, 196, 236, 214]]); g.closePath(); fill('#39425f'); ink(STONE, 1, 1.3); haze(x, y, 190, 130, 1); gold(x, y, now, 13); const W = [[122, 206, 0], [94, 218, 1], [70, 208, 2], [48, 222, 3]]; W.forEach(([a, c, n]) => { const q = go ? 1 : ramp(s, 0.2 + n * 0.7, 2.6 + n * 0.7), X = lerp(a - 150, a, q), Y = c + 8; n ? wom(X, Y, now, 1, 6.4) : mary(lerp(X, 178, B.p.mother ? ramp(s, 1.4, 5.2) : 0), Y + (B.p.mother ? ramp(s, 1.4, 5.2) * 24 : 0), now, 1, 8); if (q < 1) prints((u) => [lerp(X - 60, X - 8, u), Y + 10], 1, n ? WOMAN : MARY, 0.9, 0.18); }); const lk = go ? 1 : ramp(s, 3.4, 5.6), mo = B.p.mother ? ramp(s, 1.4, 5.2) : 0, mx = lerp(122, 178, mo), lx = lerp(lerp(330, 270, lk), 222, mo); loved(lx, 216 + mo * 22, now, lk, 7);
       const beam = (tx, ty, k) => { haze(tx, ty, 50 * k, 40 * k, k); for (let n = 0; n < 11; n++) { const u = (n + ((now * 0.5) % 1)) / 11, e = tx < x ? -1 : 1; if (u < k) { ell(lerp(x + e * 14, tx, u) + e * Math.sin(u * Math.PI) * 26, lerp(y + 12, ty - 10, u), 2.4, 2.4); fill(`rgba(${GOLD},${0.95 * Math.sin(Math.PI * cl(u * 0.9 + 0.08))})`); } } }; if (p.son > 0.02) { beam(mx, 214 + mo * 20, B.p.mother ? 1 - mo * 0.4 : ramp(s, 0.2, 2.2)); beam(lx, 216 + mo * 20, B.p.mother ? 1 - mo * 0.4 : ramp(s, 2.2, 4.6)); } if (mo > 0.02) { haze(200, 238, 90 * mo, 46 * mo, mo); prints((u) => [lerp(118, 170, u), lerp(224, 250, u)], mo, MARY, 1, 0.16); prints((u) => [lerp(276, 232, u), lerp(228, 250, u)], mo, LAMP, 1, 0.16); }
     },
     home({ s, now }) {

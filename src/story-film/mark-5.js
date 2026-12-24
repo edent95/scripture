@@ -57,7 +57,7 @@ export const BEATS = [
   { at: '开始在低加波利宣讲', set: 'ten', dur: 8, p: {} },
   { at: '耶稣坐船又渡回对岸', set: 'back', dur: 6.5, p: {} },
   { at: '来了一个管会堂的人', set: 'jairus', dur: 6, p: { fall: 1 } },
-  { at: '我的小女儿快要死了', set: 'jairus', dur: 6, p: { fall: 1, girl: 1 } },
+  { at: '我的小女儿快要死了', set: 'jairus', dur: 6, p: { fall: 1, girl: 1, near: 1 } },
   { at: '一大群人跟着耶稣，挤着他', set: 'lane', dur: 7, p: {} },
   { at: '患血漏病已经十二年', set: 'years', dur: 8, p: {} },
   { at: '花光了所有的钱', set: 'doctors', dur: 7.5, p: {} },
@@ -78,8 +78,10 @@ export const BEATS = [
   { at: '小姑娘立刻起来走动', set: 'steps', dur: 8, p: {} },
   { at: '又吩咐给她东西吃', set: 'eat', dur: 7, p: {} },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
-Object.assign(START, { out: { tug: 0, ask: 0 }, herd: { ask: 0 }, bank: { beg: 0, go: 0 }, jairus: { fall: 0, girl: 0 }, turn: { power: 0, many: 0, look: 0 }, truth: { tell: 0, peace: 0 }, news: { word: 0, trust: 0 }, wail: { cry: 0, laugh: 0 } });
+Object.assign(START, { out: { tug: 0, ask: 0 }, herd: { ask: 0 }, bank: { beg: 0, go: 0 }, jairus: { fall: 0, girl: 0, near: 0 }, turn: { power: 0, many: 0, look: 0 }, truth: { tell: 0, peace: 0 }, news: { word: 0, trust: 0 }, wail: { cry: 0, laugh: 0 } });
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, light, moon, path, ring, seg, sky } = K;
@@ -177,11 +179,11 @@ const sets = (K) => {
       day(0.6); lake(128, now); const t = ramp(s, 0, 4), x = lerp(330, 206, t), y = lerp(150, 200, t); path([[L, 214], [40, 218], [130, 236], [230, 238], [330, 222], [R, 208], [R, 700], [L, 700]]); boat(x, y, lerp(0.4, 0.84, t), Math.sin(now) * 0.02, { sail: 1 - t * 0.8, people: aboard() }); path([[L, 214], [40, 218], [130, 236], [230, 238], [330, 222], [R, 208], [R, 700], [L, 700]]); g.closePath(); fill('#3a3238'); ink(EARTH, 1, 1.5);
       for (let n = 0; n < 110; n++) { const [a, b, c] = RND[n], e = n % 2 ? 1 : -1, q = ramp(s, a * 2.4, 3.4 + a * 2.4), ex = 200 + e * (14 + b * 190), ey = 250 + c * 34 - Math.abs(ex - 200) * 0.09; folk(lerp(200 + e * 420, ex, q), ey, 0.95, 2.6 + RND[n][3]); } house(-120, 214, 0.7, now); house(26, 214, 0.44, now); house(378, 212, 0.44, now); house(520, 206, 0.7, now);
     },
-    jairus({ s, now, p }) {
+    jairus({ s, now, p }) { g.save(); push(g, p.near, 1.5, 196, 168);
       day(0.5); far(150, 0.8); ground(156, '#1a2340'); pool(156, now, '#1d3660', 0.3); ground(180, '#1f2744'); // 会堂：一间平顶石屋
       g.beginPath(); g.rect(272, 74, 300, 112); fill('#1b2748'); ink(PALE, 0.95, 1.5); for (let y = 84, m = 0; y < 186; y += 10, m++) { seg(272, y, 572, y, PALE, 0.17, 0.6); for (let x = 272 + (m % 2) * 13; x < 572; x += 26) seg(x, y, x, y + 10, PALE, 0.13, 0.6); } seg(264, 72, 580, 72, GOLD, 1, 4); g.beginPath(); g.rect(320, 116, 34, 70); fill('rgba(240,196,118,0.85)'); ink(GOLD, 1, 1.6); seg(312, 115, 362, 115, EARTH, 1, 4);
       const f = p.fall, k = p.girl > 0.01 ? 1 : ramp(s, 0, 3), d = p.girl > 0.01 ? 1 : ramp(s, 2.8, 4), x = lerp(334, 186, k), y = lerp(lerp(192, 220, k), 246, d); crowd(130, 236, 170, 34, 62, now, { skip: (a, b) => Math.hypot((a - 150) / 1.6, b - 228) < 34 }); haze(126, 218, 80, 50, 0.9); gold(126, 218, 1, 9); prints((q) => [lerp(334, 192, q), lerp(200, 236, q)], k, TEAL, 0.9, 0.08); light(x, y - 4, 7, TEAL, 1); if (d > 0.3) { ell(x, y + 6, 19, 4); ink(TEAL, d, 1.4); say(x - 4, y - 6, Math.PI * 1.14, now, d, TEAL, 40); }
-      if (p.girl > 0.02) alpha(p.girl, () => { haze(196, 104, 92, 62, 0.6, TEAL); g.beginPath(); g.moveTo(192, 236); g.quadraticCurveTo(214, 190, 200, 146); g.setLineDash([3, 5]); ink(TEAL, 0.8, 1.3); g.setLineDash([]); g.globalAlpha *= 0.9; cot(196, 126, 48); const b = 0.6 + 0.25 * Math.sin(now * 5) * Math.sin(now * 2.1) - ramp(s, 1, 6) * 0.25; light(196, 108, 4.6, CHILD, b); oil(262, 126, 0.9, now, 0.5); });
+      if (p.girl > 0.02) alpha(p.girl, () => { haze(196, 104, 92, 62, 0.6, TEAL); g.beginPath(); g.moveTo(192, 236); g.quadraticCurveTo(214, 190, 200, 146); g.setLineDash([3, 5]); ink(TEAL, 0.8, 1.3); g.setLineDash([]); g.globalAlpha *= 0.9; cot(196, 126, 48); const b = 0.6 + 0.25 * Math.sin(now * 5) * Math.sin(now * 2.1) - ramp(s, 1, 6) * 0.25; light(188, 123, 5, CHILD, b); oil(262, 126, 0.9, now, 0.5); }); g.restore();
     },
     lane({ s, now }) {
       day(0.5); ground(172, '#22284a'); for (const e of [-1, 1]) for (let n = 3; n >= 0; n--) house(200 + e * (118 + n * 118), 186 - n * 3, 1.05, now); // 两排房子中间一条窄巷

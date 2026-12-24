@@ -112,8 +112,9 @@ const sets = (K) => {
       const A = [48, 124], B = [48, 222], C = [344, 173], X0 = 66, X1 = 316, near2 = ramp(s, 4.2, 6.6), grow = ramp(s, 0.7, 3);
       // 喊的人
       if (s < 2) for (let n = 0; n < 3; n++) { const t = cl(s * 0.9 - n * 0.22); ring(...C, 10 + 40 * t, LAMP, 0.85 * Math.sin(Math.PI * t), 1.5); }
-      const wave = (y, loose) => { const pts = []; for (let x = X0; x <= lerp(X0, X1, grow); x += 2) { const u = (x - X0) / (X1 - X0), h = 19 * Math.min(1, u * 9, (1 - u) * 9) * (loose ? 0.86 + 0.24 * Math.sin(u * 19 + 1) : 1); pts.push([x, y + Math.sin(u * TAU * 6 + (loose ? 0.42 * Math.sin(u * 11) : 0)) * h]); } return pts; };
-      for (const [y0, loose, c] of [[A[1], 0, '156,204,255'], [B[1], 1, '255,190,130']]) { const old = wave(y0, loose); if (old.length < 2) continue; path(old); ink(c, 0.98 - 0.72 * near2, 2.6); if (near2 > 0.01) { path(wave(lerp(y0, 173, near2), loose)); ink(c, near2, 3); } }
+      // 答应的声音：一串一串的小光点。上面那一声隔得一样远、一样高，下面那一声随随便便
+      const voice = (y, loose, c, a) => { if (a > 0.01) for (let n = 0; n < 20; n++) { const u = (n + 0.5 + (loose ? 0.3 * Math.sin(n * 2.3) : 0)) / 20; if (u > grow) continue; const beat = 1 + 0.25 * Math.max(0, Math.sin(now * 3 - n * 0.6)), X = lerp(X0 + 16, X1 - 6, u), Y = y + (loose ? 5 * Math.sin(n * 1.9) : 0); light(X, Y, (loose ? 2.6 + (n * 5 % 3) * 0.7 : 3.2) * beat, c, a); } };
+      for (const [y0, loose, c] of [[A[1], 0, '156,204,255'], [B[1], 1, '255,190,130']]) { voice(y0, loose, c, 0.98 - 0.72 * near2); voice(lerp(y0, 173, near2), loose, c, near2); }
       gaze(...A, 0.25, 30, 0.7); gaze(...B, -0.25, 30, 0.7); folk(...A, 8); folk(...B, 8); gaze(...C, Math.PI, 30, 0.7); folk(...C, 9.5);
     },
     // 从亮到暗，慢慢变过去；木桩挪来挪去
@@ -206,14 +207,16 @@ const sets = (K) => {
     // 别人的心一格一格；他的心是一团雾
     heart({ s, now, half }) {
       const H = 218; sky(1); hills(H, L, R, 0.9); ground(H, 0.7); tufts(H + 8, 288, half); const k = ramp(s, 0.6, 3), put = (n) => ramp(s, 2.4 + n * 0.7, 3.2 + n * 0.7);
-      const THING = [(x, y) => pot(x, y + 8, 0.5), (x, y) => { ring(x, y, 7, BRONZE, 1, 2); ring(x, y, 2.6, BRONZE, 1, 1.4); }, (x, y) => { ell(x, y, 7.5, 3.8, -0.6); fill(`rgba(${LEAF},1)`); }, (x, y) => { path([[x - 6, y + 6], [x, y - 7], [x + 6, y + 6]]); g.closePath(); ink(SLY, 1, 1.8); }, (x, y) => { g.beginPath(); g.rect(x - 5.5, y - 5.5, 11, 11); ink(BLOOM, 1, 1.8); }];
-      const boxed = (x, y, r, n0) => { haze(x, y, r * 1.5, 0.45, LAMP); { const q = g.createLinearGradient(0, 232, 0, (y + r * 0.4)); q.addColorStop(0, `rgba(${LAMP},0.5)`); q.addColorStop(1, `rgba(${LAMP},0.05)`); path([[x - 2, 232], [x + 2, 232], [x + (r * 0.6), (y + r * 0.4)], [x - (r * 0.6), (y + r * 0.4)]]); g.closePath(); g.fillStyle = q; g.fill(); } g.save(); ell(x, y, r * 0.9, r * 0.9); g.clip(); seg(x, y - r * k, x, y + r * k, LAMP, 0.95, 1.8); seg(x - r * k, y, x + r * k, y, LAMP, 0.95, 1.8); g.restore(); [[-0.43, -0.4], [0.43, -0.4], [-0.43, 0.42], [0.43, 0.42]].forEach(([dx, dy], n) => { const a = put(n); if (a < 0.01) return; g.globalAlpha = a; at(x + dx * r, y + dy * r - 12 * (1 - a), 0, () => { g.scale(1.45, 1.45); THING[(n + n0) % 5](0, 0); }); g.globalAlpha = 1; }); folk(x, 236, 8); };
-      [[56, 142, 46], [344, 142, 46], [-66, 142, 46], [466, 142, 46], [-190, 142, 46], [590, 142, 46], [-314, 142, 46], [714, 142, 46]].forEach(([x, y, r], n) => { if (near(x, half)) boxed(x, y, r, n); });
-      const C = [200, 116]; haze(...C, 150, 0.6); { const q = g.createLinearGradient(0, 232, 0, 150); q.addColorStop(0, `rgba(${GOLD},0.5)`); q.addColorStop(1, `rgba(${GOLD},0.05)`); path([[200 - 2, 232], [200 + 2, 232], [200 + 52, 150], [200 - 52, 150]]); g.closePath(); g.fillStyle = q; g.fill(); } g.save(); haze(...C, 86, 0.8);
+      // 别人的心：一只圆漆盘，隔成四格，每格一样粮食，堆得清清楚楚
+      const HEAP = [[RICE, 1], ['214,120,84', 0.8], [LEAF, 0.9], ['222,184,96', 1]];
+      const boxed = (x, y, r, n0) => { const W = r * 1.08, V = r * 0.6; haze(x, y, r * 1.5, 0.4, LAMP); ell(x, y + 7, W, V); fill('#33211f'); ink(CLAY, 1, 1.4); ell(x, y, W, V); fill('#4a2a28'); ink(CLAY, 1, 2); [[-0.46, -0.24], [0.46, -0.24], [-0.46, 0.38], [0.46, 0.38]].forEach(([dx, dy], n) => { const a = put(n); if (a < 0.01) return; const [c, z] = HEAP[(n + n0) % 4], X = x + dx * W, Y = y + dy * V + 3, h = 13 * z * a; g.beginPath(); g.moveTo(X - 15, Y); g.quadraticCurveTo(X, Y - h * 2, X + 15, Y); g.quadraticCurveTo(X, Y + 5, X - 15, Y); g.closePath(); fill(`rgba(${c},${0.95 * a})`); for (let m = 0; m < 7; m++) { ell(X - 9 + m * 3, Y - ((m * 5) % 7) * 0.9 * z, 1.1, 0.8); fill('rgba(40,24,24,0.55)'); } }); seg(x, y - V * k, x, y + V * k, CLAY, 1, 2.4); seg(x - W * k, y, x + W * k, y, CLAY, 1, 2.4); folk(x, y + V + 22, r * 0.17); };
+      [[62, 138, 34], [342, 190, 46], [-66, 170, 46], [466, 178, 46], [-190, 176, 46], [590, 168, 46], [-314, 170, 46], [714, 176, 46]].forEach(([x, y, r], n) => { if (near(x, half)) boxed(x, y, r, n); });
+      const C = [200, 116]; haze(...C, 150, 0.6); ell(200, 178, 76, 24); fill('#33211f'); ink(CLAY, 1, 1.4); ell(200, 172, 76, 24); fill('#4a2a28'); ink(CLAY, 1, 2); // 他的盘子没有格子，只有一团雾
+      g.save(); haze(...C, 86, 0.8);
       for (let n = 0; n < 11; n++) { const t = now * 0.22 + n * 2.4, r = 14 + (n % 5) * 12; haze(C[0] + Math.cos(t) * r, C[1] + Math.sin(t) * r, 38, 0.42, n % 3 ? GOLD : WHITE); }
       for (const [dx, dy, w, h, o] of [[-30, -34, 44, 13, 0], [26, -16, 50, 15, 1.4], [-22, 8, 56, 16, 2.9], [30, 32, 44, 13, 4.2], [-16, 48, 40, 11, 5.3]]) for (let m = 0; m < 3; m++) { ell(C[0] + dx + Math.sin(now * 0.4 + o) * 14, C[1] + dy + m * 3, w * (1 - m * 0.22), h * (1 - m * 0.22)); fill('rgba(255,236,190,0.1)'); }
       g.restore();
-      me(200, 236, 10, 1, now);
+      me(200, 238, 10, 1, now);
     },
     // 左边灯火通明，右边在雾里
     fog({ s, now, half }) {

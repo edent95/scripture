@@ -90,7 +90,7 @@ const sets = (K) => {
     /** 宗庙里祭他：一圈蓝光，前面摆着鼎和簋；子孙一排接一排站下去 */
     temple({ s, now }) {
       const F = 176; land(F, 0.8); village(F, now, 246, 0.4); fane(200, F, 164, 122); glow(200, F - 30, 130, 80, ORA, 0.55); mat(200, F - 5, 34); gone(200, F - 27, 10, WU, now, 1, 1); for (const [x, h] of [[96, 34], [130, 30], [270, 30], [304, 34]]) ding(x, F - 2, h); for (const x of [156, 244]) gui(x, F - 2, 22, 0.8); for (const x of [96, 200, 304]) steam(x, F - 40 - (x === 200 ? 14 : 0), 34, now, 0, x === 200 ? 0 : 0.7);
-      for (let r = 0; r < 4; r++) { const t = ramp(s, 0.4 + r * 1.4, 1.9 + r * 1.4); for (let n = 0; n < 15; n++) { const x = 200 + (n - 7) * 46 + (r % 2 ? 12 : -10) + (RND[n + r * 15][0] - 0.5) * 12, y = F + 28 + r * 23 + (RND[n + r * 15][1] - 0.5) * 7; dressed(x, lerp(y + 36, y, t), 5.4, LAMP, t); } }
+      for (let r = 0; r < 4; r++) { const t = ramp(s, 0.4 + r * 1.4, 1.9 + r * 1.4); for (let n = 0; n < 15; n++) { const x = 200 + (n - 7) * 46 + (r % 2 ? 12 : -10) + (RND[n + r * 15][0] - 0.5) * 12, y = F + 28 + r * 23 + (RND[n + r * 15][1] - 0.5) * 7; light(x, lerp(y + 36, y, t), 5.4, LAMP, t * 0.95); } }
     },
     /** 年老时才受天命：他走了很长的路，头发白了，天上的光才落到他身上，冠也才戴上 */
     late({ s, now }) {

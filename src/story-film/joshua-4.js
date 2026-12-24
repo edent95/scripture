@@ -26,9 +26,19 @@ export const BEATS = [
 ];
 const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
 
+/** 河床里搬来的粗石：有棱角、底宽顶窄，高低宽窄不一，有的横躺着（第 5、9、10、14 章的吉甲也用）。给 joshuaProps 换上这一种的 boulder、twelve、gilgal */
+const ROUGH = [[[-15, 1], [-13, -11], [-7, -23], [2, -20], [9, -12], [12, -3], [15, 1]], [[-21, 1], [-18, -8], [-7, -13], [9, -10], [18, -5], [22, 1]], [[-17, 1], [-15, -7], [-3, -18], [4, -15], [13, -8], [18, 1]], [[-13, 1], [-12, -13], [-3, -27], [4, -22], [7, -11], [15, -5], [16, 1]], [[-19, 1], [-20, -6], [-9, -14], [3, -10], [14, -12], [20, 1]]], KIND = [1, 3, 4, 0, 2, 3, 1, 2, 0, 4, 3, 1];
+export function roughStones(K, J) {
+  const { at, fill, g, ink, path, seg } = K, { fade } = J;
+  const boulder = (x, y, k, i = 0, a = 1) => fade(a, () => at(x, y, (RND[i + 40] - 0.5) * 0.1, () => { const e = i % 2 ? -1 : 1, P = ROUGH[KIND[i % 12]].map(([u, v], n) => [e * u * (0.94 + RND[i * 7 + n + 60] * 0.16), v]), m = P.reduce((p, q) => (q[1] < p[1] ? q : p)); g.scale(k, k); path(P); g.closePath(); fill(['#5a6078', '#646072', '#54607a'][i % 3]); ink(STONE, 1, 1.4); seg(m[0], m[1], m[0] + e * 3, m[1] * 0.45, STONE, 0.5, 0.9); seg(m[0] + e * 3, m[1] * 0.45, m[0] - e * 5, -1, STONE, 0.4, 0.8); seg(m[0] + e * 3, m[1] * 0.45, m[0] + e * 10, -3, STONE, 0.4, 0.8); }));
+  const twelve = (x, y, k, n = 12, { rx = 96, ry = 40, water = 0 } = {}) => { for (const i of [5, 6, 4, 7, 3, 8, 2, 9, 1, 10, 0, 11]) { const v = cl(n - i); if (v <= 0) continue; const [a0, b0] = J.spot(i, x, y, k, rx, ry), end = i === 0 ? -1 : i === 11 ? 1 : 0, a = a0 + (end * 15 + (RND[i + 20] - 0.5) * 7) * k, b = b0 + (end ? 5 : 0) * k; boulder(a, b - (1 - v) ** 2 * 16 * k, k * (0.8 + 0.25 * Math.abs(i - 5.5) / 5.5), i, cl(v * 3)); if (water) seg(a - 17 * k, b + 2, a + 17 * k, b + 2, LAMP, 0.8 * water, 1.1); } };
+  const gilgal = (now, o = {}) => { J.gilgal(now, { ...o, n: 0 }); twelve(200, 226, 0.86, o.n ?? 12); };
+  return { ...J, boulder, twelve, gilgal };
+}
+
 const sets = (K) => {
   const { g, at, ell, fill, ink, light, moon, path, seg, sky } = K;
-  const J = joshuaProps(K), { T, above, ark, boulder, camp, city, curve, datePalm, day, elder, fade, folk, gilgal, haze, joshua, jordan, knoll, motes, olive, one, prints, quad, ridge, sheep, spear, tufts, twelve } = J;
+  const J = roughStones(K, joshuaProps(K)), { T, above, ark, boulder, camp, city, curve, datePalm, day, elder, fade, folk, gilgal, haze, joshua, jordan, knoll, motes, olive, one, prints, quad, ridge, sheep, spear, tufts, twelve } = J;
   const scene = (now, k, o) => { day(k); ridge(150, 66, { seed: 1.2 }); J.ground(150, '#28363a', 0.5); return jordan(now, o); };
   const kids = [[0, 0], [16, 8], [-14, 12], [30, 0], [4, 20]];
   /** 露出来的河床：y0 往下满铺石子 */

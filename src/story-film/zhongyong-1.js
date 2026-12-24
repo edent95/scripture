@@ -136,7 +136,7 @@ const sets = (K) => {
       const G = 214; sky(1); hills(G - 4, L, R, 0.7); ground(G);
       // 远处的村子有说话声，传到半路就没有了
       for (const [x, k] of [[36, 0.62], [70, 0.5], [6, 0.52], [-60, 0.7], [-120, 0.6], [-190, 0.75], [-270, 0.6], [-350, 0.7]]) hut(x, G + 1, k, 1); for (let n = 0; n < 9; n++) one(14 + n * 9 - (n % 3) * 40 - (n > 5 ? 70 : 0), G + 14 + (n % 3) * 8, 3, 1);
-      for (let n = 0; n < 5; n++) { const t = mod(now * 0.16 + n / 5, 1), r = 14 + t * 78; g.beginPath(); g.arc(50, G - 12, r, -1.05, 0.05); ink(LAMP, 0.85 * (1 - t), 1.4); }
+      for (let n = 0; n < 13; n++) { const t = mod(now * 0.09 + n / 13, 1), u = (n * 7 % 13) / 13; ell(lerp(30 + u * 46, 96 + u * 56, t), G - 20 - (16 + u * 44) * Math.sin(t * 1.9), 1.9 - t * 0.8, 1.9 - t * 0.8); fill(`rgba(${LAMP},${0.95 * (1 - t) * cl(t * 6)})`); }
       // 屋子完整、门闩着，屋里只有他一个。碗歪着在晃，他过去轻轻放正，再回到席上，把自己放低、收稳
       const X = 272, T = G - 96, set = ramp(s, 1.5, 3), back = ramp(s, 3.3, 5.2), low = ramp(s, 4.4, 6.4);
       g.beginPath(); g.rect(X - 92, T, 184, G - T); fill('#0e152c'); glow(X, G - 26, 96, 58, GOLD, 0.2); path([[X - 118, T + 2], [X - 74, T - 48], [X + 74, T - 48], [X + 118, T + 2]]); g.closePath(); fill('#3d3629'); ink(THATCH, 0.95, 1.4); for (let n = 0; n <= 40; n++) seg(lerp(X - 74, X + 74, n / 40), T - 47, lerp(X - 116, X + 116, n / 40), T + 4 - (n % 3) * 1.5, THATCH, 0.34, 0.7); seg(X - 76, T - 48, X + 76, T - 48, THATCH, 1, 3);
@@ -185,10 +185,10 @@ const sets = (K) => {
     heart({ s, now, p }) {
       const X = 200, Y = 146, o = p.out, wild = o * (1 - ramp(o, 0.55, 1)); sky(1); hills(262, L, R, 0.7); ground(264); glow(X, Y, 130, 110, GOLD, 0.4);
       const F = [[JOY, -1, 0, 0], [ANGER, 0, -1, 1.6], [SAD, 1, 0, 3.1], [DELIGHT, 0, 1, 4.7]];
-      // 分寸：上下两道金线
-      const bar = ramp(o, 0.02, 0.3); for (const e of [-1, 1]) { const d = 560 * bar; if (bar > 0.01) { seg(X - d, Y + e * 52, X + d, Y + e * 52, GOLD, 0.95, 1.6); for (let q = -Math.floor(d / 40); q <= d / 40; q++) seg(X + q * 40, Y + e * 52, X + q * 40, Y + e * 58, GOLD, 0.6, 0.9); } }
-      // 发出来：四条不同颜色的带子往两边流。先冲过了头，再收回到两道线里面
-      const reach = 640 * ramp(o, 0.05, 0.75); if (o > 0.02) F.forEach(([c, , , ph], n) => { for (const w of [6, 1.8]) for (const e of [-1, 1]) { const pts = []; for (let d = 14; d <= reach; d += 5) { const amp = lerp(39, 39 + [52, 84, 40, 60][n], wild * 2.2) * ramp(d, 8, 90); pts.push([X + e * d, Y + amp * Math.sin(d * 0.034 - now * 1.1 + ph)]); } if (pts.length > 1) { path(pts); ink(c, w > 2 ? 0.28 : 1, w); } } });
+      // 分寸：上下两道金色的岸
+      const bar = ramp(o, 0.02, 0.3); for (const e of [-1, 1]) { const d = 640 * bar; if (bar > 0.01) { const pts = []; for (let u = -d; u <= d; u += 10) pts.push([X + u, Y + e * (54 + 3 * Math.sin(u * 0.021 + e) + 1.6 * Math.sin(u * 0.053))]); path(pts); ink(GOLD, 0.25, 7); path(pts); ink(GOLD, 0.95, 1.8); } }
+      // 发出来：四股不同颜色的水往两边流。先冲过了头，再收回到两道岸里面，各走各的，不乱
+      const reach = 640 * ramp(o, 0.05, 0.75); if (o > 0.02) F.forEach(([c, , , ph], n) => { for (const w of [6, 1.8]) for (const e of [-1, 1]) { const pts = []; for (let d = 14; d <= reach; d += 5) { const w0 = ramp(d, 8, 100), amp = [70, 110, 60, 84][n] * wild * 1.6; pts.push([X + e * d, Y + w0 * ((n - 1.5) * 23 * (1 + 0.12 * Math.sin(d * 0.011 + n)) + 3.4 * Math.sin(d * 0.03 - now * 0.9 + ph * 0.4) + amp * Math.sin(d * 0.034 - now * 1.1 + ph))]); } if (pts.length > 1) { path(pts); ink(c, w > 2 ? 0.28 : 1, w); } } });
       // 还没发出来：四样都卷着，离中间一样远，谁也没有拉动他
       const pull = (1 - p.hold) ** 0.8, a0 = now * 0.9 * pull; F.forEach(([c, ex, ey], n) => { const cx = X + ex * 72, cy = Y + ey * 72, roll = 1 - ramp(o, 0, 0.4); if (roll <= 0.01) return; glow(cx, cy, 44, 44, c, 0.5 * roll); g.beginPath(); for (let t = 0; t < 15; t += 0.2) { const r = (2 + t * 1.25) * lerp(0.6, 1, roll), A = t * (n % 2 ? 1 : -1) + Math.atan2(-ey, -ex) + 0.3 * Math.sin(now * 0.8 + n) * 0.3; g.lineTo(cx + Math.cos(A) * r, cy + Math.sin(A) * r); } ink(c, roll, 2); });
       const wx = X + Math.sin(a0 * 3 + now * 2) * 20 * pull, wy = Y + Math.cos(now * 2.7) * 13 * pull; if (o < 0.5) { const a = (1 - o * 2) * p.hold; for (const [c, ex, ey] of F) for (let q = 0; q < 5; q++) { ell(X + ex * (19 + q * 7), Y + ey * (19 + q * 7), 1.2, 1.2); fill(`rgba(${c},${a})`); } } sage(wx, wy, 10, now);

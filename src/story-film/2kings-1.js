@@ -67,7 +67,7 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 
 const sets = (K) => {
   const { at, ell, fill, g, ink, path, seg, sky } = K;
-  const W = wonders(K), { UP, above, angel, box, couch, crown, curve, day, eli, fade, fire, flames, folks, gone, haze, idol, ivoryHall, king, land, lit, mantle, one, peak, prints, pts, samaria, say, seat, shape, sheep, spear, village, vision, wild } = W;
+  const W = wonders(K), { UP, above, angel, box, couch, crown, curve, day, eli, fade, fire, flames, folks, gone, haze, ivoryHall, king, land, lit, mantle, one, peak, prints, pts, samaria, say, seat, shape, sheep, spear, village, vision, wild } = W;
   const hall = (now, l = 1) => ivoryHall(now, { lit: l });
   const bed = (now, a = 1, c = AHAZIAH) => { couch(286, 246, 1.35); if (a > 0.02) king(282, 178, 11, now, c, a); };
   /** 一队五十人，沿着上山的路散开；q 队伍中间走到哪（0–1） */
@@ -92,7 +92,7 @@ const sets = (K) => {
       for (let n = 0; n < 8; n++) { const q = cl((s - 1 - n * 0.06) / 1.5), u = lerp(180 + n * 7, 140 + n * 24, q), v = lerp(56 + (n % 3) * 18, 234 + (n % 3) * 10, q * q); if (t > 0.4) at(u, v, n + q * 5, () => seg(-10, 0, 10, 0, '232,184,124', 1, 3.2)); } const d = ramp(s, 2.8, 5); if (s < 1) king(200, 78, 11, now, AHAZIAH); else king(x, y + 12, 11, now, AHAZIAH, 1 - 0.45 * d); if (f >= 1) { ell(236, 247, 26 * d, 5 * d); fill('rgba(8,8,20,0.5)'); }
     },
     send({ now, s }) {
-      hall(now, 0.7); bed(now, 0.6); const t = ramp(s, 0.6, 6.6); for (let n = 0; n < 3; n++) { const q = ramp(s, 0.6 + n * 0.5, 5.2 + n * 0.5); lit(lerp(214 - n * 22, 96 - n * 44, q), 236 + (n % 2) * 14, 7.5, now); } vision(176, 116, 62, 58, ramp(s, 1.6, 3.4), () => { haze(176, 120, 60, 50, 0.7, '226,104,80'); idol(166, 158, 2, 1); W.hearth(206, 156, 0.42, now); }); fade(t, () => 0);
+      hall(now, 0.7); bed(now, 0.6); const t = ramp(s, 0.6, 6.6); for (let n = 0; n < 3; n++) { const q = ramp(s, 0.6 + n * 0.5, 5.2 + n * 0.5); lit(lerp(214 - n * 22, 96 - n * 44, q), 236 + (n % 2) * 14, 7.5, now); } vision(176, 116, 62, 58, ramp(s, 1.6, 3.4), () => { haze(176, 120, 60, 50, 0.7, '226,104,80'); at(168, 160, 0, () => { g.scale(1.45, 1.45); path([[-17, 0], [-15, -16], [-10, -27], [-8, -50], [3, -43], [9, -31], [14, -24], [19, 0]]); g.closePath(); fill('#5b6482'); ink(STONE, 1, 1.5); path([[-8, -50], [-2, -24], [-6, 0]]); ink(STONE, 0.4, 0.9); path([[9, -31], [4, -17], [8, 0]]); ink(STONE, 0.3, 0.9); }); W.hearth(206, 156, 0.42, now); }); fade(t, () => 0);
     },
     angel({ now, s }) {
       day(0.25); wild(156); samaria(348, 190, 0.34, now, { lit: 0.6 }); const t = ramp(s, 0, 2.4), k = ramp(s, 3, 6.6), P = curve([110, 248], [170, 262], [230, 250], [296, 216]); fade(t, () => { above(120, 0.8, now, -30); angel(120, lerp(40, 128, t), now, 1, 1.2); }); prints(P, k, GOLD, 1.2, 0.07); const [x, y] = P(k); eli(x, y - 9 - 6 * t, 12, now);

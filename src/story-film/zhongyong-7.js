@@ -19,7 +19,7 @@ const GREENS = (() => { const r = seeded(131), out = []; for (let t = 0; t < 400
 
 const sets = (K) => {
   const { at, ell, fill, g, hills, ink, path, seg, sky } = K;
-  const { along, basket, glow, ground, hut, land, line, one, petty, slip, tree, tuft, village, way } = tools(K);
+  const { along, basket, glow, ground, hut, land, line, one, petty, tree, tuft, village, way } = tools(K);
   /** 火把 */
   const torch = (x, y, h, now) => { seg(x, y, x, y - h, THATCH, 1, 2.6); glow(x, y - h - 6, 34, 34, ORA, 0.6); const w = Math.sin(now * 8 + x) * 2; g.beginPath(); g.moveTo(x - 4, y - h); g.quadraticCurveTo(x - 6, y - h - 9, x + w, y - h - 17); g.quadraticCurveTo(x + 6, y - h - 8, x + 4, y - h); g.closePath(); fill(`rgba(${ORA},1)`); };
   /** 月亮的圆缺：d 是初几（0 到 29.5），一开始右边亮，满月以后左边亮 */
@@ -28,8 +28,8 @@ const sets = (K) => {
     /** 人人都把自己抬得高高的：一个比一个高，一个比一个亮，都在喊 */
     boast({ s, now }) {
       const F = 214; land(F); village(F, now, 190); hut(74, F + 2, 1.05, 0.7); hut(330, F + 2, 1.05, 0.7); tree(140, F + 2, 1.05, now); tree(262, F + 2, 1, now);
-      for (const row of [0, 1]) for (let n = row; n < 17; n += 2) { const x = 200 + (n - 8) * 45, k = ramp(s, 0.3 + RND[n][0] * 1.8, 3.6 + RND[n][0] * 2), H = 26 + ((n * 37) % 47), y = F + 28 + row * 18, top = y - H * k, w = 32; g.beginPath(); g.moveTo(x - w, y + 5); g.bezierCurveTo(x - w * 0.6, y, x - w * 0.5, top + 9, x - 9, top + 7); g.quadraticCurveTo(x, top + 4, x + 10, top + 8); g.bezierCurveTo(x + w * 0.45, top + 12, x + w * 0.7, y + 1, x + w, y + 5); g.closePath(); fill('#3a3342'); ink(THATCH, 0.75 * k, 1.1); for (let q = 0; q < 7; q++) { const u = RND[n * 7 + q][0], v = 0.3 + 0.7 * RND[n * 7 + q][1], X = x + (u - 0.5) * w * 1.1 * v; seg(X, top + 8 + (y - top - 6) * v, X + 6, top + 7 + (y - top - 6) * v, THATCH, 0.4 * k, 0.9); }
-        glow(x, top, 34 * k, 34 * k, LAMP, 0.7); one(x, top, lerp(4.6, 8, k), 0.1); for (const e of [-1, 1]) for (let m = 0; m < 2; m++) { const t = (now * 0.4 + m / 2 + RND[n][1]) % 1, M = e > 0 ? 0 : Math.PI; g.beginPath(); g.arc(x, top, 11 + t * 11, M - 0.5, M + 0.5); ink(LAMP, 0.85 * k * Math.sin(Math.PI * t), 1.3); } }
+      for (const row of [0, 1]) for (let n = row; n < 17; n += 2) { const x = 200 + (n - 8) * 45, k = ramp(s, 0.3 + RND[n][0] * 1.8, 3.6 + RND[n][0] * 2), H = 13 + ((n * 37) % 47) * 0.32, y = F + 28 + row * 18, top = y - H * k, w = 43, lift = 8 + (14 + ((n * 37) % 47) * 0.55) * k; g.beginPath(); g.moveTo(x - w, y + 5); g.bezierCurveTo(x - w * 0.6, y + 3, x - w * 0.5, top + 1, x - 6, top); g.bezierCurveTo(x + w * 0.4, top - 1, x + w * 0.62, y + 1, x + w, y + 5); g.closePath(); fill('#3a3342'); ink(THATCH, 0.75 * k, 1.1); for (let q = 0; q < 7; q++) { const u = RND[n * 7 + q][0], v = 0.3 + 0.7 * RND[n * 7 + q][1], X = x + (u - 0.5) * w * 1.2 * v; seg(X, top + 4 + (y - top - 1) * v, X + 6, top + 3.4 + (y - top - 1) * v, THATCH, 0.4 * k, 0.9); }
+        glow(x, top - lift, 38 * k, 38 * k, LAMP, 0.7); one(x, top - lift + Math.sin(now * 1.6 + n) * 1.2, lerp(4.6, 8, k), 0.1); }
     },
     /** 红光举着火把从左边赶，前面有好吃的引着；网、藤笼、坑，一个一个都收进去 */
     drive({ s, now }) {
@@ -64,9 +64,7 @@ const sets = (K) => {
     /** 月亮从初一走起，竹简一天亮一片；没到月底，路上的人已经走光了 */
     month({ s, now }) {
       const F = 206, d = 1 + 21 * cl((s - 0.4) / 7.4), f = (x) => F + 24 + Math.sin(x * 0.016) * 6; land(F); village(F, now, 165, 0.6); hut(66, F + 2, 0.95, 0.6); tree(130, F + 2, 1.05, now); tree(262, F + 2, 0.95, now); hut(330, F + 2, 1, 0.6);
-      phase(200, 54, 25, d);
-      // 三十片竹简编成一册，过一天亮一片
-      for (let n = 0; n < 30; n++) { const on = cl((d - n) * 2); slip(54.5 + n * 10.03, 122 - on * 1.5, 7.4, 46, on); } for (const y of [109, 134]) { seg(46, y, 354, y, '20,24,40', 0.8, 2.6); seg(46, y, 354, y, PALE, 0.95, 1.2); } for (const y of [109, 134]) { g.beginPath(); g.moveTo(354, y); g.quadraticCurveTo(364, y + 4, 361, y + 15); ink(PALE, 0.9, 1.1); }
+      phase(200, 92, 32, d);
       line(f, L, R, lerp(0.95, 0.5, ramp(d, 8, 22)), 4);
       for (let n = 0; n < 18; n++) { const x0 = L + 30 + n * 70 + RND[n][0] * 16, quit = 4 + ((n * 7) % 16) + RND[n][1], q = ramp(d, quit, quit + 2.6), x = x0 + Math.min(d, quit) * 4 + q * (n % 2 ? 22 : -22), y = lerp(f(x) - 7, F + 58 + (n % 3) * 7, q); if (q > 0.1) for (let m = 1; m < 4; m++) { ell(lerp(x0 + quit * 4, x, m / 4), lerp(f(x) + 3, y, m / 4), 2, 1.3); fill(`rgba(${PALE},0.6)`); } one(x, y, 5.8, lerp(1, 0.08, q), lerp(1, 0.7, q)); }
     },

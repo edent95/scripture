@@ -10,6 +10,7 @@
 //   S.land(y, c)                 远山加地；S.mob(y0, y1, f, n) 散开的人；S.pour(from, to, now, c, a, n) 一点点光从一处流到另一处
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { CORE, FIRE, MUD, RED, SAND, STRAW, WOOD } from './exodus-1.js';
+import { beastGod } from './exodus-18.js';
 import { sinaiProps } from './exodus-19.js';
 
 const RND = (() => { const r = seeded(2003); return Array.from({ length: 1400 }, () => r()); })();
@@ -74,8 +75,8 @@ const sets = (K) => {
       const k = ramp(s, 0, 7); sky(0.5); K.dawn(0.55); far(170, 0.8); earth(174, '#33293a', SAND, 0.6); glow(40, 150, 170, 0.4, RED); pylon(44, 186, 0.92); drying(-20, 206, 5, 3, 1, 1); stack(-150, 210, 6, 5); const x0 = lerp(120, 304, k); glow(x0 + 40, 110, 130, 0.5, CORE); for (let n = 0; n < 5; n++) cloud(x0 + 42 + Math.sin(n * 2 + now * 0.3) * 4, 176 - n * 30, 19 + n * 2, 21, now, 0.75, 1, 12, n * 40); const Q = curve([44, 186], [60, 236], [150, 236], [x0, 222]); for (let n = 0; n < 60; n++) { const t = (n + RND[n]) / 60; if (t > k * 1.6 + 0.2) continue; const [x, y] = Q(1 - t); one(x, y + (RND[n + 80] - 0.5) * 22 * (1.1 - t), LAMP, lerp(4.8, 2.6, t), 1, now); } moses(x0 + 8, 218, 1.5);
     },
     only({ s, now }) {
-      // 一个人面前好几条路，通到一块块别的神像；那些路一条条暗下去，只剩通到山上那团光的一条
-      const k = ramp(s, 1.4, 5.4); sky(0.9); far(160, 0.6); sinai(200, 160, 150, 104, now, { cloud: 0.75, fire: 0.5 + 0.4 * k }); earth(162, '#26223a', SAND, 0.6); [[36, 196, 34, 72], [104, 186, 28, 56], [296, 186, 28, 58], [366, 198, 34, 74], [-60, 206, 36, 70], [460, 206, 36, 72]].forEach(([x, y, w, h], n) => { const a = 1 - ramp(k, n * 0.1, n * 0.1 + 0.45); fade(lerp(0.3, 1, a), () => { stele(x, y, w, h, n); }); if (n < 4) { path([[200, 246], [lerp(200, x, 0.45), 236], [x, y + 8]]); ink(PALE, 0.75 * a, 5 * a); } }); const w = lerp(5, 15, k); shape([[200 - w * 2.4, 300], [200 - w * 1.2, 236, 200 - w * 0.9, 214], [196, 186, 198, 163], [202, 163], [206, 186, 200 + w, 214], [200 + w * 1.3, 236, 200 + w * 2.4, 300]]); g.closePath(); fill(`rgba(${GOLD},${lerp(0.22, 0.5, k)})`); ink(GOLD, lerp(0.3, 1, k), 1.3); prints((t) => [200, lerp(244, 178, t)], k, CORE, 1.2, 0.09); one(200, lerp(248, 214, k), LAMP, 9, 1, now);
+      // 一个人面前好几条路，通到一座座别的神像；那些路一条条暗下去，只剩通到山上那团光的一条
+      const k = ramp(s, 1.4, 5.4); sky(0.9); far(160, 0.6); sinai(200, 160, 150, 104, now, { cloud: 0.75, fire: 0.5 + 0.4 * k }); earth(162, '#26223a', SAND, 0.6); [[36, 196, 34, 72], [104, 186, 28, 56], [296, 186, 28, 58], [366, 198, 34, 74], [-60, 206, 36, 70], [460, 206, 36, 72]].forEach(([x, y, w, h], n) => { const a = 1 - ramp(k, n * 0.1, n * 0.1 + 0.45); fade(lerp(0.3, 1, a), () => { beastGod({ ...K, shape }, x, y, h / 72, n, '#2b2744'); }); if (n < 4) { path([[200, 246], [lerp(200, x, 0.45), 236], [x, y + 8]]); ink(PALE, 0.75 * a, 5 * a); } }); const w = lerp(5, 15, k); shape([[200 - w * 2.4, 300], [200 - w * 1.2, 236, 200 - w * 0.9, 214], [196, 186, 198, 163], [202, 163], [206, 186, 200 + w, 214], [200 + w * 1.3, 236, 200 + w * 2.4, 300]]); g.closePath(); fill(`rgba(${GOLD},${lerp(0.22, 0.5, k)})`); ink(GOLD, lerp(0.3, 1, k), 1.3); prints((t) => [200, lerp(244, 178, t)], k, CORE, 1.2, 0.09); one(200, lerp(248, 214, k), LAMP, 9, 1, now);
     },
     images({ s, now }) {
       // 一块石头上刚凿出鸟、牛、鱼的样子，又停下来，工具放在地上；真的鸟在天上飞，羊在地上走，鱼在水里游

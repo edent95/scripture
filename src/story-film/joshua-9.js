@@ -3,6 +3,7 @@
 // 后面几章共用的布景也在这里：nineProps(K) 给出旧皮袋、旧口袋、补过的鞋、干饼、叠好的旧衣服、劈柴、井、斧头、基遍城、会幕、一队人马……从这一章 import。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { FOE, GIBEON, MUD, STONE, WOOD, joshuaProps } from './joshua-1.js';
+import { roughStones } from './joshua-4.js';
 
 const RND = (() => { const r = seeded(9091); return Array.from({ length: 900 }, () => r()); })();
 const HIDE = '232,170,140', BREAD = '250,222,168', CLOTH = '206,190,160';
@@ -13,15 +14,14 @@ export function nineProps(K) {
   const gib = (x, y, r = 4.6, a = 1) => light(x, y, r, GIBEON, a);
   /** 缝在皮子、布上的补丁：四边有粗针脚 */
   const patch = (x, y, w, h, rot, c, line) => at(x, y, rot, () => { box(-w / 2, -h / 2, w, h, c, line, 0.9, 0.9); for (let n = 0; n < 4; n++) { const e = -w / 2 + ((n + 0.5) * w) / 4; for (const v of [-h / 2, h / 2]) seg(e, v - 2, e + 0.6, v + 2, '255,236,204', 0.95, 0.9); } });
-  /** 盛酒的皮袋（k=1 约 92 宽）。old 旧了几成（补丁、裂口），full 鼓不鼓，leak 酒漏出来几成 */
-  const wineskin = (x, y, k, { old = 1, full = 1, leak = 0, now = 0 } = {}) => at(x, y, 0, () => { g.scale(k, k); const h = lerp(26, 52, full);
-    if (leak > 0.01) { ell(-4, 5, 30 * leak, 5 * leak); fill('rgba(96,44,110,0.9)'); ink('190,130,210', 0.7, 1); }
-    shape([[-42, 0], [-56, -h * 0.55, -30, -h * 0.95], [-6, -h * 1.12, 18, -h * 0.86], [30, -h * 0.98, 38, -h * 1.22], [47, -h * 1.1], [40, -h * 0.6, 34, -h * 0.4], [38, -6, 20, 0], [-10, 5, -42, 0]]); g.closePath(); fill(old > 0.5 ? '#573a34' : '#7a4638'); ink(HIDE, 1, 1.6);
-    for (const [a, b, c, d] of [[-42, -h * 0.72, -58, -h * 0.86], [-40, -3, -57, 3], [24, -1, 36, 6]]) { seg(a, b, c, d, HIDE, 1, 8); seg(a, b, c, d, '92,58,50', 1, 5.4); seg(lerp(a, c, 0.55) - 3, lerp(b, d, 0.55) - 4, lerp(a, c, 0.55) + 3, lerp(b, d, 0.55) + 4, '236,206,150', 1, 1.8); } // 扎紧的羊腿：整张皮缝成的袋子
-    shape([[-44, -3], [-6, 0, 28, -5]]); ink(HIDE, 0.5, 1); for (let n = 0; n < 10; n++) seg(-38 + n * 7, -5, -37 + n * 7, 0, HIDE, 0.6, 0.9);
-    at(38, -h * 1.12, 0.5, () => { box(-7, -3, 14, 5, '#8a6a3a', GOLD, 1, 1); }); for (let n = 0; n < 6; n++) shape([[-28 + n * 9, -h * 0.72], [-24 + n * 9, -h * 0.4, -28 + n * 9, -h * 0.16]]), ink(HIDE, 0.22 + 0.25 * old, 0.9);
-    fade(old, () => { patch(-22, -h * 0.5, 18, 13, 0.2, '#7a5a46', HIDE); patch(12, -h * 0.34, 15, 11, -0.25, '#8a6a4c', HIDE); shape([[-7, -h * 0.98], [0, -h * 0.8], [-5, -h * 0.66], [3, -h * 0.5], [-1, -h * 0.34], [-7, -h * 0.6], [-4, -h * 0.78]]); g.closePath(); fill('#0c0a14'); ink('255,206,170', 1, 1.1); });
-    if (leak > 0.01) for (let n = 0; n < 5; n++) { const q = (now * 0.6 + n / 5) % 1; ell(-2 - q * 6, lerp(-h * 0.4, 1, q * q), 1.7, 2.5); fill(`rgba(176,110,200,${leak})`); } });
+  /** 盛酒的皮袋：立着的扁囊，上面一个扎紧的袋口，底下两角是扎短的皮结（k=1 约 66 宽）。old 旧了几成（补丁、裂口），full 鼓不鼓，leak 酒漏出来几成 */
+  const wineskin = (x, y, k, { old = 1, full = 1, leak = 0, now = 0 } = {}) => at(x, y, 0, () => { g.scale(k, k); const h = lerp(38, 70, full), w = lerp(1.12, 1, full);
+    for (const e of [-1, 1]) { seg(e * 21 * w, -4, e * 31 * w, 1, HIDE, 1, 7); seg(e * 21 * w, -4, e * 31 * w, 1, '92,58,50', 1, 4.6); seg(e * 27 * w - 1, -5, e * 27 * w + 1, 3, '236,206,150', 1, 1.6); }
+    g.save(); g.scale(w, 1); shape([[-22, 0], [-37, -h * 0.26, -29, -h * 0.58], [-22, -h * 0.84, -6, -h * 0.88], [-5, -h * 0.97], [-10, -h * 1.1], [9, -h * 1.12], [5, -h * 0.98], [6, -h * 0.88], [23, -h * 0.82, 29, -h * 0.54], [36, -h * 0.22, 22, 0], [0, 4, -22, 0]]); g.closePath(); fill(old > 0.5 ? '#573a34' : '#7a4638'); g.restore(); ink(HIDE, 1, 1.6);
+    seg(-7, -h * 0.93, 7, -h * 0.94, GOLD, 1, 3.4); shape([[6, -h * 0.93], [15, -h * 0.9, 12, -h * 0.74]]); ink(GOLD, 0.9, 1.4); // 袋口的绳
+    for (const e of [-14, -5, 6, 15]) { shape([[e * 0.3, -h * 0.84], [e * 1.1, -h * 0.6, e * 1.2, -h * 0.3]]); ink(HIDE, 0.22 + 0.25 * old, 0.9); } shape([[-25, -h * 0.13], [0, -h * 0.05, 25, -h * 0.13]]); ink(HIDE, 0.6, 1); for (let n = 0; n < 8; n++) seg(-21 + n * 6, -h * 0.13 - 1, -20 + n * 6, -h * 0.13 + 5, HIDE, 0.6, 0.9);
+    fade(old, () => { patch(-13, -h * 0.38, 16, 12, 0.2, '#7a5a46', HIDE); path([[14, -h * 0.66], [18, -h * 0.52], [14, -h * 0.44], [19, -h * 0.26], [11, -h * 0.4], [14, -h * 0.5]]); g.closePath(); fill('#0c0a14'); ink('255,206,170', 1, 1.1); });
+    if (leak > 0.01) { for (const [e, v, r] of [[42, 5, 3.4], [50, 2, 2.2], [47, 9, 2.6]]) { ell(e, v, r * leak, r * 0.45 * leak); fill('rgba(150,90,176,0.95)'); } for (let n = 0; n < 3; n++) { const q = (now * 0.5 + n / 3) % 1; ell(20 + q * 24, -h * 0.3 + (h * 0.3 + 3) * q * q, 1.6, 2.3); fill(`rgba(186,124,210,${leak * (1 - q * 0.3)})`); } } });
   /** 旧口袋：粗布，磨破的洞和补丁 */
   const oldSack = (x, y, k, rot = 0) => at(x, y, rot, () => { g.scale(k, k); shape([[-22, 0], [-32, -20, -20, -32], [-10, -38, -5, -39], [-9, -44, -8, -49], [0, -51, 9, -48], [8, -43, 5, -39], [12, -37, 20, -31], [31, -20, 22, 0], [0, 4, -22, 0]]); g.closePath(); fill('#7d6f58'); ink(CLOTH, 1, 1.4); seg(-6, -39.5, 6, -39.5, '236,196,140', 1, 3); for (let n = -3; n <= 3; n++) seg(n * 4, -34, n * 6, -3, CLOTH, 0.25, 0.8); for (let n = 0; n < 5; n++) seg(-19 + n, -8 - n * 6, 20 - n, -8 - n * 6, CLOTH, 0.16, 0.8); patch(-8, -16, 14, 12, 0.15, '#94835f', CLOTH); ell(12, -22, 4.4, 5.6, 0.3); fill('#17131c'); ink(CLOTH, 1, 1); for (let n = 0; n < 6; n++) { const t = (n / 6) * TAU; seg(12 + Math.cos(t) * 4.4, -22 + Math.sin(t) * 5.4, 12 + Math.cos(t) * 7, -22 + Math.sin(t) * 8, CLOTH, 0.7, 0.8); } });
   /** 一只皮凉鞋：平的鞋底，斜看着放在地上，细皮带；old 磨穿的洞、补丁、断掉的带子 */
@@ -82,7 +82,7 @@ START.line = { hold: 0 };
 
 const sets = (K) => {
   const { g, at, ell, fill, ink, jar, light, moon, path, ring, seg, sky } = K;
-  const J = nineProps(K), { T, above, axe, billet, box, camp, chief, curve, datePalm, day, days, elder, fade, fire, flat, foe, folk, gib, gibeon, gilgal, goatTent, haze, joshua, knoll, land, motes, olive, one, out, pack, plain, prints, quad, rags, ridge, sandal, say, shape, shield, shrine, smoke, spear, tell, tufts, well, wineskin, woodpile, oldSack } = J;
+  const J = roughStones(K, nineProps(K)), { T, above, axe, billet, box, camp, chief, curve, datePalm, day, days, elder, fade, fire, flat, foe, folk, gib, gibeon, gilgal, goatTent, haze, joshua, knoll, land, motes, olive, one, out, pack, plain, prints, quad, rags, ridge, sandal, say, shape, shield, shrine, smoke, spear, tell, tufts, well, wineskin, woodpile, oldSack } = J;
   /** 地上铺开的一大块旧毯子 */
   const rug = (y0, y1, x0 = 40, x1 = 360) => { quad([[x0 - 18, y1], [x0 + 12, y0], [x1 - 12, y0], [x1 + 18, y1]], '#40364a', CLOTH, 0.9, 1.3); for (let n = 1; n < 7; n++) { const q = n / 7; seg(lerp(x0 - 18, x0 + 12, 1 - q) + 4, lerp(y0, y1, q), lerp(x1 + 18, x1 - 12, 1 - q) - 4, lerp(y0, y1, q), n % 2 ? '190,110,90' : CLOTH, 0.35, 1.3); } for (let n = 0; n < 24; n++) { const X = lerp(x0 - 18, x1 + 18, n / 23); seg(X, y1, X - 1, y1 + 6, CLOTH, 0.7, 1); } };
   return {
@@ -142,7 +142,7 @@ const sets = (K) => {
     },
     skins({ s, now }) {
       // 左边是装满新酒的袋子，一路往右走，袋子瘪了、裂了，酒漏了
-      const t = ramp(s, 0.4, 6.4); day(0.18); T.earth(130, '#2e2834', PALE, 0.5); knoll(-20, 84, 200, 166, { terr: 0, c: '#28364a' }); knoll(430, 92, 210, 166, { terr: 0, c: '#28364a' }); T.earth(166, '#2e2834', PALE, 0.4); const P = curve([-30, 176], [90, 206], [210, 168], [430, 190]); prints(P, t, MUD, 1.2, 0.03); haze(lerp(100, 270, t), 220, 170, 80, 1, '255,206,130'); const N = 3; for (let n = 0; n < N; n++) { const x = [70, 178, 288][n], v = n === 0 ? 1 : ramp(s, n * 1.9 - 0.6, n * 1.9 + 0.8); if (v > 0.01) fade(v, () => wineskin(x, 250 - (1 - v) * 10, 1.02, { old: n === 0 ? 0 : cl(ramp(s, n * 1.9, n * 1.9 + 1.4)), full: [1, 0.62, 0.3][n], leak: n === 2 ? ramp(s, 4.8, 6.6) : 0, now })); } sandal(376, 224, 0.62, 0.1); sandal(384, 204, 0.62, -0.1); for (const [x, y] of [[36, 268], [140, 272], [262, 274]]) gib(x, y, 6);
+      const t = ramp(s, 0.4, 6.4); day(0.18); T.earth(130, '#2e2834', PALE, 0.5); knoll(-20, 84, 200, 166, { terr: 0, c: '#28364a' }); knoll(430, 92, 210, 166, { terr: 0, c: '#28364a' }); T.earth(166, '#2e2834', PALE, 0.4); const P = curve([-30, 176], [90, 206], [210, 168], [430, 190]); prints(P, t, MUD, 1.2, 0.03); haze(lerp(100, 270, t), 220, 170, 80, 1, '255,206,130'); const N = 3; for (let n = 0; n < N; n++) { const x = [70, 178, 288][n], v = n === 0 ? 1 : ramp(s, n * 1.9 - 0.6, n * 1.9 + 0.8); if (v > 0.01) fade(v, () => wineskin(x, 252 - (1 - v) * 10, 1.25, { old: n === 0 ? 0 : cl(ramp(s, n * 1.9, n * 1.9 + 1.4)), full: [1, 0.62, 0.3][n], leak: n === 2 ? ramp(s, 4.8, 6.6) : 0, now })); } sandal(376, 224, 0.62, 0.1); sandal(384, 204, 0.62, -0.1); for (const [x, y] of [[36, 268], [140, 272], [262, 274]]) gib(x, y, 6);
     },
     noask({ s, now }) {
       // 一群人围着那几块干饼看；背后的会幕亮着，通往那里的路上一个脚印也没有

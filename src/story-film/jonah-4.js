@@ -13,15 +13,17 @@ export const BEATS = [
   { at: '约拿为这棵蓖麻，非常高兴', set: 'hill', dur: 4, p: { cam: 30, hut: 1, city: 0.8, plant: 1, day: 0.35, joy: 1 } },
   { at: '安排了一条虫', set: 'hill', dur: 6, p: { cam: 34, hut: 1, city: 0.8, plant: 1, wilt: 1, day: 0.55 }, worm: 1 },
   { at: '一阵闷热的东风', set: 'hill', dur: 4.5, p: { cam: 24, hut: 0.75, city: 0.8, plant: 1, wilt: 1, day: 0.95, sun: 0.6, wind: 1 } },
-  { at: '太阳晒在约拿的头上', set: 'hill', dur: 4.5, p: { cam: 24, hut: 0.6, city: 0.8, plant: 1, wilt: 1, day: 1, sun: 1, wind: 0.6, dim: 0.65 } },
+  { at: '太阳晒在约拿的头上', set: 'hill', dur: 4.5, p: { cam: 24, hut: 0.6, city: 0.8, plant: 1, wilt: 1, day: 1, sun: 1, wind: 0.6, dim: 0.65, near: 1 } },
   { at: '你为这棵蓖麻发怒', set: 'hill', dur: 4, p: { cam: 24, hut: 0.6, city: 0.8, plant: 1, wilt: 1, day: 0.7, sun: 0.7, dim: 0.2 }, voice: 1 },
-  { at: '发到死都对', set: 'hill', dur: 4, p: { cam: 24, hut: 0.6, city: 0.8, plant: 1, wilt: 1, day: 0.7, sun: 0.7, anger: 1.15 } },
+  { at: '发到死都对', set: 'hill', dur: 4, p: { cam: 24, hut: 0.6, city: 0.8, plant: 1, wilt: 1, day: 0.7, sun: 0.7, anger: 1.15, face: 1 } },
   { at: '一夜之间长出来', set: 'night', dur: 8, p: { on: 1 } },
   { at: '难道不该爱惜吗', set: 'many', dur: 7, p: { on: 1 } },
   { at: '没有写约拿怎么回答', set: 'last', dur: 4, p: { on: 1 } },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = {
-  hill: { cam: -90, anger: 0, dim: 0, city: 1, think: 0, hut: 0, plant: 0, wilt: 0, day: 0, sun: 0, wind: 0, joy: 0 },
+  hill: { cam: -90, anger: 0, dim: 0, city: 1, think: 0, hut: 0, plant: 0, wilt: 0, day: 0, sun: 0, wind: 0, joy: 0, near: 0, face: 0 },
   night: { on: 0 }, many: { on: 0 }, last: { on: 0 },
 };
 
@@ -47,7 +49,7 @@ const sets = ({ g, at, bale, city, dawn, ell, fill, hills, ink, jar, jonah, ligh
   const crowd = (k, now, x0, x1, y0, rows) => { for (let r = 0; r < rows; r++) for (let x = x0 + (r % 2) * 4; x < x1; x += 8.5) { const n = (Math.sin(x * 12.9 + r * 78.2) * 43758.5) % 1, t = cl(k * 1.6 - Math.abs(n)); if (t <= 0) continue; const q = 1 + r * 0.13; ell(x + n * 3, y0 + r * 7.4 + n * 2, q, q); fill(`rgba(${LAMP},${t * (0.6 + 0.35 * Math.sin(now * 1.6 + n * 40))})`); } };
 
   return {
-    hill({ s, now, p, B }) {
+    hill({ s, now, p, B }) { g.save(); push(g, p.near, 1.5, 272, 122); push(g, p.face, 1.6, 264, 162);
       sky(1 - p.day * 0.85); dawn(p.day); moon(60, 40, cl(1 - p.day * 2.2), 0);
       g.save(); g.translate(-p.cam, 0); hills(196, L - 200, R + 200, 0.8); g.fillStyle = '#121c38'; g.fillRect(L - 200, 195, R - L + 400, 30);
       // 太阳从东边（右）上来
@@ -65,13 +67,15 @@ const sets = ({ g, at, bale, city, dawn, ell, fill, hills, ink, jar, jonah, ligh
       if (B.watch) for (let n = 0; n < 16; n++) { const t = ramp(s, 0.4 + n * 0.12, 1 + n * 0.12); seg(jx - 10 - n * 7.4, jy - 4 - n * 0.8, jx - 13 - n * 7.4, jy - 4 - n * 0.8, GOLD, 0.8 * t, 1.2); } // 看着城的方向
       if (B.voice) voice(jx, jy, 1);
       if (p.joy > 0.02) for (let n = 0; n < 5; n++) ring(jx, jy, 9 + n * 6 + Math.sin(now * 1.6 + n) * 1.5, GOLD, p.joy * (0.75 - n * 0.13), 1.1);
-      if (p.anger > 0.02) rage(jx, jy, cl(p.anger));
+      if (p.anger > 0.02) rage(jx, jy, cl(p.anger) * (1 - p.face));
+      // 发到死都对：怒气不只在头顶，整个棚子都映红了，火星往上窜
+      if (p.face > 0.02) { for (const [r, a] of [[92, 0.5], [44, 0.6]]) { const q = g.createRadialGradient(jx, jy, 0, jx, jy, r); q.addColorStop(0, `rgba(226,88,64,${a * p.face})`); q.addColorStop(1, 'rgba(226,88,64,0)'); g.fillStyle = q; g.fillRect(jx - r, jy - r, r * 2, r * 2); } for (let n = 0; n < 26; n++) { const t = (now * 0.3 + n * 0.381) % 1, x = jx + Math.sin(n * 2.4) * (6 + t * 34), y = jy - 6 - t * (38 + (n % 5) * 9); ell(x, y, 1.7 - t * 0.7, 1.7 - t * 0.7); fill(`rgba(244,132,92,${p.face * Math.sin(Math.PI * Math.min(1, t + 0.15))})`); } }
       jonah(jx, jy, 1 - p.dim * (0.8 + 0.2 * Math.sin(now * 5)), 4.4 + p.joy);
-      // 想起当初：一圈小画面里，那条往他施去的船
-      if (p.think > 0.02) { const t = p.think; for (const [x, y, r] of [[250, 166, 2.4], [243, 154, 3.8]]) { ell(x, y, r, r); fill('#1a2747'); ink(GOLD, t, 1); } g.save(); ell(206, 92, 56 * t, 45 * t); fill('#0c142a'); ink(GOLD, t, 1.4); g.clip(); for (let k = 0; k < 6; k++) { g.beginPath(); for (let x = 145; x < 268; x += 5) { const y = 108 + k * 6 + Math.sin(x * 0.09 + now + k) * 1.6; x === 145 ? g.moveTo(x, y) : g.lineTo(x, y); } ink(PALE, (0.7 - k * 0.08) * t, 0.9); } at(206 - ((now * 2) % 16) + 8, 106, Math.sin(now) * 0.04, () => { g.scale(0.6, 0.6); g.globalAlpha = t; ship({ sail: 1 }); g.globalAlpha = 1; }); g.restore(); }
+      // 想起当初：远处天边淡淡浮出那条往他施去的船
+      if (p.think > 0.02) { const t = p.think; for (let k = 0; k < 4; k++) { const w = 46 - k * 9, P = []; for (let x = -w; x <= w; x += 4) P.push([204 + x, 133 + k * 5 + Math.sin(x * 0.12 + now + k) * 1.3]); path(P); ink(PALE, (0.5 - k * 0.1) * t, 0.9); } at(208 - ((now * 2) % 16) * 0.5, 132, Math.sin(now) * 0.03, () => { g.scale(0.56, 0.56); g.globalAlpha = 0.52 * t; ship({ sail: 1 }); g.globalAlpha = 1; }); }
       // 闷热的东风：从右往左的热浪
       if (p.wind > 0.02) for (let n = 0; n < 22; n++) { const t = (now * 0.42 + n * 0.381) % 1, x = 560 - t * 560, y = 60 + (n * 29) % 150, pts = []; for (let q = 0; q < 70; q += 5) pts.push([x + q, y + Math.sin(q * 0.11 + now * 2 + n) * 4]); path(pts); ink(n % 3 ? '222,170,112' : GOLD, p.wind * 0.7 * Math.sin(Math.PI * t), n % 2 ? 0.8 : 1.4); }
-      g.restore();
+      g.restore(); g.restore();
     },
     night({ s, now }) {
       // 一夜长、一夜枯：月亮走两趟，蓖麻长起来又倒下去

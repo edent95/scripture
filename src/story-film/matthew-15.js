@@ -31,7 +31,7 @@ export const BEATS = [
   { at: '以色列家迷失的羊', set: 'lost', dur: 7.5, p: {} },
   { at: '主啊，帮帮我', set: 'bow', dur: 6.5, p: {} },
   { at: '拿儿女的饼丢给小狗', set: 'dogs', dur: 7, p: {} },
-  { at: '从主人桌子上掉下来的碎渣', set: 'dogs', dur: 8, p: { crumb: 1 } },
+  { at: '从主人桌子上掉下来的碎渣', set: 'dogs', dur: 8, p: { crumb: 1, z: 1.75, cx: 200, cy: 206 } },
   { at: '你的信心真大', set: 'bow', dur: 7.5, p: { great: 1 } },
   { at: '她的女儿就好了', set: 'girl', dur: 7.5, p: {} },
   { at: '他上了山，坐在那里', set: 'hill', dur: 7, p: {} },
@@ -45,11 +45,13 @@ export const BEATS = [
   { at: '装满了七个筐子', set: 'baskets', dur: 7.5, p: {} },
   { at: '来到马加丹地区', set: 'magadan', dur: 7.5, p: {} },
 ];
+const CAM = { z: 1, cx: 200, cy: 145 };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
-Object.assign(START, { house: { food: 0, out: 0 }, silent: { send: 0 }, bow: { great: 0 }, dogs: { crumb: 0 }, hill: { lay: 0 } });
+Object.assign(START, { house: { food: 0, out: 0 }, silent: { send: 0 }, bow: { great: 0 }, dogs: { crumb: 0, ...CAM }, hill: { lay: 0 } });
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, light, path, ring, seg, sky } = K, M = mt(K);
+  const aim = (p) => { g.save(); g.translate(200 - p.cx * p.z, 145 - p.cy * p.z); g.scale(p.z, p.z); }; // 镜头：几倍、对着哪里；画完要 g.restore()
   const { X, boat, box, bread, curve, cut, day, fade, far, flock, gold, ground, haze, house, jerusalem, lamp, mat, olive, one, prints, quad, road, room, roots, sack, say, shape, soil, stone, stones, temple, thorny, town, tree, tub, tufts } = M;
   const phar = (x, y, now, r = 5.8, a = 1) => one(x, y, PHAR, r, a, now);
   const wife = (x, y, now, r = 9, a = 1) => { haze(x, y, 44, 34, 0.7 * a, PEACH); one(x, y, PEACH, r, a, now); };
@@ -125,8 +127,9 @@ const sets = (K) => {
     bow({ s, now, p, B }) {
       day(0.4 + 0.2 * p.great); far(136, 0.8); ground(142, '#26304a'); const k = B.p.great ? 1 : ramp(s, 0.2, 2.6), gr = p.great * (B.p.great ? ramp(s, 1, 5.4) : 0); for (let n = 0; n < 10; n++) one(286 + (n % 5) * 24, 182 + Math.floor(n / 5) * 22 + (n % 2) * 5, n === 1 ? JOHN : LAMP, 5, 0.85, now); gold(236, 196, now, 14, 3); const x = lerp(70, 172, k), y = lerp(206, 232, k) - gr * 16; haze(x, y, 60 + 150 * gr, 44 + 100 * gr, 0.8 + 0.5 * gr, gr > 0.4 ? '255,226,180' : PEACH); prints((q) => [lerp(-60, x - 12, q), 246], 1, PEACH, 1, 0.07); one(x, y, PEACH, 10 + 9 * gr, 1, now); if (gr > 0.05) { const q = ramp(s, 4, 7); if (q > 0 && q < 1) light(lerp(236, -30, q), lerp(180, 60, q) - Math.sin(q * 3) * 20, 5, GOLD, 1); } else for (let n = 0; n < 2; n++) say(x + 4, y - 4, -0.5, now + n * 0.5, PEACH, ramp(s, 2.4, 3.6) * (1 - p.great), 40, 11, 0.5);
     },
-    dogs({ s, now, p, B }) {
+    dogs({ s, now, p, B }) { aim(p);
       room(now, { FY: 186 }); lamp(46, 104, now, 1, 1.5); box(34, 110, 36, 6, '#5a4430', WOOD, 1, 1); haze(200, 160, 170, 70, 0.8); for (let n = 0; n < 5; n++) one(108 + n * 46, 148 - (n % 2) * 4, n % 2 ? '255,236,200' : CHILD, n === 2 ? 8 : 5.6, 1, now); box(76, 172, 248, 10, '#6a4a3a', WOOD, 1, 1.6); for (const x of [92, 308]) seg(x, 182, x, 246, WOOD, 1, 6); for (let n = 0; n < 6; n++) bread(102 + n * 39, 168, 13); const c = B.p.crumb, k = c ? ramp(s, 0.4, 7) : 0; for (const [x, d, z] of [[146, 1, 1.05], [252, -1, 0.95]]) dog(x, 252, z * 1.1, d, now, c ? ramp(s, 2.6, 4) * (0.8 + 0.2 * Math.sin(now * 6)) : 0); if (c) { for (let n = 0; n < 26; n++) { const [a, b, e] = RND[n + 20], q = cl((k - a * 0.55) / 0.24), x = 130 + b * 140, y = lerp(178, 249 + e * 5, q * q); if (q <= 0) continue; at(x, y, a * 5, () => { quad([[-2.6, -1.4], [1.6, -2.4], [2.8, 1], [-1, 2.2]], '#e2b878', '255,240,206', 1, 0.8); }); } haze(200, 246, 110 * k, 24 * k, k, PEACH); } // 桌上是儿女的；掉在地上的碎渣，桌底下的小狗也有一口
+      g.restore();
     },
     girl({ s, now }) {
       sky(0.7); ground(222, '#1c1a30'); const k = ramp(s, 1.2, 3.6), w = ramp(s, 4.4, 7); cut(70, 222, 260, 140, 0.25 + 1.1 * k); box(284, 142, 46, 80, '#0a0f20', GOLD, 1, 1.6); lamp(110, 126, now, 1, 1.5); box(98, 132, 36, 6, '#6a4e34', WOOD, 1, 1); jar(98, 220, 34, 1); mat(186, 214, 34); if (k < 1) shade(lerp(186, 330, k), lerp(180, 40, k), 1.25 * (1 - k * 0.4), now, 1 - k * 0.9); haze(186, 200, 30 + 80 * k, 24 + 60 * k, 0.4 + k); one(lerp(186, 238, w), 206 - 12 * k - Math.abs(Math.sin(now * 5)) * 7 * w, CHILD, 8, 0.6 + 0.4 * k, now); if (w > 0) { wife(lerp(380, 264, w), 204, now, 9.5); haze(252, 200, 80 * w, 60 * w, w); } const e = ramp(s, 0, 1.3); if (e < 1) light(lerp(-30, 180, e), lerp(60, 190, e), 5, GOLD, 1); // 影子离开了，女儿起来，母亲回到家

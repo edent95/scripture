@@ -22,6 +22,12 @@ export const BEATS = [
 ];
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 START.meat = { gone: 0 };
+// 鼎里切好的肉块：牛肉深、羊肉浅、猪肉带一层肥
+const MEAT = [
+  [['#7c4238', [[-13, -21], [-12, -33], [0, -36], [3, -21]]], ['#8c4c40', [[0, -21], [2, -31], [12, -29], [13, -21]]]],
+  [['#a5674f', [[-13, -21], [-10, -29], [-3, -30], [-1, -21]]], ['#96583f', [[-4, -21], [-2, -35], [7, -33], [6, -21]]], ['#a5674f', [[4, -21], [6, -28], [13, -27], [13, -21]]]],
+  [['#c98474', [[-13, -21], [-13, -30], [4, -34], [5, -21]]], ['#b87264', [[2, -21], [4, -29], [13, -31], [13, -21]]]],
+];
 
 const sets = (K) => {
   const { g, at, dawn, ell, fill, hills, ink, jar, light, moon, path, rage, ring, seg, sky } = K, T = tools(K);
@@ -62,7 +68,7 @@ const sets = (K) => {
     rite({ s, now }) {
       const F = 210, k = ramp(s, 0.4, 3), up = ramp(s, 3, 6), y = lerp(F + 34, F + 10, k); land(F - 14, SIDE, now); room(now, { F, w: 156, h: 136, win: false, warm: 0.25 + 0.2 * up });
       // 祭祀：灯、鼎、碗左右对称，摆得端端正正；孩子一步一步，慢慢走到木牌前
-      table(200, F - 16, 190, 30, GOLD); for (const e of [-1, 1]) { lamp(200 + e * 128, F, now, k, 50); ding(200 + e * 72, F - 46, 9, 1); bowl(200 + e * 42, F - 46, 7.5, now, up); tablet(200 + e * 14, F - 46, 8.4, 0.4 + 0.6 * up); gone(200 + e * 8, F - 98, 11, 0.15 + 0.85 * up, now); }
+      table(200, F - 16, 190, 30, GOLD); for (const e of [-1, 1]) { lamp(200 + e * 128, F, now, k, 50); ding(200 + e * 72, F - 46, 9, 1); bowl(200 + e * 42, F - 46, 7.5, now, up); tablet(200 + e * 14, F - 46, 8.4, 0.4 + 0.6 * up); gone(e < 0 ? 184 : 217, e < 0 ? F - 113 : F - 96, e < 0 ? 11 : 8.6, 0.15 + 0.85 * up, now); }
       poly([[176, F], [224, F], [236, F + 40], [164, F + 40]], '#2b2f58', GOLD, 0.8, 1.2); for (let q = F + 38; q > y + 14; q -= 7) for (const e of [-5, 5]) { ell(200 + e, q, 3, 1.6); fill(`rgba(${GOLD},0.95)`); } who(200, y, 8.6, now, { gold: 0.5 + 0.5 * up }); for (const e of [-1, 1]) for (let n = 0; n < 2; n++) who(200 + e * (62 + n * 42), F + 22, 5.6, now, { gold: 0.4 + 0.5 * up });
     },
 
@@ -117,7 +123,7 @@ const sets = (K) => {
     meat({ s, now, p, B }) {
       const F = 208, G = !!B.p.gone, k = G ? 1 : ramp(s, 0.4, 3.4), d = G ? ramp(s, 2.6, 6) : 0; land(F - 14, SIDE, now); room(now, { F, w: 158, h: 130, win: false, warm: 0.42 * (1 - 0.8 * d) });
       // 父母面前三只大鼎，装着牛、羊、猪三种肉，天天这样丰盛。孩子身上却还带着那三样红的东西；他出了事，人不在了，父母对着一桌好菜，没了依靠
-      dais(222, F - 24, 52, 1, 24); mat(222, F - 28, 42); elders(222, F - 44, 10, lerp(1, 0.5, d), 3); table(222, F + 26, 178, 16, GOLD); [160, 222, 284].forEach((x, n) => { const q = G ? 1 : ramp(s, 0.2 + n * 0.8, 1.6 + n * 0.8), y = F + 10; dim(q, () => { for (const [dx, dy, r] of [[-7, -25, 6], [6, -26, 7], [0, -30, 6]]) { ell(x + dx, y + dy, r, r * 0.8); fill('#9a5a48'); ink(ORA, 1, 1.2); } if (n === 0) for (const e of [-1, 1]) { g.beginPath(); g.moveTo(x + e * 4, y - 34); g.quadraticCurveTo(x + e * 17, y - 36, x + e * 14, y - 48); ink(LAMP, 1, 2.6); } if (n === 1) for (const e of [-1, 1]) { g.beginPath(); for (let u = 0; u < 5; u += 0.4) g.lineTo(x + e * (9 + Math.cos(u) * (7 - u)), y - 36 - Math.sin(u) * (7 - u)); ink(LAMP, 1, 2.2); } if (n === 2) for (const e of [-1, 1]) { path([[x + e * 3, y - 34], [x + e * 7, y - 42], [x + e * 17, y - 34], [x + e * 9, y - 30]]); g.closePath(); fill('#c98474'); ink(ORA, 1, 1.2); } ding(x, y, 13.5, 1); }); });
+      dais(222, F - 24, 52, 1, 24); mat(222, F - 28, 42); elders(222, F - 44, 10, lerp(1, 0.5, d), 3); table(222, F + 26, 178, 16, GOLD); [160, 222, 284].forEach((x, n) => { const q = G ? 1 : ramp(s, 0.2 + n * 0.8, 1.6 + n * 0.8), y = F + 10; dim(q, () => { for (const [c, P] of MEAT[n]) { poly(P.map(([a, b]) => [x + a, y + b]), c, ORA, 1, 1.2); if (n) seg(x + P[0][0] + 2, y + P[0][1] - 5, x + P.at(-1)[0] - 2, y + P.at(-1)[1] - 5, n > 1 ? '255,226,206' : ORA, 0.8, n > 1 ? 2 : 1); } for (const e of [-8, 1, 9]) { const S = []; for (let u = 0; u <= 10; u++) S.push([x + e + Math.sin(u * 0.7 - now * 2 + e) * (0.6 + u * 0.24), y - 40 - u * 2.4]); path(S); ink(LAMP, 0.6, 1.1); } ding(x, y, 13.5, 1); }); });
       const x = lerp(84, -70, p.gone), y = F + 16; if (G) { steps(76, Math.max(-60, x + 14), y + 14, 0.9, RED); g.setLineDash?.([4, 5]); ring(84, y, 11, PALE, d, 1.6); g.setLineDash?.([]); } mat(84, y + 14, 18, G ? PALE : GOLD); if (x > -60) { who(x, y, 8, now, { gold: 0.2 * k }); ring(x, y, 21, RED, k, 1.8); for (let n = 0; n < 3; n++) { const t = now * 0.7 + (n / 3) * TAU; light(x + Math.cos(t) * 29, y + Math.sin(t) * 11, 3.6, RED, k); } }
     },
   };

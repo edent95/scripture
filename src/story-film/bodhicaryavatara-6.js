@@ -91,8 +91,8 @@ export function props(K) {
   /** 一截木头：立着，底边中点在 (x, y) */
   const stump = (x, y, w, h) => { g.beginPath(); g.rect(x - w / 2, y - h, w, h); fill('#3b3014'); ink(GOLD, 0.9, 1.2); for (let m = 0; m < 4; m++) { const lx = x - w / 2 + (w * (m + 0.7)) / 4.4; path([[lx, y - h + 7], [lx + (m % 2 ? 1.5 : -1.5), y - h * 0.5], [lx, y - 3]]); ink(GOLD, 0.3, 0.6); } g.beginPath(); g.ellipse(x, y, w / 2, w * 0.17, 0, 0, Math.PI); fill('#3b3014'); ink(GOLD, 0.9, 1.2); ell(x, y - h, w / 2, w * 0.17); fill('#4a3c1a'); ink(GOLD, 0.95, 1.1); ell(x, y - h, w * 0.3, w * 0.1); ink(GOLD, 0.5, 0.6); ell(x, y - h, w * 0.12, w * 0.04); ink(GOLD, 0.5, 0.6); };
   /** 身体：一堆东西。底边中点在原点 */
-  const heapPath = () => { g.beginPath(); g.moveTo(-28, 0); g.bezierCurveTo(-30, -9, -24, -17, -12, -19); g.bezierCurveTo(-4, -25, 10, -24, 16, -17); g.bezierCurveTo(26, -14, 30, -7, 28, 0); g.closePath(); };
-  const heap = (x, y, k, a = 1) => at(x, y, 0, () => { g.scale(k, k); heapPath(); fill('#1c2748'); ink(PALE, 0.9 * a, 1.1); for (const [x0, y0, x1, y1] of [[-20, -3, -14, -16], [18, -2, 20, -13]]) { path(curve(x0, y0, (x0 + x1) / 2 - 3, (y0 + y1) / 2, x1, y1, 6)); ink(PALE, 0.35 * a, 0.6); } for (const [x0, y0, x1, y1] of [[-17, -6, -2, -15], [2, -19, 15, -8], [-6, -4, 14, -3], [-22, -14, -34, -24], [20, -12, 33, -21]]) { seg(x0, y0, x1, y1, FOOD, 0.9 * a, 2); for (const [ex, ey] of [[x0, y0], [x1, y1]]) for (const o of [-1.3, 1.3]) { ell(ex + o * (y1 - y0) / 14, ey - o * (x1 - x0) / 14, 1.5, 1.5); fill(`rgba(${FOOD},${0.9 * a})`); } } });
+  /** 地上零散的几根骨头：不画身子的轮廓，也不照身体的样子排 */
+  const heap = (x, y, k, a = 1) => at(x, y, 0, () => { g.scale(k, k); for (const [x0, y0, x1, y1] of [[-30, -3, -14, -1], [-9, -9, 5, -4], [-6, -1, 11, -3], [16, -7, 24, -1], [25, -8, 37, -9]]) { seg(x0, y0, x1, y1, FOOD, 0.9 * a, 2); for (const [ex, ey] of [[x0, y0], [x1, y1]]) for (const o of [-1.3, 1.3]) { ell(ex + o * (y1 - y0) / 14, ey - o * (x1 - x0) / 14, 1.5, 1.5); fill(`rgba(${FOOD},${0.9 * a})`); } } });
   /** 这一品常见的村边：远处的草屋和椰枣树，宽屏两边不空 */
   const village = (gy, now) => { hut(-190, gy + 2, 0.72, ORA, now); palm(-108, gy + 1, 36); palm(-330, gy + 1, 32); hut(602, gy + 2, 0.72, ORA, now + 1); palm(518, gy + 1, 36); palm(726, gy + 1, 34); };
   /** 高脚的矮床，左上角 (x, y)，宽 w */
@@ -273,12 +273,12 @@ const sets = (K) => {
     },
     // 17：两边的人朝他喊，一道道带棱角的声音打过来，穿过那一堆身体，也穿过上面那颗心，什么印子都没留下；倒是一支矛飞来，心没有形体，也从中间穿过去了
     words({ s, now }) {
-      const gy = 236, X = 200, Y = 132, calm = ramp(s, 3.4, 6);
+      const gy = 236, X = 156, Y = 118, C = 200, calm = ramp(s, 3.4, 6); // 心在一边，身体（几根骨头）在另一边
       base(gy); 
-      heap(X, gy + 6, 1.7); dash([2, 4], () => { seg(X - 16, Y + 36, X - 34, gy - 30, GOLD, 0.6, 1); seg(X + 16, Y + 36, X + 34, gy - 30, GOLD, 0.6, 1); });
+      heap(258, gy + 6, 1.5); dash([2, 4], () => seg(X + 26, Y + 32, 236, gy - 14, GOLD, 0.6, 1));
       orb(X, Y, 34, now); glow(X, Y, 48, 48, RED, 0.5 * (1 - calm)); glow(X, Y, 60, 60, GOLD, 0.35 * calm); dash([2, 3], () => ring(X, Y, 20, GOLD, 0.7 * calm, 1));
-      for (let n = 0; n < 8; n++) { const e = n % 2 ? 1 : -1, k = n >> 1, x0 = X + e * (150 + k * 78), y0 = gy - 12 + (k % 2) * 18; pt(x0, y0, 5, VIO, 1, now + n); rage(x0, y0, 0.7); }
-      for (let n = 0; n < 6; n++) { const e = n % 2 ? 1 : -1, t = mod(now * 0.22 + n / 6, 1), x = X + e * (140 - 280 * t), y = lerp(gy - 24, n % 3 ? Y : gy - 26, Math.sin(Math.PI * cl(t * 0.8 + 0.1))), a = Math.sin(Math.PI * t) ** 0.6; path(Array.from({ length: 9 }, (_, q) => [x + e * (q % 2 ? 7 : -3), y - 24 + q * 6])); ink(VIO, 0.95 * a, 1.7); path(Array.from({ length: 7 }, (_, q) => [x + e * (12 + (q % 2 ? 6 : -2)), y - 17 + q * 6])); ink(VIO, 0.5 * a, 1.1); }
+      for (let n = 0; n < 8; n++) { const e = n % 2 ? 1 : -1, k = n >> 1, x0 = C + e * (150 + k * 78), y0 = gy - 12 + (k % 2) * 18; pt(x0, y0, 5, VIO, 1, now + n); rage(x0, y0, 0.7); }
+      for (let n = 0; n < 6; n++) { const e = n % 2 ? 1 : -1, t = mod(now * 0.22 + n / 6, 1), x = C + e * (140 - 280 * t), y = lerp(gy - 24, n % 3 ? Y : gy - 26, Math.sin(Math.PI * cl(t * 0.8 + 0.1))), a = Math.sin(Math.PI * t) ** 0.6; path(Array.from({ length: 9 }, (_, q) => [x + e * (q % 2 ? 7 : -3), y - 24 + q * 6])); ink(VIO, 0.95 * a, 1.7); path(Array.from({ length: 7 }, (_, q) => [x + e * (12 + (q % 2 ? 6 : -2)), y - 17 + q * 6])); ink(VIO, 0.5 * a, 1.1); }
       { const x = lerp(-30, 420, mod(now * 0.16, 1)); spear(x - 44, Y - 4, 0.02, 44, LAMP, 0.95); }
     },
     // 18：两个人睡着做梦。左边的梦又长又满：宫殿、大象、宝石、花；右边的梦只有一小朵花。天亮了，两个人都醒了，两个梦一样空，只剩虚线

@@ -70,7 +70,7 @@ const sets = (K) => {
     // 路边的几个：一个醉倒，一个只顾着抢，一个乱转。他看了看，自己往前走
     mates({ s, now, p }) {
       night(192, { clear: 0.95 }); woods(194, L, R, 0.36, now); road(228, 34); const o = p.go;
-      dim(1 - o * 0.5, () => { at(66, 218, -1.4, () => pot(0, 0, 28)); light(88, 212, 7, RED, 0.7); g.beginPath(); g.moveTo(94, 218); g.quadraticCurveTo(110, 204, 128, 218); g.closePath(); fill('#4a4468'); ink(PALE, 0.9, 1); const a = now * 2.4; ell(178, 208, 22, 7); ink(RED, 0.5, 1); light(178 + Math.cos(a) * 22, 208 + Math.sin(a) * 7, 7, RED, 0.9); const j = Math.sin(now * 4) * 4; hoard(262, 222, 26, 0.6, now); light(240 + j, 208, 7, RED, 0.9); light(284 + j, 208, 7, RED, 0.9); });
+      dim(1 - o * 0.5, () => { at(66, 218, -1.4, () => pot(0, 0, 28)); light(92, 212, 7, RED, 0.7); path([[108, 220], [116, 209], [148, 209], [140, 220]]); g.closePath(); fill('#3a3550'); ink(PALE, 0.9, 1); for (let m = 1; m < 4; m++) seg(108 + m * 8, 219, 116 + m * 8, 210, PALE, 0.4, 0.7); const a = now * 2.4; ell(178, 208, 22, 7); ink(RED, 0.5, 1); light(178 + Math.cos(a) * 22, 208 + Math.sin(a) * 7, 7, RED, 0.9); const j = Math.sin(now * 4) * 4; hoard(262, 222, 26, 0.6, now); light(240 + j, 208, 7, RED, 0.9); light(284 + j, 208, 7, RED, 0.9); });
       const x = o > 0.01 ? lerp(150, 340, ease(o)) : lerp(16, 150, ramp(s, 0, 4.6)); steps(x, 252); glow(x, 240, 70 + 30 * o, 50 + 20 * o, GOLD, 0.2 + 0.35 * o); mind(x, 238, 9.5, now, { gold: 0.45 + 0.55 * o });
     },
     // 我的儿子、我的钱、我的牛，一根根绳子都系在自己身上；后来绳子松了，连自己也留不住

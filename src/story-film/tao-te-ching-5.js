@@ -210,15 +210,15 @@ const sets = (K) => {
       const core = cl(0.55 * (1 - sp) + keep);
       // 说出去的话：一道道往外的波纹线，越说越短
       for (const [th, len, t0, order] of RAYS) {
-        const left = (1 - ramp(sp, order * 0.55, 0.45 + order * 0.55)) * (1 - keep), far = lerp(7, len, left) * (1 - keep), a = lerp(0.3, 0.9, left) * (1 - keep);
+        const left = (1 - ramp(sp, order * 0.55, 0.45 + order * 0.55)) * (1 - keep), far = len * left * (1 - keep), a = lerp(0.3, 0.9, left) * (1 - keep);
         if (far > 1 && a > 0.01) { const pts = []; for (let r = 0; r <= far; r += 3) { const wv = Math.sin(r * 0.3 - now * 6 + t0) * 3.2 * cl(r / 20) * (0.3 + 0.7 * left); pts.push([cx + Math.cos(th) * (R0 + 5 + r) - Math.sin(th) * wv, cy + Math.sin(th) * (R0 + 5 + r) + Math.cos(th) * wv]); } g.setLineDash?.([7, 4]); g.lineDashOffset = -now * 26 * left; path(pts); ink(order > 0.5 ? PALE : LAMP, a, 1.2); g.setLineDash?.([]); g.lineDashOffset = 0; }
         // 掉在地上的半截话
         const drop = 1 - left; if (drop > 0.01) for (let m = 0; m < 3; m++) { const r = R0 + 20 + len * (0.25 + m * 0.3), x0 = cx + Math.cos(th) * r * 1.5, y0 = cy + Math.sin(th) * r, f = ease(drop), y = lerp(y0, GY + 4 + ((t0 * 7 + m * 5) % 17), f * f); if (Math.abs(x0 - 200) > half + 10) continue; at(x0, y, lerp(th, (t0 - 4.5) * 0.12, f), () => seg(-3.5, 0, 3.5, 0, PALE, 0.7 * cl(drop * 2) * (1 - 0.75 * keep), 1.1)); }
       }
       // 这个人：外面一圈，里面那一块
-      haze(cx, cy, 100, 0.42 * keep); for (let n = 0; n < 2; n++) ring(cx, cy, 45 + n * 14 + Math.sin(now * 1.1 + n) * 1.2, GOLD, keep * (0.42 - n * 0.16), 0.9);
-      ell(cx, cy, R0, R0); fill('#0a1022'); g.save(); ell(cx, cy, R0, R0); g.clip(); air(cx, cy, R0, R0, core, now); g.restore();
-      ring(cx, cy, R0, keep > 0.5 ? GOLD : LAMP, lerp(lerp(0.95, 0.6, sp), 0.95, keep), 1.8); ring(cx, cy, R0 - 4, PALE, 0.3 * (1 - keep), 0.7);
+      haze(cx, cy, 100, 0.42 * keep); haze(cx, cy, 52, 0.9 * keep);
+      const rim = 1 - ramp(sp, 0.3, 0.9); if (rim > 0.01) { g.globalAlpha = rim; ell(cx, cy, R0, R0); fill('#0a1022'); air(cx, cy, R0, R0, core, now); g.globalAlpha = 1; } // 话说尽了，这一圈也散了，只剩一点快灭的光
+      ring(cx, cy, R0, LAMP, 0.95 * rim, 1.8); ring(cx, cy, R0 - 4, PALE, 0.3 * rim, 0.7);
       light(cx, cy, 6, LAMP, lerp(1, 0.34, sp) * (1 - keep)); light(cx, cy, 6.6 * (1 + 0.05 * Math.sin(now * 1.6)), GOLD, keep);
       seg(cx - 14, GY + 1.5, cx + 14, GY + 1.5, PALE, 0.4, 0.8);
     },

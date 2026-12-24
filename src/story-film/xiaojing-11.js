@@ -38,7 +38,7 @@ const sets = (K) => {
       dim(1 - 0.55 * z, () => { for (let row = 0; row < 5; row++) { const y = -46 + row * 62; seg(L, y - 3, R, y - 3, WOODLINE, 0.9, 3); for (let x = L, n = 0; x < R; x += 11, n++) { const q = cl(k * 4.4 - RND[(n + row * 60) % 900] * 3.3); if (q > 0.02) strip(x + 1, y, 8.6, 50 * q, n % 2 ? '#7b6745' : '#8a744e'); } } });
       if (z > 0.01) { const h = lerp(50, 178, z), w = lerp(9, 64, z), y = lerp(78, 44, z); glow(200, 134, 170, 150, RED, 0.6 * z); rect(200 - w / 2 - 5, y - 5, w + 10, h + 10, '#1a1020', RED, z, 2); rect(200 - w / 2, y, w, h, '#4a2530', RED, 1, 2.2);
         // 那一片上画的是这条罪：上面是父母，下面的孩子背着他们走开，中间的线断了
-        dim(z, () => { mat(200, y + 42, 19, ORA); elders(200, y + 28, 8, lerp(1, 0.55, w1), 2.7); const Y = lerp(y + 92, y + 140, w1); seg(200, y + 54, 200, lerp(Y - 18, y + 72, w1), ORA, 0.95, 2.4); if (w1 > 0.05) seg(200, Y - 34 * w1, 200, Y - 16, ORA, 0.95, 2.4); if (w1 > 0.1) { path([[200, y + 72], [203, y + 77], [209, y + 79], [214, y + 76]]); ink(ORA, w1, 2.2); path([[200, Y - 34], [196, Y - 39], [189, Y - 39], [184, Y - 35]]); ink(ORA, w1, 2.2); } bad(200, Y, 7.4, now); }); }
+        dim(z, () => { const Y = lerp(y + 96, y + 142, w1), X = lerp(200, 210, w1), a = lerp(1, 0.55, w1); light(186, y + 26, 8.4, ORA, a); light(215, y + 48, 7, ORA, a); const b = lerp(Y - 20, y + 84, w1), P = [lerp(200, 184, w1), b]; g.save(); g.beginPath(); g.rect(200 - w / 2, y, w, h); g.clip(); g.beginPath(); g.moveTo(190, y + 40); g.quadraticCurveTo(202, y + 62, ...P); ink(ORA, 0.95, 2.2); if (w1 > 0.05) { g.beginPath(); g.moveTo(X, Y - 21); g.quadraticCurveTo(X + 1, Y - 32, X + 11, Y - 21 - 16 * w1); ink(ORA, w1, 2.2); } bad(X, Y, 7.4, now); g.restore(); }); }
     },
 
     coerce({ s, now }) {

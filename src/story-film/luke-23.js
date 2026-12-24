@@ -79,7 +79,7 @@ const sets = (K) => {
   const hill = (c = '#1f2846', line = STONE) => { const pts = []; for (let x = L; x <= R; x += 6) pts.push([x, hillH(x) + Math.sin(x * 0.09) * 1.6]); path(pts); g.lineTo(R, 700); g.lineTo(L, 700); g.closePath(); fill(c); path(pts); ink(line, 0.85, 1.5); for (let n = 0; n < 50; n++) { const [a, b, d] = RND[n + 70], x = -60 + a * 520, y = hillH(x) + 8 + b * 60; path([[x, y], [x + 6 + d * 6, y - 4], [x + 15 + d * 8, y + 2]]); ink(line, 0.35, 0.8); } };
   const hush = (now, x, y, a, r = 8) => ring(x, y, r + Math.sin(now * 0.8) * 0.4, GOLD, 0.8 * a, 1.4);
   /** 罗马官员坐的折凳：交叉的弯腿，没有靠背，上面一块垫子 */
-  const stool = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); for (const e of [-1, 1]) { g.beginPath(); g.moveTo(e * 14, 0); g.bezierCurveTo(e * 12, -9, -e * 11, -8, -e * 13, -19); ink('120,92,62', 1, 4.2); g.beginPath(); g.moveTo(e * 14, 0); g.bezierCurveTo(e * 12, -9, -e * 11, -8, -e * 13, -19); ink(GOLD, 0.9, 1.1); } box(-17, -23, 34, 5, '#8a6c38', GOLD, 1, 1.1); g.beginPath(); g.roundRect(-16, -28, 32, 6, 3); fill('#6a3a6a'); ink('226,180,226', 1, 1); });
+  const stool = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); box(-19, -60, 38, 42, '#4a3350', GOLD, 0.95, 1.3); for (const e of [-9.5, 0, 9.5]) seg(e, -56, e, -22, GOLD, 0.28, 0.8); box(-22, -64, 44, 5, '#8a6c38', GOLD, 1, 1.1); box(-20, -20, 40, 20, '#5a4438', GOLD, 0.95, 1.2); box(-18, -24, 36, 5, '#6a3a6a', '226,180,226', 1, 1); for (const e of [-1, 1]) { box(e * 23 - 4, -38, 8, 38, '#6a5232', GOLD, 1, 1.2); box(e * 23 - 6, -42, 12, 5, '#8a6c38', GOLD, 1, 1.1); } }); // 方座：有靠背、有扶手（交叉腿的矮凳配上光点像个小人）
   const steps = (x, y, w) => { for (let n = 0; n < 3; n++) box(x - n * 12, y + n * 8, w + n * 24, 8.4, '#3c4664', STONE, 1, 1.2); };
 
   return {
@@ -123,7 +123,7 @@ const sets = (K) => {
     friends({ s, now }) {
       day(0.5); far(150); ground(156, '#1c2542'); palace(64, 204, 0.8); palace(336, 204, 0.8, '#3a305c', KING); const k = ramp(s, 1.4, 5), w = 1 - ramp(s, 0.4, 2.6);
       if (w > 0.01) for (let n = 0; n < 9; n++) { const y = 108 + n * 14; path([[192, y], [208, y + 5], [194, y + 10], [207, y + 14]]); ink(FOE, w, 2.2); } // 原先隔着的敌意
-      const a = lerp(64, 180, k), b = lerp(336, 220, k), y = lerp(192, 226, k); for (const x0 of [64, 336]) for (let n = 0; n < 9; n++) { const q = n / 9; if (q < k * 0.95) { ell(lerp(x0, x0 < 200 ? 180 : 220, q), 206 + 28 * q + (n % 2) * 4, 2.6, 1.5); fill(`rgba(${KING},0.7)`); } } haze(200, y, 90 * k, 40 * k, k, KING); ruler(a, y, 7.4); ruler(b, y, 7.4); if (k > 0.7) { const q = (k - 0.7) / 0.3; for (let n = 0; n < 3; n++) { ell(200, y, 42 + n * 9, 19 + n * 6); ink(KING, q * (0.85 - n * 0.22), 1.5); } }
+      const a = lerp(64, 170, k), b = lerp(336, 232, k), y = lerp(192, 226, k); for (const x0 of [64, 336]) for (let n = 0; n < 9; n++) { const q = n / 9; if (q < k * 0.95) { ell(lerp(x0, x0 < 200 ? 170 : 232, q), 206 + 28 * q + (n % 2) * 4, 2.6, 1.5); fill(`rgba(${KING},0.7)`); } } haze(200, y, 90 * k, 40 * k, k, KING); if (k > 0.7) { const q = (k - 0.7) / 0.3; seg(a, y + 8, lerp(a, b, q), lerp(y + 8, y - 12, q), GOLD, 0.95, 2); } ruler(a, y + 8 * k, 8); ruler(b, y - 12 * k, 6.6); // 一高一低，中间接上一条线
     },
     square({ s, now, p }) {
       cam(p, () => {

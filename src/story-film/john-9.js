@@ -52,7 +52,7 @@ export const BEATS = [
   b('那人就去洗了', 'pool', 7, { in: 1 }),
   b('回来的时候，他能看见了', 'pool', 8, { in: 1, see: 1 }),
   b('还有以前常见他讨饭的人', 'nbr', 6.5, { come: 1 }),
-  b('有的说：「是他。」', 'nbr', 6.5, { come: 1, split: 1 }),
+  b('有的说：「是他。」', 'nbr', 6.5, { come: 1, split: 1, z: 1 }),
   b('他自己说：「是我。」', 'nbr', 6, { come: 1, split: 1, me: 1 }),
   b('那个叫耶稣的人和了泥', 'recall', 8),
   b('他说：「我不知道。」', 'gone', 6.5),
@@ -77,15 +77,17 @@ export const BEATS = [
   b('就去找他', 'out', 7, { cast: 1, seek: 1 }),
   b('先生，他是谁', 'face', 6, {}),
   b('现在和你说话的就是他', 'face', 7, { known: 1 }),
-  b('主啊，我信', 'face', 7, { known: 1, bow: 1 }),
+  b('主啊，我信', 'face', 7, { known: 1, bow: 1, z: 1 }),
   b('让看不见的能看见', 'swap', 8.5),
   b('难道我们也是瞎眼的吗', 'claim', 6, {}),
   b('你们的罪就还在', 'claim', 8, { stay: 1 }),
 ];
 const START = Object.fromEntries(BEATS.map((q) => [q.set, {}]));
-Object.assign(START, { seat: { in: 0, ask: 0, lift: 0 }, pool: { in: 0, see: 0 }, nbr: { come: 0, split: 0, me: 0 }, h1: { in: 0, tell: 0, split: 0, proph: 0 }, kin: { come: 1, tie: 0, back: 0 }, h2: { tight: 0, back: 0, press: 0 }, out: { cast: 0, seek: 0 }, face: { known: 0, bow: 0 }, claim: { stay: 0 } });
+Object.assign(START, { seat: { in: 0, ask: 0, lift: 0 }, pool: { in: 0, see: 0 }, nbr: { come: 0, split: 0, me: 0, z: 0 }, h1: { in: 0, tell: 0, split: 0, proph: 0 }, kin: { come: 1, tie: 0, back: 0 }, h2: { tight: 0, back: 0, press: 0 }, out: { cast: 0, seek: 0 }, face: { known: 0, bow: 0, z: 0 }, claim: { stay: 0 } });
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, ell, fill, hills, ink, light, path, seg, sky } = K;
   const N = nineProps(K), { C, begs, bird, blind, daub, pall, born, bowl, box, bright, crew, crown, curve, day, fade, far, figTree, folk, glow, ground, hall, haze, house, jerusalem, jesus, lamp, mat, mud, olive, one, pool, prints, quad, reeds, rings, road, say, scroll, shape, street, sun, tufts, village } = N;
   /** 西罗亚池：石头砌的长方池子，一级一级宽台阶下到水里。k 有几成颜色 */
@@ -134,7 +136,7 @@ const sets = (K) => {
       const r = lerp(8, 10, k); if (k < 0.98) fade(1 - k, () => blind(x, y, now, 1, r, 1.25)); if (k > 0.02) { haze(x, y, 160 * k, 90 * k, 1.1 * k, BORN); born(x, y, now, r, k); rings(x, y, k, BORN, 3, 15, now); } if (k < 0.5 && t > 0.8) { daub(x, y, r, 1 - ramp(s, 3.4, 6)); for (let n = 0; n < 12; n++) { const [a, c] = RND[n + 7], q = ramp(s, 3.2 + c, 5.8 + c); if (q > 0 && q < 1) { ell(x + (a - 0.5) * 80 * q, y + 8 + q * 26, 2.8 * (1 - q * 0.6), 1.7); fill('#7a5a3e'); } } }
     },
     nbr({ s, now, p }) {
-      street(now, 0.8); begs(196, 214, 0.9); const c = p.come, e = p.split, x = 200, y = lerp(240, 236, c); if (p.me > 0.02) { haze(x, y, 200 * p.me, 90 * p.me, 1.2 * p.me, BORN); }
+      push(p.z, 208, 222, 1.42); street(now, 0.8); begs(196, 214, 0.9); const c = p.come, e = p.split, x = 200, y = lerp(240, 236, c); if (p.me > 0.02) { haze(x, y, 200 * p.me, 90 * p.me, 1.2 * p.me, BORN); }
       const P = [[-64, -16], [-44, 22], [-88, 10], [-70, 38], [-108, -10], [62, -14], [46, 24], [90, 8], [74, 36], [112, -8]]; P.forEach(([dx, dy], n) => { const d = n < 5 ? -1 : 1, u = ramp(s, n * 0.12, 2.4 + n * 0.12), q = c < 0.99 ? c * u : 1; one(x + lerp(dx * 3.4, dx, q) + d * e * 44, y + dy, LAMP, 4.6 + RND[n][0], 1, now); }); if (e > 0.05) { for (const [dx, dy] of [[-126, -16], [-106, 22]]) say(x + dx, y + dy, -0.1, now, '190,240,210', e, 26, 10, 0.45); for (const [dx, dy] of [[124, -14], [108, 24]]) say(x + dx, y + dy, Math.PI + 0.1, now, '236,170,150', e, 26, 10, 0.45); { const a = e * (1 - p.me); g.setLineDash([3, 3]); ell(x + 56, y, 8, 8); ink(BORN, 0.9 * a, 1.4); g.setLineDash([]); one(x + 56, y, BORN, 5, 0.3 * a, now); } }
       born(x, y, now, lerp(7, 9.4, p.me)); rings(x, y, p.me, BORN, 3, 15, now);
     },
@@ -200,7 +202,7 @@ const sets = (K) => {
       const c = p.cast, f = p.seek, d = ramp(s, 3, 4.6); doorway(now, f > 0.01 ? 0 : 1 - d); const x = lerp(290, 128, c), y = lerp(186, 240, c), P = (t) => [lerp(290, x, t), lerp(200, y + 6, t)]; if (f < 0.02) { haze(290, 200, 120 * (1 - d) + 1, 60 * (1 - d) + 1, 1 - d); for (const [a, e] of [[268, 178], [312, 178], [290, 168]]) one(a, e, PHAR, 6, 1 - d, now); } prints(P, c, BORN, 1.2, 0.09); born(x, y, now, 7.4); if (f > 0.01) { const gx = lerp(-60, 88, f); prints((t) => [lerp(-120, gx, t), 252], 1, GOLD, 1.2, 0.07); haze(108, 240, 150 * f, 70 * f, f); jesus(gx, 244, now, 9, 1, 3); }
     },
     face({ s, now, p }) {
-      const k = p.known, w = p.bow; sky(1 - 0.4 * k); hills(142, L, R, 0.7); ground(150, C([22, 28, 50], [44, 54, 74], k)); olive(34, 186, 1.3, now); olive(372, 182, 1.2, now); tufts(160, 100, now, 60, '150,206,186'); haze(166, 190, 330 * k + 60, 170 * k + 40, 1.2 * k + 0.3); if (k > 0.02) glow(160, 188, 0.62 * k, now, 150); jesus(160, 188, now, lerp(9, 13, k), 1, 3); const x = lerp(258, 224, w), y = lerp(198, 244, w); if (w > 0.02) { ell(x, 254, 22, 5); fill('rgba(6,10,24,0.6)'); } born(x, y, now, lerp(8, 9.4, k)); if (k < 0.5) { say(x, y, Math.PI, now, BORN, 1 - k * 2, 44, 14, 0.4); fade(1 - k * 2, () => { for (let n = 0; n < 6; n++) haze(178 + n * 10 - 40, 178 + (n % 3) * 14, 50, 34, 0.8, '96,108,146'); }); } else say(160, 188, 0.1, now, GOLD, k * (1 - w), 50, 20, 0.4);
+      push(p.z, 198, 216, 1.7); const k = p.known, w = p.bow; sky(1 - 0.4 * k); hills(142, L, R, 0.7); ground(150, C([22, 28, 50], [44, 54, 74], k)); olive(34, 186, 1.3, now); olive(372, 182, 1.2, now); tufts(160, 100, now, 60, '150,206,186'); haze(166, 190, 330 * k + 60, 170 * k + 40, 1.2 * k + 0.3); if (k > 0.02) glow(160, 188, 0.62 * k, now, 150); jesus(160, 188, now, lerp(9, 13, k), 1, 3); const x = lerp(258, 224, w), y = lerp(198, 244, w); if (w > 0.02) { ell(x, 254, 22, 5); fill('rgba(6,10,24,0.6)'); } born(x, y, now, lerp(8, 9.4, k)); if (k < 0.5) { say(x, y, Math.PI, now, BORN, 1 - k * 2, 44, 14, 0.4); fade(1 - k * 2, () => { for (let n = 0; n < 6; n++) haze(178 + n * 10 - 40, 178 + (n % 3) * 14, 50, 34, 0.8, '96,108,146'); }); } else say(160, 188, 0.1, now, GOLD, k * (1 - w), 50, 20, 0.4);
     },
     swap({ s, now }) {
       // 他走过两群人中间：左边灰着的亮起来，右边亮着的暗下去

@@ -85,13 +85,15 @@ const sets = (K) => {
   const cup = (x, y, k, rot = 0) => at(x, y, rot, () => { g.scale(k, k); shape([[-8, -14], [-8, 0, 0, 0], [8, 0, 8, -14]]); g.closePath(); fill('#5a4028'); ink(GOLD, 1, 1.4); ell(0, -14, 8, 2.4); fill('#1a1420'); ink(GOLD, 1, 1); });
   const dinner = () => { room(176, '#17183a'); for (let n = -12; n < 26; n++) { const x = n * 30; if (x > 316 && x < 390) continue; shape([[x, 30], [x + 15, 44, x + 30, 30]]); ink('176,130,170', 0.7, 1.4); } seg(L, 30, R, 30, GOLD, 0.8, 2); };
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     lake({ s, now }) {
       day(0.6); far(132, 0.8); water(138, 186, now); at(300, 152, 0, () => { g.scale(0.42, 0.42); ship({ sail: 1 }); }); at(120, 160, 0, () => { g.scale(0.3, 0.3); ship({ sail: 1 }); }); at(-180, 156, 0, () => { g.scale(0.4, 0.4); ship({ sail: 1 }); }); ground(186, '#1e2744'); for (const [x, y, k, u] of [[236, 208, 0.72, 0], [316, 214, 0.84, 1], [386, 206, 0.7, 0], [470, 214, 0.9, 1], [560, 206, 0.8, 0], [660, 214, 0.9, 1]]) hut(x, y, k, { up: u }); palm(188, 206, 44, 0.8); for (let n = 0; n < 5; n++) { seg(20 + n * 13, 190, 24 + n * 13, 214, WOOD, 0.9, 1.6); } for (let n = 0; n < 8; n++) { shape([[14, 192 + n * 2.4], [48, 200 + n * 2.6, 82, 192 + n * 2.4]]); ink(PALE, 0.55, 0.8); } // 晾着的渔网
       const P = line([-10, 262], [250, 236]), t = ramp(s, 0, 6), [x, y] = P(t); prints(P, t, GOLD, 1.1); for (let n = 0; n < 34; n++) { const [a, b, c] = RND[n]; folk(x - 26 - a * 170, y + 2 + (b - 0.5) * 34 + a * 14, 0.95, 2.6 + c); } gold(x, y, 1, 7.4);
     },
     sick({ s, now, p, B }) {
-      room(196, '#161a36'); const w = p.well, x = 196, y = 222; dish(112, 190, 0.9, 1, now); haze(112, 176, 90, 70, 0.7); haze(x, y - 20, 60 + 90 * w, 50 + 50 * w, 0.15 + 0.85 * w); door(330, 196, 54, 98);
+      near(p.send, 236, 204, 1.4); room(196, '#161a36'); const w = p.well, x = 196, y = 222; dish(112, 190, 0.9, 1, now); haze(112, 176, 90, 70, 0.7); haze(x, y - 20, 60 + 90 * w, 50 + 50 * w, 0.15 + 0.85 * w); door(330, 196, 54, 98);
       // 军官的家：墙边立着长方盾和矛，挂着红的外袍
       at(44, 168, 0, () => { g.beginPath(); g.roundRect(-19, -40, 38, 68, 4); fill('#6a2c30'); ink(GOLD, 1, 1.8); g.beginPath(); g.roundRect(-14, -35, 28, 58, 3); ink(GOLD, 0.6, 1); ell(0, -6, 7, 7); fill('#b98f46'); ink('255,226,158', 1, 1.2); }); seg(76, 196, 80, 78, WOOD, 1, 2.4); path([[76.5, 82], [80, 62], [84, 82]]); g.closePath(); fill('#a9b4d0'); ink('240,245,255', 1, 1);
       seg(126, 100, 176, 100, WOOD, 1, 2.4); cloak(151, 126, 0.66, now, '#7a2c30', '244,170,150'); mat(x, y + 10, 62); bowl(286, 232, 9); jar(300, 236, 22, 1);
@@ -217,7 +219,7 @@ const sets = (K) => {
       for (let n = 0; n < 16; n++) { const t = Math.PI * (0.02 + ((n % 8) / 7) * 0.96), r = n < 8 ? 1 : 1.55, X = x - 3 + Math.cos(t) * 96 * r, Y = 216 + Math.sin(t) * 30 * r - (n < 8 ? 0 : 4), q = ramp(s, 0.8 + n * 0.24, 1.8 + n * 0.24); dish(X, Y, 0.72, q, now + n); haze(X, Y - 8, 26 * q, 20 * q, q); }
     },
     dinner({ s, now, p }) {
-      dinner(); door(354, 176, 52, 104); dish(40, 150, 1, 1, now); dish(200, 126, 1, 1, now); g.beginPath(); g.rect(20, 154, 42, 5); fill('#33405f'); ink(PALE, 0.9, 1); g.beginPath(); g.rect(180, 130, 42, 5); fill('#33405f'); ink(PALE, 0.9, 1); haze(140, 190, 190, 90, 0.75); const c = p.come, th = p.think, tk = p.talk;
+      near(p.talk, 134, 196, 1.65); dinner(); door(354, 176, 52, 104); dish(40, 150, 1, 1, now); dish(200, 126, 1, 1, now); g.beginPath(); g.rect(20, 154, 42, 5); fill('#33405f'); ink(PALE, 0.9, 1); g.beginPath(); g.rect(180, 130, 42, 5); fill('#33405f'); ink(PALE, 0.9, 1); haze(140, 190, 190, 90, 0.75); const c = p.come, th = p.think, tk = p.talk;
       couch(60, 196, 50, '#4a3a68'); phar(56, 172, 1, 7.4); couch(226, 214, 74); gold(206, 190, 1, 9); board(122, 236, 54); for (const [x, y] of [[84, 262], [132, 274], [176, 262]]) lit(x, y, 5, PHAR, 0.9);
       if (c > 0.01) { const x = lerp(354, 330, c), y = lerp(160, 192, c); haze(x, y, 50, 44, 0.8 * c, ROSE); lit(x, y, 7.6, ROSE, c); alab(x - 20, y + 20, 0.72, 0, c); prints(line([354, 182], [330, 214]), c, ROSE, 1, 0.2); if (th + tk > 0.3) tear(x - 26, y + 26, 0.01); }
       if (th > 0.02) { for (let n = 0; n < 3; n++) { const q = (now * 0.25 + n / 3) % 1; ring(56, 172, 11 + (1 - q) * 22, PHAR, th * Math.sin(Math.PI * q), 1.5); } g.setLineDash([4, 6]); shape([[64, 164], [186, 96, 318, 184]]); ink(PHAR, 0.95 * th, 1.5); g.setLineDash([]); } if (tk > 0.02) { say(196, 188, Math.PI * 1.03, GOLD, now, tk, 84); haze(56, 172, 44, 34, tk); }

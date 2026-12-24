@@ -2,6 +2,7 @@
 // 光的说法照第 1 章（acts-1.js 开头）：彼得 橙，约翰 蓝白带细环，医好的人 暖白，祭司长、长老 淡紫，差役 红，巴拿巴 青，耶稣 金。
 import { GOLD, L, LAMP, R, cl, lerp, makeFilm, ramp } from './kit.js';
 import { BARNABAS, FOE, HOLY, KING, PHAR, RND, STONE, WOMAN, actsProps, scatter } from './acts-1.js';
+import { plain } from './acts-3.js';
 
 const DIM = '140,158,204', WARM = '255,232,176', ORANGE = '244,156,88', b = (at, set, dur = 6.5, p = {}) => ({ at, set, dur, p });
 export const BEATS = [
@@ -37,7 +38,7 @@ const START = Object.fromEntries(BEATS.map((q) => [q.set, {}]));
 const FOLK = scatter(60, L, R, 218, 270, 4401, 21), FIVE = scatter(520, L, R, 150, 282, 4402, 11), ROOM = scatter(34, -80, 480, 206, 268, 4403, 22), ONE = scatter(70, 60, 340, 186, 268, 4404, 14);
 
 const sets = (K) => {
-  const A = actsProps(K), { g, at, ell, fill, hills, ink, light, moon, path, seg, sky } = K;
+  const A = plain(K, actsProps(K)), { g, at, ell, fill, hills, ink, light, moon, path, seg, sky } = K;
   const { W, boat, box, breath, coin, council, court, curve, day, fade, far, ground, haze, hollow, house, jail, jerusalem, jesus, john, lamp, loft, mat, olive, one, pallet, peter, pile, prints, purse, quad, room, say, shape, spear, stairs, stone, tufts, upper, wall } = A;
   return {
     come({ s, now }) {

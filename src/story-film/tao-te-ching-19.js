@@ -1,5 +1,5 @@
 // 《道德经》第 19 章的画面：弯来弯去的水渠拆直了，一棵庄稼变成一百棵；高台撤了，提灯的人回家；宝贝收走了，墙外的人也散了；三块划掉的木牌，大家东张西望，再围到金光旁边；没染的白绸，绸子后面没雕的原木；圈在身边的罐子分出去；虚线的念头一个个淡掉。没有情节，只画经文说的「放下什么，回来什么」。
-// 和第 1 到 18 章同一套说法：看得见的东西 = 蓝白线，百姓 = 蓝白光点，管事的人 = 紫光（第 17 章），硬加上去的、动歪脑筋的 = 橙色（第 10、18 章），被捧起来 = 从上面照下来的一束暖白光（第 3 章），仁义孝慈 = 手里的小油灯（第 18 章），虚线 = 只在心里、没有去做的（第 14、15、17 章），道 = 金光。
+// 和第 1 到 18 章同一套说法：看得见的东西 = 蓝白线，百姓 = 蓝白光点，管事的人 = 紫光（第 17 章），硬加上去的、动歪脑筋的 = 橙色（第 10、18 章），被捧起来 = 身上一团暖白的柔光（第 3 章），仁义孝慈 = 手里的小油灯（第 18 章），虚线 = 只在心里、没有去做的（第 14、15、17 章），道 = 金光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { taoFolk } from './tao-te-ching-1.js';
 
@@ -121,8 +121,8 @@ const sets = (K) => {
       for (const x of [-90, 490, -210, 610, -330, 730]) if (near(x, half)) { room(x, H, arrive); folk(x - 12, H - 9, 7, 0.55 + 0.45 * arrive); if (arrive > 0.01) { folk(x + 16, H - 9, 6, arrive); lamp(x + 2, H - 10, 0.7, now, 1, arrive); } }
       room(62, H, arrive); room(338, H, arrive);
       const top = H + 26 - 62 * up;
-      // 光柱与台
-      if (up > 0.01) { const q = g.createLinearGradient(0, -60, 0, top); q.addColorStop(0, `rgba(${WHITE},0)`); q.addColorStop(1, `rgba(${WHITE},${0.6 * up})`); path([[172, -80], [228, -80], [262, top], [138, top]]); g.closePath(); g.fillStyle = q; g.fill(); }
+      // 台顶的光与台
+      haze(200, top - 12, 116, 0.95 * up, WHITE);
       if (up > 0.03) rammed(200, top + 62 * up, top, 160, 146);
       // 屋里的老人和孩子
       gaze(46, H - 9, 0, 28, 0.5 + 0.4 * arrive); folk(46, H - 10, 9, 0.75 + 0.25 * arrive); gaze(356, H - 7, Math.PI, 28, 0.5 + 0.4 * arrive); folk(356, H - 8, 5.6, 0.75 + 0.25 * arrive);
@@ -156,11 +156,11 @@ const sets = (K) => {
     rule({ s, now, half, p, B }) {
       const { home } = p, H = 160; sky(1); hills(H, L, R, 0.9); ground(H, 0.6); tufts(H + 8, 288, half); haze(200, 214, 220, 0.85 * home); haze(200, 214, 90, 0.7 * home);
       const show = B.p.home ? 1 : ramp(s, 0, 1.2); g.globalAlpha = 1; seg(L, 26 - 20 * home, R, 26 - 20 * home, BARK, 0.9 - 0.6 * home, 3);
-      [82, 200, 318].forEach((x, n) => at(x, 26 - 20 * home, Math.sin(now * 0.8 + n * 1.7) * 0.02, () => { const a = show * (1 - 0.62 * home); g.globalAlpha = a; for (const e of [-26, 26]) seg(e, 0, e, 16, BARK, a, 1.4); g.beginPath(); g.roundRect(-44, 14, 88, 86, 4); fill('#4c3b46'); ink('236,210,190', 1, 2); for (let m = 0; m < 5; m++) seg(-41, 26 + m * 16, 41, 27 + m * 16, BARK, 0.16, 0.8); g.globalAlpha = a;
+      [82, 200, 318].forEach((x, n) => at(x, 26 - 20 * home, Math.sin(now * 0.8 + n * 1.7) * 0.02, () => { const a = show * (1 - 0.62 * home); g.globalAlpha = a; for (const e of [-26, 26]) seg(e, 0, e, 16, BARK, a, 1.4); path([[-45, 14], [44, 15], [45, 98], [18, 100], [-46, 99]]); g.closePath(); fill('#5a4540'); ink('226,196,160', 1, 1.6); for (let m = 0; m < 4; m++) { const y = 30 + m * 17; if (m < 3) seg(-45, y + 5, 45, y + 6, '30,20,22', 0.8, 1.6); seg(-38 + m * 9, y - 4, 4 + m * 11, y - 3.4, BARK, 0.28, 0.8); } for (const e of [-34, 34]) { seg(e, 15, e, 99, '40,28,28', 0.9, 4); seg(e, 15, e, 99, '206,170,130', 0.9, 1.6); } g.globalAlpha = a;
         if (n === 0) { path([[0, 22], [0, 30], [28, 30], [28, 42], [-28, 42], [-28, 54], [28, 54], [28, 66], [-28, 66], [-28, 78], [0, 78], [0, 90]]); ink(SLY, a, 5.5); path([[0, 22], [0, 30], [28, 30], [28, 42], [-28, 42], [-28, 54], [28, 54], [28, 66], [-28, 66], [-28, 78], [0, 78], [0, 90]]); ink('60,110,170', a, 2.4); }
-        if (n === 1) { path([[-9, 18], [9, 18], [22, 68], [-22, 68]]); g.closePath(); fill(`rgba(${WHITE},${0.35 * a})`); for (let m = 0; m < 2; m++) { g.beginPath(); g.rect(-24 - m * 6, 68 + m * 11, 48 + m * 12, 11); fill('#3a4a7c'); ink(LAMP, a, 1.2); } lamp(0, 58, 1.1, now, 0.5 * a, a); }
+        if (n === 1) { for (let m = 0; m < 2; m++) { g.beginPath(); g.rect(-24 - m * 6, 68 + m * 11, 48 + m * 12, 11); fill('#3a4a7c'); ink(LAMP, a, 1.2); } lamp(0, 58, 1.1, now, 0.5 * a, a); }
         if (n === 2) { treasure(0, 0, 84, 1.25, a); spark(0, 58, 33, a); }
-        const st = B.p.home ? 1 : ramp(s, 1.2 + n * 0.5, 1.9 + n * 0.5); g.globalAlpha = 1; if (st > 0.01) { seg(-38, 94, lerp(-38, 38, st), lerp(94, 20, st), '24,18,30', a, 8); seg(-38, 94, lerp(-38, 38, st), lerp(94, 20, st), '236,104,84', a, 4.4); } g.globalAlpha = 1; }));
+        const /* 一道粗墨横着划掉 */ st = B.p.home ? 1 : ramp(s, 1.2 + n * 0.5, 1.9 + n * 0.5); g.globalAlpha = 1; if (st > 0.01) { const y0 = 56 + n * 3, pts = []; for (let u = 0; u <= st + 0.001; u += 0.05) pts.push([-41 + 82 * u, y0 + Math.sin(u * 5 + n) * 3 - u * 5]); path(pts); ink('14,10,16', a, 9); path(pts.map(([u, v]) => [u, v - 2.4])); ink('92,76,80', 0.8 * a, 1.2); } g.globalAlpha = 1; }));
       // 人：散着张望；再围过来
       const one = (x0, y0, t0, tx, ty, r, d) => { const x = lerp(x0 + Math.sin(now * 0.35 + t0) * 10, tx, home), y = lerp(y0 + Math.cos(now * 0.3 + t0 * 2) * 4, ty, home), look = t0 + Math.sin(now * 0.9 + t0 * 3) * 1.1 * d; gaze(x, y, look, 27, 0.8 * (1 - ramp(home, 0, 0.5))); gaze(x, y, Math.atan2(214 - y, 200 - x), 27, 0.75 * ramp(home, 0.5, 1), '255,226,160'); folk(x, y, r); };
       LOSTMID.forEach(([x, y, t, d], n) => { const a = (n / 13) * TAU + 0.12; one(x, y, t, 200 + Math.cos(a) * 118, 214 + Math.sin(a) * 42, 6, d); });

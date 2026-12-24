@@ -12,7 +12,7 @@ export const BEATS = [
   { at: '他说起妻子撒拉', set: 'say', dur: 7, p: { on: 1 } },
   { at: '派人把撒拉接了去', set: 'take', dur: 7, p: { on: 1 } },
   { at: '在梦中来到亚比米勒', set: 'dream', dur: 7, p: { come: 1 } },
-  { at: '手是干净的', set: 'dream', dur: 7, p: { come: 1, clean: 1 } },
+  { at: '手是干净的', set: 'dream', dur: 7, p: { come: 1, clean: 1, zoom: 1.6, zx: 200, zy: 190 } },
   { at: '我也拦住了你', set: 'bar', dur: 7, p: { on: 1 } },
   { at: '他会替你祷告', set: 'back', dur: 7.5, p: { on: 1 } },
   { at: '你要是不送回去', set: 'else', dur: 7, p: { on: 1 } },
@@ -27,7 +27,9 @@ export const BEATS = [
   { at: '亚伯拉罕向上帝祷告。', set: 'pray', dur: 6.5, p: { on: 1 } },
   { at: '她们就能生育了', set: 'heal', dur: 8, p: { on: 1 } },
 ];
-const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }])); START.dream = { come: 0, clean: 0 };
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
+const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }])); START.dream = { come: 0, clean: 0, ...FULL };
 
 const RND = (() => { const q = seeded(2020); return Array.from({ length: 600 }, q); })();
 /** 一千块碎银子，堆成一堆：[x, y, 转角]，从底往上 */
@@ -35,6 +37,7 @@ const SILVER = (() => { const q = seeded(1000), out = []; for (let n = 0; n < 10
 const SCRUB = (() => { const q = seeded(808), out = []; for (let n = 0; n < 90; n++) out.push([L + q() * (R - L), q(), 0.5 + q() * 0.7, q() * 9]); return out.sort((a, b) => a[1] - b[1]); })();
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { at, ell, fill, g, hills, ink, jar, light, moon, path, ring, seg, sky } = K;
   const A = plain(K), { abe, air, chuckle, cradle, folk, glory, ground, haze, house, isaac, king, longTent, ox, plant, ribbon, sarah, see, shape, sheep, steps, sun, tent, town, veil } = A;
   const step = (F, k, c, N = 14) => { const st = []; for (let n = 0; n < N; n++) st.push(F(n / N)); steps(st, k, c, 0.85); };
@@ -68,11 +71,13 @@ const sets = (K) => {
     },
     dream({ now, p }) {
       // 夜里，王睡在榻上；屋里亮起一团大光。然后他的光升起来，外面的紫淡下去，露出里面一点干净的白
-      const c = ease(p.come), w = ease(p.clean), y = lerp(222, 190, w); chamber(now); glory(200, 62, c, now, 84); haze(200, 190, 200 * c, 60 * c, 0.9 * c, VISIT); couch(200, 254, 150); talk(200, 78, Math.PI / 2, now, VISIT, c * (1 - w), 100, 0.6); king(200, y, now, 1, lerp(7, 9.4, w)); if (w > 0.01) { haze(200, y, 44 * w, 36 * w, 1.2 * w, '244,248,255'); light(200, y, 6 * w, '250,252,255', w); ring(200, y, 20, '250,252,255', w, 1.8); talk(200, y, -Math.PI / 2, now, KING, w, 60, 0.36); }
+      zoomIn(p);
+      const c = ease(p.come), w = ease(p.clean), y = lerp(222, 190, w); chamber(now); glory(200, 62, c, now, 84); haze(200, 190, 200 * c, 60 * c, 0.9 * c, VISIT); couch(200, 254, 150); talk(200, 78, Math.PI / 2, now, VISIT, c * (1 - w), 100, 0.6); king(200, y, now, 1, lerp(7, 9.4, w)); if (w > 0.01) { haze(200, y, 44 * w, 36 * w, 1.2 * w, '244,248,255'); light(200, y, 6 * w, '250,252,255', w); talk(200, y, -Math.PI / 2, now, KING, w, 60, 0.36); }
+      g.restore();
     },
     bar({ now, p }) {
-      // 他往她那边去，一道光从上面落下来，隔在两人中间，他停住了
-      const k = p.on, b = ease(cl(k * 2.2 - 0.6)), x = lerp(70, 146, ease(cl(k * 1.8))); chamber(now); glory(216, 4, 1, now, 66); const top = 40, bot = lerp(40, 268, b); haze(216, (top + bot) / 2, 46, 120 * b, 1.3 * b, VISIT); { const q = g.createLinearGradient(190, 0, 242, 0); q.addColorStop(0, 'rgba(255,226,158,0)'); q.addColorStop(0.5, `rgba(255,246,220,${0.92 * b})`); q.addColorStop(1, 'rgba(255,226,158,0)'); g.fillStyle = q; g.fillRect(190, top, 52, bot - top); ell(216, bot, 34, 8); fill(`rgba(255,240,204,${0.5 * b})`); } step((u) => [lerp(40, 140, u), 254], ease(cl(k * 1.8)), KING, 9); king(x, 236, now, 1, 7.6); couch(312, 266, 104); sarah(312, 226, now, 1, 7.4); if (b > 0.7) ring(312, 226, 22, '255,240,204', (b - 0.7) * 3, 1.6);
+      // 他往她那边去，她周围的地上亮起一圈光，他在圈外停住了
+      const k = p.on, b = ease(cl(k * 2.2 - 0.6)), x = lerp(70, 146, ease(cl(k * 1.8))); chamber(now); glory(216, 4, 1, now, 66); if (b > 0.01) { haze(312, 262, 110 * b, 34 * b, 0.8 * b, VISIT); ell(312, 264, 80 * b, 22 * b); ink('255,240,204', b, 2.2); ell(312, 264, 85 * b, 25 * b); ink(GOLD, 0.6 * b, 1); } step((u) => [lerp(40, 140, u), 254], ease(cl(k * 1.8)), KING, 9); king(x, 236, now, 1, 7.6); couch(312, 266, 104); sarah(312, 226, now, 1, 7.4); if (b > 0.7) ring(312, 226, 22, '255,240,204', (b - 0.7) * 3, 1.6);
     },
     back({ now, p }) {
       // 一条亮的路：她从王的房子走回他身边；他的祷告升上去，光落到王的房子上，房子里的光都亮着

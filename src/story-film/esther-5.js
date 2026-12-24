@@ -19,7 +19,7 @@ export function hamanHouse(K) {
 export const BEATS = [
   { at: '以斯帖穿上王后的朝服', set: 'dress', dur: 7, p: {} },
   { at: '王正坐在殿里他的王位上', set: 'yard', dur: 6.5, p: { near: 0, rod: 0 } },
-  { at: '把手里的金杖向她伸出来', set: 'yard', dur: 8, p: { near: 1, rod: 1 } },
+  { at: '把手里的金杖向她伸出来', set: 'yard', dur: 8, p: { near: 1, rod: 1, z: 1 } },
   { at: '就是王国的一半，也要给你', set: 'half', dur: 7.5, p: {} },
   { at: '今天来赴我为王预备的筵席', set: 'invite', dur: 7, p: {} },
   { at: '叫哈曼快来', set: 'hurry', dur: 7.5, p: {} },
@@ -35,9 +35,11 @@ export const BEATS = [
   { at: '他们叫他明天早晨去对王说', set: 'morning', dur: 8, p: {} },
   { at: '就叫人做了那根木头', set: 'made', dur: 8, p: {} },
 ];
-const START = Object.fromEntries(BEATS.map((b) => [b.set, {}])); START.yard = { near: 0, rod: 0 };
+const START = Object.fromEntries(BEATS.map((b) => [b.set, {}])); START.yard = { near: 0, rod: 0, z: 0 };
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, dawn, ell, fill, hills, ink, moon, path, ring, seg, sky } = K;
   const S = hamanHouse(K), { box, cloth, couch, court, crowd, crown, cup, dish, esther, fade, friends, gate, hall, haman, haze, home, king, lampstand, land, mord, night, one, post, rings, robe, scepter, seatY, shape, steps, stones, table, throne, town, wave, zeresh } = S;
   const COLS = [-360, -250, -140, -30, 24, 376, 430, 540, 650, 760];
@@ -51,7 +53,7 @@ const sets = (K) => {
       box(236, 196, 74, 30, '#6a4a2e', GOLD, 1, 1.4); g.save(); g.beginPath(); g.rect(L, -100, R - L, 297); g.clip(); robe(273, lerp(300, 196, t), 1.3, 'purple'); g.restore(); seg(236, 196, 310, 196, GOLD, 1, 2); haze(164, 206, 90 * t, 70 * t, 0.9, AHAS); ring(164, 206, 24, '190,150,232', ramp(s, 4, 6), 2.6); haze(164, 206, 50, 50, 1); esther(164, 206, lerp(9, 14, t)); for (const e of [-1, 1]) for (let n = 0; n < 3; n++) one(200 + e * (70 + n * 30), 252 + n * 6, '255,214,224', 5.4);
     },
     yard({ now, s, p, B }) {
-      const rod = p.rod; court(now, { open: B.p.rod ? 1 : ramp(s, 0.2, 2.4), day: 0.7 }); const y = lerp(lerp(292, 262, ramp(s, 1, 3.6)), 236, B.p.rod ? ramp(s, 3, 5.4) : 0), Y = B.p.rod ? lerp(262, 236, ramp(s, 3, 5.4)) : y; steps((q) => [200, lerp(300, Y + 16, q)], 1, ESTHER, 1.1, 0.16); if (rod > 0.02) { scepter(208, 126, lerp(16, 58, rod), Math.PI * 0.98, 1); } haze(200, Y, lerp(50, 80, rod), lerp(44, 60, rod), 1); esther(200, Y, 12); const k = B.p.rod ? ramp(s, 5.2, 7) : 0; if (k > 0) rings(204, 194, k, now, GOLD, 3, 16); if (!B.p.rod) for (const e of [-1, 1]) { const u = ramp(s, 3, 5); haze(200 + e * 100, 214, 40, 30, 0.7 * u, HAMAN); }
+      push(p.z, 203, 190, 1.75); const rod = p.rod; court(now, { open: B.p.rod ? 1 : ramp(s, 0.2, 2.4), day: 0.7 }); const y = lerp(lerp(292, 262, ramp(s, 1, 3.6)), 236, B.p.rod ? ramp(s, 3, 5.4) : 0), Y = B.p.rod ? lerp(262, 236, ramp(s, 3, 5.4)) : y; steps((q) => [200, lerp(300, Y + 16, q)], 1, ESTHER, 1.1, 0.16); if (rod > 0.02) { scepter(208, 126, lerp(16, 58, rod), Math.PI * 0.98, 1); } haze(200, Y, lerp(50, 80, rod), lerp(44, 60, rod), 1); esther(200, Y, 12); const k = B.p.rod ? ramp(s, 5.2, 7) : 0; if (k > 0) rings(204, 194, k, now, GOLD, 3, 16); if (!B.p.rod) for (const e of [-1, 1]) { const u = ramp(s, 3, 5); haze(200 + e * 100, 214, 40, 30, 0.7 * u, HAMAN); }
     },
     half({ now, s }) {
       sky(1); const t = ramp(s, 1, 4.6); land(now, { lit: 1 }); haze(350, 215, 180, 120, 1.3 * t); haze(420, 215, 180, 120, t); seg(200, 128, 200, 300, GOLD, 0.95 * t, 2); throne(120, 126, 0.7); king(120, seatY(126, 0.7), 8); wave(134, 74, 0, now, AHAS, 1, 4, 110, 0.4); haze(290, 86, 60, 50, 1); esther(290, 88, 12); // 地的右边一半亮成她的颜色

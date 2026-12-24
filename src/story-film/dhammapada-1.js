@@ -139,7 +139,7 @@ const sets = (K) => {
       four.forEach(([x, y], n) => dim(cl(hear * 4 - n * 0.75) * (1 - p.free), () => {
         g.save(); g.translate(x, y); g.scale(1.4, 1.4); g.translate(-x, -y);
         const e = x < 200 ? 1 : -1, a = Math.atan2(Y - y, X - x);
-        if (n === 0) for (let m = 0; m < 3; m++) { g.beginPath(); g.arc(x, y, 13 + m * 8 + mod(now * 6, 8), a - 0.6, a + 0.6); ink(RED, 0.95 - m * 0.25, 1.8); }
+        if (n === 0) for (let m = 0; m < 9; m++) { const t = mod(now * 0.35 + m / 9, 1), q = 11 + t * 30, b = a + (RND[m][0] - 0.5) * 1.1, u = x + Math.cos(b) * q, v = y + Math.sin(b) * q, r = b + (RND[m][1] - 0.5) * 1.6; path([[u, v], [u + Math.cos(r) * (3 + 4 * RND[m][2]), v + Math.sin(r) * (3 + 4 * RND[m][2])]]); ink(RED, 0.4 + 0.6 * Math.sin(Math.PI * t), 1.7); } // 骂出来的碎话
         if (n === 1) for (let m = -1; m <= 1; m++) { const q = 14 + 7 * Math.abs(Math.sin(now * 4)); path([[x + Math.cos(a + m * 0.5) * q, y + Math.sin(a + m * 0.5) * q], [x + Math.cos(a + m * 0.32) * (q + 20), y + Math.sin(a + m * 0.32) * (q + 20)]]); ink(RED, 1, 2.4); }
         if (n === 2) { ell(x + 4, y + 22, 13, 4); ink(LAMP, 0.8, 1.2); light(x + 4, y + 18, 3, LAMP, 0.7); for (const m of [-6, 4, 14]) seg(x + m, y + 3, x + m, y + 11, RED, 0.9, 1.6); }
         if (n === 3) { bale(x + 22, y + 12, 22, 18, 1); seg(x + 4, y, x + 14, y - 1, RED, 1, 1.8); for (const m of [0, 6]) seg(x - 26 - m, y - 4 + m, x - 12 - m, y - 4 + m, LAMP, 0.5, 1); }
@@ -147,7 +147,7 @@ const sets = (K) => {
         const q = curve(x + Math.cos(a) * 9, y + Math.sin(a) * 9, (x + X) / 2, (y + Y) / 2 - e * 18, X - Math.cos(a) * 14, Y - Math.sin(a) * 14); path(part(q, ramp(hear, 0.1, 1))); ink(RED, 0.8, 1.6);
       }));
       // 一圈一圈捆在自己身上
-      if (p.wrap > 0.01) { glow(X, Y, 80, 80, RED, 0.4 * held); for (let n = 0; n < 15; n++) { const on = cl(p.wrap * 15 - n); if (on <= 0) continue; const f = ease(p.free * 1.5 - RND[n][0] * 0.45), r = lerp(17 + n * 1.5, 18 + n, f), x = lerp(X, 130 + RND[n][3] * 140, f), y = lerp(Y, 264 + RND[n][1] * 12, f * f); g.beginPath(); g.ellipse(x, y, r, lerp(r * (0.3 + 0.5 * RND[n][1]), 4, f), lerp((n * 1.13) % 3.14, (RND[n][2] - 0.5) * 0.5, f), 0, TAU * lerp(on, 0.86, f)); ink(RED, lerp(0.95, 0.6, f), lerp(1.9, 1.5, f)); } }
+      if (p.wrap > 0.01) { glow(X, Y, 80, 80, RED, 0.4 * held); for (let n = 0; n < 15; n++) { const on = cl(p.wrap * 15 - n); if (on <= 0) continue; const f = ease(p.free * 1.5 - RND[n][0] * 0.45), r = lerp(17 + n * 1.5, 18 + n, f), x = lerp(X, 130 + RND[n][3] * 140, f), y = lerp(Y, 264 + RND[n][1] * 12, f * f); const ry = lerp(r * (0.75 + 0.3 * RND[n][1]), 4, f), a0 = RND[n][2] * TAU, W = 1 - f, V = []; for (let q = 0; q <= 40; q++) { const o = a0 + (q / 40) * TAU * lerp(on, 0.86, f), z = 1 + W * (0.34 * Math.sin(o * 2 + n * 1.7) + 0.3 * Math.sin(o * 3 - n * 2.3) + 0.16 * Math.sin(o * 5 + n)); V.push([x + Math.cos(o) * r * z + W * (RND[n][0] - 0.5) * 14, y + Math.sin(o) * ry * z + W * (RND[n][3] - 0.5) * 12]); } path(V); ink(RED, lerp(0.95, 0.6, f), lerp(1.9, 1.5, f)); } }
       if (p.free > 0.3) for (let n = 0; n < 4; n++) { const q = mod(now * 0.12 + n / 4, 1); ring(X, Y, 20 + q * 90, GOLD, 0.6 * Math.sin(Math.PI * q) * p.free, 1.1); }
       glow(X, Y, 120, 100, GOLD, 0.35 * p.free); mind(X, Y, lerp(8, 10.5, p.free), now, { red: 0.35 * hear * (1 - p.free) + 0.55 * held, gold: p.free });
     },
@@ -169,10 +169,9 @@ const sets = (K) => {
       sky(1); hills(130, L, R, 0.8); ground(132);
       // 周围的人一个一个熄掉，只剩一圈
       for (const [x, y, r, t] of CROWD) { const out = ramp(p.end * 1.25 - t, 0, 0.22); ell(x, y + r + 5, r * 2.1, r * 0.6); fill('rgba(4,7,16,0.8)'); ink(PALE, 0.3, 0.6); light(x, y, r * 1.35, LAMP, 1 - out); ring(x, y, r + 1.4, PALE, 0.6 * out, 0.9); if (out > 0.02 && out < 0.98) for (let m = 1; m < 5; m++) { ell(x + Math.sin(now * 2 + m) * 2, y - m * 6 * out, 1, 1); fill(`rgba(${LAMP},${1 - out})`); } }
-      const q = 1 - p.quiet, dx = lerp(30, 44, q), y = 196, e = [200 - dx, 200 + dx];
+      const q = 1 - p.quiet, dx = lerp(30, 44, q), e = [[200 - dx, 203, 9.6], [200 + dx * 0.8, 184, 6.2]], y = 194;
       glow(200, y, 110, 66, RED, 0.5 * q); glow(200, y, 110, 66, GOLD, 0.45 * p.quiet);
-      e.forEach((x, n) => { const d = n ? -1 : 1; for (let m = 0; m < 3; m++) { const k = mod(now * 0.9 + m / 3 + n * 0.17, 1); g.beginPath(); g.arc(x, y, 14 + k * 20, (d > 0 ? 0 : Math.PI) - 0.55, (d > 0 ? 0 : Math.PI) + 0.55); ink('255,150,120', q * (1 - k * 0.7), 2); } flames(x, y, 11, 13, q, now + n); mind(x, y, 8, now, { red: q * 0.8, gold: p.quiet }); ring(x, y, 15, GOLD, 0.6 * p.quiet, 1); });
-      if (p.quiet > 0.3) for (let n = 0; n < 3; n++) { const t = mod(now * 0.14 + n / 3, 1); g.beginPath(); g.ellipse(200, y, 48 + t * 70, 24 + t * 34, 0, 0, TAU); ink(GOLD, 0.5 * Math.sin(Math.PI * t) * p.quiet, 1); }
+      e.forEach(([x, y, r], n) => { const d = n ? -1 : 1; for (let m = 0; m < 3; m++) { const k = mod(now * 0.9 + m / 3 + n * 0.17, 1); const b = (d > 0 ? 0 : Math.PI) - 0.28 + (m - 1) * 0.5, u = x + Math.cos(b) * (16 + k * 16), v = y + Math.sin(b) * (16 + k * 16); seg(u, v, u + Math.cos(b) * 6, v + Math.sin(b) * 6, '255,150,120', q * (1 - k * 0.7), 2); } flames(x, y, r + 3, 13, q, now + n); mind(x, y, r, now, { red: q * 0.8, gold: p.quiet }); });
     },
 
     sense({ s, now, p }) {

@@ -96,7 +96,7 @@ export const BEATS = [
   b('直到地的尽头', 'ends', 8),
   b('他就被举了上去', 'rise', 7.5, { up: 1 }),
   b('两个穿白衣的人', 'rise', 6, { up: 1, two: 1 }),
-  b('他也要怎样回来', 'rise', 6.5, { up: 1, two: 1, back: 1 }),
+  b('他也要怎样回来', 'rise', 6.5, { up: 1, two: 1, back: 1, cu: 1 }),
   b('那座山叫橄榄山', 'olivet', 7.5),
   b('他们住的那间楼上的屋子', 'stairs', 7),
   b('不住地祷告', 'pray', 7),
@@ -174,7 +174,7 @@ const sets = (K) => {
       if (p.up < 0.97) { for (let n = 1; n < 12; n++) { ell(214 + Math.sin(n * 1.7) * 3, y + n * 13, 1.9, 1.9); fill(`rgba(${GOLD},${(0.75 - n * 0.06) * cl(p.up * 4)})`); } one(214, y, GOLD, 8.6, 1, now); }
       // 一朵云把他接走：云从两边合过来
       fade(c, () => { for (const [dx, dy, w] of [[-104, 16, 26], [92, 20, 30], [-66, 6, 34], [58, 8, 38], [-18, -4, 40], [24, 14, 44], [-44, 20, 32]]) { const x = 214 + dx + Math.sign(dx) * (1 - c) * 90 + Math.sin(now * 0.4 + dx) * 2, v = 46 + dy; ell(x, v, w, w * 0.46); fill('#33436e'); for (let n = 0; n < 4; n++) { ell(x, v + n * 1.5, w * (1 - n * 0.18), w * 0.46 * (1 - n * 0.18), 0, Math.PI * 1.02, Math.PI * 1.98); ink(n ? LAMP : HOLY, n ? 0.3 : 0.95, n ? 0.8 : 1.5); } } haze(214, 34, 120, 50, 0.7, HOLY); });
-      if (p.back > 0.01) for (let n = 0; n < 20; n++) { const q = n / 20; if (q < p.back) { const u = (now * 0.12 + q) % 1; ell(214 + Math.sin(u * 8) * 3, lerp(70, 206, u), 2.3, 2.3); fill(`rgba(${GOLD},${0.85 * Math.sin(Math.PI * u)})`); } } if (p.back > 0.01) haze(214, 212, 50 * p.back, 20 * p.back, p.back);
+      if (p.back > 0.01) for (let n = 0; n < 20; n++) { const q = n / 20; if (q < p.back) { const u = (now * 0.12 + q) % 1; ell(214 + Math.sin(u * 8) * 3, lerp(70, 206, u), 2.8, 2.8); fill(`rgba(${GOLD},${0.85 * Math.sin(Math.PI * u)})`); } } if (p.back > 0.01) { haze(214, 208, 90 * p.back, 34 * p.back, p.back); haze(214, 52, 150, 70, p.back); }
       E.forEach(([x, v], n) => { const d = p.two * 0; (n === 0 ? peter(x, v + d, now, 6) : n === 1 ? john(x, v, now) : one(x, v, LAMP, 5, 1, now)); }); angel(58, 214, now, p.two, 0.62); angel(356, 226, now, p.two, 0.62);
     },
     olivet({ s, now }) {
@@ -225,4 +225,8 @@ const sets = (K) => {
     },
   };
 };
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const CLOSE = { rise: [1.12, 207, 150, 130] };
+for (const n of Object.keys(CLOSE)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(CLOSE)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

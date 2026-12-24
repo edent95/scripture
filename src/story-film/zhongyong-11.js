@@ -42,9 +42,9 @@ const sets = (K) => {
     odd({ s, now, p, B }) {
       const F = 214, P = B.p.pass, k = P ? 1 : ramp(s, 0.1, 3), old = P ? 1 : ramp(s, 4.4, 7.4), X = 140, w = Math.sin(now * 1.7) * 0.03, a = 1 - 0.35 * p.pass; land(F); village(F, now, 250, 0.5); tree(20, F + 2, 1, now);
       dim(a, () => at(X, F + 4, w, () => {
-        // 倒扣的鼎、罐子、歪着的木案、陶豆，一层层往上摞
-        const up = (n) => ramp(k, n * 0.17, n * 0.17 + 0.18), drop = (n) => -60 * (1 - up(n)); dim(up(0), () => at(0, drop(0) - 40, Math.PI, () => ding(0, 0, 40))); dim(up(1), () => at(-4, -40 + drop(1), 0.08, () => pot(0, 0, 34))); dim(up(2), () => at(3, -72 + drop(2), -0.12, () => { g.beginPath(); g.rect(-30, -5, 60, 5); fill('#54402c'); ink(ORA, 0.95, 1.1); for (const e of [-1, 1]) seg(e * 24, -5, e * 24, -16, ORA, 0.95, 2.4); })); dim(up(3), () => at(5, -78 + drop(3), 0.1, () => dou(0, 0, 32, 0)));
-        const y = lerp(-14, -122, k), c = [PINK, ORA, LEAF][Math.floor(now * 1.5) % 3]; glow(0, y, 60, 60, c, 0.4 * k); for (let n = 0; n < 5; n++) { const t = now * 1.6 + n * (TAU / 5); ell(Math.cos(t) * 23, y + Math.sin(t) * 9 - 2, 2.6, 2.6); fill(`rgba(${[PINK, ORA, LEAF, LAMP, GOLD][n]},${k})`); } light(0, y, 8, LAMP, 1);
+        // 倒扣的鼎、罐子、歪着的木案、陶豆，一件件歪着悬在半空打转（叠成一柱会像人）
+        const up = (n) => ramp(k, n * 0.17, n * 0.17 + 0.18), drop = (n) => -60 * (1 - up(n)); dim(up(0), () => at(0, drop(0) - 40, Math.PI, () => ding(0, 0, 40))); dim(up(1), () => at(-52, -62 + drop(1) + Math.sin(now * 1.5) * 3, 0.7 + w * 4, () => pot(0, 0, 32))); dim(up(2), () => at(8, -84 + drop(2) + Math.sin(now * 1.3 + 2) * 3, -0.42 + w * 3, () => { g.beginPath(); g.rect(-30, -5, 60, 5); fill('#54402c'); ink(ORA, 0.95, 1.1); for (const e of [-1, 1]) seg(e * 24, -5, e * 24, -16, ORA, 0.95, 2.4); })); dim(up(3), () => at(-46, -112 + drop(3) + Math.sin(now * 1.7 + 4) * 3, -0.6 - w * 4, () => dou(0, 0, 32, 0)));
+        const lx = lerp(0, 62, k), y = lerp(-14, -50, k), c = [PINK, ORA, LEAF][Math.floor(now * 1.5) % 3]; glow(lx, y, 60, 60, c, 0.4 * k); for (let n = 0; n < 5; n++) { const t = now * 1.6 + n * (TAU / 5); ell(lx + Math.cos(t) * 23, y + Math.sin(t) * 9 - 2, 2.6, 2.6); fill(`rgba(${[PINK, ORA, LEAF, LAMP, GOLD][n]},${k})`); } light(lx, y, 8, LAMP, 1);
       }));
       // 看热闹的人越围越多
       for (let n = 0; n < 20; n++) { const [q, r, t] = RND[n + 220], e = n % 2 ? 1 : -1, x = X + e * (36 + q * 82), y = F + 16 + r * 24, c = ramp(s, 1.6 + t * 2.4, 3 + t * 2.4), on = P ? 1 : c; one(lerp(x + e * 150, x, on), y - Math.abs(Math.sin(now * 3 + n)) * 2.4, 4.6, 0.2, on * a); }

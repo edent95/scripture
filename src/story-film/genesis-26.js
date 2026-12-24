@@ -5,7 +5,7 @@ import { GOLD, L, PALE, R, TAU, cl, ease, lerp, makeFilm, seeded } from './kit.j
 import { LEAF, RED, WOODC } from './genesis-kit.js';
 import { CLAY } from './genesis-2.js';
 import { ISAAC } from './genesis-17.js';
-import { SERVANT, STONE, haran } from './genesis-24.js';
+import { REBEKAH, SERVANT, STONE, haran } from './genesis-24.js';
 import { ESAU } from './genesis-25.js';
 
 const PHILI = '204,184,226', WATER = '120,184,240', AHUZ = '236,200,140', PHICOL = '226,130,116', PURPLE = '196,150,240';
@@ -86,8 +86,8 @@ const sets = (K) => {
       const k = p.on, a = 1 - ease(cl(k * 1.7 - 0.6)), x = lerp(112, 128, k), q = lerp(78, 54, k); negev(now, { day: 0.44 }); town(300, 206, 1.05, now, { lit: 0.6 }); bond(x, 240, q, 244, a); isaac(x, 238, now, 1, 8); rebekah(q, 242, now, 1, 8); say(x, 236, now, ISAAC, cl(k * 3), 0, 50); [[214, 240], [232, 254], [238, 230], [256, 244], [262, 262], [280, 236], [288, 254], [226, 270]].forEach(([u, v], n) => phil(lerp(u + 110, u, ease(cl(k * 1.4 - n * 0.055))), v, now, 1, 5));
     },
     window({ now, p }) {
-      // 屋里是暗的，王在窗边；窗外的院子亮着，两点光靠到一起，金线又看得见了
-      const k = p.on, m = ease(cl(k * 1.6)), X = 96, Y = 44, W = 208, H = 160; air(0.72, 190); hills(120, L, R, 0.9); ground(126, '#6a5642', 0.5); house(278, 142, 64, 36, 0.4); oak(124, 184, 84, now, 1); haze(214, 170, 90, 46, 0.6 + 0.5 * m); const x0 = lerp(176, 202, m), x1 = lerp(268, 228, m); bond(x0, 174, x1, 174, m); isaac(x0, 172, now, 1, 9); rebekah(x1, 172, now, 1, 8.6); g.fillStyle = '#241c24'; g.fillRect(L - 300, -500, X - L + 300, 1300); g.fillRect(X + W, -500, R - X - W + 300, 1300); g.fillRect(X, -500, W, 500 + Y); g.fillRect(X, Y + H, W, 700); for (let y = -12, r = 0; y < 300; y += 14, r++) for (let x = L + (r % 2) * 16; x < R; x += 32) { if (x > X - 32 && x < X + W && y > Y - 14 && y < Y + H) continue; g.beginPath(); g.rect(x, y, 32, 14); ink(CLAY, 0.16, 0.7); } g.fillStyle = '#4a3a34'; path([[X, Y], [X + 13, Y], [X + 13, Y + H - 9], [X, Y + H]]); g.closePath(); fill('#4a3a34'); path([[X, Y + H], [X + 13, Y + H - 9], [X + W, Y + H - 9], [X + W, Y + H]]); g.closePath(); fill('#5c493c'); shape([[X, Y], [X + 3, Y + 50, X - 1, Y + 90], [X + 2, Y + 130, X, Y + H], [X + 100, Y + H + 3, X + W, Y + H], [X + W - 3, Y + 100, X + W + 1, Y + 60], [X + W - 1, Y + 20, X + W, Y]]); ink(CLAY, 0.8, 1.4); g.beginPath(); g.rect(X - 20, Y - 11, W + 40, 12); fill('#4a3422'); ink(WOODC, 0.8, 1.2); for (const q of [-5, -2]) seg(X - 14, Y + q, X + W + 12, Y + q + 1, WOODC, 0.3, 0.8); const kx = lerp(20, 88, ease(cl(k * 2.2))); haze(kx, 246, 100, 60, 1, PURPLE); king(kx, 246, now, 1, 13);
+      // 屋里是暗的，王在窗边；窗外的院子亮着，两点光一高一低挨到一起
+      const k = p.on, m = ease(cl(k * 1.6)), X = 96, Y = 44, W = 208, H = 160; air(0.72, 190); hills(120, L, R, 0.9); ground(126, '#6a5642', 0.5); house(278, 142, 64, 36, 0.4); oak(124, 184, 84, now, 1); haze(214, 170, 90, 46, 0.6 + 0.5 * m); const x0 = lerp(176, 204, m), x1 = lerp(268, 215, m); haze(210, 172, 44 * m, 34 * m, 1.2 * m, '255,226,158'); light(x0, 163, 10, ISAAC, 1); light(x1, lerp(180, 177, m), 6.4, REBEKAH, 1); g.fillStyle = '#241c24'; g.fillRect(L - 300, -500, X - L + 300, 1300); g.fillRect(X + W, -500, R - X - W + 300, 1300); g.fillRect(X, -500, W, 500 + Y); g.fillRect(X, Y + H, W, 700); for (let y = -12, r = 0; y < 300; y += 14, r++) for (let x = L + (r % 2) * 16; x < R; x += 32) { if (x > X - 32 && x < X + W && y > Y - 14 && y < Y + H) continue; g.beginPath(); g.rect(x, y, 32, 14); ink(CLAY, 0.16, 0.7); } g.fillStyle = '#4a3a34'; path([[X, Y], [X + 13, Y], [X + 13, Y + H - 9], [X, Y + H]]); g.closePath(); fill('#4a3a34'); path([[X, Y + H], [X + 13, Y + H - 9], [X + W, Y + H - 9], [X + W, Y + H]]); g.closePath(); fill('#5c493c'); shape([[X, Y], [X + 3, Y + 50, X - 1, Y + 90], [X + 2, Y + 130, X, Y + H], [X + 100, Y + H + 3, X + W, Y + H], [X + W - 3, Y + 100, X + W + 1, Y + 60], [X + W - 1, Y + 20, X + W, Y]]); ink(CLAY, 0.8, 1.4); g.beginPath(); g.rect(X - 20, Y - 11, W + 40, 12); fill('#4a3422'); ink(WOODC, 0.8, 1.2); for (const q of [-5, -2]) seg(X - 14, Y + q, X + W + 12, Y + q + 1, WOODC, 0.3, 0.8); const kx = lerp(20, 88, ease(cl(k * 2.2))); haze(kx, 246, 100, 60, 1, PURPLE); king(kx, 246, now, 1, 13);
     },
     called({ now, p }) {
       // 王的厅里：王的话一道道压过来，以撒退到木柱边，光缩小了；厅是草泥平顶，带杈的树干撑着
@@ -96,7 +96,7 @@ const sets = (K) => {
     },
     order({ now, p }) {
       // 王站在屋顶上发话；底下的人都往两边退开，中间空出一圈，两点光安安稳稳
-      const k = p.on, m = ease(cl(k * 1.7 - 0.3)); negev(now, { day: 0.6 }); palace(200, 194, 0.94, 0.5); king(238, 122, now, 1, 9); for (let n = 0; n < 4; n++) { const t = (now * 0.4 + n / 4) % 1; g.beginPath(); g.arc(238, 126, 20 + t * 96, 0.5, Math.PI - 0.5); ink(PURPLE, (1 - t) * 0.8, 1.8); } haze(200, 246, 110 * m, 44 * m, 1.2 * m, '255,226,158'); for (let n = 0; n < 26; n++) phil(200 + (n % 2 ? 1 : -1) * (34 + (n % 13) * 7.4 + m * 62), 214 + RND[n + 700] * 66, now, 1, 4.4); bond(180, 244, 220, 244, 1); isaac(180, 242, now, 1, 8); rebekah(220, 242, now, 1, 7.6);
+      const k = p.on, m = ease(cl(k * 1.7 - 0.3)); negev(now, { day: 0.6 }); palace(200, 194, 0.94, 0.5); king(238, 122, now, 1, 9); for (let n = 0; n < 4; n++) { const t = (now * 0.4 + n / 4) % 1; g.beginPath(); g.arc(238, 126, 20 + t * 96, 0.5, Math.PI - 0.5); ink(PURPLE, (1 - t) * 0.8, 1.8); } haze(200, 246, 110 * m, 44 * m, 1.2 * m, '255,226,158'); for (let n = 0; n < 26; n++) phil(200 + (n % 2 ? 1 : -1) * (34 + (n % 13) * 7.4 + m * 62), 214 + RND[n + 700] * 66, now, 1, 4.4); light(194, 236, 9, ISAAC, 1); light(205, 249, 6, REBEKAH, 1);
     },
     reap({ now, p }) {
       // 前面撒下几粒种子；麦子一排一排长起来，长满整片地，捆好的麦垛一排排立满田头

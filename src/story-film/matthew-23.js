@@ -21,7 +21,8 @@ const sets = (K) => {
   const { altar, box, cloth, coin, curve, day, dis, dust, fade, far, field, flame, folk, gone, ground, haze, hit, house, jerusalem, jesus, kdoor, lamb, lamp, line, loaf, look, many, mat, night, one, pr, prints, prs, purse, quad, rays, road, rolled, room, scroll, shape, sheep, snake, spear, stone, table, talk, temple, throne, tomb, tufts, village, walk, wavesAt, yard, zoom } = matt(K);
   const msg = (x, y, r = 6, a = 1) => one(x, y, CHILD, r, a);
   /** 会堂里的石座：三级台阶、一块带矮靠背的石头 */
-  const seatOf = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); for (let n = 0; n < 2; n++) box(-44 + n * 9, -9 * (n + 1), 88 - n * 18, 9, '#3a4362', STONE, 1, 1.2); quad([[-22, -18], [-24, -62], [-16, -70], [16, -70], [24, -62], [22, -18]], '#465072', STONE, 1, 1.5); box(-28, -36, 56, 18, '#566186', STONE, 1, 1.4); for (const e of [-14, 0, 14]) seg(e, -34, e, -20, STONE, 0.25, 0.8); });
+  /** 石头的座位：方靠背、座面、两边扶手（削了角的高靠背像墓碑） */
+  const seatOf = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); for (let n = 0; n < 2; n++) box(-44 + n * 9, -9 * (n + 1), 88 - n * 18, 9, '#3a4362', STONE, 1, 1.2); box(-24, -60, 48, 42, '#465072', STONE, 1, 1.5); box(-19, -55, 38, 20, '#39425f', STONE, 0.5, 0.9); box(-22, -34, 44, 16, '#6a7699', STONE, 1, 1.4); seg(-22, -29, 22, -29, STONE, 0.7, 1); for (const e of [-1, 1]) { box(e * 28 - 6, -44, 12, 26, '#566186', STONE, 1, 1.4); box(e * 28 - 8, -48, 16, 5, '#6a7699', STONE, 1, 1.2); } });
   /** 用绳捆好的重担 */
   const load = (x, y, k, a = 1) => fade(a, () => at(x, y, 0, () => { g.scale(k, k); shape([[-19, 0], [-24, -10, -19, -21], [0, -26, 19, -21], [24, -10, 19, 0], [0, 4, -19, 0]]); g.closePath(); fill('#6a4e34'); ink(GRAIN, 1, 1.5); for (const e of [-9, 9]) { shape([[e, -23], [e * 1.35, -11, e, 1]]); ink('250,224,170', 1, 1.5); } seg(-21, -11, 21, -11, '250,224,170', 1, 1.5); }));
   /** 三样香草，一小把 */

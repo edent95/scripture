@@ -45,7 +45,6 @@ const sets = (K) => {
   /** 一个人：hot 0 是蓝白，1 是橙；dull 越大越暗 */
   const folk = (x, y, hot = 0, r = 5.5, dull = 0) => { const a = 1 - dull * 0.55; light(x, y, r, LAMP, (1 - cl(hot)) * a); light(x, y, r, WARM, cl(hot) * a); };
   const tangle = (x, y, r, a, t, now, c = WARM, w = 1.1) => { if (a <= 0.01) return; g.beginPath(); for (let k = 0; k < 44; k++) { const q = k * 0.83 + t, rr = r * (0.22 + 0.78 * Math.abs(Math.sin(k * 1.31 + t * 2 + now * 0.7))); g.lineTo(x + Math.cos(q) * rr, y + Math.sin(q) * rr * 0.86); } ink(c, a, w); };
-  const beam = (x, y, w, a) => { if (a <= 0.01) return; path([[x - 7, -190], [x + 7, -190], [x + w, y], [x - w, y]]); g.closePath(); const q = g.createLinearGradient(0, -150, 0, y); q.addColorStop(0, `rgba(${FAIR},0)`); q.addColorStop(1, `rgba(${FAIR},${0.34 * a})`); g.fillStyle = q; g.fill(); };
   const glint = (x, y, r, a, now, t = 0) => { if (a <= 0.01) return; const q = r * (0.8 + 0.2 * Math.sin(now * 2.2 + t)); seg(x - q, y, x + q, y, FAIR, a, 0.9); seg(x, y - q, x, y + q, FAIR, a, 0.9); };
 
   /** 树，根在原点，高约 48（和第 2 章同一棵） */
@@ -171,7 +170,6 @@ const sets = (K) => {
       const wide = (y) => lerp(5, 34, (y - V) / 150);
       path([[200 - wide(V), V], [200 + wide(V), V], [200 + wide(330), 330], [200 - wide(330), 330]]); g.closePath(); fill('#2a3654'); for (const e of [-1, 1]) seg(200 + e * wide(V), V, 200 + e * wide(330), 330, LAMP, 0.85, 1.3);
       const J = [308, 154];
-      beam(J[0], 196, 32, dear);
       const last = Math.round(go * 40);
       for (const [x, y, z, t] of FIELD) {
         if (Math.abs(x - 200) < wide(y) + 6 * z || Math.abs(x - 200) > half + 12 || (Math.abs(x - J[0]) < 17 && y > 184 && y < 206)) continue;
@@ -181,7 +179,7 @@ const sets = (K) => {
       }
       // 玉和供它的架子
       g.beginPath(); g.rect(J[0] - 5, 176, 10, 24); fill('#26345a'); ink(LAMP, 0.9, 1.1); g.beginPath(); g.rect(J[0] - 17, 173, 34, 5); fill('#26345a'); ink(LAMP, 0.95, 1.2); g.beginPath(); g.rect(J[0] - 13, 199, 26, 4); fill('#26345a'); ink(LAMP, 0.9, 1.1);
-      haze(J[0], J[1], 58, 0.6 * dear, FAIR); at(J[0], J[1], 0, () => jade(19)); for (const [x, y, t] of [[-25, -18, 0], [25, -14, 2], [22, 14, 4]]) glint(J[0] + x, J[1] + y, 5.5, dear, now, t);
+      haze(J[0], J[1], 80, 1.05 * dear, FAIR); at(J[0], J[1], 0, () => jade(19)); for (const [x, y, t] of [[-25, -18, 0], [25, -14, 2], [22, 14, 4]]) glint(J[0] + x, J[1] + y, 5.5, dear, now, t);
       for (let n = 0; n < last; n += 2) { const [x, y] = TRACK[n], [u, v] = TRACK[n + 1], q = Math.hypot(u - x, v - y) || 1, e = n % 4 ? 3 : -3; ell(x - ((v - y) / q) * e, y + ((u - x) / q) * e, 2.2, 1.7); fill(n > 14 ? `rgba(${WARM},0.95)` : `rgba(${LAMP},0.85)`); }
       const [x, y] = along(go); folk(x, y - 5, hot, 6.5); if (hot > 0.02) tangle(x, y - 5, 13, hot * 0.75, 2, now, WARM, 1);
     },

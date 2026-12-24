@@ -36,8 +36,8 @@ const sets = (K) => {
   /** 从上面来的声音：一道道金弧落下来 */
   const voice = (x, y, a, now, n = 4) => { if (a <= 0.01) return; haze(x, y - 190, 210, 150, 0.9 * a); motes(x, y - 200, 40, 190, Math.PI * 0.27, Math.PI * 0.73, now, a, { n: n * 9, flow: 0.16, k: 1.2 }); };
   /** 躺着：席子上平铺一条毯子，光贴在毯子上（毯子鼓起来再加一点光会像人身）。dir 光靠哪边 */
-  const lying = (x, y, c, now, r = 8, dir = -1, a = 1) => { blanket(x, y, c); one(x + dir * 28, y + 1, c, r, a, now); };
-  const blanket = (x, y, c) => { mat(x, y + 16, 50, 1); shape([[x - 37, y + 1], [x, y - 0.5, x + 40, y + 1], [x + 38, y + 7, x + 35, y + 13], [x, y + 14.5, x - 41, y + 13]]); g.closePath(); fill('#4a4060'); ink(c, 0.8, 1.1); seg(x - 39, y + 9.5, x + 36, y + 9.5, GOLD, 0.6, 1.2); };
+  const lying = (x, y, c, now, r = 8, dir = -1, a = 1) => { blanket(x, y, c, dir); one(x + dir * 28, y + 1, c, r, a, now); };
+  const blanket = (x, y, c, dir = -1) => { const m = x - dir * 34, f = m - dir * 26; mat(m, y + 16, 42, 1); for (const [v, w] of [[12, 14], [7.5, 12.5], [3, 13.2]]) box(f - w, y + v - 5, w * 2, 4.6, '#4a4060', c, 0.8, 1); }; // 席子空着，被子叠在另一头；光停在席子旁边，不放在枕头的位置
   /** 夜里的圣所：右边是约柜、灯和撒母耳的席子，左边隔着一道幔子是以利躺的地方 */
   const EX = 62, SX = 250;
   const nightRoom = (now, { lamp = 0.75, dark = 0.55 } = {}) => { inside(now, { vx: 332, part: 0.5, lx: 178, lamp, dark, arkGlow: 0.6 }); box(L, 40, 124 - L, FY - 40, '#1b1a2c'); for (let x = 100; x > L; x -= 30) seg(x, 40, x + 2, FY, '170,150,146', 0.28, 1); box(120, 34, 9, FY - 34, '#8a6238', GOLD, 0.9, 1.1); shape([[129, 40], [152, 42], [148, 90, 131, 128]]); g.closePath(); fill('#2f3a72'); ink(PALE, 0.8, 1.1); for (const e of [6, 12, 17]) seg(129 + e, 42, 131 + e * 0.4, 112, PALE, 0.35, 0.8); };
@@ -59,7 +59,7 @@ const sets = (K) => {
     night({ now, s, B }) {
       const n = B.n, z = n === 2 ? lerp(1, 1.5, ramp(s, 1.6, 4)) : n === 3 ? lerp(1, 1.12, ramp(s, 3.4, 5.6)) : 1; cam(z, lerp(200, 108, ramp(z, 1, 1.5)), 212, 212, () => { nightRoom(now, { lamp: lerp(0.8, 0.6, n / 3), dark: 0.5 }); const c = 1 - ramp(s, 1, 2.2), go = ramp(s, 0.9, 3), back = n < 2 ? ramp(s, 4.4, 7) : 0, u = go - back, wake = n === 3 ? ramp(s, 3.4, 5.6) : 0; voice(SX, 234, n === 3 ? Math.max(c, 0.55 * wake) : c, now);
       blanket(SX + 8, 238, SAMUEL); const x = lerp(SX - 22, n === 2 ? 126 : 108, u), y = 238 - Math.sin(Math.PI * u) * 5; for (let m = 0; m < n; m++) { const last = m === n - 1; prints((q) => [lerp(SX - 26, 108, q), 256 + m * 7], last ? go : 1, SAMUEL, 0.9, 0.08); }
-      if (wake < 0.05) lying(EX, 238, ELI, now, 9, 1); else { blanket(EX - 6, 238, ELI); one(lerp(EX + 28, EX + 4, wake), lerp(239, 206, wake), ELI, lerp(9, 11.5, wake), 1, now); haze(EX + 4, 206, 90, 80, wake); rings(EX + 4, 206, wake, GOLD, 3, 19, now); }
+      if (wake < 0.05) lying(EX, 238, ELI, now, 9, 1); else { blanket(EX - 6, 238, ELI, 1); one(lerp(EX + 28, EX + 4, wake), lerp(239, 206, wake), ELI, lerp(9, 11.5, wake), 1, now); haze(EX + 4, 206, 90, 80, wake); rings(EX + 4, 206, wake, GOLD, 3, 19, now); }
       one(x, y, SAMUEL, 7.5, 1, now); if (n < 3) { const q = ramp(s, 2.8, 3.4) * (n === 2 ? 1 : 1 - ramp(s, 4.6, 5.6)); say(EX + 26, 234, -0.5, now, ELI, q, 34, 13); } if (n < 2 && back > 0.98) rings(x, y, 0.7, SAMUEL, 2, 12, now);
       if (wake > 0) for (let m = 0; m < 14; m++) { const q = m / 13; ell(lerp(EX + 12, SX - 10, q), lerp(192, 96, q) + Math.sin(q * 6) * 5, 1.6, 1.6); fill(`rgba(${GOLD},${wake > q ? 0.85 : 0})`); } }); // 他想到声音是从哪里来的
     },
@@ -74,7 +74,7 @@ const sets = (K) => {
     },
     guilt({ now, s }) {
       sky(0.6); land(186); const t = ramp(s, 0.6, 5.4); house(268, 206, 1.7, now, { lit: 1 - 0.9 * t, stair: 1 }); one(66, 206, SONS, 9.5, 1, now); one(104, 222, SONS, 9.5, 1, now); for (const [x, y, a] of [[40, 246, 0.4], [88, 258, 2.6]]) at(x, y, a, () => bowl(0, 0, 0.95, 0)); for (let n = 0; n < 5; n++) { ell(56 + n * 14, 250 + (n % 2) * 9, 5, 3.4, n); fill('#9a4450'); ink('250,170,170', 0.9, 0.9); } // 地上是被糟蹋的祭物
-      for (let n = 0; n < 16; n++) { const q = cl(t * 1.5 - n * 0.03), a = RND[n], x = lerp(84, 196 + RND[n + 20] * 150, q), y = lerp(206, 96 + RND[n + 40] * 70, q) + Math.sin(now * 0.6 + n) * 3; ell(x, y, 10 + q * (20 + a * 16), 6 + q * (11 + a * 7)); fill(`rgba(34,22,42,${0.8 * Math.min(1, q * 3)})`); ink(DARK, 0.6 * Math.min(1, q * 3), 1); } // 咒诅像一团团黑烟，从儿子那里罩到整座房子上
+      { const C = Array.from({ length: 11 }, (_, n) => [172 + n * 19, 92 - Math.sin((n / 10) * Math.PI) * 20 + (n % 2) * 7 + Math.sin(now * 0.6 + n) * 1.5, 17 + RND[n] * 8]); fade(t, () => { for (const [x, y, r] of C) { ell(x, y, r * 1.25, r); ink('150,130,176', 0.8, 2.6); } for (const [x, y, r] of C) { ell(x, y, r * 1.25, r); fill('rgb(34,26,48)'); } }); smoke(84, 194, 84, now, 0.6 * t, 1.2); haze(268, 160, 130, 70, 0.6 * t, '20,14,30'); } // 咒诅像一团团黑烟，从儿子那里罩到整座房子上
       seat(196, 268, 1.05); one(196, 226, ELI, 9.5, 1, now); ring(196, 226, 16, ELI, 0.7, 1.1);
     },
     stain({ now, s }) {

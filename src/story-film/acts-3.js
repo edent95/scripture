@@ -32,10 +32,24 @@ export const BEATS = [
   b('转离自己的恶行', 'turn', 7),
 ];
 const START = Object.fromEntries(BEATS.map((q) => [q.set, {}]));
+/** 第 3 到 14 章用的画法：约翰和耶稣不画圈（圈里一点像眼睛），公会只点一盏灯，城门是平顶的方门楼。A 是 actsProps(K) */
+export function plain(K, A) {
+  const { g, at, ell, fill, seg } = K, { box, day, far, haze, house, lamp, one, priest, stones, tiers, wall } = A;
+  /** 约翰：白光，外面一团比别人大的蓝色柔光 */
+  const john = (x, y, now, r = 5.4, a = 1) => { haze(x, y, r * 6.4, r * 5.2, 0.9 * a, '96,150,255'); one(x, y, LAMP, r * 1.12, a, now); };
+  /** 耶稣：金光，外面一大团金色柔光 */
+  const jesus = (x, y, now, r = 7.6, a = 1) => { haze(x, y, r * 8, r * 6.6, 0.8 * a); haze(x, y, r * 3.6, r * 3.2, 0.7 * a, '255,232,170'); one(x, y, GOLD, r * 1.15, a, now); };
+  const council = (now, { come = 1, press = 0 } = {}) => { g.fillStyle = '#161e3a'; g.fillRect(L * 2, -500, 2500, 1300); wall(L, -160, 1240, 330, '#1d2747', 20); for (const x of [-250, -140, -30, 430, 540, 650]) { box(x - 11, -200, 22, 370, '#39425f', STONE, 0.9, 1.3); box(x - 17, 160, 34, 11, '#4a5170', STONE, 1, 1.2); } g.fillStyle = '#23294a'; g.fillRect(L * 2, 170, 2500, 500); seg(L, 170, R, 170, STONE, 0.8, 1.2); box(50, 80, 40, 5, '#5a4430', '196,150,100', 1, 1); lamp(70, 74, now, 1, 1.1); tiers(now, come, press); priest(200, 118, come, 7.4); };
+  const cityGate = (x, y, k, now, { lit = 1 } = {}) => at(x, y, 0, () => { g.scale(k, k); for (const e of [-60, 26]) { wall(e, -94, 34, 94, '#364264', 12); box(e - 4, -102, 42, 9, '#59607c', STONE, 1, 1.3); } wall(-26, -90, 52, 90, '#2f3a5a', 12); box(-29, -97, 58, 8, '#4a5170', STONE, 1, 1.2); const q = g.createLinearGradient(0, -70, 0, 0); q.addColorStop(0, `rgba(150,110,76,${lit})`); q.addColorStop(1, `rgba(246,206,140,${lit})`); box(-20, -70, 40, 70, '#070b17'); box(-20, -70, 40, 70, q, '231,191,106', 1, 1.5); box(-27, -80, 54, 11, '#59607c', STONE, 1, 1.3); });
+  const outside = (now, { day: d = 0.5 } = {}) => { day(d); far(150, 0.8); at(-150, 122, 0, () => { g.scale(0.62, 0.62); for (const [x, k] of [[-190, 1], [-60, 1.1], [80, 0.95]]) house(x, 0, k, now, { stair: 0, lit: 0.4 }); }); wall(L, 122, 480, 74, '#2b3554', 14); box(L, 115, 478, 8, '#4a5170', STONE, 1, 1.2); cityGate(70, 200, 0.96, now); g.fillStyle = '#212a48'; g.fillRect(L * 2, 194, 2500, 500); seg(L, 194, R, 194, STONE, 0.7, 1.2); stones(204, 70, 21, 34, 0.7); };
+  /** 声音：一串串光点从 (x0, y0) 落到 (x1, y1)，三股，不画弧线 */
+  const pour = (x0, y0, x1, y1, now, c, a = 1, { n = 30, r = 2.4, w = 14 } = {}) => { if (a <= 0.02) return; for (let m = 0; m < n; m++) { const q = (now * 0.2 + m / n) % 1, d = Math.sin(m * 2.4) * w * (0.35 + Math.sin(Math.PI * q)), h = Math.hypot(x1 - x0, y1 - y0) || 1; const z = r * (0.8 + (m % 3) * 0.16); ell(lerp(x0, x1, q) - ((y1 - y0) / h) * d, lerp(y0, y1, q) + ((x1 - x0) / h) * d, z, z); fill(`rgba(${c},${a * Math.min(1, Math.sin(Math.PI * q) * 2.2)})`); } };
+  return { ...A, cityGate, council, jesus, john, outside, pour };
+}
 const FOLK = scatter(60, L, R, 214, 268, 3301, 21), NEAR = scatter(26, -20, 420, 236, 270, 3302, 22);
 
 const sets = (K) => {
-  const A = actsProps(K), { g, at, ell, fill, hills, ink, light, path, seg, sky } = K;
+  const A = plain(K, actsProps(K)), { g, at, ell, fill, hills, ink, light, path, seg, sky } = K;
   const { beams, beautiful, box, coin, court, cross, crowd, curve, day, fade, far, ground, haze, hollow, jerusalem, jesus, john, lamp, mat, olive, one, paving, peter, porch, prints, purse, road, scroll, seat, shape, stone, tufts, village, walkers, wall } = A;
   /** 美门跟前：高墙，门在 x，台阶，铺石地 */
   const gate = (now, { x = 262, k = 1.02, open = 0.75, d = 0.55 } = {}) => { day(d); far(150, 0.7); wall(L, 92, 1240, 116, '#2b3554', 16); box(L, 84, 1240, 10, '#4a5170', STONE, 1, 1.2); beautiful(x, 208, k, now, open); paving(206, '#232b49'); for (let n = 0; n < 3; n++) box(x - 62 - n * 8, 206 + n * 6, 124 + n * 16, 6.4, '#414a68', STONE, 0.95, 1); };

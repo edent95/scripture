@@ -62,6 +62,8 @@ export const BEATS = [
   b('耶稣不想让任何人知道', 'galilee', 7), b('过三天要复活', 'three', 9), b('是谁最大', 'greatest', 7), b('做所有人的仆人', 'last', 8), b('让他站在他们中间', 'child', 7), b('接待派我来的那一位', 'receive', 8),
   b('用你的名赶鬼', 'other', 7), b('站在我们这一边的', 'side', 7), b('给他们一杯水喝', 'cup', 7), b('大磨石', 'mill', 7.5), b('你残废着进入生命', 'hand', 8), b('瘸着腿进入生命', 'foot', 8), b('他们的虫不死', 'eye', 8), b('被火腌一遍', 'salt', 7), b('盐是好的', 'peace', 7),
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = { ...Object.fromEntries(BEATS.map((x) => [x.set, {}])), peak: { two: 0, tent: 0 } };
 
 const sets = (K) => {
@@ -96,10 +98,10 @@ const sets = (K) => {
       for (const e of [16, 116, 216]) seg(e, 250, e, 138, WOOD, 1, 3.6); path([[16, 142], [66, 152], [116, 142], [166, 152], [216, 142]]); ink(GRAIN, 1, 1.8); [[30, 74, 0], [130, 72, 1], [82, 26, 2]].forEach(([x, w, n]) => { if (n === 2) return; const sw = Math.sin(now * 1.2 + n) * 3, h = 76 + n * 8; shape([[x, 146], [x + w / 2, 156, x + w, 146], [x + w + sw, 180, x + w - 3 + sw, 146 + h], [x + w * 0.7, 140 + h, x + w * 0.45 + sw, 150 + h], [x + w * 0.2, 142 + h, x + 2 + sw, 148 + h], [x - 2, 184, x, 146]]); g.closePath(); fill(`rgb(${Math.round(150 - 26 * k)},${Math.round(160 - 26 * k)},${Math.round(186 - 24 * k)})`); ink('222,230,248', 0.95, 1.3); for (let m = 1; m < 5; m++) { g.beginPath(); g.moveTo(x + (w * m) / 5, 151); g.quadraticCurveTo(x + (w * m) / 5 + sw, 180, x + (w * m) / 5 - 2 + sw, 144 + h); ink('84,98,136', 0.7, 1.3); } for (let m = 0; m < 10; m++) seg(x + 3 + (m * w) / 10 + sw, 146 + h, x + 3 + (m * w) / 10 + sw, 153 + h, '222,230,248', 0.8, 1); });
       ell(66, 262, 34, 10); fill('#4a3a30'); ink(STONE, 1, 1.4); ell(66, 259, 28, 7); fill('#33507e'); ink(LAMP, 0.9, 1); ell(66 + Math.sin(now) * 3, 259, 13, 3); ink(LAMP, 0.6, 0.9); folk(118, 256, 5.4); jar(150, 272, 30); 
     },
-    peak({ s, now, p, B }) {
+    peak({ s, now, p, B }) { g.save(); push(g, p.tent, 1.45, 200, 158);
       sky(1); summit(); const x = 200, y = 116, T = p.tent, w = p.two; white(x, y, now, 1 - w * 0.25); const e0 = B.p.tent ? 1 : ramp(s, 0.6, 5), l = lerp(20, 124, e0), r = lerp(380, 276, e0), h = lerp(40, 122, e0);
       for (const [e, X] of [[-1, l], [1, r]]) { haze(X, h, 50, 42, w); light(X, h, 8, HOLY, w); } fade(w, () => { slabs(l - 28, h + 2, 1.05); flame(r + 27, h + 14, 32, now); }); say(l, h, 0.05, now, HOLY, w * (1 - T), 34, 12, 0.4); say(r, h, Math.PI - 0.05, now + 1, HOLY, w * (1 - T), 34, 12, 0.4);
-      const q = B.p.tent ? ramp(s, 0, 7) : 0, hop = Math.sin(q * Math.PI * 3) ** 2; for (let n = 0; n < 3; n++) booth([122, 200, 278][n], 172 + (n === 1 ? 8 : 0), 0.78, B.p.tent ? 0.62 * ramp(s, 1 + n * 1.4, 2.4 + n * 1.4) : 0); const px = 200 + Math.sin(q * Math.PI * 2) * 62; folk(168, 206, 5.2); pet(232, 206, 5.2); pet(T > 0.01 ? px : 200, 200 - hop * 4, 5.8); if (T > 0.01) say(px, 198, -Math.PI / 2, now, PETER, T, 32, 10, 0.6);
+      const q = B.p.tent ? ramp(s, 0, 7) : 0, hop = Math.sin(q * Math.PI * 3) ** 2; for (let n = 0; n < 3; n++) booth([122, 200, 278][n], 172 + (n === 1 ? 8 : 0), 0.78, B.p.tent ? 0.95 * ramp(s, 1 + n * 1.4, 2.4 + n * 1.4) : 0); const px = 200 + Math.sin(q * Math.PI * 2) * 62; folk(168, 206, 5.2); pet(232, 206, 5.2); pet(T > 0.01 ? px : 200, 200 - hop * 4, 5.8); if (T > 0.01) say(px, 198, -Math.PI / 2, now, PETER, T, 32, 10, 0.6); g.restore();
     },
     afraid({ s, now }) {
       sky(1); summit(); const k = ramp(s, 0.2, 3); zoom(1.7, 178, 196, () => { mass([[L, 170], [60, 164], [240, 158], [330, 150], [R, 160], [R, 700], [L, 700]], '#262e50', GOLD, 60); haze(330, 60, 300, 200, 0.9, '236,242,255'); rays(322, 72, 20, 90 + 6 * Math.sin(now * 9), '240,246,255', 0.95, 24, 1.8); light(322, 72, 13, '248,251,255', 1);

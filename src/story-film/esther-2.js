@@ -19,7 +19,7 @@ export const BEATS = [
   { at: '她晚上进去，早晨回来', set: 'nightin', dur: 8.5, p: {} },
   { at: '她什么也没有要', set: 'nothing', dur: 7, p: {} },
   { at: '亚哈随鲁作王第七年的十月', set: 'before', dur: 7, p: { come: 1 } },
-  { at: '他把王后的冠冕戴在她头上', set: 'before', dur: 7, p: { come: 1, crown: 1 } },
+  { at: '他把王后的冠冕戴在她头上', set: 'before', dur: 7, p: { come: 1, crown: 1, z: 1 } },
   { at: '就是以斯帖的筵席', set: 'feast', dur: 7.5, p: {} },
   { at: '末底改坐在王的门口', set: 'gateway', dur: 7, p: { sit: 1 } },
   { at: '像从前被他抚养的时候一样', set: 'gateway', dur: 7, p: { sit: 1, say: 1 } },
@@ -28,9 +28,11 @@ export const BEATS = [
   { at: '两个太监就被挂在木头上', set: 'posts', dur: 6.5, p: {} },
   { at: '写在王面前的《日志》里', set: 'journal', dur: 8, p: {} },
 ];
-const START = Object.fromEntries(BEATS.map((b) => [b.set, {}])); START.before = { come: 0, crown: 0 }; START.gateway = { sit: 0, say: 0 };
+const START = Object.fromEntries(BEATS.map((b) => [b.set, {}])); START.before = { come: 0, crown: 0, z: 0 }; START.gateway = { sit: 0, say: 0 };
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, ell, fill, ink, moon, palm, path, ring, seg } = K;
   const S = susa(K), { box, cloth, couch, crowd, crown, cypress, dish, esther, fade, gate, hall, haze, house, king, lampstand, letter, mord, night, one, palaceFar, post, rings, robe, scroll, seatY, shape, steps, table, throne, town, wave, yard } = S;
   const COLS = [-360, -250, -140, -30, 24, 376, 430, 540, 650, 760];
@@ -60,7 +62,7 @@ const sets = (K) => {
     },
     adopt({ now, s }) {
       S.room(222); const t = ramp(s, 0.4, 3), k = ramp(s, 3, 6.4), mx = lerp(350, 256, ramp(s, 1.6, 4.4)); box(236, 84, 34, 28, '#1c2c50', GOLD, 1, 1.4); S.lamp(330, 150, 1.6, now); box(312, 158, 40, 6, '#6a4a2e', GOLD, 1, 1.1); K.jar(370, 222, 44, 1); box(40, 200, 96, 10, '#6a4a2e', GOLD, 1, 1.2); for (const x of [48, 128]) seg(x, 210, x, 222, GOLD, 1, 2.6); box(42, 191, 92, 9, '#4a4468', PALE, 0.8, 1);
-      for (const x of [66, 106]) { one(x, 180, JEW, 9, 1 - t); ring(x, 180, 9, PALE, 0.8 * t, 1.3); } // 父亲母亲的光灭了，只剩一圈；小小的金光被接过去
+      for (const x of [66, 106]) { const r = x < 80 ? 10 : 6.5, y = 190 - r; one(x, y, JEW, r, 1 - t); ring(x, y, r, PALE, 0.8 * t, 1.3); } // 父亲母亲的光灭了，只剩一圈；小小的金光被接过去
       const ex = lerp(142, 224, k), ey = lerp(214, 206, k); haze(ex, ey, 60, 50, 0.6 + 0.5 * k); one(ex, ey, ESTHER, 6.5); steps((q) => [lerp(350, 256, q), 218], ramp(s, 1.6, 4.4), MORD, 1.1, 0.1); haze(mx, 200, 60, 54, 0.9, MORD); mord(mx, 200, 13); S.tears(142, 206, 222, now, 1 - k);
     },
     taken({ now, s }) {
@@ -97,7 +99,7 @@ const sets = (K) => {
       const f = (q) => [lerp(26, 292, q), 246]; steps((q) => [f(q)[0], 266], t, ESTHER, 1.2, 0.05); haze(...f(t), 66, 54, 1); one(...f(t), ESTHER, 11); one(f(t)[0] + 30, 238, AIDE, 7.5); for (let n = 0; n < 12; n++) { const x = 6 + n * 35, a = ramp(t, (x - 26) / 300, (x + 40) / 300); one(x, 282, MAID, 3.4 + a * 1.4, 0.6 + 0.4 * a); }
     },
     before({ now, s, p, B }) {
-      hall({ cols: COLS }); cloth(70, 128, 42, 100, 'purple', now); cloth(272, 330, 42, 100, 'purple', now); throne(200, 214, 1.05); king(200, seatY(214, 1.05), 10); for (const x of [92, 308]) lampstand(x, 222, 76, now); const y = lerp(300, 248, p.come); haze(200, y, 90, 60, 1); one(200, y, ESTHER, 12); if (B.p.crown) { const t = p.crown; crown(lerp(136, 200, t), lerp(196, y - 15, t), 1.35, 1, 6); rings(200, y, ramp(s, 3, 5), now, GOLD, 4, 22); } else { steps((q) => [200, lerp(330, 258, q)], p.come, ESTHER, 1.2, 0.2); box(118, 197, 36, 7, '#7c2f3a', GOLD, 1, 1.1); crown(136, 196, 1.35, 1, 6); }
+      push(p.z, 200, 196, 1.6); hall({ cols: COLS }); cloth(70, 128, 42, 100, 'purple', now); cloth(272, 330, 42, 100, 'purple', now); throne(200, 214, 1.05); king(200, seatY(214, 1.05), 10); for (const x of [92, 308]) lampstand(x, 222, 76, now); const y = lerp(300, 248, p.come); haze(200, y, 90, 60, 1); one(200, y, ESTHER, 12); if (B.p.crown) { const t = p.crown; crown(lerp(136, 200, t), lerp(196, y - 15, t), 1.35, 1, 6); rings(200, y, ramp(s, 3, 5), now, GOLD, 4, 22); } else { steps((q) => [200, lerp(330, 258, q)], p.come, ESTHER, 1.2, 0.2); box(118, 197, 36, 7, '#7c2f3a', GOLD, 1, 1.1); crown(136, 196, 1.35, 1, 6); }
       for (let n = 0; n < 16; n++) { const e = n % 2 ? 1 : -1, m = n >> 1; one(200 + e * (70 + m * 24), 252 + (m % 2) * 14, m % 3 ? MAID : AIDE, 5); }
     },
     feast({ now, s }) {
@@ -110,7 +112,7 @@ const sets = (K) => {
     },
     plot({ now, s }) {
       hall({ cols: [-360, -250, -140, -30, 430, 540, 650, 760] }); const t = ramp(s, 0.6, 4); box(240, 78, 92, 128, '#12182f', GOLD, 1, 2); box(230, 66, 112, 13, '#6a4a2e', GOLD, 1, 1.4); g.save(); g.beginPath(); g.rect(241, 79, 90, 126); g.clip(); haze(286, 150, 60, 70, 1, AHAS); g.restore(); couch(286, 204, 0.62, 'gold', 'purple'); king(278, 172, 8.5); for (const x of [226, 346]) { seg(x, 226, x, 118, '214,190,150', 1, 2.6); path([[x - 5, 120], [x, 100], [x + 5, 120]]); g.closePath(); fill('rgb(214,224,244)'); } // 门口的两个：光从橙变红，中间藏着一把短剑
-      const c = [0, 1, 2].map((n) => Math.round(lerp([244, 168, 104][n], [226, 76, 66][n], t))).join(','); haze(130, 214, 90, 60, 1.1 * t, '200,50,50'); one(lerp(210, 158, t), 214, c, 10); one(lerp(46, 102, t), 214, c, 10); wave(158, 214, Math.PI, now, c, t, 3, 26, 0.5); wave(102, 214, 0, now, c, t, 3, 26, 0.5); at(130, 254, 1.57, () => fade(ramp(s, 3, 4.6), () => { path([[-4, -10], [-4, -38], [0, -50], [4, -38], [4, -10]]); g.closePath(); fill('#a3afd4'); ink('240,246,255', 1, 1.3); seg(0, -44, 0, -12, '90,104,150', 1, 1); shape([[-6, -8], [-6, -15, 0, -11], [6, -15, 6, -8], [0, -5, -6, -8]]); g.closePath(); fill('#a87c34'); ink('255,232,170', 1, 1.1); box(-3.4, -6, 6.8, 15, '#6a4a2e', GOLD, 1, 1.1); ell(0, 11, 5.5, 3.6); fill('#a87c34'); ink('255,232,170', 1, 1); }));
+      const c = [0, 1, 2].map((n) => Math.round(lerp([244, 168, 104][n], [226, 76, 66][n], t))).join(','); haze(130, 214, 90, 60, 1.1 * t, '200,50,50'); one(lerp(210, 154, t), 228, c, 8.6); one(lerp(46, 104, t), 206, c, 11); wave(154, 228, Math.PI, now, c, t, 3, 26, 0.5); wave(104, 206, 0, now, c, t, 3, 26, 0.5); at(130, 254, 1.57, () => fade(ramp(s, 3, 4.6), () => { path([[-4, -10], [-4, -38], [0, -50], [4, -38], [4, -10]]); g.closePath(); fill('#a3afd4'); ink('240,246,255', 1, 1.3); seg(0, -44, 0, -12, '90,104,150', 1, 1); shape([[-6, -8], [-6, -15, 0, -11], [6, -15, 6, -8], [0, -5, -6, -8]]); g.closePath(); fill('#a87c34'); ink('255,232,170', 1, 1.1); box(-3.4, -6, 6.8, 15, '#6a4a2e', GOLD, 1, 1.1); ell(0, 11, 5.5, 3.6); fill('#a87c34'); ink('255,232,170', 1, 1); }));
     },
     relay({ now, s }) {
       night(150, 0.2); g.fillStyle = '#1c2650'; g.fillRect(L, 206, R - L, 400); gate(70, 214, 0.72); box(146, 100, 112, 114, '#4a3450', GOLD, 1, 1.6); S.crenels(147, 258, 100, GOLD, 12); cloth(152, 176, 112, 82, 'blue', now); cloth(228, 252, 112, 82, 'blue', now); box(276, 86, 122, 128, '#2e2a4a', GOLD, 1, 1.6); S.crenels(277, 398, 86, GOLD, 12); throne(337, 212, 0.86); king(337, seatY(212, 0.86), 9); const a = ramp(s, 0.4, 2.8), b = ramp(s, 3.6, 6.4); mord(70, 238, 11); esther(202, 184, 10); // 一句话：先到王后那里，再到王那里；带着的始终是青绿

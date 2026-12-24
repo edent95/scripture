@@ -22,7 +22,7 @@ export const BEATS = [
   { at: '把财产挥霍掉了', set: 'city', dur: 7, p: {} },
   { at: '又闹起大饥荒', set: 'famine', dur: 6, p: {} },
   { at: '自己的田里去放猪', set: 'pigs', dur: 6, p: { near: 0 }, hire: 1 },
-  { at: '拿猪吃的豆荚来填肚子', set: 'pigs', dur: 6.5, p: { near: 1 }, pass: 1 },
+  { at: '拿猪吃的豆荚来填肚子', set: 'pigs', dur: 6.5, p: { near: 1, z: 1 }, pass: 1 },
   { at: '我父亲有多少雇工', set: 'pigs', dur: 7, p: { near: 1, mem: 1 } },
   { at: '于是他起来', set: 'way', dur: 6.5, p: {} },
   { at: '父亲就看见了他', set: 'back', dur: 6, p: { see: 1 } },
@@ -39,7 +39,7 @@ export const BEATS = [
   { at: '我所有的都是你的', set: 'all', dur: 7, p: {} },
   { at: '可是我们应该庆祝', set: 'door', dur: 8, p: {} },
 ];
-const START = { talk: { near: 0, table: 0, ph: 0 }, flock: {}, carry: {}, home: {}, heaven: {}, room: { found: 0 }, angels: {}, share: { split: 0 }, leave: {}, city: {}, famine: {}, pigs: { near: 0, mem: 0 }, way: {}, back: { see: 0, run: 0 }, close: {}, gifts: {}, calf: {}, feast: {}, yard: { come: 0, mad: 0, dad: 0 }, years: {}, versus: {}, all: {}, door: {} };
+const START = { talk: { near: 0, table: 0, ph: 0 }, flock: {}, carry: {}, home: {}, heaven: {}, room: { found: 0 }, angels: {}, share: { split: 0 }, leave: {}, city: {}, famine: {}, pigs: { z: 0, near: 0, mem: 0 }, way: {}, back: { see: 0, run: 0 }, close: {}, gifts: {}, calf: {}, feast: {}, yard: { come: 0, mad: 0, dad: 0 }, years: {}, versus: {}, all: {}, door: {} };
 
 const RND = (() => { const r = seeded(1507); return Array.from({ length: 220 }, () => [r(), r(), r(), r()]); })();
 // 九十九只羊：一只一只撒开，挤了就换个地方；远的先画
@@ -121,6 +121,8 @@ const sets = (K) => {
   /** 一片麦子 */
   const wheat = (x0, x1, y, rows, now, c = GRAIN, a = 0.9) => { g.beginPath(); for (let r = 0; r < rows; r++) for (let x = x0 + (r % 2) * 4; x < x1; x += 8) { const h = 15 + r * 2, w = Math.sin(now * 1.1 + x * 0.08) * 2, by = y + r * 8; g.moveTo(x, by); g.lineTo(x + w, by - h); for (let n = 0; n < 3; n++) { const q = by - h + n * 3; g.moveTo(x + w - 2.6, q - 2); g.lineTo(x + w, q + 1); g.lineTo(x + w + 2.6, q - 2); } } ink(c, a, 0.95); };
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     talk({ s, now, p }) {
       day(0.45); far(166); ground(172, '#17203c'); grass(182, 90, now);
@@ -221,6 +223,7 @@ const sets = (K) => {
       const k = ramp(s, 1, 4.6); gold(200, 214, lerp(1, 0.5, k), lerp(6, 4, k)); for (let n = 0; n < 3; n++) { const q = 1 - ((now * 0.25 + n / 3) % 1); ring(200, 214, 6 + q * 30, GOLD, 0.6 * (1 - q) * k, 1); } // 往里收的圈：饿
     },
     pigs({ s, now, p, B }) {
+      near(p.z, 205, 210, 1.6);
       day(p.mem > 0.3 ? 0.18 : 0.3); town(-40, 164, 0.6, 0.5, now); town(470, 164, 0.6, 0.5, now); far(168, 0.7); ground(172, '#262235');
       seg(L, 178, R, 178, GRAIN, 0.9, 1.8); seg(L, 189, R, 189, GRAIN, 0.8, 1.5); for (let x = L; x < R; x += 34) { path([[x, 199], [x, 170]]); ink('120,96,66', 1, 4.4); path([[x, 199], [x, 170]]); ink(GRAIN, 0.8, 1); } for (let n = 0; n < 26; n++) { ell(L + RND[n][0] * 1240, 208 + RND[n][1] * 62, 14 + RND[n][2] * 20, 3); fill('rgba(12,14,28,0.5)'); }
       // 食槽和豆荚

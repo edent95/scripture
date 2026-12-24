@@ -4,7 +4,7 @@ import { BOAZ, GRAIN, KIN, props } from './ruth-kit.js';
 
 export const BEATS = [
   { at: '波阿斯上到城门口', set: 'gate', dur: 4.5, p: { bz: 1 } },
-  { at: '某某人，你过来', set: 'gate', dur: 5, p: { bz: 1, kin: 1 } },
+  { at: '某某人，你过来', set: 'gate', dur: 5, p: { bz: 1, kin: 1, z: 1 } },
   { at: '请坐在这里。」他们就坐下了', set: 'gate', dur: 5, p: { bz: 1, kin: 1, ten: 1 } },
   { at: '以利米勒的那块田', set: 'plot', dur: 5, p: { on: 1 } },
   { at: '我来赎回', set: 'plot', dur: 4, p: { on: 1, kin: 1 } },
@@ -22,22 +22,24 @@ export const BEATS = [
   { at: '一共十个名字', set: 'line', dur: 8, p: { on: 1 } },
   { at: '从摩押来捡麦穗的女子', set: 'line', dur: 6, p: { on: 1, ruth: 1 }, held: 1 },
 ];
-const START = { gate: { bz: 0, kin: 0, ten: 0, all: 0 }, plot: { on: 0, kin: 0, ruth: 0, off: 0 }, shoe: { on: 0 }, wed: { on: 0 }, tree: { on: 0 }, birth: { child: 0 }, seven: { on: 0 }, hold: { on: 0, folk: 0 }, line: { on: 0, ruth: 0 } };
+const START = { gate: { bz: 0, kin: 0, ten: 0, all: 0, z: 0 }, plot: { on: 0, kin: 0, ruth: 0, off: 0 }, shoe: { on: 0 }, wed: { on: 0 }, tree: { on: 0 }, birth: { child: 0 }, seven: { on: 0 }, hold: { on: 0, folk: 0 }, line: { on: 0, ruth: 0 } };
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, bale, ell, fill, ink, jar, light, moon, palm, path, ring, seg, shout } = K;
   const { ruth, naomi, boaz, ground, day, town, ear, field, sheaf, pile, room, gone, dots, steps, sun, hills } = props(K);
   const baby = (x, y, a = 1) => { light(x, y, 3.2, '255,236,190', a); };
   return {
     gate({ s, now, p, B }) {
-      day(0.6); hills(150, L, R, 0.7); ground(206, '#16203c');
+      push(p.z, 112, 188, 2); day(0.6); hills(150, L, R, 0.7); ground(206, '#16203c');
       // 城门：两座门楼夹着高高的门洞，里面看得见街
       g.fillStyle = '#17223f'; g.fillRect(L, 92, R - L, 116); seg(L, 92, R, 92, GOLD, 0.9, 1.4); for (let y = 102, m = 0; y < 206; y += 10, m++) { seg(L, y, R, y, GOLD, 0.17, 0.5); for (let x = L + (m % 2) * 11; x < R; x += 22) seg(x, y, x, y + 10, GOLD, 0.13, 0.5); } for (let x = L; x < R; x += 20) { g.beginPath(); g.rect(x, 82, 11, 10); fill('#17223f'); ink(GOLD, 0.8, 0.9); }
       g.beginPath(); g.moveTo(154, 208); g.lineTo(154, 120); g.arc(200, 120, 46, Math.PI, TAU); g.lineTo(246, 208); g.closePath(); g.save(); g.clip(); const q = g.createLinearGradient(0, 70, 0, 208); q.addColorStop(0, '#5a5470'); q.addColorStop(1, '#c08a52'); g.fillStyle = q; g.fillRect(150, 70, 100, 140); at(200, 204, 0, () => { g.scale(0.62, 0.62); town(0.6, now, 0); }); g.restore(); g.beginPath(); g.moveTo(154, 208); g.lineTo(154, 120); g.arc(200, 120, 46, Math.PI, TAU); g.lineTo(246, 208); ink(GOLD, 1, 1.8); for (let n = 0; n <= 10; n++) { const a = Math.PI + (n / 10) * Math.PI; seg(200 + Math.cos(a) * 46, 120 + Math.sin(a) * 46, 200 + Math.cos(a) * 56, 120 + Math.sin(a) * 56, GOLD, 0.8, 1); }
       for (const e of [-1, 1]) { const x = 200 + e * 86; g.beginPath(); g.rect(x - 27, 56, 54, 152); fill('#1b2748'); ink(GOLD, 0.95, 1.4); for (let y = 66; y < 206; y += 10) seg(x - 25, y, x + 25, y, GOLD, 0.2, 0.5); for (let n = 0; n < 4; n++) { g.beginPath(); g.rect(x - 27 + n * 15, 46, 9, 10); fill('#1b2748'); ink(GOLD, 0.9, 1); } g.beginPath(); g.rect(x - 5, 88, 10, 18); fill('#070b17'); ink(GOLD, 0.9, 1); }
       // 石凳
       for (const [x, w] of [[36, 96], [268, 96]]) { g.beginPath(); g.rect(x, 218, w, 7); fill('#26355c'); ink(PALE, 0.95, 1.1); for (const d of [8, w - 14]) { g.beginPath(); g.rect(x + d, 225, 6, 9); fill('#1b2748'); ink(PALE, 0.8, 0.9); } }
-      const bx = lerp(200, 116, p.bz), kx = p.kin < 0.02 ? 420 : lerp(420, 142, p.kin); boaz(bx, lerp(200, 212, p.bz), 1, 5.6); if (p.kin > 0.02) light(kx, 212 + Math.sin(p.kin * Math.PI) * 8, 4.8, KIN, 1);
+      const bx = lerp(200, 116, p.bz) - 24 * p.z, kx = p.kin < 0.02 ? 420 : lerp(420, 142, p.kin) - 24 * p.z; boaz(bx, lerp(200, 212, p.bz), 1, 5.6); if (p.kin > 0.02) light(kx, 212 + Math.sin(p.kin * Math.PI) * 8, 4.8, KIN, 1);
       for (let n = 0; n < 10; n++) { const t = cl(p.ten * 1.9 - n * 0.09); if (t > 0) light(lerp(200, 274 + (n % 5) * 20, t), lerp(190, 212 + (n > 4 ? 22 : 0), t), 3.5, LAMP, t); }
       if (p.all > 0.02) for (let n = 0; n < 30; n++) light(-60 + n * 18, 244 + (n % 3) * 7, 2.2, LAMP, 0.8 * p.all); if (B.say) shout(bx, 212, 1, 170, BOAZ);
     },
@@ -59,7 +61,7 @@ const sets = (K) => {
       ell(x, 206, 48 - Math.sin(Math.PI * p.on) * 14, 5); fill('rgba(4,7,16,0.5)'); for (let n = 0; n < 10; n++) light(56 + n * 32, 238 + (n % 2) * 5, 3, LAMP, 0.8);
     },
     wed({ s, now }) {
-      day(0.4); hills(176, L, R, 0.7); at(200, 192, 0, () => { g.scale(1.2, 1.2); town(1, now); }); ground(196); const t = ramp(s, 0.4, 3), x = 200; boaz(lerp(300, x + 9, t), 218, 1, 5.6); ruth(lerp(90, x - 10, t), 219, 1, 4.8); steps(90, lerp(90, x - 18, t), 228, GOLD, 0.8); steps(300, lerp(300, x + 18, t), 228, BOAZ, 0.8); for (let n = 0; n < 5; n++) ring(x, 218, 21 + n * 8 + Math.sin(now * 1.3 + n), n % 2 ? BOAZ : GOLD, ramp(s, 2.6, 4) * (0.8 - n * 0.14), 1.2); for (let n = 0; n < 18; n++) { const a = Math.PI * (0.05 + (n / 17) * 0.9); light(x + Math.cos(a) * 128, 214 + Math.sin(a) * 34, 2.3, LAMP, 0.85); }
+      day(0.4); hills(176, L, R, 0.7); at(200, 192, 0, () => { g.scale(1.2, 1.2); town(1, now); }); ground(196); const t = ramp(s, 0.4, 3), x = 200; boaz(lerp(300, x + 7, t), 218 - 8 * t, 1, 5.8); ruth(lerp(90, x - 8, t), 219 + 7 * t, 1, 4.4); steps(90, lerp(90, x - 18, t), 228, GOLD, 0.8); steps(300, lerp(300, x + 18, t), 228, BOAZ, 0.8); for (let n = 0; n < 5; n++) ring(x, 218, 21 + n * 8 + Math.sin(now * 1.3 + n), n % 2 ? BOAZ : GOLD, ramp(s, 2.6, 4) * (0.8 - n * 0.14), 1.2); for (let n = 0; n < 18; n++) { const e = n % 2 ? 1 : -1, m = n >> 1; light(x + e * (74 + m * 13), 214 + ((m * 17) % 29), 2.3, LAMP, 0.85); } // 看见证的人站在两边（以前排成一弯，和两点光合起来像笑脸）
     },
     tree({ s, now }) {
       // 两个人，十二支：一条根上长出两根枝，再分成十二个头
@@ -67,7 +69,7 @@ const sets = (K) => {
       boaz(208, 226, 1, 5); ruth(192, 227);
     },
     birth({ s, now, p }) {
-      room(now, { lamp: 1, dayK: 0 }); const t = p.child; boaz(224, 188, 1, 5.4); ruth(176, 189, 1, 4.8); g.beginPath(); g.moveTo(178, 200); g.quadraticCurveTo(200, 222, 222, 200); g.closePath(); fill('#3a3222'); ink(GOLD, 0.95, 1.4); for (let n = 1; n < 5; n++) { g.beginPath(); g.moveTo(180 + n * 2.6, 200 + n * 2); g.quadraticCurveTo(200, 219 - n, 220 - n * 2.6, 200 + n * 2); ink(GOLD, 0.45, 0.7); } g.beginPath(); g.moveTo(186, 216); g.quadraticCurveTo(200, 222, 214, 216); ink(GOLD, 0.9, 1.6); // 摇篮
+      room(now, { lamp: 1, dayK: 0 }); const t = p.child; boaz(150, 180, 1, 5.6); ruth(168, 197, 1, 4.6); g.beginPath(); g.moveTo(178, 200); g.quadraticCurveTo(200, 222, 222, 200); g.closePath(); fill('#3a3222'); ink(GOLD, 0.95, 1.4); for (let n = 1; n < 5; n++) { g.beginPath(); g.moveTo(180 + n * 2.6, 200 + n * 2); g.quadraticCurveTo(200, 219 - n, 220 - n * 2.6, 200 + n * 2); ink(GOLD, 0.45, 0.7); } g.beginPath(); g.moveTo(186, 216); g.quadraticCurveTo(200, 222, 214, 216); ink(GOLD, 0.9, 1.6); // 摇篮
       baby(200, 197, ramp(s, 2, 4)); for (let n = 0; n < 16; n++) { const a = (n / 16) * TAU, k = ramp(s, 3, 4.6) * (n % 2 ? 14 : 21); seg(200 + Math.cos(a) * 9, 197 + Math.sin(a) * 9, 200 + Math.cos(a) * (9 + k), 197 + Math.sin(a) * (9 + k), GOLD, 0.7 * t, 1); }
     },
     seven({ s, now }) {

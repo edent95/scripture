@@ -2,6 +2,7 @@
 // 光照第 1 章：约书亚 金带天蓝，众人 蓝白，迦南的王 暗红带一道环；耶和华军队的统帅 = 一道竖着的暖白亮光，旁边一把拔出来的刀。割礼只画石刀和叠好的布。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { MUD, STONE, WOOD, joshuaProps } from './joshua-1.js';
+import { roughStones } from './joshua-4.js';
 
 const RND = (() => { const r = seeded(6595); return Array.from({ length: 1200 }, () => r()); })();
 export const CAPTAIN = '255,250,236';
@@ -37,7 +38,7 @@ export function gilgalProps(K) {
 
 const sets = (K) => {
   const { g, at, ell, fill, ink, light, moon, path, ring, seg, sky } = K;
-  const J = gilgalProps(K), { T, above, bowl, box, camp, captain, chief, city, curve, datePalm, day, elder, fade, fire, flint, foe, folk, gilgal, haze, joshua, knoll, linen, loaf, mat, motes, out, prints, ridge, sack, shape, sun, tufts, twelve } = J;
+  const J = roughStones(K, gilgalProps(K)), { T, above, bowl, box, camp, captain, chief, city, curve, datePalm, day, elder, fade, fire, flint, foe, folk, gilgal, haze, joshua, knoll, linen, loaf, mat, motes, out, prints, ridge, sack, shape, sun, tufts, twelve } = J;
   return {
     melt({ s, now }) {
       // 山上海边一座座小城，王的光原来又大又亮；消息从右边一路传过来，光一个个缩小、发暗

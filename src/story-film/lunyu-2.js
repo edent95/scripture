@@ -1,6 +1,6 @@
 // 《论语》第二篇的画面：二十四段话，一段一个意思。没有情节，只画话里说到的东西和关系，不加人、不加事。
 // 谁是哪种光见 lunyu-kit.js：孔子、君子 = 金；学生和一般人 = 蓝白，子贡 = 青；父母、祖先 = 橙；君主 = 紫；讨好、装出来的 = 粉；过错、危险 = 红。
-// 心里有了（羞耻心、明白、恭敬）= 光点中间一点金；没有 = 中间是空的。
+// 心里有了（羞耻心、明白、恭敬）= 整点光变成金的；没有 = 光点发暗。（不画金芯、黑芯，一群人看着像一排眼珠。）
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { KING, LAND, LEAF, ORA, PINK, RED, RND, TEAL, mod, props } from './lunyu-kit.js';
 
@@ -53,8 +53,8 @@ const sets = (K) => {
   const { g, at, ell, fill, hills, horse, ink, jar, light, moon, path, ring, seg, sky, bale, spokes, dawn } = K;
   const { glow, dim, ground, bez, part, along, rays, sage, tree, hut, home, hall, mat, slip, slips, desk, bowl, lamp, cart } = props(K);
   let drift = 0, was = 0;
-  /** 心里那一点金 */
-  const heart = (x, y, r, k) => { if (k <= 0.01) return; ell(x, y, r * 0.6 * k, r * 0.6 * k); fill(CORE); };
+  /** 心里有了：整点光变成金的 */
+  const heart = (x, y, r, k) => { if (k <= 0.01) return; light(x, y, r, GOLD, cl(k)); };
   const person = (x, y, r, k = 0, a = 1) => { light(x, y, r, LAMP, a); if (a > 0.5) heart(x, y, r, k); };
   const stage = (now, F, trees = [[-60, 1.6], [-190, 1.9], [-330, 1.5], [460, 1.6], [590, 1.9], [730, 1.5]], clear = 0.95) => { sky(clear); hills(F - 6, L, R, 0.85); ground(F); for (const [x, k] of trees) tree(x, F + 3, k, now); };
   const plane = (H) => { hills(H, L, R, 0.9); g.fillStyle = LAND; g.fillRect(L, H, R - L, 600); seg(L, H, R, H, PALE, 0.6, 1); for (let n = 1; n < 10; n++) seg(L, H + n * n * 2.3, R, H + n * n * 2.3, PALE, 0.12, 0.6); };
@@ -72,7 +72,7 @@ const sets = (K) => {
       hills(F - 4, L, R, 1); ground(F); for (const [x, z] of [[-70, 1.5], [-200, 1.8], [-340, 1.5], [470, 1.5], [600, 1.8], [740, 1.5]]) tree(x, F + 3, z, now);
       // 地上也一样：好君主在中间，臣子和百姓围着他
       const folk = (front) => { for (let n = 0; n < 24; n++) { const t = (n / 24) * TAU - turn * 0.8; if ((Math.sin(t) > 0) === front) person(X + Math.cos(t) * 158, F + 14 + Math.sin(t) * 24, 4.6 + Math.sin(t), k); } };
-      ell(X, F + 14, 158, 24); ink(GOLD, 0.5 * k, 1.1); folk(false); hall(X, F + 14, 0.86); glow(X, F - 14, 60, 46, KING, 0.6); light(X, F - 14, 7.5, KING, 1); heart(X, F - 14, 7.5, 1); ring(X, F - 14, 14, GOLD, k, 1.2); folk(true);
+      ell(X, F + 14, 158, 24); ink(GOLD, 0.5 * k, 1.1); folk(false); hall(X, F + 14, 0.86); glow(X, F - 14, 60, 46, KING, 0.6); light(X, F - 14, 7.5, KING, 1); ring(X, F - 14, 14, GOLD, k, 1.2); folk(true);
       seg(X, Y + 16, X, F - 66, GOLD, 0.45 * k, 1); light(X, Y, 8, GOLD, 1); for (let n = 0; n < 4; n++) { const t = (n * TAU) / 4; seg(X + Math.cos(t) * 11, Y + Math.sin(t) * 11, X + Math.cos(t) * 25, Y + Math.sin(t) * 25, GOLD, 1, 1.5); }
     },
 
@@ -89,11 +89,11 @@ const sets = (K) => {
       drift += cl(now - was, 0, 0.1) * p.good; was = now; const H = 122, A = 164, B = 238, KX = 316; sky(0.95); hills(H, L, R, 1); g.fillStyle = LAND; g.fillRect(L, H, R - L, 600); seg(L, H, R, H, PALE, 0.7, 1);
       for (const [x, z] of [[70, 1], [150, 1.1], [-20, 0.9], [-130, 1.1], [-260, 1], [-370, 1.1], [470, 1], [580, 1.1], [700, 1]]) hut(x, H + 16, z, 0.35 + 0.6 * p.good);
       path([[L, A], [R, A], [R, B], [L, B]]); g.closePath(); fill('#212c4c'); if (p.good > 0.01) { glow(200, 201, 420, 60, GOLD, 0.35 * p.good); for (const y of [A, B]) seg(L, y, R, y, GOLD, 0.7 * p.good, 1.4); }
-      hall(KX, A - 18, 0.74); light(KX, A - 42, 7, KING, 1); heart(KX, A - 42, 7, p.good); ring(KX, A - 42, 13, GOLD, p.good, 1.3); if (p.law > 0.01) rays(KX, A - 42, 11, 18, 12, RED, p.law, now * 0.2); if (p.good > 0.01) for (let n = 0; n < 3; n++) { const t = mod(now * 0.25 + n / 3, 1); ell(KX, A - 40, t * 260, t * 90); ink(GOLD, 0.6 * (1 - t) * p.good, 1.2); }
+      hall(KX, A - 18, 0.74); light(KX, A - 42, 7, KING, 1); ring(KX, A - 42, 13, GOLD, p.good, 1.3); if (p.law > 0.01) rays(KX, A - 42, 11, 18, 12, RED, p.law, now * 0.2); if (p.good > 0.01) for (let n = 0; n < 3; n++) { const t = mod(now * 0.25 + n / 3, 1); ell(KX, A - 40, t * 260, t * 90); ink(GOLD, 0.6 * (1 - t) * p.good, 1.2); }
       const bar = (y) => { if (p.law < 0.02) return; for (const q of [-26, -12]) seg(L, y + q * p.law, R, y + q * p.law, RED, 0.85 * p.law, 1.5); for (let x = L; x < R; x += 17) { seg(x, y + 2, x, y - 32 * p.law, RED, 0.95 * p.law, 2); path([[x - 3, y - 32 * p.law], [x, y - 40 * p.law], [x + 3, y - 32 * p.law]]); ink(RED, p.law, 1.4); } };
       bar(A + 8);
-      // 栅栏里的人贴着边找空子，心里是空的；栅栏没了，心里有了一点金，自己顺着路走
-      FOLK.forEach(([x0, b, c], n) => { const x = L + mod(x0 - L + drift * 11, R - L), y1 = lerp(A + 20, B - 14, n % 3 === 0 ? 0.05 + b * 0.1 : n % 3 === 1 ? 0.9 : b) + Math.sin(now * 3 + n * 2) * 3, y2 = n % 2 ? 190 : 214, y = lerp(y1, y2, p.good), xx = x + Math.sin(now * 2.4 + n) * 4 * p.law; light(xx, y, 6, LAMP, 1); ell(xx, y, 3.4 * p.law, 3.4 * p.law); fill('#0a1022'); heart(xx, y, 6.4, p.good); if (p.good > 0.05) ring(xx, y, 10, GOLD, 0.7 * p.good, 1); });
+      // 栅栏里的人贴着边找空子，光是暗的；栅栏没了，光变成金的，自己顺着路走
+      FOLK.forEach(([x0, b, c], n) => { const x = L + mod(x0 - L + drift * 11, R - L), y1 = lerp(A + 20, B - 14, n % 3 === 0 ? 0.05 + b * 0.1 : n % 3 === 1 ? 0.9 : b) + Math.sin(now * 3 + n * 2) * 3, y2 = (n % 2 ? 190 : 214) + (b - 0.5) * 20, y = lerp(y1, y2, p.good), xx = x + Math.sin(now * 2.4 + n) * 4 * p.law; light(xx, y, 5.4 + c * 1.4, LAMP, 1 - 0.45 * p.law); heart(xx, y, 5.6 + c * 1.6, p.good); });
       bar(B + 8);
     },
 
@@ -107,7 +107,7 @@ const sets = (K) => {
         if (n === 0) { desk(X, Y + 22, 36, 20); slips(X - 30, Y + 22, 54, 22, k); path(bez(X - 6, Y - 6, X - 6, Y - 30, X + 18, Y - 40)); ink(GOLD, k, 1.6); light(X + 18, Y - 40, 3.4, GOLD, k); } // 十五：书，和一个志向
         if (n === 1) { for (let m = 0; m < 5; m++) { const y = Y - 38 + m * 15; path(Array.from({ length: 23 }, (_, q) => { const x = -56 + q * 5; return [X + x, y - Math.exp(-((x / 17) ** 2)) * 9 * (m < 2 ? 1 : -0.6) + Math.sin(q * 0.7 + now * 2 + m) * 1.5]; })); ink(PALE, 0.5, 1); } for (let m = 0; m < 3; m++) { ell(X, Y + 34, 15 + m * 12, 4 + m * 3.4); ink(GOLD, 0.95 - m * 0.25, 1.5); } seg(X, Y + 34, X, Y - 26, GOLD, 1, 4); light(X, Y - 28, 7, GOLD, 1); } // 三十：风吹过来，站得稳
         if (n === 2) { path(Array.from({ length: 120 }, (_, q) => [X + Math.sin(q * 0.31) * 36 + Math.sin(q * 0.83) * 11, Y + Math.cos(q * 0.23) * 34 + Math.sin(q * 0.57) * 11])); ink(PALE, 0.75 - 0.42 * k, 1); path([[X, Y + 56], [X, Y - 34]]); ink(GOLD, k, 4); path([[X - 9, Y - 24], [X, Y - 36], [X + 9, Y - 24]]); ink(GOLD, k, 3); } // 四十：乱路里一条直的
-        if (n === 3) { for (let m = 0; m < 4; m++) { g.beginPath(); g.arc(X, Y - 62, 18 + m * 11 + mod(now * 6, 11), 0.35, Math.PI - 0.35); ink(GOLD, 0.7 - m * 0.13, 1.2); } path([[X - 5, Y - 60], [X + 5, Y - 60], [X + 15, Y + 40], [X - 15, Y + 40]]); g.closePath(); g.fillStyle = `rgba(${GOLD},0.34)`; g.fill(); light(X, Y + 32, 7.5, GOLD, 1); } // 五十：从天上来的
+        if (n === 3) { seg(X, Y + 32, X, Y - 26, GOLD, 0.8, 1.5); for (const [u, v, z] of [[0, -34, 3], [-19, -26, 1.9], [21, -29, 2.1], [-9, -45, 1.6], [12, -46, 1.8]]) { light(X + u, Y + v, z, GOLD, 0.8 + 0.2 * Math.sin(now * 2 + u)); } for (let m = 0; m < 3; m++) { const q = mod(now * 0.25 + m / 3, 1); ell(X, Y + 26 - q * 50, 2, 2); fill(`rgba(${GOLD},${Math.sin(Math.PI * q)})`); } light(X, Y + 32, 7.5, GOLD, 1); } // 五十：从天上来的
         if (n === 4) { for (const [m, [d, c]] of [[0, PINK], [Math.PI, TEAL], [-Math.PI / 2, LAMP]].entries()) for (let q = 0; q < 4; q++) { const w = 58 - q * 13 - mod(now * 9 + m * 3, 13); if (w > 10) { g.beginPath(); g.arc(X, Y, w, d - 0.62, d + 0.62); ink(w < 26 ? GOLD : c, 0.95, 2); } } light(X, Y, 9, GOLD, 1); } // 六十：四面来的声音，一声声都进得去
         if (n === 5) { const at5 = (q) => [X + 24 * Math.sin(q * 0.9) + 7 * Math.sin(q * 2.3 + 1), Y + 22 * Math.sin(q * 0.61 + 2) + 9 * Math.sin(q * 1.7)]; g.beginPath(); g.rect(X - 38, Y - 38, 76, 76); ink(GOLD, 1, 3.6); for (let q = 1; q < 34; q++) { const [u, v] = at5(now * 1.6 - q * 0.12); ell(u, v, 2.6 - q * 0.05, 2.6 - q * 0.05); fill(`rgba(${GOLD},${0.85 - q * 0.022})`); } light(...at5(now * 1.6), 6.5, GOLD, 1); } // 七十：爱怎么走就怎么走，都在方框里
         g.restore(); }); seg(X, Y + 62, X, F + 14, GOLD, 0.7 * k, 1); ell(X, F + 16, 4, 4); fill(k > 0.5 ? CORE : '#35446c'); }
@@ -174,7 +174,7 @@ const sets = (K) => {
 
     see({ s, now }) {
       const F = 232, k = [0, 1, 2].map((n) => ramp(s, 0.5 + n * 1.9, 2 + n * 1.9)), X = 338, Y = 172, S = 34, all = k[2]; stage(now, F, [[-70, 1.6], [-200, 1.9], [-340, 1.5], [480, 1.6], [610, 1.9], [740, 1.5]]);
-      const xs = [106, 188, 270], end = lerp(lerp(lerp(xs[0], xs[1], k[0]), xs[2], k[1]), X, k[2]), h = (x) => 9 + (x - S) * 0.2; path([[S, Y - 6], [end, Y - h(end)], [end, Y + h(end)], [S, Y + 6]]); g.closePath(); { const q = g.createLinearGradient(S, 0, X, 0); q.addColorStop(0, `rgba(${GOLD},0.6)`); q.addColorStop(1, `rgba(${GOLD},0.25)`); g.fillStyle = q; g.fill(); }
+      const xs = [106, 188, 270], end = lerp(lerp(lerp(xs[0], xs[1], k[0]), xs[2], k[1]), X, k[2]); seg(S + 18, Y, end, Y, GOLD, 0.45, 1.2); for (let n = 0; n < 24; n++) { const q = mod(now * 0.05 + n / 24, 1), x = lerp(S + 18, X - 18, q); if (x < end) { ell(x, Y + Math.sin(q * 9) * 3, 2.1, 2.1); fill(`rgba(255,226,158,${0.95 * cl((end - x) / 14)})`); } }
       // 三道屏风，一道一道升上去：他做的事、他走的路、他心安的地方
       dim(k[0], () => bale(147, F - 2, 38, 30, 1)); dim(k[1], () => { for (let n = 0; n < 11; n++) { ell(196 + n * 11, F + 14 - Math.sin(n * 0.62) * 9 - n * 1.6 + (n % 2 ? 3 : -3), 4.2, 2, -0.2); fill(CORE); } });
       mat(X, Y + 26, 30); glow(X, Y, 90 * all, 90 * all, GOLD, 0.7 * all); light(X, Y, 14, LAMP, 0.3 + 0.7 * all); heart(X, Y, 16, all); for (let n = 0; n < 3; n++) ring(X, Y, 23 + n * 9 + Math.sin(now * 1.3) * 1.5, GOLD, all * (0.9 - n * 0.27), 1.4);
@@ -222,7 +222,7 @@ const sets = (K) => {
       for (let n = 0; n < 6; n++) { const t = mod(now * 0.5 + n / 6, 1); if (k < 1) slip(110 + RND[n][0] * 180, -30 + t * 170, 5, 30, 0.2, n + t * 2); }
       // 雾里绕来绕去，一步也没走出去
       for (let n = 0; n < 7; n++) glow(70 + n * 45 + Math.sin(now * 0.4 + n) * 12, 112 + (n % 3) * 22, 80, 34, PALE, 0.3 * f);
-      const P = (t) => [200 + Math.sin(t * 1.3) * 92 + Math.sin(t * 3.1) * 26, 108 + Math.sin(t * 1.9 + 1) * 38 + Math.cos(t * 2.7) * 14], T = s * 2.3; path(Array.from({ length: Math.max(2, Math.floor(T * 14)) }, (_, n) => P(n / 14))); ink(PALE, 0.75, 1.5); const [x, y] = P(T); light(x, y + Math.sin(now * 3) * 1.5, 8.5, LAMP, 0.95 - 0.25 * f); ell(x, y + Math.sin(now * 3) * 1.5, 4.8, 4.8); fill('#0a1022');
+      const P = (t) => [200 + Math.sin(t * 1.3) * 92 + Math.sin(t * 3.1) * 26, 108 + Math.sin(t * 1.9 + 1) * 38 + Math.cos(t * 2.7) * 14], T = s * 2.3; path(Array.from({ length: Math.max(2, Math.floor(T * 14)) }, (_, n) => P(n / 14))); ink(PALE, 0.75, 1.5); const [x, y] = P(T); light(x, y + Math.sin(now * 3) * 1.5, 8.5, LAMP, 0.95 - 0.4 * f);
     },
 
     danger({ s, now }) {
@@ -284,7 +284,7 @@ const sets = (K) => {
       const F = 222, k = ramp(s, 0.8, 6.4), r = k * 330, lit = (x) => cl((r - (x - 74)) / 34); stage(now, F, [[-90, 1.6], [-220, 1.9], [-350, 1.5], [490, 1.6], [620, 1.9], [750, 1.5]]);
       // 从一个家里开始，一家家亮过去，最后亮到宫里
       g.save(); g.beginPath(); g.rect(L, -200, R - L, F + 200); g.clip(); for (let n = 0; n < 4; n++) { const q = r - n * 34; if (q > 40) { g.beginPath(); g.arc(74, F, q, Math.PI, TAU); ink(GOLD, (0.7 - n * 0.15) * (1 - 0.5 * k), 1.6); } } glow(74, F, 90 + r, 90 + r * 0.6, GOLD, 0.35); g.restore();
-      for (const [x, y, z] of [[164, F - 26, 0.62], [222, F - 30, 0.62], [272, F - 34, 0.5]]) hut(x, y, z, lit(x)); for (const [x, y, z] of [[186, F + 6, 0.95], [246, F + 8, 0.95]]) hut(x, y, z, lit(x)); hall(334, F, 0.72); glow(334, F - 23, 70, 56, KING, 0.5); glow(334, F - 26, 100, 80, GOLD, 0.7 * lit(330)); light(334, F - 23, 8, KING, 1); heart(334, F - 23, 9, lit(330)); ring(334, F - 23, 15, GOLD, lit(330), 1.4); if (lit(330) > 0) rays(334, F - 23, 18, 24, 14, GOLD, lit(330), now * 0.12);
+      for (const [x, y, z] of [[164, F - 26, 0.62], [222, F - 30, 0.62], [272, F - 34, 0.5]]) hut(x, y, z, lit(x)); for (const [x, y, z] of [[186, F + 6, 0.95], [246, F + 8, 0.95]]) hut(x, y, z, lit(x)); hall(334, F, 0.72); glow(334, F - 23, 70, 56, KING, 0.5); glow(334, F - 26, 100, 80, GOLD, 0.7 * lit(330)); light(334, F - 23, 8, KING, 1); ring(334, F - 23, 15, GOLD, lit(330), 1.4); if (lit(330) > 0) rays(334, F - 23, 18, 24, 14, GOLD, lit(330), now * 0.12);
       home(74, F, 50, 78); light(44, F - 54, 8.6, ORA, 1); light(68, F - 42, 6.8, ORA, 1); light(110, F - 14, 7, LAMP, 1); ring(110, F - 14, 12.5, LAMP, 0.7, 1); const y = F - 14; for (const [a, b, h] of [[44, F - 54, F - 40], [68, F - 42, F - 34], [110, y, F - 40]]) { path(bez(78, y, (78 + a) / 2 + 3, h, a, b, 12)); ink(GOLD, 0.95, 1.6); } sage(78, y, 7.5, now);
       for (const [n, x] of [[0, 150], [1, 196], [2, 250], [3, 282], [4, 376]]) person(x, F + 24 + (n % 2) * 6, 6, lit(x));
     },
@@ -314,14 +314,14 @@ const sets = (K) => {
       home(66, F, 47, 82); desk(66, F - 22, 34, 22); for (const [x, h, r] of [[52, 58, 9], [80, 44, 7]]) { ring(x, F - h, r, ORA, 0.75, 1.7); glow(x, F - h, 22, 22, ORA, 0.25); }
       home(312, F, 66, 98); desk(312, F - 26, 48, 26); ring(312, F - 70, 13, COLD, 1, 2); ring(312, F - 70, 8, COLD, 0.6, 1); for (let n = 0; n < 5; n++) if (k > n / 6) bowl(276 + n * 18, F - 26, 8, 0.95, 1, now);
       if (k > 0.01) { glow(X, F - 14, 80 * k, 70 * k, PINK, 0.7 * k); for (let m = 0; m < 5; m++) { const P = Array.from({ length: 30 }, (_, n) => { const u = n / 29; return [lerp(X, m % 2 ? 322 : 304, u), lerp(F - 14, F - 70, u) - Math.sin(Math.PI * u) * (14 + m * 11) + Math.sin(u * 13 - now * 3 + m) * 4 * Math.sin(Math.PI * u)]; }); path(part(P, k)); ink(PINK, 0.9, 1.5); flow(P, now + m * 0.7, k, PINK, 1, 2.4); } }
-      const y = F - 12 + Math.sin(now * 3) ** 2 * 6 * k; light(X, y, 9, LAMP, 1); ell(X, y, 5, 5); fill('#0a1022'); ring(X, y, 15, PINK, 0.4 + 0.6 * k, 1.5); if (go < 0.99) for (const e of [-9, 9]) bowl(X + e, y - 14, 7, 0.9, 0, now);
+      const y = F - 12 + Math.sin(now * 3) ** 2 * 6 * k; light(X, y, 9, LAMP, 0.7); ring(X, y, 15, PINK, 0.4 + 0.6 * k, 1.5); if (go < 0.99) for (const e of [-9, 9]) bowl(X + e, y - 14, 7, 0.9, 0, now);
     },
 
     brave({ s, now }) {
       const F = 222, a = ramp(s, 0, 1.4), b = ramp(s, 2.6, 5.6), T = 312, X = lerp(lerp(56, 200, a), 66, b), shake = Math.sin(now * 16) * 1.6 * ramp(s, 1.8, 2.6) * (1 - b); stage(now, F, [[-70, 1.6], [-200, 1.9], [-340, 1.5], [490, 1.6], [620, 1.9], [750, 1.5]]);
       // 该做的事明明就在前面亮着，路也通；他看见了，走到半路又缩回来
-      path([[L, F + 4], [R, F + 4], [R, F + 28], [L, F + 28]]); g.closePath(); fill('#26325a'); seg(L, F + 4, R, F + 4, PALE, 0.6, 1); seg(L, F + 28, R, F + 28, PALE, 0.6, 1); // 前面路上亮着一个空位，正好等他站进去
-      glow(T, F + 6, 110, 90, GOLD, 0.8); { const q = g.createLinearGradient(0, 40, 0, F + 16); q.addColorStop(0, `rgba(${GOLD},0)`); q.addColorStop(1, `rgba(${GOLD},0.55)`); g.fillStyle = q; path([[T - 34, F + 16], [T - 24, 40], [T + 24, 40], [T + 34, F + 16]]); g.closePath(); g.fill(); } for (let n = 0; n < 3; n++) { ell(T, F + 16, 24 + n * 13 + Math.sin(now * 2) * 1.5, 7 + n * 4); ink(GOLD, 1 - n * 0.25, 2.2 - n * 0.4); } g.setLineDash([4, 4]); ring(T, F + 6, 12, '255,240,204', 1, 2); g.setLineDash([]); for (let n = 0; n < 9; n++) { const t = mod(now * 0.2 + n / 9, 1); ell(T + (RND[n][0] - 0.5) * 44, F + 8 - t * 150, 1.6, 1.6); fill(`rgba(255,226,158,${1 - t})`); }
+      path([[L, F + 4], [R, F + 4], [R, F + 28], [L, F + 28]]); g.closePath(); fill('#26325a'); seg(L, F + 4, R, F + 4, PALE, 0.6, 1); seg(L, F + 28, R, F + 28, PALE, 0.6, 1); // 前面路上立着一盏没点的灯，等他去点
+      glow(T, F + 10, 90, 60, GOLD, 0.6); lamp(T, F + 15, 64, 0, now); for (let n = 0; n < 9; n++) { const t = mod(now * 0.2 + n / 9, 1); ell(T + (RND[n][0] - 0.5) * 44, F + 8 - t * 150, 1.6, 1.6); fill(`rgba(255,226,158,${1 - t})`); }
       for (let x = 216; x < T - 46; x += 14) seg(x, F + 16, x + 7, F + 16, GOLD, 0.9, 2.2); seg(56, F + 16, lerp(56, 206, a), F + 16, LAMP, 0.7 - 0.35 * b, 1.6); if (a > 0.95) seg(210, F - 6, 210, F + 34, RED, ramp(s, 2, 3), 2.4);
       for (let n = 1; n < 6; n++) if (b > 0.02 && b < 0.98) { ell(X + n * 8, F + 8, 4 - n * 0.6, 4 - n * 0.6); fill(`rgba(${LAMP},${0.4 - n * 0.06})`); }
       light(X + shake, F + 8, lerp(10, 6, b), LAMP, 1 - 0.45 * b); heart(X + shake, F + 8, 10, a * (1 - b)); if (b > 0.5) ring(X, F + 8, 11, COLD, (b - 0.5) * 2, 1.4);

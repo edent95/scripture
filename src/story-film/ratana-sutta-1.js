@@ -53,7 +53,7 @@ const HOMES = [[384, 204], [312, 222], [200, 240], [92, 222], [18, 200], [60, 14
 const COINS = RND.slice(0, 56).map(([a, b]) => [118 + (a - 0.5) * 104 * (1 - b * 0.8), 213 - b * 36]).sort((p, q) => q[1] - p[1]);
 const GROVE = [[-350, 200, 1], [-250, 190, 0.8], [-150, 202, 1.05], [-48, 192, 0.85], [56, 200, 1.02], [140, 188, 0.74], [262, 188, 0.76], [344, 200, 1.04], [446, 192, 0.85], [548, 202, 1.05], [650, 190, 0.8], [752, 200, 1]];
 const TOPS = [[-36, -74], [-20, -98], [-2, -110], [18, -112], [36, -94], [46, -72], [6, -86], [-14, -64]];
-const PAIRS = [[272, 150], [286, 150], [300, 134], [314, 134], [300, 166], [314, 166], [328, 150], [342, 150]];
+const PAIRS = Array.from({ length: 8 }, (_, n) => [307 + 28 * Math.cos((n / 8 + 1 / 16) * TAU), 150 + 24 * Math.sin((n / 8 + 1 / 16) * TAU)]); // 四双八位，围成一圈
 const CROWD = (() => { const r = seeded(123), out = []; for (let n = 0; n < 34; n++) out.push([L + r() * (R - L), 12 + r() * 76, 1]); for (let n = 0; n < 22; n++) out.push([L + r() * (R - L), 218 + r() * 12, 0]); for (let n = 0; n < 48; n++) out.push([L + r() * (R - L), 238 + r() * 24, 2]); return out; })();
 
 const sets = (K0) => {
@@ -61,15 +61,16 @@ const sets = (K0) => {
   const { g, along, at, bale, bowl, buddha, clouds, curve, dash, dawn, dim, ell, fill, flame, flower, glow, grass, ground, hills, hooks, hut, ink, jar, lamp, light, part, path, pool, ring, road, say, seat, seg, shape, shout, sky, smoke, steps, tangle, thorns, tree } = K;
   const folk = (x, y, r = 3.4, c = LAMP, a = 1) => light(x, y, r, c, a);
   /** 佛的弟子：淡金光，外面一圈 */
-  const monk = (x, y, r = 4.8, a = 1, rim = 1) => { light(x, y, r, SAGE, a); ring(x, y, r + 5, SAGE, 0.75 * a * rim, 1.1); };
+  const monk = (x, y, r = 4.8, a = 1, rim = 1) => { glow(x, y, r * 4.4, r * 4.2, SAGE, 0.42 * a * rim); light(x, y, r, SAGE, a); };
   /** 鬼神：白光，一圈短芒 */
   const spirit = (x, y, now, k = 1, a = 1, n = 0) => { if (a <= 0.01) return; for (let m = 0; m < 8; m++) { const t = (m / 8) * TAU - now * 0.05 + n, q = (m % 2 ? 8 : 12) * k * (0.94 + 0.06 * Math.sin(now * 1.7 + m + n)); seg(x + Math.cos(t) * 5.5 * k, y + Math.sin(t) * 5.5 * k, x + Math.cos(t) * q, y + Math.sin(t) * q, WHITE, 0.7 * a, 0.8); } light(x, y, 3.4 * k, WHITE, a); };
   /** 「愿平安」：一圈圈往外的金环 */
   const peace = (x, y, now, a, far = 300, sq = 0.3) => { if (a <= 0.01) return; for (let n = 0; n < 4; n++) { const t = (now * 0.14 + n / 4) % 1, r = 24 + t * far; ell(x, y, r, r * sq); ink(GOLD, 0.85 * Math.sin(Math.PI * t) * a, 1.5); } };
-  /** 一颗切好的宝石 */
+  /** 一颗磨圆的宝石（当时不切面） */
   const gem = (x, y, r, c, a, now, n = 0) => dim(a, () => {
-    glow(x, y, r * 3, r * 3, c, 0.3); path([[x - r * 0.55, y - r * 0.6], [x + r * 0.55, y - r * 0.6], [x + r, y - r * 0.15], [x, y + r], [x - r, y - r * 0.15]]); g.closePath(); fill(`rgba(${c},0.3)`); ink(c, 1, 1.1);
-    seg(x - r, y - r * 0.15, x + r, y - r * 0.15, c, 0.8, 0.7); for (const d of [-0.35, 0.35]) { seg(x + d * r, y - r * 0.6, x + d * r * 1.2, y - r * 0.15, c, 0.7, 0.6); seg(x + d * r * 1.2, y - r * 0.15, x, y + r, c, 0.7, 0.6); }
+    const w = r * (n % 3 === 1 ? 0.82 : 1.05), h = r * (n % 3 === 2 ? 0.9 : 0.78); glow(x, y, r * 3, r * 3, c, 0.3);
+    shape([[x - w, y + h * 0.1], [x - w * 0.95, y - h * 0.9, x - w * 0.1, y - h], [x + w * 0.9, y - h * 0.95, x + w, y - h * 0.05], [x + w * 0.95, y + h * 0.95, x + w * 0.05, y + h], [x - w * 0.95, y + h, x - w, y + h * 0.1]]); g.closePath(); fill(`rgba(${c},0.62)`); ink(c, 1, 1.1);
+    shape([[x - w * 0.66, y - h * 0.1], [x - w * 0.6, y - h * 0.62, x - w * 0.05, y - h * 0.68]]); ink(WHITE, 0.85, 1.2); shape([[x - w * 0.2, y + h * 0.7], [x + w * 0.6, y + h * 0.62, x + w * 0.7, y + h * 0.05]]); ink(c, 0.7, 0.8);
     const q = r * (0.9 + 0.5 * Math.sin(now * 2.3 + n)); seg(x + r * 0.5 - q * 0.5, y - r * 0.8, x + r * 0.5 + q * 0.5, y - r * 0.8, WHITE, 0.9, 0.6); seg(x + r * 0.5, y - r * 0.8 - q * 0.5, x + r * 0.5, y - r * 0.8 + q * 0.5, WHITE, 0.9, 0.6);
   });
 
@@ -87,7 +88,7 @@ const sets = (K0) => {
       const sx = air ? x + (x < 200 ? -90 : 90) : x + (x < 200 ? -230 : 230), sy = air ? y - 210 : y + 6, lean = 0.1 * glad;
       const px = lerp(lerp(sx, x, k), 168, lean), py = lerp(lerp(sy, y, k), 216, lean) + Math.sin(now * 1.1 + n) * (air ? 2.5 : 0.8), j = Math.max(0, k - 0.3);
       if (k < 1) seg(lerp(sx, x, j), lerp(sy, y, j), px, py, WHITE, 0.45 * (1 - k), 0.8);
-      spirit(px, py, now, 1 + 0.25 * glad, k, n); ring(px, py, 15 + Math.sin(now * 1.6 + n), WHITE, 0.55 * glad, 0.9);
+      spirit(px, py, now, 1 + 0.25 * glad, k, n); glow(px, py, 30 + 2 * Math.sin(now * 1.6 + n), 28, WHITE, 0.4 * glad * k);
     });
   };
 
@@ -107,8 +108,8 @@ const sets = (K0) => {
     // 树下也放
     [[180, 210, 8], [224, 212, 9]].forEach(([bx, by, n]) => { const k = put(n), out = Math.sin(Math.PI * k), d = bx < 200 ? -1 : 1; if (k > 0.5) bowl(bx, by, 0.85, 0.9); if (out > 0.02) folk(lerp(bx + d * 46, bx + d * 10, out), by - 6, 3.6, LAMP, cl(out * 3)); });
     if (guard > 0.01) dash(() => { ell(200, 198, 184, 50); ink(WHITE, 0.5 * guard, 1); }, [2, 6]);
-    GUARDS.forEach(([gx, gy], n) => { const [hx, hy] = HOMES[n], x = lerp(hx, gx, guard), y = lerp(hy, gy, guard) + Math.sin(now * 1.1 + n) * 1.6; spirit(x, y, now, 1.05, 1, n); ring(x, y, 13, WHITE, 0.5 * guard, 0.9); });
-    for (const [x, y, n] of [[-330, 150, 1], [-210, 216, 2], [-110, 140, 3], [470, 150, 4], [570, 216, 5], [690, 150, 6], [770, 212, 7]]) if (Math.abs(x - 200) < half + 20) { spirit(x, y + Math.sin(now + n) * 1.6, now, 1.05, 1, n); ring(x, y, 13, WHITE, 0.5 * guard, 0.9); }
+    GUARDS.forEach(([gx, gy], n) => { const [hx, hy] = HOMES[n], x = lerp(hx, gx, guard), y = lerp(hy, gy, guard) + Math.sin(now * 1.1 + n) * 1.6; spirit(x, y, now, 1.05, 1, n); glow(x, y, 24, 22, WHITE, 0.35 * guard); });
+    for (const [x, y, n] of [[-330, 150, 1], [-210, 216, 2], [-110, 140, 3], [470, 150, 4], [570, 216, 5], [690, 150, 6], [770, 212, 7]]) if (Math.abs(x - 200) < half + 20) { spirit(x, y + Math.sin(now + n) * 1.6, now, 1.05, 1, n); glow(x, y, 24, 22, WHITE, 0.35 * guard); }
     if (safe > 0.01) { glow(200, 198, 340, 120, GOLD, 0.3 * safe); peace(200, 200, now, safe, 430); }
   };
 
@@ -177,7 +178,7 @@ const sets = (K0) => {
         dim(a, () => {
           steps([[x - 30, y + H - 3], [x - 5, y + H - 3]], 1, SAGE, 0.7, 7); const up = (now * 0.5 + n * 0.3) % 1; // 正在走的：一步步迈上这一级
           monk(x - 2 + up * 16, y + H - 10 - ease(cl(up * 1.6)) * H, 4.4, 1, 0);
-          ell(x + 43, y - 2, 11, 2.6); fill('#22304f'); ink(SAGE, 0.8, 0.9); monk(x + 43, y - 10, 4.8); ring(x + 43, y - 10, 13.5, SAGE, 0.35, 0.8);
+          ell(x + 43, y - 2, 11, 2.6); fill('#22304f'); ink(SAGE, 0.8, 0.9); monk(x + 43, y - 10, 4.8);
         });
       }
       const gk = p.gift, t = on ? ramp(s, 3, 6.6) : 0;
@@ -195,7 +196,7 @@ const sets = (K0) => {
       glow(308, Y, 140, 64, COOL, 0.36 * d); pool(308, Y + 4, 82, 15, d);
       steps([[-90, Y + 2], [226, Y + 2]], go, SAGE, 0.5, 12);
       for (let n = 0; n < 3; n++) {
-        const x = lerp(lerp(-50 - n * 36, 222 - n * 30, go), 340 - n * 32, d), y = lerp(Y - 5, Y + 1, d) + Math.sin(now * 5 + n * 2) * 0.8 * (1 - d) * (go < 1 ? 1 : 0);
+        const x = lerp(lerp(-50 - n * 36, 222 - n * 30, go), [346, 300, 268][n], d), y = lerp(Y - 5 + [2, -5, 4][n], Y + [5, -4, 7][n], d) + Math.sin(now * 5 + n * 2) * 0.8 * (1 - d) * (go < 1 ? 1 : 0);
         for (let m = 0; m < 2; m++) { const t = (now * 0.3 + m / 2 + n * 0.2) % 1; ell(x, y + 6, 7 + t * 14, 2 + t * 4); ink(LAMP, 0.7 * (1 - t) * d, 0.9); }
         monk(x, y, 5);
       }
@@ -335,7 +336,7 @@ const sets = (K0) => {
         const x = 28 + n * 38 + (RND[n + 20][0] - 0.5) * 12, y = 240 + RND[n + 20][1] * 16; if (Math.abs(x - 200) > half + 20) continue;
         const i = Math.min(Math.abs(x - 200) / 38, 7), q = ramp(s, 0.8 + i * 0.5, 2.6 + i * 0.5), c = curve(200, 150, lerp(200, x, 0.7), 96, x, y - 9, 30), got = ramp(q, 0.88, 1);
         if (q > 0.01) { path(part(c, q)); ink(GOLD, 0.5, 0.9); if (q > 0.16 && q < 1) { const [ax, ay] = along(c, q); light(ax, ay, 2.8, GOLD, 1); } }
-        glow(x, y, 26, 22, GOLD, 0.34 * got); folk(x, y, 3.8); ring(x, y, 9.5, GOLD, got, 1.5);
+        glow(x, y, 32, 28, GOLD, 0.6 * got); folk(x, y, 3.8); light(x, y, 4.2, GOLD, got);
       }
     },
 
@@ -344,7 +345,7 @@ const sets = (K0) => {
       const G = 188, old = ramp(s, 0.5, 2.6); sky(1); hills(G - 2, 0.6);
       g.fillStyle = '#141c33'; g.fillRect(L, G, R - L, 700); seg(L, G, R, G, PALE, 0.85, 1.2);
       for (let n = 0; n < 110; n++) { const [a, b] = RND[n + 30], x = L + a * (R - L), y = G + 6 + b * 100; seg(x, y, x + 4, y + 1.5, PALE, 0.17, 0.6); }
-      for (const [x, y] of [[176, 126], [230, 116], [284, 128]]) { glow(x, y, 44, 38, GOLD, 0.24); monk(x, y, 5.2); ring(x, y, 14, GOLD, 0.7, 1.2); }
+      for (const [x, y] of [[176, 126], [230, 116], [284, 128]]) { glow(x, y, 48, 42, GOLD, 0.34); monk(x, y, 5.2); }
       dim(1 - old, () => at(84, G, 1.35 * ease(old), () => { shape([[0, 0], [-5, -34, 2, -70]]); ink(DRY, 1, 2.2); for (const [y, d] of [[-24, -1], [-36, 1], [-48, -1], [-58, 1]]) { shape([[0.5, y], [d * 16, y - 8, d * 22, y + 8]]); ink(DRY, 0.95, 1.4); } for (const [x, y] of [[-20, -8], [21, -22]]) { ell(x, y, 4, 5); fill('#5b4334'); ink(DRY, 0.95, 1.1); } }));
       seg(84, G, 83, G - 7, DRY, 0.95, 2.2); dim(old, () => { shape([[90, G - 2], [120, G - 8, 156, G - 2]]); ink(DRY, 0.95, 2); for (const [x, d] of [[106, -1], [122, 1], [138, -1]]) { shape([[x, G - 4], [x + 5, G - 13 + d * 2, x + 13, G - 6 + d * 4]]); ink(DRY, 0.85, 1.3); } for (const x of [128, 152]) { ell(x, G - 10 + (x > 140 ? 6 : 0), 4, 3); fill('#5b4334'); ink(DRY, 0.9, 1); } });
       [[168, G + 40], [234, G + 34], [300, G + 42]].forEach(([x, y], n) => {

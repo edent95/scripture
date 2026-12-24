@@ -38,8 +38,8 @@ const sets = (K) => {
       const k = ramp(s, 0.2, 2.6), f = ramp(s, 2.2, 4.6); night(); well(330, 212, 0.86); longTent(52, 196, 0.8, 0.7); glow(200, 190, 170 * f, 0.6 * f); smoke(200, 176, 200 * f, now, f, 14); altar(200, 248, 1.36, k, now, f); jacob(112, lerp(226, 246, f), now, lerp(8.6, 7.4, f)); if (f > 0.1) { ell(112, 252, 26 * f, 5 * f); ink(JACOB, 0.6 * f, 1.1); } ten(0, 0, now, { r: 3.6, a: 0.8, f: (n, [dx, dy]) => [278 + dx * 0.7, 238 + dy * 0.6] });
     },
     call({ s, now }) {
-      // 夜深了，火只剩余烟，别的帐篷都暗着。帐篷上面亮起一团没有样子的金光，声音两次落下来；老人的光抬起来应了一声
-      const k = ramp(s, 0.3, 2.8), a = ramp(s, 3.4, 5.4); night(); for (const [x, y] of [[40, 188], [340, 190], [-80, 196], [470, 194], [300, 176]]) tent(x, y, 1, 0.08); altar(320, 246, 0.6, 1); smoke(320, 214, 50, now, 0.6, 5); longTent(150, 218, 1.35, 0.3 + 0.6 * k); glory(200, 62, k, now, 62); for (let n = 0; n < 2; n++) { const u = cl((s - 1.2 - n * 1.1) / 1.6); if (u > 0 && u < 1) { g.beginPath(); g.arc(200, 40, 40 + u * 120, Math.PI * 0.3, Math.PI * 0.7); ink('255,232,176', Math.sin(Math.PI * u), 2); } } jacob(200, lerp(240, 224, a), now, lerp(6, 9, a)); if (a > 0.1) arcs(200, 216, now, JACOB, a, 50, -Math.PI / 2, 0.5);
+      // 夜深了，火只剩余烟，别的帐篷都暗着。帐篷上面亮起一团没有样子的金光，声音两次落下来；一串光点连到老人那里，老人的光抬起来应了一声
+      const k = ramp(s, 0.3, 2.8), a = ramp(s, 3.4, 5.4); night(); for (const [x, y] of [[40, 188], [340, 190], [-80, 196], [470, 194], [300, 176]]) tent(x, y, 1, 0.08); altar(320, 246, 0.6, 1); smoke(320, 214, 50, now, 0.6, 5); longTent(150, 218, 1.35, 0.3 + 0.6 * k); glory(200, 62, k, now, 62); for (let n = 0; n < 2; n++) { const u = cl((s - 1.2 - n * 1.1) / 1.6); if (u > 0 && u < 1) { g.beginPath(); g.arc(200, 40, 40 + u * 120, Math.PI * 0.3, Math.PI * 0.7); ink('255,232,176', Math.sin(Math.PI * u), 2); } } jacob(200, lerp(240, 224, a), now, lerp(6, 9, a)); for (let n = 0; n < 14; n++) { const t = (now * 0.1 + n / 14) % 1; ell(200 + Math.sin(t * 6) * 5, lerp(98, 214, t), 1.8, 1.8); fill(`rgba(255,232,176,${a * Math.min(1, 6 * t, 6 * (1 - t))})`); }
     },
     nation({ s, now }) {
       // 尼罗河边一点橙金光，从它往外，一圈圈新的灯和帐篷亮起来，越来越密，铺满两岸

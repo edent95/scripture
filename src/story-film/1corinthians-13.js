@@ -45,7 +45,7 @@ const MARKS = (() => { const q = seeded(63); return Array.from({ length: 38 }, (
 const GUST = (() => { const q = seeded(17); return Array.from({ length: 46 }, () => [q(), q(), q()]); })();
 
 const sets = (K) => {
-  const { g, at, ell, fill, hills, ink, jar, light, moon, path, rage, ring, seg, shout, sky, voice } = K;
+  const { g, at, ell, fill, hills, ink, jar, light, moon, path, rage, ring, seg, shout, sky } = K;
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.3 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const ground = (y, a = 0.8) => { g.fillStyle = LAND; g.fillRect(L, y, R - L, 600); for (let n = 0; n < 7; n++) seg(L, y + n * n * 2.8, R, y + n * n * 2.8, PALE, n ? 0.2 - n * 0.024 : a, n ? 0.6 : 1.2); };
   const fade = (a, f) => { if (a <= 0.01) return; g.save(); g.globalAlpha = cl(a); f(); g.restore(); };
@@ -60,7 +60,7 @@ const sets = (K) => {
     for (let n = 0; n < 9; n++) seg(x - W, y - h / 2 + (n + 0.5) * (h / 9), x + W, y - h / 2 + (n + 0.5) * (h / 9), FAIR, 0.07, 0.5);
     g.save(); g.beginPath(); g.rect(x - W, y - h / 2, W * 2, h); g.clip();
     if (kind === 1) { const S = [[-0.32, 0.2], [-0.16, -0.2], [0.02, 0.02], [0.17, -0.28], [0.34, 0.1], [0.06, 0.33]]; path(S.slice(0, 5).map(([a1, b]) => [x + a1 * w, y + b * h])); ink(GOLD, 0.7, 0.9); S.forEach(([a1, b]) => { ell(x + a1 * w, y + b * h, 2.6, 2.6); fill(`rgba(${FAIR},1)`); }); }
-    else if (kind === 2) { for (let n = 0; n < 4; n++) ring(x, y, h * (0.1 + n * 0.1), n % 2 ? LAMP : GOLD, 0.8, 1); for (let n = 0; n < 12; n++) { const t = (n / 12) * TAU; seg(x + Math.cos(t) * h * 0.1, y + Math.sin(t) * h * 0.1, x + Math.cos(t) * h * 0.4, y + Math.sin(t) * h * 0.4, GOLD, 0.55, 0.8); } }
+    else if (kind === 2) { for (const [u, v, r] of [[-0.36, -0.2, 2], [-0.27, 0.22, 1.5], [-0.17, -0.05, 2.8], [-0.05, 0.28, 1.6], [-0.02, -0.28, 1.8], [0.09, 0.04, 2.2], [0.2, -0.18, 1.5], [0.26, 0.24, 2.6], [0.37, -0.02, 1.8]]) { const X = x + u * w, Y = y + v * h; if (r > 2.1) for (const [c, d] of [[1, 0], [0, 1]]) seg(X - c * r * 2.4, Y - d * r * 2.4, X + c * r * 2.4, Y + d * r * 2.4, GOLD, 0.8, 0.9); ell(X, Y, r, r); fill(`rgba(${FAIR},1)`); } }
     else { const rows = Math.max(3, Math.floor((h - 14) / 11)), pad = w * 0.12; for (let n = 0; n < rows; n++) for (const [a1, b1, t] of LINES[n % 12]) { if ((n + a1) / rows > write) continue; const x0 = x - w / 2 + pad + a1 * (w - pad * 2), x1 = x - w / 2 + pad + b1 * (w - pad * 2), yy = y - h / 2 + 12 + n * 11; g.beginPath(); cursive(g, x0, yy + 1, x1 - x0, n * 3 + a1 * 11, 1.35); ink(LAMP, 0.9, 1); } }
     g.restore();
     rollEnd(K, x + W, y, h, lerp(7.5, 5.5, k), '#5a5070');
@@ -111,9 +111,9 @@ const sets = (K) => {
       const H = 228; sky(1); hills(H - 6, L, R, 0.5); ground(H - 4);
       [[78, 108, 0], [322, 108, 1], [-56, 124, 2], [456, 124, 0], [-190, 112, 1], [590, 112, 2]].forEach(([x, y, kind], n) => { const k = ramp(s, 1 + n * 0.5, 2.8 + n * 0.5); haze(x, y, 90, 0.35 * k, FAIR); scroll(x, y, 98, 88, k, 1, k, kind); });
       scroll(200, 70, 96, 62, ramp(s, 2.6, 4.6), 1, 1, 2);
-      // 替上帝传话：声音从上面落到他身上，再从他那里传出去
-      fade(ramp(s, 0, 1), () => { for (let n = 0; n < 4; n++) { const t = (now * 0.25 + n / 4) % 1; g.beginPath(); g.arc(200, 60, 50 + t * 82, Math.PI * 0.3, Math.PI * 0.7); ink(FAIR, 0.7 * Math.sin(Math.PI * t), 1.2); } });
-      hollow(200, 206, 11); shout(200, 206, 0.6, 60, LAMP);
+      // 替上帝传话：光点从上面落到他身上，再从他那里传给旁边的人
+      fade(ramp(s, 0, 1), () => { for (let n = 0; n < 12; n++) { const t = (now * 0.14 + n / 12) % 1; ell(200 + Math.sin(n * 2.4) * 12 * (1 - t), lerp(108, 190, t), 1.8, 1.8); fill(`rgba(${FAIR},${0.4 + 0.6 * t})`); } for (const [x, y] of [[120, 236], [146, 246], [262, 246], [286, 235]]) for (let n = 0; n < 6; n++) { const t = (now * 0.2 + n / 6) % 1; ell(lerp(x < 200 ? 187 : 213, x, t), lerp(206, y - 5, t) - Math.sin(Math.PI * t) * 14, 1.5, 1.5); fill(`rgba(${LAMP},${0.9 * (1 - t * 0.6)})`); } });
+      hollow(200, 206, 11);
       for (const [x, y] of [[120, 236], [146, 246], [262, 246], [286, 235]]) light(x, y, 4, LAMP, 0.85);
     },
     mount({ s, now }) {
@@ -219,13 +219,15 @@ const sets = (K) => {
     },
     roof({ s, now }) {
       const H = 232; sky(0.5); hills(H - 4, L, R, 0.5); ground(H - 2);
-      // 四个「凡事」：一重一重罩上去；外面的风刮不进来
-      const RAD = [72, 90, 108, 126], out = RAD[3] + 10;
+      // 四个「凡事」：四幅帐幕布一幅一幅撑开，合成一顶帐篷；外面的风刮不进来
+      const TOP = H - 100, out = 136;
       for (const [q, v, z] of GUST) { const t = (now * (0.22 + z * 0.16) + q) % 1, y = -10 + v * 236, x = 640 - t * 900, len = 46 + z * 40, mid = Math.abs(x + len / 2 - 200) < Math.sqrt(Math.max(0, (out + 6) ** 2 - (H - y) ** 2)) + len / 2; const pts = []; for (let m = 0; m <= 10; m++) { const px = x + (m / 10) * len, d = Math.hypot(px - 200, y - H), push = d < out + 34 ? 1 : 0; pts.push(push && d > 1 ? [200 + ((px - 200) / d) * Math.max(d, out + z * 34), H + ((y - H) / d) * Math.max(d, out + z * 34)] : [px, y]); } path(pts); ink(mid ? LAMP : PALE, 0.6 * Math.sin(Math.PI * t), 1 + z * 0.8); }
       haze(200, H, 134, 0.75 * ramp(s, 0.2, 5));
-      RAD.forEach((r, n) => { const k = ramp(s, 0.3 + n * 1.3, 1.6 + n * 1.3); if (k <= 0) return; const half = (Math.PI / 2) * k; for (const [d, a, w] of [[0, 1, 2.6], [5, 0.45, 0.9]]) { g.beginPath(); g.arc(200, H, r - d, -Math.PI / 2 - half, -Math.PI / 2 + half); ink(GOLD, a, w); } });
+      // 布从顶上往两边放下来：外左、内左、内右、外右；中间敞着口
+      [[-140, -98], [-98, -62], [62, 98], [98, 140]].forEach(([a, b], n) => { const k = ramp(s, 0.3 + n * 1.3, 1.6 + n * 1.3); if (k <= 0) return; const X = (e) => 200 + e * lerp(0.6, 1, k), Y = lerp(TOP, H + 2, k), T = (e) => 200 + e * 0.6, side = (e, up) => g.quadraticCurveTo(lerp(T(e), X(e), 0.3), lerp(TOP, Y, 0.6), up ? T(e) : X(e), up ? TOP : Y); g.beginPath(); g.moveTo(T(a), TOP); side(a, 0); g.lineTo(X(b), Y); side(b, 1); g.closePath(); fill(n % 3 ? '#5e4a3c' : '#4a3c3a'); ink(GOLD, 0.95, 1.6); for (let m = 1; m < 4; m++) { const e = lerp(a, b, m / 4); g.beginPath(); g.moveTo(T(e), TOP); side(e, 0); ink(GOLD, 0.28, 0.8); } if (n % 3 === 0) { const e = a < 0 ? a : b; seg(T(e), TOP, 200 + e * 1.34, H + 6, GOLD, 0.6 * k, 1); } });
+      seg(110, TOP, 290, TOP, GOLD, 0.9 * ramp(s, 0.2, 1), 3.4);
       [[156, 222], [178, 236], [200, 220], [224, 237], [246, 223], [212, 206], [188, 204]].forEach(([x, y], n) => light(x, y + Math.sin(now * 1.2 + n) * 1, 4.6, LAMP, 1));
-      const n = Math.min(3, Math.max(0, Math.floor((s - 0.3) / 1.3))); love(200, H - lerp(RAD[Math.max(0, n - 1)], RAD[n], ramp(s, 0.3 + n * 1.3, 1.2 + n * 1.3)), 9, now);
+      love(200, TOP + 34, lerp(6, 10, ramp(s, 0.3, 5.5)), now); // 爱在帐篷里面，照着他们
     },
     pass({ s, now, p, B }) {
       const H = 232; sky(0.9); hills(H - 6, L, R, 0.6); ground(H - 4);
@@ -233,7 +235,7 @@ const sets = (K) => {
       const off = (n) => (B.p.out ? ramp(s, 0.6 + n * 1.7, 2.4 + n * 1.7) : 0), on = (n) => (B.p.out ? 1 : ramp(s, 0.4 + n * 1.2, 1.8 + n * 1.2));
       const dust = (x, y, k) => { if (k <= 0 || k >= 1) return; for (let n = 0; n < 22; n++) { ell(x + Math.sin(n * 7.1) * 42, y + Math.cos(n * 3.3) * 26 + k * 44, 1.6, 1.6); fill(`rgba(${LAMP},${0.8 * Math.sin(Math.PI * k)})`); } };
       const love_ = 0.6 + 0.4 * p.up; haze(200, 88, 170, 0.6 * love_);
-      fade(on(0) * (1 - off(0)), () => { at(72, 200, 0, () => { g.scale(0.62, 0.62); voice(0, 0, 1.5, FAIR); }); light(72, 206, 6, LAMP, 1); }); dust(72, 176, off(0));
+      fade(on(0) * (1 - off(0)), () => { for (let n = 0; n < 16; n++) { const t = (now * 0.12 + n / 16) % 1; ell(72 + Math.sin(n * 2.4) * (4 + 20 * (1 - t)), lerp(104, 196, t), 1.8, 1.8); fill(`rgba(${FAIR},${0.25 + 0.75 * t})`); } light(72, 206, 6, LAMP, 1); }); dust(72, 176, off(0));
       fade(on(1) * (1 - off(1)), () => { [[150, 172], [166, 154], [234, 154], [250, 172]].forEach(([x, y], n) => strand(200, 212, x, y, 1, now, VOICES[n], 1, 5, 0.22 + n * 0.04, 1.8)); light(200, 212, 6, LAMP, 1); }); dust(200, 186, off(1));
       fade(1 - off(2), () => scroll(334, 180, 92, 74, lerp(1, 0.05, off(2)), on(2), 1, 0)); dust(334, 180, off(2));
       // 过去了，只留下一圈

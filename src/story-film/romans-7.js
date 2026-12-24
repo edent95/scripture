@@ -32,15 +32,19 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, { x: 0 }]));
 const Q = seeded(7129), RND = Array.from({ length: 400 }, () => Q());
 
 const sets = (K0) => {
-  const K = roman(K0), { g, at, ell, fill, hills, ink, light, path, seg, sky, dawn, haze, ground, scene, fade, poly, box, lamp, table, jar, road, flow, tileHouse, tree, house, chain, wallRing, both, far, gloom, ledge, one, slab, step, sun, rock, feet, leaf, grapes, sheep, coins, papyrus, room } = K;
+  const K = roman(K0), { g, at, ell, fill, hills, ink, light, path, seg, sky, dawn, haze, ground, scene, fade, poly, box, lamp, table, jar, road, flow, tileHouse, tree, house, chain, wallRing, both, far, gloom, ledge, one, step, sun, rock, feet, leaf, grapes, sheep, coins, papyrus, room } = K;
   const { sea, out } = tide(K), { bigLamp } = inner(K), { serpent } = fall({ ...K0, ...eden(K0) });
+  /** 石版：有棱角的粗石板，底宽顶窄（不用圆头，免得像墓碑）；(x, y) 正中 */
+  const slab = (x, y, k, { tilt = 0, lit = 1, a = 1, c = '#6a6684', glow = 0 } = {}) => fade(a, () => { if (glow) haze(x, y, 80 * k, 0.8 * glow); at(x, y, tilt, () => { g.scale(k, k); const P = [[-25, 34], [-21, -33], [-7, -31], [14, -34], [19, -29], [26, 33], [6, 35]]; poly(P.map(([u, v]) => [u + 4, v + 3]), '#39344e', PALE, 0.6, 1); poly(P, c, '232,226,248', 1, 1.4); for (let r = 0; r < 6; r++) for (let n = 0; n < 4; n++) { const u = -15 + n * 8.2, v = -22 + r * 9; if (r * 4 + n < 24 * lit) { path([[u, v], [u + 2.4, v + 3], [u + 5.4, v + ((n + r) % 3) * 1.6 - 0.6]]); ink(FAIR, 1, 1.1); } } seg(-22, 20, -16, 28, PALE, 0.5, 0.8); seg(12, -33, 15, -25, PALE, 0.5, 0.8); }); });
+  /** 两块并排的石版 */
+  const pair = (x, y, k, o = {}) => { slab(x - 26 * k, y, k, { ...o, tilt: -0.05 }); slab(x + 27 * k, y + 1, k, { ...o, tilt: 0.05 }); };
   const ROPE = '206,160,106', rope = (P, w = 4, a = 1) => { path(P); ink('70,46,30', a, w + 2); path(P); ink(ROPE, a, w); };
   /** 说「我」的这一个；gold 变金几成 */
   const I = (x, y, r = 9.6, gold = 0, a = 1) => fade(a, () => both(x, y, r, gold, SOFT, PAUL));
   return {
     bound({ s, now }) {
-      const H = 228, k = ramp(s, 2, 5); scene(H, 0.9, 0.5); haze(262, 150, 130, 0.9 * (1 - k)); ledge(262, H, 100, 18); slab(262, 150, 1.75, { lit: 1 - 0.85 * k, c: k > 0.5 ? '#44425e' : '#6a6684' }); // 人的光亮着的时候，石版上的字也亮着；人的光熄成空圈，石版上的字就跟着淡了
-      flow((t) => [lerp(214, 112, t), lerp(150, 212, t) - Math.sin(Math.PI * t) * 14], now, { n: 8, k: ramp(s, 0, 0.8), a: 1 - k, sp: 0.3 }); haze(104, 214, 70, 0.8 * (1 - k), LAMP); light(104, 218, 12, LAMP, 1 - k); out(104, 218, 13, k); far(now, 0.4);
+      const H = 228, k = ramp(s, 2, 5); scene(H, 0.9, 0.5); haze(262, 150, 130, 0.9 * (1 - k)); for (const [x, w, h] of [[196, 26, 15], [236, 30, 19], [284, 32, 17], [328, 24, 14]]) poly([[x - w, H + 2], [x - w * 0.8, H - h], [x + w * 0.3, H - h - 3], [x + w * 0.9, H - h * 0.6], [x + w, H + 2]], '#3a4568', PALE, 0.8, 1.1); pair(262, 164, 1.3, { lit: 1 - 0.85 * k, c: k > 0.5 ? '#44425e' : '#6a6684' }); // 人的光亮着的时候，石版上的字也亮着；人的光熄成空圈，石版上的字就跟着淡了
+      flow((t) => [lerp(196, 112, t), lerp(164, 212, t) - Math.sin(Math.PI * t) * 14], now, { n: 8, k: ramp(s, 0, 0.8), a: 1 - k, sp: 0.3 }); haze(104, 214, 70, 0.8 * (1 - k), LAMP); light(104, 218, 12, LAMP, 1 - k); out(104, 218, 13, k); far(now, 0.4);
     },
     knot({ s, now }) {
       const H = 232, k = ramp(s, 3, 6.4), d = ramp(s, 1.6, 3); scene(H, 0.8, 0.4); room(200, H, 300, 176, { now, lit: 0.7, hang: false }); [[74, 220], [102, 232], [300, 232], [328, 220]].forEach(([x, y]) => light(x, y, 7, LAMP, 0.95)); table(200, 176, 210, H - 176); // 听信的屋子里，桌上两根绳子打着一个结；旁边的灯灭了，结自己松开了
@@ -62,7 +66,7 @@ const sets = (K0) => {
       serpent(300, H + 6, 20 + 96 * d, 1 - d, now, -1, 1); I(80, 216); for (let n = 0; n < 4; n++) { const t = (now * 0.16 + n / 4) % 1; gloom(lerp(280, 86, t), lerp(170, 208, t) - Math.sin(Math.PI * t) * 30, 26, 0.85 * d * Math.sin(Math.PI * t), now + n); }
     },
     slain({ s, now }) {
-      const H = 228, a = ramp(s, 1.8, 3.4), d = ramp(s, 3.4, 6.6); sky(1 - 0.5 * a); hills(H - 14, L, R, 0.8); ground(H); haze(140, 190, 120 * (1 - d) + 1, 0.9 * (1 - d)); tree(48, H + 2, 96, now); slab(270, lerp(-90, 158, a), 1.7, { lit: 1 }); haze(270, 150, 100, 0.7 * a); // 他本来活得自在；石版一落下来，暗红的烟从地里冒起，他的光熄成了空圈
+      const H = 228, a = ramp(s, 1.8, 3.4), d = ramp(s, 3.4, 6.6); sky(1 - 0.5 * a); hills(H - 14, L, R, 0.8); ground(H); haze(140, 190, 120 * (1 - d) + 1, 0.9 * (1 - d)); tree(48, H + 2, 96, now); haze(290, 110, 100, 0.7 * a); pair(290, lerp(-90, 110, a), 1.2, { lit: 1 }); // 他本来活得自在；石版一落下来，暗红的烟从地里冒起，他的光熄成了空圈
       for (let n = 0; n < 6; n++) gloom(70 + n * 30, lerp(300, 214, d) + (n % 2) * 14, 60, 0.9 * d, now + n); const x = 140 + Math.sin(now * 1.4) * 12 * (1 - a); fade(1 - d, () => I(x, 214 - Math.abs(Math.sin(now * 2.6)) * 9 * (1 - a), 11)); out(140, 214, 12, d);
     },
     bait({ s, now }) {
