@@ -10,7 +10,10 @@ import { validateBook, loadBooks, mergeEnglish, verseKey } from '../scripts/cont
 
 process.env.OUT_DIR = mkdtempSync(join(tmpdir(), 'scripture-dist-'));
 const OUT = process.env.OUT_DIR;
-const { build, checkStops, watchOf, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
+const { build: buildSite, checkStops, watchOf, bookPath, chapterPath, chNo, isSingle, isOpening, chapterTitle, titleWidth } = await import('../scripts/build.mjs');
+// 全站只生成一次，各条检查共用这一份（原来每条各生成一遍，约 30 遍 × 12 秒）。没有哪条检查会改产物。
+let built;
+const build = () => (built ??= buildSite());
 const { GROUPS, groupIndex } = await import('../scripts/groups.mjs');
 const { arTranslit } = await import('../scripts/ar-translit.mjs');
 const { grcTranslit } = await import('../scripts/grc-translit.mjs');
@@ -639,7 +642,7 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
     assert.equal(html.split(' data-beat="').length - 1, beats.length);
   }
   // 每一刻真的画一遍：章多，分给几个 worker 同时跑，检查写在 film-worker.mjs
-  const ids = Object.keys(FILMS), k = Math.max(2, Math.min(8, availableParallelism() - 2));
+  const ids = Object.keys(FILMS), k = Math.max(2, Math.min(8, availableParallelism())); // 主线程只是在等，不用给它留核；CI 是 4 核，原来只开 2 路
   const got = await Promise.all(Array.from({ length: k }, (_, w) => new Promise((ok, no) => {
     const x = new Worker(new URL('./film-worker.mjs', import.meta.url), { workerData: ids.filter((_, i) => i % k === w) });
     x.on('message', ok); x.on('error', no); x.on('exit', (c) => no(new Error(`worker 退出 ${c}`)));
