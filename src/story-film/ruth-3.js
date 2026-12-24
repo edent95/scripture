@@ -10,8 +10,8 @@ export const BEATS = [
   { at: '我都照做', set: 'home', dur: 3.5, p: { night: 1 }, nod: 1 },
   { at: '她就下到打谷场去', set: 'down', dur: 5, p: { on: 1 } },
   { at: '就去睡在麦堆的一头', set: 'floor', dur: 5, p: { bz: 1 }, settle: 1 },
-  { at: '路得悄悄地来了', set: 'floor', dur: 5.5, p: { bz: 1, rt: 1 } },
-  { at: '到了半夜', set: 'floor', dur: 4, p: { bz: 1, rt: 1, wake: 1 }, start: 1 },
+  { at: '路得悄悄地来了', set: 'floor', dur: 5.5, p: { bz: 1, rt: 1, z: 1 }, hush: 1 },
+  { at: '到了半夜', set: 'floor', dur: 4, p: { bz: 1, rt: 1, wake: 1, z: 1, close: 1 }, start: 1 },
   { at: '用你的衣角盖住', set: 'cloak', dur: 6, p: { on: 1 } },
   { at: '你最后的这份情义', set: 'floor', dur: 4.5, p: { bz: 1, rt: 1, wake: 0.6 }, warm: 1 },
   { at: '不要怕', set: 'floor', dur: 4, p: { bz: 1, rt: 1, wake: 0.6 }, known: 1 },
@@ -22,9 +22,11 @@ export const BEATS = [
   { at: '不要空着手回到', set: 'home', dur: 5, p: { night: 0, grain: 1 }, back: 1 },
   { at: '你坐着等吧', set: 'wait', dur: 6, p: { on: 1 } },
 ];
-const START = { home: { night: 0.4, grain: 0 }, floor: { eve: 0, bz: 0, rt: 0, wake: 0, pre: 0 }, ready: { on: 0 }, plan: { on: 0 }, down: { on: 0 }, cloak: { on: 0 }, nearer: { on: 0 }, six: { on: 0 }, wait: { on: 0 } };
+const START = { home: { night: 0.4, grain: 0 }, floor: { eve: 0, bz: 0, rt: 0, wake: 0, pre: 0, z: 0, close: 0 }, ready: { on: 0 }, plan: { on: 0 }, down: { on: 0 }, cloak: { on: 0 }, nearer: { on: 0 }, six: { on: 0 }, wait: { on: 0 } };
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, bale, ell, fill, ink, jar, light, moon, palm, path, ring, seg } = K;
   const { ruth, naomi, boaz, ground, day, town, sheaf, pile, room, dots, steps, sun, floor, hills } = props(K);
   /** 打谷场的夜景：天、远处的城、圆场、麦堆 */
@@ -38,14 +40,14 @@ const sets = (K) => {
       if (B.nod) for (let n = 0; n < 3; n++) ring(232, 196, 10 + n * 7, GOLD, 0.75 - n * 0.2, 1.1);
     },
     floor({ s, now, p, B }) {
-      yard(now, 0.4 * p.eve + 0.42 * p.pre); const mt = B.pass ? ramp(s, 0.2, 4.6) : B.swear ? 0 : -0.35, ma = Math.PI * (1.62 + mt * 0.34); if (p.eve < 0.5) moon(200 + Math.cos(ma) * 190, 196 + Math.sin(ma) * 152, 1 - p.pre * 0.6, 0);
+      push(p.z, lerp(128, 150, p.close), 210, lerp(1.7, 3, p.close)); yard(now, 0.4 * p.eve + 0.42 * p.pre); const mt = B.pass ? ramp(s, 0.2, 4.6) : B.swear ? 0 : -0.35, ma = Math.PI * (1.62 + mt * 0.34); if (p.eve < 0.5) moon(200 + Math.cos(ma) * 190, 196 + Math.sin(ma) * 152, 1 - p.pre * 0.6, 0);
       pile(250, 220, 128, 50);
       if (B.winnow) { const h = Math.sin(now * 2.2); fork(150, 224, 0.5 - Math.max(0, h) * 0.75); for (let n = 0; n < 60; n++) { const t = (now * 0.55 + n * 0.0167 * 3.7) % 1, up = Math.sin(Math.PI * t); ell(lerp(166, 226, t) + (n % 7) * 2, 206 - up * (70 + (n % 5) * 12), 1.6, 1); fill(`rgba(${GRAIN},${0.95 * up})`); const q = cl(t * 1.3 - 0.3); if (n % 2 && q > 0) { const cx = lerp(190, -30, q), cy = 146 - q * 26 + Math.sin(q * 9 + n) * 8 - (n % 5) * 5; seg(cx, cy, cx + 5, cy - 1, '236,222,180', 0.6 * (1 - q), 0.8); } } for (let n = 0; n < 9; n++) { const y = 96 + n * 11, t = (now * 0.4 + n * 0.23) % 1; seg(390 - t * 420, y, 350 - t * 420, y + Math.sin(n) * 3, PALE, 0.35 * Math.sin(Math.PI * t), 0.9); } boaz(140, 210, 1, 5.4); } // 麦粒落回来，壳被风吹走
       else {
         const j = B.start ? Math.sin(now * 16) * 1.6 * (1 - ramp(s, 0.6, 1.8)) : 0, bx = lerp(150, 172, p.bz) + j, by = 217;
         g.beginPath(); g.moveTo(bx - 32, 224); g.quadraticCurveTo(bx, 219, bx + 32, 224); g.lineTo(bx + 30, 229); g.quadraticCurveTo(bx, 225, bx - 30, 229); g.closePath(); fill('#4a3a3a'); ink(BOAZ, 0.75, 1); for (let n = -5; n < 6; n++) seg(bx + n * 5, 222, bx + n * 5, 227, BOAZ, 0.35, 0.6);
-        const br = 0.5 + 0.12 * Math.sin(now * 1.2); boaz(bx, by, lerp(B.settle ? lerp(1, br, ramp(s, 2, 4)) : br, 1, p.wake), 5.2); if (B.start) for (let n = 0; n < 12; n++) { const a = (n / 12) * TAU, k = 10 + 11 * ramp(s, 0.2, 0.8) * (1 - ramp(s, 1.6, 3)); seg(bx + Math.cos(a) * 9, by + Math.sin(a) * 9, bx + Math.cos(a) * k, by + Math.sin(a) * k, BOAZ, 0.9, 1.2); }
-        if (p.rt > 0.02) { const rx = lerp(20, 126, p.rt), hush = 0.55 + 0.45 * p.wake; if (p.rt < 0.98 && !B.pass) steps(-30, rx, 233, GOLD, 0.7); ruth(rx, 222, B.pass ? 0.8 : hush); if (B.warm) for (let n = 0; n < 4; n++) ring(rx, 222, 9 + n * 6 + Math.sin(now * 1.5 + n), GOLD, 0.75 - n * 0.16, 1.1); if (B.swear) { const t = ramp(s, 0.6, 3); dots(bx - 4, by - 8, rx + 4, 214, t, BOAZ, 34); for (let n = 0; n < 3; n++) ring(bx, by, 11 + n * 7, BOAZ, t * (0.7 - n * 0.2), 1.1); } if (B.known) for (let n = 0; n < 26; n++) { const t = ramp(s, 0.2 + n * 0.07, 1.2 + n * 0.07), a = Math.PI * (1.04 + (n / 25) * 0.92); light(rx + Math.cos(a) * 74, 222 + Math.sin(a) * 54, 1.7, LAMP, 0.9 * t); } } // 全城的人都知道
+        const br = 0.5 + 0.12 * Math.sin(now * 1.2); boaz(bx, by, lerp(B.settle ? lerp(1, br, ramp(s, 2, 4)) : br, 1, p.wake), 5.2); if (B.start) for (let n = 0; n < 12; n++) { const a = (n / 12) * TAU, k = 10 + 11 * ramp(s, 0.2, 0.8) * (1 - ramp(s, 1.6, 3)); seg(bx + Math.cos(a) * 9, by + Math.sin(a) * 9, bx + Math.cos(a) * k, by + Math.sin(a) * k, BOAZ, 0.9 * (1 - ramp(s, 2, 3)), 1.2); }
+        if (p.rt > 0.02) { const rx = lerp(20, 126, p.rt), hush = 0.55 + 0.45 * p.wake; if ((p.rt < 0.98 || B.hush) && !B.pass) steps(-30, rx, 233, GOLD, 0.7); ruth(rx, 222, B.pass ? 0.8 : hush); if (B.start) for (let n = 0; n < 3; n++) ring(rx, 222, 9 + n * 5, GOLD, ramp(s, 2, 3.4) * (0.8 - n * 0.22), 0.9); if (B.warm) for (let n = 0; n < 4; n++) ring(rx, 222, 9 + n * 6 + Math.sin(now * 1.5 + n), GOLD, 0.75 - n * 0.16, 1.1); if (B.swear) { const t = ramp(s, 0.6, 3); dots(bx - 4, by - 8, rx + 4, 214, t, BOAZ, 34); for (let n = 0; n < 3; n++) ring(bx, by, 11 + n * 7, BOAZ, t * (0.7 - n * 0.2), 1.1); } if (B.known) for (let n = 0; n < 26; n++) { const t = ramp(s, 0.2 + n * 0.07, 1.2 + n * 0.07), a = Math.PI * (1.04 + (n / 25) * 0.92); light(rx + Math.cos(a) * 74, 222 + Math.sin(a) * 54, 1.7, LAMP, 0.9 * t); } } // 全城的人都知道
       }
       for (const [x, k] of [[336, 0.8], [356, 0.6]]) jar(x, 220, 26 * k, 0.8); fork(312, 222, 0.42);
     },

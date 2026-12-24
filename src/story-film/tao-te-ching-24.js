@@ -167,7 +167,7 @@ const sets = (K) => {
     // 道的金光底下，刚才那六样
     six({ s, now, half }) {
       const H = 108, b = ramp(s, 0.2, 2); sky(0.6); haze(200, -30, 170, 0.5 + 0.55 * b, GOLD, 3.6); hills(H, L, R, 0.4); ground(H, 0.5); tufts(H + 12, 298, half, 0.25);
-      [[70, 170], [200, 170], [330, 170], [70, 258], [200, 258], [330, 258]].forEach(([x, y], n) => { const k = ramp(s, 0.7 + n * 0.65, 1.7 + n * 0.65); path([[x - 16, -40], [x + 16, -40], [x + 48, y], [x - 48, y]]); g.closePath(); const q = g.createLinearGradient(0, -20, 0, y); q.addColorStop(0, `rgba(${WARM},${0.2 * k})`); q.addColorStop(1, `rgba(${WARM},${0.05 * k})`); fill(q); ell(x, y, 50, 10); fill(`rgba(${WARM},${0.14 * k})`); ink(GOLD, 0.6 * k, 1); if (k > 0.01) { g.save(); g.globalAlpha = k; habit(n, x, y, 0.98, now); g.restore(); } });
+      [[70, 170], [200, 170], [330, 170], [70, 258], [200, 258], [330, 258]].forEach(([x, y], n) => { const k = ramp(s, 0.7 + n * 0.65, 1.7 + n * 0.65); haze(x, y - 22, 62, 0.34 * k, GOLD, 1.1); ell(x, y, 50, 10); fill(`rgba(${WARM},${0.14 * k})`); ink(GOLD, 0.6 * k, 1); if (k > 0.01) { g.save(); g.globalAlpha = k; habit(n, x, y, 0.98, now); g.restore(); } });
       for (const [x, y, z] of [[-90, 196, 1.3], [-250, 230, 1.5], [500, 196, 1.3], [660, 232, 1.5]]) bush(x, y, z);
     },
     // 热饭吃到只剩碗底一点，凉了，干了

@@ -30,8 +30,8 @@ const sets = (K) => {
   const { rammed } = taoFolk(K);
   const { haze, ground, tufts, dashed, man, sage, house, sides, tree, gaze, rope, log, logRim, king, cliff } = daoProps(K);
   const SILK = '250,250,236', VEIN = '120,100,82';
-  /** 一团缠着的乱线 */
-  const tangle = (x, y, r, a, now, o = 0) => { if (a <= 0.02) return; g.beginPath(); for (let t = 0; t < 34; t += 0.3) g.lineTo(x + (Math.sin(t * 1.31 + o + now * 0.6) * 0.62 + Math.sin(t * 2.17 + o * 3) * 0.42) * r, y + (Math.cos(t * 1.73 + o * 2 - now * 0.5) * 0.6 + Math.sin(t * 0.93 + o) * 0.42) * r * 0.86); ink(HOT, a * 0.85, 0.9); };
+  /** 一团乱线：拖在光点旁边的地上，大圈小圈绕不清，不绕着光点成圈 */
+  const tangle = (x, y, r, a, now, o = 0) => { if (a <= 0.02) return; const e = Math.sin(o * 2.4) > 0 ? 1 : -1; for (const [n, w, dy] of [[5, 1.5, 0.62], [3, 1.15, 0.86]]) { g.beginPath(); for (let u = 0; u <= 1.001; u += 0.02) { const t = u * TAU * n, q = 0.24 + 0.16 * Math.sin(u * 9 + o * 1.7 + n); g.lineTo(x + e * (u * w * 1.25 - 0.32) * r + Math.cos(t + o) * r * q, y + dy * r + Math.sin(u * 5 + o) * r * 0.16 + Math.sin(t + o + now * 0.5) * r * q * 0.72); } ink(HOT, a * 0.9, 1); } };
   /** 摆在高台上的宝物：玉璧、金饼、一捆捆丝绸 */
   const wealth = (x, y, dim) => at(x, y, 0, () => {
     haze(0, -26, 74, 0.7 * (1 - dim)); for (const [w, h, b] of [[92, 12, 0], [74, 12, -12]]) { g.beginPath(); g.rect(-w / 2, b - h, w, h); fill('#33305a'); ink(CLAY, 1, 1.3); }

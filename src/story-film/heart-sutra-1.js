@@ -10,7 +10,7 @@ export const BEATS = [
   { at: '仔细往下看', set: 'look', dur: 5.5, p: { beam: 1, heaps: 1 } },
   { at: '固定不变的本质', set: 'look', dur: 5.5, p: { beam: 1, heaps: 1, see: 1 } },
   { at: '物质（比如身体）就是空的', set: 'look', dur: 6, p: { beam: 0.6, heaps: 1, see: 1, zoom: 1, sari: 1, flip: 1 } },
-  { at: '空不在物质之外', set: 'look', dur: 5.5, p: { beam: 0.6, heaps: 1, see: 1, zoom: 1, sari: 1, both: 1 }, split: 1 },
+  { at: '空不在物质之外', set: 'look', dur: 5.5, p: { beam: 0.6, heaps: 1, see: 1, zoom: 1, sari: 1, both: 1, near: 1 }, split: 1 },
   { at: '另外四类', set: 'look', dur: 5.5, p: { beam: 1, heaps: 1, see: 1, sari: 1, both: 1 } },
   { at: '没有生出来', set: 'mark', dur: 5.5, p: { a: 1 } },
   { at: '没有污垢', set: 'mark', dur: 5.5, p: { b: 1 } },
@@ -31,7 +31,7 @@ export const BEATS = [
   { at: '到这里结束', set: 'bow', dur: 5, p: { core: 1 } },
 ];
 const START = {
-  bow: { om: 0, core: 0 }, look: { beam: 0, heaps: 0, see: 0, zoom: 0, sari: 0, flip: 0, both: 0 }, mark: { a: 0, b: 0, c: 0 },
+  bow: { om: 0, core: 0 }, look: { beam: 0, heaps: 0, see: 0, zoom: 0, sari: 0, flip: 0, both: 0, near: 0 }, mark: { a: 0, b: 0, c: 0 },
   none: { clear: 0 }, heart: { open: 0, out: 0 }, three: { on: 0 }, spell: { ring: 0, calm: 0 }, shore: { go: 0, all: 0, dawn: 0 },
 };
 
@@ -46,6 +46,8 @@ const sets = (K) => {
   const ground = (y) => { g.fillStyle = '#111a33'; g.fillRect(L, y, R - L, 500); seg(L, y, R, y, PALE, 0.75, 1.2); for (let n = 1; n < 6; n++) seg(L, y + n * n * 2.6, R, y + n * n * 2.6, PALE, 0.2 - n * 0.025, 0.6); };
   /** 空：一团金光，慢慢呼吸 */
   const air = (x, y, rx, ry, a, now) => { if (a <= 0.01) return; g.save(); g.translate(x, y); g.scale(rx, ry); const k = a * (0.86 + 0.14 * Math.sin(now * 1.6)), q = g.createRadialGradient(0, 0, 0, 0, 0, 1); q.addColorStop(0, `rgba(255,226,158,${0.85 * k})`); q.addColorStop(0.6, `rgba(${GOLD},${0.45 * k})`); q.addColorStop(1, `rgba(${GOLD},${0.1 * k})`); g.fillStyle = q; g.beginPath(); g.arc(0, 0, 1, 0, TAU); g.fill(); g.restore(); };
+  /** 一团没有边的柔光 */
+  const glow = (x, y, rx, ry, a) => { if (a <= 0.01) return; g.save(); g.translate(x, y); g.scale(rx, ry); const q = g.createRadialGradient(0, 0, 0, 0, 0, 1); q.addColorStop(0, `rgba(${GOLD},${a})`); q.addColorStop(0.45, `rgba(${GOLD},${0.3 * a})`); q.addColorStop(1, `rgba(${GOLD},0)`); g.fillStyle = q; g.fillRect(-1, -1, 2, 2); g.restore(); };
   const avalo = (x, y, a = 1, now = 0) => { light(x, y, 5 * (1 + 0.05 * Math.sin(now * 2.2)), GOLD, a); for (let n = 0; n < 2; n++) ring(x, y, 11 + n * 6, GOLD, a * (0.6 - n * 0.25), 0.9); };
   const sari = (x, y, a = 1) => light(x, y, 4.6, LAMP, a);
   /** 「智慧的圆满」：中间空着的金色光环，只是光 */
@@ -87,18 +89,18 @@ const sets = (K) => {
     },
     // 观自在往下看：五堆，实心 → 看穿；拉近第一堆；再回到五堆
     look({ s, now, p, B }) {
-      const e = ease(p.zoom), S = lerp(1, 2.5, e), px = lerp(80, 200, e), py = lerp(232, 244, e);
+      const e = ease(p.zoom), S = lerp(1, 2.5, e) * (1 + 0.8 * p.near * (B.split ? ramp(s, 2.2, 4.6) : 1)), px = lerp(80, 200, e), py = lerp(232, 244, e);
       sky(0.9); hills(py - 2, L, R, 0.7); ground(py);
-      // 往下看的那道光
-      if (p.beam > 0.01) { const x0 = lerp(36, 112, e), x1 = lerp(364, 288, e), q = g.createLinearGradient(0, 52, 0, py); q.addColorStop(0, `rgba(${GOLD},${0.34 * p.beam})`); q.addColorStop(1, `rgba(${GOLD},${0.05 * p.beam})`); g.fillStyle = q; path([[200, 52], [x1, py], [x0, py]]); g.closePath(); g.fill(); seg(200, 52, x0, py, GOLD, 0.4 * p.beam, 0.7); seg(200, 52, x1, py, GOLD, 0.4 * p.beam, 0.7); for (let n = 1; n < 6; n++) { const t = n / 6; seg(200, 52, lerp(x0, x1, t), py, GOLD, 0.13 * p.beam, 0.5); } }
+      // 往下看：他的光低下来，周围一圈柔光，地平线上也跟着亮
+      const ay = lerp(52, 92, p.beam * (1 - e)); glow(200, ay, 84, 84, 0.42 * p.beam); glow(200, py, lerp(230, 170, e), 34, 0.5 * p.beam);
       const sep = B.split ? ramp(s, 0, 0.35) * (1 - ramp(s, 1.1, 3.6)) : 0;
       HEAPS.forEach(([x, w, h], n) => {
         const up = ramp(p.heaps * 5, n * 0.75, n * 0.75 + 1.6), see0 = ramp(p.see * 5, n * 0.75, n * 0.75 + 1.6);
         const a = up * (n ? (1 - e) ** 3 : 1), see = n ? see0 : lerp(see0, 0.5 - 0.5 * Math.cos(now * 1.15), p.flip * (1 - sep));
-        heap(px + (x - 80) * S, py, w * S, h * S, { solid: n || !B.split ? 1 - see : 0.0 + 0.55 * sep, av: see, gold: Math.max(n ? 0 : sep, p.both * see), d: n ? 0 : sep * 21 * S, a, now });
+        heap(px + (x - 80) * S, py, w * S, h * S, { solid: n || !B.split ? 1 - see : Math.max(0.55 * sep, 0.24 * ramp(s, 3, 4.6)), av: see, gold: Math.max(n ? 0 : sep, p.both * see), d: n ? 0 : sep * 21 * S, a, now });
       });
       if (p.both > 0.01 && e < 0.5) HEAPS.forEach(([x, w, h], n) => { if (n) { const t = (now * 0.35 + n * 0.25) % 1; ring(x, py - h * 0.45, w * (0.9 + t * 0.9), GOLD, p.both * (1 - e * 2) * 0.8 * Math.sin(Math.PI * t), 1); } });
-      avalo(200, 52, 1, now);
+      avalo(200, ay, 1, now);
       sari(lerp(40, 92, p.sari), py + 26, p.sari);
     },
     // 三对「没有」：中间那一堆不动，两边淡淡地演「如果有」会是什么样
@@ -157,7 +159,7 @@ const sets = (K) => {
       for (let n = -16; n <= 16; n++) {
         const m = Math.abs(n), x = 200 + n * 31 + Math.sign(n) * (m > 2 ? 26 : 0), mid = m <= 2, y = mid ? 204 : 212, k = ramp(p.on * 7, m * 0.42, m * 0.42 + 1.4), a = k * (mid ? 1 : 0.78);
         if (a <= 0.01) continue;
-        seg(x, y - 8, 200 + (x - 200) * 0.06, 96, GOLD, 0.16 * a, 0.6);
+        glow(x, y, 30, 30, 0.45 * a);
         lotus(x, y + 12, mid ? 17 : 13, a); light(x, y, (mid ? 3.6 : 2.7) * (1 + 0.06 * Math.sin(now * 2 + n)), GOLD, a); ring(x, y, mid ? 8.5 : 6.5, GOLD, 0.55 * a, 0.8);
       }
     },

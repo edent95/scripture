@@ -74,8 +74,8 @@ const sets = (K) => {
       S.hall({ cols: [-360, -250, -140, -30, 30, 370, 430, 540, 650, 760] }); S.cloth(94, 148, 42, 92, 'purple', now, 1); S.cloth(252, 306, 42, 92, 'purple', now, 1); throne(200, 216, 1.14); const t = ramp(s, 0.1, 2.4); kingOf(200, lerp(246, S.seatY(216, 1.14), t), AHAS, 10); const f = curve([430, 280], [360, 250], [300, 262], [232, 246]), u = ramp(s, 2, 6), [x, y] = f(u); one(x, y, FOE, 7); letter(x - 22, y - 10, 1.15, -0.1); steps((q) => [f(q)[0], f(q)[1] + 12], u, FOE, 1, 0.08);
     },
     aram({ now, s }) {
-      S.room(230); haze(200, 120, 230, 130, 0.6); const t = cl((s - 0.3) / 6.4); S.scroll(204, 118, 330, 156, { t: 0, rows: 5 }); const n = 5, i = Math.floor(t * n), q = t * n - i; { const per = 17; for (let r = 0; r < n; r++) for (let m = 0; m < per; m++) if (r * per + m < t * n * per) { if (rnd(r * 31 + m + 5) > 0.15) S.glyph(346 - m * 17.2, 64 + r * 27, 0.95, Math.floor(rnd(r * 17 + m) * 7)); } } // 字从右往左写
-      if (t < 1) pen(lerp(346, 52, q), 66 + i * 27 + 8, 1.3); else pen(330, 232, 1.2); S.lamp(40, 226, 1.4, now, 1); one(372, 250, FOE, 7);
+      S.room(230); haze(200, 120, 230, 130, 0.6); const t = cl((s - 0.3) / 6.4); S.scroll(204, 118, 330, 156, { t: 0, rows: 5 }); const n = 8, i = Math.min(n - 1, Math.floor(t * n)), q = t * n - i; S.script(54, 356, 55, n, 17.4, t, 0, '70,44,30', 1.35); // 字从右往左写
+      if (t < 1) pen(lerp(354, 54, q), 61 + i * 17.4, 1.3); else pen(330, 232, 1.2); S.lamp(40, 226, 1.4, now, 1); one(372, 250, FOE, 7);
     },
     seals({ now, s }) {
       plain(196); S.table(200, 252, 330, 40); haze(200, 130, 190, 110, 0.6); const N = 9, u = cl((s - 0.4) / 6.2) * N; deed(200, 124, 262, 118, { t: 1, rows: 7, seals: u }); const C = [FOE, '246,146,110', '214,120,140', '236,170,96', '200,130,176', '230,120,70', '188,150,120', '244,180,140', '206,110,110']; for (let n = 0; n < N; n++) { const x = 92 + n * 27, t = cl(u - n + 0.6), done = u > n + 1; one(x, 268 - (done ? 0 : 34 * Math.sin(Math.PI * cl(t))), C[n], n < 2 ? 7 : 5.2, t > 0 ? 1 : 0.45); } // 各地各族的人，一个接一个把印按上去

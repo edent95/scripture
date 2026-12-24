@@ -105,9 +105,9 @@ const sets = (K) => {
       // 路过的人彼此认得，一根根线连着；只有他身边没有
       if (p.look < 0.98) list.forEach(([x, y, , n], i) => list.slice(i + 1).forEach(([a, b, , m]) => { const d = Math.hypot(x - a, (y - b) * 1.4), q = cl((62 - d) / 24) * ramp(s, 0.2 + (n % 7) * 0.4, 1.4 + (n % 7) * 0.4) * (1 - p.look); if (q > 0.02 && n % 2 === m % 2) { path(bez(x, y, (x + a) / 2, Math.min(y, b) - 12, a, b, 10)); ink(LAMP, 0.85 * q, 1.4); } }));
       if (p.look < 0.98) for (let n = 0; n < 24; n++) { const t = (n / 24) * TAU; ell(X, Y, 58, 24, 0, t, t + 0.13); ink(PALE, 0.7 * (1 - p.look), 1.2); }
-      // 该担心的是：我了解他们吗？一根根线伸过去，才看见每个人心里都有一点金
+      // 该担心的是：我了解他们吗？一根根线伸过去，看见一个，那一点光就变成金的
       if (p.look > 0.01) list.forEach(([x, y, , n]) => { const d = Math.hypot(x - X, y - Y), q = cl(p.look * 9 - d / 60); if (q > 0.01) { const Q = bez(X, Y, (X + x) / 2, Math.min(Y, y) - 14, x, y, 14); path(part(Q, q)); ink(GOLD, 0.42 * q * cl(1.25 - d / 420), 1); } });
-      list.forEach(([x, y, r, n]) => { const d = Math.hypot(x - X, y - Y), q = cl(p.look * 9 - d / 60 - 0.8), dir = n % 2 ? -1 : 1; if (p.look < 0.98) for (let m = 1; m < 4; m++) { ell(x + dir * m * 5, y, r * (0.7 - m * 0.15), r * (0.7 - m * 0.15)); fill(`rgba(${LAMP},${(0.4 - m * 0.1) * (1 - p.look)})`); } light(x, y, r + q * 1.4, LAMP, 0.9); if (q > 0.01) { ell(x, y, r * 0.62 * q, r * 0.62 * q); fill('rgba(240,176,58,1)'); ring(x, y, r * 2, GOLD, 0.8 * q, 0.9); } });
+      list.forEach(([x, y, r, n]) => { const d = Math.hypot(x - X, y - Y), q = cl(p.look * 9 - d / 60 - 0.8), dir = n % 2 ? -1 : 1; if (p.look < 0.98) for (let m = 1; m < 4; m++) { ell(x + dir * m * 5, y, r * (0.7 - m * 0.15), r * (0.7 - m * 0.15)); fill(`rgba(${LAMP},${(0.4 - m * 0.1) * (1 - p.look)})`); } light(x, y, r + q * 1.4, LAMP, 0.9); if (q > 0.01) light(x, y, r + q * 1.4, GOLD, q); });
       sage(X, Y, 9, now);
     },
 
@@ -139,9 +139,9 @@ const sets = (K) => {
       // 好听的话：一串串花边飘向对面的人
       for (let m = 0; m < 5; m++) { const pts = []; for (let q = 0; q <= out; q += 0.02) pts.push([X + 40 + q * 118, Y - 4 + (m - 2) * 17 * (1 - q) + Math.sin(q * 10 - now * 2 + m) * 8]); if (pts.length > 1) { path(pts); ink(m % 2 ? GOLD : PINK, 0.85 * shine, 1.5); const [a, b] = pts[Math.floor(mod(now * 0.25 + m * 0.2, 1) * (pts.length - 1))]; for (let n = 0; n < 5; n++) { const t = (n / 5) * TAU + now; ell(a + Math.cos(t) * 3.4, b + Math.sin(t) * 3.4, 2.4, 2.4); fill(`rgba(${PINK},${shine})`); } } }
       // 讨好的脸色：一层层花瓣
-      for (const [n0, r, w] of [[14, 56, 15], [11, 43, 13]]) for (let n = 0; n < n0; n++) { const t = (n / n0) * TAU + now * (r > 50 ? 0.12 : -0.15); ell(X + Math.cos(t) * r * out, Y + Math.sin(t) * r * out, w * out, w * 0.5 * out, t); fill(`rgba(120,62,96,${0.85 * shine})`); ink(PINK, shine, 1.2); }
-      // 花瓣里面：空的，只有一点点快看不见的金
-      ell(X, Y, 31, 31); fill(`rgba(255,214,232,${out * (1 - bare)})`); ell(X, Y, 31, 31); fill(`rgba(5,9,20,${bare})`); ring(X, Y, 31, PINK, 0.95, 1.6); for (let n = 1; n < 4; n++) ring(X, Y, 31 - n * 6, PALE, 0.32 * bare, 0.8); ell(X, Y, 1.6, 1.6); fill(`rgba(${GOLD},${bare * (0.5 + 0.3 * Math.sin(now * 2))})`);
+      for (const [n0, r, w] of [[14, 56, 15], [11, 43, 13]]) for (let n = 0; n < n0; n++) { const t = (n / n0) * TAU + now * (r > 50 ? 0.12 : -0.15); const drop = (n * 5 + n0) % 7 < 3 ? ease(bare * 1.5 - (n % 4) * 0.14) : 0, px = X + Math.cos(t) * r * out, py = Y + Math.sin(t) * r * out; ell(lerp(px, X + (px - X) * 1.5, drop), lerp(py, F + 5 + (n % 4) * 7, drop), w * out, w * lerp(0.5, 0.3, drop) * out, lerp(t, (n % 3 - 1) * 0.3, drop)); fill(`rgba(120,62,96,${0.85 * shine})`); ink(PINK, shine, 1.2); }
+      // 花瓣里面：空的，看得见后头的天；花瓣一片片掉下来
+      ell(X, Y, 31, 31); fill(`rgba(255,214,232,${out * (1 - bare)})`); 
       light(340, Y, 8, LAMP, 1);
     },
 
@@ -232,7 +232,7 @@ const sets = (K) => {
       desk(200, F - 20, 82, 26); for (let n = 0; n < 5; n++) bowl(144 + n * 28, F - 20, 10, 0.9, k, now); jar(98, F + 4, 34); jar(302, F + 4, 34);
       light(200, F + 22, 8, KING, 1); ring(200, F + 22, 15, GOLD, k, 1.2);
       // 后面的百姓看着，心里也厚实起来
-      for (let n = 0; n < 46; n++) { const [a, b] = RND[n + 150], x = n < 18 ? 30 + n * 20 + a * 8 : L + a * (R - L), y = F + 36 + b * 24 + (n % 2) * 6, q = cl(warm * 3 - Math.abs(x - 200) / 190); light(x, y, 4.2 + q * 1.4, LAMP, 0.95); if (q > 0.01) { ell(x, y, 3 * q, 3 * q); fill('rgba(240,176,58,1)'); ring(x, y, 8.5, GOLD, 0.7 * q, 1); } }
+      for (let n = 0; n < 46; n++) { const [a, b] = RND[n + 150], x = n < 18 ? 30 + n * 20 + a * 8 : L + a * (R - L), y = F + 36 + b * 24 + (n % 2) * 6, q = cl(warm * 3 - Math.abs(x - 200) / 190); light(x, y, 4.2 + q * 1.4, LAMP, 0.95); if (q > 0.01) light(x, y, 4.2 + q * 1.4, GOLD, q); }
     },
 
     visit({ now, p }) {

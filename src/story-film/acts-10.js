@@ -95,7 +95,7 @@ const sets = (K) => {
       lane(now, 0.5, 0.5); CR(96, 214, now, 8.6); const G = [[176, 230], [222, 246], [266, 226], [310, 250], [350, 230]]; A.purse(120, 262, 1.2, 0.8); G.forEach(([x, y], n) => { const q = ramp(s, 0.4 + n * 0.7, 2 + n * 0.7); one(x, y, n % 2 ? WOMAN : LAMP, 5.4, lerp(0.45, 1, q), now); haze(x, y, 34 * q, 22 * q, q); if (q > 0.01) { if (n % 2) loaf(lerp(120, x + 17, q), lerp(224, y + 6, q) - Math.sin(Math.PI * q) * 22, 8); else for (const e of [15, 23]) coin(lerp(120, x + e, q), lerp(224, y + 7, q) - Math.sin(Math.PI * q) * 22, 4.6); } }); for (let m = 0; m < 8; m++) { const u = (now * 0.14 + m / 8) % 1; ell(96 + Math.sin(u * 6) * 4, 202 - u * 180, 1.8, 1.8); fill(`rgba(255,236,190,${0.9 * Math.sin(Math.PI * u)})`); }
     },
     angel({ s, now, p }) {
-      hall(now, { day: 0.4 }); const x = lerp(420, 292, p.come); angel(x, 150, now, p.come, 0.95); CR(lerp(120, 82, p.fear), lerp(222, 232, p.fear), now, lerp(8.4, 6, p.fear)); if (p.fear < 0.9) say(292, 150, 2.7, now, HOLY, p.come * (1 - p.fear), 130, 26, 0.3); if (p.fear > 0.02) { const X = lerp(120, 82, p.fear); for (let n = 0; n < 3; n++) ring(X, 232, 11 + n * 5 + Math.sin(now * 13 + n) * 1.2, CORNELIUS, 0.7 * p.fear * (1 - n * 0.25), 1.2); }
+      hall(now, { day: 0.4 }); const x = lerp(420, 292, p.come); angel(x, 150, now, p.come, 0.95); CR(lerp(120, 82, p.fear), lerp(222, 232, p.fear), now, lerp(8.4, 6, p.fear)); if (p.fear < 0.9) say(292, 150, 2.7, now, HOLY, p.come * (1 - p.fear), 130, 26, 0.3);
     },
     fear({ s, now }) {
       // 天使的光大起来；他往后退到院子边上
@@ -120,7 +120,7 @@ const sets = (K) => {
     },
     hungry({ s, now }) {
       // 楼下院子里在烤饼；香气飘上来；他的光慢慢飘远了
-      const k = ramp(s, 2, 5.6); seaside(now, { day: 0.7, hides: 0, lit: 0.5 }); oven(110, 250, 1.1, now); quad([[142, 258], [150, 244], [226, 244], [234, 258]], '#5a4a34', '226,190,132', 1, 1.2); for (let n = 0; n < 3; n++) loaf(166 + n * 22, 250, 9 * ramp(s, n * 0.6, 1 + n * 0.6)); one(258, 240, WOMAN, 5.4, 1, now); one(70, 246, SERV, 5.4, 1, now); for (let n = 0; n < 8; n++) { const u = (now * 0.12 + n / 8) % 1; haze(lerp(110, 228, u) + Math.sin(u * 7) * 8, lerp(210, 116, u), 13, 9, 0.6 * Math.sin(Math.PI * u), '255,214,160'); } haze(244, 84, 100 * k, 60 * k, k, HOLY); peter(244, lerp(110, 84, k), now, lerp(7.4, 6.4, k), lerp(1, 0.75, k)); if (k > 0) for (let n = 0; n < 3; n++) ring(244, lerp(110, 84, k), 12 + n * 7 + Math.sin(now + n) * 1.5, HOLY, 0.5 * k * (1 - n * 0.28), 1);
+      const k = ramp(s, 2, 5.6); seaside(now, { day: 0.7, hides: 0, lit: 0.5 }); oven(110, 250, 1.1, now); quad([[142, 258], [150, 244], [226, 244], [234, 258]], '#5a4a34', '226,190,132', 1, 1.2); for (let n = 0; n < 3; n++) loaf(166 + n * 22, 250, 9 * ramp(s, n * 0.6, 1 + n * 0.6)); one(258, 240, WOMAN, 5.4, 1, now); one(70, 246, SERV, 5.4, 1, now); for (let n = 0; n < 8; n++) { const u = (now * 0.12 + n / 8) % 1; haze(lerp(110, 228, u) + Math.sin(u * 7) * 8, lerp(210, 116, u), 13, 9, 0.6 * Math.sin(Math.PI * u), '255,214,160'); } haze(244, 84, 100 * k, 60 * k, k, HOLY); peter(244, lerp(110, 84, k), now, lerp(7.4, 6.4, k), lerp(1, 0.75, k));
     },
     sheet({ s, now }) {
       // 天从中间开了，一块布平平地放下来
@@ -130,7 +130,7 @@ const sets = (K) => {
       const k = ramp(s, 0.2, 4.6), z = lerp(0.82, 1.22, k); roof(now, 0.5); haze(200, 40, 260, 120, 0.8, HOLY); sheet(200, lerp(180, 226, k), z, now, { beasts: 1 }); peter(200, 262, now, 7);
     },
     eat({ s, now }) {
-      const k = ramp(s, 0.4, 3); roof(now, 0.45); haze(260, 20, 260, 120, 1, HOLY); sheet(262, 206, 0.84, now); for (let n = 0; n < 5; n++) { const q = (now * 0.22 + n / 5) % 1; g.beginPath(); g.arc(230, -60, 60 + q * 270, 1.75, 2.45); ink('255,250,232', 0.95 * k * Math.sin(Math.PI * q), 1.8); } peter(74, 232, now, 8); haze(74, 232, 60 * k, 40 * k, k); at(118, 262, -0.12, () => fade(k, () => { quad([[0, -3], [26, -4], [35, 0], [26, 4], [0, 3]], '#8a94b4', LAMP, 1, 1.2); box(-14, -3, 14, 6, '#6a4a30', WOOD, 1, 1); }));
+      const k = ramp(s, 0.4, 3); roof(now, 0.45); haze(260, 20, 260, 120, 1, HOLY); sheet(262, 206, 0.84, now); A.pour(150, -20, 82, 218, now, '255,250,232', k, { n: 32, r: 2.7, w: 10 }); peter(74, 232, now, 8); haze(74, 232, 60 * k, 40 * k, k); at(118, 262, -0.12, () => fade(k, () => { quad([[0, -3], [26, -4], [35, 0], [26, 4], [0, 3]], '#8a94b4', LAMP, 1, 1.2); box(-14, -3, 14, 6, '#6a4a30', WOOD, 1, 1); }));
     },
     no({ s, now }) {
       // 他往后退；布上的东西在他眼里分成两边：可以吃的，不可以吃的
@@ -219,7 +219,7 @@ const sets = (K) => {
     },
     awe({ s, now }) {
       // 同来的几个退在一边看：风和光也浇在那边的人身上，和当初一样多
-      const k = ramp(s, 0.2, 4); hall(now, { day: 0.25, water: 0 }); breath(now, 1, 282, 226, { w: 190, n: 22 }); kin([[232, 222], [262, 244], [286, 220], [312, 250], [336, 224], [360, 246], [254, 262], [300, 264]], now); CR(282, 236, now, 8.6); haze(290, 236, 150, 60, 1, HOLY); CO.forEach(([x, y], n) => { const X = x + 30 - 26 * k; one(X, y, LAMP, 5, 1, now); for (let m = 0; m < 2; m++) { const u = (now * 0.3 + m / 2 + n * 0.2) % 1; ring(X, y, 8 + u * 12, LAMP, 0.7 * (1 - u) * k, 1.1); } }); peter(180, 206, now, 7.8); seg(150, 214, 150, 214, LAMP, 0, 1);
+      const k = ramp(s, 0.2, 4); hall(now, { day: 0.25, water: 0 }); breath(now, 1, 282, 226, { w: 190, n: 22 }); kin([[232, 222], [262, 244], [286, 220], [312, 250], [336, 224], [360, 246], [254, 262], [300, 264]], now); CR(282, 236, now, 8.6); haze(290, 236, 150, 60, 1, HOLY); CO.forEach(([x, y], n) => { const X = x + 30 - 26 * k; haze(X, y, 30 * k + 1, 24 * k + 1, 0.9 * k, HOLY); one(X, y, LAMP, lerp(5, 5.8, k), 1, now); }); peter(180, 206, now, 7.8); seg(150, 214, 150, 214, LAMP, 0, 1);
     },
     speech({ s, now }) {
       const k = ramp(s, 1.2, 5.4); hall(now, { day: 0.35, water: 0 }); haze(210, 226, 210, 80, 0.9, HOLY); const Cs = ['250,206,150', '180,232,200', '196,190,255', '255,170,190', '150,214,250']; [[96, 226], [136, 250], [176, 222], [222, 252], [262, 224], [304, 250], [346, 226]].forEach(([x, y], n) => { one(x, y, n === 3 ? CORNELIUS : n % 3 === 1 ? WOMAN : KIN, n === 3 ? 8 : 6, 1, now); const c = Cs[n % 5]; for (let m = 0; m < 8; m++) { const u = (now * 0.16 + m / 8 + n * 0.17) % 1; const q = u * (n % 2 ? 1 : -1); light(x + q * 34 + Math.sin(u * 5 + n) * 7, y - 12 - u * 150, 2.2, c, k * Math.sin(Math.PI * u)); } }); peter(34, 214, now, 7.4);

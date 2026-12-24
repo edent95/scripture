@@ -21,15 +21,18 @@ export const BEATS = [
   ['以撒叫他', 'climb', 6.5, { u: 0.24, hail: 1 }], ['作燔祭的羊羔在哪里呢', 'climb', 7, { u: 0.42, hail: 0, lamb: 1 }], ['上帝自己会预备作燔祭的羊羔', 'climb', 7, { u: 0.6, lamb: 0, reply: 1 }],
   ['两个人一同走。', 'together', 8],
   ['在那里筑了坛', 'altar', 8, { build: 1 }], ['放在坛上的柴上面', 'altar', 7, { build: 1, laid: 1, dark: 0.45 }], ['伸手拿起刀', 'altar', 6.5, { build: 1, laid: 1, dark: 1, knife: 1 }],
-  ['从天上呼唤他', 'altar', 6.5, { build: 1, laid: 1, dark: 0.35, knife: 1, voice: 1 }], ['不要对这孩子下手', 'altar', 7, { build: 1, laid: 1, knife: 0, voice: 0.7 }], ['你是敬畏上帝的了', 'altar', 7, { build: 1, laid: 0, voice: 0.7, safe: 1 }],
+  ['从天上呼唤他', 'altar', 6.5, { build: 1, laid: 1, dark: 0.35, knife: 1, voice: 1 }], ['不要对这孩子下手', 'altar', 7, { build: 1, laid: 1, knife: 0, voice: 0.7, zoom: 1.6, zx: 180, zy: 210 }], ['你是敬畏上帝的了', 'altar', 7, { build: 1, laid: 0, voice: 0.7, safe: 1 }],
   ['两只角被灌木丛缠住了', 'ram', 7], ['代替他的儿子', 'offer', 8], ['在耶和华的山上会预备好', 'mount', 7.5],
   ['第二次从天上呼唤', 'swear', 7], ['像海边的沙', 'sand', 8], ['仇敌的城门', 'gate', 7.5], ['地上所有的国', 'nations', 7.5], ['亚伯拉罕回到仆人那里', 'back', 8],
   ['他的兄弟拿鹤也有了儿子', 'news', 7.5], ['拿鹤的妻子密迦生了八个', 'twelve', 7.5], ['彼土利生了利百加', 'rebekah', 7],
 ].map(([at, set, dur, p]) => ({ at, set, dur, p: p ?? { on: 1 } }));
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.climb = { u: 0.06, hail: 0, lamb: 0, reply: 0 }; START.altar = { build: 0, laid: 0, dark: 0, knife: 0, voice: 0, safe: 0 };
+START.climb = { u: 0.06, hail: 0, lamb: 0, reply: 0 }; START.altar = { build: 0, laid: 0, dark: 0, knife: 0, voice: 0, safe: 0, ...FULL };
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, dawn, ell, fill, hills, ink, light, moon, path, ring, seg, sky } = K;
   const W = wild(K), H = house12(K);
   const { abe, air, bowl, bush, flint, folk, garden, glory, ground, haze, house, isaac, longTent, oak, ribbon, see, shape, sheep, slope, speak, sun, tamarisk, tent, tread, veil, well, who } = W, { altar, donkey, pot, smoke, tongue } = H;
@@ -101,10 +104,12 @@ const sets = (K) => {
     },
     altar({ now, p }) {
       // 山顶。石头一块块垒起来，柴一层层摆好；以撒那点光到了柴上，天暗下去；刀只有一道光，停在坛外的半空；上面的光照下来，刀放回地上，以撒回到父亲身边
+      zoomIn(p);
       const b = p.build, l = ease(p.laid), d = p.dark, kn = ease(p.knife), v = ease(p.voice), s = ease(p.safe); summit(now, lerp(0.34, 0.5, v), d); if (v > 0.01) { glory(214, 6, v, now, 88); for (let n = 0; n < 11; n++) seg(174 + n * 8, 58 + (n % 3) * 8, 134 + n * 16, 210, '255,240,204', 0.3 * v, 1.2); speak(214, 30, now, '255,232,176', v * kn, Math.PI / 2, 110, 0.4); } ell(232, 254, 92, 12); fill('rgba(8,10,20,0.45)'); altar(232, 252, 1.36, cl(b * 1.4), now, 0); pyre(232, 197, 1.42, cl(b * 2.6 - 1.6));
       if (b < 0.98) abe(lerp(120, 154, Math.abs(Math.sin(now * 2.4))), 238, now, 1, 8.4); else abe(lerp(130, 114, s), lerp(236, 230, kn), now, 1 - 0.32 * d * (1 - v), 8.6);
       const ix = lerp(lerp(74, 232, l), 156, s), iy = lerp(246, 184, l) - Math.sin(Math.PI * l) * 16; haze(ix, iy, 70, 50, 0.9 * Math.max(l, s), ISAAC); if (s > 0.4) haze(136, 239, 96, 50, (s - 0.4) * 1.7, '255,240,204');
       isaac(ix, iy, now, 1, lerp(6, 7.6, Math.max(l, s))); embers(40, 274, 30, now); blade(lerp(140, 104, kn) - Math.sin(Math.PI * kn) * 62, lerp(281, 186, kn), lerp(0.62, 0.72, kn), lerp(-3.1, -2.25, kn), now, kn);
+      g.restore();
     },
     ram({ now, p }) {
       // 灌木丛里一只公绵羊，两只卷角套在枝条中间，挣了几下，枝条晃动；他从左边望过来

@@ -55,6 +55,9 @@ const sets = (K) => {
   /** 砌起来的石块：从下往上，k 砌到第几成 */
   const bricks = (x, y, cols, rows, k, w = 15, h = 9, c = CLAY) => { const N = cols * rows; for (let n = 0; n < N; n++) { const q = cl(k * N - n); if (q <= 0) continue; const r = Math.floor(n / cols), m = n % cols, px = x + (m - cols / 2) * w + (r % 2 ? w / 2 : 0), py = y - (r + 1) * h - (1 - q) * 18; g.globalAlpha = q; g.beginPath(); g.rect(px, py, w - 1.4, h - 1.4); fill('#3a3046'); ink(c, 0.95, 1.1); g.globalAlpha = 1; } };
 
+  /** 听得懂的话：一颗颗光点画着弧线飞到听的人那里（一束弯线从光底下长出来会看成腿） */
+  const say = (ax, ay, bx, by, lift, now, a, c = GOLD, n = 9) => { for (let m = 0; m < n; m++) { const t = (now * 0.18 + m / n) % 1; if (t > a) continue; ell(lerp(ax, bx, t), lerp(ay, by, t) - Math.sin(Math.PI * t) * lift, 1.9, 1.9); fill(`rgba(${c},${0.55 + 0.45 * Math.sin(Math.PI * t)})`); } };
+
   return {
     chase({ s, now }) {
       const H = 210; land(H, 1); const k = ease(s / 6.5), gx = lerp(214, 312, k);
@@ -73,15 +76,16 @@ const sets = (K) => {
       const H = 232; land(H, 0.85); const a = ramp(s, 0.3, 3), b = cl((s - 1.6) / 5);
       // 左：一个人，石头只围着自己；右：石头砌成一座大家都在里面的屋子
       one(66, 214, 8, LAMP); babble(66, 204, 66, 112, a, now, 0.9, 8, 4); bricks(66, H + 6, 3, 3, a, 15, 9); 
-      g.beginPath(); g.rect(162, 122, 206, H - 118); fill(`rgba(${GOLD},${0.1 * b})`); for (const x of [166, 366]) bricks(x, H + 6, 1, 13, b, 13, 9); for (const x of [206, 326]) { g.beginPath(); g.rect(x - 9, 140, 18, 20); fill('#0b1124'); ink(CLAY, 0.8 * b, 1.2); seg(x, 140, x, 160, CLAY, 0.6 * b, 1); } const top = ramp(s, 5.4, 6.8); fade(top, () => { g.beginPath(); g.rect(152, 112 - 10 * (1 - top), 228, 11); fill('#4a3428'); ink(CLAY, 1, 1.6); for (let n = 0; n < 11; n++) seg(162 + n * 21, 112 - 10 * (1 - top), 162 + n * 21, 123 - 10 * (1 - top), CLAY, 0.6, 1); });
-      one(266, 176, 8, LAMP); haze(266, 190, 90, 0.5 * b); [[212, 234], [240, 218], [266, 236], [292, 218], [320, 234]].forEach(([x, y], n) => { strand(266, 184, x, y - 7, ramp(s, 0.8 + n * 0.2, 2.4 + n * 0.2), now, GOLD, 0.9, 3, 0.25, 1.5); one(x, y, 5.5, LAMP, lerp(0.4, 1, b)); });
+      g.beginPath(); g.rect(162, 122, 206, H - 118); fill(`rgba(${GOLD},${0.1 * b})`); for (const x of [166, 366]) bricks(x, H + 6, 1, 13, b, 13, 9); for (const x of [332]) { g.beginPath(); g.rect(x - 9, 140, 18, 20); fill('#0b1124'); ink(CLAY, 0.8 * b, 1.2); seg(x, 140, x, 160, CLAY, 0.6 * b, 1); } const top = ramp(s, 5.4, 6.8); fade(top, () => { g.beginPath(); g.rect(152, 112 - 10 * (1 - top), 228, 11); fill('#4a3428'); ink(CLAY, 1, 1.6); for (let n = 0; n < 11; n++) seg(162 + n * 21, 112 - 10 * (1 - top), 162 + n * 21, 123 - 10 * (1 - top), CLAY, 0.6, 1); });
+      one(200, 216, 8, LAMP); haze(258, 204, 90, 0.5 * b); [[242, 236], [262, 214], [290, 238], [312, 218], [342, 234]].forEach(([x, y], n) => { say(208, 210, x, y - 7, 16 + n * 11, now, ramp(s, 0.8 + n * 0.2, 2.4 + n * 0.2), GOLD, 5 + n * 2); one(x, y, 5.5, LAMP, lerp(0.4, 1, b)); });
       FOLK.forEach(([x, y]) => (x < 0 || x > 420) && one(x, y, 4, LAMP, 0.5));
     },
     greater({ s, now }) {
       const H = 220; land(H, 0.85); const k = ramp(s, 2.6, 4.6);
       // 右边说预言的，大；左边说方言的，小。有人把他的话翻成听得懂的，他也一样大了
-      const L1 = [[34, 246], [74, 258], [114, 248]], R1 = [[286, 248], [326, 258], [366, 246]]; one(326, 150, 14, LAMP); haze(326, 150, 80, 0.5); R1.forEach(([x, y]) => { strand(326, 164, x, y - 7, 1, now, GOLD, 0.95, 4, 0.2, 1.8); one(x, y, 5.5, LAMP); });
-      one(74, 150, lerp(7, 14, k), LAMP); haze(74, 150, 80, 0.5 * k); babble(74, 160, 74, 206, ramp(s, 0.3, 1.6), now, 1, 12); fade(1, () => { one(74, 212, 8, LAMP); ring(74, 212, 14, GOLD, 0.9 * k, 1.5); }); L1.forEach(([x, y]) => { thread(74, 218, x, y - 7, 0, k, GOLD, 0.95, 2); one(x, y, 5.5, LAMP, lerp(0.3, 1, k)); }); wide(0.45);
+      // 说话的和听的在同一高度，话一颗颗飞过去
+      const L1 = [[126, 240], [150, 220], [160, 252]], R1 = [[306, 242], [334, 220], [360, 250]]; one(246, 214, 14, LAMP); haze(246, 214, 80, 0.5); R1.forEach(([x, y], n) => { say(258, 206, x, y - 7, 26 + n * 14, now, 1, GOLD, 7 + n * 2); one(x, y, 5.5, LAMP); });
+      one(26, 206, lerp(7, 14, k), LAMP); haze(26, 206, 80, 0.5 * k); VOICES.slice(0, 5).forEach((c, m) => strand(34, 206, 78, 208 + (m - 2) * 6, ramp(s, 0.3, 1.6), now * (1 + m * 0.15), c, 0.95, 4 + (m % 3), 0.2 + m * 0.04, 1.6)); one(88, 212, 8, LAMP); ring(88, 212, 14, GOLD, 0.9 * k, 1.5); L1.forEach(([x, y], n) => { say(100, 206, x, y - 7, 14 + n * 8, now, k, GOLD, 5 + n); one(x, y, 5.5, LAMP, lerp(0.3, 1, k)); }); wide(0.45);
     },
     gain({ s, now }) {
       const H = 218; hall(H); const k = ramp(s, 0.6, 3);
@@ -222,7 +226,7 @@ const sets = (K) => {
       const H = 220, PINK = '236,170,196'; land(H, 0.8); const a = ramp(s, 0.3, 1.8), b = ramp(s, 3, 5);
       // 左：这两节说的，回家去问，自己家里点着一盏灯；右：同一封信的前面，聚会里女人也开口祷告、说预言
       g.beginPath(); g.rect(28, 118, 146, H - 114); fill('#141d38'); ink(CLAY, 1, 2); g.beginPath(); g.rect(20, 108, 162, 11); fill('#4a3428'); ink(CLAY, 1, 1.6); for (let n = 0; n < 8; n++) seg(28 + n * 20, 108, 28 + n * 20, 119, CLAY, 0.6, 1); g.beginPath(); g.rect(76, H - 26, 50, 6); fill('#4a3428'); ink(CLAY, 1, 1.4); for (const x of [82, 120]) seg(x, H - 20, x, H + 2, CLAY, 1, 2.4); lamp(103, H - 26, 0.6, now, a); haze(100, 180, 90, 0.4 * a, PAUL); one(54, H - 12, 8, PINK); one(148, H - 12, 8.5, LAMP); strand(63, H - 16, 138, H - 16, a, now, PINK, 0.95, 5, 0.2, 1.8);
-      fade(lerp(0.15, 1, b), () => { for (const x of [232, 380]) column(x, H, 104, 0.85, 14); seg(218, H - 108, 394, H - 108, PALE, 0.9, 3); glow(306, 60, 9, now); one(306, 166, 9.5, PINK); thread(306, 156, 306, 72, 0, b, GOLD, 0.95, 2); [[250, 238], [278, 252], [306, 240], [334, 252], [362, 238]].forEach(([x, y], n) => { strand(306, 176, x, y - 7, b, now, GOLD, 0.9, 3, 0.22, 1.6); one(x, y, 5.5, n % 2 ? PINK : LAMP); }); });
+      fade(lerp(0.15, 1, b), () => { for (const x of [232, 380]) column(x, H, 104, 0.85, 14); seg(218, H - 108, 394, H - 108, PALE, 0.9, 3); glow(306, 60, 9, now); one(256, 206, 9.5, PINK); thread(259, 196, 302, 70, 0, b, GOLD, 0.95, 2); [[288, 240], [306, 218], [326, 250], [342, 226], [364, 244]].forEach(([x, y], n) => { say(266, 200, x, y - 7, 14 + n * 9, now, b, GOLD, 5 + n * 2); one(x, y, 5.5, n % 2 ? PINK : LAMP); }); });
     },
     towns({ s, now }) {
       const H = 178; land(H, 1); const T = [[60, 206, 1], [150, 196, 0.8], [252, 200, 0.85], [346, 212, 1], [98, 256, 1.3], [300, 258, 1.3], [200, 232, 1.1], [-70, 214, 1], [-170, 240, 1.2], [470, 214, 1], [570, 240, 1.2]]; glow(200, 48, 14, now); rays(200, 48, 22, 42, 0.85, now, 20);

@@ -45,7 +45,7 @@ const sets = (K) => {
     field({ s, now, p, B }) {
       const F = 178, T = B.p.far, d0 = T ? 1 : ramp(s, 0.3, 6.6), d1 = T ? ramp(s, 1, 7.2) : 0; sky(1); hills(F, L, R, 1); ground(F);
       // 远处的宫室
-      glow(322, F - 40, 170 * p.far, 110 * p.far, ORA, 0.75 * p.far); manor(322, F + 2, 0.72, 0.6 + 0.4 * p.far); if (p.far > 0.02) for (let n = 0; n < 3; n++) { const t = mod(now * 0.16 + n / 3, 1); g.beginPath(); g.arc(322, F - 38, 58 + t * 60, Math.PI * 1.08, Math.PI * 1.92); ink(GOLD, 0.65 * (1 - t) * p.far, 1.2); }
+      glow(322, F - 40, 170 * p.far, 110 * p.far, ORA, 0.75 * p.far); manor(322, F + 2, 0.72, 0.6 + 0.4 * p.far); glow(322, F - 20, 78 * p.far, 34 * p.far, GOLD, 0.95 * p.far * (0.92 + 0.08 * Math.sin(now * 2)));
       for (const [x, k] of [[-60, 1], [-200, 0.95], [-330, 1], [90, 0.7], [500, 1], [640, 0.95], [770, 1]]) hut(x, F + 2, k, 0.4); for (const [x, k] of [[24, 0.85], [160, 0.7], [-130, 1], [-270, 0.9], [430, 0.9], [570, 1], [705, 0.9]]) tree(x, F + 2, k, now);
       if (T) for (let n = 0; n < 11; n++) { const q = ramp(s, 0.3 + n * 0.3, 4 + n * 0.32), x0 = n % 3 ? -30 - n * 14 : 480 + n * 9; one(lerp(x0, 322 + (n % 3 ? -1 : 1) * (18 + (n % 5) * 13), q), F + 13 + (n % 3) * 4, 3.6, 0.15); }
       // 他的地：两行

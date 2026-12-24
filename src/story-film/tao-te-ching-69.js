@@ -41,9 +41,9 @@ const sets = (K) => {
     // 一寸也不往前，倒退一尺
     ruler: ({ s, now, half }) => {
       sky(); hills(190, L, R, 0.8); ground(190); tufts(206, 236, half, 0.25); const back = ramp(s, 2.4, 6), x0 = 98, x1 = 258, inch = 16, adv = ramp(s, 0.2, 6);
-      box(x0, 252, x1 - x0, 17, '#8a7347', STRAW, 1, 1.6); for (let n = 0; n <= 10; n++) seg(x0 + n * inch, 252, x0 + n * inch, n % 5 ? 259 : 264, '40,30,30', 1, 1.6);
-      box(x1, 252, inch, 17, 'rgba(240,150,90,0.12)', HOT, 0.3 + 0.7 * ramp(s, 0.5, 1.6), 1.2); // 往前的那一寸
-      const X = x1 - (x1 - x0) * back; dashed(() => seg(X, 226, X, 252, GOLD, 0.9, 1.4), [3, 3]); if (back > 0.03) { dashed(() => ring(x1, 218, 8, GOLD, 0.9, 1.4), [3, 3]); for (let n = 0; n < 9; n++) { const fx = x1 - 14 - n * 16; if (fx > X + 8) P.foot(fx, 236 + (n % 2 ? 3 : -3), 0.72, 0, 0.9); } }
+      // 斜放在地上的一把木尺：十格一样的颜色，一头钻了孔、穿着绳子
+      at(178, 264, -0.1, () => { box(-92, -6, 186, 12, '#6d5638', STRAW, 1, 1.4); for (let n = 0; n <= 10; n++) seg(-80 + n * inch, -6, -80 + n * inch, n % 5 ? 0 : 6, STRAW, 0.95, 1.3); ell(87, 0, 2, 2); fill('#0e1730'); ink(STRAW, 0.9, 1); g.beginPath(); g.moveTo(88, 0); g.bezierCurveTo(100, -8, 112, 2, 104, 8); g.bezierCurveTo(98, 12, 94, 6, 88, 1); ink(RED, 0.9, 1.3); });
+      const X = x1 - (x1 - x0) * back; if (back > 0.03) { dashed(() => { ring(x1, 218, 8, GOLD, 0.9, 1.4); seg(x1 - 10, 218, X + 13, 218, GOLD, 0.7, 1.3); }, [3, 3]); for (let n = 0; n < 9; n++) { const fx = x1 - 14 - n * 16; if (fx > X + 8) P.foot(fx, 236 + (n % 2 ? 3 : -3), 0.72, 0, 0.9); } }
       for (const [dx, dy] of [[-34, -6], [-58, 8], [-82, -4], [-106, 6]]) man(X + dx, 214 + dy + step(now, dx, back > 0 && back < 1 ? 1 : 0), 5.6); sage(X, 218 + step(now, 0, back > 0 && back < 1 ? 1 : 0), 8, now);
       for (let n = 0; n < 9; n++) soldier(lerp(352, 312, adv) + (n % 3) * 26 + ((n / 3) | 0) * 6, 206 + ((n / 3) | 0) * 15 + step(now, n, adv < 1 ? 1 : 0), RED, { h: 40, rot: -0.35 });
     },

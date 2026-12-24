@@ -443,7 +443,7 @@ const sets = (K) => {
       sky(1); hills(262, L, R, 0.4); ground(264); mind(X, Y, 90, now);
       SEATS.forEach(([dx, dy]) => cushion(X + dx * 0.9, Y + dy * 0.9, 0.5));
       // 智慧的眼光
-      { g.save(); g.beginPath(); g.arc(X, Y, 89, 0, TAU); g.clip(); const q = g.createLinearGradient(hx, 0, X + 96, 0); q.addColorStop(0, `rgba(${GOLD},${0.55 * look})`); q.addColorStop(1, `rgba(${GOLD},${0.08 * look})`); g.fillStyle = q; g.beginPath(); g.moveTo(hx, hy); g.lineTo(hx + 230 * Math.cos(-0.52 + sw), hy + 230 * Math.sin(-0.52 + sw)); g.lineTo(hx + 230 * Math.cos(0.42 + sw), hy + 230 * Math.sin(0.42 + sw)); g.closePath(); g.fill(); g.restore(); for (const t of [-0.52, 0.42]) seg(hx + 9 * Math.cos(t + sw), hy + 9 * Math.sin(t + sw), hx + 60 * Math.cos(t + sw), hy + 60 * Math.sin(t + sw), GOLD, 0.7 * look, 0.9); }
+      { g.save(); g.beginPath(); g.arc(X, Y, 89, 0, TAU); g.clip(); glow(hx, hy, 30 + 130 * look, 30 + 130 * look, GOLD, 0.7 * look); g.restore(); } // 整个心里慢慢亮起来
       SEATS.forEach(([dx, dy], n) => {
         const q = ramp(push * 1.3 - n * 0.07, 0, 1), fd = ramp(fade * 1.3 - n * 0.07, 0, 1), x1 = 290 + (n % 3) * 34 + (n > 2 ? 14 : 0), y1 = 76 + n * 34, x = lerp(X + dx * 0.9, x1, q), y = lerp(Y + dy * 0.9, y1, q) - Math.sin(Math.PI * q) * 12 + (1 - q) * Math.sin(now * 0.9 + n) * 0.6;
         dash([2, 3], () => { path(part(curve(X + dx * 0.9, Y + dy * 0.9, (X + dx + x1) / 2, (Y + dy + y1) / 2 - 16, x1, y1, 14), q)); ink(RED, 0.35 * (1 - fd), 0.7); });

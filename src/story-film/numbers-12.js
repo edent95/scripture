@@ -14,6 +14,8 @@ export const BEATS = [
   ['云从帐棚上面离开了', 'snow', 7.5], ['亚伦转过身', 'turn', 7], ['求你医治她', 'heal', 7],
   ['把她关在营外七天', 'shut', 8], ['米利暗就被关在营外七天', 'seven', 8.5], ['百姓没有起行', 'back', 8], ['才从哈洗录起行', 'paran', 7.5],
 ].map(([a, set, dur]) => ({ at: a, set, dur, p: { on: 1 } }));
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
 
 const sets = (K) => {
@@ -39,7 +41,7 @@ const sets = (K) => {
 
     out: ({ s, now }) => { land(112, 0.35); shrine(frontView({ x: 292, y: 168, k: 7.6 }), now, { screen: 1 }); const T = [[-10, 168, 0.95, 0], [40, 212, 1.15, 0.5], [120, 252, 1.3, 1]], E = [[252, 206], [282, 222], [318, 232]]; T.forEach(([x, y, z, o], n) => { longTent(x, y, z, 0.7); const k = ramp(s, 0.5 + o, 4.6 + o), P = (t) => [lerp(x + 14, E[n][0], t), lerp(y + 4, E[n][1], t) + Math.sin(t * Math.PI) * 10]; prints(P, k, [MIRIAM, AARON, GOLD][n], 1.1, 0.07); const [a, b] = P(k); n === 0 ? one(a, b, MIRIAM, 7, 1, now) : n === 1 ? aaron(a, b, 7, now) : moses(a, b, 1.7); }); },
     down: ({ s, now }) => { const k = ramp(s, 0.4, 6); door(now, { y: lerp(-230, 0, k), fire: 0.35 + 0.35 * k }); one(262, 222, MIRIAM, 7, 1, now); aaron(300, 236, 7, now); moses(346, 226, 1.8); },
-    two: ({ s, now }) => { const k = ramp(s, 0.4, 4.4); door(now, { fire: 0.7 }); const A = (t) => [lerp(262, 204, t), lerp(222, 226, t)], B = (t) => [lerp(300, 226, t), lerp(236, 248, t)]; prints(A, k, MIRIAM, 1.2, 0.16); prints(B, k, AARON, 1.2, 0.13); one(...A(k), MIRIAM, 7, 1, now); aaron(...B(k), 7, now); moses(346, 226, 1.8); },
+    two: ({ s, now }) => { g.save(); push(g, ramp(s, 0.6, 4.6), 1.7, 184, 184); const k = ramp(s, 0.4, 4.4); door(now, { fire: 0.7 }); const A = (t) => [lerp(262, 204, t), lerp(222, 226, t)], B = (t) => [lerp(300, 226, t), lerp(236, 248, t)]; prints(A, k, MIRIAM, 1.2, 0.16); prints(B, k, AARON, 1.2, 0.13); one(...A(k), MIRIAM, 7, 1, now); aaron(...B(k), 7, now); moses(346, 226, 1.8);g.restore();  },
 
     dream: ({ s, now }) => {
       // 夜里帐棚中一点光睡着；上面雾里浮着山、水、棕榈和月亮，看得见，看不清

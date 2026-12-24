@@ -10,7 +10,7 @@ export const BEATS = [
   { at: '在一丛荆棘里的火焰中向他显现', set: 'bush', dur: 5.5, p: { fire: 1, near: 0 } },
   { at: '却没有被烧掉', set: 'twig', dur: 7, p: { on: 1 } },
   { at: '我要过去看看这个大奇景', set: 'bush', dur: 5, p: { fire: 1, near: 0.7 } },
-  { at: '摩西！摩西！', set: 'bush', dur: 5.5, p: { fire: 1, near: 0.8 }, call: 1 },
+  { at: '摩西！摩西！', set: 'bush', dur: 5.5, p: { fire: 1, near: 0.8, cu: 1 }, call: 1 },
   { at: '把你脚上的鞋脱掉', set: 'shoes', dur: 6, p: { off: 1 } },
   { at: '是亚伯拉罕的上帝', set: 'fathers', dur: 7, p: { on: 1 } },
   { at: '摩西把脸遮起来', set: 'veil', dur: 5, p: { on: 1 } },
@@ -246,4 +246,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { bush: [1.5, 190, 185, 125] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

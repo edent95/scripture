@@ -42,8 +42,8 @@ export function plain(K) {
 
 export const BEATS = [
   { at: '一天里最热的时候', set: 'mamre', dur: 6.5, p: { heat: 1 } },
-  { at: '三个人站在他跟前', set: 'mamre', dur: 6.5, p: { heat: 1, come: 1 } },
-  { at: '跑去迎接他们', set: 'mamre', dur: 7, p: { heat: 1, come: 1, run: 1 } },
+  { at: '三个人站在他跟前', set: 'mamre', dur: 6.5, p: { heat: 1, come: 1, zoom: 1.4, zx: 212, zy: 190 } },
+  { at: '跑去迎接他们', set: 'mamre', dur: 7, p: { heat: 1, come: 1, run: 1, zoom: 2, zx: 274, zy: 222 } },
   { at: '你们洗洗脚', set: 'wash', dur: 7, p: { on: 1 } },
   { at: '揉了做饼', set: 'dough', dur: 7.5, p: { on: 1 } },
   { at: '又嫩又好的小牛', set: 'calf', dur: 7, p: { on: 1 } },
@@ -65,18 +65,21 @@ export const BEATS = [
   { at: '饶过整个地方', set: 'spare', dur: 7, p: { on: 1 } },
   { at: '尘土和炉灰', set: 'dust', dur: 6.5, p: { on: 1 } },
   { at: '找到四十五个', set: 'less', dur: 6.5, p: { n: 45, step: 0.15 } },
-  { at: '为了这四十个', set: 'less', dur: 6, p: { n: 40, step: 0.32 } },
+  { at: '为了这四十个', set: 'less', dur: 6, p: { n: 40, step: 0.32, zoom: 1.35, zx: 200, zy: 183 } },
   { at: '为了这二十个', set: 'less', dur: 7, p: { n: 20, step: 0.66 } },
   { at: '为了这十个', set: 'less', dur: 7, p: { n: 10, step: 1 } },
   { at: '回自己的地方去了', set: 'home', dur: 7, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.mamre = { heat: 0, come: 0, run: 0 }; START.near = { ask: 0, say: 0, hear: 0 }; START.inner = { laugh: 0, word: 0, hide: 0 }; START.less = { n: 50, step: 0 };
+START.mamre = { heat: 0, come: 0, run: 0, ...FULL }; START.near = { ask: 0, say: 0, hear: 0 }; START.inner = { laugh: 0, word: 0, hide: 0 }; START.less = { n: 50, step: 0, ...FULL };
 
 const RND = (() => { const q = seeded(1801); return Array.from({ length: 500 }, q); })();
 const LANDS = (() => { const q = seeded(1802), out = []; for (let n = 0; n < 900 && out.length < 46; n++) { const u = q(), x = L + q() * (R - L), y = 152 + u * 118; if (out.some((o) => Math.hypot(o[0] - x, (o[1] - y) * 1.8) < 40 + u * 14)) continue; if (Math.hypot(x - 200, (y - 226) * 1.6) < 62) continue; out.push([x, y, 0.42 + u * 0.4, q()]); } return out.sort((a, b) => a[1] - b[1]); })();
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, ink, jar, light, path, ring, seg, sky, voice } = K;
   const A = plain(K), { abe, air, bowed, bowl, cake, camp, chuckle, cradle, folk, garden, glory, ground, guest, haze, isaac, longTent, oak, overlook, ox, sarah, see, shape, slope, steps, sun, tent, town, veil } = A;
   const step = (x0, y0, x1, y1, k, c = GOLD) => { const st = [], d = Math.hypot(x1 - x0, y1 - y0), N = Math.max(2, Math.floor(d / 11)); for (let n = 0; n < N; n++) st.push([lerp(x0, x1, n / N), lerp(y0, y1, n / N)]); steps(st, k, c, 0.85); };
@@ -89,9 +92,11 @@ const sets = (K) => {
   return {
     mamre({ now, p }) {
       // 正午：太阳在头顶，地上热气；长帐门口坐着一点金光；橡树下多了三团光；他跑过去，伏在他们面前
+      zoomIn(p);
       const r = ease(p.run), c = ease(p.come), b = ease(cl(p.run * 2.4 - 1.4)), m = ease(cl(p.run * 1.7)); mamre(now, 0.95); sun(150, lerp(128, 34, ease(p.heat)), 15, now); heat(now, p.heat); ell(290, 226, 92, 13); fill('rgba(14,18,24,0.42)'); oak(304, 224, 168, now, 0); const [dx] = longTent(100, 224, 168, { door: 0.2 });
       for (const [x, y, n] of [[232, 208, 0], [330, 212, 2], [280, 220, 1]]) { const a = ease(cl(c * 2 - n * 0.3)); guest(x, y, now, a, n === 1); }
       const x = lerp(dx, 224, m); if (m > 0) step(dx, 246, 220, 252, m); if (b > 0.01) bowed(x, lerp(238, 250, b), now, b, GOLD, 7.6); else abe(x, lerp(226, 238, m), now, 1, 7.4);
+      g.restore();
     },
     wash({ now, p }) {
       // 树荫下一只大陶盆，水罐往里倒水；三串带尘土的脚印走到盆边
@@ -175,7 +180,9 @@ const sets = (K) => {
     },
     less({ now, p }) {
       // 城里的金点一次比一次少：四十五、四十、二十、十。山坡上他每问一次，就往那团光走近一步
+      zoomIn(p);
       const u = p.step, X = lerp(76, 206, u), f = (x) => 98 + Math.sin(x * 0.021 + 1) * 5 + Math.sin(x * 0.05) * 1.5; overlook(now, 0.18); town(200, 252, 0.94, now, { lit: 0.14, n: p.n, reds: 0.75 }); const pts = []; for (let x = L - 300; x <= R + 300; x += 8) pts.push([x, f(x)]); path([...pts, ...pts.slice().reverse().map(([x]) => [x, 138 + Math.sin(x * 0.03) * 5])]); g.closePath(); fill('#2c3038'); path(pts); ink(PALE, 0.9, 1.3); for (let n = 1; n < 4; n++) { path(pts.map(([x, y]) => [x, y + n * 8])); ink(PALE, 0.16, 0.6); } glory(286, 62, 1, now, 50); haze(286, 62, 26, 24, 1.6, '255,250,236'); const st = []; for (let x = 70; x < 206; x += 11) st.push([x, f(x) + 5]); steps(st, (X - 70) / 136, GOLD, 0.85); abe(X, f(X) - 8, now, 1, 7.2); for (let n = 0; n < 3; n++) { const t = (now * 0.3 + n / 3) % 1; g.beginPath(); g.arc(X, f(X) - 8, 16 + t * 44, -0.5, 0.22); ink(GOLD, 1 - t, 1.6); }
+      g.restore();
     },
     home({ now, p }) {
       // 天快黑了：光往右边远去，他沿着自己的脚印走回左边的长帐

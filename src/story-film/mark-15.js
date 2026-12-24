@@ -12,7 +12,7 @@ export const LINEN = '244,238,222', JOSEPH = '178,216,112', SIMON = '120,206,190
 export const BEATS = [
   { at: '一到清早', set: 'lead', dur: 6.5, p: {} },
   { at: '你是犹太人的王吗', set: 'hall', dur: 6, p: { q: 1 } },
-  { at: '祭司长告了他许多事', set: 'hall', dur: 7, p: { q: 1, many: 1 } },
+  { at: '祭司长告了他许多事', set: 'hall', dur: 7, p: { q: 1, many: 1, z: 1.4, cx: 172, cy: 204 } },
   { at: '彼拉多觉得很惊奇', set: 'hall', dur: 6, p: { q: 0, many: 0.25, still: 1, z: 1.7, cx: 216, cy: 196 } },
   { at: '有一个叫巴拉巴的人', set: 'prison', dur: 6.5, p: {} },
   { at: '群众上去', set: 'square', dur: 6, p: { come: 1 } },

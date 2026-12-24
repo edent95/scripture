@@ -29,6 +29,8 @@ export const BEATS = [
   { at: '是的，我很快就来', set: 'yes', dur: 8, p: {} },
   { at: '与所有的人同在', set: 'grace', dur: 10, p: {} },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 Object.assign(START, { river: { flow: 0, folk: 0 } });
 
@@ -46,7 +48,7 @@ const sets = (K) => {
   };
 
   return {
-    river({ now, p }) { avenue(now, { flow: p.flow }); folk(now, 22, (n, [u, v]) => { const e = n % 2 ? 1 : -1, i = Math.floor(n / 2), t = (i + 0.5) / 11, y = 158 + t * 108; return [200 + e * (lerp(34, 122, t ** 1.1) + u * 14 + v * 6), y, 2.6 + t * 3, ease(cl(p.folk * 1.8 - t * 0.8))]; }); },
+    river({ now, p }) { g.save(); push(g, p.folk, 1.65, 200, 212); avenue(now, { flow: p.flow }); folk(now, 22, (n, [u, v]) => { const e = n % 2 ? 1 : -1, i = Math.floor(n / 2), t = (i + 0.5) / 11, y = 158 + t * 108; return [200 + e * (lerp(34, 122, t ** 1.1) + u * 14 + v * 6), y, 2.6 + t * 3, ease(cl(p.folk * 1.8 - t * 0.8))]; });g.restore();  },
     fruit({ s, now }) {
       // 走近一棵生命树：开花，十二样果子一样一样结出来；上面的月亮缺了又圆
       const k = ramp(s, 0.6, 7.6); dawn(1, 200); haze(200, 100, 260, 190, 1.2, BRIGHT); meadow(now, 206, 1); stream(now, 200, 246, 640, 200, 316, 700, 1); life(200, 234, 1.86, now, { fruit: k }); for (const x of [-60, 460, -240, 640]) life(x, 226, 1.15, now, { fruit: k }); for (let n = 0; n < 12; n++) { const t = Math.PI * (1.04 + (n / 11) * 0.92), x = 200 + Math.cos(t) * 178, y = 126 + Math.sin(t) * 114, a = ease(cl(k * 12 - n)), ph = Math.sin((n / 11) * Math.PI); const f = Math.cos((ph * 1.9 - 0.95) * Math.PI / 2 + Math.PI / 2) * -1; g.beginPath(); g.arc(x, y, 5.6, Math.PI / 2, Math.PI * 1.5); g.ellipse(x, y, Math.max(0.01, Math.abs(f) * 5.6), 5.6, 0, -Math.PI / 2, Math.PI / 2, f < 0); g.closePath(); fill(`rgba(255,250,224,${0.25 + 0.75 * a})`); }

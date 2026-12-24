@@ -116,7 +116,7 @@ const sets = (K) => {
     },
     step({ now, s }) {
       doorway(1); haze(200, 205, 190, 34, 0.7, '255,244,214'); // 门槛空着：脚印只在前面和后面，人都从上面跨过去
-      for (let n = 0; n < 4; n++) { const t0 = 0.2 + n * 1.35, t = ramp(s, t0, t0 + 2), x = 118 + n * 55, y = (q) => lerp(268, 150, q) - Math.sin(Math.PI * q) * 34; if (t > 0.03) for (const d of [-7, 7]) { ell(x + d, 264 + (d > 0 ? 6 : 0), 3.4, 5); fill(`rgba(${FOE},0.95)`); } if (t > 0.92) for (const d of [-5, 5]) { ell(x + d, 158 - (d > 0 ? 5 : 0), 2.6, 3.8); fill('rgba(160,60,44,0.95)'); } if (t > 0 && t < 1) { g.beginPath(); for (let q = 0; q <= t; q += 0.04) g.lineTo(x, y(q)); ink(FOE, 0.7, 1.6); } foe(x, y(t) - (t >= 0.99 ? 6 : 0), lerp(10, 7, t), 1, now); }
+      for (let n = 0; n < 4; n++) { const t0 = 0.2 + n * 1.35, t = ramp(s, t0, t0 + 2), x = 118 + n * 55, y = (q) => lerp(268, 150, q) - Math.sin(Math.PI * q) * 34; if (t > 0.03) for (const d of [-7, 7]) { ell(x + d, 264 + (d > 0 ? 6 : 0), 3.4, 5); fill(`rgba(${FOE},0.95)`); } if (t > 0.92) for (const d of [-5, 5]) { ell(x + d, 158 - (d > 0 ? 5 : 0), 2.6, 3.8); fill('rgba(160,60,44,0.95)'); } if (t > 0 && t < 1) { g.beginPath(); for (let q = 0; q <= t; q += 0.04) g.lineTo(x, y(q)); ink(FOE, 0.7, 1.6); } foe(x + 17 * ramp(t, 0.6, 1), y(t) - (t >= 0.99 ? 6 : 0), lerp(10, 7, t), 1, now); }
     },
     heavy({ now, s }) {
       const t = ramp(s, 0.3, 4); day(0.2); land(210); sea(210, 330, -40, now); for (const [x, y, h] of [[2, 236, 36], [392, 232, 34]]) palm(x, y, h, 0.8); town(200, 238, 1, now, { lit: 0.75 - 0.5 * t, squash: t, gate: 1 - 0.5 * t }); weigh(200, 112 + 20 * t, 170, now, t); for (let n = 0; n < 12; n++) foe(66 + n * 25 + RND[n] * 10, lerp(248, 258, t) + (n % 2) * 6, lerp(4.8, 3.8, t), lerp(1, 0.5, t), now);

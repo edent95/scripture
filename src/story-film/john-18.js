@@ -1,10 +1,11 @@
 // 《约翰福音》第 18 章故事版的画面：汲沦溪那边的园子、「我就是」、院子里的炭火、三次「我不是」、总督府的里面和外面。
-// 光的说法照第 1 章与《路加福音》第 22、23 章：耶稣 金，门徒 稍大的蓝白，彼得 橙，祭司长、亚那、该亚法 淡紫，兵丁与差役 红，彼拉多 紫加冠，犹大 里面发红、外面缠着红黑的影，巴拉巴 灰褐。
+// 光的说法照第 1 章与《路加福音》第 22、23 章：耶稣 金，门徒 稍大的蓝白，彼得 橙，祭司长、亚那、该亚法 淡紫，兵丁与差役 红，彼拉多 紫加冠，犹大 和第 13 章同一颗暗橙红、外面缠着红黑的影，巴拉巴 灰褐。
 // 耶稣所爱的那个门徒没有写名字：蓝白，外面多一圈细环。上帝的国照全书画成一扇敞开的门。
 // 砍耳朵只画刀的一道弧和暗下去的一点光；打耳光只画一道短弧。
 // 第 19–21 章共用的布景在 trialProps(K)。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
 import { HOLY, JOHN, KING, PHAR, RND, STONE, WOOD, johnProps } from './john-1.js';
+import { JUDAS } from './john-13.js';
 import { FOE } from './luke-1.js';
 import { passion } from './luke-22.js';
 
@@ -94,16 +95,19 @@ export const BEATS = [
   b('真理是什么', 'turn', 7),
   b('我查不出他有什么罪', 'custom', 6),
   b('你们有个惯例', 'custom', 7, { two: 1 }),
-  b('要巴拉巴', 'custom', 6.5, { two: 1, roar: 1 }),
+  b('要巴拉巴', 'custom', 6.5, { two: 1, roar: 1, z: 1 }),
   b('这巴拉巴是个强盗', 'robber', 7),
 ];
 const CAM = Y(1, 200, 145);
 const START = Object.fromEntries(BEATS.map((q) => [q.set, {}]));
-Object.assign(START, { meet: { out: 0, fall: 0, go: 0 }, gate: { in: 0, ask: 0 }, yard: { sit: 0, no: 0, kin: 0, crow: 0, ...CAM }, hall: { q: 0, slap: 0, back: 0, ...CAM }, front: { ask: 0, sword: 0 }, inside: { king: 0, heard: 0 }, custom: { two: 0, roar: 0 } });
+Object.assign(START, { meet: { out: 0, fall: 0, go: 0 }, gate: { in: 0, ask: 0 }, yard: { sit: 0, no: 0, kin: 0, crow: 0, ...CAM }, hall: { q: 0, slap: 0, back: 0, ...CAM }, front: { ask: 0, sword: 0 }, inside: { king: 0, heard: 0 }, custom: { two: 0, roar: 0, z: 0 } });
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
-  const T = trialProps(K), { beams, bend, bound, box, cam, club, coals, court, cross, crown, cup, curve, day, dis, fade, far, flat, foe, ground, haze, house, jerusalem, jesus, judas, kdoor, lamp, lantern, loved, night, olive, one, palace, priest, prints, quad, rings, road, room, rooster, rope, row, ruler, say, scroll, shape, spear, steps, stone, stool, strands, sword, temple, torch, trees, troop, tufts, wall } = T;
+  const T = trialProps(K), { beams, bend, bound, box, cam, club, coals, court, cross, crown, cup, curve, day, dis, fade, far, flat, foe, ground, haze, house, jerusalem, jesus, kdoor, lamp, lantern, loved, night, olive, one, palace, priest, prints, quad, rings, road, room, rooster, rope, row, ruler, say, scroll, shape, spear, steps, stone, stool, strands, sword, temple, torch, trees, troop, tufts, wall } = T;
+  const judas = (x, y, now, dark = 1, r = 5) => { T.shade(x, y - 7, 0.62 * (r / 5), now, dark); light(x, y, r, JUDAS, 1); }; // 和第 13 章同一颗暗橙红
   const garden = (now, a = 1) => { far(166, 0.7); ground(172, '#152039'); trees(now, a); tufts(190, 80, now); };
   const SPOTS = [[36, 206], [60, 222], [30, 236], [84, 208], [92, 236], [58, 252], [112, 224], [14, 222], [118, 250], [84, 256], [136, 236]];
   /** 十一个门徒：第 0 个是彼得，第 1 个是耶稣所爱的 */
@@ -224,7 +228,7 @@ const sets = (K) => {
       court(); const t = ramp(s, 1.6, 6); box(306, 62, 74, 122, '#0a1022', STONE, 1, 2.2); { const q = g.createLinearGradient(0, 62, 0, 184); q.addColorStop(0, 'rgba(110,110,140,0.8)'); q.addColorStop(1, 'rgba(216,176,130,0.85)'); box(308, 64, 70, 120, q); } box(296, 50, 94, 12, '#5a4430', WOOD, 1, 1.5); for (const [x, y] of [[322, 166], [342, 160], [362, 168]]) priest(x, y, 0.8, 4.6); haze(110, 196, 220, 130, 1.2); T.glow(110, 196, 0.42, now, 130); jesus(110, 196, now, 13, 1, 3); const x = lerp(168, 330, t), y = lerp(214, 188, t); prints((q) => [lerp(168, x - 8, q), lerp(228, y + 12, q)], t, KING, 1.2, 0.1); ruler(x, y, 9.4); say(168, 214, Math.PI + 0.2, now, KING, 1 - t, 36, 15, 0.45);
     },
     custom({ s, now, p, B }) {
-      const r = p.roar, t = p.two; day(0.75); far(136); ground(142, '#1e2744'); palace(84, 158, 0.8); wall(-80, 158, 330, 40, '#39425f', 12); box(-88, 151, 346, 9, '#4a5170', STONE, 1, 1.3); const o1 = B.p.two ? 1 : ramp(s, 0.4, 4.2); ruler(84, lerp(118, 138, o1), 8); // 台上两边各一个：耶稣，和从牢里带出来的巴拉巴
+      push(p.z, 208, 186, 1.55); const r = p.roar, t = p.two; day(0.75); far(136); ground(142, '#1e2744'); palace(84, 158, 0.8); wall(-80, 158, 330, 40, '#39425f', 12); box(-88, 151, 346, 9, '#4a5170', STONE, 1, 1.3); const o1 = B.p.two ? 1 : ramp(s, 0.4, 4.2); ruler(84, lerp(118, 138, o1), 8); // 台上两边各一个：耶稣，和从牢里带出来的巴拉巴
       const gx = lerp(lerp(96, 134, o1), 40, t); haze(gx, 140, 70 + 60 * o1 * (1 - t), 40 + 34 * o1 * (1 - t), 1.2, HOLY); bound(gx, 127, now, 9, 1, 2); say(84, 138, 0.7, now, KING, (1 - r) * 0.9, 74, 14, 0.5); wall(268, 88, 640, 110, '#2b3554', 14); box(260, 80, 660, 9, '#4a5170', STONE, 1, 1.3); box(292, 112, 54, 86, '#05070f', STONE, 1, 2); if (t > 0.01) { const bx = lerp(318, 206, ramp(s, 1, 4.6) * (p.roar > 0.01 ? 0 : 1) + (p.roar > 0.01 ? 1 : 0)); quad([[346, 112], [346 + 30 * t, 106], [346 + 30 * t, 206], [346, 198]], '#5a4430', WOOD, 1, 1.5); haze(bx, 140, 46, 36, 0.8, BAR); light(bx, lerp(182, 140, ramp(318 - bx, 20, 90)), 10, '216,172,120', 1); ring(bx, lerp(182, 140, ramp(318 - bx, 20, 90)), 15, BAR, 0.7, 1.3); } else { box(294, 114, 50, 84, '#5a4430', WOOD, 1, 1.4); for (let e = 303; e < 342; e += 9) seg(e, 116, e + RND[e % 90][0], 196, '40,28,20', 0.8, 1.2); box(288, 156, 62, 8, '#7a5c3c', WOOD, 1, 1.2); }
       for (let n = 0; n < 90; n++) { const [a, c, d] = RND[n + 20], x = L + ((a * 1240 + n * 97) % 1240), y = 216 + c * 48, hop = r * 5 * Math.max(0, Math.sin(now * 5 + n)); if (n % 3 === 0) priest(x, y - hop, 1, 4.4); else light(x, y - hop, 3.6 + d, r > 0.2 && d < r * 0.7 ? '244,176,160' : LAMP, 1); if (r > 0.1 && n % 6 === 0) say(x, y - hop, Math.atan2(140 - y, 206 - x), now * 1.4 + n, FOE, r, 44, 8, 0.4); } if (r > 0.02) { haze(206, 140, 80 * r, 50 * r, r, FOE); for (let m = 0; m < 3; m++) { const q = (now * 0.4 + m / 3) % 1; seg(206, 196 - q * 34, 206, 186 - q * 34, FOE, r * Math.sin(Math.PI * q), 3); } }
     },

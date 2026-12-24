@@ -181,9 +181,9 @@ const sets = (K) => {
       // 知：一道光伸过去
       const ex = lerp(X + 32, T[0] - 14, reach), ey = lerp(Y + 6, T[1], reach); if (reach > 0.01) { seg(X + 30, Y + 6, ex, ey, GOLD, 0.22 + 0.22 * B1, 7 + 6 * B1); seg(X + 30, Y + 6, ex, ey, GOLD, 0.85, 1.2 + 1.8 * B1); light(ex, ey, 2.4 + B1, GOLD, 1); }
       // 身
-      glow(X, Y, 74 + 30 * B3, 74 + 30 * B3, GOLD, 0.32 + 0.3 * B3); ring(X, Y, 64, GOLD, 0.3 + 0.4 * B3, 1);
-      // 意：一个个念头，起先是红的、乱跳的
-      for (let n = 0; n < 6; n++) { const t = (n / 6) * TAU + now * 0.4, wob = (1 - B2) * 7, x = X + Math.cos(t) * 47 + Math.sin(now * 5 + n * 2) * wob, y = Y + Math.sin(t) * 47 + Math.cos(now * 4.3 + n) * wob; light(x, y, 2.8 + h2, EMBER, 1 - B2); light(x, y, 2.8, GOLD, B2); }
+      glow(X, Y, 74 + 30 * B3, 74 + 30 * B3, GOLD, 0.32 + 0.3 * B3);
+      // 意：旁边飘着的一个个念头，起先是红的、乱跳的
+      for (let n = 0; n < 6; n++) { const wob = (1 - B2) * 7, [u, v] = [[-54, -30], [-30, -62], [-74, 8], [-6, -78], [-50, 40], [-82, -48]][n], x = X + u + Math.sin(now * 5 + n * 2) * wob, y = Y + v + Math.cos(now * 4.3 + n) * wob; light(x, y, 2.8 + h2, EMBER, 1 - B2); light(x, y, 2.8, GOLD, B2); }
       // 心：一圈，带一根该立直的线
       dash(X, Y - 42, X, Y + 42, GOLD, 0.4, 0.8, 9); at(X, Y, (1 - B3) * (0.2 + 0.42 * Math.sin(now * 1.7)), () => { ring(0, 0, 30, GOLD, 0.6 + 0.4 * Math.max(h1, B3), 1.4 + h1 * 1.4 + B3 * 0.6); seg(0, -40, 0, -22, GOLD, 0.95, 2); seg(0, 22, 0, 40, GOLD, 0.95, 2); });
       sage(X, Y, 11, now);
@@ -305,11 +305,10 @@ const sets = (K) => {
     },
 
     bias({ s, now }) {
-      const G = 150, k = ramp(s, 1, 4.6), A = [110, 122], B = [290, 122], V = [200, 238]; sky(1); hills(G, L, R, 0.8); plain(G); for (const [x, z] of [[-330, 1.2], [-180, 1.5], [-40, 1], [440, 1], [580, 1.5], [720, 1.2]]) tree(x, G + 14, z, now);
+      const G = 150, k = ramp(s, 1, 4.6), A = [104, 104], B = [292, 140], V = [200, 238]; sky(1); hills(G, L, R, 0.8); plain(G); for (const [x, z] of [[-330, 1.2], [-180, 1.5], [-40, 1], [440, 1], [580, 1.5], [720, 1.2]]) tree(x, G + 14, z, now);
       // 两个人本来一样大
-      for (const [x] of [A, B]) { path([[x - 20, G + 8], [x - 14, G - 8], [x + 14, G - 8], [x + 20, G + 8]]); g.closePath(); fill('#1d2848'); ink(PALE, 0.8, 1.1); }
-      // 看的人：眼光过去，一边染了喜欢，一边染了厌恶
-      for (const [T, c, w] of [[A, PINK, 44], [B, '96,112,150', 44]]) { const q = g.createLinearGradient(V[0], V[1], T[0], T[1]); q.addColorStop(0, `rgba(${c},0)`); q.addColorStop(1, `rgba(${c},${0.34 * k})`); path([V, [T[0] - w, T[1] - 26], [T[0] + w, T[1] - 26]]); g.closePath(); g.fillStyle = q; g.fill(); seg(V[0], V[1], T[0] - w, T[1] - 26, c, 0.5 * k, 0.8); seg(V[0], V[1], T[0] + w, T[1] - 26, c, 0.5 * k, 0.8); }
+      // 看的人：眼光过去是两根线，喜欢的粗，厌恶的细
+      for (const [T, c, w] of [[A, PINK, 5], [B, '120,136,176', 1.1]]) { const d = Math.hypot(T[0] - V[0], T[1] - V[1]), P = (q) => [lerp(V[0], T[0], q), lerp(V[1], T[1], q)]; seg(...P(14 / d), ...P(lerp(14 / d, 1 - 24 / d, k)), c, 0.75, w); }
       glow(A[0], A[1], 20 + 40 * k, 20 + 40 * k, PINK, 0.35 + 0.35 * k); rays(A[0], A[1], 10 + 8 * k, 14 + 22 * k, 16, PINK, 0.8 * k, now * 0.1); light(A[0], A[1], lerp(7, 15, k), LAMP, 0.9); ell(A[0] + 4, A[1] + 3, 2.2, 2.2); fill(`rgba(40,30,40,${0.95 * (1 - k)})`);
       light(B[0], B[1], lerp(7, 3, k), LAMP, lerp(0.9, 0.4, k)); ell(B[0] - 3, B[1] - 2, 1.8, 1.8); fill(`rgba(${GOLD},${0.95 * (1 - k)})`); if (k > 0.02) for (let n = 0; n < 6; n++) { g.beginPath(); g.arc(B[0], B[1], 9 + n * 3.4, 0.4 + n, 1.9 + n); ink('70,80,110', 0.8 * k, 2.2); }
       // 真实的大小：两圈一样的虚线

@@ -11,8 +11,11 @@ export function innerCourt(K) {
   const S = decree(K), { box, cypress, fade, haze, king, one, seatY, throne } = S;
   const spear = (x, y, h, a = 1) => fade(a, () => { seg(x, y, x, y - h, '214,190,150', 1, 2.2); path([[x - 4, y - h + 2], [x, y - h - 13], [x + 4, y - h + 2]]); g.closePath(); fill('rgb(214,224,244)'); });
   /** open 门开几成；kingOn 王的光有多亮 */
-  const court = (now, { open = 1, kingOn = 1, day = 0.35, guards = 1 } = {}) => { S.yard(now, { gy: 182, day, trees: [-300, -190, 30, 370, 480, 590] }); box(126, 40, 148, 142, '#12182f', GOLD, 1, 2.2); box(114, 26, 172, 15, '#6a4a2e', GOLD, 1, 1.4); g.save(); g.beginPath(); g.rect(127, 41, 146, 140); g.clip(); haze(200, 120, 90, 80, open, AHAS); if (open > 0.02) { throne(200, 182, 0.92); king(200, seatY(182, 0.92), 9, kingOn); } const w = 73 * (1 - open); for (const e of [-1, 1]) { const x0 = e < 0 ? 127 : 273 - w; S.leaf(x0, 41, w, 140, -e); } g.restore(); for (const x of [96, 304]) { box(x - 9, 60, 18, 122, '#584448', '236,206,166', 1, 1.2); S.rosettes(x - 9, x + 9, 74, 18, 5); } if (guards) for (const e of [-1, 1]) for (const d of [96, 124]) { spear(200 + e * d, 218, 74); one(200 + e * d, 214, AIDE, 6.4); } };
-  return { ...S, court, cypress, spear };
+  /** 门扇不带门环（一对圈像眼睛）；关着的时候中间一道横门闩 */
+  S.leaf = (x0, y0, w, h) => { if (w < 1) return; box(x0, y0, w, h, '#5a4028', GOLD, 1, 1.4); for (let u = 9; u < w; u += 9) seg(x0 + u, y0, x0 + u, y0 + h, '30,18,12', 0.8, 1.2); for (const q of [0.16, 0.82]) { box(x0, y0 + h * q - 5, w, 10, '#a87c34', '255,226,158', 1, 1); for (let u = 6; u < w - 2; u += 10) { ell(x0 + u, y0 + h * q, 2, 2); fill('#ffe9b8'); } } };
+  const bolt = (x, y, half, a = 1) => { if (a <= 0.02) return; S.fade(a, () => { box(x - half, y - 5, half * 2, 10, '#8a6238', '255,226,158', 1, 1.5); for (const e of [-1, 1]) box(x + e * half * 0.62 - 4, y - 9, 8, 18, '#a87c34', '255,226,158', 1, 1.2); }); };
+  const court = (now, { open = 1, kingOn = 1, day = 0.35, guards = 1 } = {}) => { S.yard(now, { gy: 182, day, trees: [-300, -190, 30, 370, 480, 590] }); box(126, 40, 148, 142, '#12182f', GOLD, 1, 2.2); box(114, 26, 172, 15, '#6a4a2e', GOLD, 1, 1.4); g.save(); g.beginPath(); g.rect(127, 41, 146, 140); g.clip(); haze(200, 120, 90, 80, open, AHAS); if (open > 0.02) { throne(200, 182, 0.92); king(200, seatY(182, 0.92), 9, kingOn); } const w = 73 * (1 - open); for (const e of [-1, 1]) { const x0 = e < 0 ? 127 : 273 - w; S.leaf(x0, 41, w, 140, -e); } bolt(200, 112, 46, cl(1 - open * 8)); g.restore(); for (const x of [96, 304]) { box(x - 9, 60, 18, 122, '#584448', '236,206,166', 1, 1.2); S.rosettes(x - 9, x + 9, 74, 18, 5); } if (guards) for (const e of [-1, 1]) for (const d of [96, 124]) { spear(200 + e * d, 218, 74); one(200 + e * d, 214, AIDE, 6.4); } };
+  return { ...S, bolt, court, cypress, spear };
 }
 
 export const BEATS = [
@@ -25,7 +28,7 @@ export const BEATS = [
   { at: '那笔银子的确数', set: 'sum', dur: 7.5, p: {} },
   { at: '那道法令的抄本交给哈他革', set: 'copy', dur: 8, p: {} },
   { at: '只有一条法令：处死', set: 'uncalled', dur: 7.5, p: { step: 1 } },
-  { at: '除非王向他伸出金杖', set: 'uncalled', dur: 7, p: { step: 1, rod: 1 } },
+  { at: '除非王向他伸出金杖', set: 'uncalled', dur: 7, p: { step: 1, rod: 1, z: 1 } },
   { at: '我已经三十天没有被召', set: 'thirty', dur: 7.5, p: {} },
   { at: '就比所有的犹大人更能逃脱', set: 'noescape', dur: 7.5, p: {} },
   { at: '从别的地方得到解脱和拯救', set: 'elsewhere', dur: 8, p: {} },
@@ -34,9 +37,11 @@ export const BEATS = [
   { at: '我若死，就死吧', set: 'resolve', dur: 8, p: {} },
   { at: '末底改就走了', set: 'gathered', dur: 7.5, p: {} },
 ];
-const START = Object.fromEntries(BEATS.map((b) => [b.set, {}])); START.uncalled = { step: 0, rod: 0 };
+const START = Object.fromEntries(BEATS.map((b) => [b.set, {}])); START.uncalled = { step: 0, rod: 0, z: 0 };
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, dawn, ell, fill, ink, jar, moon, path, ring, seg, sky } = K;
   const S = innerCourt(K), { box, calendar, cloth, couch, court, crown, cup, esther, fade, gate, gloom, hall, haze, house, ingot, king, lampstand, letter, mord, night, one, palaceFar, rings, robe, sack, scepter, scroll, seatY, shape, steps, table, tears, throne, town, wave } = S;
   const COLS = [-360, -250, -140, -30, 24, 376, 430, 540, 650, 760];
@@ -73,12 +78,12 @@ const sets = (K) => {
       between(now); esther(322, 170, 10); griev(44, 236, 10, now); const t = ramp(s, 1.6, 5.4), f = (q) => [lerp(84, 268, q), 244 - Math.max(0, q - 0.7) * 100], [x, y] = f(t), k = ramp(s, 5.4, 7.2); steps((q) => [f(q)[0], f(q)[1] + 14], t, AIDE, 1.1, 0.06); one(x, y, AIDE, 9); if (k < 0.02) letter(lerp(58, x - 2, ramp(s, 0.4, 1.6)), y - 18, 0.95); else { haze(200, 66, 130, 70, 0.9 * k, HAMAN); scroll(200, 62, 190, 72, { open: lerp(0.1, 1, k), rows: 5 }); } if (k > 0) wave(320, 162, -2.2, now, GOLD, k, 3, 60, 0.4);
     },
     uncalled({ now, s, p, B }) {
-      const k = p.rod; court(now, { open: 1 }); const f = (q) => [200, lerp(300, 240, q)]; steps((q) => [200, lerp(300, 254, q)], p.step, FOLK, 1.1, 0.18); if (B.p.rod) { // 杖伸出来，灭了的光又亮
+      push(p.z, 203, 194, 1.75); const k = p.rod; court(now, { open: 1 }); const f = (q) => [200, lerp(300, 240, q)]; steps((q) => [200, lerp(300, 254, q)], p.step, FOLK, 1.1, 0.18); if (B.p.rod) { // 杖伸出来，灭了的光又亮
         scepter(208, 138, lerp(26, 74, k), Math.PI * 0.98, 1); haze(200, 238, 60, 50, k); ring(200, 240, 10, PALE, 0.8 * (1 - k), 1.4); one(200, 240, FOLK, 10, k); rings(200, 240, k, now, GOLD, 3, 20); } else { const d = ramp(s, 3, 5.6), u = ramp(s, 2.6, 4); for (const e of [-1, 1]) at(200 + e * 62, 262, -e * 0.95 * u, () => { seg(0, 0, 0, -76, '214,190,150', 1, 2.4); path([[-4, -74], [0, -88], [4, -74]]); g.closePath(); fill('rgb(214,224,244)'); }); one(...f(p.step), FOLK, 10, 1 - d); ring(200, 240, 10, PALE, 0.85 * d, 1.4); haze(200, 240, 50, 40, 0.8 * d, HAMAN); }
     },
     thirty({ now, s }) {
       hall({ cols: COLS }); const t = ramp(s, 0.4, 6); box(56, 44, 288, 30, '#8a6040', '250,214,160', 1, 1.6); for (let n = 0; n < 30; n++) { const x = 70 + n * 9; ell(x, 59, 3.4, 4); fill(n < 30 * t ? '#e2bd84' : '#3a2418'); if (n < 30 * t) { ell(x - 1, 58, 1.2, 1.2); fill('#fff0cc'); } } // 三十个小坑一天天填满，门一直没有开
-      box(236, 98, 110, 110, '#12182f', GOLD, 1, 2); box(226, 87, 130, 12, '#6a4a2e', GOLD, 1, 1.3); S.leaf(237, 99, 54, 108, 1); S.leaf(291, 99, 54, 108, -1); fade(0.6, () => haze(291, 150, 70, 60, 0.7, AHAS)); couch(108, 226, 1, 'gold', 'blue'); haze(108, 176, 66, 56, 0.9); esther(108, 180, 11); wave(118, 178, 0, now, GOLD, 0.6, 3, 90, 0.3); for (let n = 0; n < 4; n++) one(40 + n * 44, 250 + (n % 2) * 8, MAID, 5); lampstand(196, 222, 66, now, 1 - 0.6 * t);
+      box(236, 98, 110, 110, '#12182f', GOLD, 1, 2); box(226, 87, 130, 12, '#6a4a2e', GOLD, 1, 1.3); S.leaf(237, 99, 54, 108, 1); S.leaf(291, 99, 54, 108, -1); S.bolt(291, 154, 36); fade(0.6, () => haze(291, 150, 70, 60, 0.7, AHAS)); couch(108, 226, 1, 'gold', 'blue'); haze(108, 176, 66, 56, 0.9); esther(108, 180, 11); wave(118, 178, 0, now, GOLD, 0.6, 3, 90, 0.3); for (let n = 0; n < 4; n++) one(40 + n * 44, 250 + (n % 2) * 8, MAID, 5); lampstand(196, 222, 66, now, 1 - 0.6 * t);
     },
     noescape({ now, s }) {
       night(196, 0.05); palaceFar(200, 160, 0.86, now, 0.8); g.fillStyle = '#1c2650'; g.fillRect(L, 160, R - L, 400); town(216, L, R, 0.95, 0.8, 130); const t = ramp(s, 0.8, 6.4); for (let n = 0; n < 26; n++) one(-110 + n * 24 + RND[n] * 12, 232 + RND[n + 40] * 46, JEW, 4.6); haze(200, 118, 50, 44, 0.9); esther(200, 122, 9); // 红影从城里漫上来，漫过宫墙，也漫到她那里

@@ -113,7 +113,7 @@ const sets = (K) => {
   const { g, at, bale, ell, fill, ink, jar, light, moon, path, rage, ring, seg, shout, sky, dawn, water } = K;
   const T = tools(K), { rect, curve, prince, king, elder } = T;
   const day = (a = 0.8) => { sky(0.3); dawn(a); };
-  const bed = (x, y, k, now, a = 1) => at(x, y, 0, () => { g.scale(k, k); g.globalAlpha = a; for (const d of [-3, 5]) seg(-66, d, 66, d, '150,100,60', 1, 3.4); for (let n = 0; n < 10; n++) seg(-52 + n * 11.6, -4, -56 + n * 11.6, 6, GOLD, 0.8, 1); g.beginPath(); g.roundRect(30, -13, 26, 9, 2); fill('#c9cde0'); ink(DEVA, 1, 1.2); seg(32, -8.5, 54, -8.5, '110,120,160', 0.8, 0.9); ring(-6, -17, 7, PALE, 0.95 * a, 1.6); g.globalAlpha = 1; T.garland(-60, 6, 60, 6, 9, a, 2.4); }); // 担架：上面只剩一圈熄了的光，白布叠在一头，杆上挂花环
+  const bed = (x, y, k, now, a = 1) => at(x, y, 0, () => { g.scale(k, k); g.globalAlpha = a; for (const d of [-3, 5]) seg(-66, d, 66, d, '150,100,60', 1, 3.4); for (let n = 0; n < 10; n++) seg(-52 + n * 11.6, -4, -56 + n * 11.6, 6, GOLD, 0.8, 1); g.beginPath(); g.rect(-40, -6.5, 80, 3); fill('#c9cde0'); ink(DEVA, 1, 0.9); ring(0, -34, 7, PALE, 0.95 * a, 1.6); g.globalAlpha = 1; T.garland(-60, 6, 60, 6, 9, a, 2.4); }); // 担架：一圈熄了的光浮在正中上方，离开架子；白布平铺，杆上挂花环
   const fever = (x, y, k, now, a = 1) => { for (let m = -1; m <= 1; m++) { g.beginPath(); for (let q = 0; q <= 14; q++) { const v = q / 14, px = x + m * 6 * k + Math.sin(v * 9 - now * 6 + m) * 2.2 * k, py = y - (9 + v * 17) * k; q ? g.lineTo(px, py) : g.moveTo(px, py); } ink(SICK, a, 1.3 * Math.max(0.8, k * 0.7)); } }; // 病：头上抖动的热气
   const sickly = (x, y, k, now, a = 1) => { light(x, y, 5.4 * k, SICK, a * (0.8 + 0.15 * Math.sin(now * 5))); fever(x, y, k, now, a); };
 

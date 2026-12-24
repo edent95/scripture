@@ -101,6 +101,8 @@ const sets = (K0) => {
   const ROW = [[52, 206], [126, 222], [200, 206], [274, 222], [348, 206]], HEAD = [200, 84];
   const AROUND = [0, 1, 2, 3, 4].map((n) => { const t = Math.PI * (0.94 - n * 0.22) ; return [200 + Math.cos(t) * 150, 122 + Math.sin(t) * 112]; });
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     // 鹿野苑：树、鹿；佛的光在石座上，五个人坐过来。一叫一应
     park({ s, now, p: p0, B, half }) {
@@ -219,12 +221,13 @@ const sets = (K0) => {
     // 五样东西围着那一点光，绳子都已经是点线。cool 不再着迷：绳子松了垂下来；fade 贪爱褪色；loose 绳子掉了，光变成金的
     free({ now, p, half }) {
       const X = 200, Y = 122, c = p.cool, f = p.fade, o = ease(p.loose);
-      sky(1); hills(262, 0.7); ground(264); sides(now, half, 266);
+      near(f * (1 - o), 200, 165, 1.12); sky(1); hills(262, 0.7); ground(264); sides(now, half, 266);
+      const off = Math.max(o, 0.62 * f); // 贪爱褪去：线从光这一头松脱，缩回去一半
       if (o > 0.01) { glow(X, Y, 160, 130, GOLD, 0.36 * o); for (let n = 0; n < 32; n++) { const t = (n / 32) * TAU + now * 0.03, q = 24 + o * (n % 2 ? 22 : 38) * (0.94 + 0.06 * Math.sin(now * 1.4 + n)); seg(X + Math.cos(t) * 22, Y + Math.sin(t) * 22, X + Math.cos(t) * q, Y + Math.sin(t) * q, GOLD, 0.75 * o, 1); } }
       const col = [226, 104, 80].map((v, n) => Math.round(lerp(v, [112, 124, 156][n], f))).join(',');
       AROUND.forEach(([x, y], n) => {
         // 线：没松的时候绷得直直的，把光往外拉；松了就垂下来；掉了就从光这一头缩回去，落在地上
-        for (const e of [0]) { const pts = []; for (let m = 0; m <= 18; m++) { const q = (m / 18) * (1 - o * 0.8), u = 1 - q; pts.push([lerp(x, X, q) + e * Math.sin(q * Math.PI) * 5, lerp(y - 26, Y, q) + Math.sin(q * Math.PI) * 44 * c + Math.sin(q * 8 + now * 1.5 + n + e) * 1.5 * c + o * q * q * 170 * (0.4 + u)]); } dash(() => { path(pts); ink(col, lerp(0.9, 0.7, f) * (1 - o * 0.6), lerp(1.4, 1, f)); }, [4, 4]); }
+        for (const e of [0]) { const pts = []; for (let m = 0; m <= 18; m++) { const q = (m / 18) * (1 - off * 0.8), u = 1 - q; pts.push([lerp(x, X, q) + e * Math.sin(q * Math.PI) * 5, lerp(y - 26, Y, q) + Math.sin(q * Math.PI) * 44 * c + Math.sin(q * 8 + now * 1.5 + n + e) * 1.5 * c + off * q * q * 170 * (0.4 + u)]); } dash(() => { path(pts); ink(col, lerp(0.9, 0.7, f) * (1 - o * 0.6), lerp(1.4, 1, f)); }, [4, 4]); }
         glow(x, y, 46, 42, LAMP, 0.14); disc(x, y, 29, LAMP, 1); thing(n, x, y, 1.2, now, 0);
       });
       

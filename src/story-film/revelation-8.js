@@ -78,6 +78,8 @@ export const BEATS = [
   { at: '听见一只鹰在天顶上飞着', set: 'eagle', dur: 7.5, p: {} },
   { at: '还有三位天使要吹号', set: 'three', dur: 7, p: {} },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 Object.assign(START, { altar: { come: 0, mix: 0 }, land: { fall: 0, burn: 0 }, sea: { drop: 0, blood: 0 } });
 
@@ -95,11 +97,11 @@ const sets = (K) => {
     given({ s, now }) {
       heaven(now); bow(200, 36, 78, now, 1); seat(200, 42, 0.62, now); for (let n = 0; n < 7; n++) { const x = 200 + (n - 3) * 55, y = 148 + (n - 3) ** 2 * 4.4, q = ramp(s, 0.5 + n * 0.42, 2.7 + n * 0.42), e = n < 3 ? 1 : n > 3 ? -1 : 1; angel(x, y, now + n, 0.7 + 0.3 * q, 0.5); if (q > 0) shofar(lerp(196, x - e * 24, q), lerp(58, y + 48, q) - Math.sin(Math.PI * q) * 20, lerp(0.2, 0.62, q), { rot: 0.1 * e, dir: e, a: Math.min(1, q * 4), glow: 0.8 }); }
     },
-    altar({ s, now, p }) {
+    altar({ s, now, p }) { g.save(); push(g, p.mix, 1.32, 184, 178);
       // 金坛在宝座前；一位天使带着香炉过来；香一把一把落下，圣徒的祷告（小光）从下面聚过来
       heaven(now); bow(200, 30, 70, now, 0.9); seat(200, 36, 0.52, now); const c = p.come, m = p.mix; goldAltar(262, 262, 1.7, now, { fire: 0.8 }); const X = lerp(-50, 96, c); angel(X - 26, 112, now, 1, 0.95); const Y = lerp(218, 230, m); censer(X + 22, Y, 1.5, now, { fire: 0 });
       if (m > 0.01) { for (let n = 0; n < 40; n++) { const [u, v, w] = RND[n + 20], t = cl(ramp(s, 0.2 + u * 3.6, 1.5 + u * 3.6)), x = X + 22 + (v - 0.5) * 40, y = lerp(60 + w * 30, Y - 40 - (n % 5) * 3, t * t); if (t > 0.02) { ell(x, y, 3.4, 2.7, u * 3); fill(n % 2 ? '#e8b468' : '#c98a48'); ink('255,236,196', 0.95, 0.8); } }
-        for (let n = 0; n < 54; n++) { const [u, v, w] = RND[n + 120], t = (now * 0.12 + w) % 1, x0 = -30 + u * 300, x = lerp(x0, X + 22 + (v - 0.5) * 34, ease(t)), y = lerp(304, Y - 38, t); light(x, y, 2.6, LAMP, m * Math.sin(Math.PI * t)); } }
+        for (let n = 0; n < 54; n++) { const [u, v, w] = RND[n + 120], t = (now * 0.12 + w) % 1, x0 = -30 + u * 300, x = lerp(x0, X + 22 + (v - 0.5) * 34, ease(t)), y = lerp(304, Y - 38, t); light(x, y, 2.6, LAMP, m * Math.sin(Math.PI * t)); } } g.restore();
     },
     rise({ s, now }) {
       sky(0.9); const k = ramp(s, 0, 5), top = lerp(170, -10, k); god(200, 4, 250, now, 0.6 + 0.4 * k); for (const e of [-1, 1]) for (let n = 0; n < 8; n++) V.cloud(200 + e * (170 + n * 60), 250 - (n % 3) * 8, 62, n + 3, 0.9); goldAltar(200, 292, 1.35, now, { fire: 0.6 }); angel(74, 200, now, 1, 0.8);

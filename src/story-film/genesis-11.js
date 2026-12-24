@@ -8,7 +8,7 @@ import { HAM, JAPH, RND, SHEM } from './genesis-9.js';
 import { BRICK, tongues } from './genesis-10.js';
 
 const SARAI = '250,206,218', LOT = '112,214,214', NAHOR = LAMP, MILCAH = '202,180,244', HARAN = '226,170,130';
-const KINDS = [[JAPH, 1], [HAM, 2], [LAMP, 3], ['214,170,240', 0], ['236,222,120', 1], ['240,150,170', 3]];
+const KINDS = [[JAPH, 1], [HAM, 2], [LAMP, 3], ['214,170,240', 2], ['236,222,120', 1], ['240,150,170', 3]];
 /** 家谱：[多大年纪生了下一个, 之后又活了几年]，闪、亚法撒、沙拉、希伯、法勒、拉吴、西鹿、拿鹤、他拉 */
 const LIFE = [[100, 500], [35, 403], [30, 403], [34, 430], [30, 209], [32, 207], [30, 200], [29, 119], [70, 0]];
 
@@ -63,12 +63,18 @@ const sets = (K) => {
   /** 岁数：十年一排的短线 */
   const ticks = (x, y, n, c, a = 1) => { g.beginPath(); for (let i = 0; i < n; i++) { const px = x - 16 + (i % 10) * 3.6, py = y - Math.floor(i / 10) * 6.4; g.moveTo(px, py); g.lineTo(px, py - 4.4); } ink(c, a, 1.2); };
 
+  /** 说着一样的话：人和人之间连着一样的细光点，一点点传过去（不画头顶的弧，那像 Wi-Fi） */
+  const chain = (P, now, a = 1, up = 6) => { if (a <= 0.01) return; for (let n = 1; n < P.length; n++) { const [x0, y0] = P[n - 1], [x1, y1] = P[n], N = Math.max(3, Math.round(Math.hypot(x1 - x0, y1 - y0) / 7)); for (let m = 0; m < N; m++) { const u = (m + ((now * 0.7) % 1)) / N; ell(lerp(x0, x1, u), lerp(y0, y1, u) - Math.sin(Math.PI * u) * up, 1.1, 1.1); fill(`rgba(${GOLD},${0.85 * a * Math.min(1, 6 * u * (1 - u))})`); } } };
+  /** 满地的人 [x, y, 远近, 离中间多远, 有没有帐篷]，和每个人的话从谁那里传来 */
+  const CROWD = [[200, 206, 0.5, 0, 1], ...Array.from({ length: 110 }, (_, n) => { const [a, b, c] = spot(n), y = 150 + b * 110, x = L + a * (R - L); return [x, y, b, Math.hypot(x - 200, (y - 206) * 2), c]; }).filter((q) => q[3] >= 26)];
+  const FROM = CROWD.map(([x, y, , d]) => { let best = null, far = 90; for (const q of CROWD) { const e = Math.hypot(q[0] - x, (q[1] - y) * 1.6); if (q[3] < d && e < far) { far = e; best = q; } } return best; });
+
   return {
     same({ now, p }) {
-      // 满地的人都是同一种金光。中间一点先开口，一样的圆弧一圈圈传开，传到哪里，哪里也用一样的弧说话
+      // 满地的人都是同一种金光。中间一点先开口，一样的细光点一个传一个，传到哪里，哪里就亮起来
       const f = p.on * 420; sky(1); hills(140, L, R, 1); earth(140, '#262a3f', PALE, 0.55); haze(200, 206, 60 + f * 0.6, 40 + f * 0.2, 0.6 * p.on);
-      for (let n = 0; n < 110; n++) { const [a, b, c] = spot(n), y = 150 + b * 110, x = L + a * (R - L), d = Math.hypot(x - 200, (y - 206) * 2), on = cl((f - d) / 30), r = 1.6 + b * 2; if (d < 26) continue; light(x, y, r, GOLD, 0.35 + 0.6 * on); if (c > 0.55 && on > 0.1 && Math.abs(x - 200) < 420) talk(x, y - 1, 0, now + c * 7, GOLD, on, 14 + b * 10); if (c < 0.14) tent(x + 16, y + 3, 0.6 + b * 0.5, 0.8); }
-      light(200, 206, 5.4, GOLD, 1); talk(200, 206, 0, now, GOLD, 1, 40, -Math.PI / 2, 1.1);
+      CROWD.forEach(([x, y, b, d, c], n) => { if (!n) return; const on = cl((f - d) / 30); if (FROM[n]) chain([FROM[n], [x, y]], now, 0.8 * on, 4); light(x, y, 1.6 + b * 2, GOLD, 0.35 + 0.6 * on); if (c < 0.14) tent(x + 16, y + 3, 0.6 + b * 0.5, 0.8); });
+      light(200, 206, 5.4, GOLD, 1);
     },
     move({ now, p }) {
       // 一长队人和牲口从左边的山地出来，往右（东）走；镜头跟着移，前面是两条河中间一大片平地；走到了，帐篷一顶顶支起来
@@ -84,7 +90,7 @@ const sets = (K) => {
       T.glow(322, 176, 130 * f + 10, 0.6 * f); const Kx = 322, Ky = 224; shape([[Kx - 54, Ky], [Kx - 54, Ky - 50, Kx - 40, Ky - 74], [Kx + 40, Ky - 74], [Kx + 54, Ky - 50, Kx + 54, Ky]]); g.closePath(); fill('#5a4038'); ink(BRICK, 1, 1.6); for (let r = 1; r < 10; r++) { seg(Kx - 53, Ky - r * 7.4, Kx + 53, Ky - r * 7.4, BRICK, 0.3, 0.7); for (let q = -4; q <= 4; q++) seg(Kx + q * 12 + (r % 2) * 6, Ky - r * 7.4, Kx + q * 12 + (r % 2) * 6, Ky - r * 7.4 + 7, BRICK, 0.24, 0.7); }
       for (const e of [-26, 0, 26]) { box(Kx + e - 8, Ky - 24, 16, 24, '#120c12', BRICK, 1, 1.2); if (f > 0.02) { g.fillStyle = `rgba(255,150,70,${0.5 * f})`; g.fillRect(Kx + e - 7, Ky - 23, 14, 23); for (const d of [-3, 3]) tongue(Kx + e + d, Ky, 20 * f, 6, now * 4 + e + d, f); } }
       for (let n = 0; n < 6; n++) box(Kx - 38 + n * 13, Ky - 82, 12, 8, f > 0.6 ? '#b0583a' : '#6a4a3a', BRICK, 1, 1); if (f > 0.05) for (let n = 0; n < 4; n++) { const P = []; for (let q = 0; q <= 1.001; q += 0.07) P.push([Kx - 20 + n * 13 + Math.sin(q * 6 - now + n) * (2 + q * 9), Ky - 84 - q * 92 * f]); path(P); ink(LAMP, 0.32 * f, 1.5); }
-      for (const [x, y] of [[100, 180], [36, 180], [252, 214], [246, 244], [150, 188]]) { light(x, y, 3.6, GOLD, 1); talk(x, y, 0, now + x, GOLD, 0.8, 16); }
+      for (const [x, y] of [[100, 180], [36, 180], [252, 214], [246, 244], [150, 188]]) { light(x, y, 3.6, GOLD, 1); } chain([[36, 180], [100, 180], [150, 188], [252, 214], [246, 244]], now, 0.9, 9);
     },
     mortar({ now, p }) {
       // 近看一堵砖墙：一层红砖，一道发亮的黑沥青，再一层红砖，一块块往上砌；右边一锅沥青冒着泡
@@ -110,14 +116,14 @@ const sets = (K) => {
       const k = p.on; plain(now, 196); glory(64, 52, 1, now, 48); T.say(90, 74, 0.6, now, '255,232,176', 1, 70, 20, 0.4);
       for (const [x, y, z, d] of [[90, 214, 0.5, 0.45], [318, 214, 0.55, 0.55], [-60, 216, 0.6, 0.7], [470, 216, 0.6, 0.7]]) zig(x, y, z, 1, { ghost: 1, a: ramp(k, d, d + 0.25) });
       zig(200, 240, 0.86, 0.5); see(ramp(k, 0.02, 0.5), () => { g.save(); g.beginPath(); g.rect(0, lerp(170, -40, ease(cl(k * 1.6))), 400, 300); g.clip(); at(200, 240 - 77 * 0.86, 0, () => { let b = 0; for (let n = 0; n < 6; n++) { const w = 112 - n * 15, h = 17; g.setLineDash([4, 4]); box(-w / 2, b - h, w, h, null, '255,226,158', 0.9, 1.2); g.setLineDash([]); b -= h; } }); g.restore(); });
-      for (let n = 0; n < 30; n++) { const [a, b, c] = spot(n + 60), x = 60 + a * 280, y = 246 + b * 14; light(x, y, 2.4 + c, GOLD, 1); if (c > 0.6) talk(x, y, 0, now + a * 9, GOLD, 0.8, 14); }
+      for (let n = 0; n < 30; n++) { const [a, b, c] = spot(n + 60), x = 60 + a * 280, y = 246 + b * 14; light(x, y, 2.4 + c, GOLD, 1); }
     },
     mix({ s, now }) {
-      // 塔身上近看六个人。开头都是金光、都用圆弧说话，砖一块接一块传过去；上帝的光照下来以后，颜色一个个变了，弧线变成折线、点、波浪；要砖的递来了罐子，砖停住、掉在地上
+      // 塔身上近看六个人。开头都是金光、一串一样的细光点连着，砖一块接一块传过去；上帝的光照下来以后，颜色一个个变了，连着的光点断了，各人头上变成折线、点、波浪；要砖的递来了罐子，砖停住、掉在地上
       const k = ramp(s, 2.4, 5), P = [[44, 226], [106, 226], [170, 226], [236, 226], [300, 226], [360, 226]]; g.fillStyle = '#2c2430'; g.fillRect(L - 300, -400, R - L + 600, 1100); for (let r = 0; r < 26; r++) { const y = -40 + r * 13; seg(L, y, R, y, BRICK, 0.24, 0.8); } for (let r = 0; r < 26; r++) for (let x = L + (r % 2) * 20; x < R; x += 40) seg(x, -40 + r * 13, x, -27 + r * 13, BRICK, 0.16, 0.8); for (let x = L + 30; x < R; x += 90) box(x, -100, 16, 338, '#3a2e36', BRICK, 0.5, 1);
       g.fillStyle = '#5a4440'; g.fillRect(L - 300, 238, R - L + 600, 400); seg(L, 238, R, 238, BRICK, 1, 1.8); for (let r = 1; r < 6; r++) seg(L, 238 + r * 8, R, 238 + r * 8, BRICK, 0.3, 0.8);
       glory(200, 28, ramp(s, 1.6, 3), now, 56); haze(200, 150, 260 * k, 110 * k, 0.5 * k);
-      P.forEach(([x, y], n) => { const [c, kind] = KINDS[n], a = ease(cl(k * 2 - n * 0.17)); see(1 - a, () => { light(x, y - 8, 6, GOLD, 1); }); talk(x, y - 10, 0, now + n * 0.2, GOLD, 1 - a, 44, -Math.PI / 2, 0.7); if (a > 0.01) { light(x, y - 8, 6, c, a); ring(x, y - 8, 11, c, 0.5 * a, 1); talk(x, y - 10, kind, now + n, c, a, 44, -Math.PI / 2, 0.7); } });
+      P.forEach(([x, y], n) => { const [c, kind] = KINDS[n], a = ease(cl(k * 2 - n * 0.17)); see(1 - a, () => { light(x, y - 8, 6, GOLD, 1); }); if (n < 5) chain([[x + 8, y - 8], [P[n + 1][0] - 8, y - 8]], now, 1 - ease(cl(k * 2 - n * 0.17)), 0); if (a > 0.01) { light(x, y - 8, 6, c, a); ring(x, y - 8, 11, c, 0.5 * a, 1); talk(x, y - 10, kind, now + n, c, a, 44, -Math.PI / 2, 0.7); } });
       const br = (x, y, t = 0) => at(x, y, t, () => box(-10, -5, 20, 10, '#9a5238', '255,200,160', 1, 1.2)); if (k < 0.5) for (let n = 0; n < 5; n++) { const u = (now * 0.4 + n) % 5, i = Math.floor(u), f = ease(u - i); br(lerp(P[i][0], P[i + 1][0], f), 206 - Math.sin(Math.PI * f) * 14); }
       else { const f = ramp(s, 3.8, 4.8); for (const [n, e, t] of [[0, 20, 0.3], [2, -24, -0.5], [4, 26, 0.7]]) br(P[n][0] + e, lerp(206, 244, f * f), t * f); jar(P[1][0] + 28, 236, 26, 1); jar(P[3][0] + 28, 236, 20, 1); at(P[5][0] - 26, 236, 0.5, () => seg(0, 0, 0, -34, WOODC, 1, 3)); }
     },

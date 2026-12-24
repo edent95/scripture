@@ -156,6 +156,8 @@ const sets = (K) => {
     },
   ];
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     // 经题与礼敬：只有那个光环
     bow({ now, p }) {
@@ -182,7 +184,7 @@ const sets = (K) => {
       bowl(x + 9, y + 4, 0.8); buddha(x, y, now, 1, 4.4);
     },
     // 回到园林：收钵、洗脚、坐下；比丘们来了，向右绕三圈，在一旁坐下；须菩提出来发问
-    grove({ s, now, p, B }) { grove(now, { home: p.home, m: B.circle ? cl(s / (B.dur - 0.5)) : p.monks, ask: p.ask }); },
+    grove({ s, now, p, B }) { near(p.ask, 180, 214, 2.2); grove(now, { home: p.home, m: B.circle ? cl(s / (B.dur - 0.5)) : p.monks, ask: p.ask }); },
     weep({ s, now }) { grove(now, { ask: 1, tear: ramp(s, 0.2, 1.6) }); },
     joy({ s, now }) { grove(now, { ask: 1, joy: ramp(s, 0.3, 3) }); },
     // 发愿让一切众生进入涅槃（火一朵朵熄了）；其实没有一个众生被度（实心的样子只剩一圈虚线）

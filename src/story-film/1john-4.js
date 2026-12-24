@@ -125,7 +125,7 @@ const sets = (K) => {
     pit({ s, now }) {
       sky(0.9); const H = 122, k = ramp(s, 0.4, 5.4); far(H, 0.8); god(200, 74, 190, now, 0.5 + 0.5 * k); ground(H, '#1f2643'); shape([[166, H], [164, 160, 132, 182], [96, 206, 100, 256], [112, 278, 200, 278], [288, 278, 300, 256], [304, 206, 268, 182], [236, 160, 234, H]]); g.closePath(); fill('#060914'); ink(STONE, 1, 1.8);
       for (let n = 0; n < 40; n++) { const [u, v, w] = RND[n + 40], x = u < 0.5 ? L + u * 2 * 505 : 312 + (u - 0.5) * 2 * 500, y = 136 + v * 120; seg(x, y, x + 8 + w * 12, y + 2, STONE, 0.35, 1); } for (const [x, y] of [[158, 118], [242, 118], [146, 121], [254, 121]]) rock(x, y + 6, 8, x, '#46506e');
-      const q = g.createLinearGradient(0, H, 0, lerp(H + 20, 224, k)); q.addColorStop(0, `rgba(${WARM},${0.5 * k})`); q.addColorStop(1, `rgba(${WARM},0)`); shape([[172, H], [228, H], [244, 226], [156, 226]]); g.closePath(); g.fillStyle = q; g.fill(); // 关人的石坑：光照了下来，坑底的人还缩在边上发抖
+      for (let n = 0; n < 4; n++) haze(200, H + 6 + n * 14, 44 - n * 5, 26, (0.6 - n * 0.13) * k); for (let n = 0; n < 15; n++) { const t = (now * 0.1 + n / 15) % 1; if (t > k) continue; ell(lerp(200, 140, t ** 1.8), lerp(H + 6, 242, t), 2, 2); fill(`rgba(${WARM},${1 - 0.5 * t})`); } // 关人的石坑：光一点一点落下来，坑底的人还缩在边上发抖
       const x = lerp(206, 128, k), j = Math.sin(now * 25) * 1.5; prints((t) => [lerp(206, x + 9, t), 262], k, GREY, 1, 0.14); one(x + j, 250, LAMP, lerp(9, 7, k), 0.9 - 0.4 * k, now);
     },
     lamps({ s, now }) {

@@ -103,8 +103,8 @@ const sets = (K) => {
       const k = p.on; wild(); glory(200, 40, 1, now, 44); haze(200, 220, 420 * k, 90 * k, 0.9 * k, HAGAR); for (let n = 0; n < 420; n++) { const v = RND[(n * 3 + 5) % 690], y = 158 + v * v * 128, x = L + ((n * 0.6180339) % 1) * (R - L), d = Math.hypot(x - 200, (y - 232) * 1.7); if (d < 40) continue; tobe(x, y, 1.1 + (y - 156) * 0.024, ease(cl(k * 2.9 - Math.min(d, 380) / 200)), HAGAR); } hagar(200, 232, now, 7, 1);
     },
     hear({ now, p }) {
-      // 她低着的声音一圈圈往上升，升进高处的金光里；光应声亮起来，一道柔和的光落回她身上，她里面的那点小光也亮了
-      const k = p.on, f = ramp(k, 0.4, 1); wild(); glory(200, 42, 0.35 + 0.65 * f, now, 34 + 22 * f); for (let n = 0; n < 6; n++) { const t = (now * 0.16 + n / 6) % 1, y = lerp(222, 78, t), w = lerp(12, 34, t); if (t > k * 1.6) continue; shape([[200 - w, y + 5], [200, y - 9, 200 + w, y + 5]]); ink(HAGAR, 1 * Math.sin(Math.PI * cl(t + 0.06)), 2); } haze(200, 240, 120 * f, 56 * f, 1.2 * f); for (let n = 0; n < 14; n++) { const u = (n / 14 + now * 0.07) % 1; ell(200 + Math.sin(n * 2.4) * 46, lerp(70, 236, u), 1.5, 1.5); fill(`rgba(255,240,204,${f * Math.sin(Math.PI * u)})`); } pool(82, 254, 0.7, now); hagar(196, 240, now, lerp(5, 8, f), 1); 
+      // 她低着的声音成了一串细光点往上升，升进高处的金光里；光应声亮起来，一道柔和的光落回她身上，她里面的那点小光也亮了
+      const k = p.on, f = ramp(k, 0.4, 1); wild(); glory(200, 42, 0.35 + 0.65 * f, now, 34 + 22 * f); for (let n = 0; n < 30; n++) { const t = (now * 0.08 + n / 30) % 1; if (t > k * 1.6) continue; ell(198 + Math.sin(t * 7 + 0.6) * 9 * t + (n % 3 - 1) * 5 * t, lerp(226, 76, t), 2.1 - 0.7 * t, 2.1 - 0.7 * t); fill(`rgba(${HAGAR},${Math.min(1, 5 * t, 4 * (1 - t))})`); } haze(200, 240, 120 * f, 56 * f, 1.2 * f); for (let n = 0; n < 14; n++) { const u = (n / 14 + now * 0.07) % 1; ell(200 + Math.sin(n * 2.4) * 46, lerp(70, 236, u), 1.5, 1.5); fill(`rgba(255,240,204,${f * Math.sin(Math.PI * u)})`); } pool(82, 254, 0.7, now); hagar(196, 240, now, lerp(5, 8, f), 1); 
     },
     wild({ now, p }) {
       // 一头野驴，没有笼头也没有鞍，在旷野上自己跑，身后扬起尘土；远处一圈别人的帐篷，哪一处都没有拴住它

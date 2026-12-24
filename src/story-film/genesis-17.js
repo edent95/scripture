@@ -95,7 +95,7 @@ export function abraham(K) {
 export const BEATS = [
   { at: '九十九岁的时候', set: 'appear', dur: 6.5, p: { on: 1 } },
   { at: '在我面前行走', set: 'appear', dur: 7, p: { on: 1, walk: 1 } },
-  { at: '脸伏在地上。', set: 'appear', dur: 6, p: { on: 1, walk: 1, bow: 1 } },
+  { at: '脸伏在地上。', set: 'appear', dur: 6, p: { on: 1, walk: 1, bow: 1, zoom: 1.75, zx: 286, zy: 212 } },
   { at: '我这一方', set: 'name', dur: 6.5, p: { down: 1 } },
   { at: '不再叫亚伯兰', set: 'name', dur: 7, p: { down: 1, many: 1 } },
   { at: '使你成为好些国，君王', set: 'nations', dur: 7.5, p: { on: 1 } },
@@ -119,8 +119,10 @@ export const BEATS = [
   { at: '就在那一天，照上帝', set: 'that', dur: 7.5, p: { on: 1 } },
   { at: '以实玛利十三岁', set: 'end', dur: 7, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.appear = { on: 0, walk: 0, bow: 0 }; START.name = { down: 0, many: 0 };
+START.appear = { on: 0, walk: 0, bow: 0, ...FULL }; START.name = { down: 0, many: 0 };
 
 const RND = (() => { const q = seeded(1717); return Array.from({ length: 400 }, q); })();
 /** 从亚伯拉罕出去的许多点光：[角度, 远近, 大小] */
@@ -128,6 +130,7 @@ const MANY = Array.from({ length: 64 }, (_, n) => [n * 2.39996, 0.32 + 0.68 * Ma
 const HOMES = [[58, 190], [122, 208], [92, 236], [306, 192], [350, 222], [288, 246], [26, 256], [380, 256], [-60, 222], [-150, 246], [470, 228], [560, 250]];
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, ink, light, moon, palm, path, ring, seg, sky, voice } = K;
   const A = abraham(K), { abe, air, bowed, camp, chuckle, cradle, fire, flint, folk, garden, glory, ground, haze, isaac, ishmael, king, longTent, oak, ribbon, river, sarah, see, shape, sheep, slab, steps, sun, tally, tent, veil, who } = A;
   const beam = (x, y, w, a) => { if (a > 0.01) for (let n = 0; n < 9; n++) seg(x - w * 0.42 + (n * w * 0.84) / 8, 70 + ((n * 7) % 5) * 5, x - w / 2 + (n * w) / 8, y, '255,240,204', 0.36 * a, 1.2); };
@@ -135,8 +138,10 @@ const sets = (K) => {
   return {
     appear({ now, p }) {
       // 傍晚，长帐前面一点金光；上面亮起来；他在光底下往前走，留下脚印；然后伏到地上
+      zoomIn(p);
       const k = ease(p.on), w = ease(p.walk), b = ease(p.bow), gx = lerp(214, 262, w); camp(now, { day: 0.3 }); longTent(92, 218, 176, { door: 0.35 }); glory(gx, 14, k, now, 82); haze(gx, 214, 130 * k, 40 * k, 0.8 * k);
       const X = lerp(186, 312, w), st = []; for (let x = 186; x < 306; x += 11) st.push([x, 250 + Math.sin(x * 0.05) * 2]); if (w > 0) steps(st, (X - 186) / 126, GOLD, 0.85); if (b > 0.01) bowed(X, lerp(238, 252, b), now, b); else abe(X, 238, now, 1); sheep(-60, 266, 0.9, 0, 1); sheep(420, 240, 0.8, 0, 1);
+      g.restore();
     },
     name({ now, p }) {
       // 光带从上面垂到他身上；然后原来那一道光圈散了，许多小光从他四周亮出来，越来越多
@@ -206,7 +211,7 @@ const sets = (K) => {
     },
     old({ now, p }) {
       // 夜里：两点老了的光，各自面前一堆数岁数的石子，一百颗、九十颗；中间的摇篮是空的
-      const k = p.on; camp(now, { night: 1, y: 160, soil: '#2a2b34', bright: 0.3 }); longTent(200, 196, 190, { door: 0, lit: 0.7 }); tally(82, 238, 100, k * 1.3, '255,214,132'); tally(318, 238, 90, k * 1.3, SARAH); cradle(200, 262, 1.2, 0); who(GOLD, 82, 214, now, lerp(1, 0.72, k), 6, 1); who(SARAH, 318, 214, now, lerp(1, 0.72, k), 5.6, 1);
+      const k = p.on; camp(now, { night: 1, y: 160, soil: '#2a2b34', bright: 0.3 }); longTent(200, 196, 190, { door: 0, lit: 0.7 }); tally(82, 238, 100, k * 1.3, '255,214,132'); tally(318, 238, 90, k * 1.3, SARAH); cradle(200, 262, 1.2, 0); who(GOLD, 64, 202, now, lerp(1, 0.72, k), 6, 1); who(SARAH, 318, 224, now, lerp(1, 0.72, k), 5.6, 1);
     },
     plea({ now, p }) {
       // 他把身边那一点橙光（以实玛利）往上面的光底下送
@@ -214,7 +219,7 @@ const sets = (K) => {
     },
     isaac({ now, p }) {
       // 光落进那只空摇篮，里面亮起一点小光；她和他在两边，都在笑
-      const k = p.on, a = ease(cl(k * 1.8)), b = ease(cl(k * 2 - 1)); camp(now, { night: 1, y: 160, soil: '#2a2b34', bright: 0.3 }); glory(200, 0, 1, now, 72); longTent(200, 206, 230, { door: 0, lit: 0.7 }); beam(200, 246, 40, a); cradle(200, 266, 1.5, b); isaac(200, lerp(70, 240, a), now, cl(k * 5), lerp(3, 5.6, a)); sarah(276, 250, now, 1, 6.8); abe(124, 250, now, 1, 7.2); chuckle(276, 246, now, b, SARAH); chuckle(124, 246, now, b, '255,232,176');
+      const k = p.on, a = ease(cl(k * 1.8)), b = ease(cl(k * 2 - 1)); camp(now, { night: 1, y: 160, soil: '#2a2b34', bright: 0.3 }); glory(200, 0, 1, now, 72); longTent(200, 206, 230, { door: 0, lit: 0.7 }); beam(200, 246, 40, a); cradle(200, 266, 1.5, b); isaac(200, lerp(70, 240, a), now, cl(k * 5), lerp(3, 5.6, a)); sarah(296, 230, now, 1, 6.8); abe(120, 262, now, 1, 7.2); chuckle(296, 226, now, b, SARAH); chuckle(120, 258, now, b, '255,232,176');
     },
     twelve({ now, p }) {
       // 旷野里一点橙光，四周一圈支起十二顶帐篷，每顶前面一个首领，后面跟着人

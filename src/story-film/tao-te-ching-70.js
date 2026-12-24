@@ -4,7 +4,6 @@
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { CLAY, LEAF, STRAW, WARM } from './tao-te-ching-30.js';
 import { props } from './tao-te-ching-66.js';
-import { treasures } from './tao-te-ching-67.js';
 
 export const BEATS = [
   { at: '我的话很容易懂', set: 'ditch', dur: 7.5, p: {} },
@@ -29,7 +28,7 @@ const LEAVES = (() => { const q = seeded(7013); return Array.from({ length: 150 
 const WALKERS = (() => { const q = seeded(7019); return Array.from({ length: 18 }, (_, n) => [n * 22 + q() * 8, 246 + (n % 3) * 13 + q() * 4]); })();
 
 const sets = (K) => {
-  const { g, at, ell, fill, hills, ink, moon, path, seg, sky } = K, P = props(K), { jade } = treasures(P);
+  const { g, at, ell, fill, hills, ink, moon, path, seg, sky } = K, P = props(K);
   const { earth, foot, gaze, ground, haze, house, lamp, man, sage, shade, shape, sides, step, tufts } = P;
   /** 一颗果子：有柄有叶，和光点（人）分得开 */
   const fruitlet = (x, y) => { haze(x, y, 13, 0.4); seg(x, y - 5, x + 1, y - 10, '150,120,116', 1, 1.5); ell(x + 4.6, y - 9, 4, 1.9, -0.4); fill(`rgb(${LEAF})`); ell(x, y, 5.6, 6); fill('#d99a3e'); ink('255,226,158', 1, 1.2); ell(x - 1.8, y - 2, 1.3, 1.8, 0.5); fill('rgba(255,244,214,0.9)'); };
@@ -85,9 +84,9 @@ const sets = (K) => {
       // 两只大袖、衣身
       for (const e of [-1, 1]) { path([[X + e * 28, 46], [X + e * 92, 48], [X + e * 92 + w, 118], [X + e * 78 + w, 122], [X + e * 42, 92]]); g.closePath(); fill('#5a4c42'); ink(C, 1, 1.7); } const body = () => { g.beginPath(); g.moveTo(X - 46, 46); g.lineTo(X - 14, 46); g.lineTo(X, 58); g.lineTo(X + 14, 46); g.lineTo(X + 46, 46); g.lineTo(X + 48, 150); g.quadraticCurveTo(X + 58 + w, 200, X + 62 + w, 236); g.lineTo(X - 62 + w, 236); g.quadraticCurveTo(X - 58 + w, 200, X - 48, 150); g.closePath(); }; body(); fill('#6a5a4c'); ink(C, 1, 1.9);
       g.save(); body(); g.clip(); for (let y = 50; y < 240; y += 6) seg(X - 70, y, X + 70, y + 2, C, 0.24, 0.9); for (let x = -66; x < 70; x += 6) seg(X + x, 44, X + x * 1.1 + w, 240, C, 0.18, 0.9); shape([[X + 14, 196], [X + 38, 192], [X + 40, 218], [X + 17, 220]], '#7c6852', C, 0.9, 1.2); shape([[X - 44, 166], [X - 26, 168], [X - 28, 186], [X - 46, 184]], '#54483e', C, 0.9, 1.2); g.restore(); for (const [a, b, c, d] of [[14, 196, 38, 192], [38, 192, 40, 218], [40, 218, 17, 220], [17, 220, 14, 196], [-44, 166, -26, 168], [-28, 186, -46, 184]]) for (let u = 0.12; u < 1; u += 0.25) { const sx = X + lerp(a, c, u), sy = lerp(b, d, u), f = Math.abs(c - a) > Math.abs(d - b); seg(sx - (f ? 0 : 2.6), sy - (f ? 2.6 : 0), sx + (f ? 0 : 2.6), sy + (f ? 2.6 : 0), WARM, 0.75, 1.1); }
-      // 衣襟：右边压着左边；打开时往两边让，露出里面
-      const o = 26 * k; if (k > 0.02) { g.save(); path([[X, 56], [X + 4 + o, 96], [X + 12, 146], [X - 12, 146], [X - 4 - o, 96]]); g.closePath(); fill('#1b1a26'); g.clip(); haze(X, 112, 60, 0.9 * k, '190,240,210'); g.restore(); jade(X, 114, 19 * ramp(k, 0.15, 1), 1, cl(k * 1.6)); }
-      for (const e of [-1, 1]) { g.beginPath(); g.moveTo(X + e * 14, 45); g.quadraticCurveTo(X + e * (7 + o * 1.25), 90, X + (e < 0 ? lerp(3, -13, k) : lerp(-26, 13, k)), e < 0 ? lerp(84, 147, k) : 147); ink(C, 1, 8.6); ink('112,92,74', 1, 6); } /* 右衽：从看的人右边斜到左边的那一片压在上面 */ g.beginPath(); g.rect(X - 50, 146, 100, 10); fill('#4a3b38'); ink(C, 1, 1.4); for (const e of [-3, 5]) seg(X + e, 156, X + e * 1.8 + w, 188, C, 1, 2.6);
+      // 衣襟：右边压着左边；领口松开一点，露出怀里长条玉的一角
+      const o = 7 * k; path([[X - 15 - o, 46], [X + 15 + o, 46], [X + 1, 88]]); g.closePath(); fill('#1b1a26'); if (k > 0.02) { haze(X + 5, 66, 46, 0.8 * k, '190,240,210'); at(X + 5, lerp(100, 74, k), 0.2, () => { g.beginPath(); g.roundRect(-8, -20, 16, 48, 3); fill('#4d9a80'); ink('196,240,214', 1, 1.6); for (const y of [-13, -8]) seg(-5, y, 5, y, '196,240,214', 0.8, 1); }); }
+      for (const e of [-1, 1]) { g.beginPath(); g.moveTo(X + e * (14 + o), 45); g.quadraticCurveTo(X + e * (7 + o * 0.6), 90, X + (e < 0 ? 3 : -26), e < 0 ? 84 : 147); ink(C, 1, 8.6); ink('112,92,74', 1, 6); } /* 右衽：从看的人右边斜到左边的那一片压在上面 */ g.beginPath(); g.rect(X - 50, 146, 100, 10); fill('#4a3b38'); ink(C, 1, 1.4); for (const e of [-3, 5]) seg(X + e, 156, X + e * 1.8 + w, 188, C, 1, 2.6);
       for (let n = 0; n < 6; n++) { const x = lerp(-30 - n * 34, 420 - n * 34 + 40, ramp(s, 0, 7.8)); man(x, 262 + (n % 2) * 9 + step(now, n, s < 7.8 ? 1 : 0), 5.6, 0.9); }
     },
   };

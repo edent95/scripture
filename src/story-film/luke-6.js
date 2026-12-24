@@ -113,6 +113,8 @@ const sets = (K) => {
   /** 河水：从左边冲过来，水面在 Y，k 冲到哪 */
   const river = (Y, k, now, a = 0.8) => { if (k <= 0.01) return; const x1 = lerp(L, R + 60, k); const S = (x) => Y + Math.sin(x * 0.035 - now * 3.2) * 4.5 + Math.sin(x * 0.09 - now * 5) * 1.8 + 60 * cl((x - x1 + 50) / 50); const P = []; for (let x = L; x <= x1; x += 6) P.push([x, S(x)]); if (P.length < 2) return; path(P); g.lineTo(x1, 700); g.lineTo(L, 700); g.closePath(); fill(`rgba(38,72,124,${a})`); for (let n = 0; n < 6; n++) { path(P.map(([x, y]) => [x, y + n * 9 + Math.sin(x * 0.05 - now * 3 + n) * 2])); ink(LAMP, n ? 0.5 - n * 0.06 : 1, n ? 0.9 : 2); } };
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     field({ s, now, p, B }) {
       day(0.62); far(140, 0.9); ground(146, '#2a2a3c'); const P = line([140, 224], [330, 194]), t = B.ask ? 0.5 : ramp(s, 0, 6) * 0.5, [x, y] = P(t); { path([[L, 280], [60, 226], [330, 188], [R, 168], [R, 178], [340, 202], [90, 252], [L, 330]]); g.closePath(); fill('#3a3444'); ink(GOLD, 0.4, 0.8); }
@@ -138,7 +140,7 @@ const sets = (K) => {
       at(200, 250, 0.1, () => { g.beginPath(); g.arc(0, 0, 24, Math.PI * 1.05, Math.PI * 1.85); ink('220,230,250', 1, 4); seg(-23, 0, -34, 14, WOOD, 1, 5); }); [[266, 250], [292, 262], [322, 256], [350, 264]].forEach(([a, b]) => disc(a, b, 0.6 + 0.4 * k, 4)); // 镰刀
     },
     syn({ s, now, p }) {
-      syn(176); desk(200, 178); dish(104, 146, 0.8, 1, now); dish(290, 146, 0.8, 1, now); haze(200, 150, 170, 100, 0.6); for (const [x, y] of [[84, 156], [66, 170], [-20, 156], [-60, 170], [440, 156], [470, 170], [560, 156], [-150, 156], [246, 158], [262, 172], [140, 158], [156, 170]]) folk(x, y, 0.85, 3);
+      near(p.stare * (1 - p.mid), 272, 182, 1.7); syn(176); desk(200, 178); dish(104, 146, 0.8, 1, now); dish(290, 146, 0.8, 1, now); haze(200, 150, 170, 100, 0.6); for (const [x, y] of [[84, 156], [66, 170], [-20, 156], [-60, 170], [440, 156], [470, 170], [560, 156], [-150, 156], [246, 158], [262, 172], [140, 158], [156, 170]]) folk(x, y, 0.85, 3);
       const S = [[300, 168], [322, 158], [344, 172], [312, 186], [336, 190]]; const m = p.mid; const mx = lerp(98, 176, m), my = lerp(196, 232, m); S.forEach(([x, y]) => phar(x, y, 1, 5.2)); gold(212, 200, 1, 7.4);
       // 盯着：一道道紫色的虚线，从他们那里到他身上
       if (p.stare > 0.01) S.forEach(([x, y], n) => { g.setLineDash([4, 5]); g.lineDashOffset = now * 8; const k = p.stare; seg(x - 8, y + 2, lerp(x - 8, 224, k), lerp(y + 2, 200 + (n - 2) * 1.6, k), PHAR, 0.85 * k, 1.3); g.setLineDash([]); }); else say(224, 200, 0, GOLD, now, 0.7);

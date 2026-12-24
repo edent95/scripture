@@ -131,8 +131,8 @@ const sets = (K) => {
       const k = ease(p.on), x = lerp(64, 214, k); mother(now, { door: 336, day: 0.35, mx: 196 }); walk(54, 262, x - 6, 262, k, FOLKC, 0.6); maid(x, 236, now, 1, 6); rachel(lerp(40, 122, k), 222, now, 1, 8.6); arcs(lerp(40, 122, k), 222, 0.05, now, RACHEL, 0.9, 58); jac(278, 222, now, 1, 9); cradle(94, 268, 1.05, 0);
     },
     dan({ now, p }) {
-      // 伸冤：罩着拉结的一大片影子往左退开，上面的光照到她和孩子身上；辟拉的小光在旁边
-      const k = ease(p.on), e = lerp(300, -40, k); mother(now, { door: 350, day: 0.4 }); glory(150, 26, k, now, 60); fall(now, 150, 52, 236, 60, k); haze(150, 220, 120, 70, 1.1 * k); rachel(116, 216, now, 1, lerp(7.4, 10, k)); born(186, 240, now, ease(cl(p.on * 2 - 0.5)), KIDS); maid(238, 238, now, 1, 5.4); arcs(116, 206, -Math.PI / 2, now, RACHEL, 0.9, 100); const q = g.createLinearGradient(e - 60, 0, e, 0); q.addColorStop(0, 'rgba(7,8,18,0.82)'); q.addColorStop(1, 'rgba(7,8,18,0)'); g.fillStyle = q; g.fillRect(L - 300, -500, e - L + 300, 1300);
+      // 伸冤：罩着拉结的一大片影子往左退开，上面的光照到她和孩子身上，她的声音是往上升的粉色光点；辟拉的小光在旁边
+      const k = ease(p.on), e = lerp(300, -40, k); mother(now, { door: 350, day: 0.4 }); glory(150, 26, k, now, 60); fall(now, 150, 52, 236, 60, k); haze(150, 220, 120, 70, 1.1 * k); rachel(116, 216, now, 1, lerp(7.4, 10, k)); born(186, 240, now, ease(cl(p.on * 2 - 0.5)), KIDS); maid(238, 238, now, 1, 5.4); for (let n = 0; n < 20; n++) { const t = (now * 0.09 + n / 20) % 1; ell(lerp(116, 146, t * t) + Math.sin(t * 7) * 5, lerp(200, 52, t), 1.9, 1.9); fill(`rgba(${RACHEL},${k * Math.min(1, 6 * t, 4 * (1 - t))})`); } const q = g.createLinearGradient(e - 60, 0, e, 0); q.addColorStop(0, 'rgba(7,8,18,0.82)'); q.addColorStop(1, 'rgba(7,8,18,0)'); g.fillStyle = q; g.fillRect(L - 300, -500, e - L + 300, 1300);
     },
     naphtali({ now, p }) {
       // 较量：两姐妹拉一根绳子，绳子中间的结从正中一点一点到了拉结这边；她身后两个孩子

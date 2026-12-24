@@ -163,13 +163,13 @@ const sets = (K) => {
       light(x - d, y - v, 17 * (1 + 0.03 * Math.sin(now * 3)), GOLD, 1); light(x + d, y + v, 15 * (1 + 0.03 * Math.sin(now * 3 + 1)), BEN, 1); if (a < 1) { ring(x - d, y - v, 27, GOLD, 0.7 * (1 - a), 1.2); ring(x + d, y + v, 24, BEN, 0.7 * (1 - a), 1.2); } tears(x - 16, y + 14, now, a, 5, 54, 8); ten(0, 0, now, { r: 3.6, a: 0.8, f: (n) => [(n < 5 ? 26 + n * 17 : 290 + (n - 5) * 18), 240 + (n % 2) * 8] });
     },
     kiss({ s, now }) {
-      // 哥哥们站成一排，金光从左走到右，一个一个贴过去；贴过的都亮了、暖了，眼泪落下；最后他们也开口说话
-      const k = ramp(s, 0.2, 6.2), u = k * 9.6; inside(now, 1); kiosk(-110, 216, 1.05, now, { shut: 0, who: 0 }); const Y = 208, X = (n) => 40 + n * 35.5; for (let n = 0; n < 10; n++) { const a = cl(u - n + 0.4); haze(X(n), Y, 24, 26, 0.8 * a); (n === 3 ? judah : H.bro)(X(n), Y + (n % 2) * 5, now, 4.6 + 2.2 * a); if (a > 0.5) { ring(X(n), Y + (n % 2) * 5, 14, GOLD, 0.9 * (a - 0.5) * 2, 1.3); tears(X(n), Y + 4, now + n * 0.37, 0.8, 2, 24, 3); } if (k > 0.92) arcs(X(n), Y - 4, now + n * 0.2, LAMP, ramp(k, 0.92, 1), 34, -Math.PI / 2, 0.5); }
+      // 哥哥们站成一排，金光从左走到右，一个一个贴过去；贴过的都染上金色、亮了，眼泪落下
+      const k = ramp(s, 0.2, 6.2), u = k * 9.6; inside(now, 1); kiosk(-110, 216, 1.05, now, { shut: 0, who: 0 }); const Y = 208, X = (n) => 40 + n * 35.5; for (let n = 0; n < 10; n++) { const a = cl(u - n + 0.4); haze(X(n), Y, 26, 28, 1.5 * a); (n === 3 ? judah : H.bro)(X(n), Y + (n % 2) * 5, now, 4.6 + 2.2 * a); if (a > 0.5) tears(X(n), Y + 4, now + n * 0.37, 0.8, 2, 24, 3); }
       const x = X(Math.min(9, u)) - 2, y = Y - 15 - Math.abs(Math.sin(u * Math.PI)) * 9; trail((q) => [lerp(26, x, q), Y + 24], 1, GOLD, 0.6, 26, 1.4); joseph(x, y, now, 8); ben(20, Y + 14, now, 5);
     },
     news({ s, now }) {
       // 法老的大殿：一点青光从门口跑进来报信；紫光亮起来，两边的臣仆也一个个亮了
-      const k = ramp(s, 0.2, 3.4), b = ramp(s, 3, 6); palace(now, 0.6 + 0.4 * b); door(340, 204, 44, 76, '#33466e'); throne(150, 212, 1.15); haze(150, 166, 110 * b, 80 * b, b, PHARAOH); pharaoh(150, 166, 1.4); for (let n = 0; n < 9; n++) { const x = [24, 48, 72, 96, 206, 230, 254, 278, 302][n], y = 236 + (n % 2) * 9; egypt(x, y, 4 + 1.6 * ramp(b, n * 0.07, n * 0.07 + 0.3)); if (b > 0.2) arcs(x, y - 3, now + n * 0.23, EGYPT, 0.9 * b, 24, -Math.PI / 2, 0.5); } const x = lerp(362, 206, k); trail((q) => [lerp(362, x, q), lerp(202, 216, q)], 1, GOLD, 0.6, 16, 1.4); egypt(x, lerp(196, 210, k), 5.4); arcs(x - 6, lerp(196, 210, k), now, GOLD, 1, 42, Math.PI, 0.5);
+      const k = ramp(s, 0.2, 3.4), b = ramp(s, 3, 6); palace(now, 0.6 + 0.4 * b); door(340, 204, 44, 76, '#33466e'); throne(150, 212, 1.15); haze(150, 166, 110 * b, 80 * b, b, PHARAOH); pharaoh(150, 166, 1.4); for (let n = 0; n < 9; n++) { const x = [24, 48, 72, 96, 206, 230, 254, 278, 302][n], y = 236 + (n % 2) * 9; { const q = ramp(b, n * 0.07, n * 0.07 + 0.3); haze(x, y, 30 * q, 24 * q, 1.2 * q, EGYPT); egypt(x, y, 4 + 2.4 * q); } } const x = lerp(362, 206, k); trail((q) => [lerp(362, x, q), lerp(202, 216, q)], 1, GOLD, 0.6, 16, 1.4); egypt(x, lerp(196, 210, k), 5.4); arcs(x - 6, lerp(196, 210, k), now, GOLD, 1, 42, Math.PI, 0.5);
     },
     load({ s, now }) {
       // 院子里三头驴。地上的货包一个个抬上驴背

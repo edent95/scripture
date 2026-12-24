@@ -12,9 +12,9 @@ export const BEATS = [
   { at: '该隐的弟弟亚伯', set: 'birth', dur: 6, p: { a: 1, b: 1 } },
   { at: '亚伯是放羊的', set: 'work', dur: 7, p: { on: 1 } },
   { at: '拿土地的出产', set: 'offer', dur: 6.5, p: { cain: 1 } },
-  { at: '头生的羊', set: 'offer', dur: 6.5, p: { cain: 1, abel: 1 } },
+  { at: '头生的羊', set: 'offer', dur: 6.5, p: { cain: 1, abel: 1, zoom: 1.8, zx: 306, zy: 215 } },
   { at: '没有看中该隐', set: 'offer', dur: 7, p: { cain: 1, abel: 1, favor: 1 } },
-  { at: '该隐非常生气', set: 'offer', dur: 6.5, p: { cain: 1, abel: 1, favor: 1, mad: 1 } },
+  { at: '该隐非常生气', set: 'offer', dur: 6.5, p: { cain: 1, abel: 1, favor: 1, mad: 1, zoom: 1.8, zx: 96, zy: 222 } },
   { at: '不就可以抬起头来吗', set: 'lift', dur: 6.5, p: { on: 1 } },
   { at: '罪就趴在门口', set: 'door', dur: 7, p: { on: 1 } },
   { at: '对弟弟亚伯说了话', set: 'field', dur: 6, p: { talk: 1 } },
@@ -37,8 +37,10 @@ export const BEATS = [
   { at: '代替亚伯', set: 'seth', dur: 6.5, p: { on: 1 } },
   { at: '开始呼求耶和华的名', set: 'call', dur: 7.5, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = {
-  birth: { a: 0, b: 0 }, work: { on: 0 }, offer: { cain: 0, abel: 0, favor: 0, mad: 0 }, lift: { on: 0 }, door: { on: 0 }, field: { talk: 0, strike: 0 }, where: { on: 0 }, cry: { on: 0 }, barren: { on: 0 }, wander: { on: 0 },
+  birth: { a: 0, b: 0 }, work: { on: 0 }, offer: { cain: 0, abel: 0, favor: 0, mad: 0, ...FULL }, lift: { on: 0 }, door: { on: 0 }, field: { talk: 0, strike: 0 }, where: { on: 0 }, cry: { on: 0 }, barren: { on: 0 }, wander: { on: 0 },
   fear: { fear: 0, seven: 0, sign: 0 }, nod: { on: 0 }, city: { on: 0 }, line: { on: 0 }, tents: { on: 0 }, music: { on: 0 }, forge: { on: 0 }, boast: { on: 0 }, count: { on: 0 }, seth: { on: 0 }, call: { on: 0 },
 };
 
@@ -51,6 +53,7 @@ const TOWN = [[92, 50, 14], [140, 40, 26], [180, 48, 17], [224, 42, 30], [266, 5
 const HUNTERS = [[52, 150], [128, 118], [272, 116], [350, 152], [374, 226], [26, 232], [96, 272], [316, 274], [-70, 180], [480, 190], [-160, 240], [580, 236]];
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, ink, jar, light, path, rage, ring, seg, sky, voice } = K;
   const E = eden(K), { air, cracks, garden, glory, ground, haze, him, hut, ox, plant, see, shape, she, sheep, steps, veil } = E, { bramble } = fall(K);
   const cain = (x, y, now, a = 1, r = 6.4, mad = 0) => { haze(x, y, r * 6, r * 5, 0.8 * a, mad > 0.5 ? RED : CAIN); light(x, y, r * (1 + 0.05 * Math.sin(now * 2.2)), CAIN, a * (1 - mad)); light(x, y, r, RED, a * mad); ring(x, y, r * 2, mad > 0.5 ? RED : CAIN, 0.8 * a, 1.2); };
@@ -88,12 +91,14 @@ const sets = (K) => {
     },
     offer({ now, p }) {
       // 两块平石头：左边该隐的麦子和果子，右边亚伯的羊；光落在右边，左边暗着；该隐的光往下沉、变红
+      zoomIn(p);
       const f = p.favor, m = p.mad; air(0.36, 190); hills(158, L, R, 0.9); ground(158, '#25303f'); garden(158, 116, 1, now, (x, u) => u > 0.12 && x > 0 && x < 400, 0.5);
       const gx = lerp(200, 300, f); glory(gx, 4, 0.95, now, 72); if (f > 0.01) { haze(300, 170, 90, 120, 1.5 * f, '255,232,176'); for (let n = 0; n < 11; n++) seg(262 + n * 7.6, 74 + ((n * 7) % 5) * 5, 248 + n * 10.4, 196, '255,240,204', 0.42 * f, 1.3); }
       stone(104, 226, 1.15); stone(300, 226, 1.15); const a = ease(p.cain), b = ease(p.abel);
       see(cl(a * 3), () => { const y = lerp(260, 206, a), x = lerp(60, 104, a); sheaf(x - 20, y, 0.95); sheaf(x + 2, y - 2, 1.05); for (const [dx, dy, r, c] of [[24, -5, 8, '#a24a3c'], [36, -3, 6, '#6d8a4c'], [18, 1, 5.4, '#b9682e'], [32, 4, 5, '#5a4a7c']]) { ell(x + dx, y + dy, r, r * 0.95); fill(c); ink('255,220,184', 1, 1.2); } });
       see(cl(b * 3), () => { const y = lerp(262, 209, b), x = lerp(350, 296, b); sheep(x - 4, y, 0.98, 0); jar(x + 32, y + 1, 22, 1); });
       veil('5,8,19', 0.12 * f); if (f > 0.02) { ell(104, 214, 78 * f, 40 * f); fill(`rgba(6,9,22,${0.34 * f})`); } cain(40, lerp(244, 262, m), now, 1, lerp(7.4, 9, m), m); if (m > 0.3) { rage(40, 262, (m - 0.3) * 1.5); for (let n = 0; n < 5; n++) { const t = (now * 0.5 + n / 5) % 1; ring(40, 262, 14 + t * 30, RED, (1 - t) * m * 0.9, 1.5); } } abel(364, 244, now, 1, 7 + f);
+      g.restore();
     },
     lift({ now, p }) {
       // 他的光沉在一个黑坑里，又红又低；上面的话落下来，他慢慢升出坑口，颜色回暖

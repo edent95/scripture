@@ -10,11 +10,11 @@ export const BEATS = [
   { at: '蛇最狡猾', set: 'sly', dur: 6.5, p: { on: 1 } },
   { at: '任何一棵树上的果子吗', set: 'talk', dur: 6.5, p: { ask: 1, may: 0 } },
   { at: '园子里树上的果子，我们可以吃', set: 'talk', dur: 6, p: { may: 1 } },
-  { at: '也不可以摸', set: 'talk', dur: 6.5, p: { may: 0.25, ring: 1 } },
-  { at: '决不会死', set: 'talk', dur: 6.5, p: { may: 0.25, ring: 1, deny: 1 } },
+  { at: '也不可以摸', set: 'talk', dur: 6.5, p: { may: 0.25, ring: 1, zoom: 1.35, zx: 196, zy: 178 } },
+  { at: '决不会死', set: 'talk', dur: 6.5, p: { may: 0.25, ring: 1, deny: 1, zoom: 1.8, zx: 268, zy: 212 } },
   { at: '眼睛就会睁开', set: 'fruit', dur: 7, p: { on: 1 } },
   { at: '看着也悦目', set: 'pick', dur: 6.5, p: { near: 1 } },
-  { at: '她就摘下果子吃了', set: 'pick', dur: 7.5, p: { near: 1, eat: 1 } },
+  { at: '她就摘下果子吃了', set: 'pick', dur: 7.5, p: { near: 1, eat: 1, zoom: 1.8, zx: 120, zy: 205 } },
   { at: '才知道自己光着身子', set: 'bare', dur: 6.5, p: { on: 1 } },
   { at: '无花果树的叶子缝起来', set: 'sew', dur: 7, p: { on: 1 } },
   { at: '天起凉风的时候', set: 'hide', dur: 7, p: { wind: 1 } },
@@ -23,7 +23,7 @@ export const BEATS = [
   { at: '就害怕，因为', set: 'peek', dur: 6.5, p: { on: 1 } },
   { at: '谁告诉你', set: 'missing', dur: 7, p: { on: 1 } },
   { at: '让她和我在一起', set: 'blame', dur: 6.5, p: { a: 1 } },
-  { at: '是蛇哄骗了我', set: 'blame', dur: 6.5, p: { a: 1, b: 1 } },
+  { at: '是蛇哄骗了我', set: 'blame', dur: 6.5, p: { a: 1, b: 1, zoom: 1.6, zx: 272, zy: 205 } },
   { at: '用肚子爬行', set: 'crawl', dur: 7, p: { lie: 1 } },
   { at: '彼此为仇', set: 'feud', dur: 6.5, p: { on: 1 } },
   { at: '打伤他的脚跟', set: 'heel', dur: 7, p: { on: 1 } },
@@ -40,9 +40,11 @@ export const BEATS = [
   { at: '安置了基路伯', set: 'gate', dur: 7, p: { go: 1, wing: 1 } },
   { at: '发出火焰的剑', set: 'sword', dur: 7.5, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = {
-  sly: { on: 0 }, talk: { ask: 0, may: 1, ring: 0, deny: 0 }, fruit: { on: 0 }, pick: { near: 0, eat: 0 }, bare: { on: 0 }, sew: { on: 0 }, hide: { wind: 0, hide: 0, call: 0 }, peek: { on: 0 }, missing: { on: 0 },
-  blame: { a: 0, b: 0 }, crawl: { lie: 0 }, feud: { on: 0 }, heel: { on: 0 }, birth: { on: 0 }, rule: { on: 0 }, field: { curse: 0, thorn: 0 }, toil: { on: 0 }, back: { on: 0 }, eve: { on: 0 }, skins: { on: 0 }, reach: { on: 0 }, gate: { go: 0, wing: 0 }, sword: { on: 0 },
+  sly: { on: 0 }, talk: { ask: 0, may: 1, ring: 0, deny: 0, ...FULL }, fruit: { on: 0 }, pick: { near: 0, eat: 0, ...FULL }, bare: { on: 0 }, sew: { on: 0 }, hide: { wind: 0, hide: 0, call: 0 }, peek: { on: 0 }, missing: { on: 0 },
+  blame: { a: 0, b: 0, ...FULL }, crawl: { lie: 0 }, feud: { on: 0 }, heel: { on: 0 }, birth: { on: 0 }, rule: { on: 0 }, field: { curse: 0, thorn: 0 }, toil: { on: 0 }, back: { on: 0 }, eve: { on: 0 }, skins: { on: 0 }, reach: { on: 0 }, gate: { go: 0, wing: 0 }, sword: { on: 0 },
 };
 
 const SPLIT = crackle(311, 46, 176, 292);
@@ -76,6 +78,7 @@ export function fall(K) {
 }
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, ink, light, path, rage, ring, seg, voice } = K;
   const E = eden(K), { air, backdrop, cracks, deer, dust, flip, garden, glory, ground, half, haze, him, lion, plant, see, shape, she, sheep, steps, sun, tree, veil } = E;
   const { serpent, bramble, thistle, wings, pelt } = fall(K);
@@ -95,11 +98,13 @@ const sets = (K) => {
     },
     talk({ now, p }) {
       // 左边女人（那人在她旁边），中间那棵树，右边立着的蛇。蛇一问，所有的树都暗下来；她一答，又亮了；只有中间那棵围着一圈；蛇一句话，圈就碎了
+      zoomIn(p);
       mid(now, 0.46); const dim = p.ask, lit = p.may; for (const [x, y, z, kind] of TREES) { haze(x, y - 34 * z, 56, 50, 1.1 * lit); see(1 - 0.74 * dim, () => plant(kind, x, y, z, now, x)); if (dim > 0.02) { ell(x, y, 25 * z * 0.8, 6); ink('190,180,214', 0.9 * dim, 1.5); } }
       ell(208, 238, 56, 9); fill('rgba(8,14,26,0.5)'); see(1 - 0.5 * dim, () => tree('know', 208, 236, 176, now, { glow: 1 + p.ring * 0.6 })); if (dim > 0.02) { ell(208, 238, 66, 15); ink('190,180,214', 0.9 * dim, 1.6); }
       if (p.ring > 0.01) for (let n = 0; n < 40; n++) { const t = -Math.PI / 2 + (n / 40) * TAU, t2 = t + (TAU / 40) * 0.92; if (n / 40 > p.ring * 1.04) break; const d = ease(cl(p.deny * 1.3)), q = ((n * 7) % 11) / 11, r = 1 + d * (0.16 + q * 0.4), dy = d * (6 + q * 18); at(208 + Math.cos(t) * 76 * r, 240 + Math.sin(t) * 18 * r + dy, d * (q - 0.5) * 3, () => seg(0, 0, (Math.cos(t2) - Math.cos(t)) * 76, (Math.sin(t2) - Math.sin(t)) * 18, '255,190,130', 1 - 0.55 * d, 2.6)); }
       him(48, 248, now, 1, 5.6); she(92, 244, now, 1, 6.2);
       const [hx, hy] = serpent(330, 258, 108, 0, now, -1, 1); say(hx - 14, hy, -1, now, Math.max(dim, p.deny), RED, 86); say(104, 240, 1, now, Math.max(lit * (1 - p.ring), p.ring * (1 - p.deny)), EVE, 80);
+      g.restore();
     },
     fruit({ now, p }) {
       // 蛇说的那番话：那颗果子越来越亮，从中间打开，里面一片光
@@ -112,12 +117,14 @@ const sets = (K) => {
     },
     pick({ now, p }) {
       // 女人的光走到树下，一根枝子垂下来；果子落进她的光里，另一颗再给了那人
+      zoomIn(p);
       const n0 = p.near, e = p.eat; mid(now, 0.4); for (const [x, y, z, kind] of TREES) if (x < 0 || x > 300) plant(kind, x, y, z, now, x); ell(224, 240, 64, 10); fill('rgba(8,14,26,0.5)'); tree('know', 224, 238, 212, now, { glow: 1 + 0.7 * n0, gone: e > 0.03 ? 2 : 0 }); serpent(352, 262, 100, 0, now, -1, 0.95);
       const sx = lerp(40, 132, n0), sy = 226, mx = lerp(14, 74, n0), my = 238; shape([[164, 116], [146, 134, 136, lerp(140, 164, n0)]]); ink(WOODC, 1, 2.4); const bx = 136, by = lerp(148, 176, n0);
       haze(bx, by, 40, 40, 1.3 * n0, '244,196,214'); haze(sx, sy, 60, 44, 1, EVE); haze(mx, my, 50, 40, 0.8);
       const a = ease(cl(e * 2.6)), b = ease(cl(e * 2.4 - 0.9)), shrink = (q) => 1 - ease(cl(q * 3 - 2)); if (a < 1) half(lerp(bx, sx, a), lerp(by, sy - 4, a), 9 * shrink(a)); else if (b > 0) { const q = b; if (q < 1) half(lerp(sx, mx, q), lerp(sy, my, q) - 26 * Math.sin(Math.PI * q), 8.5 * shrink(q)); }
-      she(sx, sy, now, 1, 7.4); him(mx, my, now, 1, 7); // 吃了以后，光里多了暗的一半
-      for (const [x, y, r, k] of [[sx, sy, 7.4, ease(cl(a * 3 - 2))], [mx, my, 7, ease(cl(b * 3 - 2))]]) if (k > 0.01) { g.beginPath(); g.arc(x, y, r, -Math.PI / 2, Math.PI / 2); g.closePath(); fill(`rgba(59,31,66,${0.92 * k})`); ring(x, y, r + 3 + 14 * (1 - k), '244,196,214', 1 - 0.4 * k, 1.6); }
+      she(sx, sy, now, 1, 7.4); him(mx, my, now, 1, 7); // 吃了以后，各人身边剩下半个果子
+      for (const [x, y, r, k] of [[sx, sy, 7.4, ease(cl(a * 3 - 2))], [mx, my, 7, ease(cl(b * 3 - 2))]]) if (k > 0.01) { g.save(); g.beginPath(); g.rect(x + r + 6, y - 30, 16, 70); g.clip(); see(k, () => half(x + r + 22, y + 8, 14)); g.restore(); }
+      g.restore();
     },
     bare({ s, now, p }) {
       // 一下子亮得刺眼，什么都看得清清楚楚；两点光缩小、各退一步，身上柔和的光圈没有了
@@ -160,10 +167,12 @@ const sets = (K) => {
     },
     blame({ now, p }) {
       // 那人往女人那里一推，女人往蛇那里一推
+      zoomIn(p);
       mid(now, 0.3); for (const [x, y, z, kind] of TREES) plant(kind, x, y, z, now, x); glory(200, 8, 0.85, now, 62);
       const H = [70, 236], W = [198, 238]; const [sx, sy] = serpent(330, 258, 96, 0, now, -1, 1);
       const push = (a, b, k, c) => { if (k <= 0.01) return; const pt = (q) => [lerp(a[0], b[0], q), lerp(a[1], b[1], q) - 44 * Math.sin(Math.PI * q)], end = ease(k) * 0.88; for (let q = 0.1; q <= end; q += 0.045) { const [x, y] = pt(q); ell(x, y, 2.4 + q * 2, 2.2 + q * 1.8); fill(`rgba(${c},0.95)`); } const [x, y] = pt(end); haze(x, y, 24, 24, 1, c); ell(x, y, 6, 6); fill(`rgba(${c},1)`); };
       him(...H, now, 1, 6.4, 0.6); she(...W, now, 1, 6.4, 0.8); const hot = p.b > 0.02 ? 1 - p.b : p.a; if (hot > 0.02) ring(...W, 20, RED, hot, 2); push(H, W, p.a, GOLD); push(W, [sx, sy], p.b, EVE); if (p.b > 0.4) ring(sx - 4, sy, 24, RED, (p.b - 0.4) * 1.6, 2);
+      g.restore();
     },
     crawl({ now, p }) {
       // 立着的蛇一节一节倒下去，贴在地上，嘴边是尘土；后面留下一条爬过的痕迹

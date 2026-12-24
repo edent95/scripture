@@ -46,7 +46,7 @@ const GRAIN = (() => { const q = seeded(83); return Array.from({ length: 190 }, 
 
 const sets = (K) => {
   const { g, at, bale, dawn, ell, fill, hills, ink, jar, light, moon, palm, path, ring, seg, ship, sky } = K, P = props(K);
-  const { box, haze, ground, fade, love, paul, flame, lamp, loaf, scroll, house, room, scale, coin, steps, twist } = P;
+  const { box, haze, ground, fade, love, paul, flame, lamp, loaf, scroll, house, room, scale, coin, steps } = P;
   const town = (y, a = 0.4) => { for (const [x, w, h] of SIDE) house(x, y, w, h, a); };
   const land = (H, clear = 0.9, t = true) => { sky(clear); hills(H - 6, L, R, 0.6); ground(H - 4); if (t) town(H); };
   const man = (x, y, r = 8, a = 1) => light(x, y, r, LAMP, a), woman = (x, y, r = 8, a = 1) => light(x, y, r, ROSE, a);
@@ -82,7 +82,7 @@ const sets = (K) => {
     // 说好了暂时分开，各自祷告；之后又回到一处。红黑的影在门外打转
     pray({ s, now }) {
       const H = 234; sky(0.7); hills(H - 6, L, R, 0.5); ground(H - 4); town(H, 0.3); room(44, 356, 62, H, 1, 0.7); const out = ramp(s, 0.2, 1.8), inn = ramp(s, 5, 7.2), d = lerp(14, 98, out * (1 - inn)), up = out * (1 - inn);
-      lamp(208, 128, 1, now); box(176, 128, 58, 5, '#4a3428', CLAY, 1, 1); for (const x of [200 - d, 200 + d]) { for (let n = 0; n < 12; n++) { const t = (now * 0.16 + n / 12) % 1; ell(x + Math.sin(t * 9 + n) * 5, 206 - t * 124, 1.7, 1.7); fill(`rgba(${GOLD},${up * 0.95 * Math.sin(Math.PI * t)})`); } ell(x, 226, 15, 4); ink(GOLD, 0.7 * up, 1.1); } man(200 - d, 216, 8.5); woman(200 + d, 216, 8.5); if (inn > 0.5) ring(200, 216, 30, GOLD, (inn - 0.5) * 1.6, 1.2);
+      lamp(208, 128, 1, now); box(176, 128, 58, 5, '#4a3428', CLAY, 1, 1); for (const x of [200 - d, 200 + d]) { for (let n = 0; n < 12; n++) { const t = (now * 0.16 + n / 12) % 1; ell(x + Math.sin(t * 9 + n) * 5, 206 - t * 124, 1.7, 1.7); fill(`rgba(${GOLD},${up * 0.95 * Math.sin(Math.PI * t)})`); } ell(x, 226, 15, 4); ink(GOLD, 0.7 * up, 1.1); } haze(200, 214, 62, 0.8 * inn, '244,176,96'); man(200 - d * lerp(1, 0.7, inn), 216 - 9 * inn, 8.5); woman(200 + d * lerp(1, 0.7, inn), 216 + 6 * inn, 8.5);
       const a = lerp(1, 0.35, inn), x = 380 + inn * 60; haze(x, 206, 46, 1.2 * a, '10,2,6'); for (let n = 0; n < 6; n++) { const pts = []; for (let m = 0; m <= 16; m++) { const q = n + now * 0.7 + m * 0.14; pts.push([x + Math.cos(q) * (5 + n * 2.6), 204 + Math.sin(q) * (5 + n * 2.4)]); } path(pts); ink(RED, 0.7 * a, 1.2); }
     },
     // 上面给下来的各不一样：一个人得一盏单嘴的灯，两个人得一盏双嘴的灯
@@ -97,13 +97,13 @@ const sets = (K) => {
     // 火裹着他烧；进了那间有人同住的屋，火就下去了
     burn({ s, now }) {
       const H = 232; sky(0.7); hills(H - 6, L, R, 0.5); ground(H - 4); room(196, 372, 74, H, -1, lerp(0.3, 0.9, ramp(s, 4.6, 6.6))); lamp(330, 140, 0.9, now); box(300, 140, 54, 5, '#4a3428', CLAY, 1, 1);
-      const k = ramp(s, 2.8, 5.8), x = lerp(92, 272, k), f = 1 - ramp(s, 3.8, 6); haze(x, 196, 110, 0.75 * f, '238,110,60'); for (let n = 0; n < 9; n++) { const o = (n - 4) * 9; flame(x + o, 232, (104 - Math.abs(n - 4) * 15) * f * (0.86 + 0.14 * Math.sin(now * 5 + n * 2)), 10, now * 5 + n * 1.9, '226,96,60', 0.55); } for (let n = 0; n < 5; n++) flame(x + (n - 2) * 10, 232, (62 - Math.abs(n - 2) * 12) * f, 8, now * 6 + n, '248,190,100', 0.6); steps(100, 238, 262, 238, 8, k); man(x, 214, 9); woman(306, 214, 8.5); if (f < 0.4) ring(289, 214, 32, GOLD, (0.4 - f) * 2, 1.3);
+      const k = ramp(s, 2.8, 5.8), x = lerp(92, 272, k), f = 1 - ramp(s, 3.8, 6); haze(x, 196, 110, 0.75 * f, '238,110,60'); for (let n = 0; n < 9; n++) { const o = (n - 4) * 9; flame(x + o, 232, (104 - Math.abs(n - 4) * 15) * f * (0.86 + 0.14 * Math.sin(now * 5 + n * 2)), 10, now * 5 + n * 1.9, '226,96,60', 0.55); } for (let n = 0; n < 5; n++) flame(x + (n - 2) * 10, 232, (62 - Math.abs(n - 2) * 12) * f, 8, now * 6 + n, '248,190,100', 0.6); steps(100, 238, 262, 238, 8, k); haze(284, 212, 62, 0.8 * (1 - f), '244,176,96'); man(x, 214 - 9 * (1 - f), 9); woman(lerp(292, 306, f), 214 + 7 * (1 - f), 8.5);
     },
     // 夫妻同在一屋，主的金光在上；离开了的，再走回来
     home({ s, now, B }) {
       const H = 234; sky(0.9); hills(H - 6, L, R, 0.6); ground(H - 4); for (const [x, w, h] of SIDE) if (x < 0 || x > 520) house(x, H, w, h, 0.4); room(40, 246, 66, H, 1, 0.8); lamp(84, 136, 0.9, now); box(58, 136, 48, 5, '#4a3428', CLAY, 1, 1); const bk = !!B.p.back;
-      if (!bk) { const go = ramp(s, 0.6, 2.2) * (1 - ramp(s, 2.8, 4.8)), x = lerp(166, 224, go); twist(134, 214, x - 9, 214, 5, 1.5, LAMP, ROSE, now); man(126, 214, 9); woman(x, 214, 9); haze(146, 100, 80, 0.8); love(146, 104, 10, now); flow(146, 116, 146, 204, 0, now, 0.8, GOLD, 5); return; }
-      const k = ramp(s, 2, 6.2), x = lerp(356, 152, k); steps(262, 226, 350, 232, 5, 1, ROSE); if (k > 0) steps(346, 246, 166, 240, 10, k, ROSE); moon(330, 52, 1); man(126, 214, 9); woman(x, lerp(224, 214, k), 9); if (k > 0.9) { ring(139, 214, 30, GOLD, (k - 0.9) * 9, 1.4); haze(139, 214, 60, (k - 0.9) * 6); }
+      if (!bk) { const go = ramp(s, 0.6, 2.2) * (1 - ramp(s, 2.8, 4.8)), x = lerp(166, 224, go); tie(134, 208, x - 8, 220, 10); man(126, 206, 9); woman(x, 221, 9); haze(146, 100, 80, 0.8); love(146, 104, 10, now); flow(146, 116, 146, 204, 0, now, 0.8, GOLD, 5); return; }
+      const k = ramp(s, 2, 6.2), x = lerp(356, 152, k); steps(262, 226, 350, 232, 5, 1, ROSE); if (k > 0) steps(346, 246, 166, 240, 10, k, ROSE); moon(330, 52, 1); haze(138, 214, 62, 0.9 * ramp(k, 0.8, 1), '244,176,96'); man(126, 206, 9); woman(x - 4 * k, lerp(224, 221, k), 9);
     },
     // 一个信，一个不信（淡紫）：愿意同住，就同住；光从这一个传到那一个，也到孩子；要走的，让他走
     mixed({ s, now, p, B }) {
@@ -119,8 +119,8 @@ const sets = (K) => {
     },
     // 上面的声音落到各人在的地方：织布的、打鱼的、种地的、做陶的，各在原处亮起来
     call({ s, now }) {
-      const H = 220; sky(1); hills(H - 8, L, R, 0.7); ground(H - 6); haze(200, -40, 220, 0.9); for (let n = 0; n < 5; n++) { const t = (now * 0.14 + n / 5) % 1; g.beginPath(); g.arc(200, -60, 60 + t * 230, Math.PI * 0.16, Math.PI * 0.84); ink(GOLD, 0.8 * Math.sin(Math.PI * t), 1.3); }
-      const X = [52, 150, 250, 350], a = (n) => ramp(s, 0.8 + n * 1.1, 2.2 + n * 1.1);
+      const H = 220; sky(1); hills(H - 8, L, R, 0.7); ground(H - 6); haze(200, -20, 200, 0.9);
+      const X = [52, 150, 250, 350], a = (n) => ramp(s, 0.8 + n * 1.1, 2.2 + n * 1.1); X.forEach((x, n) => { for (let m = 0; m < 15; m++) { const t = (now * 0.1 + m / 15) % 1; if (t > a(n)) continue; ell(lerp(200 + (n - 1.5) * 16, x, t ** 1.3), lerp(-14, 114 + (n % 2) * 6, t), 1.9, 1.9); fill(`rgba(${GOLD},${0.35 + 0.65 * t})`); } }); // 一人一条光点，从上面落下来
       // 织机
       for (const d of [-26, 26]) seg(52 + d, 150, 52 + d, 230, CLAY, 1, 3); seg(20, 152, 84, 152, CLAY, 1, 3.4); for (let n = 0; n < 9; n++) { seg(32 + n * 5, 154, 32 + n * 5, 212, LAMP, 0.7, 0.9); ell(32 + n * 5, 215, 2.2, 3); fill(`rgba(${CLAY},0.9)`); } for (let n = 0; n < 7; n++) seg(31, 157 + n * 4, 73, 157 + n * 4, ROSE, 0.9, 2.4);
       // 晾着的渔网
@@ -134,7 +134,7 @@ const sets = (K) => {
     // 有记号的、没有记号的，天平上一样轻重；亮的是刻着诫命的那块泥板
     mark({ s, now }) {
       const H = 240; land(H, 0.8); const k = ramp(s, 0.2, 2.4), q = ramp(s, 2.8, 5.2), [a, b] = scale(200, 58, 182, Math.sin(now * 1.4) * 0.02 + 0.16 * (1 - k) * Math.cos(s * 3), 0.98); man(a[0], a[1] - 9, 8.5, lerp(1, 0.55, q)); ring(a[0], a[1] - 9, 13, CLAY, 0.9, 2); man(b[0], b[1] - 9, 8.5, lerp(1, 0.55, q));
-      haze(200, 214, 130, 0.9 * q); for (const d of [-1, 1]) { g.beginPath(); g.roundRect(200 + (d < 0 ? -62 : 16), 186, 46, 64, [20, 20, 3, 3]); fill('#5b4334'); ink(q > 0.5 ? GOLD : CLAY, 1, 1.8); for (let n = 0; n < 5; n++) for (let m = 0; m < 4; m++) { const x = 200 + (d < 0 ? -55 : 23) + m * 9, y = 204 + n * 9; if ((n * 3 + m) % 5 === 4) continue; path([[x, y], [x + 5, y + 1.6], [x + 1, y + 3]]); ink(q > 0.5 ? FAIR : CLAY, lerp(0.6, 1, q), 1.2); } }
+      haze(200, 214, 130, 0.9 * q); for (const d of [-1, 1]) { const x0 = 200 + (d < 0 ? -62 : 16); path([[x0 + 1, d < 0 ? 191 : 188], [x0 + 45, d < 0 ? 188 : 192], [x0 + 48, 250], [x0 - 2, 250]]); g.closePath(); fill('#5b4334'); ink(q > 0.5 ? GOLD : CLAY, 1, 1.8); for (let n = 0; n < 5; n++) for (let m = 0; m < 4; m++) { const x = 200 + (d < 0 ? -55 : 23) + m * 9, y = 204 + n * 9; if ((n * 3 + m) % 5 === 4) continue; path([[x, y], [x + 5, y + 1.6], [x + 1, y + 3]]); ink(q > 0.5 ? FAIR : CLAY, lerp(0.6, 1, q), 1.2); } }
     },
     // 脚镣锁着；能得自由的时候，镣开了，门也开着
     fetter({ s, now }) {
@@ -209,7 +209,7 @@ const sets = (K) => {
     // 迎亲：一路提着灯，把新娘送到挂了花环的门口
     wedding({ s, now }) {
       const H = 232; land(H, 1, false); house(322, H, 132, 138, 1); box(286, 142, 56, 90, '#0a0e1c', CLAY, 1, 1.6); haze(314, 200, 70, 0.95, '244,176,96'); g.beginPath(); g.moveTo(276, 134); g.quadraticCurveTo(314, 164, 352, 134); ink('150,200,140', 1, 3); for (let n = 0; n <= 10; n++) { const t = n / 10, x = lerp(276, 352, t), y = 134 + 30 * 2 * t * (1 - t); ell(x, y, 3.6, 3.6); fill(n % 2 ? `rgba(${ROSE},1)` : `rgba(${GOLD},1)`); }
-      const k = ramp(s, 0.2, 6.2), x = lerp(28, 284, k); man(330, 208, 10); woman(x + 18, 210, 10); ring(x + 18, 210, 16, GOLD, 0.9, 1.3); for (let n = 0; n < 8; n++) { const X = x - 26 - n * 27, y = 222 + (n % 2) * 14; light(X, y, 5, LAMP, 1); const F = X + 13.5; seg(F, y + 14, F, y - 32, CLAY, 1, 2.2); flame(F, y - 32, 17, 4.4, now * 5 + n, '244,176,96', 1); haze(F, y - 40, 32, 0.8, '244,176,96'); } if (k > 0.9) { ring(316, 209, 38, GOLD, (k - 0.9) * 9, 1.6); haze(316, 209, 80, (k - 0.9) * 7); } moon(80, 44, 1);
+      const k = ramp(s, 0.2, 6.2), x = lerp(28, 284, k); const j = ramp(k, 0.9, 1); haze(316, 206, 74, 0.7 * j, '244,176,96'); man(328, 199, 8.5); woman(x + 20, lerp(210, 218, j), 10.5); for (let n = 0; n < 8; n++) { const X = x - 26 - n * 27, y = 222 + (n % 2) * 14; light(X, y, 5, LAMP, 1); const F = X + 13.5; seg(F, y + 14, F, y - 32, CLAY, 1, 2.2); flame(F, y - 32, 17, 4.4, now * 5 + n, '244,176,96', 1); haze(F, y - 40, 32, 0.8, '244,176,96'); } moon(80, 44, 1);
     },
     // 风再吹，他那盏灯的火不歪；女子照旧守着自己的灯
     firm({ s, now }) {

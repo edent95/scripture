@@ -46,7 +46,7 @@ export const BEATS = [
   { at: '他看见野外有一口井', set: 'field', dur: 7, p: { near: 1 } },
   { at: '牧人们才把石头滚开', set: 'field', dur: 8, p: { near: 1, open: 1 } },
   { at: '你们是哪里人', set: 'ask', dur: 7, p: { on: 1 } },
-  { at: '他女儿拉结带着羊来了', set: 'ask', dur: 7, p: { on: 1, far: 1 } },
+  { at: '他女儿拉结带着羊来了', set: 'ask', dur: 7, p: { on: 1, far: 1, zoom: 1.7, zx: 304, zy: 205 } },
   { at: '雅各说天还早', set: 'wait', dur: 7.5, p: { on: 1 } },
   { at: '因为她是放羊的', set: 'rachel', dur: 7.5, p: { on: 1 } },
   { at: '就上前把石头从井口滚开', set: 'roll', dur: 8, p: { on: 1 } },
@@ -70,10 +70,13 @@ export const BEATS = [
   { at: '他就叫利未', set: 'levi', dur: 7, p: { on: 1 } },
   { at: '就起名叫犹大', set: 'judah', dur: 7.5, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.field = { near: 0, open: 0 }; START.ask = { on: 0, far: 0 };
+START.field = { near: 0, open: 0 }; START.ask = { on: 0, far: 0, ...FULL };
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
   const H = labanHouse(K), { air, arcs, bowl, bread, camp, cradle, curtain, folk, garden, glory, ground, haze, home, house, jac, laban, lamp, leah, lying, mat, plant, pot, rachel, room, see, shape, sheaf, sheep, son, spring, steps, sun, trough, urn, walk, well, who, years } = H;
   const trek = (x, y, now, z = 1) => { seg(x + 12 * z, y - 18 * z, x + 15 * z, y + 13 * z, WOODC, 1, 2.2 * z); jac(x, y, now, 1, 7.6 * z); };
@@ -99,7 +102,9 @@ const sets = (K) => {
     },
     ask({ now, p }) {
       // 他在井边和三个牧人说话；牧人往右边远处指，远远有一点粉光领着一小群羊
+      zoomIn(p);
       const k = ease(p.on), f = ease(p.far); plain(now, { day: 0.72 }); FLOCKS[0].forEach(([x, y], n) => lying(x, y, 0.7, n % 2 ? -1 : 1)); well(120, 240, 0.8, 0, now); home(-70, 176, 0.6); jac(lerp(330, 232, k), 238, now, 1, 8); if (k > 0) walk(350, 262, 246, 258, k); for (const [x, y] of [[156, 202], [188, 196], [120, 196]]) shepherd(x, y, now); arcs(236, 236, Math.PI * 1.15, now, JACOB, k * (1 - f), 60); arcs(188, 196, lerp(0.7, -0.05, f), now, FOLKC, 0.95, lerp(44, 90, f)); see(f, () => { const x = lerp(384, 330, f); for (let n = 0; n < 5; n++) at(x + 20 + n * 13, 184 + (n % 2) * 5, 0, () => { g.scale(-1, 1); sheep(0, 0, 0.32, now * 6 + n); }); haze(x, 172, 40, 26, 0.9, RACHEL); rachel(x, 174, now, 1, 5); });
+      g.restore();
     },
     wait({ now, p }) {
       // 太阳还高高的，石头还压着；羊群没有到齐，牧人坐着等，远处才有别的羊群慢慢过来

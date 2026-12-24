@@ -30,7 +30,9 @@ const SIGNS = [[[58, 34], [78, 22], [100, 30], [120, 18], [138, 30]], [[262, 22]
 
 const sets = (K) => {
   const { g, ell, fill, hills, ink, light, path, ring, seg, sky } = K;
-  const { glow, ground, dim, bez, part, tree, hut, hall, mat, rect, plain, who, king, elders, flow, care, dome, low, room, lamp, table, steam, bowl, gui, fu, tablet, millet, dais, steps, loom, wrong } = tools(K);
+  const { glow, ground, dim, bez, part, tree, hut, hall, mat, rect, plain, who, king, elders, flow, care, dome, low, room, lamp, table, steam, bowl, gui, fu, millet, dais, steps, loom, wrong } = tools(K);
+  /** 祖先的木牌：平顶方角、窄长，立在小座上；亮起来是木头自己变暖，不在里面嵌光（圆头加光会像墓碑、像眼睛） */
+  const tablet = (x, y, w, h, on, c = ORA) => { rect(x - w / 2, y - h, w, h - 3, '#5a4238', WOODLINE, 0.95, 1.1); if (on > 0.02) dim(0.6 * on, () => rect(x - w / 2 + 1.5, y - h + 1.5, w - 3, h - 6, `rgb(${c})`, c, 1, 0.8)); seg(x, y - h + 5, x, y - 8, WOODLINE, 0.6, 0.9); rect(x - w * 0.75, y - 3, w * 1.5, 3, '#5a4238', WOODLINE, 0.95, 1); };
   const one = (x, y, r, c = ORA, a = 1) => { glow(x, y, r * 6, r * 5, c, 0.35 * a); light(x, y, r, c, a); };
   const line = (S) => S.flatMap((a, n) => (S[n + 1] ? Array.from({ length: 6 }, (_, m) => [lerp(a[0], S[n + 1][0], m / 6), lerp(a[1], S[n + 1][1], m / 6)]) : [a]));
   const signs = (k, now) => SIGNS.forEach((S, n) => { const q = ramp(k * 1.5 - (n % 3) * 0.22, 0, 1); if (q > 0.03) { path(part(line(S), q)); ink(LAMP, 0.7 * q, 1.1); } for (const [x, y] of S) light(x, y, 2 + 1.3 * q, LAMP, 0.35 + 0.65 * q * (0.9 + 0.1 * Math.sin(now * 2 + x))); });
@@ -82,10 +84,10 @@ const sets = (K) => {
 
     spirits({ s, now }) {
       const F = 202, k = ramp(s, 0.6, 4.6), rain = ramp(s, 3.8, 6.6); sky(1); hills(F - 8, L, R, 1); g.fillStyle = SOIL; g.fillRect(L, F, R - L, 500); seg(L, F, R, F, WOODLINE, 0.95, 1.6);
-      // 天光从上面垂下来，地光从土里升上来，在他站的地方合到一处；不画神明的样子
-      signs(1, now); for (let n = -11; n <= 11; n++) { const x = 200 + n * 54, h = 96 + 26 * Math.sin(n * 1.7), q = cl(k * 1.3 - Math.abs(n) * 0.02), y1 = 40 + h * q, beam = (X, w0, w1, ya, yb, c, al) => { if (al <= 0.01) return; const G = g.createLinearGradient(0, ya, 0, yb); G.addColorStop(0, `rgba(${c},${al})`); G.addColorStop(1, `rgba(${c},0)`); path([[X - w0, ya], [X + w0, ya], [X + w1, yb], [X - w1, yb]]); g.closePath(); fill(G); }; const br = 0.85 + 0.15 * Math.sin(now * 1.1 + n * 2); beam(x, 5, 15, -60, y1 + 60, LAMP, 0.55 * q * br); beam(x, 1.5, 4, -60, y1 + 50, LAMP, 0.6 * q * br); beam(x + 27, 16, 7, 300, lerp(290, 128 - 14 * Math.sin(n * 2.1), q), GOLD, 0.6 * q * br); }
+      // 星点一粒粒飘下来，土里谷子的根亮起来；不画神明的样子，也不画光柱
+      signs(1, now); for (let n = 0; n < 90; n++) { const t = (now * 0.05 + RND[n + 40]) % 1, x = L + RND[n + 150] * (R - L); light(x + Math.sin(t * 9 + n) * 5, lerp(34, F - 6, t), 0.9 + RND[n] * 0.8, LAMP, k * Math.sin(Math.PI * t)); } for (let x = L + 8; x < R; x += 17) if (Math.abs(x - 200) > 70) { const q = cl(k * 1.4 - RND[(x + 500) % 300] * 0.4), d = 26 + RND[(x + 460) % 300] * 26; glow(x, F + 10, 30, 34, GOLD, 0.32 * q); for (const e of [-0.5, 0.1, 0.6]) { path(bez(x, F, x + e * 6, F + d * 0.5, x + e * 22, F + d * (1 - Math.abs(e) * 0.5), 8)); ink(GOLD, 0.75 * q, 1); } }
       const A = []; for (let x = L + 8; x < R; x += 17) if (Math.abs(x - 200) > 70) A.push([x, F + 1, 0.9 + RND[(x + 500) % 300] * 0.3]); millet(A, now, { h: lerp(14, 36, rain), c: GREEN, ear: rain }); for (let n = 0; n < 60; n++) { const t = (now * 0.13 + RND[n]) % 1; light(L + RND[n + 100] * (R - L), lerp(20, F, t), 1.6, GOLD, rain * Math.sin(Math.PI * t)); }
-      glow(200, 168, 130 * k + 10, 110 * k + 10, GOLD, 0.6 * k); dais(200, 180, 34, 2, 11, 14); low(200, 180, 1, 20); king(200, 167, 8.6, now, k); for (let n = 0; n < 3; n++) ring(200, 167, 24 + n * 11 + Math.sin(now * 1.3 + n) * 1.5, n % 2 ? LAMP : GOLD, k * (0.95 - n * 0.24), 1.6);
+      glow(200, 168, 130 * k + 10, 110 * k + 10, GOLD, 0.6 * k); dais(200, 180, 34, 2, 11, 14); low(200, 180, 1, 20); king(200, 167, 8.6, now, k);
     },
 
     uncles({ s, now }) {
@@ -105,11 +107,11 @@ const sets = (K) => {
     temple({ s, now, p, B }) {
       const F = 214, come = B.p.come ? ramp(s, 1, 5.4) : 0, bow = B.p.come ? 1 : ramp(s, 0.2, 2.2), mem = B.p.mem ? ramp(s, 2, 4.6) * p.mem : 0; room(now, { win: false, warm: 0.25 + 0.35 * come }); for (const x of [52, 348]) lamp(x, F + 4, now, 1, 62);
       // 宗庙里：一排祖先的木牌，前面摆着祭器，他在下面行礼
-      rect(112, 172, 176, 6, WOOD, WOODLINE, 0.95, 1.2); for (const x of [120, 280]) seg(x, 178, x, 214, WOODLINE, 0.95, 2.6); [136, 168, 200, 232, 264].forEach((x, n) => tablet(x, 172, n === 2 ? 8.4 : 7, 0.45 + 0.55 * Math.max(mem, come))); table(200, 226, 150, 18); gui(152, 208, 0.82); fu(200, 208, 0.82); gui(248, 208, 0.82);
+      rect(112, 172, 176, 6, WOOD, WOODLINE, 0.95, 1.2); for (const x of [120, 280]) seg(x, 178, x, 214, WOODLINE, 0.95, 2.6); [136, 168, 200, 232, 264].forEach((x, n) => tablet(x, 172, [11, 12, 14, 12, 11][n], [21, 25, 30, 25, 21][n], 0.25 + 0.75 * Math.max(mem, come))); table(200, 226, 150, 18); gui(152, 208, 0.82); fu(200, 208, 0.82); gui(248, 208, 0.82);
       // 不忘记亲人：他心里浮起小时候的家，父母带着小小的他
       if (mem > 0.01) dim(mem, () => { ell(200, 112, 112, 34); fill('#141a36'); ink(GOLD, 0.95, 1.6); glow(200, 114, 84, 34, ORA, 0.6); hut(132, 133, 0.86, 1); one(196, 114, 8.4); one(268, 115, 7.8, MOM); king(232, 124, 5.4, now, 1); care(196, 112, 232, 122, 1, now, 12, 2, 0.95, 1.3); care(268, 113, 232, 122, 1, now, 12, 2, 0.95, 1.3); for (const [x, y, r] of [[226, 238, 2.4], [304, 196, 3], [304, 172, 3.8], [300, 150, 4.6]]) { ell(x, y, r, r); ink(GOLD, 0.95, 1.3); } });
       // 祖先来了：热气往上，化成一点点橙色的光，停在木牌上面
-      if (come > 0.01) { glow(200, 122, 190 * come, 70, ORA, 0.55 * come); [136, 168, 200, 232, 264].forEach((x, n) => { const q = cl(come * 1.6 - Math.abs(n - 2) * 0.2), X = 200 + (x - 200) * 1.25, y = lerp(152, 118 + Math.abs(n - 2) * 5, q) + Math.sin(now * 1.2 + n) * 1.5; if (q > 0.02) { path(part(bez(200 + (x - 200) * 0.75, 184, x, 150, X, y + 8, 16), q)); ink(ORA, 0.8 * q, 1.4); } light(X, y, (n === 2 ? 8.6 : 7) * (0.4 + 0.6 * q), ORA, q); ring(X, y, 14 + Math.sin(now * 1.6 + n) * 1.2, GOLD, 0.8 * q, 1.2); }); }
+      if (come > 0.01) { glow(200, 122, 190 * come, 70, ORA, 0.55 * come); [136, 168, 200, 232, 264].forEach((x, n) => { const q = cl(come * 1.6 - Math.abs(n - 2) * 0.2), X = 200 + (x - 200) * 1.25 + [6, -9, 12, 4, -8][n], y = lerp(152, [122, 104, 114, 98, 118][n], q) + Math.sin(now * 1.2 + n) * 1.5; if (q > 0.02) { path(part(bez(200 + (x - 200) * 0.75, 184, x, 150, X, y + 8, 16), q)); ink(ORA, 0.9 * q * (1 - q), 1.4); } light(X, y, (n === 2 ? 8.6 : 7) * (0.4 + 0.6 * q), ORA, q); }); }
       low(200, 266, bow, 26); glow(200, 254, 60, 34, GOLD, 0.6 * bow); king(200, lerp(244, 252, bow), 9, now, 0.3 + 0.7 * bow);
     },
 

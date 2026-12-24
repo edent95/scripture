@@ -22,7 +22,7 @@ export const BEATS = [
   { at: '如果有人称为弟兄', set: 'vices', dur: 8, p: {} },
   { at: '连饭也不要一起吃', set: 'apart', dur: 7, p: {} },
   { at: '审判外面的人', set: 'judge', dur: 6, p: {} },
-  { at: '自有上帝审判', set: 'judge', dur: 6, p: { god: 1 } },
+  { at: '自有上帝审判', set: 'judge', dur: 6, p: { god: 1, cu: 1 } },
   { at: '把那恶人从你们当中除掉', set: 'judge', dur: 7, p: { god: 1, out: 1 } },
 ];
 const START = { sea: { spirit: 0 }, lamps: { x: 0 }, meet: { puff: 0, mourn: 0, out: 0, name: 0 }, dark: { day: 0 }, dough: { x: 0 }, clean: { x: 0 }, door: { x: 0 }, feast: { x: 0 }, letter: { x: 0 }, world: { x: 0 }, vices: { x: 0 }, apart: { x: 0 }, judge: { god: 0, out: 0 } };
@@ -260,4 +260,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { judge: [1.6, 330, 172, 130] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

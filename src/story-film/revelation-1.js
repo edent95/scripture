@@ -10,7 +10,7 @@
 //   star(x, y, r, now, a) 一颗星；stars(x, y, now, a, k) 七颗星弯成一道；
 //   isle(now, { y, x, k }) 拔摩岛和海；asia(now, { lit, a }) 从海上看过去的亚西亚七座城，位置 SITES，路 trail(t)；
 //   town(n, x, y, k, now, { lit }) 七座城各自的样子：0 以弗所 1 士每拿 2 别迦摩 3 推雅推喇 4 撒狄 5 非拉铁非 6 老底嘉，底边中间在 (x, y)，宽约 130；
-//   cloud(x, y, r, seed, a, lit) 一团软边的云；glyph(x, y, z, n, c, a, w) 一个手写的小字；
+//   cloud(x, y, r, seed, a, lit) 一团软边的云；glyph(x, y, z, n, c, a, w) 一小截波浪短线（代表写着的字）；
 //   roll(x, y, k, { open, done, seals, broken, a }) 书卷，seals 七个印、broken 揭开几个；flame、sword、key、words、god、shade、stains、dark。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { STONE, WOOD, lukeProps } from './luke-1.js';
@@ -26,8 +26,8 @@ export const SITES = [[156, 214], [126, 164], [146, 106], [226, 100], [262, 146]
 export function revProps(K) {
   const { g, at, ell, fill, foam, hills, ink, light, path, ring, seg, sky, water } = K, P = lukeProps(K), { box, fade, haze, olive, one, shape } = P, { god, stains, words, dark, room: hut } = johnKit(K);
   const poly = (pts, c, line, a = 1, lw = 1.2) => { shape(pts); g.closePath(); if (c) fill(c); if (line) ink(line, a, lw); };
-  /** 一个手写的希腊字母样的小字，z 是大小 */
-  const glyph = (x, y, z, n, c, a = 1, w = 1) => { const G = [[[[-0.7, 1], [-0.7, -0.9], [0.7, -0.7]]], [[[-1, 1], [-0.6, -0.8], [0.7, -0.9], [0.9, 1]]], [[[-1, 1], [0.1, -1]], [[-0.3, -0.2], [1, 1]]], [[[0.8, -0.7], [-0.3, -0.9], [-0.9, 0.1], [-0.2, 1], [0.8, 0.8]]], [[[0, -1.3], [0, 1.3]], [[-0.9, 0.1], [-0.2, -0.6], [0.8, -0.2], [0.4, 0.6], [-0.9, 0.1]]], [[[-0.9, -0.6], [-0.6, 0.3], [0.6, 0.3], [0.9, -0.6]], [[0, -1], [0, 1.2]]], [[[-0.9, -0.5], [-1, 0.7], [0, 0.9], [0, -0.1], [0.2, 0.9], [1, 0.7], [0.8, -0.5]]], [[[-0.8, -0.9], [0.8, -0.8]], [[-0.5, 0], [0.5, 0.1]], [[-0.9, 0.9], [0.9, 0.8]]], [[[-0.9, 0.9], [0, -1], [0.5, 0.9], [-0.9, 0.9]]]][((n * 5 + (n >> 2) * 3) % 9 + 9) % 9]; for (const S of G) { path(S.map(([u, v]) => [x + u * z * 0.7, y + v * z + ((n * 7) % 3 - 1) * z * 0.16])); ink(c, a, w); } };
+  /** 一小截写着字的样子：波浪短线，看不出字形（图里不写字）；z 是大小，n 换起伏 */
+  const glyph = (x, y, z, n, c, a = 1, w = 1) => { const P = [], h = z * (0.24 + 0.08 * (n % 3)), l = z * (0.82 + 0.1 * ((n * 7) % 3)); for (let m = 0; m <= 8; m++) P.push([x + (m / 4 - 1) * l, y + Math.sin(m * 1.18 + n * 1.9) * h]); path(P); ink(c, a, w); };
   /** 一团云：许多软边的小团叠起来，上沿被光照亮；r 半宽，lit 照亮的颜色 */
   const cloud = (x, y, r, seed = 0, a = 1, lit = LAMP, c = '52,66,112') => { if (a <= 0.01) return; for (const pass of [0, 1]) for (let n = 0; n < 11; n++) { const [u, v, w] = RND[(n * 3 + seed * 17) % 400], X = x + (u * 2 - 1) * r * 0.78, h = 1 - Math.abs(u * 2 - 1) * 0.7, Y = y - v * r * 0.34 * h, q = r * (0.26 + w * 0.2) * (0.6 + h * 0.4); g.save(); g.translate(X, Y - (pass ? 0 : q * 0.16)); g.scale(1, 0.72); const G = g.createRadialGradient(0, 0, 0, 0, 0, q); const k = pass ? `rgba(${c},` : `rgba(${lit},`, m = pass ? 0.95 : 0.62; G.addColorStop(0, `${k}${m * a})`); G.addColorStop(0.62, `${k}${m * 0.8 * a})`); G.addColorStop(1, `${k}0)`); g.fillStyle = G; g.fillRect(-q, -q, q * 2, q * 2); g.restore(); } };
   /** 撒旦、恶：贴着地翻动的一片黑影，边上透一点暗红，里头有零星的火星；w 半宽，h 高 */
@@ -51,7 +51,7 @@ export function revProps(K) {
   const stars = (x, y, now, a = 1, k = 1) => { for (let n = 0; n < 7; n++) star(...starAt(n, x, y, k), 4.6 * k, now, cl(a * 7 - n)); };
   /** 书卷：open 展开几成；done 写到几成；seals 有几个印；broken 揭开了几个 */
   const roll = (x, y, k, { open = 1, done = 1, seals = 0, broken = 0, a = 1, glow = 0.6 } = {}) => fade(a, () => at(x, y, 0, () => { g.scale(k, k); const w = lerp(7, 46, open); haze(0, 0, 90, 66, glow); box(-w, -25, w * 2, 50, '#dcc894', '120,90,50', 1, 1.2); if (open > 0.3) { const N = 30; for (let n = 0; n < N; n++) { const q = cl(done * N - n); if (q <= 0) break; const c = Math.floor(n / 6), r = n % 6, cw = (w * 2 - 14) / 5, X = -w + 8 + c * cw; for (let m = 0; m < 4; m++) if (m / 4 < q) glyph(X + m * cw * 0.25, -17.5 + r * 7, 1.8, n * 4 + m + r * 3 + c * 2, '88,60,36', 0.95, 0.75); } }
-    for (const e of [-1, 1]) { g.beginPath(); g.roundRect(e * w - 5, -28, 10, 56, 5); fill('#b48c54'); ink('255,232,186', 1, 1.3); seg(e * w - 1.5, -24, e * w - 1.5, 24, '120,86,46', 0.7, 0.8); }
+    for (const e of [-1, 1]) { g.beginPath(); g.rect(e * w - 4, -25, 8, 50); fill('#c8b07c'); ink('120,90,50', 1, 1.2); for (const q of [-1.6, 1.2]) seg(e * w + q, -25, e * w + q, 25, '120,90,50', 0.45, 0.7); }
     if (seals) for (let n = 0; n < seals; n++) { const yy = -21 + n * 7, on = n >= broken; if (open < 0.3) { if (on) { seg(-13, yy, 13, yy, '90,50,36', 1, 1.4); ell(0, yy, 4.6, 3.3); fill('#b4483a'); ink('255,206,170', 1, 0.9); } } else if (on) { ell(w + 6, yy, 4, 3); fill('#b4483a'); ink('255,206,170', 1, 0.9); } } }));
   /** 两刃的短剑（罗马兵用的那一种：宽刃、木柄、没有横档），平放，尖朝右；(x, y) 是剑柄 */
   const sword = (x, y, len, a = 1, rot = 0) => fade(a, () => at(x, y, rot, () => { const w = len * 0.075; haze(len * 0.5, 0, len * 0.7, len * 0.3, 0.7, LAMP); poly([[0, -w], [len * 0.34, -w * 0.78, len * 0.6, -w * 1.05], [len * 0.78, -w * 1.1, len, 0], [len * 0.78, w * 1.1, len * 0.6, w * 1.05], [len * 0.34, w * 0.78, 0, w]], '#c6d3ee', '255,255,255', 1, 1.5); seg(2, 0, len * 0.94, 0, '92,110,160', 0.9, 1.3); poly([[0, -w * 1.25], [0, w * 1.25], [-w * 1.1, w * 1.1, -w * 1.1, 0], [-w * 1.1, -w * 1.1, 0, -w * 1.25]], '#7a5232', '255,232,176', 1, 1.2); poly([[-w, -w * 0.5], [-w * 1.8, -w * 0.75, -w * 2.5, -w * 0.5], [-w * 3.2, -w * 0.75, -w * 4, -w * 0.5], [-w * 4, w * 0.5], [-w * 3.2, w * 0.75, -w * 2.5, w * 0.5], [-w * 1.8, w * 0.75, -w, w * 0.5]], '#d8c49a', '120,84,44', 1, 1.1); ell(-w * 4.6, 0, w * 0.8, w * 1.05); fill('#7a5232'); ink('255,232,176', 1, 1.2); }));
@@ -116,13 +116,15 @@ export const BEATS = [
   { at: '右手拿着七颗星', set: 'near', dur: 7, p: { a: 0, b: 0, c: 1 } },
   { at: '像太阳尽力照耀', set: 'near', dur: 6, p: { a: 0, b: 0, c: 0, d: 1 } },
   { at: '就倒在他脚前', set: 'fall', dur: 6, p: { down: 1 } },
-  { at: '把右手放在我身上', set: 'fall', dur: 7, p: { down: 1, touch: 1 } },
+  { at: '把右手放在我身上', set: 'fall', dur: 7, p: { down: 1, touch: 1, near: 1 } },
   { at: '死亡和阴间的钥匙', set: 'keys', dur: 7, p: {} },
   { at: '都写下来', set: 'three', dur: 7.5, p: {} },
   { at: '七颗星是七个教会的使者', set: 'pairs', dur: 7.5, p: {} },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
-Object.assign(START, { map: { lit: 0, route: 0 }, isle: { land: 0, voice: 0 }, lamps: { lit: 0, one: 0 }, near: { a: 0, b: 0, c: 0, d: 0 }, fall: { down: 0, touch: 0 } });
+Object.assign(START, { map: { lit: 0, route: 0 }, isle: { land: 0, voice: 0 }, lamps: { lit: 0, one: 0 }, near: { a: 0, b: 0, c: 0, d: 0 }, fall: { down: 0, touch: 0, near: 0 } });
 
 const sets = (K) => {
   const { g, at, clouds, ell, fill, hills, ink, light, path, ring, seg, sky, water } = K, V = revProps(K);
@@ -173,7 +175,7 @@ const sets = (K) => {
       // 一长卷字，从头一个亮到末一个：两头都是同一道光
       sky(0.9); const k = ramp(s, 0.2, 5.6), X1 = lerp(66, 380, k), Y = (x) => 146 + Math.sin(x * 0.012) * 16, A = [], C = []; for (let x = 20; x < X1; x += 6) { A.push([x, Y(x) - 34]); C.push([x, Y(x) + 34]); } god(200, 60, 230, now, 0.7); path([...A, ...C.reverse()]); g.closePath(); fill('#cfba86'); ink('255,240,204', 1, 1.4);
       for (let n = 0; n < 24; n++) { const x = 40 + n * 13.9, y = Y(x), end = n === 0 || n === 23; if (x > X1 - 10) break; haze(x, y, end ? 46 : 14, end ? 54 : 34, end ? 1.7 : 0.6, end ? '255,255,240' : WARM); for (let m = 0; m < 5; m++) glyph(x, y - 24 + m * 12, end ? 4.6 : 3.6, end ? (n ? 8 : 0) : n * 5 + m, end ? '170,70,24' : '104,78,50', 1, end ? 2 : 1.2); }
-      for (const [x, y] of [[20, Y(20)], [X1, Y(X1)]]) { g.beginPath(); g.roundRect(x - 9, y - 43, 18, 86, 8); fill('#b48c54'); ink('255,232,186', 1, 1.5); seg(x + 2, y - 36, x + 2, y + 36, '120,86,46', 0.7, 0.9); }
+      for (const [x, y] of [[20, Y(20)], [X1, Y(X1)]]) { g.beginPath(); g.rect(x - 8, y - 37, 16, 74); fill('#c8b07c'); ink('120,90,50', 1, 1.4); for (const q of [-3, 2.5]) seg(x + q, y - 37, x + q, y + 37, '120,90,50', 0.45, 0.9); }
     },
     isle({ s, now, p, B }) {
       sky(1); isle(now, { y: 236 }); const v = p.voice, t = ramp(s, 0.2, 5.4), first = !B.p.voice; if (v < 0.98) fade(1 - v, () => at(first ? lerp(110, -26, t) : -26, 206 + Math.sin(now * 1.2) * 1.5, 0, () => { g.scale(-0.42, 0.42); K.ship({ sail: 1 }); })); john(188, 212, now, 1, 8);
@@ -203,10 +205,10 @@ const sets = (K) => {
       if (p.c > 0.01) { stars(96, 150, now, lightUp(s, p.c), 1.25); sword(250, 212, 122, p.c * ramp(s, 2.4, 4)); }
       if (d > 0.01) { for (let n = 0; n < 44; n++) { const t = (n / 44) * TAU + 0.05, r0 = 48 + (n % 3) * 7, r1 = r0 + (n % 2 ? 90 : 150) * d + 10 * Math.sin(now * 2 + n); poly([[200 + Math.cos(t - 0.022) * r0, 104 + Math.sin(t - 0.022) * r0], [200 + Math.cos(t) * r1, 104 + Math.sin(t) * r1], [200 + Math.cos(t + 0.022) * r0, 104 + Math.sin(t + 0.022) * r0]], `rgba(255,232,170,${0.55 * d})`); } haze(200, 104, 420, 300, 1.1 * d, WARM); haze(200, 104, 120, 110, 2 * d, '255,255,246'); }
     },
-    fall({ s, now, p }) {
+    fall({ s, now, p }) { g.save(); push(g, p.near, 1.45, 178, 164);
       floor(now); STANDS.forEach(([x, y, z], n) => { if (n !== 2) stand(x, y, 74 * z, now, 1); }); const d = p.down, t = p.touch, X = lerp(150, 128, d), Y = lerp(150, 238, d * d); theOne(236, 100, 1, now, 1); if (d < 0.98 || t < 0.02) for (let n = 1; n < 5; n++) light(lerp(150, X, n / 5), lerp(150, Y, n / 5), 3, SEER, 0.22 * Math.sin(Math.PI * d));
       if (t > 0.01) { for (let n = 0; n < 70; n++) { const [u, v, w] = RND[n + 50], q = (now * 0.24 + w) % 1; if (q > t) continue; ell(lerp(226, X, q) + (u - 0.5) * 34 * (1 - q), lerp(122, Y - 4, q ** 1.3) + (v - 0.5) * 20 * (1 - q), 2.1, 2.1); fill(`rgba(${BRIGHT},${t * Math.sin(Math.PI * q)})`); } haze(X, Y, 60 * t, 40 * t, 1.2 * t, WARM); }
-      ring(X, Y, 7, SEER, 0.9 * d, 1.4); john(X, Y, now, lerp(1, 0.16, d * (1 - t)), 7.5);
+      ring(X, Y, 7, SEER, 0.9 * d, 1.4); john(X, Y, now, lerp(1, 0.16, d * (1 - t)), 7.5); g.restore();
     },
     keys({ s, now }) {
       // 山岩里一道黑门；光拿着两把钥匙，门开了，里面照亮了

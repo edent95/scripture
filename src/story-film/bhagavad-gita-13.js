@@ -146,7 +146,7 @@ const sets = (K) => {
     },
     beyond({ s, now, p, half }) {
       sky(0.35); ground(226, '#141b34'); const t = ramp(s, 0.4, 3.4); glow(200, 24, 250, SELF, t); ell(200, 24, 24, 24); fill(`rgba(255,250,236,${t})`); for (let n = 0; n < 5; n++) ring(200, 24, 34 + n * 13, SELF, t * (0.6 - n * 0.1), 1);
-      for (let n = 0; n < 11; n++) { const x = 200 + (n - 5) * 54, k = ramp(s, 2.2 + Math.abs(n - 5) * 0.2, 4 + Math.abs(n - 5) * 0.2), y = 206 + (n % 2) * 14; g.beginPath(); g.moveTo(198, 46); g.lineTo(202, 46); g.lineTo(lerp(202, x + 11, k), lerp(46, y, k)); g.lineTo(lerp(198, x - 11, k), lerp(46, y, k)); g.closePath(); fill(`rgba(${SELF},${0.17 * k})`); }
+      for (let n = 0; n < 11; n++) { const x = 200 + (n - 5) * 54, k = ramp(s, 2.2 + Math.abs(n - 5) * 0.2, 4 + Math.abs(n - 5) * 0.2), y = 206 + (n % 2) * 14; glow(x, y - 4, 46, SELF, 0.75 * k); }
       for (let r = 0; r < 3; r++) for (let n = 0; n < 24; n++) { const x = L + n * 56 + r * 23 + Math.sin(now * 0.2 + n) * 5; if (Math.abs(x - 200) > half + 50) continue; ell(x, 100 + r * 15, 40, 15); g.globalAlpha = 0.86; fill('#050814'); g.globalAlpha = 1; for (let m = 0; m < 3; m++) { ell(x, 101 + r * 15 + m * 3, 38 - m * 8, 13 - m * 3, 0, Math.PI, TAU); ink(TAMAS, 0.7 - m * 0.18, 0.9); } } // 黑暗在下面，光在黑暗之外
       for (let n = 0; n < 11; n++) { const x = 200 + (n - 5) * 54, k = ramp(s, 3.2 + Math.abs(n - 5) * 0.2, 4.6 + Math.abs(n - 5) * 0.2), y = 206 + (n % 2) * 14; ell(x, y, 17, 17); fill('rgba(28,42,78,0.95)'); ink(LAMP, 0.85, 1.3); flame(x, y + 2, 0.85, k); }
     },

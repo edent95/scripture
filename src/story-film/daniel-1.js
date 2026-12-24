@@ -21,7 +21,7 @@ export function court(K) {
   /** 四个犹大年轻人：第 who 个是但以理 */
   const four = (P, a = 1, k = 1) => P.forEach(([x, y], n) => (n ? pal(x, y, a, 5 * k) : gold(x, y, a, 6.2 * k)));
   /** 从上面来的光，没有样子 */
-  const shine = (x, y, w, a, c = '255,238,196') => { if (a <= 0.01) return; const q = g.createLinearGradient(0, -120, 0, y); q.addColorStop(0, `rgba(${c},${0.6 * a})`); q.addColorStop(1, `rgba(${c},${0.04 * a})`); path([[x - w * 0.55, -300], [x + w * 0.55, -300], [x + w, y], [x - w, y]]); g.closePath(); fill(q); haze(x, y, w * 1.5, w * 0.9, a * 0.8, c); };
+  /* 软边的柔光，不画有边的光柱 */ const shine = (x, y, w, a, c = '255,238,196') => { if (a <= 0.01) return; haze(x, -40, w * 2.2, 130, a * 0.8, c); haze(x, y * 0.5, w * 1.5, y * 0.85, a * 0.55, c); haze(x, y, w * 1.5, w * 0.9, a * 0.8, c); };
 
   /** 泥砖墙 */
   const bricks = (x0, x1, y0, y1, a = 0.15, c = PALE, w = 26, h = 11) => { for (let y = y0, m = 0; y < y1; y += h, m++) { seg(x0, y, x1, y, c, a, 0.6); for (let x = x0 + (m % 2) * w * 0.5; x < x1; x += w) seg(x, y, x, Math.min(y1, y + h), c, a * 0.8, 0.6); } };

@@ -201,19 +201,16 @@ const sets = (K) => {
       const X = 200, Y = 156, RX = 124, RY = 74, o = ramp(p.open, 0.3, 1), f = ease(p.full); sky(1 - 0.2 * f); hills(58, L, R, 0.8); plain(58, 0.6); tufts(72, 296, half, 0.3);
       oval(X, Y, 128, 0.18 + 0.2 * o + 0.5 * f, 1.15, 0.7);
       // 光往外一圈圈传开，宽屏两边也看得见
-      if (o > 0.01) { g.save(); g.beginPath(); g.rect(L, 59, R - L, 600); g.clip(); for (let n = 0; n < 4; n++) { const t = (now * 0.07 + n / 4) % 1, r = RX * (0.2 + t * 4); ell(X, Y, r, r * 0.6); ink(GOLD, 0.34 * o * (1 - t), 1); } g.restore(); }
+      if (o > 0.01) { g.save(); g.beginPath(); g.rect(L, 59, R - L, 600); g.clip(); for (let n = 0; n < 4; n++) { const t = (now * 0.07 + n / 4) % 1, r = RX * (0.2 + t * 4); ell(X, Y, r, r * 0.6); ink(GOLD, 0.34 * o * (1 - t) * (1 - f), 1); } g.restore(); }
       for (const [x, y] of [[-20, 120], [-70, 200], [-140, 110], [-190, 176], [-270, 130], [-330, 214], [-390, 120], [414, 114], [462, 196], [540, 124], [590, 206], [670, 130], [730, 190], [790, 118]]) { if (Math.abs(x - 200) > half + 10) continue; light(x, y, 4, LAMP, 0.85); if (o > 0.4) ring(x, y, 9, GOLD, 0.6 * (o - 0.4) / 0.6, 1); }
       for (let n = 0; n < RAYS; n++) {
-        const a = (n / RAYS) * TAU + 0.26, tx = X + Math.cos(a) * RX, ty = Y + Math.sin(a) * RY, k = ramp(o, (n % 4) * 0.06, 0.8 + (n % 4) * 0.06);
+        const a = (n / RAYS) * TAU + 0.26, off = 1 + f * [0.1, -0.2, 0.22, -0.06, 0.16, -0.26, 0.04][n % 7], tx = X + Math.cos(a + 0.12 * f * Math.sin(n * 2.6)) * RX * off, ty = Y + Math.sin(a + 0.12 * f * Math.sin(n * 2.6)) * RY * off, k = ramp(o, (n % 4) * 0.06, 0.8 + (n % 4) * 0.06);
         const P = (t) => { const r = Math.sin(Math.PI * t) ** 0.8 * 0.56, q = a + (t - 0.5) * 0.95, lx = X + Math.cos(q) * r * RX, ly = Y + Math.sin(q) * r * RY; return [lerp(lx, lerp(X, tx, t), k), lerp(ly, lerp(Y, ty, t), k)]; };
-        const pts = []; for (let t = 0; t <= 1.001; t += 0.04) pts.push(P(Math.min(1, t))); path(pts); ink(GOLD, 0.9 - 0.72 * f, 1.4);
+        const pts = []; for (let t = 0; t <= 1.001; t += 0.04) pts.push(P(Math.min(1, t))); path(pts); ink(GOLD, 0.9 - 0.5 * f, 1.4);
         for (let m = 0; m < 2; m++) { const t = (now * 0.2 + m / 2 + n * 0.17) % 1, [x, y] = P(t); ell(x, y, 1.7, 1.7); fill('rgba(255,244,210,0.95)'); }
-        light(tx, ty, 4.4, LAMP, 0.95); if (k > 0.8) { const w = (k - 0.8) * 5; ring(tx, ty, 9, GOLD, 0.8 * w, 1.1); haze(tx, ty, 22, 0.4 * w); }
-        // 各画一段弧，合成一整圈
-        if (f > 0.01) { const w = (TAU / RAYS / 2) * ramp(p.full, 0.1, 0.75); ell(X, Y, RX, RY, 0, a - w, a + w); ink(GOLD, 0.3, 6); ell(X, Y, RX, RY, 0, a - w, a + w); ink('255,232,176', 1, 2); }
+        light(tx, ty, 4.4, LAMP, 0.95 * (1 - f)); light(tx, ty, 4.4 + (n % 3) * 0.9, GOLD, f); if (k > 0.8) { const w = (k - 0.8) * 5; ring(tx, ty, 9, GOLD, 0.8 * w * (1 - f), 1.1); haze(tx, ty, 22 + 8 * f, 0.4 * w); }
       }
-      if (f > 0.01) for (let r = 1; r < 6; r++) { const q = 18 * r + 2 * Math.sin(now * 0.9 - r * 0.8); ell(X, Y, q, q * 0.6); ink(GOLD, f * (0.62 - r * 0.07), 1); }
-      me(X, Y, lerp(6.4, 12, f), 1, now);
+      haze(X, Y, 96, 0.7 * f); me(X, Y, lerp(6.4, 13, f), 1, now); // 光都回到他这里：他自己亮起来，不画外框
     },
   };
 };

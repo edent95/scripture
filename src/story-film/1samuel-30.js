@@ -111,7 +111,7 @@ const sets = (K) => {
     },
     wives({ now, s }) {
       const t = ramp(s, 0.6, 5), g0 = ramp(s, 0.4, 2.4); day(0.22); dry(178, now); ruin(400, 176, 0.9, now, { smo: 0.8 }); house(150, 196, 1.05, now, { lit: 0, c: '#2b2436' }); S.smoke(150, 140, 100, now, 0.8, 1); path([[92, 143], [104, 143], [106, 152], [118, 150], [121, 143], [146, 143], [149, 157], [163, 155], [165, 149], [178, 151], [180, 143], [196, 143], [199, 164], [205, 162], [205, 141], [92, 141]]); g.closePath(); fill('#1b2745');
-      for (const [x, c, d] of [[128, AHINOAM, 0], [176, ABIGAIL, 1]]) { mat(x, 226, 21); const P = curve([x, 222], [x - 40, 240], [20 + d * 20, 250 - d * 6], [-90, 236 - d * 12]); prints(P, t, c, 1.5, 0.05); if (g0 < 1) { const [a, b] = P(g0 * 0.4); man(a, b - 6, 8, now, 1 - g0, c); } for (let n = 0; n < 12; n++) { const a = (n / 12) * TAU; g.beginPath(); g.arc(x, 211, 9.5, a, a + 0.3); ink(c, 0.95 * g0, 1.6); } }
+      for (const [x, c, d] of [[128, AHINOAM, 0], [176, ABIGAIL, 1]]) { mat(x, 226, 21); const P = curve([x, 222], [x - 40, 240], [20 + d * 20, 250 - d * 6], [-90, 236 - d * 12]); prints(P, t, c, 1.5, 0.05); if (g0 < 1) { const [a, b] = P(g0 * 0.4); man(a, b - 6, 8, now, 1 - g0, c); } }
       at(206, 224, 1.35, () => jar(0, 0, 22, 1)); david(lerp(330, 262, t), 216, 11, now); // 翻倒的陶罐
     },
     stones({ now, s, p, B }) {

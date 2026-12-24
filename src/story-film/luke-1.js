@@ -120,7 +120,7 @@ export const BEATS = [
   { at: '躲在家里五个月', set: 'hide', dur: 8, p: {} },
   { at: '一座叫拿撒勒的城', set: 'naz', dur: 7, p: {} },
   { at: '主与你同在', set: 'mary', dur: 6, p: { angel: 1 } },
-  { at: '十分慌乱', set: 'mary', dur: 5.5, p: { angel: 1, shake: 1 } },
+  { at: '十分慌乱', set: 'mary', dur: 5.5, p: { angel: 1, shake: 1, z: 1 } },
   { at: '给他起名叫耶稣', set: 'mary', dur: 6, p: { angel: 1, son: 1, z: 1 } },
   { at: '祖先大卫的王位', set: 'throne', dur: 7, p: {} },
   { at: '怎么会有这事呢', set: 'mary', dur: 5.5, p: { angel: 1, how: 1, z: 1 } },
@@ -271,11 +271,12 @@ const sets = (K) => {
       const hx = 176, hy = 212; house(hx, 226, 0.8, now, { lit: 1, stair: 1, c: '#2c3a5e' }); one(hx, 236, MARY, 5.6, 1, now); rings(hx, 236, ramp(s, 3.4, 5.4), MARY, 2, 10, now); house(292, 232, 0.62, now, { lit: 0.7 }); one(292, 240, JOSEPH, 4.6, 1, now); g.setLineDash([1.6, 5]); g.beginPath(); g.moveTo(hx + 14, 240); g.quadraticCurveTo(236, 256, 282, 243); ink(GOLD, 0.8, 1.4); g.setLineDash([]); // 已经许配
     },
     mary({ s, now, p }) {
-      const A = p.angel; zoom(p.z, lerp(lerp(190, 128, p.how), 170, p.yes), lerp(lerp(196, 164, p.how), 216, p.yes), 1 + 0.5 * p.son + 0.45 * p.how + 0.6 * p.yes + 1e-3); room(now, { door: 322, open: 0.12 + 0.88 * A, win: p.how > 0.01 || p.yes > 0.01 ? 84 : 84, view: () => { sky(1); at(84, 122, 0, () => house(0, 0, 0.46, now, { lit: 0.5 + 0.5 * p.how, stair: 0 })); light(84, 119, lerp(1.4, 3.2, p.how), JOSEPH, p.how); } });
+      const A = p.angel; zoom(p.z, lerp(lerp(lerp(190, 128, p.how), 170, p.yes), 150, p.shake), lerp(lerp(lerp(196, 164, p.how), 216, p.yes), 208, p.shake), 1 + 0.5 * p.son + 0.45 * p.how + 0.6 * p.yes + 1.1 * p.shake + 1e-3); room(now, { door: 322, open: 0.12 + 0.88 * A, win: p.how > 0.01 || p.yes > 0.01 ? 84 : 84, view: () => { sky(1); at(84, 122, 0, () => house(0, 0, 0.46, now, { lit: 0.5 + 0.5 * p.how, stair: 0 })); light(84, 119, lerp(1.4, 3.2, p.how), JOSEPH, p.how); } });
       jar(24, 214, 46, 0.95); jar(52, 218, 32, 0.9); at(238, 218, 0, () => { ell(0, 0, 22, 8); fill('#39425f'); ink(STONE, 1, 1.2); ell(0, -7, 15, 5.6); fill('#4a5170'); ink(STONE, 1, 1.2); seg(9, -9, 11, -20, WOOD, 1, 2.6); }); // 手磨
       mat(140, 256, 56); const ax = lerp(322, 296, A), ay = 142; angel(ax, ay, now, A, 1.05); if (A > 0.3 && p.how < 0.5 && p.yes < 0.5) say(ax, ay, 2.6, now, HOLY, A * 0.9, 84, 30, 0.33);
       const j = p.shake * (Math.sin(now * 9) * 2.2), x = lerp(150, 122, p.shake) + j, y = lerp(214, 234, p.yes); one(x, y, MARY, lerp(8, 8.6, p.yes), 1, now);
-      if (p.shake > 0.02) for (let n = 0; n < 22; n++) { const [a, b] = RND[n + Math.floor(now * 3) % 40], t = (n / 22) * TAU + a * 0.4, r = 15 + b * 22; path([[x + Math.cos(t) * r, y + Math.sin(t) * r], [x + Math.cos(t + 0.16) * (r + 6), y + Math.sin(t + 0.16) * (r + 6)], [x + Math.cos(t + 0.3) * (r - 2), y + Math.sin(t + 0.3) * (r - 2)]]); ink(MARY, p.shake * (1 - b * 0.4), 1.5); } else rings(x, y, 0.4 + 0.6 * p.yes, MARY, 2, 15, now);
+      if (p.shake > 0.02) for (let n = 0; n < 4; n++) { const pts = [], r = 16 + n * 7.5, ox = Math.sin(now * 5 + n * 2.1) * (1 + n), oy = Math.cos(now * 4.3 + n * 1.7) * (0.8 + n * 0.6); for (let m = 0; m <= 60; m++) { const t = (m / 60) * TAU, q = r + Math.sin(t * 5 + n * 1.9 + now * 6) * (1.2 + n * 0.7) + Math.sin(t * 3 - now * 4 + n) * (0.8 + n * 0.5); pts.push([x + ox + Math.cos(t) * q, y + oy + Math.sin(t) * q]); } path(pts); ink(MARY, p.shake * (0.95 - n * 0.2), 1.3); } // 心慌：一圈圈抖得不圆了
+      else rings(x, y, 0.4 + 0.6 * p.yes, MARY, 2, 15, now);
       if (p.son > 0.02) { const k = p.son, sx = lerp(ax, 212, k), sy = lerp(ay, 186, k); haze(sx, sy, 60 * k, 46 * k, k); light(sx, sy, 6 * k, GOLD, k); for (let n = 0; n < 14; n++) { const t = (n / 14) * TAU; seg(sx + Math.cos(t) * 11, sy + Math.sin(t) * 11, sx + Math.cos(t) * (n % 2 ? 16 : 21), sy + Math.sin(t) * (n % 2 ? 16 : 21), GOLD, k, 1.3); } }
       if (p.how > 0.02) { say(x, y, -0.45, now, MARY, p.how, 60, 14, 0.45); box(60, 76, 48, 46, null, JOSEPH, p.how, 1.8); }
       if (p.yes > 0.02) { haze(x, y, 70, 40, 0.8 * p.yes, MARY); if (A > 0.5) say(x, y, -0.45, now, MARY, p.yes * A, 70, 14, 0.35); } g.restore();

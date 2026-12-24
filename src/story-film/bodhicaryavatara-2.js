@@ -76,7 +76,7 @@ const sets = (K) => {
     const X = lerp(200, 172, vow), Y = 204 + 9 * bow * (1 - 0.6 * vow), q = (n) => (n < 9 ? ramp(tell * 1.9 - n * 0.1, 0, 1) : ramp(open * 2.5 - (n - 9) * 0.1, 0, 1));
     sky(0.75); host(now, 44); hills(220, L, R, 0.5); ground(222);
     // 上面照下来的光，落在摆出来的恶事上
-    if (open > 0.01) { path([[194, 60], [206, 60], [392, 270], [218, 270]]); g.closePath(); const gr = g.createLinearGradient(0, 60, 0, 262); gr.addColorStop(0, `rgba(${WHITE},${0.05 * open})`); gr.addColorStop(1, `rgba(${WHITE},${0.26 * open})`); g.fillStyle = gr; g.fill(); seg(200, 60, 218, 262, WHITE, 0.3 * open, 0.6); seg(200, 60, 388, 262, WHITE, 0.3 * open, 0.6); }
+    if (open > 0.01) { glow(304, 244, 150, 44, WHITE, 0.34 * open); for (const x of [236, 290, 346]) thread(200, 60, x, 226, open, WHITE, 0.3, 0.7, 0); }
     // 原先盖着的那一堆：搬走多少，矮多少
     const rem = 1 - PIECES.reduce((s0, _, n) => s0 + q(n), 0) / PIECES.length, mound = []; for (let t = -1; t <= 1.001; t += 0.08) mound.push([92 + t * 54, 222 - (8 + 40 * rem) * cl(1 - t * t) ** 0.7]);
     path(mound); g.closePath(); fill('#150f1c'); g.setLineDash?.([4, 3]); path(mound); ink(PALE, 0.55, 1); g.setLineDash?.([]);
@@ -341,18 +341,18 @@ const sets = (K) => {
     },
     // 21：他躺在床上，亲人围了一圈，伸过来的线都够不着；割一样的痛只在他一个人身上
     bed({ s, now }) {
-      const lean = ramp(s, 0.4, 2.6), pain = ramp(s, 1.4, 4.4), X = 164, Y = 187;
+      const lean = ramp(s, 0.4, 2.6), pain = ramp(s, 1.4, 4.4), X = 196, Y = 236; // 他停在床边的地上；床上只有一张平铺的席
       sky(0.5); ground(218);
       path([[34, 218], [34, 98], [200, 48], [366, 98], [366, 218]]); ink(PALE, 0.55, 1.3); seg(34, 98, 366, 98, PALE, 0.4, 0.9); for (let n = 1; n < 8; n++) seg(200, 48, 34 + n * 41.5, 98, PALE, 0.2, 0.6);
       seg(338, 218, 338, 176, PALE, 0.8, 1.2); ell(338, 174, 7, 2.6); fill('#1a2747'); ink(GOLD, 0.9, 0.9); flame(338, 172, 2.6, 10, ORA, 1, now); glow(338, 166, 22, 22, ORA, 0.4);
       // 床
       path([[132, 198], [128, 172], [139, 172], [141, 198]]); g.closePath(); fill(WALL); ink(PALE, 0.85, 1); g.beginPath(); g.rect(132, 197, 138, 6); fill(WALL); ink(PALE, 0.9, 1.1); for (const x of [137, 265]) { g.beginPath(); g.rect(x - 3, 203, 6, 15); fill(WALL); ink(PALE, 0.8, 0.9); } for (let n = 0; n < 17; n++) seg(136 + n * 8, 198, 140 + n * 8, 202, PALE, 0.25, 0.5);
-      for (const y of [185, 191]) { g.beginPath(); g.rect(236, y, 30, 6); fill('#1c2a4e'); ink(PALE, 0.85, 1); }
+      g.beginPath(); g.rect(143, 193, 124, 4); fill('#3a3350'); ink(PALE, 0.85, 1); for (let n = 0; n < 15; n++) seg(149 + n * 8, 193.5, 149 + n * 8, 196.5, PALE, 0.4, 0.6);
       // 亲人
-      [[86, 214, ORA], [100, 176, ORA], [150, 150, LAMP], [206, 140, LAMP], [262, 150, LAMP], [300, 178, VIO], [306, 214, LAMP]].forEach(([x, y, c], n) => { const pts = curve(x, y, (x + X) / 2, (y + Y) / 2 - 8, X, Y, 20), cut = part(pts, 0.6 * lean); g.setLineDash?.([3, 3]); path(cut); ink(c, 0.7, 0.9); g.setLineDash?.([]); const [ex, ey] = cut[cut.length - 1]; if (lean > 0.5) ring(ex, ey, 2, c, 0.8, 0.8); const an = Math.atan2(Y - y, X - x); g.beginPath(); g.arc(x, y, 8, an - 0.7, an + 0.7); ink(c, 0.8, 1); pt(x, y, 4, c, 0.95, now + n); });
+      [[74, 232, ORA], [92, 178, ORA], [150, 150, LAMP], [206, 140, LAMP], [262, 150, LAMP], [300, 178, VIO], [318, 236, LAMP]].forEach(([x, y, c], n) => { const pts = curve(x, y, (x + X) / 2, (y + Y) / 2 - 8, X, Y, 20), cut = part(pts, 0.6 * lean); g.setLineDash?.([3, 3]); path(cut); ink(c, 0.7, 0.9); g.setLineDash?.([]); const [ex, ey] = cut[cut.length - 1]; if (lean > 0.5) ring(ex, ey, 2, c, 0.8, 0.8); const an = Math.atan2(Y - y, X - x); g.beginPath(); g.arc(x, y, 8, an - 0.7, an + 0.7); ink(c, 0.8, 1); pt(x, y, 4, c, 0.95, now + n); });
       // 痛：只在他身上
-      glow(X + 14, Y, 40, 22, RED, 0.5 * pain); g.setLineDash?.([2, 3]); g.beginPath(); g.ellipse(X + 16, Y - 2, 40, 21, 0, 0, TAU); ink(RED, 0.7 * pain, 1); g.setLineDash?.([]);
-      for (let n = 0; n < 5; n++) { const x = 186 + n * 15, y = 186, q = 5 + 1.5 * Math.sin(now * 6 + n * 2); seg(x - q, y - q, x + q * 0.2, y + q * 0.4, RED, 0.95 * ramp(pain * 1.4 - n * 0.1, 0, 0.5), 1.5); seg(x + q * 0.6, y + q * 0.8, x + q * 1.1, y + q * 1.4, RED, 0.8 * ramp(pain * 1.4 - n * 0.1, 0, 0.5), 1.2); }
+      glow(X, Y, 46, 30, RED, 0.6 * pain);
+      for (let n = 0; n < 9; n++) { const t = n * 2.4 + 0.4, d = 15 + RND[n + 30][0] * 9, l = 5 + RND[n + 30][1] * 6 + Math.sin(now * 6 + n * 2) * 1.6, q = ramp(pain * 1.4 - n * 0.05, 0, 0.5); seg(X + Math.cos(t) * d, Y + Math.sin(t) * d * 0.7, X + Math.cos(t) * (d + l), Y + Math.sin(t) * (d + l) * 0.7, RED, 0.9 * q, 1.5); }
       rage(X, Y, pain); pt(X, Y, 4.6, GOLD, 0.95 - 0.3 * pain, now);
     },
     // 22–25：四下漆黑，红光围着；他往四面望去，哪一边都是空的。然后上面有了光；小金光下来围住他；金刚杵一现，红光四散

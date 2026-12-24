@@ -96,7 +96,7 @@ export const BEATS = [
   { at: '各国向你下拜', set: 'lord', dur: 7, p: { on: 1 } },
   { at: '才从父亲面前出去', set: 'late', dur: 7.5, p: { on: 1 } },
   { at: '你的长子以扫。', set: 'again', dur: 6.5, p: { come: 1 } },
-  { at: '抖得非常厉害', set: 'again', dur: 6.5, p: { come: 1, shake: 1 } },
+  { at: '抖得非常厉害', set: 'again', dur: 6.5, p: { come: 1, shake: 1, zoom: 1.5, zx: 245, zy: 212 } },
   { at: '哭得又响又苦', set: 'again', dur: 6.5, p: { come: 1, shake: 0.25, cry: 1 } },
   { at: '他已经算计了我两次', set: 'twice', dur: 8, p: { on: 1 } },
   { at: '我还能为你做什么呢', set: 'empty', dur: 7, p: { on: 1 } },
@@ -108,13 +108,16 @@ export const BEATS = [
   { at: '一天之内失去你们两个', set: 'both', dur: 7.5, p: { on: 1 } },
   { at: '我活得厌烦了', set: 'heth', dur: 7.5, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.send = { take: 0, wish: 0 }; START.again = { come: 0, shake: 0, cry: 0 };
+START.send = { take: 0, wish: 0 }; START.again = { come: 0, shake: 0, cry: 0, ...FULL };
 /** 四面来的众人，撒开，中间留空 */
 const CROWD = (() => { const q = seeded(2917), out = []; for (let n = 0; n < 3000 && out.length < 74; n++) { const x = -160 + q() * 720, y = 162 + q() * 112; if (Math.hypot((x - 200) / 1.9, y - 212) < 38 || Math.hypot(x - 142, y - 244) < 28 || out.some((o) => Math.hypot(o[0] - x, (o[1] - y) * 1.7) < 21)) continue; out.push([x, y]); } return out.sort((a, b) => a[1] - b[1]); })();
 const CRACKS = crackle(2739, 46, 190, 292);
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, ink, light, path, ring, seg, shout, sky } = K;
   const J = jacobHouse(K), { urn, bread, air, arcs, bless, blind, bow, bowed, bowl, camp, cracks, deer, esau, garden, ground, hamper, haze, hide, inside, jac, kid, lamp, longTent, mat, plant, pot, quiver, rebekah, robe, see, shape, sheaf, sheep, spring, sun, sword, tent, veil, walk, who, yoke } = J;
   /** 冒充以扫的雅各：金光，旁边摊着红条纹的衣服和两张羊羔皮，一起走 */
@@ -203,9 +206,11 @@ const sets = (K) => {
     },
     again({ now, p }) {
       // 帐里：空碗还在以撒身边，红光端着自己的那一碗站在面前。以撒的光抖起来；以扫的哭声震得毛布都在晃
+      zoomIn(p);
       const s = p.shake, c = ease(p.cry), j = s * 3.4, x = lerp(74, 142, ease(p.come)), q = (f) => Math.sin(now * f) * j; inside(now, { gap: 26, out: '176,120,110', warm: 0.45 }); if (c > 0.01) { for (let n = 0; n < 14; n++) { const y0 = 30 + n * 12, pts = []; for (let X = L; X <= R; X += 8) pts.push([X, y0 + Math.sin(X * 0.05 - now * 5 + n) * 3.2 * c]); path(pts); ink(ESAU, 0.16 * c, 1); } shout(x, 220, c, 230, ESAU); haze(x, 220, 150, 100, 0.8 * c, ESAU); }
       mat(300, 244, 62, 15); if (s > 0.02) for (let n = 0; n < 5; n++) { const d = 20 + n * 6, pts = []; for (let a = 0; a <= TAU + 0.01; a += TAU / 44) { const r = d + Math.sin(a * 11 + now * 17 + n) * 2.6 * s; pts.push([300 + Math.cos(a) * r, 220 + Math.sin(a) * r * 0.86]); } path(pts); ink(ISAAC, s * (0.75 - n * 0.13), 1.4); } blind(300 + q(31), 220 + q(27) * 0.6, now, 1, 8.4); at(236 + q(23) * 0.5, 262, 0.05 * q(25), () => bowl(0, 0, 40, '#a85a34', 0.14)); urn(364, 252, 40, 1);
       stew(x + 34, 264, 38, 1, now, 1 - c); esau(x, 220, now, 1, 8.6 + 1.6 * c); if (c > 0.3) spring(x, 222, now, c, '255,196,184'); arcs(x, 220, 0, now, ESAU, ease(p.come) * (1 - Math.max(s, c)), 60);
+      g.restore();
     },
     twice({ now, p }) {
       // 以扫身边原有两样：家产（帐篷和羊）、父亲的福（麦子和酒）。一样一样都到了雅各那边，原处只剩空圈
@@ -241,7 +246,7 @@ const sets = (K) => {
     },
     both({ now, p }) {
       // 利百加在中间，两边一红一金两盏灯，两盏都快灭了
-      const k = ease(p.on), f = lerp(1, 0.16, k) * (1 + 0.16 * Math.sin(now * 8) * k); inside(now, { gap: 0, warm: 0.8 * (1 - k) }); veil(GLOOM, 0.45 * k); for (const [x, c] of [[84, ESAU], [316, JACOB]]) { lamp(x - 8, 254, 2.2, now, 0.15 + 0.85 * f); who(c, x, 178, now, cl(f + 0.1), 9, 0); ring(x, 178, 17, c, 0.85, 1.4); for (let n = 0; n < 3; n++) { const t = (now * 0.2 + n / 3) % 1; shape([[x + 14, 222 - t * 24], [x + 20, 214 - t * 24, x + 14, 206 - t * 24], [x + 8, 198 - t * 24, x + 14, 190 - t * 24]]); ink(PALE, 0.7 * k * Math.sin(Math.PI * t), 1.3); } } mat(200, 256, 56, 13); rebekah(200, 222, now, 1, 9); if (k > 0.3) spring(200, 224, now, 0.8 * k, REBEKAH);
+      const k = ease(p.on), f = lerp(1, 0.16, k) * (1 + 0.16 * Math.sin(now * 8) * k); inside(now, { gap: 0, warm: 0.8 * (1 - k) }); veil(GLOOM, 0.45 * k); for (const [x, c, y] of [[84, ESAU, 156], [316, JACOB, 188]]) { lamp(x - 8, 254, 2.2, now, 0.15 + 0.85 * f); who(c, x, y, now, cl(f + 0.1), 9, 0); ring(x, y, 17, c, 0.85, 1.4); for (let n = 0; n < 3; n++) { const t = (now * 0.2 + n / 3) % 1; shape([[x + 14, 222 - t * 24], [x + 20, 214 - t * 24, x + 14, 206 - t * 24], [x + 8, 198 - t * 24, x + 14, 190 - t * 24]]); ink(PALE, 0.7 * k * Math.sin(Math.PI * t), 1.3); } } mat(200, 256, 56, 13); rebekah(200, 222, now, 1, 9); if (k > 0.3) spring(200, 224, now, 0.8 * k, REBEKAH);
     },
     heth({ now, p }) {
       // 左边以撒和利百加的帐篷；右边以扫帐前两点青绿的光（赫人的妻子）吵吵嚷嚷，利百加的光暗下去

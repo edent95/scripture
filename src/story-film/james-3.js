@@ -106,8 +106,8 @@ const sets = (K0) => {
     },
     both({ s, now }) {
       sky(0.9); const H = 216, a = ramp(s, 0.2, 1.4), b = ramp(s, 3, 4.6); hills(H - 14, L, R, 0.7); god(120, -8, 46, now); ground(H - 10);
-      // 同一个人，同一张嘴：往上是一圈圈金的称颂，横着是一道道红的咒诅，打在一个里面带着金光的人身上
-      for (let n = 0; n < 5; n++) { const t = (now * 0.26 + n / 5) % 1; g.beginPath(); g.arc(120, H - 8, 16 + t * 150, -Math.PI / 2 - 0.5, -Math.PI / 2 + 0.5); ink('255,226,158', a * Math.sin(Math.PI * (0.1 + t * 0.9)), 2.2); } man(120, H - 8, 13); for (let n = 0; n < 5; n++) N.strand(136, H - 10, 302, H - 34 + n * 13, b, now * 1.7, RED, 1, 8, 0.2 + n * 0.02, 2.2, n % 2);
+      // 同一个人，同一张嘴：往上是一缕缕金的称颂，横着是一道道红的咒诅，打在一个里面带着金光的人身上
+      for (let e = 0; e < 3; e++) { const P = []; for (let q = 0; q <= a + 0.001; q += 0.04) P.push([lerp(120, 120, q) + Math.sin(q * 6 + e * 2.1 + now * 0.8) * (3 + q * 9), lerp(H - 24, 14, q)]); path(P); ink('255,226,158', 0.5 * a, 1.2); } for (let n = 0; n < 30; n++) { const t = (now * 0.13 + n * 0.381) % 1; if (t > a) continue; ell(lerp(120, 120, t) + Math.sin(t * 6 + n * 2.1 + now * 0.8) * (3 + t * 9), lerp(H - 24, 14, t), 1.9, 1.9); fill(`rgba(255,236,186,${Math.sin(Math.PI * (0.1 + t * 0.85)) * a})`); } man(120, H - 8, 13); for (let n = 0; n < 5; n++) N.strand(136, H - 10, 302, H - 34 + n * 13, b, now * 1.7, RED, 1, 8, 0.2 + n * 0.02, 2.2, n % 2);
       const hit = ramp(s, 4.6, 6.6), sh = Math.sin(now * 18) * 1.6 * hit, X = 322 + 14 * hit + sh; haze(X, H - 8, 60, 0.8 * (1 - 0.6 * hit)); man(X, H - 8, 12, 1 - 0.4 * hit); light(X, H - 8, 6, GOLD, 1 - 0.45 * hit); [[-70, 232], [-130, 246], [470, 240], [540, 228]].forEach(([x, y]) => man(x, y, 5, 0.7));
     },
     spring({ s, now }) {

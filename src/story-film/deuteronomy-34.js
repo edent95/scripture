@@ -21,6 +21,8 @@ export const BEATS = [
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { at, ell, fill, g, ink, light, path, seg, sky } = K, W = late(K), { M, J, X, beam, bend, fade, glow, one, shape } = W;
   const veil = (y0, y1, a, c = '11,13,28') => { if (a > 0.003) { const q = g.createLinearGradient(0, y0, 0, y0 + 26); q.addColorStop(0, `rgba(${c},0)`); q.addColorStop(1, `rgba(${c},${a})`); g.fillStyle = q; g.fillRect(L, y0, R - L, y1 - y0); } };
   /** 山脊一层：从 y 往下填满 */
@@ -49,7 +51,7 @@ const sets = (K) => {
     },
     oath({ s, now }) {
       // 地上先走来三点年老的光，后面跟着一长串、越来越多的光，铺满那片地；摩西往前走到山边，停住了
-      now0 = now; view(now, {}); const k = ramp(s, 0.4, 6); for (const [i, x1] of [[0, 150], [1, 186], [2, 222]]) { const q = ramp(s, 0.2 + i * 0.5, 2.6 + i * 0.5); glow(lerp(440, x1, q), 188, 24, 0.9, GOLD); one(lerp(440, x1, q), 188 + (i % 2) * 3, '255,232,190', 6.4, 1, now); } for (let n = 0; n < 99; n++) { const H = [[190, 178], [246, 184], [330, 182], [270, 160], [346, 162], [116, 184], [480, 184], [430, 162], [30, 186]][n % 9], q = cl(k * 1.9 - 0.4 - RND[n] * 0.6), z = Math.sin(Math.PI * q) * 10; if (q > 0) light(lerp(520, H[0] + (RND[n + 140] - 0.5) * 36, q), lerp(178, H[1] + RND[n + 280] * 9, q) + z * Math.sin(n), 2.7, LAMP, 0.95); } crest(); const m = ramp(s, 1, 5), x = lerp(150, 96, m); M.prints((t) => [lerp(260, x, t), lerp(250, 249, t)], 1, GOLD, 1, 0.12); glow(x, 236, 80, 0.7, GOLD); M.moses(x, 239, 1.8);
+      push(ramp(s, 0.4, 4), 172, 198, 1.5); now0 = now; view(now, {}); const k = ramp(s, 0.4, 6); for (const [i, x1] of [[0, 150], [1, 186], [2, 222]]) { const q = ramp(s, 0.2 + i * 0.5, 2.6 + i * 0.5); glow(lerp(440, x1, q), 188, 24, 0.9, GOLD); one(lerp(440, x1, q), 188 + (i % 2) * 3, '255,232,190', 6.4, 1, now); } for (let n = 0; n < 99; n++) { const H = [[190, 178], [246, 184], [330, 182], [270, 160], [346, 162], [116, 184], [480, 184], [430, 162], [30, 186]][n % 9], q = cl(k * 1.9 - 0.4 - RND[n] * 0.6), z = Math.sin(Math.PI * q) * 10; if (q > 0) light(lerp(520, H[0] + (RND[n + 140] - 0.5) * 36, q), lerp(178, H[1] + RND[n + 280] * 9, q) + z * Math.sin(n), 2.7, LAMP, 0.95); } crest(); const m = ramp(s, 1, 5), x = lerp(150, 96, m); M.prints((t) => [lerp(260, x, t), lerp(250, 249, t)], 1, GOLD, 1, 0.12); glow(x, 236, 80, 0.7, GOLD); M.moses(x, 239, 1.8);
     },
     dies({ s, now }) {
       // 光在山上看着整片地：远处的海先暗，山地再暗，近处的河和棕树最后暗；只剩他自己亮着，然后也慢慢淡了，地上留下一根杖

@@ -21,6 +21,8 @@ export const BEATS = [
   { at: '没有治理不好的', set: 'village', dur: 8, p: { quiet: 1, clever: 1, walk: 1, order: 1 } },
 ];
 // 起始样子：心里的乱线（clear 0）、绷着的那股劲（slack 0）、村里的不安（quiet 0）一开始都是有的，演的是它们没了
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = { worthy: { up: 0 }, goods: { dear: 0 }, show: { open: 0 }, heart: { clear: 0 }, belly: { full: 0 }, will: { slack: 0 }, bone: { go: 0 }, village: { quiet: 0, clever: 0, act: 0, walk: 0, order: 0 } };
 
 const BODY = '#18233f', LAND = '#111a33', LEAF = '150,206,186', WARM = '240,168,112', FAIR = '255,240,212', GRAIN = '222,196,132';
@@ -56,7 +58,6 @@ const sets = (K) => {
   /** 一个百姓：平静时蓝白，心被搅动时变橙 */
   const folk = (x, y, hot = 0, r = 5, a = 1) => blend(x, y, r, LAMP, WARM, cl(hot), a);
   /** 从上面照下来的那束光：被抬高、被看重、被摆出来 */
-  const beam = (x, y, w, a) => { if (a <= 0.01) return; path([[x - 8, -190], [x + 8, -190], [x + w, y], [x - w, y]]); g.closePath(); const q = g.createLinearGradient(0, -150, 0, y); q.addColorStop(0, `rgba(${FAIR},0)`); q.addColorStop(1, `rgba(${FAIR},${0.34 * a})`); g.fillStyle = q; g.fill(); };
   const glint = (x, y, r, a, now, t = 0) => { if (a <= 0.01) return; const q = r * (0.8 + 0.2 * Math.sin(now * 2.2 + t)); seg(x - q, y, x + q, y, FAIR, a, 0.9); seg(x, y - q, x, y + q, FAIR, a, 0.9); };
   /** 心里的乱线 */
   const tangle = (x, y, r, a, t, now, c = WARM, w = 1.1) => { if (a <= 0.01) return; g.beginPath(); for (let k = 0; k < 44; k++) { const q = k * 0.83 + t, rr = r * (0.22 + 0.78 * Math.abs(Math.sin(k * 1.31 + t * 2 + now * 0.7))); g.lineTo(x + Math.cos(q) * rr, y + Math.sin(q) * rr * 0.86); } ink(c, a, w); };
@@ -78,7 +79,7 @@ const sets = (K) => {
     // 把一个人捧上高台：下面的都挤过来、往上爬。台子放平，大家散开
     worthy({ now, p }) {
       const H = 212, up = p.up, k = ease(up), sh = 21 * up, top = H - 4 - STEPS * sh; sky(0.9); hills(H - 6, L, R, 0.7); ground(H);
-      beam(200, top, 30, up); haze(200, top - 8, 70, 0.5 * up, FAIR);
+      haze(200, top - 8, 84, 0.85 * up, FAIR);
       if (up > 0.02) { const side = [[0, 0], [0.16, 0.1], [0.3, 0.32], [0.45, 0.41], [0.62, 0.66], [0.8, 0.76], [1, 1]], P = [-1, 1].map((e) => side.map(([u, v], n) => [200 + e * lerp(126, 36, u) + (n % 6 ? e * 3 : 0), lerp(H, top, lerp(u, v, 0.45))])); path([...P[0], ...P[1].slice().reverse()]); g.closePath(); fill('#4d3d40'); ink('226,182,140', 0.85, 1.4); for (let n = 0; n < 26; n++) { const v = (n * 0.618) % 1, w = lerp(108, 26, v), x = 200 + (((n * 0.377) % 1) * 2 - 1) * w, y = lerp(H - 5, top + 6, v); seg(x - 4, y, x + 3, y + 1.5, '226,182,140', 0.3 * up, 1); } } // 一座土丘，人顺着坡往上爬
       for (const [hx, hy, t, tx, ty, step, e, push] of CROWD) {
         const yy = ty < 0 ? H - 4 - (step + 1) * sh - 6 : ty, hot = up * push, jx = Math.sin(now * 7 + t) * 1.7 * hot, jy = Math.cos(now * 6.1 + t) * 1.2 * hot;
@@ -93,9 +94,9 @@ const sets = (K) => {
     goods({ now, p }) {
       const H = 206, d = p.dear, k = ease(d), st = 54 * k, dy = H - st - 21; sky(0.85); hills(H - 6, L, R, 0.7); ground(H);
       for (const [x, h, J] of WARES) at(x, H + 10, 0, () => { ell(0, 1, h * 0.36, 4); fill('rgba(4,8,20,0.6)'); pot(h, J); fill(BODY); ink(PALE, 0.8, 1.2); g.save(); pot(h, J); g.clip(); for (let m = 1; m < 8; m++) { g.beginPath(); g.ellipse(0, -m * h * 0.12, h * 0.6, 3.4, 0, 0, Math.PI); ink(PALE, 0.25, 0.6); } g.restore(); });
-      beam(200, H, 46, d); haze(200, dy, 78, 0.62 * d * (0.93 + 0.07 * Math.sin(now * 1.5)), FAIR);
+      haze(200, dy, 78, 0.62 * d * (0.93 + 0.07 * Math.sin(now * 1.5)), FAIR);
       // 供它的架子
-      if (st > 1) { g.beginPath(); g.rect(193, H - st, 14, st); fill('#1b2747'); ink(LAMP, 0.85, 1.2); for (let y = 8; y < st - 2; y += 8) seg(195, H - y, 205, H - y, PALE, 0.3, 0.6); g.beginPath(); g.rect(176, H - st - 4, 48, 5); fill('#202d51'); ink(LAMP, 0.9, 1.3); g.beginPath(); g.rect(182, H - 4, 36, 5); fill('#202d51'); ink(LAMP, 0.85, 1.2); }
+      if (st > 1) { path([[160, H], [174, H - st], [226, H - st], [240, H]]); g.closePath(); fill('#1b2747'); ink(LAMP, 0.85, 1.2); for (let y = 9; y < st - 2; y += 9) seg(162 + y * 0.26, H - y, 238 - y * 0.26, H - y, PALE, 0.3, 0.6); g.beginPath(); g.rect(170, H - st - 4, 60, 5); fill('#202d51'); ink(LAMP, 0.9, 1.3); g.beginPath(); g.rect(154, H - 4, 92, 5); fill('#202d51'); ink(LAMP, 0.85, 1.2); }
       at(200, dy + (1 - k) * 4, 0, () => disc(21, d));
       for (const [gx, gy, t] of [[-27, -22, 0], [28, -16, 2], [-20, 22, 4], [24, 20, 1]]) glint(200 + gx, dy + gy, 5.5, d, now, t);
       // 百姓。右边那一个起了偷的心：变色，压低，贴着地摸过去
@@ -108,9 +109,9 @@ const sets = (K) => {
     // 好东西摆了一桌：看见的人心里都乱了。盖起来，乱线就没了
     show({ now, p }) {
       const H = 206, T = 166, o = p.open; sky(0.85); hills(H - 6, L, R, 0.7); ground(H);
-      beam(200, T + 6, 124, o); wideHaze(200, T - 18, 60, 0.6 * o, 2.2, FAIR);
+      wideHaze(200, T - 18, 60, 0.6 * o, 2.2, FAIR);
       for (const x of [98, 294]) { g.beginPath(); g.rect(x, T + 6, 8, H - T - 2); fill('#1b2747'); ink(PALE, 0.85, 1.1); }
-      const c = o > 0.5 ? FAIR : LAMP, a = lerp(0.6, 1, o);
+      const c = o > 0.5 ? FAIR : LAMP, a = lerp(0.6, 1, o); g.globalAlpha = o; // 收起来的时候，东西一件件拿走
       // 鼎
       at(118, T, 0, () => { for (const x of [-11, 0, 11]) seg(x, -12, x * 1.15, 0, c, a, 2); g.beginPath(); g.moveTo(-18, -32); g.lineTo(18, -32); g.quadraticCurveTo(17, -10, 0, -10); g.quadraticCurveTo(-17, -10, -18, -32); g.closePath(); fill('#22345c'); ink(c, a, 1.6); for (const e of [-1, 1]) { g.beginPath(); g.rect(e * 14 - 2.5, -41, 5, 9); ink(c, a, 1.3); } seg(-16, -25, 16, -25, c, a * 0.5, 0.7); for (let n = -2; n <= 2; n++) { ell(n * 6, -19, 1.4, 1.4); fill(`rgba(${c},${a * 0.8})`); } });
       // 玉璧，立着
@@ -120,8 +121,8 @@ const sets = (K) => {
       // 带盖的豆
       at(282, T, 0, () => { g.beginPath(); g.moveTo(-2.55, -34); g.lineTo(2.55, -34); g.lineTo(2.55, -31.45); g.quadraticCurveTo(13.6, -30.59, 13.6, -25.5); g.quadraticCurveTo(12.75, -16.15, 3.82, -14.45); g.lineTo(3.82, -6.8); g.lineTo(9.35, 0); g.lineTo(-9.35, 0); g.lineTo(-3.82, -6.8); g.lineTo(-3.82, -14.45); g.quadraticCurveTo(-12.75, -16.15, -13.6, -25.5); g.quadraticCurveTo(-13.6, -30.59, -2.55, -31.45); g.closePath(); fill('#22345c'); ink(c, a, 1.5); seg(-13.5, -26, 13.5, -26, c, a * 0.8, 1); seg(-12.5, -22, 12.5, -22, c, a * 0.4, 0.7); });
       for (const [x, y, t] of [[98, T - 46, 0], [146, T - 40, 2], [194, T - 38, 4], [250, T - 40, 1], [304, T - 38, 3]]) glint(x, y, 5.5, o, now, t);
-      // 盖布从左边拉过来
-      const cover = 1 - o; if (cover > 0.01) { g.save(); g.beginPath(); g.rect(60, -60, 12 + 262 * cover, 400); g.clip(); const top = [[76, T + 20], [80, T - 2], [98, T - 40], [136, T - 42], [152, T - 31], [170, T - 37], [190, T - 30], [206, T - 31], [246, T - 31], [264, T - 28], [270, T - 37], [294, T - 37], [304, T - 12], [322, T - 2], [326, T + 20]]; g.beginPath(); top.forEach(([x, y], n) => (n ? g.lineTo(x, y) : g.moveTo(x, y))); for (let x = 326; x > 76; x -= 25) g.quadraticCurveTo(x - 12.5, T + 28, x - 25, T + 20); g.closePath(); fill('#1a2748'); ink(PALE, 0.85, 1.3); for (let x = 90; x < 322; x += 15) { g.beginPath(); g.moveTo(x, T - 22 + Math.sin(x) * 5); g.quadraticCurveTo(x + 3, T, x - 1, T + 19); ink(PALE, 0.25, 0.7); } g.restore(); }
+      g.globalAlpha = 1; // 空了的长案上铺平一块布，从左边拉过来
+      const cover = 1 - o; if (cover > 0.01) { g.save(); g.beginPath(); g.rect(60, -60, 12 + 262 * cover, 400); g.clip(); const top = [[76, T + 20], [80, T - 4], [322, T - 4], [326, T + 20]]; g.beginPath(); top.forEach(([x, y], n) => (n ? g.lineTo(x, y) : g.moveTo(x, y))); for (let x = 326; x > 76; x -= 25) g.quadraticCurveTo(x - 12.5, T + 28, x - 25, T + 20); g.closePath(); fill('#1a2748'); ink(PALE, 0.85, 1.3); for (let x = 90; x < 322; x += 15) { g.beginPath(); g.moveTo(x, T + 6); g.quadraticCurveTo(x + 2, T + 12, x - 1, T + 19); ink(PALE, 0.25, 0.7); } g.restore(); }
       g.beginPath(); g.rect(82, T, 236, 7); fill('#202d51'); ink(PALE, 0.9, 1.3);
       for (const [x, y, t] of GAZERS) { const jx = Math.sin(now * 6 + t) * 1.5 * o; tangle(x, y, 15, o, t, now); if (o < 0.99) ring(x, y, 10, LAMP, 0.3 * (1 - o), 0.8); folk(x + jx, y, o, 5); }
     },
@@ -146,7 +147,7 @@ const sets = (K) => {
       crop(0, 164, f, now, half, 1.3); crop(1, 175, f, now, half, 1.5);
       for (let n = -6; n <= 6; n++) {
         const x = 200 + n * 104, rim = 220, w = 26;
-        haze(x, 192, 26, 0.3 * f, LAMP); folk(x, 192, 0, lerp(5, 7.4, f), lerp(0.7, 1, f));
+        haze(x - 46, 232, 26, 0.3 * f, LAMP); folk(x - 46, 232, 0, lerp(5, 7.4, f), lerp(0.7, 1, f));
         ell(x, 246, w * 0.8, 5); fill('rgba(4,8,20,0.55)');
         ell(x, rim, w, 6); fill('#0a1022'); ink(LAMP, 0.7, 1);
         // 碗里的粮食，一点点高出碗口
@@ -160,7 +161,7 @@ const sets = (K) => {
     // 弱其志：每个人都绷着一支箭，指着高处那一点。高处暗了，箭垂下来，人落回地上
     will({ now, p }) {
       const H = 214, sl = p.slack, e = ease(sl), TX = 200, TY = 46; sky(1); hills(H - 6, L, R, 0.7); ground(H);
-      haze(TX, TY, 64, 0.7 * (1 - sl), FAIR); glint(TX, TY, 15, 1 - sl, now); light(TX, TY, 5.5, FAIR, 1 - sl); beam(TX, TY + 40, 22, 0.5 * (1 - sl));
+      haze(TX, TY, 64, 0.7 * (1 - sl), FAIR); glint(TX, TY, 15, 1 - sl, now); light(TX, TY, 5.5, FAIR, 1 - sl);
       for (let n = -7; n <= 7; n++) {
         const x = 200 + n * 84 + (n % 2) * 8, strain = Math.sin(now * 8 + n * 2) * 1.1 * (1 - sl), y = H - 8 - 20 * (1 - e) + strain, d = Math.hypot(TX - x, TY - y), ux = (TX - x) / d, uy = (TY - y) / d, len = 106;
         const tip = [lerp(x + ux * len, x + 40, e), lerp(y + uy * len, H + 16, e)], mid = [lerp(x + ux * len * 0.5, x + 50, e), lerp(y + uy * len * 0.5, H - 70, e)];
@@ -185,14 +186,14 @@ const sets = (K) => {
           for (const e of [-1, 1]) { const bx = e * 30, by = Math.min(0, py + 3 + 26 + Math.sin(now * 5 + x0 + e) * 0.8 * go); seg(bx - 7, by - 15, bx, py + 3, PALE, 0.8, 0.9); seg(bx + 7, by - 15, bx, py + 3, PALE, 0.8, 0.9); for (const [sx, sy, r] of [[-5, -18, 5], [4, -19, 5.5], [0, -24, 5]]) { ell(bx + sx, by + sy, r, r * 0.85); fill('#2b3a5e'); ink(LAMP, 0.8, 0.9); } path([[bx - 11, by - 15], [bx - 8, by], [bx + 8, by], [bx + 11, by - 15]]); g.closePath(); fill('#1f3350'); ink(LAMP, 0.95, 1.4); for (let m = 1; m < 4; m++) seg(bx - 10 + m * 0.6, by - 15 + m * 3.8, bx + 10 - m * 0.6, by - 15 + m * 3.8, PALE, 0.4, 0.6); }
           // 扁担：压弯了一点
           g.beginPath(); g.moveTo(-33, py + 4); g.quadraticCurveTo(0, py - 5, 33, py + 4); ink(LAMP, 1, 2.4);
-          haze(0, py - 6, 30, 0.35 * go, LAMP); folk(0, py - 6, 0, lerp(4.6, 6.6, go));
+          haze(0, py + 11, 30, 0.35 * go, LAMP); folk(0, py + 11, 0, lerp(4.6, 6.6, go));
         });
       }
       // 走过的脚印
       for (let n = 0; n < 40; n++) { const x = L + ((((n * 31 + d * 1.1) % (R - L)) + (R - L)) % (R - L)); if (go > 0.05 && Math.abs(x - 200) < half + 10) { ell(x, 251 - (n % 2) * 3, 2, 0.9); fill(`rgba(${PALE},${0.4 * go})`); } }
     },
     // 村子：没有算计、没有想要的；那个聪明的伸出钩子，没人接，自己收回去；圣人只是走过，什么也没碰；都安顿了
-    village({ s, now, p, B, half }) {
+    village({ s, now, p, B, half }) { g.save(); push(g, p.act, 1.7, 270, 200);
       const H = 150, u = 1 - p.quiet, o = p.order, t = B.p.act ? s : 99; sky(1); hills(H, L, R, 0.9); ground(H);
       wideHaze(200, 206, 150, 0.42 * o, 2.8);
       // 远处闪着的、惹人想要的东西
@@ -210,7 +211,7 @@ const sets = (K) => {
       if (c > 0.01) { for (let n = 0; n < 12; n++) { const q = (n / 12) * TAU + now * 0.1, k = 9 + spike * (11 + 5 * Math.abs(Math.sin(now * 3 + n * 1.7))); seg(cx + Math.cos(q) * 9, cy + Math.sin(q) * 9, cx + Math.cos(q) * k, cy + Math.sin(q) * k, WARM, c * spike, 1.6); } if (back > 0.01) { g.setLineDash?.([3, 3]); ring(cx, cy, 12, WARM, 0.6 * back * c * (1 - o), 1); g.setLineDash?.([]); } blend(cx, cy, lerp(5.4, 8.4, spike), WARM, LAMP, o * 0.85, c); }
       // 圣人：从左边走进来，停在大家中间，和别人一样高
       const w = p.walk; if (w > 0.005) { const sx = lerp(-70, 168, ease(w)), sy = 224 + Math.sin(w * 9) * 3; for (let n = 0; n < 14; n++) { const q = n / 14; if (q < ease(w)) { ell(lerp(-70, 168, q), 224 + Math.sin(q * 9) * 3 + 6, 2, 2); fill(`rgba(255,226,158,${0.85 * (1 - o * 0.6)})`); } } haze(sx, sy, lerp(66, 88, o), 0.9 * cl(w * 4)); light(sx, sy, 9, GOLD, cl(w * 4)); ring(sx, sy, 18 + Math.sin(now * 1.4), GOLD, 0.6 * cl(w * 4), 1.1); }
-      crop(0, 242, o, now, half, 1.1); crop(1, 252, o, now, half, 1.25);
+      crop(0, 242, o, now, half, 1.1); crop(1, 252, o, now, half, 1.25); g.restore();
     },
   };
 };

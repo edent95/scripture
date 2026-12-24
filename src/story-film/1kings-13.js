@@ -45,6 +45,8 @@ const sets = (K) => {
   const reach = (k, gray, now) => { for (let n = 0; n < 15; n++) { const q = n / 14; if (q > k) break; const x = lerp(286, 128, q), y = lerp(160, 226, q) - Math.sin(q * Math.PI) * 18 + (gray > 0.5 ? 0 : Math.sin(now * 6 + n) * 2); ell(x, y, 5 - q * 1.6, 5 - q * 1.6); fill(`rgba(${gray > q ? '214,210,228' : JEROBOAM},1)`); ink(gray > q ? '40,36,52' : '255,226,180', 1, 1.2); } };
   const ride = (x, y, k, dir, now, c, { walk = 1, a = 1 } = {}) => { donkey(x, y, k, dir, now, { walk }); if (a > 0.01) who(x - 5 * k * dir, y - 50 * k, 9, now, c, a); };
   const table = (x, y) => { ell(x, y, 86, 19); fill('#4a3a34'); ink(WOOD, 1, 1.4); cakeOn(x - 34, y - 3, 17); cakeOn(x + 2, y + 5, 15); S.bowl(x + 42, y + 5, 1, 0, 1); ell(x + 42, y - 4.5, 11, 2.2); fill('#3f86bd'); };
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     arrive({ now, s }) {
       bethel(now); jero(lerp(330, 290, ramp(s, 0, 2)), 162, 11.5, now); const t = ramp(s, 0.6, 5), P = curve([-60, 268], [0, 262], [50, 252], [92, 244]); prints(P, t, MAN, 1.2, 0.08); const [x, y] = P(t); man(x, y - 6, 11, now); folks(pts(12, 336, 262, 50, 12, 3), now, { r: 5 });
@@ -56,6 +58,7 @@ const sets = (K) => {
       bethel(now, { fire: 0.5 }); jero(290, 162, 11.5, now); man(92, 238, 11.5, now); motes(92, 238, 30, 200, -0.55, 0.05, now, ramp(s, 0, 2), { n: 34, flow: 0.12, c: MAN }); const k = ramp(s, 2, 6.4); fade(k, () => { const P = [[212, 146], [205, 158], [218, 176], [204, 200], [214, 236]]; path(P.slice(0, 2 + Math.floor(k * 3))); ink('6,8,18', 1, 4); path(P.slice(0, 2 + Math.floor(k * 3))); ink(MAN, 0.9, 1.4); });
     },
     seize({ now, s }) {
+      near(ramp(s, 0.2, 2.6), 206, 208, 1.45);
       bethel(now, { fire: 0.5 }); man(92, 238, 11.5, now); const k = ramp(s, 0.4, 2.2), d = ramp(s, 2.8, 5.6); reach(k, 1.1 * d - 0.05, now); jero(290, 162, 12.5, now); for (let n = 0; n < 5; n++) { const x = lerp(350, 190 + n * 24, ramp(s, 1, 2.4) * (1 - 0.7 * d)), y = 264 + (n % 2) * 6; S.spear(x + 7, y + 6, 32, 1); one(x, y, '226,104,80', 5.6, 1, now); }
     },
     burst({ now, s }) {

@@ -22,6 +22,8 @@ export const BEATS = [
   { at: '这叫作玄德', set: 'deep', dur: 8, p: { down: 1 } },
 ];
 // 起始样子：散开的两股线、乱的气、镜子上的污、牵人的线、绑树的绳子，一开始都是有的，演的是它们变了
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = { twine: { join: 0, pull: 0 }, breath: { calm: 0 }, cradle: { sleep: 0 }, mirror: { x: 0 }, rule: { x: 0 }, gate: { flow: 0, hen: 0 }, four: { far: 0, near: 0 }, all: { born: 0, own: 0 }, canal: { x: 0 }, grove: { x: 0 }, deep: { down: 0 } };
 
 const BODY = '#18233f', LAND = '#111a33', WOOD = '#22304f', LEAF = '150,206,186', WARM = '240,168,112', CLAY = '224,178,142', WATER = '120,170,235', DEEP = '132,126,208';
@@ -213,7 +215,7 @@ const sets = (K) => {
     },
 
     // 站在中间看四方：光沿着四条路照出去，什么都看清了。看见小苗，手伸过去，又收回来
-    four({ s, now, p, B, half }) {
+    four({ s, now, p, B, half }) { g.save(); push(g, p.near, 1.75, 292, 200);
       const H = 142, C = [200, 194], k = p.far, near = B.p.near ? 1 : 0, reach = near * ramp(s, 0.3, 1.7) * (1 - ramp(s, 2.9, 4.4)), grow = near * ramp(s, 4.2, 7.4);
       sky(1); ground(H, 0.6); const lit = (x, y) => ramp(k * 1.25, Math.min(0.9, Math.hypot((x - 200) / 420, (y - 194) / 150)) * 0.8, Math.min(0.9, Math.hypot((x - 200) / 420, (y - 194) / 150)) * 0.8 + 0.3);
       g.save(); g.beginPath(); g.rect(L, H, R - L, 400); g.clip(); oval(C[0], C[1], 150, 0.42 * k, 2.9, 0.75); g.restore();
@@ -229,7 +231,7 @@ const sets = (K) => {
       for (let n = 0; n < pairs; n++) { const u = 1 - n * 0.19, v = n ? ramp(grow * 4, n - 0.5, n + 0.5) : 1, r = (10 + n * 1.6 * grow + grow * 3) * v; for (const e of [-1, 1]) at(X + sway * u, Y - h * u, e * (0.5 + reach * 0.4) + (e < 0 ? Math.PI : 0), () => { g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(r * 0.5, -r * 0.55, r, 0); g.quadraticCurveTo(r * 0.5, r * 0.4, 0, 0); fill('#24506a'); ink(LEAF, 1, 1.1); seg(0, 0, r * 0.8, 0, LEAF, 0.5, 0.6); }); }
       g.globalAlpha = 1;
       if (reach > 0.01) { const ex = lerp(200, X, reach), ey = lerp(194, Y - h - 3, reach), pts = []; for (let n = 0; n <= 14; n++) { const u = n / 14; pts.push([lerp(200, ex, u), lerp(194, ey, u) - Math.sin(Math.PI * u) * 22 * reach]); } path(pts); ink(WARM, 1, 2.6); if (reach > 0.9) { ring(X, Y - h + 1, 8, WARM, 1, 1.8); } }
-      haze(200, 190, 46, 0.95); light(200, 190, 8, GOLD, 1);
+      haze(200, 190, 46, 0.95); light(200, 190, 8, GOLD, 1); g.restore();
     },
 
     // 从一团光里生出万物；画过一个圈要围起来，圈又断开，万物往外走

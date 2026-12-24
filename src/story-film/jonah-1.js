@@ -141,8 +141,8 @@ const sets = ({ g, at, bale, clouds, coil, ell, fill, foam, hills, ink, jar, jon
       bale(128, 58, 32, 22, 0.7); bale(122, 36, 26, 18, 0.65); coil(82, 68, 13); bale(-150, 40, 26, 24, 0.55);
       seg(66, -112, 88, 58, PALE, 0.65, 1.6); seg(82, -114, 104, 56, PALE, 0.65, 1.6); for (let n = 0; n < 10; n++) seg(67.5 + n * 2.2, -100 + n * 17, 83.5 + n * 2.2, -102 + n * 17, PALE, 0.6, 1.2);
       at(-46, -72, -sway * 3.4, () => { seg(0, 0, 0, 30, PALE, 0.6, 0.8); g.beginPath(); g.moveTo(-8, 30); g.quadraticCurveTo(0, 42, 11, 31); g.closePath(); fill('#141f3b'); ink(GOLD, 0.75, 1); });
-      // 舱口的光：船长下来了
-      if (p.lamp > 0.01) { const q = g.createLinearGradient(0, -150, 0, 60); q.addColorStop(0, `rgba(${LAMP},${0.42 * p.lamp})`); q.addColorStop(1, `rgba(${LAMP},0)`); path([[-20, -165], [22, -165], [72, 52], [-60, 52]]); fill(q); light(lerp(58, 40, p.lamp), lerp(-130, -6, p.lamp), 3.6, LAMP, p.lamp); }
+      // 舱口漏下来一团柔光，顺着梯子淡下去：船长下来了
+      if (p.lamp > 0.01) { for (const [x, y, r, c] of [[74, -118, 74, 0.5], [82, -62, 62, 0.22], [60, -10, 56, 0.16]]) { const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${LAMP},${c * p.lamp})`); q.addColorStop(0.5, `rgba(${LAMP},${c * 0.34 * p.lamp})`); q.addColorStop(1, `rgba(${LAMP},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); } light(lerp(58, 40, p.lamp), lerp(-130, -6, p.lamp), 3.6, LAMP, p.lamp); }
       g.beginPath(); g.moveTo(-42, 36); g.quadraticCurveTo(0, 42, 42, 36); g.lineTo(38, 43); g.quadraticCurveTo(0, 49, -38, 43); g.closePath(); fill('#1d2b4c'); ink(GOLD, 0.8, 1); for (let n = -4; n <= 4; n++) seg(n * 9, 39, n * 8.4, 45, GOLD, 0.4, 0.7); // 铺的席子
       const breath = 0.5 + 0.5 * Math.sin(now * 1.1), a = lerp(0.34 + 0.2 * breath, 1, p.awake);
       jonah(lerp(-60, -4, sink), lerp(-150, 30 - p.awake * 12, sink), lerp(1, a, sink), 4.2);
@@ -162,9 +162,10 @@ const sets = ({ g, at, bale, clouds, coil, ell, fill, foam, hills, ink, jar, jon
       POS.forEach(([x, y], n) => {
         const t = B.cast ? ramp(s, 0.4 + n * 0.12, 1.7 + n * 0.12) : 1, me = n === 2, px = lerp(-20 + n * 6, x, t), py = lerp(-190, y, t) - Math.abs(Math.sin(t * Math.PI * 2)) * 16 * (1 - t);
         const off = me ? 1 : 1 - 0.6 * p.pick;
-        at(px, py, t * (2 + n) + n, () => { g.beginPath(); g.ellipse(0, 0, 13, 9.5, 0, 0, TAU); g.save(); g.rotate(-(t * (2 + n) + n)); g.translate(3, 4); ell(0, 0, 13, 9, 0); fill('rgba(4,7,16,0.55)'); g.restore(); ell(0, 0, 13, 9.5); fill(me && p.pick > 0.5 ? '#3a2f16' : '#22335a'); ink(me ? (p.pick > 0.3 ? GOLD : PALE) : PALE, off, 1.5); g.beginPath(); g.ellipse(-1, -1, 8, 5, 0, 0.4, 2.8); ink(me && p.pick > 0.3 ? GOLD : PALE, 0.4 * off, 0.8); for (let q = 0; q < 7; q++) { ell(-7 + ((q * 5) % 15), -4 + ((q * 7) % 9), 0.6, 0.6); fill(`rgba(${me && p.pick > 0.3 ? GOLD : PALE},${0.7 * off})`); } });
+        if (me && p.pick > 0.01) { const q = g.createRadialGradient(0, 0, 0, 0, 0, 58); q.addColorStop(0, `rgba(${GOLD},${0.5 * p.pick})`); q.addColorStop(1, `rgba(${GOLD},0)`); g.fillStyle = q; g.fillRect(-58, -58, 116, 116); } // 抽中的那颗整块发亮
+        at(px, py, t * (2 + n) + n, () => { g.beginPath(); g.ellipse(0, 0, 13, 9.5, 0, 0, TAU); g.save(); g.rotate(-(t * (2 + n) + n)); g.translate(3, 4); ell(0, 0, 13, 9, 0); fill('rgba(4,7,16,0.55)'); g.restore(); ell(0, 0, 13, 9.5); fill('#22335a'); if (me) { ell(0, 0, 13, 9.5); fill(`rgba(236,190,96,${p.pick})`); } ink(me ? (p.pick > 0.3 ? GOLD : PALE) : PALE, off, 1.5); g.beginPath(); g.ellipse(-1, -1, 8, 5, 0, 0.4, 2.8); ink(PALE, 0.4 * off * (me ? 1 - p.pick : 1), 0.8); for (let q = 0; q < 7; q++) { ell(-7 + ((q * 5) % 15), -4 + ((q * 7) % 9), 0.6, 0.6); fill(me && p.pick > 0.3 ? 'rgba(120,84,30,0.8)' : `rgba(${PALE},${0.7 * off})`); } });
       });
-      if (p.pick > 0.01) { jonah(0, 0, p.pick, 4.6); for (let n = 1; n < 5; n++) ring(0, 0, 12 + n * 9 * p.pick, GOLD, (0.62 - n * 0.12) * p.pick, 1); }
+      
       // 五个问题，一个一个围上来
       if (B.ask) for (let n = 0; n < 5; n++) { const t = ramp(s, 0.3 + n * 0.9, 1.2 + n * 0.9), a = -Math.PI / 2 + (n * TAU) / 5, r = lerp(190, 112, t), x = Math.cos(a) * r * 1.12, y = Math.sin(a) * r * 0.9 + 4; light(x, y, 3.4, LAMP, t); const q = lerp(1, 0.52, ramp(s, 0.9 + n * 0.9, 1.7 + n * 0.9)); seg(x, y, x * q, y * q, LAMP, 0.7 * t, 1.2); }
     });

@@ -55,7 +55,7 @@ export const BEATS = [
   { at: '不要有争执，因为我们是至亲', set: 'choose', dur: 7.5, p: { on: 1 } },
   { at: '整片地不都在你面前吗', set: 'fork', dur: 8.5, p: { on: 1 } },
   { at: '看见约旦河的整片平原', set: 'plain', dur: 8, p: { on: 1 } },
-  { at: '像耶和华的园子', set: 'plain', dur: 7.5, p: { on: 1, like: 1 } },
+  { at: '像耶和华的园子', set: 'plain', dur: 7.5, p: { on: 1, like: 1, zoom: 1.25, zx: 215, zy: 182 } },
   { at: '往东迁移', set: 'part', dur: 8, p: { on: 1 } },
   { at: '把帐篷一路挪到所多玛', set: 'move', dur: 8, p: { on: 1 } },
   { at: '所多玛人很坏', set: 'sodom', dur: 7.5, p: { on: 1 } },
@@ -66,10 +66,13 @@ export const BEATS = [
   { at: '在幔利的橡树那里住下', set: 'mamre', dur: 7.5, p: { on: 1 } },
   { at: '又给耶和华筑了一座坛', set: 'mamre', dur: 7.5, p: { on: 1, altar: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = Object.fromEntries([...new Set(BEATS.map((b) => b.set))].map((k) => [k, { on: 0 }]));
-START.again = { on: 0, call: 0 }; START.crowd = { on: 0, full: 0 }; START.plain = { on: 0, like: 0 }; START.look = { on: 0, give: 0 }; START.mamre = { on: 0, altar: 0 };
+START.again = { on: 0, call: 0 }; START.crowd = { on: 0, full: 0 }; START.plain = { on: 0, like: 0, ...FULL }; START.look = { on: 0, give: 0 }; START.mamre = { on: 0, altar: 0 };
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, dawn, ell, fill, hills, ink, light, palm, path, ring, seg, sky } = K, C = camp13(K);
   const { abram, along, altar, arcs, citadel, day, earth, fire, flock, fort, glory, glow, grove, haze, herder, longTent, lot, oak, ox, plain, plant, prints, pylon, pyramid, quad, range, river, road, sarai, see, shape, sheep, shrub, smoke, sun, talk, tent, trail, train, village } = C;
   const TRAIN = [[0, 'abram'], [30, 'sarai', 3], [58, 'lot', -2], [82, SHEM, 4], [94, CANAAN, -3], [104, SHEM, 5], [130, 'donkey'], [176, 'camel'], [226, 'camel', 3], [262, 'sheep', -4], [276, 'sheep', 4], [292, 'sheep', -2], [320, 'ox', 2], [346, 'sheep', 4]];
@@ -126,10 +129,12 @@ const sets = (K) => {
     },
     plain({ now, p }) {
       // 罗得站在左边的高处往东看：大河和一道道水亮起来，地绿到天边。第二刻：果树长满、开花结果，远处几座城也亮了灯
+      zoomIn(p);
       const k = p.on, l = p.like; day(0.7); sun(306, 34, 12, now); range(118, [[300, 280, 30], [480, 300, 36], [90, 260, 26], [690, 280, 34], [-140, 260, 28]], '#3a4a62', LAMP, 0.6); plain(116, now, ramp(k, 0.1, 0.9));
       for (const [x, y, z, d] of [[356, 142, 0.3, 0], [430, 152, 0.36, 0.1], [160, 136, 0.24, 0.2], [560, 150, 0.36, 0.2], [300, 126, 0.2, 0.3]]) { fort(x, y, z * 1.1, 0.4 + 0.6 * k); haze(x, y - 8, 40 * z * 3 * l, 20 * z * 3 * l, l); }
       [[172, 190, 0.7], [384, 196, 0.8], [350, 214, 0.9], [150, 226, 0.9], [410, 238, 1], [186, 256, 1], [-60, 200, 0.8], [520, 214, 0.9], [610, 240, 1], [-160, 230, 1]].forEach(([x, y, z], n) => { const e = ease(cl(l * 2 - n * 0.1)); haze(x, y - 26 * z, 40 * z * e, 40 * z * e, 0.8 * e); plant(n % 4 === 3 ? 'flower' : 'fruit', x, y, z * e, now, n); });
       shape([[L - 60, 196], [20, 188, 74, 206], [128, 232, 120, 268], [116, 300, 130, 340], [L - 60, 700]]); g.closePath(); fill('#4a4038'); ink(BRICK, 1, 1.6); for (const y of [226, 250, 272]) { shape([[L, y], [30, y - 8, 104, y + 8]]); ink(BRICK, 0.25, 0.8); } haze(78, 208, 60, 40, 0.8, LOT); lot(78, 208, now, 7); for (const e of [-1, 1]) trail((u) => [lerp(88, 200 + e * 30, u), lerp(206, 178 + e * 26, u)], ramp(k, 0, 0.4) * (1 - l), LOT, 0.8, 12, 1.2); abram(26, 226, now, 5.4, 0.85);
+      g.restore();
     },
     part({ now, p }) {
       // 从高处看：一条路分成两头。罗得的一队人和牲口往右下，走进绿平原；亚伯兰留在左边山上的帐篷前，中间空出越来越长的一段

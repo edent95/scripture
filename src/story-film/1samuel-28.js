@@ -33,7 +33,7 @@ export const BEATS = [
   { at: '你没有听耶和华的声音', set: 'unheard', dur: 7, p: {} },
   { at: '明天你和你的儿子们要和我在一起', set: 'morrow', dur: 8, p: {} },
   { at: '扫罗立刻直挺挺地倒在地上', set: 'meal', dur: 6.5, p: { lie: 1 } },
-  { at: '让我在你面前摆一点饼', set: 'meal', dur: 6.5, p: { lie: 1, offer: 1 } },
+  { at: '让我在你面前摆一点饼', set: 'meal', dur: 6.5, p: { lie: 1, offer: 1, cu: 1 } },
   { at: '他就从地上起来，坐在床上', set: 'meal', dur: 6.5, p: { sit: 1, offer: 0.4 } },
   { at: '烤成无酵饼', set: 'bake', dur: 8, p: {} },
   { at: '她摆在扫罗和他的仆人面前', set: 'meal', dur: 6.5, p: { sit: 1, food: 1 } },
@@ -141,4 +141,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { meal: [1.9, 170, 240, 140] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

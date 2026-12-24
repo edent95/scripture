@@ -156,12 +156,14 @@ const sets = (K0) => {
     },
     boast({ s, now }) {
       sky(0.8); const H = 214, k = ramp(s, 0.4, 5.2), p = ramp(s, 5.2, 6); hills(H - 14, L, R, 0.7); ground(H - 10);
-      // 他往一只羊皮袋里吹气，说那就是他自己；袋子越鼓越大，比房子还高，缝线都绷红了，里面全是空的
-      J.house(-40, H - 4, 70, 62, 0.8); J.house(366, H - 4, 60, 62, 0.8); const w = lerp(26, 118, k), h = lerp(12, 74, k), X = 96 + w, Y = H + 14 - h, sh = Math.sin(now * 14) * 1.8 * p, c = k > 0.6 ? RED : CLAY;
-      for (const [q, e] of [[-0.55, 1], [0.6, 1], [-0.42, -1], [0.66, -1]]) { const x = X + q * w, y = Y + e * h * 0.76; path([[x - 7, y], [x - 4, y + e * 17], [x + 4, y + e * 17], [x + 7, y]]); g.closePath(); fill('#6a4030'); ink(c, 1, 1.8); seg(x - 6, y + e * 12, x + 6, y + e * 12, FAIR, 1, 2); }
-      g.beginPath(); g.moveTo(X - w - 10, Y + 4); g.quadraticCurveTo(X - w, Y + 6, X - w * 0.86, Y - h * 0.4); g.bezierCurveTo(X - w * 0.6, Y - h * 1.25 + sh, X + w * 0.6, Y - h * 1.25 - sh, X + w, Y - h * 0.1); g.bezierCurveTo(X + w * 0.9, Y + h * 1.2, X - w * 0.5, Y + h * 1.2, X - w * 0.88, Y + h * 0.4); g.quadraticCurveTo(X - w, Y + 14, X - w - 10, Y + 13); g.closePath(); fill('#6a4030'); ink(c, 1, 2.6);
-      g.beginPath(); g.moveTo(X - w * 0.8, Y); g.quadraticCurveTo(X, Y - h * 0.4, X + w * 0.92, Y - h * 0.05); ink(FAIR, 0.8, 1.6);
-      red(70, Y + 8, 10, 1); for (let n = 0; n < 5; n++) { const q = (now * 0.9 + n / 5) % 1; seg(lerp(82, 98, q), Y + 5 + (n % 3) * 3, lerp(86, 104, q), Y + 5 + (n % 3) * 3, PALE, 0.9, 1.4); } [[60, 246], [150, 252], [292, 250], [336, 246]].forEach(([x, y]) => man(x, y, 5.6, 0.85));
+      // 他往一只羊皮袋里吹气，说那就是他自己；袋子搁在地上，越鼓越大，比房子还高，缝线都绷红了，里面全是空的
+      J.house(-40, H - 4, 70, 62, 0.8); J.house(366, H - 4, 60, 62, 0.8); const w = lerp(17, 50, k), h = lerp(30, 88, k), X = 172, G = H + 16, sh = Math.sin(now * 14) * 1.4 * p, c = k > 0.6 ? RED : CLAY, nx = X - w * 0.5 - 6, ny = G - h * 1.12;
+      // 皮袋：搁在地上压平了底，上面收成一个歪向左边的袋口，绕着一圈松开的绳
+      g.beginPath(); g.moveTo(X - w * 0.66, G); g.bezierCurveTo(X - w * 1.16, G - h * 0.1, X - w * 1.12 - sh, G - h * 0.72, X - w * 0.4, G - h * 0.88); g.quadraticCurveTo(X - w * 0.36 - 3, G - h, nx - 5, ny + 4); g.lineTo(nx + 6, ny - 5); g.quadraticCurveTo(X - w * 0.1, G - h * 1.0, X + w * 0.06, G - h * 0.92); g.bezierCurveTo(X + w * 1.0 + sh, G - h * 0.82, X + w * 1.2, G - h * 0.12, X + w * 0.68, G); g.quadraticCurveTo(X, G + 5, X - w * 0.66, G); g.closePath(); fill('#6a4030'); ink(c, 1, 2.2);
+      seg(X - w * 0.42 - 3, G - h * 0.93, X - w * 0.05, G - h * 0.985, FAIR, 1, 2.6); g.beginPath(); g.moveTo(X - w * 0.05, G - h * 0.985); g.quadraticCurveTo(X + w * 0.3 + 5, G - h * 0.98, X + w * 0.26 + 4, G - h * 0.72); ink(FAIR, 0.9, 1.5);
+      for (const e of [-0.62, -0.3, 0.06, 0.42]) { g.beginPath(); g.moveTo(X - w * 0.2 + e * w * 0.25, G - h * 0.88); g.quadraticCurveTo(X + e * w * 0.9, G - h * 0.74, X + e * w * 1.1, G - h * 0.5); ink('30,16,14', 0.7, 1.3); }
+      { const S = (t) => [lerp(X - w * 0.9, X + w * 0.92, t), G - h * 0.24 + Math.sin(Math.PI * t) * h * 0.08], P = []; for (let t = 0; t <= 1.001; t += 0.05) P.push(S(t)); path(P); ink(FAIR, 0.8, 1.3); for (let n = 0; n < 11; n++) { const [x, y] = S((n + 0.5) / 11); seg(x - 1, y - 3.6, x + 1, y + 3.6, FAIR, 0.85, 1.2); } }
+      red(nx - 25, ny - 10, 10, 1); for (let n = 0; n < 5; n++) { const q = (now * 0.9 + n / 5) % 1, e = (n % 3) * 3 - 3; seg(lerp(nx - 14, nx - 5, q), lerp(ny - 6, ny - 2, q) + e, lerp(nx - 11, nx - 2, q), lerp(ny - 5, ny - 1, q) + e, PALE, 0.9, 1.4); } [[60, 246], [150, 252], [292, 250], [336, 246]].forEach(([x, y]) => man(x, y, 5.6, 0.85));
     },
     pass({ s, now }) {
       sky(0.8); const H = 206, w = cl(s / 7), x = lerp(-10, 344, w), near = cl(1 - Math.abs(x - 172) / 60); hills(H - 14, L, R, 0.7); ground(H - 12); V.road((t) => [lerp(-420, 820, t), 222], 30, 30);

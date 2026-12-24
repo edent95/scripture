@@ -1,5 +1,5 @@
 // 《尼希米记》第 1 章故事版的画面：书珊宫里的斟酒人，听说耶路撒冷的城墙塌着、城门烧了，坐下来哭，祈祷。
-// 光（全书一致）：尼希米 = 金；兄弟哈拿尼 = 稍大的蓝白；犹大人 = 蓝白；波斯王 = 紫加直筒冠（和《以斯帖记》一样）；以斯拉 = 青绿；
+// 光（全书一致）：尼希米 = 金；兄弟哈拿尼 = 稍大的蓝白；犹大人 = 蓝白；波斯王 = 紫，一道窄金环浮在光上方（带齿的直筒冠放在光上像戴冠的头）；以斯拉 = 青绿；
 // 参巴拉 = 红；多比雅 = 土橙；亚拉伯人基善 = 沙褐；祭司 = 暖白；利未人 = 天青；别处来的敌人 = 暗红；穷人 = 灰蓝白；有钱的贵族 = 淡紫。
 // 上帝没有样子，只有从上面来的金光。
 //
@@ -26,7 +26,9 @@ const rnd = (n) => RND[((Math.round(n) % 1200) + 1200) % 1200];
 
 export function walls(K) {
   const { g, at, ell, fill, ink, light, path, ring, seg } = K;
-  const S = kingdom(K), U = susa(K), { box, fade, haze, one, shape } = S;
+  const S = kingdom(K), U = { ...susa(K) }, { box, fade, haze, one, shape } = S;
+  /** 王：紫光，窄金环浮在上面，和光隔开一点 */
+  U.king = (x, y, r = 8, a = 1) => { if (a <= 0.01) return; light(x, y, r, AHAS, a); fade(a, () => { const v = y - r * 1.75; const w = r * 0.95, d = r * 0.26, h = r * 0.24; ell(x, v - h, w, d); ink('190,140,66', 1, r * 0.08); g.beginPath(); g.ellipse(x, v - h, w, d, 0, Math.PI, 0, true); g.lineTo(x + w, v); g.ellipse(x, v, w, d, 0, 0, Math.PI); g.closePath(); fill('#c08a36'); ink('255,226,158', 1, r * 0.08); for (const q of [-0.5, 0, 0.5]) { ell(x + q * w * 1.2, v - h / 2 + d * Math.sqrt(1 - q * q * 1.44), r * 0.07, r * 0.07); fill('rgb(255,246,220)'); } }); };
   const man = (c) => (x, y, r, now, a = 1) => { haze(x, y, r * 6.5, r * 5.5, 0.5 * a, c); one(x, y, c, r, a, now); };
   const neh = man(GOLD), ezra = man(EZRA), san = man(SANB), tob = man(TOB), gesh = man(GESH);
 

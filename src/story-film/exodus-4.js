@@ -48,7 +48,7 @@ export const BEATS = [
   { at: '变成了一条蛇', set: 'rod', dur: 7, p: { snake: 1 } },
   { at: '抓住它的尾巴', set: 'rod', dur: 6, p: { snake: 0 } },
   { at: '手得了皮肤病', set: 'bosom', dur: 6.5, p: { white: 1 } },
-  { at: '手已经好了', set: 'bosom', dur: 6, p: { white: 0 } },
+  { at: '手已经好了', set: 'bosom', dur: 6, p: { white: 0, cu: 1 } },
   { at: '从尼罗河里取些水', set: 'pour', dur: 7, p: { on: 1 } },
   { at: '我向来不是会说话的人', set: 'mouth', dur: 6, p: { help: 0 } },
   { at: '是谁给人造了嘴', set: 'mouth', dur: 6.5, p: { help: 1 } },
@@ -100,7 +100,7 @@ const sets = (K) => {
       fold([[70, -220], [64, 140, 50, 330], [318, 330], [300, 140, 296, -220]], '#3a3040'); for (let n = 0; n < 6; n++) { shape([[196 + n * 9, -220], [194 + n * 11, 140, 190 + n * 14, 330]]); ink('150,130,140', 0.4, 1.2); } if (t > 0.3) draw();
       // 一整块羊毛布披下来，直直的两幅，边上有穗子（没有腰带、没有交叉的衣领）
       const panel = (l0, l1, r0, r1, c, e) => { fold([[l0, -220], [lerp(l0, l1, 0.4), 140, l1, 330], [r1, 330], [lerp(r0, r1, 0.4), 140, r0, -220]], c); for (let n = 1; n < 7; n++) { const u = n / 7; shape([[lerp(l0, r0, u), -220], [lerp(lerp(l0, r0, u), lerp(l1, r1, u), 0.4) + Math.sin(n * 2) * 4, 140, lerp(l1, r1, u), 330]]); ink('176,140,140', 0.4, 1.2); } const x0 = e > 0 ? r0 : l0, x1 = e > 0 ? r1 : l1; for (let v = -208; v < 320; v += 9) { const q = Math.max(0, (v + 20) / 350), xx = lerp(x0, x1, v < -20 ? 0 : q); seg(xx, v, xx + e * 8, v + 5, STRAW, 0.95, 1.5); } };
-      panel(262, 268, 322, 356, '#54404e', -1); panel(48, 20, 214, 204, '#5c4656', 1); for (const v of [250, 262]) { g.beginPath(); g.moveTo(26, v); g.quadraticCurveTo(110, v + 8, 206, v); ink(v === 250 ? '150,214,204' : STRAW, 0.9, 2.4); } glow(x, y, 70, 0.5 * t, GOLD); if (t <= 0.3) draw();
+      panel(262, 268, 322, 356, '#54404e', -1); panel(48, 20, 214, 204, '#5c4656', 1); for (const v of [250, 262]) { g.beginPath(); g.moveTo(26, v); g.quadraticCurveTo(110, v + 8, 206, v); ink(v === 250 ? '150,214,204' : STRAW, 0.9, 2.4); } glow(x, y, 70, 0.5 * t, GOLD); if (!sick) glow(x, y, 130, 0.8 * out, GOLD); if (t <= 0.3) draw();
     },
     pour({ s, now }) {
       // 河里取来的水，倒在裂开的干地上，落地就红了
@@ -172,4 +172,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { bosom: [1.6, 320, 205, 130] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

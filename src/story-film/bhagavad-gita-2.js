@@ -5,7 +5,7 @@ import { KRISHNA, RAJAS, RED, RND, SELF, SILVER, TAMAS, gita } from './bhagavad-
 
 export const BEATS = [
   { at: '他满眼泪水，心神慌乱', set: 'car', dur: 5.5, p: { tears: 1 } },
-  { at: '抛开这种卑微的软弱', set: 'car', dur: 5.5, p: { call: 1 } },
+  { at: '抛开这种卑微的软弱', set: 'car', dur: 5.5, p: { call: 1, z: 1 } },
   { at: '我怎么能用箭去射', set: 'elders', dur: 6, p: { on: 1 } },
   { at: '到底哪条路确实更好', set: 'fork', dur: 6, p: { on: 1 } },
   { at: '像是带着微笑', set: 'between', dur: 6, p: { on: 1 } },
@@ -37,7 +37,7 @@ export const BEATS = [
   { at: '江河之水不断流入大海', set: 'ocean', dur: 6.5, p: { on: 1 } },
   { at: '不执着『我的』', set: 'merge', dur: 8, p: { on: 1 } },
 ];
-const START = { car: { tears: 0, call: 0, ask: 0 }, ship: { storm: 0.06, on: 0 }, ocean: { storm: 0, on: 0 }, well: { storm: 0, on: 0 } };
+const START = { car: { tears: 0, call: 0, ask: 0, z: 0 }, ship: { storm: 0.06, on: 0 }, ocean: { storm: 0, on: 0 }, well: { storm: 0, on: 0 } };
 for (const b of BEATS) START[b.set] ??= { on: 0 };
 
 /** 第 2、3 章共用：真我的小火、身体的薄壳、果子、井台上的水罐这类 */
@@ -67,6 +67,8 @@ export function props(K) {
 }
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, clouds, dawn, ell, fill, ink, light, path, ring, sea, seg, ship, sky, water } = K;
   const { arjuna, arrow, chariot, cockpit, dots, flag, gandiva, ground, hills, host, krishna } = gita(K);
   const { flame, pod, fruit, fire, thread, glow, hut, crown, cup, bowl } = props(K);
@@ -75,7 +77,7 @@ const sets = (K) => {
 
   return {
     car({ s, now, p }) {
-      sky(0.5); dawn(0.4 + 0.2 * p.ask); hills(120, L, R, 0.8); ground(132, '#231f2e'); for (const e of [-1, 1]) for (let r = 0; r < 3; r++) for (let n = 0; n < 9; n++) light(200 + e * (120 + n * 17 + r * 8), 142 + r * 11, 2.3, e < 0 ? LAMP : RED, 0.65);
+      push(p.z, 208, 198, 1.55); sky(0.5); dawn(0.4 + 0.2 * p.ask); hills(120, L, R, 0.8); ground(132, '#231f2e'); for (const e of [-1, 1]) for (let r = 0; r < 3; r++) for (let n = 0; n < 9; n++) light(200 + e * (120 + n * 17 + r * 8), 142 + r * 11, 2.3, e < 0 ? LAMP : RED, 0.65);
       cockpit(); gandiva(232, 250, 0.7, Math.PI / 2 + 0.08, 0, { arrow: 0 }); for (let n = 0; n < 2; n++) arrow(290 + n * 16, 232 + n * 9, 0.3 + n * 0.25, 0.8);
       const x = 142, y = 226 - 5 * p.call - 22 * p.ask; arjuna(x, y, 0.72 + 0.1 * p.call + 0.28 * p.ask, 9 + p.ask);
       if (p.tears > 0.02) for (let n = 0; n < 9; n++) { const t = (now * 0.42 + RND[n + 7] * 3) % 1, u = x + (n - 4) * 5, v = y + 8 + t * t * 28; g.beginPath(); g.moveTo(u, v - 8); g.quadraticCurveTo(u + 5.4, v + 1.6, u, v + 3.6); g.quadraticCurveTo(u - 5.4, v + 1.6, u, v - 8); fill(`rgba(${LAMP},${p.tears * Math.sin(Math.PI * cl(t * 1.1))})`); } if (p.tears > 0.02) for (let n = 0; n < 3; n++) { ell(x, y + 39, 12 + n * 11, 2.4 + n * 2); ink(LAMP, p.tears * (0.6 - n * 0.17), 1); }
@@ -84,7 +86,7 @@ const sets = (K) => {
     },
     elders({ s, now }) {
       field(0.45); const t = ramp(s, 1.4, 4.6);
-      for (const [x, y, e] of [[292, 132, 0], [352, 142, 1]]) { glow(x, y, 60, SILVER, 0.3 * (1 - t)); light(x, y, 11, SILVER, 1 - 0.82 * t); ring(x, y, 11, SILVER, 1, 1.4); for (let n = 0; n < 3; n++) ring(x, y, 17 + n * 7, SILVER, (0.6 - n * 0.16) * (1 - 0.6 * t), 1); if (e) { seg(x + 18, 222, x + 18, y - 26, GOLD, 0.95, 2.4); ell(x + 18, y - 28, 3.4, 3.4); fill(`rgba(${GOLD},1)`); } else flag(x - 20, 222, 132, SILVER, now, 0, 1.6); }
+      for (const [x, y, e] of [[292, 122, 0], [352, 172, 1]]) { const r = e ? 7.5 : 12; glow(x, y, 60, SILVER, 0.3 * (1 - t)); light(x, y, r, SILVER, 1 - 0.82 * t); ring(x, y, r, SILVER, 1, 1.4); for (let n = 0; n < (e ? 1 : 3); n++) ring(x, y, r + 6 + n * 7, SILVER, (0.6 - n * 0.16) * (1 - 0.6 * t), 1); if (e) { seg(x + 18, 222, x + 18, y - 26, GOLD, 0.95, 2.4); ell(x + 18, y - 28, 3.4, 3.4); fill(`rgba(${GOLD},1)`); } else flag(x - 20, 222, 132, SILVER, now, 0, 1.6); }
       // 享受的杯子一点一点染红；讨饭的碗是干净的
       glow(212, 200, 64, RED, 0.6 * t); cup(212, 236, 1.7, t > 0.02 ? `rgb(${Math.round(lerp(138, 158, t))},${Math.round(lerp(106, 34, t))},${Math.round(lerp(42, 34, t))})` : '#8a6a2a', t > 0.6 ? '240,150,120' : GOLD); if (t > 0.05) for (let n = 0; n < 5; n++) { const q = cl(t * 1.5 - n * 0.12); seg(195 + n * 8.5, 180, 195 + n * 8.5, 180 + q * (18 + (n % 3) * 9), RED, 0.95, 2.6); }
       bowl(104, 236, 1.4); glow(104, 218, 50, GOLD, 0.4); arjuna(58, 200, 1, 9.5);
@@ -123,18 +125,15 @@ const sets = (K) => {
       flame(200, 162, 2.1); for (let n = 0; n < 3; n++) ring(200, 142, 34 + n * 10 + Math.sin(now * 1.2 + n), SELF, ramp(s, 1.6, 3) * (0.65 - n * 0.18), 1.1);
     },
     cloth({ s, now }) {
-      // 那时穿的是不缝的长布，一圈圈裹在身上。旧的磨破了滑落成一堆，小火换过去，新的一幅从脚往上裹起来
+      // 那时穿的是不缝的长布。搭在横杆上，不裹成人的样子：旧的磨破了滑落成一堆，小火移到新的那一幅旁边
       night(236); const off = ramp(s, 1.2, 3.4), go = ramp(s, 2.6, 4), on = ramp(s, 3.6, 6.2);
-      const wrap = (x, y, old, show, a = 1) => at(x, y, 0, () => { if (a <= 0.01 || show <= 0.01) return; const c = old ? '190,160,136' : SILVER, sway = Math.sin(now * 1.2 + x) * 1.5; g.globalAlpha = a; g.save(); g.beginPath(); g.rect(-90, 20 - 180 * show, 180, 240); g.clip();
-        g.beginPath(); g.moveTo(-34, -98); g.bezierCurveTo(-52, -70, -48, -34, -52 + sway, -2); if (old) for (let n = 0; n < 12; n++) g.lineTo(-47 + n * 8.6 + sway, n % 2 ? -1 : -8 - (n % 3) * 3); else g.quadraticCurveTo(sway, 9, 52 + sway, -2); g.lineTo(52 + sway, -2); g.bezierCurveTo(48, -30, 53, -46, 43, -68); g.quadraticCurveTo(12, -70, -8, -112); g.quadraticCurveTo(-24, -112, -34, -98); g.closePath(); fill(old ? '#54464a' : '#3a5a96'); ink(c, 1, 1.8);
-        for (let n = 0; n < 6; n++) { g.beginPath(); g.moveTo(-31 + n * 3.6, -101 - n * 1.6); g.bezierCurveTo(-18 + n * 5, -74 + n * 2, 8 + n * 5, -58 + n * 3, 45 - n * 0.4, -62 + n * 9); ink(c, 0.6, 1); } // 斜着绕过胸前的褶
-        for (let n = 0; n < 8; n++) { g.beginPath(); g.moveTo(-6 + n * 1.8, -42); g.quadraticCurveTo(-10 + n * 4, -22, -24 + n * 7 + sway, -4); ink(c, 0.7, 1); } g.beginPath(); g.moveTo(-46, -42); g.quadraticCurveTo(0, -31, 47, -42); ink(old ? c : GOLD, 1, old ? 1.4 : 3); // 腰上掖住，前面垂下一把褶
-        g.beginPath(); g.moveTo(-34, -99); g.quadraticCurveTo(-20, -116, -8, -112); g.bezierCurveTo(-14, -88, -20, -66, -21 + sway, -50); g.lineTo(-45 + sway, -53); g.bezierCurveTo(-46, -72, -42, -88, -34, -99); g.closePath(); fill(old ? '#604f50' : '#4a6cae'); ink(c, 1, 1.5); for (let n = 1; n < 4; n++) { g.beginPath(); g.moveTo(-32 + n * 6, -103 - n); g.quadraticCurveTo(-39 + n * 6, -76, -45 + n * 6 + sway, -54); ink(c, 0.55, 0.9); } // 搭过肩头垂下来的那一头
-        if (old) { for (const [u, v, r] of [[26, -50, 6], [-34, -20, 7], [33, -16, 5]]) { ell(u, v, r, r * 0.75); fill('#141a34'); ink(c, 1, 1.1); } for (const [u, v] of [[8, -60], [-42, -76], [14, -22]]) { g.beginPath(); g.rect(u, v, 14, 12); fill('#8a6a50'); ink(c, 1, 1); for (let n = 0; n < 4; n++) { seg(u - 2, v + 1 + n * 3.3, u + 2, v + 1 + n * 3.3, GOLD, 0.9, 0.9); seg(u + 12, v + 1 + n * 3.3, u + 16, v + 1 + n * 3.3, GOLD, 0.9, 0.9); } } } else { for (const d of [0, 4.5]) { g.beginPath(); g.moveTo(-50 + sway, -9 - d); g.quadraticCurveTo(sway, 1 - d, 50 + sway, -9 - d); ink(GOLD, 1, d ? 1 : 2.2); seg(-22 + sway, -55 - d, -45 + sway, -58 - d, GOLD, 1, d ? 1 : 2); } for (let n = 0; n < 13; n++) { ell(-46 + n * 7.7 + sway, -15 + Math.sin((n / 12) * Math.PI) * 6, 1.4, 1.4); fill(`rgba(${GOLD},1)`); } g.beginPath(); g.moveTo(-7, -111); g.quadraticCurveTo(13, -69, 43, -67); ink(GOLD, 1, 2.2); } g.restore(); g.globalAlpha = 1; });
-      pod(118, 236, 2.2, { a: 0.9, old: 0.3, gone: go }); pod(278, 236, 2.2, { a: 0.35 + 0.65 * go, c: SELF }); if (off < 0.99) { g.save(); g.beginPath(); g.rect(20, 0, 200, 238); g.clip(); at(118, 236 + off * 70, 0, () => { g.scale(1 + off * 0.35, 1 - off * 0.55); wrap(0, 0, 1, 1, 1 - off * off); }); g.restore(); }
+      const rack = (x) => { for (const e of [-50, 50]) seg(x + e, 238, x + e, 118, GOLD, 0.9, 2.6); seg(x - 58, 118, x + 58, 118, GOLD, 1, 3.2); };
+      const cloth = (x, h, old) => { if (h < 2) return; const c = old ? '190,160,136' : SILVER, w = 38, sw = (q) => Math.sin(now * 1.2 + q * 4) * 1.4; g.beginPath(); g.moveTo(x - w, 116); g.lineTo(x + w, 116); for (let n = 0; n <= 12; n++) g.lineTo(x + w - (n * w) / 6 + sw(n / 12), 116 + h - (old ? (n % 2) * 6 : 0)); g.closePath(); fill(old ? '#54464a' : '#3a5a96'); ink(c, 1, 1.7); for (let n = 1; n < 8; n++) { const q = x - w + (n * w) / 4; seg(q, 122, q + sw(n / 8), 116 + h - 7, c, 0.5, 1); }
+        if (old) { for (const [u, v, r] of [[-18, 34, 6], [16, 62, 7]]) if (v + 8 < h) { ell(x + u, 116 + v, r, r * 0.75); fill('#141a34'); ink(c, 1, 1.1); } if (h > 40) { g.beginPath(); g.rect(x + 8, 134, 14, 12); fill('#8a6a50'); ink(c, 1, 1); } } else for (const d of [5, 10]) seg(x - w + 1, 116 + h - d, x + w - 1, 116 + h - d, GOLD, 1, d > 5 ? 1 : 2.2); };
+      rack(118); rack(290); if (off < 0.98) { g.save(); g.beginPath(); g.rect(20, 0, 200, 238); g.clip(); at(0, off * 112, 0, () => cloth(118, 96, 1)); g.restore(); }
       if (off > 0.35) { const q = cl((off - 0.35) / 0.5); at(118, 240, 0, () => { g.scale(1.15, q); g.beginPath(); g.moveTo(-66, 0); g.bezierCurveTo(-62, -16, -46, -13, -36, -22); g.bezierCurveTo(-22, -34, -6, -22, 6, -29); g.bezierCurveTo(22, -34, 30, -16, 46, -15); g.bezierCurveTo(60, -13, 64, -5, 72, 0); g.closePath(); fill('#54464a'); ink('190,160,136', 1, 1.7); for (let n = 0; n < 8; n++) { g.beginPath(); g.moveTo(-56 + n * 15, -2); g.bezierCurveTo(-50 + n * 14, -13, -38 + n * 11, -10, -30 + n * 9, -21 + (n % 3) * 3); ink('190,160,136', 0.7, 1.1); } g.beginPath(); g.rect(10, -19, 14, 11); fill('#8a6a50'); ink('190,160,136', 1, 1); for (let n = 0; n < 4; n++) seg(8, -18 + n * 3, 12, -18 + n * 3, GOLD, 0.9, 0.9); ell(-30, -9, 6, 4); fill('#141a34'); ink('190,160,136', 1, 1); }); }
-      { const k = 1 - on, x = 364; if (k > 0.02) { for (let n = 0; n < 5; n++) { g.globalAlpha = cl(k * 5 - n); g.beginPath(); g.roundRect(x - 24, 228 - n * 7, 48, 7.4, 3); fill(n % 2 ? '#4a6cae' : '#3a5a96'); ink(SILVER, 1, 1.3); seg(x - 19, 231 - n * 7, x - 19, 233 - n * 7, GOLD, 1, 3); } g.globalAlpha = 1; } if (on > 0.02 && on < 0.98) { const y = 256 - 180 * 0.8 * on, Q = (d) => { g.moveTo(278 + 40, y + d); g.bezierCurveTo(350, y - 14 + d, 372, y + 30 + d, x, 226); }; g.beginPath(); Q(0); ink('74,108,174', 1, 13); g.beginPath(); Q(-6); ink(GOLD, 1, 1.6); g.beginPath(); Q(6); ink(SILVER, 0.9, 1.2); } } // 叠好的新布，一头牵过去
-      glow(278, 170, 100, SELF, 0.4 * go); wrap(278, 236, 0, on * 0.82); flame(lerp(118, 278, go), 137 - Math.sin(Math.PI * go) * 60, 1.3);
+      { const k = 1 - on, x = 364; if (k > 0.02) { for (let n = 0; n < 5; n++) { g.globalAlpha = cl(k * 5 - n); g.beginPath(); g.roundRect(x - 24, 228 - n * 7, 48, 7.4, 3); fill(n % 2 ? '#4a6cae' : '#3a5a96'); ink(SILVER, 1, 1.3); seg(x - 19, 231 - n * 7, x - 19, 233 - n * 7, GOLD, 1, 3); } g.globalAlpha = 1; } if (on > 0.02 && on < 0.98) { const y = 116 + 98 * on, Q = (d) => { g.moveTo(326, y + d); g.bezierCurveTo(350, y - 14 + d, 372, y + 30 + d, x, 226); }; g.beginPath(); Q(0); ink('74,108,174', 1, 13); g.beginPath(); Q(-6); ink(GOLD, 1, 1.6); g.beginPath(); Q(6); ink(SILVER, 0.9, 1.2); } } // 叠好的新布，一头牵过去
+      cloth(290, 98 * on, 0); const fx = lerp(40, 214, go), fy = 206 - Math.sin(Math.PI * go) * 130; glow(fx, fy, 70, SELF, 0.5); flame(fx, fy, 1.3);
     },
     four({ s, now }) {
       sky(0.8); const a = (n) => ramp(s, 0.2 + n * 1.2, 1.6 + n * 1.2), cx = 200, cy = 140;

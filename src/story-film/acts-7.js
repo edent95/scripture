@@ -14,6 +14,7 @@ import { BEATS as X40, createFilm as x40 } from './exodus-40.js';
 import { BEATS as D7, createFilm as d7 } from './2samuel-7.js';
 import { GOLD, L, LAMP, R, cl, lerp, makeFilm, ramp } from './kit.js';
 import { FOE, HOLY, PHAR, RND, SAUL, STEPHEN, STONE, actsProps, scatter } from './acts-1.js';
+import { plain } from './acts-3.js';
 
 const DIM = '140,158,204', WARM = '255,232,176', b = (at, set, dur = 6.5, p = {}) => ({ at, set, dur, p });
 // 现成的画面：[刻名, 哪一章, 刻表, 那一刻的锚点]
@@ -22,7 +23,7 @@ const OLD = [
   ['sold', f39, B39, '约瑟被带下埃及去'], ['chariot', f41, B41, '坐自己的第二辆车'], ['famine', f41, B41, '各地都有饥荒，埃及全地却有粮食'], ['family', f46, B46, '来到埃及。儿子和孙子'],
   ['many', x1, X1, '一代比一代多'], ['order', x1, X1, '命令他所有的百姓'], ['hidden', x2, X2, '就把他藏了三个月'], ['basket', x2, X2, '她打开一看'], ['palace', x2, X2, '他就成了她的儿子'],
   ['burdens', x2, X2, '看见他们背的重担'], ['fight', x2, X2, '两个希伯来人在打架'], ['flee', x2, X2, '摩西逃走了'], ['bush', x3, X3, '在一丛荆棘里的火焰中向他显现'], ['shoes', x3, X3, '把你脚上的鞋脱掉'], ['go', x3, X3, '现在你去吧，我要派你'],
-  ['sea', x14, X14, '水分开了，海中间露出干地'], ['tablets', x32, X32, '两面都写着字'], ['calf', x32, X32, '做成一头铸的牛犊'], ['tent', x40, X40, '白天，云彩停在帐幕上面'], ['build', d7, D7, '他要为我的名建造'],
+  ['sea', x14, X14, '水分开了，海中间露出干地'], ['calf', x32, X32, '做成一头铸的牛犊'], ['tent', x40, X40, '白天，云彩停在帐幕上面'], ['build', d7, D7, '他要为我的名建造'],
 ];
 export const BEATS = [
   b('这些事是真的吗', 'asked', 6.5),
@@ -74,12 +75,12 @@ const START = Object.fromEntries(BEATS.map((q) => [q.set, {}]));
 const FOLK = scatter(60, L, R, 214, 270, 7701, 21), CAMP = scatter(110, L, R, 206, 276, 7702, 16), ROCKS = scatter(40, 110, 330, 216, 272, 7703, 19);
 
 const sets = (K) => {
-  const A = actsProps(K), { g, at, ell, fill, hills, ink, light, palm, path, seg, sky } = K;
+  const A = plain(K, actsProps(K)), { g, at, ell, fill, hills, ink, light, palm, path, seg, sky } = K;
   const { box, breath, council, curve, day, fade, far, ground, haze, hollow, jesus, jordan, one, outside, prints, quad, road, say, shade, shape, spear, stone, temple } = A;
   /** 山羊毛帐棚 */
   const tent = (x, y, k, lit = 0.5) => at(x, y, 0, () => { g.scale(k, k); for (const e of [-1, 1]) seg(e * 42, -20, e * 58, 2, '200,170,120', 0.8, 0.9); path([[-46, 0], [-46, -19], [-26, -28], [0, -31], [26, -28], [46, -19], [46, 0]]); g.closePath(); fill('#2a2430'); ink('206,180,146', 1, 1.5); for (const e of [-34, -22, 24, 36]) seg(e, -21, e, -1, '206,180,146', 0.35, 1); box(-12, -21, 24, 21, `rgba(246,206,128,${0.08 + 0.9 * lit})`, '206,180,146', 0.9, 1); });
-  /** 搭成一堆的羊毛外衣：软边、几道褶、一头的穗子 */
-  const coat = (x, y, k, n) => { const [c, e] = [['#6a5a48', '226,200,160'], ['#5a3f3a', '222,166,140'], ['#4c5668', '186,200,226'], ['#66603e', '220,210,150'], ['#574660', '206,180,222']][n % 5]; at(x, y, 0, () => { g.scale(n % 2 ? -k : k, k); shape([[-27, 5], [-26, -5, -15, -8], [-6, -13, 4, -9], [16, -11, 22, -3], [31, 1, 27, 6], [10, 10, -6, 7], [-18, 10, -27, 5]]); g.closePath(); fill(c); ink(e, 1, 1.3); for (const [u, v, a, b, z, w] of [[-17, -7, -10, -1, -14, 6], [-4, -10, 3, -3, -2, 7], [9, -9, 13, -1, 10, 7]]) { shape([[u, v], [a, b, z, w]]); ink(e, 0.6, 1); } for (let m = 0; m < 5; m++) seg(15 + m * 3, 7 - m * 0.3, 16 + m * 3, 12 - m * 0.4, e, 0.8, 1); }); };
+  /** 叠平的羊毛外衣：两层方布，一道织纹，一头的穗子 */
+  const coat = (x, y, k, n) => { const [c, e] = [['#6a5a48', '226,200,160'], ['#5a3f3a', '222,166,140'], ['#4c5668', '186,200,226'], ['#66603e', '220,210,150'], ['#574660', '206,180,222']][n % 5]; at(x, y, 0, () => { g.scale(n % 2 ? -k : k, k); for (const v of [6, -2]) { quad([[-22, v - 7], [20, v - 7], [22, v], [-24, v]], c, e, 1, 1.3); quad([[-24, v], [22, v], [22, v + 4], [-24, v + 4]], c, e, 1, 1.1); } for (const u of [-13, -9]) seg(u, -9, u - 1, 2, e, 0.7, 1.4); for (let m = 0; m < 5; m++) seg(4 + m * 4, 10, 4 + m * 4, 14, e, 0.8, 1); }); };
   const pyramids = (x, y, k) => { for (const [d, z] of [[0, 1], [52, 0.7], [-44, 0.6]]) { path([[x + (d - 44 * z) * k, y], [x + d * k, y - 56 * z * k], [x + (d + 46 * z) * k, y]]); g.closePath(); fill('#3a3440'); ink('226,196,140', 0.95, 1.2); seg(x + d * k, y - 56 * z * k, x + (d + 12 * z) * k, y, '226,196,140', 0.5, 0.8); } };
   const sinai = (x, y, k) => { path([[-120, 0], [-84, -46], [-62, -58], [-40, -104], [-18, -112], [0, -140], [22, -118], [40, -96], [58, -60], [90, -34], [124, 0]].map(([u, v]) => [x + u * k, y + v * k])); g.closePath(); fill('#2b3350'); ink(STONE, 1, 1.5); for (let n = 0; n < 8; n++) seg(x + (-56 + n * 16) * k, y - (20 + ((n * 29) % 60)) * k, x + (-62 + n * 16) * k, y - (6 + ((n * 29) % 60)) * k, STONE, 0.4, 1); };
   /** 城外：城门、城墙；司提反在 (230, 236) 附近 */
@@ -154,6 +155,10 @@ const sets = (K) => {
     out({ s, now }) {
       // 一群淡紫和红的拥着他，从城门出来
       const k = ramp(s, 0, 5.8), X = lerp(70, 230, k), Y = lerp(196, 236, k); field(now, 0.45); prints((t) => [lerp(74, X, t), lerp(212, Y + 14, t)], 1, STEPHEN, 1.1, 0.08); for (let n = 0; n < 18; n++) { const u = cl(k * 1.15 - (n % 5) * 0.03), a = n * 2.4, r = 34 + (n % 4) * 13; if (u <= 0.02) continue; one(lerp(72, 230 + Math.cos(a) * r * 1.2, u), lerp(196, 236 + Math.sin(a) * r * 0.42, u), n % 3 ? PHAR : '226,110,88', 5, ramp(u, 0, 0.1), now); } haze(X, Y, 44, 30, 1, STEPHEN); one(X, Y, STEPHEN, 9, 1, now);
+    },
+    tablets({ s, now }) {
+      // 两块石板的近景：一行行短横的刻痕亮起来（不刻成字形）
+      const k = cl(s / 5); sky(0.8); far(252, 0.5); ground(256, '#2c2430'); haze(200, 130, 240, 150, 0.5 + 0.3 * k, HOLY); [[116, 136, 0.06], [284, 130, -0.05]].forEach(([x, y, r], b) => at(x, y, r, () => { quad([[-56, -82], [54, -82], [62, -76], [-48, -76]], '#6a6484', LAMP, 1, 1.2); quad([[54, -82], [62, -76], [62, 88], [54, 82]], '#3f3b58', LAMP, 1, 1.2); quad([[-56, -82], [54, -82], [54, 82], [-56, 82]], '#554f70', LAMP, 1, 1.6); for (let n = 0; n < 11; n++) { const q = cl(k * 13 - n - b); for (let m = 0, u = -45; u < 40; m++) { const w = 6 + RND[(n * 9 + m + b * 40) % RND.length][0] * 13, v = -68 + n * 13.6; if (u + w > 45) break; seg(u, v, u + w, v, '30,26,48', 1, 3); if (q > 0) seg(u, v, u + w, v, '255,226,158', 0.9 * q, 1.7); u += w + 6; } } })); haze(200, 252, 60, 34, 0.9); one(200, 250, GOLD, 8, 1, now); seg(216, 266, 219, 224, '226,176,110', 1, 2.6);
     },
     coats({ s, now }) {
       // 近看：一件件叠好的外衣放在一点暗橙旁边

@@ -92,14 +92,14 @@ const sets = (K) => {
     },
     fallen({ s, now }) {
       // 拉近：行囊倒在路边，信滚了出来，声音一圈圈从上面下来
-      const k = ramp(s, 0.2, 4); day(0.6); far(110, 0.8); g.fillStyle = '#2f3046'; g.fillRect(L * 2, 126, 2500, 600); olive(40, 170, 1.1, now); olive(380, 160, 0.9, now); olive(-120, 176, 1.2, now); olive(520, 170, 1.2, now); road((t) => [lerp(L, R, t), 226 + Math.sin(t * 8) * 6], 96, 96); flood(now, 1); pack(lerp(200, 170, k), 236, 2.1, ramp(s, 0.4, 4.6)); staff(66, 268, 130, 246);  for (let n = 0; n < 5; n++) { const q = (now * 0.2 + n / 5) % 1; g.beginPath(); g.arc(200, -110, 60 + q * 260, Math.PI * 0.24, Math.PI * 0.76); ink('255,252,240', 0.95 * k * Math.sin(Math.PI * q), 2.2); }
+      const k = ramp(s, 0.2, 4); day(0.6); far(110, 0.8); g.fillStyle = '#2f3046'; g.fillRect(L * 2, 126, 2500, 600); olive(40, 170, 1.1, now); olive(380, 160, 0.9, now); olive(-120, 176, 1.2, now); olive(520, 170, 1.2, now); road((t) => [lerp(L, R, t), 226 + Math.sin(t * 8) * 6], 96, 96); flood(now, 1); pack(lerp(200, 170, k), 236, 2.1, ramp(s, 0.4, 4.6)); staff(66, 268, 130, 246);  for (const x of [150, 206, 262]) A.pour(x, -30, lerp(x, 206, 0.7), 206, now + x, '255,254,246', k, { n: 22, r: 3, w: 8 });
     },
     iam({ s, now }) {
       // 你迫害的那些人，和那片光是连着的：关在牢里的每一点，都有一根光丝接到上面
       const k = ramp(s, 0.4, 5.4); sky(1); far(150, 0.6); ground(186, '#1a2340'); haze(200, 20, 330, 150, 1.2); haze(200, 10, 160, 80, 1.2, '255,244,214'); A.beams(200, 24, 1, 20, 70, 28); [[54, 216], [128, 232], [200, 216], [272, 232], [346, 216]].forEach(([x, y], n) => { const q = ramp(k, n * 0.1, 0.5 + n * 0.1); y = 226; if (!n) { wall(L, 178, 1240, 64, '#222c4c', 14); box(L, 171, 1240, 8, '#4a5170', STONE, 1, 1.3); } box(x - 25, y - 32, 50, 44, '#27314f', STONE, 1, 1.4); one(x, y - 8, LAMP, 6, 1, now); haze(x, y - 8, 40 * q, 34 * q, q); for (let e = -18; e <= 18; e += 9) seg(x + e, y - 32, x + e, y + 12, '176,186,212', 0.95, 2); if (q > 0) trail((t) => [lerp(200, x, t), lerp(34, y - 34, t) + Math.sin(t * Math.PI) * 6], q, GOLD, 1.7, 0.035); });
     },
     mates({ s, now }) {
-      const k = ramp(s, 0.4, 4.6); way(now, 0.6); flood(now, 1 - 0.8 * k); pack(254, 252, 1.1, 1); staff(176, 264, 214, 250); [[112, 222], [146, 236], [92, 240], [128, 256]].forEach(([x, y], n) => { one(x - 10 * k, y, LAMP, 6, 1, now); for (let m = 0; m < 3; m++) { const q = (now * 0.24 + m / 3 + n * 0.2) % 1; ring(x - 10 * k, y, 10 + q * 16, '255,246,220', 0.75 * (1 - q), 1.2); } }); one(214, 226, SAUL, 7, k, now);
+      const k = ramp(s, 0.4, 4.6); way(now, 0.6); flood(now, 1 - 0.8 * k); pack(254, 252, 1.1, 1); staff(176, 264, 214, 250); [[104, 214], [150, 236], [66, 232], [112, 260]].forEach(([x, y]) => { haze(x - 10 * k, y, 34, 26, 0.8 * k, '255,246,220'); one(x - 10 * k, y, LAMP, 6, 1, now); }); one(214, 226, SAUL, 7, k, now);
     },
     blind({ s, now }) {
       // 周围的路、树、城一样样暗下去，只剩他自己
@@ -113,7 +113,7 @@ const sets = (K) => {
       const k = cl(s / 7), w = k < 1 ? 0.5 + 0.5 * Math.cos(k * 3 * TAU) : 1; chamber(now, { night: w, lit: 0.25, win: 90 }); g.fillStyle = 'rgba(6,9,20,0.4)'; g.fillRect(L * 2, -500, 2500, 1300); g.fillStyle = `rgba(150,184,236,${0.7 * (1 - w)})`; g.fillRect(67, 77, 46, 44); for (let n = 0; n < 3; n++) if (k > (n + 0.8) / 3) seg(256 + n * 12, 112, 258 + n * 12, 134, '255,232,176', 1, 2.6); mat(140, 246, 60); one(140, 216, SAUL, 7.6, 0.75, now); meal(272, 238, 1.2);
     },
     called({ s, now }) {
-      const k = ramp(s, 0.4, 3.4); sky(1); far(150, 0.7); for (const [x, q] of [[-240, 1], [-110, 1.1], [20, 1], [340, 1.1], [470, 1], [600, 1.1]]) house(x, 196, q, now, { lit: 0.12 }); house(180, 200, 1.2, now, { lit: 0.6, up: 1 }); paving(200, '#1f2745'); haze(286, 40, 170 * k + 10, 110 * k + 10, 1.1 * k, HOLY); for (let n = 0; n < 5; n++) { const q = (now * 0.22 + n / 5) % 1; g.beginPath(); g.arc(286, 20, 40 + q * 170, 1.4, 2.6); ink(HOLY, 0.95 * k * Math.sin(Math.PI * q), 1.6); } const x = lerp(180, 214, k); AN(x, lerp(208, 232, k), now, lerp(5, 8.4, k)); haze(x, 230, 60 * k, 40 * k, k, ANANIAS);
+      const k = ramp(s, 0.4, 3.4); sky(1); far(150, 0.7); for (const [x, q] of [[-240, 1], [-110, 1.1], [20, 1], [340, 1.1], [470, 1], [600, 1.1]]) house(x, 196, q, now, { lit: 0.12 }); house(180, 200, 1.2, now, { lit: 0.6, up: 1 }); paving(200, '#1f2745'); haze(286, 40, 170 * k + 10, 110 * k + 10, 1.1 * k, HOLY); const x = lerp(180, 214, k); A.pour(286, 44, x + 6, 218, now, HOLY, k, { n: 30, r: 2.5, w: 9 }); AN(x, lerp(208, 232, k), now, lerp(5, 8.4, k)); haze(x, 230, 60 * k, 40 * k, k, ANANIAS);
     },
     straight({ s, now }) {
       // 一条笔直的长街，两边是柱子，从城这头通到那头；有一户亮着

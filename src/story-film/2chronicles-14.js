@@ -26,6 +26,8 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 const sets = (K) => {
   const { at, fill, g, ink, path, seg, sky } = K;
   const S = judah(K), { above, ashlar, box, bigShield, chariot, curve, day, dust, fade, fort, gone, haze, idol, jeru, king, land, mob, one, parch, pavis, pts, road, sheep, smoke, spear, tower, who, wild } = S;
+  /** 粗石：有棱角、底宽顶窄，不是圆头的碑 */
+  const rough = (x, y, k, rot = 0) => K.at(x, y, rot, () => { const { g, path, fill, ink } = K; g.scale(k, k); path([[-14, 0], [-12, -13], [-8, -17], [-7, -33], [-2, -45], [3, -38], [5, -25], [10, -19], [14, 0]]); g.closePath(); fill('#565d78'); ink('226,220,206', 1, 1.3); path([[-2, -45], [-1, -27], [-5, -14], [-3, 0]]); ink('226,220,206', 0.4, 0.9); path([[-1, -27], [5, -25]]); ink('226,220,206', 0.4, 0.9); });
   const asa = (x, y, r, now, a = 1) => king(x, y, r, now, ASA, a), zerah = (x, y, r, now, a = 1) => king(x, y, r, now, CUSH, a);
   const rank = (P, now, c, r = 5, lean = 0, every = 4) => P.forEach(([x, y], n) => { one(x, y, c, r, 1, now); if (n % every === 0) spear(x + 4, y + 4, 28, 1, lean); });
   const green = (y, c = '#2a4a42') => { g.fillStyle = c; g.fillRect(L, y, R - L, 400); };
@@ -35,7 +37,7 @@ const sets = (K) => {
     },
     broken({ now, s }) {
       day(0.3); land(176); S.hill(200, 126, 330, 236, '#2c3a50'); const a = ramp(s, 0.8, 2.2), b = ramp(s, 2.2, 3.8), c = ramp(s, 3.8, 5.4); fade(1 - ramp(a, 0.7, 1), () => S.stoneAltar(88, lerp(134, 142, a), 0.86, now, { fire: 1 - a, smoke: 0.7 * (1 - a) })); if (a > 0) for (let n = 0; n < 11; n++) S.boulder(60 + n * 6 + RND[n] * 6, 136 - (n % 3) * 7 * (1 - Math.abs(n - 5) / 7), 0.34 * a);
-      for (const [x, d] of [[172, 0], [212, 0.5]]) { const q = ramp(s, 2 + d, 3.4 + d); if (q < 0.98) idol(x, 134, d ? 1.05 : 1.4, d ? 0 : 1, 1.3 * q * q); else for (const [e, r] of [[-12, 0.3], [6, -0.4], [20, 0.9]]) at(x + e, 136, r, () => { path([[-9, 0], [-7, -13], [2, -16], [9, -9], [8, 0]]); g.closePath(); fill('#5a6380'); ink('250,226,180', 1, 1.3); }); }
+      for (const [x, d] of [[172, 0], [212, 0.5]]) { const q = ramp(s, 2 + d, 3.4 + d); if (q < 0.98) d ? idol(x, 134, 1.05, 0, 1.3 * q * q) : rough(x, 134, 1.3, 1.3 * q * q); else for (const [e, r] of [[-12, 0.3], [6, -0.4], [20, 0.9]]) at(x + e, 136, r, () => { path([[-9, 0], [-7, -13], [2, -16], [9, -9], [8, 0]]); g.closePath(); fill('#5a6380'); ink('250,226,180', 1, 1.3); }); }
       for (const [x, d] of [[272, 0], [316, 0.5]]) { const q = ramp(s, 3.8 + d, 5.4 + d); box(x - 4, 124, 8, 10, '#5c4028', WOOD, 1, 1.2); at(x, 124, 1.46 * q * q, () => { seg(0, 0, 0, -58, '40,26,18', 1, 8); seg(0, 0, 0, -58, WOOD, 1, 5.4); for (const v of [-18, -34, -48]) seg(-4, v, 4, v - 3, '80,52,34', 1, 1.2); }); } asa(64, 214, 13, now); for (const [x, d] of [[118, a], [196, b], [286, c]]) one(x, 158 - 4 * Math.sin(d * 9) * (d < 1 ? 1 : 0), LAMP, 6, 1, now), one(x + 22, 162, LAMP, 6, 1, now);
     },
     law({ now, s }) {

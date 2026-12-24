@@ -33,12 +33,14 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
 
 const sets = (K) => {
   const { g, at, ell, fill, ink, jar, light, moon, path, ring, seg, sky } = K;
-  const S = judgesLand(K), { above, angel, asherah, baal, box, curve, day, fade, fire, floor, folk, foe, goatTent, haze, house, knoll, land, lamp, mat, oak, olive, one, out, plain, prints, quad, rings, road, sack, shape, sheep, spear, stele, stoneAltar, tears, tell, tufts } = S;
+  const S = judgesLand(K), { above, angel, asherah, baal, box, curve, day, fade, fire, floor, folk, foe, goatTent, haze, house, knoll, land, lamp, mat, oak, olive, one, out, plain, prints, quad, rings, road, sack, shape, sheep, spear, stoneAltar, tears, tell, tufts } = S;
   const GR = '#24353c', ground = (y, c = GR) => S.ground(y, c);
   /** 长老：稍大的蓝白，心里一点金 */
   const elder = (x, y, r, now, a = 1, k = 1) => { one(x, y, LAMP, r, a, now); if (k > 0.02) { ell(x, y, r * 0.55, r * 0.55); fill(`rgba(240,184,84,${a * k})`); } };
+  /** 立着的粗石：有棱角，底宽顶窄，顶上斜断 */
+  const rock = (x, y, k, n = 0) => at(x, y, 0, () => { g.scale(n % 2 ? -k : k, k); path([[-17, 0], [-15, -26], [-10, -50], [5, -43], [11, -30], [12, -12], [16, 0]]); g.closePath(); fill('#4a5170'); ink(STONE, 1, 1.4); path([[-9, -50], [-2, -30], [-5, -14], [1, 0]]); ink(STONE, 0.5, 1); seg(-2, -30, 11, -30, STONE, 0.4, 1); });
   /** 一处拜巴力的高处：方坛、木柱、立石 */
-  const shrine = (x, y, k, now, f = 1) => { asherah(x + 56 * k, y - 4 * k, 0.8 * k); S.stele(x - 60 * k, y - 2 * k, 0.9 * k, 1); baal(x, y, k, now, { fire: f }); };
+  const shrine = (x, y, k, now, f = 1) => { asherah(x + 56 * k, y - 4 * k, 0.8 * k); rock(x - 60 * k, y - 2 * k, 0.9 * k, 1); baal(x, y, k, now, { fire: f }); };
   return {
     come({ now, s }) {
       day(0.35); land(150); ground(172); // 吉甲：河边十二块石头
@@ -49,8 +51,11 @@ const sets = (K) => {
       // 从左到右：埃及的砖堆、分开的海、旷野、山地。一条金光带着他们走过来
       sky(0.8); const Y = 214; g.fillStyle = '#3a3140'; g.fillRect(L, Y - 40, 540, 400); g.fillStyle = GR; g.fillRect(120, Y - 40, R, 400); seg(L, Y - 40, R, Y - 40, PALE, 0.5, 1); knoll(372, 96, 170, 236, { terr: 7 }); knoll(560, 70, 220, 236, { terr: 7 }); olive(330, 214, 0.7, now); olive(396, 226, 0.8, now);
       for (const [x, y, w] of [[-4, 210, 5], [46, 206, 4], [-60, 214, 6]]) for (let r = 0; r < 5; r++) for (let n = 0; n < w - (r > 2 ? r - 2 : 0); n++) box(x - w * 6 + n * 12 + (r % 2) * 4, y - (r + 1) * 8, 11, 7, n % 2 ? '#6a4c3c' : '#5a4236', MUD, 0.95, 0.9); // 做苦工的砖
-      const W = (y0, y1, a) => { const p = []; for (let x = 50; x <= 242; x += 4) { const e = 1 - cl(Math.min(x - 50, 242 - x) / 34); p.push([x, y0 + e * e * (y1 - y0) * 0.92 + Math.sin(x * 0.12 + now * 1.4) * 3 * (1 - e) + Math.sin(x * 0.05) * 4 * (1 - e)]); } const w = () => { path([...p, [246, y1], [46, y1]]); g.closePath(); }; w(); const q = g.createLinearGradient(0, y0, 0, y1); q.addColorStop(0, '#3f78b8'); q.addColorStop(1, '#1c3f6c'); fill(q); path(p); ink('226,240,255', 1, 2); g.save(); w(); g.clip(); for (let n = 1; n < 14; n++) { path(p.map(([x, y]) => [x + n * 0.4, y + n * 8 + Math.sin(x * 0.1 + n * 2 + now) * 1.6])); ink('214,234,255', a, 1); } g.restore(); }; W(104, 208, 0.42); // 海水像墙一样立在两边
-      const t = ramp(s, 0.2, 7), P = (u) => [lerp(-40, 318, u), 250 - 14 * Math.sin(u * 3)]; haze(lerp(30, 340, t), 120, 150, 100, 1.1); for (let n = 0; n < 34; n++) { const u = cl(t * 1.15 - RND[n] * 0.3), [x, y] = P(u); folk(x, y + (RND[n + 40] - 0.5) * 24, 3.7); } for (let n = 0; n < 40 * t; n++) { const [x, y] = P(n / 40); ell(x, y - 26 + Math.sin(n) * 3, 1.7, 1.7); fill(`rgba(${GOLD},0.9)`); } W(264, 420, 0.36);
+      // 一片海从天边伸到画面底，中间切开一条干地；切口那面是立起来的水墙
+      const LX = (y) => 122 - (y - 174) * 0.16, RX = (y) => 232 + (y - 174) * 0.2, wave = (y, k) => { const p = []; for (let u = 0; u <= 1.001; u += 0.05) p.push([lerp(LX(y), RX(y), u), y + Math.sin(u * 17 + now * 1.4 + y) * k]); return p; }, body = (p, y1, c) => { path([...p, [RX(y1), y1], [LX(y1), y1]]); g.closePath(); fill(c); };
+      body(wave(174, 0), 268, '#5a4c4a'); body(wave(174, 0), 192, '#1f4a80'); for (const y of [179, 185]) { path(wave(y, 0.8)); ink('196,226,255', 0.5, 0.9); }
+      { const p = wave(190, 1.8), q = g.createLinearGradient(0, 190, 0, 226); q.addColorStop(0, '#3f78b8'); q.addColorStop(1, '#1c3f6c'); body(p, 226, q); for (let n = 1; n < 17; n++) { const u = n / 17, x = lerp(LX(196), RX(196), u); seg(x, 195, x + Math.sin(now * 2 + n) * 1.6, 223, '214,234,255', 0.34, 1); } path(p); ink('226,240,255', 1, 2); }
+      const t = ramp(s, 0.2, 7), P = (u) => [lerp(-40, 318, u), 250 - 14 * Math.sin(u * 3)]; haze(lerp(30, 340, t), 120, 150, 100, 1.1); for (let n = 0; n < 34; n++) { const u = cl(t * 1.15 - RND[n] * 0.3), [x, y] = P(u); folk(x, y + (RND[n + 40] - 0.5) * 24, 3.7); } for (let n = 0; n < 40 * t; n++) { const [x, y] = P(n / 40); ell(x, y - 12 + Math.sin(n) * 3, 1.7, 1.7); fill(`rgba(${GOLD},0.9)`); } body(wave(264, 1.8), 700, '#1f4a80'); for (let n = 1; n < 9; n++) { path(wave(264 + n * 9, 1.4)); ink('196,226,255', 0.42, 1); } path(wave(264, 1.8)); ink('226,240,255', 1, 2);
     },
     altars({ now, s }) {
       day(0.15); land(150); knoll(96, 122, 150, 204, { terr: 3 }); knoll(318, 112, 170, 204, { terr: 3 }); ground(204); const A = (n) => ramp(s, 0.4 + n * 1.2, 1.4 + n * 1.2); shrine(96, 134, 0.52, now, A(0)); shrine(318, 124, 0.56, now + 2, A(1)); baal(212, 226, 0.98, now, { fire: A(2) }); // 坛一座也没拆，火还一处处点起来
@@ -86,7 +91,7 @@ const sets = (K) => {
     },
     turn({ now, s }) {
       day(0.05); land(150); ground(174); const t = ramp(s, 0.4, 5.6), red = ramp(s, 4, 6.4); haze(34, 110, 170, 150, 1.6 * (1 - red * 0.35)); haze(34, 110, 150, 130, 1.5 * red, '236,96,54'); // 左边的金光；背着它走到四围的坛去
-      shrine(332, 192, 0.6, now); baal(246, 174, 0.42, now + 1); asherah(384, 226, 0.6); S.stele(290, 236, 0.75, 2); S.stele(268, 240, 0.6, 3); baal(352, 262, 0.7, now + 3); const T = [[318, 206], [246, 186], [306, 246], [286, 206]]; for (let n = 0; n < 36; n++) { const [a, b] = T[n % 4], u = cl(t * 1.35 - RND[n] * 0.35); folk(lerp(54 + RND[n + 40] * 70, a + (RND[n + 80] - 0.5) * 46, u), lerp(206 + RND[n + 120] * 46, b + (RND[n + 160] - 0.5) * 16, u), 4); } for (let n = 0; n < 4; n++) prints((q) => [lerp(100, T[n][0], q), lerp(214 + n * 10, T[n][1] + 6, q)], t, LAMP, 0.9, 0.07);
+      shrine(332, 192, 0.6, now); baal(246, 174, 0.42, now + 1); asherah(384, 226, 0.6); rock(290, 236, 0.75, 2); rock(268, 240, 0.6, 3); baal(352, 262, 0.7, now + 3); const T = [[318, 206], [246, 186], [306, 246], [286, 206]]; for (let n = 0; n < 36; n++) { const [a, b] = T[n % 4], u = cl(t * 1.35 - RND[n] * 0.35); folk(lerp(54 + RND[n + 40] * 70, a + (RND[n + 80] - 0.5) * 46, u), lerp(206 + RND[n + 120] * 46, b + (RND[n + 160] - 0.5) * 16, u), 4); } for (let n = 0; n < 4; n++) prints((q) => [lerp(100, T[n][0], q), lerp(214 + n * 10, T[n][1] + 6, q)], t, LAMP, 0.9, 0.07);
     },
     raid({ now, s }) {
       day(0.1); land(146); ground(170); house(70, 192, 0.86, now, { lit: 1 - ramp(s, 2, 3.4) }); house(150, 184, 0.62, now, { lit: 1 - ramp(s, 2.6, 4) }); const t = ramp(s, 0, 1.8), k = ramp(s, 2.6, 6.8); floor(196, 236, 0.92, { heap: 1 - ramp(s, 1.8, 4.6), tools: 0 }); for (let n = 0; n < 13; n++) { const x0 = 190 + (n % 5) * 24, x = lerp(lerp(460 + n * 14, x0, t), 420 + n * 26, k), y = 214 + (n % 4) * 14; foe(x, y, 5); if (k > 0.02 && n % 2) sack(x + 13, y + 12, 0.75); if (n % 4 === 0) spear(x - 9, y + 8, 28, 1, 0, '206,130,96'); } for (let n = 0; n < 5; n++) sheep(lerp(262 + n * 18, 420 + n * 30, k) - 30, 262 + (n % 2) * 8, 0.7, k > 0 && k < 1 ? now * 7 + n : 1); for (let n = 0; n < 10; n++) folk(lerp(120 + n * 14, 24 + n * 9, t), 218 + (n % 3) * 12, 4, 1 - k * 0.45);

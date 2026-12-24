@@ -9,12 +9,12 @@ const DAVID = '150,206,196', WINE = '196,84,110', MUD = '206,170,126', GRAIN = '
 
 export const BEATS = [
   { at: '连门口都没有空地了', set: 'packed', dur: 6.5, p: {} },
-  { at: '是四个人抬来的', set: 'packed', dur: 6.5, p: { come: 1 } },
+  { at: '是四个人抬来的', set: 'packed', dur: 6.5, p: { come: 1, near: 1 } },
   { at: '他们就上了屋顶', set: 'packed', dur: 7, p: { come: 1, climb: 1 } },
   { at: '挖出一个洞', set: 'dig', dur: 7.5, p: {} },
   { at: '一起缒了下去', set: 'inside', dur: 7, p: { low: 1 } },
-  { at: '孩子，你的罪被赦免了', set: 'inside', dur: 6.5, p: { low: 1, free: 1 } },
-  { at: '有几个文士坐在那里', set: 'inside', dur: 6, p: { low: 1, free: 1, mutter: 1 } },
+  { at: '孩子，你的罪被赦免了', set: 'inside', dur: 6.5, p: { low: 1, free: 1, near: 1 } },
+  { at: '有几个文士坐在那里', set: 'inside', dur: 6, p: { low: 1, free: 1, mutter: 1, side: 1 } },
   { at: '哪一样更容易', set: 'either', dur: 7.5, p: {} },
   { at: '我吩咐你', set: 'inside', dur: 6, p: { low: 1, free: 1, rise: 1 } },
   { at: '立刻拿起垫子', set: 'part', dur: 7, p: {} },
@@ -23,7 +23,7 @@ export const BEATS = [
   { at: '看见一个人坐在收税的地方', set: 'booth', dur: 7, p: { call: 1 } },
   { at: '利未就起来', set: 'booth', dur: 6.5, p: { go: 1 } },
   { at: '在利未家里吃饭', set: 'dinner', dur: 7, p: {} },
-  { at: '他竟然和税吏', set: 'dinner', dur: 6, p: { grum: 1 } },
+  { at: '他竟然和税吏', set: 'dinner', dur: 6, p: { grum: 1, near: 1 } },
   { at: '健康的人用不着医生', set: 'doctor', dur: 7.5, p: {} },
   { at: '正在禁食', set: 'fast', dur: 6.5, p: {} },
   { at: '你的门徒为什么不禁食', set: 'fast', dur: 6.5, p: { pan: 1 } },
@@ -33,13 +33,15 @@ export const BEATS = [
   { at: '把新酒装进旧皮袋里', set: 'burst', dur: 7.5, p: {} },
   { at: '新酒要装在新皮袋里', set: 'fresh', dur: 7, p: {} },
   { at: '从麦田里经过', set: 'wheat', dur: 7, p: {} },
-  { at: '做不可以做的事', set: 'wheat', dur: 6, p: { look: 1 } },
+  { at: '做不可以做的事', set: 'wheat', dur: 6, p: { look: 1, near: 1 } },
   { at: '有需要、肚子饿的时候', set: 'hungry', dur: 7, p: {} },
   { at: '吃了献给上帝的饼', set: 'bread', dur: 7.5, p: {} },
   { at: '安息日是为人设的', set: 'rest', dur: 8, p: {} },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
-Object.assign(START, { packed: { come: 0, climb: 0 }, inside: { low: 0, free: 0, mutter: 0, rise: 0 }, booth: { call: 0, go: 0 }, dinner: { grum: 0 }, fast: { pan: 0 }, wedding: { gone: 0 }, wheat: { look: 0 } });
+Object.assign(START, { packed: { come: 0, climb: 0, near: 0 }, inside: { low: 0, free: 0, mutter: 0, rise: 0, near: 0, side: 0 }, booth: { call: 0, go: 0 }, dinner: { grum: 0, near: 0 }, fast: { pan: 0 }, wedding: { gone: 0 }, wheat: { look: 0, near: 0 } });
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, jar, light, path, ring, seg, sky } = K, M = markProps(K);
@@ -56,12 +58,12 @@ const sets = (K) => {
   const stall = (x) => at(x, 0, 0, () => { for (const e of [-88, 88]) seg(e, 224, e, 94, WOOD, 1, 4); shape([[-102, 92], [0, 85, 102, 92], [105, 102], [52, 107, 0, 102], [-54, 108, -105, 102]]); g.closePath(); fill('#5c4a42'); ink('226,196,160', 1, 1.3); for (let n = 1; n < 11; n++) seg(-104 + n * 19, 91 - Math.sin((n / 11) * Math.PI) * 4, -104 + n * 19, 103, '226,196,160', 0.4, 0.9); box(-77, 206, 154, 9, '#6a4e34', WOOD, 1, 1.4); for (const e of [-68, 62]) box(e, 215, 7, 34, '#5a422c', WOOD, 1, 1); for (let m = 0; m < 3; m++) for (let n = 0; n < 4 - m; n++) coin(14 + n * 14 + m * 7, 203 - m * 5, 6.4); for (let n = 0; n < 3; n++) { const e = -66 + n * 20; quad([[e + 2, 205], [e, 196], [e + 10, 193], [e + 18, 197], [e + 17, 205]], '#8a5c44', '236,196,160', 1, 1); for (let m = 0; m < 2; m++) seg(e + 4, 198 + m * 3, e + 14, 198 + m * 3, '40,26,24', 0.9, 1); } });
 
   return {
-    packed({ s, now, p, B }) {
+    packed({ s, now, p, B }) { g.save(); push(g, p.near, 1.6, 146, 200);
       day(0.45); far(120, 0.8); ground(126, '#1f2945'); for (const [x, y, z] of [[-150, 176, 0.9], [-40, 168, 0.76], [420, 172, 0.9], [560, 178, 1]]) house(x, y, z, now, { lit: 0.6 }); house(262, 206, 1.8, now); haze(262, 190, 90, 60, 0.7);
       const first = !B.p.come && !B.p.climb, k = first ? ramp(s, 0, 4.6) : 1; for (let n = 0; n < 92; n++) { const [a, b, c] = RND[n + 160], th = Math.PI * (0.02 + a * 0.96), r = 0.16 + b * 0.92, tx = 270 + Math.cos(th) * 142 * r, ty = 207 + Math.sin(th) * 42 * r, e = n % 2 ? 1 : -1, t = first ? cl(k * 1.7 - c * 0.7) : 1; one(lerp(270 + e * (240 + a * 200), tx, t), lerp(214 + b * 40, ty, t), LAMP, 3.5, 1, now); } for (let n = 0; n < 8; n++) one(249 + (n % 3) * 12, 168 + n * 5, LAMP, 3.2, k, now); // 门里也塞满了
       for (let n = 0; n < 3; n++) { const q = (now * 0.25 + n / 3) % 1; g.beginPath(); g.arc(262, 180, 16 + q * 70, Math.PI * 1.15, Math.PI * 1.85); ink(GOLD, 0.9 * Math.sin(Math.PI * q), 1.5); } gold(262, 186, now, 6.4, 0);
       // 四个人抬着垫子来了；进不去，就绕到屋外的石阶
-      if (p.come > 0.01) { const Q = [[88, 204], [150, 122], [178, 104], [262, 102]], u = p.climb * 3, n = Math.min(2, Math.floor(u)), f = u - n, x = p.climb > 0.01 ? lerp(n ? Q[n][0] : 74, Q[n + 1][0], f) : lerp(-70, 74, p.come), y = p.climb > 0.01 ? lerp(n ? Q[n][1] : 226, Q[n + 1][1], f) : 226 + Math.sin(now * 2) * 1.2; prints((q) => [lerp(-90, 74, q), 240], p.come, LAMP, 1, 0.07); bearers(x, y, now, lerp(1, 0.86, p.climb)); if (B.p.come && !B.p.climb && s > 4) for (let m = 0; m < 3; m++) { const q = (now * 0.5 + m / 3) % 1; seg(112 + q * 12, 210 + m * 11, 120 + q * 12, 210 + m * 11, LAMP, 1 - q, 1.6); } }
+      if (p.come > 0.01) { const Q = [[88, 204], [150, 122], [178, 104], [262, 102]], u = p.climb * 3, n = Math.min(2, Math.floor(u)), f = u - n, x = p.climb > 0.01 ? lerp(n ? Q[n][0] : 74, Q[n + 1][0], f) : lerp(-70, 74, p.come), y = p.climb > 0.01 ? lerp(n ? Q[n][1] : 226, Q[n + 1][1], f) : 226 + Math.sin(now * 2) * 1.2; prints((q) => [lerp(-90, 74, q), 240], p.come, LAMP, 1, 0.07); bearers(x, y, now, lerp(1, 0.86, p.climb)); if (B.p.come && !B.p.climb && s > 4) for (let m = 0; m < 3; m++) { const q = (now * 0.5 + m / 3) % 1; seg(112 + q * 12, 210 + m * 11, 120 + q * 12, 210 + m * 11, LAMP, 1 - q, 1.6); } } g.restore();
     },
     dig({ s, now }) {
       sky(0.8); hills(74, L, R, 0.7); g.fillStyle = '#1d3a66'; g.fillRect(L, 74, R - L, 16); seg(L, 75, R, 75, LAMP, 0.6, 1); const k = ramp(s, 0.4, 6.4); // 站在屋顶上看：一大片压实的泥顶
@@ -73,7 +75,7 @@ const sets = (K) => {
       for (const e of [-1, 1]) seg(cx + e * r * 0.98, cy - 6, cx + e * (r + 22), cy + 6, '110,82,54', 0.8, 2); for (let n = 0; n < 34; n++) { const [a, b, c] = RND[n + 110], t = a * TAU, q = ramp(s, 0.4 + (n / 34) * 5, 1.3 + (n / 34) * 5), d = r + 14 + b * 26; if (q < 0.02) continue; const x = cx + Math.cos(t) * lerp(r * 0.5, d, q), y = cy + Math.sin(t) * lerp(r * 0.2, d * 0.46, q) - Math.sin(q * Math.PI) * 34; quad([[x - 5 - c * 4, y + 2], [x - 3, y - 4 - c * 2], [x + 4, y - 4], [x + 6 + c * 3, y + 2]], '#75604c', '236,206,160', 0.95, 1); }
       [[-1, -0.55], [1, -0.6], [-0.86, 0.72], [0.9, 0.66]].forEach(([a, b], n) => { const x = cx + a * (r + 14), y = cy + b * (r * 0.44 + 18) - Math.abs(Math.sin(now * 4 + n * 1.4)) * 5 * (s < 6.4 ? 1 : 0.2); one(x, y, LAMP, 7, 1, now); }); pallet(56, 128, 26); one(56, 122, LAMP, 4.6, 0.5, now);
     },
-    inside({ s, now, p: p0, B }) {
+    inside({ s, now, p: p0, B }) { g.save(); push(g, p0.near, 2, 188, 205); push(g, p0.side, 1.75, 322, 196);
       const p = B.p.rise ? { ...p0, low: 1, free: 1 } : p0; // 中间隔了一刻别的画面，回来时他已经在下面了
       const RY = 60, cx = 214, w = 40; sky(0.7); hills(48, L, R, 0.6); g.fillStyle = '#1a2342'; g.fillRect(L, RY, R - L, 600); for (let y = RY + 26, m = 0; y < 206; y += 15, m++) { seg(L, y, R, y, STONE, 0.12, 0.6); for (let x = L + (m % 2) * 20; x < R; x += 40) seg(x, y, x, Math.min(206, y + 15), STONE, 0.09, 0.6); } g.fillStyle = '#2a2a40'; g.fillRect(L, 206, R - L, 500); seg(L, 206, R, 206, STONE, 0.9, 1.2); for (let n = 1; n < 7; n++) seg(L, 206 + n * (6 + n), R, 206 + n * (6 + n), STONE, 0.15, 0.7);
       for (const e of [-1, 1]) { const a = cx + e * w, z = e < 0 ? L : R; box(Math.min(a, z), RY - 14, Math.abs(z - a), 11, '#5a4a44', MUD, 1, 1.2); for (let x = a + e * 3; x > L && x < R; x += e * 7) { seg(x, RY - 3, x + 3, RY + 2, '150,112,72', 0.9, 2); } for (let x = a + e * 12; x > L && x < R; x += e * 34) { ell(x, RY + 8, 5.4, 5.4); fill('#4a3826'); ink(WOOD, 0.95, 1.1); } for (let n = 0; n < 5; n++) seg(a, RY - 12 + n * 3, a - e * (5 + RND[n][0] * 9), RY - 10 + n * 4, '176,136,90', 1, 1.6); }
@@ -84,7 +86,7 @@ const sets = (K) => {
       pallet(cx, by, 34); const my = lerp(by - 8, by - 38, r), z = Math.max(f * 0.75, r); haze(cx, my, 58 * z + 1, 46 * z + 1, z); one(cx, my, LAMP, lerp(5, 7.6, r), lerp(0.5, 1, z), now); if (f > 0.05 && !r) ring(cx, my, 11, GOLD, f, 1.5); if (r > 0.3) rings(cx, my, r, LAMP, 3, 14, now);
       // 身上捆着的那几道暗绳断开、掉下来
       if (f < 0.98 || B.p.free) for (let n = 0; n < 5; n++) { const a = -0.9 + n * 0.45, q = B.p.free && !B.p.mutter && !B.p.rise ? ramp(s, 1.2 + n * 0.35, 3 + n * 0.35) : f, dy = q * 26, sp = q * (10 + n * 4); for (const e of [-1, 1]) { path([[cx + a * 10 + e * sp, my - 9 + dy], [cx + a * 10 + e * (6 + sp), my + 1 + dy], [cx + a * 10 + e * (3 + sp), my + 9 + dy]]); ink('120,104,130', (1 - q * 0.9) * p.low, 2); } }
-      gold(gx, gy, now, 9.2); if (B.p.free && !B.p.mutter && !B.p.rise) say(gx, gy, 0.35, now, GOLD, f, 36, 13, 0.5); if (B.p.rise) say(gx, gy, 0.1, now, GOLD, 1, 36, 13, 0.6);
+      gold(gx, gy, now, 9.2); if (B.p.free && !B.p.mutter && !B.p.rise) say(gx, gy, 0.35, now, GOLD, f, 36, 13, 0.5); if (B.p.rise) say(gx, gy, 0.1, now, GOLD, 1, 36, 13, 0.6); g.restore();
     },
     either({ s, now }) {
       sky(0.75); ground(222, '#1a2340'); const a = ramp(s, 0.4, 2.6), b = ramp(s, 2.8, 5.2); haze(112, 116, 100 * a + 1, 84 * a + 1, a); haze(292, 116, 100 * b + 1, 84 * b + 1, b);
@@ -113,10 +115,10 @@ const sets = (K) => {
       const P = curve([294, 176], [212, 168], [204, 240], [118, 236]), [x, y] = P(go); if (go > 0.3) prints((q) => { const [a, b] = P(q); return [a, b + 9]; }, go, LAMP, 1, 0.07, 0.3); one(x, y, LAMP, 7.4, 1, now); if (go > 0.5) ring(x, y, 12, GOLD, go, 1.3); if (B.p.go) { box(280, 184, 26, 21, '#5a422c', WOOD, go, 1.2); for (let n = 0; n < 6; n++) coin(236 + n * 21 + (n % 2) * 6, 256 + (n % 3) * 3, 5, 0.42, go); } // 空了的坐凳，钱也不要了
       for (const [a, b, c] of [[-26, 6, JOHN], [-44, -4, LAMP], [-60, 5, LAMP]]) one(gx + a, gy + b, c, 5.6, 1, now);
     },
-    dinner({ s, now, p, B }) {
+    dinner({ s, now, p, B }) { g.save(); push(g, p.near, 1.5, 268, 168);
       room(now, { FY: 160, door: 352, open: 0.55 }); lamp(96, 100, now, 1, 1.1); lamp(252, 100, now, 1, 1.1); for (const x of [96, 252]) box(x - 12, 106, 26, 4, '#5a4430', WOOD, 1, 1); const k = B.p.grum ? 1 : ramp(s, 0.2, 4.4); table(172, 208, 132, 17); // 靠着垫子斜躺着吃，一边一排
       const C = ['#7a4452', '#3f5f7a', '#6a5a34', '#5a4a72']; for (let n = 0; n < 20; n++) { const up = n < 10, a = up ? n : n - 10, x = 44 + a * 28.5 + (up ? 0 : -6), y = up ? 178 : 244; g.beginPath(); g.ellipse(x + 7, y + (up ? 3 : 4), 15, 5.6, up ? -0.16 : 0.12, 0, TAU); fill(C[n % 4]); ink(PALE, 0.8, 0.9); const mine = up && a === 4, t = cl(k * 2 - n * 0.05); if (mine) continue; one(lerp(352, x, t), lerp(186, y - 5, t), a === 3 && up ? JOHN : LAMP, n % 5 === 1 ? 5.8 : 4.8, 1, now); if (n % 3 === 0 && t > 0.9) loaf(x + 9, y - 3, 4.6); }
-      gold(158, 173, now, 9.4); if (p.grum > 0.02) { for (const [x, y] of [[340, 148], [362, 152], [348, 172], [370, 178]]) one(lerp(420, x, p.grum), y, PHAR, 5.6, p.grum, now); say(338, 166, Math.PI - 0.1, now, PHAR, p.grum, 54, 12, 0.5); say(346, 150, Math.PI + 0.5, now + 1, PHAR, p.grum, 40, 12, 0.4); }
+      gold(158, 173, now, 9.4); if (p.grum > 0.02) { for (const [x, y] of [[340, 148], [362, 152], [348, 172], [370, 178]]) one(lerp(420, x, p.grum), y, PHAR, 5.6, p.grum, now); say(338, 166, Math.PI - 0.1, now, PHAR, p.grum, 54, 12, 0.5); say(346, 150, Math.PI + 0.5, now + 1, PHAR, p.grum, 40, 12, 0.4); } g.restore();
     },
     doctor({ s, now }) {
       day(0.4); far(130, 0.8); ground(136, '#1f2743'); const T = [[66, 196], [128, 222], [186, 194], [246, 224], [300, 196]], P = (t) => { const u = cl(t) * 5, n = Math.min(4, Math.floor(u)), a = n ? T[n - 1] : [-30, 214], b = T[n]; return [lerp(a[0], b[0], u - n) + 4, lerp(a[1], b[1], u - n) - 20 + Math.sin((u - n) * Math.PI) * 16]; }, t = ramp(s, 0, 6.8);
@@ -158,11 +160,11 @@ const sets = (K) => {
       seg(166, 66, 400, 66, WOOD, 1, 4); for (const x of [172, 394]) seg(x, 66, x, 250, WOOD, 1, 4); [[216, 0], [277, 0.12], [338, 0.24]].forEach(([x, d], n) => { const f = 0.12 + 0.92 * cl(k * 1.25 - d) + 0.03 * Math.sin(now * 1.4 + n); seg(x, 66, x, 214 - 78 * 1.22, NET, 1, 1.4); skin(x, 214, 1.22, f, false); for (let m = 0; m < 5; m++) { const [a, c] = RND[n * 5 + m + 10], u = (now * 0.5 + a) % 1; ring(x + (c - 0.5) * 50 * f, 204 - u * 54, 2 + a * 2, '255,220,190', 0.8 * k * Math.sin(Math.PI * u), 1.1); } });
       one(200, 240, LAMP, 5.6, 1, now); one(314, 244, LAMP, 5.6, 1, now);
     },
-    wheat({ s, now, p, B }) {
+    wheat({ s, now, p, B }) { g.save(); push(g, p.near, 1.6, 294, 188);
       day(0.7); far(116, 0.9); g.fillStyle = '#3a3426'; g.fillRect(L, 122, R - L, 500); const t = B.p.look ? 1 : ramp(s, 0, 6.4), row = (y, h, n0, a) => { for (let n = 0; n < n0; n++) { const [q, z] = RND[(n * 7 + Math.round(y)) % 320], x = L + ((n + q) / n0) * (R - L); stalk(x, y, h * (0.86 + z * 0.24), { now, w: 1.1, c: a, ear: 1.1 }); } }; for (const [y, h, n] of [[134, 20, 90], [150, 28, 84], [170, 38, 78]]) row(y, h, n, y < 160 ? '176,150,96' : GRAIN); // 田中间一条走出来的小路
       g.fillStyle = '#5b5046'; g.fillRect(L, 172, R - L, 42); seg(L, 172, R, 172, GRAIN, 0.7, 1); const gx = lerp(60, 246, t); prints((q) => [lerp(-120, gx, q), 208], 1, GOLD, 1, 0.045); gold(gx, 192, now, 9);
       [[36, JOHN], [62, LAMP], [86, LAMP], [112, LAMP], [138, LAMP]].forEach(([d, c], n) => { const x = gx - d, y = 193 + (n % 2) * 10, u = (s * 0.5 + n * 0.27) % 1; one(x, y, c, 6, 1, now); at(x + 9, y - 14 + (n % 2 ? 3 : 0), 0.5, () => { seg(0, 9, 0, 0, GRAIN, 1, 1.5); for (let m = 0; m < 4; m++) for (const e of [-1, 1]) { ell(e * 2, -m * 3.4, 1.7, 2.6, e * 0.4); fill('#fad88c'); } }); if (!B.p.look) { const [a] = RND[n + 5]; grain(x + 8 + a * 4, y - 6 + u * 12, 2.4, 1 - u); } else for (let m = 0; m < 3; m++) grain(x + 6 + m * 4, y + 5 + (m % 2) * 2, 2.2); });
-      row(250, 30, 62, GRAIN); row(280, 46, 56, '236,206,130'); if (p.look > 0.02) { [[322, 196], [342, 188], [362, 198], [382, 190]].forEach(([x, y]) => one(lerp(x + 90, x, p.look), y, PHAR, 6, 1, now)); say(322, 192, Math.PI - 0.05, now, PHAR, p.look, 52, 12, 0.5); }
+      row(250, 30, 62, GRAIN); row(280, 46, 56, '236,206,130'); if (p.look > 0.02) { [[322, 196], [342, 188], [362, 198], [382, 190]].forEach(([x, y]) => one(lerp(x + 90, x, p.look), y, PHAR, 6, 1, now)); say(322, 192, Math.PI - 0.05, now, PHAR, p.look, 52, 12, 0.5); } g.restore();
     },
     hungry({ s, now }) {
       sky(1); M.wild(170, '#1a2342'); stones(180, 90, 30, 22, 0.8); const t = ramp(s, 0, 4.4), dx = lerp(-150, 0, t); K.moon(330, 50, 0.9); prints((q) => [lerp(-120, 176, q), 226], t, DAVID, 1, 0.045); [[-34, 10], [-58, -4], [-82, 9], [-104, -3], [-128, 8], [-150, 0]].forEach(([a, b]) => one(206 + a + dx, 212 + b, LAMP, 5.2, 0.62, now)); one(206 + dx, 208, DAVID, 8.4, 1, now); rings(206 + dx, 208, 0.7, DAVID, 3, 14, now);

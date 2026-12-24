@@ -106,8 +106,10 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, moon, path, ring, seg, sky } = K, J = joseph42(K);
-  const { along, benj, box, canaan, chip, day, donkey, earth, egy, far, fort, glow, gone, haze, heap, jacob, kiosk, lamp, longTent, lord, man, memory, oak, palm, pit, pot, purse, pylon, quad, reedBoat, rock, sack, see, shape, shrub, smoke, spear, straw, sun, talk, tied, zoom, loaves, ten, tongue, trail, nile, basket, gleam } = J;
+  const { along, benj, box, canaan, chip, day, donkey, earth, egy, far, fort, glow, gone, haze, heap, jacob, kiosk, lamp, longTent, lord, man, memory, oak, palm, pit, pot, purse, pylon, quad, reedBoat, rock, sack, see, shape, shrub, smoke, spear, straw, sun, talk, zoom, loaves, ten, tongue, trail, nile, basket, gleam } = J;
   const X = (a, b, k) => lerp(a, b, k);
+  /** 捆起来的一个人：绳子斜着绕光点几圈，绳头只牵在一个埃及人那里（两边都牵会像张开的手臂） */
+  const roped = (x, y, r, now, k, hx, hy) => { man(x, y, LAMP, r, now, 16); const cy = y - 16; for (let n = 0; n < 3; n++) { const u = cl(k * 3 - n), t0 = -2.4 + n * 0.9; if (u <= 0) continue; g.beginPath(); for (let m = 0; m <= 26; m++) { const t = t0 + (m / 26) * TAU * u, q = r * (1.5 + n * 0.22) + Math.sin(m * 0.9 + n) * 0.5; g.lineTo(x + Math.cos(t) * q, cy + Math.sin(t) * q * 0.94); } ink(STRAW, 1, r * 0.26); } if (k > 0.3) { const a = cl(k * 3 - 0.9), sx = x - r * 1.5, sy = cy + r * 1.1; g.beginPath(); g.moveTo(sx, sy); g.quadraticCurveTo((sx + hx) / 2, Math.max(sy, hy) + r * 1.6, hx, hy); ink(STRAW, a, r * 0.32); } };
 
   return {
     look({ s, now }) {
@@ -198,9 +200,9 @@ const sets = (K) => {
       const F = along([[120, 246], [158, 244], [276, 112], [288, 108]]); quad([[84, 252], [116, 252], [110, 260], [78, 260]], '#5a4830', STRAW, 0.9, 1); let m = 0; TEN.forEach((_, n) => { if (n === 1) return; const t = ramp(s, 0.8 + m * 0.42, 3.4 + m * 0.42), [x, y] = F(t), tx = 292 + (m % 5) * 23, ty = 118 + Math.floor(m / 5) * 14, w = cl(t * 8 - 7); sack(tx + 9, ty + 9, 0.44, { a: ramp(s, 0.6, 1.8) }); man(X(x, tx, w), X(y + 11, ty + 10, w), n === 3 ? JUDAH : LAMP, 4.4, now, 11); m++; }); man(98, 252, LAMP, 5.4, now, 7);
     },
     guilt({ s, now }) {
-      // 他们低着头挤在一起说话。上面是二十多年前：坑底一点小小的金光往上喊，坑口十点蓝白的光背过身，走开了
-      const a = ramp(s, 0.2, 1.6), k = ramp(s, 3, 7.4); sky(0.7); earth(252, '#2a2632', SAND, 0.5); haze(200, 120, 250, 130, 1.3 * a, '96,120,190'); see(a, () => { earth(96, '#2b2a3c', PALE, 0.5); pit(176, 96, 1.2, 74); for (let n = 0; n < 4; n++) { const q = (now * 0.32 + n / 4) % 1; g.beginPath(); for (let m = -5; m <= 5; m++) g.lineTo(176 + m * (1.6 + q * 1.2), 162 - q * 74 + Math.abs(m) * 0.9 + Math.sin(m * 1.7 + n) * 0.8); ink(GOLD, 0.9 * Math.sin(Math.PI * q) * ramp(s, 1.8, 2.4), 1.5); } glow(176, 168, 60, 0.6 * ramp(s, 1.6, 2.4), GOLD); K.light(176, X(78, 170, ramp(s, 0.7, 2) ** 2), 5.6, GOLD, 1); TEN.forEach(([dx, dy], n) => { const x0 = 176 + (n < 5 ? -1 : 1) * (26 + (n % 5) * 11), x1 = 236 + dx * 1.25 + 14; K.light(X(x0, x1, k), 84 + dy * 0.5 - Math.abs(Math.sin(now * 5 + n)) * (k > 0.02 && k < 0.98 ? 2 : 0), 3.5, n === 3 ? JUDAH : LAMP, 1); }); });
-      ten(130, 256, now, { z: 0.94, r: 5.2, up: X(11, 4, ramp(s, 1, 5)) }); talk(196, 236, 0, now, LAMP, 0.8, 26, -Math.PI / 2, 0.7);
+      // 他们低着头挤在一起说话。上面是二十多年前：坑底一点小小的金光往上喊（往坑口升的细光点），坑口十点蓝白的光背过身，走开了
+      const a = ramp(s, 0.2, 1.6), k = ramp(s, 3, 7.4); sky(0.7); earth(252, '#2a2632', SAND, 0.5); haze(200, 120, 250, 130, 1.3 * a, '96,120,190'); see(a, () => { earth(96, '#2b2a3c', PALE, 0.5); pit(176, 96, 1.2, 74); for (let n = 0; n < 12; n++) { const q = (now * 0.14 + n / 12) % 1; ell(176 + Math.sin(q * 7 + n) * 5, 160 - q * 74, 1.7, 1.7); fill(`rgba(${GOLD},${Math.min(1, 6 * q, 4 * (1 - q)) * ramp(s, 1.8, 2.4)})`); } glow(176, 168, 60, 0.6 * ramp(s, 1.6, 2.4), GOLD); K.light(176, X(78, 170, ramp(s, 0.7, 2) ** 2), 5.6, GOLD, 1); TEN.forEach(([dx, dy], n) => { const x0 = 176 + (n < 5 ? -1 : 1) * (26 + (n % 5) * 11), x1 = 236 + dx * 1.25 + 14; K.light(X(x0, x1, k), 84 + dy * 0.5 - Math.abs(Math.sin(now * 5 + n)) * (k > 0.02 && k < 0.98 ? 2 : 0), 3.5, n === 3 ? JUDAH : LAMP, 1); }); });
+      ten(130, 256, now, { z: 0.94, r: 5.2, up: X(11, 4, ramp(s, 1, 5)) });
     },
     reuben({ s, now }) {
       // 流便说起的那一天：小小的金光在右边，流便挡在前面；九点光绕过他，压上去，金光不见了，只剩坑口
@@ -218,8 +220,8 @@ const sets = (K) => {
       glow(x, y, 170, 0.5 + 0.2 * t, GOLD); lord(x, y - 8, now, 1.9, 1); ell(x + 2, 238, 25 * t, 5 * t); fill(`rgba(120,170,230,${0.55 * t})`); if (t > 0.02) { ink('220,236,255', 0.9 * t, 1.2); for (let n = 0; n < 6; n++) { const q = (now * 0.55 + n / 6) % 1, dx = (n % 2 ? 1 : -1) * (5 + (n % 3) * 2), yy = y + 4 + q * q * 56; shape([[x + dx, yy - 7], [x + dx - 4.4, yy, x + dx, yy + 2.6], [x + dx + 4.4, yy, x + dx, yy - 7]]); g.closePath(); fill(`rgba(190,220,255,${t * (1 - q * 0.3)})`); } }
     },
     simeon({ s, now }) { zoom(208, 214, 1.32, () => {
-      // 帘子又合上。两个青色的埃及人把西缅从人群里带出来，绳子一道道绕上木桩；其余九点光看着
-      const k = ramp(s, 0.4, 3), r = ramp(s, 3, 6.4); J.yard(0.35); kiosk(66, 216, 1, now, { shut: 1, a: 0.55 }); const x = X(262, 170, k), y = 248; for (const e of [-1, 1]) { egy(x + e * X(18, 34, k), 256, 5, 1, 13, now); if (r > 0.1) seg(x + e * 11, y - 11, x + e * 31, 244, STRAW, cl(r * 3), 2); } tied(x, y, LAMP, 6, now, r);
+      // 帘子又合上。两个青色的埃及人把西缅从人群里带出来，绳子一道道绕在他外面，绳头牵在一个埃及人那里；其余九点光看着
+      const k = ramp(s, 0.4, 3), r = ramp(s, 3, 6.4); J.yard(0.35); kiosk(66, 216, 1, now, { shut: 1, a: 0.55 }); const x = X(262, 170, k), y = 248; egy(x - X(18, 38, k), 262, 5, 1, 13, now); egy(x + X(18, 12, k), X(256, 226, k), 4.4, 1, 13, now); roped(x, y, 6, now, r, x - X(18, 38, k) + 5, 249);
       ten(X(238, 252, k), 250, now, { skip: [1], z: 0.98, r: 4.8, up: 11, shake: 0.4 * r }); J.gone(X(238, 252, k) + 19, 230, 5, k * 0.9); });
     },
     fill({ s, now }) {
@@ -242,7 +244,7 @@ const sets = (K) => {
     },
     report({ s, now }) {
       // 到家了。九点光在父亲面前说，缺的那个位置空着；说的事一件件浮上来：帘子后的人、矛、捆着的西缅、指着便雅悯
-      const a = ramp(s, 0.8, 2), b = ramp(s, 2.4, 3.8), c = ramp(s, 4.4, 6.4); canaan(0.25); longTent(330, 214, 1.4, 0.8); oak(24, 214, 0.8, now); memory(150, 92, 170, 90, a, () => { kiosk(82, 138, 0.72, now, { shut: 1, a: 0.6 }); for (const e of [0, 1, 2]) spear(134 + e * 13, 134, 38, b); see(b, () => { tied(206, 134, LAMP, 5.4, now, 1); for (const e of [-1, 1]) { K.light(206 + e * 24, 124, 4, EGY, 1); seg(206 + e * 10, 124, 206 + e * 22, 124, STRAW, 1, 1.6); } }); });
+      const a = ramp(s, 0.8, 2), b = ramp(s, 2.4, 3.8), c = ramp(s, 4.4, 6.4); canaan(0.25); longTent(330, 214, 1.4, 0.8); oak(24, 214, 0.8, now); memory(150, 92, 170, 90, a, () => { kiosk(82, 138, 0.72, now, { shut: 1, a: 0.6 }); for (const e of [0, 1, 2]) spear(134 + e * 13, 134, 38, b); see(b, () => { K.light(217, 104, 3.4, EGY, 1); K.light(180, 130, 4, EGY, 1); roped(206, 138, 5, now, 1, 184, 130); }); });
       ten(110, 246, now, { skip: [1], z: 1, r: 4.6 }); J.gone(129, 226, 5, 0.9); talk(258, 230, 0, now, LAMP, 1, 26, 0, 0.5); jacob(300, 248, now, 1.1); benj(336, 246, now, 1.1); trail(along([[230, 112], [290, 150], [332, 216]]), c, GOLD, 14, 1.6);
     },
     pour({ s, now }) {

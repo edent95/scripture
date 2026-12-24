@@ -4,6 +4,7 @@
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { CALEB } from './judges-1.js';
 import { ELEAZAR, FOE, MUD, STONE, TRIBE, WOOD } from './joshua-1.js';
+import { roughStones } from './joshua-4.js';
 import { landProps } from './joshua-13.js';
 
 const RND = (() => { const r = seeded(1414); return Array.from({ length: 900 }, () => r()); })();
@@ -37,7 +38,7 @@ export function hillProps(K) {
 
 const sets = (K) => {
   const { g, at, ell, fill, ink, path, seg, sky } = K;
-  const J = hillProps(K), { T, RED, above, boulder, caleb, camp, cedar, curve, datePalm, day, elder, fade, fire, folk, foe, gilgal, hamlet, haze, house, joshua, knoll, land, lt, oak, olive, one, out, prints, shape, sheep, slope, smoke, spear, tell, tufts, vine } = J;
+  const J = hillProps(K), { T, RED, above, boulder, caleb, camp, cedar, curve, datePalm, day, elder, fade, fire, folk, foe, hamlet, haze, house, joshua, knoll, land, lt, oak, olive, one, out, prints, shape, sheep, slope, smoke, spear, tell, tufts, vine } = J, { gilgal } = roughStones(K, J);
   const giant = (x, y, r, a, now) => one(x, y, FOE, r, a, now);
   return {
     lots({ s, now }) {

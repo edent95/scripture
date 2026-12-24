@@ -90,6 +90,8 @@ export const BEATS = [
   { at: '把他们的冠冕放在宝座前', set: 'bowed', dur: 7, p: { down: 1, crowns: 1 } },
   { at: '因为你创造了万物', set: 'made', dur: 8, p: {} },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 Object.assign(START, { door: { open: 0, up: 0 }, seat: { sit: 0, bow: 0 }, hall: { chairs: 0, fires: 0, glass: 0, four: 0 }, bowed: { down: 0, crowns: 0 } });
 
@@ -99,10 +101,10 @@ const sets = (K) => {
     heaven(now); const k = ramp(s, 0, 4); bow(200, 40, 150, now, 1); haze(200, 30, 260, 150, 0.8, WARM); living(n, lerp(n % 2 ? 330 : 70, 200, k), lerp(110, 150, k), lerp(0.5, 1.4, k), now, { wings: 1 });
   };
   return {
-    door({ now, p }) {
+    door({ now, p }) { g.save(); push(g, p.up, 1.65, 200, 96);
       const o = p.open, u = ease(p.up); sky(1); haze(200, 70, 200, 150, 1.2 * o); for (const e of [-1, 1]) for (let n = 0; n < 8; n++) cloud(200 + e * (82 + n * 60), 140 - (n % 3) * 9, 62, n + (e + 1) * 6, 1, n < 2 ? ANGEL : LAMP);
       box(158, 22, 84, 112, '#0a1022', GOLD, 1, 2.4); fade(o, () => { const q = g.createLinearGradient(0, 22, 0, 134); q.addColorStop(0, '#fff6dc'); q.addColorStop(1, '#f2c674'); box(158, 22, 84, 112, q); }); for (const e of [-1, 1]) { const x = 200 + e * 42, X = x + e * lerp(-42, 30, o); poly([[x, 22], [X, 22 + 10 * o], [X, 134 + 12 * o], [x, 134]], '#6a4a30', '255,232,176', 1, 1.5); for (const v of [0.14, 0.5, 0.86]) { seg(x, 22 + 112 * v, X, 22 + 112 * v + 11 * o, '176,120,60', 1, 6); for (const u of [0.18, 0.5, 0.82]) { ell(lerp(x, X, u), 22 + 112 * v + 11 * o * u, 2.2, 2.2); fill('#f0cf8a'); } } } box(148, 12, 104, 10, '#8a8ea4', GOLD, 1, 1.6); for (const e of [-1, 1]) box(200 + e * 47 - 5, 22, 10, 114, '#8a8ea4', GOLD, 1, 1.6);
-      hills(232, L, R, 0.8); g.fillStyle = '#161e3a'; g.fillRect(L, 231, R - L, 500); seg(L, 232, R, 232, STONE, 0.6, 1.1); for (let n = 0; n < 50; n++) { const [a, , c] = RND[n + 40], t = (now * 0.2 + c) % 1; ell(200 + (a - 0.5) * lerp(70, 40, t), lerp(140, 240, t), 1.7, 1.7); fill(`rgba(${WARM},${o * Math.sin(Math.PI * t)})`); } john(200, lerp(248, 112, u), now, 1, lerp(8, 6, u)); if (u > 0.02 && u < 0.98) for (let n = 0; n < 8; n++) { ell(200 + Math.sin(n * 2) * 4, lerp(248, lerp(248, 112, u), n / 8), 1.6, 1.6); fill(`rgba(${SEER},0.6)`); }
+      hills(232, L, R, 0.8); g.fillStyle = '#161e3a'; g.fillRect(L, 231, R - L, 500); seg(L, 232, R, 232, STONE, 0.6, 1.1); for (let n = 0; n < 50; n++) { const [a, , c] = RND[n + 40], t = (now * 0.2 + c) % 1; ell(200 + (a - 0.5) * lerp(70, 40, t), lerp(140, 240, t), 1.7, 1.7); fill(`rgba(${WARM},${o * Math.sin(Math.PI * t)})`); } john(200, lerp(248, 112, u), now, 1, lerp(8, 6, u)); if (u > 0.02 && u < 0.98) for (let n = 0; n < 8; n++) { ell(200 + Math.sin(n * 2) * 4, lerp(248, lerp(248, 112, u), n / 8), 1.6, 1.6); fill(`rgba(${SEER},0.6)`); } g.restore();
     },
     seat({ now, p }) { heaven(now); bow(200, 122, 106, now, p.bow); seat(200, 126, 1.14, now, { sit: p.sit, a: cl(0.2 + p.sit * 2) }); john(66, 240, now, 1, 6.5); },
     gems({ s, now }) {

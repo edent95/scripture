@@ -9,9 +9,9 @@ export const BEATS = [
   { at: '跟在收割的人后面捡麦穗。', set: 'field', dur: 5, p: { cut: 0.3, sun: 0.1, rx: 70 }, reap: 1 },
   { at: '她碰巧来到了那块田', set: 'plots', dur: 5, p: { on: 1 } },
   { at: '波阿斯正从伯利恒来', set: 'field', dur: 5, p: { cut: 0.42, sun: 0.3, rx: 92, bx: 130 }, reap: 1, greet: 1 },
-  { at: '这个年轻女子是谁家的', set: 'field', dur: 3.5, p: { cut: 0.42, sun: 0.35, rx: 92, bx: 200 }, look: 1 },
+  { at: '这个年轻女子是谁家的', set: 'field', dur: 3.5, p: { cut: 0.42, sun: 0.35, rx: 92, bx: 200, z: 1 }, look: 1 },
   { at: '她从早晨一直站到现在', set: 'field', dur: 5, p: { cut: 0.5, sun: 0.55, rx: 110, bx: 214 }, reap: 1, arc: 1 },
-  { at: '不要到别人的田里去捡', set: 'field', dur: 4, p: { cut: 0.5, sun: 0.55, rx: 124, bx: 158 }, stay: 1 },
+  { at: '不要到别人的田里去捡', set: 'field', dur: 4, p: { cut: 0.5, sun: 0.55, rx: 124, bx: 158, stay: 1 }, stay: 1 },
   { at: '你渴了', set: 'water', dur: 5, p: { on: 1 } },
   { at: '我是个外族人', set: 'field', dur: 4, p: { cut: 0.5, sun: 0.58, rx: 128, bx: 158, bow: 1 } },
   { at: '她怎样离开了父母', set: 'past', dur: 6, p: { on: 1 } },
@@ -21,13 +21,15 @@ export const BEATS = [
   { at: '特意抽出一些', set: 'drop', dur: 6, p: { on: 1 } },
   { at: '把捡来的麦穗打了一遍', set: 'beat', dur: 6, p: { on: 1 } },
   { at: '她把大麦拿起来', set: 'home', dur: 5, p: { out: 0, grain: 1, night: 1 }, back: 1 },
-  { at: '你今天在哪里捡麦穗', set: 'home', dur: 4, p: { out: 0, grain: 1, night: 1 }, name: 1 },
+  { at: '你今天在哪里捡麦穗', set: 'home', dur: 4, p: { out: 0, grain: 1, night: 1, z: 1 }, name: 1 },
   { at: '是我们的赎回人之一', set: 'kin', dur: 5.5, p: { on: 1 } },
   { at: '直到大麦收完', set: 'season', dur: 7, p: { on: 1 } },
 ];
-const START = { estate: { on: 0 }, home: { out: 0, grain: 0, night: 0 }, ears: { on: 0 }, field: { cut: 0.12, sun: 0, rx: 20, bx: -260, bow: 0 }, plots: { on: 0 }, water: { on: 0 }, past: { on: 0 }, wings: { on: 0 }, meal: { on: 0 }, drop: { on: 0 }, beat: { on: 0 }, kin: { on: 0 }, season: { on: 0 } };
+const START = { estate: { on: 0 }, home: { out: 0, grain: 0, night: 0, z: 0 }, ears: { on: 0 }, field: { cut: 0.12, sun: 0, rx: 20, bx: -260, bow: 0, z: 0, stay: 0 }, plots: { on: 0 }, water: { on: 0 }, past: { on: 0 }, wings: { on: 0 }, meal: { on: 0 }, drop: { on: 0 }, beat: { on: 0 }, kin: { on: 0 }, season: { on: 0 } };
 
 const sets = (K) => {
+  /** 推近：k 从 0 到 1，(x, y) 挪到画面中间，放大到 z 倍 */
+  const push = (k, x, y, z) => { const q = lerp(1, z, k); K.g.translate(lerp(0, 200 - x * q, k), lerp(0, 148 - y * q, k)); K.g.scale(q, q); };
   const { g, at, bale, ell, fill, ink, jar, light, moon, palm, path, ring, seg, ship } = K;
   const { ruth, naomi, boaz, ground, day, town, ear, field, stubble, sheaf, pile, room, dots, steps, sun, hills } = props(K);
   /** 镰刀 */
@@ -35,7 +37,7 @@ const sets = (K) => {
   return {
     estate({ s, now }) { day(0.7); sun(320, 60, 1, now); hills(150, L, R, 0.9); at(74, 160, 0, () => { g.scale(0.6, 0.6); town(0.7, now); }); ground(162, '#1d2036'); field(L, R, 176, now, 1, 26); for (let n = 0; n < 5; n++) sheaf(-40 + n * 104, 262, 0.95); const x = 214; for (let n = 0; n < 4; n++) ring(x, 196, 13 + n * 8 * ramp(s, 0.2, 1.8), BOAZ, 0.8 - n * 0.17, 1.2); boaz(x, 196, 1, 6.5); for (let n = 0; n < 9; n++) light(x + 38 + n * 15, 204 + (n % 2) * 6, 2.3, LAMP, 0.8 * ramp(s, 0.8 + n * 0.12, 1.6 + n * 0.12)); },
     home({ s, now, p, B }) {
-      room(now, { lamp: 1, dayK: 1 - p.night });
+      push(p.z, 262, 152, 1.7); room(now, { lamp: 1, dayK: 1 - p.night });
       const back = B.back ? 1 - ramp(s, 0.3, 2.4) : 0, x = lerp(232, 330, Math.max(p.out * ramp(s, 1.2, 4), back));
       naomi(170, 196); ruth(x, 196); if (B.name) { for (let n = 0; n < 3; n++) ring(x, 196, 10 + n * 6, GOLD, 0.6 - n * 0.15, 1); const t = ramp(s, 0.6, 2.4); dots(x, 186, 326, 120, t, BOAZ, 24); boaz(326, 116, t, 4); }
       pile(206, 208, 62 * p.grain, 21 * p.grain, 1); if (p.grain > 0.5) { g.beginPath(); g.moveTo(128, 200); g.quadraticCurveTo(140, 211, 152, 200); g.closePath(); fill('#22304f'); ink(GOLD, 0.95, 1.1); for (let n = 0; n < 7; n++) { ell(132 + n * 2.7, 199 - (n % 2), 1.4, 1); fill(`rgba(${GRAIN},0.95)`); } }
@@ -47,7 +49,7 @@ const sets = (K) => {
       for (let n = 0; n < 4; n++) light(60 + n * 92, 252, 3, n === 2 ? GOLD : LAMP, 0.9 * ramp(s, 2.4, 3.8));
     },
     field({ s, now, p, B }) {
-      day(0.45 + 0.4 * Math.sin(Math.PI * cl(p.sun + 0.12))); const w = Math.PI * (1.08 + p.sun * 0.84); sun(200 + Math.cos(w) * 190, 190 + Math.sin(w) * 146, 1, now);
+      push(p.z, 146, 212, 1.9); push(p.stay, 181, 214, 1.5); day(0.45 + 0.4 * Math.sin(Math.PI * cl(p.sun + 0.12))); const w = Math.PI * (1.08 + p.sun * 0.84); sun(200 + Math.cos(w) * 190, 190 + Math.sin(w) * 146, 1, now);
       if (B.arc) for (let n = 0; n < 30; n++) { const a = Math.PI * (1.08 + (n / 29) * 0.84 * p.sun); ell(200 + Math.cos(a) * 190, 190 + Math.sin(a) * 146, 1.3, 1.3); fill(`rgba(${GOLD},0.75)`); }
       hills(160, L, R, 0.8); at(46, 170, 0, () => { g.scale(0.5, 0.5); town(0.6, now); });
       ground(172, '#1d2036'); const edge = lerp(40, 380, p.cut); field(edge, R, 182, now, 1, 27); stubble(L, edge, 182);

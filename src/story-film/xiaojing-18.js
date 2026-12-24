@@ -31,7 +31,9 @@ const ASH = '150,154,172', HEMP = '#6b6350', HEMPLINE = '226,214,180';
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, moon, path, ring, seg, sky } = K;
-  const { glow, ground, dim, bez, part, tree, hut, mat, rect, plain, who, elders, flow, care, dome, open, roof, room, lamp, table, steam, bowl, gui, fu, tablet, sun, steps, slips } = tools(K);
+  const { glow, ground, dim, bez, part, tree, hut, mat, rect, plain, who, elders, flow, care, dome, open, roof, room, lamp, table, steam, bowl, gui, fu, sun, steps, slips } = tools(K);
+  /** 祖先的木牌：平顶方角、窄长，立在小座上；亮起来是木头自己变暖，不在里面嵌光（圆头加光会像墓碑、像眼睛） */
+  const tablet = (x, y, w, h, on, c = ORA) => { rect(x - w / 2, y - h, w, h - 3, '#5a4238', WOODLINE, 0.95, 1.1); if (on > 0.02) dim(0.6 * on, () => rect(x - w / 2 + 1.5, y - h + 1.5, w - 3, h - 6, `rgb(${c})`, c, 1, 0.8)); seg(x, y - h + 5, x, y - 8, WOODLINE, 0.6, 0.9); rect(x - w * 0.75, y - 3, w * 1.5, 3, '#5a4238', WOODLINE, 0.95, 1); };
   /** 儿女跪着的地方，地上一抹淡淡的光 */
   const low = (x, y, a, r = 21) => glow(x, y, r * 1.5, r * 0.4, LAMP, 0.5 * a);
   /** 叠好的一件粗麻丧服，领口朝上，上面压着一圈麻绳。放在人旁边的地上，底边中点在 (x, y) */
@@ -145,14 +147,14 @@ const sets = (K) => {
 
     temple({ s, now }) {
       const F = 222, a = ramp(s, 0.2, 2), b = ramp(s, 1.6, 3.4), c = ramp(s, 3.4, 5.2), k = ramp(s, 5, 7.4); sky(1); hills(F - 8, L, R, 1); ground(F); for (const [x, q] of [[18, 1.3], [382, 1.3], ...TREES]) tree(x, F + 3, q, now);
-      // 立起柱子，盖上屋顶，摆进木牌；两个空空的光圈，在木牌里重新亮成橙色
+      // 立起柱子，盖上屋顶，摆进木牌；两个空空的光圈，在木牌上方重新亮成橙色
       rect(74, F - 10, 252, 14, '#26345a', PALE, 0.95, 1.3); if (b > 0.5) { rect(96, 112, 208, F - 122, '#161f3a', PALE, 0.3 * b, 0.8); glow(200, 160, 120, 70, ORA, 0.15 + 0.5 * k); } for (const [n, x] of [94, 150, 250, 306].entries()) { const h = (F - 122) * ramp(a, n * 0.14, 0.55 + n * 0.14); rect(x - 4, F - 10 - h, 8, h, WOOD, WOODLINE, 0.95, 1.2); } if (b > 0.02) { g.save(); g.globalAlpha = b; g.translate(0, -34 * (1 - b)); rect(84, 106, 232, 7, WOOD, WOODLINE, 0.95, 1.1); roof(200, 106, 138, 40); g.restore(); }
-      if (c > 0.02) dim(c, () => { rect(166, 176, 68, 5, WOOD, WOODLINE, 0.95, 1.2); for (const x of [172, 228]) seg(x, 181, x, F - 10, WOODLINE, 0.95, 2.2); tablet(184, 176, 9, k); tablet(216, 176, 9, k, MOM); gui(124, F - 10, 0.72); fu(276, F - 10, 0.72); }); gone(200, lerp(76, 160, c), 8, (1 - k) * (s > 1 ? 1 : ramp(s, 0, 1)), 4); if (k > 0.05) for (const [x, col] of [[184, ORA], [216, MOM]]) glow(x, 160, 40, 36, col, 0.6 * k);
+      if (c > 0.02) dim(c, () => { rect(166, 176, 68, 5, WOOD, WOODLINE, 0.95, 1.2); for (const x of [172, 228]) seg(x, 181, x, F - 10, WOODLINE, 0.95, 2.2); tablet(186, 176, 17, 38, k); tablet(216, 176, 15, 30, k, MOM); gui(124, F - 10, 0.72); fu(276, F - 10, 0.72); }); gone(200, lerp(76, 160, c), 8, (1 - k) * (s > 1 ? 1 : ramp(s, 0, 1)), 4); if (k > 0.05) { glow(200, 156, 60, 40, ORA, 0.6 * k); light(168, 127, 5.4, ORA, k); light(231, 136, 4.6, MOM, k); }
       low(200, 266, 1, 25); for (const e of [-1, 1]) flow(bez(200 + e * 6, 248, 200 + e * 26, 212, 200 + e * 16, 170, 22), k, now, 0.95, 1.5); who(200, 251, 9.4, now, { gold: 0.4 + 0.6 * k });
     },
 
     seasons({ s, now }) {
-      const F = 212, t = cl((s - 0.3) / 6.4) * 4; sky(1); hills(F - 8, L, R, 1); ground(F); open(200, F, 54, 70, { warm: 0.6 }); tablet(186, F - 18, 7, 1); tablet(214, F - 18, 7, 1, MOM); rect(170, F - 18, 60, 4, WOOD, WOODLINE, 0.95, 1); for (const x of [176, 224]) seg(x, F - 14, x, F - 3, WOODLINE, 0.95, 2);
+      const F = 212, t = cl((s - 0.3) / 6.4) * 4; sky(1); hills(F - 8, L, R, 1); ground(F); open(200, F, 54, 70, { warm: 0.6 }); tablet(188, F - 18, 14, 30, 1); tablet(213, F - 18, 12, 24, 1, MOM); rect(170, F - 18, 60, 4, WOOD, WOODLINE, 0.95, 1); for (const x of [176, 224]) seg(x, F - 14, x, F - 3, WOODLINE, 0.95, 2);
       // 庙的两边是春、夏、秋、冬四棵树；每到一季他都来，供上一份，那一季就亮起来
       const S = [[42, 0], [110, 1], [290, 2], [358, 3]]; S.forEach(([x, n]) => { const q = cl(t - n); glow(x, F - 40, 60, 56, GOLD, 0.55 * q); dim(0.32 + 0.68 * q, () => leaves(x, F + 4, 1.22, n, now)); if (q > 0.3) { gui(x, F + 33, 0.6, ramp(q, 0.3, 0.8)); steam(x, F + 6, now, ramp(q, 0.5, 1) * 0.8, 16); } flow(bez(x, F + 20, (x + 200) / 2, F + 50, 200 + (x < 200 ? -14 : 14), F - 24, 24), ramp(q, 0.4, 1), now, 0.95, 1.5); }); for (const [x, n] of [[-46, 3], [-124, 2], [-202, 1], [-280, 0], [-358, 3], [446, 0], [524, 1], [602, 2], [680, 3], [758, 0]]) leaves(x, F + 4, 1.1, n, now);
       const i = Math.min(3, Math.floor(t)), u = ramp(t - i, 0, 0.45), from = i ? S[i - 1][0] : 42, X = t >= 3.98 ? lerp(358, 200, ramp(s, 6.6, 7.8)) : lerp(from, S[i][0], u); low(X, 270, 1, 21); who(X, 256, 8.6, now, { gold: 0.7 });
@@ -176,7 +178,7 @@ const sets = (K) => {
     done({ s, now }) {
       const F = 176, k = cl(s / 5.4), end = ramp(s, 5, 7.4); sky(1); hills(F - 8, L, R, 1); ground(F); for (const [x, q] of TREES) tree(x, F + 3, q, now); 
       // 一条路走到头：家、墓、宗庙，一处一处亮起来；最后把这卷书卷好，系上绳
-      const X = lerp(42, 330, k), on = (x) => cl((X - x + 34) / 50); hut(56, F + 4, 1.45, on(56)); mound(194, F + 6, 0.82); gone(194, F - 48, 6.4, on(194), 3.4); at(0, 0, 0, () => { open(334, F + 4, 40, 58, { warm: 0.6 * on(334) }); tablet(324, F - 8, 5.6, on(334)); tablet(344, F - 8, 5.6, on(334), MOM); rect(312, F - 8, 44, 3, WOOD, WOODLINE, 0.95, 1); }); for (const x of [56, 194, 334]) glow(x, F - 16, 70, 56, GOLD, 0.5 * on(x)); if (on(56) > 0.5) elders(56, F + 18, 5.4, 1, 3); rect(L, F + 28, R - L, 22, '#26325a', PALE, 0.7, 1.1); steps([[40, F + 40], [X - 12, F + 40]], 1, 1); who(X, F + 34, 9, now, { gold: 0.4 + 0.6 * k }); glow(X, F + 34, 60, 44, GOLD, 0.6 * end);
+      const X = lerp(42, 330, k), on = (x) => cl((X - x + 34) / 50); hut(56, F + 4, 1.45, on(56)); mound(194, F + 6, 0.82); gone(194, F - 48, 6.4, on(194), 3.4); at(0, 0, 0, () => { open(334, F + 4, 40, 58, { warm: 0.6 * on(334) }); tablet(326, F - 8, 11, 24, on(334)); tablet(345, F - 8, 10, 19, on(334), MOM); rect(312, F - 8, 44, 3, WOOD, WOODLINE, 0.95, 1); }); for (const x of [56, 194, 334]) glow(x, F - 16, 70, 56, GOLD, 0.5 * on(x)); if (on(56) > 0.5) elders(56, F + 18, 5.4, 1, 3); rect(L, F + 28, R - L, 22, '#26325a', PALE, 0.7, 1.1); steps([[40, F + 40], [X - 12, F + 40]], 1, 1); who(X, F + 34, 9, now, { gold: 0.4 + 0.6 * k }); glow(X, F + 34, 60, 44, GOLD, 0.6 * end);
       { const Y = 221, op = 1 - end, W = 13, n = Math.max(3, Math.round(16 * op)); glow(200, Y + 24, 130, 44, GOLD, 0.45 + 0.3 * end); for (let m = 0; m < n; m++) { const x = 200 - (n * W) / 2 + m * W; rect(x, Y + 3, W - 1.4, 44, '#8a744e', '244,220,170', 0.98, 1); for (let q = 0; q < 4; q++) seg(x + 4, Y + 10 + q * 9, x + 7 + RND[m * 4 + q] * 2, Y + 11 + q * 9, '40,34,40', 0.95, 1.7); } const x = 200 + (n * W) / 2, r = lerp(5, 17, end); rect(x - 2, Y + 3 , r * 1.5, 44, '#6f5c3c', '244,220,170', 1, 1.2); ell(x - 2 + r * 0.75, Y + 3, r * 0.75, r * 0.34); fill('#a08a5e'); ink('244,220,170', 1, 1.2); for (const q of [0.62, 0.3]) { if (r > 7) { ell(x - 2 + r * 0.75, Y + 3, r * 0.75 * q, r * 0.34 * q); ink('90,70,50', 1, 1); } } for (const y of [13, 37]) seg(200 - (n * W) / 2, Y + y, x + r * 1.4 - 2, Y + y, RED, 0.9, 1.6); }
     },
   };

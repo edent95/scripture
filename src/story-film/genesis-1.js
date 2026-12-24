@@ -29,7 +29,7 @@ export const BEATS = [
   { at: '有野兽，有牲畜', set: 'beasts', dur: 6, p: { out: 1 } },
   { at: '贴着地面爬', set: 'creep', dur: 6.5, p: {} },
   { at: '照着我们的形象、按着', set: 'image', dur: 6.5, p: { come: 0.4 } },
-  { at: '有男有女', set: 'image', dur: 6.5, p: { come: 1, two: 1 } },
+  { at: '有男有女', set: 'image', dur: 6.5, p: { come: 1, two: 1, zoom: 1.7, zx: 200, zy: 196 } },
   { at: '住满这地', set: 'spread', dur: 8, p: {} },
   { at: '他要他们管', set: 'rule', dur: 7, p: { on: 1 } },
   { at: '都给了人作食物', set: 'food', dur: 7, p: { on: 1 } },
@@ -37,11 +37,13 @@ export const BEATS = [
   { at: '都非常好', set: 'whole', dur: 7, p: { vault: 1, day: 1, land: 1, green: 1, split: 1, life: 1, good: 1 } },
   { at: '这是第六天', set: 'six', dur: 7, p: { top: 1, low: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = {
   first: { plan: 0, deep: 0, hover: 0, lum: 0, part: 0 }, turn: { x: 0 }, world: { vault: 0, day: 0.6, land: 0, green: 0, lamps: 0, split: 0, life: 0, good: 0 },
   lamps: { vault: 1, day: 0.8, land: 1, green: 1, lamps: 0, split: 0, life: 0, good: 0 }, whole: { vault: 1, day: 0.5, land: 1, green: 1, lamps: 0, split: 0, life: 0, good: 0 },
   green: { grow: 0 }, seed: { x: 0 }, six: { top: 0, low: 0 }, sky: { day: 0.15, night: 0 }, month: { x: 0 }, sea: { fish: 0, birds: 0 }, monster: { x: 0 }, wings: { x: 0 },
-  beasts: { out: 0 }, creep: { x: 0 }, image: { come: 0, two: 0 }, spread: { x: 0 }, rule: { on: 0 }, food: { on: 0 }, graze: { on: 0 },
+  beasts: { out: 0 }, creep: { x: 0 }, image: { come: 0, two: 0, ...FULL }, spread: { x: 0 }, rule: { on: 0 }, food: { on: 0 }, graze: { on: 0 },
 };
 
 // ── 世界的剖面：碗一样的天，底下是海和地 ──
@@ -62,6 +64,7 @@ const FLOCK = (() => { const q = seeded(98), out = []; for (let n = 0; n < 3000 
 const HOMES = (() => { const q = seeded(2718), out = [{ x: 192, u: 0.55, from: -1, d: 0 }, { x: 208, u: 0.55, from: -1, d: 0 }]; for (let n = 0; n < 6000 && out.length < 92; n++) { const u = q(), x = 200 + (q() - 0.5) * lerp(900, 760, u); if (Math.abs(x - 200) < 40 && Math.abs(u - 0.55) < 0.17) continue; if (out.some((o) => Math.hypot(o.x - x, (o.u - u) * 160) < 25)) continue; out.push({ x, u }); } const dist = (a, b) => Math.hypot(a.x - b.x, (a.u - b.u) * 160); const home = out[0]; out.sort((a, b) => dist(a, home) - dist(b, home)); out.forEach((o, i) => { if (o.from === -1) return; let best = 0; for (let j = 1; j < i; j++) if (dist(out[j], o) < dist(out[best], o)) best = j; o.from = best; o.d = dist(o, home); }); return out; })();
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, ell, fill, hills, ink, light, moon, path, ring, seg, sky, water } = K;
   const { air, beetle, bird, deer, eagle, fish, garden, ground, haze, jelly, land, lion, lizard, ox, person, plant, pool, shape, sheep, slim, snake, stork, sun } = props(K);
   const veil = (c, a) => { if (a <= 0.01) return; g.fillStyle = `rgba(${c},${cl(a)})`; g.fillRect(L - 300, -500, R - L + 600, 1300); };
@@ -261,11 +264,12 @@ const all = [ // [出来时在哪, 分开后在哪, 高低, 朝哪边, 画什么
     },
     image({ s, now, p }) {
       // 上面的光没有样子；地上多了一点和它同样颜色的光，再成了两点
+      zoomIn(p);
       air(0.28, 210); hills(196, L, R, 0.8); ground(196, '#1d2840'); garden(196, 90, 1, now, (x, u) => Math.abs(x - 200) < 62 + u * 30, 0.75);
       const c = p.come, r = cl(c / 0.4), t = p.two; haze(200, 34, 270, 130, 1.5); haze(200, 34, 90, 60, 1.5, '255,240,204');
       for (let n = 0; n < 40; n++) { const a = (n / 40) * TAU, q = 34 + 5 * Math.sin(now + n * 1.7), b = (n % 2 ? 78 : 104) + 5 * Math.sin(now * 0.8 + n); seg(200 + Math.cos(a) * q, 34 + Math.sin(a) * q * 0.8, 200 + Math.cos(a) * b, 34 + Math.sin(a) * b * 0.8, '255,232,176', 0.5, 0.9); }
-      path([[176, 60], [224, 60], [262, 226], [138, 226]]); g.closePath(); { const q = g.createLinearGradient(0, 60, 0, 226); q.addColorStop(0, `rgba(${GOLD},${0.3 * r})`); q.addColorStop(1, `rgba(${GOLD},${0.08 * r})`); g.fillStyle = q; g.fill(); }
-      for (const e of t > 0.01 ? [-1, 1] : [0]) { const x = 200 + e * 27 * t, y = 214, k = r * lerp(1, 0.86, t); haze(x, y, 58 * k, 46 * k, 1.1 * r); for (let n = 0; n < 20; n++) { const a = (n / 20) * TAU, b = (n % 2 ? 19 : 26) * k; seg(x + Math.cos(a) * 11 * k, y + Math.sin(a) * 9 * k, x + Math.cos(a) * b, y + Math.sin(a) * b * 0.8, '255,232,176', 0.85 * r, 0.9); } light(x, y, 6.4 * k, GOLD, r); }
+      for (const e of t > 0.01 ? [-1, 1] : [0]) { const x = 200 + e * 30 * t, y = 214 + e * 9 * t, k = r * lerp(1, 0.86, t); haze(x, y, 58 * k, 46 * k, 1.1 * r); for (let n = 0; n < 20; n++) { const a = (n / 20) * TAU, b = (n % 2 ? 19 : 26) * k; seg(x + Math.cos(a) * 11 * k, y + Math.sin(a) * 9 * k, x + Math.cos(a) * b, y + Math.sin(a) * b * 0.8, '255,232,176', 0.85 * r, 0.9); } light(x, y, 6.4 * k, GOLD, r); }
+      g.restore();
     },
     spread({ s, now }) {
       air(0.3, 150); hills(120, L, R, 0.9); ground(120, '#1c2942'); garden(120, 150, 1, now, (x, u) => HOMES.some((o) => Math.hypot(o.x - x, (o.u - u ** 1.2) * 150) < 15), 0.6);

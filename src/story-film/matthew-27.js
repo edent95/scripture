@@ -20,7 +20,7 @@ export const BEATS = [
   { at: '用这些银子买了', set: 'field', dur: 7.5, p: {} },
   { at: '先知耶利米说过的话', set: 'jeremiah', dur: 7, p: {} },
   { at: '你是犹太人的王吗', set: 'hall', dur: 6, p: { q: 1 } },
-  { at: '他们作证告你这么多事', set: 'hall', dur: 7, p: { q: 1, many: 1 } },
+  { at: '他们作证告你这么多事', set: 'hall', dur: 7, p: { q: 1, many: 1, z: 1.6, cx: 141, cy: 204 } },
   { at: '总督觉得非常惊奇', set: 'hall', dur: 6, p: { q: 0, many: 0.25, still: 1, z: 1.7, cx: 216, cy: 196 } },
   { at: '一个出名的囚犯', set: 'prison', dur: 6.5, p: {} },
   { at: '他们是出于嫉妒', set: 'two', dur: 7, p: { envy: 1 } },
@@ -124,7 +124,7 @@ const sets = (K) => {
       cam(p, () => {
         room(now, { FY: 176 }); for (const x of [30, 128, 366]) box(x, 60, 13, 116, '#46506e', STONE, 1, 1.1); dais(290, 160, 1); pilate(250, 142, now, 7.6); bound(150, 214, now, 8); for (const x of [120, 180]) { foe(x, 220, 5); spear(x + (x < 150 ? -8 : 8), 232, 52, 0); }
         if (p.q > 0.02) { say(250, 142, Math.atan2(68, -96), now, KING, p.q * (1 - p.many), 76, 14, 0.35); g.setLineDash([4, 3]); ell(206, 196, 17, 5.6);  ink(GOLD, p.q * (1 - p.many) * ramp(s, 1.6, 3.2), 2); g.setLineDash([]); } // 「你是王吗」：旁边一个虚线的冠
-        const E = [[40, 214], [62, 240], [92, 262], [214, 258], [250, 246], [34, 256]]; E.forEach(([x, y], n) => { priest(x, y, 5.4); if (p.many > 0.02) say(x, y, Math.atan2(214 - y, 150 - x), now * 1.3 + n * 0.7, n % 2 ? PHAR : FOE, p.many, Math.hypot(150 - x, 214 - y) - 18, 13, 0.4); });
+        const E = [[40, 214], [62, 240], [92, 262], [214, 258], [250, 246], [34, 256]]; E.forEach(([x, y], n) => { priest(x, y, 5.4); if (p.many > 0.02 && n % 2 === 0) { const d = Math.hypot(150 - x, 214 - y), ux = (150 - x) / d, uy = (214 - y) / d; for (let m = 0; m < 4; m++) { const r = 14 + ((now * 0.3 + m / 4) % 1) * (d - 44), q = (r - 14) / (d - 44); seg(x + ux * r, y + uy * r, x + ux * (r + 8), y + uy * (r + 8), FOE, p.many * Math.sin(Math.PI * (0.12 + 0.76 * q)), 2.4); } } }); // 三个人控告，一道道都朝着他
         if (p.many > 0.02 && p.still < 0.5) say(250, 142, Math.atan2(68, -96), now, KING, p.many * ramp(s, 3.6, 5), 80, 14, 0.35);
         if (p.still > 0.02) { haze(150, 210, 90 * p.still, 66 * p.still, 1.2); for (let n = 0; n < 3; n++) ring(150, 214, 24 + n * 11, HOLY, p.still * (0.7 - n * 0.2), 1.3); gaze(244, 148, 162, 206, KING, p.still, 0.1, 0.8, 8); }
       });
@@ -226,7 +226,7 @@ const sets = (K) => {
       for (const e of [-1, 1]) { const P = [], x0 = lerp(e < 0 ? L - 60 : R + 60, 200, k); for (let y = -120; y <= 320; y += 10) P.push([x0 + Math.sin(y * 0.05 + now * 0.6) * 12 - e * -20 * (1 - k), y]); path(P); g.lineTo(e < 0 ? L - 300 : R + 300, 320); g.lineTo(e < 0 ? L - 300 : R + 300, -120); g.closePath(); fill('rgba(3,4,10,0.62)'); } hills(168, L, R, 0.6); g.fillStyle = k > 0.5 ? '#0a0e1c' : '#18203c'; g.fillRect(L, 167, R - L, 500); for (const [x, y, z] of [[40, 200, 0.6], [106, 196, 0.5], [300, 198, 0.56], [366, 204, 0.64], [-60, 204, 0.6], [470, 202, 0.6], [560, 204, 0.6], [-160, 204, 0.6]]) { house(x, y, z, now, { stair: 0, lit: 0.1 + k * 0.5 }); folk(x + 34 * z, y + 8, 3.4, 0.5 + 0.5 * k); } for (const [e, h] of [[-26, 40], [0, 54], [26, 40]]) cross(200 + e, 226, h, { dark: 1 }); light(200, 226 - 41.6, 3.6, GOLD, 1); haze(200, 184, 24 + k * 14, 20 + k * 10, 0.9);
     },
     cry({ s, now }) {
-      g.fillStyle = '#04050b'; g.fillRect(L, -400, R - L, 1100); mount('#0b0f1e', '110,120,150'); const y = 164, k = ramp(s, 0.8, 3); cross(200, 224, 78, { dark: 1 }); haze(200, y, 70, 54, 0.8 + 0.3 * Math.sin(now * 1.4)); light(200, y, 7, GOLD, 1); for (let n = 0; n < 6; n++) { const q = (now * 0.17 + n / 6) % 1; g.beginPath(); g.arc(200, y, 16 + q * 190, -Math.PI * 0.8, -Math.PI * 0.2); ink(q < 0.5 ? GOLD : HOLY, k * 0.9 * Math.sin(Math.PI * Math.min(1, q * 1.02)), 2.2 - q); } // 喊声一直往上去，上面什么也没有回
+      g.fillStyle = '#04050b'; g.fillRect(L, -400, R - L, 1100); mount('#0b0f1e', '110,120,150'); const y = 164, k = ramp(s, 0.8, 3); cross(200, 224, 78, { dark: 1 }); haze(200, y, 70, 54, 0.8 + 0.3 * Math.sin(now * 1.4)); light(200, y, 7, GOLD, 1); for (let n = 0; n < 22; n++) { const q = (now * 0.12 + n * 0.618) % 1, [a, b] = RND[n + 9]; light(200 + (a - 0.5) * (16 + q * 74) + Math.sin(q * 5 + b * 6) * 5, y - 18 - q * 190, 2.8 - q * 1.4, q < 0.5 ? GOLD : HOLY, k * 0.95 * Math.sin(Math.PI * (0.1 + 0.9 * q))); } // 喊声一直往上去，上面什么也没有回
       for (const [x, v] of [[76, 256], [98, 262], [310, 258], [332, 252]]) folk(x, v, 3.6, 0.45);
     },
     elijah({ s, now }) {
@@ -288,8 +288,8 @@ const sets = (K) => {
       g.setLineDash([4, 3]); for (let n = 0; n < 4; n++) { const x = lerp(-30, 142 + (n % 2) * 20 - Math.floor(n / 2) * 30, ramp(s, 0, 2.4)) - f * 40, y = 232 + (n % 2) * 14; ring(x, y, 7.4, LAMP, 0.95, 1.7); haze(x, y, 20, 16, 0.5, LAMP); if (f > 0) for (let m = 0; m < 2; m++) { const q = (now * 0.3 + m / 2 + n * 0.2) % 1; g.beginPath(); g.arc(x, y, 12 + q * 70, Math.PI * 0.8, Math.PI * 1.2); ink(LAMP, f * 0.9 * (1 - q), 1.7); } } g.setLineDash([]);
     },
     seal({ s, now }) {
-      sky(1); moon(338, 28, 11); far(200, 0.5); ground(214, '#161d36'); tomb(200, 214, 1.6, { shut: 1 }); const a = ramp(s, 0.4, 2.6), b = ramp(s, 2.6, 4), c = ramp(s, 3.6, 6.4); { const P = []; for (let q = 0; q <= a; q += 0.04) P.push([lerp(134, 270, q), lerp(192, 158, q)]); if (P.length > 1) { line(P, '110,80,50', 1, 6); line(P, '226,196,146', 1, 3); } } // 一根绳子横过石头，两头用泥封住，盖上印；兵一左一右排开
-      [[134, 192], [270, 158]].forEach(([x, y], n) => { const q = cl(b * 2 - n * 0.6); if (q <= 0) return; shape([[x - 13 * q, y + 2], [x - 13 * q, y - 10 * q, x - 2, y - 11 * q], [x + 12 * q, y - 12 * q, x + 14 * q, y - 1], [x + 12 * q, y + 10 * q, x + 2, y + 11 * q], [x - 10 * q, y + 13 * q, x - 13 * q, y + 2]]); g.closePath(); fill('#a8623e'); ink('255,206,160', 1, 1.7); quad([[x - 7 * q, y - 6 * q], [x + 7 * q, y - 6 * q], [x + 7 * q, y + 6 * q], [x - 7 * q, y + 6 * q]], '#8a4a2e', '90,44,26', 1, 1.3); for (const e of [-3, 0, 3]) seg(x - 4 * q, y + e, x + 4 * q, y + e, '255,206,160', 0.8, 1); }); for (let n = 0; n < 8; n++) { const e = n < 4 ? -1 : 1, m = n % 4, X = 200 + e * (92 + m * 30), x = lerp(X + e * 260, X, c), y = 236 + (m % 2) * 12; foe(x, y, 6); spear(x + e * 8, y + 14, 64, 0); }
+      sky(1); moon(338, 28, 11); far(200, 0.5); ground(214, '#161d36'); tomb(200, 214, 1.6, { shut: 1 }); const a = ramp(s, 0.4, 2.6), b = ramp(s, 2.6, 4), c = ramp(s, 3.6, 6.4); for (const [x0, y0, x1, y1] of [[138, 156, 270, 150], [150, 186, 264, 192]]) { const P = []; for (let q = 0; q <= a; q += 0.04) P.push([lerp(x0, x1, q), lerp(y0, y1, q) + Math.sin(q * Math.PI) * 7]); if (P.length > 1) { line(P, '110,80,50', 1, 6); line(P, '226,196,146', 1, 3); } } // 两根绳子松松地横过石头，绳头用泥封住，盖上印；兵一左一右排开
+      [[138, 156], [270, 150], [264, 192]].forEach(([x, y], n) => { const q = cl(b * 2.4 - n * 0.6); if (q <= 0) return; shape([[x - 13 * q, y + 2], [x - 13 * q, y - 10 * q, x - 2, y - 11 * q], [x + 12 * q, y - 12 * q, x + 14 * q, y - 1], [x + 12 * q, y + 10 * q, x + 2, y + 11 * q], [x - 10 * q, y + 13 * q, x - 13 * q, y + 2]]); g.closePath(); fill('#a8623e'); ink('255,206,160', 1, 1.7); quad([[x - 7 * q, y - 6 * q], [x + 7 * q, y - 6 * q], [x + 7 * q, y + 6 * q], [x - 7 * q, y + 6 * q]], '#8a4a2e', '90,44,26', 1, 1.3); for (const e of [-3, 0, 3]) seg(x - 4 * q, y + e, x + 4 * q, y + e, '255,206,160', 0.8, 1); }); for (let n = 0; n < 8; n++) { const e = n < 4 ? -1 : 1, m = n % 4, X = 200 + e * (92 + m * 30), x = lerp(X + e * 260, X, c), y = 236 + (m % 2) * 12; foe(x, y, 6); spear(x + e * 8, y + 14, 64, 0); }
     },
   };
 };

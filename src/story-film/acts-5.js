@@ -2,6 +2,7 @@
 // 光的说法照第 1 章（acts-1.js 开头）：彼得 橙，约翰 蓝白带细环，亚拿尼亚 沙黄，撒非喇 浅陶粉，迦玛列 大一点的淡紫，天使 暖白，耶稣 金。人死了 = 光灭成空圈，不画人。
 import { GOLD, L, LAMP, R, cl, lerp, makeFilm, ramp } from './kit.js';
 import { ANANIAS, FOE, PHAR, RND, SAPPHIRA, STONE, WOMAN, actsProps, scatter } from './acts-1.js';
+import { plain } from './acts-3.js';
 
 const DIM = '140,158,204', WARM = '255,232,176', ORANGE = '244,156,88', b = (at, set, dur = 6.5, p = {}) => ({ at, set, dur, p });
 export const BEATS = [
@@ -48,13 +49,13 @@ const NEAR = [[-62, 6], [-34, 14], [34, 14], [62, 6], [88, 16], [-88, 16], [-16,
 const BEAR = [[-24, 2], [-14, 14], [16, 14], [26, 0]];
 
 const sets = (K) => {
-  const A = actsProps(K), { g, at, ell, fill, ink, light, moon, path, seg, sky } = K;
+  const A = plain(K, actsProps(K)), { g, at, ell, fill, ink, light, moon, path, seg, sky } = K;
   const { W, angel, box, breath, coin, council, court, crowd, curve, day, fade, far, foe, ground, haze, hollow, house, jail, jerusalem, jesus, john, loft, mat, olive, one, pallet, peter, pile, porch, prints, purse, quad, road, say, seat, shade, shape, snuff, spear, stone, torch, upper, village, wall } = A;
   const twelve = (x, y, now, k = 1) => { NEAR.forEach(([a, c]) => one(x + a * k, y + c * k, LAMP, 5, 1, now)); peter(x - 6, y, now, 7.6); john(x + 24, y + 4, now, 5.6); };
   /** 屋里使徒坐着的地方：席子在当中 */
   const hall = (now, o = {}) => { upper(now, { open: 0.5, ...o }); mat(200, 236, 54); };
   /** 山坡上凿出来的小坟，石头堵着口 */
-  const grave = (x, y, k, shut = 1) => at(x, y, 0, () => { g.scale(k, k); path([[-84, 0], [-70, -24], [-54, -30], [-44, -54], [-22, -58], [-6, -70], [20, -64], [38, -52], [46, -34], [66, -26], [82, 0]]); g.closePath(); fill('#2b3350'); ink(STONE, 1, 1.5); for (let n = 0; n < 5; n++) seg(-42 + n * 19, -20 - ((n * 13) % 22), -32 + n * 19, -23 - ((n * 13) % 22), STONE, 0.4, 0.9); box(-14, -36, 28, 36, '#070b17', STONE, 1, 1.3); if (shut > 0.02) fade(shut, () => { shape([[-20, 0], [-24, -24, -8, -40], [14, -42, 20, -22], [24, -8, 18, 1]]); g.closePath(); fill('#4a5270'); ink(STONE, 1, 1.4); }); });
+  const grave = (x, y, k, shut = 1) => at(x, y, 0, () => { g.scale(k, k); path([[-84, 0], [-70, -24], [-54, -30], [-44, -54], [-22, -58], [-6, -70], [20, -64], [38, -52], [46, -34], [66, -26], [82, 0]]); g.closePath(); fill('#2b3350'); ink(STONE, 1, 1.5); for (let n = 0; n < 5; n++) seg(-42 + n * 19, -20 - ((n * 13) % 22), -32 + n * 19, -23 - ((n * 13) % 22), STONE, 0.4, 0.9); box(-14, -36, 28, 36, '#070b17', STONE, 1, 1.3); if (shut > 0.02) fade(shut, () => { path([[-22, 1], [-19, -34], [-13, -39], [15, -40], [19, -33], [23, 1]]); g.closePath(); fill('#4a5270'); ink(STONE, 1, 1.4); for (const [u, v] of [[-11, -28], [2, -18], [-9, -9]]) seg(u, v, u + 9, v - 2, STONE, 0.45, 0.9); box(-25, -47, 50, 9, '#59607c', STONE, 1, 1.2); }); });
   /** 屋前一面墙，中间一扇门 */
   const front = (now, x, o) => { wall(L, 40, 1240, 160, '#2b3554', 18); box(L, 30, 1240, 11, '#4a5170', STONE, 1, 1.4); for (const u of [-120, 60, 430, 560]) box(u - 12, 10, 24, 190, '#414b6a', STONE, 0.95, 1.3); W.door(x, 200, 76, 122, o); A.paving(200, '#232b49'); };
   return {
@@ -89,7 +90,7 @@ const sets = (K) => {
     },
     beside({ s, now }) {
       // 山坡上第二座坟挨着第一座，两个空圈并排
-      const k = ramp(s, 0, 4.4), q = ramp(s, 4.4, 6.2), P = curve([30, 262], [110, 262], [190, 262], [262, 230]), [x, y] = P(k); sky(1); K.dawn(0.25); far(150, 0.8); ground(156, '#1b2340'); grave(150, 212, 1.05, 1); grave(276, 216, 1.05, q); olive(374, 214, 1.1, now); olive(-60, 214, 1.2, now); prints(P, k, LAMP, 1, 0.07); hollow(150, 236, 7, 0.8); hollow(lerp(x, 276, q), lerp(y - 8, 240, q), 7, 1); for (const [a, c] of BEAR) one(lerp(x + a, 318 + a, q), y + c - 6 + q * 12, LAMP, 5.2, 1, now);
+      const k = ramp(s, 0, 4.4), q = ramp(s, 4.4, 6.2), P = curve([30, 262], [110, 262], [190, 262], [262, 230]), [x, y] = P(k); sky(1); K.dawn(0.25); far(150, 0.8); ground(156, '#1b2340'); grave(142, 196, 0.72, 1); grave(272, 220, 1.18, q); olive(374, 214, 1.1, now); olive(-60, 214, 1.2, now); prints(P, k, LAMP, 1, 0.07); hollow(142, 212, 6, 0.8); hollow(lerp(x, 276, q), lerp(y - 8, 240, q), 7, 1); for (const [a, c] of BEAR) one(lerp(x + a, 318 + a, q), y + c - 6 + q * 12, LAMP, 5.2, 1, now);
     },
     fear({ s, now }) {
       // 满街的光往后缩，矮下去、发抖；当中空出一块

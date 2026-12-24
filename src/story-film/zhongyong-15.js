@@ -52,7 +52,8 @@ const sets = (K) => {
     /** 妻子弹瑟，丈夫弹琴，两样乐声合成一片，孩子凑过来听 */
     strings({ s, now }) {
       const F = 214, k = ramp(s, 0.6, 5); land(F); village(F, now, 230, 0.6); home(200, F, 158, 128); glow(200, F - 40, 190, 110, GOLD, 0.2 + 0.35 * k);
-      const A = [112, F - 24], B = [288, F - 24]; [[A, GOLD], [B, PINK]].forEach(([[x, y], c], m) => { for (let n = 0; n < 5; n++) { const t = mod(now * 0.16 + n / 5 + m * 0.1, 1), r = 14 + t * 96; g.save(); g.beginPath(); g.rect(46, F - 122, 308, 118); g.clip(); g.beginPath(); g.arc(x, y, r, Math.PI * 1.08, Math.PI * 1.92); ink(c, 0.95 * (1 - t) * cl(s / 1.2) * (0.35 + 0.65 * k), 1.6); g.restore(); } }); // 两边的声弧在中间叠在一起
+      // 琴声、瑟声：从弦上一点点飘起来，飘到中间就交织在一起
+      [[114, GOLD], [286, PINK]].forEach(([x0, c], m) => { for (let q = 0; q < 3; q++) { const X0 = x0 + (q - 1) * 34, P = (u) => { const a = ramp(u, 0, 0.75); return [lerp(X0, 200, a) + Math.sin(u * 3.4 + q * 2.1 + m * 3.6 + now * 0.35) * (6 + 34 * a), lerp(F + 8, F - 114, u)]; }, end = cl(s / 3); const pts = []; for (let u = 0; u <= end; u += 0.025) pts.push(P(u)); if (pts.length > 1) { path(pts); ink(c, 0.16 * (0.4 + 0.6 * k), 1); } for (let n = 0; n < 11; n++) { const u = mod(now * 0.06 + n / 11 + RND[n + q * 11 + m * 33][0] * 0.09, 1); if (u > end) continue; const [x, y] = P(u), r = 1.4 + 1.1 * Math.sin(n * 2.3 + q); ell(x + (RND[n + q * 11][1] - 0.5) * 16, y, 0.8 + Math.abs(r) * 0.55, 0.8 + Math.abs(r) * 0.55); fill(`rgba(${c},${0.95 * Math.min(1, u * 8, (1 - u) * 4)})`); } } });
       zither(114, F + 14, 64, false, now, 1); zither(290, F + 14, 56, true, now, 1); sage(112, F - 14, 9, now); wife(290, F - 18, 8.6);
       for (let n = 0; n < 3; n++) { const q = ramp(s, 1.5 + n * 0.7, 4 + n * 0.7), x = lerp([186, 236, 210][n], [186, 214, 200][n], q), y = lerp(F + 78 + n * 10, F + [38, 38, 50][n], q) - Math.abs(Math.sin(now * 2.6 + n)) * 5 * q; one(x, y, 4.4, 0.3 + 0.7 * q); }
     },

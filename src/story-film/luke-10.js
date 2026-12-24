@@ -47,10 +47,10 @@ export const BEATS = [
   { at: '进了一个村子', set: 'village', dur: 6.5, p: {} },
   { at: '坐在耶稣脚边', set: 'room', dur: 5.5, p: { sit: 1 } },
   { at: '许多伺候的事', set: 'room', dur: 8, p: { sit: 1, busy: 1 } },
-  { at: '丢下我一个人伺候', set: 'room', dur: 6, p: { sit: 1, busy: 1, ask: 1 } },
+  { at: '丢下我一个人伺候', set: 'room', dur: 6, p: { sit: 1, busy: 1, ask: 1, z: 1 } },
   { at: '其实只有一样', set: 'room', dur: 7, p: { sit: 1, busy: 1, ask: 1, one: 1 } },
 ];
-const START = { send: { go: 0, back: 0 }, harvest: {}, wolves: {}, nothing: {}, peace: {}, stay: {}, heal: {}, dust: {}, sodom: {}, lake: {}, tyre: {}, caper: {}, chain: {}, fall: {}, tread: {}, names: {}, veil: {}, given: {}, seen: {}, law: { up: 0, roll: 0 }, love: {}, live: {}, who: {}, down: {}, robbed: {}, pass: {}, bind: {}, inn: {}, coins: {}, three: { one: 0 }, go: {}, village: {}, room: { sit: 0, busy: 0, ask: 0, one: 0 } };
+const START = { send: { go: 0, back: 0 }, harvest: {}, wolves: {}, nothing: {}, peace: {}, stay: {}, heal: {}, dust: {}, sodom: {}, lake: {}, tyre: {}, caper: {}, chain: {}, fall: {}, tread: {}, names: {}, veil: {}, given: {}, seen: {}, law: { up: 0, roll: 0 }, love: {}, live: {}, who: {}, down: {}, robbed: {}, pass: {}, bind: {}, inn: {}, coins: {}, three: { one: 0 }, go: {}, village: {}, room: { z: 0, sit: 0, busy: 0, ask: 0, one: 0 } };
 
 export const RND = (() => { const r = seeded(1011); return Array.from({ length: 260 }, () => [r(), r(), r(), r()]); })();
 
@@ -147,6 +147,8 @@ const sets = (K) => {
   const wayside = (now) => { day(0.42); far(140, 0.9); ground(146, '#262a44'); { const C = (x) => 96 + 22 * Math.sin(x * 0.013 + 1) + 13 * Math.sin(x * 0.037), pts = []; for (let x = L; x <= R; x += 14) pts.push([x, C(x) + ((x / 14) % 2 ? 6 : 0)]); path(pts); g.lineTo(R, 172); g.lineTo(L, 172); g.closePath(); fill('#222b4a'); ink(PALE, 0.8, 1.2); for (let n = 0; n < 60; n++) { const [a, b, c] = RND[n], x = L + a * (R - L), y = C(x) + 12 + b * 44; path([[x, y], [x + 8, y - 5 - c * 4], [x + 20, y + 2]]); ink(PALE, 0.32, 0.8); } } road((t) => [lerp(L, R, t), 178 + (lerp(L, R, t) - 200) * 0.06], 34, 34); for (const [x, y, k] of [[-120, 238, 1.2], [18, 252, 0.8], [376, 262, 0.9], [520, 250, 1.3]]) rock(x, y, k); for (let n = 0; n < 40; n++) { const [a, b] = RND[n + 70]; ell(L + a * (R - L), 212 + b * 66, 2.6, 1.3); fill(`rgba(${PALE},0.35)`); } };
   const hurt = (x, y, now, k = 1, a = 0.42) => { ell(x, y + 5 * k, 26 * k, 6 * k); fill('rgba(6,9,20,0.6)'); light(x, y, 5.4 * k, GOLD, a); ring(x, y, 9.5 * k, GOLD, 0.55 + 0.15 * Math.sin(now * 1.5), 1.1); };
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     send({ s, now, p, B }) {
       const back = p.back, home = B.p.back; day(back > 0.5 ? 0.6 : 0.4); far(150, 0.9); ground(156, '#1a2442'); grass(176, 90, now);
@@ -326,6 +328,7 @@ const sets = (K) => {
       const m = ramp(s, 3.4, 5.4); haze(262, 210, 60 * m + 1, 40 * m + 1, m); folk(lerp(262, 268, m), lerp(196, 214, m), 1, 5);
     },
     room({ s, now, p, B }) {
+      near(p.z, 158, 214, 1.8);
       inside(200); const o = p.one, dim = 1 - 0.8 * o, G = [104, 208]; haze(130, 190, 190, 120, 0.45 + 0.4 * o); // 左边听讲，右边厨房
       mat(118, 236, 84, 18);  niche(50, 130, 26, 34); lamp(48, 120, 1.1, now);
       const M = [lerp(208, 146, p.sit), lerp(214, 230, p.sit)]; for (let n = 0; n < 4; n++) { const q = (now * 0.24 + n / 4) % 1; g.beginPath(); g.arc(G[0], G[1], 14 + q * 34, 0.12, 0.98); ink(GOLD, p.sit * 0.95 * Math.sin(Math.PI * q), 1.5); }

@@ -2,6 +2,7 @@
 // 光照 joshua-1.js，基遍人 GIBEON 橄榄绿。五个王 = 五点暗红加环；处死只画五点光灭成空圈，山洞只画洞口和石头。方向：东在右、西在左（基遍在东边山上，亚雅仑谷在西边低处）。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { FOE, GIBEON, MUD, STONE } from './joshua-1.js';
+import { roughStones } from './joshua-4.js';
 import { nineProps } from './joshua-9.js';
 
 const RND = (() => { const r = seeded(1010); return Array.from({ length: 900 }, () => r()); })();
@@ -63,7 +64,7 @@ export function tenProps(K) {
 
 const sets = (K) => {
   const { g, ell, fill, ink, moon, path, seg, sky } = K;
-  const J = tenProps(K), { T, RED, above, boulder, camp, cave, chief, curve, day, elder, fade, falls, foe, folk, gib, gibeon, gilgal, goatTent, haze, host, ice, joshua, knoll, land, oak, olive, out, prints, ridge, shape, slope, smoke, spear, sun, tell, tufts } = J;
+  const J = tenProps(K), { T, RED, above, boulder, camp, cave, chief, curve, day, elder, fade, falls, foe, folk, gib, gibeon, goatTent, haze, host, ice, joshua, knoll, land, oak, olive, out, prints, ridge, shape, slope, smoke, spear, sun, tell, tufts } = J, { gilgal } = roughStones(K, J);
   const five = (f) => { for (let n = 0; n < 5; n++) f(n); };
   return {
     news({ s, now }) {

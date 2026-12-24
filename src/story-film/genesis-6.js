@@ -16,7 +16,7 @@ export const BEATS = [
   { at: '从地面上抹掉', set: 'wipe', dur: 7.5, p: {} },
   { at: '只有挪亚', set: 'favor', dur: 6, p: { on: 1 } },
   { at: '和上帝同行', set: 'walk', dur: 7, p: { go: 1 } },
-  { at: '三个儿子', set: 'walk', dur: 5, p: { go: 1, sons: 1 } },
+  { at: '三个儿子', set: 'walk', dur: 5, p: { go: 1, sons: 1, zoom: 1.9, zx: 155, zy: 206 } },
   { at: '大地在上帝面前败坏了', set: 'ruin', dur: 6, p: { on: 1 } },
   { at: '所走的路', set: 'ways', dur: 7.5, p: {} },
   { at: '结局已经到了我面前', set: 'speak', dur: 6.5, p: { on: 1 } },
@@ -34,9 +34,11 @@ export const BEATS = [
   { at: '可以吃的食物', set: 'door', dur: 6.5, p: { fam: 1, pairs: 1, kinds: 1, food: 1 } },
   { at: '都照样做了', set: 'done', dur: 7, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = {
   many: { n: 0.12, take: 0 }, breath: { x: 0 }, giants: { on: 0 }, evil: { bad: 0.06 }, heart: { x: 0 }, grief: { dim: 0 }, wipe: { x: 0 }, favor: { on: 0 },
-  walk: { go: 0, sons: 0 }, ruin: { on: 0 }, ways: { x: 0 }, speak: { on: 0 }, yard: { frame: 0, rooms: 0, pitch: 0 }, size: { x: 0 }, ark: { open: 0, decks: 0 },
+  walk: { go: 0, sons: 0, ...FULL }, ruin: { on: 0 }, ways: { x: 0 }, speak: { on: 0 }, yard: { frame: 0, rooms: 0, pitch: 0 }, size: { x: 0 }, ark: { open: 0, decks: 0 },
   flood: { rise: 0 }, pact: { on: 0 }, door: { fam: 0, pairs: 0, kinds: 0, food: 0 }, done: { on: 0 },
 };
 
@@ -55,6 +57,7 @@ const P = (t, u, w) => { const q = 1 - 1 / (1 + 2.2 * t); return [lerp(AX + AW *
 const TREES = [[-330, 196, 1.5], [-236, 222, 1.9], [-128, 192, 1.5], [-40, 210, 1.7], [428, 186, 1.3], [496, 224, 1.9], [584, 194, 1.5], [704, 214, 1.8]];
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, bale, ell, fill, hills, ink, jar, light, palm, path, ring, seg, sky, voice, water } = K;
   const { air, beetle, bird, deer, garden, ground, haze, lion, lizard, ox, person, plant, sheep, snake, stork, sun } = props(K);
   const veil = (c, a) => { if (a <= 0.01) return; g.fillStyle = `rgba(${c},${cl(a)})`; g.fillRect(L - 300, -500, R - L + 600, 1300); };
@@ -179,11 +182,12 @@ const sets = (K) => {
       // 一片红里只有一点金；上面的光照着他
       const k = p.on, x = 200, y = 214; air(0.22, 180); hills(132, L, R, 0.8); ground(132, '#1c2338'); garden(132, 150, 1, now, null, 0.3); veil('86,18,14', 0.2);
       crowd(132, 140, 1, 1, now, (o) => Math.hypot(o.x - x, 132 + 12 + o.u * 140 - y) < 30);
-      glory(x, 34, k, now, 84); path([[180, 62], [220, 62], [246, 228], [154, 228]]); g.closePath(); { const q = g.createLinearGradient(0, 62, 0, 228); q.addColorStop(0, `rgba(${GOLD},${0.34 * k})`); q.addColorStop(1, `rgba(${GOLD},${0.1 * k})`); g.fillStyle = q; g.fill(); }
+      glory(x, 34, k, now, 84);
       haze(x, y, 64, 46, k); person(x, y, now, 1, 5.6, k);
     },
     walk({ now, p }) {
       // 一条路，挪亚的光和那团没有样子的光并排走；后来身边多了三个小光点
+      zoomIn(p);
       const road = (x) => 212 - 12 * Math.sin((x - 60) * 0.011), x = lerp(-70, 178, p.go), y = road(x) - 3, gx = x + 44, gy = road(gx) - 22;
       air(0.5, 190); hills(150, L, R, 0.8); ground(150, '#22304a'); garden(150, 120, 1, now, (px, u) => Math.abs(153 + 120 * u ** 1.2 - road(px)) < 20, 0.7);
       for (const d of [-9, 10]) { const pts = []; for (let px = L; px <= R; px += 12) pts.push([px, road(px) + d]); path(pts); ink(PALE, 0.34, 0.8); }
@@ -191,6 +195,7 @@ const sets = (K) => {
       haze(gx, gy, 50, 62, 1.4); haze(gx, gy, 22, 28, 1.3, '255,240,204'); for (let n = 0; n < 22; n++) { const a = (n / 22) * TAU, q = 12 + 2 * Math.sin(now + n * 1.7), b = (n % 2 ? 24 : 33) + 2 * Math.sin(now * 0.8 + n); seg(gx + Math.cos(a) * q, gy + Math.sin(a) * q * 1.2, gx + Math.cos(a) * b, gy + Math.sin(a) * b * 1.2, '255,232,176', 0.5, 0.9); }
       [[-36, 12], [-62, -6], [-90, 11]].forEach(([dx, dy], n) => { const k = ease(cl(p.sons * 2.4 - n * 0.6)); if (k > 0.01) { haze(x + dx, road(x + dx) + dy, 26 * k, 20 * k, 0.8); light(x + dx, road(x + dx) + dy, 4.8 * k, GOLD, k); ring(x + dx, road(x + dx) + dy, 9.5, GOLD, 0.75 * k, 1); } });
       person(x, y, now, 1, 5.8);
+      g.restore();
     },
     ruin({ now, p }) {
       // 地裂开、草木暗下去；红光一对一对撞在一起

@@ -108,7 +108,7 @@ const sets = (K) => {
     },
     cross({ s, now }) {
       // 两串小光点从雅各两边走下来，却在中间交叉：亮的一串（右手）落到右边小的身上，暗的一串落到左边大的身上，落下的地方亮起一圈
-      const c = ramp(s, 0, 4.6), a = ramp(s, 4.6, 6.8); front(now, { c }); if (a > 0) ring(E[0], E[1], 29, RIGHT, 0.5 * a, 1);
+      const c = ramp(s, 0, 4.6), a = ramp(s, 4.6, 6.8); g.save(); g.translate(200, 145); g.scale(1 + 0.55 * ramp(s, 0, 3), 1 + 0.55 * ramp(s, 0, 3)); g.translate(-200, -lerp(145, 178, ramp(s, 0, 3))); front(now, { c }); if (a > 0) ring(E[0], E[1], 29, RIGHT, 0.5 * a, 1); g.restore();
     },
     shepherd({ s, now }) {
       // 一条路上，一代跟着一代：亚伯拉罕（金）、以撒（蓝白）、雅各（橙金）赶着羊往前走，上面同一团没有样子的金光一路跟着

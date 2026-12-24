@@ -51,17 +51,19 @@ export const BEATS = [
   { at: '巴拉追赶战车和军队', set: 'chase', dur: 7, p: {} },
   { at: '西西拉徒步逃到希百的妻子雅亿的帐棚', set: 'alone', dur: 7.5, p: {} },
   { at: '她用毯子把他盖住', set: 'tent', dur: 7, p: { cover: 1, milk: 0 } },
-  { at: '她就打开盛奶的皮袋给他喝', set: 'tent', dur: 7.5, p: { cover: 1, milk: 1 } },
+  { at: '她就打开盛奶的皮袋给他喝', set: 'tent', dur: 7.5, p: { cover: 1, milk: 1, z: 1.75, cx: 240, cy: 218 } },
   { at: '他又叫她站在帐棚门口', set: 'guard', dur: 7, p: { out: 0 } },
   { at: '雅亿拿起帐棚的橛子', set: 'guard', dur: 8, p: { out: 1 } },
   { at: '我给你看你要找的那个人', set: 'show', dur: 7.5, p: {} },
   { at: '以色列人的手越来越重', set: 'press', dur: 7.5, p: {} },
 ];
-const START = { tent: { cover: 0, milk: 0 }, guard: { out: 0 } };
+const CAM = { z: 1, cx: 200, cy: 145 };
+const START = { tent: { cover: 0, milk: 0, ...CAM }, guard: { out: 0 } };
 for (const b of BEATS) START[b.set] ??= { on: 0 };
 
 const sets = (K) => {
   const { g, at, ell, fill, ink, jar, light, moon, path, ring, seg, sky, spokes } = K;
+  const aim = (p) => { g.save(); g.translate(200 - p.cx * p.z, 145 - p.cy * p.z); g.scale(p.z, p.z); }; // 镜头：几倍、对着哪里；画完要 g.restore()
   const S = camp(K), { horse, above, bowl, box, chariot, chief, curve, datePalm, day, fade, folk, foe, goatTent, haze, house, inside, kishon, knoll, land, mallet, milk, oak, olive, one, out, peg, plain, prints, quad, rings, road, rug, say, shape, sheep, skin, spear, tabor, tell, tufts } = S;
   const ground = (y, c = '#24353c') => S.ground(y, c);
   const flip = (x, y, f) => { g.save(); g.translate(x, y); g.scale(-1, 1); f(); g.restore(); };
@@ -114,10 +116,11 @@ const sets = (K) => {
     alone({ now, s }) {
       sky(0.9); land(144); ground(168); oak(350, 210, 1.2, now); goatTent(286, 222, 0.95, now, { lit: 0.9 }); one(286, 214, JAEL, 8, 1, now); chariot(-30, 196, 0.5, now, { horses: 0, tilt: 0.8 }); const P = curve([-10, 206], [70, 268], [120, 190], [222, 244]), t = ramp(s, 0, 6.8); prints(P, t, FOE, 1.2, 0.04); const [x, y] = P(t); one(x, y - 6, FOE, 8.5, 1, now); ring(x, y - 6, 14, FOE, 0.75, 1.2); for (let n = 0; n < 3; n++) { const u = (now * 0.9 + n / 3) % 1; ell(x - 12 - u * 12, y - 12 - u * 6, 1.5 + u * 1.6, 1.4 + u); fill(`rgba(226,180,170,${0.6 * (1 - u) * (t < 1 ? 1 : 0.2)})`); }
     },
-    tent({ now, s, p }) {
+    tent({ now, s, p }) { aim(p);
       const m = p.milk, c = p.cover; inside(now, { day: 0.75 }); const on = m > 0 ? 1 : ramp(s, 3.4, 5.6), lift = m > 0 ? Math.sin(Math.PI * ramp(s, 1.4, 6.6)) : 0, cov = m > 0 ? 1 - ramp(s, 1.2, 2.2) + ramp(s, 5.6, 7) : on; const inn = m > 0 ? 1 : ramp(s, 0.2, 3); S.mat(182, 262, 96); const guest = () => one(lerp(336, 176, inn), lerp(196, 218, inn) - lift * 10, FOE, 10, 1 - cov * 0.45, now); ring(lerp(336, 176, inn), lerp(196, 218, inn) - lift * 10, 16, FOE, 0.7 * (1 - cov), 1.3); // 毯子先叠在一边，再盖过去
       if (cov > 0.02) fade(cov, () => rug(182, 246, 74, 0)); if (cov < 0.98) fade(1 - cov, () => { for (let n = 0; n < 3; n++) rug(66, 236 - n * 7, 34, 0); }); guest(); // 毯子平铺在席上，光停在席沿正中、暗下来
       const jx = m > 0 ? lerp(326, 226, Math.min(1, lift * 1.6)) : lerp(lerp(364, 262, ramp(s, 1.4, 4)), 326, ramp(s, 5.4, 6.8)); one(jx, 222, JAEL, 10, 1, now); milk(m > 0 ? 306 - 0 : 306, 262, 1, m > 0 ? -0.95 * ramp(s, 0.6, 1.8) * (1 - ramp(s, 5.6, 6.6)) : 0); if (m > 0.02) { bowl(262, 262, 1.2, 0); const f = ramp(s, 1.2, 3) * (1 - ramp(s, 3.6, 5.4)); if (s > 1.3 && s < 3) { shape([[258, 228], [256, 238, 260, 252]]); ink('244,246,255', 0.95 * m, 4); } ell(262, 253, 15 * f, 3.4 * f); fill('rgba(244,246,255,0.95)'); }
+      g.restore();
     },
     guard({ now, s, p }) {
       // 从外面看：门口的雅亿；近处一根拉绳子的橛子和一把木锤

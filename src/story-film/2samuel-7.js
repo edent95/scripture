@@ -1,5 +1,5 @@
 // 《撒母耳记下》第 7 章故事版的画面：大卫想给上帝建房子，上帝说要给大卫立一个家。
-// 光：大卫 = 金加王冠（窄金额带，和扫罗那顶同一样子），拿单 = 暖白金、外面一圈细光，以色列人 = 蓝白，仇敌 = 红，大卫的后代 = 比他浅的金，扫罗 = 紫加王冠。
+// 光：大卫 = 金加王冠（窄金额带，和扫罗那顶同一样子），拿单 = 暖白金、外面一大团柔光，以色列人 = 蓝白，仇敌 = 红，大卫的后代 = 比他浅的金，扫罗 = 紫加王冠。
 // 上帝不画样子，只有从上面来的金光。约柜照《撒母耳记上》第 1 章，住在大卫搭的帐篷里。
 // 「房子」和「家」是同一个词：香柏木的房子一块块化开，变成一代一代往远处去的光（第 9 刻），最后屋子里和路上都是光。
 // 全卷统一：约押 暗玫红，拔示巴 淡粉，乌利亚 陶土色，米非波设 淡青绿，押沙龙 亮橙。第 8–12 章共用的布景在这里：zion(K) 给出耶路撒冷、香柏木的房子、约柜的帐篷、大卫、拿单……从这一章 import。
@@ -17,8 +17,8 @@ export function zion(K) {
   const S = last(K), { ark, box, crown, fade, haze, one, quad, shape } = S;
   /** 大卫：金光；king 王冠显出几成 */
   const dav = (x, y, r = 11, now = 0, { a = 1, king = 1 } = {}) => { haze(x, y, r * 6, r * 5, 0.5 * a); one(x, y, GOLD, r, a, now); if (king > 0.01) crown(x, y - r * 1.2, r / 8.5, king * a); };
-  /** 拿单：暖白金的光，外面一圈细光 */
-  const nathan = (x, y, r = 11, now = 0, a = 1) => { haze(x, y, r * 5, r * 4.4, 0.4 * a, NATHAN); one(x, y, NATHAN, r, a, now); ring(x, y, r * 1.6, NATHAN, 0.75 * a, 1.1); };
+  /** 拿单：暖白金的光，外面一大团柔光（不画圈，圈会像眼睛） */
+  const nathan = (x, y, r = 11, now = 0, a = 1) => { haze(x, y, r * 6.4, r * 5.4, 0.6 * a, NATHAN); one(x, y, NATHAN, r, a, now); };
   /** 别的有名字的人：一点有颜色的光 */
   const man = (x, y, c, r = 11, now = 0, a = 1) => { haze(x, y, r * 5, r * 4.4, 0.4 * a, c); one(x, y, c, r, a, now); };
   /** 大石头砌的一段墙：r 行，每行高 h */
@@ -140,7 +140,7 @@ const sets = (K) => {
     },
     build({ now, s }) {
       const t = ramp(s, 0.4, 5.6), n = 11; day(0.35); land(196); above(244, 0.9, now); const q = Math.floor(t * n); for (let r = 0; r <= Math.min(q, n - 1); r++) { const v = r < q ? 0 : (1 - (t * n - q)) * 22; fade(r < q ? 1 : 0.7, () => stones(168, 322, 226 - r * 10.6 - v, 1, 10.6, 300 + r * 23)); } box(230, 172, 32, 54, '#0a0f1f', STONE, 1, 1.4); { const l = g.createLinearGradient(0, 172, 0, 226); l.addColorStop(0, `rgba(226,170,96,${t})`); l.addColorStop(1, `rgba(255,230,168,${t})`); box(230, 172, 32, 54, l); } if (t > 0.97) { box(160, 104, 170, 9, '#8a5638', '246,186,136', 1, 1.4); for (let m = 0; m < 13; m++) { ell(168 + m * 13, 118, 3.2, 3.2); fill('#5a3424'); ink(CEDAR, 1, 1); } }
-      seat(72, 256, 1.35); one(72, 202, HEIR, 13, 1, now); haze(72, 202, 80, 70, 0.8); crown(72, 186.4, 1.53); for (let m = 0; m < 9; m++) folk(lerp(118, 172, RND[m]) + (m % 3) * 74, 238 + RND[m + 30] * 16, 4.6); 
+      seat(66, 254, 1.15); one(124, 218, HEIR, 13, 1, now); haze(124, 218, 80, 70, 0.8); crown(124, 202.4, 1.53); for (let m = 0; m < 9; m++) folk(lerp(118, 172, RND[m]) + (m % 3) * 74, 246 + RND[m + 30] * 14, 4.6); 
     },
     rod({ now, s }) {
       const hit = ramp(s, 1.4, 2.8) * (1 - 0.18 * ramp(s, 2.8, 3.4)), k = ramp(s, 4.4, 7); sky(0.95); land(200); above(246, 1, now); g.fillStyle = 'rgba(255,220,150,0.09)'; haze(246, 150, 60, 130, 1); one(246, 222, HEIR, 14, lerp(1, 0.72, hit) , now); crown(246, 205.2, 1.65); haze(246, 222, 100, 80, 0.5 + 0.6 * k);
@@ -148,10 +148,11 @@ const sets = (K) => {
       saul(76, 222, 11, now, { a: 0.42 }); haze(76, 90, 60, 80, 0.7 * (1 - ramp(s, 0.4, 3.4))); for (let n = 0; n < 7; n++) { ell(76 + (RND[n] - 0.5) * 60, 90 - n * 16 - 60 * ramp(s, 0.4, 3.4), 1.8, 1.8); fill(`rgba(${GOLD},${0.9 * (1 - ramp(s, 1, 4))})`); }
     },
     throne({ now, s }) {
-      const n = 8, t = cl(s / 7.4) * (n - 1), P = (q) => [lerp(44, 366, q), 236 - Math.sin(q * 2.4) * 34 - q * 20]; sky(0.95); land(180); city(214, 176, 0.62, now, { lit: 0.9 }); above(200, 0.8, now, -110); road((q) => P(q).map((v, m) => (m ? v + 24 : v)), 34, 14, 0.7); for (let m = 0; m < n; m++) { const [x, y] = P(m / (n - 1)), a = cl(t - m + 1.2), k = lerp(1, 0.62, m / n); if (a <= 0) continue; fade(a, () => seat(x, y + 26 * k, 0.78 * k)); one(x, y - 6 * k, m ? HEIR : GOLD, 10 * k, a, now); haze(x, y - 6, 44 * k, 38 * k, 0.6 * a); fade(a, () => crown(x, y - 6 * k - 12 * k, 1.18 * k)); }
+      const n = 8, t = cl(s / 7.4) * (n - 1), P = (q) => [lerp(124, 372, q), 240 - Math.sin(q * 2.4) * 34 - q * 20]; sky(0.95); land(180); city(214, 176, 0.62, now, { lit: 0.9 }); above(200, 0.8, now, -110); haze(66, 226, 70, 56, 0.6 + 0.5 * ramp(s, 1, 6)); seat(66, 256, 1.3); // 同一张座一直在那里，光一代接一代从旁边过去
+      road((q) => P(q).map((v, m) => (m ? v + 24 : v)), 34, 14, 0.7); for (let m = 0; m < n; m++) { const [x, y] = P(m / (n - 1)), a = cl(t - m + 1.2), k = lerp(1, 0.62, m / n); if (a <= 0) continue; one(x, y - 6 * k, m ? HEIR : GOLD, 10 * k, a, now); haze(x, y - 6, 44 * k, 38 * k, 0.6 * a); fade(a, () => crown(x, y - 6 * k - 12 * k, 1.18 * k)); }
     },
     tell({ now, s }) {
-      const t = ramp(s, 0.2, 2.6), k = ramp(s, 2.6, 5.4); cedarRoom(now, { win: 336, view: () => { sky(0.3); K.dawn(0.4 + 0.6 * k); }, lampX: 60 }); seat(112, 254, 1.4); dav(112, 198, 14, now); const x = lerp(400, 214, t); prints((q) => [lerp(410, x + 16, q), 252], t, NATHAN, 1.1, 0.1); nathan(x, 228, 13, now); say(x, 228, Math.PI + 0.2, now, NATHAN, t, 50, 22, 0.4); line((q) => [lerp(168, 300, q), 150 - Math.sin(q * 2.2) * 26], 7, k, now, { r0: 6, r1: 2.6 });
+      const t = ramp(s, 0.2, 2.6), k = ramp(s, 2.6, 5.4); cedarRoom(now, { win: 336, view: () => { sky(0.3); K.dawn(0.4 + 0.6 * k); }, lampX: 60 }); seat(74, 254, 1.3); dav(136, 224, 14, now); const x = lerp(400, 226, t); prints((q) => [lerp(410, x + 16, q), 252], t, NATHAN, 1.1, 0.1); nathan(x, 228, 13, now); say(x, 228, Math.PI + 0.1, now, NATHAN, t, 38, 20, 0.4); line((q) => [lerp(168, 300, q), 150 - Math.sin(q * 2.2) * 26], 7, k, now, { r0: 6, r1: 2.6 });
     },
     sit({ now, s }) {
       const t = ramp(s, 0.4, 3), k = ramp(s, 2.6, 6.8); sky(0.95); land(180); hill(-6, 128, 130, 196, '#223150'); sheep(-4, 136, 0.5, 1, 0.5); sheep(26, 138, 0.46, 2, 0.2); crook(48, 142, 0.6); arkTent(286, 240, 1.24, now, { glow: 0.8 + 0.4 * t }); const P = curve([40, 146], [90, 170], [60, 240], [156, 244]); prints(P, k, GOLD, 1.1, 0.05); mat(172, 260, 34); dav(172, lerp(226, 240, t), 9.5, now); // 坐在约柜前面；身后一路从羊群走来

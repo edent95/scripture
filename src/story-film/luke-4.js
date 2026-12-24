@@ -67,6 +67,8 @@ const sets = (K) => {
   };
   const pews = (now, f) => { for (let n = 0; n < 26; n++) { const [a, b] = RND[n + 80], row = n % 3, x = 56 + ((n * 0.618 + a * 0.06) % 1) * 290, y = 144 + row * 17; if (Math.abs(x - 200) < 34 && row > 0) continue; f(x, y, n, b); } for (let n = 0; n < 30; n++) { const [a, , c] = RND[n + 120]; f(n % 2 ? -20 - a * 380 : 390 + a * 380, 144 + (n % 3) * 17, n + 26, c); } };
 
+  /** 推近：k 从 0 到 1，把 (x, y) 推到画面的 (X, Y)，放大到 z 倍（paint 收尾时会还原） */
+  const near = (k, x, y, z, X = 200, Y = 165) => { const m = lerp(1, z, k); g.translate(lerp(x, X, k), lerp(y, Y, k)); g.scale(m, m); g.translate(-x, -y); };
   return {
     forty({ s, now }) {
       sky(0.95); wild(186); const t = ramp(s, 0.2, 6.6); // 四十天：太阳走过的弧上，一天一点
@@ -112,7 +114,7 @@ const sets = (K) => {
       V.forEach(([a, b, k], n) => { const q = ramp(s, 1.4 + n * 0.42, 2.8 + n * 0.42); village(a, b, k, 0.15 + 0.85 * q, now, n); haze(a, b - 16, 70 * k * 3, 50 * k * 3, 0.55 * q); }); for (let n = 0; n < 4; n++) { const q = (now * 0.14 + n / 4) % 1; ell(x, y, 12 + q * 230, 5 + q * 84); ink(GOLD, 0.65 * (1 - q) * ramp(s, 1, 3), 1.2); } one(x, y - 4, GOLD, 7, 1, now);
     },
     hall({ s, now, p, B }) {
-      synagogue(now, 0.6 + p.now * 0.6 - p.mad * 0.4); const sit = p.sit, m = p.mad; lamp(70, 126, now, 0.9, 1.1); lamp(322, 126, now, 0.9, 1.1);
+      near(p.now * (1 - p.son), 222, 180, 1.7); synagogue(now, 0.6 + p.now * 0.6 - p.mad * 0.4); const sit = p.sit, m = p.mad; lamp(70, 126, now, 0.9, 1.1); lamp(322, 126, now, 0.9, 1.1);
       box(148, 206, 104, 10, '#4a4a5e', STONE, 1, 1.2); box(140, 216, 120, 9, '#3c4058', STONE, 0.9, 1.1); box(176, 184, 48, 22, `rgba(74,74,94,${sit})`, STONE, sit, 1.1); // 讲解的人坐的石凳
       box(280, 188, 46, 34, '#5a422c', WOOD, 1, 1.5); seg(280, 199, 326, 199, WOOD, 0.8, 1); rolled(296, 184, 0.6); rolled(312, 184, 0.6); // 装书卷的木箱
       pews(now, (x, y, n, b) => { const c = m > 0.5 ? FOE : LAMP, lean = p.now * (1 - m) * 0.03 + sit * (1 - m) * 0.05; const px = lerp(x, 200, lean), py = y - m * 7 * Math.abs(Math.sin(now * 3 + n)); light(px, py, 3.7, c, 1); if (m > 0.05 && n % 2) rage(px, py, m * 0.55); if (p.now > 0.05 && m < 0.5) ring(px, py, 6.5, GOLD, p.now * 0.8, 1); if (sit > 0.5 && !B.p.now && !m && Math.abs(x - 200) > 24) { const t = Math.atan2(180 - py, 200 - px); seg(px + Math.cos(t) * 6, py + Math.sin(t) * 6, px + Math.cos(t) * 12, py + Math.sin(t) * 12, HOLY, 0.9 * sit, 1.2); } });
@@ -179,7 +181,7 @@ const sets = (K) => {
       village(46, 210, 0.42, 0.9, now, 2); village(384, 214, 0.42, 0.9, now, 6); const P = curve([-30, 214], [40, 268], [130, 246], [214, 232]), t = ramp(s, 0, 4), [x, y] = P(t); prints(P, t, GOLD, 1); for (let n = 0; n < 22; n++) { const a = Math.PI * (0.02 + (n / 21) * 0.96), [u, v] = RND[n + 3], q = ramp(s, 1.4, 4.4), r = lerp(1.8, 1, q); folk(214 + Math.cos(a) * (96 + u * 30) * r, 236 + Math.sin(a) * (24 + v * 9) * r, 1, 3.4); } one(x, y - 6, GOLD, 7.8, 1, now); for (let n = 0; n < 4; n++) { const q = (now * 0.24 + n / 4) % 1; ell(x, y - 4, 12 + q * 96, 5 + q * 30); ink(GOLD, 0.8 * (1 - q) * ramp(s, 3.6, 5), 1.3); }
     },
     demon({ s, now, p, B }) {
-      synagogue(now, 0.5); lamp(70, 126, now, 0.9, 1.1); lamp(322, 126, now, 0.9, 1.1); const o = p.out, X = lerp(264, 236, o), Y = lerp(206, 238, o);
+      near(p.talk, 226, 188, 1.5); synagogue(now, 0.5); lamp(70, 126, now, 0.9, 1.1); lamp(322, 126, now, 0.9, 1.1); const o = p.out, X = lerp(264, 236, o), Y = lerp(206, 238, o);
       pews(now, (x, y, n) => { light(x + (p.cry ? (x > 200 ? 1 : -1) * p.cry * 7 : 0), y, 3.7, LAMP, 1); if (p.talk > 0.05 && n % 4 === 0) say(x, y, n % 8 ? 0 : Math.PI, now + n, LAMP, p.talk, 22, 7, 0.6); });
       one(124, 206, GOLD, 8.6, 1, now); rings(124, 206, 0.7, GOLD, 3, 14, now); if (p.hush > 0.05 && !B.p.out) say(124, 206, 0, now, GOLD, p.hush, 100, 14, 0.4);
       // 那个人的光，和缠在他身上的影

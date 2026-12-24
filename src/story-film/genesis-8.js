@@ -13,14 +13,14 @@ export const BEATS = [
   { at: '七月十七日', set: 'ebb', dur: 7.5, p: { fall: 0.6, days: 1, cal: 7 }, day: 17 },
   { at: '山顶都露出来了', set: 'ebb', dur: 7.5, p: { fall: 1, days: 1, cal: 10 }, day: 1 },
   { at: '打开他在方舟上做的窗户', set: 'birds', dur: 6, p: { open: 1 } },
-  { at: '一只乌鸦', set: 'birds', dur: 7, p: { open: 1, raven: 1 } },
+  { at: '一只乌鸦', set: 'birds', dur: 7, p: { open: 1, raven: 1, zoom: 1.5, zx: 262, zy: 140 } },
   { at: '一只鸽子', set: 'birds', dur: 6.5, p: { open: 1, raven: 1, dove: 1 } },
-  { at: '找不到落脚的地方', set: 'birds', dur: 7, p: { open: 1, raven: 1, hold: 1 }, back: 1 },
+  { at: '找不到落脚的地方', set: 'birds', dur: 7, p: { open: 1, raven: 1, hold: 1, zoom: 2.3, zx: 150, zy: 122 }, back: 1 },
   { at: '再一次把鸽子', set: 'birds', dur: 7, p: { open: 1, raven: 1, week: 1, low: 0.45 } },
   { at: '橄榄叶', set: 'birds', dur: 7.5, p: { open: 1, raven: 1, week: 1, leaf: 1, dusk: 1, low: 0.75 }, back: 1 },
   { at: '不再回到他那里', set: 'birds', dur: 7.5, p: { open: 1, raven: 1, week: 1, leaf: 1, week2: 1, low: 1 } },
   { at: '六百零一岁', set: 'dry', dur: 7, p: { dry: 1, yr: 1 } },
-  { at: '顶盖', set: 'dry', dur: 6.5, p: { dry: 1, yr: 1, lid: 1 } },
+  { at: '顶盖', set: 'dry', dur: 6.5, p: { dry: 1, yr: 1, lid: 1, zoom: 1.7, zx: 214, zy: 190 } },
   { at: '二月二十七日', set: 'dry', dur: 7.5, p: { dry: 1, yr: 1, lid: 1, cal: 1 }, moon: 1 },
   { at: '你要从方舟出来', set: 'out', dur: 6.5, p: { voice: 1 } },
   { at: '多生多养', set: 'out', dur: 7, p: { voice: 1, life: 1 } },
@@ -29,13 +29,15 @@ export const BEATS = [
   { at: '筑了一座坛', set: 'altar', dur: 6.5, p: { build: 1 } },
   { at: '献为燔祭', set: 'altar', dur: 7.5, p: { build: 1, fire: 1 } },
   { at: '悦人的香气', set: 'altar', dur: 7.5, p: { build: 1, fire: 1, smell: 1 } },
-  { at: '击杀一切活物', set: 'altar', dur: 7.5, p: { build: 1, fire: 1, smell: 1, spare: 1 } },
+  { at: '击杀一切活物', set: 'altar', dur: 7.5, p: { build: 1, fire: 1, smell: 1, spare: 1, zoom: 1.2, zx: 200, zy: 190 } },
   { at: '只要大地还在', set: 'turn', dur: 8, p: { on: 1 } },
 ];
+// 镜头：平常看全景（zoom 1）；一刻里写了 zoom、zx、zy 就推近到那一点
+const FULL = { zoom: 1, zx: 200, zy: 145 };
 const START = {
   sea: { on: 0, blow: 0 }, shut: { close: 0 }, ebb: { fall: 0, days: 0, cal: 0 },
-  birds: { open: 0, raven: 0, dove: 0, hold: 0, week: 0, leaf: 0, dusk: 0, week2: 0, low: 0.22 },
-  dry: { dry: 0, yr: 0, lid: 0, cal: 0 }, out: { voice: 0, life: 0, fam: 0, kinds: 0 }, altar: { build: 0, fire: 0, smell: 0, spare: 0 }, turn: { on: 0 },
+  birds: { open: 0, raven: 0, dove: 0, hold: 0, week: 0, leaf: 0, dusk: 0, week2: 0, low: 0.22, ...FULL },
+  dry: { dry: 0, yr: 0, lid: 0, cal: 0, ...FULL }, out: { voice: 0, life: 0, fam: 0, kinds: 0 }, altar: { build: 0, fire: 0, smell: 0, spare: 0, ...FULL }, turn: { on: 0 },
 };
 
 // 山：[中间, 半宽, 高]，山脚在水底下（y 300）。中间那一座最高，顶是平的，方舟停在上面；别的都矮一截，后来才露出来
@@ -55,6 +57,7 @@ const TUFTS = (() => { const q = seeded(331), out = []; for (let x = L + 20; x <
 const STONES = (() => { const q = seeded(58), out = []; for (let r = 0; r < 3; r++) for (let n = 0; n < 4; n++) out.push([171 + n * 19.4 + (r % 2 ? 5 : 0) + (q() - 0.5) * 3, r, 17 + q() * 4]); return out; })();
 
 const sets = (K) => {
+  const zoomIn = (p) => { K.g.save(); K.g.translate(200, 145); K.g.scale(p.zoom, p.zoom); K.g.translate(-p.zx, -p.zy); };
   const { g, at, clouds, dawn, ell, fill, hills, ink, light, moon, path, ring, sea, seg, sky, voice, water } = K;
   const { air, bird, deer, garden, ground, haze, land, lion, lizard, ox, person, plant, shape, sheep, stork, sun } = props(K);
   const { tevah, box } = arks(K);
@@ -143,6 +146,7 @@ const sets = (K) => {
     birds({ s, now, p, B, half }) {
       // 近看停在山上的方舟：一面黑木墙，上面一扇往上掀的窗，窗里是挪亚的光。乌鸦（黑）在远处来来回回；鸽子（白）出去、回来、再出去、叼着叶子回来、最后不回来。
       // 天上一排七个圈是等的七天（第二排是又一个七天）；远处的山头随着水退越露越多，后来山头上看得见一棵橄榄树
+      zoomIn(p);
       const HZ = 204, low = p.low, dk = p.dusk, o = p.open, lo = Math.max(L, 200 - half - 40);
       air(lerp(0.42, 0.26, dk), 214); dawn(0.8 * dk); if (dk > 0.01) sun(262, HZ + 5, 12, now, dk);
       for (const [cx, w, h] of FARS) { const top = h * low; if (top < 1) continue; const pts = []; for (let x = -w; x <= w + 0.01; x += 4) pts.push([cx + x, HZ + 8 - top * Math.max(0, Math.cos((x / w) * Math.PI / 2)) ** 1.5]); path(pts); g.closePath(); fill('#16213f'); path(pts); ink(LAMP, 0.8, 1.1); for (let m = Math.floor(pts.length / 2); m < pts.length - 2; m += 2) seg(pts[m][0], pts[m][1] + 2, pts[m][0] - 7, pts[m][1] + 2 + top * 0.3, PALE, 0.3, 0.6); }
@@ -175,15 +179,17 @@ const sets = (K) => {
         const perch = (d < 0.02 && away < 0.02) || away > 0.98;
         see(here, () => fowl(x, y, k, now * 9, { perch, flip: !!B.back && !perch, leaf: p.leaf > 0.02 && away < 0.02 }));
         if (p.hold > 0.02) ring(home[0], home[1], 13 * p.hold, GOLD, 0.7 * p.hold, 1.1); }
+      g.restore();
     },
     dry({ s, now, p, B }) {
       // 山顶上的方舟，侧面看。上面七排短线是挪亚的岁数：六排一百满了，第七排亮起头一格（六百零一岁的头一天）；两边的水退下去不见，只剩几处水洼。
-      // 然后顶盖掀起一块，挪亚的光往外看；最后两排月相数到二月二十七日，水洼没了，地上长出草
+      // 然后顶盖掀起一块，挪亚的光往外看，水洼干了；最后两排月相数到二月二十七日，地上长出草
+      zoomIn(p);
       const G = 198, h = (x) => { const e = ease(cl((Math.abs(x - 200) - 172) / 160)); return G + e * (50 + 5 * Math.sin(x * 0.031)); }, wet = 1 - p.cal, lid = ease(p.lid);
       air(0.42, 230); hills(230, L, R, 0.6);
       land(h, L, R, `rgb(${Math.round(lerp(62, 44, wet))},${Math.round(lerp(56, 43, wet))},${Math.round(lerp(52, 58, wet))})`, '232,206,160');
       if (p.dry < 0.99) water(0, 5, 0.05, lerp(226, 330, p.dry));
-      { const a = cl((p.dry - 0.55) * 3) * wet; if (a > 0.01) for (const [x, dy, w] of POOLS) { ell(x, h(x) + dy, w, w * 0.17); fill(`rgba(58,100,168,${0.85 * a})`); ink(LAMP, 0.8 * a, 0.9); ell(x - w * 0.2, h(x) + dy, w * 0.45, w * 0.06); ink(LAMP, 0.5 * a, 0.6); } }
+      { const a = cl((p.dry - 0.55) * 3) * wet * (1 - lid); if (a > 0.01) for (const [x, dy, w] of POOLS) { ell(x, h(x) + dy, w, w * 0.17); fill(`rgba(58,100,168,${0.85 * a})`); ink(LAMP, 0.8 * a, 0.9); ell(x - w * 0.2, h(x) + dy, w * 0.45, w * 0.06); ink(LAMP, 0.5 * a, 0.6); } }
       if (p.cal > 0.01) TUFTS.forEach(([x, dy, k], n) => plant('grass', x, h(x) + dy, k * ease(cl(p.cal * 2 - (n % 7) * 0.1)), now, n));
       box(200, G + 1, 250, { door: 2 });
       if (lid > 0.01) {
@@ -195,6 +201,7 @@ const sets = (K) => {
       }
       see(1 - p.cal, () => { const pos = (i) => [51.5 + (i % 100) * 3, 48 + Math.floor(i / 100) * 11]; tally(700, 600 + (p.yr > 0.4 ? 1 : 0), pos, 6, 8); for (let r = 0; r < 6; r++) { ell(357, 45 + r * 11, 2, 2); fill('#ffe29e'); } if (p.yr > 0.4) { const a = cl((p.yr - 0.4) * 3); light(51.5, 110, 2.8, GOLD, a); ring(51.5, 110, 9, GOLD, 0.9 * a, 1.2); } });
       see(p.cal, () => { const n = B.moon ? ramp(s, 0.8, 5) * 27 : 0; for (let m = 0; m < 2; m++) for (let d = 0; d < 30; d++) phase(40.5 + d * 11, 58 + m * 30, 4.2, (d + 0.5) / 30, m === 0 ? 0.6 : d < n ? 1 : 0.12); seg(36, 74, 364, 74, PALE, 0.22, 0.6); if (n > 0.5) { const x = 40.5 + Math.min(26, Math.floor(n - 0.001)) * 11; ring(x, 88, 7.6, GOLD, 0.95, 1.4); if (n >= 26.99) haze(x, 88, 28, 28, 0.8); } });
+      g.restore();
     },
     out({ now, p }) {
       // 方舟立在干地上。上帝的光在上面说话，门开了、跳板搭下来；「在地上多生多养」：地上先浮出淡淡的影子和一片散开的小点（还没有的，是要有的）；
@@ -205,10 +212,10 @@ const sets = (K) => {
       tevah({ open: 1, door: v > 0.3 ? 1 : 2 }); voice(232, 190, cl(v * 1.4 - 0.4 * p.fam));
       if (lf > 0.01) {
         for (const [x, y, d] of SPREAD) { const a = ease(cl(lf * 2.6 - d / 330)); if (a > 0.01) { ell(x, y, 1.3, 1.3); fill(`rgba(${LAMP},${0.75 * a * lf})`); } }
-        see(0.34 * lf, () => { two(sheep, 302, 240, 0.42, 0.6); two(ox, 332, 274, 0.4, 0.6); two(deer, 66, 238, 0.4, 0.6); bird(88, 108, 0.7, 0.4); bird(104, 98, 0.8, 1.2); stork(312, 84, 0.6, 0.6); });
+        see(0.62 * lf, () => { two(sheep, 300, 236, 0.62, 0.6); two(ox, 316, 284, 0.62, 0.6); two(deer, 60, 246, 0.6, 0.6); two(sheep, 130, 280, 0.5, 1.6); bird(88, 108, 0.7, 0.4); bird(104, 98, 0.8, 1.2); stork(312, 84, 0.6, 0.6); });
       }
       // 活物：[画法, 去哪里, 多大]
-      const HERD = [[(x, y, k, t) => two(sheep, x, y, k, t), 302, 240, 0.42], [(x, y, k, t) => two(ox, x, y, k, t), 332, 274, 0.4], [(x, y, k) => two(lionf(now), x, y, k, 0), 380, 232, 0.27], [(x, y, k, t) => at(x, y, 0, () => { g.scale(-1, 1); two(deer, 0, 0, k, t); }), 40, 238, 0.4], [(x, y, k) => { lizard(x - 16, y + 7, k * 0.9, now + 2); lizard(x, y, k, now); }, 204, 228, 0.3]];
+      const HERD = [[(x, y, k, t) => two(sheep, x, y, k, t), 300, 236, 0.62], [(x, y, k, t) => two(ox, x, y, k, t), 316, 284, 0.62], [(x, y, k) => two(lionf(now), x, y, k, 0), 384, 246, 0.42], [(x, y, k, t) => at(x, y, 0, () => { g.scale(-1, 1); two(deer, 0, 0, k, t); }), 50, 232, 0.6], [(x, y, k) => { lizard(x - 16, y + 7, k * 0.9, now + 2); lizard(x, y, k, now); }, 168, 280, 0.5]];
       HERD.forEach(([f, tx, ty, k], j) => { const a = ease(cl(kd * 2 - j * 0.2)); if (a <= 0.01) return; see(cl(a * 5), () => f(lerp(DOOR[0], tx, a), lerp(DOOR[1], ty, a), k * lerp(0.5, 1, a), a < 0.99 ? now * 4 + j : 0.6 + j)); });
       [[104, 98, 0], [312, 84, 1], [20, 128, 0]].forEach(([tx, ty, st], n) => { const a = ease(cl(kd * 2 - 0.3 - n * 0.2)); if (a <= 0.01) return; const x = lerp(DOOR[0], tx, a), y = lerp(DOOR[1] - 30, ty, a); see(cl(a * 5), () => { if (st) { stork(x - 34, y + 16, 0.55, now * 2.4 + 2); stork(x, y, 0.6, now * 2.4); } else { bird(x - 16, y + 10, 0.7, now * 5 + n + 2); bird(x, y, 0.8, now * 5 + n); } }); });
       // 一家八口：挪亚先出来
@@ -217,6 +224,7 @@ const sets = (K) => {
     altar({ now, p }) {
       // 干地上，方舟在远处。石头一块块垒成坛；牲畜和鸟被取来站在坛边，火起来时它们淡下去（不画宰杀）；烟一直升到上面那团金光里；
       // 最后：洪水的水淡淡地盖上来一下，又整片退到底不见，活物和人都在地上，亮着
+      zoomIn(p);
       const AX = 200, AY = 250, top = AY - 39, Z = 1.5, GY = 240, b = p.build, f = p.fire, sm = p.smell, sp = p.spare;
       air(0.36, 180); glory(200, 30, 0.2 + 0.8 * sm, now, 72); hills(160, L, R, 0.8); ground(160, '#34323d');
       garden(160, 130, 1, now, (x, u, kind) => (kind !== 'grass' && kind !== 'flower') || (x > 40 && x < 370 && u > 0.12), 0.6);
@@ -227,7 +235,7 @@ const sets = (K) => {
       // 被取来的：火起来就淡下去
       { const a = ramp(f, 0, 0.25) * (1 - 0.8 * ramp(f, 0.45, 0.95)) * (1 - sp); see(a, () => { sheep(292, 236, 0.5, 0.6); ox(350, 250, 0.42, 0.8); fowl(292, 262, 0.75, 0, { perch: 1 }); }); }
       // 活着的
-      see(ease(sp), () => { two(lionf(now), 362, 250, 0.3, 0); at(74, 268, 0, () => { g.scale(-1, 1); two(deer, 0, 0, 0.36, 0.6); }); two(sheep, 310, 228, 0.42, 0.6); bird(70, 138, 0.75, now * 5); bird(88, 128, 0.85, now * 5 + 2); stork(318, 132, 0.6, now * 2.4); });
+      see(ease(sp), () => { two(lionf(now), 334, 280, 0.45, 0); at(74, 286, 0, () => { g.scale(-1, 1); two(deer, 0, 0, 0.5, 0.6); }); two(sheep, 306, 230, 0.55, 0.6); bird(70, 138, 0.75, now * 5); bird(88, 128, 0.85, now * 5 + 2); stork(318, 132, 0.6, now * 2.4); });
       // 坛和火：放大了画
       at(AX, GY, 0, () => {
         g.scale(Z, Z); g.translate(-AX, -AY);
@@ -246,6 +254,7 @@ const sets = (K) => {
       haze(112, 232, 40, 28, 0.6); person(112, 232, now, 1, 5.8, 1);
       // 「像这次所做的那样」：洪水的水又盖上来一下（淡淡的一层，水面在上头），然后整片退到底、不见了
       { const a = ramp(sp, 0.02, 0.2) * (1 - ramp(sp, 0.8, 0.98)), y0 = lerp(104, 300, ramp(sp, 0.3, 0.95)); if (a > 0.01) { g.fillStyle = `rgba(40,78,138,${0.5 * a})`; g.fillRect(L - 300, y0, R - L + 600, 700); for (let n = 0; n < 4; n++) { const pts = []; for (let x = L; x <= R; x += 8) pts.push([x, y0 + n * 4 + Math.sin(x * 0.045 + now * 0.9 + n * 1.3) * 2]); path(pts); ink(LAMP, a * (n ? 0.4 - n * 0.08 : 0.95), n ? 0.7 : 1.4); } } }
+      g.restore();
     },
     turn({ now, p }) {
       // 中间是大地。里面一圈四样东西一直转：撒下的种子、暑天立着的庄稼、割下捆好的一捆和镰刀、落雪的光树枝；外面一圈太阳和月亮对着转（白天和黑夜）。转个不停

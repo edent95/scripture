@@ -78,6 +78,9 @@ const sets = (K) => {
   /** 愚痴：一团团暗红的雾，盖住里面的光 */
   const fog = (x, y, r, a, now) => { if (a <= 0.01) return; g.save(); ell(x, y, r, r); g.clip(); for (let n = 0; n < 9; n++) { const t = n * 2.4, q = r * 0.52 * Math.sqrt(n / 9) * 1.4, X = x + Math.cos(t) * q + Math.sin(now * 0.5 + n) * 4, Y = y + Math.sin(t) * q; dim(a * 0.8, () => { ell(X, Y, r * 0.44, r * 0.3); fill('#41303f'); for (let m = 0; m < 3; m++) { ell(X, Y + m * 2, r * 0.44 * (1 - m * 0.24), r * 0.3 * (1 - m * 0.24), 0, 2.9, 6.3); ink('214,132,120', 0.75 - m * 0.18, 0.9); } }); } g.restore(); };
 
+  /** 一盏点着的陶油灯，(x, y) 是灯碗的边 */
+  const oilLamp = (x, y, k, a, now) => dim(a, () => at(x, y, 0, () => { g.scale(k, k); g.beginPath(); g.moveTo(-20, 0); g.quadraticCurveTo(-15, 14, -6, 15); g.lineTo(7, 15); g.quadraticCurveTo(17, 13, 26, -3); g.quadraticCurveTo(4, 5, -20, 0); g.closePath(); fill('#5a4030'); ink(GOLD, 1, 1.4); const w = Math.sin(now * 3) * 1.4; glow(21, -15, 26, 26, GOLD, 0.7); g.beginPath(); g.moveTo(21, -2); g.bezierCurveTo(11, -9, 19, -18, 21 + w, -28); g.bezierCurveTo(24, -18, 31, -9, 21, -2); g.closePath(); fill('rgba(255,214,130,1)'); }));
+
   // ── 十样：每样一个圆，用一根线牵着中间的人；线搭上去，最后松开 ──
   const items = {
     // 口口相传：一个传一个
@@ -94,15 +97,15 @@ const sets = (K) => {
     infer(now) { for (let n = 0; n < 5; n++) { const x = -36 + n * 15, y = 26 - n * 13; if (n < 3) { path([[x, y + 13], [x, y], [x + 15, y]]); ink(LAMP, 1, 2); } else dash(() => { path([[x, y + 13], [x, y], [x + 15, y]]); ink(ORA, 1, 1.8); }, [3, 3]); } ring(40, -33, 4 + Math.sin(now * 2) * 0.7, ORA, 1, 1.4); },
     // 琢磨它的理由：在心里转来转去
     mull(now) { const pts = []; for (let q = 0; q < 17; q += 0.15) { const r = 5 + q * 1.95; pts.push([Math.cos(q + now * 0.5) * r, Math.sin(q + now * 0.5) * r * 0.86]); } path(pts); ink(ORA, 0.95, 1.5); light(0, 0, 4, LAMP, 1); const q = 16 - ((now * 1.6) % 14), [x, y] = pts[Math.floor(q / 0.15)]; ell(x, y, 2.4, 2.4); fill(`rgba(255,226,158,1)`); },
-    // 和早已认可的看法一致：两个一样的形状叠在一起
-    same(now) { const shape = (x, c, w) => { path([[-26, -12], [2, -12], [2, -24], [27, 0], [2, 24], [2, 12], [-26, 12]].map(([a, b]) => [a + x, b])); g.closePath(); ink(c, 1, w); }; const d = 6 + 4 * Math.sin(now * 0.9); shape(-d, LAMP, 1.8); shape(d, ORA, 1.8); },
-    // 看起来靠得住：里面一点小光，外面撑得很大
-    grand(now) { for (let n = 0; n < 40; n++) { const t = (n / 40) * TAU, q = n % 2 ? 42 : 52; seg(Math.cos(t) * 28, -12 + Math.sin(t) * 28, Math.cos(t) * q, -12 + Math.sin(t) * q, VIO, 0.85, 1.2); } for (const r of [28, 22, 16]) ring(0, -12, r + Math.sin(now * 1.5 + r) * 0.8, VIO, 0.9, 1.3); light(0, -12, 3.6, VIO, 1); for (let n = -3; n <= 3; n++) light(n * 13, 53 - Math.abs(n) * 3, 2.6, LAMP, 0.95); },
+    // 和早已认可的看法一致：两只一样大的陶碗叠在一起
+    same(now) { const bowl = (y, c) => { g.beginPath(); g.moveTo(-31, y); g.bezierCurveTo(-28, y + 19, -14, y + 25, -9, y + 26); g.lineTo(9, y + 26); g.bezierCurveTo(14, y + 25, 28, y + 19, 31, y); g.closePath(); fill(DARK); ink(c, 1, 1.9); ell(0, y, 31, 7); fill('#0a1022'); ink(c, 1, 1.9); g.beginPath(); g.moveTo(-26, y + 11); g.quadraticCurveTo(0, y + 20, 26, y + 11); ink(c, 0.55, 1); }; bowl(5, LAMP); g.save(); g.beginPath(); g.rect(-60, -60, 120, 65); g.ellipse(0, 5, 31, 7, 0, 0, Math.PI); g.clip(); bowl(-13 - 5 * (0.5 + 0.5 * Math.sin(now * 0.9)), ORA); g.restore(); g.beginPath(); g.ellipse(0, 5, 31, 7, 0, 0, Math.PI); ink(LAMP, 1, 1.9); },
+    // 看起来靠得住：一点光坐在高高的座上，光芒撑得很大
+    grand(now) { glow(0, -18, 56, 46, VIO, 0.6); for (let n = 0; n < 17; n++) { const t = Math.PI * (0.94 + (n / 16) * 1.12), q = (n % 2 ? 30 : 38) + Math.sin(now * 1.5 + n) * 1.2; seg(Math.cos(t) * 17, -18 + Math.sin(t) * 17, Math.cos(t) * q, -18 + Math.sin(t) * q, VIO, 0.85, 1.3); } light(0, -18, 8.5, VIO, 1); for (const [w, y, h] of [[17, -4, 7], [23, 3, 15], [31, 18, 9], [40, 27, 9]]) { g.beginPath(); g.rect(-w, y, w * 2, h); fill('#22304f'); ink(VIO, 0.95, 1.2); } for (let n = -2; n <= 2; n++) seg(n * 9, 5, n * 9, 16, VIO, 0.5, 0.9); for (let n = -3; n <= 3; n++) light(n * 13, 53 - Math.abs(n) * 3, 2.6, LAMP, 0.95); },
     // 是我们的老师：坐在上面，学生的线都连着他
     master(now) {
       seg(-58, 30, 58, 30, PALE, 0.7, 1); path([[-46, 8], [-18, 8], [-14, 30], [-50, 30]]); g.closePath(); fill('#22304f'); ink(PALE, 0.95, 1.3); for (const y of [15, 22]) seg(-46, y, -18, y, PALE, 0.45, 0.7);
       glow(-32, -8, 30, 30, TEAL, 0.45); light(-32, -8, 6.4, TEAL, 1);
-      for (let n = 0; n < 3; n++) { const t = (now * 0.3 + n / 3) % 1; g.beginPath(); g.arc(-32, -8, 14 + t * 44, -0.35, 0.75); ink(TEAL, 0.95 * Math.sin(Math.PI * t), 1.5); }
+      [[6, 24], [21, 24], [36, 24], [51, 23]].forEach(([x, y], k) => { for (let n = 0; n < 5; n++) { const t = (now * 0.22 + n / 5 + k * 0.07) % 1; ell(lerp(-24, x, t), lerp(-8, y - 6, t) - Math.sin(Math.PI * t) * (6 + k * 4), 1.6, 1.6); fill(`rgba(${TEAL},${0.95 * Math.sin(Math.PI * t)})`); } }); // 话一点点飘到学生那里
       for (const [x, y] of [[6, 24], [21, 24], [36, 24], [51, 23], [2, 40], [17, 41], [32, 41], [46, 39]]) light(x, y, 3, LAMP, 0.95);
     },
   };
@@ -125,7 +128,7 @@ const sets = (K) => {
     // 拿别人的东西：罐子被钩走，原地只剩虚线
     (b, now) => { light(-19, 6, 4.4, LAMP, 1); if (b > 0.02) dash(() => { g.beginPath(); g.rect(-7, -5, 14, 21); ink(PALE, 0.85 * b, 1); }, [2, 3]); jar(lerp(0, 21, b), lerp(16, 4, b), 23, 1); if (b > 0.02) { path(curve(36, -32, 12, -34, 20, -19)); ink(RED, b, 2.2); g.beginPath(); g.arc(23, -17, 5, 0.6, 4); ink(RED, b, 2.2); } },
     // 别人的妻子：一圈里的两点光，圈被扯断，一点被拉出去
-    (b, now) => { const x = lerp(8, 23, b), y = lerp(4, -9, b); g.beginPath(); g.arc(-3, 4, 20, -0.15 + b * 0.35, TAU - 0.15 - b * 0.95); ink(LAMP, 0.95, 1.5); light(-12, 4, 4.4, LAMP, 1); light(x, y, 4.2, '236,196,216', 1); if (b > 0.02) { path(curve(38, -28, 34, -16, x + 4, y - 3)); ink(RED, b, 2.2); } },
+    (b, now) => { const x = lerp(6, 23, b), y = lerp(-6, -9, b); g.beginPath(); g.arc(-3, 4, 20, -0.15 + b * 0.35, TAU - 0.15 - b * 0.95); ink(LAMP, 0.95, 1.5); light(-10, 11, 5, LAMP, 1); light(x, y, lerp(3.3, 4.2, b), '236,196,216', 1); if (b > 0.02) { path(curve(38, -28, 34, -16, x + 4, y - 3)); ink(RED, b, 2.2); } },
     // 假话：心里是直的一条，说出来是弯的
     (b, now) => { light(-25, 0, 4.4, LAMP, 1); dash(() => seg(-17, 9, 30, 9, GOLD, 0.95 * Math.max(0.35, b), 1.3), [3, 3]); const pts = []; for (let x = 0; x <= 48; x += 1.5) pts.push([-17 + x, -7 + (Math.abs(((x * 0.13 + now * 0.4) % 2) - 1) - 0.5) * 24 * b]); path(pts); ink(b > 0.4 ? RED : GOLD, 1, 2); },
     // 怂恿别人：红从一点传到旁边几点
@@ -241,7 +244,7 @@ const sets = (K) => {
     // 三颗心：贪心是钩，怨恨是刺，愚痴是雾
     three({ s, now, p: q, B }) {
       const k = (n) => ramp(s, 0.3 + n * 1.1, 1.9 + n * 1.1); sky(0.85); hills(206, L, R, 0.7); ground(208);
-      [[72, hooks], [200, spikes], [328, fog]].forEach(([x, draw], n) => { const a = B.was ? 1 - k(n) : k(n), o = B.was ? k(n) : 0, y = 128; ell(x, y, 56, 56); fill(DISC); glow(x, y, 56, 56, GOLD, 0.6 * o); light(x, y, lerp(7, 4.5, a), LAMP, 1 - o); light(x, y, 7.5, GOLD, o); draw(x, y, 55, a, now); if (n < 2) light(x, y, 4, LAMP, a); ring(x, y, 56, a > 0.5 ? RED : o > 0.5 ? GOLD : LAMP, 0.95, 1.8); for (let m = 0; m < 2; m++) if (o > 0.01) ring(x, y, 22 + m * 15 + Math.sin(now * 1.3 + m + n), GOLD, o * (0.7 - m * 0.2), 1);
+      [[72, hooks], [200, spikes], [328, fog]].forEach(([x, draw], n) => { const a = B.was ? 1 - k(n) : k(n), o = B.was ? k(n) : 0, y = 128; ell(x, y, 56, 56); fill(DISC); glow(x, y, 56, 56, GOLD, 0.6 * o); light(x, y, lerp(7, 4.5, a), LAMP, 1 - o); if (o > 0.01) oilLamp(x, y + [12, 2, 18][n], [1.15, 1.3, 1][n], o, now + n * 1.7); draw(x, y, 55, a, now); if (n < 2) light(x, y, 4, LAMP, a); ring(x, y, 56, a > 0.5 ? RED : o > 0.5 ? GOLD : LAMP, 0.95, 1.8);
         // 下面是回答的人：每问一样，都看过来
         for (let m = -3; m <= 3; m++) { const X = x + m * 15, Y = 224 - Math.abs(m) * 2.4; light(X, Y, 2.8, LAMP, 0.95); if (m % 3 === 0) seg(X, Y - 6, x + m * 6, y + 62, a > 0.5 ? RED : o > 0.5 ? GOLD : PALE, 0.7 * Math.max(a, o), 1); } });
       for (let n = 0; n < 21; n++) for (const x of [-10 - n * 16, 410 + n * 16]) light(x, 219 + (n * 5) % 7, 2.6, LAMP, 0.7);

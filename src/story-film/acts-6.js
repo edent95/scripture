@@ -2,6 +2,7 @@
 // 光的说法照第 1 章（acts-1.js 开头）：彼得 橙，约翰 蓝白带细环，司提反 薄荷绿，腓利 天蓝，寡妇 淡粉，祭司、长老 淡紫，差役 红，耶稣 金。
 import { GOLD, L, LAMP, R, cl, lerp, makeFilm, ramp } from './kit.js';
 import { FOE, HOLY, PHAR, PHILIP, RND, STEPHEN, STONE, WOMAN, actsProps, scatter } from './acts-1.js';
+import { plain } from './acts-3.js';
 
 const DIM = '140,158,204', WARM = '255,232,176', ORANGE = '244,156,88', GREEK = '176,226,214', HEB = '250,220,170', b = (at, set, dur = 6.5, p = {}) => ({ at, set, dur, p });
 export const BEATS = [
@@ -30,7 +31,7 @@ const FOLK = scatter(60, L, R, 214, 270, 6601, 21), MANY = scatter(130, L, R, 20
 const SEVEN = [STEPHEN, PHILIP, LAMP, LAMP, LAMP, LAMP, '200,226,190'], SIDE = ['226,170,120', '236,150,150', '170,190,240', '220,220,140', '200,160,220', '150,210,180'];
 
 const sets = (K) => {
-  const A = actsProps(K), { g, at, ell, fill, ink, jar, light, moon, path, seg, sky } = K;
+  const A = plain(K, actsProps(K)), { g, at, ell, fill, ink, jar, light, moon, path, seg, sky } = K;
   const { W, box, breath, coin, council, court, day, fade, far, ground, haze, house, jerusalem, john, lamp, loaf, one, pallet, paving, peter, porch, prints, road, say, scroll, shade, spear, upper, village, wall } = A;
   const twelve = (x, y, now, k = 1) => { for (let n = 0; n < 12; n++) { const X = x + (n - 5.5) * 17 * k, Y = y + ((n * 5) % 3) * 6; n === 5 ? peter(X, Y - 2, now, 7) : n === 7 ? john(X, Y, now, 5.6) : one(X, Y, LAMP, 5, 1, now); } };
   /** 分饭的长桌 */
