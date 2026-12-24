@@ -108,7 +108,7 @@ const sets = (K) => {
         if (n === 1) { for (let m = 0; m < 5; m++) { const y = Y - 38 + m * 15; path(Array.from({ length: 23 }, (_, q) => { const x = -56 + q * 5; return [X + x, y - Math.exp(-((x / 17) ** 2)) * 9 * (m < 2 ? 1 : -0.6) + Math.sin(q * 0.7 + now * 2 + m) * 1.5]; })); ink(PALE, 0.5, 1); } for (let m = 0; m < 3; m++) { ell(X, Y + 34, 15 + m * 12, 4 + m * 3.4); ink(GOLD, 0.95 - m * 0.25, 1.5); } seg(X, Y + 34, X, Y - 26, GOLD, 1, 4); light(X, Y - 28, 7, GOLD, 1); } // 三十：风吹过来，站得稳
         if (n === 2) { path(Array.from({ length: 120 }, (_, q) => [X + Math.sin(q * 0.31) * 36 + Math.sin(q * 0.83) * 11, Y + Math.cos(q * 0.23) * 34 + Math.sin(q * 0.57) * 11])); ink(PALE, 0.75 - 0.42 * k, 1); path([[X, Y + 56], [X, Y - 34]]); ink(GOLD, k, 4); path([[X - 9, Y - 24], [X, Y - 36], [X + 9, Y - 24]]); ink(GOLD, k, 3); } // 四十：乱路里一条直的
         if (n === 3) { seg(X, Y + 32, X, Y - 26, GOLD, 0.8, 1.5); for (const [u, v, z] of [[0, -34, 3], [-19, -26, 1.9], [21, -29, 2.1], [-9, -45, 1.6], [12, -46, 1.8]]) { light(X + u, Y + v, z, GOLD, 0.8 + 0.2 * Math.sin(now * 2 + u)); } for (let m = 0; m < 3; m++) { const q = mod(now * 0.25 + m / 3, 1); ell(X, Y + 26 - q * 50, 2, 2); fill(`rgba(${GOLD},${Math.sin(Math.PI * q)})`); } light(X, Y + 32, 7.5, GOLD, 1); } // 五十：从天上来的
-        if (n === 4) { for (const [m, [d, c]] of [[0, PINK], [Math.PI, TEAL], [-Math.PI / 2, LAMP]].entries()) for (let q = 0; q < 4; q++) { const w = 58 - q * 13 - mod(now * 9 + m * 3, 13); if (w > 10) { g.beginPath(); g.arc(X, Y, w, d - 0.62, d + 0.62); ink(w < 26 ? GOLD : c, 0.95, 2); } } light(X, Y, 9, GOLD, 1); } // 六十：四面来的声音，一声声都进得去
+        if (n === 4) { for (const [m, [u, v, c]] of [[-52, -20, TEAL], [-14, -55, LAMP], [48, -28, PINK], [50, 24, TEAL], [-44, 34, PINK]].entries()) { const P = bez(X + u, Y + v, X + u * 0.45 - v * 0.42, Y + v * 0.45 + u * 0.42, X + u * 0.12, Y + v * 0.12); path(P); ink(c, 0.22, 5); path(P); ink(c, 0.95, 1.7); for (const o of [0, 0.5]) { const q = mod(now * 0.22 + m * 0.21 + o, 1), i = q * 29.99, j = Math.floor(i); ell(P[j][0], P[j][1], 2.4, 2.4); fill(`rgba(${c},${Math.sin(Math.PI * q)})`); } } light(X, Y, 9, GOLD, 1); } // 六十：四面来的话，一句句顺着线走进心里
         if (n === 5) { const at5 = (q) => [X + 24 * Math.sin(q * 0.9) + 7 * Math.sin(q * 2.3 + 1), Y + 22 * Math.sin(q * 0.61 + 2) + 9 * Math.sin(q * 1.7)]; g.beginPath(); g.rect(X - 38, Y - 38, 76, 76); ink(GOLD, 1, 3.6); for (let q = 1; q < 34; q++) { const [u, v] = at5(now * 1.6 - q * 0.12); ell(u, v, 2.6 - q * 0.05, 2.6 - q * 0.05); fill(`rgba(${GOLD},${0.85 - q * 0.022})`); } light(...at5(now * 1.6), 6.5, GOLD, 1); } // 七十：爱怎么走就怎么走，都在方框里
         g.restore(); }); seg(X, Y + 62, X, F + 14, GOLD, 0.7 * k, 1); ell(X, F + 16, 4, 4); fill(k > 0.5 ? CORE : '#35446c'); }
       sage(p.x * 150, F + 16, 7 + p.x * 0.7, now); g.restore();
@@ -156,11 +156,11 @@ const sets = (K) => {
       // 活做了，酒饭也先给父母了：样样都在
       desk(104, F - 26, 64, 28); for (const x of [62, 90]) bowl(x, F - 26, 10, 0.9, 1, now); jar(128, F - 26, 28, 1); jar(150, F - 26, 24, 1); for (let r = 0; r < 3; r++) for (let n = 0; n < 5 - r; n++) { ell(330 + n * 15 + r * 7.5, F - 1 - r * 13, 7, 6.5); fill('#4a3a34'); ink('206,184,146', 0.9, 1.1); ell(330 + n * 15 + r * 7.5, F - 1 - r * 13, 3.4, 3); ink('206,184,146', 0.5, 0.7); }
       glow(X, Y, 90, 90, COLD, 0.4 * (1 - w)); glow(X - 60 * w, Y, 260 * w, 170 * w, GOLD, 0.7 * w);
-      for (const [x, y, r] of [[72, 112, 14], [122, 142, 11]]) { light(x, y, r, ORA, 0.4 + 0.6 * w); ring(x, y, r + 8, GOLD, w, 1.4); }
+      for (const [x, y, r] of [[72, 112, 14], [122, 142, 11]]) { light(x, y, r, ORA, 0.4 + 0.6 * w); glow(x, y, r * 3.4, r * 3.4, GOLD, 0.45 * w); }
       // 脸色：从又冷又硬，变成又暖又软
       for (let n = 0; n < 18; n++) { const t = (n / 18) * TAU, r = 30 + (n % 2) * 9; if (w < 0.98) seg(X + Math.cos(t) * 25, Y + Math.sin(t) * 25, X + Math.cos(t) * r, Y + Math.sin(t) * r, COLD, 0.9 * (1 - w), 1.8); }
-      for (let n = 0; n < 3; n++) ring(X, Y, 29 + n * 9 + Math.sin(now * 1.2 - n) * 1.5, GOLD, w * (0.85 - n * 0.25), 2);
-      light(X, Y, 20, COLD, 1 - w); light(X, Y, 20, GOLD, w); if (w > 0.02) for (let n = 0; n < 5; n++) { const t = mod(now * 0.22 + n / 5, 1); g.beginPath(); g.arc(X, Y, 44 + t * 120, Math.PI * 0.85, Math.PI * 1.15); ink(GOLD, 0.8 * w * Math.sin(Math.PI * t), 1.5); }
+      glow(X, Y, 74 * w, 74 * w, GOLD, 0.6 * w);
+      light(X, Y, 20, COLD, 1 - w); light(X, Y, 20, GOLD, w); if (w > 0.02) for (const [x1, y1, b] of [[98, 110, -34], [142, 143, 4]]) { const P = bez(X - 30, Y - 4, (X + x1) / 2, (Y + y1) / 2 + b, x1, y1); path(P); ink(GOLD, 0.16 * w, 7); path(P); ink(GOLD, 0.75 * w, 1.5); const [u, v] = P[Math.floor(mod(now * 0.2 + b, 1) * 30)]; ell(u, v, 2.4, 2.4); fill(`rgba(255,240,200,${w})`); } // 暖意一缕缕送到父母那里
     },
 
     hui({ s, now }) {
@@ -205,7 +205,7 @@ const sets = (K) => {
       // 要做的五件，先都是虚线；一件件做实了，站到上面，才开口
       for (let n = 0; n < 5; n++) { const q = cl(k - n), x = x0 + n * 44, h = 24 + n * 22; g.setLineDash([4, 4]); g.beginPath(); g.rect(x, F - h, 44, h); ink(PALE, 0.7 * (1 - q), 1.2); g.setLineDash([]); if (q > 0.01) { g.save(); g.beginPath(); g.rect(x, F - h * q, 44, h * q); g.clip(); for (let r = 0; r * 11 < h; r++) for (let m = -1; m < 3; m++) { g.beginPath(); g.rect(x + m * 22 + (r % 2) * 11, F - (r + 1) * 11, 22, 11); fill('#33416a'); ink(GOLD, 0.85, 1.1); } g.restore(); seg(x, F - h * q, x + 44, F - h * q, GOLD, 1, 2.4); } }
       const i = Math.min(4, Math.floor(k)), f = k >= 5 ? 1 : mod(k, 1), from = i ? [x0 + (i - 1) * 44 + 22, F - 24 - (i - 1) * 22 - 11] : [98, F - 11], to = [x0 + i * 44 + 22, F - 24 - i * 22 - 11], u = ease((f - 0.62) / 0.38), x = lerp(from[0], to[0], u), y = lerp(from[1], to[1], u) - Math.sin(Math.PI * u) * 12;
-      if (say > 0.01) { glow(x, y, 120 * say, 90 * say, GOLD, 0.5 * say); for (let n = 0; n < 5; n++) { const t = mod(now * 0.26 + n / 5, 1); ring(x, y, 18 + t * 130, GOLD, say * (1 - t), 1.8); } } light(x, y, 10, TEAL, 1); heart(x, y, 11, cl(k / 5)); ring(x, y, 17, TEAL, 0.9, 1.3);
+      if (say > 0.01) { glow(x, y, 120 * say, 90 * say, GOLD, 0.5 * say); for (let n = 0; n < 2; n++) { const P = Array.from({ length: 25 }, (_, m) => { const u = m / 24; return [x - 26 - u * 150, y - 16 + n * 13 - u * 10 + Math.sin(u * 11 - now * 2.6 + n) * (2 + 5 * Math.sin(Math.PI * u))]; }); path(P); ink(GOLD, 0.85 * say, 1.7); } } light(x, y, 10, TEAL, 1); heart(x, y, 11, cl(k / 5));
     },
 
     clique({ s, now }) {
@@ -243,9 +243,9 @@ const sets = (K) => {
 
     know({ s, now }) {
       const X = 200, Y = 186, off = ramp(s, 2, 4), k = ramp(s, 3.6, 6), rx = 112, ry = 52; sky(0.95); plane(94); glow(X, Y, 170 * k, 86 * k, GOLD, 0.6 * k);
-      // 知道的亮着，不知道的老实暗着；一开始他把不知道的也说成亮的（粉），后来全放下，中间画出一条清清楚楚的界线
-      const back = [], front = []; for (const f of FIELD) (f[1] < Y ? back : front).push(f); const draw = ([x, y, z], n) => { if (Math.hypot(x - X, (y - Y) * 1.6) < 24) return; const u = Math.hypot((x - X) / rx, (y - Y) / ry), h = 17 * z; if (u < 0.92) { slip(x, y - h / 2, 5.6 * z, h, 1); } else if (u > 1.08) { dim(0.55, () => slip(x, y - h / 2, 5.6 * z, h, 0)); const q = (1 - off) * cl(3.4 - u) * (0.75 + 0.25 * Math.sin(now * 4 + n)); if (q > 0.02) { g.beginPath(); g.rect(x - 2.8 * z, y - h, 5.6 * z, h); fill(`rgba(${PINK},${0.85 * q})`); } } };
-      back.forEach(draw); ell(X, Y, rx, ry, 0, -1.57, -1.57 + TAU * k); ink(GOLD, 1, 2.6); if (off < 1) for (let n = 0; n < 3; n++) { const t = mod(now * 0.4 + n / 3, 1); ell(X, Y, 24 + t * 190, 12 + t * 88); ink(PINK, 0.7 * (1 - t) * (1 - off), 1.4); } person(X, Y - 2, 10, k); ring(X, Y - 2, 18, GOLD, k, 1.5); if (k > 0.02) rays(X, Y - 2, 21, 27, 14, GOLD, k, now * 0.15); front.forEach(draw);
+      // 知道的亮着，不知道的老实暗着；一开始他把不知道的也说成亮的（粉），后来全放下，中间围出一块清清楚楚的方界（不用椭圆：套着一点光会像眼睛）
+      const back = [], front = []; for (const f of FIELD) (f[1] < Y ? back : front).push(f); const draw = ([x, y, z], n) => { if (Math.hypot(x - X, (y - Y) * 1.6) < 24) return; const u = Math.max(Math.abs(x - X) / rx, Math.abs(y - Y) / ry), h = 17 * z; if (u < 0.92) { slip(x, y - h / 2, 5.6 * z, h, 1); } else if (u > 1.08) { dim(0.55, () => slip(x, y - h / 2, 5.6 * z, h, 0)); const q = (1 - off) * cl(3.4 - u) * (0.75 + 0.25 * Math.sin(now * 4 + n)); if (q > 0.02) { g.beginPath(); g.rect(x - 2.8 * z, y - h, 5.6 * z, h); fill(`rgba(${PINK},${0.85 * q})`); } } };
+      back.forEach(draw); { const C = [[X - rx, Y - ry], [X + rx, Y - ry], [X + rx, Y + ry], [X - rx, Y + ry], [X - rx, Y - ry]], E = [C[0]]; for (let n = 0; n < 4; n++) { const t = cl(k * 4 - n); if (t > 0) E.push([lerp(C[n][0], C[n + 1][0], t), lerp(C[n][1], C[n + 1][1], t)]); } if (k > 0.01) { path(E); ink(GOLD, 1, 2.6); } }  if (off < 1) for (let n = 0; n < 3; n++) { const t = mod(now * 0.4 + n / 3, 1); ell(X, Y, 24 + t * 190, 12 + t * 88); ink(PINK, 0.7 * (1 - t) * (1 - off), 1.4); } person(X, Y - 2, 10, k); if (k > 0.02) rays(X, Y - 2, 21, 27, 14, GOLD, k, now * 0.15); front.forEach(draw);
     },
 
     sift({ s, now }) {

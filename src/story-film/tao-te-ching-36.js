@@ -74,10 +74,9 @@ export const daoProps = (K) => {
   /** 流动的水：沿着一串点走，w 多宽，k 流到哪里 */
   const stream = (pts, w, now, k = 1, a = 1) => { const m = Math.max(2, Math.ceil(pts.length * k)); if (k <= 0.01) return; const q = pts.slice(0, m); path(q); ink('70,120,186', 0.95 * a, w); path(q); ink(LAMP, 0.4 * a, 1); g.save(); for (const [e, d, v] of [[-0.24, [16, 23, 7, 31], 30], [0.2, [9, 27, 20, 19], 24]]) { g.setLineDash(d); g.lineDashOffset = -now * v; path(q.map(([x, y], n) => { const [ax, ay] = q[Math.max(0, n - 1)], [bx, by] = q[Math.min(q.length - 1, n + 1)], l = Math.hypot(bx - ax, by - ay) || 1; return [x - ((by - ay) / l) * w * e, y + ((bx - ax) / l) * w * e]; })); ink('214,230,255', 0.8 * a, Math.min(1.1, w * 0.3)); } g.restore(); };
   /** 从上面照下来的一束暖白光：被捧起来 */
-  const rays = (x, y, w, a) => { if (a <= 0.01) return; const q = g.createLinearGradient(0, -60, 0, y); q.addColorStop(0, `rgba(255,244,214,${0.08 * a})`); q.addColorStop(1, `rgba(255,236,190,${0.55 * a})`); path([[x - w * 0.35, -100], [x + w * 0.35, -100], [x + w, y], [x - w, y]]); g.closePath(); g.fillStyle = q; g.fill(); };
   /** 石头、山崖：一圈点，里面加几道斜线 */
   const cliff = (pts, c = '#223056', a = 0.95) => { path(pts); g.closePath(); fill(c); g.save(); g.clip(); const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys); for (let n = 0; n < (x1 - x0) / 13; n++) for (let m = 0; m < (y1 - y0) / 44; m++) { const x = x0 + n * 13 + (m % 2) * 6, y = y0 + 8 + m * 44 + (n % 3) * 9; seg(x, y, x - 6, y + 24, PALE, 0.24, 0.8); } g.restore(); path(pts); g.closePath(); ink(LAMP, a, 1.5); };
-  return { haze, ground, tufts, dashed, man, sage, shape, house, bush, sides, tree, gaze, rope, calm, flame, wood, bird, fish, ox, ding, logBody, logRim, logEnd, log, king, tower, stream, rays, cliff };
+  return { haze, ground, tufts, dashed, man, sage, shape, house, bush, sides, tree, gaze, rope, calm, flame, wood, bird, fish, ox, ding, logBody, logRim, logEnd, log, king, tower, stream, cliff };
 };
 
 const sets = (K) => {

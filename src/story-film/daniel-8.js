@@ -134,7 +134,7 @@ const sets = (K) => {
       for (let n = 0; n < N; n++) { const c = n % W, r = Math.floor(n / W); g.fillStyle = n < T ? ((c + r) % 2 ? '#ffd98c' : '#6f8fd8') : 'rgba(90,104,150,0.3)'; g.fillRect(x0 + c * cw, y0 + r * rh, cw - 1.6, rh - 1.5); } const q = ramp(s, 5.6, 7.8); far(222, 0.5, '#1f2338'); g.fillStyle = '#1f2338'; g.fillRect(L, 226, R - L, 400); haze(200, 210, 130, 80, 1.2 * q, HOLY); shrine(200, 262, 0.78, 1 - q); altar(284, 270, 0.56, now, q);
     },
     voice({ s, now }) {
-      bank(now); reeds(-400, 800, 176, now, 70); angel(286, 224, ramp(s, 0.2, 2), 16, now); haze(110, 232, 70, 60, 1); gold(110, 232, 1, 11); rings(110, 232, 1, GOLD, 3, 19, now); const v = ramp(s, 2, 3.6); haze(200, 190, 150, 50, 1.3 * v, HOLY); for (let n = 0; n < 6; n++) { const t = (now * 0.24 + n / 6) % 1; g.beginPath(); g.ellipse(200, 190, 16 + t * 170, 5 + t * 120, 0, Math.PI, TAU); ink(HOLY, 0.95 * Math.sin(Math.PI * t) * v, 1.9); g.beginPath(); g.ellipse(200, 190, 16 + t * 170, 4 + t * 10, 0, 0, Math.PI); ink(HOLY, 0.7 * Math.sin(Math.PI * t) * v, 1.3); }
+      bank(now); reeds(-400, 800, 176, now, 70); angel(286, 224, ramp(s, 0.2, 2), 16, now); haze(110, 232, 70, 60, 1); gold(110, 232, 1, 11); rings(110, 232, 1, GOLD, 3, 19, now); const v = ramp(s, 2, 3.6); haze(200, 190, 150, 50, 1.3 * v, HOLY); for (let n = 0; n < 6; n++) { const t = (now * 0.24 + n / 6) % 1; g.beginPath(); g.ellipse(200, 190, 16 + t * 170, 3 + t * 13, 0, 0, TAU); ink(HOLY, 0.9 * Math.sin(Math.PI * t) * v, 1.6); } wave(200, 186, -Math.PI / 2, now, HOLY, v, 7, 110, 1); /* 声音：水面上一圈圈平的水纹，加往上散的细点 */
     },
     fall,
     ramkings({ s, now }) {

@@ -41,7 +41,9 @@ const START = Object.fromEntries(BEATS.map((b) => [b.set, Object.fromEntries(Obj
 
 const sets = (K0) => {
   const K = { ...lib(K0) }; Object.assign(K, more(K));
-  const { g, alpha, at, bale, box, bricks, crown, curve, doorway, ell, day, far, field, fill, folk, grass, ground, haze, house, ink, jar, jesus, king, lamp, light, loaf, mat, ox, path, phar, poly, prints, purse, ring, rings, road, room, sack, say, seek, seg, shape, sky, spear, stack, table, wheat } = K;
+  const { g, alpha, at, bale, box, bricks, crown, curve, doorway, ell, day, far, field, fill, folk, grass, ground, haze, house, ink, jar, jesus, king, lamp, light, loaf, mat, ox, path, phar, poly, prints, purse, ring, rings, road, room, sack, seek, seg, shape, sky, spear, stack, table, wheat } = K;
+  /** 说话：一把小光点往那边飘，不画弧 */
+  const say = (x, y, dir, c, a, now, reach = 34, n = 4) => { if (a > 0.01) for (let m = 0; m < n * 3; m++) { const q = (now * 0.3 + m * 0.618) % 1, t = dir + (((m * 0.755) % 1) - 0.5) * 2 * 0.46, d = 11 + q * reach, r = 2.1 - q * 0.6; ell(x + Math.cos(t) * d, y + Math.sin(t) * d, r, r); fill(`rgba(${c},${0.95 * Math.min(1, a) * Math.sin(Math.PI * q)})`); } };
   const crutch = (x, y, rot = 0.12, k = 1) => at(x, y, rot, () => { g.scale(k, k); seg(0, 0, 0, -34, POLE, 1, 2.6); seg(-6, -35, 6, -35, POLE, 1, 3); }), bowl = (x, y, k = 1) => { shape([[x - 8 * k, y - 5 * k], [x - 6 * k, y + 4 * k, x, y + 4 * k], [x + 6 * k, y + 4 * k, x + 8 * k, y - 5 * k]]); g.closePath(); fill('#5a4028'); ink(GRAIN, 1, 1.2); }, cane = (x, y, rot = 0.6, k = 1) => at(x, y, rot, () => { g.scale(k, k); seg(0, 0, 0, -38, '232,214,180', 1, 2.2); });
   /** 贫穷的、残废的、瘸腿的、瞎眼的：一点光，旁边一件东西 */
   const needy = (x, y, n, r = 4.6, k = 1) => { folk(x, y, 1, r); if (n % 4 === 0) bowl(x + 13 * k, y + 5, k); else if (n % 4 === 1) crutch(x + 10 * k, y + 14 * k, 0.1, k); else if (n % 4 === 2) for (const e of [-10, 10]) crutch(x + e * k, y + 14 * k, e * 0.012, k); else cane(x + 24 * k, y + 15 * k, -0.62, k); };

@@ -25,9 +25,11 @@ START.ocean = { storm: 0.9 };
 const FIRE = '240,130,62', HOT = '255,214,140', LEAF = '142,200,170', PINK = '226,150,190', WHITE_HORSE = ['#aab8dc', SILVER, '240,190,96'];
 
 const sets = (K) => {
-  const { g, at, city, dawn, ell, fill, foam, horse, ink, jar, light, moon, palm, path, ring, sea, seg, sky, water } = K;
+  const { g, at, dawn, ell, fill, foam, horse, ink, jar, light, moon, palm, path, ring, sea, seg, sky, water } = K;
   const { cockpit, hills, ground, arjuna, krishna, dots, gandiva, arrow, flag } = gita(K);
   const glow = (x, y, r, c, a) => { if (a <= 0.01 || r <= 1) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(a)})`); q.addColorStop(0.45, `rgba(${c},${cl(a) * 0.42})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
+  /** 远处的村子：几间斜顶的泥屋，亮着门窗（以前用共用的城，城垛和尖塔不是印度的） */
+  const village = (x, y) => { for (const [u, w, h, q] of [[-66, 34, 20, 0], [58, 38, 22, 0], [-26, 40, 26, 1], [16, 36, 20, 0]]) { g.beginPath(); g.rect(x + u - w / 2, y - h, w, h); fill('#4a3444'); ink(GOLD, 0.9, 1.1); path([[x + u - w * 0.66, y - h], [x + u - w * 0.36, y - h - 15], [x + u + w * 0.36, y - h - 15], [x + u + w * 0.66, y - h]]); g.closePath(); fill('#6a5030'); ink(GOLD, 0.95, 1.1); for (let n = -3; n <= 3; n++) seg(x + u + n * w * 0.17, y - h, x + u + n * w * 0.1, y - h - 15, GOLD, 0.35, 0.7); g.beginPath(); g.rect(x + u - 4 + q * 6, y - 13, 8, 13); fill('rgba(255,214,130,0.85)'); } };
   const halo = (x, y, now, a = 1, n0 = 4, gap = 11) => { for (let n = 0; n < n0; n++) ring(x, y, 20 + n * gap + Math.sin(now * 1.2 + n) * 1.5, KRISHNA, a * (0.7 - (n * 0.55) / n0), 1.2); };
   /** 没有形相的那一位：一片散开的微光，没有圈、没有边 */
   const mist = (x, y, w, now, a) => { for (let n = 0; n < 9; n++) glow(x + Math.sin(n * 2.4 + now * 0.2) * w * 0.55, y + Math.cos(n * 1.7 + now * 0.16) * w * 0.3, w * (0.5 + RND[n] * 0.5), n % 2 ? PALE : SILVER, 0.15 * a); };
@@ -108,7 +110,7 @@ const sets = (K) => {
     },
     round({ s, now, half }) {
       sky(0.85); hills(150, L, R, 0.9); ground(160); const X = 200, Y = 186, t = ramp(s, 0.2, 4.2); glow(X, Y, 210, HOT, 0.42); for (let n = 0; n < 6; n++) { ell(X, Y + 6, 30 + n * 26 + Math.sin(now + n) * 1.5, 10 + n * 9); ink(GOLD, 0.65 - n * 0.09, 1.1); }
-      moon(330, 34, 1); for (const x of [-90, 520]) at(x, 162, 0, () => { g.scale(0.72, 0.72); city({ lit: 1 }); }); palm(44, 172, 66, 0.95); palm(66, 176, 46, 0.8);
+      moon(330, 34, 1); for (const x of [-90, 520]) village(x, 162); palm(44, 172, 66, 0.95); palm(66, 176, 46, 0.8);
       const c = [LAMP, RED, LEAF, KING, SILVER, PINK]; for (let n = 0; n < 40; n++) { const a = (n / 40) * TAU + RND[n] * 0.12, d = lerp(330 + RND[n + 50] * 200, 78 + (n % 3) * 27 + RND[n + 90] * 10, cl(t * 1.3 - RND[n + 120] * 0.3)), x = X + Math.cos(a) * d * 1.16, y = Y + 5 + Math.sin(a) * d * 0.36; if (Math.abs(x - X) > half + 9 || y > 262 || y < 158 || (y < 208 && (Math.abs(x - 312) < 44 || Math.abs(x - 86) < 34))) continue; // 给两匹马让出地方
         light(x, y, 3 + (y - 150) * 0.016, c[n % 6], 1); ring(x, y, 7.5, GOLD, ramp(s, 3 + RND[n], 4.6 + RND[n]) * 0.85, 1); }
       at(lerp(560, 312, t), 200, 0, () => { g.scale(-1, 1); horse(0, 0, 0.82, (1 - t) * 16 + 0.9, 1, WHITE_HORSE); }); horse(lerp(-60, 86, t), 206, 0.72, (1 - t) * 18 + 0.9, 1, ['#7a5a4a', HOT, '122,90,74']); arjuna(X, Y, 1, 11); ring(X, Y, 18, SELF, 0.8, 1.2); // 红的、白的、人和马，他一样看待

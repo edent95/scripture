@@ -55,6 +55,8 @@ const sets = ({ g, at, bale, city, dawn, ell, fill, hills, ink, jar, jonah, ligh
       // 太阳从东边（右）上来
       if (p.sun > 0.01) { const x = 392 - p.sun * 40, y = 196 - p.sun * 146; light(x, y, 17, GOLD, 0.9 * cl(p.sun * 2)); ell(x, y, 19, 19); fill('#f0cf86'); ink(GOLD, 1, 1.3); for (let n = 0; n < 36; n++) { const t = (n / 36) * TAU + now * 0.03, k = n % 2 ? 34 : 46; seg(x + Math.cos(t) * 24, y + Math.sin(t) * 24, x + Math.cos(t) * k, y + Math.sin(t) * k, GOLD, 0.8 * p.sun, 1.1); } if (p.dim > 0.3) for (let n = 0; n < 7; n++) seg(x - 20 - n * 3, y + 14 + n * 4, 262 + n * 5, 176 + n * 2, GOLD, 0.35, 1); }
       at(52, 204, 0, () => { g.globalAlpha = p.city; g.scale(0.92, 0.92); city({ lit: 1 - p.day * 0.6 }); g.globalAlpha = 1; });
+      // 想起当初：天边露出一小片海，海平线上那条往他施去的船
+      if (p.think > 0.02) { const t = p.think; { g.save(); g.globalAlpha = t; g.beginPath(); g.rect(152, 187, 72, 20); fill('#1d3f74'); seg(152, 187, 224, 187, PALE, 0.8, 1); for (let k = 0; k < 3; k++) { const P = []; for (let x = 154; x <= 222; x += 4) P.push([x, 191 + k * 4.5 + Math.sin(x * 0.16 + now + k) * 1]); path(P); ink(PALE, 0.5, 0.8); } at(192 - ((now * 2) % 16) * 0.4, 190, Math.sin(now) * 0.03, () => { g.scale(0.34, 0.34); ship({ sail: 1 }); }); g.restore(); } }
       ground(204);
       for (let n = 0; n < 34; n++) { const x = -150 + n * 21 + ((n * 37) % 17), y = 226 + ((n * 53) % 40), q = 3 + (n % 3); if (n % 4) for (const d of [-1, 0, 1]) { g.beginPath(); g.moveTo(x + d, y); g.quadraticCurveTo(x + d * 2, y - q, x + d * 4 + Math.sin(now + n) - p.wind * 5, y - q * 2); ink(PALE, 0.42, 0.7); } else { ell(x, y, q * 1.6, q, 0, Math.PI, TAU); fill('#1a2747'); ink(PALE, 0.6, 0.8); } }
       const jx = 258, jy = 190;
@@ -71,8 +73,6 @@ const sets = ({ g, at, bale, city, dawn, ell, fill, hills, ink, jar, jonah, ligh
       // 发到死都对：怒气不只在头顶，整个棚子都映红了，火星往上窜
       if (p.face > 0.02) { for (const [r, a] of [[92, 0.5], [44, 0.6]]) { const q = g.createRadialGradient(jx, jy, 0, jx, jy, r); q.addColorStop(0, `rgba(226,88,64,${a * p.face})`); q.addColorStop(1, 'rgba(226,88,64,0)'); g.fillStyle = q; g.fillRect(jx - r, jy - r, r * 2, r * 2); } for (let n = 0; n < 26; n++) { const t = (now * 0.3 + n * 0.381) % 1, x = jx + Math.sin(n * 2.4) * (6 + t * 34), y = jy - 6 - t * (38 + (n % 5) * 9); ell(x, y, 1.7 - t * 0.7, 1.7 - t * 0.7); fill(`rgba(244,132,92,${p.face * Math.sin(Math.PI * Math.min(1, t + 0.15))})`); } }
       jonah(jx, jy, 1 - p.dim * (0.8 + 0.2 * Math.sin(now * 5)), 4.4 + p.joy);
-      // 想起当初：远处天边淡淡浮出那条往他施去的船
-      if (p.think > 0.02) { const t = p.think; for (let k = 0; k < 4; k++) { const w = 46 - k * 9, P = []; for (let x = -w; x <= w; x += 4) P.push([204 + x, 133 + k * 5 + Math.sin(x * 0.12 + now + k) * 1.3]); path(P); ink(PALE, (0.5 - k * 0.1) * t, 0.9); } at(208 - ((now * 2) % 16) * 0.5, 132, Math.sin(now) * 0.03, () => { g.scale(0.56, 0.56); g.globalAlpha = 0.52 * t; ship({ sail: 1 }); g.globalAlpha = 1; }); }
       // 闷热的东风：从右往左的热浪
       if (p.wind > 0.02) for (let n = 0; n < 22; n++) { const t = (now * 0.42 + n * 0.381) % 1, x = 560 - t * 560, y = 60 + (n * 29) % 150, pts = []; for (let q = 0; q < 70; q += 5) pts.push([x + q, y + Math.sin(q * 0.11 + now * 2 + n) * 4]); path(pts); ink(n % 3 ? '222,170,112' : GOLD, p.wind * 0.7 * Math.sin(Math.PI * t), n % 2 ? 0.8 : 1.4); }
       g.restore(); g.restore();

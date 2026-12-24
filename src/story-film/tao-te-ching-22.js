@@ -188,7 +188,7 @@ const sets = (K) => {
     // 左边只顾自己说，人都走开；右边先听，人都围过来
     listen({ s, now, half }) {
       const H = 176; field(H, half, 0.75); const a = ramp(s, 1, 4.6), b = ramp(s, 2.4, 5.6), M = [96, 218], S = [298, 216];
-      g.save(); g.beginPath(); g.rect(L, -400, 196 - L, 1200); g.clip(); for (let n = 0; n < 5; n++) { const t = (now * 0.42 + n / 5) % 1; ring(...M, 10 + t * 58, HOT, 0.95 * (1 - t), 2.4); } g.restore(); man(...M, 1, 5.6);
+      g.save(); g.beginPath(); g.rect(L, -400, 196 - L, 1200); g.clip(); for (let n = 0; n < 8; n++) { const t = (now * 0.3 + n * 0.382) % 1; const w = n * 2.45 - 1.3, d = 17 + t * 38; ring(M[0] + Math.cos(w) * d, M[1] + Math.sin(w) * d * 0.8, 3 + t * 11, HOT, 0.95 * (1 - t) + 0.05, 2.2); } g.restore(); man(...M, 1, 5.6);
       for (const [x, y, X, Y] of [[66, 196, 16, 186], [58, 234, 12, 246], [92, 252, 66, 284], [128, 240, 186, 274]]) { const e = [lerp(x, X, a), lerp(y, Y, a)]; g.setLineDash([2, 5]); seg(x, y, ...e, LAMP, 0.6 * a, 1.2); g.setLineDash([]); man(...e, 1 - 0.55 * a, 4.4); }
       haze(...S, 74, 0.75 * b); [[258, 188], [336, 190], [250, 228], [346, 230], [272, 256], [322, 257]].forEach(([x, y], n) => {
         const X = S[0] + (x - S[0]) * lerp(1.65, 1, b), Yy = S[1] + (y - S[1]) * lerp(1.25, 1, b), d = Math.atan2(S[1] - Yy, S[0] - X), len = Math.hypot(S[0] - X, S[1] - Yy);

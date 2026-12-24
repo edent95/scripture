@@ -1,5 +1,5 @@
 // 《列王纪上》第 1 章故事版的画面：大卫老了，亚多尼雅自己称王，所罗门在基训泉边受膏。
-// 光：所罗门 = 浓金（受膏以后戴一条窄金额带），大卫 = 淡金加额带（老了，暗一点），亚多尼雅 = 橙红，拔示巴 = 淡粉，亚比煞 = 浅桃，拿单 = 暖黄加一圈细光，
+// 光：所罗门 = 浓金（受膏以后戴一条窄金额带），大卫 = 淡金加额带（老了，暗一点），亚多尼雅 = 橙红，拔示巴 = 淡粉，亚比煞 = 浅桃，拿单 = 暖黄加一层柔光，
 // 撒督 = 近白，比拿雅 = 亮蓝，约押 = 紫红，亚比亚他 = 天蓝，众人 = 蓝白。上帝不画样子，只有从上面来的金光。人死 = 光灭了，只剩一圈。
 //
 // ── 全卷共用：人物颜色，和 reign(K)。第 2 章起都从这一章 import ──
@@ -46,7 +46,8 @@ export function reign(K) {
   /** 沿 P 走：脚印和走着的那点光的位置 */
   const step = (P, t, c, k = 1.1, gap = 0.05) => { S.prints(P, t, c, k, gap); return P(t); };
   const swordFlat = (x, y, k, rot = 1.5) => S.sword(x, y, k, rot);
-  return { ...S, arkTent: Z.arkTent, cedar: Z.cedar, chamber: Z.cedarRoom, city: Z.city, line: Z.line, table: Z.table, stones: Z.stones, mule: Q.mule, onMule: Q.onMule, bed, brazier, chariot, gather, hornAltar, pipes, sol, spring, step, swordFlat, throne };
+  const nathan = (x, y, r = 11, now = 0, a = 1) => { haze(x, y, r * 6.4, r * 5.4, 0.6 * a, NATHAN); one(x, y, NATHAN, r, a, now); };
+  return { ...S, nathan, arkTent: Z.arkTent, cedar: Z.cedar, chamber: Z.cedarRoom, city: Z.city, line: Z.line, table: Z.table, stones: Z.stones, mule: Q.mule, onMule: Q.onMule, bed, brazier, chariot, gather, hornAltar, pipes, sol, spring, step, swordFlat, throne };
 }
 
 export const BEATS = [
@@ -98,7 +99,7 @@ const sets = (K) => {
     sides({ now, s }) { day(0.3); land(172); cedar(334, 196, 0.62, now, { stair: 0 }); const t = ramp(s, 0.6, 4.6); adon(70, 222, 13, now); chariotIdle(24, 196); who(...[lerp(262, 116, t), lerp(236, 206, t)], 10.5, now, JOAB); who(...[lerp(236, 122, t), lerp(248, 240, t)], 10, now, ABIATHAR); prints((q) => [lerp(262, 130, q), lerp(252, 224, q)], t, JOAB, 1, 0.08); prints((q) => [lerp(236, 136, q), lerp(262, 256, q)], t, ABIATHAR, 1, 0.08); who(262, 206, 10, now, ZADOK); nathan(300, 222, 10, now); who(338, 210, 10, now, BENAIAH); for (let n = 0; n < 9; n++) { const x = 268 + n * 14, y = 246 + (n % 2) * 8; spear(x + 5, y + 6, 32, 0.95); one(x, y, LAMP, 5, 1, now); } seg(188, 188, 178, 270, STONE, 0.25 * t, 1.2);
       function chariotIdle(x, y) { fade(0.9, () => { K.spokes(x, y, 11, 0, GOLD, 1); shape([[x - 16, y - 8], [x - 18, y - 30, x - 2, y - 30], [x + 14, y - 28, x + 14, y - 8]]); g.closePath(); fill('#6a4030'); ink('246,206,150', 1, 1.5); seg(x + 14, y - 8, x + 46, y - 2, WOOD, 1, 2); }); } },
     feast({ now, s }) { stone(now); smoke(110, 78, 90, now, 0.6, 1.4); K.g.save(); S.pool(236, 184, 34, 8, now); K.g.restore(); for (const [x, k] of [[212, 0], [244, 1]]) sheep(x, 208 + k * 4, 0.7, now, k); cups(240, now); const t = ramp(s, 0.2, 4.4); adon(110, 196, 12, now); gather([[60, 204], [160, 200], [48, 250], [86, 262], [130, 264], [176, 262], [206, 236], [250, 266], [300, 266], [350, 262], [270, 224], [340, 226]], now, t, [380, 190], { r: 6 }); const k = ramp(s, 4, 6.4); haze(318, 118, 60, 26, 0.7 * k, PALE); one(300, 118, SOLOMON, 6, k, now); nathanS(318, 120); one(336, 116, BENAIAH, 5, k, now); for (let n = 0; n < 5; n++) one(350 + n * 9, 118 + (n % 2) * 5, LAMP, 3.4, k, now);
-      function nathanS(x, y) { one(x, y, NATHAN, 5, k, now); ring(x, y, 8.6, NATHAN, 0.6 * k, 1); } },
+      function nathanS(x, y) { one(x, y, NATHAN, 5, k, now); haze(x, y, 30, 26, 0.6 * k, NATHAN); } },
     told({ now, s }) { day(0.25); land(188); S.house(330, 212, 1, now, { stair: 1 }); const t = ramp(s, 0.2, 2.6); prints((q) => [lerp(10, 150, q), 254], t, NATHAN, 1.1, 0.09); nathan(lerp(10, 160, t), 234, 12, now); who(256, 236, 12, now, BATHSHEBA); say(lerp(10, 160, t), 234, 0, now, NATHAN, ramp(s, 2.6, 3.4), 56, 18, 0.35); const k = ramp(s, 3, 5); wisp(164, 220, 170, 160, k, NATHAN); vision(176, 90, 138, 66, k, () => { box(20, 30, 330, 130, '#1b2442'); rock([[60, 128], [70, 90], [110, 76], [140, 128]], { n: 6, c: '#39405c', line: STONE }); adon(188, 90, 13, now, 1, ramp(s, 4, 6)); for (let n = 0; n < 9; n++) one(118 + n * 18, 132 + (n % 2) * 6, LAMP, 5, 1, now); }); },
     plan({ now, s }) { day(0.25); land(180); cedar(270, 224, 1.28, now, { stair: 0 }); const a = ramp(s, 0.4, 3.4), b = ramp(s, 3, 6.2), P = curve([60, 246], [120, 268], [210, 262], [262, 218]), Q = curve([24, 226], [90, 250], [200, 252], [250, 216]); prints(P, a, BATHSHEBA, 1.2, 0.05); prints(Q, b * 0.92, NATHAN, 1.2, 0.05); const [x, y] = P(a), [u, v] = Q(b * 0.8); who(x, y - 14, lerp(12, 8, a), now, BATHSHEBA); nathan(u, v - 14, lerp(12, 9, b), now); haze(270, 190, 50, 50, 0.8 * a, BATHSHEBA); },
     ask({ now, s }) { inside(now, { door: 336, open: 0.7 }); bed(150, 226, 0.92); dav(150, 184, 13, now, { a: 0.7, crown: 1 }); who(50, 226, 8.5, now, ABISHAG); const t = ramp(s, 0.2, 2.8), k = ramp(s, 2.8, 4.2), X = lerp(340, 286, t); prints((q) => [lerp(344, 296, q), 262], t, BATHSHEBA, 1.1, 0.16); haze(X, 240, 60, 40, 0.5, BATHSHEBA); one(X, lerp(212, 246, Math.max(k, t * 0.3)), BATHSHEBA, 11, 1, now); say(168, 190, 0.2, now, GOLD, ramp(s, 4.4, 5.2), 90, 16, 0.3); },

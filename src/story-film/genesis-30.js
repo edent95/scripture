@@ -109,7 +109,9 @@ const SPREAD = (() => { const q = seeded(3031), out = []; for (let n = 0; n < 40
 
 const sets = (K) => {
   const { g, at, ell, fill, hills, ink, light, path, rage, ring, seg } = K;
-  const F = flockHouse(K), { air, apple, arcs, beast, bowl, camel, camp, child, cradle, donkey, ewe, flint, folk, garden, glory, goat, ground, haze, herd, home, house, jac, laban, lamp, leah, lying, mandrake, mat, meadow, mother, plant, rachel, rod, see, shape, sheaf, son, sun, tent, trough, urn, walk, who } = F;
+  const F = flockHouse(K), { air, apple, beast, bowl, camel, camp, child, cradle, donkey, ewe, flint, folk, garden, glory, goat, ground, haze, herd, home, house, jac, laban, lamp, leah, lying, mandrake, mat, meadow, mother, plant, rachel, rod, see, shape, sheaf, son, sun, tent, trough, urn, walk, who } = F;
+  /** 说话：一把小光点往那边飘，不画弧 */
+  const arcs = (x, y, dir, now, c, a = 1, reach = 70) => { if (a > 0.01) for (let m = 0; m < 11; m++) { const q = (now * 0.3 + m * 0.618) % 1, t = dir + (((m * 0.755) % 1) - 0.5) * 2 * 0.36, d = 15 + q * reach, r = 2.1 - q * 0.6; ell(x + Math.cos(t) * d, y + Math.sin(t) * d, r, r); fill(`rgba(${c},${0.95 * Math.min(1, a) * Math.sin(Math.PI * q)})`); } };
   /** 手里拿的火石片：没有柄，打出来的棱面，尖朝右 */
   const flake = () => { path([[26, 1], [18, -7], [7, -10], [-7, -6], [-10, 2], [-2, 8], [12, 7]]); g.closePath(); fill('#565c74'); ink('214,222,242', 1, 1.2); for (const [a, b, c, d] of [[18, -7, 12, 0], [7, -10, 4, 0], [-7, -6, 4, 0], [4, 0, 12, 0], [12, 0, 26, 1], [4, 0, -2, 8], [12, 0, 12, 7]]) seg(a, b, c, d, '214,222,242', 0.7, 0.8); };
   const maid = (x, y, now, a = 1, r = 4.6) => who(FOLKC, x, y, now, a, r, 0), staff = (x, y, z = 1) => seg(x + 12 * z, y - 18 * z, x + 15 * z, y + 13 * z, WOODC, 1, 2.2 * z), lad = (x, y, now, a = 1) => who(LABAN, x, y, now, a, 4.8, 0);
@@ -188,7 +190,7 @@ const sets = (K) => {
     },
     joseph({ now, p }) {
       // 约瑟，愿他再添：金色的孩子在摇篮里；她的声音往上去，旁边又有一只空摇篮，淡淡的光粒往里落
-      const k = p.on, a = ease(cl(k * 2)), b = ease(cl(k * 2 - 0.9)); mother(now, { door: 356, day: 0.6, mx: 176 }); glory(184, 24, 0.9, now, 52); haze(130, 236, 90, 54, 1, '255,214,130'); rachel(72, 214, now, 1, 10); cradle(136, 270, 1.25, 1); child(136, 238, now, 1, lerp(5, 8.4, a), JOSEPH); arcs(76, 206, -1.1, now, RACHEL, 1, 120); see(b, () => { cradle(244, lerp(250, 270, b), 1.25, 0); haze(244, 240, 54, 40, 0.5 + 0.35 * Math.sin(now * 1.4), KIDS); for (let n = 0; n < 12; n++) { const t = (now * 0.12 + n / 12) % 1; ell(244 + Math.sin(n * 2.4 + t * 3) * 20 * (1 - t * 0.6), lerp(120, 250, t), 1.8, 1.8); fill(`rgba(${KIDS},${0.9 * Math.sin(Math.PI * t)})`); } });
+      const k = p.on, a = ease(cl(k * 2)), b = ease(cl(k * 2 - 0.9)); mother(now, { door: 356, day: 0.6, mx: 176 }); glory(184, 24, 0.9, now, 52); haze(130, 236, 90, 54, 1, '255,214,130'); rachel(72, 214, now, 1, 10); cradle(136, 270, 1.25, 1); child(136, 238, now, 1, lerp(5, 8.4, a), JOSEPH); arcs(76, 206, -1.0, now, RACHEL, 1, 190); see(b, () => { cradle(244, lerp(250, 270, b), 1.25, 0); haze(244, 240, 54, 40, 0.5 + 0.35 * Math.sin(now * 1.4), KIDS); for (let n = 0; n < 12; n++) { const t = (now * 0.12 + n / 12) % 1; ell(244 + Math.sin(n * 2.4 + t * 3) * 20 * (1 - t * 0.6), lerp(120, 250, t), 1.8, 1.8); fill(`rgba(${KIDS},${0.9 * Math.sin(Math.PI * t)})`); } });
     },
     home({ now, p }) {
       // 雅各面对拉班，身后站着妻子和孩子；一条路从院子往左边远山里亮出去，那是家乡

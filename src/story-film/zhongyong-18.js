@@ -42,7 +42,9 @@ Object.assign(START, { swap: { sw: 0 }, mourn: { all: 0, flat: 0 } });
 const sets = (K) => {
   const { at, ell, fill, g, hills, horse, ink, light, moon, path, ring, seg, sky, spokes } = K;
   const { dim, ding, dou, glow, ground, hut, land, line, mat, one, tree, village } = tools(K);
-  const { altar, dressed, fane, gui, hu, miao, steam, zhu } = rites(K), { heaven, seas, terrace, torch } = world(K), { crown, gone, royal } = lords(K);
+  const { altar, fane, gui, hu, miao, steam, zhu } = rites(K), { heaven, seas, terrace, torch } = world(K), { crown, gone, royal } = lords(K);
+  /** 众人：只是一点光，底下不垫东西（垫了像坐着的人） */
+  const plain = (x, y, r, c = LAMP) => light(x, y, r, c, 0.95);
   /** 丧服：粗白麻布的上衣下裳，不缝边，下摆毛毛的，搭在一根横木上 */
   const hemp = (x, y, k, a) => at(x, y, 0, () => { g.scale(k, k); dim(a, () => { seg(-46, 0, 46, 0, THATCH, 1, 4); path([[-14, 34], [-21, 70], [21, 70], [14, 34]]); g.closePath(); fill('#a8a08a'); ink(HEMP, 1, 2); path([[-6, 0], [-38, 0], [-40, 28], [-25, 29], [-17, 14], [-16, 40], [16, 40], [17, 14], [25, 29], [40, 28], [38, 0], [6, 0], [0, 12]]); g.closePath(); fill('#beb69e'); ink(HEMP, 1, 2); seg(-16, 34, 16, 34, '110,96,70', 1, 4); seg(4, 34, 7, 56, '110,96,70', 1, 3); for (let n = 0; n < 9; n++) seg(-20 + n * 5, 70, -21 + n * 5 + (n % 2) * 2, 77, HEMP, 1, 1.8); }); });
   /** 皮甲：一片片长方的皮子用绳编起来 */
@@ -114,7 +116,7 @@ const sets = (K) => {
     /** 从上到下：诸侯的宫室、大夫的堂、士的屋、平民的草屋，同一份礼的光一家一家传下去 */
     ranks({ s, now }) {
       const X = lerp(-20, 470, ramp(s, 0.4, 6.4)), S = [[56, 150], [166, 176], [262, 200], [344, 220]], top = (x) => (x < 112 ? 150 : x < 214 ? 176 : x < 304 ? 200 : 220); sky(1); hills(190, L, R, 1); path([[L, 150], [112, 150], [112, 176], [214, 176], [214, 200], [304, 200], [304, 220], [R, 220], [R, 700], [L, 700]]); g.closePath(); fill('#111a33'); path([[L, 150], [112, 150], [112, 176], [214, 176], [214, 200], [304, 200], [304, 220], [R, 220]]); ink(PALE, 0.95, 1.5); for (let n = 1; n < 6; n++) seg(L, 226 + n * n * 3, R, 226 + n * n * 3, PALE, 0.15, 0.6); const on = S.map(([x]) => ramp(X, x - 40, x + 20)); miao(56, 152, 0.54, on[0]); at(166, 178, 0, () => { terrace(0, -7, 0, 38); hut(0, -6, 1.15, on[1]); }); hut(262, 202, 1.02, on[2]); hut(344, 222, 0.72, on[3]); for (const [x, y] of [[-80, 152], [-200, 152], [-330, 152], [470, 222], [600, 222], [740, 222]]) { tree(x, y, 1.1, now); hut(x + 56, y, x < 0 ? 1 : 0.75, 0.5); }
-      const P = []; for (let x = L; x <= Math.min(X, R); x += 3) P.push([x, top(x) + 13]); path(P); ink(GOLD, 0.3, 8); path(P); ink(GOLD, 0.95, 2.4); S.forEach(([x, y], n) => { dressed(x + 24, y + 27, 6.6 - n * 0.4, LAMP); if (n < 3) ding(x - 12, y + 40, 28 - n * 3, on[n]); else dou(x - 8, y + 40, 17, 0.9, on[n]); if (n < 3) gui(x + 4, y + 40, 16 - n, 0.8, on[n]); glow(x, y + 22, 50 * on[n], 34 * on[n], GOLD, 0.45); });
+      const P = []; for (let x = L; x <= Math.min(X, R); x += 3) P.push([x, top(x) + 13]); path(P); ink(GOLD, 0.3, 8); path(P); ink(GOLD, 0.95, 2.4); S.forEach(([x, y], n) => { plain(x + 24, y + 27, 6.6 - n * 0.4, LAMP); if (n < 3) ding(x - 12, y + 40, 28 - n * 3, on[n]); else dou(x - 8, y + 40, 17, 0.9, on[n]); if (n < 3) gui(x + 4, y + 40, 16 - n, 0.8, on[n]); glow(x, y + 22, 50 * on[n], 34 * on[n], GOLD, 0.45); });
     },
     /** 左边安葬、右边祭祀。父亲是大夫、儿子是士：坟前五鼎，庙里三鼎。第二刻反过来：坟前三鼎，庙里五鼎 */
     swap({ s, now, B }) {
@@ -122,7 +124,7 @@ const sets = (K) => {
       const m = T ? 0.7 : 1, W = 66 * m, D = 74 * m, G = F + 9; path([[100 - W - 10, G], [100 + W + 10, G], [100 + W, G + 9], [100 + W, G + D], [100 - W, G + D], [100 - W, G + 9]]); g.closePath(); fill('#0c1020'); ink(THATCH, 0.95, 1.3); for (let n = 0; n < 34; n++) { const [u, v] = RND[n + 70], x = 14 + u * 172, y = G + 6 + v * 78; if (Math.abs(x - 100) > W + 6 || y > G + D + 4) { ell(x, y, 1.6, 1.1); fill('rgba(214,184,128,0.4)'); } }
       // 平地往下挖的墓穴（周代不堆坟头），木头叠成的椁
       const bw = 48 * m, bh = 44 * m, by = G + D - 5; for (let n = 0; n < (T ? 1 : 2); n++) { g.beginPath(); g.rect(100 - bw + n * 9, by - bh + n * 9, (bw - n * 9) * 2, bh - n * 14); fill(n ? '#3a2620' : '#5a4030'); ink(n ? ORA : THATCH, 0.95, 1.4); } for (let q = by - bh + 6; q < by - 2; q += 7) for (const e of [-1, 1]) seg(100 + e * (bw - 1), q, 100 + e * (bw - 8), q, THATCH, 0.8, 1); gone(100, by - bh / 2, T ? 7 : 10, ORA, now); for (const e of [-1, 1]) tree(100 + e * 90, F + 3, 0.95, now);
-      const w = T ? 0.72 : 0.5; miao(300, F + 3, w, 0.2 + 0.7 * b); zhu(300, F - 20 * w, 30 * w, b); for (let n = 0; n < NL; n++) ding(100 + (n - (NL - 1) / 2) * 31, F + 5, 28, ramp(a, n * 0.12, 0.45 + n * 0.12)); for (let n = 0; n < NR; n++) { const t = ramp(b, n * 0.12, 0.45 + n * 0.12), x = 300 + (n - (NR - 1) / 2) * 34; ding(x, F + 46, 30, t); if (t > 0.95) steam(x, F + 12, 22, now, 0, 0.5); } glow(100, F + 20, 110 * a, 60 * a, ORA, 0.35); glow(300, F + 20, 110 * b, 60 * b, GOLD, 0.45); dressed(lerp(184, 300, ramp(s, 2.8, 3.8)), lerp(F + 24, F + 72, ramp(s, 2.8, 3.8)), T ? 9 : 6);
+      const w = T ? 0.72 : 0.5; miao(300, F + 3, w, 0.2 + 0.7 * b); zhu(300, F - 20 * w, 30 * w, b); for (let n = 0; n < NL; n++) ding(100 + (n - (NL - 1) / 2) * 31, F + 5, 28, ramp(a, n * 0.12, 0.45 + n * 0.12)); for (let n = 0; n < NR; n++) { const t = ramp(b, n * 0.12, 0.45 + n * 0.12), x = 300 + (n - (NR - 1) / 2) * 34; ding(x, F + 46, 30, t); if (t > 0.95) steam(x, F + 12, 22, now, 0, 0.5); } glow(100, F + 20, 110 * a, 60 * a, ORA, 0.35); glow(300, F + 20, 110 * b, 60 * b, GOLD, 0.45); plain(lerp(184, 300, ramp(s, 2.8, 3.8)), lerp(F + 24, F + 72, ramp(s, 2.8, 3.8)), T ? 9 : 6);
     },
     /** 五级台阶站着平民、士、大夫、诸侯、天子。守一年的丧，白麻只到大夫；守父母的丧，一直到天子；最后台阶平了，人人一样 */
     mourn({ s, now, p, B }) {

@@ -1,6 +1,6 @@
 // 《使徒行传》第 1 章故事版的画面：接着写第二卷、四十天、一朵云、楼上的屋子、抽签补上一个人。
 // ── 全书的光（二十八章一致；彼得、约翰、保罗沿用路加、约翰福音与腓立比书）──
-//   耶稣 金 GOLD；彼得 橙 PETER；约翰（使徒）蓝白带一圈细环 john()；别的门徒、信的人 蓝白 LAMP；马利亚与妇女 淡粉；祭司长、长老、文士 淡紫 PHAR；
+//   耶稣 金 GOLD；彼得 橙 PETER；约翰（使徒）蓝白、稍大、带一层蓝的柔光 john()；别的门徒、信的人 蓝白 LAMP；马利亚与妇女 淡粉；祭司长、长老、文士 淡紫 PHAR；
 //   司提反 薄荷绿 STEPHEN；腓利（第 6、8、21 章那一位）天蓝 PHILIP；巴拿巴 青 BARNABAS（同哥林多前书）；西拉 雪青 SILAS；提摩太 淡绿 TIM（同腓立比书）；哥尼流 珊瑚红 CORNELIUS；
 //   扫罗信主以前 暗橙 SAUL，信主以后就是保罗 PAUL（书信里那个橙，用 paul() 画，身边多一粒跟着走的小金光，和彼得分得开）；
 //   亚拿尼亚 沙黄 ANANIAS，撒非喇 浅陶粉 SAPPHIRA；迦玛列 大一点的淡紫；天使 一团暖白 angel()；兵丁差役 红 FOE；掌权的 紫加窄金额带 ruler()；圣灵 只画风和光点 breath()，火舌 tongue() 落在光的右上方，不碰着光。
@@ -34,7 +34,7 @@ const FIELD = scatter(30, L, R, 236, 268, 515, 26);
 export function actsProps(K) {
   const { g, at, bale, ell, fill, hills, ink, jar, light, path, ring, seg, sky, water } = K;
   const T = trialProps(K), W = letterProps(K), { angel, box, colonnade, day, fade, far, ground, haze, house, jerusalem, lamp, mat, olive, one, prints, quad, room, shape, stone, temple, tiers, wall } = T;
-  const peter = (x, y, now, r = 6.4, a = 1) => one(x, y, PETER, r, a, now), john = (x, y, now, r = 5.4, a = 1) => T.loved(x, y, now, a, r);
+  const peter = (x, y, now, r = 6.4, a = 1) => one(x, y, PETER, r, a, now), john = (x, y, now, r = 5.4, a = 1) => { haze(x, y, r * 6.4, r * 5.2, 0.9 * a, '96,150,255'); one(x, y, LAMP, r * 1.12, a, now); };
   const paul = (x, y, now, r = 6.6, a = 1) => { one(x, y, PAUL, r, a, now); light(x + r * 1.7 + Math.sin(now * 1.3) * 1.2, y - r * 1.1, 1.9, GOLD, a); };
   /** 心里起了恶念：垫在光后面、没有轮廓的暗红软烟，不画线。参数同 john-18 的 shade 与 luke-22 的 judas */
   const shade = (x, y, k, now, a = 1) => { if (a <= 0.02) return; haze(x, y, 62 * k, 40 * k, 0.9 * a, '150,30,34'); for (let n = 0; n < 7; n++) { const m = n * 2.4 + now * 0.16; haze(x + Math.cos(m) * 20 * k, y + Math.sin(m * 1.3) * 9 * k, (24 + (n % 3) * 6) * k, (17 + (n % 3) * 4) * k, 0.55 * a, n % 2 ? '168,40,40' : '92,14,24'); } };

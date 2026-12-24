@@ -223,8 +223,9 @@ const sets = (K) => {
       // 外面的东西，被钩子抓着往里拉
       [[60, 74, 0], [342, 82, 1], [54, 206, 2], [346, 200, 3]].forEach(([x, y, n]) => { const pull = red * (0.5 + 0.5 * Math.sin(now * 1.6 + n)) * 5, dx = Math.sign(X - x) * pull; n % 2 ? jar(x + dx, y + 15, 34, 1) : K.bale(x + dx, y + 13, 34, 25, 1); if (red > 0.35) { const a = (red - 0.35) / 0.65, t = Math.atan2(y - Y, x - X), c = curve(X + Math.cos(t) * 60, Y + Math.sin(t) * 60, lerp(X, x, 0.75), y - 22, x + dx - Math.sign(x - X) * 16, y); path(part(c, a)); ink(RED, 0.95, 2); if (a > 0.95) { g.beginPath(); g.arc(x + dx - Math.sign(x - X) * 12, y, 6, x > X ? 1.2 : -1.9, x > X ? 5 : 1.9); ink(RED, 0.95, 2); } } });
       hooks(X, Y, 90, red, now); ring(X, Y, 92, red > 0.5 ? RED : gold > 0.5 ? GOLD : LAMP, 0.95, 2); ring(X, Y, 97, PALE, 0.4, 0.8);
-      if (gold > 0.01) for (let n = 0; n < 3; n++) ring(X, Y, 30 + n * 20 + Math.sin(now * 1.3 + n) * 1.6, GOLD, gold * (0.75 - n * 0.17), 1.1);
-      light(X, Y, lerp(8.5, 5, red), LAMP, 1); if (gold > 0.01) light(X, Y, 9, GOLD, gold);
+      if (gold > 0.01) for (let n = 0; n < 6; n++) { const v = Y + 38 + n * 9, w = Math.sqrt(Math.max(0, 91 ** 2 - (v - Y) ** 2)), pts = []; for (let q = -1; q <= 1.001; q += 0.05) pts.push([X + q * w, v + Math.sin(q * 9 + now * 0.8 + n) * 0.8]); path(pts); ink(GOLD, gold * (n ? 0.5 - n * 0.06 : 0.9), n ? 0.9 : 1.4); if (n) seg(X - 18 + n * 2, v, X + 18 - n * 2, v, GOLD, 0.8 * gold, 1.8); }
+      // 不贪：钩子都松了，心像一池静水，光停在水面上（以前是圈套圈加中心一点，像眼睛）
+      const ly = Y + 24 * gold; light(X, ly, lerp(8.5, 5, red), LAMP, 1); if (gold > 0.01) light(X, ly, 9, GOLD, gold);
     },
 
     // 心被占满的人做出来的五样事；后来都回到他自己身上
@@ -287,8 +288,8 @@ const sets = (K) => {
     fall({ s, now, p }) {
       const b = p.back, o = p.both; sky(0.95); hills(228, L, R, 0.7); ground(230);
       for (const [x, w] of [[62, 44], [338, -44], [-90, 44], [490, -44], [-240, 44], [640, -44]]) { loop(x, 216, w, 172, b, o, now, x); light(x, 216, 5.4, RED, lerp(1, 0.9, b)); if (b > 0.5) for (let n = 0; n < 7; n++) { const t = Math.PI + (n / 6) * Math.PI; seg(x + Math.cos(t) * 11, 216 + Math.sin(t) * 11, x + Math.cos(t) * 18, 216 + Math.sin(t) * 18, RED, b, 1.5); } }
-      const Y = 164; glow(200, Y, 130, 120, GOLD, 0.36); light(200, Y, 9, GOLD, 1); ring(200, Y, 20, GOLD, 0.95 * (1 - o), 1.4);
-      if (b > 0.01) for (let n = 0; n < 3; n++) ring(200, Y, 32 + n * 14 + Math.sin(now * 1.2 + n) * 1.4, LAMP, b * (0.7 - n * 0.18), 1);
+      const Y = 164; glow(200, Y, 130, 120, GOLD, 0.36); light(200, Y, 9, GOLD, 1);
+      if (b > 0.01) for (let n = 0; n < 20; n++) { const t = (n / 20) * TAU, r = (n % 2 ? 34 : 44) + Math.sin(now * 1.2 + n) * 1.4; seg(200 + Math.cos(t) * 18, Y + Math.sin(t) * 18, 200 + Math.cos(t) * r, Y + Math.sin(t) * r, GOLD, 0.8 * b, 1.2); }
       // 从两方面看：左边一束光照过来，右边一束光照过来，这颗心里什么脏东西也没有
       if (o > 0.01) {
         for (const d of [-1, 1]) { const a = ramp(s, d < 0 ? 0.6 : 2.4, d < 0 ? 2.4 : 4.2), c = d < 0 ? LAMP : GOLD; for (let n = -3; n <= 3; n++) { const y = Y + n * 12, x0 = 200 + d * 112, x1 = 200 + d * (Math.sqrt(46 * 46 - (n * 12) ** 2) + 6), x = lerp(x0, x1, a), q = (now * 0.4 + n * 0.29 + 3) % 1; seg(x0, y, x, y, c, 0.9 * a, 1.6); if (a > 0.9) { path([[x + d * 6, y - 3.5], [x, y], [x + d * 6, y + 3.5]]); ink(c, 0.95, 1.6); ell(lerp(x0, x1, q), y, 1.9, 1.9); fill(`rgba(${c},0.95)`); } } }

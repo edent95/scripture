@@ -229,7 +229,8 @@ const sets = (K0) => {
     },
     spears({ s, now }) {
       sky(0.6); hills(200, 0.6); ground(202); const X = 200, Y = 170, k = ramp(s, 0.3, 2.4), q = ramp(s, 2.6, 6.4); glow(X, Y, 60 + 90 * q, 50 + 70 * q, GOLD, 0.6);
-      for (let n = 0; n < 8; n++) { const a = (n / 8) * TAU + 0.39, r = lerp(210, 122, k), x = X + Math.cos(a) * r * 1.15, y = Y + Math.sin(a) * r * 0.62, t = Math.atan2(Y - y, X - x), j = Math.sin(now * 7 + n) * 1.5; at(x + Math.cos(t) * j, y + Math.sin(t) * j - 3, t, () => { seg(-34, 0, 44, 0, WE, 1, 4.4); path([[72, 0], [54, -9], [42, 0], [54, 9]]); g.closePath(); fill('#c9d4ee'); ink('255,255,255', 1, 1.5); seg(44, 0, 68, 0, '70,90,140', 1, 1.2); for (const e of [38, 41]) seg(e, -4, e, 4, RED, 1, 2); }); glow(x, y, 26, 24, RED, 0.7); light(x, y, 9, RED, 1); }
+      // 拿棍杖的人散散地站在四周，木杖竖在各自身边（原文 atta-daṇḍa 只有棍杖，没有刀矛），都不朝中间（以前八支矛指着圆心，像车轮）
+      [[62, 138], [128, 118], [262, 112], [342, 144], [368, 206], [52, 216], [296, 236], [116, 246], [-40, 170], [-120, 222], [450, 160], [540, 226]].forEach(([u, v], n) => { const e = u < X ? -1 : 1, x = u + e * lerp(90, 0, k), h = 54 + (n % 3) * 7, w = e * (0.05 + RND[n][0] * 0.16) + Math.sin(now * 2 + n) * 0.02; glow(x, v, 26, 24, RED, 0.7); light(x, v, 8, RED, 1); at(x + e * 17, v + 14, w, () => { seg(0, 0, 0, -h - (n % 4) * 5, WE, 1, 4.4); for (const q of [0.3, 0.62]) seg(-2, -h * q, 2, -h * q - 1.5, '110,76,50', 1, 1.2); }); });
       mind(X, Y, 14, now, { gold: 1 }); rays(X, Y, 23, 34 + 14 * q, now, 0.4 + 0.6 * q, GOLD, 24); 
     },
     four4({ s, now }) {

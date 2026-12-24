@@ -268,7 +268,7 @@ const sets = (K0) => {
       const m = Math.round(lerp(1, 14, p.wind)); for (let n = 0; n < m; n++) { const k = cl(c * 1.7 - n * 0.05), y = 218 - n * 7.4; if (k < 0.95) dim(1 - k, () => { ell(X, y + k * 40, 13 + k * 30, 4.4); ink('60,20,24', 1, 6); ell(X, y + k * 40, 13 + k * 30, 4.4); ink(RED, 1, 4); }); }
       if (c < 0.25) rope(curve(X + 9, 218 - (m - 1) * 7.4, (X + lx) / 2, 190, lx, ly), RED, 4); else { rope(curve(108, 252, 130, 240, 150, 256), RED, 4, 0.9); rope(curve(196, 258, 222, 244, 250, 254), RED, 4, 0.9); rope(curve(76, 236, 90, 230, 104, 238), RED, 4, 0.8); }
       // 柱头上垂下来、贴着柱子的花环：先鲜艳，后来谢了
-      for (let n = 0; n < 9; n++) { const t = (n / 8) * Math.PI; wither(X + Math.cos(t) * 13, 82 + Math.sin(t) * 38 + Math.cos(t) * 11, 10, c); } if (c > 0.5) for (let n = 0; n < 7; n++) { ell(X - 40 + n * 14, 250 + (n % 2) * 5, 5, 2); fill('rgba(176,132,96,0.8)'); }
+      for (let n = 0; n < 9; n++) { const t = (n / 8) * Math.PI; if (n % 2 && c > 0.5) continue; wither(X + Math.cos(t) * 13, 82 + Math.sin(t) * 38 + Math.cos(t) * 11, lerp(10, 12, c), c * 0.72); } if (c > 0.5) for (let n = 0; n < 4; n++) wither(X + [-52, -22, 24, 46][n], [234, 250, 248, 232][n] - 40 * (1 - c), 10, c * 0.72); // 落在地上的花
       if (front) mind(lx, ly, 10, now, { red: 0.7 * (1 - c), gold: c }); rays(lx, ly, 17, 31, now, ramp(c, 0.7, 1));
       if (w > 0.3) for (let n = 0; n < 9; n++) { const t = now * 1.6 + n * 0.7; ell(lx + Math.cos(t * (1 + n * 0.05)) * (18 + n), ly - 22 + Math.sin(t * 1.4 + n) * 11, 1.8, 1.8); fill(`rgba(${LAMP},0.85)`); }
     },

@@ -92,8 +92,8 @@ const sets = (K) => {
       for (const [x, y, z] of [[338, 150, 0.8], [372, 200, 1.4], [150, 134, 0.6], [28, 160, 0.9], [-60, 190, 1.4], [-190, 160, 1], [-310, 200, 1.6], [480, 176, 1.2], [590, 150, 0.9], [710, 206, 1.6]]) tree(x, y, z, now);
       hut(96, 226, 1.8, 1); { const D = part(P, k); path(D); ink(GOLD, 0.85, 1.8); }
       const [x, y] = along(P, k), z = 1.8 + (y - H) * 0.044; glow(178, 212, 60 + 60 * hot, 50 + 50 * hot, GOLD, 0.35 + 0.45 * hot);
-      for (const [a, b, r, c] of [[166, 216, 7, LAMP], [x, y - z, z, LAMP]]) { light(a, b, r, c, 1); ell(a, b, r * 0.5, r * 0.5); fill('rgba(236,180,70,1)'); ring(a, b, r * 1.9, GOLD, 0.85, 1.1); }
-      if (hot > 0.01) { rays(185, 218, 32, 40 + 5 * Math.sin(now * 2), 18, GOLD, hot, now * 0.15); }
+      light(150, 210, 8, LAMP, 1); light(x, y - z, z, LAMP, 1);
+      if (hot > 0.01) { const Q = bez(150, 200, 178, 176, x, y - z - 9); path(Q); ink(GOLD, 0.25 * hot, 6); path(part(Q, hot)); ink(GOLD, 0.95 * hot, 1.8); } // 见了面，两边连起一道金线
     },
 
     crowd({ s, now, p }) {
@@ -269,16 +269,16 @@ const sets = (K) => {
       for (let x = X + 18; x < Z - 12; x += 12) seg(x, Y, x + 6, Y, PALE, 0.75, 1.3);
       { const Q = Array.from({ length: 40 }, (_, n) => { const u = n / 39; return [X + u * 128, Y + 5 + Math.sin(u * 15) * 15 * u + u * u * 22]; }); const n1 = Math.round(a * 39); for (let n = 1; n <= n1; n++) { const e = (RND[n][1] - 0.5) * 16 * fall; at((Q[n][0] + Q[n - 1][0]) / 2 + e, lerp((Q[n][1] + Q[n - 1][1]) / 2, F + 5 + RND[n][2] * 13, fall), (RND[n][3] - 0.5) * fall, () => seg(-2.8, 0, 2.8, 0, RED, 0.95 - 0.6 * fall, 2.2)); } }
       if (b > 0.01) { const x = lerp(X, Z, b); seg(X, Y, x, Y, GOLD, 1, 3.2); glow((X + x) / 2, Y, (x - X) / 2, 26, GOLD, 0.35); light(x, Y, 4.4, GOLD, 1); }
-      light(X, Y, 9, LAMP, 1); light(Z, Y, 9, LAMP, 1); light(Z, Y, 5.6 * hit, GOLD, hit); light(X, Y, 5.6 * hit, GOLD, hit); if (hit > 0.01) { for (const x of [X, Z]) ring(x, Y, 17, GOLD, hit, 1.4); rays(Z, Y, 21, 28, 14, GOLD, hit, now * 0.2); }
+      light(X, Y, 9, LAMP, 1); light(Z, Y, 9, LAMP, 1 - hit); light(Z, Y, 9, GOLD, hit); if (hit > 0.01) rays(Z, Y, 15, 23, 12, GOLD, hit, now * 0.2);
     },
 
     rely({ s, now }) {
       const F = 222, lean = ramp(s, 0.3, 1.5), slip1 = ramp(s, 1.7, 3), go = ramp(s, 3.6, 5.2), hold = ramp(s, 5.1, 6.6); sky(0.95); hills(F - 6, L, R, 0.8); ground(F); for (const [x, k] of [[-40, 1.6], [-180, 1.9], [-320, 1.5], [450, 1.6], [580, 1.9], [720, 1.5]]) tree(x, F + 3, k, now);
       // 左边这个看着大，里面是空的，一靠就散；右边这个不起眼地亮着，靠得住
-      const A = 104, B = 300, puff = 1 - slip1; for (let n = 0; n < 5; n++) { ring(A + (RND[n][0] - 0.5) * 60 * slip1, F - 48 - slip1 * n * 12, 40 - n * 6 + slip1 * 12, PINK, 0.85 * puff + 0.1, 1.5); } glow(A, F - 48, 80, 80, PINK, 0.4 * puff);
+      const A = 104, B = 300, puff = 1 - slip1; for (let n = 0; n < 5; n++) { ring(A + [-20, 16, 2, -8, 24][n] + (RND[n][0] - 0.5) * 60 * slip1, F - 48 + [6, 10, -20, 24, -12][n] - slip1 * n * 12, 27 - n * 2.5 + slip1 * 12, PINK, 0.85 * puff + 0.1, 1.5); } glow(A, F - 48, 80, 80, PINK, 0.4 * puff);
       glow(B, F - 36, 100, 90, GOLD, 0.35 + 0.35 * hold); light(B, F - 34, 22, GOLD, 1); for (let n = 0; n < 7; n++) { const Q = bez(B, F, B + (n - 3) * 9, F + 14, B + (n - 3) * 20, F + 30 + (n % 2) * 8, 10); path(Q); ink(GOLD, 0.85, 1.7); } ell(B, F, 32, 7); ink(GOLD, 0.95, 1.6);
       const x = go > 0 ? lerp(A + 34, B - 60, go) : lerp(200, A + 46, lean) - 10 * slip1, y = go > 0 ? F - 9 - Math.abs(Math.sin(go * 9)) * 5 - 24 * hold : F - 28 + 19 * ease(slip1 * 1.4) - 0 * lean; if (slip1 > 0.3 && go < 0.1) rays(x, F, 9, 17, 7, RED, 1 - go * 10, Math.PI); light(x, y, 7, LAMP, 1); light(x, y, 4 * hold, GOLD, hold);
-      if (hold > 0.02) for (let n = 0; n < 3; n++) ring(B - 20, F - 34, 58 + n * 10, GOLD, hold * (0.75 - n * 0.22), 1.2);
+      glow(B - 30, F - 34, 96 * hold, 74 * hold, GOLD, 0.45 * hold);
     },
 
     plain({ s, now }) {

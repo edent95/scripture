@@ -192,6 +192,8 @@ const sets = (K) => {
     glory({ s, now, B, half }) {
       const k = B.p.next, a = k ? 99 : s, t = k ? s : 0, H = 152, X = 200; sky(0.7); hills(H, L, R, 0.8); ground(H); tufts(H + 8, 216, half, 0.3); sides(186, 1.3);
       const lit = ramp(a, 2.4, 4) * lerp(1, 0.3, ramp(t, 1, 3)); haze(X, 78, 150, 0.62 * lit, WARM, 1.25); haze(X, 100, 70, 0.6 * lit, WARM);
+      // 一缕光从左上方斜斜落到台上：几团拉长的柔光叠起来，边是化开的
+      at(X, 104, -0.42, () => { for (const [y, w, h, q] of [[-112, 17, 150, 0.5], [-84, 25, 118, 0.42], [-52, 34, 84, 0.42]]) { g.save(); g.translate(0, y); g.scale(w / h, 1); haze(0, 0, h, q * lit, WARM); g.restore(); } }); g.save(); g.translate(X, 112); g.scale(1, 0.2); haze(0, 0, 62, 0.9 * lit, WARM); g.restore();
       rammed(X, 186, 150, 186, 174); rammed(X, 150, 114, 140, 128);
       for (let n = 0; n < 12; n++) seg(X - 17, 116 + n * 6, X + 17, 116 + n * 6, WARM, 0.8, 1.3); for (const e of [-1, 1]) { seg(X + e * 17, 114, X + e * 17, 186, CLAY, 1, 1.6); seg(X + e * 46, 114, X + e * 46, 62, CLAY, 1, 2.2); seg(X + e * 42, 63, X + e * 66, 63, CLAY, 1, 2); { const sw = Math.sin(now * 1.8 + e) * 2; path([[X + e * 49, 64], [X + e * 63, 64], [X + e * 63 + sw, 104], [X + e * 56 + sw, 97], [X + e * 49 + sw, 104]]); g.closePath(); fill('#8e3f4c'); ink(RED, 1, 1.4); } }
       // 水沟：左边的水被烂泥堵住；挖通以后一直流到右边

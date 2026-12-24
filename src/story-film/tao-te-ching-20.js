@@ -268,12 +268,12 @@ const sets = (K) => {
     },
     // 母亲：一层层的金色圆圈，光流下来喂养他；别人背过身
     mother({ s, now, half }) {
-      const C = [200, 96], M = [200, 230], flow = ramp(s, 1.6, 4.8), H = 196; sky(0.8); hills(H, L, R, 0.9); ground(H, 0.6); tufts(H + 10, 288, half); haze(...C, 250, 0.7);
+      const C = [200, 94], M = [200, 230], flow = ramp(s, 1.6, 4.8), H = 196; sky(0.8); hills(H, L, R, 0.9); ground(H, 0.6); tufts(H + 10, 288, half); haze(...C, 250, 0.7);
       // 两边的热闹：高台和宴席，各忙各的
       for (const [x, y, z, k] of [[60, 214, 0.42, 0], [350, 220, 0.72, 1], [-90, 216, 0.72, 1], [490, 214, 0.5, 0], [-220, 214, 0.5, 0], [620, 220, 0.72, 1], [-350, 216, 0.72, 1], [750, 214, 0.5, 0]]) { if (!near(x, half)) continue; if (k) { ding(x, y, z); steam(x, y - 40, 26, now, 0.55); } else { mound(x, y, z); for (const d of [-14, 0, 14]) folk(x + d * 1.3, y - 72 * z - 5 - Math.abs(Math.sin(now * 2.6 + d)) * 2, 3.8); } for (const [dx, dy] of [[-34, 14], [30, 18], [-4, 28]]) { const e = x < 200 ? -1 : 1; gaze(x + dx, y + dy, e > 0 ? 0 : Math.PI, 27, 0.85); folk(x + dx, y + dy - Math.abs(Math.sin(now * 2.8 + dx + x)) * 3, 6); } }
-      for (let n = 7; n >= 0; n--) { const r = (13 + n * 11.5) * (1 + 0.018 * Math.sin(now * 1.1 - n * 0.6)); ell(...C, r, r); fill(`rgba(${lerp(255, 96, n / 7)},${lerp(226, 66, n / 7)},${lerp(150, 58, n / 7)},${n === 7 ? 0.28 : 0.4})`); ring(...C, r, n % 2 ? GOLD : '255,234,178', 0.62 - n * 0.075, 1.3); } haze(...C, 60, 0.95, WHITE);
+      for (let n = 7; n >= 0; n--) { const r = (36 + n * 7) * (1 + 0.012 * Math.sin(now * 1.1 - n * 0.6)); ell(C[0], C[1], r, r); /* 最里面是一整片光，没有小点；光从圈的底下流出来 */ fill(`rgba(${lerp(255, 96, n / 7)},${lerp(226, 66, n / 7)},${lerp(150, 58, n / 7)},${n === 7 ? 0.28 : 0.4})`); ring(C[0], C[1], r, n % 2 ? GOLD : '255,234,178', 0.62 - n * 0.075, 1.3); } haze(...C, 70, 0.55, WHITE);
       // 流下来的光
-      const y1 = lerp(C[1] + 10, M[1] - 6, flow), W = (y) => lerp(11, 5, (y - C[1]) / (M[1] - C[1])), side = (e) => Array.from({ length: 24 }, (_, m) => { const y = lerp(C[1] + 6, y1, m / 23); return [200 + e * W(y) + Math.sin(y * 0.05 - now * 1.6) * 3.4, y]; }); path([...side(-1), ...side(1).reverse()]); g.closePath(); fill('rgba(255,224,150,0.85)'); for (let n = 1; n < 6; n++) haze(200, lerp(C[1], y1, n / 5), 26, 0.35 * flow); for (const e of [-0.45, 0.45]) { path(side(e)); ink('255,250,226', 0.75, 1.2); }
+      const y1 = lerp(C[1] + 34, M[1] - 6, flow), W = (y) => lerp(11, 5, (y - C[1]) / (M[1] - C[1])), side = (e) => Array.from({ length: 24 }, (_, m) => { const y = lerp(C[1] + 30, y1, m / 23); return [200 + e * W(y) + Math.sin(y * 0.05 - now * 1.6) * 3.4, y]; }); path([...side(-1), ...side(1).reverse()]); g.closePath(); fill('rgba(255,224,150,0.85)'); for (let n = 1; n < 6; n++) haze(200, lerp(C[1] + 34, y1, n / 5), 26, 0.35 * flow); for (const e of [-0.45, 0.45]) { path(side(e)); ink('255,250,226', 0.75, 1.2); }
       const fed = ramp(s, 4.6, 7); haze(...M, 60 + 40 * fed, 0.5 + 0.45 * fed); ell(M[0], M[1] + 12, 13, 3.6); fill('rgba(5,9,20,0.45)'); light(...M, lerp(7, 11, fed) * (1 + 0.05 * Math.sin(now * 1.8)), GOLD, 1);
     },
   };
