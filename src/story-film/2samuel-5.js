@@ -13,7 +13,7 @@ export const BEATS = [
   { at: '在耶和华面前和他们立约', set: 'anoint', dur: 7.5, p: {} },
   { at: '作王四十年', set: 'forty', dur: 7.5, p: {} },
   { at: '去攻打住在那里的耶布斯人', set: 'jebus', dur: 7, p: {} },
-  { at: '你就进不了这里', set: 'taunt', dur: 7, p: {} },
+  { at: '你进不了这里', set: 'taunt', dur: 7, p: {} },
   { at: '大卫却攻占了锡安', set: 'captured', dur: 7, p: {} },
   { at: '就要碰到那水道', set: 'shaft', dur: 8, p: {} },
   { at: '给它起名叫大卫城', set: 'millo', dur: 7, p: {} },
@@ -28,7 +28,7 @@ export const BEATS = [
   { at: '把他们的偶像丢在那里', set: 'idols', dur: 7, p: {} },
   { at: '非利士人又上来', set: 'again', dur: 6.5, p: {} },
   { at: '要绕到他们后面', set: 'around', dur: 7.5, p: {} },
-  { at: '桑树梢上有脚步的声音', set: 'treetops', dur: 8, p: {} },
+  { at: '香脂树梢上有脚步的声音', set: 'treetops', dur: 8, p: {} },
   { at: '从迦巴到基色', set: 'geba', dur: 7, p: {} },
 ];
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));

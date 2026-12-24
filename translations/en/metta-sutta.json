@@ -13,7 +13,7 @@
   },
   {
    "q": "读的时候会卡住的地方",
-   "a": "第 4、5 首是一长串列举：长的、短的、看得见的、看不见的、已经出生的、正要出生的。列这么多，是要把所有生命一个不漏地都算进去。「愿……」不是在求哪一位神，而是自己心里对别人的祝愿。最后一句「不会再进入母胎」，意思是不会再投生、再来这世上受苦。"
+   "a": "第 4、5 首是一长串列举：长的、短的、看得见的、看不见的、已经出生的、还在寻求出生的。列这么多，是要把所有生命一个不漏地都算进去。「愿……」不是在求哪一位神，而是自己心里对别人的祝愿。最后一句「不会再进入母胎」，意思是不会再投生、再来这世上受苦。"
   },
   {
    "q": "常见的词",
@@ -118,8 +118,8 @@
      "cmp": [
       {
        "w": "attha-kusala",
-       "note": "attha 可以是「利益、好处」，也可以是「目的、意义」。kusala 是「善巧、熟练」。白话写「善于为自己求真正好处的人」，加了「为自己」；原文没有说是谁的好处。英文 skilled in what is truly good 留着这个开放。",
-       "en": "Attha can mean \"benefit, good\" or \"goal, meaning\"; kusala means \"skilled, adept.\" The plain Chinese 善于为自己求真正好处的人 (\"one skilled at seeking what is truly good for oneself\") adds \"for oneself\"; the Pali doesn't say whose good. The English \"skilled in what is truly good\" leaves that open."
+       "note": "attha 可以是「利益、好处」，也可以是「目的、意义」。kusala 是「善巧、熟练」。原文没有说是谁的好处；白话「善于求得真正好处的人」、英文 skilled in what is truly good 都留着这个开放。",
+       "en": "Attha can mean \"benefit, good\" or \"goal, meaning\"; kusala means \"skilled, adept.\" The Pali doesn't say whose good. The plain Chinese 善于求得真正好处的人 (\"one skilled at gaining what is truly good\") and the English \"skilled in what is truly good\" both leave that open."
       },
       {
        "w": "santaṁ padaṁ",
@@ -167,8 +167,8 @@
      "cmp": [
       {
        "w": "sambhavesī",
-       "note": "sambhavesī 字面是「寻求出生的」，指还在母胎、卵中或正要投生的生命。白话「正要出生的」把「寻求」的意味弱化了；英文 still seeking birth 保留。",
-       "en": "Sambhavesī literally means \"seeking birth,\" beings still in the womb, the egg, or about to be reborn. The plain Chinese 正要出生的 (\"about to be born\") softens the \"seeking\"; the English \"still seeking birth\" keeps it."
+       "note": "sambhavesī 字面是「寻求出生的」，指还在母胎、卵中或正要投生的生命。白话「还在寻求出生的」、英文 still seeking birth 都保留了「寻求」。",
+       "en": "Sambhavesī literally means \"seeking birth,\" beings still in the womb, the egg, or about to be reborn. The plain Chinese 还在寻求出生的 and the English \"still seeking birth\" both keep the \"seeking.\""
       }
      ]
     },

@@ -49,7 +49,7 @@
     ],
     [
      "烦恼",
-     "让人受苦的五种心病：无明、「我在」的感觉、贪爱、嗔恨、贪生怕死。"
+     "让人受苦的五种心病：无明、「我在」的感觉、贪爱、嗔恨、执着于活下去。"
     ],
     [
      "潜在印记",
@@ -584,8 +584,8 @@
       },
       {
        "w": "abhiniveśa",
-       "note": "字面是「执着、陷进去」，这里专指对活下去的执着。白话译「贪生怕死」很生动，但多了一点贬义；英文 clinging to life 比较中性。",
-       "en": "Literally “clinging, sinking into,” here specifically clinging to staying alive. The plain Chinese 贪生怕死 (tānshēng pàsǐ, “greedy for life and afraid of death”) is vivid but adds a slightly pejorative tone; the English “clinging to life” is more neutral."
+       "note": "字面是「执着、陷进去」，这里专指对活下去的执着。白话「执着于活下去」、英文 clinging to life 都照这个意思，不带贬义。",
+       "en": "Literally “clinging, sinking into,” here specifically clinging to staying alive. The plain Chinese 执着于活下去 (zhízhuó yú huó xiàqù, “clinging to staying alive”) and the English “clinging to life” both say this, without blame."
       }
      ]
     },
@@ -840,8 +840,8 @@
      "cmp": [
       {
        "w": "jugupsā",
-       "note": "是很强的词：「厌恶、嫌弃」。英文 distaste 已经放轻了，白话「厌离」借佛教用语更软。原文意思是越讲究清净，越看清身体本来不干净。",
-       "en": "A strong word: “disgust, revulsion.” The English “distaste” already softens it, and the plain Chinese 厌离 (yànlí, “weariness and turning away”), borrowed from Buddhism, is softer still. The point is that the more one cultivates purity, the more clearly one sees the body as inherently unclean."
+       "note": "是很强的词：「厌恶、嫌弃」。白话「厌恶」、英文 disgust 都照这个分量译。原文意思是越讲究清净，越看清身体本来不干净。",
+       "en": "A strong word: “disgust, revulsion.” The plain Chinese 厌恶 (yànwù, “loathing”) and the English “disgust” both keep its force. The point is that the more one cultivates purity, the more clearly one sees the body as inherently unclean."
       }
      ]
     },

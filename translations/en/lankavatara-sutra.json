@@ -21,7 +21,7 @@
   },
   {
    "q": "读的时候会卡住的地方",
-   "a": "这部经没有一条故事线，大多是一问一答，话题跳得很快，同一个道理在好几品里重讲。常见一连串的否定，像「不是一，不是异，不是两者都是，也不是两者都不是」，意思是哪一种说法都抓不住它。比喻很多：阳焰（热天远处像水的光影）、乾闼婆城（海市蜃楼）、梦、幻术、眼病的人看到的毛团，都是「看得见，却不是真的」。第十品的梵文传抄错误多，有些偈读不通。"
+   "a": "这部经没有一条故事线，大多是一问一答，话题跳得很快，同一个道理在好几品里重讲。常见一连串的否定，像「不是一，不是异，不是两者都是，也不是两者都不是」，意思是哪一种说法都抓不住它。比喻很多：阳焰（热天远处像水的光影）、乾闼婆城（海市蜃楼）、梦、幻术、眼病的人看到的毛发团，都是「看得见，却不是真的」。第十品的梵文传抄错误多，有些偈读不通。"
   },
   {
    "q": "常见的词",
@@ -523,7 +523,7 @@
       },
       {
        "w": "keśoṇḍuka",
-       "note": "「毛团」：患眼病的人眼前看到一团团像毛发的东西，以为是真的。本经常用它比喻根本不存在、却被看见的东西。英文译作 the hairnet seen by eyes with cataracts。",
+       "note": "「毛发团」：患眼病的人眼前看到一团团像毛发的东西，以为是真的。本经常用它比喻根本不存在、却被看见的东西。英文译作 the hairnet seen by eyes with cataracts。",
        "en": "\"The hair-tangle\": someone with an eye disease sees floating hairlike shapes and takes them as real. The sutra often uses this image for things that are seen but do not exist at all. The English says \"the hairnet seen by eyes with cataracts.\""
       }
      ]
@@ -768,8 +768,8 @@
      "cmp": [
       {
        "w": "uhoḍimā",
-       "note": "这个词意思不明，各家写本有异文。白话也没有硬译，英文照实标 meaning unclear。",
-       "en": "The meaning of this word is unclear and manuscripts vary. The plain Chinese doesn't force a translation either; the English marks it \"meaning unclear.\""
+       "note": "这个词意思不明，各家写本有异文。白话写「矮小卑陋」，在括号里注明原词意思不明，英文照实标 meaning unclear。",
+       "en": "The meaning of this word is unclear and manuscripts vary. The plain Chinese says 矮小卑陋 (ǎixiǎo bēilòu, \"small and lowly\") and notes in brackets that the word is unclear; the English marks it \"meaning unclear.\""
       }
      ]
     },
@@ -1261,8 +1261,8 @@
      "cmp": [
       {
        "w": "parikalpitasvabhāva",
-       "note": "「妄计自性」（遍计所执性）：三自性之一，指被心想象出来、以为实有的那一层。英文第一次出现时译作 the imagined nature。中文「妄计」带着「错误地计算」的贬义，梵文 parikalpita 本义只是「被构想的」，贬义来自上下文。",
-       "en": "The imagined nature, one of the three natures: the layer of things that the mind imagines and takes as real. The English renders it \"the imagined nature\" on first use. The Chinese 妄计 (wàngjì, \"falsely reckoned\") carries a built-in judgment; Sanskrit parikalpita only means \"constructed, imagined,\" and the negative sense comes from context."
+       "note": "「遍计所执自性」：三自性之一，指被心想象出来、以为实有的那一层。英文第一次出现时译作 the imagined nature。古译也作「妄计」，带着「错误地计算」的贬义，梵文 parikalpita 本义只是「被构想的」，贬义来自上下文。",
+       "en": "The imagined nature, one of the three natures: the layer of things that the mind imagines and takes as real. The English renders it \"the imagined nature\" on first use. The plain Chinese says 遍计所执 (biànjì suǒzhí, \"what is grasped by imagining everywhere\"). The classical rendering 妄计 (wàngjì, \"falsely reckoned\") carries a built-in judgment; Sanskrit parikalpita only means \"constructed, imagined,\" and the negative sense comes from context."
       }
      ]
     },
@@ -1346,7 +1346,7 @@
      "cmp": [
       {
        "w": "paratantrasvabhāva",
-       "note": "「依他自性」（依他起性）：三自性之二，指依靠因缘而生起的那一层，是妄计赖以发生的底子。英文译 the dependent nature。这一段用幻师拿草木变出幻人来比喻：草木是「依他」，看起来像人是「妄计」。",
+       "note": "「依他起自性」：三自性之二，指依靠因缘而生起的那一层，是遍计所执赖以发生的底子。英文译 the dependent nature。这一段用幻师拿草木变出幻人来比喻：草木是「依他起」，看起来像人是「遍计所执」。",
        "en": "The dependent nature, the second of the three natures: the layer that arises dependent on causes and conditions, the ground on which imagining happens. The English says \"the dependent nature.\" The passage uses the image of a magician conjuring an illusory person out of grass and wood: the grass and wood are the dependent nature, the seeming person is the imagined nature."
       }
      ]
@@ -1478,7 +1478,7 @@
      "cmp": [
       {
        "w": "pariniṣpannasvabhāva",
-       "note": "「圆成自性」（圆成实性）：三自性的第三层，去掉了妄计之后显出的真实，即真如。英文译 the perfected nature。值得注意的是这里直接说「圆成自性就是如来藏心」，把唯识的三自性和如来藏连在一起，这是《楞伽经》的特色。",
+       "note": "「圆成实自性」：三自性的第三层，去掉了遍计所执之后显出的真实，即真如。英文译 the perfected nature。值得注意的是这里直接说「这圆成实自性，就是如来藏的心要」，把唯识的三自性和如来藏连在一起，这是《楞伽经》的特色。",
        "en": "The perfected nature, the third of the three natures: the reality that shows once the imagined is removed, that is, suchness. The English says \"the perfected nature.\" Notably, this passage says outright that the perfected nature is \"the heart of the tathāgatagarbha,\" joining the Yogācāra three natures to tathāgatagarbha thought, a hallmark of the Lankavatara."
       }
      ]
@@ -1493,7 +1493,7 @@
      "cmp": [
       {
        "w": "nimittaṃ nāma saṃkalpaḥ",
-       "note": "这首偈把「五法」（名、相、分别、正智、真如）和「三自性」对应起来：前三法属于妄计与依他，后两法属于圆成。白话译作「（前）两种自性」，补出了梵文省略的「前」字。",
+       "note": "这首偈把「五法」（名、相、分别、正智、真如）和「三自性」对应起来：前三法属于遍计所执与依他起，后两法属于圆成实。白话译作「（前）两种自性」，补出了梵文省略的「前」字。",
        "en": "This verse maps the five dharmas (name, sign, conceptualizing, right knowledge, suchness) onto the three natures: the first three belong to the imagined and dependent natures, the last two to the perfected. The plain Chinese says 前两种自性 (\"the first two natures\"), filling in the \"first\" that the Sanskrit leaves implicit."
       }
      ]
@@ -1587,7 +1587,7 @@
      "cmp": [
       {
        "w": "śūnyatā śūnyateti ... parikalpitasvabhāvapadam",
-       "note": "「说『空、空』，这本身就是妄计自性的说法」：佛先提醒，连「空」这个词也是概念构想出来的，不能执着。中文、英文都照字面译出；这句话是本经对「空」的态度的关键。",
+       "note": "「『空性、空性』，这个说法本身属于遍计所执的范畴」：佛先提醒，连「空」这个词也是概念构想出来的，不能执着。中文、英文都照字面译出；这句话是本经对「空」的态度的关键。",
        "en": "\"'Emptiness, emptiness': this is a term of the imagined nature.\" The Buddha warns first that even the word \"emptiness\" is a mental construction and must not be clung to. The Chinese and English both translate it literally; the line is key to the sutra's attitude toward emptiness."
       }
      ]
@@ -4051,7 +4051,7 @@
      "cmp": [
       {
        "w": "kecitkarāgatāḥ",
-       "note": "最后半句写本可能有讹误，字面「有些真实的到了手上」，意思不太通。英文照字面译，读者应知此处原文不明。",
+       "note": "最后半句写本可能有讹误，字面「有些真实的到了手上」，意思不太通。英文照字面译，白话在括号里注明末句原文不明。",
        "en": "The last half-line may be corrupt in the manuscripts; literally \"some real ones have come to hand,\" which doesn't make clear sense. The English translates it literally; readers should know the original is unclear here."
       }
      ]
@@ -4471,8 +4471,8 @@
      "cmp": [
       {
        "w": "kleśajñeyam",
-       "note": "梵文只写 kleśa-jñeya「烦恼与所知」两个词，没有「障」字。白话按佛教惯例补成「烦恼障和所知障」，英文也补了 obstructions，这是读者需要知道的增补。",
-       "en": "The Sanskrit just says kleśa-jñeya, “afflictions and the knowable,” with no word for “obstruction.” The plain Chinese follows Buddhist convention and fills in 烦恼障和所知障 (fánnǎo zhàng hé suǒzhī zhàng, “the obstruction of afflictions and the obstruction of the knowable”); the English adds “obstructions” too."
+       "note": "梵文只写 kleśa-jñeya「烦恼与所知」两个词，没有「障」字。白话按佛教惯例补成「烦恼障与所知障」，这是读者需要知道的增补；英文照梵文写 the afflictions and what is to be known，没有补。",
+       "en": "The Sanskrit just says kleśa-jñeya, “afflictions and the knowable,” with no word for “obstruction.” The plain Chinese follows Buddhist convention and fills in 烦恼障与所知障 (fánnǎo zhàng yǔ suǒzhī zhàng, “the obstruction of afflictions and the obstruction of the knowable”); the English stays with the Sanskrit, “the afflictions and what is to be known.”"
       }
      ]
     },
@@ -4833,7 +4833,7 @@
       {
        "w": "sa evāyam",
        "note": "梵文的关键是 sa evāyam「其实还是那一只」：涂了黑墨的公鸡被当成别的鸟，其实没变；三乘也是同一乘被看成三个。白话写「其实还是同一只鸡」；实叉难陀直接点明「实无有三乘」。英文照梵文补了「同一只鸟」。",
-       "en": "The key Sanskrit phrase is sa evāyam, “it is the very same one”: a rooster blackened with soot is mistaken for another bird but has not changed; likewise the three vehicles are one vehicle seen as three. The plain Chinese only says 当真 (dàngzhēn, “taken as real”) and leaves out “the same one,” while Śikṣānanda states it outright: 实无有三乘 (shí wú yǒu sānshèng, “in truth there are no three vehicles”). The English follows the Sanskrit."
+       "en": "The key Sanskrit phrase is sa evāyam, “it is the very same one”: a rooster blackened with soot is mistaken for another bird but has not changed; likewise the three vehicles are one vehicle seen as three. The plain Chinese says 其实还是同一只鸡 (qíshí háishì tóng yì zhī jī, “it is really still the same rooster”); Śikṣānanda states it outright: 实无有三乘 (shí wú yǒu sānshèng, “in truth there are no three vehicles”). The English follows the Sanskrit."
       }
      ]
     },
@@ -4988,7 +4988,7 @@
       {
        "w": "bhāṣitaṃ ... bhāṣante bhāṣayanti ca",
        "note": "梵文是「已说、正说、并使（别人）说」，第三个动词是使役式，不是将来式。白话写「还让别人去说」，英文写 lead others to teach。",
-       "en": "The Sanskrit says “have taught, teach, and cause (others) to teach”; the third verb is causative, not future. The plain Chinese has 过去说过、现在正在说、将来也会说 (guòqù shuō guò, xiànzài zhèngzài shuō, jiānglái yě huì shuō, “said in the past, saying now, will say in future”), borrowing the familiar “buddhas of the three times” formula. The English follows the Sanskrit."
+       "en": "The Sanskrit says “have taught, teach, and cause (others) to teach”; the third verb is causative, not future. The plain Chinese says 还让别人去说 (hái ràng biérén qù shuō, “and have others teach it too”), and the English says “lead others to teach.”"
       }
      ]
     },
@@ -5062,7 +5062,7 @@
       {
        "w": "upalabdhi-niḥsvabhāve",
        "note": "upalabdhi 是「认得、抓得到」，意思是：在没有自性的地方却认得出东西来，这就叫世俗。白话写「却有所把握（当真抓住它）」。实叉难陀的古译只有前四句，没有这一句。",
-       "en": "Upalabdhi means “apprehending, getting hold of”: apprehending something where there is no own-nature is what makes it conventional. The plain Chinese renders it 不可得 (bù kě dé, “cannot be grasped”), which reverses the sense. Śikṣānanda’s classical version has only four lines and leaves this one out."
+       "en": "Upalabdhi means “apprehending, getting hold of”: apprehending something where there is no own-nature is what makes it conventional. The plain Chinese says 却有所把握 (què yǒu suǒ bǎwò, “yet something is taken hold of”), adding in brackets that it is taken for real. Śikṣānanda’s classical version has only four lines and leaves this one out."
       }
      ]
     },
@@ -5084,7 +5084,7 @@
       {
        "w": "viparyāsasya vastutvāt",
        "note": "梵文字面是「因为颠倒是实物」，没有否定词。这半句本来就难懂，白话和英文都照字面译，英文注明意思不清楚。",
-       "en": "The Sanskrit literally says “because the inversion is a real thing,” with no negative. The plain Chinese renders 既然颠倒不是实物 (jìrán diāndǎo bú shì shíwù, “since the inversion is not a real thing”), adding a “not.” The half-line is obscure anyway; the English stays literal and flags it as unclear."
+       "en": "The Sanskrit literally says “because the inversion is a real thing,” with no negative. The half-line is obscure; the plain Chinese and the English both stay literal, and the English flags it as unclear."
       }
      ]
     },
@@ -5368,8 +5368,8 @@
      "cmp": [
       {
        "w": "kāraṇakaravat",
-       "note": "kāraṇa-kara-vat 字面是「像因和作者那样」，读不通，可能原文有讹。白话和实叉难陀都译成「世间没有造作」，等于把它读成否定。英文照字面并注明意思不清楚。",
-       "en": "Kāraṇa-kara-vat literally reads “like cause and maker,” which makes little sense and may be corrupt. The plain Chinese and Śikṣānanda both read it as a negation, 世间皆无作 (shìjiān jiē wú zuò, “the world has no making”). The English stays literal and flags it as unclear."
+       "note": "kāraṇa-kara-vat 字面是「像因和作者那样」，读不通，可能原文有讹。白话译成「世间并没有造作者和造作」，实叉难陀译「世间皆无作」，都等于把它读成否定。英文照字面并注明意思不清楚。",
+       "en": "Kāraṇa-kara-vat literally reads “like cause and maker,” which makes little sense and may be corrupt. The plain Chinese, 世间并没有造作者和造作 (shìjiān bìng méiyǒu zàozuòzhě hé zàozuò, “the world has no maker and no making”), and Śikṣānanda, 世间皆无作 (shìjiān jiē wú zuò, “the world has no making”), both read it as a negation. The English stays literal and flags it as unclear."
       }
      ]
     },
@@ -6086,8 +6086,8 @@
      "cmp": [
       {
        "w": "vikalpyate",
-       "note": "梵文这句的动词是 vikalpyate「被分别」，字面只说这些财物「被分别（出来）」，没有直接说「不应蓄存」。白话和实叉难陀都按上下文的戒律意思译成「不应蓄存」，读起来更通顺；英文照字面，在括号里补一句「当作要拥有的东西」。",
-       "en": "The verb here is vikalpyate, “are conceptualized”: literally the verse only says these possessions are “conceptualized,” not that they must not be kept. The plain Chinese and Śikṣānanda both read it in light of the monastic rules that follow and say 不应蓄存 / 不应畜 (bù yīng xùcún / bù yīng xù, “should not be kept”), which reads more smoothly. The English stays literal and adds “as things to possess” in parentheses."
+       "note": "梵文这句的动词是 vikalpyate「被分别」，字面只说这些财物「被分别（出来）」，没有直接说「不应蓄存」。白话照字面写「都是被分别出来的」，再按上下文的戒律意思，在括号里补「修行者不应蓄存」；实叉难陀直接译成「不应畜」；英文照字面，在括号里补一句「当作要拥有的东西」。",
+       "en": "The verb here is vikalpyate, “are conceptualized”: literally the verse only says these possessions are “conceptualized,” not that they must not be kept. The plain Chinese keeps the literal sense, 都是被分别出来的 (dōu shì bèi fēnbié chūlái de, “are all conceptualized”), and adds in brackets, in light of the monastic rules around it, that practitioners should not keep them. Śikṣānanda simply says 不应畜 (bù yīng xù, “should not be kept”). The English stays literal and adds “as things to possess” in parentheses."
       }
      ]
     },
@@ -6475,7 +6475,7 @@
       {
        "w": "'vyabhicāriṇī",
        "note": "这里有省音符号，很清楚是 avyabhicāriṇī，意思是「不偏离、不出错」：教法虽然形形色色，本身不走样。白话写「却从不偏离」。",
-       "en": "The avagraha makes it clear this is avyabhicāriṇī, “not straying, not failing”: the teaching looks varied but does not go wrong. The plain Chinese 却因人而不一定 (què yīn rén ér bù yídìng, “yet it varies from person to person”) reverses the sense."
+       "en": "The avagraha makes it clear this is avyabhicāriṇī, “not straying, not failing”: the teaching looks varied but does not go wrong. The plain Chinese says 却从不偏离 (què cóng bù piānlí, “yet it never strays”)."
       }
      ]
     },
@@ -6709,7 +6709,7 @@
      "cmp": [
       {
        "w": "parabhāvaś ca tantrajaḥ",
-       "note": "梵文用了很省的说法：parabhāva(依于他者的存在)、tantraja(从因缘之网而生),合起来就是三自性里的依他起。实叉难陀直接写成「缘起是依他」,白话也说「依他的存在由因缘而生」,两者都把这个术语讲明了；英文用固定译法 the dependent。",
+       "note": "梵文用了很省的说法：parabhāva(依于他者的存在)、tantraja(从因缘之网而生),合起来就是三自性里的依他起。实叉难陀直接写成「缘起是依他」,白话也说「依他起的存在由因缘而生」,两者都把这个术语讲明了；英文用固定译法 the dependent。",
        "en": "The Sanskrit is very terse: parabhāva (“existence dependent on another”) and tantraja (“born of the web of conditions”) together name the dependent nature of the three natures. Śikṣānanda spells it out as 缘起是依他 (yuánqǐ shì yītā, “dependent arising is the dependent”), and the plain Chinese does the same; the English uses the fixed term “the dependent.”"
       }
      ]
@@ -6762,8 +6762,8 @@
      "cmp": [
       {
        "w": "ānantarya karma",
-       "note": "「无间业」本来指杀父、杀母、杀阿罗汉、破僧等五种直堕地狱的重罪。这里故意换了意思：要「杀」的阿罗汉是随眠，要「破」的僧是五蕴，nirantara-antara-ccheda(彻底断开、不留间隙)才叫 ānantarya。白话没交代这层反讽，读者容易看不懂；英文加了一句说明。",
-       "en": "The “deeds without interval” are normally the five gravest crimes (killing father, mother, an arhat, splitting the Sangha, etc.) that send one straight to hell. Here they are deliberately reinterpreted: the “arhats” to be killed are the latent tendencies, the “Sangha” to be split is the five aggregates, and cutting them off “with no gap” (nirantara-antara-ccheda) is what makes the deed “without interval.” The plain Chinese 无间业 (wújiān yè) gives no hint of the twist, so the English adds a short note."
+       "note": "「无间业」本来指杀父、杀母、杀阿罗汉、破僧等五种直堕地狱的重罪。这里故意换了意思：要「杀」的阿罗汉是随眠，要「破」的僧是五蕴，nirantara-antara-ccheda(彻底断开、不留间隙)才叫 ānantarya。白话在开头的括号里交代了这层意思，英文也加了一句说明。",
+       "en": "The “deeds without interval” are normally the five gravest crimes (killing father, mother, an arhat, splitting the Sangha, etc.) that send one straight to hell. Here they are deliberately reinterpreted: the “arhats” to be killed are the latent tendencies, the “Sangha” to be split is the five aggregates, and cutting them off “with no gap” (nirantara-antara-ccheda) is what makes the deed “without interval.” The plain Chinese points out the twist in brackets at the start, and the English adds a short note."
       }
      ]
     },
@@ -6844,8 +6844,8 @@
      "cmp": [
       {
        "w": "brahma",
-       "note": "brahma 在这里不是梵天，而是「最高、最清净的」意思。白话译作「最高的清净」,英文译成 the highest state,都没有把它当神名。",
-       "en": "Brahma here is not the god Brahma but “the highest, the purest.” The plain Chinese 最高的清净 (zuìgāo de qīngjìng, “the highest purity”) and the English “the highest state” both avoid reading it as a divine name."
+       "note": "brahma 在这里不是梵天，而是「最高、最清净的」意思。白话译作「最高的梵（最高实在）」，英文译成 the highest state，都没有把它当神名。",
+       "en": "Brahma here is not the god Brahma but “the highest, the purest.” The plain Chinese 最高的梵 (zuìgāo de fàn, “the highest brahman,” glossed in brackets as “the highest reality”) and the English “the highest state” both avoid reading it as a divine name."
       }
      ]
     },
@@ -6989,7 +6989,7 @@
       {
        "w": "ākāśāt phalam ānayet",
        "note": "梵文的意思是母亲假装从空中拿来果子哄孩子，下一颂才点明是佛的方便。白话写「装作从空中给他摘来」，英文也加了 pretends,让「哄」的意思清楚一点。",
-       "en": "The Sanskrit means the mother pretends to bring a fruit out of thin air to soothe the child; the next verse spells out that this is the Buddha’s skillful means. The plain Chinese 从天上给他摘来果子 (cóng tiānshàng gěi tā zhāi lái guǒzi, “picks him a fruit from the sky”) sounds literal, so the English adds “pretends” to make the coaxing clear."
+       "en": "The Sanskrit means the mother pretends to bring a fruit out of thin air to soothe the child; the next verse spells out that this is the Buddha’s skillful means. The plain Chinese says 装作从空中给他摘来 (zhuāngzuò cóng kōngzhōng gěi tā zhāi lái, “pretends to pick it for him out of the air”), and the English also adds “pretends,” to make the coaxing clear."
       }
      ]
     },
@@ -7226,8 +7226,8 @@
      "cmp": [
       {
        "w": "pradhāna, guṇa",
-       "note": "pradhāna 是数论派（迦毗罗一派）说的「原初物质」，一切从它展开；guṇa 是它的三种性质。白话沿用旧译「胜性」，实叉难陀则把 guṇa 音译成「求那」。英文直接说 primal matter 和 qualities，括号里留梵文。",
-       "en": "Pradhāna is the Sāṃkhya (Kapila school) term for “primal matter,” from which everything unfolds; the guṇas are its three qualities. The modern Chinese keeps the old rendering 胜性 (shèngxìng, “supreme nature”), and Śikṣānanda simply transliterates guṇa as 求那 (qiúnà). The English says “primal matter” and “qualities,” with the Sanskrit in parentheses."
+       "note": "pradhāna 是数论派（迦毗罗一派）说的「原初物质」，一切从它展开；guṇa 是它的三种性质。白话译「原质」（万物本源的物质），和前面几品一致；实叉难陀则把 guṇa 音译成「求那」。英文直接说 primal matter 和 qualities，括号里留梵文。",
+       "en": "Pradhāna is the Sāṃkhya (Kapila school) term for “primal matter,” from which everything unfolds; the guṇas are its three qualities. The plain Chinese says 原质 (yuánzhì, “original stuff”), as in the earlier chapters, and Śikṣānanda simply transliterates guṇa as 求那 (qiúnà). The English says “primal matter” and “qualities,” with the Sanskrit in parentheses."
       }
      ]
     },
@@ -7285,7 +7285,7 @@
       {
        "w": "na paraṃ na ca vai tantraṃ",
        "note": "para 和 tantra 很可能是为了凑格律把一个词 paratantra（依他起）拆成两半。实叉难陀只译出「依他起」，白话和英文也按一个词处理。",
-       "en": "Para and tantra are most likely one word, paratantra (the dependent nature), split in two to fit the meter. The modern Chinese treats them as two items, 他者 (tāzhě, “the other”) and 依他起 (yītāqǐ, “the dependent”); Śikṣānanda renders only 依他起. The English treats them as one term."
+       "en": "Para and tantra are most likely one word, paratantra (the dependent nature), split in two to fit the meter. Śikṣānanda renders only 依他起 (yītāqǐ, “the dependent”), and the plain Chinese and the English also treat them as one term."
       }
      ]
     },
@@ -7379,7 +7379,7 @@
       {
        "w": "utpādotpattilakṣaṇam",
        "note": "梵文这里问的是「生起、出生的相」，没有提到缘。白话和英文都照梵文字面译，不加「缘」。",
-       "en": "The Sanskrit here asks about “the mark of arising and coming into being”; conditions are not mentioned. The modern Chinese writes 缘生起的相 (yuán shēngqǐ de xiàng, “the mark of arising from conditions”), borrowing pratyayalakṣaṇa (“the mark of conditions”) from the Buddha’s reply in the next verse. The English follows the Sanskrit literally and leaves conditions out."
+       "en": "The Sanskrit here asks about “the mark of arising and coming into being”; conditions are not mentioned. The plain Chinese and the English both follow the Sanskrit literally and leave conditions out."
       }
      ]
     },
@@ -7420,8 +7420,8 @@
      "cmp": [
       {
        "w": "na śūnyayā śūnyā",
-       "note": "梵文只说「不是以（单纯的）空而空」，没有「断灭」一词。白话补成「断灭的空」，点出要否定的是什么都没有的那种空，意思通，但多了一层解释。英文写 a mere emptiness，没有加「断灭」。",
-       "en": "The Sanskrit says only “not empty by (mere) emptiness”; there is no word for annihilation. The modern Chinese adds 断灭的空 (duànmiè de kōng, “annihilationist emptiness”), making explicit that the rejected sense is sheer nothingness — reasonable, but an added layer of interpretation. The English says “a mere emptiness” without adding annihilation."
+       "note": "梵文只说「不是以（单纯的）空而空」，没有「断灭」一词。要否定的，是把空当成什么都没有。白话照字面写「不是以「空」本身为空」，英文写 a mere emptiness，都没有加「断灭」。",
+       "en": "The Sanskrit says only “not empty by (mere) emptiness”; there is no word for annihilation. What is being rejected is emptiness taken as sheer nothingness. The plain Chinese stays literal, 不是以「空」本身为空 (bú shì yǐ kōng běnshēn wéi kōng, “not empty by emptiness itself”), and the English says “a mere emptiness”; neither adds annihilation."
       }
      ]
     },
@@ -7834,7 +7834,7 @@
       {
        "w": "yathāham anye ca",
        "note": "yathā 在这里是「好让」，aham「我」是大慧自己：「好让我和其他人永远不把有与无混为一谈」，接着上一颂的请问。白话照这个意思译。实叉难陀「令我及余众，恒不堕有无」是对的。",
-       "en": "Here yathā means “so that,” and aham (“I”) is Mahamati: “so that I and others never confuse is and is not,” continuing the request of the previous verse. The plain Chinese has （答：）就像我和其他佛一样 (jiù xiàng wǒ hé qítā fó yíyàng, “[answer:] just like me and the other buddhas”), shifting the speaker to the Buddha, which the Sanskrit does not support. Śikṣānanda’s 令我及余众，恒不堕有无 (lìng wǒ jí yú zhòng, héng bù duò yǒu wú, “so that I and others never fall into being or non-being”) is right."
+       "en": "Here yathā means “so that,” and aham (“I”) is Mahamati: “so that I and others never confuse is and is not,” continuing the request of the previous verse. The plain Chinese follows this sense: 好让我和其他人 (hǎo ràng wǒ hé qítā rén, “so that I and others”). Śikṣānanda’s 令我及余众，恒不堕有无 (lìng wǒ jí yú zhòng, héng bù duò yǒu wú, “so that I and others never fall into being or non-being”) is right."
       }
      ]
     },
@@ -8002,7 +8002,7 @@
       {
        "w": "aṅgulyagraṃ … candraṃ gṛhṇanti",
        "note": "梵文是「把指尖当成月亮」——不是只看手指不看月，而是把手指错认成月亮本身。白话和英文都照梵文译。",
-       "en": "The Sanskrit says fools “take the fingertip as the moon” — not just looking at the finger instead of the moon, but mistaking the finger for the moon itself. The plain Chinese 抓着指尖而不看月亮 (zhuāzhe zhǐjiān ér bú kàn yuèliang, “clutch the fingertip and don’t look at the moon”) is close but slightly different. The English follows the Sanskrit."
+       "en": "The Sanskrit says fools “take the fingertip as the moon” — not just looking at the finger instead of the moon, but mistaking the finger for the moon itself. The plain Chinese and the English both follow the Sanskrit."
       }
      ]
     },
@@ -8044,7 +8044,7 @@
       {
        "w": "ātmasaṃyutā",
        "note": "ātma-saṃyutā 可以读成「与自我相连」，也可以读成「彼此相连」。实叉难陀「诸识共相应」取后者。白话和英文也取「彼此相连」，因为下文说的是阿赖耶识，不是自我。",
-       "en": "Ātma-saṃyutā can mean “joined with a self” or “joined with one another.” The plain Chinese takes the first, 与自我相连 (yǔ zìwǒ xiānglián); Śikṣānanda’s 诸识共相应 (zhū shí gòng xiāngyìng, “the consciousnesses are joined together”) takes the second. The English goes with “bound up together,” since the verse is about the storehouse consciousness, not a self."
+       "en": "Ātma-saṃyutā can mean “joined with a self” or “joined with one another.” Śikṣānanda’s 诸识共相应 (zhū shí gòng xiāngyìng, “the consciousnesses are joined together”) takes the second. The plain Chinese, 彼此相连 (bǐcǐ xiānglián, “joined with one another”), and the English, “bound up together,” do the same, since the verse is about the storehouse consciousness, not a self."
       }
      ]
     },
@@ -8146,8 +8146,8 @@
      "cmp": [
       {
        "w": "ātmā",
-       "note": "这几颂里的 ātman 是「自我」，但指的是如来藏那种清净的「我」，不是外道的我。实叉难陀特意译作「真我」以示区别；白话只译「自我」。英文用 self，靠上下文区分，读的时候要记得这不是普通意义的自我。",
-       "en": "In these verses ātman means “self,” but it refers to the pure self of the Tathagata-womb, not the self of the tirthikas. Śikṣānanda deliberately says 真我 (zhēnwǒ, “true self”) to mark the difference; the plain Chinese just says 自我 (zìwǒ, “self”). The English uses “self” and relies on context, so keep in mind this is not the ordinary self."
+       "note": "这几颂里的 ātman 是「自我」，但指的是如来藏那种清净的「我」，不是外道的我。实叉难陀特意译作「真我」以示区别；白话译「自我」，在括号里注明不是外道说的「我」。英文用 self，靠上下文区分，读的时候要记得这不是普通意义的自我。",
+       "en": "In these verses ātman means “self,” but it refers to the pure self of the Tathagata-womb, not the self of the tirthikas. Śikṣānanda deliberately says 真我 (zhēnwǒ, “true self”) to mark the difference; the plain Chinese says 自我 (zìwǒ, “self”) and notes in brackets that it is not the “self” of the tirthikas. The English uses “self” and relies on context, so keep in mind this is not the ordinary self."
       }
      ]
     },
@@ -8320,7 +8320,7 @@
       {
        "w": "śākyanāyakaḥ",
        "note": "梵文里「释迦导师」和毗耶娑、迦那陀等并列，都是主格，看起来是将来会出现的人物之一（后面第 797 颂也说涅槃后会出现「释迦族之子悉达多」这类外道）。实叉难陀把它读成说话者自己：「我释迦灭后」。白话和英文按梵文的并列结构译。",
-       "en": "In the Sanskrit, śākyanāyaka (“leader of the Shakyas”) stands in the same list as Vyasa, Kanada and the rest, so it reads as one of the figures who will appear later (verse 797 likewise lists a “Siddhartha, son of the Shakyas” among future sects). Śikṣānanda and the plain Chinese both take it as the speaker himself: 我释迦灭后 (wǒ Shìjiā miè hòu, “after I, Shakya, pass away”). The English follows the Sanskrit list."
+       "en": "In the Sanskrit, śākyanāyaka (“leader of the Shakyas”) stands in the same list as Vyasa, Kanada and the rest, so it reads as one of the figures who will appear later (verse 797 likewise lists a “Siddhartha, son of the Shakyas” among future sects). Śikṣānanda takes it as the speaker himself: 我释迦灭后 (wǒ Shìjiā miè hòu, “after I, Shakya, pass away”). The plain Chinese and the English follow the Sanskrit list."
       }
      ]
     },
@@ -8367,7 +8367,7 @@
       {
        "w": "ahaṃ cānye kṛtayuge śākyasiṃhaḥ kalau yuge",
        "note": "梵文是「我与其他（佛）在圆满时，释迦狮子在斗争时」——说话者把自己和释迦狮子分开，这和第 804 颂「我离尘与其他佛都出在圆满时」一致。白话照梵文分开写。实叉难陀「余佛出善时，释迦出恶世」则干脆没译「我」。",
-       "en": "The Sanskrit says “I and the others in the Krita age; Shakyasimha in the Kali age” — the speaker sets himself apart from the Shakya lion, matching verse 804, where he names himself Viraja among the Krita-age buddhas. The plain Chinese writes 我释迦狮子出在斗争时 (wǒ Shìjiā shīzi chū zài dòuzhēng shí, “I, the Shakya lion, appear in the age of strife”), merging “I” and Shakyasimha into one person and reversing the point. Śikṣānanda’s 余佛出善时，释迦出恶世 (yú fó chū shàn shí, Shìjiā chū è shì, “other buddhas in the good age, Shakya in the evil world”) simply drops the “I.”"
+       "en": "The Sanskrit says “I and the others in the Krita age; Shakyasimha in the Kali age” — the speaker sets himself apart from the Shakya lion, matching verse 804, where he names himself Viraja among the Krita-age buddhas. The plain Chinese keeps the two apart, as the Sanskrit does. Śikṣānanda’s 余佛出善时，释迦出恶世 (yú fó chū shàn shí, Shìjiā chū è shì, “other buddhas in the good age, Shakya in the evil world”) simply drops the “I.”"
       }
      ]
     },
@@ -8558,8 +8558,8 @@
      "cmp": [
       {
        "w": "aśvavadvidyate hyātmā",
-       "note": "梵文字面是「自我像马一样存在，没有牛的性质」，看起来是在转述某种主张自我存在的说法（马不是牛，自我也不是诸蕴，但自我仍存在）。实叉难陀「马中牛性离，蕴中我亦然」和白话都把它读成否定：诸蕴中没有自我。英文保留了梵文的字面，并注明读法不确定。",
-       "en": "Literally the Sanskrit says “the self exists, like a horse, lacking cow-nature” — apparently reporting a view that the self exists (a horse is not a cow, the self is not the aggregates, yet the self is real). Śikṣānanda’s 马中牛性离，蕴中我亦然 (mǎ zhōng niú xìng lí, yùn zhōng wǒ yì rán, “in a horse there is no cow-nature; in the aggregates likewise no self”) and the plain Chinese both read it as a denial of self. The English keeps the literal wording and flags the uncertainty."
+       "note": "梵文字面是「自我像马一样存在，没有牛的性质」，看起来是在转述某种主张自我存在的说法（马不是牛，自我也不是诸蕴，但自我仍存在）。实叉难陀「马中牛性离，蕴中我亦然」把它读成否定：诸蕴中没有自我。白话照梵文的次序译，用括号补出这是别人的主张，也是空论；英文保留梵文的字面，并注明读法不确定。",
+       "en": "Literally the Sanskrit says “the self exists, like a horse, lacking cow-nature” — apparently reporting a view that the self exists (a horse is not a cow, the self is not the aggregates, yet the self is real). Śikṣānanda’s 马中牛性离，蕴中我亦然 (mǎ zhōng niú xìng lí, yùn zhōng wǒ yì rán, “in a horse there is no cow-nature; in the aggregates likewise no self”) reads it as a denial of self. The plain Chinese follows the Sanskrit and adds in brackets that this is a view others hold, and idle talk. The English keeps the literal wording and flags the uncertainty."
       }
      ]
     },

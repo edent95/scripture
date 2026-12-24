@@ -16,7 +16,7 @@ export const BEATS = [
   { at: '咒骂了那名，说了诅咒的话', set: 'curse', dur: 7, p: { on: 1 } },
   { at: '把他看押起来', set: 'wait', dur: 7.5, p: { on: 1 } },
   { at: '凡听见的人都要把手按在他头上', set: 'heard', dur: 7.5, p: { on: 1 } },
-  { at: '无论是外族人还是本地人', set: 'both', dur: 7, p: { on: 1 } },
+  { at: '无论是寄居的人还是本地人', set: 'both', dur: 7, p: { on: 1 } },
   { at: '人打死了任何人', set: 'life', dur: 7, p: { on: 1 } },
   { at: '打死牲畜的，要赔上牲畜', set: 'beast', dur: 7, p: { on: 1 } },
   { at: '骨折抵骨折', set: 'even', dur: 8, p: { on: 1 } },

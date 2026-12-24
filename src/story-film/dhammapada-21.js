@@ -18,7 +18,7 @@ export const BEATS = [
   { at: '常常专注在身体上', set: 'breath', dur: 7.5, p: {} },
   { at: '心都喜欢不伤害', set: 'gentle', dur: 7.5, p: {} },
   { at: '心都喜欢修习', set: 'sit', dur: 7.5, p: {} },
-  { at: '出家难，过得快乐难', set: 'hard', dur: 7, p: {} },
+  { at: '乐在其中也难', set: 'hard', dur: 7, p: {} },
   { at: '和合不来的人', set: 'clash', dur: 6.5, p: {} },
   { at: '在生死路上奔走', set: 'chase', dur: 8, p: {} },
   { at: '到哪里都受人敬重', set: 'honor', dur: 7, p: {} },

@@ -39,7 +39,7 @@ export const BEATS = [
   { at: '不合所写的规矩', set: 'eaten', dur: 7.5, p: {} },
   { at: '希西家为他们祷告', set: 'pray', dur: 7.5, p: {} },
   { at: '就医治了百姓', set: 'healed', dur: 7.5, p: {} },
-  { at: '守无酵节七天', set: 'music', dur: 7.5, p: {} },
+  { at: '守除酵节七天', set: 'music', dur: 7.5, p: {} },
   { at: '要再守七天', set: 'again', dur: 8, p: {} },
   { at: '希西家献给会众', set: 'herds', dur: 7.5, p: {} },
   { at: '从来没有这样过', set: 'joy', dur: 7.5, p: {} },

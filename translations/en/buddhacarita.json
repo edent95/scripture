@@ -273,8 +273,8 @@
      "cmp": [
       {
        "w": "brahmavid brahmavidaṃ",
-       "note": "两个 brahmavid 一个是主格、一个是宾格：知梵的国王家师，把知梵的阿私陀请进宫。",
-       "en": "The two brahmavid forms differ in case: the king’s priest, a knower of Brahman, ushers in Asita, another knower of Brahman. The plain Chinese 知梵者中的知梵者 (“knower of Brahman among knowers of Brahman”) misreads the grammar."
+       "note": "两个 brahmavid 一个是主格、一个是宾格：知梵的国师，把知梵的阿私陀请进宫。",
+       "en": "The two brahmavid forms differ in case: the king’s priest, a knower of Brahman, ushers in Asita, another knower of Brahman. The plain Chinese likewise makes both men knowers of Brahman."
       }
      ]
     },
@@ -563,8 +563,8 @@
      "cmp": [
       {
        "w": "divaṃ jagāma",
-       "note": "「去天上住」是对王后去世的委婉说法。白话照字面译，读者可能看不出她是死了；古译直说「命终生天上」。",
-       "en": "“Went to heaven to dwell” is a gentle way of saying the queen died. The plain Chinese keeps it literal, so readers may miss that she died; Dharmakshema’s Chinese version says it outright: 命终生天上 (mìng zhōng shēng tiānshàng, “her life ended and she was reborn in heaven”)."
+       "note": "「去天上住」是对王后去世的委婉说法。白话照字面译，再用括号注明「也就是去世了」；古译直说「命终生天上」。",
+       "en": "“Went to heaven to dwell” is a gentle way of saying the queen died. The plain Chinese keeps it literal and adds in brackets that she died; Dharmakshema’s Chinese version says it outright: 命终生天上 (mìng zhōng shēng tiānshàng, “her life ended and she was reborn in heaven”)."
       }
      ]
     },
@@ -649,8 +649,8 @@
      "cmp": [
       {
        "w": "āṅgirasādhidevam",
-       "note": "āṅgirasa 是「安吉罗斯的后裔」，即布里哈斯帕提（木星），他主管鬼宿（Puṣya），也就是王子出生时的星宿。另外这一行 akṛśe kṛśānau…kṛśanaṃ（旺火……火……黄金）是连环谐音。",
-       "en": "Āṅgirasa means “descendant of Angiras,” that is Brihaspati (Jupiter), who presides over Pushya, the lunar mansion of the prince’s birth. The plain Chinese 以安吉罗斯为主神 (“with Angiras as presiding god”) drops the “descendant.” The line also chimes akṛśe kṛśānau … kṛśanaṃ (“blazing … fire … gold”), a chain of sound-play."
+       "note": "āṅgirasa 是「安吉罗斯的后裔」，即毗利诃钵低（木星），他主管鬼宿（Puṣya），也就是王子出生时的星宿。另外这一行 akṛśe kṛśānau…kṛśanaṃ（旺火……火……黄金）是连环谐音。",
+       "en": "Āṅgirasa means “descendant of Angiras,” that is Brihaspati (Jupiter), who presides over Pushya, the lunar mansion of the prince’s birth. The plain Chinese says the same: 安吉罗斯的后裔毗利诃钵低 (“Brihaspati, descendant of Angiras”). The line also chimes akṛśe kṛśānau … kṛśanaṃ (“blazing … fire … gold”), a chain of sound-play."
       }
      ]
     },
@@ -1353,8 +1353,8 @@
      "cmp": [
       {
        "w": "bhaktiṃ kuruṣva",
-       "note": "bhakti 一是「心意、敬爱」,二是在身上用香膏描画的花纹。她身上香膏未干,话里双关:「在这儿表表心意」也是「在这儿替我画花纹」,借此让他伸手触碰。白话只译出前一义。",
-       "en": "Bhakti means both “devotion” and the decorative lines painted on the skin with unguent. Her unguent is still wet, so “show your devotion here” is also “paint a pattern here” — a pretext for his touch. The plain Chinese keeps only the first sense, 表表你的心意 (biǎobiǎo nǐ de xīnyì, “show your feelings”)."
+       "note": "bhakti 一是「心意、敬爱」,二是在身上用香膏描画的花纹。她身上香膏未干,话里双关:「在这儿表表心意」也是「在这儿替我画花纹」,借此让他伸手触碰。白话正文译前一义，后一义写在括号里。",
+       "en": "Bhakti means both “devotion” and the decorative lines painted on the skin with unguent. Her unguent is still wet, so “show your devotion here” is also “paint a pattern here” — a pretext for his touch. The plain Chinese puts the first sense in the text, 表表你的心意 (biǎobiǎo nǐ de xīnyì, “show your feelings”), and the second in brackets."
       }
      ]
     },
@@ -1739,8 +1739,8 @@
      "cmp": [
       {
        "w": "ketumiva drumābjaketuḥ",
-       "note": "ketu 既是「旗帜」也可指「彗星」，诗人用同一个词作比喻和称号，形成双关；drumābjaketu（以树与莲为旗徽者）这个称号含义不太确定。白话中文只译出「像一面竖起的旗帜」，略去了称号。",
-       "en": "Ketu means both “banner” and “comet,” and the poet uses it twice—once for the simile and once in the epithet drumābjaketu, “he whose banner is the tree and lotus,” an epithet whose exact sense is uncertain. The plain Chinese keeps only “like a raised banner” and drops the epithet."
+       "note": "ketu 既是「旗帜」也可指「彗星」，诗人用同一个词作比喻和称号，形成双关；drumābjaketu（以树与莲为旗徽者）这个称号含义不太确定。白话两处都译了：「以树和莲花为旗徽」「像一面竖起的旗帜」。",
+       "en": "Ketu means both “banner” and “comet,” and the poet uses it twice—once for the simile and once in the epithet drumābjaketu, “he whose banner is the tree and lotus,” an epithet whose exact sense is uncertain. The plain Chinese translates both the simile and the epithet."
       }
      ]
     },
@@ -2106,8 +2106,8 @@
      "cmp": [
       {
        "w": "sitam asitagatidyutiḥ",
-       "note": "sita（白）与 asita（黑）相对：马是白的，王子的光彩像 asitagati（「走过处留下黑迹者」，即火）。白话中文作「光彩照人」，失去了「像火」和黑白相映的字面游戏。",
-       "en": "Sita (“white”) is set against asita (“black”): the horse is white, while the prince shines like asitagati, “the one whose path is black”—that is, fire. The plain Chinese says only 光彩照人 (guāngcǎi zhàorén, “dazzling”), losing both the fire image and the black-and-white play."
+       "note": "sita（白）与 asita（黑）相对：马是白的，王子的光彩像 asitagati（「走过处留下黑迹者」，即火）。白话「光彩如火」译出了火的意思，黑白相映的字面游戏译不出来。",
+       "en": "Sita (“white”) is set against asita (“black”): the horse is white, while the prince shines like asitagati, “the one whose path is black”—that is, fire. The plain Chinese 光彩如火 (guāngcǎi rú huǒ, “radiant as fire”) keeps the fire; the black-and-white play is lost."
       }
      ]
     },
@@ -2310,8 +2310,8 @@
      "cmp": [
       {
        "w": "nairguṇyam",
-       "note": "nairguṇya 意为「没有美德、一无是处」；白话作「没有好处」稍弱。古译把意思说反了：「汝慎勿惜言，使王念不绝」。",
-       "en": "nairguṇya means “lack of good qualities, worthlessness”; the plain Chinese softens it. Dharmakshema’s Chinese version seems to reverse the point, ending with “so that the king’s thoughts of me never cease.”"
+       "note": "nairguṇya 意为「没有美德、一无是处」，白话译「没有德行」。古译把意思说反了：「汝慎勿惜言，使王念不绝」。",
+       "en": "nairguṇya means “lack of good qualities, worthlessness”; the plain Chinese has 没有德行 (méiyǒu déxíng, “without virtue”). Dharmakshema’s Chinese version seems to reverse the point, ending with “so that the king’s thoughts of me never cease.”"
       }
      ]
     },
@@ -2855,8 +2855,8 @@
      "cmp": [
       {
        "w": "karmāntam",
-       "note": "karmānta 意为「作坊、工场」：林中像一座正在开工的「法之作坊」。白话只说「法事正在进行」，比喻没有译出。",
-       "en": "karmānta means a workshop or works: the grove is likened to a “workshop of Dharma” in full swing. The plain Chinese gives only “as if a religious rite were under way,” losing the image."
+       "note": "karmānta 意为「作坊、工场」：林中像一座正在开工的「法之作坊」。白话照这个比喻译。",
+       "en": "karmānta means a workshop or works: the grove is likened to a “workshop of Dharma” in full swing. The plain Chinese keeps the image."
       }
      ]
     },
@@ -3462,8 +3462,8 @@
      "cmp": [
       {
        "w": "na ca pariptamukhau",
-       "note": "pariptamukha 写本有误,大概原作 paritaptamukha(「满面焦灼」)。白话中文作「没有板着脸」,这里译作「神色不慌乱」,两种读法都不确定。",
-       "en": "pariptamukha is corrupt, probably for paritaptamukha (“with burning, distressed faces”). The plain Chinese reads 没有板着脸 (méiyǒu bǎnzhe liǎn, “not stern-faced”); this translation reads “not distraught in face.” Neither is certain."
+       "note": "pariptamukha 写本有误,大概原作 paritaptamukha(「满面焦灼」)。白话「脸上没有焦灼的样子」和英文都按这个改法译,但不能确定。",
+       "en": "pariptamukha is corrupt, probably for paritaptamukha (“with burning, distressed faces”). The plain Chinese 脸上没有焦灼的样子 (“no look of burning distress on their faces”) and the English “neither distraught in face” both follow that correction, which is not certain."
       }
      ]
     },
@@ -3556,7 +3556,7 @@
      "cmp": [
       {
        "w": "śukrāṅgirasau",
-       "note": "Śukra 是阿修罗的祭司，Aṅgiras（这里指其后裔、天神的祭司毗诃波提）是诸天的祭司。两位祭司一起礼敬因陀罗，对应这里的家师和大臣。整首诗前后两行字面几乎相同、只换了主宾，是作者有意的回文式对称。古译把 Śukra 音译作「儵迦罗」，把这种对称拆成两句叙述。",
+       "note": "Śukra 是阿修罗的祭司，Aṅgiras（这里指其后裔、天神的祭司毗利诃钵低）是诸天的祭司。两位祭司一起礼敬因陀罗，对应这里的国师和大臣。整首诗前后两行字面几乎相同、只换了主宾，是作者有意的回文式对称。古译把 Śukra 音译作「儵迦罗」，把这种对称拆成两句叙述。",
        "en": "Śukra is the priest of the anti-gods and Aṅgiras (here standing for his line, the priests of the gods) the priest of the gods; together they mirror the priest and the minister. The two halves of the verse repeat almost word for word with subject and object swapped, a deliberate mirror. Dharmakshema’s Chinese version transcribes Śukra as 儵迦罗 (Shūjiāluó) and breaks the mirror into two plain statements."
       }
      ]
@@ -3702,8 +3702,8 @@
      "cmp": [
       {
        "w": "pralabhya",
-       "note": "pra-labh 常义是「骗取、欺哄」，也可解作「获得」。白话取「骗得了亲人」，语气尖刻；按上下文（离开彼处亲人—在此得亲人—又离去），译作「得到、结下」也通，英文取较中性的 taken in，两种意思都留一点。古译「暂亲复乖离」只说暂时成为亲人。",
-       "en": "Pra-labh usually means “to deceive, take in,” but can also mean “to obtain.” The plain Chinese 骗得了亲人 (piàn dé le qīnrén, “cheated his way into kin”) takes the sharp sense; the flow of the verse (leave kin there, gain kin here, leave again) also allows simply “acquiring.” The English “taken in” keeps a little of both. Dharmakshema’s Chinese version, 暂亲复乖离 (“briefly kin, then parted”), says only that they are kin for a while."
+       "note": "pra-labh 常义是「骗取、欺哄」，也可解作「获得」。白话取「也骗了亲人」，语气尖刻；按上下文（离开彼处亲人—在此得亲人—又离去），译作「得到、结下」也通，英文取较中性的 taken in，两种意思都留一点。古译「暂亲复乖离」只说暂时成为亲人。",
+       "en": "Pra-labh usually means “to deceive, take in,” but can also mean “to obtain.” The plain Chinese 也骗了亲人 (yě piàn le qīnrén, “cheated his kin here too”) takes the sharp sense; the flow of the verse (leave kin there, gain kin here, leave again) also allows simply “acquiring.” The English “taken in” keeps a little of both. Dharmakshema’s Chinese version, 暂亲复乖离 (“briefly kin, then parted”), says only that they are kin for a while."
       }
      ]
     },
@@ -4853,8 +4853,8 @@
      "cmp": [
       {
        "w": "indriyagrāmam",
-       "note": "grāma 本义「村落」，在复合词里常只是「一群、全部」；白话「收摄诸根这一群村落」照字面。",
-       "en": "Grāma literally means “village”, but in compounds it often just means “the whole group”; the plain Chinese “this flock of villages of the six senses” is over-literal, and the Sanskrit does not say “six”."
+       "note": "grāma 本义「村落」，在复合词里常只是「一群、全部」；白话「收摄所有的感官」取的就是「全部」。",
+       "en": "Grāma literally means “village”, but in compounds it often just means “the whole group”; the plain Chinese 收摄所有的感官 (“reins in all the senses”) takes it that way."
       }
      ]
     },
@@ -5147,8 +5147,8 @@
      "cmp": [
       {
        "w": "satatendriyatarpaṇāt",
-       "note": "原文是「由于持续满足诸根而得安宁」，白话加了「只有」，把语气说得比原文更绝对。",
-       "en": "The Sanskrit says ease comes “from the constant satisfying of the senses”; the plain Chinese adds 只有 (zhǐyǒu, “only”), making it more absolute than the original."
+       "note": "原文是「由于持续满足诸根而得安宁」，并没有说「只有」这样才行；白话、英文都照这个语气译。",
+       "en": "The Sanskrit says ease comes “from the constant satisfying of the senses”. It does not say “only” in this way; the plain Chinese and the English keep that tone."
       }
      ]
     },
@@ -5225,8 +5225,8 @@
      "cmp": [
       {
        "w": "bhinadmi … naitad āsanam",
-       "note": "字面是「我不打破这个坐姿」，白话作「决不离开这个座位」，意思相近，但原文强调的是坐姿本身不散。",
-       "en": "Literally “I will not break this posture”; the plain Chinese has “I will not leave this seat”, close in sense, though the Sanskrit stresses holding the posture itself unbroken."
+       "note": "字面是「我不打破这个坐姿」，强调的是坐姿本身不散；白话译「决不松开这个坐姿」。",
+       "en": "Literally “I will not break this posture”; the stress is on holding the posture itself unbroken. The plain Chinese says 决不松开这个坐姿 (“I will never loosen this posture”)."
       }
      ]
     },
@@ -5329,8 +5329,8 @@
      "cmp": [
       {
        "w": "yaṃ cakravākeṣviva notsṛjāmi",
-       "note": "这半句难解。较顺的读法是：这支箭用不着射向那些早已被情人支配、贪恋欢爱的人，就像用不着射向成对恩爱的赤麻鸭（cakravāka）——它是专门留给难对付的人的。白话译成「舍不得射它们」，意思接近但语气不同。",
-       "en": "A difficult line. The likeliest sense is that this arrow is not wasted on people already ruled by their lovers, any more than on the devoted chakravaka birds (a pair of ruddy geese, emblem of faithful love) — it is kept for hard cases like the Bodhisattva. The plain Chinese renders it as 舍不得射 (shěbude shè, \"cannot bear to shoot\"), close in sense but different in tone."
+       "note": "这半句难解。较顺的读法是：这支箭用不着射向那些早已被情人支配、贪恋欢爱的人，就像用不着射向成对恩爱的赤麻鸭（cakravāka）——它是专门留给难对付的人的。白话、英文都照这个读法译。",
+       "en": "A difficult line. The likeliest sense is that this arrow is not wasted on people already ruled by their lovers, any more than on the devoted chakravaka birds (a pair of ruddy geese, emblem of faithful love) — it is kept for hard cases like the Bodhisattva. The plain Chinese and the English both follow this reading."
       }
      ]
     },
@@ -5770,8 +5770,8 @@
      "cmp": [
       {
        "w": "pitṛloke",
-       "note": "pitṛloka 字面是「祖灵界」，在佛教语境里就是饿鬼（preta）所在之处。古译直接作「饿鬼趣」；白话保留字面「祖灵界」，读者可能不知道指的是饿鬼。",
-       "en": "Pitriloka literally means ‘world of the fathers (ancestors)’; in a Buddhist setting it is the realm of hungry ghosts (preta). Dharmakshema’s Chinese version says so directly, 饿鬼趣 (èguǐ qù, \"realm of hungry ghosts\"); the plain Chinese keeps the literal 祖灵界 (zǔlíng jiè), which may not tell readers what is meant."
+       "note": "pitṛloka 字面是「祖灵界」，在佛教语境里就是饿鬼（preta）所在之处。古译直接作「饿鬼趣」；白话保留字面「祖灵界」，再用括号注明是饿鬼的世界。",
+       "en": "Pitriloka literally means ‘world of the fathers (ancestors)’; in a Buddhist setting it is the realm of hungry ghosts (preta). Dharmakshema’s Chinese version says so directly, 饿鬼趣 (èguǐ qù, \"realm of hungry ghosts\"); the plain Chinese keeps the literal 祖灵界 (zǔlíng jiè) and explains in brackets that it is the world of hungry ghosts."
       }
      ]
     },

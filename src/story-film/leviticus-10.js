@@ -32,7 +32,7 @@ export function priestly(K) {
 }
 
 export const BEATS = [
-  { at: '各拿了自己的火盆', set: 'pans', dur: 6.5, p: { on: 1 } },
+  { at: '各拿了自己的香炉', set: 'pans', dur: 6.5, p: { on: 1 } },
   { at: '外来的火', set: 'carry', dur: 7, p: { on: 1 } },
   { at: '就有火从耶和华面前出来', set: 'fire', dur: 7.5, p: { on: 1 } },
   { at: '一声不出', set: 'silent', dur: 8, p: { on: 1 } },

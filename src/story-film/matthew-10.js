@@ -48,7 +48,7 @@ export const BEATS = [
   { at: '不背起自己的十字架', set: 'beam', dur: 7.5, p: {} },
   { at: '找到自己性命的', set: 'life', dur: 8.5, p: {} },
   { at: '接待你们的，就是接待我', set: 'receive', dur: 7.5, p: {} },
-  { at: '会得到先知的赏赐', set: 'guests', dur: 7.5, p: {} },
+  { at: '会得到先知的报酬', set: 'guests', dur: 7.5, p: {} },
   { at: '一杯凉水喝', set: 'cup', dur: 8, p: {} },
 ];
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));

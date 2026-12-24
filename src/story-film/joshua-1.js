@@ -147,7 +147,7 @@ const sets = (K) => {
       prints(P, t, GOLD, 1.5, 0.036); const [x, y] = P(t); joshua(x, y - 6, 8.4, now); for (let n = 0; n < 12; n++) { const q = t - 0.07 - n * 0.022; if (q > 0) { const [a, b] = P(q); folk(a, b - 5 + (n % 3) * 5, 3.6); } }
     },
     map({ s, now }) {
-      // 从高处往下看整片地：左边大海，上面利巴嫩的雪山和香柏，右上幼发拉底河，下面旷野；一条金线把四边连起来
+      // 从高处往下看整片地：左边大海，上面黎巴嫩的雪山和香柏，右上幼发拉底河，下面旷野；一条金线把四边连起来
       const k = ramp(s, 0.8, 6.8); g.fillStyle = '#2c3a3c'; g.fillRect(L, -400, R - L, 1100); const CX = (y) => 104 - (y - 60) * 0.2 + Math.sin(y * 0.05) * 7 - (y < 60 ? (60 - y) * 0.06 : 0);
       { const q = g.createLinearGradient(0, 200, 0, 268); q.addColorStop(0, 'rgba(124,92,66,0)'); q.addColorStop(1, 'rgba(124,92,66,0.95)'); g.fillStyle = q; g.fillRect(L, 200, R - L, 500); } { const q = g.createLinearGradient(270, 0, 400, 0); q.addColorStop(0, 'rgba(112,84,64,0)'); q.addColorStop(1, 'rgba(112,84,64,0.8)'); g.fillStyle = q; g.fillRect(270, -400, R, 1100); } for (let n = 0; n < 60; n++) { const x = L + RND[n] * (R - L), y = 236 + RND[n + 60] * 60; shape([[x, y], [x + 8, y - 5, x + 18, y]]); ink('236,196,146', 0.45, 1); }
       { const P = []; for (let y = -400; y <= 340; y += 8) P.push([CX(y), y]); path([...P, [L, 340], [L, -400]]); g.closePath(); fill('#1c4474'); path(P); ink('255,236,200', 0.95, 1.8); for (let n = 0; n < 50; n++) { const y = -90 + RND[n + 130] * 380, x = CX(y) - 14 - RND[n + 190] ** 1.5 * 420, w = 8 + RND[n + 250] * 9; shape([[x - w, y], [x - w / 2, y - 3 - Math.sin(now + n), x, y], [x + w / 2, y + 3, x + w, y]]); ink(LAMP, 0.45, 1); } }

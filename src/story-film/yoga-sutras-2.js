@@ -63,7 +63,7 @@ export const BEATS = [
   { at: '不偷盗守稳了', set: 'gems', dur: 7 },
   { at: '性欲节制住了', set: 'full', dur: 7 },
   { at: '不贪占守稳了', set: 'births', dur: 7.5 },
-  { at: '对自己的身体生起厌离', set: 'clean', dur: 8 },
+  { at: '对自己的身体感到厌恶', set: 'clean', dur: 8 },
   { at: '知足，得到的是', set: 'content', dur: 6.5 },
   { at: '苦行把不干净的东西去掉', set: 'forge', dur: 7 },
   { at: '自我研读，能让人', set: 'study', dur: 7 },

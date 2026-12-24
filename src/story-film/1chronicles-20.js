@@ -13,7 +13,7 @@ export const BEATS = [
   { at: '把城拆毁了', set: 'fall', dur: 7.5, p: {} },
   { at: '上面镶着一块宝石', set: 'crown', dur: 8, p: {} },
   { at: '带出许多战利品', set: 'spoil', dur: 7, p: {} },
-  { at: '放在锯子、铁耙和斧子下面', set: 'tools', dur: 8, p: {} },
+  { at: '用锯子、铁耙和斧子锯砍他们', set: 'tools', dur: 8, p: {} },
   { at: '户沙人西比该击杀了细派', set: 'gezer', dur: 7.5, p: {} },
   { at: '像织布的人用的机轴', set: 'loom', dur: 7.5, p: {} },
   { at: '共二十四个', set: 'six', dur: 8, p: {} },

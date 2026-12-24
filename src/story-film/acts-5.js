@@ -34,7 +34,7 @@ export const BEATS = [
   b('立他作元首', 'leader', 7.5),
   b('恼怒得很', 'rage', 6.5),
   b('他名叫迦玛列', 'gamaliel', 7),
-  b('有个丢大起来', 'theudas', 7.5),
+  b('有个名叫丢大的人起来', 'theudas', 7.5),
   b('加利利人犹大', 'galilean', 7.5),
   b('就必定垮掉', 'ofmen', 7),
   b('你们就没法把他们推倒', 'ofgod', 7.5),

@@ -13,7 +13,7 @@ export const BEATS = [
   { at: '再没有器皿了', set: 'stop', dur: 7, p: {} },
   { at: '去，把油卖了', set: 'sell', dur: 7.5, p: {} },
   { at: '以利沙路过书念', set: 'shunem', dur: 7.5, p: {} },
-  { at: '给他做一间小楼房', set: 'upper', dur: 8, p: {} },
+  { at: '给他在屋顶上砌一间', set: 'upper', dur: 8, p: {} },
   { at: '我住在我自己的族人中间', set: 'people', dur: 7.5, p: {} },
   { at: '她确实没有儿子', set: 'noson', dur: 6.5, p: {} },
   { at: '她站在门口', set: 'promise', dur: 7.5, p: {} },

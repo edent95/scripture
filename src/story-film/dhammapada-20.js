@@ -11,7 +11,7 @@ export const BEATS = [
   { at: '没有别的路能让见解清净', set: 'mara', dur: 7.5, p: {} },
   { at: '怎样拔掉箭', set: 'dart', dur: 7.5, p: {} },
   { at: '如来只是指路的人', set: 'point', dur: 7.5, p: {} },
-  { at: '从魔王的捆绑里解脱', set: 'snare', dur: 7, p: {} },
+  { at: '从魔的捆绑里解脱', set: 'snare', dur: 7, p: {} },
   { at: '事物都不长久', set: 'clay', dur: 7.5, p: {} },
   { at: '事物都是苦', set: 'load', dur: 7.5, p: {} },
   { at: '不变的自我', set: 'peel', dur: 7.5, p: {} },

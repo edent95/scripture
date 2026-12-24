@@ -74,7 +74,7 @@ export const BEATS = [
   { at: '从他存着的好东西', set: 'stores', dur: 7.5, p: {} },
   { at: '每一句闲话', set: 'words', dur: 8, p: {} },
   { at: '我们想看你显一个神迹', set: 'sign', dur: 6.5, p: {} },
-  { at: '再没有神迹给它', set: 'jonah', dur: 7, p: { go: 1 } },
+  { at: '再没有记号给它', set: 'jonah', dur: 7, p: { go: 1 } },
   { at: '在地的深处三天三夜', set: 'jonah', dur: 9, p: { go: 1, earth: 1 } },
   { at: '尼尼微人', set: 'nineveh', dur: 8, p: {} },
   { at: '南方的女王', set: 'queen', dur: 8.5, p: {} },

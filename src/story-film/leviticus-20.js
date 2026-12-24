@@ -16,7 +16,7 @@ export const BEATS = [
   { at: '奸夫和奸妇都必须处死', set: 'wife', dur: 7.5, p: { on: 1 } },
   { at: '男人同男人睡觉', set: 'two', dur: 7, p: { on: 1 } },
   { at: '要用火把他和她们都烧了', set: 'burn', dur: 7, p: { on: 1 } },
-  { at: '要在本族人眼前被除掉', set: 'cut', dur: 7, p: { on: 1 } },
+  { at: '要在本族人眼前被剪除', set: 'cut', dur: 7, p: { on: 1 } },
   { at: '必没有儿女', set: 'none', dur: 7, p: { on: 1 } },
   { at: '那地把你们吐出来', set: 'spew', dur: 7.5, p: { on: 1 } },
   { at: '流奶与蜜的地', set: 'milk', dur: 8, p: { on: 1 } },

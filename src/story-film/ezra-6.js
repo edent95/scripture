@@ -22,7 +22,7 @@ export const BEATS = [
   { at: '分成班次', set: 'turns', dur: 8, p: {} },
   { at: '守逾越节', set: 'pass', dur: 7.5, p: {} },
   { at: '吃了逾越节的羊羔', set: 'eat', dur: 8, p: {} },
-  { at: '守了七天的无酵节', set: 'seven', dur: 8, p: {} },
+  { at: '守了七天的除酵节', set: 'seven', dur: 8, p: {} },
 ];
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 

@@ -24,7 +24,7 @@ export const BEATS = [
   { at: '他去攻打哈马琐巴', set: 'zobah', dur: 8, p: {} },
   { at: '他在旷野里建造了达莫', set: 'tadmor', dur: 8.5, p: {} },
   { at: '上伯和仑和下伯和仑', set: 'horon', dur: 8.5, p: {} },
-  { at: '从耶路撒冷到利巴嫩', set: 'realm', dur: 9, p: {} },
+  { at: '从耶路撒冷到黎巴嫩', set: 'realm', dur: 9, p: {} },
   { at: '所罗门征调他们服劳役', set: 'levy', dur: 8.5, p: {} },
   { at: '他们当战士、当军官', set: 'troops', dur: 8.5, p: {} },
   { at: '所罗门把法老的女儿从大卫城接上来', set: 'queen8', dur: 8.5, p: {} },

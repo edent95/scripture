@@ -79,7 +79,7 @@ export const BEATS = [
   { at: '不要评断别人', set: 'untie', dur: 7.5, p: {} },
   { at: '十足的量器', set: 'measure', dur: 8, p: {} },
   { at: '两个人不是都要掉进坑里吗', set: 'pit', dur: 7, p: {} },
-  { at: '看见你兄弟眼里的木屑', set: 'beam', dur: 6, p: {} },
+  { at: '看见你弟兄眼里的木屑', set: 'beam', dur: 6, p: {} },
   { at: '先把自己眼里的大梁弄出来', set: 'beam', dur: 7.5, p: { out: 1 } },
   { at: '没有好树结坏果子', set: 'trees', dur: 6.5, p: {} },
   { at: '从荆棘上收无花果', set: 'thorns', dur: 6.5, p: {} },

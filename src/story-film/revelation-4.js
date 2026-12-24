@@ -74,7 +74,7 @@ export const BEATS = [
   { at: '有一个宝座设在天上', set: 'seat', dur: 6.5, p: { sit: 1 } },
   { at: '看上去像碧玉和红玉髓', set: 'gems', dur: 7, p: {} },
   { at: '有一道虹围着宝座', set: 'seat', dur: 6.5, p: { sit: 1, bow: 1 } },
-  { at: '二十四个座位', set: 'hall', dur: 7, p: { chairs: 1 } },
+  { at: '二十四个宝座', set: 'hall', dur: 7, p: { chairs: 1 } },
   { at: '头上戴着金冠冕', set: 'elders', dur: 7, p: {} },
   { at: '闪电、响声和雷鸣', set: 'storm', dur: 7, p: {} },
   { at: '点着七盏火灯', set: 'fires', dur: 7, p: {} },

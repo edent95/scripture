@@ -24,7 +24,7 @@ export const BEATS = [
   { at: '这十二个人是', set: 'names', dur: 8, p: {} },
   { at: '加略人犹大', set: 'names', dur: 6, p: { last: 1 } },
   { at: '连饭都没法吃', set: 'crush', dur: 7, p: {} },
-  { at: '要把他拉回去', set: 'fetch', dur: 7, p: {} },
+  { at: '要把他抓住', set: 'fetch', dur: 7, p: {} },
   { at: '他被别西卜附着', set: 'accuse', dur: 7, p: {} },
   { at: '那个国家就站不住', set: 'realm', dur: 7, p: {} },
   { at: '那个家也站不住', set: 'split', dur: 7.5, p: {} },

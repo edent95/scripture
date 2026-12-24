@@ -586,8 +586,8 @@
      "cmp": [
       {
        "w": "guhā",
-       "note": "guhā 是「洞穴、隐秘处」，在《羯陀》里反复出现，多半指人心深处。白话这里译「隐秘之处」，后面又译「洞穴」；英文一律用 the cave，让读者看出是同一个词。",
-       "en": "Guhā means “cave, hidden place,” and recurs throughout the Katha, usually meaning the depths of the heart. The plain Chinese translates it 隐秘之处 (“hidden place”) here and 洞穴 (“cave”) later; the English always says “the cave,” so readers can see it is the same word."
+       "note": "guhā 是「洞穴、隐秘处」，在《羯陀》里反复出现，多半指人心深处。白话译「洞穴」，这里用括号注明是「隐秘之处」；英文一律用 the cave。",
+       "en": "Guhā means “cave, hidden place,” and recurs throughout the Katha, usually meaning the depths of the heart. The plain Chinese says 洞穴 (“cave”) and explains it here in brackets as 隐秘之处 (“hidden place”); the English always says “the cave.”"
       }
      ]
     },
@@ -826,8 +826,8 @@
      "cmp": [
       {
        "w": "dharma / adharma",
-       "note": "这里 dharma 和 adharma 是「对和错、善和恶」。白话用「法」「非法」，中文读者可能想到法律或佛法；英文 right and wrong 较直白。",
-       "en": "Here dharma and adharma mean “right and wrong, good and evil.” The plain Chinese uses 法 (fǎ) and 非法 (fēifǎ), which Chinese readers may take as law or Buddhist Dharma; the English “right and wrong” is more direct."
+       "note": "这里 dharma 和 adharma 是「对和错、善和恶」。白话写「善（合乎法）」「恶（违背法）」，英文 right and wrong，都照这个意思。",
+       "en": "Here dharma and adharma mean “right and wrong, good and evil.” The plain Chinese says 善 (shàn, “good”) and 恶 (è, “evil”), with “in keeping with dharma” and “against dharma” in brackets; the English says “right” and “wrong.”"
       }
      ]
     },
@@ -1108,8 +1108,8 @@
      "cmp": [
       {
        "w": "tapas",
-       "note": "tapas 本义是「热」，后来指苦行产生的那种内在的热力。吠陀神话里，宇宙就是从这种热里生出来的。白话「苦行」只取了引申义，英文 heat 取本义。",
-       "en": "Tapas originally means “heat,” and later the inner heat produced by austerity. In Vedic myth, the universe is born from this heat. The plain Chinese 苦行 (kǔxíng, “austerity”) takes only the extended sense; the English “heat” takes the original one."
+       "note": "tapas 本义是「热」，后来指苦行产生的那种内在的热力。吠陀神话里，宇宙就是从这种热里生出来的。白话「（创世的）热力」、英文 heat 都取本义。",
+       "en": "Tapas originally means “heat,” and later the inner heat produced by austerity. In Vedic myth, the universe is born from this heat. The plain Chinese 热力 (rèlì, “heat,” with “of creation” in brackets) and the English “heat” both take the original sense."
       }
      ]
     },
@@ -1193,8 +1193,8 @@
      "cmp": [
       {
        "w": "gautama",
-       "note": "这里的乔答摩是死神对那支凯多的称呼（他的族姓），不是佛陀。中文读者看到「乔答摩」很容易想到佛陀。",
-       "en": "Gautama here is Death addressing Nachiketas by his clan name, not the Buddha. Chinese readers seeing 乔答摩 (Qiáodámó, “Gautama”) easily think of the Buddha."
+       "note": "这里的乔答摩是死神对那支凯多的称呼（他的族姓），不是佛陀。中文读者看到「乔答摩」很容易想到佛陀，所以白话用括号注明。",
+       "en": "Gautama here is Death addressing Nachiketas by his clan name, not the Buddha. Chinese readers seeing 乔答摩 (Qiáodámó, “Gautama”) easily think of the Buddha, so the plain Chinese explains it in brackets."
       }
      ]
     },

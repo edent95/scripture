@@ -3671,7 +3671,7 @@
      "cmp": [
       {
        "w": "hatsir'a",
-       "note": "这个词很少见，传统译「黄蜂」。也有人认为它不是指虫子，而是「惊恐」或「瘟疫」，和上一节的「威吓」相当。本站照传统译。",
+       "note": "这个词很少见，传统译「黄蜂」。也有人认为它不是指虫子，而是「惊恐」或「瘟疫」，和上一节的「惊恐」相当。本站照传统译。",
        "en": "A rare word, traditionally \"hornet.\" Some think it means not an insect but \"panic\" or \"pestilence,\" parallel to \"terror\" in the previous verse. The translation follows the traditional rendering."
       }
      ]
@@ -3853,8 +3853,8 @@
      "cmp": [
       {
        "w": "orot techashim",
-       "note": "「塔哈什的皮」。这个词只用来说帐幕的顶盖和一种鞋，是哪种动物或哪种皮料，不能确定。白话和英文都只写成一种上好的皮料。",
-       "en": "\"Skins of tachash.\" The word is used only of the tabernacle covering and of a kind of sandal; what animal or kind of leather it means is uncertain. Both columns say only that it is a fine leather."
+       "note": "「塔哈什」这个词只用来说帐幕的顶盖和一种鞋，是哪种动物或哪种皮料，不能确定。白话写「塔哈什皮」，英文写 tahash skin，都照音写。",
+       "en": "\"Skins of tachash.\" The word is used only of the tabernacle covering and of a kind of sandal; what animal or kind of leather it means is uncertain. Both columns simply transliterate the word."
       }
      ]
     },
@@ -4899,8 +4899,8 @@
      "cmp": [
       {
        "w": "kapporet",
-       "note": "「施恩座」是和合本的叫法，白话沿用。原文这个词和「赎罪」同一个词根，指约柜上面的纯金盖子，两头有基路伯（带翅膀的天上活物）的像。",
-       "en": "The plain-Chinese column keeps the Chinese Union Version's term shī'ēnzuò (\"seat of grace\"). The Hebrew word shares its root with \"atone\" and denotes the pure gold cover on the ark, with a cherub at each end."
+       "note": "白话译「柜盖」，和合本叫「施恩座」。原文这个词和「赎罪」同一个词根，指约柜上面的纯金盖子，两头有基路伯（带翅膀的天上活物）的像。",
+       "en": "The plain-Chinese column has \"cover of the ark\"; the Chinese Union Version calls it shī'ēnzuò (\"seat of grace\"). The Hebrew word shares its root with \"atone\" and denotes the pure gold cover on the ark, with a cherub at each end."
       }
      ]
     },
@@ -5151,7 +5151,7 @@
      "cmp": [
       {
        "w": "vayyinnafash",
-       "note": "「缓了一口气」这个词出自「气息、性命」，是歇下来恢复精神的意思；同一个词在第 23 章第 12 节用在歇工的奴仆和外人身上。",
+       "note": "「缓了一口气」这个词出自「气息、性命」，是歇下来恢复精神的意思；同一个词在第 23 章第 12 节用在歇工的奴仆和寄居的人身上。",
        "en": "\"Was refreshed\" comes from the word for breath or life: to catch one's breath. The same verb is used in 23:12 of the slave and the foreigner resting from work."
       }
      ]
@@ -5730,8 +5730,8 @@
      "cmp": [
       {
        "w": "orot techashim",
-       "note": "「细皮」的原词意思不确定，古译和现代的解释各不相同（海兽皮、獾皮、染成蓝色的皮、上好的皮革）。白话和英文都取最不具体的说法。",
-       "en": "The meaning of the word behind \"fine leather\" is uncertain; ancient versions and modern proposals differ (the hide of a sea animal, badger skin, blue-dyed skin, fine leather). Both columns use the least specific rendering."
+       "note": "「塔哈什」这个词意思不确定，古译和现代的解释各不相同（海兽皮、獾皮、染成蓝色的皮、上好的皮革）。白话和英文都照音写，不断定是哪一种。",
+       "en": "The meaning of the word tahash is uncertain; ancient versions and modern proposals differ (the hide of a sea animal, badger skin, blue-dyed skin, fine leather). Both columns simply transliterate the word."
       }
      ]
     },

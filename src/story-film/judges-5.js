@@ -18,7 +18,7 @@ export const BEATS = [
   { at: '起来，巴拉', set: 'awake', dur: 7.5, p: {} },
   { at: '来的有以法莲', set: 'tribes', dur: 7.5, p: {} },
   { at: '坐在羊圈中间', set: 'fold', dur: 7.5, p: {} },
-  { at: '但人留在船上', set: 'ships', dur: 7.5, p: {} },
+  { at: '但支派的人留在船上', set: 'ships', dur: 7.5, p: {} },
   { at: '西布伦人把性命看得轻', set: 'heights', dur: 7, p: {} },
   { at: '在米吉多的水边打仗', set: 'kings', dur: 7, p: {} },
   { at: '星星从天上作战', set: 'stars', dur: 8, p: {} },

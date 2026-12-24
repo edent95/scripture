@@ -24,7 +24,7 @@ export const BEATS = [
   { at: '漏罐子', set: 'leak', dur: 7.5, p: {} },
   { at: '一伙强盗', set: 'thief', dur: 7.5, p: {} },
   { at: '什么也挡不住', set: 'seen', dur: 7, p: {} },
-  { at: '就算走开也会再回来', set: 'watch', dur: 7.5, p: {} },
+  { at: '也不会再走开', set: 'watch', dur: 7.5, p: {} },
   { at: '稳稳待着', set: 'wood', dur: 7, p: {} },
   { at: '目光要一直朝下', set: 'gaze', dur: 7.5, p: {} },
   { at: '大柱子', set: 'post', dur: 7, p: {} },

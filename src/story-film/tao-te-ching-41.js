@@ -18,7 +18,7 @@ export const BEATS = [
   { at: '质朴纯真的好像会变', set: 'pebble', dur: 7.5, p: {} },
   { at: '最大的方形没有棱角', set: 'square', dur: 8, p: {} },
   { at: '最大的器物最后完成', set: 'vat', dur: 8, p: {} },
-  { at: '最大的声音听不到声', set: 'sound', dur: 8, p: {} },
+  { at: '最大的乐音听不到声音', set: 'sound', dur: 8, p: {} },
   { at: '最大的形象没有形状', set: 'form', dur: 7.5, p: {} },
   { at: '道隐藏着', set: 'tag', dur: 7.5, p: {} },
   { at: '善于给予', set: 'lend', dur: 8, p: {} },

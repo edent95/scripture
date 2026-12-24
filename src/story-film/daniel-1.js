@@ -91,7 +91,7 @@ export const BEATS = [
   { at: '给我们蔬菜吃，给我们水喝', set: 'ask', dur: 6, p: { in: 1 } },
   { at: '然后让你看看我们的样子', set: 'test', dur: 6, p: { look: 1 }, eye: 1 },
   { at: '就试了他们十天', set: 'test', dur: 8, p: { look: 0, days: 1 } },
-  { at: '身体也更结实', set: 'test', dur: 6, p: { days: 1, well: 1 } },
+  { at: '身体也更肥壮', set: 'test', dur: 6, p: { days: 1, well: 1 } },
   { at: '美食和酒拿走', set: 'swap', dur: 6.5, p: { go: 1 } },
   { at: '各样书籍与学问', set: 'learn', dur: 7, p: { lit: 1 } },
   { at: '各样的异象和梦', set: 'dream', dur: 7.5, p: { clear: 1 } },

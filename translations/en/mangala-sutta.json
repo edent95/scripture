@@ -117,12 +117,12 @@
  "compare": [
   "这部经的关键词是 maṅgala。在佛陀的时代，它指的是「吉兆、好彩头」：出门见到什么、听到什么、碰到什么算吉利，人们为此争论不休。中文「吉祥」和英文 blessing 都把它当成一种「福气」来读，少了原来那层「预兆」的意思。整部经的妙处正在这里：天神问的是「什么是最好的兆头」，佛陀答的却全是怎么做人、怎么过日子。英文第一次出现时写 blessing，并在注里说明它原本是「吉兆」。",
   "第二个差别在中文古译。本站对照的古译出自《法句经·吉祥品》，它和巴利文这部经是同一个主题，但句子并不一一对应：开头问话的是「梵志道士」而不是天神，中间多了「不婬于女色」，第 12 段完全换成了「离贪欲、愚痴、瞋恚」。英文直接从巴利文译，所以这些出入只在注里点出对英文读者重要的几处。",
-  "第三个差别在第 12 段的 lokadhammā「世间法」。巴利文只用一个词，指的是固定的八样：得与失、名与无名、毁与誉、乐与苦。白话把它展开成「得失、毁誉、苦乐」，英文写 the ups and downs of the world，再在注里列出八样。"
+  "第三个差别在第 12 段的 lokadhammā「世间法」。巴利文只用一个词，指的是固定的八样：得与失、名与无名、毁与誉、乐与苦。白话写「世间的种种事」，用括号列出这八样；英文写 the ways of the world，在注里列出。"
  ],
  "compareEn": [
   "The key word in this discourse is maṅgala. In the Buddha's day it meant an \"auspicious sign, a good omen\": what you see, hear or touch on leaving the house that counts as lucky, a topic people argued about endlessly. Chinese 吉祥 (jíxiáng, \"auspicious, lucky\") and English \"blessing\" both read it as a kind of good fortune and lose the original sense of \"omen.\" That is exactly the point of the whole discourse: the deity asks what the best omen is, and every answer the Buddha gives is about how to live. On its first appearance the English says \"blessing\" and the note explains that the word originally meant an omen.",
   "The second difference is the classical Chinese. The old Chinese parallel shown on the Chinese page comes from the \"Blessings\" chapter of the Chinese Dharmapada. It shares the theme with this Pali discourse, but the lines do not match one for one: the questioner at the start is 梵志道士 (fànzhì dàoshì, \"brahmins and ascetics\") rather than a deity, it adds \"not indulging in women,\" and verse 12 is replaced entirely by \"leaving greed, delusion and anger.\" The English follows the Pali directly, so only the differences that matter for English readers are noted.",
-  "The third difference is lokadhammā, \"the ways of the world,\" in verse 12. The Pali uses a single word for a fixed set of eight: gain and loss, fame and obscurity, blame and praise, pleasure and pain. The plain Chinese unpacks it as 得失、毁誉、苦乐 (\"gain and loss, blame and praise, pain and pleasure\"); the English says \"the ups and downs of the world\" and lists the eight in a note."
+  "The third difference is lokadhammā, \"the ways of the world,\" in verse 12. The Pali uses a single word for a fixed set of eight: gain and loss, fame and obscurity, blame and praise, pleasure and pain. The plain Chinese says 世间的种种事 (\"the various things of the world\") and lists the eight in brackets; the English says \"the ways of the world\" and lists them in a note."
  ],
  "chapters": [
   {
@@ -239,8 +239,8 @@
      "cmp": [
       {
        "w": "lokadhammehi",
-       "note": "loka-dhamma「世间法」是固定的八样：得与失、名与无名、毁与誉、乐与苦。白话展开成六样，英文写 the ways of the world。古译这一段完全换成了「离贪欲、愚痴、瞋恚」。",
-       "en": "Loka-dhamma, \"worldly conditions,\" is a fixed set of eight: gain and loss, fame and obscurity, blame and praise, pleasure and pain. The plain Chinese lists six of them; the English says \"the ways of the world.\" The classical Chinese replaces this whole verse with leaving greed, delusion and anger."
+       "note": "loka-dhamma「世间法」是固定的八样：得与失、名与无名、毁与誉、乐与苦。白话写「世间的种种事」，用括号列出这八样；英文写 the ways of the world。古译这一段完全换成了「离贪欲、愚痴、瞋恚」。",
+       "en": "Loka-dhamma, \"worldly conditions,\" is a fixed set of eight: gain and loss, fame and obscurity, blame and praise, pleasure and pain. The plain Chinese says 世间的种种事 (\"the various things of the world\") and lists the eight in brackets; the English says \"the ways of the world.\" The classical Chinese replaces this whole verse with leaving greed, delusion and anger."
       }
      ]
     },

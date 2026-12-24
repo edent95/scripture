@@ -1412,8 +1412,8 @@
      "cmp": [
       {
        "w": "pañcanūnakāḥ",
-       "note": "梵文是「差一点到五千」，比散文部分的「大约五千」更具体。鸠摩罗什译「其数有五千」把零头去掉了。",
-       "en": "The Sanskrit says \"five thousand less a few,\" a little more exact than the prose's \"about five thousand.\" Kumarajiva's 其数有五千 (qí shù yǒu wǔqiān, \"their number was five thousand\") rounds it off."
+       "note": "梵文是「五千，一个不少」（na 加 ūna，「不缺」）。白话「足足五千」、英文 fully five thousand 照译；鸠摩罗什译「其数有五千」，意思一样。",
+       "en": "The Sanskrit says “five thousand, not one short” (na + ūna, “not lacking”). The plain Chinese 足足五千 (“a full five thousand”) and the English “fully five thousand” follow it; Kumarajiva's 其数有五千 (qí shù yǒu wǔqiān, “their number was five thousand”) says the same."
       }
      ]
     },
@@ -2160,8 +2160,8 @@
      "cmp": [
       {
        "w": "parivañcitu pāpacittaiḥ",
-       "note": "「被坏念头欺骗了」。英文、白话都译成被自己的错误念头所骗；鸠摩罗什作「云何而自欺」，变成反问自己。",
-       "en": "\"Cheated by wrong thoughts.\" The English and plain Chinese both say he was deceived by his own wrong thinking; Kumarajiva turns it into a rhetorical question, 云何而自欺 (yúnhé ér zì qī, \"why did I deceive myself?\")."
+       "note": "「被坏念头欺骗了」。英文、白话都译成被自己的坏念头所骗；鸠摩罗什作「云何而自欺」，变成反问自己。",
+       "en": "\"Cheated by evil thoughts.\" The English and plain Chinese both say he was deceived by his own evil thoughts; Kumarajiva turns it into a rhetorical question, 云何而自欺 (yúnhé ér zì qī, \"why did I deceive myself?\")."
       }
      ]
     },
@@ -6443,8 +6443,8 @@
      "cmp": [
       {
        "w": "dharmagaganābhyudgatarāja",
-       "note": "佛名字面是「在法的虚空中升起的王」。白话译「法云涌起王」，把「虚空」换成了「云」；鸠摩罗什只取后半，译「空王佛」。",
-       "en": "The name literally means \"king risen up in the sky of the Dharma.\" The plain Chinese 法云涌起王 (fǎ yún yǒngqǐ wáng) turns \"sky\" into \"cloud\"; Kumarajiva keeps only part of it: 空王佛 (Kōngwáng Fó, \"Buddha King of Space\")."
+       "note": "佛名字面是「在法的虚空中升起的王」。白话「法虚空高升王」照字面；鸠摩罗什只取后半，译「空王佛」。",
+       "en": "The name literally means \"king risen up in the sky of the Dharma.\" The plain Chinese 法虚空高升王 (fǎ xūkōng gāoshēng wáng) follows it; Kumarajiva keeps only part of it: 空王佛 (Kōngwáng Fó, \"Buddha King of Space\")."
       }
      ]
     },
@@ -7036,8 +7036,8 @@
      "cmp": [
       {
        "w": "suvarṇasūtrāṣṭāpadanibaddhā",
-       "note": "aṣṭāpada 是八格棋盘，意思是用金绳把地面界成棋盘格。英文 marked off like a checkerboard 照这个画面；白话和鸠摩罗什「以界八道」把「八」理解成八条道路。",
-       "en": "Aṣṭāpada is an eight-square game board, so the ground is laid out in a checkerboard with golden cords. The English \"like a checkerboard\" keeps that picture; the plain Chinese and Kumarajiva's 以界八道 (yǐ jiè bā dào, \"marking off eight roads\") take the \"eight\" as eight roads."
+       "note": "aṣṭāpada 是八格棋盘，意思是用金绳把地面界成棋盘格。英文 marked off like a checkerboard、白话「棋盘般的方格」都照这个画面；鸠摩罗什「以界八道」把「八」理解成八条道路。",
+       "en": "Aṣṭāpada is an eight-square game board, so the ground is laid out in a checkerboard with golden cords. The English \"like a checkerboard\" and the plain Chinese 棋盘般的方格 (\"checkerboard squares\") keep that picture; Kumarajiva's 以界八道 (yǐ jiè bā dào, \"marking off eight roads\") takes the \"eight\" as eight roads."
       },
       {
        "w": "apagatedavamanuṣyāsurakāyā",
@@ -8496,7 +8496,7 @@
       {
        "w": "koṭī",
        "note": "koṭi 一般作「千万」解，白话照这个折算，把「koṭi 分之一」写成「一千万分之一」，「百 koṭi」那一项写成「十亿分之一」。梵文数目本来就是夸张的修辞；英文保留 koti 不折算。",
-       "en": "Koti is usually taken as ten million; here the plain Chinese renders “a koti-th” as 一亿分之一 (“one hundred-millionth”) and “a hundred kotis” as 百亿 (“ten billion”), treating koti as 亿 (yì, a hundred million). The numbers are rhetorical anyway, but the conversion isn't consistent; the English keeps “koti” untranslated."
+       "en": "Koti is usually taken as ten million; here the plain Chinese follows that, writing “a koti-th” as 一千万分之一 (“one ten-millionth”) and “a hundred-koti-th” as 十亿分之一 (“one billionth”). The numbers are rhetorical anyway; the English keeps “koti” untranslated."
       }
      ]
     },
@@ -9614,8 +9614,8 @@
      "cmp": [
       {
        "w": "suvarṇasūtrāṣṭāpadavinaddhām",
-       "note": "aṣṭāpada 本指八格一行的棋盘，这里说地面用金绳拉出棋盘般的格子。白话「八条道路」、鸠摩罗什「以界八道」都按「八道」理解。英文 a checkerboard of eight paths 两边兼顾，但原意更像棋盘格。",
-       "en": "Aṣṭāpada originally means a board of eight squares a side, a checkerboard; the ground is marked off into such squares by gold cords. The plain Chinese 八条道路 (bā tiáo dàolù, “eight roads”) and Kumarajiva's 以界八道 (“marking out eight paths”) both read it as “eight paths.” The English “a checkerboard of eight paths” tries to keep both, though the original image is closer to a checkerboard."
+       "note": "aṣṭāpada 本指八格一行的棋盘，这里说地面用金绳拉出棋盘般的格子。白话「棋盘般的方格」、英文 like a checkerboard 都照这个画面；鸠摩罗什「以界八道」按「八条道路」理解。",
+       "en": "Aṣṭāpada originally means a board of eight squares a side, a checkerboard; the ground is marked off into such squares by gold cords. The plain Chinese 棋盘般的方格 (“checkerboard squares”) and the English “checkerboard” keep that picture; Kumarajiva's 以界八道 (“marking out eight paths”) reads it as eight roads."
       }
      ]
     },
@@ -10441,8 +10441,8 @@
      "cmp": [
       {
        "w": "svayaṃbhu so paśyati nānyi sattvāḥ",
-       "note": "这句最自然的读法是「他自己看得见，别的众生看不见」，svayaṃ 是「自己」。白话把 svayaṃbhu 当成名词「自证者」，意思还在，但多了一层原文未必有的称号。鸠摩罗什「唯独自明了，余人所不见」和英文的读法一致。「镜子背面」是古印度的金属镜：磨亮的那一面叫作背。",
-       "en": "The most natural reading is “he sees it himself; other beings do not,” with svayaṃ meaning “himself.” The plain Chinese takes svayaṃbhu as a noun, 自证者 (zìzhèngzhě, “the self-realized one”), which keeps the meaning but adds a title the text may not intend. Kumarajiva's 唯独自明了，余人所不见 (“only he himself sees clearly; others do not see”) agrees with the English. “The back of a mirror”: ancient Indian mirrors were polished metal, and the polished face was called its back."
+       "note": "这句最自然的读法是「他自己看得见，别的众生看不见」，svayaṃ 是「自己」。白话、英文和鸠摩罗什「唯独自明了，余人所不见」都这样读；也有人把 svayaṃbhu 当成名词「自证者」。「镜子背面」是古印度的金属镜：磨亮的那一面叫作背。",
+       "en": "The most natural reading is “he sees it himself; other beings do not,” with svayaṃ meaning “himself.” The plain Chinese, the English and Kumarajiva's 唯独自明了，余人所不见 (“only he himself sees clearly; others do not see”) all read it this way; svayaṃbhu could also be taken as a noun, “the self-realized one.” “The back of a mirror”: ancient Indian mirrors were polished metal, and the polished face was called its back."
       }
      ]
     },
@@ -10626,8 +10626,8 @@
      "cmp": [
       {
        "w": "dūrata eva",
-       "note": "梵文只说他「从远处」高声喊话；白话译成「远远地避开，仍然高声说道」，是照鸠摩罗什「避走远住，犹高声唱言」补出了「避开」的动作。英文照梵文。",
-       "en": "The Sanskrit just says he called out loudly “from a distance”; the plain Chinese's 远远地避开 (“moved well out of the way”) supplies the act of retreating from Kumarajiva's 避走远住 (“ran off and stood far away”). The English follows the Sanskrit."
+       "note": "梵文只说他「从远处」高声喊话；白话、英文照梵文。鸠摩罗什「避走远住，犹高声唱言」多了「避开」的动作。",
+       "en": "The Sanskrit just says he called out loudly “from a distance”; the plain Chinese and the English follow it. Kumarajiva's 避走远住 (“ran off and stood far away”) adds the act of retreating."
       }
      ]
     },
@@ -10723,8 +10723,8 @@
      "cmp": [
       {
        "w": "bhikṣūṇa ca bhikṣuṇī ca upāsikāś",
-       "note": "偈颂里列的是比丘、比丘尼和女居士，和前面散文（五百菩萨、五百比丘尼、五百女居士）不完全对应。白话写成「比丘（尼）们」来兼顾两边；英文照偈颂字面译。",
-       "en": "The verse lists monks, nuns, and laywomen, which doesn't quite match the prose above (five hundred bodhisattvas, five hundred nuns, five hundred laywomen). The plain Chinese writes 比丘（尼）们 (“monks (nuns)”) to cover both; the English follows the verse literally."
+       "note": "偈颂里列的是比丘、比丘尼和女居士，和前面散文（五百菩萨、五百比丘尼、五百女居士）不完全对应。白话、英文都照偈颂字面译。",
+       "en": "The verse lists monks, nuns, and laywomen, which doesn't quite match the prose above (five hundred bodhisattvas, five hundred nuns, five hundred laywomen). The plain Chinese and the English both follow the verse literally."
       }
      ]
     },
@@ -10785,8 +10785,8 @@
      "cmp": [
       {
        "w": "viśiṣṭacāritra",
-       "note": "名字意思是「殊胜的行持」。鸠摩罗什译「上行」，英文音写并在括号里给出意思。这一段世尊对上行的称赞，罗什本没有译。",
-       "en": "The name means “excellent conduct.” Kumarajiva renders it 上行 (Shàngxíng, “superior practice”); the English transliterates it and gives the meaning in parentheses. Kumarajiva does not translate this praise of Vishishtacharitra."
+       "note": "名字意思是「殊胜的行持」。白话照字面译「殊胜行」，鸠摩罗什译「上行」，英文音写并在括号里给出意思。这一段世尊对殊胜行的称赞，罗什本没有译。",
+       "en": "The name means “excellent conduct.” The plain Chinese 殊胜行 (Shūshèngxíng) translates it literally; Kumarajiva renders it 上行 (Shàngxíng, “superior practice”); the English transliterates it and gives the meaning in parentheses. Kumarajiva does not translate this praise of Vishishtacharitra."
       }
      ]
     },
@@ -12784,7 +12784,7 @@
       {
        "w": "aurabhrika-kaukkuṭika-saukarika",
        "note": "这几个词指以羊、鸡、猪为业的人，在印度通常是屠宰贩卖牲畜的行业，所以被列为不宜亲近。白话译「宰卖羊的、宰卖鸡的、宰卖猪的」；英文译成 butchers / dealers，鸠摩罗什也写「屠儿、畜猪羊鸡狗」。",
-       "en": "These words refer to people who make a living from sheep, chickens and pigs, in India usually the trades of slaughtering and selling livestock, which is why they are listed as people to keep away from. The plain Chinese 养羊的、养鸡的、养猪的 (“people who raise sheep, chickens, pigs”) sounds like ordinary farmers; the English uses “butchers” and “dealers,” and Kumarajiva likewise writes 屠儿 (túr, “butchers”)."
+       "en": "These words refer to people who make a living from sheep, chickens and pigs, in India usually the trades of slaughtering and selling livestock, which is why they are listed as people to keep away from. The plain Chinese 宰卖羊的、宰卖鸡的、宰卖猪的 (“those who slaughter and sell sheep, chickens, pigs”) says so; the English uses “butchers” and “dealers,” and Kumarajiva likewise writes 屠儿 (túr, “butchers”)."
       }
      ]
     },

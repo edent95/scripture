@@ -36,7 +36,7 @@ export const BEATS = [
   { at: '清净的梵行', set: 'pure', dur: 7.5, p: {} },
   { at: '看见圣者的真理', set: 'truths', dur: 7.5, p: {} },
   { at: '亲证涅槃', set: 'cool', dur: 8, p: {} },
-  { at: '毁誉、苦乐触碰时', set: 'touch', dur: 7, p: {} },
+  { at: '被世间的种种事触碰时', set: 'touch', dur: 7, p: {} },
   { at: '心不动摇', set: 'touch', dur: 7, p: { hold: 1 } },
   { at: '哪里都不会被打败', set: 'roads', dur: 8, p: {} },
   { at: '这就是他们最高的吉祥', set: 'morning', dur: 8, p: {} },

@@ -15,7 +15,7 @@ export const BEATS = [
   { at: '没有把凶手的儿子处死', set: 'sons', dur: 7.5, p: {} },
   { at: '岩石上的城西拉', set: 'sela', dur: 7.5, p: {} },
   { at: '他派使者去见以色列', set: 'envoy', dur: 7, p: {} },
-  { at: '利巴嫩的荆棘派人', set: 'thorn', dur: 7, p: {} },
+  { at: '黎巴嫩的荆棘派人', set: 'thorn', dur: 7, p: {} },
   { at: '有一只野兽走过', set: 'beast', dur: 7, p: {} },
   { at: '你的心就高傲起来', set: 'proud', dur: 7, p: {} },
   { at: '各人逃回自己的帐棚', set: 'flee', dur: 7.5, p: {} },

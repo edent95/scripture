@@ -26,7 +26,7 @@ export const BEATS = [
   { at: '生到兜率天', set: 'tushita', dur: 7, p: { on: 1 } },
   { at: '用我的力量护持', set: 'lend', dur: 7, p: { on: 1 } },
   { at: '佛称赞他', set: 'praise', dur: 7, p: { on: 1 } },
-  { at: '用自己的衣服盖着他们', set: 'robe', dur: 7, p: { on: 1 } },
+  { at: '把衣服覆盖在佛身上', set: 'robe', dur: 7, p: { on: 1 } },
   { at: '贪心、怨恨、嫉妒', set: 'content', dur: 7, p: { on: 1 } },
   { at: '坐到觉悟的树下', set: 'signs', dur: 9.5, p: { on: 1 } },
   { at: '不贪衣服', set: 'bowl', dur: 6.5, p: { on: 1 } },

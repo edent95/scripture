@@ -11,7 +11,7 @@ export const BEATS = [
   { at: '我们够资格是出于上帝', set: 'fill', dur: 7, p: {} },
   { at: '字句叫人死，灵叫人活', set: 'breath', dur: 8, p: {} },
   { at: '以色列的子孙因为摩西脸上的荣耀', set: 'sinai', dur: 8, p: { fade: 0 } },
-  { at: '是正在消退的', set: 'sinai', dur: 6.5, p: { fade: 1 } },
+  { at: '是正在被废去的', set: 'sinai', dur: 6.5, p: { fade: 1 } },
   { at: '更加满有荣耀了', set: 'spring', dur: 8, p: {} },
   { at: '因为这超越的荣耀', set: 'sunup', dur: 8, p: {} },
   { at: '大大地放胆直说', set: 'bold', dur: 7, p: {} },

@@ -14,14 +14,14 @@ export const BEATS = [
   { at: '还有宽广的心', set: 'breadth', dur: 8, p: {} },
   { at: '他的名声传遍四周', set: 'fame', dur: 8, p: {} },
   { at: '他说了三千句箴言', set: 'songs', dur: 8, p: {} },
-  { at: '从利巴嫩高大的香柏树', set: 'cedar', dur: 9, p: {} },
+  { at: '从黎巴嫩高大的香柏树', set: 'cedar', dur: 9, p: {} },
   { at: '就派臣仆来见他', set: 'hiram', dur: 8, p: {} },
   { at: '因为四围的战事', set: 'rest', dur: 8.5, p: {} },
-  { at: '派人在利巴嫩砍香柏木', set: 'fell', dur: 8.5, p: {} },
+  { at: '派人在黎巴嫩砍香柏木', set: 'fell', dur: 8.5, p: {} },
   { at: '希兰非常高兴', set: 'glad', dur: 7.5, p: {} },
   { at: '编成木筏', set: 'rafts', dur: 9, p: {} },
   { at: '两个人之间有了平安', set: 'pact', dur: 8.5, p: {} },
-  { at: '每月一万人轮流去利巴嫩', set: 'shifts', dur: 9, p: {} },
+  { at: '每月一万人轮流去黎巴嫩', set: 'shifts', dur: 9, p: {} },
   { at: '在山上凿石头的人', set: 'quarry', dur: 8, p: {} },
   { at: '用来给殿打地基', set: 'ready', dur: 8.5, p: {} },
 ];
@@ -31,7 +31,7 @@ const sets = (K) => {
   const { g, at, ell, fill, horse, ink, path, ring, seg, sky } = K;
   const S = reign(K), { above, bowl, box, camel, cart, chamber, city, crown, curve, day, dots, fade, haze, hill, house, jar, land, loaf, one, ox, prints, quad, road, rock, sack, say, shape, sheep, smoke, sol, spear, table, throne, vision, who, wisp } = S;
   const hiram = (x, y, r, now, a = 1) => { who(x, y, r, now, HIRAM, a); crown(x, y - r * 1.2, r / 8.5, a); };
-  /** 一层层平着伸开的香柏树，像利巴嫩山上那种；底在 (x, y)，高约 100 */
+  /** 一层层平着伸开的香柏树，像黎巴嫩山上那种；底在 (x, y)，高约 100 */
   const arz = (x, y, k, now, { a = 1, rot = 0, bare = 0 } = {}) => fade(a, () => at(x, y, rot, () => { g.scale(k, k); shape([[-6, 0], [-4, -30, -3, -92], [3, -92], [4, -30, 7, 0]]); g.closePath(); fill('#6a4630'); ink(CEDAR, 1, 1.4 / k ** 0.4); if (bare < 0.99) fade(1 - bare, () => [[-16, -40, 34], [14, -50, 38], [-10, -62, 44], [10, -74, 42], [-4, -86, 40], [2, -95, 28]].forEach(([u, v, w], n) => { const j = Math.sin(now * 0.9 + n + x) * 0.8; shape([[u - w + j, v + 3], [u - w * 0.7, v - 6, u - w * 0.3, v - 6], [u, v - 12, u + w * 0.34, v - 6], [u + w * 0.76, v - 7, u + w + j, v + 2], [u + w * 0.4, v + 7, u, v + 4], [u - w * 0.5, v + 8, u - w + j, v + 3]]); g.closePath(); fill(n % 2 ? '#24564c' : '#1d4a44'); ink(LEAF, 0.85, 1.1 / k ** 0.4); })); }));
   const log = (x, y, w, k = 1) => { box(x, y - 8 * k, w, 8 * k, '#7a4e30', CEDAR, 1, 1.1); seg(x + 6, y - 5 * k, x + w * 0.6, y - 5 * k, CEDAR, 0.45, 0.8); ell(x + w, y - 4 * k, 3 * k, 4 * k); fill('#a87448'); ink(CEDAR, 1, 0.9); };
   const sea = (y0, now, y1 = 700) => { g.fillStyle = '#1d4a70'; g.fillRect(L, y0, R - L, y1 - y0); seg(L, y0, R, y0, '150,206,240', 0.7, 1.2); for (let n = 0; n < 60; n++) { const v = RND[n + 60] ** 1.4, y = y0 + 6 + v * 150, w = lerp(8, 34, v), x = L + (((RND[n] * (R - L) + now * lerp(3, 9, v)) % (R - L)) + (R - L)) % (R - L); if (y < y1) seg(x, y, x + w, y, '160,212,246', lerp(0.25, 0.6, v), 1.2); } };

@@ -21,7 +21,7 @@ export const BEATS = [
   { at: '这是继承人', set: 'heir', dur: 6.5, p: {} },
   { at: '扔到葡萄园外面', set: 'cast', dur: 6.5, p: {} },
   { at: '把葡萄园交给别人', set: 'others', dur: 7, p: {} },
-  { at: '盖房子的人丢掉的那块石头', set: 'corner', dur: 8, p: {} },
+  { at: '盖房子的人弃绝不用的那块石头', set: 'corner', dur: 8, p: {} },
   { at: '摔在那块石头上', set: 'shatter', dur: 7, p: {} },
   { at: '却又怕百姓', set: 'grab', dur: 6.5, p: {} },
   { at: '派了几个探子', set: 'spies', dur: 7, p: {} },

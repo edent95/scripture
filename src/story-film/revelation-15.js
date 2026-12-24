@@ -40,7 +40,7 @@ export function endProps(K) {
 
 export const BEATS = [
   { at: '天上有另一个兆头', set: 'sign', dur: 7, p: {} },
-  { at: '掌管着七样灾祸', set: 'share', dur: 7.5, p: {} },
+  { at: '掌管着七样灾害', set: 'share', dur: 7.5, p: {} },
   { at: '掺着火', set: 'sea', dur: 7, p: { fire: 1 } },
   { at: '拿着上帝的琴', set: 'harps', dur: 7, p: { come: 1 } },
   { at: '摩西（传下犹太律法的人）的歌', set: 'song', dur: 8, p: {} },

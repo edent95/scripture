@@ -6,7 +6,7 @@
 //       帐幕占 X 0–30、Y 0–10、Z 0–10，门口朝东（X = 30）。(ox, oy) 这一点落在画面的 (x, y)；k = 一肘几点。
 //       默认从东南上方看：看得见南面和门口。back: 1 从西南上方看：看得见南面和后面（西面）。V.shift(dx, dy) 整个挪开几肘（放进院子用）。
 //   T.shrine(V, now, o)  整座帐幕，o 里每一项 0–1（或件数）：south 20、north 20、west 8 立了几块板；gold 包金；bars 横闩；
-//       linen 细麻幔子、goat 山羊毛罩棚、ram 染红的公羊皮、hide 上好的皮料（一层层盖上去，成一座软的长帐，板壁只在没盖布时露出来）；ground 脚下淡淡的地面和影子、ropes 拉绳和铜橛（都默认画，0 = 不画）；veil 隔幔；screen 门帘；cut 1 = 拿掉南墙和顶看里面；ark table lamps incense 放不放。
+//       linen 细麻幔子、goat 山羊毛罩棚、ram 染红的公羊皮、hide 塔哈什皮（一层层盖上去，成一座软的长帐，板壁只在没盖布时露出来）；ground 脚下淡淡的地面和影子、ropes 拉绳和铜橛（都默认画，0 = 不画）；veil 隔幔；screen 门帘；cut 1 = 拿掉南墙和顶看里面；ark table lamps incense 放不放。
 //   T.frontView(o) 从门口看的镜头；T.outline(V) 只有金线的样式；T.sinai(x, y, k, now, lit) 有云的西奈山；T.loops(now, o) 近看环扣和钩子。
 //   T.court(V, now, o)   院子 100×50 肘、高 5 肘：south north west east gate 各围了几成；inner() 画在院子中间的东西。镜头用 T.courtView({ x, y, k })。
 //   T.ark T.table T.lampstand T.incense T.altar T.laver (V, X, Y, now, o)  器物，都按经文的肘数，中间放在 (X, Y)。近看就用 T.near({ x, y, k }) 当镜头、X = Y = 0。
@@ -50,7 +50,7 @@ export function tabernacle(K) {
   });
   /** 一幅山羊毛幔子：深色、粗，直纹 */
   const hair = (F, u0, u1, v0, v1, { a = 1, w = 0.8, dens = 5 } = {}) => fade(a, () => { face(F, u0, v0, u1, v1, '#3a2f36'); g.beginPath(); for (let m = 1; m < dens; m++) { const u = lerp(u0, u1, m / dens); g.moveTo(...F(u, v0)); g.lineTo(...F(u, v1)); } ink(GOAT, 0.34, w * 0.8); face(F, u0, v0, u1, v1, null, GOAT, 0.95, w); });
-  /** 一张张皮拼的盖。kind: ram 染红的公羊皮，hide 上好的皮料 */
+  /** 一张张皮拼的盖。kind: ram 染红的公羊皮，hide 塔哈什皮 */
   const skins = (F, u0, u1, v0, v1, kind, { a = 1, size = 4.6, flaps = 0 } = {}) => fade(a, () => { const [c, d, l] = kind === 'ram' ? ['#8c332c', '#7d2b28', '240,134,108'] : ['#544a68', '#4b425f', '204,192,226'], W = u1 - u0, H = v1 - v0, nu = Math.max(1, Math.round(W / size)), N = nu * 8, low = []; for (let q = 0; q <= N; q++) { const t = q / N, m = (t * nu) % 1; low.push([u0 + W * t, v1 - flaps * (0.55 * Math.sin(Math.PI * m) ** 0.7 + 0.18 * RND[q % 60])]); }
     const edge = () => { path([F(u0, v0), F(u1, v0), ...low.slice().reverse().map(([u, v]) => F(u, v))]); g.closePath(); }; edge(); fill(c); for (let i = 0; i < nu; i++) if (i % 2) face(F, u0 + (W * i) / nu, v0, u0 + (W * (i + 1)) / nu, v1 - flaps * 0.7, d);
     const seam = (p, q) => { const n = Math.max(3, Math.round(Math.hypot(q[0] - p[0], q[1] - p[1]) * 1.3)); for (let m = 0; m < n; m++) { const [x0, y0] = F(lerp(p[0], q[0], (m + 0.15) / n), lerp(p[1], q[1], (m + 0.15) / n)), [x1, y1] = F(lerp(p[0], q[0], (m + 0.7) / n), lerp(p[1], q[1], (m + 0.7) / n)); g.moveTo(x0, y0); g.lineTo(x1, y1); } }; g.beginPath(); for (let i = 1; i < nu; i++) seam([u0 + (W * i) / nu, v0], [u0 + (W * i) / nu, v1 - flaps * 0.1]); for (let i = 0; i < nu; i++) { const v = v0 + H * (i % 2 ? 0.36 : 0.62); seam([u0 + (W * i) / nu, v], [u0 + (W * (i + 1)) / nu, v]); } ink(l, 0.75, 0.9);
@@ -265,7 +265,7 @@ export const BEATS = [
   { at: '垂在帐幕的后面', set: 'tail', dur: 6, p: { on: 1 } },
   { at: '左右两边也各多出一肘', set: 'side', dur: 6, p: { on: 1 } },
   { at: '染红的公羊皮', set: 'cover', dur: 5, p: { ram: 1, hide: 0 } },
-  { at: '用的是上好的皮料', set: 'cover', dur: 5, p: { ram: 1, hide: 1 } },
+  { at: '用的是塔哈什皮', set: 'cover', dur: 5, p: { ram: 1, hide: 1 } },
   { at: '用皂荚木做竖板', set: 'tree', dur: 7, p: { on: 1 } },
   { at: '下端有两个榫头', set: 'tenon', dur: 6.5, p: { on: 1 } },
   { at: '朝南的一面立二十块板', set: 'build', dur: 7, p: { s: 20, n: 0 } },

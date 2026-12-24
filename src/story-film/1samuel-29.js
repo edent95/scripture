@@ -15,7 +15,7 @@ export const BEATS = [
   { at: '我没有在他身上找到一点过错', set: 'line', dur: 6.5, p: { ask: 1, stand: 1 } },
   { at: '免得他在战场上成了我们的对头', set: 'turn', dur: 7.5, p: {} },
   { at: '他拿什么跟他的主人和好呢', set: 'price', dur: 7, p: {} },
-  { at: '大卫杀敌数万', set: 'dance', dur: 8, p: {} },
+  { at: '大卫杀了他的万万', set: 'dance', dur: 8, p: {} },
   { at: '你是正直的', set: 'honest', dur: 7, p: {} },
   { at: '现在你回去吧', set: 'goback', dur: 6.5, p: {} },
   { at: '我做了什么', set: 'plead', dur: 6.5, p: {} },

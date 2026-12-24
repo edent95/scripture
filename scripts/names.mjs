@@ -792,7 +792,6 @@ const BIBLE = `
 波提非拉|Potiphera
 亚西纳|Asenath
 法路|Pallu
-希斯伦|Hezron
 迦米|Carmi
 耶母利|Jemuel
 雅悯|Jamin
@@ -1072,7 +1071,6 @@ const BIBLE = `
 比罗|Beeroth
 摩西拉|Moserah
 谷歌大|Gudgodah
-利巴嫩|Lebanon
 亚摩利人|Amorites/Amorite
 迦南人|Canaanites/Canaanite
 赫人|Hittites/Hittite/Heth
@@ -1146,6 +1144,7 @@ const BIBLE = `
 益兰|Ithran
 基兰|Cheran
 米希他别|Mehetabel
+哈达珥|Hadar
 哈达|Hadad/Hadar
 撒发那忒巴内亚|Zaphenath-paneah
 尼母利|Nemuel
@@ -1994,7 +1993,7 @@ const BIBLE = `
 哈西努|Hassenuah
 毗莱雅|Pelaiah
 玛他提雅|Mattithiah
-多单|Rodanim
+罗单|Rodanim
 押德别|Adbeel
 荷幔|Homam
 哈默兰|Hamran

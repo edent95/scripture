@@ -19,7 +19,7 @@ export const BEATS = [
   { at: '往一座叫拿因的城去', set: 'nain', dur: 6.5, p: {} },
   { at: '正碰上有人抬着', set: 'gate', dur: 7, p: { meet: 1 } },
   { at: '就怜悯她', set: 'weep', dur: 6.5, p: {} },
-  { at: '按住抬尸首的架子', set: 'bier', dur: 6.5, p: { touch: 1 } },
+  { at: '碰了碰抬尸首的架子', set: 'bier', dur: 6.5, p: { touch: 1 } },
   { at: '那死人坐了起来', set: 'bier', dur: 7, p: { touch: 1, rise: 1 } },
   { at: '大家都敬畏起来', set: 'awe', dur: 6, p: {} },
   { at: '这个消息传遍了', set: 'news', dur: 7, p: {} },

@@ -27,7 +27,7 @@ export const BEATS = [
   { at: '色与空', set: 'form', dur: 7, p: { on: 1 } },
   { at: '虚空是另一回事', set: 'space', dur: 7.5, p: { on: 1 } },
   { at: '眼与色', set: 'senses', dur: 8, p: { on: 1 } },
-  { at: '布施的本性就是一切智', set: 'gift', dur: 7.5, p: { on: 1 } },
+  { at: '一切智就是以布施为本性', set: 'gift', dur: 7.5, p: { on: 1 } },
   { at: '三道解脱的门', set: 'doors', dur: 7.5, p: { on: 1 } },
   { at: '佛、法、僧', set: 'jewels', dur: 7, p: { on: 1 } },
   { at: '有身本身就是灭', set: 'cloud', dur: 7, p: { on: 1 } },

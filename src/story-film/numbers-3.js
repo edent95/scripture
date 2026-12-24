@@ -9,7 +9,7 @@ import { camp12 } from './numbers-2.js';
 
 const RND = (() => { const r = seeded(403); return Array.from({ length: 900 }, () => r()); })();
 export const BEATS = [
-  ['亚伦有四个儿子', 'four', 7], ['献上不合规定的火', 'strange', 8], ['剩下以利亚撒和以他玛', 'two', 7],
+  ['亚伦有四个儿子', 'four', 7], ['献上外来的火', 'strange', 8], ['剩下以利亚撒和以他玛', 'two', 7],
   ['叫利未支派近前来', 'near', 7.5], ['看守会幕的一切器具', 'keep', 7.5], ['祭司的职分只归亚伦', 'door', 7],
   ['利未人要归上帝', 'swap', 8], ['说的是他们离开埃及的那一夜', 'egypt', 8],
   ['这一次连小孩也数', 'month', 7.5], ['利未有三个儿子', 'three', 7.5],

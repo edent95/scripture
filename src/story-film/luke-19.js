@@ -1,4 +1,4 @@
-// 《路加福音》第 19 章故事版的画面：桑树上的税吏长、十锭银子、骑驴驹进耶路撒冷、为城哭、圣殿。
+// 《路加福音》第 19 章故事版的画面：野无花果树上的税吏长、十锭银子、骑驴驹进耶路撒冷、为城哭、圣殿。
 // 光的说法（全书一致）：耶稣 金，门徒 稍大的蓝白，众人与税吏 蓝白，法利赛人、文士、祭司长 淡紫，王 紫加冠，兵丁与仇敌 红。撒该是外面带一圈的蓝白。
 // 比喻里：接受王位的贵族 紫（得了王位才有冠），仆人 蓝白，不要他作王的人 红。
 // 第 20、21 章共用的布景也在这里：lukeProps(K)。圣殿、城、房子、柱廊和第 1 章画成同一个样子。
@@ -113,7 +113,7 @@ export function lukeProps(K) {
     for (let n = 0; n < 7; n++) seg(16 + n * 2.2, -47 - n * 2.7, 12 + n * 2.2, -51 - n * 2.8, '40,38,56', 1, 1.8); seg(38, -68, 45, -52, WOOD, 1, 1.6); seg(36, -55, 48, -47, WOOD, 1, 1.4);
     if (cloak > 0.01) [['#8a4a4e', -20, 12, 0], ['#3f6a84', -11, 20, 4]].forEach(([c, a, b, d], n) => { const q = cl(cloak * 2 - n); if (q <= 0) return; g.save(); g.globalAlpha *= q; g.translate(0, (1 - q) * -26); shape([[a, -47], [(a + b) / 2, -44, b, -47], [b + 3, -30 + d, b + 1, -20 + d], [(a + b) / 2, -17 + d, a - 1, -20 + d], [a - 3, -32, a, -47]]); g.closePath(); fill(c); ink('255,226,170', 1, 1.2); seg(a - 1, -24 + d, b + 1, -24 + d, GOLD, 0.9, 1.2); g.restore(); });
   });
-  /** 桑树（无花果叶的那种）：树干短而粗，枝子低低地伸开。front 0 只画后面，1 只画前面一点叶子（人藏在中间） */
+  /** 野无花果树：树干短而粗，枝子低低地伸开。front 0 只画后面，1 只画前面一点叶子（人藏在中间） */
   const sycamore = (x, y, k, now, front = 0) => at(x, y, 0, () => {
     g.scale(k, k); const blob = (a, b, r) => { const w = Math.sin(now * 0.7 + a) * 0.9; ell(a + w, b, r, r * 0.74); fill('#28504e'); ink('160,206,178', 0.9, 1.1); for (let n = 0; n < 7; n++) { const t = n * 2.4, q = r * 0.62 * Math.sqrt((n + 0.5) / 7); ell(a + w + Math.cos(t) * q, b + Math.sin(t) * q * 0.7, 2.6, 1.7, t); fill('rgba(170,214,184,0.55)'); } for (let n = 0; n < 2; n++) { ell(a + w - r * 0.4 + n * r * 0.7, b + r * 0.3, 1.9, 2.1); fill('#d08a5a'); } };
     if (front) { blob(-58, -66, 15); return; }
@@ -146,7 +146,7 @@ export function lukeProps(K) {
 export const BEATS = [
   { at: '耶稣进了耶利哥', set: 'jericho', dur: 6, p: {} },
   { at: '管着一批税吏', set: 'tax', dur: 7, p: {} },
-  { at: '爬上了一棵桑树', set: 'tree', dur: 7.5, p: { climb: 1 }, climb: 1 },
+  { at: '爬上了一棵野无花果树', set: 'tree', dur: 7.5, p: { climb: 1 }, climb: 1 },
   { at: '撒该，快下来', set: 'tree', dur: 6.5, p: { climb: 1, near: 1, jes: 1 }, come: 1 },
   { at: '高高兴兴地接待', set: 'host', dur: 6, p: {} },
   { at: '纷纷埋怨', set: 'grumble', dur: 5.5, p: {} },

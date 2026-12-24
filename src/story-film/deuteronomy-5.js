@@ -16,7 +16,7 @@ export const BEATS = [
   { at: '十条诫命的开头是', set: 'egypt', dur: 7.5, p: {} },
   { at: '除我以外，你不可有别的神', set: 'only', dur: 7.5, p: {} },
   { at: '不可替自己雕刻什么像', set: 'carve', dur: 7.5, p: {} },
-  { at: '恨上帝的，他追究到', set: 'gens', dur: 8, p: {} },
+  { at: '恨上帝的，他向子孙追究', set: 'gens', dur: 8, p: {} },
   { at: '不可随便用上帝的名字', set: 'name', dur: 7.5, p: {} },
   { at: '六天做工，第七天谁都歇下', set: 'rest', dur: 8, p: {} },
   { at: '是上帝用有力的手把你从那里领出来的', set: 'slave', dur: 7.5, p: {} },

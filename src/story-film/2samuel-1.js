@@ -16,7 +16,7 @@
 //   S.cedarRoom(now, { win, view, door, open })       王的屋里：香柏木板墙、木梁，地面 206
 //   S.gateway(now, { lit })              城门洞的近景：两边门楼，中间是深深的过道。地面 214，过道 x 132–268
 //   S.pool(x, y, rx, ry, now)            石头砌边的水池；S.tomb(x, y, k, { shut }) 山边的坟，方石板关上几成
-//   S.armlet、S.shofar(x, y, k, rot, blow)、S.rent(x, y, k, t, c, line)（撕开的布，平铺在地）、S.rough(x, y, k)（叠好的粗麻布）、S.gazelle(x, y, k, t, dir)、S.bough（桑树）
+//   S.armlet、S.shofar(x, y, k, rot, blow)、S.rent(x, y, k, t, c, line)（撕开的布，平铺在地）、S.rough(x, y, k)（叠好的粗麻布）、S.gazelle(x, y, k, t, dir)、S.bough（香脂树）
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { props } from './genesis-kit.js';
 import { FOE } from './1samuel-1.js';
@@ -96,7 +96,7 @@ export function kingdom(K) {
   const rough = (x, y, k) => { C.folded(x, y, k, '#5a4a3c', '196,166,130'); };
   /** 羚羊，头朝 dir，t 腿的动作 */
   const gazelle = (x, y, k, t, dir = 1) => at(x, y - Math.abs(Math.sin(t)) * 7 * k, 0, () => { g.scale(k * dir, k); const c = '#8a6446', q = '246,214,170'; for (const [e, ph, f] of [[-17, 0, -1], [-13, 0.5, -1], [13, 2.9, 1], [16, 3.4, 1]]) { const w = Math.sin(t + ph); path([[e, -24], [e + w * 9, -13], [e + w * 17 + f, -2 - Math.max(0, w) * 4]]); ink(q, 1, 2.6); path([[e, -24], [e + w * 9, -13], [e + w * 17 + f, -3 - Math.max(0, w) * 4]]); ink('110,76,52', 1, 1); } shape([[-22, -33], [-6, -38, 12, -34], [20, -40, 24, -52], [28, -58, 36, -55], [44, -51, 43, -48], [36, -47, 33, -46], [30, -34, 20, -25], [2, -19, -18, -23], [-26, -28, -22, -33]]); g.closePath(); fill(c); ink(q, 1, 1.4); shape([[-16, -25], [0, -20, 16, -26]]); ink('255,246,226', 0.9, 2.4); for (const d of [0, 4]) { shape([[27 + d, -56], [22 + d, -66, 27 + d, -72], [31 + d, -78, 27 + d, -84]]); ink('70,50,40', 1, 2.6); shape([[27 + d, -56], [22 + d, -66, 27 + d, -72], [31 + d, -78, 27 + d, -84]]); ink(q, 0.9, 1); } shape([[26, -55], [17, -60, 16, -56], [20, -51, 26, -53]]); g.closePath(); fill(c); ink(q, 1, 1.1); ell(35, -53, 1.2, 1.2); fill('#141020'); shape([[-22, -32], [-29, -31, -28, -24]]); ink(q, 1, 2.2); });
-  /** 桑树：分叉的矮干，一团团叶子；rustle 树梢上的动静 */
+  /** 香脂树：分叉的矮干，一团团叶子；rustle 树梢上的动静 */
   const bough = (x, y, k, now, rustle = 0) => at(x, y, 0, () => { g.scale(k, k); shape([[-7, 0], [-3, -16, -5, -34], [-16, -46, -20, -56], [-14, -58], [-2, -46], [2, -62], [7, -62], [5, -44], [16, -56], [21, -53], [8, -34], [4, -16, 9, 0]]); g.closePath(); fill('#4a3a30'); ink(WOOD, 1, 1.2); for (const [a, b, r] of [[-26, -60, 15], [27, -60, 15], [-12, -76, 17], [15, -77, 17], [0, -64, 15], [1, -90, 13]]) { const w = Math.sin(now * (1 + 6 * rustle) + a) * (0.7 + 3 * rustle); ell(a + w, b, r, r * 0.8); fill('#2a5140'); ink('172,216,160', 0.9, 1.1); for (let n = 0; n < 6; n++) { const u = a + w * 1.3 + (RND[n + 40 + b + 100] - 0.5) * r * 1.4, v = b + (RND[n + 60 + a + 100] - 0.5) * r; shape([[u - 3, v], [u, v - 3.4, u + 3, v], [u, v + 1.6, u - 3, v]]); fill('rgba(150,206,150,0.75)'); } } });
   return { ...S, arrow: C.arrow, blade: O.blade, bow: C.bow, cart: F.cart, dust: C.dust, flask: G.flask, folded: C.folded, gust: B.gust, horn: B.horn, idol: C.idol, kingSpear: G.kingSpear, lyre: C.lyre, mount: G.mount, mouth: O.mouth, deadLamp: O.deadLamp, robe: C.robe, sheaf: F.sheaf, sleeper: G.sleeper, sword: C.sword, tree: O.tree, vine: O.vine, vision: G.vision, wheat: F.wheat, wheel: F.wheel, wild: G.wild, wisp: G.wisp,
     armlet, bough, cedarHouse, cedarRoom, courses, dav, doorway, folks, gateway, gazelle, hebron, ish, nathan, pool, pts, rent, rough, shofar, tentTop, tomb, tower, who, zion };

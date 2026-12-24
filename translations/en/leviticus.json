@@ -2472,7 +2472,7 @@
      "cmp": [
       {
        "w": "shakhov yishkav",
-       "note": "这里只说他不洁净七天。第 18 章 19 节禁止这件事，第 20 章 18 节说两个人都要从本族中被除掉；三处说法不同，本站各照原文译。",
+       "note": "这里只说他不洁净七天。第 18 章 19 节禁止这件事，第 20 章 18 节说两个人都要从本族中被剪除；三处说法不同，本站各照原文译。",
        "en": "Here the man is only unclean seven days. Chapter 18:19 forbids the act, and 20:18 says both shall be cut off from their people. The three passages differ, and each is translated as it stands."
       }
      ]
@@ -2749,7 +2749,7 @@
      "cmp": [
       {
        "w": "venikhrat",
-       "note": "「从本族中被除掉」字面是「被砍掉」，和合本译「剪除」。具体指什么，原文没有说；通行的理解有：被赶出本族，早死，或断了后代。这个说法在后面几章反复出现。",
+       "note": "「从本族中被剪除」字面是「被砍掉」，和合本也译「剪除」。具体指什么，原文没有说；通行的理解有：被赶出本族，早死，或断了后代。这个说法在后面几章反复出现。",
        "en": "\"Cut off from among his people\": the text does not say what this involves. Current understandings include expulsion from the community, early death, or the ending of one's family line. The phrase recurs through the following chapters."
       }
      ]
@@ -2997,7 +2997,7 @@
      "cmp": [
       {
        "w": "venikhretu",
-       "note": "「从本族中被除掉」和合本译「剪除」，具体指什么，原文没有说（见第 17 章 4 节的对照）。这一章只说了这一种后果；各项的刑罚在第 20 章。",
+       "note": "「从本族中被剪除」具体指什么，原文没有说（见第 17 章 4 节的对照）。这一章只说了这一种后果；各项的刑罚在第 20 章。",
        "en": "\"Cut off from among their people\": the text does not say what this involves (see the note at 17:4). This chapter names only this one consequence; the penalties for the individual acts come in chapter 20."
       }
      ]
@@ -3108,7 +3108,7 @@
      "cmp": [
       {
        "w": "ve'ahavta lere'akha kamokha",
-       "note": "「邻人」在这一节和「你本族的人」并排，指的是同胞；第 34 节用同样的话说到住在他们中间的外族人。新约《马太福音》22:39、《罗马书》13:9 等处引了这一句。",
+       "note": "「邻人」在这一节和「你本族的人」并排，指的是同胞；第 34 节用同样的话说到寄居在他们中间的人。新约《马太福音》22:39、《罗马书》13:9 等处引了这一句。",
        "en": "\"Neighbor\" here stands parallel to \"the children of your people,\" that is, fellow Israelites; verse 34 uses the same words of the foreigner living among them. Matthew 22:39, Romans 13:9 and other New Testament passages quote this line."
       }
      ]
@@ -3550,8 +3550,8 @@
      "cmp": [
       {
        "w": "veyinnazeru",
-       "note": "这个动词是「使自己分开」「离远一点」的意思。这里不是叫祭司永远不碰圣物，而是下文说的：身上不洁净的时候不可碰。白话译「小心」，英文照字面。",
-       "en": "The verb means \"keep themselves separate from.\" The point is not that priests never touch the holy things but, as the following verses say, that they must not while unclean. The plain-Chinese column has \"be careful with\"; the English is literal."
+       "note": "这个动词是「使自己分开」「离远一点」的意思。这里不是叫祭司永远不碰圣物，而是下文说的：身上不洁净的时候不可碰。白话译「远离」，在括号里补上「在不洁净的时候」；英文照字面。",
+       "en": "The verb means \"keep themselves separate from.\" The point is not that priests never touch the holy things but, as the following verses say, that they must not while unclean. The plain-Chinese column adds \"while unclean\" in brackets; the English is literal."
       }
      ]
     },
@@ -3565,8 +3565,8 @@
      "cmp": [
       {
        "w": "tsarua'",
-       "note": "和合本译「大麻风」。原文这个词指《利未记》第 13 章说的那一类使人不洁净的皮肤病，范围比今天医学上的麻风病宽。白话沿用「麻风」并在括号里说明，英文写「皮肤病」。",
-       "en": "The Chinese Union Version has dà máfēng (\"leprosy\"). The Hebrew refers to the group of defiling skin conditions in Leviticus 13, broader than the modern disease. The plain-Chinese column keeps máfēng with a gloss; the English has \"skin disease.\""
+       "note": "和合本译「大麻风」。原文这个词指《利未记》第 13 章说的那一类使人不洁净的皮肤病，范围比今天医学上的麻风病宽。白话译「恶性皮肤病」，和第 13 章一样，英文写「皮肤病」。",
+       "en": "The Chinese Union Version has dà máfēng (\"leprosy\"). The Hebrew refers to the group of defiling skin conditions in Leviticus 13, broader than the modern disease. The plain-Chinese column has \"malignant skin disease,\" as in chapter 13; the English has \"skin disease.\""
       }
      ]
     },
@@ -3774,7 +3774,7 @@
      "cmp": [
       {
        "w": "mimmochorat hashabbat",
-       "note": "「安息日的第二天」指哪一天，古时候就有争论：一种算法把「安息日」当作无酵节第一天（不做工的日子），第二天就是正月十六；另一种算法当作节期里的那个星期六，第二天总是星期日。下面数五十天从这一天起算，所以两种算法的日子不同。",
+       "note": "「安息日的第二天」指哪一天，古时候就有争论：一种算法把「安息日」当作除酵节第一天（不做工的日子），第二天就是正月十六；另一种算法当作节期里的那个星期六，第二天总是星期日。下面数五十天从这一天起算，所以两种算法的日子不同。",
        "en": "Which day \"the day after the Sabbath\" means was disputed in antiquity: one reckoning takes \"Sabbath\" as the first day of Unleavened Bread (a rest day), making it the sixteenth; another takes it as the Saturday within the festival, so the day is always a Sunday. The fifty-day count below starts here, so the two reckonings give different dates."
       }
      ]
@@ -4113,7 +4113,7 @@
      "cmp": [
       {
        "w": "shabbat ha'arets",
-       "note": "原文是「地的安息要给你们当食物」，意思是地在歇着的这一年自己长出来的东西。上一节说不可收割，这一节说可以吃；通行的理解是不可像平常那样当作自己的收成收割、储藏，但主人、奴仆、外人和牲畜都可以随吃随取。",
+       "note": "原文是「地的安息要给你们当食物」，意思是地在歇着的这一年自己长出来的东西。上一节说不可收割，这一节说可以吃；通行的理解是不可像平常那样当作自己的收成收割、储藏，但主人、奴仆、暂住的人和牲畜都可以随吃随取。",
        "en": "Literally \"the Sabbath of the land shall be food for you,\" meaning what the land yields of itself while it rests. The previous verse forbids reaping and this one allows eating; the usual understanding is that the owner may not harvest and store it as his own crop, but owner, slaves, outsiders and animals may all take what they need to eat."
       }
      ]
@@ -4269,7 +4269,7 @@
      "cmp": [
       {
        "w": "ger vetoshav",
-       "note": "「外来的人和寄住的人」夹在句子中间，可以读成「你要扶持他，像扶持外人、寄住的人那样」，也可以读成「让他像寄住的人一样住在你那里」。白话取前一种。",
+       "note": "「寄居的人和暂住的人」夹在句子中间，可以读成「你要扶持他，像扶持寄居的人、暂住的人那样」，也可以读成「让他像暂住的人一样住在你那里」。白话取前一种。",
        "en": "The words \"a foreigner and a sojourner\" sit loosely in the sentence: either \"support him as you would a foreigner or sojourner,\" or \"let him live with you as a sojourner would.\" The first is followed here."
       }
      ]

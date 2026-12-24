@@ -28,7 +28,7 @@ export const BEATS = [
   { at: '就转身回家去了', set: 'chase', dur: 7, p: { back: 1 } },
   { at: '又放火烧了那城', set: 'laish', dur: 7.5, p: { war: 1 } },
   { at: '因为那城离西顿很远', set: 'sidon', dur: 7, p: {} },
-  { at: '但人重新建造那城', set: 'build', dur: 7, p: {} },
+  { at: '但支派的人重新建造那城', set: 'build', dur: 7, p: {} },
   { at: '他们立起了那个雕像', set: 'heirs', dur: 7.5, p: {} },
   { at: '上帝的殿在示罗的整段日子', set: 'shiloh', dur: 7.5, p: {} },
 ];

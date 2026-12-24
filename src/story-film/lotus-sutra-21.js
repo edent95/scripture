@@ -10,7 +10,7 @@ const ROSE = '255,178,150';
 export const BEATS = [
   { at: '大地裂缝里涌出来', set: 'earth', dur: 7, p: { on: 1 } },
   { at: '只让声音传出去', set: 'unseen', dur: 7.5, p: { on: 1 } },
-  { at: '好啊，好啊，上行', set: 'praise', dur: 7, p: { on: 1 } },
+  { at: '好啊，好啊，殊胜行', set: 'praise', dur: 7, p: { on: 1 } },
   { at: '两条舌头一直伸到', set: 'tongue', dur: 7.5, p: { on: 1 } },
   { at: '无数金色的菩萨', set: 'rays', dur: 7.5, p: { on: 1 } },
   { at: '各自坐在宝树下面', set: 'all', dur: 7, p: { on: 1 } },

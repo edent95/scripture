@@ -20,7 +20,7 @@ export const BEATS = [
   { at: '成为你中间的陷阱', set: 'snare', dur: 7.5, p: { on: 1 } },
   { at: '拆毁他们的坛', set: 'tear', dur: 8, p: { on: 1 } },
   { at: '你不可敬拜别的神', set: 'invite', dur: 7.5, p: { on: 1 } },
-  { at: '你要守无酵节', set: 'bread', dur: 8, p: { on: 1 } },
+  { at: '你要守除酵节', set: 'bread', dur: 8, p: { on: 1 } },
   { at: '凡头一胎生的', set: 'first', dur: 7.5, p: { on: 1 } },
   { at: '第七天要歇息', set: 'rest', dur: 8, p: { on: 1 } },
   { at: '收初熟麦子的时候', set: 'feasts', dur: 7.5, p: { on: 1 } },

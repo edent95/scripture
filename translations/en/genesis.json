@@ -1678,8 +1678,8 @@
      "cmp": [
       {
        "w": "peleg / niflega",
-       "note": "原文说的是「地分开了」，没有说怎样分。通常读成指下一章巴别的事，地上的人从此分散；白话照这个意思写「地上的人分开了」，英文照字面。",
-       "en": "The Hebrew says \"the earth was divided\" without saying how. It is usually taken to refer to Babel in the next chapter, when the people of the earth were scattered; the plain-Chinese column writes \"the people of the earth were divided\" accordingly, and the English stays literal."
+       "note": "原文说的是「地分开了」，没有说怎样分。通常读成指下一章巴别的事，地上的人从此分散；白话写「地（上的人）分开了」，括号里的字是照这个意思补的，英文照字面。",
+       "en": "The Hebrew says \"the earth was divided\" without saying how. It is usually taken to refer to Babel in the next chapter, when the people of the earth were scattered; the plain-Chinese column adds \"the people of\" in brackets accordingly, and the English stays literal."
       }
      ]
     },
@@ -6246,8 +6246,8 @@
      "cmp": [
       {
        "w": "hadar",
-       "note": "这个王的名字底本写作「哈达珥」，和第 35 节的哈达差一个字母；《历代志上》1:50 和一些抄本作「哈达」，和合本跟的是那个写法。白话的人名跟和合本，英文照底本。",
-       "en": "The Hebrew text spells this king's name Hadar, one letter different from the Hadad of verse 35; 1 Chronicles 1:50 and some manuscripts have Hadad, which the Chinese Union Version follows. The plain-Chinese column keeps that version's name; the English follows the Hebrew text."
+       "note": "这个王的名字底本写作「哈达珥」，和第 35 节的哈达差一个字母；《历代志上》1:50 和一些抄本作「哈达」，和合本跟的是那个写法。白话和英文都照底本。",
+       "en": "The Hebrew text spells this king's name Hadar, one letter different from the Hadad of verse 35; 1 Chronicles 1:50 and some manuscripts have Hadad, which the Chinese Union Version follows. Both columns here follow the Hebrew text."
       }
      ]
     },
@@ -6455,8 +6455,8 @@
      "cmp": [
       {
        "w": "hammedanim",
-       "note": "这一节原文写的是「米但人」，比第 28 节的「米甸人」少一个字母。《创世记》第 25 章里米但和米甸是兄弟两个。多数译本当作同一批人，这里也照这样译。",
-       "en": "The Hebrew here reads \"Medanites,\" one letter short of the \"Midianites\" of verse 28. In Genesis 25 Medan and Midian are brothers. Most translations take the same group to be meant, as is done here."
+       "note": "这一节原文写的是「米但人」，比第 28 节的「米甸人」少一个字母。《创世记》第 25 章里米但和米甸是兄弟两个。多数译本当作同一批人；白话照原文写「米但人」，在括号里说明是指前面的米甸商人。",
+       "en": "The Hebrew here reads \"Medanites,\" one letter short of the \"Midianites\" of verse 28. In Genesis 25 Medan and Midian are brothers. Most translations take the same group to be meant; both columns keep the name \"Medanites,\" and the plain-Chinese column adds in brackets that these are the Midianite traders mentioned before."
       },
       {
        "w": "seris",
@@ -6762,7 +6762,7 @@
      "cmp": [
       {
        "w": "chesed",
-       "note": "「厚道」这个词指对有关系的人守信、不离不弃的好意，圣经里常用来说上帝怎样待人。和合本这里译「施恩」。",
+       "note": "「慈爱」这个词指对有关系的人守信、不离不弃的好意，圣经里常用来说上帝怎样待人。和合本这里译「施恩」。",
        "en": "The word rendered \"kindness\" means loyal, faithful goodwill toward someone one is bound to; it is often used of how God treats people."
       }
      ]

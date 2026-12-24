@@ -16,7 +16,7 @@ export const BEATS = [
   { at: '长的、大的', set: 'sizes', dur: 7.5, p: {} },
   { at: '看不见的', set: 'unseen', dur: 7, p: {} },
   { at: '住在远处的', set: 'far', dur: 7, p: {} },
-  { at: '正要出生的', set: 'eggs', dur: 6, p: {} },
+  { at: '还在寻求出生的', set: 'eggs', dur: 6, p: {} },
   { at: '欺骗别人', set: 'lie', dur: 7, p: {} },
   { at: '看不起任何人', set: 'low', dur: 6, p: { flat: 1 } },
   { at: '因为敌对的念头', set: 'anger', dur: 7, p: {} },

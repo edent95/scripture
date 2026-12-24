@@ -37,7 +37,7 @@ export const BEATS = [
   { at: '一定要把它牵回去交给他', set: 'ox', dur: 7, p: { on: 1 } },
   { at: '不可走开不管', set: 'donkey', dur: 7, p: { on: 1 } },
   { at: '不可收贿赂', set: 'bribe', dur: 7, p: { on: 1 } },
-  { at: '你们知道外来人的心情', set: 'guest', dur: 7.5, p: { on: 1 } },
+  { at: '你们知道寄居的人的心情', set: 'guest', dur: 7.5, p: { on: 1 } },
   { at: '你要让地歇着', set: 'seven', dur: 8, p: { on: 1 } },
   { at: '他们吃剩的，野兽可以吃', set: 'wild', dur: 7.5, p: { on: 1 } },
   { at: '好让你的牛和驴歇息', set: 'rest', dur: 7, p: { on: 1 } },

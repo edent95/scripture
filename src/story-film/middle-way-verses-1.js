@@ -115,7 +115,7 @@ export const mula = (K) => {
 
 export const BEATS = [
   { at: '他从缘起说起', set: 'neither', dur: 7, p: {} },
-  { at: '不是一，也不是多', set: 'coming', dur: 7, p: {} },
+  { at: '不是同一个，也不是各不相同', set: 'coming', dur: 7, p: {} },
   { at: '讲出缘起的是佛', set: 'bow', dur: 7, p: {} },
   { at: '从它自己生出来的东西', set: 'self', dur: 6.5, p: {} },
   { at: '从别的东西生出来的', set: 'other', dur: 7, p: {} },

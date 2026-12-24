@@ -85,7 +85,7 @@ export const BEATS = [
   { at: '约瑟一定是被撕碎了', set: 'know', dur: 7, p: { on: 1 } },
   { at: '腰间围上粗麻布', set: 'mourn', dur: 8, p: { on: 1 } },
   { at: '他不肯接受安慰', set: 'refuse', dur: 7.5, p: { on: 1 } },
-  { at: '那些米甸人把他卖到了埃及', set: 'egypt', dur: 7.5, p: { on: 1 } },
+  { at: '那些米但人', set: 'egypt', dur: 7.5, p: { on: 1 } },
 ];
 const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
 

@@ -33,7 +33,7 @@ export const BEATS = [
   { at: '因为我们的上帝比所有的神都大', set: 'great', dur: 7.5, p: {} },
   { at: '谁有力量为他建殿呢', set: 'heaven', dur: 9, p: {} },
   { at: '请希兰派一个有智慧的人来', set: 'wanted', dur: 8, p: {} },
-  { at: '善于砍伐利巴嫩的树木', set: 'lebanon', dur: 8.5, p: {} },
+  { at: '善于砍伐黎巴嫩的树木', set: 'lebanon', dur: 8.5, p: {} },
   { at: '砍树的人，他要给他们小麦', set: 'pay', dur: 8.5, p: {} },
   { at: '希兰写信回复', set: 'letter', dur: 8, p: {} },
   { at: '应当称颂创造天和地的那一位', set: 'maker', dur: 9, p: {} },

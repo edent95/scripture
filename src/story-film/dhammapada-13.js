@@ -12,7 +12,7 @@ export const BEATS = [
   { at: '照着法生活的人', set: 'sleep', dur: 8, p: {} },
   { at: '要像看水泡那样', set: 'bubble', dur: 7, p: {} },
   { at: '要像看海市蜃楼', set: 'mirage', dur: 7.5, p: {} },
-  { at: '死王就看不见他', set: 'noose', dur: 7.5, p: {} },
+  { at: '死神就看不见他', set: 'noose', dur: 7.5, p: {} },
   { at: '来吧，看看这个世界', set: 'car', dur: 6.5, p: { come: 1 } },
   { at: '愚人陷在里面', set: 'car', dur: 7.5, p: { come: 1, sink: 1 } },
   { at: '后来不再放逸', set: 'moonlit', dur: 7.5, p: {} },

@@ -71,7 +71,7 @@ export const BEATS = [
   { at: '圣灵把他赶进了荒野', set: 'driven', dur: 6.5, p: {} },
   { at: '待了四十天', set: 'forty', dur: 8, p: {} },
   { at: '身边是野兽', set: 'beasts', dur: 7, p: {} },
-  { at: '约翰被抓了起来', set: 'cell', dur: 7, p: {} },
+  { at: '约翰被交出去', set: 'cell', dur: 7, p: {} },
   { at: '上帝的国近了', set: 'near', dur: 7, p: {} },
   { at: '正往水里撒网', set: 'cast', dur: 7, p: {} },
   { at: '得人的渔夫', set: 'fishers', dur: 7.5, p: {} },

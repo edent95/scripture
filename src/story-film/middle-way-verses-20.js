@@ -23,7 +23,7 @@ export const BEATS = [
   { at: '果是空的呢', set: 'hollow', dur: 7, p: {} },
   { at: '说因和果是同一个', set: 'one', dur: 7, p: {} },
   { at: '各是各的', set: 'other', dur: 7.5, p: {} },
-  { at: '果如果本身就存在', set: 'need', dur: 7.5, p: {} },
+  { at: '果如果凭自性就已经存在', set: 'need', dur: 7.5, p: {} },
   { at: '不在生东西的', set: 'idle', dur: 7, p: {} },
   { at: '最后看聚合', set: 'heap', dur: 7.5, p: {} },
   { at: '没有果，哪里还有条件的聚合', set: 'field', dur: 8, p: {} },

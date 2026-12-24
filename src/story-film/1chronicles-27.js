@@ -19,7 +19,7 @@ export const BEATS = [
   { at: '约押开始点数，没有数完', set: 'unfinished', dur: 8.5, p: {} },
   { at: '各座塔楼里都有库房', set: 'stores', dur: 8.5, p: {} },
   { at: '那些在田里耕地的人', set: 'plough', dur: 8, p: {} },
-  { at: '橄榄树和桑树有人管', set: 'olives', dur: 8, p: {} },
+  { at: '橄榄树和野无花果树有人管', set: 'olives', dur: 8, p: {} },
   { at: '牛群有的在沙仑平原', set: 'cattle', dur: 8, p: {} },
   { at: '掌管骆驼的是以实玛利人', set: 'camels', dur: 8, p: {} },
   { at: '是王的朋友', set: 'friends', dur: 7.5, p: {} },

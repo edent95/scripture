@@ -18,7 +18,7 @@ export const BEATS = [
   { at: '你要是俯伏下来拜我', set: 'offer', dur: 7, p: {} },
   { at: '走开，撒旦', set: 'away', dur: 6.5, p: {} },
   { at: '有天使来伺候他', set: 'served', dur: 7, p: {} },
-  { at: '约翰被抓起来了', set: 'arrest', dur: 7.5, p: {} },
+  { at: '约翰被交出去', set: 'arrest', dur: 7.5, p: {} },
   { at: '来到迦百农住下', set: 'capern', dur: 7, p: {} },
   { at: '以赛亚先数了一串地名', set: 'places', dur: 8, p: {} },
   { at: '坐在黑暗里的百姓看见了大光', set: 'risen', dur: 7.5, p: {} },

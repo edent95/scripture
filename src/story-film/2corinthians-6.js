@@ -7,7 +7,7 @@ import { crock } from './2corinthians-4.js';
 import { goatTent } from './2corinthians-5.js';
 
 export const BEATS = [
-  { at: '不要白白地领受上帝的恩典', set: 'rain', dur: 8, p: {} },
+  { at: '不要让它落了空', set: 'rain', dur: 8, p: {} },
   { at: '现在正是蒙悦纳的好时候', set: 'now', dur: 8, p: {} },
   { at: '不给人绊脚的缘由', set: 'stones', dur: 7.5, p: {} },
   { at: '在患难、艰难、困苦中', set: 'tree', dur: 7.5, p: {} },

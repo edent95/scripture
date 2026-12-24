@@ -111,7 +111,7 @@ export const BEATS = [
   { at: '作王第三年', set: 'arrive', dur: 8, p: {} },
   { at: '看了一百八十天', set: 'riches', dur: 8, p: {} },
   { at: '在王宫花园的院子里', set: 'garden', dur: 7.5, p: {} },
-  { at: '挂着白的、绿的、蓝的布幔', set: 'drapes', dur: 7, p: {} },
+  { at: '挂着白色的棉布幔和蓝色的布幔', set: 'drapes', dur: 7, p: {} },
   { at: '卧榻有金的，有银的', set: 'couches', dur: 7, p: {} },
   { at: '没有两只是一样的', set: 'cups', dur: 7.5, p: {} },
   { at: '谁也不勉强谁', set: 'wish', dur: 7.5, p: {} },
@@ -165,7 +165,7 @@ const sets = (K) => {
       for (let n = 0; n < 60; n++) { const e = n % 2 ? 1 : -1, t = ramp(s, 0.2 + RND[n] * 2.6, 3 + RND[n] * 3), x1 = 200 + e * (56 + RND[n + 70] * 260), y1 = 204 + RND[n + 140] * 76; one(lerp(200 + e * 420, x1, t), lerp(284, y1, t), FOLK, n % 7 === 0 ? 6 : 2 + RND[n + 200] * 2.6, 1); } king(200, 154, 8);
     },
     drapes({ now, s }) {
-      sky2(now); const X = [-250, -100, 50, 200, 350, 500, 650]; pave(224); X.slice(0, -1).forEach((x, n) => { const t = ramp(s, 0.4 + (n % 3) * 1.1, 2.4 + (n % 3) * 1.1); seg(x, 45, x + 150, 45, PURPLE, 1, 2.6); cloth(x + 16, x + 134, 54, 138, ['white', 'green', 'blue'][(n + 1) % 3], now, t); }); for (const x of X) column(x, 0, 224, 1.05); crowd(18, -120, 520, 256, 282, FOLK, 1, 3.4, 90, now);
+      sky2(now); const X = [-250, -100, 50, 200, 350, 500, 650]; pave(224); X.slice(0, -1).forEach((x, n) => { const t = ramp(s, 0.4 + (n % 3) * 1.1, 2.4 + (n % 3) * 1.1); seg(x, 45, x + 150, 45, PURPLE, 1, 2.6); cloth(x + 16, x + 134, 54, 138, ['white', 'blue'][n % 2], now, t); }); for (const x of X) column(x, 0, 224, 1.05); crowd(18, -120, 520, 256, 282, FOLK, 1, 3.4, 90, now);
     },
     couches({ now, s }) {
       hall({ FY: 150, cols: [-360, -250, -140, -20, 60, 340, 420, 540, 650, 760], top: -10 }); const t = ramp(s, 0.2, 2), u = ramp(s, 2.4, 4.4); haze(112, 214, 110, 70, 0.8 * t); haze(300, 214, 110, 70, 0.7 * u, SILVER); fade(t, () => couch(104, 232, 1.35, 'gold', 'purple')); fade(u, () => couch(300, 232, 1.35, 'silver', 'blue', -1)); one(104, 176, FOLK, 7, ramp(s, 1.2, 2.4)); one(300, 176, FOLK, 7, ramp(s, 3.4, 4.6)); table(202, 256, 44, 30); cup(4, 193, 226, 0.8); dish(212, 226, 0.7, 1); couch(-120, 226, 1.2, 'silver', 'blue'); couch(520, 226, 1.2, 'gold', 'purple', -1);

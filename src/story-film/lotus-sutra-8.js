@@ -28,7 +28,7 @@ export const BEATS = [
   { at: '一共十二环', set: 'chain', dur: 8, p: { on: 1 } },
   { at: '从烦恼中解脱出来', set: 'freed', dur: 6.5, p: { on: 1 } },
   { at: '有一半也跟着出了家', set: 'leave', dur: 7, p: { on: 1 } },
-  { at: '叫《妙法白莲华》', set: 'white', dur: 7, p: { on: 1 } },
+  { at: '叫《妙法莲华》', set: 'white', dur: 7, p: { on: 1 } },
   { at: '走进精舍', set: 'inside', dur: 7, p: { on: 1 } },
   { at: '各自铺好高座', set: 'seats', dur: 7, p: { on: 1 } },
   { at: '从静坐中出来', set: 'out', dur: 6.5, p: { on: 1 } },

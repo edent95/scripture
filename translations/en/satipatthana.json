@@ -17,7 +17,7 @@
   },
   {
    "q": "读的时候会卡住的地方",
-   "a": "「在身上随观身而住」意思是：看着身体，就只把它当身体看，不加别的想法，一直这样过下去。每讲完一种方法，都重复同一段话：看自己的，也看别人的；看它怎样生起、怎样消失；心里只留着「有身体」这个觉察；什么都不抓住。读几遍就认得了，后面再遇到可以快读。「……（同上）」是原文本身的省略，表示前面的话照样重复。"
+   "a": "「在身上随观身而住」意思是：看着身体，就只把它当身体看，不加别的想法，一直这样过下去。每讲完一种方法，都重复同一段话：看自己的，也看别人的；看它怎样生起、怎样消失；心里只留着「有这个身体」这个觉察；什么都不抓住。读几遍就认得了，后面再遇到可以快读。「……（同上）」是原文本身的省略，表示前面的话照样重复。"
   },
   {
    "q": "常见的词",
@@ -132,13 +132,13 @@
  ],
  "compare": [
   "这部经的核心词是 sati。它的本义是「记得」，在这里指把注意力一直放在当下发生的事情上、不忘失。英文 mindfulness 是十九世纪末英译者造出来的用法，现在已经通行；中文「念」是古译，但现代读者很容易把它读成「念头」或「念诵」。本站英文用 mindfulness，白话保留「念」，在第一次出现时说明它是「保持觉察」。",
-  "第二个难点是第四个念处的 dhamma。巴利文 dhamma 有两种常见意思：一是佛陀的教法，二是「现象、事物、心里的对象」。经里说的「在法上随观法」，用的是第二种：五盖、五蕴、六处、七觉支、四谛这些身心现象。白话沿用「法」字，容易被读成「佛法」；英文在这里写 phenomena，在说到佛陀的教法时才写 Dhamma（大写），两种意思分开。",
+  "第二个难点是第四个念处的 dhamma。巴利文 dhamma 有两种常见意思：一是佛陀的教法，二是「现象、事物、心里的对象」。经里说的「在法上随观法」，用的是第二种：五盖、五蕴、六处、七觉支、四谛这些身心现象。白话沿用「法」字，容易被读成「佛法」，所以在总纲里用括号注明是「身心的种种现象，不是佛法」；英文在这里写 phenomena，在说到佛陀的教法时才写 Dhamma（大写），两种意思分开。",
   "第三个差别是整部经反复出现的 kāye kāyānupassī「在身上随观身」。巴利文把「身」说两次，注释家解作「只把身体当身体看，不当成我、不当成美」。白话照字面保留了重复；英文写 contemplating the body as a body，用 as 点出这层意思。",
   "本站对照的中文古译是《中阿含·念处经》，比巴利的《大念处经》短：观法一节里没有「四圣谛」的长篇解说（巴利本里从「第一个诵分完」以后那一大段），身体部分少了几种观法，结尾却多了「一日一夜」「须臾」也能有进步的说法。英文照巴利全文译，白话有几处用「……（同上）」省略的地方，英文都按原文写全。"
  ],
  "compareEn": [
   "The core word of this discourse is sati. It originally means \"remembering,\" and here it means keeping attention steadily on what is happening now, without losing it. The English \"mindfulness\" is a usage coined by English translators at the end of the nineteenth century and is now standard; the Chinese 念 (niàn) is the classical rendering, but modern readers easily take it as \"a passing thought\" or \"to recite.\" The site's English says \"mindfulness\" and the plain Chinese keeps 念, explaining on its first appearance that it means staying aware.",
-  "The second difficulty is dhamma in the fourth establishing. Pali dhamma has two common meanings: the Buddha's teaching, and \"phenomena, things, objects of the mind.\" \"Contemplating dhammas in dhammas\" uses the second: the hindrances, aggregates, sense bases, factors of awakening and noble truths, all phenomena of body and mind. The plain Chinese keeps the character 法 (fǎ), which is easily read as \"the Buddha's teaching\"; the English says \"phenomena\" here and keeps \"Dhamma\" (capitalized) for the teaching, so the two meanings stay apart.",
+  "The second difficulty is dhamma in the fourth establishing. Pali dhamma has two common meanings: the Buddha's teaching, and \"phenomena, things, objects of the mind.\" \"Contemplating dhammas in dhammas\" uses the second: the hindrances, aggregates, sense bases, factors of awakening and noble truths, all phenomena of body and mind. The plain Chinese keeps the character 法 (fǎ), which is easily read as \"the Buddha's teaching,\" so the opening summary adds in brackets that it means the phenomena of body and mind, not the teaching; the English says \"phenomena\" here and keeps \"Dhamma\" (capitalized) for the teaching, so the two meanings stay apart.",
   "The third difference is the refrain kāye kāyānupassī, \"contemplating body in the body.\" The Pali says \"body\" twice, which the commentators explain as \"seeing the body just as a body, not as a self or as beautiful.\" The plain Chinese keeps the repetition literally; the English says \"contemplating the body as a body,\" using \"as\" to bring out that sense.",
   "The classical Chinese shown on the Chinese page is the Discourse on the Establishings of Mindfulness from the Chinese Madhyama Āgama, which is shorter than the Pali Great Discourse: its contemplation of phenomena has no long exposition of the four noble truths (the whole stretch after \"end of the first recitation section\" in the Pali), its body section lacks some contemplations, and at the end it adds that even \"one day and one night\" or \"a brief moment\" of practice brings progress. The English translates the full Pali; where the plain Chinese abbreviates with \"... (as above),\" the English writes the passage out as the original does."
  ],
@@ -183,8 +183,8 @@
       },
       {
        "w": "dhammesu",
-       "note": "dhamma 在第四个念处里不是「教法」，而是「心理与存在的种种现象」，经里接着列出的五盖、五蕴、六处、七觉支、四谛都属于这一类。英文写 phenomena，白话保留「法」，容易被读成「佛法」。",
-       "en": "Dhamma in the fourth establishing does not mean \"the teaching\" but \"mental and existential phenomena\": the hindrances, aggregates, sense bases, factors of awakening and noble truths that the discourse goes on to list. The English says \"phenomena\"; the plain Chinese keeps 法 (fǎ), which a reader can easily take as \"the Buddha's teaching.\""
+       "note": "dhamma 在第四个念处里不是「教法」，而是「心理与存在的种种现象」，经里接着列出的五盖、五蕴、六处、七觉支、四谛都属于这一类。英文写 phenomena，白话保留「法」，用括号注明是「身心的种种现象，不是佛法」。",
+       "en": "Dhamma in the fourth establishing does not mean \"the teaching\" but \"mental and existential phenomena\": the hindrances, aggregates, sense bases, factors of awakening and noble truths that the discourse goes on to list. The English says \"phenomena\"; the plain Chinese keeps 法 (fǎ) and explains in brackets that it means the phenomena of body and mind, not the Buddha's teaching."
       },
       {
        "w": "abhijjhādomanassaṁ",

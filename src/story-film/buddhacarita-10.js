@@ -40,7 +40,7 @@ export const BEATS = [
   { at: '欲望的箭靶', set: 'target', dur: 6 },
   { at: '登上象背', set: 'elephant', dur: 6.5 },
   { at: '正是同一个境界', set: 'sameplace', dur: 6.5 },
-  { at: '峰峦斑斓的盖拉娑山', set: 'kailasa', dur: 6.5 },
+  { at: '峰峦斑斓的凯拉萨山', set: 'kailasa', dur: 6.5 },
 ].map((b) => ({ p: { on: 1 }, ...b }));
 const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
 START.summit = { near: 0, sit: 0 };
