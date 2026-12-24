@@ -273,7 +273,7 @@
      "cmp": [
       {
        "w": "brahmavid brahmavidaṃ",
-       "note": "两个 brahmavid 一个是主格、一个是宾格：知梵的国王家师，把知梵的阿私陀请进宫。白话译成「知梵者中的知梵者」，把语法读错了。",
+       "note": "两个 brahmavid 一个是主格、一个是宾格：知梵的国王家师，把知梵的阿私陀请进宫。",
        "en": "The two brahmavid forms differ in case: the king’s priest, a knower of Brahman, ushers in Asita, another knower of Brahman. The plain Chinese 知梵者中的知梵者 (“knower of Brahman among knowers of Brahman”) misreads the grammar."
       }
      ]
@@ -292,7 +292,7 @@
      "cmp": [
       {
        "w": "bhagavān",
-       "note": "bhagavat 是对圣者的一般尊称（「尊者」），在这里指阿私陀。白话用「世尊」，读者容易误以为是佛陀。",
+       "note": "bhagavat 是对圣者的一般尊称（「尊者」），在这里指阿私陀。白话写「尊者」。",
        "en": "Bhagavat is a general honorific for a holy man (“Your Holiness”), here addressed to Asita. The plain Chinese uses 世尊 (shìzūn, “World-Honored One”), a title readers normally reserve for the Buddha."
       }
      ]
@@ -649,7 +649,7 @@
      "cmp": [
       {
        "w": "āṅgirasādhidevam",
-       "note": "āṅgirasa 是「安吉罗斯的后裔」，即布里哈斯帕提（木星），他主管鬼宿（Puṣya），也就是王子出生时的星宿。白话译成「以安吉罗斯为主神」，少了「后裔」一层。另外这一行 akṛśe kṛśānau…kṛśanaṃ（旺火……火……黄金）是连环谐音。",
+       "note": "āṅgirasa 是「安吉罗斯的后裔」，即布里哈斯帕提（木星），他主管鬼宿（Puṣya），也就是王子出生时的星宿。另外这一行 akṛśe kṛśānau…kṛśanaṃ（旺火……火……黄金）是连环谐音。",
        "en": "Āṅgirasa means “descendant of Angiras,” that is Brihaspati (Jupiter), who presides over Pushya, the lunar mansion of the prince’s birth. The plain Chinese 以安吉罗斯为主神 (“with Angiras as presiding god”) drops the “descendant.” The line also chimes akṛśe kṛśānau … kṛśanaṃ (“blazing … fire … gold”), a chain of sound-play."
       }
      ]
@@ -845,7 +845,7 @@
      "cmp": [
       {
        "w": "nīlotpalārdhair iva",
-       "note": "「好像撒满了青莲花瓣」:ardha 意为「一半、片」,多指莲瓣,比喻睁大的眼睛;白话中文译成「半开的青莲花」,把「半片」理解成「半开」,略有出入。",
+       "note": "「好像撒满了青莲花瓣」:ardha 意为「一半、片」,多指莲瓣,比喻睁大的眼睛。",
        "en": "“As if with blue-lotus halves”: ardha (“half, piece”) most likely means petals, the classic image for wide eyes. The plain Chinese takes it as 半开 (bàn kāi, “half-opened”) lotuses, which slightly shifts the picture."
       }
      ]
@@ -929,7 +929,7 @@
      "cmp": [
       {
        "w": "puṣpaketuḥ",
-       "note": "puṣpaketu 字面是「以花为旗者」,爱神迦摩的称号;白话中文作「花箭爱神」,把「花旗」换成了更常见的「花箭」。",
+       "note": "puṣpaketu 字面是「以花为旗者」,爱神迦摩的称号。",
        "en": "Puṣpaketu, “he whose banner is flowers,” an epithet of Kama, the god of love. The plain Chinese renders it 花箭爱神 (huājiàn àishén, “love god of the flower arrows”), swapping the banner for the better-known arrows."
       }
      ]
@@ -1056,7 +1056,7 @@
      "cmp": [
       {
        "w": "pratyāhataṃ",
-       "note": "pratyāhata 是「被击退、被打回」;白话中文作「像被拒绝了一样」,意思稍弱。昙无谶译本用了「如人被打害,卷身待杖至」的比喻,正合这层「挨打缩身」的意思。",
+       "note": "pratyāhata 是「被击退、被打回」。昙无谶译本用了「如人被打害,卷身待杖至」的比喻,正合这层「挨打缩身」的意思。",
        "en": "Pratyāhata means “struck back, repulsed.” The plain Chinese softens it to 像被拒绝了 (xiàng bèi jùjué le, “as if refused”); Dharmakshema’s Chinese version makes the image explicit: a man who has been beaten, curling up as he waits for the next blow."
       }
      ]
@@ -1126,7 +1126,7 @@
      "cmp": [
       {
        "w": "pramādyati",
-       "note": "pramāda 是佛教里很重的词:放逸、疏忽、心不在焉;昙无谶译本正作「放逸」。白话中文的「懵懵懂懂」偏向无知,少了「明知而放纵」的意思。",
+       "note": "pramāda 是佛教里很重的词:放逸、疏忽、心不在焉;昙无谶译本正作「放逸」。白话中文写「掉以轻心」。",
        "en": "Pramāda is a heavy Buddhist word: heedlessness, careless indulgence. Dharmakshema’s Chinese version has the standard 放逸 (fàngyì, “heedless indulgence”); the plain Chinese 懵懵懂懂 (měngměng dǒngdǒng, “in a daze”) leans toward ignorance and loses the sense of knowing better and indulging anyway."
       }
      ]
@@ -1251,7 +1251,7 @@
      "cmp": [
       {
        "w": "jaṅghayā vāramukhyayā",
-       "note": "jaṅghā 应是这位名妓的名字(「姜伽」);白话只说「一位名妓」,略去了名字。",
+       "note": "jaṅghā 应是这位名妓的名字(「姜伽」)。",
        "en": "Jaṅghā seems to be the courtesan’s name; the plain Chinese says only 一位名妓 (yī wèi míngjì, “a famous courtesan”) and drops it."
       }
      ]
@@ -1384,7 +1384,7 @@
      "cmp": [
       {
        "w": "prāvṛtya",
-       "note": "prāvṛtya 是「遮住、蒙上」,即用衣遮脸模仿他庄重的样子;白话译作「把脸一扬」,与梵文不合。",
+       "note": "prāvṛtya 是「遮住、蒙上」,即用衣遮脸模仿他庄重的样子。",
        "en": "Prāvṛtya means “having covered, veiled” — she covers her face to mimic his gravity. The plain Chinese renders it 把脸一扬 (bǎ liǎn yī yáng, “tossed up her face”), which does not match the Sanskrit."
       }
      ]
@@ -1527,7 +1527,7 @@
      "cmp": [
       {
        "w": "puruṣārthātparāṅmukhaḥ",
-       "note": "parāṅmukhaḥ 是主格,与「我」同格:是说话人自己若「背弃男子的本分」而不管太子。白话译成「看着你背离人生的目标」,把背离的主体错放到太子身上。昙无谶译本「弃舍丈夫义」与梵文一致。",
+       "note": "parāṅmukhaḥ 是主格,与「我」同格:是说话人自己若「背弃男子的本分」而不管太子。昙无谶译本「弃舍丈夫义」与梵文一致。",
        "en": "Parāṅmukhaḥ is nominative and goes with “I”: it is the speaker who would be turning his back on a man’s duty. The plain Chinese reads it as the prince turning from life’s goals, 看着你背离人生的目标 (“watching you turn from life’s aims”), which misplaces the subject; Dharmakshema’s 弃舍丈夫义 (qìshě zhàngfu yì, “abandoning a man’s duty”) agrees with the Sanskrit."
       }
      ]
@@ -1581,7 +1581,7 @@
      "cmp": [
       {
        "w": "juhvatyāṃ juhvatāṃ varaḥ",
-       "note": "juhvatī 是「正在献祭的(她)」,与 juhvatāṃ varaḥ「献祭者中最优者(月神)」成文字游戏;白话把它当人名「朱诃蒂」,恐不确(传说中祭主之妻名多罗 Tārā)。budha/vibudha(布陀/天神)也是一对。",
+       "note": "juhvatī 是「正在献祭的(她)」,与 juhvatāṃ varaḥ「献祭者中最优者(月神)」成文字游戏(传说中祭主之妻名多罗 Tārā)。budha/vibudha(布陀/天神)也是一对。",
        "en": "Juhvatī means “(she) while offering,” playing on juhvatāṃ varaḥ, “best of offerers” (the Moon); the plain Chinese takes it as a name, 朱诃蒂 (Zhūhēdì), which is probably wrong (Brihaspati’s wife is usually called Tara). Budha / vibudha (“godlike”) is a second pun."
       }
      ]
@@ -2411,7 +2411,7 @@
      "cmp": [
       {
        "w": "ucitadarśitvāt",
-       "note": "意为「因为（她们）惯于见到（你）」；白话译成「才算合适」，似把 ucita（惯常）误作「合宜」。",
+       "note": "意为「因为（她们）惯于见到（你）」。",
        "en": "This means “because they are accustomed to seeing you”; the plain Chinese renders it “what would be fitting,” apparently taking ucita (“accustomed”) in its other sense of “proper.”"
       }
      ]
@@ -2499,7 +2499,7 @@
      "cmp": [
       {
        "w": "nirārambhaḥ",
-       "note": "nirārambha 意为「努力已尽、无所作为」；白话「失去了依靠」不太准确。",
+       "note": "nirārambha 意为「努力已尽、无所作为」；白话写「力气也用尽」。",
        "en": "nirārambha means “with his effort at an end, no longer striving”; the plain Chinese “having lost his support” is not quite accurate."
       }
      ]
@@ -2555,7 +2555,7 @@
      "cmp": [
       {
        "w": "alaṃkārakalatravattām",
-       "note": "原文是并列复合词「装饰与妻室」：他舍掉了装饰，也舍掉了妻子。白话读成「除去装饰品——像除去了妻子一样」，把并列误作比喻。",
+       "note": "原文是并列复合词「装饰与妻室」：他舍掉了装饰，也舍掉了妻子。",
        "en": "The compound pairs “ornaments and wife”: he has given up both. The plain Chinese reads it as a simile (“took off his ornaments as if leaving a wife”), turning the pair into a comparison."
       }
      ]
@@ -2681,7 +2681,7 @@
      "cmp": [
       {
        "w": "vasūnām aṣṭamaḥ",
-       "note": "婆薮神（Vasu）共八位，原文问的是「他是不是八婆薮中的第八位」；白话「八位之外的第八位」说法自相矛盾。古译把猜测扩成一长串神名。",
+       "note": "婆薮神（Vasu）共八位，原文问的是「他是不是八婆薮中的第八位」。古译把猜测扩成一长串神名。",
        "en": "The Vasus are eight gods; the question is whether he is “the eighth of the Vasus.” The plain Chinese “an eighth beyond the eight” contradicts itself. Dharmakshema’s Chinese version expands the guesses into a long list of gods."
       }
      ]
@@ -2882,7 +2882,7 @@
      "cmp": [
       {
        "w": "jijīviṣor deham iveṣṭam āyuḥ",
-       "note": "比喻的主语是「寿命」：就像珍爱的生命不离开想活下去的人的身体。白话改成「想活下去的人不会舍弃心爱的身体」，主宾颠倒了。",
+       "note": "比喻的主语是「寿命」：就像珍爱的生命不离开想活下去的人的身体。",
        "en": "The subject of the simile is life: as cherished life does not leave the body of one who wants to live. The plain Chinese turns it around (“as one who wants to live does not abandon his beloved body”)."
       }
      ]
@@ -2926,7 +2926,7 @@
     },
     {
      "h": "b675e0c3",
-     "en": "“For these men want you as a companion in austerity, you who are like a treasure-store of austerity; living together with you, who are equal to Indra, would bring prosperity, as it did for Brihaspati (teacher of the gods).”"
+     "en": "“For these men want you as a companion in austerity, you who are like a treasure-store of austerity; living together with you, who are equal to Indra, would bring prosperity even to Brihaspati (teacher of the gods).”"
     },
     {
      "h": "7c843f77",
@@ -3059,7 +3059,7 @@
      "cmp": [
       {
        "w": "nirvāyamāṇāv iva … apasnātam iva",
-       "note": "nirvāyamāṇa 字面是「正在熄灭、渐渐消失」,这里按此译作二者仿佛将要熄灭;白话中文译作「被拦着似的」,依据不明。apasnāta 指办完丧事后洗身的人,城像刚为死者沐浴过。",
+       "note": "nirvāyamāṇa 字面是「正在熄灭、渐渐消失」,这里按此译作二者仿佛将要熄灭。apasnāta 指办完丧事后洗身的人,城像刚为死者沐浴过。",
        "en": "nirvāyamāṇa literally means “being extinguished, fading out”; the plain Chinese has 被拦着似的 (bèi lánzhe shìde, “as if held back”), which is hard to justify. apasnāta is someone who has bathed after a death in the family: the whole city looks as if it has just come from a funeral."
       }
      ]
@@ -3241,7 +3241,7 @@
      "cmp": [
       {
        "w": "devyāḥ",
-       "note": "devī 是对王族女子的尊称,这里指王子的妻子耶输陀罗,不是国王的王后。白话中文作「王后」,容易误会成瞿昙弥。",
+       "note": "devī 是对王族女子的尊称,这里指王子的妻子耶输陀罗,不是国王的王后。白话中文直接写名字「耶输陀罗」。",
        "en": "devī is an honorific for a royal lady; here it is Yashodhara, the prince’s wife, not the king’s queen. The plain Chinese 王后 (wánghòu, “queen”) could make readers think of Gautami."
       }
      ]
@@ -3481,7 +3481,7 @@
      "cmp": [
       {
        "w": "vidheś ca tasya tasya",
-       "note": "vidhi 在本章叠句「天意的安排」(daivo vidhiḥ)里就是「命运、天定」,这里也当指「种种天命」。白话中文作「他的种种心意」,恐怕不对。",
+       "note": "vidhi 在本章叠句「天意的安排」(daivo vidhiḥ)里就是「命运、天定」,这里也当指「种种天命」。白话中文写「这种种命运」。",
        "en": "vidhi is the word used in this chapter’s refrain daivo vidhiḥ, “the working of fate,” and here too it most likely means fate in its various forms. The plain Chinese 他的种种心意 (tā de zhǒngzhǒng xīnyì, “his various intentions”) is probably mistaken."
       }
      ]
@@ -3617,7 +3617,7 @@
      "cmp": [
       {
        "w": "senajitaśca rājñaḥ",
-       "note": "rājñaḥ 是复数宾格，senajitaḥ 可能也是复数，意思更像「以舍那耆为代表的诸王」或「舍那耆等王」。白话「舍那耆的两位国王」把复数理解成「两位」，没有根据。这一串古王名单写本也有讹误，古译所列的名字与梵本差异很大。",
+       "note": "rājñaḥ 是复数宾格，senajitaḥ 可能也是复数，意思更像「以舍那耆为代表的诸王」或「舍那耆等王」。白话写「舍那耆等几位国王」。这一串古王名单写本也有讹误，古译所列的名字与梵本差异很大。",
        "en": "Rājñaḥ is accusative plural, and senajitaḥ probably is too, so the sense is “kings such as Senajit.” The plain Chinese 舍那耆的两位国王 (“the two kings of Senajit”) turns the plural into “two,” which the text does not support. This list of ancient kings is also corrupt in the manuscripts, and the names in Dharmakshema’s Chinese version differ widely from the Sanskrit."
       }
      ]
@@ -4131,7 +4131,7 @@
      "cmp": [
       {
        "w": "bahucchalam",
-       "note": "chala 是「诡计、欺骗、借口」。bahu-chala 说青春「诡计多端」，会骗人、也会自欺。白话「充满了诱惑」把重点移到了外来的引诱上，与原意略有出入。",
+       "note": "chala 是「诡计、欺骗、借口」。bahu-chala 说青春「诡计多端」，会骗人、也会自欺。白话写「多诈多变」。",
        "en": "Chala means “trick, deceit, pretext”; bahu-chala calls youth “full of tricks,” deceiving others and itself. The plain Chinese 充满了诱惑 (chōngmǎn le yòuhuò, “full of temptations”) shifts the focus to outside lures, slightly off from the Sanskrit."
       }
      ]
@@ -4146,7 +4146,7 @@
      "cmp": [
       {
        "w": "nāgapṛṣṭhaṃ ... nākapṛṣṭham",
-       "note": "这里有一个只差一个音的文字游戏：nāga-pṛṣṭha「象背」（因陀罗的坐骑爱罗婆多）与 nāka-pṛṣṭha「天穹之顶」。因陀罗靠祭祀骑上象背、登上天顶。白话只译了「登上了天界的顶峰」，漏掉了「象背」半句。英文两半都译出。",
+       "note": "这里有一个只差一个音的文字游戏：nāga-pṛṣṭha「象背」（因陀罗的坐骑爱罗婆多）与 nāka-pṛṣṭha「天穹之顶」。因陀罗靠祭祀骑上象背、登上天顶。白话和英文两半都译出。",
        "en": "There is a one-sound pun here: nāga-pṛṣṭha, “the back of the elephant” (Airavata, Indra’s mount), and nāka-pṛṣṭha, “the vault of heaven.” Through sacrifice Indra mounted the elephant’s back and reached heaven’s vault. The plain Chinese gives only 登上了天界的顶峰 (“climbed to the summit of heaven”) and drops the elephant half; the English translates both."
       }
      ]
@@ -4435,7 +4435,7 @@
      "cmp": [
       {
        "w": "tyāgini bahvamitre",
-       "note": "两个词都修饰「王国」：一个「容易背弃（国王）」、「敌人众多」的国家。中文白话本把 tyāgin 读成「敌人肯施恩收买」，恐怕不对。",
+       "note": "两个词都修饰「王国」：一个「容易背弃（国王）」、「敌人众多」的国家。",
        "en": "Both words describe the kingdom: one that is “apt to desert” its king and “full of enemies.” The plain Chinese reads tyāgin as the enemies being “willing to buy people with favors,” which seems mistaken."
       }
      ]
@@ -4806,7 +4806,7 @@
      "cmp": [
       {
        "w": "kāryakaraṇam",
-       "note": "kārya-karaṇa 在数论里常指「身体及诸根」或「所作与能作之具」；白话作「我是果也是因」，把 karaṇa（工具、器官）说成「因」，略有偏差。",
+       "note": "kārya-karaṇa 在数论里常指「身体及诸根」或「所作与能作之具」；白话写「作具（身体和诸根）」。",
        "en": "In Samkhya kārya-karaṇa usually means the body with its organs, “what is produced and the instruments of action”; the plain Chinese turns karaṇa (instrument, organ) into “cause”, which shifts the sense slightly."
       }
      ]
@@ -4853,7 +4853,7 @@
      "cmp": [
       {
        "w": "indriyagrāmam",
-       "note": "grāma 本义「村落」，在复合词里常只是「一群、全部」；白话「收摄六根这一群村落」过于字面。原文也没有说「六」根。",
+       "note": "grāma 本义「村落」，在复合词里常只是「一群、全部」；白话「收摄诸根这一群村落」照字面。",
        "en": "Grāma literally means “village”, but in compounds it often just means “the whole group”; the plain Chinese “this flock of villages of the six senses” is over-literal, and the Sanskrit does not say “six”."
       }
      ]
