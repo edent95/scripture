@@ -1,11 +1,11 @@
 {
  "slug": "lunyu",
  "title": "The Analects",
- "summary": "What Confucius and his students said, in short passages that mostly stand alone: how to learn, how to treat parents and friends, how to keep one’s word, and why those who govern must first behave rightly themselves. Twenty books in all, added in stages; Books 1 and 2 so far.",
+ "summary": "What Confucius and his students said, in short passages that mostly stand alone: how to learn, how to treat parents and friends, how to keep one’s word, and why those who govern must first behave rightly themselves. Twenty books in all, added in stages; Books 1 to 4 so far.",
  "primer": [
   {
    "q": "这是一本什么书",
-   "a": "《论语》记的是孔子和学生们说过的话、做过的事，由他的学生和学生的学生整理成书，一般认为在战国时代（约公元前五到前三世纪）成形。全书二十篇，将近五百章，一万多字。它是儒家最重要的书；宋代以后和《大学》《中庸》《孟子》合称「四书」，是读书人考试做官必读的。本站分批做，现在收了第一、二篇。"
+   "a": "《论语》记的是孔子和学生们说过的话、做过的事，由他的学生和学生的学生整理成书，一般认为在战国时代（约公元前五到前三世纪）成形。全书二十篇，将近五百章，一万多字。它是儒家最重要的书；宋代以后和《大学》《中庸》《孟子》合称「四书」，是读书人考试做官必读的。本站分批做，现在收了第一到第四篇。"
   },
   {
    "q": "孔子是谁",
@@ -71,13 +71,13 @@
   },
   {
    "q": "从哪里读起",
-   "a": "从第一篇第一章开始就好，它也是全书最有名的一段。时间不多，可以先挑第二篇的第四章（孔子说自己的一生）、第五到第八章（四个人问孝），以及第十一、十五、十七章（怎样学习）。每次读几章，读到有感觉的停下来想一想，不用赶着读完。"
+   "a": "从第一篇第一章开始就好，它也是全书最有名的一段。时间不多，可以先挑第二篇的第四章（孔子说自己的一生）、第五到第八章（四个人问孝），以及第十一、十五、十七章（怎样学习）；第四篇后半的几章（第十五到十七章、第二十四、二十五章）也都短而好懂。每次读几章，读到有感觉的停下来想一想，不用赶着读完。"
   }
  ],
  "primerEn": [
   {
    "q": "What kind of book is this",
-   "a": "The Analects records what Confucius and his students said and did. It was put together by his students and their students, and is generally thought to have taken shape in the Warring States period, roughly the fifth to third centuries BCE. It has twenty books, close to five hundred short passages, and somewhat over ten thousand characters. It is the most important book of the Confucian school. From the Song dynasty on it was grouped with the Great Learning, the Doctrine of the Mean and the Mencius as the Four Books, which anyone hoping to pass the civil service examinations had to study. This site is adding it in stages; Books 1 and 2 are here so far."
+   "a": "The Analects records what Confucius and his students said and did. It was put together by his students and their students, and is generally thought to have taken shape in the Warring States period, roughly the fifth to third centuries BCE. It has twenty books, close to five hundred short passages, and somewhat over ten thousand characters. It is the most important book of the Confucian school. From the Song dynasty on it was grouped with the Great Learning, the Doctrine of the Mean and the Mencius as the Four Books, which anyone hoping to pass the civil service examinations had to study. This site is adding it in stages; Books 1 to 4 are here so far."
   },
   {
    "q": "Who was Confucius",
@@ -143,21 +143,21 @@
   },
   {
    "q": "Where to start",
-   "a": "The first passage of Book 1 is a good place, and the most famous in the whole work. If time is short, try Book 2, passage 4 (Confucius on his own life), passages 5 to 8 (four people ask about being filial), and passages 11, 15 and 17 (how to learn). Read a few at a time, stop at one that speaks to you, and do not hurry to finish."
+   "a": "The first passage of Book 1 is a good place, and the most famous in the whole work. If time is short, try Book 2, passage 4 (Confucius on his own life), passages 5 to 8 (four people ask about being filial), and passages 11, 15 and 17 (how to learn). The later passages of Book 4 (15 to 17, 24 and 25) are also short and easy to follow. Read a few at a time, stop at one that speaks to you, and do not hurry to finish."
   }
  ],
  "compare": [
   "「仁」没有现成的英文词。本站写 humaneness，取「人对人该有的好」；别处也常见 benevolence、goodness。白话保留「仁」，第一次出现时用括号说明是真心待人好。",
   "「君子」原来指贵族，孔子用来指品德好的人。英文写 noble person，noble 这个词正好也兼有「贵族」和「高尚」两层意思；白话保留「君子」，因为今天的中文还在用。",
   "「忠」和「信」今天容易读窄。「忠」在曾子那句话里是替任何人办事都尽心，不只是对君主，所以英文按上下文分成 do one’s utmost 和 loyal；「信」主要是说话算数。「弟」在这里读作「悌」，是敬重兄长；同一个字在「弟子」里又是「年轻人」或「学生」。",
-  "底本是维基文库《论语》的录文，繁体转成简体，异体字改成通行写法（如「愼」改「慎」、「吿」改「告」、「擧」改「举」），文字和标点没有改。录文标出异文的地方，取它正文显示的字。分章照录文：第一篇十六章，第二篇二十四章。",
+  "底本是维基文库《论语》的录文，繁体转成简体，异体字改成通行写法（如「愼」改「慎」、「吿」改「告」、「擧」改「举」），文字和标点没有改。录文标出异文的地方，取它正文显示的字。分章照录文：第一篇十六章，第二篇二十四章，第三、四篇各二十六章。第四篇第十四章录文作「未为可知也」，和通行本的「求为可知也」不同，本站照录文，说明写在那一章下面。",
   "白话和英文都是本站从文言直译的，没有经过研究《论语》的学者审读。"
  ],
  "compareEn": [
   "There is no ready English word for 仁 (rén). This site uses \"humaneness,\" the goodness one person owes another; \"benevolence\" and \"goodness\" are also common. The plain Chinese keeps the word 仁 and explains it at its first appearance as genuine goodness toward others.",
   "君子 (jūnzǐ) first meant an aristocrat, and Confucius uses it for a person of good character. \"Noble person\" fits because \"noble\" also covers both rank and character. The plain Chinese simply keeps 君子, which is still in everyday use.",
   "忠 (zhōng) and 信 (xìn) are easily read too narrowly today. In Zengzi’s saying 忠 is doing one’s best for anyone, not only for a ruler, so the English uses \"do one’s utmost\" or \"loyal\" according to context; 信 is mostly keeping one’s word. 弟 stands here for 悌 (tì), respect for elder brothers, while the same character in 弟子 (dìzǐ) means a young person or a student.",
-  "The base text is the transcription of the Analects on Chinese Wikisource, converted to simplified characters, with variant forms changed to the usual ones and no other change to wording or punctuation. Where the transcription marks a variant reading, the one displayed in its main text is used. The division into passages also follows it: sixteen in Book 1, twenty-four in Book 2.",
+  "The base text is the transcription of the Analects on Chinese Wikisource, converted to simplified characters, with variant forms changed to the usual ones and no other change to wording or punctuation. Where the transcription marks a variant reading, the one displayed in its main text is used. The division into passages also follows it: sixteen in Book 1, twenty-four in Book 2, twenty-six each in Books 3 and 4. In Book 4, passage 14, the transcription departs from the received text by one character; this site follows it and explains under that passage.",
   "The plain Chinese and the English were both translated directly from the classical text by this site and have not been reviewed by a scholar of the Analects."
  ],
  "chapters": [
@@ -570,6 +570,461 @@
        "w": "鬼",
        "note": "古时候「鬼」多指死去的祖先，不是今天说的吓人的鬼。",
        "en": "鬼 (guǐ) in ancient times mostly meant dead ancestors, not the frightening ghosts of modern usage."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Book 3 · Eight Rows of Dancers",
+   "intro": "The title comes from the dance named in the first passage, one that only the Zhou king was entitled to. Nearly all twenty-six passages are about ritual and the music that went with it. The great families of Lu were using rites reserved for the king, and Confucius objects; he says that the root of ritual is sincerity, not display; and he speaks about sacrifices, archery and several pieces of ancient music.",
+   "verses": [
+    {
+     "h": "3b6319d3",
+     "en": "Confucius said of the head of the Ji family: \"He has eight rows of dancers perform in his courtyard. If this can be borne, what cannot be borne!\"",
+     "cmp": [
+      {
+       "w": "八佾",
+       "note": "「佾」是乐舞的行列。一般的说法是一行八人，八佾就是六十四人；按礼天子用八佾，诸侯六佾，大夫四佾。季氏是大夫，却用了天子的规格。",
+       "en": "佾 (yì) is a row of dancers. On the usual account a row has eight, so eight rows make sixty-four; by ritual the king had eight rows, a lord of a state six, a great officer four. The Ji family were great officers and used the king’s number."
+      },
+      {
+       "w": "是可忍也，孰不可忍也",
+       "note": "「忍」有两种读法。一种是「容忍」：这都能容忍，还有什么不能容忍，今天的成语「是可忍，孰不可忍」就是这个意思。一种是「狠得下心」：这种事他都狠心做得出来，还有什么事做不出来。白话取第一种，英文的 be borne 两种都讲得通。",
+       "en": "忍 (rěn) is read two ways. One is \"to tolerate\": if this is tolerated, what will not be? The other is \"to have the heart to\": if he can bring himself to do this, what will he not do? The Chinese takes the first; the English \"be borne\" leaves both open."
+      }
+     ]
+    },
+    {
+     "h": "9140debd",
+     "en": "The Three Families had the Yong ode sung while the sacrificial vessels were cleared away. The Master said: \"'Assisting are the lords and princes; the Son of Heaven is solemn and grave.' What place do these words have in the hall of the Three Families?\"",
+     "cmp": [
+      {
+       "w": "雍",
+       "note": "《诗经·周颂》里的一篇（今本写作《雝》），是周天子祭祀宗庙后撤祭品时唱的。",
+       "en": "雍 (Yōng) is a hymn in the Odes, sung when the Zhou king’s ancestral sacrifice was cleared away."
+      }
+     ]
+    },
+    {
+     "h": "f48deefc",
+     "en": "The Master said: \"A person who is not humane, what has he to do with ritual? A person who is not humane, what has he to do with music?\"",
+     "cmp": [
+      {
+       "w": "如礼何",
+       "note": "字面是「拿礼怎么办」。白话写成「礼对他还有什么用」，英文贴字面。",
+       "en": "如礼何 (rú lǐ hé) is literally \"what can he do about ritual?\" The Chinese puts it as \"what use is ritual to him\"; the English stays close to the wording."
+      }
+     ]
+    },
+    {
+     "h": "22d5e6dd",
+     "en": "Lin Fang asked about the root of ritual. The Master said: \"A great question! In ritual, it is better to be sparing than lavish. In mourning, it is better to grieve than to have everything smoothly done.\"",
+     "cmp": [
+      {
+       "w": "易",
+       "note": "「易」在这里多解释成「治办得周到」，也有人解释成「心里平和、不当回事」。白话和英文取第一种。",
+       "en": "易 (yì) is mostly explained here as \"well managed, done smoothly\"; some take it as \"at ease, unconcerned.\" Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "a29b07dc",
+     "en": "The Master said: \"The Yi and Di tribes with their rulers are not equal to the states of Xia without one.\"",
+     "cmp": [
+      {
+       "w": "不如诸夏之亡也",
+       "note": "两种读法，意思相反。一种是：外族就算有君主，也比不上中原各国没有君主（因为中原还有礼）。一种把「不如」读成「不像」：外族尚且有君主，不像中原各国，君主已经名存实亡，这是孔子在感叹。白话和英文取第一种。",
+       "en": "Read in two opposite ways. One: the tribes even with rulers do not match the central states without one, since the states still have ritual. The other takes 不如 (bù rú) as \"unlike\": even the tribes have rulers, unlike the central states, where rulers exist in name only, so that Confucius is lamenting. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "e4ed4670",
+     "en": "The head of the Ji family was going to sacrifice to Mount Tai. The Master said to Ran You: \"Can you not stop him?\" He replied: \"I cannot.\" The Master said: \"Alas! Are we to say that Mount Tai is not the equal of Lin Fang?\"",
+     "cmp": [
+      {
+       "w": "旅",
+       "note": "「旅」是祭山的名称。林放就是前面第四章问「礼的根本」的那个人。",
+       "en": "旅 (lǚ) is the name of a sacrifice to a mountain. Lin Fang is the man who asked about the root of ritual in passage 4."
+      }
+     ]
+    },
+    {
+     "h": "cac81480",
+     "en": "The Master said: \"Noble persons have nothing they compete over. If they must, let it be archery! They bow and yield to one another as they go up, and come down and drink. In their competing they are noble persons.\""
+    },
+    {
+     "h": "feece31c",
+     "en": "Zixia asked: \"'Her artful smile, how lovely; her fine eyes, how clear; the plain ground is taken for the colors.' What does this mean?\" The Master said: \"The painting comes after the plain ground.\" Zixia said: \"Does ritual come after?\" The Master said: \"It is Shang who lifts me up. Now I can begin to talk about the Odes with you.\"",
+     "cmp": [
+      {
+       "w": "绘事后素",
+       "note": "两种读法。一种是「先有白底子，然后画画」；一种是「画画时先上各种颜色，最后用白色勾边」。白话和英文取第一种。照第一种读，子夏的意思是：人先要有好的本质（像白底子），礼是后来加上去的修饰。",
+       "en": "Read two ways: \"painting comes after the plain ground is laid,\" or \"in painting, the white is put on last\" to set off the colors. Both versions take the first. On that reading Zixia means that a person must first have good stuff, like the plain ground, and ritual is the finish added afterward."
+      },
+      {
+       "w": "素以为绚兮",
+       "note": "前两句见于今本《诗经·卫风·硕人》，这第三句今本没有。",
+       "en": "The first two lines are in the Odes as we have them (in the poem Shuo ren); this third line is not."
+      }
+     ]
+    },
+    {
+     "h": "6846f231",
+     "en": "The Master said: \"The ritual of Xia I can speak of, but Qi does not suffice to attest it. The ritual of Yin I can speak of, but Song does not suffice to attest it. This is because the records and the men of learning are not sufficient. If they were, I could attest what I say.\"",
+     "cmp": [
+      {
+       "w": "文献",
+       "note": "和今天说的「文献」不一样：「文」是文字记载，「献」是熟悉旧事的贤人。杞国是夏朝王族后代的封国，宋国是商朝王族后代的封国。",
+       "en": "文献 (wénxiàn) is not the modern word for \"documents\": 文 is written records and 献 is worthy men who know the old ways. Qi was the state given to the descendants of the Xia royal house, Song to those of the Yin (Shang)."
+      }
+     ]
+    },
+    {
+     "h": "c127fa31",
+     "en": "The Master said: \"At the di sacrifice, from the pouring of the libation onward, I have no wish to watch.\"",
+     "cmp": [
+      {
+       "w": "禘",
+       "note": "「禘」是很隆重的祭祖大典，按礼只有天子能举行，鲁国因为是周公的封国也举行。孔子没说为什么不想看；一般的解释是鲁国行这个礼有不合规矩的地方。",
+       "en": "禘 (dì) was a very grand ancestral sacrifice, by ritual reserved for the king; Lu held it as the state of the Duke of Zhou. Confucius does not say why he would not watch. The usual explanation is that Lu’s performance of it was improper in some way."
+      }
+     ]
+    },
+    {
+     "h": "c42ae2e8",
+     "en": "Someone asked for an explanation of the di sacrifice. The Master said: \"I do not know. One who knew its explanation would stand toward the whole world as if he had it displayed here, would he not?\" And he pointed to his palm."
+    },
+    {
+     "h": "83d27c2f",
+     "en": "Sacrifice as if present; sacrifice to the spirits as if the spirits were present. The Master said: \"If I do not take part in the sacrifice, it is as if I had not sacrificed.\"",
+     "cmp": [
+      {
+       "w": "祭如在",
+       "note": "原文前一句没说祭谁，一般认为指祖先，和后一句的「神」相对。白话补了「祖先」，英文照字面。",
+       "en": "The first clause does not say who is sacrificed to; it is generally taken as the ancestors, set against \"the spirits\" in the second. The Chinese adds \"ancestors\"; the English stays literal."
+      }
+     ]
+    },
+    {
+     "h": "0c9af7e4",
+     "en": "Wangsun Jia asked: \"'Better to court the stove than to court the southwest corner.' What does that mean?\" The Master said: \"Not so. One who offends against Heaven has no one to pray to.\"",
+     "cmp": [
+      {
+       "w": "与其媚于奥，宁媚于灶",
+       "note": "当时的俗话。「奥」是屋子的西南角，一家里最尊贵的位置。一般认为王孙贾在暗示孔子：与其讨好国君身边的人，不如讨好他这个掌实权的；这层意思原文没有明说。",
+       "en": "A saying of the time. 奥 (ào) is the southwest corner of a house, its most honored place. Wangsun Jia is generally thought to be hinting that Confucius would do better to court him, who held real power, than those close to the ruler; the text does not say so."
+      }
+     ]
+    },
+    {
+     "h": "9ec8e9c7",
+     "en": "The Master said: \"Zhou looked back on the two dynasties. How rich it is in culture! I follow Zhou.\""
+    },
+    {
+     "h": "16bf3a2f",
+     "en": "When the Master entered the Grand Temple, he asked about everything. Someone said: \"Who says the son of the man from Zou knows ritual? He enters the Grand Temple and asks about everything.\" The Master heard of it and said: \"That is the ritual.\"",
+     "cmp": [
+      {
+       "w": "鄹人之子",
+       "note": "孔子的父亲叔梁纥做过鄹这个地方的长官，所以叫「鄹人」。这样称呼孔子，口气是轻视的。",
+       "en": "Confucius’s father, Shuliang He, had been the officer in charge of Zou, hence \"the man from Zou.\" Calling Confucius this is dismissive."
+      }
+     ]
+    },
+    {
+     "h": "f6355182",
+     "en": "The Master said: \"In archery, piercing the hide is not what counts, because strength is not of the same grade. This was the way of antiquity.\""
+    },
+    {
+     "h": "58ad7ab9",
+     "en": "Zigong wanted to do away with the sheep offered at the announcement of the new moon. The Master said: \"Ci, you grudge the sheep; I grudge the ritual.\"",
+     "cmp": [
+      {
+       "w": "告朔之饩羊",
+       "note": "「告朔」是诸侯每月初一到祖庙祭告、然后听政的礼，「饩羊」是祭告时杀的活羊。传统上说鲁国的国君早已不亲自参加，只是每月照旧杀一只羊，所以子贡想省掉；孔子觉得留着羊，这个礼还有个影子。「爱」在这里是「舍不得」。",
+       "en": "告朔 (gào shuò) was the rite in which a lord announced the first day of each month in the ancestral temple and then held court; 饩羊 (xì yáng) is the live sheep killed for it. Tradition says the rulers of Lu had long stopped attending and only the sheep was still killed, which is why Zigong wanted to drop it; for Confucius the sheep kept a trace of the rite alive. 爱 (ài) here means \"to grudge, be unwilling to give up.\""
+      }
+     ]
+    },
+    {
+     "h": "a2721cce",
+     "en": "The Master said: \"Serve one’s ruler with every point of ritual, and people take it for flattery.\""
+    },
+    {
+     "h": "415cc216",
+     "en": "Duke Ding asked: \"How should a ruler employ his ministers, and how should ministers serve their ruler?\" Confucius replied: \"A ruler employs his ministers according to ritual; ministers serve their ruler by doing their utmost.\""
+    },
+    {
+     "h": "72cc0807",
+     "en": "The Master said: \"The Guanju is joyful without excess and sorrowful without harm.\""
+    },
+    {
+     "h": "91df459b",
+     "en": "Duke Ai asked Zai Wo about the altar of the soil. Zai Wo replied: \"The Xia rulers used the pine, the men of Yin the cypress, and the men of Zhou the chestnut, meaning: 'Make the people tremble.'\" The Master heard of it and said: \"What is done, one does not explain. What has run its course, one does not protest. What is past, one does not blame.\"",
+     "cmp": [
+      {
+       "w": "社",
+       "note": "「社」是土地神，也指祭土地神的地方；这里问的一般认为是代表土地神的木牌位，也有人说是社旁边种的树。",
+       "en": "社 (shè) is the god of the soil and also his altar. The question is generally taken to be about the wooden tablet that stood for the god; some say it is about the tree planted at the altar."
+      },
+      {
+       "w": "使民战栗",
+       "note": "栗木的「栗」和战栗的「栗」是同一个字，宰我借这个字说周朝用栗木是要百姓害怕。孔子后面的三句话，一般认为是在责备宰我乱说，但话已经出口，就不再追究了。",
+       "en": "The 栗 (lì) of \"chestnut\" is the same character as in 战栗 (zhànlì), \"to tremble,\" and Zai Wo plays on it to say that Zhou meant to frighten the people. The Master’s three sentences are generally read as a rebuke to Zai Wo for a careless answer that, once spoken, is not worth pursuing."
+      }
+     ]
+    },
+    {
+     "h": "68128a03",
+     "en": "The Master said: \"Guan Zhong’s capacity was small indeed!\" Someone said: \"Was Guan Zhong frugal?\" He said: \"Guan had his three gui, and his officers did not double their duties. How could he be called frugal?\" \"Then did Guan Zhong know ritual?\" He said: \"The lord of a state sets up a screen at his gate; Guan also set up a screen at his gate. The lord of a state, for a friendly meeting between two lords, has a stand for the cups; Guan also had a stand for the cups. If Guan knew ritual, who does not know ritual?\"",
+     "cmp": [
+      {
+       "w": "三归",
+       "note": "意思不明，说法很多：三处家宅，三处府库，娶了三个不同国家的女子，或者是收来归自己的一种税。总之是说他花费大。",
+       "en": "三归 (sān guī) is obscure and much disputed: three residences, three treasuries, wives from three different states, or a tax he kept for himself. In any case it points to great expense."
+      },
+      {
+       "w": "」「",
+       "note": "维基文库的录文在「焉得俭」和「然则管仲知礼乎」之间没有「曰」字，并注明有的版本两句之间有「曰」字。本站照录文，白话用括号补出「那人又问」。",
+       "en": "The Wikisource transcription has no 曰 (\"said\") between the two speeches here and notes that some editions do. This site follows the transcription; the Chinese supplies \"the man asked again\" in brackets."
+      }
+     ]
+    },
+    {
+     "h": "a8c9cd98",
+     "en": "The Master spoke about music with the Grand Music Master of Lu and said: \"Music can be known. When it begins, it is all in unison. As it goes on, it is pure, it is clear, it flows without a break, and so it comes to completion.\""
+    },
+    {
+     "h": "cda10507",
+     "en": "The border warden at Yi asked to be presented, saying: \"Whenever a noble person comes here, I have never been denied a meeting.\" The followers presented him. On coming out he said: \"My friends, why be troubled at the loss? The world has long been without the Way. Heaven is going to use your Master as a wooden-clappered bell.\"",
+     "cmp": [
+      {
+       "w": "丧",
+       "note": "「丧」一般解释成失去官位（孔子当时离开鲁国在外奔走），也有人解释成道的衰亡。白话取第一种，英文只写 the loss。",
+       "en": "丧 (sàng), \"loss,\" is usually explained as the loss of office, since Confucius had left Lu and was on the road; some take it as the ruin of the Way. The Chinese takes the first; the English says only \"the loss.\""
+      },
+      {
+       "w": "木铎",
+       "note": "铜身木舌的大铃，古时候官府宣布政令时摇它召集百姓。这里是比喻：上天要借孔子来向天下人传道。",
+       "en": "木铎 (mù duó) is a bronze bell with a wooden clapper, rung in ancient times to call the people together for announcements. It is a figure of speech: Heaven will use Confucius to proclaim the Way to the world."
+      }
+     ]
+    },
+    {
+     "h": "b6aeec50",
+     "en": "The Master said of the Shao: \"Perfectly beautiful, and also perfectly good.\" He said of the Wu: \"Perfectly beautiful, but not perfectly good.\"",
+     "cmp": [
+      {
+       "w": "未尽善也",
+       "note": "孔子没说《武》差在哪里。一般的解释是：舜的天下是尧让给他的，周武王的天下是打仗打下来的，所以歌颂武王的乐舞在「善」上差一点。",
+       "en": "Confucius does not say where the Wu falls short. The usual explanation is that Shun received the realm when Yao yielded it to him, while King Wu of Zhou won it by war, so the music in his honor is less than perfect in goodness."
+      }
+     ]
+    },
+    {
+     "h": "9f4c3870",
+     "en": "The Master said: \"High office held without generosity, ritual performed without reverence, mourning attended without grief: what is there for me to look at in such things!\""
+    }
+   ]
+  },
+  {
+   "title": "Book 4 · Dwelling in Humaneness",
+   "intro": "The title is the opening words of the first passage. All twenty-six passages but the last are sayings of Confucius. The first seven are about humaneness: what a humane person is like, and how to hold to humaneness at every moment. The rest are about the difference between the noble person and the petty person, how to treat one’s parents, being careful in speech and quick in action. Each is very short and can be read on its own.",
+   "verses": [
+    {
+     "h": "a8b3ea8c",
+     "en": "The Master said: \"To dwell where there is humaneness is what is fine. If one chooses and does not settle in humaneness, how can one be called wise?\"",
+     "cmp": [
+      {
+       "w": "里仁",
+       "note": "「里」可以读成名词「住的地方」，也可以读成动词「居住」，意思差不多。「择」通常说是挑选住处；孟子引这句话时，是拿来讲挑选职业。「知」在这里读作「智」，聪明。",
+       "en": "里 (lǐ) can be read as a noun, \"neighborhood,\" or as a verb, \"to dwell,\" with little difference in sense. 择 (zé), \"choose,\" is usually taken as choosing where to live; Mencius quotes the line about choosing an occupation. 知 here stands for 智 (zhì), \"wise.\""
+      }
+     ]
+    },
+    {
+     "h": "ff8f6966",
+     "en": "The Master said: \"Those who are not humane cannot stay long in hardship, nor can they stay long in comfort. The humane are at ease in humaneness; the wise find humaneness to their advantage.\""
+    },
+    {
+     "h": "c1a1da92",
+     "en": "The Master said: \"Only the humane are able to like people and able to dislike people.\""
+    },
+    {
+     "h": "82d5c731",
+     "en": "The Master said: \"If one has truly set one’s mind on humaneness, there will be no evil.\"",
+     "cmp": [
+      {
+       "w": "无恶也",
+       "note": "「恶」读 è，是「坏事」；也有人读 wù，是「厌恶」，那就是「不会厌恶任何人」。白话和英文取第一种。",
+       "en": "恶 read è is \"evil, wrongdoing\"; some read it wù, \"to dislike,\" giving \"he will dislike no one.\" Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "91d05c81",
+     "en": "The Master said: \"Wealth and rank are what people desire, but if they are not come by in the proper way, one does not stay in them. Poverty and low station are what people hate, but if they are not come by in the proper way, one does not leave them. If a noble person leaves humaneness, how can he make good that name? The noble person does not go against humaneness even for the space of a meal. In moments of haste he keeps to it; in moments of stumbling he keeps to it.\"",
+     "cmp": [
+      {
+       "w": "不以其道得之，不去也",
+       "note": "第二个「得之」照字面是「得到（贫贱）」，说不通，历来有几种解释：有人认为应该是「去之」，即不用正当的方法摆脱贫贱，就不摆脱；有人照字面讲成「贫贱不是自己该得的，也不躲开」。白话取第一种意思，英文照原文字面。",
+       "en": "The second 得之 (dé zhī), \"come by them,\" is awkward when applied to poverty, and has been explained in several ways. Some think it should be \"get rid of them\": if poverty cannot be escaped by proper means, one does not escape it. Others keep the wording: even if the poverty is undeserved, one does not flee it. The Chinese takes the first sense; the English keeps the wording of the original."
+      }
+     ]
+    },
+    {
+     "h": "20bec9a5",
+     "en": "The Master said: \"I have not seen one who loves humaneness, nor one who hates what is not humane. One who loves humaneness puts nothing above it. One who hates what is not humane practices humaneness in this: he does not let what is not humane come near his person. Is there anyone able for a single day to put his strength into humaneness? I have not seen anyone whose strength was not enough! There may be such people, but I have not seen them.\""
+    },
+    {
+     "h": "a368e001",
+     "en": "The Master said: \"People’s faults run each to its kind. Look at the faults, and you will know the humaneness.\"",
+     "cmp": [
+      {
+       "w": "斯知仁矣",
+       "note": "「仁」有的本子作「人」，那就是「看他的过错，就知道他是什么样的人」。本站照录文作「仁」。",
+       "en": "Some texts have 人 (rén, \"person\") for 仁 (rén, \"humaneness\"): \"look at his faults and you will know the person.\" This site follows the transcription."
+      }
+     ]
+    },
+    {
+     "h": "f613c100",
+     "en": "The Master said: \"Hear the Way in the morning, and one may die in the evening!\""
+    },
+    {
+     "h": "f137c08d",
+     "en": "The Master said: \"A man of learning who has set his mind on the Way but is ashamed of poor clothes and poor food is not worth discussing it with!\"",
+     "cmp": [
+      {
+       "w": "士",
+       "note": "「士」是贵族里最低的一层，孔子的时候多指读书、准备出来做事的人。",
+       "en": "士 (shì) was the lowest rank of the aristocracy; in Confucius’s time it mostly meant educated men preparing for service."
+      }
+     ]
+    },
+    {
+     "h": "d74ff382",
+     "en": "The Master said: \"In dealing with the world the noble person is not for anything and not against anything. He sides with what is right.\"",
+     "cmp": [
+      {
+       "w": "无适也，无莫也",
+       "note": "「适」「莫」说法不一。一种是「一定要这样」「一定不要这样」；一种是「亲近」「疏远」，即对人没有固定的厚薄。白话和英文取第一种。",
+       "en": "适 (dí) and 莫 (mò) are disputed. One reading is \"set on\" and \"set against\" a course of action; another is \"close to\" and \"distant from,\" meaning he has no fixed favorites among people. Both versions take the first."
+      }
+     ]
+    },
+    {
+     "h": "da3d1a57",
+     "en": "The Master said: \"The noble person cherishes virtue; the petty person cherishes land. The noble person cherishes the law; the petty person cherishes favors.\"",
+     "cmp": [
+      {
+       "w": "怀土",
+       "note": "「土」有「田地」和「家乡（安稳的住处）」两种解释。白话写「田地家产」，英文写 land。",
+       "en": "土 (tǔ) is explained as \"land, fields\" or as \"one’s native place,\" a settled home. The Chinese says \"fields and property\"; the English says \"land.\""
+      }
+     ]
+    },
+    {
+     "h": "87290e99",
+     "en": "The Master said: \"Act with profit as your guide, and there will be much resentment.\""
+    },
+    {
+     "h": "781f75f6",
+     "en": "The Master said: \"Can one govern a state by ritual and yielding? Then what difficulty is there? If one cannot govern a state by ritual and yielding, what has one to do with ritual?\""
+    },
+    {
+     "h": "c811f251",
+     "en": "The Master said: \"Do not worry that you have no position; worry about what it takes to stand in one. Do not worry that no one knows you; you are not yet worth knowing.\"",
+     "cmp": [
+      {
+       "w": "未为可知也",
+       "note": "通行的本子这里是「求为可知也」，意思是「要去追求值得别人了解的本领」。维基文库的录文作「未」，它的校勘记说是根据河北定州汉墓出土的竹简本《论语》改的，并认为通行本的「求」是抄错。本站照录文；白话和英文也照「未」字译。",
+       "en": "The received text reads 求为可知也 (qiú wéi kě zhī yě), \"seek to be worth knowing.\" The Wikisource transcription reads 未 (wèi, \"not yet\") and its collation note says this follows the Analects on bamboo slips from the Han tomb at Dingzhou, Hebei, treating 求 as a copying error. This site follows the transcription, and both versions translate 未."
+      }
+     ]
+    },
+    {
+     "h": "1b2060f6",
+     "en": "The Master said: \"Shen! My Way has one thread running through it.\" Zengzi said: \"Yes.\" When the Master had gone out, the other disciples asked: \"What did he mean?\" Zengzi said: \"Our Master’s Way is doing one’s utmost and putting oneself in the other’s place, nothing more.\"",
+     "cmp": [
+      {
+       "w": "忠恕",
+       "note": "「忠」是尽自己的心为人着想；「恕」是将心比心，《论语》后面说是「己所不欲，勿施于人」（自己不想要的，不加给别人）。这是曾子的解释，孔子自己在这一章没有说那「一样东西」是什么。",
+       "en": "忠 (zhōng) is giving one’s whole heart for others. 恕 (shù) is measuring others by oneself; later in the Analects it is put as \"what you do not want for yourself, do not do to others.\" This is Zengzi’s explanation; in this passage Confucius himself does not say what the one thread is."
+      }
+     ]
+    },
+    {
+     "h": "d7d4a0c7",
+     "en": "The Master said: \"The noble person understands what is right; the petty person understands what is profitable.\""
+    },
+    {
+     "h": "ff2d2787",
+     "en": "The Master said: \"When you see a worthy person, think of becoming his equal. When you see an unworthy person, look within and examine yourself.\""
+    },
+    {
+     "h": "7796f198",
+     "en": "The Master said: \"In serving your father and mother, remonstrate gently. If you see that their will is not to follow, remain respectful and do not go against them; toil and do not resent it.\"",
+     "cmp": [
+      {
+       "w": "劳而不怨",
+       "note": "「劳」有「操劳、辛苦」和「忧愁」两种解释。白话和英文取「操劳」。",
+       "en": "劳 (láo) is explained as \"to toil\" or as \"to be anxious.\" Both versions take \"toil.\""
+      }
+     ]
+    },
+    {
+     "h": "d83c99d9",
+     "en": "The Master said: \"While your father and mother are alive, do not travel far. If you travel, there must be a fixed place.\""
+    },
+    {
+     "h": "44db0d8b",
+     "en": "The Master said: \"One who for three years makes no change to his father’s way can be called filial.\"",
+     "cmp": [
+      {
+       "w": "三年无改于父之道",
+       "note": "这一章和第一篇第十一章的后半段一字不差。《论语》是多人、分几次编成的，同样的话有时出现两次。",
+       "en": "This passage repeats word for word the second half of passage 11 in Book 1. The Analects was compiled by several hands over time, and the same saying sometimes appears twice."
+      }
+     ]
+    },
+    {
+     "h": "30be90af",
+     "en": "The Master said: \"The age of one’s father and mother must be known. On the one hand it is a cause for joy, on the other a cause for fear.\""
+    },
+    {
+     "h": "c4f6b2af",
+     "en": "The Master said: \"The ancients did not let their words out, for they were ashamed that their own conduct might not come up to them.\""
+    },
+    {
+     "h": "654c48d6",
+     "en": "The Master said: \"Those who go wrong through self-restraint are few.\"",
+     "cmp": [
+      {
+       "w": "约",
+       "note": "「约」是约束、收敛，也有人解释成俭朴。和第二章「久处约」的「约」（穷困）不是一个意思。",
+       "en": "约 (yuē) here is restraint, holding oneself in; some explain it as frugality. It differs from the 约 of passage 2, where it means hardship."
+      }
+     ]
+    },
+    {
+     "h": "3bf669f6",
+     "en": "The Master said: \"The noble person wishes to be slow in speech and quick in action.\""
+    },
+    {
+     "h": "6f8750af",
+     "en": "The Master said: \"Virtue is not alone. It is sure to have neighbors.\""
+    },
+    {
+     "h": "de2c2632",
+     "en": "Ziyou said: \"In serving a ruler, to keep at him brings disgrace. Between friends, to keep at one another brings distance.\"",
+     "cmp": [
+      {
+       "w": "数",
+       "note": "「数」读 shuò，是「屡次、太频繁」。原文没说是什么太频繁，一般认为是劝谏、劝告；也有人认为是走得太近、太亲密。白话取「劝告」，英文不点明。",
+       "en": "数 read shuò means \"repeatedly, too often.\" The text does not say too much of what; it is generally taken as remonstrating and giving advice, and by some as being too close and familiar. The Chinese takes \"advice\"; the English leaves it open."
       }
      ]
     }
