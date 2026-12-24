@@ -639,7 +639,7 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
     assert.equal(html.split(' data-beat="').length - 1, beats.length);
   }
   // 每一刻真的画一遍：章多，分给几个 worker 同时跑，检查写在 film-worker.mjs
-  const ids = Object.keys(FILMS), k = Math.max(2, Math.min(8, availableParallelism() - 2));
+  const ids = Object.keys(FILMS), k = Math.max(2, Math.min(8, availableParallelism()));
   const got = await Promise.all(Array.from({ length: k }, (_, w) => new Promise((ok, no) => {
     const x = new Worker(new URL('./film-worker.mjs', import.meta.url), { workerData: ids.filter((_, i) => i % k === w) });
     x.on('message', ok); x.on('error', no); x.on('exit', (c) => no(new Error(`worker 退出 ${c}`)));

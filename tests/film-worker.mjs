@@ -3,7 +3,15 @@ import { workerData, parentPort } from 'node:worker_threads';
 import assert from 'node:assert/strict';
 
 // 假画布：收下所有画法；坐标出现 NaN 就报错
-const ctx = new Proxy({}, { get: (o, k) => (k in o ? o[k] : (...a) => { for (const v of a) if (typeof v === 'number') assert.ok(Number.isFinite(v), `${String(k)} 收到 ${v}`); return { addColorStop() {} }; }), set: (o, k, v) => ((o[k] = v), true) });
+const grad = { addColorStop() {} }, calls = new Map(); // 每种画法只造一个函数，出错才拼那句话：一千多章要画几亿次
+const ctx = new Proxy({}, {
+  get(o, k) {
+    if (k in o) return o[k];
+    if (!calls.has(k)) calls.set(k, (...a) => { for (const v of a) if (typeof v === 'number' && !Number.isFinite(v)) throw new Error(`${String(k)} 收到 ${v}`); return grad; });
+    return calls.get(k);
+  },
+  set: (o, k, v) => ((o[k] = v), true),
+});
 let id = '';
 try {
   for (id of workerData) {
