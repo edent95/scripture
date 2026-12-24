@@ -14,7 +14,7 @@ export const BEATS = [
   { at: '我们在东方看见了他的星', set: 'rising', dur: 7, p: {} },
   { at: '心里很不安', set: 'uneasy', dur: 6.5, p: {} },
   { at: '把所有的祭司长和民间的文士都召集来', set: 'council', dur: 7, p: {} },
-  { at: '你在犹大的各城中绝不是最小的', set: 'towns', dur: 7, p: {} },
+  { at: '你在犹大的首领中绝不是最小的', set: 'towns', dur: 7, p: {} },
   { at: '有一位首领要从你那里出来', set: 'shepherd', dur: 7.5, p: {} },
   { at: '仔细问清了那颗星是什么时候出现的', set: 'secret', dur: 7, p: {} },
   { at: '你们去仔细打听那孩子的事', set: 'sent', dur: 7, p: {} },

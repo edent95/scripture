@@ -555,6 +555,8 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
   }
   assert.equal(titleOf('/en/vimalakirti-sutra/2/'), 'Purifying the Buddha-Field — Vimalakirti Sutra Chapter 1');
   assert.ok(titleOf('/vimalakirti-sutra/2/').startsWith('佛国品 · 维摩诘经'));
+  // 道德经试行照搜索的顺序写：经名、章号、章名、原文
+  assert.equal(titleOf('/tao-te-ching/8/'), '道德经 第八章 上善若水 原文与白话翻译');
   assert.equal(titleOf('/en/vimalakirti-sutra/'), 'Vimalakirti Sutra: Full Text in Sanskrit & Plain English (12 Chapters)');
   // 目录页 description 开头就说「这是整部经的入口」，章数与 title 一致（不算开经）
   assert.match(html('/en/vimalakirti-sutra/'), /<meta name="description" content="The complete Vimalakirti Sutra, all 12 chapters in Sanskrit and plain English, passage by passage\. /);
