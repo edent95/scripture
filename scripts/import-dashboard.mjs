@@ -89,7 +89,7 @@ const BOOKS = [
   ['lzh-xiaojing', 'xiaojing', 'chinese', '一千八百字，十八章，孔子给学生曾子讲孝：从爱惜身体、敬爱父母讲起，讲到五等人各自怎样尽孝、君王怎样用孝治理天下、父母不对时要不要劝，最后讲怎样送别父母。用今文本。',
     { orig: { name: '维基文库《今文孝經》', en: 'Chinese Wikisource, Classic of Filial Piety (New Text)', url: 'https://zh.wikisource.org/wiki/今文孝經', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 论语（2026-12-24 起，每日上新，分 10 晚，每晚 2 篇）：每篇带章号 no，一章一段；录文标异文的地方取它显示的字。朱熹等人的注不收。
-  ['lzh-lunyu', 'lunyu', 'chinese', '孔子和学生们说过的话，一段一段都很短：怎么学习，怎么待父母和朋友，说话怎么算数，治理国家的人为什么要先管好自己。全书二十篇，分批做，已收第一、二篇。',
+  ['lzh-lunyu', 'lunyu', 'chinese', '孔子和学生们说过的话，一段一段都很短：怎么学习，怎么待父母和朋友，说话怎么算数，治理国家的人为什么要先管好自己。全书二十篇，分批做，已收第一到第四篇。',
     { orig: { name: '维基文库《論語》', en: 'Chinese Wikisource, The Analects', url: 'https://zh.wikisource.org/wiki/論語', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 庄子·内篇（2026-12-10 起，每日上新，分 4 晚）：郭象本，维基文库录文；每篇带章号 no（逍遥游 1、齐物论 2……），以后补外篇杂篇网址不变。郭象注、成玄英疏不收。
   ['lzh-zhuangzi', 'zhuangzi', 'chinese', '庄子用寓言讲人怎样活得自在：大鹏和笑它的小鸟、没用的大树、庄周梦蝶、刀用十九年不钝的厨子、对着死亡说笑的朋友；对和错、大和小、有用和没用，换个角度就翻过来。照郭象本，内篇七篇全。',
