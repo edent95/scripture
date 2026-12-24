@@ -16,7 +16,7 @@ export const BEATS = [
   { at: '古时求解脱的人', set: 'road', dur: 6, p: { on: 1 } },
   { at: '什么叫行动，什么叫不行动', set: 'see', dur: 6, p: { on: 1 } },
   { at: '他抛开对结果的执着', set: 'fruit', dur: 6.5, p: { on: 1 } },
-  { at: '献供的勺子是梵', set: 'offer', dur: 7, p: { on: 1 } },
+  { at: '献供这件事是梵', set: 'offer', dur: 7, p: { on: 1 } },
   { at: '把听觉等感官投进自制之火', set: 'senses', dur: 6.5, p: { on: 1 } },
   { at: '以财物为祭', set: 'kinds', dur: 6, p: { on: 1 } },
   { at: '把呼气投入吸气', set: 'breath', dur: 6, p: { on: 1 } },

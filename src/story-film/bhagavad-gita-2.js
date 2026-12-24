@@ -23,7 +23,7 @@ export const BEATS = [
   { at: '把苦与乐、得与失', set: 'level', dur: 6.5, p: { on: 1 } },
   { at: '坚定的心只有一个方向', set: 'branch', dur: 6, p: { on: 1 } },
   { at: '一口井还有多少用处', set: 'well', dur: 6.5, p: { on: 1 } },
-  { at: '你只有行动的权利', set: 'fruit', dur: 8, p: { on: 1 } },
+  { at: '只有行动是你份内的事', set: 'fruit', dur: 8, p: { on: 1 } },
   { at: '抛开执着，成功与失败', set: 'scale', dur: 6, p: { on: 1 } },
   { at: '当你那被各种经典说法', set: 'tangle', dur: 7, p: { on: 1 } },
   { at: '怎么说话、怎么坐、怎么走', set: 'car', dur: 6, p: { ask: 1 } },
