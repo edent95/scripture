@@ -34,7 +34,7 @@ export const BEATS = [
   { at: '放下一切法', set: 'lay', dur: 6.5, p: { on: 1 } },
   { at: '不带恶意地聆听', set: 'pass', dur: 6, p: { on: 1 } },
   { at: '你一心专注地听了这些吗', set: 'car', dur: 5.5, p: { ask: 0, word: 1, mist: 0.42 } },
-  { at: '我恢复了正念', set: 'car', dur: 6, p: { ask: 0, word: 0, mist: 0, stand: 1 } },
+  { at: '我想起来了', set: 'car', dur: 6, p: { ask: 0, word: 0, mist: 0, stand: 1 } },
   { at: '又回到他手里', set: 'bow', dur: 6, p: { hold: 1 } },
   { at: '令人汗毛直竖的对话', set: 'hall', dur: 5.5, p: { see: 1 } },
   { at: '一次又一次回想黑天那极其奇妙的形相', set: 'hall', dur: 6, p: { see: 1, glory: 1 } },

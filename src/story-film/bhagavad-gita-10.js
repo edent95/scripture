@@ -17,7 +17,7 @@ export const BEATS = [
   { at: '我是光芒万丈的太阳', set: 'sunmoon', dur: 8, p: { turn: 1 } },
   { at: '我是喜马拉雅山', set: 'peaks', dur: 6.5, p: { on: 1 } },
   { at: '我是恒河', set: 'ganges', dur: 7, p: { on: 1 } },
-  { at: '我是菩提树', set: 'fig', dur: 6.5, p: { on: 1 } },
+  { at: '我是毕钵罗树', set: 'fig', dur: 6.5, p: { on: 1 } },
   { at: '从甘露中生出的高耳马', set: 'milk', dur: 7, p: { on: 1 } },
   { at: '我是风', set: 'bird', dur: 6.5, p: { on: 1 } },
   { at: '夺走一切的死亡', set: 'death', dur: 7.5, p: { on: 1 } },

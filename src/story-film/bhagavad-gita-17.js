@@ -10,7 +10,7 @@ export const BEATS = [
   { at: '萨埵的人祭拜天神', set: 'hill', dur: 7, p: { on: 1 } },
   { at: '经典没有规定的残酷苦行', set: 'torment', dur: 6, p: { on: 1 } },
   { at: '多汁、油润、耐饱、可口', set: 'leaf', dur: 6, p: { on: 1 } },
-  { at: '过烫的、辛辣的', set: 'pot', dur: 6, p: { on: 1 } },
+  { at: '过烫的、刺激的', set: 'pot', dur: 6, p: { on: 1 } },
   { at: '放了很久的', set: 'stale', dur: 7, p: { on: 1 } },
   { at: '这就是应该祭祀的', set: 'altar', dur: 6, p: { self: 0, cold: 0 } },
   { at: '为了图谋果报', set: 'altar', dur: 6.5, p: { self: 1, cold: 0 } },
