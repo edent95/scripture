@@ -3,6 +3,7 @@
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
 import { COVERS } from '../src/cover-film/index.js';
 import { FILMS, STORIES } from '../src/story-film/index.js';
+import { comicPieces } from './comic.mjs';
 import { loadPrevious, pageIndex } from './page-index.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -1018,57 +1019,36 @@ export function filmOf(b, ch, scenes) {
 // 故事版的漫画写法（src/story-comic.json 里登记的章才用）：一段一格。旁白放框里，对白放气泡，（）里的背景用小字；字一个不少。
 // 音效字和要读者动手的格子按中文正文那几个字指定，对不上就报错。
 const COMICS = JSON.parse(readFileSync(join(ROOT, 'src/story-comic.json'), 'utf8'));
-const SAID = { zh: /^[，。\s]*([^，。]{1,8}?)(?:说|问|回答)[，。\s]*$/, en: /^[,.\s]*(?:(?:said|asked|answered) )?((?:the )?[\w’ ]{2,24}?)(?: (?:said|asked|answered))?[,.\s]*$/i };
-const CLAUSE = { zh: /^[，。\s]*[^，。]{0,12}说[，。]\s*/, en: /^[,.\s]*(?:said the [\w ]+|the man said, out of breath|he said)[,.]\s*/i };
-/** 一段 → { cap 旁白, say 对白, who 谁说的, note 背景 }。who 传进来 = 这一段逐句定过是谁说的，引号里的一定进气泡 */
-export function comicParts(p, lang, who) {
-  const zh = lang === 'zh', notes = [], [open, close] = zh ? ['「', '」'] : ['“', '”'];
-  const main = p.replace(zh ? /（([^（）]*)）/g : /\s*\(([^()]*)\)/g, (_, x) => { notes.push(x); return ''; }).trim();
-  const note = notes.join(' ');
-  const said = [...main.matchAll(new RegExp(`${open}([^${close}]*)${close}`, 'g'))].map((m) => m[1]);
-  const rest = main.replace(new RegExp(`${open}[^${close}]*${close}`, 'g'), ' ').trim();
-  if (!said.length) return { cap: main, note };
-  // 一句话被「他说」隔开的，接回去；中间和结尾的逗号照前后改成该有的标点
-  const say = said.reduce((a, x) => (zh ? a + x : `${/^[A-Z]/.test(x) ? a.replace(/,$/, '.') : a} ${x}`)).replace(/[，,]$/, zh ? '。' : '.');
-  if (who) {
-    const cap = rest.replace(CLAUSE[lang], '').replace(/^[，。,.\s]+$/, '');
-    return { ...(cap && { cap, after: main.startsWith(open) }), say, who, note }; // after：旁白接在对白后面，排在气泡下面
-  }
-  const m = rest && SAID[lang].exec(rest);
-  if (!m || (!zh && !/said|asked|answered/.test(rest))) return { cap: main, note };
-  return { say, who: zh ? m[1].replace(/对.*$/, '') : m[1].replace(/^./, (c) => c.toUpperCase()), note };
-}
-/** 这一章逐句定过的「谁说的」：按中文段落里的几个字找，英文同样的位置共用 */
-export function comicWho(conf, zhScenes, lang) {
-  const out = new Map(), left = new Set(Object.keys(conf.who ?? {}));
-  zhScenes.forEach((sc, i) => sc.paras.forEach((p, j) => { for (const [k, v] of Object.entries(conf.who ?? {})) if (p.includes(k)) { out.set(`${i}.${j}`, v[lang === 'zh' ? 0 : 1]); left.delete(k); } }));
-  if (left.size) throw new Error(`漫画里「谁说的」对不上任何一段：${[...left].join('、')}`);
-  return out;
-}
-
 function comicHtml(b, ch, scenes, lang, film, text) {
   const t = T[lang].story, L = lang === 'zh' ? 0 : 1, conf = COMICS[film.id], beats = FILMS[film.id];
+  const zh = retellOf(b, ch), all = comicPieces(conf, zh, scenes, lang);
   const byBeat = (o = {}) => new Map(Object.entries(o).map(([at, v]) => {
-    const n = beats.findIndex((x) => x.at === at);
-    if (n < 0) throw new Error(`${film.id} 漫画里的「${at}」对不上任何一刻`);
-    return [n, v];
+    const hits = zh.flatMap((sc, i) => sc.paras.flatMap((p, j) => (p.includes(at) ? [film.marks.get(`${i}.${j}`)] : [])));
+    if (hits.length !== 1 || hits[0] === undefined) throw new Error(`${film.id} 漫画里的「${at}」要正好对上一段、而且那段有自己的一刻`);
+    return [hits[0], v];
   }));
-  const sfx = byBeat(conf.sfx), hand = byBeat(conf.hand), brief = lang === 'zh' ? 30 : 62, who = comicWho(conf, retellOf(b, ch), lang);
+  const sfx = byBeat(conf.sfx), hand = byBeat(conf.hand), brief = lang === 'zh' ? 30 : 62;
   const scene = (sc, i) => {
-    // 没有自己那一刻的段落，跟在上一格里，多一个气泡
+    // 没有自己那一刻的段落，跟在上一格里；一幕开头的就放进下一格
     const pans = [];
-    sc.paras.forEach((p, j) => { const n = film.marks.get(`${i}.${j}`); if (n === undefined && pans.length) pans.at(-1).paras.push([p, `${i}.${j}`]); else pans.push({ n: n ?? 0, paras: [[p, `${i}.${j}`]] }); });
+    let wait = [];
+    sc.paras.forEach((p, j) => {
+      const n = film.marks.get(`${i}.${j}`), x = [p, `${i}.${j}`];
+      if (n !== undefined) { pans.push({ n, paras: [...wait, x] }); wait = []; } else if (pans.length) pans.at(-1).paras.push(x); else wait.push(x);
+    });
+    if (wait.length) throw new Error(`${film.id} 这一幕没有一格画面：${sc.title}`);
     // 两格都短、都不用动手才并排
     const small = (x) => x && x.paras.length === 1 && x.paras[0][0].length <= brief && !hand.has(x.n) && !sfx.has(x.n);
     for (let k = 0; k < pans.length; k++) if (small(pans[k]) && small(pans[k + 1])) { pans[k].half = pans[k + 1].half = true; k += 2; }
     return `
   <section class="retell-scene comic-act">
     <h2 class="comic-title">${esc(sc.title)}</h2>${pans.map((x) => {
-      const parts = x.paras.map(([p, at]) => comicParts(p, lang, who.get(at))), h = hand.get(x.n);
+      const parts = x.paras.flatMap(([, at]) => all.get(at)), h = hand.get(x.n);
       const note = (q) => (q.note ? `<small>${text(sc, q.note)}</small>` : '');
-      const box = (q, cls = '') => `<p class="pan-cap${cls}">${text(sc, q.cap)}${note(q)}</p>`;
-      const caps = parts.filter((q) => q.cap && !q.after).map((q) => box(q)).join('');
-      const says = parts.filter((q) => q.say).map((q) => `<p class="pan-say">${q.who ? `<b>${text(sc, q.who)}</b>` : ''}${text(sc, q.say)}${q.cap ? '' : note(q)}</p>${q.after ? box(q, ' after') : ''}`).join('');
+      const box = (q, cls = '') => (q.say ? `<p class="pan-say"><b>${text(sc, q.who)}</b>${text(sc, q.say)}${note(q)}</p>` : `<p class="pan-cap${cls}">${text(sc, q.cap)}${note(q)}</p>`);
+      // 画面上面只放一个旁白框；从第一句对白起、或第二段起，照原来的先后排在画面下面
+      const top = parts[0].cap ? 1 : 0;
+      const caps = parts.slice(0, top).map((q) => box(q)).join(''), says = parts.slice(top).map((q) => box(q, ' after')).join('');
       return `
     <div class="pan${x.half ? ' half' : ''}" data-beat="${x.n}">${caps}
       <div class="pan-pic"><canvas aria-hidden="true"></canvas>${sfx.has(x.n) ? `<span class="pan-sfx" aria-hidden="true">${esc(sfx.get(x.n)[L])}</span>` : ''}${h ? `<button type="button" class="pan-tip" data-do="${h.do}"${h.n ? ` data-n="${h.n}"` : ''}${h.after ? ` data-after="${esc(h.after[L])}"` : ''}><span>${esc(h.tip[L])}</span>${h.do === 'none' ? '' : '<i aria-hidden="true"></i>'}</button>` : ''}</div>${says}
