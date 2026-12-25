@@ -1,0 +1,262 @@
+{
+ "slug": "job",
+ "chapters": [
+  {
+   "title": "Chapter 1 · Job Loses Everything in One Day",
+   "no": 1,
+   "intro": "Job is an upright man with many children and great wealth. In heaven the Satan asks the LORD whether Job fears God for nothing. The LORD lets him touch everything Job has, but not Job himself. In a single day four messengers arrive one after another: his livestock, servants and children are gone.",
+   "verses": [
+    {
+     "h": "5155987c",
+     "en": "There was a man in the land of Uz whose name was Job. That man was blameless and upright; he feared God and turned away from evil.",
+     "cmp": [
+      {
+       "w": "tam",
+       "note": "「纯全」说的是一个人里外一致、没有亏缺，不是说他从来没有犯过错。",
+       "en": "\"Blameless\" (tam) means whole, sound, all of a piece; it does not claim that he had never done anything wrong."
+      }
+     ]
+    },
+    {
+     "h": "2f0bb2e7",
+     "en": "Seven sons and three daughters were born to him."
+    },
+    {
+     "h": "4cc295db",
+     "en": "His livestock was seven thousand sheep, three thousand camels, five hundred yoke of oxen and five hundred female donkeys, and he had a great many servants. That man was greater than all the people of the East."
+    },
+    {
+     "h": "96f2fd96",
+     "en": "His sons used to go and hold a feast, each in his own house on his day, and they would send and invite their three sisters to eat and drink with them.",
+     "cmp": [
+      {
+       "w": "ish yomo",
+       "note": "「各人在他的日子」：可能是七个人一周轮一圈，也可能是各人过自己的生日，原文没有说明。",
+       "en": "\"Each on his day\" may mean that the seven took turns through the week, or that each kept his own birthday; the Hebrew does not say."
+      }
+     ]
+    },
+    {
+     "h": "04927afc",
+     "en": "When the days of feasting had gone round, Job would send and have them made holy. He would get up early in the morning and offer burnt offerings, one for each of them, for Job said, \"Perhaps my children have sinned and cursed God in their hearts.\" This is what Job always did.",
+     "cmp": [
+      {
+       "w": "uverakhu",
+       "note": "原文字面是「祝福了上帝」。一般认为是写作或抄写的人避讳，用「祝福」代替「咒骂」；白话和英文都照意思写「咒骂」。",
+       "en": "The Hebrew literally says \"blessed God.\" It is generally held that \"bless\" stands in for \"curse,\" which the writer or a copyist avoided putting next to the word \"God\"; both the Chinese and the English give the meant sense."
+      }
+     ]
+    },
+    {
+     "h": "b7454bff",
+     "en": "One day the sons of God came to stand before the LORD, and the Satan came among them too.",
+     "cmp": [
+      {
+       "w": "hassatan",
+       "note": "原文前面带着冠词，像一个职分的称呼：「那个对头」「那个控告的人」。一般认为这里还不是一个专有的名字。白话用大家熟悉的「撒旦」，英文保留了冠词。",
+       "en": "The Hebrew has the article, \"the satan,\" so it reads like a title: the adversary, the accuser. It is generally held not to be a personal name yet here. The English keeps \"the Satan\"; the Chinese uses the familiar name Sādàn, \"Satan.\""
+      }
+     ]
+    },
+    {
+     "h": "35784560",
+     "en": "The LORD said to the Satan, \"Where do you come from?\" The Satan answered the LORD, \"From roaming the earth and walking up and down on it.\""
+    },
+    {
+     "h": "b32ffee4",
+     "en": "The LORD said to the Satan, \"Have you set your mind on my servant Job? There is no one like him on the earth, a man blameless and upright, who fears God and turns away from evil.\""
+    },
+    {
+     "h": "7e0e2b81",
+     "en": "The Satan answered the LORD, \"Does Job fear God for nothing?"
+    },
+    {
+     "h": "352a8344",
+     "en": "Have you not put a hedge around him and his house and everything he has, on every side? You have blessed the work of his hands, and his livestock has spread out over the land."
+    },
+    {
+     "h": "17600adf",
+     "en": "But stretch out your hand and touch everything he has, and he will surely curse you to your face!\"",
+     "cmp": [
+      {
+       "w": "im-lo",
+       "note": "原文是发誓的句式：「他要是不当面咒骂你……」，后半句没有说出来，语气是「他一定会」，白话和英文照这个语气译。",
+       "en": "The Hebrew uses an oath form, \"if he does not curse you to your face …,\" with the rest left unsaid. The force is \"he surely will,\" and both versions here say so."
+      }
+     ]
+    },
+    {
+     "h": "a4b094d5",
+     "en": "The LORD said to the Satan, \"Look, everything he has is in your hand. Only do not stretch out your hand against the man himself.\" And the Satan went out from the presence of the LORD."
+    },
+    {
+     "h": "1f8cc0c6",
+     "en": "One day, when his sons and daughters were eating and drinking wine in the house of their oldest brother,"
+    },
+    {
+     "h": "31e41e7d",
+     "en": "a messenger came to Job and said, \"The oxen were plowing and the donkeys were grazing beside them,"
+    },
+    {
+     "h": "652d056d",
+     "en": "and the Sabeans fell on them and took them, and they struck down the servants with the edge of the sword. I alone have escaped to tell you.\""
+    },
+    {
+     "h": "90db7dfe",
+     "en": "While he was still speaking, another came and said, \"The fire of God fell from heaven and burned up the sheep and the servants and consumed them. I alone have escaped to tell you.\"",
+     "cmp": [
+      {
+       "w": "esh elohim",
+       "note": "「上帝的火」一般认为说的是闪电；也有人读成「极大的火」。白话照字面。",
+       "en": "\"The fire of God\" is usually taken to mean lightning; some read it as \"a mighty fire.\" Both versions here keep it literal."
+      }
+     ]
+    },
+    {
+     "h": "947018c6",
+     "en": "While he was still speaking, another came and said, \"The Chaldeans formed three bands and made a raid on the camels and took them, and they struck down the servants with the edge of the sword. I alone have escaped to tell you.\""
+    },
+    {
+     "h": "f1cb83a6",
+     "en": "While he was still speaking, another came and said, \"Your sons and daughters were eating and drinking wine in the house of their oldest brother,"
+    },
+    {
+     "h": "70b893d3",
+     "en": "and suddenly a great wind came from across the wilderness and struck the four corners of the house. It fell on the young people, and they died. I alone have escaped to tell you.\"",
+     "cmp": [
+      {
+       "w": "hanne'arim",
+       "note": "这个词前面三次指「仆人」，这里指约伯的儿女；原文是同一个词，意思是「年轻人」。",
+       "en": "The same Hebrew word means \"servants\" in the three reports before this one and the young people, Job's children, here."
+      }
+     ]
+    },
+    {
+     "h": "2ecd16b5",
+     "en": "Job got up and tore his robe and shaved his head, and he fell to the ground and bowed in worship."
+    },
+    {
+     "h": "b265922d",
+     "en": "He said, \"Naked I came out of my mother's womb, and naked I will go back there. The LORD gave, and the LORD has taken away. May the name of the LORD be blessed!\"",
+     "cmp": [
+      {
+       "w": "mevorakh",
+       "note": "这里的「称颂」和第 5、11 节代替「咒骂」的，是同一个词。撒旦说约伯会当面「祝福」（咒骂）上帝，约伯开口，说的是这个词本来的意思。",
+       "en": "\"Blessed\" here is the same Hebrew verb that stands in for \"curse\" in verses 5 and 11. The Satan said Job would \"bless\" (that is, curse) God to his face; when Job speaks, he uses the word in its plain sense."
+      },
+      {
+       "w": "shamah",
+       "note": "「那里」指什么，原文没有说；不可能真的是母亲的肚子，通行的理解是泥土、坟墓。",
+       "en": "The Hebrew does not say what \"there\" is. It cannot literally be his mother's womb; it is commonly taken to mean the earth, the grave."
+      }
+     ]
+    },
+    {
+     "h": "aa239a78",
+     "en": "In all this Job did not sin, and he did not charge God with doing wrong.",
+     "cmp": [
+      {
+       "w": "tiflah",
+       "note": "这个词很少见，字面大约是「没有味道的、不合宜的事」。整句是「没有把不合宜归给上帝」。",
+       "en": "A rare word, roughly \"something tasteless or unseemly.\" Literally: \"he did not ascribe unseemliness to God.\""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "The Book of Job",
+ "summary": "A book of the Hebrew Bible, which is both the Jewish scriptures and the Christian Old Testament. Job is a good man with a large family and great wealth. In heaven the Satan asks whether he fears God for nothing, and in a single day Job loses everything. Chapter 1 of 42 so far.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "《约伯记》讲一个好人无缘无故失去了一切，然后追问为什么。这部圣经是犹太教的经书，也是基督教圣经的前一大半，基督徒叫它「旧约」。全书 42 章：头两章和最后几节是故事，中间将近四十章是诗，约伯和来看他的朋友一轮一轮地争论，最后上帝从旋风里开口。本站现在先收第 1 章。"
+  },
+  {
+   "q": "谁写的，什么时候写的",
+   "a": "书里没有写作者，也没有写年代。犹太传统里有一种说法是摩西写的；不少学者认为它写成于大约公元前 7 到 4 世纪之间，故事本身可能更古老。没有定论，本站照录，不判断。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "第 1 章是一个讲故事的人在叙述，他自己不出场。他带读者看两个地方：地上约伯的家，和天上耶和华面前。天上说过的话，读者知道；全书没有一处写约伯知道。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是「撒旦」：这里原文带着冠词，更像一个职分，「那个对头」，不是后来大家熟悉的魔鬼形象。二是上帝为什么答应撒旦，第 1 章没有解释，本站也不替它解释。三是第 5 节和第 11 节的「咒骂」，原文写的是「祝福」，是避讳的反话。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在第 1 章里会遇到。",
+   "terms": [
+    [
+     "纯全",
+     "原文是「塔姆」，说一个人里外一致、没有亏缺。"
+    ],
+    [
+     "燔祭",
+     "把整只牲畜在坛上烧尽，献给上帝的祭。"
+    ],
+    [
+     "撕裂外袍、剃头",
+     "当时哀悼死者的做法。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "从第 1 章顺着读。这一章几分钟就能读完，天上和地上的场面轮流出现，留意每一次「有一天」。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What kind of book is this",
+   "a": "Job is about a good man who loses everything for no reason he can see, and who then asks why. The Hebrew Bible is the scripture of Judaism and also the first and larger part of the Christian Bible, which Christians call the Old Testament. The book has 42 chapters: the first two and the last few verses tell a story, and the nearly forty chapters between are poetry, in which Job and the friends who visit him argue round after round, until God speaks out of a whirlwind. This site has chapter 1 so far."
+  },
+  {
+   "q": "Who wrote it, and when",
+   "a": "The book names neither author nor date. One Jewish tradition says Moses wrote it; many scholars place the writing somewhere around the 7th to 4th century BCE, with a story that may be older. Nothing is settled, and both views are simply reported here."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "In chapter 1 a narrator who never appears tells the story. He shows us two places: Job's home on earth, and the presence of the LORD in heaven. The reader knows what was said in heaven; the book never says that Job learns of it."
+  },
+  {
+   "q": "Where readers get stuck",
+   "a": "First, \"the Satan\": the Hebrew has the article, so it reads like a title, \"the adversary,\" and not like the devil of later tradition. Second, chapter 1 does not explain why God agrees, and this site does not explain it either. Third, in verses 5 and 11 the Hebrew writes \"bless\" where it means \"curse,\" out of reverence."
+  },
+  {
+   "q": "Words you will keep meeting",
+   "a": "You will meet these in chapter 1.",
+   "terms": [
+    [
+     "Blameless",
+     "In Hebrew tam: whole, sound, all of a piece."
+    ],
+    [
+     "Burnt offering",
+     "An animal burned whole on the altar as a gift to God."
+    ],
+    [
+     "Tearing the robe, shaving the head",
+     "Ways of mourning the dead at that time."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Start at chapter 1 and read straight through. It takes a few minutes. The scenes move between heaven and earth; watch for each \"one day.\""
+  }
+ ],
+ "compare": [
+  "希伯来文原文用的是列宁格勒抄本（公元 1008 年前后抄成，现存最早的完整希伯来文圣经抄本）的电子版 Unicode/XML Leningrad Codex。页面上显示的是只带元音点的那一档：经文本身没有动，去掉的是吟诵用的重音号、排版用的分段记号和校注记号。罗马转写是本站按一套简易规则机械生成的，接近今天的读法，不分元音长短，个别词的读音机械判断不出来。希伯来文从右往左写。",
+  "白话是写给完全没接触过圣经的人看的：用平常说话的词，把谁在说话写清楚。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号，两版对着看就知道哪些是补的。白话、英文和所有说明都是 AI 从希伯来文译写的，没有经过圣经学者、教会或犹太教学者审阅。",
+  "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。",
+  "和合本有几个词和原文的意思有出入，本站照原文译，并在那一节下面写明：第 5 节和第 11 节的「弃掉」，原文字面是「祝福」，是代替「咒骂」的避讳说法；第 11 节的「毁」，原文是「碰」；第 22 节的「愚妄」，原文是一个少见的词，大约是「不合宜」。"
+ ],
+ "compareEn": [
+  "The Hebrew is the Leningrad Codex (copied about 1008 CE, the oldest complete manuscript of the Hebrew Bible) in its electronic edition, the Unicode/XML Leningrad Codex. The page shows the text with vowel points only: the wording is untouched; what is left out are the cantillation accents, the paragraph markers and the editors' note marks. The romanization is generated mechanically by a simple set of rules close to modern pronunciation; it does not mark vowel length, and a few words cannot be resolved mechanically. Hebrew is written from right to left.",
+  "The plain-Chinese version is written for readers who have never opened a Bible: everyday words, and it is made clear who is speaking. Words that are not in the Hebrew but are needed to follow it are always in round brackets; what is in brackets is the usual explanation, not scripture. The English stays close to the wording and adds no brackets, so comparing the two shows what was supplied. The Chinese, the English and all the notes were written by AI from the Hebrew and have not been reviewed by biblical scholars, a church or Jewish scholars.",
+  "The comparison column is the Chinese Union Version of 1919, taken from Wikisource and converted to simplified characters, with its original punctuation. Wikisource carries the edition that calls God Shén; the plain-Chinese column writes Shàngdì.",
+  "In a few places the Chinese Union Version differs from the Hebrew; this site follows the Hebrew and says so under the verse. In verses 5 and 11 it has \"renounce\" where the Hebrew literally says \"bless,\" a stand-in for \"curse\"; in verse 11 it has \"destroy\" where the Hebrew says \"touch\"; in verse 22 it has \"folly\" where the Hebrew has a rare word, roughly \"unseemliness.\""
+ ]
+}

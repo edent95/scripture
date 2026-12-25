@@ -3,6 +3,7 @@
 // 右上角 EN | 中文 一键切到另一种语言的同一页（eden-tan.com 的做法），对应页不存在时切到那种语言的首页。
 import { COVERS } from '../src/cover-film/index.js';
 import { FILMS, STORIES } from '../src/story-film/index.js';
+import { comicPieces } from './comic.mjs';
 import { loadPrevious, pageIndex } from './page-index.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -103,6 +104,7 @@ const T = {
     story: {
       btn: '故事版', stage: '跟着正文演的画面：读到哪一段，就演到哪里', exit: '关掉故事版，回到白话',
       note: '故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。',
+      comic: '这一章画成了漫画。气泡里的话，和引号里的话，都是这一章的经文，一字不改；动作、场面、没说出口的心思，还有没名字的旁人，是改编时加的；小字是背景。点一格会重演。要看原话，点每一幕下面的「对照」。',
       told: '这一章是把经文讲成故事。引号里的话都是这一章的经文，一字不改；动作、场面、没说出口的心思，还有没名字的旁人，是改编时加的；圆括号里是背景。要看原话，点每一幕下面的「对照」。',
       ref: (a, b) => `对照第 ${a === b ? a : `${a}–${b}`} 节 →`,
       shelf: '看故事', shelfSub: '字往下滑，画面跟着演。',
@@ -167,6 +169,7 @@ const T = {
     story: {
       btn: 'Story', stage: 'A picture that plays along with the text: it acts out whichever passage you are reading', exit: 'Close the story and go back to the translation',
       note: 'The story is a retelling, not a translation. Everything that happens and everything anyone says comes from this chapter; background we added is in parentheses. For the exact words, use the verse link under each scene.',
+      comic: 'This chapter is drawn as a comic. The words in speech bubbles and in quotation marks are this chapter’s own text, unchanged. The gestures, the scenes, the unspoken thoughts and the unnamed bystanders were added in the telling. Small print is background. Tap a panel to play it again. For the exact words, use the “Compare” link under each scene.',
       told: 'This chapter is told as a story. Every line in quotation marks is this chapter’s own text, unchanged. The gestures, the scenes, the unspoken thoughts and the unnamed bystanders were added in the telling, and notes in brackets give background. For the text itself, use the link under each scene.',
       ref: (a, b) => `Read ${a === b ? `verse ${a}` : `verses ${a}–${b}`} →`,
       shelf: 'Watch a story', shelfSub: 'Scroll the words and the picture plays along.',
@@ -274,6 +277,7 @@ const EN_SEARCH_NAME = {
   ezra: 'Ezra (Book of Ezra)',
   nehemiah: 'Nehemiah (Book of Nehemiah)',
   esther: 'Esther (Book of Esther)',
+  job: 'Job (Book of Job)',
   daniel: 'Daniel (Book of Daniel)',
   jonah: 'Jonah (Book of Jonah)',
   mark: 'Gospel of Mark',
@@ -307,7 +311,7 @@ const EN_SEARCH_NAME = {
 // 章节页 title 里圣经章的写法：「John 14」，跟大家查经节的写法一致
 // 奥义书各篇本身就是一部书，章号是本站的排序，不是大家搜的词
 const NO_CH_KEY = new Set(['upanishads']);
-const BIBLE_REF = { genesis: 'Genesis', exodus: 'Exodus', leviticus: 'Leviticus', numbers: 'Numbers', deuteronomy: 'Deuteronomy', joshua: 'Joshua', judges: 'Judges', ruth: 'Ruth', '1samuel': '1 Samuel', '2samuel': '2 Samuel', '1kings': '1 Kings', '2kings': '2 Kings', '1chronicles': '1 Chronicles', '2chronicles': '2 Chronicles', ezra: 'Ezra', nehemiah: 'Nehemiah', esther: 'Esther', daniel: 'Daniel', jonah: 'Jonah', mark: 'Mark', matthew: 'Matthew', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Romans',
+const BIBLE_REF = { genesis: 'Genesis', exodus: 'Exodus', leviticus: 'Leviticus', numbers: 'Numbers', deuteronomy: 'Deuteronomy', joshua: 'Joshua', judges: 'Judges', ruth: 'Ruth', '1samuel': '1 Samuel', '2samuel': '2 Samuel', '1kings': '1 Kings', '2kings': '2 Kings', '1chronicles': '1 Chronicles', '2chronicles': '2 Chronicles', ezra: 'Ezra', nehemiah: 'Nehemiah', esther: 'Esther', job: 'Job', daniel: 'Daniel', jonah: 'Jonah', mark: 'Mark', matthew: 'Matthew', luke: 'Luke', john: 'John', acts: 'Acts', romans: 'Romans',
   '1corinthians': '1 Corinthians', '2corinthians': '2 Corinthians', 'galatians': 'Galatians', 'ephesians': 'Ephesians', 'philippians': 'Philippians', 'colossians': 'Colossians', '1thessalonians': '1 Thessalonians', '2thessalonians': '2 Thessalonians', '1timothy': '1 Timothy', '2timothy': '2 Timothy', 'titus': 'Titus', 'philemon': 'Philemon', 'hebrews': 'Hebrews', 'james': 'James', '1peter': '1 Peter', '2peter': '2 Peter', '1john': '1 John', '2john': '2 John', '3john': '3 John', 'jude': 'Jude', 'revelation': 'Revelation',
 };
 export const enSearchName = (b) => EN_SEARCH_NAME[b.slug] ?? b.en.title.replace(/^The /, '');
@@ -1012,11 +1016,63 @@ export function filmOf(b, ch, scenes) {
   return { id, marks };
 }
 
+// 故事版的漫画写法（src/story-comic.json 里登记的章才用）：一段一格。旁白放框里，对白放气泡，（）里的背景用小字；字一个不少。
+// 音效字和要读者动手的格子按中文正文那几个字指定，对不上就报错。
+const COMICS = JSON.parse(readFileSync(join(ROOT, 'src/story-comic.json'), 'utf8'));
+function comicHtml(b, ch, scenes, lang, film, text) {
+  const t = T[lang].story, L = lang === 'zh' ? 0 : 1, conf = COMICS[film.id], beats = FILMS[film.id];
+  const zh = retellOf(b, ch), all = comicPieces(conf, zh, scenes, lang);
+  const byBeat = (o = {}) => new Map(Object.entries(o).map(([at, v]) => {
+    const hits = zh.flatMap((sc, i) => sc.paras.flatMap((p, j) => (p.includes(at) ? [film.marks.get(`${i}.${j}`)] : [])));
+    if (hits.length !== 1 || hits[0] === undefined) throw new Error(`${film.id} 漫画里的「${at}」要正好对上一段、而且那段有自己的一刻`);
+    return [hits[0], v];
+  }));
+  const sfx = byBeat(conf.sfx), hand = byBeat(conf.hand), brief = lang === 'zh' ? 30 : 62;
+  const scene = (sc, i) => {
+    // 没有自己那一刻的段落，跟在上一格里；一幕开头的就放进下一格
+    const pans = [];
+    let wait = [];
+    sc.paras.forEach((p, j) => {
+      const n = film.marks.get(`${i}.${j}`), x = [p, `${i}.${j}`];
+      if (n !== undefined) { pans.push({ n, paras: [...wait, x] }); wait = []; } else if (pans.length) pans.at(-1).paras.push(x); else wait.push(x);
+    });
+    if (wait.length) throw new Error(`${film.id} 这一幕没有一格画面：${sc.title}`);
+    // 两格都短、都不用动手才并排
+    const small = (x) => x && x.paras.length === 1 && x.paras[0][0].length <= brief && !hand.has(x.n) && !sfx.has(x.n);
+    for (let k = 0; k < pans.length; k++) if (small(pans[k]) && small(pans[k + 1])) { pans[k].half = pans[k + 1].half = true; k += 2; }
+    return `
+  <section class="retell-scene comic-act">
+    <h2 class="comic-title">${esc(sc.title)}</h2>${pans.map((x) => {
+      const parts = x.paras.flatMap(([, at]) => all.get(at)), h = hand.get(x.n);
+      const note = (q) => (q.note ? `<small>${text(sc, q.note)}</small>` : '');
+      const box = (q, cls = '') => (q.say ? `<p class="pan-say"><b>${text(sc, q.who)}</b>${text(sc, q.say)}${note(q)}</p>` : `<p class="pan-cap${cls}">${text(sc, q.cap)}${note(q)}</p>`);
+      // 画面上面只放一个旁白框；从第一句对白起、或第二段起，照原来的先后排在画面下面
+      const top = parts[0].cap ? 1 : 0;
+      const caps = parts.slice(0, top).map((q) => box(q)).join(''), says = parts.slice(top).map((q) => box(q, ' after')).join('');
+      return `
+    <div class="pan${x.half ? ' half' : ''}" data-beat="${x.n}">${caps}
+      <div class="pan-pic"><canvas aria-hidden="true"></canvas>${sfx.has(x.n) ? `<span class="pan-sfx" aria-hidden="true">${esc(sfx.get(x.n)[L])}</span>` : ''}${h ? `<button type="button" class="pan-tip" data-do="${h.do}"${h.n ? ` data-n="${h.n}"` : ''}${h.after ? ` data-after="${esc(h.after[L])}"` : ''}><span>${esc(h.tip[L])}</span>${h.do === 'none' ? '' : '<i aria-hidden="true"></i>'}</button>` : ''}</div>${says}
+    </div>`;
+    }).join('')}
+    <a class="retell-ref" href="#v${sc.from}" data-retell-off>${t.ref(sc.from, sc.to)}</a>
+  </section>`;
+  };
+  return `
+<article class="retell comic-on" id="retell" aria-label="${t.btn}" hidden>
+  <button type="button" class="comic-exit" data-retell-close aria-label="${t.exit}"><span aria-hidden="true">×</span></button>
+  <p class="retell-note">${t.comic}</p>
+  <div class="comic" data-film="${film.id}">${scenes.map(scene).join('')}
+  </div>
+</article>
+<script type="module" src="/story-comic.js"></script>`;
+}
+
 function retellHtml(b, ch, scenes, lang) {
   const t = T[lang].story;
   const film = filmOf(b, ch, retellOf(b, ch)); // 每一刻按中文段落核对；英文同样的位置，直接共用
   const seen = lang === 'zh' && hasNames(b) ? new Set() : null;
   const text = (sc, p) => (seen ? namesHtml(b, p, ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '), seen, esc) : esc(p));
+  if (film && COMICS[film.id]) return comicHtml(b, ch, scenes, lang, film, text);
   return `
 <article class="retell" id="retell" aria-label="${t.btn}" hidden>${film ? `
   <div class="retell-stage" data-film="${film.id}" role="img" aria-label="${esc(t.stage)}"><canvas aria-hidden="true"></canvas></div>

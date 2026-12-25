@@ -23,7 +23,7 @@ const { iastToDeva } = await import('../scripts/iast-to-deva.mjs');
 
 test('梵文、巴利文、文言、希腊文、阿拉伯文书架三十二部全部通过校验', () => {
   const books = loadBooks();
-  assert.equal(books.length, 85);
+  assert.equal(books.length, 86);
 });
 
 test('罗马转写转天城体：复合词连字符不断开、词间保留半音符、句读转成 । ॥', () => {
@@ -646,14 +646,16 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
   const { FILMS } = await import('../src/story-film/index.js');
   const { loadBooks } = await import('../scripts/content.mjs');
   const books = loadBooks();
+  const comics = JSON.parse(readFileSync(new URL('../src/story-comic.json', import.meta.url), 'utf8'));
   for (const [id, beats] of Object.entries(FILMS)) {
     const [, slug, no] = id.match(/^(.+)-(\d+)$/);
     const b = books.find((x) => x.slug === slug);
     const ch = b.chapters.find((c, i) => chNo(b, i) === Number(no));
     assert.equal(filmOf(b, ch, retellOf(b, ch)).marks.size, beats.length);
     const html = readFileSync(join(OUT, chapterPath(b, b.chapters.indexOf(ch)), 'index.html'), 'utf8'); // 单章的书（心经）没有 /1/ 这一层
-    assert.match(html, new RegExp(`class="retell-stage" data-film="${id}"`));
-    assert.match(html, /src="\/story-stage\.js"/);
+    const comic = comics[id]; // 画成漫画的章（src/story-comic.json）换一种版面、一个播放器
+    assert.match(html, new RegExp(`class="${comic ? 'comic' : 'retell-stage'}" data-film="${id}"`));
+    assert.match(html, comic ? /src="\/story-comic\.js"/ : /src="\/story-stage\.js"/);
     assert.equal(html.split(' data-beat="').length - 1, beats.length);
   }
   // 每一刻真的画一遍：章多，分给几个 worker 同时跑，检查写在 film-worker.mjs
@@ -676,6 +678,37 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
   assert.ok(without > 0);
 });
 
+test('漫画写法：中英每一段都在、先后不变、字不丢；对白进气泡，音效和动手的提示中英都有', async () => {
+  const { retellOf, retellEnOf } = await import('../scripts/build.mjs');
+  const { comicPieces } = await import('../scripts/comic.mjs');
+  build();
+  const comics = JSON.parse(readFileSync(new URL('../src/story-comic.json', import.meta.url), 'utf8'));
+  const bare = (x) => x.replace(/[「」“”（）()，。,.：:\s]/g, '');
+  for (const [id, c] of Object.entries(comics)) {
+    const [, slug, no] = id.match(/^(.+)-(\d+)$/), b = loadBooks().find((x) => x.slug === slug), i = b.chapters.findIndex((_, k) => chNo(b, k) === Number(no));
+    for (const v of [...Object.values(c.sfx ?? {}), ...Object.values(c.hand ?? {}).flatMap((h) => (h.after ? [h.tip, h.after] : [h.tip]))]) assert.equal(v.length, 2, id);
+    const zh = retellOf(b, b.chapters[i]);
+    for (const [lang, of] of [['zh', retellOf], ['en', retellEnOf]]) {
+      const scenes = of(b, b.chapters[i]);
+      if (!scenes) continue;
+      const all = comicPieces(c, zh, scenes, lang), html = readFileSync(join(OUT, lang === 'zh' ? '' : 'en', chapterPath(b, i), 'index.html'), 'utf8');
+      let bubbles = 0;
+      scenes.forEach((s, m) => s.paras.forEach((p, n) => {
+        const ps = all.get(`${m}.${n}`), said = ps.filter((q) => q.say).length;
+        bubbles += said;
+        // 每一块都是原文里照抄的，先后一致；少掉的只能是「谁说」那几个字
+        const got = ps.reduce((k, q) => k + bare(`${q.cap ?? q.say}${q.note ?? ''}`).length, 0), lost = bare(p).length - got;
+        assert.ok(lost >= 0 && lost <= said * (lang === 'zh' ? 16 : 40), `${lang} ${id} 少了 ${lost} 个字：${p}`);
+        const src = bare(p);
+        let at = 0;
+        for (const ch of ps.map((q) => bare(q.cap ?? q.say)).join('')) { const k = src.indexOf(ch, at); assert.ok(k >= 0, `${lang} ${id} 多了字或先后乱了：${p}`); at = k + 1; }
+      }));
+      assert.ok(bubbles > 0, `${lang} ${id} 没有气泡`);
+      assert.equal(html.split('class="pan-say"').length - 1, bubbles, `${lang} ${id}`);
+    }
+  }
+});
+
 test('画面检查的范围：只查改过的画面和用到它们的章；检查本身改了、没给基准或基准读不到就全查', async () => {
   const { scopeFilms, filmsToCheck } = await import('./film-scope.mjs');
   const ids = ['a-1', 'a-2', 'b-1', 'c-1'];
@@ -695,7 +728,7 @@ test('首页「看故事」：一个故事一张卡，链接都点得进故事�
     const html = readFileSync(join(OUT, home), 'utf8');
     const links = [...html.matchAll(/class="story-card" href="([^"#]+)#retell"/g)].map((m) => m[1]);
     assert.equal(links.length, list.length, home);
-    for (const l of links) assert.match(readFileSync(join(OUT, l, 'index.html'), 'utf8'), /<article class="retell" id="retell"/);
+    for (const l of links) assert.match(readFileSync(join(OUT, l, 'index.html'), 'utf8'), /<article class="retell(?: comic-on)?" id="retell"/);
     for (const m of html.matchAll(/data-film="([^"]+)" data-beat="(\d+)"/g)) assert.ok(FILMS[m[1]][Number(m[2])], `${m[1]} 没有第 ${m[2]} 刻`);
   }
   assert.ok(existsSync(join(OUT, 'story-cards.js')));

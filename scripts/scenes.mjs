@@ -2407,6 +2407,18 @@ function esther(P, A) {
   return { frame: { seeds: false }, body: ntGround(P) + rod + ring + bezel + seal };
 }
 
+/** 约伯记:倒塌的房子四个角(1:19 大风撞房子的四角),地上一件撕开的外袍(1:20),旁边还亮着一盏灯 —— 不画人 */
+function job(P, A) {
+  const post = (x, h, t) => `<path d="M${x} ${f(GY)}L${f(x + t)} ${f(GY - h)}l9 ${f(t / 6)}L${x + 11} ${f(GY)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.85"/>${range(Math.floor(h / 14)).map((i) => `<path d="M${f(x + (t * (i + 1) * 14) / h)} ${f(GY - (i + 1) * 14)}h9" stroke="${P.faint}" stroke-width="0.45"/>`).join('')}`;
+  const posts = post(-128, 92, 0) + post(-84, 48, 8) + post(74, 62, -8) + post(120, 104, 0);
+  const beams = `<path d="M-118 ${f(GY - 92)}L-22 ${f(GY - 4)}l5 -6L-112 ${f(GY - 97)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><path d="M124 ${f(GY - 104)}L34 ${f(GY - 6)}l-6 -5L118 ${f(GY - 108)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/>`;
+  const rubble = [[-66, 12], [-48, 8], [52, 10], [100, 8]].map(([x, h]) => `<path d="M${x} ${f(GY)}l5 ${-h}l11 -2l6 ${h + 2}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.6"/>`).join('');
+  const wind = [0, 1, 2].map((i) => `<path d="M-96 ${f(GY - 128 - i * 15)}C-40 ${f(GY - 146 - i * 15)} 20 ${f(GY - 112 - i * 15)} 84 ${f(GY - 132 - i * 15)}" stroke="${P.faint}" stroke-width="0.6"/>`).join('');
+  const robe = `<path d="M-34 ${f(GY)}C-30 ${f(GY - 16)} -18 ${f(GY - 24)} -8 ${f(GY - 20)}L-3 ${f(GY - 8)}L1 ${f(GY - 22)}C14 ${f(GY - 22)} 24 ${f(GY - 12)} 28 ${f(GY)}Z" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.95"/><path d="M-24 ${f(GY - 3)}L-14 ${f(GY - 16)}M18 ${f(GY - 3)}L10 ${f(GY - 16)}M-3 ${f(GY - 8)}L-5 ${f(GY - 1)}" stroke="${P.ink}" stroke-width="0.5"/>`;
+  const light = `<path d="M-13 ${f(GY - 44)}Q0 ${f(GY - 32)} 13 ${f(GY - 44)}Z" fill="${P.paper}" stroke="${P.ink}" stroke-width="0.8"/><path d="M0 ${f(GY - 38)}V${f(GY - 28)}" stroke="${P.ink}" stroke-width="0.8"/><g>${ntPulse(A, 2.6, 0.6)}${flame(P, 0, GY - 45, 22, P.foil, 0.8)}</g>`;
+  return { frame: { seeds: false }, body: ntGround(P) + wind + posts + beams + rubble + robe + light };
+}
+
 /** 但以理书:一面墙,墙上写着几个字母样的记号(5:5 墙上的字),墙前一座点着的灯台(5:5 在灯台对面的粉墙上) —— 不画人也不画手 */
 function daniel(P, A) {
   const wt = GY - 124;
@@ -2542,6 +2554,7 @@ const SUBJECTS = {
   ezra,
   nehemiah,
   esther,
+  job,
   daniel,
   jonah,
   mark,

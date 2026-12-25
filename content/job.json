@@ -1,0 +1,298 @@
+{
+ "slug": "job",
+ "order": 55,
+ "tradition": "christianity",
+ "origLang": "he",
+ "title": "约伯记",
+ "sanskrit": "Iyyov",
+ "oldTranslator": "和合",
+ "summary": "希伯来文圣经（犹太教的经书，也是基督教的旧约）里追问苦难的一卷：约伯为人正直，儿女多，家产大；天上有一场他不在场的对话，之后他在一天之内失去了一切。他和朋友一轮轮争论为什么，最后上帝从旋风里开口。全书 42 章，先收第 1 章。",
+ "source": {
+  "orig": {
+   "name": "Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）",
+   "en": "Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)",
+   "url": "https://tanach.us/",
+   "license": "底本声明可以不受限制地查看和复制",
+   "licenseEn": "the edition states it may be viewed and copied without restriction"
+  },
+  "old": {
+   "name": "维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）",
+   "url": "https://zh.wikisource.org/wiki/聖經_(和合本)",
+   "license": "公有领域；录文 CC BY-SA 4.0",
+   "label": "旧译"
+  }
+ },
+ "chapters": [
+  {
+   "title": "第 1 章 · 一天之内，约伯失去了一切",
+   "no": 1,
+   "intro": "约伯是个正直的人，儿女多，家产大。天上，撒旦对耶和华说：约伯敬畏上帝，难道是没有缘故的吗？耶和华准许他动约伯所有的一切，只是不可碰他本人。一天之内，四个人接连来报信，牲畜、仆人、儿女全没了。",
+   "verses": [
+    {
+     "zh": "乌斯地（大约在以东一带，确切位置不清楚）有一个人，名叫约伯。这个人纯全正直，敬畏上帝，远离恶事。",
+     "old": {
+      "who": "和合本",
+      "text": "乌斯地、有一个人名叫约伯．那人完全正直、敬畏神、远离恶事。"
+     },
+     "sa": {
+      "text": "אִישׁ הָיָה בְאֶרֶץ־עוּץ אִיּוֹב שְׁמוֹ וְהָיָה הָאִישׁ הַהוּא תָּם וְיָשָׁר וִירֵא אֱלֹהִים וְסָר מֵרָע׃",
+      "tr": "ish haya ve'erets-uts iyyov shemo vehaya ha'ish hahu tam veyashar vire elohim vesar mera'."
+     }
+    },
+    {
+     "zh": "他生了七个儿子、三个女儿。",
+     "old": {
+      "who": "和合本",
+      "text": "他生了七个儿子、三个女儿．"
+     },
+     "sa": {
+      "text": "וַיִּוָּלְדוּ לוֹ שִׁבְעָה בָנִים וְשָׁלוֹשׁ בָּנוֹת׃",
+      "tr": "vayyivvaldu lo shiv'a vanim veshalosh banot."
+     }
+    },
+    {
+     "zh": "他的牲畜有七千只羊、三千头骆驼、五百对牛、五百头母驴，还有很多很多仆人。在东方各族当中，这个人最有地位。",
+     "old": {
+      "who": "和合本",
+      "text": "他的家产有七千羊、三千骆驼、五百对牛、五百母驴、并有许多仆婢．这人在东方人中就为至大。"
+     },
+     "sa": {
+      "text": "וַיְהִי מִקְנֵהוּ שִׁבְעַת אַלְפֵי־צֹאן וּשְׁלֹשֶׁת אַלְפֵי גְמַלִּים וַחֲמֵשׁ מֵאוֹת צֶמֶד־בָּקָר וַחֲמֵשׁ מֵאוֹת אֲתוֹנוֹת וַעֲבֻדָּה רַבָּה מְאֹד וַיְהִי הָאִישׁ הַהוּא גָּדוֹל מִכָּל־בְּנֵי־קֶדֶם׃",
+      "tr": "vayhi miqnehu shiv'at alfe-tson usheloshet alfe gemallim vachamesh me'ot tsemed-baqar vachamesh me'ot atonot va'avudda rabba me'od vayhi ha'ish hahu gadol mikkol-bene-qedem."
+     }
+    },
+    {
+     "zh": "他的儿子们常常轮流在自己家里摆宴席，各有各的日子，又派人去请三个姐妹来，和他们一起吃喝。",
+     "old": {
+      "who": "和合本",
+      "text": "他的儿子、按着日子、各在自己家里设摆筵宴、就打发人去、请了他们的三个姐妹来、与他们一同吃喝。"
+     },
+     "sa": {
+      "text": "וְהָלְכוּ בָנָיו וְעָשׂוּ מִשְׁתֶּה בֵּית אִישׁ יוֹמוֹ וְשָׁלְחוּ וְקָרְאוּ לִשְׁלֹשֶׁת אַחְיוֹתֵיהֶם לֶאֱכֹל וְלִשְׁתּוֹת עִמָּהֶם׃",
+      "tr": "vehalkhu vanav ve'asu mishte bet ish yomo veshalchu veqar'u lishloshet achyotehem le'ekhol velishtot immahem."
+     }
+    },
+    {
+     "zh": "宴席轮过一圈，约伯就派人去，让他们洁净自己（预备好参加献祭）。他清早起来，按他们的人数，一人一份献上燔祭（把整只牲畜在坛上烧尽的祭）。因为约伯说：「也许我的儿女犯了罪，在心里咒骂了上帝。」约伯一直都这样做。",
+     "old": {
+      "who": "和合本",
+      "text": "筵宴的日子过了、约伯打发人去叫他们自洁．他清早起来、按着他们众人的数目献燔祭．因为他说、恐怕我儿子犯了罪、心中弃掉神。约伯常常这样行。",
+      "notes": [
+       {
+        "w": "弃掉",
+        "note": "原文字面是「祝福」，一般认为是为了避讳，不愿把「咒骂」和「上帝」写在一起，换用的反话；第 11 节也是这样。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וַיְהִי כִּי הִקִּיפוּ יְמֵי הַמִּשְׁתֶּה וַיִּשְׁלַח אִיּוֹב וַיְקַדְּשֵׁם וְהִשְׁכִּים בַּבֹּקֶר וְהֶעֱלָה עֹלוֹת מִסְפַּר כֻּלָּם כִּי אָמַר אִיּוֹב אוּלַי חָטְאוּ בָנַי וּבֵרֲכוּ אֱלֹהִים בִּלְבָבָם כָּכָה יַעֲשֶׂה אִיּוֹב כָּל־הַיָּמִים׃",
+      "tr": "vayhi ki hiqqifu yeme hammishte vayyishlach iyyov vayqaddeshem vehishkim babboqer vehe'ela olot mispar kullam ki amar iyyov ulay chat'u vanay uverakhu elohim bilvavam kakha ya'ase iyyov kol-hayyamim."
+     }
+    },
+    {
+     "zh": "有一天，上帝的众子（天上的使者）来站在耶和华（上帝的名字）面前，撒旦（意思是「那个对头」）也来到他们中间。",
+     "old": {
+      "who": "和合本",
+      "text": "有一天、神的众子来侍立在耶和华面前、撒但也来在其中。"
+     },
+     "sa": {
+      "text": "וַיְהִי הַיּוֹם וַיָּבֹאוּ בְּנֵי הָאֱלֹהִים לְהִתְיַצֵּב עַל־יְהוָה וַיָּבוֹא גַם־הַשָּׂטָן בְּתוֹכָם׃",
+      "tr": "vayhi hayyom vayyavo'u bene ha'elohim lehityatsev al-YHWH vayyavo gam-hassatan betokham."
+     }
+    },
+    {
+     "zh": "耶和华对撒旦说：「你从哪里来？」撒旦回答耶和华说：「我在地上四处走，来来回回地走了一趟。」",
+     "old": {
+      "who": "和合本",
+      "text": "耶和华问撒但说、你从那里来．撒但回答说、我从地上走来走去、往返而来。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר יְהוָה אֶל־הַשָּׂטָן מֵאַיִן תָּבֹא וַיַּעַן הַשָּׂטָן אֶת־יְהוָה וַיֹּאמַר מִשּׁוּט בָּאָרֶץ וּמֵהִתְהַלֵּךְ בָּהּ׃",
+      "tr": "vayyomer YHWH el-hassatan me'ayin tavo vayya'an hassatan et-YHWH vayyomar mishut ba'arets umehithallekh bah."
+     }
+    },
+    {
+     "zh": "耶和华对撒旦说：「你留意过我的仆人约伯没有？地上没有人像他，纯全正直，敬畏上帝，远离恶事。」",
+     "old": {
+      "who": "和合本",
+      "text": "耶和华问撒但说、你曾用心察看我的仆人约伯没有．地上再没有人像他完全正直、敬畏神、远离恶事。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר יְהוָה אֶל־הַשָּׂטָן הֲשַׂמְתָּ לִבְּךָ עַל־עַבְדִּי אִיּוֹב כִּי אֵין כָּמֹהוּ בָּאָרֶץ אִישׁ תָּם וְיָשָׁר יְרֵא אֱלֹהִים וְסָר מֵרָע׃",
+      "tr": "vayyomer YHWH el-hassatan hasamta libbekha al-avdi iyyov ki en kamohu ba'arets ish tam veyashar yere elohim vesar mera'."
+     }
+    },
+    {
+     "zh": "撒旦回答耶和华说：「约伯敬畏上帝，难道是没有缘故的吗？",
+     "old": {
+      "who": "和合本",
+      "text": "撒但回答耶和华说、约伯敬畏神、岂是无故呢。"
+     },
+     "sa": {
+      "text": "וַיַּעַן הַשָּׂטָן אֶת־יְהוָה וַיֹּאמַר הַחִנָּם יָרֵא אִיּוֹב אֱלֹהִים׃",
+      "tr": "vayya'an hassatan et-YHWH vayyomar hachinnam yare iyyov elohim."
+     }
+    },
+    {
+     "zh": "你不是在他四周围起了篱笆，把他、他的家和他所有的一切都护住了吗？他手里做的事，你都赐福（使它兴旺）；他的牲畜在地上越来越多。",
+     "old": {
+      "who": "和合本",
+      "text": "你岂不是四面圈上篱笆围护他和他的家、并他一切所有的么．他手所作的、都蒙你赐福．他的家产也在地上增多。"
+     },
+     "sa": {
+      "text": "הֲלֹא־אַתָּה שַׂכְתָּ בַעֲדוֹ וּבְעַד־בֵּיתוֹ וּבְעַד כָּל־אֲשֶׁר־לוֹ מִסָּבִיב מַעֲשֵׂה יָדָיו בֵּרַכְתָּ וּמִקְנֵהוּ פָּרַץ בָּאָרֶץ׃",
+      "tr": "halo-atta sakhta va'ado uve'ad-beto uve'ad kol-asher-lo missaviv ma'ase yadav berakhta umiqnehu parats ba'arets."
+     }
+    },
+    {
+     "zh": "可是你伸出手，碰一碰他所有的一切，他一定会当着你的面咒骂你！」",
+     "old": {
+      "who": "和合本",
+      "text": "你且伸手、毁他一切所有的、他必当面弃掉你。",
+      "notes": [
+       {
+        "w": "弃掉",
+        "note": "原文字面也是「祝福」，是避讳的反话，意思是「咒骂」。"
+       },
+       {
+        "w": "毁",
+        "note": "原文是「碰」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "וְאוּלָם שְׁלַח־נָא יָדְךָ וְגַע בְּכָל־אֲשֶׁר־לוֹ אִם־לֹא עַל־פָּנֶיךָ יְבָרֲכֶךָּ׃",
+      "tr": "ve'ulam shelach-na yadekha vega' bekhol-asher-lo im-lo al-panekha yevarakhekka."
+     }
+    },
+    {
+     "zh": "耶和华对撒旦说：「你看，他所有的一切都在你手里，只是不可伸手碰他本人。」撒旦就从耶和华面前出去了。",
+     "old": {
+      "who": "和合本",
+      "text": "耶和华对撒但说、凡他所有的、都在你手中．只是不可伸手加害于他。于是撒但从耶和华面前退去。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר יְהוָה אֶל־הַשָּׂטָן הִנֵּה כָל־אֲשֶׁר־לוֹ בְּיָדֶךָ רַק אֵלָיו אַל־תִּשְׁלַח יָדֶךָ וַיֵּצֵא הַשָּׂטָן מֵעִם פְּנֵי יְהוָה׃",
+      "tr": "vayyomer YHWH el-hassatan hinne khol-asher-lo beyadekha raq elav al-tishlach yadekha vayyetse hassatan me'im pene YHWH."
+     }
+    },
+    {
+     "zh": "有一天，约伯的儿女正在大哥家里吃饭喝酒，",
+     "old": {
+      "who": "和合本",
+      "text": "有一天、约伯的儿女正在他们长兄的家里、吃饭喝酒、"
+     },
+     "sa": {
+      "text": "וַיְהִי הַיּוֹם וּבָנָיו וּבְנֹתָיו אֹכְלִים וְשֹׁתִים יַיִן בְּבֵית אֲחִיהֶם הַבְּכוֹר׃",
+      "tr": "vayhi hayyom uvanav uvenotav okhelim veshotim yayin bevet achihem habbekhor."
+     }
+    },
+    {
+     "zh": "有个报信的人来见约伯，说：「牛正在耕地，母驴在旁边吃草，",
+     "old": {
+      "who": "和合本",
+      "text": "有报信的来见约伯、说、牛正耕地、驴在旁边吃草．"
+     },
+     "sa": {
+      "text": "וּמַלְאָךְ בָּא אֶל־אִיּוֹב וַיֹּאמַר הַבָּקָר הָיוּ חֹרְשׁוֹת וְהָאֲתֹנוֹת רֹעוֹת עַל־יְדֵיהֶם׃",
+      "tr": "umal'akh ba el-iyyov vayyomar habbaqar hayu choreshot veha'atonot ro'ot al-yedehem."
+     }
+    },
+    {
+     "zh": "示巴人（阿拉伯一带的部族）突然冲过来，把牲畜抢走了，又用刀杀了仆人。只有我一个人逃出来，向你报信。」",
+     "old": {
+      "who": "和合本",
+      "text": "示巴人忽然闯来、把牲畜掳去、并用刀杀了仆人．惟有我一人逃脱、来报信给你。"
+     },
+     "sa": {
+      "text": "וַתִּפֹּל שְׁבָא וַתִּקָּחֵם וְאֶת־הַנְּעָרִים הִכּוּ לְפִי־חָרֶב וָאִמָּלְטָה רַק־אֲנִי לְבַדִּי לְהַגִּיד לָךְ׃",
+      "tr": "vattippol sheva vattiqqachem ve'et-hanne'arim hikku lefi-charev va'immalta raq-ani levaddi lehaggid lakh."
+     }
+    },
+    {
+     "zh": "这个人还在说话，又来了一个，说：「上帝的火从天上落下来，烧着了羊群和仆人，把他们都吞没了。只有我一个人逃出来，向你报信。」",
+     "old": {
+      "who": "和合本",
+      "text": "他还说话的时候、又有人来说、神从天上降下火来、将群羊、和仆人、都烧灭了．惟有我一人逃脱、来报信给你。"
+     },
+     "sa": {
+      "text": "עוֹד זֶה מְדַבֵּר וְזֶה בָּא וַיֹּאמַר אֵשׁ אֱלֹהִים נָפְלָה מִן־הַשָּׁמַיִם וַתִּבְעַר בַּצֹּאן וּבַנְּעָרִים וַתֹּאכְלֵם וָאִמָּלְטָה רַק־אֲנִי לְבַדִּי לְהַגִּיד לָךְ׃",
+      "tr": "od ze medabber veze ba vayyomar esh elohim nafela min-hashamayim vattiv'ar batson uvanne'arim vattokhlem va'immalta raq-ani levaddi lehaggid lakh."
+     }
+    },
+    {
+     "zh": "这个人还在说话，又来了一个，说：「迦勒底人（两河流域南部的一族）分成三队，朝骆驼冲过来，把它们抢走了，又用刀杀了仆人。只有我一个人逃出来，向你报信。」",
+     "old": {
+      "who": "和合本",
+      "text": "他还说话的时候、又有人来说、迦勒底人分作三队、忽然闯来、把骆驼掳去、并用刀杀了仆人．惟有我一人逃脱、来报信给你。"
+     },
+     "sa": {
+      "text": "עוֹד זֶה מְדַבֵּר וְזֶה בָּא וַיֹּאמַר כַּשְׂדִּים שָׂמוּ שְׁלֹשָׁה רָאשִׁים וַיִּפְשְׁטוּ עַל־הַגְּמַלִּים וַיִּקָּחוּם וְאֶת־הַנְּעָרִים הִכּוּ לְפִי־חָרֶב וָאִמָּלְטָה רַק־אֲנִי לְבַדִּי לְהַגִּיד לָךְ׃",
+      "tr": "od ze medabber veze ba vayyomar kasdim samu shelosha rashim vayyifshetu al-haggemallim vayyiqqachum ve'et-hanne'arim hikku lefi-charev va'immalta raq-ani levaddi lehaggid lakh."
+     }
+    },
+    {
+     "zh": "这个人还在说话，又来了一个，说：「你的儿女正在大哥家里吃饭喝酒，",
+     "old": {
+      "who": "和合本",
+      "text": "他还说话的时候、又有人来说、你的儿女正在他们长兄的家里、吃饭喝酒．"
+     },
+     "sa": {
+      "text": "עַד זֶה מְדַבֵּר וְזֶה בָּא וַיֹּאמַר בָּנֶיךָ וּבְנוֹתֶיךָ אֹכְלִים וְשֹׁתִים יַיִן בְּבֵית אֲחִיהֶם הַבְּכוֹר׃",
+      "tr": "ad ze medabber veze ba vayyomar banekha uvenotekha okhelim veshotim yayin bevet achihem habbekhor."
+     }
+    },
+    {
+     "zh": "忽然一阵大风从旷野那边刮来，撞在房子的四个角上。房子塌下来，压在这些年轻人身上，他们都死了。只有我一个人逃出来，向你报信。」",
+     "old": {
+      "who": "和合本",
+      "text": "不料、有狂风从旷野刮来、击打房屋的四角、房屋倒塌在少年人身上、他们就都死了．惟有我一人逃脱、来报信给你。"
+     },
+     "sa": {
+      "text": "וְהִנֵּה רוּחַ גְּדוֹלָה בָּאָה מֵעֵבֶר הַמִּדְבָּר וַיִּגַּע בְּאַרְבַּע פִּנּוֹת הַבַּיִת וַיִּפֹּל עַל־הַנְּעָרִים וַיָּמוּתוּ וָאִמָּלְטָה רַק־אֲנִי לְבַדִּי לְהַגִּיד לָךְ׃",
+      "tr": "vehinne ruach gedola ba'a me'ever hammidbar vayyigga' be'arba' pinnot habbayit vayyippol al-hanne'arim vayyamutu va'immalta raq-ani levaddi lehaggid lakh."
+     }
+    },
+    {
+     "zh": "约伯站起来，撕裂外袍，剃了头（这些都是哀悼死者的做法），俯伏在地上敬拜，",
+     "old": {
+      "who": "和合本",
+      "text": "约伯便起来、撕裂外袍、剃了头、伏在地上下拜、"
+     },
+     "sa": {
+      "text": "וַיָּקָם אִיּוֹב וַיִּקְרַע אֶת־מְעִלוֹ וַיָּגָז אֶת־רֹאשׁוֹ וַיִּפֹּל אַרְצָה וַיִּשְׁתָּחוּ׃",
+      "tr": "vayyaqam iyyov vayyiqra' et-me'ilo vayyagaz et-rosho vayyippol artsa vayyishtachu."
+     }
+    },
+    {
+     "zh": "说：「我光着身子从母亲的肚子里出来，也要光着身子回到那里去。耶和华给的，耶和华又收走了。愿耶和华的名受称颂！」",
+     "old": {
+      "who": "和合本",
+      "text": "说、我赤身出于母胎、也必赤身归回．赏赐的是耶和华．收取的也是耶和华。耶和华的名是应当称颂的。"
+     },
+     "sa": {
+      "text": "וַיֹּאמֶר עָרֹם יָצָאתִי מִבֶּטֶן אִמִּי וְעָרֹם אָשׁוּב שָׁמָה יְהוָה נָתַן וַיהוָה לָקָח יְהִי שֵׁם יְהוָה מְבֹרָךְ׃",
+      "tr": "vayyomer arom yatsati mibbeten immi ve'arom ashuv shama YHWH natan va-YHWH laqach yehi shem YHWH mevorakh."
+     }
+    },
+    {
+     "zh": "遇到这一切，约伯没有犯罪，也没有说上帝做得不对。",
+     "old": {
+      "who": "和合本",
+      "text": "在这一切的事上、约伯并不犯罪、也不以神为愚妄。（或作也不妄评神）",
+      "notes": [
+       {
+        "w": "愚妄",
+        "note": "原文这个词很少见，大约是「没有味道、不合宜」；和合本的小字另有一种译法「也不妄评神」。"
+       }
+      ]
+     },
+     "sa": {
+      "text": "בְּכָל־זֹאת לֹא־חָטָא אִיּוֹב וְלֹא־נָתַן תִּפְלָה לֵאלֹהִים׃",
+      "tr": "bekhol-zot lo-chata iyyov velo-natan tifla lelohim."
+     }
+    }
+   ]
+  }
+ ]
+}
