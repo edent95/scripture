@@ -8146,8 +8146,8 @@
      "cmp": [
       {
        "w": "ātmā",
-       "note": "这几颂里的 ātman 是「自我」，但指的是如来藏那种清净的「我」，不是外道的我。实叉难陀特意译作「真我」以示区别；白话只译「自我」。英文用 self，靠上下文区分，读的时候要记得这不是普通意义的自我。",
-       "en": "In these verses ātman means “self,” but it refers to the pure self of the Tathagata-womb, not the self of the tirthikas. Śikṣānanda deliberately says 真我 (zhēnwǒ, “true self”) to mark the difference; the plain Chinese just says 自我 (zìwǒ, “self”). The English uses “self” and relies on context, so keep in mind this is not the ordinary self."
+       "note": "这几颂里的 ātman 是「自我」，但指的是如来藏那种清净的「我」，不是外道的我。实叉难陀特意译作「真我」以示区别；白话只译「自我」。英文用 self，靠上下文区分，读的时候要记得这不是普通意义的自我。这部经在集一切法品里自己解释过：大慧问「如来藏和外道说的自我有什么不同」，佛答如来藏是空性、涅槃的另一个叫法，是说给害怕「无我」的人听的，不应该把它当成一个真有的自我。读偈颂品这一组偈时可以对着那一段看。",
+       "en": "In these verses ātman means “self,” but it refers to the pure self of the Tathagata-womb, not the self of the tirthikas. Śikṣānanda deliberately says 真我 (zhēnwǒ, “true self”) to mark the difference; the plain Chinese just says 自我 (zìwǒ, “self”). The English uses “self” and relies on context, so keep in mind this is not the ordinary self. The sutra explains this itself in Chapter 2, “Gathering All Dharmas”: Mahamati asks how the Tathagata-womb differs from the tirthikas’ self, and the Buddha answers that it is another name for emptiness and nirvana, taught for those who are frightened by no-self, and is not to be clung to as a real self. Read this group of verses alongside that passage."
       }
      ]
     },
@@ -8229,7 +8229,14 @@
     },
     {
      "h": "6d8559a2",
-     "en": "Free of the tirthikas’ faults, this teaching of the self blazes up like the fire at the end of an age, burning down the forest of no-self."
+     "en": "Free of the tirthikas’ faults, this teaching of the self blazes up like the fire at the end of an age, burning down the forest of no-self.",
+     "cmp": [
+      {
+       "w": "ātmavāda / nairātmya",
+       "note": "梵文、古译、白话都是这样说的：「自我之说」烧掉「无我的森林」，看上去和全经讲的无我相反。这里的「自我」指如来藏（见前面「那由内证所达到……的自我，就是如来藏」一偈的注），被烧掉的是把「无我」当成「什么都没有」的看法。",
+       "en": "The Sanskrit, the classical Chinese and the plain Chinese all say this: the “teaching of the self” burns down the “forest of no-self,” which looks like the opposite of the no-self taught in the rest of the sutra. “Self” here means the Tathagata-womb (see the note on the earlier verse “The self that is reached by inner realization…”); what is burned is the view that takes no-self to mean that nothing exists at all."
+      }
+     ]
     },
     {
      "h": "106f67e3",
