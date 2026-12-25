@@ -56,7 +56,7 @@ const { BEATS, START, paint } = storyboard(BASE, [
   ['机子上正好有一块织', 'home', 9, { cx: 240, cy: 150, z: 1.8, w: 0.5, time: 'night', snip: 1, cast: { me: { ...ME, x: 212, y: 248, f: 1, h1: [36, -68], hold: 'knife' } } }, true],
   ['书上说，这几个人', 'three', 9, { cx: 200, cy: 172, z: 1.55 }],
   ['最小的那一个，书上', 'sheet', 9, { cx: 200, cy: 148, z: 1.2, n: 1 }],
-  ['她知道。那天晚上剪', 'last', 12, { cx: 200, cy: 152, z: 1.4 }],
+  ['她知道。那天晚上割', 'last', 12, { cx: 200, cy: 152, z: 1.4 }],
 ]);
 export { BEATS };
 
