@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -26,7 +28,10 @@ jobs:
       - name: Fetch the live page index
         run: curl -fsS --retry 3 --retry-all-errors "https://scripture.eden-tan.com/page-index.json?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/prev-page-index.json" || echo "no previous page index"
       - run: npm ci --ignore-scripts
+      # 合并进来的改动在 PR 里查过了；这里画面只查这一次推送动到的
       - run: npm test
+        env:
+          FILM_BASE: ${{ github.event.before }}
       - run: npm run build
         env:
           PREV_PAGE_INDEX: ${{ runner.temp }}/prev-page-index.json
