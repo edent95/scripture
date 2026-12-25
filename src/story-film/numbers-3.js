@@ -2,7 +2,7 @@
 // 摩西 金加一根杖，亚伦 橙，他的儿子 小一点的橙，利未人 淡紫，以色列人 蓝白。会幕与营地从 numbers-2.js 的 camp12(K) 来。一点淡紫小光 = 一千个利未人（数点的那几刻）。
 // 拿答和亚比户的死只画两点光熄成空圈；埃及那一夜只画一盏盏灯灭。上帝没有样子，只有光。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, RED, SAND, STRAW } from './exodus-1.js';
+import { AARON, CORE, RED, SAND, STRAW } from './legacy/exodus-1.js';
 import { SILVER } from './exodus-26.js';
 import { LEVI } from './numbers-1.js';
 import { camp12 } from './numbers-2.js';

@@ -1,8 +1,8 @@
 // 《楞伽经·开经》故事版的画面。只有两行原文，四刻：写下经名、佛的光过海到岛上、三宝（佛、法、僧）、向一切佛和菩萨行礼。
 // 布景和人物照《罗婆那王劝请品》（lankavatara-sutra-2.js 开头）。
 import { GOLD, L, LAMP, R, cl, lerp, ramp, makeFilm, seeded } from './kit.js';
-import { BODHI, JADE, tools } from './lotus-sutra-2.js';
-import { lanka } from './lankavatara-sutra-2.js';
+import { BODHI, JADE, tools } from './legacy/lotus-sutra-2.js';
+import { lanka } from './legacy/lankavatara-sutra-2.js';
 
 export const BEATS = [
   { at: '第一行是经名', set: 'title', dur: 7, p: { on: 1 } },

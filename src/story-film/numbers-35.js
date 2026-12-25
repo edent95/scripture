@@ -2,8 +2,8 @@
 // 利未人 淡紫，失手打死人的 浅黄绿 RUNNER，报血仇的 橙红 AVENGER，存心杀人的 暗红，祭司 橙；各支派用 numbers-1 的颜色。
 // 打死人只画：光熄成空圈，东西落在一边。地被血污染，画成一片暗下去的裂地，不画血。上帝只有光。
 import { GOLD, L, LAMP, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
-import { joshuaProps } from './joshua-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { joshuaProps } from './legacy/joshua-1.js';
 import { LEVI, TRIBES } from './numbers-1.js';
 import { yearProps } from './numbers-28.js';
 

@@ -22,41 +22,38 @@ const START = {
   fort: { cx: 190, cy: 120, z: 0.72, free: 0, self: 0, down: 0 },
 };
 export const BEATS = chain(START, [
-  ['阿周那抬起头。他有点生气', 'field', 6, { cx: 176, cy: 152, z: 2, nod: -0.1, lean: 0.02 }],
-  ['他坐在战车的车板上', 'field', 6, { cx: 200, cy: 146, z: 0.72, nod: 0.05 }],
-  ['替他驾车的黑天', 'field', 6, { cx: 250, cy: 154, z: 1.9 }],
+  ['阿周那有点生气', 'field', 6, { cx: 190, cy: 148, z: 0.86, nod: -0.06, lean: 0.02 }],
+  ['黑天刚才亲口说的', 'field', 6, { cx: 250, cy: 154, z: 1.9, nod: 0.05 }],
   ['如果你认为智慧比行动更好', 'field', 7, { cx: 206, cy: 160, z: 1.6, palm: 1, lean: 0.26, nod: -0.1 }],
-  ['他的手还在抖', 'field', 7, { cx: 188, cy: 182, z: 3, lean: 0.2, nod: 0.1 }],
-  ['有一句他没说出口', 'field', 6, { cx: 186, cy: 172, z: 2.1, palm: 0, nod: 0.45, lean: 0.2 }],
+  ['他要的不多', 'field', 7, { cx: 180, cy: 152, z: 2.5, lean: 0.2, nod: 0 }],
+  ['他心里已经有了打算', 'field', 6, { cx: 186, cy: 172, z: 2.1, palm: 0, nod: 0.3, lean: 0.16 }],
   ['这世上有两种修行之道', 'field', 7, { cx: 224, cy: 156, z: 1.55, tell: 1, nod: 0, lean: 0.1 }],
   ['没有人能哪怕一刻不做事', 'sit', 7, { cx: 268, cy: 146, z: 0.76 }],
-  ['他闭着眼，盘腿坐得', 'sit', 6, { cx: 104, cy: 172, z: 1.9, plate: 0.25 }],
+  ['一个修行人闭着眼', 'sit', 6, { cx: 104, cy: 172, z: 1.9, plate: 0.25 }],
   ['他的心跟着那盘饼走了', 'sit', 7, { cx: 176, cy: 160, z: 1.4, plate: 1 }],
   ['隔壁的铁匠从早忙到晚', 'sit', 8, { cx: 452, cy: 162, z: 1.55 }],
   ['做了事，又会被那件事绑住', 'sit', 7, { cx: 458, cy: 178, z: 2.4, plate: 1, tie: 1 }],
-  ['他讲起世界刚开始的时候', 'ring', 8, { born: 1, cy: 132, cx: 130 }],
+  ['黑天就讲起世界刚开始的时候', 'ring', 8, { born: 1, cy: 132, cx: 130 }],
   ['人把食物放进火里', 'ring', 7, { cx: 78, cy: 168, z: 2 }],
   ['食物靠雨水而生', 'ring', 7, { cx: 300, cy: 74, z: 1.25, rain: 1 }],
   ['雨落在田里，稻子长高', 'ring', 7, { cx: 330, cy: 186, z: 1.8, grow: 1 }],
   ['一圈接着一圈，像一个轮子', 'ring', 8, { cx: 200, cy: 116, z: 0.72, wheel: 1 }],
-  ['有一个人不肯推这个轮子', 'alone', 6, { cx: 142, cy: 178, z: 2 }],
+  ['不肯推这个轮子', 'alone', 6, { cx: 142, cy: 178, z: 2 }],
   ['只为自己做饭的恶人', 'alone', 8, { cx: 226, cy: 152, z: 1.02, dark: 1 }],
   ['阿周那看了一眼自己的车轮', 'field', 6, { cx: 158, cy: 212, z: 2.7, nod: 0.55, lean: 0.3 }],
   ['有没有人，可以什么都不用做呢', 'still', 8, { cx: 200, cy: 168, z: 1.6 }],
   ['阿周那等着。这样的人', 'field', 6, { cx: 184, cy: 150, z: 2.2, nod: -0.1, lean: 0.22 }],
-  ['黑天却说起一个古时候的国王', 'king', 8, { cx: 215, cy: 156, z: 1.25 }],
-  ['想一支夜里走山路的队伍', 'path', 7, { cx: 130, cy: 160, z: 1.05 }],
+  ['黑天说起一个古时候的国王', 'king', 8, { cx: 215, cy: 156, z: 1.25 }],
+  ['一支队伍走山路', 'path', 7, { cx: 130, cy: 160, z: 1.05 }],
   ['他累了，坐下来', 'path', 8, { cx: 95, cy: 158, z: 0.85, sit: 1 }],
   ['阿周那回过神来', 'field', 7, { cx: 104, cy: 154, z: 1.2, nod: 0.3, lean: 0.15 }],
   ['在三界中我没有任何必须做的事', 'field', 7, { cx: 254, cy: 148, z: 2, tell: 1, aura: 0.6, nod: 0 }],
   ['如果我不行动，这些世界就会毁灭', 'world', 8, { cx: 200, cy: 146, z: 0.9, stop: 1 }],
   ['阿周那看着他手边的缰绳', 'field', 7, { cx: 284, cy: 190, z: 3 }],
-  ['两个陶匠并排坐着', 'pots', 8, { cx: 212, cy: 166, z: 1.12 }],
-  ['第二个陶匠没有笑话旁边的人', 'pots', 7, { cx: 190, cy: 180, z: 1.45, join: 1 }],
   ['黑天又往深处讲了一层', 'river', 7, { cx: 200, cy: 130, z: 0.8 }],
   ['河水推着一条小船往下走', 'river', 7, { cx: 212, cy: 178, z: 1.4 }],
   ['的错觉迷住的人，却以为', 'river', 7, { cx: 212, cy: 190, z: 2.7 }],
-  ['阿周那低头看自己的手', 'field', 7, { cx: 188, cy: 184, z: 3.1, palm: 1, nod: 0.5, lean: 0.16 }],
+  ['阿周那想起那一次比箭', 'field', 7, { cx: 174, cy: 150, z: 2.4, nod: -0.1, lean: 0.06 }],
   ['把一切行动都托付给我', 'field', 7, { cx: 216, cy: 154, z: 1.55, palm: 0, tell: 1, aura: 0.6, nod: 0 }],
   ['又是这一句，去战斗', 'field', 6, { cx: 216, cy: 200, z: 3, tell: 0, aura: 0, nod: 0.45, lean: 0.2 }],
   ['要当心的，是路边', 'road', 7, { cx: 165, cy: 164, z: 1.3, go: 0.5 }],
@@ -78,10 +75,9 @@ export const BEATS = chain(START, [
   ['他抬起手，一层一层往上指', 'fort', 8, { cx: 234, cy: 118, z: 1.35 }],
   ['而比理智还高的，就是那一位', 'fort', 7, { cx: 366, cy: 20, z: 1.4, self: 1 }],
   ['用自己稳住自己', 'fort', 8, { cx: 210, cy: 104, z: 0.82, down: 1 }],
-  ['阿周那低下头，看着自己的胸口', 'field', 7, { cx: 170, cy: 166, z: 2.7, nod: 0.5, lean: 0.1, chest: 1, spark: 0.45 }],
+  ['没有一支，射得到自己里面去', 'field', 7, { cx: 170, cy: 166, z: 2.7, nod: 0.24, lean: 0.1, chest: 0, spark: 0.45 }],
   ['他本来只想问清楚', 'field', 7, { cx: 214, cy: 146, z: 0.78, nod: 0.1, chest: 0, spark: 0.4 }],
-  ['弓还在车板上', 'field', 6, { cx: 214, cy: 205, z: 3.4, spark: 0, nod: 0.4, lean: 0.16 }],
-  ['黑天转过身去，把缰绳理顺', 'field', 7, { cx: 246, cy: 150, z: 1.5, turn: 0, nod: -0.05, lean: 0.08 }],
+  ['黑天转过身去，把缰绳理顺', 'field', 7, { cx: 246, cy: 150, z: 1.5, turn: 0, nod: 0.05, lean: 0.12, spark: 0 }],
 ]);
 
 const hex = (c) => [1, 3, 5].map((n) => parseInt(c.slice(n, n + 2), 16));
@@ -92,13 +88,13 @@ const LOOKS = {
   // 阿周那想象里去讨饭的自己：没有冠，没有甲
   beggar: { skin: '#b67a50', hair: '#1d1722', top: null, edge: '#c9a26a', cloth: '#b9a488', shade: '#988468', sash: '#8d6a4a' },
   miser: { skin: '#a56b45', hair: '#241a22', top: '#6b3a5c', edge: '#e8d3a0', cloth: '#8a5a48', shade: '#6d4438', sash: '#c98a3c', bun: 1 },
-  greed: { skin: '#7d4f3a', hair: '#161118', top: '#6b5a22', edge: '#f4cf7d', cloth: '#54461f', shade: '#3f3518', sash: '#e0a040', turban: '#c99a35' },
+  greed: { skin: '#a0653f', hair: '#161118', top: '#6b5a22', edge: '#f4cf7d', cloth: '#54461f', shade: '#3f3518', sash: '#e0a040', turban: '#c99a35' },
   hate: { skin: '#74442f', hair: '#161118', top: '#5e2026', edge: '#8a4a4a', cloth: '#471a22', shade: '#36131a', sash: '#c2413c', turban: '#a0323a' },
   enemy: { skin: '#3a1420', hair: '#1c0a14', top: '#8f2530', edge: '#e8602c', cloth: '#5c1a26', shade: '#43121c', sash: '#e8602c', turban: '#b83038' },
 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, LOOKS), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, LOOKS, 0.08), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, cam, stars, ridge, flat } = S;
   const cow = (x, y, k, f = 1, c = '#efe3cf', d = '#cdbba3') => put(x, y, k, () => { for (const [u, q] of [[-16, d], [12, d], [-22, c], [18, c]]) limb([[u, -20], [u, -2]], q, 6); limb([[-27, -36], [-34, -16]], d, 3); oval(0, -31, 28, 14, c); oval(-6, -34, 9, 6, d); oval(32, -41, 10, 8, c); limb([[27, -48], [22, -59]], '#8a6a4a', 2.6); limb([[34, -48], [39, -59]], '#8a6a4a', 2.6); }, 0, f);
   const pot = (x, y, k, c = '#c2713f') => put(x, y, k, () => { poly([[-5, -24], [5, -24], [6, -19], [13, -12], [12, -4], [6, 0], [-6, 0], [-12, -4], [-13, -12], [-6, -19]], c); limb([[-7, -24], [7, -24]], '#e0a06a', 3); limb([[-12, -11], [12, -11]], '#e0a06a', 1.4); });
   const altar = (x, y, h, now) => { for (let n = 0; n < 3; n++) box(x - 22 - n * 6, y - 26 + n * 9, 44 + n * 12, 9, ['#a55a42', '#8a4838', '#6f3a30'][n]); blaze(x, y - 26, 36, h, now); };
@@ -107,7 +103,7 @@ const sets = (K) => {
 
   return {
     // 问那句话的时候，摊着的手在抖
-    field(o) { const shake = o.B.at.startsWith('他的手还在抖') ? 0.07 * Math.sin(o.now * 23) + 0.04 * Math.sin(o.now * 31) : 0; S.field({ ...o, p: { ...o.p, palm: o.p.palm + shake } }); },
+    field(o) { const shake = o.B.at.startsWith('他要的不多') ? 0.07 * Math.sin(o.now * 23) + 0.04 * Math.sin(o.now * 31) : 0; S.field({ ...o, p: { ...o.p, palm: o.p.palm + shake } }); },
 
     /** 一条村街：打坐的人心跟着甜饼走了；隔壁的铁匠一直在打铁 */
     sit({ s, now, p, B }) {

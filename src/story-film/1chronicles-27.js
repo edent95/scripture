@@ -2,8 +2,8 @@
 // 光照第 21–26 章：大卫 = 金加窄金额带，约押 = 暗玫瑰，亚撒黑 = 青蓝；这一章另定：比拿雅 = 亮天蓝，亚希多弗 = 铁灰紫，户筛 = 嫩绿白，叔叔约拿单 = 暖白。
 // 军队 = 一群蓝白的光加几根矛。十二班画成围着耶路撒冷的十二处营火，不画成表。
 import { L, LAMP, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
-import { ASAHEL } from './2samuel-1.js';
-import { JOAB, RND } from './1chronicles-21.js';
+import { ASAHEL } from './legacy/2samuel-1.js';
+import { JOAB, RND } from './legacy/1chronicles-21.js';
 import { gates } from './1chronicles-26.js';
 
 const BENAIAH = '160,214,255', AHITH = '176,160,206', HUSHAI = '206,244,206', UNCLE = '255,240,214';

@@ -1,7 +1,7 @@
 // 《奥义书》第 2 章（蛙氏奥义书）故事版的画面：一个音，四种状态。
 // 自我的金光、人、老师、牛、屋子照第 1 章。声音 = 一片散开的金色光点；醒 = 白天的屋外；梦 = 屋里淡紫色的影子；熟睡 = 什么影子都没有的一团暖光；第四 = 连屋子都没有，只剩金光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, JADE, RND } from './lotus-sutra-2.js';
+import { BODHI, JADE, RND } from './legacy/lotus-sutra-2.js';
 import { CLAY, DEVA, GURU, upa } from './upanishads-1.js';
 
 const DREAM = '190,170,240';

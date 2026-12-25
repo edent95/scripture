@@ -4,9 +4,9 @@
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { props as cor } from './1corinthians-9.js';
 import { tools as words } from './1corinthians-12.js';
-import { lib } from './luke-12.js';
-import { lukeProps } from './luke-1.js';
-import { more } from './luke-13.js';
+import { lib } from './legacy/luke-12.js';
+import { lukeProps } from './legacy/luke-1.js';
+import { more } from './legacy/luke-13.js';
 
 export const JAMES = '255,170,146', RED = '226,84,70', BRONZE = '222,156,96', FAIR = '255,240,212', CLAY = '240,196,140', LEAF = '150,206,150', STONE = '222,204,170', EARTH = '#2a2638', WOODEN = '196,150,104';
 export const RND = (() => { const r = seeded(5903); return Array.from({ length: 400 }, () => [r(), r(), r(), r()]); })();

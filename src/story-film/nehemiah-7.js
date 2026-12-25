@@ -1,7 +1,7 @@
 // 《尼希米记》第 7 章故事版的画面：安上门扇、太阳热了才开门、空荡荡的大城，和第一批回来的人的名册。人物颜色与布景见 nehemiah-1.js。
 // 名册用以斯帖那一套皮卷；一家画成一团灯，大家小家大小不一。找不到名字的祭司 暖白，暗下去。
 import { GOLD, LAMP, cl, lerp, makeFilm, ramp } from './kit.js';
-import { HANANI, LEVI, PRIEST, RND, walls } from './nehemiah-1.js';
+import { HANANI, LEVI, PRIEST, RND, walls } from './legacy/nehemiah-1.js';
 
 export const BEATS = [
   { at: '安上了门扇', set: 'doors', dur: 7.5, p: {} },

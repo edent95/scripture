@@ -1,8 +1,8 @@
 // 《民数记》第 33 章故事版的画面：从埃及到摩押平原，四十年走过的一条长路。每一站换一种地貌，走过的营火一处处留在身后。
 // 以色列众人是一队各支派颜色的光，前面有抬着的约柜（蓝布盖着）；摩西 金加一根杖，亚伦 橙，以利亚撒 珊瑚橙，亚拉得的王 暗红，比别人大一点。上帝只有光。
 import { GOLD, L, LAMP, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
-import { joshuaProps } from './joshua-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { joshuaProps } from './legacy/joshua-1.js';
 import { LEVI, TRIBES } from './numbers-1.js';
 import { yearProps } from './numbers-28.js';
 

@@ -1,4 +1,4 @@
-// 《薄伽梵歌》第 15 章，「讲成故事」的写法：阿周那闭上眼，走进一棵倒着长的树，在枝条里迷路，拿起斧头才发现自己一只手还抓着嫩枝；最后剩一根，那一头是他的老师，他松不开。
+// 《薄伽梵歌》第 15 章，「讲成故事」的写法：阿周那闭上眼，走进一棵倒着长的树，在枝条里迷路，拿起斧头才发现自己一只手还抓着嫩枝；树倒了，他又伸手抓住一根，那一头是他的老师；老师手里拿的是自己的弓，一直在拉的只有他。
 // 树是这一章的主角：根在天上（y -330 以上），树干垂下来，枝叶一直伸到地面（y 232）。镜头沿着树走。
 import { TAU, cl, lerp, ramp, seeded, makeFilm } from './kit.js';
 import { FIELD, gitaStage } from './gita-stage.js';
@@ -15,12 +15,10 @@ const START = {
   seers: { cx: 110, cy: 160, z: 1.5 },
   farm: { cx: 130, cy: 170, z: 1.1, grow: 0.25, warm: 0, root: 0 },
   memory: { cx: 210, cy: 150, z: 1.1, mist: 0.15 },
-  forge: { cx: 190, cy: 160, z: 1.15 },
   worlds: { cx: 200, cy: 170, z: 1.05, all: 0 },
   last: { cx: 90, cy: 165, z: 1.4, pull: 0 },
 };
 export const BEATS = chain(START, [
-  ['两支军队还在等', 'field', 6, { z: 0.74, cx: 200, cy: 146, lean: 0.2, nod: 0.3 }],
   ['绳子的另一头，拴在哪里', 'field', 5, { cx: 180, cy: 162, z: 2.1, nod: 0.3 }],
   ['黑天抬起手，往上指了指', 'field', 6, { cx: 232, cy: 120, z: 1.5, tell: 1, nod: -0.25, lean: 0 }],
   ['没有一棵是倒着长的', 'field', 6, { cx: 172, cy: 146, z: 3, tell: 0, nod: 0.22, lean: 0.06 }],
@@ -50,36 +48,37 @@ export const BEATS = chain(START, [
   ['他往前迈了一步', 'beyond', 7, { cx: 215, cy: 140, z: 0.72, touch: 0, step: 1 }],
   ['他睁开眼，旗还在头顶上响', 'field', 5, { cx: 176, cy: 108, z: 1.45, nod: -0.1 }],
   ['成为个体生命的', 'field', 6, { cx: 256, cy: 150, z: 2.1, nod: 0, tell: 1, aura: 0.7 }],
-  ['每一个活着的人身上', 'field', 7, { cx: 200, cy: 148, z: 0.86, tell: 0, aura: 0, souls: 1 }],
-  ['傍晚，一个老人坐在家门口', 'village', 7, { cx: 135, cy: 168, z: 1.4 }],
+  ['每一个活着的，都是', 'field', 7, { cx: 200, cy: 148, z: 0.86, tell: 0, aura: 0, souls: 1 }],
+  ['傍晚的村子里，一个老人', 'village', 7, { cx: 135, cy: 168, z: 1.4 }],
   ['起风了。花还在枝上', 'village', 7, { cx: 188, cy: 172, z: 1.6, gone: 1, w: 0.2 }],
   ['就像风把香气从花丛中带走', 'village', 7, { cx: 450, cy: 130, z: 1.6, w: 0.5 }],
   ['一个孩子哭出了第一声', 'village', 7, { cx: 775, cy: 172, z: 1.75, w: 1 }],
   ['这一家低着头哭', 'village', 7, { cx: 455, cy: 84, z: 0.5, trail: 1 }],
   ['努力修行的人静静坐着', 'seers', 10, { cx: 390, z: 1.4 }],
-  ['阿周那把手按在胸口', 'field', 6, { cx: 172, cy: 160, z: 2.6, chest: 1, nod: 0.42, lean: 0.2 }],
-  ['太阳已经升高了', 'field', 7, { cx: 292, cy: 122, z: 1.05, chest: 0, near: 1, tell: 1, nod: -0.05, lean: 0.05 }],
+  ['阿周那只听见自己的心在跳', 'field', 6, { cx: 172, cy: 156, z: 2.6, nod: 0.1, lean: 0.06 }],
+  ['太阳照着这一边的盔甲', 'field', 7, { cx: 292, cy: 122, z: 1.05, chest: 0, near: 1, tell: 1, nod: -0.05, lean: 0.05 }],
   ['我进入大地，用我的力量', 'farm', 7, { cx: 130, cy: 262, z: 1.3, root: 1 }],
   ['夜里，月亮照着田', 'farm', 8, { cx: 130, cy: 128, z: 0.95, grow: 1 }],
   ['一家人正在吃饭', 'farm', 7, { cx: 545, cy: 178, z: 1.55, warm: 1 }],
   ['太阳那么远，一口饭这么近', 'farm', 6, { cx: 504, cy: 196, z: 3 }],
   ['我住在每个人的心中', 'field', 6, { cx: 184, cy: 158, z: 2.3, tell: 1, spark: 1 }],
   ['阿周那想起一个早晨', 'memory', 8, { cx: 190, cy: 160, z: 1.7, mist: 0.2 }],
-  ['只有一片白', 'memory', 6, { cx: 200, cy: 140, z: 0.8, mist: 1 }],
-  ['那位老师，现在就站在', 'field', 7, { cx: 452, cy: 168, z: 2.3 }],
+  ['也想不清楚了', 'memory', 6, { cx: 196, cy: 150, z: 1.1, mist: 0.74 }],
   ['世上有两种原人', 'field', 5, { cx: 258, cy: 156, z: 1.9, tell: 1, nod: 0.05 }],
-  ['铁锤落下来，火星飞得满屋都是', 'forge', 6, { cx: 190, cy: 150, z: 1.3 }],
-  ['一锤，又一锤', 'forge', 6, { cx: 226, cy: 194, z: 2.5 }],
+  ['对面的旗飘过来', 'field', 7, { cx: 404, cy: 152, z: 1.8, tell: 0 }],
   ['但还有另一位最高的原人', 'field', 6, { cx: 262, cy: 136, z: 2.5, aura: 1, tell: 0 }],
   ['他都进去了，把它们都撑着', 'worlds', 9, { cy: -560 }],
   ['我超越了可灭者', 'worlds', 7, { cy: -195, z: 0.32, all: 1 }],
-  ['那只手边上，还放着赶马的缰绳', 'field', 6, { cx: 256, cy: 192, z: 3.3, aura: 0.2 }],
   ['这就是我讲的最深秘的教导', 'field', 6, { cx: 214, cy: 156, z: 1.35, tell: 1, lean: 0.24, aura: 0.4 }],
   ['阿周那又闭上眼睛', 'tree', 7, { cx: 200, cy: -90, z: 0.46, walk: 1, bare: 1, axe: 1 }],
-  ['斧头还在，砍下来的枝条', 'last', 6, { cx: 100, cy: 170, z: 1.7 }],
-  ['他顺着那根枝条看过去', 'last', 8, { cx: 436, cy: 158, z: 1.55 }],
-  ['他试着松手', 'last', 6, { cx: 106, cy: 158, z: 3.1, pull: 1 }],
-  ['他睁开眼，看着黑天', 'field', 7, { cx: 206, cy: 156, z: 1.7, nod: -0.12, lean: 0.1 }],
+  ['树干上那道口子也还在', 'last', 7, { cx: 72, cy: 168, z: 1.45 }],
+  ['他顺着那根枝条看过去', 'last', 8, { cx: 420, cy: 158, z: 1.4 }],
+  ['老师没有拉着枝条', 'last', 7, { cx: 452, cy: 168, z: 2.4 }],
+  ['一直在拉的，只有阿周那', 'last', 7, { cx: 262, cy: 146, z: 0.86, pull: 1 }],
+  ['他睁开眼，告诉黑天', 'field', 6, { cx: 206, cy: 156, z: 1.8, nod: -0.05, lean: 0.12, palm: 0.6 }],
+  ['老师已经站到那边去了', 'field', 7, { cx: 392, cy: 168, z: 1.9, palm: 0 }],
+  ['黑天点了点头', 'field', 5, { cx: 258, cy: 148, z: 2.3 }],
+  ['他不能再说，自己不知道抓着的是什么', 'last', 9, { cx: 108, cy: 158, z: 2.7, pull: 1 }],
 ]);
 
 // ── 树的骨架：只算一次 ──
@@ -109,7 +108,7 @@ const LOOKS = {
 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, LOOKS), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, heldBow, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, LOOKS, 0.85), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, heldBow, cam, stars, ridge, flat } = S;
   const mod = (x) => ((x % 1) + 1) % 1;
   const curve = (pts, c, w) => { g.beginPath(); g.moveTo(pts[0][0], pts[0][1]); for (let n = 1; n < pts.length - 1; n++) g.quadraticCurveTo(pts[n][0], pts[n][1], (pts[n][0] + pts[n + 1][0]) / 2, (pts[n][1] + pts[n + 1][1]) / 2); g.lineTo(pts.at(-1)[0], pts.at(-1)[1]); g.strokeStyle = c; g.lineWidth = w; g.lineCap = g.lineJoin = 'round'; g.stroke(); };
   /** 天色跟着树的高低走：顶上是光，越往下越暗 */
@@ -134,7 +133,7 @@ const sets = (K) => {
   const drift = (f, m, now, sp, c, r = 1.8) => { for (let n = 0; n < m; n++) { const u = mod(now * sp + n / m), [x, y] = f(u, n); oval(x, y, r, r, `rgba(${c},${0.9 * Math.sin(Math.PI * u)})`); } };
 
   return {
-    field: (o) => S.field(o, { far: o.B.at.startsWith('那位老师') ? () => { glow(372, 176, 60, 0.5, '255,226,180'); person('drona', 368, 214, { k: 0.66, face: -1, breath: Math.sin(o.now * 1.3) * 0.5 }); heldBow(352, 186, 60, 1); } : undefined }),
+    field: (o) => S.field(o, { far: o.B.at.startsWith('老师已经') ? () => { glow(372, 176, 60, 0.5, '255,226,180'); person('drona', 368, 214, { k: 0.66, face: -1, breath: Math.sin(o.now * 1.3) * 0.5 }); heldBow(352, 186, 60, 1); } : undefined }),
     /** 倒着长的树：第一次从天上的根一路看到地面 */
     tree({ s, now, p, B }) {
       const pan = B.at.startsWith('他看见了'), v = cam(p, now); if (pan) v.cy = lerp(-430, 40, ramp(s, 1, 8.2));
@@ -232,7 +231,7 @@ const sets = (K) => {
         if (sw && !lift) axe(a0[0], a0[1], 1, rot, 0.2);
         if (p.let < 0.04) oval(hx, hy, 5, 5.4, '#8f5c3c');
         // 叶子落下来
-        const rain = hit ? ramp(t, 2.2, 2.7) : p.crack; if (rain > 0.02) for (let n = 0; n < 40; n++) { const u = hit ? (t - 2.2) * (0.24 + RN[n] * 0.22) - RN[n + 60] * 0.35 : mod(now * 0.07 + RN[n]); if (u < 0 || u > 1 || (!hit && n > 12)) continue; pipal(-60 + RN[n + 90] * 520 + Math.sin(u * 9 + n) * 16, -110 + u * 350, 22, u * 7 + n, LEAF[n % 3]); }
+        const rain = hit ? ramp(t, 2.2, 2.7) : p.crack; if (rain > 0.02) for (let n = 0; n < 40; n++) { const u = hit ? (t - 2.2) * (0.24 + RN[n] * 0.22) - RN[n + 60] * 0.35 : mod(now * 0.07 + RN[n]); if (u < 0 || u > 1 || (!hit && n > 12)) continue; const lx = -60 + RN[n + 90] * 520; if (p.peek > 0.02 && lx > X - 60 && lx < X + 100) continue; /* 往里看的时候，叶子不从他脸前落 */ pipal(-60 + RN[n + 90] * 520 + Math.sin(u * 9 + n) * 16, -110 + u * 350, 22, u * 7 + n, LEAF[n % 3]); }
         if (hit && t > 2.2 && t < 3.4) for (let n = 0; n < 12; n++) { const u = (t - 2.2) / 1.2, a = -2.6 + RN[n] * 2; box(256 + Math.cos(a) * u * 90, 128 + Math.sin(a) * u * 60 + u * u * 110, 5, 3, '#d8a46c'); }
       });
     },
@@ -269,8 +268,8 @@ const sets = (K) => {
         const gy = 244, sad = 0.42;
         person('man', 62, gy, { k: 0.96, nod: sad, lean: 0.12, h1: [18, -46] }); person('woman', 88, gy + 1, { k: 0.92, nod: sad, lean: 0.16, h1: [24, -78], h2: [20, -76] });
         box(112, 226, 52, 7, '#6e4a38', 2); limb([[118, 232], [118, 245]], '#6e4a38', 5); limb([[158, 232], [158, 245]], '#6e4a38', 5);
-        fade(1 - p.gone, () => person('elder', 134, 246, { sit: 1, seat: 21, k: 0.95, lean: 0.12, nod: 0.2, h1: [31, -34], breath: Math.sin(now * 0.9) * 0.4 }));
-        fade(p.gone, () => { poly([[118, 226], [122, 219], [148, 218], [156, 226]], '#efe0bf'); limb([[128, 221], [146, 222]], '#d3bf95', 2); });
+        // 身体留在凳子上：头垂下去，往家人那边靠；走的只是那点光
+        { const f = ramp(p.gone, 0.05, 0.6); person('elder', 134, 246, { sit: 1, seat: 21, k: 0.95, lean: lerp(0.12, -0.24, f), nod: lerp(0.2, 0.85, f), h1: [lerp(31, 20, f), lerp(-34, -22, f)], breath: Math.sin(now * 0.9) * 0.4 * (1 - f) }); }
         { const f = ramp(p.gone, 0.1, 0.55), a = f * 1.5; limb([[165, 246], [165 + Math.sin(a) * 52, 246 - Math.cos(a) * 52]], '#8a5a34', 4); }
         person('child', 188, gy + 2, { k: 0.6, face: -1, nod: 0.3 });
         // 茉莉
@@ -323,19 +322,6 @@ const sets = (K) => {
       });
       const m = p.mist, q = g.createRadialGradient(200, 150, lerp(120, 0, ramp(m, 0.2, 1)), 200, 150, lerp(300, 170, m)); q.addColorStop(0, `rgba(255,252,244,${0.9 * ramp(m, 0.4, 1)})`); q.addColorStop(1, `rgba(255,252,244,${lerp(0.7, 1, m)})`); g.fillStyle = q; g.fillRect(-1600, -900, 3600, 2200);
     },
-    /** 打铁：火星亮一下就灭，铁砧不动 */
-    forge({ now, p }) {
-      const v = cam(p, now), c = mod(now * 0.62), dn = c < 0.62 ? 1 - ramp(c, 0.08, 0.5) : ramp(c, 0.62, 0.72), age = c > 0.72 ? (c - 0.72) / 0.62 : (c + 0.28) / 0.62; wash(['#140d1c', '#2c1824', '#4a2424']);
-      lens(v, 0.5, () => { for (let n = -14; n < 18; n++) for (let r = 0; r < 8; r++) box(n * 62 + (r % 2) * 31, -110 + r * 44, 58, 40, (n + r) % 3 ? '#34202c' : '#3a2530', 2); });
-      lens(v, 1, () => {
-        flat(230, '#2a1a22'); box(322, 150, 110, 82, '#5a3a38', 4); box(336, 164, 82, 42, '#1d1016', 4); blaze(377, 206, 66, 42, now); poly([[318, 150], [350, 60], [404, 60], [436, 150]], '#4a3032'); limb([[40, 110], [118, 110]], '#6a4a3a', 5); for (const x of [54, 78, 102]) { limb([[x, 112], [x, 146]], '#8a94a4', 3); box(x - 6, 146, 12, 8, '#6a7484', 2); }
-        box(196, 208, 62, 26, '#5d3d33', 3); for (let n = 0; n < 4; n++) limb([[204 + n * 15, 212], [204 + n * 15, 232]], '#4a2f28', 2);
-        poly([[208, 208], [246, 208], [238, 196], [242, 186], [272, 182], [286, 174], [196, 174], [196, 184], [214, 188], [216, 196]], '#6f7c90'); poly([[196, 174], [286, 174], [278, 178.6], [196, 178.6]], '#b4c2d6');
-        glow(234, 168, 46, 0.8, '255,150,70'); box(216, 167, 44, 7, '#ff9a4a', 3); box(224, 168, 24, 4, '#ffe19a', 2);
-        const hx = lerp(26, 41, dn), hy = lerp(-106, -66, dn); person('smith', 162, 233, { lean: lerp(-0.05, 0.24, dn), nod: 0.14, h1: [hx, hy], h2: [38, -58] }); put(162 + hx, 233 + hy, 1, () => { limb([[-6, 0], [34, 0]], '#a0703f', 5); box(26, -11, 15, 22, '#8a94a4', 3); }, lerp(-1.1, 0.02, dn));
-        if (age < 1) for (let n = 0; n < 42; n++) { const a = -Math.PI * (0.04 + RN[n] * 0.92), sp = 60 + RN[n + 50] * 130, u = age, x = 236 + Math.cos(a) * sp * u, y = 168 + Math.sin(a) * sp * u + 90 * u * u, life = 1 - u / (0.45 + RN[n + 100] * 0.55); if (life <= 0) continue; limb([[x, y], [x - Math.cos(a) * 7 * life, y - Math.sin(a) * 7 * life]], `rgba(255,${Math.round(150 + 90 * life)},100,${life})`, 2.2); }
-      });
-    },
     /** 地上、空中、天上，一口气看上去 */
     worlds({ s, now, p, B }) {
       const v = cam(p, now); if (B.at.startsWith('他都进去了')) v.cy = lerp(170, -560, ramp(s, 1, 8.2));
@@ -361,11 +347,14 @@ const sets = (K) => {
       const v = cam(p, now); lens(v, 0.4, () => { sky(['#d98a72', '#6b4a86', '#2f3f74', '#1f4a62'], -330, 230); glow(470, 120, 210, 0.75, '255,214,150'); for (const [x, w] of [[-120, 26], [250, 14], [640, 24]]) curve([[x, -400], [x - 16, -100], [x + 4, 280]], '#2c4a66', w); });
       lens(v, 1, () => {
         box(-2600, 234, 5600, 1400, '#2c3b40'); box(-2600, 234, 5600, 4, '#4a6a60'); for (let n = 0; n < 13; n++) fallen(-190 + n * 66 + RN[n] * 22, 246 + (n % 3) * 9, 0.75 + RN[n + 9] * 0.4, n % 2 ? 1 : -1);
+        // 树还站着，只是裂了一道口子
+        poly([[-66, 240], [-44, 190], [-40, -400], [34, -400], [36, 186], [58, 240]], '#5b3128'); for (const x of [-26, -6, 24]) limb([[x, -400], [x - 3, 60], [x + 2, 236]], '#4a2722', 3);
+        glow(8, 158, 74, 0.55, '255,240,196'); poly([[8, 112], [16, 136], [11, 150], [22, 168], [12, 186], [6, 204], [-2, 182], [4, 164], [-5, 146], [4, 132]], '#fff3cf');
         axe(118, 250, 0.95, 1.52, 0.15);
-        const tug = p.pull * Math.sin(now * 9) * 0.7 * (Math.sin(now * 1.4) > 0 ? 1 : 0.1), hx = 110 + tug, hy = 168, br = [[hx - 18, hy + 20], [hx - 8, hy + 8], [hx, hy], [170, 118], [250, 96], [330, 84], [400, 80], [446, 96], [466, 140], [466, 190]];
-        person('bhishma', 494, 240, { k: 1.08, face: -1, h1: [25, -68], breath: Math.sin(now) * 0.4 }); person('drona', 432, 240, { h1: [32, -62], breath: Math.sin(now + 1) * 0.4 });
+        const tug = p.pull * Math.sin(now * 9) * 0.7 * (Math.sin(now * 1.4) > 0 ? 1 : 0.1), hx = 110 + tug, hy = 168, br = [[hx - 18, hy + 20], [hx - 8, hy + 8], [hx, hy], [170, 118], [250, 96], [330, 84], [376, 84], [396, 104], [398, 132], [390, 160]];
+        person('drona', 462, 240, { k: 1.1, face: -1, h1: [30, -58], breath: Math.sin(now + 1) * 0.4 }); heldBow(428, 176, 100, 1); // 他手里是自己的弓，枝条没有人拉
         person('arjuna', 72, 238, { h1: [38, -70], h2: p.pull > 0.5 ? [30, -64] : null, nod: p.pull ? 0.2 : 0.02, lean: 0.06 });
-        curve(br, '#4a2f2a', 9); curve(br, '#8a6a45', 6); for (const [x, y, r] of [[146, 134, 0.5], [180, 113, -2.6], [206, 107, 0.2], [240, 98, 2.9], [268, 97, -0.2], [304, 98, 0.3], [336, 85, -2.9], [372, 82, 0.1], [410, 84, 2.8], [458, 118, -1], [466, 186, 0.1]]) pipal(x, y, 27, r + Math.sin(now * 1.3 + x) * 0.07, LEAF[x % 3], 'rgba(214,240,196,.4)'); pipal(hx - 18, hy + 18, 20, 0.5, '#7cc07c');
+        curve(br, '#4a2f2a', 9); curve(br, '#8a6a45', 6); for (const [x, y, r] of [[146, 134, 0.5], [180, 113, -2.6], [206, 107, 0.2], [240, 98, 2.9], [268, 97, -0.2], [304, 98, 0.3], [336, 85, -2.9], [372, 86, 0.1], [398, 120, -1], [390, 160, 0.1]]) pipal(x, y, 27, r + Math.sin(now * 1.3 + x) * 0.07, LEAF[x % 3], 'rgba(214,240,196,.4)'); pipal(hx - 18, hy + 18, 20, 0.5, '#7cc07c');
         for (let n = 0; n < 4; n++) limb([[hx - 5 + n * 1.6, hy + 7 - n * 4.4], [hx + 5 + n * 1.6, hy + 9 - n * 4.4]], n % 2 ? '#b67a50' : '#a86e47', 4.4);
       });
     },

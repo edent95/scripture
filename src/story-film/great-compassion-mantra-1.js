@@ -2,7 +2,7 @@
 // 观音 = 一团月白的光（没有样子，不坐莲花、没有手脚）；念咒的人 = 草垫上的蓝白光；佛 = 莲花座上的金光；众生 = 小金点；恐惧 = 黑雾。
 // 青颈 = 青蓝色：第 3 刻是喝下黑毒以后的一圈青光，第 15 刻是蓝脖子的孔雀，第 19 刻是蓝脖子的鸟。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 const MOON = '226,234,255', AZURE = '84,160,246', WATER = '126,184,236', DUSK = '150,132,176';
 export const BEATS = [

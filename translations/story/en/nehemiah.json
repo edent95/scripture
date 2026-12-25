@@ -6,269 +6,510 @@
    "scenes": [
     {
      "from": 1,
-     "to": 3,
-     "title": "News from Judah",
+     "to": 1,
+     "title": "The palace in winter",
      "paras": [
-      "(Nehemiah tells this story himself.) It was the month of Chislev (November or December, the cold season), in the twentieth year (of the reign of Artaxerxes, king of Persia). He was in Susa the citadel. (Susa was a royal city of Persia, in what is now southwest Iran, months of travel from Jerusalem.)",
-      "One of his brothers, Hanani, arrived with some men from Judah. (Judah was then a province of the Persian empire, in the south of what is now Israel.)",
-      "Nehemiah asked them about the Jews who had survived, and about Jerusalem. (More than a hundred years earlier the king of Babylon had taken the city and carried many of its people away.)",
-      "They told him that the survivors in the province were “in great trouble and shame.”",
-      "“The wall of Jerusalem is broken down,”",
-      "“and its gates are burned with fire.” (A city without walls or gates lay open to anyone at night.)"
+      "Winter had just come to Susa. The columns of the palace stood high and close, and the lamps burned from morning to night. (The scripture calls the month Chislev, about November or December. Susa was the Persian king’s fortress city, in what is now Iran.)",
+      "Nehemiah worked here. His clothes were clean, he walked softly, and the guards at every door knew him.",
+      "He was a Jew. The city of his ancestors lay far to the west, months away on foot. It was called Jerusalem. (More than a hundred years before, the army of Babylon had broken into it and carried the people off. Later Persia conquered Babylon and let them go home. Those who went back built the temple again. Others, like Nehemiah’s family, were still far away.)"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "title": "The men from Judah",
+     "paras": [
+      "One day some travelers came to the palace gate, covered in dust. The one in front was Hanani, “one of my brothers,” as Nehemiah wrote later.",
+      "Nehemiah sat them down and sent for water. They had not finished drinking when he began to ask.",
+      "The ones who went home, how were they now? And Jerusalem?",
+      "Hanani did not answer right away. He looked at the men who had come with him and put down his bowl.",
+      "“The survivors who are left from the captivity there in the province,” they said, “are in great trouble and shame.”",
+      "Nehemiah waited for the rest.",
+      "“The wall of Jerusalem is broken down, and its gates are burned with fire.”",
+      "In those days a city without a wall was like a house without a door. Anyone could walk in at night, and nobody slept well."
      ]
     },
     {
      "from": 4,
      "to": 4,
-     "title": "He sat down and wept",
+     "title": "He sat down",
      "paras": [
-      "When Nehemiah heard this he sat down and wept, and he mourned for days. He did not eat.",
-      "He prayed before the God of heaven."
+      "Nehemiah sat down. He sat where he was, and he wept.",
+      "He had always known that the city was out there. He had never thought about where its children would be sleeping tonight.",
+      "It grew dark, and someone came in to light the lamp. The food on the table had not been touched.",
+      "It was not touched the next day either. “I mourned for days,” he wrote. He did not eat. He prayed. (This is called fasting. It is a way to show grief, and to plead.)",
+      "From his window he could see the palace wall. It was high and thick, and there was not one gap in it."
      ]
     },
     {
      "from": 5,
      "to": 7,
-     "title": "We have sinned",
+     "title": "He counted himself in",
      "paras": [
-      "“O LORD, God of heaven, the great and awesome God, who keeps covenant and steadfast love with those who love him and keep his commandments.” (A covenant is a solemn promise that binds both sides.)",
-      "Day and night he prayed for the people of Israel and confessed their sins: “Even I and my father’s house have sinned.”",
-      "“We have acted very corruptly against you and have not kept the commandments, the statutes, and the rules that you commanded your servant Moses.” (Moses had led Israel out of Egypt long before.)"
+      "At night the palace slept. One window still had a light in it.",
+      "He was on his knees. “O LORD, God of heaven,” he said, “the great and awesome God.”",
+      "“Let your ear be attentive and your eyes open.”",
+      "When the city fell, he had not been born. He could have said it was all his ancestors’ doing.",
+      "He did not say that. He laid his hand on his own chest. “We have acted very corruptly against you.”",
+      "We. The dead and the living were in that word, and the ones still far away, and his father’s family, and himself."
      ]
     },
     {
      "from": 8,
-     "to": 11,
-     "title": "Remember",
+     "to": 10,
+     "title": "A very old promise",
      "paras": [
-      "He asked God to remember the word he had given Moses: “If you are unfaithful, I will scatter you among the peoples,”",
-      "But if they turned back and kept his commandments, then even if they were scattered to the farthest edge of heaven, “from there I will gather them and bring them to the place that I have chosen.”",
-      "“They are your servants and your people, whom you redeemed by your great power and by your strong hand.” (He means the time God brought them out of Egypt, on dry ground through the sea.)",
-      "Last, he asked for one thing close at hand: “Give success to your servant today and grant him mercy in the sight of this man.” “This man” was the king of Persia.",
-      "Nehemiah was cupbearer to the king. (It was a post of deep trust. The king’s wine passed through his hands, to guard against poison.)"
+      "Then he spoke of something very old. It was a word God had once given to Moses. (Moses was the man who led the people of Israel out of Egypt.)",
+      "The first half was a warning. “If you are unfaithful, I will scatter you among the peoples.”",
+      "Nobody had to explain that half to him. He was kneeling on a Persian floor.",
+      "But there was a second half. If they turned back and kept his commandments, then “though your dispersed be in the uttermost parts of heaven, from there I will gather them.”",
+      "He would gather them, and “bring them to the place that I have chosen.” That place had a broken wall now, and its gates were black.",
+      "“They are your servants and your people,” Nehemiah said."
+     ]
+    },
+    {
+     "from": 11,
+     "to": 11,
+     "title": "This man",
+     "paras": [
+      "Day after day, by daylight and in the dark, he went on asking.",
+      "In the end he asked for something quite particular. “Give success to your servant today,” he said, “and grant him mercy in the sight of this man.”",
+      "Who was this man? He was the king of Persia, and he ruled from India to Egypt. One word from him, and a city could be built.",
+      "An ordinary person could wait outside the gate for a lifetime and never see his face. Nehemiah saw it every day.",
+      "“Now I was cupbearer to the king.”",
+      "Every day he poured the king’s wine, held out the cup, stepped back and said nothing.",
+      "One day he would have to speak with that cup in his hand. Which day? He did not know yet."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 2,
    "scenes": [
     {
      "from": 1,
-     "to": 4,
-     "title": "The king notices",
+     "to": 2,
+     "title": "The face he could not hide",
      "paras": [
-      "About four months went by. It was the month of Nisan (March or April), in the twentieth year of King Artaxerxes. Wine was before the king, and Nehemiah took it up and gave it to him. He had never been sad in the king’s presence before.",
-      "The king said to him, “Why is your face sad, seeing you are not sick? This is nothing but sadness of heart.”",
-      "“Then I was very much afraid.” (This same king had once ordered work on Jerusalem to stop. Ezra 4 tells of it.)",
-      "Still, he told the truth: “May the king live forever! Why should my face not be sad, when the city, the place of my fathers’ graves, lies in ruins, and its gates have been eaten by fire?”",
-      "“What are you requesting?” said the king. Before he answered, Nehemiah prayed to the God of heaven."
+      "Four months went by, and it was spring. (The scripture calls the month Nisan, about March or April.) Nehemiah, who poured the king’s wine, had still not said a word.",
+      "The wine was set before the king. Nehemiah took it up and gave it to him, as he did every day.",
+      "People who served the king did not bring him a sad face. “Now I had never been sad in his presence,” Nehemiah wrote.",
+      "Today he could not hide it.",
+      "The king did not drink. He was looking at Nehemiah. “Why is your face sad, seeing you are not sick?”",
+      "“This is nothing but sadness of heart,” the king said.",
+      "Nehemiah said later that he was “very much afraid.” (He had reason to be. According to the book of Ezra, work on Jerusalem had been started once before. Someone wrote to the king to complain, and it was this same Artaxerxes who ordered it stopped until he should say otherwise.)"
      ]
     },
     {
-     "from": 5,
-     "to": 10,
-     "title": "The letters",
+     "from": 3,
+     "to": 5,
+     "title": "One breath",
      "paras": [
-      "He said to the king, “Send me to Judah, to the city of my fathers’ graves, that I may rebuild it.”",
-      "The queen was sitting beside the king. He asked, “How long will your journey be, and when will you return?” It pleased the king to send him, and Nehemiah gave him a time.",
-      "He also asked for letters to the governors of the province Beyond the River, so that they would let him through. (That was the land west of the Euphrates.)",
-      "And he asked for one to Asaph, the keeper of the king’s forest, for timber: beams for the gates of the fortress, timber for the wall, and for the house he would live in. The king granted it all, “for the good hand of my God was upon me.”",
-      "Nehemiah reached the governors Beyond the River and gave them the king’s letters. The king had sent army officers and horsemen with him.",
-      "But when Sanballat the Horonite and Tobiah the Ammonite heard of it, they were greatly displeased that someone had come to seek the good of the people of Israel. (Both were men of power nearby. They oppose him through the chapters ahead.)"
+      "“May the king live forever!” That came first.",
+      "“Why should my face not be sad,” he said, “when the city, the place of my fathers’ graves, lies in ruins, and its gates have been eaten by fire?”",
+      "He did not say the name of the city.",
+      "The hall was very quiet. “What are you requesting?” the king asked.",
+      "He had prayed four months for that question. But he did not answer it at once.",
+      "“So I prayed to the God of heaven.” Nobody heard him do it. It took about as long as one breath.",
+      "Then he spoke. “Send me to Judah, to the city of my fathers’ graves, that I may rebuild it.”"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "title": "Two letters",
+     "paras": [
+      "The queen was sitting beside the king. For a moment his fingers rested on the cup.",
+      "“How long will your journey be, and when will you return?”",
+      "When will you return. That meant he could go. Nehemiah gave him a time.",
+      "He did not bow and back away. He had walked this road in his mind many times already.",
+      "He asked for a letter to the governors west of the great river, “that they may let me pass until I come to Judah.” (The river is the Euphrates.)",
+      "And one for Asaph, who kept the king’s forest, “that he may give me timber.” There would have to be timber for the gates of the fortress by the temple, for the wall, and for the house he would live in.",
+      "The king gave him all of it. “For the good hand of my God was upon me,” Nehemiah said."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 10,
+     "title": "West",
+     "paras": [
+      "He set out. The king sent officers and horsemen with him, and they rode west and crossed the river.",
+      "When he came to the governors there, he handed them the king’s letters.",
+      "Others heard the news, and “it displeased them greatly.” One was Sanballat the Horonite. One was Tobiah, an Ammonite. (Sanballat was powerful in the country north of Jerusalem. The Ammonites lived east of the Jordan.)",
+      "One thing bothered them: “that someone had come to seek the welfare of the people of Israel.”"
      ]
     },
     {
      "from": 11,
-     "to": 16,
-     "title": "Around the walls by night",
+     "to": 12,
+     "title": "He told no one",
      "paras": [
-      "Nehemiah came to Jerusalem and was there three days.",
-      "Then he got up in the night with only a few men. He told no one what God had put into his heart to do. There was no animal with him except the one he rode.",
-      "He went out by the Valley Gate, toward the Dragon’s Spring and on to the Dung Gate. (That gate stood at the southern end, where the city’s refuse was carried out.)",
-      "He inspected the walls as he went. They were broken down, and the gates “had been destroyed by fire.”",
-      "He went on to the Fountain Gate and the King’s Pool. “There was no room for the animal I rode to pass.”",
-      "So he went up by the valley in the dark, still inspecting the wall. Then he turned back and came in again by the Valley Gate.",
-      "The officials did not know where he had gone or what he was doing. He had not yet told anyone."
+      "He came to Jerusalem and stayed there three days.",
+      "People looked at the man from the palace. What had he come for? It was “what my God had put into my heart to do for Jerusalem,” and he told no one.",
+      "Then one night he got up and took only a few men with him.",
+      "“There was no animal with me except the animal that I rode.” Its hooves clicked on the stones, one after another."
+     ]
+    },
+    {
+     "from": 13,
+     "to": 16,
+     "title": "The wall by night",
+     "paras": [
+      "He went out by the Valley Gate and followed the wall.",
+      "In Susa he had only heard about it. Now he saw it for himself. The stones had come down off the wall and rolled to the bottom of the slope.",
+      "He came to the Dung Gate, where the city’s rubbish went out. The doors were gone. A few burnt posts were left.",
+      "He put out his hand and touched one. His fingers came away black.",
+      "Farther on were the Fountain Gate and the King’s Pool. Rubble choked the way. “There was no room for the animal I rode to pass.”",
+      "He got down and stood in front of the heap. It was such a long wall. Which stone do you start with?",
+      "He did not go home yet. He went on up the valley, still looking at the wall. Only then did he turn back and come in by the Valley Gate.",
+      "The officials did not know where he had gone. He had not told anyone yet."
      ]
     },
     {
      "from": 17,
-     "to": 20,
-     "title": "Let us rise up and build",
+     "to": 18,
+     "title": "Come",
      "paras": [
-      "Then he said to them, “You see the trouble we are in, how Jerusalem lies in ruins and its gates are burned with fire. Come, let us rebuild the wall of Jerusalem, that we may no longer suffer disgrace.”",
-      "He told them how God’s hand had been upon him, and what the king had said. They answered, “Let us rise up and build.” And they strengthened their hands for the good work.",
-      "When Sanballat, Tobiah and Geshem the Arab heard of it, they mocked them and despised them: “What is this thing that you are doing? Are you rebelling against the king?”",
-      "Nehemiah replied, “The God of heaven will make us prosper, and we his servants will arise and build, but you have no portion or right or memorial in Jerusalem.”"
+      "Later he called them together: priests, nobles, officials, and the people who would do the work.",
+      "“You see the trouble we are in,” he said, “how Jerusalem lies in ruins and its gates are burned with fire.”",
+      "We, he said. He had been in this city only a few days.",
+      "“Come, let us rebuild the wall of Jerusalem, that we may no longer suffer disgrace.”",
+      "They were looking at the stones. For more than a hundred years people here had simply walked around them.",
+      "So he told them. The king’s cup. What the king had asked him. How the hand of God had been with him.",
+      "Somewhere in the crowd a man bent down and picked up a stone.",
+      "“Let us rise up and build.”"
+     ]
+    },
+    {
+     "from": 19,
+     "to": 20,
+     "title": "Laughter outside the wall",
+     "paras": [
+      "Sanballat and Tobiah heard about it, and now there was a third, Geshem the Arab. They laughed at the people carrying stones.",
+      "“What is this thing that you are doing?”",
+      "The next thing they said was not funny. “Are you rebelling against the king?”",
+      "Those words could get people killed. They were what had stopped the work the last time, when someone wrote to the king that this city would rebel.",
+      "Nehemiah had the king’s letters. But when he answered, he did not mention the king at all.",
+      "“The God of heaven will make us prosper, and we his servants will arise and build.”",
+      "“But you,” he said, “have no portion or right or memorial in Jerusalem.”",
+      "He turned and went back to the wall. The first stone was already in its place.",
+      "The three men outside did not go away."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 3,
    "scenes": [
     {
      "from": 1,
-     "to": 5,
-     "title": "Beginning at the Sheep Gate",
+     "to": 2,
+     "title": "It began at the Sheep Gate",
      "paras": [
-      "(This chapter walks once around the city wall and records who repaired each stretch. It starts in the north, goes west and south, and comes back around.) Eliashib the high priest and his fellow priests began. They built the Sheep Gate, set its doors, and consecrated it, which means they gave it to God.",
-      "Next to them the men of Jericho built, and next to them Zaccur. (Jericho lies near the Jordan River, most of a day’s walk away.)",
-      "The sons of Hassenaah built the Fish Gate. “They laid its beams and set its doors, its locks, and its bars.” (Fish sellers probably came in by this gate.)",
-      "Next to them was Meremoth, next to him Meshullam, next to him Zadok. One family after another, one stretch after another.",
-      "The men of Tekoa repaired too. But their nobles “did not bring their necks to the work.”"
+      "The wall had to go all the way around the city. No army of builders had come to put it up. There were the people who lived there, and people from the towns nearby.",
+      "So the wall was shared out, a stretch to each family and a stretch to each town. Nobody had to think about the whole of it. They only had to look at the piece in front of them.",
+      "The first name on the list is Eliashib, the high priest. On other days he stood at the altar. Now he and the other priests went out, “and they built the Sheep Gate.”",
+      "They tucked the hems of their white robes into their belts, and before long the robes were not white. When the doors were hung, the first thing they did was to dedicate the gate to God."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "title": "The ones who would not bend",
+     "paras": [
+      "Next came the Fish Gate. Men called out the time together and lifted the beams, and they “set its doors, its locks, and its bars.”",
+      "The people of Tekoa came too. Tekoa was to the south, most of a day’s walk away. The ones who came were farmers and shepherds.",
+      "The great men of their town did no work, and the list has a line about it. “Their nobles did not bring their necks to the work.”",
+      "(The picture is of an ox. It has to lower its neck before the yoke will go on.)",
+      "The farmers of Tekoa did not wait for them. The stones went up all the same."
      ]
     },
     {
      "from": 6,
      "to": 12,
-     "title": "Goldsmiths, perfumers, daughters",
+     "title": "A goldsmith’s hands",
      "paras": [
-      "Joiada and Meshullam repaired the Old Gate. They laid its beams and set its doors, its locks and its bars.",
-      "Next to them were men who had come from Gibeon and Mizpah. (Both towns lay north of Jerusalem.)",
-      "Uzziel was a goldsmith and Hananiah a perfumer. They restored Jerusalem as far as the Broad Wall.",
-      "Jedaiah repaired the stretch opposite his own house.",
-      "Malchijah and Hasshub repaired another section, and the Tower of the Ovens. (It was probably named for the bread ovens beside it.)",
-      "Shallum ruled half the district of Jerusalem. He and his daughters did the repairs together."
+      "Farther on, two men were crouching in the rubble. One was Uzziel, a goldsmith. The other was Hananiah, who made perfume.",
+      "The goldsmith’s own hammer was about as long as a finger, and he used it on rings. Now he had his arms around a block of stone, and he was not sure where to push.",
+      "By the end of the first day they both had blisters. In time their stretch reached as far as the Broad Wall.",
+      "A man named Jedaiah had the piece “opposite his own house.” Every time he set a stone he put his shoulder against it, to see if it would move.",
+      "It was his own children who would be sleeping behind it.",
+      "Then there was Shallum, who governed half the district of Jerusalem. He was there, “he and his daughters.”",
+      "It is a long list, and the rest of the names on it are men’s. Only here does it mention daughters. Their father laid the stones and they mixed the mortar, and it splashed them right up to the eyebrows."
      ]
     },
     {
      "from": 13,
      "to": 15,
-     "title": "A thousand cubits",
+     "title": "The dirtiest gate",
      "paras": [
-      "Hanun and the people of Zanoah repaired the Valley Gate, and then a thousand cubits of wall, as far as the Dung Gate. (That is about five hundred yards.)",
-      "Malchijah, ruler of the district of Beth-haccherem, repaired the Dung Gate. “He built it and set its doors, its locks, and its bars.”",
-      "Shallun repaired the Fountain Gate and covered it with a roof. He repaired the wall of the Pool of Shelah too, by the king’s garden, as far as the stairs that go down from the city of David. (That was the oldest part of Jerusalem.)"
+      "The people of Zanoah finished the Valley Gate and would not stop there. They went on and repaired more than a quarter of a mile of wall.",
+      "They stopped at the Dung Gate, where all the city’s rubbish went out. Nehemiah had been there in the night, and had come away with soot on his fingers.",
+      "Who would take that one?",
+      "It was Malchijah, “ruler of the district of Beth-haccherem.” He had a whole district under him, and he rolled up his sleeves.",
+      "He had the burnt timber dragged away and the filth shoveled out. After a while this gate, too, had its doors, its locks and its bars."
      ]
     },
     {
      "from": 16,
-     "to": 27,
-     "title": "Up the eastern side",
-     "paras": [
-      "Next came the Levites, who served in the temple. Ezer repaired the stretch opposite the way up to the armory, where the wall turned.",
-      "Baruch “zealously repaired another section,” from the turn of the wall to the door of the high priest’s house.",
-      "The temple servants lived on Ophel, the hill south of the temple, up to the point opposite the Water Gate. The men of Tekoa finished one section and then repaired another."
-     ]
-    },
-    {
-     "from": 28,
      "to": 32,
-     "title": "Each opposite his own house",
+     "title": "The Tekoites again",
      "paras": [
-      "Above the Horse Gate the priests repaired, “each opposite his own house.”",
-      "Meshullam repaired the piece opposite his own chamber. (The word used is a single room, not a house.)",
-      "Last of all, the goldsmiths and merchants repaired from the corner to the Sheep Gate. The circle came around to the place where it began."
+      "Nehemiah rode along the wall and looked at one stretch after another. Some of it was straight, and some of it leaned a little. There were people at work on every piece.",
+      "The Levites were on the wall, and so was the keeper of the East Gate. The merchants had shut their shops and come as well.",
+      "A man named Baruch has one extra word beside his name. He “zealously repaired” his part. Perhaps his was the first hammer anyone heard in the morning.",
+      "On the high ground on the east side, Nehemiah pulled up. He had seen these men before, carrying stones at the other end of the city.",
+      "They were the farmers from Tekoa. They had finished their own piece, and now they “repaired another section.”",
+      "The list does not mention their great men again.",
+      "He came all the way around, and there was the Sheep Gate again. Goldsmiths and merchants had done this last piece, and the end of the wall met its beginning."
      ]
     },
     {
      "from": 33,
-     "to": 38,
-     "title": "If a fox goes up on it",
+     "to": 37,
+     "title": "A fox",
      "paras": [
-      "When Sanballat heard that they were building the wall he was enraged, and he jeered at the Jews in front of the army of Samaria. (Samaria was a large city to the north.)",
-      "“What are these feeble Jews doing?” he said. “Will they revive the stones out of the heaps of rubbish, and burned ones at that?”",
-      "Tobiah stood beside him and said, “Even what they are building, if a fox goes up on it, he will break down their stone wall!”",
-      "Nehemiah prayed, “Hear, O our God, for we are despised. Turn their taunt back on their own heads and give them up as plunder in a land of captivity. Do not cover their iniquity, and let not their sin be blotted out from before you, for they have provoked you to anger in the presence of the builders.”",
-      "And they went on building. All the wall was joined together, up to half its height, “for the people had a mind to work.”"
+      "The news went north to Samaria. Sanballat “was angry and greatly enraged.” He stood in front of his army and made fun of them.",
+      "“What are these feeble Jews doing?”",
+      "“Will they finish in a day? Will they revive the stones out of the heaps of rubbish, and burned ones at that?”",
+      "Tobiah was beside him, and he had something to add. “If a fox goes up on it, he will break down their stone wall!” The soldiers laughed.",
+      "It got back to the city. The goldsmith took two steps back and looked at the piece he had built. It did lean a little.",
+      "Nehemiah did not answer them. He took it to God. “Hear, O our God, for we are despised.”",
+      "They were hard words. “Turn their taunt back on their own heads,” he asked. “Do not cover their iniquity.”",
+      "Then he went back to his stone."
+     ]
+    },
+    {
+     "from": 38,
+     "to": 38,
+     "title": "Half its height",
+     "paras": [
+      "Little by little all those separate pieces met. “All the wall was joined together up to half of it.”",
+      "No family could have built it alone. But “the people had a mind to work.”",
+      "That night a fox really did come. It jumped up on top of the wall.",
+      "It sniffed at the new mortar, sat there for a while, then jumped down and went away.",
+      "Not one stone fell."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 4,
    "scenes": [
     {
      "from": 1,
-     "to": 6,
-     "title": "They plan to break in",
+     "to": 3,
+     "title": "They stopped laughing",
      "paras": [
-      "Sanballat, Tobiah, the Arabs, the Ammonites and the Ashdodites heard that the breaches in the wall were beginning to close, and they were very angry. (They lived on every side of Jerusalem: north, east, south and west.)",
-      "They all plotted together to attack Jerusalem and throw it into confusion.",
-      "“And we prayed to our God and set a guard as a protection against them day and night.”",
-      "The people of Judah said, “The strength of the burden-bearers is failing, and there is much rubble. We are not able to build on the wall.”",
-      "And the enemies said, “They will not know or see anything until we come into the midst of them and kill them and stop the work.”",
-      "The Jews who lived near the enemy came ten times, from every place, with the same words: “Wherever you turn, they will be upon us.”"
+      "The wall was rising. Where it had fallen in, “the breaches were beginning to be closed.”",
+      "The men outside had stopped laughing. Sanballat, Tobiah and the others heard, and “they were very angry.”",
+      "“They all plotted together” to come and attack Jerusalem and throw the city into confusion.",
+      "(Sanballat was to the north, the Ammonites to the east, the Arabs to the south and the Ashdodites to the west. Jerusalem was in the middle.)",
+      "Nehemiah and the people did two things. “We prayed to our God,” he wrote. And they set a guard, day and night."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "title": "Ten times",
+     "paras": [
+      "There was trouble inside the wall too.",
+      "The men who carried the stones had sat down beside the rubble, and they could not get up.",
+      "“The strength of the burden-bearers is failing, and there is much rubble,” they said. “We are not able to build on the wall.”",
+      "Outside, the enemy was talking. “They will not know or see anything until we come into the midst of them and kill them and stop the work.”",
+      "Some of the Jews lived right beside the enemy. They came running into the city.",
+      "“Wherever you turn, they will be upon us.”",
+      "One left and another came. They came from every side, and they all said the same thing. Ten times.",
+      "Nehemiah looked at the wall. It was not finished. In the low places a man could step right over it."
      ]
     },
     {
      "from": 7,
-     "to": 9,
-     "title": "Do not be afraid of them",
+     "to": 8,
+     "title": "Family by family",
      "paras": [
-      "So Nehemiah stationed people in the low, open places behind the wall. They stood clan by clan, with their swords, their spears and their bows.",
-      "He looked it all over, and rose and said, “Do not be afraid of them. Remember the Lord, who is great and awesome, and fight for your brothers, your sons, your daughters, your wives, and your homes.”",
-      "The enemies learned that their plan was known, and that God had frustrated it. The people all returned to the wall, “each to his work.”"
+      "So he went to the lowest places, and that was where he put people.",
+      "He stationed them “by their clans, with their swords, their spears, and their bows.”",
+      "Sons stood next to fathers, and brothers next to brothers. When they looked behind them, they saw their own homes.",
+      "He looked them over from one end to the other. Some of the hands on the spears were shaking.",
+      "He stood up. “Do not be afraid of them.”",
+      "“Remember the Lord, who is great and awesome.”",
+      "“Fight for your brothers, your sons, your daughters, your wives, and your homes.”",
+      "They took a tighter hold on what was in their hands. They watched the hills, and waited."
+     ]
+    },
+    {
+     "from": 9,
+     "to": 9,
+     "title": "Nobody came down the hill",
+     "paras": [
+      "The enemy did not come.",
+      "They had heard that the city knew what they were planning. And “God had frustrated their plan.”",
+      "People put down their spears, and “we all returned to the wall, each to his work.”"
      ]
     },
     {
      "from": 10,
-     "to": 14,
-     "title": "One hand for the work, one for the weapon",
+     "to": 12,
+     "title": "One hand",
      "paras": [
-      "From that day on, half of Nehemiah’s young men worked, and half held the spears, the shields, the bows and the coats of mail.",
-      "Those who built and those who carried loads were “each working at the task with one hand and holding his weapon with the other.”",
-      "Each builder wore his sword at his side. The man who sounded the horn stayed beside Nehemiah.",
-      "Nehemiah told them, “The work is great and widely spread, and we are separated on the wall, far from one another.”",
-      "“In the place where you hear the sound of the horn, rally to us there. Our God will fight for us.”"
+      "But “from that day on,” the work looked different.",
+      "Nehemiah’s young men were split in two. Half worked, “and half of them held the spears, the shields, the bows, and the coats of mail.”",
+      "The carriers worked “with one hand,” each man “holding his weapon with the other.”",
+      "It takes two hands to lay stone, so the builders strapped their swords at their sides. Every time one of them bent down, his sword knocked against the wall.",
+      "“The one who sounded the horn was beside me.” Wherever Nehemiah went, the man with the horn went too."
+     ]
+    },
+    {
+     "from": 13,
+     "to": 14,
+     "title": "When you hear the horn",
+     "paras": [
+      "The wall was long. If you shouted at one end, they could not hear you at the other.",
+      "“The work is great and widely spread,” Nehemiah told them, “and we are separated on the wall, far from one another.”",
+      "“In the place where you hear the sound of the horn, rally to us there.”",
+      "“Our God will fight for us.”",
+      "After that, they laid stone with one ear open."
      ]
     },
     {
      "from": 15,
      "to": 17,
-     "title": "From dawn until the stars",
+     "title": "Nobody took off his clothes",
      "paras": [
-      "So they carried on the work “from the break of dawn until the stars came out.”",
-      "At night every man stayed inside Jerusalem with his servant, “that they may be a guard for us by night and a laborer by day.”",
-      "Nehemiah, his brothers, his young men and the guards never took off their clothes. Even when they went for water, each one carried his weapon."
+      "So they worked, “from the break of dawn until the stars came out.”",
+      "When it got dark, even those who lived outside did not go home. “Let every man and his young man pass the night within Jerusalem,” Nehemiah said.",
+      "At night they stood guard. In the daytime they carried stones.",
+      "Even when they went for water, “each had his weapon.”",
+      "Nehemiah was no different. He and his brothers and his young men, “none of us took off our clothes.”",
+      "In the palace his clothes had always been clean. Now he lay at the foot of the wall, covered in dust, with his sword beside his hand.",
+      "He listened. The horn was silent.",
+      "But another sound was about to rise inside the city. This time the voices would be their own."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 5,
    "scenes": [
     {
      "from": 1,
-     "to": 5,
-     "title": "Our sons and our daughters",
+     "to": 2,
+     "title": "Not the enemy this time",
      "paras": [
-      "The people and their wives raised a great outcry against their Jewish brothers.",
-      "Some said, “With our sons and our daughters, we are many; we must get grain, that we may eat and keep alive.”",
-      "Others said, “We are mortgaging our fields, our vineyards, and our houses to get grain because of the famine.”",
-      "And others said, “We have borrowed money for the king’s tax, on our fields and our vineyards.” (The king of Persia collected his tax in silver.)",
-      "“We are forcing our sons and our daughters to be slaves.” Some of the daughters were slaves already. “It is not in our power to help it, for our fields and our vineyards belong to others.” (In those days, people who could not repay a debt had to hand over a child to work for the lender.)"
+      "The wall was half its height when the hammers stopped.",
+      "Nehemiah’s hand went to his sword. For weeks everyone had kept a weapon within reach, watching for enemies outside.",
+      "But there was nothing outside the wall. The shouting came from inside it.",
+      "It was the builders themselves, and their wives. The women came first, with mortar still on their hands.",
+      "“With our sons and our daughters, we are many,” one man said. “We must get grain, that we may eat and keep alive.”",
+      "He turned his grain sack over for Nehemiah to see. A few kernels fell out."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "title": "Who has the fields",
+     "paras": [
+      "They spoke one after another. “We are mortgaging our fields, our vineyards, and our houses,” said the next man, “to get grain because of the famine.”",
+      "(To mortgage a field is to pledge it for a loan. If you cannot pay, the lender keeps the field.)",
+      "Some had not even borrowed for food. “We have borrowed money for the king’s tax, on our fields and our vineyards.”",
+      "Then it was a mother’s turn. One of her hands kept reaching out beside her, where there should have been another hand to hold.",
+      "“We are forcing our sons and our daughters to be slaves,” she said, “and some of our daughters have already been enslaved, but it is not in our power to help it.” (In those days, when a debt could not be paid, a child could be handed over to the lender as a slave.)",
+      "Who has your fields now, Nehemiah asked.",
+      "They turned their heads and looked up the slope, at the few big houses with their lamps lit.",
+      "No foreigners lived there. “Our flesh is as the flesh of our brothers,” the mother said, “our children as their children.”"
      ]
     },
     {
      "from": 6,
-     "to": 13,
-     "title": "Return it this very day",
+     "to": 7,
+     "title": "He did not speak at once",
      "paras": [
-      "When Nehemiah heard this he was very angry.",
-      "He thought it over, and then he accused the nobles and officials: “You are exacting interest, each from his brother.” And he called a great assembly.",
-      "“We have done our best to buy back our Jewish brothers who were sold to the nations, but now you even sell your brothers that they may be sold to us!” They were silent. They could not find a word to say. He said, “The thing that you are doing is not good. Ought you not to walk in the fear of our God, to prevent the taunts of the nations our enemies?”",
-      "He said that he and his own men had been lending money and grain too. “Let us abandon this exacting of interest.”",
-      "“Return to them this very day their fields, their vineyards, their olive orchards, and their houses,” he said, and the interest too: the money, the grain, the wine and the oil.",
-      "They said, “We will restore it and require nothing from them.” Nehemiah called the priests and made them swear to it.",
-      "He shook out the fold of his robe. “So may God shake out from his house and from his labor every man who does not perform this promise,” he said. “So may he be shaken out and emptied.” (People carried things in the front fold of the outer robe.) All the assembly said “Amen,” and the people did as they had promised."
+      "Nehemiah heard them out, and he “was very angry.”",
+      "He did not speak at once. That night he walked along the wall by himself, for a long time.",
+      "There were enemies outside, and he had posted guards against them. Who was guarding the people from what went on inside?",
+      "He laid his hand on a stone that had gone up that day. The man who carried it might have had no supper tonight.",
+      "The next day he went to the nobles and the officials, and he put it plainly. “You are exacting interest, each from his brother.”",
+      "Saying it to a few of them was not enough. He called the whole city together."
+     ]
+    },
+    {
+     "from": 8,
+     "to": 9,
+     "title": "Bought back, and sold again",
+     "paras": [
+      "The people filled the place. Those who had borrowed stood on one side and those who had lent stood on the other, with an empty strip between them.",
+      "Nehemiah walked out into the middle and began with something they all remembered.",
+      "Some of the Jews had once been sold as slaves among the nations. People here had scraped their silver together and bought them back, one at a time. On the day the ropes came off, everyone had wept.",
+      "“We have done our best to buy back our Jewish brothers who were sold to the nations,” he said.",
+      "He turned to the lenders. “But now you even sell your brothers that they may be sold to us!”",
+      "No one made a sound. One man opened his mouth, and shut it again.",
+      "“The thing that you are doing is not good,” Nehemiah said. The nations all around were watching them. “Ought you not to walk in the fear of our God, to prevent the taunts of the nations our enemies?”"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "title": "I have lent too",
+     "paras": [
+      "He could have stopped there and left the others to hang their heads.",
+      "He did not stop. “I and my brothers and my young men,” he said, “are lending them money and grain.”",
+      "Something moved through the crowd. Nobody had forced him to say that.",
+      "He had his own accounts brought out. They were a basket of broken pottery, with every loan marked in ink. People then often kept their accounts that way.",
+      "He set the basket on the ground where all the lenders could see it. “Let us abandon this exacting of interest.”",
+      "Only then did he ask it of them. “Return to them this very day their fields, their vineyards, their olive orchards, and their houses.” The interest was to go back too, silver and grain and wine and oil, all of it."
+     ]
+    },
+    {
+     "from": 12,
+     "to": 13,
+     "title": "The empty lap",
+     "paras": [
+      "One of the lenders stepped out and tipped his own potsherds into the basket.",
+      "Then another, and another. “We will restore it,” they said, “and require nothing from them.”",
+      "Nehemiah called the priests, and in front of everyone he had the lenders swear to it.",
+      "Even that was not enough for him. He took hold of the front of his robe and shook out everything he carried in the fold.",
+      "“So may God shake out from his house and from his labor,” he said, “every man who does not perform this promise.”",
+      "The cloth hung down. There was nothing left in it.",
+      "“Amen,” said the whole assembly together, and they praised the LORD. (Amen means: truly, it is so.)",
+      "This time the words held. “And the people did as they had promised.”",
+      "The mother went back to her own vineyard and pushed the wooden gate open. The vines were still there. She did not go in at once. She stood at the gate, looking down the road.",
+      "Before dark a girl came running up it. The mother held out her hand, and this time there was another hand to hold. (The book speaks of the fields, the houses and the interest. It does not mention the children. That they came home too is a guess.)"
      ]
     },
     {
      "from": 14,
-     "to": 19,
+     "to": 18,
      "title": "The governor’s table",
      "paras": [
-      "The king made Nehemiah governor of Judah, for twelve years in all. A governor could claim a food allowance from the people. Neither he nor his brothers ever ate it.",
-      "The governors before him “laid heavy burdens on the people.” They took food and wine, and forty shekels of silver besides. “Even their young men lorded it over the people. But I did not do so, because of the fear of God.”",
-      "He kept at the work on the wall himself, and he bought no land.",
-      "Every day a hundred and fifty Jews and officials ate at his table, besides guests from the lands around. It took an ox, six sheep and some birds each day. Even so he did not claim the allowance, because the people already carried so much.",
-      "“Remember for my good, O my God, all that I have done for this people.”"
+      "The king of Persia had made Nehemiah governor of Judah, and he was governor for twelve years.",
+      "The governors before him had taken food from the people, and wine, and silver besides. “Even their young men lorded it over the people.”",
+      "He had a right to it as well. It was called “the food allowance of the governor.” He never once took it. “I did not do so, because of the fear of God.”",
+      "His table was not an empty one, though. Every day a hundred and fifty men sat down to eat, and visitors from the lands around them as well.",
+      "Each day took an ox, six good sheep, and some birds. Whose account should it go on, his steward asked.",
+      "Nehemiah looked out through the door. A line of men was going by with stones on their backs, bent low under the weight.",
+      "He would not put out his hand to them. “The service was heavy on this people.”",
+      "Other men in his place might have bought fields. He bought none. He and all his young men were up on the wall."
+     ]
+    },
+    {
+     "from": 19,
+     "to": 19,
+     "title": "Not finished yet",
+     "paras": [
+      "But all that came later. For now, the wall was not finished.",
+      "That night the hammers started again. Nehemiah stood under a torch, looked up, and said one thing.",
+      "“Remember for my good, O my God, all that I have done for this people.”",
+      "Then he bent down and picked up the next stone.",
+      "Beyond the hills, others were listening to the hammers too. They would not sit still much longer."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 6,
@@ -276,33 +517,53 @@
     {
      "from": 1,
      "to": 4,
-     "title": "I am doing a great work",
+     "title": "I cannot come down",
      "paras": [
-      "The enemies heard that the wall was built and that no breach was left in it. Only the doors were not yet set in the gates.",
-      "Sanballat and Geshem sent word: “Come, let us meet together in the villages in the plain of Ono.” (Ono lay far off to the northwest of Jerusalem.) But they meant to harm him.",
-      "Nehemiah sent messengers to say, “I am doing a great work and cannot come down.” Four times they asked him, and four times he gave the same answer."
+      "The wall had closed. The last gap was filled. Only the gateways still stood open, with no doors in them.",
+      "Nehemiah was up on top, watching the mortar go on, when a man on a donkey rode up below.",
+      "Sanballat and Geshem had sent him. They and Tobiah had been against this wall from the first day.",
+      "The message was polite. “Come, let us meet together in the villages in the plain of Ono.”",
+      "Nehemiah glanced toward the west. The plain was a long way off, and the road was empty. A man who went down there would not be safe. They meant to do him harm.",
+      "He still had a wooden trowel in his hand. “I am doing a great work and cannot come down,” he called.",
+      "“Why should the work stop while I leave it and come down to you?”",
+      "A few days later the man on the donkey was back with the same words. Nehemiah did not put down his trowel, and he gave the same answer.",
+      "A third time. A fourth. The men on the wall knew it by heart now, and laughed as soon as they saw the donkey."
      ]
     },
     {
      "from": 5,
      "to": 9,
-     "title": "An open letter",
+     "title": "The letter with no seal",
      "paras": [
-      "The fifth time, Sanballat’s servant came with an open letter in his hand. (With no seal on it, anyone along the road could read it.)",
-      "The letter said that people everywhere were reporting “that you and the Jews intend to rebel; that is why you are building the wall.” It said that he wished to be their king, that he had set up prophets to proclaim, “There is a king in Judah,” and that the king of Persia would hear of it.",
-      "Nehemiah answered, “No such things as you say have been done, for you are inventing them out of your own mind.”",
-      "They wanted to frighten the builders until their hands dropped from the work. Nehemiah prayed, “But now, strengthen my hands.”"
+      "The fifth time, nobody laughed.",
+      "The man was holding up a letter, and it was open. Anyone along the road could have read it.",
+      "Nehemiah came down a few steps, took it, and read it out. “You and the Jews intend to rebel; that is why you are building the wall.”",
+      "There was more. “According to these reports you wish to become their king.” He had even set up prophets, the letter said, to proclaim it in Jerusalem. “There is a king in Judah.”",
+      "The men with the mortar stopped. If those words reached the king of Persia, it could cost the whole city its life.",
+      "Nehemiah used to stand beside that king every day and hand him his cup. He knew what a word like that did to a king.",
+      "The letter ended the old way. “So now come, and let us take counsel together.”",
+      "He rolled it up and handed it back. “No such things as you say have been done,” he said, “for you are inventing them out of your own mind.”",
+      "The donkey went off down the road. Nehemiah climbed back up and reached for his trowel, and saw that his hand was shaking.",
+      "That was just what those men were waiting for. “Their hands will drop from the work, and it will not be done.”",
+      "He said something under his breath. “Now, strengthen my hands.” Then he laid the mortar on."
      ]
     },
     {
      "from": 10,
      "to": 14,
-     "title": "I will not go in",
+     "title": "Hide in the temple",
      "paras": [
-      "Later he went to the house of Shemaiah, who had shut himself in. “They are coming to kill you; at night they are coming to kill you,” he said. He wanted Nehemiah to hide with him inside the temple and close its doors.",
-      "Nehemiah said, “Should such a man as I run away?” And he said, “I will not go in.” (Only priests were allowed inside the temple.)",
-      "He saw that God had not sent this man. Tobiah and Sanballat had hired him. “For this purpose he was hired, that I should be afraid and act in this way and sin, and so they could give me a bad name in order to taunt me.”",
-      "He asked God to remember what those two had done, and the prophetess Noadiah too, and the other prophets who wanted to make him afraid."
+      "The next one to try was one of his own people.",
+      "A man named Shemaiah had shut himself up in his house. Nehemiah went to see him after dark. The door opened a crack, and closed again quickly behind him.",
+      "One small lamp was burning. Shemaiah kept his voice low, and spoke the way a prophet speaks. “They are coming to kill you; at night they are coming to kill you.”",
+      "There was a safe place. “Let us meet together in the house of God,” he said. “Let us close the doors of the temple.”",
+      "(Only priests were allowed inside the temple itself. For anyone else, to go in and hide there would break the law.)",
+      "Nehemiah looked at the lamp. Outside, hundreds of people were sleeping by the wall tonight.",
+      "What if they got up in the morning and could not find him?",
+      "“Should such a man as I run away?” he said. “I will not go in.”",
+      "Shemaiah would not meet his eye, and all at once Nehemiah saw it. “God had not sent him.” Tobiah and Sanballat had paid him.",
+      "What they had bought was his fear. Let him hide once, and “a bad name” would follow him from then on.",
+      "He walked back to the wall. Shemaiah was not the only prophet who had tried to scare him. He left them all to God. “Remember, O my God, Tobiah and Sanballat, according to these things that they did.”"
      ]
     },
     {
@@ -310,21 +571,32 @@
      "to": 16,
      "title": "Fifty-two days",
      "paras": [
-      "On the twenty-fifth day of the month Elul “the wall was finished,” and it had taken fifty-two days. (Elul is the sixth month of the Jewish year, around August and September.)",
-      "All the enemies heard of it, and all the nations around saw it. “They lost their confidence, for they perceived that this work had been accomplished with the help of our God.”"
+      "It was the twenty-fifth of Elul, near sundown. On the whole wall there was room for one more stone. (Elul falls around August and September.)",
+      "A few men lifted it up, slid it in, and tapped it level.",
+      "There was no next one. They stood there and did not know what to do with their hands.",
+      "It had been done “in fifty-two days.”",
+      "A child was the first to run. He ran along the top, all the way around the city, and came back to where he had started. There was not one gap to jump.",
+      "The nations all around saw it. On a far hill Sanballat and the others stood searching the wall for a gap, and there was none.",
+      "They “lost their confidence,” for they saw that “this work had been accomplished with the help of our God.”"
      ]
     },
     {
      "from": 17,
      "to": 19,
-     "title": "Letters back and forth",
+     "title": "What a wall cannot stop",
      "paras": [
-      "In those days the nobles of Judah kept sending letters to Tobiah, and Tobiah’s letters kept coming back into the city.",
-      "Many in Judah were bound to Tobiah by oath, because he and his son had both married daughters of Judean families.",
-      "They spoke well of Tobiah in front of Nehemiah, and carried Nehemiah’s words back to him. “And Tobiah sent letters to make me afraid.”"
+      "The wall was up. But one thing still went past Nehemiah every day, right under his eyes.",
+      "Letters.",
+      "“The nobles of Judah sent many letters to Tobiah, and the letters of Tobiah came to them.” Many people in the city had sworn themselves to him. His family had married into theirs.",
+      "They sat at Nehemiah’s table and told him, smiling, what a good man Tobiah was. When the meal was over they wrote down what Nehemiah had said, and sent it off.",
+      "Tobiah wrote to him as well. Nehemiah set down why: “to make me afraid.”",
+      "That night Nehemiah stood in the gateway. The wall was high and thick, and the moon was on the new stones.",
+      "A man with a letter went by him, head down, and wished him a good evening.",
+      "The stones were finished. What about the people who lived inside them?"
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 7,
@@ -368,106 +640,181 @@
    "scenes": [
     {
      "from": 1,
-     "to": 8,
-     "title": "The square before the Water Gate",
+     "to": 2,
+     "title": "Bring the book",
      "paras": [
-      "The people “gathered as one man into the square that was in front of the Water Gate,” and asked Ezra the scribe to bring the book of the Law of Moses. (A scribe copied and studied the Law.)",
-      "On the first day of the seventh month Ezra brought the book and read from it from daybreak until midday, before the men, the women and all who could understand. “The ears of all the people were toward the book of the Law.”",
-      "Ezra stood on a platform of wood made for the purpose, above all the people, “and when he opened it all the people stood.”",
-      "He blessed the LORD. All the people lifted up their hands and answered, “Amen, Amen.” Then they bowed with their faces to the ground.",
-      "The Levites helped the people to understand the Law, while the people stood in their place. They read the Law clearly, “and they gave the sense, so that the people understood the reading.”"
+      "On the first day of the seventh month, people were out in the streets before it was light.",
+      "Nobody had to call them. They came “as one man,” all of them, to the open square in front of the Water Gate, on the east side of the city.",
+      "Nehemiah was in the crowd. The wall had been finished for only a few days, and everyone’s hands were still cracked.",
+      "They had enough stone now. They had come for something else.",
+      "They sent for Ezra. He was a priest, and a scribe who had spent his life copying and studying the Law. More than ten years before, he had walked here from Babylon with that book. Bring it to us, they said.",
+      "Ezra came with the scroll in his arms. It was “the book of the Law of Moses,” with everything their ancestors had been told by God.",
+      "The men made a path for him. The women drew their children close. Everyone “who could understand what they heard” was there."
+     ]
+    },
+    {
+     "from": 3,
+     "to": 6,
+     "title": "They all stood",
+     "paras": [
+      "A wooden platform had been built in the square. Ezra climbed up, and stood above them all.",
+      "He set the scroll down and drew it open with both hands.",
+      "Everyone who had been sitting on the ground got to their feet. No one had told them to.",
+      "First Ezra blessed God. “Amen, Amen,” the people answered, and their hands went up, the same hands that had built the wall.",
+      "Then they bent down until their faces touched the ground.",
+      "Ezra began to read. The sun came up from behind the wall. It reached the platform, then the crowd, then the last row.",
+      "He read “from the light until midday.” Children were shifted from one shoulder to the other. Still nobody left.",
+      "“The ears of all the people were toward the book of the Law.”"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "title": "Understanding it",
+     "paras": [
+      "The mother was in the crowd, the one who had cried out to Nehemiah about grain and about her daughter while the wall was going up. The girl was at home now, waiting for her. The mother stood on her toes, listening hard.",
+      "The book had been written long ago. Some of the words she could hear, and still not tell what they meant.",
+      "Then a Levite came and stood among the rows where she was. The Levites were the tribe that looked after the worship of God.",
+      "More than a dozen of them had spread out through the crowd. After each part was read, they stopped and explained it to the people around them.",
+      "Which part was not clear? Let us go over it again. An old man asked something, and the Levite crouched down and answered him slowly.",
+      "They read “clearly; and they gave the sense, so that the people understood the reading.”",
+      "The mother came down off her toes. She had understood.",
+      "She began to cry."
      ]
     },
     {
      "from": 9,
      "to": 12,
-     "title": "Do not mourn or weep",
+     "title": "Do not weep today",
      "paras": [
-      "All the people wept as they heard the words of the Law.",
-      "Nehemiah, Ezra and the Levites said to them, “This day is holy to the LORD your God; do not mourn or weep.”",
-      "Nehemiah said, “Go, eat the fat and drink the sweet, and send portions to him for whom nothing is prepared.” And he said, “Do not be grieved, for the joy of the LORD is your strength.”",
-      "So the people went to eat and drink, to send portions and to rejoice greatly, because they had understood."
+      "She was not the only one. The row in front was weeping, then the row behind, and it went back all the way to the gate.",
+      "The book says that they “wept as they heard the words of the Law.” Perhaps they were thinking of how they had been living.",
+      "Nehemiah stood by the platform and looked at them. Even with fingers crushed under the stones, they had not cried like this.",
+      "He went up and stood beside Ezra. “This day is holy to the LORD your God,” they said. “Do not mourn or weep.” (In the Hebrew, “the LORD” stands for God’s own name.)",
+      "The weeping grew a little quieter.",
+      "“Go,” Nehemiah said. “Eat the fat and drink the sweet, and send portions to him for whom nothing is prepared.”",
+      "The mother wiped her face and looked up.",
+      "“Do not be grieved, for the joy of the LORD is your strength.”",
+      "The Levites went from one place to the next through the crowd, telling everyone to be still.",
+      "That night there were lamps in every house. People ate and drank and were very glad. She carried a bowl of hot food down two streets and knocked at a door where there was no light.",
+      "“Because they had understood the words that were declared to them.”"
      ]
     },
     {
      "from": 13,
-     "to": 18,
-     "title": "Go out to the hills",
+     "to": 15,
+     "title": "Something else in the book",
      "paras": [
-      "On the second day the heads of families, the priests and the Levites came to Ezra to study the Law. They found it written there that Israel should live in booths during the feast of the seventh month.",
-      "“Go out to the hills and bring branches of olive, wild olive, myrtle, palm, and other leafy trees to make booths, as it is written.”",
-      "So the people brought branches and made booths on their roofs, in their courtyards, in the courts of the house of God and in the squares by the gates.",
-      "All who had returned lived in the booths. Israel had not done this since the days of Joshua, “and there was very great rejoicing.” (The booths recall how their ancestors lived in the wilderness after leaving Egypt.)",
-      "Every day, “from the first day to the last day,” Ezra read from the book of the Law. They kept the feast for seven days, and on the eighth day there was a solemn assembly."
+      "The next day the heads of the families came back to Ezra. One morning of it had not been enough.",
+      "They gathered around the scroll and went down it line by line. Ezra’s finger stopped at one place.",
+      "At the feast of the seventh month, “the people of Israel should dwell in booths.”",
+      "The seventh month? The old men counted on their fingers. This was the seventh month.",
+      "(After their ancestors left Egypt they lived forty years in the desert without houses. The booths were to remember those days.)",
+      "Word went out at once. “Go out to the hills and bring branches of olive, wild olive, myrtle, palm, and other leafy trees.”"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 18,
+     "title": "Booths on the roofs",
+     "paras": [
+      "The hills were full of people. On the way back all you could see were bundles of branches, walking down the road on their own.",
+      "They put up booths on their own roofs, in their courtyards, and in the courts of the temple. Others built theirs in the squares by the gates.",
+      "It was a city newly built of stone, and all at once it was covered in green leaves.",
+      "Nehemiah crept into one too, and sat down. The wind came through the leaves. If he looked up he could see stars.",
+      "“From the days of Joshua the son of Nun to that day the people of Israel had not done so.” (Joshua had led their ancestors into this land, many hundreds of years before.)",
+      "On the next roof some children would not stop laughing, and would not go to sleep.",
+      "Every morning Ezra opened the scroll and went on reading. He did it for seven days, and did not miss one.",
+      "On the eighth day they all gathered again. The leaves had dried by then, and rustled when the wind blew.",
+      "The reading was over, but the words had stayed. That night there were still people up on the roofs, saying over in low voices some line they had heard that day."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 9,
    "scenes": [
     {
      "from": 1,
-     "to": 5,
-     "title": "Sackcloth and earth",
+     "to": 3,
+     "title": "With earth on them",
      "paras": [
-      "On the twenty-fourth day of the month the people of Israel gathered “with fasting and in sackcloth and with earth on them.” (Sackcloth was coarse cloth, worn in grief.) They separated themselves from all foreigners.",
-      "They stood and read from the book of the Law for a quarter of the day. For another quarter they confessed their own sins and the wrongs of their fathers.",
-      "The Levites stood on the stairs and cried out. “Stand up and bless the LORD your God from everlasting to everlasting.” (What follows is their prayer. It tells the story of their people from the beginning.)"
+      "It was the twenty-fourth day of the seventh month. The booths had come down from the roofs. The green was gone, and the city was stone again.",
+      "The people came together again, but they looked different this time. They had not eaten. They stood “in sackcloth and with earth on them.” (Sackcloth was rough and scratched the skin. People wore it when they were grieving.)",
+      "The last time, when they understood the book, they had wept, and Nehemiah told them not to, because it was a feast day. Now the feast was over, and they had come back.",
+      "The mother was there, holding her daughter by the hand. The girl had not been home from the lender’s house for very long.",
+      "They kept apart from all foreigners, and they “stood and confessed their sins and the iniquities of their fathers.” For half the morning they listened to the book. For the other half they were on their knees.",
+      "The girl whispered a question. If it was the ancestors who did wrong, why do we have to say sorry? Her mother squeezed her hand and told her to listen."
      ]
     },
     {
-     "from": 6,
+     "from": 4,
      "to": 8,
-     "title": "From the beginning",
+     "title": "Starting with the sky",
      "paras": [
-      "“You have made heaven, the heaven of heavens, with all their host, the earth and all that is on it, the seas and all that is in them; and you give life to all of them.”",
-      "God “chose Abram and brought him out of Ur of the Chaldeans and gave him the name Abraham,” and made a covenant to give the land of Canaan to his offspring. “And you have fulfilled your promise, for you are righteous.”"
+      "Some Levites stood up on the stairs. “They cried out with a loud voice to the LORD their God.”",
+      "“Stand up and bless the LORD your God from everlasting to everlasting.”",
+      "Everyone who had been kneeling stood up. The sun was still low, and it threw their shadows long and dark across the new wall.",
+      "The Levites went back to the very beginning, and every word of it was said to God. “You have made heaven,” they said, and “the seas and all that is in them; and you give life to all of them.”",
+      "Then they came to one man. “You are the LORD, the God who chose Abram.” God gave him a new name, Abraham, and promised this land to his children’s children.",
+      "The girl was watching the wall. The wind moved people’s clothes and the shadows moved too, as if a line of travelers were walking there with bundles on their backs."
      ]
     },
     {
      "from": 9,
      "to": 15,
-     "title": "Out of Egypt",
+     "title": "The ones who walked out",
      "paras": [
-      "“And you saw the affliction of our fathers in Egypt,” and you heard their cry.",
-      "“You divided the sea before them, so that they went through the midst of the sea on dry land, and you cast their pursuers into the depths, as a stone into mighty waters.”",
-      "“By a pillar of cloud you led them in the day, and by a pillar of fire in the night to light for them the way in which they should go.”",
-      "“You came down on Mount Sinai and spoke with them from heaven.” God gave them laws and commandments, and made known to them the Sabbath. (The Sabbath is the seventh day of the week, a day without work.)",
-      "“You gave them bread from heaven for their hunger and brought water for them out of the rock for their thirst.”"
+      "Later that man’s descendants were slaves in Egypt. The mother felt her daughter’s hand tighten.",
+      "“You saw the affliction of our fathers in Egypt,” said the Levites. God divided the sea before them, and they walked out through the middle of it.",
+      "By day God led them with a pillar of cloud, and by night he lit the way with a pillar of fire. On Mount Sinai he “spoke with them from heaven” and gave them the Law. “You gave them bread from heaven for their hunger and brought water for them out of the rock for their thirst.”"
      ]
     },
     {
      "from": 16,
-     "to": 21,
-     "title": "You did not forsake them",
+     "to": 25,
+     "title": "But",
      "paras": [
-      "But their fathers acted arrogantly and refused to obey. “They stiffened their neck and appointed a leader in their rebellion to return to their slavery.” They even made a calf of cast metal and said, “This is your god who brought you up out of Egypt.” They “had committed great blasphemies.”",
-      "“But you are a God of forgiveness, gracious and merciful, slow to anger and abounding in steadfast love, and you did not forsake them.” The pillar of cloud and the pillar of fire still went before them.",
-      "For forty years in the wilderness they lacked nothing; “their clothes did not wear out and their feet did not swell.”"
+      "Here the Levites stopped for breath. So far it had all been what God had done. Now they came to the ancestors.",
+      "“But they and our fathers acted arrogantly and stiffened their neck and did not listen to your commandments.”",
+      "They wanted to go back to Egypt, back to being slaves. They even cast a calf out of metal and said that this was the god who had brought them out.",
+      "The girl thought that must be the end of the story. It was not. “You in your great mercies did not forsake them in the wilderness.”",
+      "“Forty years you sustained them in the wilderness, and they lacked nothing; their clothes did not wear out and their feet did not swell.”",
+      "After that God gave this land into their hands. They lived in houses other people had built and drank from cisterns other people had dug. “So they ate and were filled and became fat.”"
      ]
     },
     {
-     "from": 22,
+     "from": 26,
      "to": 31,
-     "title": "Many times",
+     "title": "And again",
      "paras": [
-      "Their children were as many as the stars of heaven. They entered the promised land. God subdued the people who lived there and gave them and their kings into their hand, “to do with them as they would.” They received strong cities, houses full of good things, cisterns, vineyards and olive orchards. They ate and were filled.",
-      "“Nevertheless they were disobedient and rebelled against you and cast your law behind their back and killed your prophets, who had warned them in order to turn them back to you, and they committed great blasphemies.”",
-      "“Therefore you gave them into the hand of their enemies, who made them suffer.” They cried out, and God sent someone to save them. As soon as they had rest, they did evil again, “and you abandoned them to the hand of their enemies, so that they had dominion over them. Yet when they turned and cried to you, you heard from heaven, and many times you delivered them according to your mercies.”",
-      "For many years God bore with them and warned them. They “turned a stubborn shoulder and stiffened their neck and would not obey.” “Therefore you gave them into the hand of the peoples of the lands.” “Nevertheless, in your great mercies you did not make an end of them or forsake them.”"
+      "When they were full, they “cast your law behind their back.” Prophets came to warn them, and they killed the prophets.",
+      "So God gave them into the hand of their enemies. They cried for help, and God heard and sent someone to save them. “But as soon as they had rest they did evil again before you.”",
+      "God gave them up to their enemies again, and again they cried out. “You heard from heaven, and many times you delivered them according to your mercies.”",
+      "The people below the wall listened with their heads down. They had not been born when these things happened, and yet all of it sounded familiar.",
+      "In the end God gave them into the hand of other nations. The city fell, and the people were carried away. “Nevertheless, in your great mercies you did not make an end of them or forsake them.”"
      ]
     },
     {
      "from": 32,
      "to": 37,
-     "title": "This day",
+     "title": "Today",
      "paras": [
-      "Then the prayer came to their own day. They asked God not to count all their hardship as little. “You have been righteous in all that has come upon us, for you have dealt faithfully and we have acted wickedly.” Even in their own kingdom their fathers “did not serve you and did not turn from their evil deeds.”",
-      "“Behold, we are slaves this day.” It was the very land God gave to their fathers. “And its rich yield goes to the kings whom you have set over us because of our sins. They rule over our bodies and over our livestock as they please, and we are in great distress.”"
+      "The sun had climbed. The shadows on the wall grew shorter and shorter until they had shrunk back under everyone’s feet. There was nothing on the wall now. There were only the people.",
+      "The story had reached the present day. “You have been righteous in all that has come upon us,” the Levites said to God, “and we have acted wickedly.”",
+      "The girl noticed. All this time they had been saying they, and now they were saying we.",
+      "“Behold, we are slaves this day.”",
+      "She looked up at her mother. But she had come home. Hadn’t she?",
+      "The Levites went on. “And its rich yield goes to the kings whom you have set over us because of our sins.”",
+      "Her mother knew what that meant. She had her vineyard back. But when the grain was in, the first sacks would still go onto a cart for the king of Persia’s tax.",
+      "They asked for only one thing, that all this hardship should not seem little to God. The prayer had no happy ending. It simply stopped, with these words. “We are in great distress.”",
+      "It was finished, and still they stood there. Nobody went home.",
+      "Someone brought out a small table, laid a blank scroll on it, and mixed some ink. They had a promise to make to God, and they wanted it in writing."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 10,
@@ -547,32 +894,56 @@
     {
      "from": 1,
      "to": 26,
-     "title": "From father to son",
+     "title": "A long list of names",
      "paras": [
-      "The record first names the priests and the Levites who came back with Zerubbabel and Jeshua. Mattaniah and his brothers had charge of the songs of thanksgiving, and another group stood opposite them in their turn.",
-      "Then come the high priests, father to son, from Jeshua to Jaddua, six generations. After them come the heads of the families, one name after another.",
-      "The Levites stood to praise and give thanks, “watch opposite watch,” as David had arranged long before. The gatekeepers took turns to guard the storehouses at the gates."
+      "The list was a long one, all priests and Levites, from the first who came home with Zerubbabel, and on down the generations. (The Levites were the family whose work was in the temple.)",
+      "Nehemiah closed the scroll. The promise to God had been written down and sealed. The wall was finished and the gates were hung. One thing was still left to do.",
+      "He was the governor, and he had come from the palace of the king of Persia. One night, soon after he arrived, he had ridden around the city, and in places the rubble lay so thick that his animal could not get through.",
+      "When the work began, Tobiah the Ammonite had made a joke of this wall. If a fox went up on it, he said, he would break it down."
      ]
     },
     {
      "from": 27,
      "to": 30,
-     "title": "The dedication of the wall",
+     "title": "Finding the singers",
      "paras": [
-      "The time came to dedicate the wall. They sought out the Levites from every place, to celebrate “with thanksgivings and with singing, with cymbals, harps, and lyres.”",
-      "The singers had built villages for themselves all around Jerusalem, and they gathered too.",
-      "The priests and the Levites purified themselves, and then they purified the people, the gates and the wall. (The Law asked for this before people came to worship.)"
+      "Now he wanted people to come and sing, and to do it on top of that wall.",
+      "But the singers were not in the city. It had lain in ruins too long, and they had moved out to the country round about and “built themselves villages.”",
+      "Messengers went from village to village. One man was bent over in his field, and when he had heard them out he put down his hoe.",
+      "He went indoors, took his lyre down from the wall and blew the dust off it.",
+      "For days the roads were full of people making for Jerusalem with cymbals and harps and lyres on their backs.",
+      "Children ran along behind. Some of them had never seen a Jerusalem with a wall around it.",
+      "The priests and the Levites purified themselves first, “and they purified the people and the gates and the wall.” Even the stones were made clean."
      ]
     },
     {
      "from": 31,
-     "to": 39,
-     "title": "Two choirs on the wall",
+     "to": 37,
+     "title": "To the right",
      "paras": [
-      "Nehemiah brought the leaders of Judah up onto the wall and appointed two great choirs to give thanks. One went to the right, and the other went to the left.",
-      "The first choir went toward the Dung Gate. Ezra the scribe walked in front. Behind him came priests with trumpets, and others with the musical instruments of David.",
-      "At the Fountain Gate they climbed the stairs of the city of David, passed above the house of David, and came to the Water Gate on the east.",
-      "The second choir went the other way, and Nehemiah followed it. They passed the Tower of the Ovens, the Broad Wall, the Gate of Ephraim, the Old Gate and the Fish Gate, as far as the Sheep Gate, and stopped at the Gate of the Guard."
+      "That morning Nehemiah led the leaders of Judah up the stone steps and onto the wall.",
+      "It was broad on top, wide enough for several to walk side by side. The wind was strong, and their clothes snapped in it.",
+      "He divided the singers into two great choirs and stood them back to back.",
+      "A trumpet sounded, and both choirs set off at once, one to the right and one to the left.",
+      "The first “went to the right on the wall toward the Dung Gate,” where the city’s rubbish was carried out on the south side.",
+      "Ezra the scribe walked in front. He was the man who had stood on the wooden platform in the square and read the book of the Law to the whole city.",
+      "Priests’ sons came after him blowing trumpets, and others behind them played. Their instruments were of the kind King David had handed down hundreds of years before.",
+      "At the Fountain Gate the wall climbed, and so did they, “up the stairs of the city of David.”",
+      "Ezra took the steps slowly, and the song slowed down with him. No one hurried him.",
+      "They kept on until they came to the Water Gate on the east. Below them was the square where the book had been read."
+     ]
+    },
+    {
+     "from": 38,
+     "to": 39,
+     "title": "The other choir",
+     "paras": [
+      "“The second choir went the other way, and I followed it.” The one who says “I” here is Nehemiah, writing it down himself.",
+      "He was the governor, and he walked at the back, with the people.",
+      "He knew every stretch under his feet. The Tower of the Ovens, the Broad Wall, the Fish Gate, the Sheep Gate, and the Gate of the Guard, where they were to stop. Goldsmiths had built this piece here. That one was the work of a father and his daughters.",
+      "The place where his animal had once found no way through in the dark was over on the other side of the city. Today there were people walking there too.",
+      "When they stopped for breath he heard something else, a long way off, from the far side of the city.",
+      "It was the first choir. They were on the opposite wall, small as a row of rice grains, and they were singing the same song."
      ]
     },
     {
@@ -580,68 +951,140 @@
      "to": 43,
      "title": "Heard far away",
      "paras": [
-      "Both choirs came to the house of God and stood together. The priests blew their trumpets and the singers sang aloud.",
-      "“God had made them rejoice with great joy; the women and children also rejoiced. And the joy of Jerusalem was heard far away.”"
+      "The two choirs came around the city, nearer and nearer to each other, and at last they walked into the temple court from either side.",
+      "“So both choirs of those who gave thanks stood in the house of God.” The two songs became one.",
+      "The priests blew their trumpets, and Jezrahiah led. “And the singers sang.”",
+      "The fire went up on the altar. “They offered great sacrifices that day and rejoiced.”",
+      "“For God had made them rejoice with great joy; the women and children also rejoiced.” The mother who had once wept for her daughter was there too. The girl stood beside her and sang along.",
+      "Nehemiah thought of Tobiah’s fox. All those people had walked on the wall today, and it had not so much as trembled.",
+      "Out on the hills, a long way from the city, a shepherd stopped to listen. “And the joy of Jerusalem was heard far away.”"
      ]
     },
     {
      "from": 44,
      "to": 47,
-     "title": "The daily portions",
+     "title": "After the singing",
      "paras": [
-      "On that day men were appointed over the storerooms, to gather in from the fields of the towns the portions for the priests and the Levites. The people were glad to see them serving.",
-      "The singers and the gatekeepers received their daily portions too. “Long ago in the days of David and Asaph there were leaders of the singers, and songs of praise and thanksgiving to God.”"
+      "When the singing was over, people still had to eat. That same day men were put in charge of the storerooms, to share out the grain from the fields of every town among the priests and Levites.",
+      "The singers and the gatekeepers had “daily portions” as well. That way they need not go back to their villages to farm.",
+      "The man who had come from his field collected his share of bread and oil, and hung his lyre on a wall inside the city.",
+      "As long as there was grain in the storerooms, there would be singing every day.",
+      "That night Nehemiah heard the gatekeepers swing the gates shut and push the bar across."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 13,
    "scenes": [
     {
      "from": 1,
-     "to": 9,
-     "title": "A large room in the temple",
+     "to": 3,
+     "title": "A line in the book",
      "paras": [
-      "On that day they read from the book of Moses in the hearing of the people. It was found written there “that no Ammonite or Moabite should ever enter the assembly of God.”",
-      "This was because they did not meet the people of Israel with bread and water, but hired Balaam against them to curse them. “Yet our God turned the curse into a blessing.”",
-      "When the people heard the Law, “they separated from Israel all those of mixed descent.”",
-      "Before this, Eliashib the priest had prepared a large room for Tobiah in the courts of the temple. It had been the store for offerings, frankincense, grain, wine and oil. (This was the same Tobiah who had fought against the building of the wall.)",
-      "Nehemiah was not in Jerusalem then, for he had gone back to the king of Persia. When he returned he “discovered the evil that Eliashib had done for Tobiah.”",
-      "He was very angry. He threw all of Tobiah’s household furniture out of the room, had it cleansed, and brought back the vessels, the grain offering and the frankincense."
+      "Years later, the people of Jerusalem were still having the book of Moses read to them.",
+      "One day the reader came to this line. “No Ammonite or Moabite should ever enter the assembly of God.” (Ammon and Moab were two countries to the east.)",
+      "The book also gave the reason. Long ago Israel had come that way tired and hungry, and they “did not meet the people of Israel with bread and water.” They had paid a man to curse them instead.",
+      "“Yet our God turned the curse into a blessing.”",
+      "The people did as they had heard. “They separated from Israel all those of mixed descent.”",
+      "But there was one Ammonite whom nobody touched. He even had a room of his own in the courts of the temple."
+     ]
+    },
+    {
+     "from": 4,
+     "to": 9,
+     "title": "Tobiah’s room",
+     "paras": [
+      "His name was Tobiah. When Nehemiah was building the wall, this was the man who wrote letters to frighten him.",
+      "The temple had a large storeroom, for the grain, the wine, the oil and the incense, kept for those who served there. The priest in charge of it was related to Tobiah. He had cleared the room and handed it over.",
+      "And where was Nehemiah? “I was not in Jerusalem,” he wrote. After twelve years as governor he had gone back to the king of Persia.",
+      "After some time he asked the king for leave, and set out on that long road again. His hair had gone gray by now. When he saw the wall in the distance he hurried his donkey on.",
+      "The wall was still there. Not a stone was missing.",
+      "He walked into the temple court and pushed open the storeroom door.",
+      "There was no grain, and no oil. He saw a bed with thick rugs on it, and a table, and a cup of wine half drunk.",
+      "“I was very angry,” Nehemiah wrote later.",
+      "The bed went out first, then the table, the rugs, the chests. He threw them into the courtyard with his own hands, one after another, and the dust rose.",
+      "He had the room cleansed, and the vessels and the incense brought back and put where they belonged.",
+      "The door was shut. But as he stood there in the court, something still seemed wrong."
      ]
     },
     {
      "from": 10,
      "to": 14,
-     "title": "Why is it forsaken?",
+     "title": "Too quiet",
      "paras": [
-      "He also learned that no one had given the Levites their portions. The Levites and the singers who did the work had gone back to their fields.",
-      "He said to the officials, “Why is the house of God forsaken?” He gathered the Levites again and put faithful men in charge of the storerooms. Then all Judah brought in the grain, the wine and the oil."
+      "It was too quiet.",
+      "At this hour the singers should have been singing and the Levites going to and fro. There was no one.",
+      "(The Levites lived on the share that everyone else brought in.) Nobody had brought it. They had “fled each to his field,” to feed themselves.",
+      "Nehemiah went out to the fields to find them. One of the singers straightened up with a hoe in his hand and sweat all over his face.",
+      "Then he went to the officials. “Why is the house of God forsaken?”",
+      "The book does not say what they answered. Nehemiah did it himself. He gathered the singers and the Levites “and set them in their stations.”",
+      "The grain came in again, and the wine and the oil, and the storerooms filled. He picked men who “were counted faithful” to look after them and to share everything out.",
+      "There was singing in the court again. Nehemiah leaned against a pillar and listened for a while. “Remember me, O my God, concerning this,” he said quietly."
      ]
     },
     {
      "from": 15,
-     "to": 22,
-     "title": "The gates shut for the Sabbath",
+     "to": 18,
+     "title": "Market on the seventh day",
      "paras": [
-      "He saw people treading winepresses on the Sabbath and loading grain on donkeys to bring it into Jerusalem. Men of Tyre were selling fish in the city too. (Tyre was a city on the coast.) He said to the nobles of Judah, “What is this evil thing that you are doing, profaning the Sabbath day? Did not your fathers act in this way, and did not our God bring all this disaster on us and on this city? Now you are bringing more wrath on Israel by profaning the Sabbath.”",
-      "When it began to grow dark at the gates before the Sabbath, he ordered the doors to be shut, and not opened until the Sabbath was over.",
-      "The merchants spent a night or two outside. Nehemiah warned them, “Why do you lodge outside the wall? If you do so again, I will lay hands on you.” From that time on they did not come on the Sabbath."
+      "Then there was the Sabbath. (It was the seventh day of the week, when no one was to work or trade.)",
+      "On that day Nehemiah saw men treading grapes in the winepress, purple to the ankles.",
+      "Donkeys came in through the gate, one behind another, loaded with grain and wine and grapes and figs. It was the gate he had built.",
+      "Inside, the stalls were crowded together. Traders from Tyre, on the coast, were selling fish and shouting their prices.",
+      "He went to the nobles of Judah. “What is this evil thing that you are doing,” he asked them, “profaning the Sabbath day?”",
+      "“Did not your fathers act in this way, and did not our God bring all this disaster on us and on this city?” Everyone there knew that the city had fallen once before."
+     ]
+    },
+    {
+     "from": 19,
+     "to": 22,
+     "title": "Shutting the gates",
+     "paras": [
+      "On the day before the next Sabbath the sun went down, and the shadow reached the gates. Shut them, said Nehemiah.",
+      "The two great doors came together, and the bar dropped with a heavy sound. He set his own servants there to keep watch.",
+      "The traders had not heard. They came up with their donkeys, pushed at the gate, and could not move it. They had to sleep on the ground under the wall.",
+      "The next Sabbath they were back. Perhaps, they thought, it would open sooner or later.",
+      "Nehemiah leaned out over the top of the wall. “Why do you lodge outside the wall? If you do so again, I will lay hands on you.”",
+      "“From that time on they did not come on the Sabbath.” Later he gave the guarding of the gates to the Levites, and told them to purify themselves first.",
+      "On the morning of the seventh day the street was still. People sat in their doorways in the sun. Even the donkeys had nothing on their backs.",
+      "Nehemiah said it again. “Remember this also in my favor, O my God, and spare me according to the greatness of your steadfast love.”"
      ]
     },
     {
      "from": 23,
+     "to": 29,
+     "title": "The children who could not understand",
+     "paras": [
+      "One day he stopped a child in the street and asked him his name.",
+      "The child looked up and answered at length. Nehemiah did not understand a word.",
+      "It was the speech of Ashdod. (Ashdod was a Philistine city near the coast.) Some of the Jews had married women from other nations, and half of their children “could not speak the language of Judah.”",
+      "Nehemiah stood there. The book was read in the language of Judah. Once the whole city had stood and listened all morning, and understood, and wept. What would this child hear?",
+      "He lost his temper badly. He argued with the fathers and cursed them. He struck some of them, and pulled out their hair.",
+      "It was, he said, to be “unfaithful to our God.” He made them swear by God that neither they nor their children would marry into those nations. He reminded them of Solomon, their most famous king. “Nevertheless, foreign women made even him sin.”",
+      "It had reached even the high priest’s family. One of his grandsons had married the daughter of Sanballat, the man who once sent four times to call Nehemiah down from the wall.",
+      "Nehemiah drove him out.",
+      "“Remember them, O my God,” he said, “because they have desecrated the priesthood.”"
+     ]
+    },
+    {
+     "from": 30,
      "to": 31,
      "title": "Remember me",
      "paras": [
-      "He saw that some of the Jews had married women of other nations, and half of their children could not speak the language of Judah.",
-      "Nehemiah confronted them. He cursed them, beat some of them and pulled out their hair, and made them swear to stop. King Solomon had sinned on account of such women, he said; “foreign women made even him sin.” “Shall it then be heard of you that you do all this great evil and are unfaithful to our God by marrying foreign women?”",
-      "One man in the high priest’s family was son-in-law to Sanballat (another man who had fought against the building of the wall). Nehemiah drove him away and prayed, “Remember them, O my God, because they have desecrated the priesthood and the covenant of the priesthood and the Levites.” He cleansed them from everything foreign. Then he set the duties of the priests and the Levites, “each in his work.”",
-      "He arranged for the wood offering and for the firstfruits. The last words of the book are his prayer: “Remember me, O my God, for good.”"
+      "“Thus I cleansed them from everything foreign,” he wrote. What was left was day-to-day work. Who served on which day, who brought the firewood and when, where the first ripe fruit should go. He settled that too.",
+      "When he had finished, it was dark.",
+      "He went up on the wall alone. On another night, many years before, he had ridden around this place and seen nothing but broken stones.",
+      "Now the wall was whole. The gates were shut. Below him the windows were lit.",
+      "Once the stones were laid, you could leave them alone. And the people?",
+      "How much longer could he go on watching?",
+      "He did not ask that anyone remember the wall. He said one thing, and there his book ends.",
+      "“Remember me, O my God, for good.”"
      ]
     }
-   ]
+   ],
+   "told": 1
   }
  ]
 }

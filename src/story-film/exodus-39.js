@@ -2,7 +2,7 @@
 // 第 28 章画的是衣服的样式，这里画做的功夫。比撒列 珊瑚浅粉 BEZ，匠人和以色列人 蓝白，摩西 金加一根杖。衣服不和光点叠在一起。
 // 圣衣、器物从 exodus-26.js 的 tabernacle(K) 来，匠棚、锤子、坩埚、铜盆从 exodus-38.js 的 workProps(K)（连同第 29、35、36 章的零件）来。石头和金牌上刻的只画成短刻痕，不写字。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, SAND, WOOD } from './exodus-1.js';
+import { CORE, SAND, WOOD } from './legacy/exodus-1.js';
 import { ACACIA, BLUE, BRONZE, GOAT, LINEN, PURPLE, SCARLET, SILVER, tabernacle } from './exodus-26.js';
 import { BEZ, workProps } from './exodus-38.js';
 

@@ -8,8 +8,8 @@
 //   S.torch(x, y, k, now)        火把；S.rope(a, b, sag, al) 一根绳子；S.stick(x, y, h, tilt) 木棍、拐杖
 //   S.stone(x, y, r, n)          一块粗石头；S.pay(A, B, t, n, k, seed) 一堆银子从 A 送到 B
 import { L, LAMP, GOLD, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, JETHRO, MUD, RED, SAND, STRAW, WOOD } from './exodus-1.js';
-import { lawProps } from './exodus-20.js';
+import { CORE, JETHRO, MUD, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { lawProps } from './legacy/exodus-20.js';
 
 export const ROSE = '250,190,206';
 const RND = (() => { const r = seeded(2111); return Array.from({ length: 1000 }, () => r()); })();

@@ -2,7 +2,7 @@
 // 血 = 生命：活的动物身子里一点暖红的光，一闪一闪；离开身子的血只画盆里、坛脚和土里的一点深红。
 // 山羊鬼不画样子，只画野外一堆乱石、冷了的灰。以色列人 蓝白，外族人 淡绿，亚伦 橙，摩西 金加杖。
 import { GOLD, L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { beasts } from './leviticus-11.js';
 import { dwell } from './leviticus-12.js';
 

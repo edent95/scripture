@@ -2,7 +2,7 @@
 // 光：流便 桃色，迦得 草绿，玛拿西 紫粉（照约书亚记的 TRIBE），约瑟 金，犹大 橙；夏甲人 橙褐，亚述人、巴比伦人 红；亚伦 橙、摩西 金加一根杖、米利暗 淡粉（照出埃及记）；祭司 米白。上帝没有样子，只有从上面来的金光。
 // 第 6、9 章共用：hilltops(K).solomon(x, y, k, now, o) 所罗门的殿（平顶长方的石头房子，门前两根铜柱，两边三层小屋），底边中间在 (x, y)。
 import { GOLD, L, LAMP, PALE, R as RR, cl, lerp, makeFilm, ramp } from './kit.js';
-import { TRIBE } from './joshua-1.js';
+import { TRIBE } from './legacy/joshua-1.js';
 import { tongues } from './genesis-10.js';
 import { BARK, FOE, LEAF, PINK, RND, roots } from './1chronicles-1.js';
 import { JUDAH, TWELVE } from './1chronicles-2.js';

@@ -2,7 +2,7 @@
 // 光色照第 1 章：保罗 橙，众人 蓝白，基督与上帝给的 金，搅扰的人 红；代笔的人 陶土色。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { cursive, bigHand } from './1corinthians-1.js';
-import { CLAY, FAIR, PAUL, RED, WARM, galProps } from './galatians-1.js';
+import { CLAY, FAIR, PAUL, RED, WARM, galProps } from './legacy/galatians-1.js';
 
 const SCRIBE = '214,156,112';
 export const BEATS = [

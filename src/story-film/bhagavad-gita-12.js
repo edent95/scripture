@@ -22,11 +22,11 @@ export const BEATS = chain(START, [
   ['他先看黑天的手', 'fieldA', 5, { cx: 236, cy: 186, z: 2.9, nod: 0.3 }],
   ['还是那张脸', 'fieldA', 5, { cx: 244, cy: 154, z: 2.9, nod: 0.05, lean: 0.14 }],
   ['他静了一会儿，才敢开口', 'fieldA', 8, { cx: 196, cy: 164, z: 1.75, palm: 0.7, nod: -0.02 }],
-  ['还有半句他没说出口', 'fieldA', 6, { cx: 178, cy: 170, z: 2.5, palm: 0, chest: 1, nod: 0.42, lean: 0.2 }],
-  ['黑天答得很直接', 'fieldA', 7, { cx: 232, cy: 158, z: 1.85, chest: 0, tell: 1, nod: -0.02, lean: 0.1 }],
+  ['他真正想问的是', 'fieldA', 6, { cx: 178, cy: 162, z: 2.3, palm: 0, nod: 0.14, lean: 0.24 }],
+  ['黑天答得很直接', 'fieldA', 7, { cx: 232, cy: 158, z: 1.85, tell: 1, nod: -0.02, lean: 0.1 }],
   ['他们敬奉的那一位', 'field', 7, { cx: 215, cy: 62, z: 0.92, tell: 1, nod: -0.4, lean: 0 }],
   ['阿周那试着去想', 'mist', 7, { f: 0 }],
-  ['一个人远远看见一扇亮着的窗', 'night', 7, { cx: 0, cy: 150, z: 1.05, a: -50 }],
+  ['一个远远看见一扇亮着的窗', 'night', 7, { cx: 0, cy: 150, z: 1.05, a: -50 }],
   ['另一个人也在走', 'night', 7, { cx: 565, cy: 170, z: 1.5, b: 600 }],
   ['路上有人摔倒了', 'night', 7, { cx: 540, cy: 184, z: 1.95, b: 566, help: 1 }],
   ['两个人都会到', 'night', 7, { cx: 205, cy: 128, z: 0.82, a: 92, b: 318, fog: 0.25, help: 0 }],
@@ -40,7 +40,7 @@ export const BEATS = chain(START, [
   ['就在刚才，他看见两边的人', 'moths', 8, { on: 1 }],
   ['那要怎么做', 'field', 7, { cx: 215, cy: 156, z: 1.45, tell: 1, nod: 0 }],
   ['对面有一匹马叫了一声', 'field', 8, { cx: 365, cy: 134, z: 0.88, tell: 0, nod: 0.12 }],
-  ['想一道通到水里的石阶', 'stair', 7, { z: 0.96 }],
+  ['面前一道石阶通上去', 'stair', 7, { z: 0.96 }],
   ['黑天往下讲了一级', 'stair', 7, { k: 3, z: 1.12, cx: 222, cy: 122, up: 0.6 }],
   ['像教一头小牛走路', 'calf', 8, { on: 1 }],
   ['要是连这个我也做不到呢', 'stairB', 5, { cx: 118, cy: 176, z: 2.2, up: 0.1 }],
@@ -59,17 +59,13 @@ export const BEATS = chain(START, [
   ['这个人背着一个布包', 'walk', 7, { x: 130, cx: 160, z: 1.15 }],
   ['一条狗冲着他叫', 'walk', 7, { x: 232, cx: 250, cy: 184, z: 2, dog: 1 }],
   ['一个孩子打翻了水罐', 'walk', 7, { x: 432, cx: 456, cy: 176, z: 1.85, pour: 1, dog: 0 }],
-  ['后来他在树下坐着', 'walk', 7, { x: 690, cx: 705, cy: 162, z: 1.5, sit: 1, pour: 0 }],
   ['连欢喜也在里面', 'field', 6, { cx: 204, cy: 160, z: 1.7, palm: 0.8, nod: -0.1 }],
   ['他只说：', 'field', 5, { cx: 250, cy: 156, z: 2.3, palm: 0, aura: 0.4 }],
   ['有人给他挂上花环', 'walk2', 7, { x: 122, cx: 146, cy: 172, z: 1.7, gar: 1 }],
   ['有人骂他是骗子', 'walk2', 7, { x: 392, cx: 440, cy: 166, z: 1.4, mud: 1 }],
   ['花环，路上被一头牛吃掉了', 'walk2', 7, { x: 640, cx: 676, cy: 172, z: 1.75, eat: 1, gar: 0 }],
   ['对敌人和朋友一样，对荣誉和羞辱一样', 'walk2', 7, { x: 930, cx: 930, cy: 156, z: 1.2, mud: 0 }],
-  ['有一辆牛车陷在泥里', 'walk2', 8, { x: 1196, cx: 1290, cy: 168, z: 1.25, push: 1 }],
-  ['太阳晒着他', 'walk2', 9, { x: 1860, cx: 1860, cy: 156, z: 1.25 }],
-  ['晚上他睡在树下', 'walk2', 7, { x: 2150, cx: 2150, cy: 160, z: 1.3, sleep: 1 }],
-  ['看左边，是他的兄弟', 'lines', 9, { on: 1 }],
+  ['阿周那的背后，是他的兄弟', 'lines', 9, { on: 1 }],
   ['他做不到。', 'field', 6, { cx: 205, cy: 146, z: 0.8, nod: 0.45, lean: 0.24 }],
   ['黑天给这番话起了个名字', 'field', 7, { cx: 246, cy: 158, z: 2.1, tell: 1, aura: 0.6, nod: 0, lean: 0.1 }],
   ['在心里把那道石阶又数了一遍', 'stairD', 7, { z: 1.18, cx: 238, cy: 142, rank: 1 }],
@@ -84,7 +80,7 @@ const EXTRA = {
 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, EXTRA), { poly, limb, box, oval, glow, fade, put, wash, lens, person, steed, heldBow, blaze, oil, tree, hut, soldier, banner, tusker, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, EXTRA, 0.66), { poly, limb, box, oval, glow, fade, put, wash, lens, person, steed, heldBow, blaze, oil, tree, hut, soldier, banner, tusker, cam, stars, ridge, flat } = S;
   const mod = (x) => ((x % 1) + 1) % 1;
   const mix = (a, b, k) => `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], cl(k)))).join(',')})`;
 
@@ -210,18 +206,15 @@ const sets = (K) => {
         cow(x, 236 - hop, 0.72, now, d > 0.004 || run > 0.6 && !pull ? 1 : -1, '#e8d8c0', '#cbb698');
       });
     },
-    /** 扫地、打水、点灯：平常的活，镜头一个一个看过去 */
+    /** 扫地、打水：平常的活，镜头一个一个看过去 */
     work({ s, now }) {
-      const v = { cx: lerp(80, 560, ramp(s, 0.8, 7.6)), cy: 164, z: 1.4 }; wash(['#4a4a80', '#b07a8c', '#f3b98a', '#ffe2b4']); lens(v, 0.3, () => ridge(196, 26, '#9a6f86', 0.012, 3));
+      const v = { cx: lerp(90, 300, ramp(s, 1.6, 5.4)), cy: 164, z: 1.4 }; wash(['#4a4a80', '#b07a8c', '#f3b98a', '#ffe2b4']); lens(v, 0.3, () => ridge(196, 26, '#9a6f86', 0.012, 3));
       lens(v, 1, () => {
         box(-1700, 226, 4000, 900, '#a87a5c'); for (let n = -14; n < 30; n++) limb([[n * 60, 228], [n * 60 - 30, 330]], '#97694f', 2); box(-1700, 176, 4000, 50, '#c08e6a'); box(-1700, 172, 4000, 7, '#dcb084'); for (let n = -14; n < 30; n++) box(n * 70, 190, 44, 26, '#b28060', 3);
         // 扫地
         const w = Math.sin(now * 2.6); person('woman', 78, 236, { lean: 0.34, nod: 0.25, h1: [36 + w * 4, -36], h2: [30 + w * 3, -44] }); limb([[106 + w * 3, 184], [124 + w * 12, 226]], '#a0703f', 3.4); poly([[119 + w * 11, 218], [128 + w * 12, 216], [138 + w * 16, 236], [112 + w * 16, 236]], '#dcb35c'); for (let n = 0; n < 7; n++) { const u = mod(now * 0.6 + n / 7); oval(140 + u * 46, 234 - Math.sin(Math.PI * u) * 10 + (n % 2) * 3, 3, 1.7, `rgba(150,92,50,${1 - u})`); }
         // 打水
         box(306, 206, 66, 30, '#8a6a68', 3); box(300, 200, 78, 9, '#a98680', 3); limb([[308, 202], [308, 134]], '#7a4c34', 5); limb([[370, 202], [370, 134]], '#7a4c34', 5); limb([[302, 136], [376, 136]], '#7a4c34', 6); const b = 0.5 + 0.5 * Math.sin(now * 1.5); limb([[339, 138], [339, 176 + b * 20]], '#e8d3a0', 2); if (b < 0.9) { g.save(); g.beginPath(); g.rect(290, 60, 100, 141); g.clip(); pot(339, 200 + b * 24, 0.8); g.restore(); } limb([[339, 138], [298, 172 + b * 10]], '#e8d3a0', 2); person('man', 268, 236, { lean: -0.06 + b * 0.16, h1: [30, -62 + b * 10], h2: [26, -52 + b * 8] }); pot(228, 236, 1.1, '#b5613a');
-        // 点灯
-        put(612, 236, 1, () => { box(-34, -78, 68, 78, '#d9b48c'); poly([[-40, -76], [-24, -112], [0, -134], [24, -112], [40, -76]], '#c0896a'); limb([[0, -134], [0, -146]], '#f4cf7d', 3); box(-20, -58, 40, 58, '#6a3f48', 16); glow(0, -30, 60, 0.95 * ramp(s, 6.2, 7.4) + 0.12); box(-40, -8, 80, 8, '#e8c79a'); });
-        const lit = ramp(s, 6, 6.8); oil(598, 226, 1.25, now, lit); person('priest', 556, 236, { lean: 0.26, nod: 0.12, h1: [36, -38], h2: [14, -40] }); if (lit < 1) { limb([[590, 199], [602, 210]], '#c9975a', 2.4); oval(603, 208, 2.6, 4, '#ffdf90'); }
       });
     },
     /** 傍晚的河：一个女人把灯推出去，灯自己漂走 */
@@ -306,7 +299,7 @@ const sets = (K) => {
     },
     /** 左边是兄弟，右边是来杀他的人 */
     lines({ s, now }) {
-      const v = { cx: lerp(60, 600, ramp(s, 2.2, 6)), cy: 156, z: 1.35 }; wash(['#2c2350', '#6b3f73', '#d9785a', '#f7c27a']); lens(v, 0.15, () => glow(300, 138, 190, 0.8, '255,220,150')); lens(v, 0.3, () => ridge(188, 24, '#8d4c68', 0.011, 1));
+      const v = { cx: lerp(60, 600, ramp(s, 2.2, 6)), cy: 156, z: 1.35 }; wash(['#2c2350', '#6b3f73', '#d9785a', '#f7c27a']); lens(v, 0.15, () => glow(S.sun.x, S.sun.y, 190, 0.8, S.sun.light)); lens(v, 0.3, () => ridge(188, 24, '#8d4c68', 0.011, 1));
       lens(v, 1, () => {
         flat(214, '#935847'); flat(234, '#74433f');
         for (const [X, e, c1, c2, f] of [[60, -1, '#35507f', '#2a406a', '#7fa6dc'], [600, 1, '#7d3340', '#652836', '#e07a62']]) { for (let n = 0; n < 5; n++) banner(X - 150 + n * 74, 216, 118, f, now); for (let r = 0; r < 2; r++) for (let n = 0; n < 16; n++) soldier(X + e * (n * 26 - 170 + r * 12), 216 + r * 9, 2, r ? c1 : c2, '#c69a74'); }

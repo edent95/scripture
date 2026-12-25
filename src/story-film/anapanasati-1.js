@@ -3,7 +3,7 @@
 // 呼吸从头到尾是同一样东西：池水。吸气，水涨上石阶；呼气，水退下去。四组各换一处：身体 = 水波，感受 = 池里的莲花，心 = 水里的月影，法 = 一直在变的花瓣、红色、火与流水。
 // 四念处 = 池子的四面石阶；七觉支 = 岸上七盏灯，一盏点亮下一盏；圆满 = 上面的水满了，流到下面。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 const STEPS = ['我吸气长', '我吸气短', '感觉着整个身体', '让身体的活动平静下来', '感受着喜', '感受着乐', '感受着心的活动', '让心的活动平静下来', '感受着心，', '让心欢喜起来', '让心定下来', '让心松开', '看着无常', '看着贪恋褪去', '看着熄灭', '看着放下'];
 const FACTORS = ['念就立住了', '用智慧去分辨', '不松懈的努力', '不靠感官享受的喜', '心也安静下来', '心就定下来', '看着这颗定下来的心'];

@@ -1,7 +1,7 @@
 // 《出埃及记》第 28 章故事版的画面：大祭司的圣衣，一件一件做出来，挂在木架上，不画穿的人。
 // 亚伦 橙，他的四个儿子 小一点的橙，摩西 金加一根杖，以色列人和匠人 蓝白。衣服、宝石、铃铛都从 exodus-26.js 的 tabernacle(K) 来。石头和金牌上刻的只画成短刻痕，不写字。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, WOOD } from './legacy/exodus-1.js';
 import { BLUE, GOAT, LINEN, PURPLE, SCARLET, SILVER, tabernacle } from './exodus-26.js';
 
 const RND = (() => { const r = seeded(2811); return Array.from({ length: 500 }, () => r()); })(), GLD = '255,226,150';

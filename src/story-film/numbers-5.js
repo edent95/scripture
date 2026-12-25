@@ -3,7 +3,7 @@
 // 疑忌的试验只画一碗水、写上又洗掉的字、一碗大麦面、坛上的火；妻子和丈夫各是一点光，站着不动，身上发生的事不画。
 // 五分之一 = 五坛粮食之外再加一坛。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { camp12 } from './numbers-2.js';
 
 const RND = (() => { const r = seeded(405); return Array.from({ length: 900 }, () => r()); })(), PALE = '206,218,246', CLAY = '226,160,116';

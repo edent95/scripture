@@ -14,8 +14,8 @@
 //   T.stand T.tunic T.robe T.ephod T.breast T.turban T.sash T.cap T.breeches  圣衣，挂在木架上，不画穿的人；T.vest(x, y, k, now, o) 一整套（头巾放在右边矮凳上，占到 x + 132k；不要叠在领口上方，缩小看会像站着的人，圆帽也一样）。
 // 颜色：蓝 紫 朱红 三种线加细麻 = BLUE PURPLE SCARLET LINEN；基路伯只画成织出来的一对对翅膀；金 GOLD，银 SILVER，铜 BRONZE，皂荚木 ACACIA。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, MUD, SAND, WOOD } from './exodus-1.js';
-import { wildProps } from './exodus-16.js';
+import { AARON, CORE, MUD, SAND, WOOD } from './legacy/exodus-1.js';
+import { wildProps } from './legacy/exodus-16.js';
 
 export const BLUE = '104,146,238', PURPLE = '178,122,222', SCARLET = '238,100,86', LINEN = '240,232,212', SILVER = '214,226,244', BRONZE = '226,148,90', ACACIA = '204,156,104', GOAT = '176,158,150';
 const COL = [BLUE, PURPLE, SCARLET], DARK = { [BLUE]: '#28448c', [PURPLE]: '#55337c', [SCARLET]: '#8a2f30', [LINEN]: '#a59d90' };

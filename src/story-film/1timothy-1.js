@@ -7,7 +7,7 @@
 //   东西  tablets(x, y, h, { lit }) 两块石板；spear、shield、sword（放在地上或靠着墙）；staff(x, y, h) 直木杖；smoke(x, y, r, now, a, c) 散开的软烟
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { carve, cursive, rollEnd } from './1corinthians-1.js';
-import { eden } from './genesis-2.js';
+import { eden } from './legacy/genesis-2.js';
 import { BRONZE, CLAY, FAIR, IRON, LEAF, PAUL, RED, TIM, letterProps, scatter } from './philippians-1.js';
 
 export { BRONZE, CLAY, FAIR, IRON, LEAF, PAUL, RED, TIM, scatter };

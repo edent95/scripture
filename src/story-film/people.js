@@ -4,6 +4,7 @@ import { TAU, cl, lerp, seeded } from './kit.js';
 
 export const RN = (() => { const r = seeded(29); return Array.from({ length: 600 }, () => r()); })();
 
+/** 长相里的 bald：1 = 头顶稀疏的老人，后脑留一圈头发（要写 hair）；2 = 剃光头的比丘，整个头是肤色，例 { skin, cloth, …, bald: 2 }，hair 不用写。short: 1 = 短发，后颈不垂；trim: 1 = 修短的胡子（和 beard 一起写） */
 /** 接着上一刻写：同一个布景里没提到的，照上一刻的样子。rows = [正文里的几个字, 布景, 演几秒, 变到的样子] */
 export const chain = (START, rows) => { let set, p; return rows.map(([at, name, dur, q]) => { p = { ...(name === set ? p : START[name]), ...q }; set = name; return { at, set, dur, p }; }); };
 
@@ -34,15 +35,15 @@ export function cast(K, MORE = {}) {
     sun: { skin: '#f0a848', hair: '#c8641e', top: '#f7d271', edge: '#fff1c0', cloth: '#f7d271', shade: '#e3ad45', sash: '#f08a3c', crown: 1 },
     elder: { skin: '#a8714a', hair: '#e9e4da', top: null, edge: '#e8d3a0', cloth: '#efe0bf', shade: '#d3bf95', sash: '#8d5a34', beard: 1, bun: 1 },
     king: { skin: '#a56b45', hair: '#241a22', top: '#7d3f63', edge: '#f4cf7d', cloth: '#c96a4c', shade: '#a55039', sash: '#f0b451', crown: 1 },
-    king2: { skin: '#8f5b3b', hair: '#241a22', top: '#2f6b6a', edge: '#f4cf7d', cloth: '#e0b05a', shade: '#bd8d3d', sash: '#8b3b4a', crown: 1 },
+    king2: { skin: '#9a623f', hair: '#241a22', top: '#2f6b6a', edge: '#f4cf7d', cloth: '#e0b05a', shade: '#bd8d3d', sash: '#8b3b4a', crown: 1 },
     man: { skin: '#a26a44', hair: '#241b20', top: null, edge: '#e8d3a0', cloth: '#e8dcc2', shade: '#c9ba98', sash: '#5f8f7a' },
     farmer: { skin: '#94603d', hair: '#241b20', top: null, edge: '#e8d3a0', cloth: '#e7d6ae', shade: '#c4b083', sash: '#c25b3a', turban: '#d9713f' },
-    smith: { skin: '#8a563a', hair: '#1d1722', top: '#5d463c', edge: '#c9a26a', cloth: '#7c6a5a', shade: '#63533f', sash: '#c25b3a' },
+    smith: { skin: '#a56b45', hair: '#1d1722', top: '#5d463c', edge: '#c9a26a', cloth: '#7c6a5a', shade: '#63533f', sash: '#c25b3a' },
     woman: { skin: '#a87048', hair: '#1f1820', top: '#b23d5b', edge: '#f4cf7d', cloth: '#c94a68', shade: '#a23753', sash: '#f0b451', veil: '#e0708a', bun: 1 },
     woman2: { skin: '#9a633f', hair: '#1f1820', top: '#2e7f86', edge: '#f4cf7d', cloth: '#3a979c', shade: '#2b777c', sash: '#f0b451', veil: '#7cc4c0', bun: 1 },
     priest: { skin: '#ab7349', hair: '#241b20', top: null, edge: '#f2ecdc', cloth: '#f2ecdc', shade: '#d3cbb5', sash: '#e8a23c', bun: 1, thread: 1 },
     monk: { skin: '#a56c45', hair: '#3a2a26', top: null, edge: '#f0b451', cloth: '#dd7a35', shade: '#b95f26', sash: '#dd7a35', beard: '#4a3631', bun: 1, robe: 1 },
-    thug: { skin: '#7d4f3a', hair: '#161118', top: '#3c2a35', edge: '#6b4a4a', cloth: '#4a3540', shade: '#382832', sash: '#8a2f2f', turban: '#5a2530' },
+    thug: { skin: '#a26a44', hair: '#161118', top: '#3c2a35', edge: '#6b4a4a', cloth: '#4a3540', shade: '#382832', sash: '#8a2f2f', turban: '#5a2530' },
     child: { skin: '#a87048', hair: '#1f1820', top: null, edge: '#e8d3a0', cloth: '#e9b357', shade: '#c9913d', sash: '#5f8f7a' },
     ...MORE,
   };
@@ -79,11 +80,11 @@ export function cast(K, MORE = {}) {
       limb([sh, hd], c.skin, 8);
       // 头：不画五官
       put(hd[0], hd[1], 1, () => {
-        if (c.veil) { oval(-2.4, 0.4, 11.6, 13, c.veil); poly([[-13, 2], [-2, 10], [-8, 26], [-17, 22]], c.veil); } else { oval(-2, -1.4, 10.6, 11.4, c.hair); if (!c.bun) poly([[-12, -2], [-3, 8], [-6, 15], [-14, 11]], c.hair); }
-        oval(2, 0.8, 8.8, 10.2, c.skin); poly([[-9, -3], [-5, -10.6], [4, -12], [11, -5.4], [2, -6.2], [-3, -1], [-4.4, 4]], c.veil && !c.crown ? c.hair : c.hair);
-        if (c.beard) poly([[-3, 4], [10.8, 2], [9.4, 13], [4, 22], [-1, 12]], c.beard === 1 ? '#efe9dd' : c.beard);
+        if (c.veil) { oval(-2.4, 0.4, 11.6, 13, c.veil); poly([[-13, 2], [-2, 10], [-8, 26], [-17, 22]], c.veil); } else if (c.bald === 2) { oval(-1.2, -1.4, 10.2, 11.2, c.skin); oval(0.6, -0.6, 9.9, 11, c.skin); } else { oval(-2, -1.4, 10.6, 11.4, c.hair); if (!c.bun && !c.short) poly([[-12, -2], [-3, 8], [-6, 15], [-14, 11]], c.hair); }
+        oval(2, 0.8, 8.8, 10.2, c.skin); if (c.bald === 1) { oval(-0.4, -4.4, 10, 8.4, c.skin); poly([[-10.8, -3.6], [-6.4, -4], [-4.2, 0], [-4.4, 5], [-9, 8]], c.hair); for (const [x, y] of [[-6, -10.6], [-2, -12.2], [2.4, -12.2]]) limb([[x - 3, y + 1.6], [x + 1.6, y]], c.hair, 0.9); } else if (c.bald !== 2) poly([[-9, -3], [-5, -10.6], [4, -12], [11, -5.4], [2, -6.2], [-3, -1], [-4.4, 4]], c.veil && !c.crown ? c.hair : c.hair);
+        if (c.beard) poly(c.trim ? [[-6, 1.4], [-2.6, 2.6], [0.4, 7.2], [4.6, 6.4], [10.4, 7], [9.8, 11.4], [5, 14.8], [-1.8, 10.8]] : [[-5, 2.4], [-2.2, 3], [0.6, 7.4], [4.6, 6.4], [10.4, 7], [9.6, 13], [4.4, 21.4], [-1.6, 13.4]], c.beard === 1 ? '#efe9dd' : c.beard); // 从耳边沿下巴长，嘴以上留着脸；别再盖到鼻子，会像蒙面
         if (c.wrap) { oval(-2.6, -2.4, 11.4, 11.4, c.wrap); poly([[-13.6, -3], [-4, 2], [-5, 20], [-15, 17]], c.wrap); poly([[-9, -4], [-4, -11], [5, -12.4], [11, -6], [3, -6.6], [-3, -1.6]], c.wrap); limb([[-12.4, -5.4], [0, -8.4], [10.6, -7]], c.band ?? c.sash, 2.4); }
-        if (c.bun) oval(-3, -13, 5, 5, c.hair);
+        if (c.bun && c.bald !== 2) oval(-3, -13, 5, 5, c.hair);
         if (c.turban) { oval(0, -8, 12, 6.4, c.turban, -0.12); oval(-3, -12, 8, 4.4, c.turban, -0.2); }
         if (c.crown) { poly([[-9.4, -6], [11, -8], [11.4, -12.6], [-9, -10.8]], c.edge); poly([[0, -11.4], [4, -18.6], [7.6, -12]], c.edge); oval(4, -13, 1.6, 1.6, '#c2413c'); }
         if (c.feather) { limb([[-2, -11], [-7, -27]], '#3f7d5a', 1.6); oval(-7.6, -28, 4.6, 7.6, '#2f9a78', -0.35); oval(-7.6, -28.6, 2.6, 4.4, '#2a5fb0', -0.35); }

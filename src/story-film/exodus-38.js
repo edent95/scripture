@@ -3,11 +3,11 @@
 // 帐幕和院子到第 40 章才立起来，所以这一章的布和柱子都还放在地上，只试挂一两处。
 // 第 39、40 章共用的手艺布景在这里：workProps(K) 给出 锤 strike、坩埚 crucible、浇 pour、一他连得的锭 ingot 与 piles、匠棚 shop、烧红到冷 cool、量绳 cord。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, MUD, SAND, WOOD } from './exodus-1.js';
+import { AARON, CORE, MUD, SAND, WOOD } from './legacy/exodus-1.js';
 import { ACACIA, BLUE, BRONZE, GOAT, LINEN, PURPLE, SCARLET, SILVER } from './exodus-26.js';
 import { riteProps } from './exodus-29.js';
-import { BEZALEL, OHOLIAB } from './exodus-35.js';
-import { forge } from './exodus-36.js';
+import { BEZALEL, OHOLIAB } from './legacy/exodus-35.js';
+import { forge } from './legacy/exodus-36.js';
 
 export const BEZ = BEZALEL, OHO = OHOLIAB;
 const RND = (() => { const r = seeded(3811); return Array.from({ length: 1400 }, () => r()); })(), HOT = '255,214,120', EMBER = '240,120,60';

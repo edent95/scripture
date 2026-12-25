@@ -2,7 +2,7 @@
 // 年 = 路边一年种一棵、一年比一年高的树；月 = 一串月亮；天 = 一次次日出，每天草垫旁多放一块小石头。
 // 究竟的智慧 = 最后一根绳子断了，整个人和天地都金了；不还者 = 还牵着一点细线，但人已经升到天上一片开花的地，下来的路收掉了。
 import { GOLD, L, LAMP, PALE, R, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, JADE, OCHRE, RND } from './lotus-sutra-2.js';
+import { BODHI, JADE, OCHRE, RND } from './legacy/lotus-sutra-2.js';
 import { satiProps } from './satipatthana-1.js';
 
 export const BEATS = [

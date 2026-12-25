@@ -1,7 +1,7 @@
 // 《历代志上》第 9 章故事版的画面：回来的人。这一章的家谱是一个砍过的树桩又发新枝；后半章是守殿的人的一天一夜。
 // 光：回来的人 蓝白；犹大 橙，便雅悯、以法莲、玛拿西 照约书亚记的 TRIBE；祭司与利未人 米白；守门的人 暖黄白；非尼哈 米白大一点；大卫 金、额带，撒母耳 米黄；扫罗 紫、窄额带，约拿单 青绿。上帝没有样子，只有从上面来的金光。
 import { GOLD, L, LAMP, PALE, R as RR, cl, lerp, makeFilm, ramp } from './kit.js';
-import { TRIBE } from './joshua-1.js';
+import { TRIBE } from './legacy/joshua-1.js';
 import { tongues } from './genesis-10.js';
 import { BARK, KING, LEAF, RND } from './1chronicles-1.js';
 import { JUDAH } from './1chronicles-2.js';

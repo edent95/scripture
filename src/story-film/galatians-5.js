@@ -1,7 +1,7 @@
 // 《加拉太书》第 5 章的画面：轭与自由；赛跑、面酵、绊脚石；爱人如己；灵与肉体两股力量；肉体的行为；一棵树上的九样果子。
 // 光色照第 1 章：保罗 橙，众人 蓝白，基督与上帝给的、灵所带来的 金，搅扰的人与肉体的欲望 红。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
-import { CLAY, FAIR, LEAF, PAUL, RED, WARM, galProps } from './galatians-1.js';
+import { CLAY, FAIR, LEAF, PAUL, RED, WARM, galProps } from './legacy/galatians-1.js';
 
 export const BEATS = [
   { at: '不要再被奴役的轭', set: 'yoke', dur: 8, p: {} },

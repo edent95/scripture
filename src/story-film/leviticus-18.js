@@ -2,9 +2,9 @@
 // 只画一户户分开的帐篷、垂下来的帘子、各自的灯；不画身体，不画人挨近人。
 // 摩洛只画远处一堆火，孩子 = 小光，被家里人护住，没有走过去。那地把人吐出来 = 灯一户户灭、光一串串往外走。
 import { GOLD, L, LAMP, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { dwell, MOTHER } from './leviticus-12.js';
-import { priestly, GIRL } from './leviticus-10.js';
+import { priestly, GIRL } from './legacy/leviticus-10.js';
 import { STRANGER } from './leviticus-17.js';
 
 const RND = (() => { const r = seeded(1818); return Array.from({ length: 900 }, () => r()); })();

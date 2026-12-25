@@ -6,7 +6,7 @@
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { BLOOD, CLAY, EVIL, GREY, LEAF, RND, WARM, flock, johnKit } from './1john-1.js';
 import { things } from './1john-2.js';
-import { STONE, WOOD } from './luke-1.js';
+import { STONE, WOOD } from './legacy/luke-1.js';
 import { kit as jamesKit } from './james-1.js';
 
 export const PETER = '236,158,96', SEER = '190,176,240', SOIL = '#2b2638';

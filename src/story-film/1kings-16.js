@@ -1,104 +1,239 @@
-// 《列王纪上》第 16 章故事版的画面：北国几次换王，暗利买山建撒玛利亚，亚哈娶耶洗别，立起巴力的殿和坛。
-// 光：巴沙 = 砖红，以拉 = 浅珊瑚，心利 = 橄榄绿，暗利 = 琥珀，提比尼 = 浅薄荷，亚哈 = 紫，耶洗别 = 玫红；作王的都加窄金额带。先知耶户 = 淡绿白，撒玛 = 灰紫。
-import { L, LAMP, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AHAB, IVORY, JEZEBEL, STONE, WOOD } from './1kings-17.js';
-import { divided } from './1kings-12.js';
-import { BAASHA } from './1kings-15.js';
+// 《列王纪上》第 16 章，「讲成故事」的写法：北国的王座上换了一个又一个人，路却没有换；最后坐上去的是亚哈，西顿来的耶洗别在他旁边。
+// 死都不画：杯子滚到桌下，窗里的灯灭了，王宫在烧（里面没有人影），耶利哥的城门关上了。先知替上帝传话只用上面来的光。
+// 布景在 kings-stage.js、david-stage.js；得撒的大殿、军营、烧过的宫、耶利哥写在本章。镜头：p 里的 cx、cy、z，cast 是演员表（写法见 kings-stage.js 的 storyboard）。
+import { cl, lerp, ramp, makeFilm } from './kit.js';
+import { FOLK, bibleStage } from './bible-stage.js';
+import { RN } from './people.js';
+import { COURT, IVORY, KINGS_FOLK, kingsStage, storyboard } from './kings-stage.js';
 
-export const OMRI = '246,190,84';
-const JEHU = '206,240,214', ELAH = '248,166,146', ZIMRI = '186,206,92', TIBNI = '150,226,190', SHEMER = '196,186,216', HIEL = '226,196,150', SON = '255,240,214';
-const RND = (() => { const r = seeded(16016); return Array.from({ length: 1000 }, () => r()); })();
-
-export const BEATS = [
-  { at: '我把你从尘土里高举起来', set: 'dustking', dur: 7.5, p: {} },
-  { at: '使你的家像尼八的儿子耶罗波安的家一样', set: 'same', dur: 7.5, p: {} },
-  { at: '他的儿子以拉接着作王', set: 'elah', dur: 7, p: {} },
-  { at: '在得撒管家的家里喝酒', set: 'drunk', dur: 7, p: {} },
-  { at: '管一半战车的长官心利', set: 'zimri', dur: 7.5, p: {} },
-  { at: '就杀了巴沙的全家', set: 'wiped', dur: 7.5, p: {} },
-  { at: '心利只作了七天王', set: 'seven', dur: 7.5, p: {} },
-  { at: '当天就在营里立他们的统帅暗利作王', set: 'camp', dur: 7.5, p: {} },
-  { at: '放火烧了王宫', set: 'fire', dur: 8, p: {} },
-  { at: '百姓分成了两半', set: 'halves', dur: 7, p: {} },
-  { at: '跟随暗利的人胜了', set: 'won', dur: 7, p: {} },
-  { at: '买下了一座山', set: 'buy', dur: 7.5, p: {} },
-  { at: '他在山上建了城', set: 'built', dur: 8, p: {} },
-  { at: '儿子亚哈接着作王', set: 'ahab', dur: 7, p: {} },
-  { at: '西顿人的公主耶洗别', set: 'jezebel', dur: 7.5, p: {} },
-  { at: '为巴力建了殿', set: 'baal', dur: 8, p: {} },
-  { at: '希伊勒重建了耶利哥', set: 'jericho', dur: 8, p: {} },
-  { at: '从前约书亚说过', set: 'joshua', dur: 7.5, p: {} },
-];
-const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
-
-const sets = (K) => {
-  const { at, ell, fill, g, ink, palm, path, seg, sky } = K;
-  const S = divided(K), { above, ashlar, bigAltar, box, chariot, coast, couch, crown, curve, day, doorway, dust, fade, fire, folks, haze, hut, idol, ivoryHall, king, land, one, out: ringOut, prints, pts, samaria, say, shape, smoke, spear, tomb, tower, village, vision, who, wild } = S;
-  const baasha = (x, y, r, now, a = 1) => king(x, y, r, now, BAASHA, a), omri = (x, y, r, now, a = 1) => king(x, y, r, now, OMRI, a);
-  const out = (x, y, r, c, a = 1) => { haze(x, y, r * 5, r * 4, 0.35 * a, c); ringOut(x, y, r, c, a); ell(x, y, r, r); ink(c, a, 1.8); };
-  /** 额带从一处移到另一处；(x, y) 是光点中心，r 光点大小 */
-  const pass = (x0, y0, x1, y1, r, k, a = 1) => crown(lerp(x0, x1, k), lerp(y0, y1, k) - r * 1.2 - Math.sin(k * Math.PI) * 30, r / 8.5, a);
-  const dying = (x, y, r, now, c, k) => { if (k < 0.98) who(x, y, lerp(r, r * 0.5, k), now, c, 1 - k); if (k > 0.5) out(x, y, r * 0.82, c, (k - 0.5) * 2); };
-  /** 秤：挂在一根横木上的两只浅盘，tilt 歪向哪边 */
-  const scale = (x, y, k, tilt, left, right) => at(x, y, 0, () => { g.scale(k, k); shape([[-96, -88], [0, -96, 96, -88]]); ink(WOOD, 1, 6); for (const e of [-92, 92]) { shape([[e, -88], [e * 1.03, -40, e * 0.98, 30]]); ink(WOOD, 1, 5); } seg(0, -92, 0, -66, '236,206,160', 1, 1.8); const pan = (e, f) => { const u = e * 56 * Math.cos(tilt), v = -66 + e * 56 * Math.sin(tilt); for (const d of [-20, 0, 20]) seg(u, v, u + d, v + 48, '236,206,160', 0.9, 1.1); f(u, v + 46); shape([[u - 23, v + 47], [u - 14, v + 60, u, v + 60], [u + 14, v + 60, u + 23, v + 47]]); g.closePath(); fill('#7a5234'); ink('246,206,150', 1, 1.5); }; at(0, -66, tilt, () => { shape([[-60, -1], [0, -6, 60, -1], [0, 5, -60, -1]]); g.closePath(); fill('#8a6238'); ink(WOOD, 1, 1.4); }); pan(-1, left); pan(1, right); });
-  const lumps = (x, y, n) => { for (let m = 0; m < n; m++) { const u = x + ((m * 7) % 29) - 14, v = y - Math.floor(m / 4) * 5; path([[u - 5, v + 1], [u - 4, v - 5], [u + 2, v - 7], [u + 6, v - 2], [u + 4, v + 1]]); g.closePath(); fill('#c3cde2'); ink('250,252,255', 1, 1); } };
-  const palace = (x, y, k, now, lit, f = 0) => { S.cedarHouse(x, y, k, now, { lit: Math.max(lit, f * 0.9), win: Math.max(lit, f) }); if (f > 0.02) { for (const [u, v, z] of [[-60, -74, 1.5], [-14, -4, 1.7], [30, -114, 1.6], [66, -76, 1.4], [-34, -74, 1.8], [50, -46, 1.1]]) fire(x + u * k, y + v * k, z * k * f, now + u, f); smoke(x, y - 120 * k, 120, now, f, 1.8); } };
-  return {
-    dustking({ now, s }) {
-      day(0.35); wild(158); const k = ramp(s, 1, 4.4); above(214, k, now); dust(214, 252, 90, now, 1 - 0.5 * k); for (let n = 0; n < 34; n++) { const q = (((now * 0.22 + RND[n]) % 1) + 1) % 1; ell(214 + (RND[n + 40] - 0.5) * 80, lerp(258, 180, q * k), 1.9, 1.5); fill(`rgba(214,176,130,${0.8 * k * Math.sin(Math.PI * q)})`); } const y = lerp(250, 196, k); who(214, y, lerp(8, 13, k), now, BAASHA, lerp(0.45, 1, k)); crown(214, y - 15.6, 1.53, ramp(s, 4, 5.4)); who(76, 236, 11, now, JEHU); say(76, 236, -0.15, now, JEHU, ramp(s, 0.4, 1.4), 80, 18, 0.4);
-    },
-    same({ now, s }) {
-      sky(1); land(162); const k = ramp(s, 2, 6); S.cedarHouse(96, 214, 0.74, now, { lit: 0, win: 0 }); for (let n = 0; n < 6; n++) out(48 + n * 20, 232 + (n % 2) * 12, 4.6, '244,156,88', 0.8); S.cedarHouse(296, 214, 0.74, now, { lit: 1 - k, win: 1 - k }); for (let n = 0; n < 6; n++) { const q = ramp(s, 2 + n * 0.5, 3 + n * 0.5), x = 248 + n * 20, y = 232 + (n % 2) * 12; if (q < 0.98) one(x, y, BAASHA, lerp(6, 3, q), 1 - q, now); if (q > 0.5) out(x, y, 4.6, BAASHA, (q - 0.5) * 1.6); } baasha(238, 262, 12, now); who(160, 262, 11, now, JEHU); say(160, 262, 0, now, JEHU, 1 - 0.5 * k, 50, 16, 0.4);
-    },
-    elah({ now, s }) {
-      day(0.2); land(156); S.hill(330, 116, 150, 200, '#223050'); village(330, 134, 0.56, 0.8, now, 0.3); const c = ramp(s, 1, 3), k = ramp(s, 3.2, 5.6); tomb(100, 236, 1); out(102, 218, 6.4, BAASHA); if (c > 0.01) tomb(100, 236, 1, { shut: c }); who(252, 246, 12, now, ELAH); pass(102, 186, 252, 246, 12, k); folks(pts(14, 330, 260, 60, 12, 5), now, { r: 5 });
-    },
-    drunk({ now, s }) {
-      hut(now, 0.55); ell(210, 258, 116, 17); fill('#4a3a34'); ink(WOOD, 1, 1.4); for (const [x, y, k, r] of [[126, 262, 1.1, 0], [158, 254, 0.9, 0], [262, 256, 1, 0], [296, 262, 1.1, 0]]) S.flask(x, y, k, r); const t = ramp(s, 1.6, 3.2); at(214, 258, 1.35 * t, () => S.flask(0, 0, 0.9)); fade(t, () => { ell(246, 262, 26 * t, 5 * t); fill('#8c4468'); ink('240,170,206', 0.9, 1); }); for (let n = 0; n < 3; n++) { S.bowl(186 + n * 22 + (n > 1 ? 26 : 0), 266, 0.6, 0, 1); } const w = Math.sin(now * 1.7) * 14 * ramp(s, 1, 3), v = Math.sin(now * 2.6) * 4; king(206 + w, 214 + v, 13, now, ELAH, 0.8 + 0.2 * Math.sin(now * 3)); who(330, 226, 9, now, '196,196,176'); S.lamp(70, 210, now, 1, 1.6);
-    },
-    zimri({ now, s }) {
-      sky(0.9); land(158); for (let n = 0; n < 4; n++) chariot(-60 + n * 94 - (n % 2) * 8, 196 + (n % 2) * 12, 0.6, now, { run: 0, c: '#46552c', line: ZIMRI, coat: ['#3c4350', LAMP, ZIMRI] }); S.house(312, 254, 1.3, now, { lit: 1 }); const t = ramp(s, 0.4, 3), k = ramp(s, 3.6, 5), u = ramp(s, 5.2, 6.8), x = lerp(60, 246, t); prints((q) => [lerp(60, 240, q), 268], t, ZIMRI, 1.1, 0.12); dying(312, 240, 11, now, ELAH, k); who(x, 254, 12, now, ZIMRI); pass(312, 240, x, 254, 12, u);
-    },
-    wiped({ now, s }) {
-      const k = ramp(s, 0.6, 6); sky(1 - 0.2 * k); land(150); const H = [[56, 196, 0.72], [156, 186, 0.62], [250, 192, 0.68], [350, 200, 0.74], [470, 196, 0.7], [-60, 200, 0.74]]; H.forEach(([x, y, z], n) => { const q = ramp(s, 0.8 + n * 0.9, 1.8 + n * 0.9); S.house(x, y, z, now, { lit: 1 - q }); for (let m = 0; m < 3; m++) { const X = x - 22 + m * 22, Y = y + 13 + (m % 2) * 9; if (q < 0.98) one(X, Y, BAASHA, lerp(5.8, 3, q), 1 - q, now); if (q > 0.5) out(X, Y, 4.6, BAASHA, (q - 0.5) * 1.6); } }); const x = lerp(20, 360, ramp(s, 0.4, 6.4)); prints((q) => [lerp(20, x - 10, q), 258], 1, ZIMRI, 1.1, 0.07); king(x, 246, 12.5, now, ZIMRI);
-    },
-    seven({ now, s }) {
-      const q = cl(s / 6.6) * 7, i = Math.min(6, Math.floor(q)), u = q >= 7 ? 1 : q - i; day(0.25 + 0.2 * Math.sin(u * Math.PI)); land(170); palace(200, 236, 1.1, now, 0.8); king(150, 256, 12.5, now, ZIMRI, 1 - 0.45 * ramp(s, 5, 7)); for (let n = 0; n < 7; n++) { const t = n / 6, x = lerp(20, 380, t), y = 116 - Math.sin(t * Math.PI) * 66; if (n < i || q >= 7) { fade(0.5, () => S.sun(x, y, 7, now)); } else if (n === i) { S.sun(x, y, 11, now); } }
-    },
-    camp({ now, s }) {
-      day(0.35); wild(150); S.hebron(330, 168, 0.4, now, { lit: 0.6, gate: 0.1 }); for (const [x, y, k] of [[40, 190, 1.3], [110, 180, 1.1], [186, 184, 1.2], [-40, 196, 1.4], [262, 190, 1.1]]) S.booth(x, y, k * 1.15, 0.8); const k = ramp(s, 2.6, 5); folks(pts(48, 200, 246, 190, 32, 7).filter(([x, y]) => Math.hypot((x - 200) / 36, (y - 236) / 20) > 1), now, { r: 5.2 }); for (let n = 0; n < 12; n++) { const x = 30 + n * 31, y = 236 + (n % 3) * 12; if (Math.abs(x - 200) > 30) spear(x, y, lerp(28, 38, k), 1); } who(200, 234, 13, now, OMRI); crown(200, lerp(120, 218.4, k), 1.53, ramp(s, 2, 3)); haze(200, 230, 110, 60, k, OMRI);
-    },
-    fire({ now, s }) {
-      sky(0.9); land(170); const f = ramp(s, 2.6, 5.2); haze(212, 130, 220, 140, 0.9 * f, '255,140,70'); palace(212, 216, 1.15, now, 0.6, f); if (s < 3.4) king(lerp(120, 196, ramp(s, 0.4, 2.6)), lerp(236, 206, ramp(s, 0.4, 2.6)), 11, now, ZIMRI, 1 - ramp(s, 2.6, 3.4)); if (f > 0.6) out(302, 222, 8, ZIMRI, (f - 0.6) * 2.5); ashlar(L, 74, 244, 3, 11); ashlar(330, R, 244, 3, 11, 2); for (const e of [74, 330]) tower(e, 246, 26, 62); omri(lerp(-20, 110, ramp(s, 0, 2)), 272, 12, now); folks(pts(26, 240, 270, 150, 9, 4), now, { r: 5 }); for (let n = 0; n < 7; n++) spear(130 + n * 38, 274, 30, 1);
-    },
-    halves({ now, s }) {
-      day(0.4); land(150); village(200, 170, 0.6, 0.7, now, 0.2); const k = ramp(s, 1.2, 5.6), P = pts(60, 200, 234, 90, 34, 7); folks(P.map(([x, y], n) => { const e = n % 2 ? 1 : -1; return [lerp(x, 200 + e * (92 + (x - 200) * 0.7 * e * (e > 0 === x > 200 ? 0.6 : -0.4)), k), y]; }), now, { r: 5.2 }); who(lerp(-20, 44, ramp(s, 0, 2)), 206, 12.5, now, TIBNI); who(lerp(420, 356, ramp(s, 0, 2)), 206, 12.5, now, OMRI);
-    },
-    won({ now, s }) {
-      day(0.4); land(150); village(200, 170, 0.6, 0.7, now, 0.2); const k = ramp(s, 0.6, 4), d = ramp(s, 3, 4.6); const P = pts(60, 0, 234, 74, 34, 7); folks(P.map(([x, y], n) => n % 2 ? [x * 0.8 + 292, y] : [lerp(108, n % 6 === 0 ? 108 : 220, n % 6 === 0 ? 0 : k) + x * 0.7, y]), now, { r: 5.2 }); dying(44, 210, 12, now, TIBNI, d); who(lerp(356, 300, k), 208, 13.5, now, OMRI); crown(lerp(356, 300, k), 191.8, 1.59, ramp(s, 4.8, 6.4));
-    },
-    buy({ now, s }) {
-      day(0.5); land(160); S.hill(206, 84, 220, 232, '#2a4456'); for (let n = 0; n < 22; n++) S.olive(60 + n * 14 + RND[n] * 10, 200 - Math.max(0, 74 - Math.abs(206 - 60 - n * 14) * 0.9) + RND[n + 30] * 22, 0.42, now); const w = ramp(s, 1.4, 4.4); scale(206, 262, 0.92, lerp(0.22, 0, w), (u, v) => lumps(u, v, Math.round(1 + w * 11)), (u, v) => { box(u - 12, v - 14, 24, 15, '#59607c', STONE, 1, 1.2); }); omri(52, 246, 12.5, now); who(362, 246, 11.5, now, SHEMER); for (let n = 0; n < 5; n++) { const q = ramp(s, 0.8 + n * 0.5, 2.2 + n * 0.5); if (q > 0 && q < 1) at(lerp(64, 146, q), lerp(238, 238, q) - Math.sin(q * Math.PI) * 24, 0, () => lumps(0, 0, 1)); }
-    },
-    built({ now, s }) {
-      day(0.45); land(170); const w = ramp(s, 0.4, 3.4), v = ramp(s, 2.6, 6.6); g.save(); g.beginPath(); g.rect(L, 234 - 1.28 * lerp(82, 190, Math.max(w * 0.3, v)), R - L, 600); g.clip(); samaria(206, 234, 1.28, now, { lit: 0.9 * ramp(s, 5, 7), ivory: v > 0.01 ? 1 : 0, wall: w }); g.restore(); for (let n = 0; n < 12; n++) { const q = s >= 8 ? n / 12 : (((s * 0.12 + n / 12) % 1) + 1) % 1, x = lerp(60, 170, q), y = lerp(238, 134, q); one(x, y, LAMP, lerp(5, 3.4, q), 1, now); if (n % 2) box(x + 4, y - 9, 9, 6, '#5b6482', IVORY, 1, 0.9); } omri(330, 252, 12.5, now); who(368, 258, 9, now, SHEMER, 0.8);
-    },
-    ahab({ now, s }) {
-      ivoryHall(now, { win: 330, view: () => { sky(1); } }); couch(190, 242, 1.3); const k = ramp(s, 1, 2.8), u = ramp(s, 3.2, 5.6); dying(180, 180, 12, now, OMRI, k); who(296, 230, 12, now, AHAB); pass(180, 180, 296, 230, 12, u); haze(296, 230, 80, 60, 0.8 * ramp(s, 5, 6.6), AHAB);
-    },
-    jezebel({ now, s }) {
-      day(0.5); coast(now, 168); S.zarephath(40, 206, 0.6, now, 0.8); samaria(330, 214, 0.62, now, { lit: 0.9 }); const P = curve([60, 214], [120, 280], [210, 262], [290, 236]), t = ramp(s, 0.4, 6.4); prints(P, t, JEZEBEL, 1.1, 0.05); for (let n = 5; n > 0; n--) { const q = t - n * 0.07; if (q > 0) { const [x, y] = P(q); if (n % 2) { S.donkey(x, y + 4, 0.6, 1, now, { walk: t < 0.99 ? 1 : 0 }); S.sack(x - 2, y - 14, 0.5); } else one(x, y, '244,170,190', 5.6, 1, now); } } const [x, y] = P(t); king(x, y - 8, 12, now, JEZEBEL); king(330, 238, 12, now, AHAB);
-    },
-    baal({ now, s }) {
-      day(0.25); land(162); const a = ramp(s, 0.2, 2.8), b = ramp(s, 2.6, 4.4), c = ramp(s, 4.2, 5.8); { const h = Math.ceil(a * 9); ashlar(200, 344, 222, h, 11, 0, 2); if (a > 0.95) { box(192, 116, 160, 9, '#7a5a3a', WOOD, 1, 1.4); box(248, 158, 48, 64, '#0a1022', IVORY, 1, 2); haze(272, 196, 40, 44, 0.9 * b, '255,150,80'); S.idol(272, 218, 1.15, 1); for (const e of [240, 304]) { box(e - 5, 146, 10, 76, '#8a6a50', IVORY, 1, 1.2); box(e - 8, 141, 16, 6, '#8a6a50', IVORY, 1, 1.2); } } } fade(b, () => bigAltar(116, 240, 0.72, now, { fire: b, smoke: b })); at(374, 240, 0.9 * (1 - c), () => fade(c, () => idol(0, 0, 2, 2))); king(200, 252, 12, now, AHAB); king(232, 256, 11.5, now, JEZEBEL); folks(pts(18, 190, 278, 190, 6, 5), now, { r: 4.6 });
-    },
-    jericho({ now, s }) {
-      day(0.35); wild(150); for (const [x, y, h] of [[24, 186, 66], [48, 194, 54], [378, 190, 64], [354, 182, 48], [-40, 190, 60], [450, 190, 60]]) palm(x, y, h, 0.95); const a = ramp(s, 0.2, 2.2), b = ramp(s, 2.6, 5), d1 = ramp(s, 1.6, 2.8), d2 = ramp(s, 5.4, 6.8); ashlar(96, 176, 222, Math.ceil(a * 1 + b * 5), 12); ashlar(228, 308, 222, Math.ceil(a * 1 + b * 5), 12, 1); if (b > 0.8) for (const e of [96, 178, 226, 308]) tower(e, 223, 24, 92 * ramp(b, 0.8, 1) + 1); if (b > 0.95) fade(ramp(s, 5, 6), () => { doorway(202, 222, 26, 62, 0.15); for (const e of [-1, 1]) box(202 + (e < 0 ? -12 : 1), 162, 11, 60, '#7a5638', WOOD, 1, 1.2); }); who(338, 246, 11.5, now, HIEL); dying(126, 244, 9, now, SON, d1); dying(204, 252, 7.5, now, SON, d2); // 立根基时灭了一盏，安城门时又灭了一盏
-    },
-    joshua({ now, s }) {
-      sky(1); land(156); ashlar(96, 176, 206, 6, 9); ashlar(228, 308, 206, 6, 9, 1); for (const e of [96, 178, 226, 308]) tower(e, 207, 20, 72); doorway(202, 206, 26, 48, 0.2); for (const [x, y, h] of [[40, 180, 60], [364, 184, 58]]) palm(x, y, h, 0.95); who(338, 236, 11, now, HIEL, 0.7); out(126, 230, 7.4, SON); out(204, 238, 6.2, SON); const k = ramp(s, 0.4, 2.6), d = ramp(s, 3, 6); vision(200, 74, 150, 62, k, () => { g.fillStyle = '#3a3140'; g.fillRect(40, 96, 320, 40); seg(40, 96, 360, 96, STONE, 0.6, 1); palm(92, 104, 40, 0.8); palm(306, 104, 38, 0.8);  for (let n = 0; n < 24; n++) { const u = 200 + (RND[n + 200] - 0.5) * 150, y0 = 68 + RND[n + 230] * 20, v = lerp(y0, 98 + RND[n + 260] * 10, d); at(u, v, RND[n + 290] * 2 * d, () => box(-7, -5, 14, 9, '#5b6482', IVORY, 0.9, 1)); } who(118, 100, 7, now, '170,226,255'); say(118, 100, 0, now, '170,226,255', 1, 40, 10, 0.4); });
-    },
+// —— 这几章共用的零件（上 16 章、下 10 章、下 21 章各放一份，内容一样）——
+const Q = (base, more) => ({ ...FOLK[base], ...more });
+const m1 = (x) => ((x % 1) + 1) % 1;
+const F0 = [['#c9b48a', '#a6916a'], ['#8a9a8f', '#6a7a70'], ['#a86a7a', '#86505f'], ['#5a8a94', '#437079'], ['#b98a5a', '#93693f'], ['#d8c9a8', '#b5a582'], ['#7f8f5a', '#626f44'], ['#8f7f9a', '#6e6079']];
+const SUNS = { day: [330, 40, 15], dawn: [330, 124, 17], dusk: [80, 124, 19], night: [320, 24, 10] }, RANGE = { day: ['#a9b596', '#8c9f78'], dawn: ['#a8909a', '#8c7f7c'], dusk: ['#7f4d68', '#64405f'], night: ['#28305a', '#20274b'] };
+const parts = (K, MORE = {}) => {
+  const S = bibleStage(K, { ...KINGS_FOLK, ...MORE }), G = kingsStage(S), { g } = K, { poly, limb, box, oval, glow, fade, put, lens, person, blaze, sky, ridge, flat } = S;
+  const br = (now, o = 0) => Math.sin(now * 1.25 + o) * 0.5, odd = (n) => ((n % 2) + 2) % 2, same = (c) => c;
+  const veil = (a, c = '14,14,48') => { if (a > 0.01) { g.fillStyle = `rgba(${c},${cl(a)})`; g.fillRect(-1700, -1000, 4000, 2600); } };
+  /** 远处的一个人。i 换衣服；walk 走路的相位；bow 弯腰；white 1 = 白礼服 */
+  const mini = (x, y, k, i = 0, { face = 1, walk = null, bow = 0, white = 0, t = same } = {}) => put(x, y, k, () => {
+    const [c, d] = white ? ['#f1eadb', '#cfc5b2'] : F0[((i % 8) + 8) % 8], w = walk === null ? 0 : Math.sin(walk + i) * 5, sk = i % 3 ? '#a26a44' : '#8a563a', hr = i % 5 === 2 ? '#d9d2c4' : '#2a1c1a';
+    limb([[-3, -8], [-3 - w, -1]], t('#7a4f34'), 4); limb([[3, -8], [3 + w, -1]], t('#7a4f34'), 4);
+    g.save(); if (bow) g.transform(1, 0, -0.5 * bow, 1, 0, 0);
+    poly([[-8, -44], [7, -44], [10, -5], [-10, -5]], t(c)); poly([[-8, -44], [-3, -44], [-5, -5], [-10, -5]], t(d)); limb([[-8, -26], [8, -26]], t(white ? '#b8433a' : d), 3); limb([[4, -40], [9, -30], [12, -25 + w * 0.4]], t(c), 5);
+    oval(1, -52, 6.6, 7.6, t(sk)); if (white) { oval(-1, -56, 7.4, 5.4, t(hr)); limb([[-7, -55], [6, -57]], t('#b8433a'), 2.6); } else if (i % 2) { const [e] = F0[(i * 3 + 1) % 8]; oval(-1, -54, 7.4, 7, t(e)); poly([[-8, -54], [-2, -50], [-4, -38], [-10, -40]], t(e)); oval(3.4, -51, 4.6, 5.6, t(sk)); } else { oval(-1, -56, 7, 5, t(hr)); if (i % 4 === 0) oval(4, -46, 4.4, 4.6, t(hr)); }
+    g.restore();
+  }, 0, face);
+  const crowd = (x0, x1, y, k, now, { rows = 2, step = 25, ...o } = {}) => { for (let r = 0; r < rows; r++) for (let x = x0 + (r % 2) * step * 0.5, n = 0; x < x1; x += step, n++) mini(x + RN[(n * 7 + r * 31) % 300] * 7, y + r * 9 + Math.sin(now * 1.3 + n) * 0.4, k * (0.9 + RN[(n + r * 17) % 300] * 0.16) * (1 + r * 0.05), n * 3 + r * 5, o); };
+  /** 一队走着的人，领头的在 (x, y) */
+  const file = (x, y, k, now, n, { face = 1, gap = 24, dy = 0, dk = 0, ...o } = {}) => { for (let i = n - 1; i >= 0; i--) mini(x - face * i * gap, y + dy * i + (i % 3) * 2 * k, k * (0.92 + RN[i + 40] * 0.14) * (1 + dk * i), i * 3 + 1, { face, walk: now * 4.6, ...o }); };
+  const spear = (x, y, h = 116, t = same) => { limb([[x, y], [x, y - h]], t('#7a5236'), 2.8); poly([[x, y - h - 15], [x + 4.4, y - h], [x - 4.4, y - h]], t('#e6dcc0')); };
+  /** 站岗的兵 */
+  const guard = (x, y, { k = 1, face = 1, now = 0, who = 'northguard', ...o } = {}) => { person(who, x, y, { k, face, h1: [15, -58], breath: br(now, x), ...o }); spear(x + face * 15 * k, y, 122 * k); };
+  /** 伸进画面的一只胳膊：从 a 到 b */
+  const arm = (a, b, c, d, sk = '#b57c55', w = 26) => { const m = [lerp(a[0], b[0], 0.55), lerp(a[1], b[1], 0.55) + 8], e = [lerp(m[0], b[0], 0.35), lerp(m[1], b[1], 0.35)]; limb([a, m, b], sk, w * 0.62); limb([a, m, e], c, w); limb([[e[0] - 1, e[1] - w * 0.4], [e[0] + 1, e[1] + w * 0.4]], d, 4); oval(b[0], b[1], w * 0.44, w * 0.36, sk); };
+  /** 亚舍拉木柱：刻着树叶的高木头，底 (x, y) */
+  const pole = (x, y, k, t = same, rot = 0) => put(x, y, k, () => { box(-10, -5, 20, 5, t('#6d3f27'), 1); box(-5, -122, 10, 118, t('#8f5634'), 3); box(1, -122, 4, 118, t('#74432a')); for (const q of [-30, -58, -86]) limb([[-6, q], [6, q]], t('#e0a840'), 3); poly([[-15, -118], [0, -148], [15, -118], [6, -108], [-6, -108]], t('#a8683a')); limb([[0, -141], [0, -112]], t('#e0a840'), 2.4); for (const e of [-1, 1]) limb([[0, -112], [e * 15, -124], [e * 20, -114]], t('#a8683a'), 4); }, rot);
+  /** 烧香的坛，底 (x, y)；a 0 = 没点 */
+  const incense = (x, y, k, now, t = same, a = 1) => { put(x, y, k, () => { box(-17, -30, 34, 30, t('#c4ac84'), 1); box(-20, -36, 40, 8, t('#dcc7a0'), 1); for (const e of [-1, 1]) poly([[e * 20, -35], [e * 20, -45], [e * 12, -35]], t('#dcc7a0')); }); if (a > 0.03) { blaze(x, y - 35 * k, 14 * k, 13 * k * a, now + x, 1); for (let n = 0; n < 7; n++) { const u = m1(now * 0.07 + n / 7); oval(x + Math.sin(u * 4) * 7 * k + u * 18 * k, y - 46 * k - u * 84 * k, (4 + u * 11) * k, (6 + u * 9) * k, `rgba(226,214,214,${0.24 * a * Math.sin(Math.PI * u)})`); } } };
+  /** 立着的石柱（拜神用） */
+  const stele = (x, y, k, t = same, rot = 0) => put(x, y, k, () => { poly([[-15, 0], [-13, -84], [-8, -97], [2, -101], [10, -95], [14, -82], [16, 0]], t('#a8998c')); poly([[6, 0], [6, -98], [10, -95], [14, -82], [16, 0]], t('#867869')); limb([[-8, -62], [5, -64]], t('#867869'), 2); box(-20, -6, 40, 7, t('#6f6256'), 2); }, rot);
+  const stoneBits = (now, x0, x1, y, n, t = same, u = 1) => { for (let i = 0; i < n * u; i++) { const x = lerp(x0, x1, RN[i + 60]), c = 1 - Math.abs(x - (x0 + x1) / 2) / ((x1 - x0) / 2 + 1); put(x, y - RN[i + 90] * 34 * c, 1, () => { box(-15, -11, 30, 21, t(i % 3 ? '#a98a72' : '#c9ad8f'), 2); box(6, -11, 9, 21, t('#8a6e5a'), 2); }, (RN[i + 120] - 0.5) * 1.1); } };
+  /** 巴力庙外面：门正中 x = 210、门槛 y = 222。door 门开多少；lit 窗里的灯；ruin 拆了多少 */
+  const shrine = (v, now, { time = 'day', door = 1, lit = 1, ruin = 0 } = {}) => {
+    const t = G.tone(time), dark = time === 'night' || time === 'dusk'; sky(time, v, now, { sun: SUNS[time], hills: RANGE[time], y: 186 }); lens(v, 0.6, () => G.town(v, 220, { time }));
+    lens(v, 1, () => {
+      box(-1600, 232, 3600, 1100, t('#bfa27a')); for (let n = 0; n < 30; n++) box(-500 + RN[n] * 1400, 246 + RN[n + 30] * 60, 16, 2, t('#a3865f'), 1);
+      if (ruin < 0.98) { for (let r = 0; r < 9; r++) for (let n = 0; n < 7; n++) { const h = r / 9 + RN[r * 7 + n + 200] * 0.12; if (h < ruin * 1.15 - 0.12 && ruin > 0.01) continue; const x = 84 + n * 36, y = 206 - (8 - r) * 21; if (r > 3 && n === 3 && ruin < 0.6) continue; box(x, y, 36.6, 21.6, t((n + r) % 3 ? '#b58a72' : '#a87d66')); box(x + 2, y + 18, 33, 2, t('#8d6552')); } }
+      if (ruin < 0.12) { box(74, 32, 272, 12, t('#7d3a38'), 1); box(74, 42, 272, 4, t('#e0a840')); for (const e of [84, 336]) poly([[e - 11, 33], [e - 15, 10], [e - 3, 24], [e + 3, 24], [e + 15, 10], [e + 11, 33]], t('#c9a27e')); }
+      if (ruin < 0.45) { for (const x of [118, 302]) { box(x - 9, 92, 18, 46, t('#7d3a38'), 2); box(x - 6, 95, 12, 40, '#2a1a24', 1); fade(lit, () => box(x - 6, 95, 12, 40, '#ffcf82', 1)); if (dark) glow(x, 114, 54, 0.5 * lit); }
+        box(172, 86, 76, 138, t('#7d3a38'), 2); box(180, 94, 60, 130, '#2a1a24'); fade(lit, () => box(180, 94, 60, 130, '#f2b860')); if (door > 0.05) glow(210, 170, 120, 0.5 * lit * door); for (const e of [-1, 1]) { const w = 30 * (1 - door * 0.82), x = e < 0 ? 180 : 240 - w; box(x, 94, w, 130, t('#7a4a2f')); for (const q of [112, 152, 196]) box(x, q, w, 5, t('#c9a04a')); } }
+      for (const x of [150, 270]) { const h = 176 * (1 - cl(ruin * 1.3) * 0.86); box(x - 9, 224 - h, 18, h, t('#d9b99a')); box(x + 3, 224 - h, 6, h, t('#b8957a')); box(x - 14, 218, 28, 8, t('#8a6e5a'), 1); if (ruin < 0.1) { box(x - 15, 44, 30, 8, t('#e0a840'), 1); for (const e of [-1, 1]) oval(x + e * 12, 56, 6, 6, t('#d9b99a')); } }
+      for (const [y, x, w, c] of [[222, 140, 140, '#d2b28e'], [230, 126, 168, '#c0a07c'], [238, 112, 196, '#a98a68']]) box(x, y, w, 9, t(c), 1);
+      if (ruin > 0.08) { const u = cl(ruin * 1.2); stoneBits(now, 80, 344, 240, 46, t, u); if (ruin < 0.98) for (let n = 0; n < 10; n++) { const q = m1(now * 0.25 + n / 10); oval(100 + n * 24, 230 - q * 90, 12 + q * 26, 9 + q * 18, `rgba(226,204,172,${0.34 * (1 - q)})`); } }
+    });
   };
+  /** 巴力庙里面：坛 x = 206，三根石柱在右边的台上。fire 坛上的火；lamps 灯 */
+  const nave = (v, now, { fire = 0.3, lamps = 1 } = {}) => lens(v, 1, () => {
+    box(-1600, -900, 3600, 1140, '#5f3a42'); for (let r = 0; r < 6; r++) for (let n = -12; n < 20; n++) if (RN[(r * 17 + n + 40) % 500] > 0.5) box(n * 62 + (r % 2) * 28, 34 + r * 30, 52, 24, '#6b444b', 3); box(-1600, 196, 3600, 42, '#47272f'); box(-1600, 193, 3600, 4, '#e0a840'); box(-1600, -900, 3600, 916, '#2c1a24'); box(-1600, 14, 3600, 10, '#7d3a38'); box(-1600, 236, 3600, 1100, '#8a6a5c'); box(-1600, 236, 3600, 3, '#47272f'); for (let x = -900; x < 1300; x += 84) limb([[x, 239], [(x - 200) * 1.8 + 200, 360]], '#765849', 1.4);
+    for (const x of [-250, -110, 60, 420, 560, 700]) { box(x - 11, 30, 22, 208, '#a8786a'); box(x + 3, 30, 8, 208, '#875c52'); box(x - 17, 22, 34, 10, '#e0a840', 1); box(x - 17, 230, 34, 9, '#6b444b', 1); if (lamps) { glow(x, 120, 60, 0.45 * lamps); S.oil(x, 122, 0.8, now, lamps); } }
+    box(262, 212, 140, 27, '#7a5a4e', 1); box(262, 208, 140, 6, '#a8786a', 1); stele(292, 210, 0.9); stele(332, 210, 1.15); stele(372, 210, 0.9); glow(332, 130, 110, 0.25 * lamps);
+    poly([[170, 240], [178, 188], [234, 188], [242, 240]], '#a8887a'); box(170, 182, 72, 9, '#c9a492', 1); for (const e of [-1, 1]) poly([[206 + e * 36, 183], [206 + e * 36, 168], [206 + e * 24, 183]], '#c9a492'); if (fire > 0.03) blaze(206, 182, 46, 52 * fire, now, 1);
+  });
+  /** 山顶上一座有城墙的城；(x, y) 山脚正中 */
+  const hillcity = (x, y, k, { time = 'day', lit = 0, up = 1, hill = '#a99a68' } = {}) => put(x, y, k, () => { const t = G.tone(time), W = t('#d8c196'), D = t('#b39a6e');
+    poly([[-250, 6], [-190, -14], [-128, -44], [128, -44], [196, -12], [260, 6]], t(hill)); poly([[40, 6], [90, -44], [128, -44], [196, -12], [260, 6]], t('#93865a')); for (let r = 0; r < 3; r++) limb([[-196 + r * 24, -10 - r * 11], [190 - r * 24, -10 - r * 11]], t('#8c7f56'), 1.6); if (up < 0.02) return;
+    for (let n = 0; n < 15 * up; n++) G.block(-108 + n * 15 + RN[n] * 5, -58 - RN[n + 7] * 16 - (7 - Math.abs(n - 7)) * 2.4, 0.42 + RN[n + 20] * 0.12, { t, lit: RN[n + 33] < lit ? 1 : 0 }); if (up > 0.7) { box(-14, -112, 44, 44, t('#e6d6b4')); box(-18, -116, 52, 6, t('#8f5634')); box(20, -112, 10, 44, D); for (const q of [-6, 6]) box(q, -100, 6, 9, lit ? '#ffcf82' : t('#5a4334'), 1); }
+    const w = 256 * cl(up * 1.4); box(-128, -64, w, 24, W); G.merlons(-128, -128 + w, -63, 0.42, W); for (const u of [-128, -70, -24, 24, 70, 116]) if (u < -128 + w) { box(u - 6, -74, 15, 34, W); box(u + 4, -74, 5, 34, D); G.merlons(u - 6, u + 10, -73, 0.36, W); } if (up > 0.6) box(-9, -56, 18, 16, t('#6d3f27'), 1);
+  });
+  /** 摊在两手里的一封信，看得见的只是一行行短线 */
+  const letter = (v, now, { back = ['#5a4038', '#7a5848'], c = '#8a5f6f', d = '#e0c07a', sk = '#a8714a', shake = 0 } = {}) => { S.wash(back); lens(v, 1, () => { const q = Math.sin(now * 13) * 1.1 * shake; glow(200, 110, 280, 0.35); G.scroll(200, 138 + q, 4.4, 1); arm([-60, 300], [84, 156 + q], c, d, sk, 40); arm([460, 300], [316, 156 + q], c, d, sk, 40); }); };
+  /** 高处的金牛犊：石台、台阶、坛 */
+  const calfhill = (v, now, { time = 'day', people = 0, bow = 0, k = 1.15 } = {}) => { const t = G.tone(time); G.hills(v, now, { time, village: 0 }); lens(v, 1, () => { flat(230, t('#b5a574')); for (const [x, y, w, c] of [[176, 206, 260, '#e2cfa8'], [164, 216, 284, '#cdb890'], [152, 226, 308, '#b9a37a']]) box(x, y, w, 11, t(c), 1); G.calf(300, 206, k, now); incense(196, 206, 0.8, now, t); if (people) { crowd(-260, 150, 246, 0.8, now, { rows: 2, step: 32, face: 1, bow, t }); crowd(440, 760, 246, 0.8, now, { rows: 2, step: 32, face: -1, bow, t }); } }); };
+  /** 车后扬起的尘土：从 (x, y) 往 dir 那边散开 */
+  const trail = (x, y, now, dir, a = 1, k = 1, c = '236,206,160') => { for (let n = 0; n < 10; n++) { const u = m1(now * 0.7 + n / 10); oval(x + dir * u * 200 * k, y - 4 - u * 38 * k * (0.5 + RN[n]), (14 + u * 40) * k, (8 + u * 24) * k, `rgba(${c},${0.4 * a * (1 - u) * Math.min(1, u * 8)})`); } };
+  const passing = (now, dir, y, t = same) => { for (let n = 0; n < 14; n++) { const u = m1(now * 0.32 + n / 14 + RN[n] * 0.03), x = 200 + dir * (u - 0.5) * 1700; if (n % 3) S.rock(x, y + (n % 3) * 14, 0.35 + RN[n + 9] * 0.4, t('#a08a70'), t('#806c58')); else S.bush(x, y, 0.7, t('#7f8a5a')); } };
+  const basket = (x, y, k = 1, rot = 0) => put(x, y, k, () => { poly([[-13, -15], [13, -15], [10, 0], [-10, 0]], '#c49a5a'); limb([[-13, -15], [13, -15]], '#8f6a38', 3); limb([[-11, -8], [11, -8]], '#a8803f', 1.8); for (const u of [-6, 0, 6]) oval(u, -16, 4.4, 3.6, u ? '#a8433f' : '#e0b060'); }, rot);
+  /** 演员手里的东西：cast 里写 hold */
+  const after = (id, x, y, f, k, c, X, Y) => { const h = c.hold; if (!h) return;
+    if (h === 'open') G.scroll(x + f * 5, y - 7, 0.74 * k, 1, f * -0.1); else if (h === 'roll') put(x + f * 2, y - 1, 0.86 * k, () => { box(-15, -5, 30, 10, '#e9d7ac', 4); box(-15, 1, 30, 4, '#cdb684', 3); limb([[0, -5], [0, 5]], '#a8433f', 2.4); }, f * -0.5);
+    else if (h === 'spear') spear(x, Y, 120 * k); else if (h === 'staff') S.staff(x, Y, 86 * k); else if (h === 'cup') G.cup(x + f * 2, y + 4, 1.1 * k); else if (h === 'basket') basket(x + f * 3, y + 14 * k, k); else if (h === 'crown') G.crown(x + f * 5, y - 1, 0.86 * k); else if (h === 'lamp') S.oil(x + f * 3, y - 2, 0.8, 0, 1);
+    else if (h === 'torch') { limb([[x, y + 8], [x + f * 7, y - 22]], '#6b4530', 4); blaze(x + f * 8, y - 22, 13, 24, 3 + X * 0.01, 1); } else if (h === 'robe') { poly([[x - 8, y - 6], [x + 14 * f, y - 8], [x + 17 * f, y + 36], [x + 4 * f, y + 32], [x - 8, y + 38]], '#f1eadb'); limb([[x - 6, y + 12], [x + 15 * f, y + 10]], '#b8433a', 3); }
+    else if (h === 'stick') limb([[x - f * 6, y + 16], [x + f * 12, y - 34]], '#8a5a34', 4.4); else if (h === 'mallet') { limb([[x, y + 4], [x + f * 9, y - 22]], '#8a5a34', 3.4); box(x + f * 9 - 9, y - 32, 18, 11, '#8f8f94', 2); } else if (h === 'bag') { oval(x + f * 3, y + 6, 11, 11, '#a88a5a'); limb([[x + f * 3 - 5, y - 4], [x + f * 3 + 5, y - 4]], '#6b4a2c', 3); } };
+  const act = (B, s, now, o = {}) => G.players(B.p, s, now, { after, ...o });
+  return { S, G, g, br, veil, mini, crowd, file, spear, guard, arm, pole, incense, stele, stoneBits, shrine, nave, hillcity, letter, calfhill, trail, passing, basket, act };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+const LOOKS = {
+  baasha: Q('man', { skin: '#94603d', hair: '#6a5a4c', beard: '#6a5a4c', cloth: '#8f4a2f', top: '#8f4a2f', shade: '#6f3722', sash: '#e0b060', crown: 1, edge: '#f4cf7d' }),
+  seer: Q('man', { skin: '#94603d', hair: '#8a8078', beard: '#8a8078', cloth: '#d3c6a6', top: '#d3c6a6', shade: '#aa9c7c', sash: '#4a3a30', edge: '#6b5a48' }),
+  elah: Q('man', { hair: '#3a2419', beard: undefined, cloth: '#3f7f86', top: '#3f7f86', shade: '#2f6067', sash: '#f0c46a', crown: 1, edge: '#f4cf7d' }),
+  arza: Q('elder', { cloth: '#b08a4a', top: '#b08a4a', shade: '#8a6a34', sash: '#6b3a2a', wrap: undefined }),
+  zimri: Q('soldier', { cloth: '#4a3a4f', top: '#4a3a4f', shade: '#352a3a', sash: '#c9a26a', hair: '#17131a', beard: '#17131a', turban: undefined }), zimriking: Q('soldier', { cloth: '#4a3a4f', top: '#4a3a4f', shade: '#352a3a', sash: '#c9a26a', hair: '#17131a', beard: '#17131a', turban: undefined, crown: 1, edge: '#f4cf7d' }),
+  omri: Q('man', { skin: '#a26a44', hair: '#4a3a30', beard: '#4a3a30', cloth: '#5f7a4a', top: '#5f7a4a', shade: '#475d36', sash: '#e0b060' }), omriking: Q('man', { skin: '#a26a44', hair: '#4a3a30', beard: '#4a3a30', cloth: '#5f7a4a', top: '#5f7a4a', shade: '#475d36', sash: '#e0b060', crown: 1, edge: '#f4cf7d' }), omriold: Q('man', { skin: '#a26a44', hair: '#d8d0c2', beard: '#d8d0c2', cloth: '#5f7a4a', top: '#5f7a4a', shade: '#475d36', sash: '#e0b060', crown: 1, edge: '#f4cf7d' }),
+  tibni: Q('man2', { cloth: '#8a5f8f', top: '#8a5f8f', shade: '#6a466f', sash: '#e0c07a', wrap: undefined, beard: '#3a2a22' }), shemer: Q('elder', { cloth: '#a8683f', top: '#a8683f', shade: '#83502f', sash: '#5f7f4a' }),
+  asa: Q('hezekiah', { hair: '#b8aea0', beard: '#b8aea0', cloth: '#2f8a94', top: '#2f8a94', shade: '#226a72' }),
+  hiel: Q('man', { skin: '#96603c', hair: '#5a4a40', beard: '#5a4a40', cloth: '#a88a5a', top: '#a88a5a', shade: '#836a42', sash: '#7a3a2f' }), abiram: Q('man', { beard: undefined, cloth: '#5f8a94', top: '#5f8a94', shade: '#476a72', sash: '#e9dcc0', gown: 0 }), segub: Q('child', { cloth: '#d99a5a', top: '#d99a5a', shade: '#b57a3f' }),
+  porter: Q('servant', { cloth: '#c98a5a', top: '#c98a5a', shade: '#a56c42' }), porter2: Q('servant', { skin: '#a26a44', cloth: '#7f9a9a', top: '#7f9a9a', shade: '#617a7a' }),
+};
+const T0 = { x: 292, y: 222, f: -1, sit: 1, seat: 30 }, IV = { x: IVORY.seat, y: IVORY.dais, f: -1, sit: 1, seat: IVORY.sitH };
+const BASE = {
+  hall: { li: 0, fire: 0 }, reed: {}, calf: {}, burial: {}, camp: { cheer: 0 }, feast: { zi: 0 }, cup: { u: 0 }, city: { on: 1, fire: 0, shut: 0 }, wall: { u: 0 }, two: {}, ash: { wind: 0 }, split: { u: 0 }, hill: { up: 0 }, silver: { u: 0 }, ivory: {}, asa: {}, camels: {}, front: {}, shrine: { ruin: 1, lit: 0 }, nave: { fire: 1 }, pole: { u: 0 }, jericho: { base: 0, gate: 0, day: 1 }, east: {},
+};
+const { BEATS, START, paint } = storyboard(BASE, [
+  ['王宫里有一把王座', 'hall', 8, { cx: 232, cy: 146, z: 1.2, cast: { baasha: { ...T0 } } }],
+  ['他是杀了上一个王', 'hall', 7, { cx: 286, cy: 158, z: 2.2, cast: { baasha: { h1: [22, -44], nod: 0.1 } } }],
+  ['有一天，先知耶户来见他', 'hall', 7, { cx: 212, cy: 150, z: 1.3, cast: { seer: { x: 142, from: 20, t: 3.6, f: 1, hold: 'staff', h1: [16, -56] } } }],
+  ['我把你从尘土里高举起来', 'hall', 8, { cx: 158, cy: 146, z: 1.8, li: 0.8, cast: { seer: { hold: null, h1: [28, -84] } } }],
+  ['巴沙没有说话。耶罗波安一家', 'calf', 8, { cx: 246, cy: 138, z: 1.15, dusk: 1 }],
+  ['我要把巴沙和他的家清除干净', 'hall', 7, { cx: 222, cy: 150, z: 1.55, li: 0.5, cast: { baasha: { ...T0, nod: 0.24 }, seer: { x: 150, f: 1, h1: [32, -62] } } }, true],
+  ['说完，先知走了', 'hall', 7, { cx: 206, cy: 150, z: 1.1, li: 0, cast: { seer: { x: -60, t: 5, f: -1 }, baasha: { nod: 0 } } }],
+  ['后来他死了，葬在得撒', 'burial', 7, { cx: 206, cy: 154, z: 1.2 }],
+  ['以拉只坐了两年', 'hall', 6, { cx: 256, cy: 154, z: 1.6, cast: { elah: { ...T0, legs: 'front', lean: -0.16, hold: 'cup', h1: [24, -52] } } }, true],
+  ['那时候，军队在外面打仗', 'camp', 8, { cx: 206, cy: 146, z: 1.02, far: 1 }],
+  ['一杯，又一杯', 'feast', 7, { cx: 252, cy: 168, z: 1.9, cast: { elah: { x: 300, y: 240, f: -1, sit: 1, seat: 24, nod: 0.3, lean: 0.14, hold: 'cup', h1: [26, -48] }, arza: { x: 196, y: 240, f: 1, sit: 1, seat: 24, h1: [28, -46] } } }],
+  ['门口站着一个人，叫心利', 'feast', 7, { cx: 176, cy: 146, z: 1.3, zi: 1 }],
+  ['心利走进去，杀了他', 'cup', 7, { cx: 206, cy: 160, z: 1.5, u: 1 }, { u: 0 }],
+  ['一坐上王位，就杀了巴沙的全家', 'city', 8, { cx: 206, cy: 144, z: 1.1, on: 0, night: 1 }, { on: 1 }],
+  ['耶和华借先知说的，就这样成了', 'hall', 7, { cx: 262, cy: 150, z: 1.7, night: 1, cast: { zimriking: { ...T0, h1: [20, -44] } } }, true],
+  ['消息传到了军营里', 'camp', 7, { cx: 196, cy: 156, z: 1.3, cast: { man: { x: 170, from: 10, t: 2.4, f: 1, h1: [28, -78] }, omri: { x: 236, f: -1 }, northguard: { x: 284, f: -1, hold: 'spear', h1: [15, -58] } } }],
+  ['士兵们当天就在营里另立了一个王', 'camp', 8, { cx: 210, cy: 140, z: 1.2, cheer: 1, cast: { man: null, northguard: null, omriking: { x: 212, y: 236, f: 1, h1: [26, -72] }, omri: null } }],
+  ['现在有两个王了', 'two', 8, { cx: 206, cy: 150, z: 1.02 }],
+  ['得撒的城门关上了', 'wall', 8, { cx: 196, cy: 146, z: 1.1, u: 1, cast: { zimriking: { x: 128, y: 236, f: 1, nod: 0.12 } } }, { u: 0.1 }],
+  ['那把王座，他才坐了几天', 'hall', 6, { cx: 284, cy: 146, z: 1.9, night: 1, crown: 1, cast: {} }, true],
+  ['城被攻破了。心利走进王宫', 'city', 9, { cx: 212, cy: 128, z: 1.2, on: 0, fire: 1, night: 1 }, { on: 0, fire: 0.15 }],
+  ['从头到尾，七天', 'hall', 7, { cx: 286, cy: 154, z: 1.8, night: 1, fire: 1, cast: {} }, { fire: 0.4 }],
+  ['天亮了，火灭了', 'ash', 9, { cx: 214, cy: 148, z: 1.15, cast: { omriking: { x: 158, from: 30, t: 5, f: 1, nod: 0.18 } } }],
+  ['可是他还坐不稳', 'split', 8, { cx: 206, cy: 146, z: 1.02, u: 1 }, { u: 0 }],
+  ['他在得撒作了六年王', 'ash', 7, { cx: 236, cy: 168, z: 1.8, wind: 1, cast: { omriking: { x: 206, f: 1, sit: 1, seat: 24, h1: [22, -38], nod: 0.1 } } }, true],
+  ['有一天，他看中了一座山', 'hill', 8, { cx: 206, cy: 136, z: 1.02, cast: { omriking: { x: 96, y: 250, f: 1, h1: [32, -82] }, courtier: { x: 58, y: 250, f: 1 } } }],
+  ['山是一个叫撒玛的人的', 'silver', 8, { cx: 204, cy: 150, z: 1.25, u: 1 }, { u: 0 }],
+  ['他在山上建了一座城', 'hill', 10, { cx: 208, cy: 140, z: 1.12, up: 1, work: 1, cast: {} }, { up: 0 }],
+  ['新的城墙，新的王宫', 'ivory', 7, { cx: 258, cy: 142, z: 1.35, cast: { omriking: { ...IV } } }],
+  ['路还是原来的那一条', 'calf', 8, { cx: 196, cy: 146, z: 1.05, people: 1, king: 1 }, true],
+  ['他死了，葬在自己建的城里', 'ivory', 7, { cx: 252, cy: 146, z: 1.4, cast: { ahab: { ...IV, h1: [20, -42] }, courtier: { x: 170, f: 1, lean: 0.24, nod: 0.24 }, courtier2: { x: 130, f: 1, lean: 0.24, nod: 0.24 } } }, true],
+  ['南边的犹大，这些年一直', 'asa', 8, { cx: 250, cy: 142, z: 1.3, cast: { asa: { x: COURT.seat, y: COURT.dais, f: -1, sit: 1, seat: COURT.sitH, h1: [20, -44] }, kguard: { x: 128, f: 1, hold: 'spear', h1: [15, -58] } } }],
+  ['亚哈和前面那些王不一样', 'ivory', 6, { cx: 160, cy: 142, z: 1.7, cast: { ahab: { x: 166, f: -1, h1: [22, -58] } } }, true],
+  ['一队骆驼从海边上来了', 'camels', 9, { cx: 206, cy: 146, z: 1 }],
+  ['她叫耶洗别', 'front', 6, { cx: 176, cy: 146, z: 2.1, cast: { jezebel: { x: 172, y: 242, f: 1, h1: [15, -46] } } }],
+  ['她家乡的人拜巴力', 'front', 8, { cx: 200, cy: 150, z: 1.2, chest: 1, cast: { ahab: { x: 292, y: 242, f: -1, h1: [24, -56] }, jezebel: { x: 336, y: 242, f: -1, nod: 0.06 } } }, true],
+  ['亚哈在撒玛利亚给巴力盖了一座庙', 'shrine', 9, { cx: 210, cy: 140, z: 1.05, ruin: 0, lit: 1 }, { ruin: 1, lit: 0 }],
+  ['他自己走了进去', 'nave', 8, { cx: 172, cy: 154, z: 1.3, cast: { ahab: { x: 108, y: 246, from: 20, t: 3, f: 1, bow: 1, d: 0 }, jezebel: { x: 52, y: 246, f: 1 } } }],
+  ['从前拜牛犊的人', 'nave', 7, { cx: 262, cy: 122, z: 1.7, cast: { jezebel: null } }],
+  ['亚哈又立了亚舍拉木柱', 'pole', 8, { cx: 206, cy: 138, z: 1.08, u: 1, cast: { ahab: { x: 104, y: 244, f: 1, h1: [30, -72] }, porter: { x: 300, y: 244, f: -1, lean: -0.24, h1: [30, -70], h2: [26, -60] } } }, { u: 0 }],
+  ['就在那些年，有一个叫希伊勒的人', 'jericho', 8, { cx: 206, cy: 144, z: 1.05, cast: { hiel: { x: 130, y: 244, f: 1, h1: [32, -74] }, abiram: { x: 88, y: 244, f: 1 }, segub: { x: 58, y: 244, k: 0.62, f: 1 } } }],
+  ['几百年前，约书亚带以色列人', 'jericho', 9, { cx: 214, cy: 134, z: 1.2, old: 1, cast: {} }, true],
+  ['根基立好了，希伊勒的长子', 'jericho', 8, { cx: 178, cy: 172, z: 1.7, base: 1, tool: 1, cast: { hiel: { x: 118, y: 244, f: 1, nod: 0.34 }, segub: { x: 86, y: 244, k: 0.62, f: 1, nod: 0.2 } } }, { base: 0.5 }],
+  ['他没有停。城门安上了', 'jericho', 8, { cx: 214, cy: 146, z: 1.25, base: 1, gate: 1, day: 0, cast: { hiel: { x: 128, y: 244, f: 1, nod: 0.3 } } }, { base: 1, gate: 0 }],
+  ['那句话说出来几百年了', 'jericho', 7, { cx: 204, cy: 124, z: 0.92, li: 0.35 }],
+  ['撒玛利亚的天很蓝', 'ivory', 8, { cx: 226, cy: 140, z: 1.12, incense: 1, cast: { ahab: { ...IV }, jezebel: { x: 262, y: 240, f: -1, h1: [14, -46] } } }, true],
+]);
+export { BEATS };
+
+const sets = (K) => {
+  const P = parts(K, LOOKS), { S, G, g, br, veil, mini, crowd, guard, arm, pole, incense, stoneBits, shrine, nave, hillcity, calfhill, trail, act } = P, { poly, limb, box, oval, glow, fade, put, lens, person, cam, blaze, sky, flat, ridge } = S;
+  /** 得撒的王座：红木的高背椅，底 (x, y) 是台面；c 烧焦的程度 */
+  const seat = (x, y, k = 1, c = 0) => put(x, y, k, () => { const q = (a) => G.blend(a, '#1d1518', c); box(-20, -30, 44, 30, q('#8a3f2c'), 2); box(-24, -34, 50, 8, q('#b0583a'), 2); box(16, -104, 13, 104, q('#a04a32'), 2); box(23, -104, 6, 104, q('#73301f')); poly([[12, -102], [22, -124], [33, -102]], q('#e0a840')); oval(22, -126, 5, 5, q('#f0c46a')); for (const u of [-14, 0]) box(u, -24, 8, 17, q('#e0a840'), 1); if (c < 0.5) box(-18, -38, 34, 6, '#7a2f4a', 3); });
+  /** 大火，自己不带光晕（光晕另外画一团，免得叠成一片橙色） */
+  const flame = (x, y, w, h, now) => { for (const [k, c] of [[1, '#e8602c'], [0.68, '#f79a3c'], [0.36, '#ffd98a']]) { const q = [[x - w * k, y]]; for (let n = 0; n < 5; n++) { const u = -0.8 + n * 0.4; q.push([x + w * k * u, y - h * k * (1 - Math.abs(u) * 0.62) * (0.8 + 0.2 * Math.sin(now * 7 + n * 2.1 + x))], [x + w * k * (u + 0.2), y - h * k * 0.34]); } q.push([x + w * k, y]); poly(q, c); } };
+  const hall = (v, now, { night = 0, fire = 0 } = {}) => lens(v, 1, () => {
+    box(-1600, -900, 3600, 1140, '#a86a4a'); for (let r = 0; r < 6; r++) for (let n = -12; n < 22; n++) if (RN[(r * 23 + n + 60) % 500] > 0.55) box(n * 60 + (r % 2) * 28, 30 + r * 27, 50, 21, '#b37654', 3); box(-1600, 176, 3600, 62, '#74402f'); box(-1600, 172, 3600, 5, '#e0a840'); box(-1600, -900, 3600, 914, '#4a2a26'); box(-1600, 10, 3600, 9, '#8a5030');
+    for (const x of [-250, -90, 84, 400, 560, 720]) { box(x - 10, 18, 20, 222, '#8a4f34'); box(x + 3, 18, 7, 222, '#6d3b27'); box(x - 17, 16, 34, 10, '#c98a4a', 1); box(x - 16, 231, 32, 9, '#5a3024', 1); }
+    for (const x of [-6, 166]) { box(x - 21, 56, 42, 62, '#6d3b27', 2); box(x - 16, 61, 32, 57, night ? '#1f2a5a' : '#9fc9d8'); if (night) oval(x + 5, 74, 1.6, 1.6, '#fff'); else poly([[x - 16, 118], [x - 16, 104], [x, 98], [x + 16, 106], [x + 16, 118]], '#a5b184'); }
+    poly([[262, 24], [366, 24], [372, 214], [256, 214]], '#5f2f4a'); for (let n = 0; n < 7; n++) box(266 + n * 15, 24, 4, 190, '#4d243b'); box(252, 18, 124, 8, '#e0a840', 2);
+    box(-1600, 236, 3600, 1100, '#b98a64'); box(-1600, 236, 3600, 3, '#6d3b27'); for (let x = -900; x < 1300; x += 84) limb([[x, 239], [(x - 200) * 1.8 + 200, 360]], '#a57853', 1.4);
+    box(236, 231, 150, 9, '#9a6a4a', 1); box(246, 222, 130, 10, '#c99a72', 1); seat(296, 222, 1, fire * 0.5);
+    for (const x of [212, 392]) { limb([[x, 240], [x, 176]], '#8a6a34', 4); oval(x, 174, 12, 5, '#b08a44'); if (night) { blaze(x, 172, 11, 17, now + x); glow(x, 160, 90, 0.4); } }
+    if (night) veil(0.36);
+    if (fire > 0.03) { veil(0.1 * fire, '255,110,40'); for (const [x, w, h] of [[-160, 60, 110], [40, 54, 96], [150, 44, 60], [226, 40, 74], [372, 58, 120], [470, 60, 110], [620, 60, 120]]) flame(x, 246, w * 0.62, h * 1.1 * fire, now); glow(296, 200, 230, 0.32 * fire, '255,150,70'); poly([[262, 24], [366, 24], [368, 70], [258, 64]], 'rgba(30,14,20,.5)'); for (let n = 0; n < 34; n++) { const u = m1(now * 0.22 + RN[n]); oval(60 + RN[n + 40] * 330 + Math.sin(u * 8 + n) * 10, 240 - u * 240, 1.7, 1.7, `rgba(255,200,110,${1 - u})`); } }
+  });
+  /** 得撒：山坡上的城。on 窗里的灯；fire 王宫的火；shut 城门 */
+  const tirzah = (v, now, { time = 'night', on = 1, fire = 0, shut = 1 } = {}) => { const t = G.tone(time); lens(v, 0.8, () => {
+    if (fire > 0.02) { glow(232, 80, 230, 0.5 * fire, '255,130,60'); for (let n = 0; n < 12; n++) { const u = m1(now * 0.07 + n / 12); oval(238 + u * 90 + Math.sin(n) * 12, 60 - u * 190, 18 + u * 46, 14 + u * 28, `rgba(30,18,30,${0.55 * (1 - u)})`); } }
+    poly([[-1500, 500], [-1500, 236], [-70, 232], [40, 190], [120, 160], [320, 160], [400, 196], [520, 232], [1900, 236], [1900, 500]], t('#a08a5c'));
+    for (let r = 0; r < 3; r++) for (let n = 0; n < 9 - r; n++) { const x = 84 + r * 14 + n * 30, y = 196 - r * 27 - RN[n + r * 11] * 5, w = 27, h = 26, i = r * 9 + n, lit = on > (RN[i + 90] * 0.9 + 0.05) ? 1 : 0; box(x, y - h, w, h, t(['#d8bc90', '#c9a97c', '#e2cba2'][(n + r) % 3])); box(x + 20, y - h, 7, h, t('#a98d63')); box(x - 2, y - h - 4, w + 4, 5, t('#8f6b48'), 1); box(x + 8, y - 18, 7, 9, lit ? '#ffcf82' : t('#4a3428'), 1); if (lit) glow(x + 11, y - 14, 20, 0.35); }
+    box(190, 62, 92, 78, t('#c99a72')); box(264, 62, 18, 78, t('#a0754f')); box(184, 56, 104, 8, t('#8a3f2c'), 1); G.merlons(186, 286, 57, 0.6, t('#c99a72')); for (const x of [204, 230, 254]) { box(x, 78, 12, 20, fire > 0.05 ? '#ffb45a' : on > 0.1 ? '#ffcf82' : t('#4a3428'), 1); if (fire > 0.05) flame(x + 6, 97, 7, 32 * fire, now); } if (fire > 0.05) for (const [x, h] of [[196, 44], [220, 62], [246, 70], [272, 48]]) flame(x, 64, 16, h * 1.15 * fire, now);
+    box(40, 192, 330, 36, t('#cbae80')); G.merlons(40, 370, 193, 0.7, t('#cbae80')); for (const x of [40, 118, 288, 356]) { box(x - 10, 176, 26, 54, t('#d6bc90')); box(x + 8, 176, 8, 54, t('#ab8f64')); G.merlons(x - 10, x + 16, 177, 0.6, t('#d6bc90')); } box(180, 184, 52, 48, t('#d6bc90')); box(190, 194, 32, 38, '#1c1422'); const w = 16 * lerp(0.15, 1, shut); box(190, 194, w, 38, t('#7a4a2f')); box(222 - w, 194, w, 38, t('#6d3f27')); }); };
+  const fires = (now, u, y = 0) => { for (let n = 0; n < 15; n++) if (n / 15 < u) { const x = -170 + n * 54 + RN[n] * 24, r = n % 3, Y = 172 + y + r * 17, k = 0.3 + r * 0.12; S.tent(x + 20, Y, k * 1.3, 0.2, '#4a4060', '#3a3350'); blaze(x - 8 - r * 4, Y + 2, 10 * k * 2, 15 * k * 2, now + n); glow(x - 8 - r * 4, Y - 4, 34, 0.55); } };
+  /** 烧过的王宫：几面黑墙，头上就是天 */
+  const ash = (v, now, wind) => { const time = wind ? 'dusk' : 'dawn', t = (c) => c; sky(time, v, now, { sun: SUNS[time], hills: RANGE[time], y: 180 }); lens(v, 1, () => { flat(236, '#5d5054');
+    for (const [a, w, pts] of [[-420, 300, [90, 60, 110, 70, 140]], [-40, 128, [70, 40, 54, 96, 130]], [316, 170, [120, 64, 36, 80, 60]], [560, 260, [90, 50, 100, 60, 130]]]) { poly([[a, 238], ...pts.map((y, i) => [a + (w * i) / 4, y]), [a + w, 238]], '#2d2428'); poly([[a + w * 0.75, 238], [a + w * 0.75, pts[3]], [a + w, pts[4]], [a + w, 238]], '#221a1f'); for (let n = 0; n < 7; n++) box(a + RN[n + 3] * (w - 40) + 6, 150 + RN[n + 13] * 74, 26, 9, '#3a2f33', 2); }
+    box(8, 116, 30, 46, G.blend('#d98a6a', '#e9b890', 0.4), 1); limb([[110, 236], [196, 120]], '#1f171b', 9); limb([[240, 238], [212, 150]], '#2a2024', 7);
+    box(246, 228, 130, 9, '#4a3e42', 1); seat(296, 228, 0.9, 1); for (let n = 0; n < 18; n++) oval(-60 + n * 28 + RN[n] * 14, 242 + RN[n + 20] * 14, 22 + RN[n + 5] * 16, 5 + RN[n + 8] * 4, n % 2 ? '#746a6c' : '#857a7a');
+    for (let n = 0; n < 4; n++) { const x = [70, 226, 340, 400][n]; for (let i = 0; i < 5; i++) { const u = m1(now * 0.06 + i / 5 + n * 0.2); oval(x + Math.sin(u * 5) * 7 + u * 24, 232 - u * 120, 4 + u * 14, 6 + u * 10, `rgba(220,206,206,${0.1 * (1 - wind) * Math.sin(Math.PI * u)})`); } } });
+  };
+  const blown = (now, a) => { for (let n = 0; n < 46; n++) { const u = m1(now * (0.1 + RN[n] * 0.1) + RN[n + 50]); oval(-60 + u * 540, 236 - RN[n + 90] * 120 * u - 6 + Math.sin(u * 12 + n) * 6, 2.6, 1.6, `rgba(226,214,210,${0.8 * a * Math.sin(Math.PI * u)})`); } };
+  const chest = (x, y, k = 1) => put(x, y, k, () => { box(-24, -30, 48, 30, '#7a3f5a', 2); box(-26, -36, 52, 10, '#96506f', 3); for (const u of [-14, 11]) box(u, -36, 5, 36, '#e0a840'); box(-4, -28, 8, 9, '#f0c46a', 1); });
+  const tents = (now, t, n0 = 0) => { for (const [x, y, k] of [[-150, 214, 0.9], [36, 210, 0.75], [168, 206, 0.6], [286, 208, 0.7], [398, 214, 0.9], [560, 216, 1]]) S.tent(x + n0, y, k, 0.15, t('#b59a72'), t('#927a56')); };
+  return paint({
+    hall: ({ s, now, p, B }) => { const v = cam(p, now); hall(v, now, { night: B.p.night, fire: p.fire }); if (p.li > 0.02) lens(v, 1, () => S.above(150, 230, p.li, now)); lens(v, 1, () => { if (B.p.crown) G.crown(288, 184, 1.1); act(B, s, now); }); },
+    calf: ({ now, p, B }) => { const v = cam(p, now); calfhill(v, now, { time: B.p.dusk ? 'dusk' : 'day', people: B.p.people, bow: B.p.people ? 1 : 0 }); if (B.p.king) lens(v, 1, () => G.bowing('omriking', 128, 246, 1, { face: 1, breath: br(now) })); },
+    burial: ({ now, p }) => { const v = cam(p, now), t = G.tone('dusk'); G.hills(v, now, { time: 'dusk', village: 0 }); lens(v, 1, () => { flat(234, t('#a89a64')); put(150, 246, 1.05, () => { poly([[-70, 0], [-62, -48], [-34, -76], [14, -84], [54, -62], [72, 0]], t('#b09a80')); poly([[20, 0], [24, -82], [54, -62], [72, 0]], t('#917c66')); box(-30, -46, 56, 46, t('#cdb898'), 2); box(-34, -51, 64, 7, t('#e2d0ae'), 1); oval(-2, -21, 21, 21, t('#a08a70')); oval(-2, -21, 15, 15, t('#b8a284')); }); S.tree(52, 240, 0.9, t('#6f8a5a'), t('#587048')); person('elah', 246, 250, { face: -1, nod: 0.2, breath: br(now) }); person('arza', 290, 250, { face: -1, nod: 0.26, breath: br(now, 1) }); person('courtier2', 328, 250, { face: -1, nod: 0.26, breath: br(now, 2) }); S.oil(206, 248, 0.9, now); }); },
+    /** 军营。far 1 = 正围着一座城；cheer 士兵举起枪来 */
+    camp: ({ s, now, p, B }) => { const v = cam(p, now), t = G.tone('day'); sky('day', v, now, { sun: SUNS.day, hills: RANGE.day, y: 184 }); lens(v, 0.6, () => { poly([[-1500, 500], [-1500, 216], [90, 210], [160, 178], [300, 178], [360, 208], [1900, 214], [1900, 500]], '#b0a672'); if (B.p.far) { for (let n = 0; n < 7; n++) G.block(176 + n * 17, 172 - RN[n] * 8, 0.5, { t }); box(160, 164, 140, 20, '#d8c196'); G.merlons(160, 300, 165, 0.5, '#d8c196'); } });
+      lens(v, 1, () => { flat(212, '#bfae78'); tents(now, t); const c = p.cheer; for (let r = 0; r < 2; r++) for (let n = -7; n < 16; n++) { const x = n * 38 + r * 18 - 10; if (!B.p.far && x > 110 && x < 320 && r) continue; if (!B.p.far && !c && x > 120 && x < 310) continue; const y = 228 + r * 14, up = Math.max(0, Math.sin(now * 5 + n * 0.6)) * 9 * c; S.soldier(x, y, 1.05, n % 3 ? '#6f3a5a' : '#8a5a4a', '#532a43'); limb([[x + 8, y - 12 - up], [x + 8, y - 66 - up - c * 10]], '#7a5236', 2.2); poly([[x + 8, y - 76 - up - c * 10], [x + 11, y - 65 - up - c * 10], [x + 5, y - 65 - up - c * 10]], '#e6dcc0'); }
+        if (c) { box(180, 236, 66, 12, '#8a6a44', 3); glow(212, 160, 90, 0.3 * c); } act(B, s, now); }); },
+    /** 亚杂的家：门在左边，桌子在右边 */
+    feast: ({ s, now, p, B }) => { const v = cam(p, now); lens(v, 1, () => { box(-1600, -900, 3600, 1140, '#8a5c44'); for (let r = 0; r < 8; r++) for (let n = -14; n < 22; n++) if (RN[(n + 15) * 8 + r + 20] > 0.55) box(n * 58 + (r % 2) * 26, 10 + r * 28, 50, 23, '#96664c', 3); box(-1600, -900, 3600, 906, '#3a2422'); box(-1600, 4, 3600, 10, '#6d4030'); box(-1600, 236, 3600, 1100, '#7a5a44'); box(-1600, 236, 3600, 3, '#4a2f26');
+      box(66, 84, 72, 156, '#5a3426', 2); box(74, 92, 56, 148, '#141a3c'); for (const [x, y] of [[88, 110], [112, 124], [98, 146]]) oval(x, y, 1.2, 1.2, '#eef'); poly([[130, 92], [152, 84], [152, 250], [130, 240]], '#7a4a2f');
+      box(328, 90, 60, 6, '#6d4030', 1); for (const x of [338, 358, 378]) S.jar(x, 90, 0.8, x % 4 ? '#b8683a' : '#a05a34'); box(200, 60, 82, 48, '#7a3048', 2); for (let n = 0; n < 5; n++) limb([[208 + n * 16, 64], [208 + n * 16, 104]], '#e0a840', 1.6);
+      if (p.zi > 0.02) { fade(ramp(p.zi, 0.1, 0.7), () => { person('zimri', 102, 240, { face: 1, breath: br(now), h1: [13, -50] }); limb([[114, 188], [122, 240]], '#c9ccd2', 4); limb([[109, 190], [120, 187]], '#a8843f', 4); poly([[80, 240], [122, 240], [172, 268], [96, 268]], 'rgba(20,10,26,.3)'); }); }
+      for (const x of [196, 300]) G.stool(x, 240, (c) => c); act(B, s, now); G.table(214, 240, 66, {}); S.oil(264, 196, 0.9, now); S.jar(246, 200, 0.7, '#a8483a'); G.cup(228, 200, 1); glow(250, 170, 170, 0.45); }); },
+    /** 桌子底下：杯子滚过去，停住 */
+    cup: ({ s, now, p }) => { const v = cam(p, now), u = ramp(s, 0.3, 3.6), x = lerp(120, 236, u), r = u * 9; S.wash(['#4a2f2a', '#6d4636']); lens(v, 1, () => { box(-1600, -900, 3600, 1118, '#5a3a30'); box(-1600, 206, 3600, 900, '#80604a'); box(-1600, 204, 3600, 3, '#4a2f26'); for (let n = -10; n < 18; n++) limb([[n * 70, 206], [(n * 70 - 200) * 1.9 + 200, 330]], '#6f5240', 1.6);
+      glow(300, 40, 190, 0.35); box(60, 62, 300, 17, '#a8683f', 3); box(60, 76, 300, 6, '#7a4a2f'); for (const q of [84, 326]) { box(q, 80, 14, 146, '#8a5434'); box(q + 9, 80, 5, 146, '#6d4028'); } poly([[60, 82], [360, 82], [346, 236], [90, 236]], 'rgba(24,10,16,.3)');
+      put(x, 214, 2.1, () => { poly([[-7, -10], [7, -10], [5, 3], [-5, 3]], '#e0a840'); poly([[2, -10], [7, -10], [5, 3], [2, 3]], '#b8843c'); oval(0, -10, 7, 2.2, '#8a5a24'); limb([[0, 3], [0, 9]], '#e0a840', 2.6); limb([[-5, 10], [5, 10]], '#e0a840', 2.6); }, 1.57 + r + (u >= 1 ? Math.sin(now * 3) * 0.12 * Math.exp(-(s - 3.6)) : 0)); }); },
+    city: ({ now, p, B }) => { const v = cam(p, now); sky('night', v, now, { sun: SUNS.night, hills: RANGE.night, y: 180 }); tirzah(v, now, { on: p.on, fire: p.fire }); lens(v, 1, () => { const t = G.tone('night'); flat(240, t('#a8956a')); for (const [x, y, k] of [[60, 252, 0.8], [366, 256, 0.9], [-90, 250, 1], [500, 250, 1]]) S.bush(x, y, k, t('#6f7f4a')); if (p.fire > 0.05) for (let n = 0; n < 9; n++) S.soldier(20 + n * 46, 256 + (n % 2) * 5, 1, '#241628', '#1a1020'); }); },
+    /** 城在远处，大军从右边开过来 */
+    two: ({ s, now, p }) => { const v = cam(p, now); sky('dusk', v, now, { sun: SUNS.dusk, hills: RANGE.dusk, y: 180 }); put(0, 0, 1, () => { lens(v, 0.8, () => {}); }); tirzah({ ...v, cx: v.cx + 100 }, now, { time: 'dusk', on: 0.4, shut: 0.3 }); lens(v, 1, () => { const t = G.tone('dusk'); flat(238, t('#b5a06a')); poly([[-1600, 246], [2000, 246], [2000, 268], [-1600, 268]], t('#dcc594')); const x = lerp(390, 218, cl(s / 8)); for (let n = 0; n < 16; n++) { const X = x + 62 + n * 26, y = 256 + (n % 3) * 5 + Math.abs(Math.sin(now * 5 + n)) * -1.5; S.soldier(X, y, 1.1, n % 3 ? '#6f3a5a' : '#8a5a4a', '#532a43'); limb([[X + 7, y - 14], [X + 7, y - 66]], '#5a3a2a', 2); } G.rider('omriking', x, 262, { now, go: 1, face: -1, k: 1.15 }); trail(x + 40, 262, now, 1, 0.5, 0.6); }); },
+    wall: ({ s, now, p, B }) => { const v = cam(p, now), t = G.tone('night'); sky('night', v, now, { sun: SUNS.night, hills: RANGE.night, y: 160 }); lens(v, 0.6, () => { poly([[-1500, 500], [-1500, 158], [1900, 158], [1900, 500]], '#1f2348'); fires(now, p.u); }); lens(v, 1, () => glow(140, 190, 90, 0.35, '255,180,110')); lens(v, 1, () => { box(-1600, 236, 3600, 1100, t('#c4a878')); box(-1600, 212, 3600, 26, t('#d6bc90')); for (let x = -900, n = 0; x < 1300; x += 54, n++) { if (n % 1 === 0) box(x, 192, 32, 24, t('#d6bc90'), 1); box(x + 26, 192, 6, 24, t('#ab8f64')); } for (let x = -900; x < 1300; x += 62) box(x, 246, 50, 12, t('#b0956a'), 2); act(B, s, now); }); },
+    ash: ({ s, now, p, B }) => { const v = cam(p, now); ash(v, now, p.wind); lens(v, 1, () => { if (B.p.wind) G.stool(206, 240, G.tone('dusk')); act(B, s, now); blown(now, 0.35 + p.wind * 0.65); }); },
+    /** 百姓分成两半。u 中间空开；gone 1 = 右边那一个不在了 */
+    split: ({ s, now, p, B }) => { const v = cam(p, now), t = G.tone('day'), d = 58 * p.u, q = B.p.gone ? cl((s - 1) / 4) : 0; G.hills(v, now, { time: 'day', village: 0 }); lens(v, 1, () => { flat(232, '#bcae76'); poly([[200 - d * 0.5, 232], [200 + d * 0.5, 232], [200 + d * 2.4, 420], [200 - d * 2.4, 420]], '#d8c496'); crowd(-420, 196 - d * 1.1, 236, 0.86, now, { rows: 3, step: 32, face: B.p.gone ? 1 : -1 });
+      fade(1 - q * 0.0, () => crowd(212 + d * 1.1, 640, 236, 0.86, now, { rows: 3, step: 32, face: B.p.gone ? -1 : 1 })); person('omriking', 196 - d - 6, 264, { face: 1, h1: B.p.gone ? [20, -52] : [28, -78], breath: br(now) }); if (!B.p.gone) person('tibni', 206 + d + 6, 264, { face: -1, h1: [28, -78], breath: br(now, 1) }); else { fade(1 - q, () => person('tibni', 206 + d + 6, 264, { face: -1, nod: 0.2 })); limb([[262, 266], [300, 262]], '#8a5a34', 4); } }); },
+    hill: ({ s, now, p, B }) => { const v = cam(p, now); sky('day', v, now, { sun: SUNS.day, hills: RANGE.day, y: 186 }); lens(v, 0.8, () => { flat(210, '#b5ab74'); hillcity(238, 216, 1.12, { up: p.up }); if (B.p.work && p.up < 0.98) for (let n = 0; n < 5; n++) { const u = m1(now * 0.25 + n / 5); oval(150 + n * 44, 168 - u * 30, 8 + u * 16, 6 + u * 9, `rgba(236,214,176,${0.4 * (1 - u)})`); } });
+      lens(v, 1, () => { flat(236, '#a8a062'); poly([[-1600, 246], [2000, 246], [2000, 262], [-1600, 262]], '#dcc594'); S.tree(392, 240, 0.85, '#6f8a5a', '#587048'); if (B.p.work) for (let n = 0; n < 9; n++) { const x = m1(n / 9 + now * 0.014) * 640 - 110; mini(x, 258 + (n % 2) * 4, 0.95, n * 3 + 1, { walk: now * 4.6 }); if (n % 2) box(x - 11, 194, 23, 14, '#d8c196', 2); else S.jar(x, 210, 0.5, '#b8683a'); } act(B, s, now); }); },
+    /** 天平：一边是砝码，一边是一块一块放上去的银子 */
+    silver: ({ now, p }) => { const v = cam(p, now), a = lerp(0.2, 0, ramp(p.u, 0.1, 0.95)) + Math.sin(now * 1.6) * 0.012; S.wash(['#7a9aa0', '#d8c9a0']); lens(v, 1, () => { ridge(188, 22, '#a8ab78', 0.012, 2); box(-1600, 214, 3600, 900, '#9a6a44'); box(-1600, 210, 3600, 8, '#c08a58'); glow(200, 110, 240, 0.3); limb([[200, 210], [200, 66]], '#a8843f', 7); poly([[168, 212], [232, 212], [218, 198], [182, 198]], '#8a6a34'); oval(200, 64, 7, 7, '#e0b060'); const L = [200 - Math.cos(a) * 92, 72 - Math.sin(a) * -92], R = [200 + Math.cos(a) * 92, 72 - Math.sin(a) * 92]; limb([L, [200, 72], R], '#c9a04a', 6);
+      for (const [q, w] of [[L, 0], [R, 1]]) { const y = q[1] + 84; for (const e of [-34, 34]) limb([q, [q[0] + e, y]], '#e0c07a', 1.8); if (w) for (let n = 0; n < 9; n++) { if (p.u * 9.4 < n + 0.4) continue; const r = n < 4 ? 0 : n < 7 ? 1 : 2; put(q[0] - 24 + (n - [0, 4, 7][r]) * 16 + r * 8, y - 5 - r * 9, 1, () => { poly([[-8, 5], [-6, -5], [6, -6], [9, 4]], '#e3e8ec'); poly([[2, 5], [4, -6], [6, -6], [9, 4]], '#b3bcc4'); }, RN[n] * 0.4 - 0.2); } else { box(q[0] - 26, y - 30, 24, 30, '#5f5a5a', 5); box(q[0] + 1, y - 30, 24, 30, '#6d6767', 5); } poly([[q[0] - 38, y], [q[0] + 38, y], [q[0] + 22, y + 13], [q[0] - 22, y + 13]], '#d9a94a'); limb([[q[0] - 38, y], [q[0] + 38, y]], '#f0cf7d', 3); }
+      const k = Math.abs(Math.sin(now * 1.5)) * (p.u < 0.97 ? 1 : 0); arm([470, 60], [lerp(326, 306, k), lerp(96, 122, k)], '#5f7a4a', '#e0b060', '#a26a44', 34); poly([[lerp(314, 294, k), lerp(100, 126, k)], [lerp(326, 306, k), lerp(94, 120, k)], [lerp(330, 310, k), lerp(106, 132, k)]], '#e3e8ec'); arm([-90, 330], [62, 220], '#a8683f', '#5f7f4a', '#a8714a', 36); }); },
+    ivory: ({ s, now, p, B }) => { const v = cam(p, now); G.ivory(v, now, { time: B.p.dusk ? 'dusk' : 'day' }); lens(v, 1, () => { act(B, s, now); if (B.p.incense) { incense(140, 240, 0.95, now); } }); },
+    asa: ({ s, now, p, B }) => { const v = cam(p, now); G.court(v, now, { time: 'day', shields: 'bronze' }); lens(v, 1, () => act(B, s, now)); },
+    camels: ({ s, now, p }) => { const v = cam(p, now); sky('dawn', v, now, { sun: [90, 118, 17], hills: null }); lens(v, 0.4, () => { box(-1500, 158, 3400, 700, '#6fa3b0'); for (let n = 0; n < 40; n++) box(-300 + RN[n] * 1000, 162 + RN[n + 40] * 36, 20 + RN[n + 9] * 20, 1.8, 'rgba(255,236,206,.6)'); for (const x of [120, 300]) { poly([[x - 16, 172], [x + 16, 172], [x + 11, 178], [x - 11, 178]], '#7a4a34'); poly([[x, 146], [x, 170], [x + 15, 168]], '#f1e2c4'); } });
+      lens(v, 0.7, () => { poly([[-1500, 600], [-1500, 206], [40, 198], [200, 212], [420, 190], [700, 204], [1900, 200], [1900, 600]], '#b8ab74'); }); lens(v, 1, () => { flat(232, '#cdb880'); poly([[-1600, 244], [2000, 244], [2000, 268], [-1600, 268]], '#e6d3a4'); const x = lerp(250, 350, cl(s / 9)); trail(x - 200, 262, now, -1, 0.35, 0.6); for (let n = 3; n >= 0; n--) S.camel(x - n * 98, 258, 1.05, now + n, { load: n !== 1, go: 1, c: n % 2 ? '#c08f58' : '#c99a62' });
+        person('jezebel', x - 99, 258 - 72, { k: 0.92, face: 1, sit: 1, seat: 12, h1: [22, -26], breath: br(now) }); poly([[x - 128, 100], [x - 70, 100], [x - 62, 112], [x - 136, 112]], '#a83f6f'); for (const e of [-128, -70]) limb([[x + e, 110], [x + e, 196]], '#d9b060', 2); person('porter', x + 62, 262, { face: 1, step: now * 5, h1: [-10, -58] }); person('porter2', x - 48, 266, { face: 1, step: now * 5 + 2 }); }); },
+    front: ({ s, now, p, B }) => { const v = cam(p, now); G.front(v, now, { time: 'day', open: B.p.chest ? 1 : 0.6 }); lens(v, 1, () => { act(B, s, now); if (B.p.chest) for (let n = 0; n < 2; n++) { const x = lerp(40, 236, m1(now * 0.09 + n * 0.5)), a = cl((236 - x) / 24) * cl((x - 40) / 24); fade(a, () => { for (const [d, w] of [[-34, 'porter2'], [34, 'porter']]) person(w, x + d, 252, { face: 1, step: now * 5.5 + n, h1: [d < 0 ? 14 : -6, -44], h2: [d < 0 ? 12 : -8, -42] }); limb([[x - 34, 209], [x + 34, 209]], '#6b4530', 4); chest(x, 232, 0.95); }); } }); },
+    shrine: ({ now, p }) => { const v = cam(p, now); shrine(v, now, { time: 'day', ruin: p.ruin, door: 1, lit: p.lit }); lens(v, 1, () => { for (let n = 0; n < 8; n++) { const x = m1(n / 8 + now * 0.012) * 560 - 80; mini(x, 262 + (n % 2) * 5, 0.95, n * 5 + 2, { walk: now * 4.6 }); if (n % 2 === 0) box(x - 11, 200, 23, 13, '#b58a72', 2); } }); },
+    nave: ({ s, now, p, B }) => { const v = cam(p, now); nave(v, now, { fire: p.fire }); lens(v, 1, () => { crowd(-300, 10, 250, 0.8, now, { rows: 1, step: 36, bow: 1, white: 1 }); act(B, s, now); for (let n = 0; n < 7; n++) { const u = m1(now * 0.07 + n / 7); oval(212 + Math.sin(u * 5) * 12 + u * 30, 140 - u * 110, 8 + u * 20, 8 + u * 12, `rgba(220,196,200,${0.24 * Math.sin(Math.PI * u)})`); } }); },
+    pole: ({ s, now, p, B }) => { const v = cam(p, now), t = G.tone('dusk'); sky('dusk', v, now, { sun: SUNS.dusk, hills: RANGE.dusk, y: 184 }); lens(v, 0.6, () => G.town(v, 222, { time: 'dusk', lit: 0.2 })); lens(v, 1, () => { flat(236, t('#c4a878')); for (let n = 0; n < 30; n++) box(-500 + RN[n] * 1400, 250 + RN[n + 30] * 50, 18, 2, t('#a88c5e'), 1); const a = (1 - p.u) * -1.25; pole(222, 244, 1.3, t, a); limb([[222 + Math.sin(a) * 150, 244 - Math.cos(a) * 150], [272, 174]], '#d8c49a', 2); act(B, s, now); crowd(360, 700, 252, 0.85, now, { rows: 2, step: 32, face: -1, t }); }); },
+    /** 耶利哥。old 1 = 几百年前的废墟和约书亚；base 根基，gate 城门，tool 地上放下的泥刀 */
+    jericho: ({ s, now, p, B }) => { const v = cam(p, now), time = B.p.old ? 'dusk' : p.day < 0.5 ? 'dusk' : 'day', t = G.tone(time); sky(time, v, now, { sun: SUNS[time], hills: B.p.old ? RANGE.dusk : time === 'day' ? ['#c9a58a', '#b58c70'] : ['#7f4d68', '#64405f'], y: 170 }); lens(v, 0.7, () => { flat(214, t('#c4b07a')); for (const [x, k] of [[-20, 0.9], [28, 0.7], [372, 0.9], [420, 0.75], [-200, 1], [580, 1]]) S.palm(x, 222, k, now); });
+      lens(v, 1, () => { flat(234, t('#cdb485')); poly([[60, 240], [120, 218], [330, 216], [400, 240]], t('#b89c6c')); if (!p.base || B.p.old) { stoneBits(now, 130, 350, 236, B.p.old ? 40 : 26, t); if (!B.p.old) S.bush(270, 232, 0.9, t('#7f8a5a')); }
+        const b = p.base; if (b > 0.01 && !B.p.old) { for (let r = 0; r < 2; r++) for (let n = 0; n < 9 * b; n++) box(148 + n * 26 + r * 10, 224 - r * 14, 25, 13.4, t((n + r) % 2 ? '#d8bd8e' : '#c7a978'), 2); }
+        const q = p.gate; if (q > 0.02) { const h = 120 * cl(q * 1.6); for (let r = 0; r < Math.floor(h / 15); r++) for (let n = 0; n < 9; n++) { if (n > 2 && n < 6 && r < 5) continue; box(148 + n * 26, 196 - r * 15, 25.6, 14.6, t((n + r) % 3 ? '#d8bd8e' : '#c7a978'), 2); } if (q > 0.6) { G.merlons(148, 382, 88, 0.8, t('#d8bd8e')); const w = 38 * ramp(q, 0.65, 1); box(226, 134, 78, 104, '#1c1422'); box(226, 134, w, 104, t('#7a4a2f')); box(304 - w, 134, w, 104, t('#6d3f27')); for (const y of [152, 196]) { box(226, y, w, 5, t('#c9a04a')); box(304 - w, y, w, 5, t('#c9a04a')); } } }
+        if (B.p.tool) { put(196, 250, 1.3, () => { poly([[-14, -2], [4, -7], [6, 3]], '#a9adb4'); limb([[5, -2], [18, -4]], '#7a4a2f', 4); }); poly([[166, 248], [160, 236], [184, 236], [180, 248]], '#8a6a44'); poly([[212, 204], [240, 200], [246, 222], [218, 224]], '#5f8a94'); }
+        if (B.p.old) { person('joshua', 126, 246, { face: 1, h1: [30, -84], breath: br(now) }); crowd(-220, 92, 252, 0.88, now, { rows: 2, step: 34, t }); } act(B, s, now); if (q > 0.5 && !B.p.old) put(84, 250, 1, () => { box(-9, -6, 18, 5, '#b5773f', 2); limb([[-6, -6], [-6, -18], [6, -18], [6, -6]], '#b5773f', 2.4); limb([[-14, 1], [16, 1]], 'rgba(30,18,40,.35)', 3); }); }); if (B.p.old || p.li > 0.02) lens(v, 1, () => S.above(B.p.old ? 250 : 230, 220, B.p.old ? 0.5 : p.li, now)); },
+    east: ({ s, now, p }) => { const v = cam({ ...p, cx: p.cx - cl(s / 10) * 12 }, now), t = G.tone('dawn'); sky('dawn', v, now, { sun: SUNS.dawn, hills: RANGE.dawn, y: 176 }); lens(v, 0.6, () => { ridge(206, 30, t('#b59a72'), 0.016, 2); }); lens(v, 0.8, () => ridge(226, 22, t('#a88c62'), 0.02, 5)); lens(v, 1, () => { flat(238, t('#c4a878')); poly([[-1600, 248], [2000, 244], [2000, 262], [-1600, 266]], t('#dcc594')); for (let n = 0; n < 9; n++) S.rock(-160 + n * 92, 240 + (n % 3) * 14, 0.5 + RN[n] * 0.5, t('#a08a70'), t('#806c58')); G.elijah(lerp(300, 176, cl(s / 10)), 256, { face: -1, step: s < 10 ? now * 4.6 : null, wind: 0.6, h1: [16, -56] }); S.staff(lerp(300, 176, cl(s / 10)) - 17, 256, 88); }); },
+  });
+};
+export const createFilm = (g, opts) => makeFilm(g, { beats: BEATS, start: START, sets }, opts);

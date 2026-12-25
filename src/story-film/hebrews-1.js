@@ -10,9 +10,9 @@
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { letterProps, scatter } from './philippians-1.js';
 import { riteProps } from './exodus-29.js';
-import { sinaiProps } from './exodus-19.js';
-import { war14 } from './genesis-14.js';
-import { lukeProps } from './luke-1.js';
+import { sinaiProps } from './legacy/exodus-19.js';
+import { war14 } from './legacy/genesis-14.js';
+import { lukeProps } from './legacy/luke-1.js';
 
 export { scatter };
 export const NONAME = '246,242,232', WARM = '255,232,184', HOLY = '255,242,212', AARON = '246,152,84', RED = '226,104,80', CLAY = '240,196,140', FAIR = '255,240,212', SOIL = '#2a2438', LINEN = '240,232,212';

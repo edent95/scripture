@@ -2,10 +2,10 @@
 // 比撒列 珊瑚浅粉，亚何利亚伯 淡紫蓝，帮手 蓝白。器物的样子全照 exodus-26.js 的 tabernacle(K)，这里只画它们怎样从木板、金块变出来。
 // 工场和工具从 exodus-35.js 的 crafts(K)、exodus-36.js 的 forge(K) 来。灯这一章没有点，香也没有烧（那是第 40 章）。
 import { GOLD, LAMP, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { MUD, SAND } from './exodus-1.js';
+import { MUD, SAND } from './legacy/exodus-1.js';
 import { ACACIA } from './exodus-26.js';
-import { BEZALEL, GLD, OHOLIAB } from './exodus-35.js';
-import { forge } from './exodus-36.js';
+import { BEZALEL, GLD, OHOLIAB } from './legacy/exodus-35.js';
+import { forge } from './legacy/exodus-36.js';
 
 const RND = (() => { const r = seeded(3719); return Array.from({ length: 700 }, () => r()); })(), HI = '255,232,170', LB = LAMP;
 export const BEATS = [

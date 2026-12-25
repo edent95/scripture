@@ -1,7 +1,7 @@
 // 《利未记》第 6 章故事版的画面：给祭司的规矩。坛上的火整夜不灭；灰怎么清；谁吃，在哪里吃；哪一种不可吃。
 // 祭司的麻衣挂在架上或平放着，不穿在光上。零件从第 1、2 章来。
 import { GOLD, L, LAMP, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, SAND, WOOD } from './exodus-1.js';
+import { CORE, SAND, WOOD } from './legacy/exodus-1.js';
 import { BRONZE } from './exodus-26.js';
 import { OIL } from './exodus-29.js';
 import { kitchen } from './leviticus-2.js';

@@ -1,7 +1,7 @@
 // 《尼希米记》第 10 章故事版的画面：写下来、盖上印的约定，和大家答应要做的几件事。人物颜色与布景见 nehemiah-1.js。
 // 印画成压在湿泥团上的圆筒印；殿里的储藏室是一间平顶长屋。
 import { LAMP, cl, lerp, makeFilm, ramp } from './kit.js';
-import { LEVI, NOBLE, PRIEST, RND, STONE, walls } from './nehemiah-1.js';
+import { LEVI, NOBLE, PRIEST, RND, STONE, walls } from './legacy/nehemiah-1.js';
 
 export const BEATS = [
   { at: '我们立下了一份可靠的约定', set: 'write', dur: 7.5, p: {} },

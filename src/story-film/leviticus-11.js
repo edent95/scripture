@@ -2,8 +2,8 @@
 // 走兽两个条件：地上一串放大的蹄印（裂成两瓣 / 厚肉垫 / 爪印），喉咙里上上下下的小绿点 = 倒嚼。
 // 不可吃的动物不画死、不画害怕，只画它自己过日子的样子；最后一刻各走各的路。人都是光点：摩西 金加杖，亚伦 橙，以色列人 蓝白。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, MUD, REED, SAND, STRAW, WOOD } from './exodus-1.js';
-import { priestly } from './leviticus-10.js';
+import { AARON, CORE, MUD, REED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { priestly } from './legacy/leviticus-10.js';
 
 const RND = (() => { const r = seeded(1111); return Array.from({ length: 900 }, () => r()); })();
 const CUD = '150,220,120';

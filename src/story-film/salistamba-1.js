@@ -5,7 +5,7 @@
 // → 六处 六个门窗的屋子 → 触 一滴水碰到水面 → 受 水纹 → 爱 藤伸向果子 → 取 藤缠住果子 → 有 藤上结出荚 → 生 荚裂开、新芽 → 老死 枯了。
 // 人的身心 = 蓝白的光；谁也不是「主人」，所以拿开条件以后中间是空的。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 const WATER = '126,184,236', DUSK = '150,132,176';
 export const BEATS = [

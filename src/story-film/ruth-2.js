@@ -14,7 +14,7 @@ const START = {
   water: { cx: 180, cy: 170, z: 1.4 }, past: { cx: 240, cy: 150, z: 1.25 }, nest: { cx: 200, cy: 160, z: 1.2, tuck: 0 },
   meal: { cx: 210, cy: 162, z: 1.15, join: 0, give: 0, keep: 0 }, order: { cx: 200, cy: 158, z: 1.3, pull: 0 },
   drop: { cx: 210, cy: 168, z: 1.3, stand: 0 }, thresh: { cx: 200, cy: 166, z: 1.2 },
-  kin: { cx: 200, cy: 158, z: 1.1, back: 0 }, season: { cx: 200, cy: 146, z: 1, cut: 0 }, bare: { cx: 200, cy: 150, z: 1.2 },
+  kin: { cx: 200, cy: 158, z: 1.1, back: 0 }, season: { cx: 200, cy: 146, z: 1, cut: 0 },
 };
 export const BEATS = chain(START, [
   ['拿俄米的屋子空了十来年', 'room', 6, { cx: 96, cy: 194, z: 2.2 }],
@@ -64,16 +64,14 @@ export const BEATS = chain(START, [
   ['路得又解开衣角', 'roomNight', 6, { give: 1, cx: 202, cy: 192, z: 3 }],
   ['拿俄米一连问了两句', 'roomTalk', 5, { cx: 180, cy: 196, z: 2.1 }],
   ['我今天在一个名叫波阿斯', 'roomTalk', 5, { cx: 240, cy: 194, z: 2.7 }],
-  ['拿俄米的手停在了半空', 'roomTalk', 6, { stop: 1, cx: 166, cy: 200, z: 3.1 }],
+  ['忽然不嚼了', 'roomTalk', 6, { stop: 1, cx: 166, cy: 200, z: 3.1 }],
   ['愿他蒙耶和华赐福', 'roomTalk', 6, { stop: 0, cx: 206, cy: 172, z: 1.15 }],
   ['刚回来的那天，她说上帝', 'roomTalk', 6, { cx: 182, cy: 208, z: 3.4 }],
   ['这个人是我们的近亲', 'roomTalk', 5, { cx: 160, cy: 194, z: 2.4 }],
   ['赎回人，是家族里有责任帮忙', 'kin', 9, { back: 1, z: 0.98 }],
-  ['路得说，他还讲了一句话', 'fieldTalk', 5, { hail: 0.7, cx: 296, cy: 156, z: 1.45 }],
   ['你跟着他的女仆们出去才好', 'roomTalk', 6, { pat: 1, cx: 200, cy: 194, z: 2 }],
   ['从那以后，路得天天出去', 'season', 9, { cut: 1, z: 0.9 }],
-  ['田里空了，再也没有麦穗', 'bare', 6, { cx: 220, z: 0.85 }],
-  ['灯下，拿俄米看了路得很久', 'roomLast', 8, { cx: 192, cy: 188, z: 2 }],
+  ['灯下，拿俄米看着路得', 'roomLast', 8, { cx: 192, cy: 188, z: 2 }],
 ]);
 
 const F = FOLK, MORE = {
@@ -210,9 +208,9 @@ const sets = (K) => {
         flat(214, '#c9a452'); wheat(430, 1200, 224, 36, now); stubble(290, 900, 226); poly([[-60, 240], [260, 234], [320, 262], [-100, 280]], 'rgba(60,70,40,.24)'); tree(60, 232, 1.9, '#5f8a4e', '#4c733f'); const t = Math.sin(now * 1.7);
         person('reaper', 64, 244, { sit: 1, seat: 11, legs: 'cross', h1: [18, -44 + t * 6] }); person('woman2', 112, 242, { sit: 1, seat: 11, legs: 'cross', h1: [26, -30] }); person('boaz', 158, 250, { k: 1.05, sit: 1, seat: 11, legs: 'cross', lean: 0.12 * p.give, h1: p.give > 0.3 ? [40, -40] : j < 0.5 && p.z > 1.3 ? [34, -58 + t * 3] : [26, -30] });
         poly([[150, 254], [232, 252], [246, 270], [138, 272]], '#efe3c8'); limb([[138, 272], [246, 270]], '#c9704a', 2.4); for (const [x, y] of [[164, 260], [178, 264], [170, 256]]) { oval(x, y, 10, 4, '#c98f4a'); oval(x, y - 1.2, 8, 2.8, '#e2b06a'); } poly([[198, 256], [226, 256], [219, 266], [205, 266]], '#8a4a34'); oval(212, 256, 14, 3.4, '#5a2436');
-        const far = 1 - ramp(j, 0.3, 0.6), nr = ramp(j, 0.4, 0.75); fade(far, () => { person('ruth', 402, 246, { face: -1, sit: 1, seat: 11, legs: 'cross', nod: 0.24 }); handful(384, 226, 0.7, -1); });
-        fade(nr, () => { person('ruth', 254, 251, { face: -1, sit: 1, seat: 11, legs: 'cross', lean: 0.12, nod: 0.1 + 0.26 * p.keep, h1: p.give > 0.3 ? [41, -36] : [18, -24 + t * 0.8 * p.keep], h2: p.give > 0.3 ? [36, -32] : [27, -19] }); });
-        if (p.give > 0.3) for (let n = 0; n < 9; n++) oval(202 + RN[n] * 13, 204 + RN[n + 9] * 6, 2, 1.4, '#e0a850', n);
+        // 她站起来，走过来，再坐下
+        const go = ramp(j, 0.2, 0.8), si = Math.max(1 - ramp(j, 0.02, 0.18), ramp(j, 0.82, 0.98)), wk = go > 0.01 && go < 0.99, near = j > 0.9; person('ruth', lerp(402, 254, go), lerp(246, 251, go), { face: -1, sit: si, seat: 11, legs: 'cross', step: wk ? now * 6 : null, lean: near ? 0.12 : 0, nod: near ? 0.1 + 0.26 * p.keep : 0.24 * si, h1: !near ? null : p.give > 0.3 ? [41, -36] : [18, -24 + t * 0.8 * p.keep], h2: !near ? null : p.give > 0.3 ? [36, -32] : [27, -19] }); if (j < 0.02) handful(384, 226, 0.7, -1);
+        if (p.give > 0.3 && near) for (let n = 0; n < 9; n++) oval(202 + RN[n] * 13, 204 + RN[n + 9] * 6, 2, 1.4, '#e0a850', n);
         fade(p.keep, () => { poly([[222, 232], [246, 226], [250, 240], [228, 244]], '#e39a72'); poly([[222, 232], [214, 226], [220, 239]], '#c9704a'); for (let n = 0; n < 8; n++) oval(227 + RN[n] * 15, 230 + RN[n + 9] * 6, 1.9, 1.3, '#f6d784', n); });
       });
     },
@@ -256,10 +254,6 @@ const sets = (K) => {
       const v = cam(p, now), u = cl(s / 8.4), d = (u * 4) % 1, low = Math.pow(Math.abs(d - 0.5) * 2, 3); S.wash(['#4f8fc0', '#8fc0d4', '#e6e6c8']); fade(low, () => S.wash(['#4a3560', '#b8646a', '#f4b070'])); lens(v, 0.14, () => { const x = 40 + d * 330, y = 150 - Math.sin(Math.PI * d) * 120; glow(x, y, 110, 0.55); oval(x, y, 17, 17, '#ffeebd'); }); lens(v, 0.4, () => ridge(200, 22, '#98946e', 0.012, 2));
       lens(v, 0.6, () => { for (const [x, y, k] of [[-20, 208, 0.6], [14, 204, 0.66], [44, 208, 0.56]]) house(x, y, k, low); });
       lens(v, 1, () => { flat(214, '#d2a550'); stubble(-420, 900, 232); stubble(-430, 900, 262); const c = lerp(130, 620, u); wheat(-500, 1300, 230, 38, now, c); for (let n = 0; n < 6; n++) if (n / 6 < u) sheaf(-40 + n * 62, 236, 0.7); person('reaper', c - 26, 240, { lean: 0.65 + Math.sin(now * 2.4) * 0.1, h1: [36, -34] }); person('woman', c - 74, 244, { lean: 0.5, h1: [34, -26] }); const x = 110 + Math.sin(u * 9) * 26 + u * 150; person('woman2', x + 56, 247, { lean: 0.55 + Math.sin(now * 1.7) * 0.1, h1: [35, -20] }); person('ruth', x, 252, { lean: 0.58 + Math.sin(now * 1.5) * 0.12, h1: [35, -18] }); wheat(-500, 1300, 288, 42, now + 1, c + 60); });
-    },
-    /** 收完了：只剩麦茬 */
-    bare({ s, now, p }) {
-      const v = cam(p, now); sky('dusk', v, now, { sun: [96, 140, 20], hills: ['#8a5f78', '#7a5268'] }); lens(v, 1, () => { flat(214, '#a9764a'); stubble(-460, 1100, 226); stubble(-470, 1100, 246); stubble(-480, 1100, 270); for (let n = 0; n < 5; n++) { const x = 330 - ((now * 13 + n * 17) % 260), y = 96 + n * 7 + Math.sin(now + n) * 4, f = Math.sin(now * 6 + n) * 4; limb([[x - 7, y - f], [x, y], [x + 7, y - f]], '#4a2f48', 2); } const u = cl(s / 5); person('ruth', lerp(250, 214, u), 250, { face: -1, step: u < 1 ? now * 5 : null, nod: 0.22, h1: [14, -44] }); dust(252, now, 0.14); });
     },
   };
 };

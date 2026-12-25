@@ -4,7 +4,7 @@
 // ── 第 25–27 章共用 ──  lots(K) = levites(K) 的全部，再加：
 //   shard(x, y, k, rot, n, c) 签：一块陶片，上面刻了几道；urn(x, y, k, now) 装签的陶罐，(x, y) 是罐底，罐口在 y - 62k；draw(q, x0, y0, x1, y1) 一块签从罐口出来到落点的路
 import { LAMP, cl, lerp, makeFilm, ramp } from './kit.js';
-import { RND } from './1chronicles-21.js';
+import { RND } from './legacy/1chronicles-21.js';
 import { AARON, levites } from './1chronicles-23.js';
 
 export const ITHAMAR = '255,214,120', ZADOK = '244,244,250', AHIM = '214,166,130', CLAY = '236,176,128';

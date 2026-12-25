@@ -2,10 +2,10 @@
 // 比撒列 金橙（手艺人里最大的一点），亚何利亚伯 浅绿，别的巧手 蓝白，摩西 金加一根杖，亚伦 橙。上帝没有样子，只有光。
 // 会幕与器物从 exodus-26.js 来，洗濯盆、油角、烟从 exodus-29.js 来，石版与第 32 章是同一对（calfProps 的 slab）。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { BRONZE, SILVER } from './exodus-26.js';
 import { riteProps } from './exodus-29.js';
-import { calfProps } from './exodus-32.js';
+import { calfProps } from './legacy/exodus-32.js';
 
 const RND = (() => { const r = seeded(3109); return Array.from({ length: 700 }, () => r()); })();
 const BEZ = '255,186,96', OHO = '150,226,186';

@@ -1,7 +1,7 @@
 // 《约翰一书》第 3 章的画面：被称为上帝的儿女、罪与种子、该隐、舍命、看见弟兄缺乏却关上心、上帝比我们的心大。
 // 光色与布景照第 1 章（johnKit）和第 2 章（things）。该隐只画光和物件：两点光走进田里，后来一点灭了；不画血、不画凶器。
 import { L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
-import { STONE, WOOD } from './luke-1.js';
+import { STONE, WOOD } from './legacy/luke-1.js';
 import { CLAY, EVIL, GREY, LEAF, RND, WARM, WRITER, flock, johnKit } from './1john-1.js';
 import { things } from './1john-2.js';
 

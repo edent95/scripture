@@ -8,7 +8,7 @@
 //   W.eagle 展翅的鹰；W.beam 从天上落下来的光；W.go(P, list, t) 沿路走的几点光
 // 光色照第 1 章：摩西 金加杖，百姓 蓝白，外族与敌人 暗红，祭司 米白 PRIEST；寄居的人 浅陶色 GUEST。上帝没有样子，只有光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { FOE, JOSHUA, MUD, SAND, STRAW, TRIBE, WOOD, moab } from './deuteronomy-1.js';
+import { FOE, JOSHUA, MUD, SAND, STRAW, TRIBE, WOOD, moab } from './legacy/deuteronomy-1.js';
 
 export { FOE, JOSHUA, MUD, SAND, STRAW, TRIBE, WOOD, moab };
 export const PRIEST = '250,238,216', GUEST = '232,168,132', LEAF = '150,206,160', CREAM = '250,226,180';

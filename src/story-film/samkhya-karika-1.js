@@ -2,7 +2,7 @@
 // 三种性质：萨埵 白、罗阇 橙、多磨 灰紫。觉（大）= 金光。人（身心）= 三色的薄衣（往上飘的一丛火苗）裹着里面的白光（coat），薄衣就是细身。
 // 灯、瘸子和瞎子、画和墙、影子和柱子、演员、牛奶、舞女、陶轮、镜子都是颂文自己的比喻；床、烟和火、陶土是古注的例子，正文里放在括号里。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 const SEER = '244,249,255', SAT = '226,236,255', RAJ = '242,146,72', TAM = '138,122,176', WATER = '126,184,236';
 const THREE = [SAT, RAJ, TAM];

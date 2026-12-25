@@ -1,6 +1,6 @@
 // 《尼希米记》第 11 章故事版的画面：十个人里挑一个搬进耶路撒冷，城里一处处有了人，南北的村庄也亮起来。人物颜色与布景见 nehemiah-1.js。
 import { LAMP, cl, lerp, makeFilm, ramp } from './kit.js';
-import { LEVI, PRIEST, RND, walls } from './nehemiah-1.js';
+import { LEVI, PRIEST, RND, walls } from './legacy/nehemiah-1.js';
 
 export const BEATS = [
   { at: '要十个人里挑一个', set: 'lots', dur: 8, p: {} },

@@ -1,10 +1,10 @@
 // 《加拉太书》第 4 章的画面：继承人还是孩子的时候；时候满了；你们当初怎样接待我；夏甲与撒拉，两个约；自由妇人的儿女。
 // 光色照第 1 章：保罗 橙，众人 蓝白，基督与上帝给的 金，拉拢的人 红；亚伯拉罕 金加圈，撒拉 淡粉，以撒 蓝白加圈，夏甲与以实玛利 橙加圈（照创世记第 16、17 章）；家里的管家、仆人 陶土色。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
-import { BRONZE, CLAY, FAIR, PAUL, RED, SAND, WARM, galProps, scatter } from './galatians-1.js';
+import { BRONZE, CLAY, FAIR, PAUL, RED, SAND, WARM, galProps, scatter } from './legacy/galatians-1.js';
 import { TUTOR } from './galatians-3.js';
-import { HAGAR, SARAH, abraham } from './genesis-17.js';
-import { sinaiProps } from './exodus-19.js';
+import { HAGAR, SARAH, abraham } from './legacy/genesis-17.js';
+import { sinaiProps } from './legacy/exodus-19.js';
 
 export const BEATS = [
   { at: '继承人还是孩童的时候', set: 'heir', dur: 8, p: {} },

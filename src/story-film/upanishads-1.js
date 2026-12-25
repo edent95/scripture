@@ -2,7 +2,7 @@
 // 从头到尾同一套说法：自我 / 梵 = 一团金光（me），不管在天上、在人里、在牛里，都是同一种；人 = 蓝白光（stu），认出自我的人中间亮起一点金；
 // 老师 = 橙；天神 = 白；不认识自我 = 黑雾；不写字、不画「唵」的符号。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, RND, tools } from './legacy/lotus-sutra-2.js';
 
 export const GURU = '244,158,84', DEVA = '244,246,255', CLAY = '226,160,110';
 export const BEATS = [

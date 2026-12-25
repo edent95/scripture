@@ -1,10 +1,10 @@
 // 《历代志上》第 7 章故事版的画面：六个支派。这一章的家谱是河的支流：每过一个弯，水边多亮一盏灯；以法莲那一股断过一回，又流下去，流到约书亚。
 // 光：以萨迦、便雅悯、拿弗他利、玛拿西、以法莲、亚设 照约书亚记的 TRIBE；约瑟 金；女儿们 淡粉；迦特人 红；约书亚 金色外面一层天蓝（照约书亚记）。上帝没有样子。
 import { GOLD, L, LAMP, PALE, R as RR, cl, lerp, makeFilm, ramp } from './kit.js';
-import { TRIBE } from './joshua-1.js';
+import { TRIBE } from './legacy/joshua-1.js';
 import { tongues } from './genesis-10.js';
 import { FOE, LEAF, PINK, RND } from './1chronicles-1.js';
-import { brooks } from './1chronicles-4.js';
+import { brooks } from './legacy/1chronicles-4.js';
 
 const ISS = TRIBE.issachar, BEN = TRIBE.benjamin, NAP = TRIBE.naphtali, MAN = TRIBE.manasseh, EPH = TRIBE.ephraim, ASH = TRIBE.asher, SKY = '132,190,255', STONE = '222,204,170';
 

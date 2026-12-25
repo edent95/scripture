@@ -2,9 +2,9 @@
 // 不画身体、皮肤和病处：来看的人 = 一点蓝白的光；查看 = 祭司（橙）把手里的油灯移近；隔离 = 帐篷的帘子放下来，天上的太阳一天留下一个。
 // 头发只画剃下来、梳下来的几缕；衣服上的斑画在布上。
 import { GOLD, L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { BRONZE } from './exodus-26.js';
-import { crafts } from './exodus-35.js';
+import { crafts } from './legacy/exodus-35.js';
 import { dwell } from './leviticus-12.js';
 
 const RND = (() => { const r = seeded(1313); return Array.from({ length: 900 }, () => r()); })();

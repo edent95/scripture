@@ -1,7 +1,7 @@
 // 《利未记》第 7 章故事版的画面：赎愆祭、平安祭的规矩，和祭司应得的份。
 // 祭司 橙，献祭的人和百姓 蓝白。日子用太阳走过去、天黑、再亮来数。零件从第 1、2 章来。
 import { GOLD, L, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW } from './legacy/exodus-1.js';
 import { FAT } from './leviticus-1.js';
 import { kitchen } from './leviticus-2.js';
 

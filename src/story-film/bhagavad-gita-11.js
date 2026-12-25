@@ -16,12 +16,11 @@ const START = {
   time: { cx: 200, cy: 120, z: 1.3, age: 0, day: 0 },
   named: { cx: 110, cy: 150, z: 1.4 },
   old: { cx: 60, cy: 170, z: 1.2 },
-  form: { cx: 200, cy: 130, z: 1, four: 1, home: 0 },
+  form: { cx: 200, cy: 130, z: 1, four: 1, home: 0 }, form2: { cx: 200, cy: 138, z: 1.3, four: 1, home: 1 },
   seek: { cx: 60, cy: 160, z: 1.35 },
 };
 export const BEATS = chain(START, [
   ['阿周那盯着黑天的脸看', 'field', 6, { cx: 216, cy: 154, z: 1.95, turn: 1, nod: 0, lean: 0.12 }],
-  ['仗还没有开打', 'field', 6, { cx: 200, cy: 146, z: 0.72 }],
   ['可是就在刚才，这个朋友说', 'land', 8, { cx: 190, cy: 128, z: 0.8 }],
   ['听是听见了', 'gaze', 6, { z: 1.12, cx: 185 }],
   ['话一出口，他又有点没底', 'field', 6, { cx: 188, cy: 156, z: 2.1, turn: 1, join: 1, nod: 0.18, lean: 0.2 }],
@@ -33,7 +32,7 @@ export const BEATS = chain(START, [
   ['我给你一双天眼', 'gaze', 7, { on: 1, z: 1.32, cx: 172, cy: 128 }],
   ['风停了。旗垂下来', 'field', 6, { cx: 200, cy: 130, z: 0.8, wind: 0, turn: 1, aura: 1, dusk: 0.55 }],
   ['正在说话的全胜忽然停住了', 'court', 5, { cx: 278, cy: 158, z: 1.9, see: 1 }],
-  ['全胜能看见远处的战场', 'court', 6, { cx: 196, cy: 152, z: 1.0 }],
+  ['他看得见远处的战场', 'court', 6, { cx: 196, cy: 152, z: 1.0 }],
   ['老国王往前倾了倾身子', 'court', 5, { cx: 104, cy: 150, z: 2.0, bend: 1 }],
   ['全胜说，黑天刚刚', 'cosmos', 9, { zo: 0.75, ox: 200, oy: 205, fy: 0 }],
   ['全胜想找一样东西来比', 'cosmos', 8, { zo: 2.1, oy: 218 }],
@@ -46,9 +45,9 @@ export const BEATS = chain(START, [
   ['光里有一顶宝冠', 'gaze', 7, { on: 1, cover: 1, things: 1, z: 1.04 }],
   ['太阳和月亮也在里面', 'cosmos', 7, { zo: 2.2, ox: 200, oy: 240, fy: 0, eyes: 1 }],
   ['天地之间的这片空间', 'cosmos', 8, { zo: 4.4, ox: 200, oy: 142, all: 1, eyes: 0 }],
-  ['车板在抖', 'cosmos', 6, { zo: -1.3, ox: 214, oy: 160, fy: 26, all: 0, stand: 1, shake: 1, red: 0.15 }],
+  ['车板在抖', 'cosmos', 6, { zo: -1.3, ox: 214, oy: 160, fy: 26, all: 0, stand: 0.3, shake: 1, red: 0.15 }],
   ['那一群群天神正进入', 'within', 9, { cx: 910, cy: 140, z: 1.0 }],
-  ['那形相「高触天空', 'cosmos', 7, { zo: 0.9, ox: 200, oy: 238, fy: 0, red: 0.85, stand: 1, shake: 1 }],
+  ['那形相「高触天空', 'cosmos', 7, { zo: 0.9, ox: 200, oy: 238, fy: 0, red: 0.85, stand: 0.3, shake: 1 }],
   ['他想找东边，找不到', 'cosmos', 7, { zo: 2.4, ox: 210, oy: 150, red: 1, all: 1, roll: 0.95 }],
   ['刚才是他自己求着要看的', 'gaze', 6, { on: 1, red: 1, cover: 1, back: 1, z: 1.25, cx: 175 }],
   ['他在光里看见了认识的人', 'rush', 8, { cx: 270, cy: 164, z: 1.3 }],
@@ -58,18 +57,18 @@ export const BEATS = chain(START, [
   ['就像无数条河的急流', 'rivers', 8, { cy: 150, z: 1.0, fire: 1 }],
   ['又像夜里的飞蛾', 'moths', 7, { z: 1.0 }],
   ['那些嘴合上，又张开', 'cosmos', 8, { zo: 2.9, ox: 200, oy: 238, fy: 0, red: 1, big: 1 }],
-  ['替他驾车的那个朋友呢', 'cosmos', 6, { zo: -0.62, ox: 122, oy: 158, fy: 46, big: 0, stand: 1, shake: 0.6, red: 0.9 }],
+  ['替他驾车的那个朋友呢', 'cosmos', 6, { zo: -0.62, ox: 122, oy: 158, fy: 46, big: 0, stand: 0.3, shake: 0.6, red: 0.9 }],
   ['形相如此可怖的你究竟是谁', 'cosmos', 7, { zo: 1.7, ox: 200, oy: 236, fy: 0 }],
   ['「我是时间。」', 'time', 7, { cx: 200, cy: 132, z: 0.95, day: 0.8 }],
   ['太阳升起，落下，又升起', 'time', 9, { cx: 190, cy: 160, z: 1.15, day: 4, age: 1 }],
   ['即使没有你', 'time', 6, { cx: 300, cy: 178, z: 1.9, day: 4.4 }],
-  ['今天早上扔下弓', 'field', 6, { cx: 190, cy: 184, z: 2.3, turn: 0, wind: 0, dusk: 0.8, nod: 0.5, lean: 0.35 }],
-  ['那个声音念出一个个名字', 'named', 9, { cx: 230, cy: 146, z: 0.98 }],
+  ['他以为这样，那些人就不会死', 'field', 6, { cx: 190, cy: 184, z: 2.3, turn: 0, wind: 0, dusk: 0.8, nod: 0.5, lean: 0.35 }],
+  ['它念出一个个名字', 'named', 9, { cx: 230, cy: 146, z: 0.98 }],
   ['弓就在脚边', 'cosmos', 6, { zo: -1.25, ox: 150, oy: 160, fy: 34, stand: 0, shake: 1, red: 0.3 }],
   ['老国王听见了那几个名字', 'court', 6, { cx: 108, cy: 160, z: 2.3, see: 0.8, bend: 0.8 }],
   ['全胜的声音也低了', 'court', 6, { cx: 230, cy: 146, z: 1.45, see: 0.5 }],
   ['额头贴着木头', 'cosmos', 7, { zo: -1, ox: 146, oy: 166, fy: 22, kneel: 1, shake: 0.7, red: 0.1 }],
-  ['今天早上吹在他脸上的风', 'land', 8, { cx: 215, cy: 136, z: 0.84, wind: 1, night: 1 }],
+  ['刚才吹在他脸上的风', 'land', 8, { cx: 215, cy: 136, z: 0.84, wind: 1, night: 1 }],
   ['致敬一千次', 'cosmos', 8, { zo: 1.5, ox: 200, oy: 156, fy: 0, all: 1, kneel: 1 }],
   ['忽然想起一些事', 'cosmos', 6, { zo: -1.45, ox: 128, oy: 160, fy: 22, all: 0, kneel: 1, calm: 1 }],
   ['两个人躺在河边的树下', 'old', 7, { cx: 96, cy: 170, z: 1.45 }],
@@ -78,21 +77,23 @@ export const BEATS = chain(START, [
   ['就像父亲包容儿子', 'old', 8, { cx: 1300, cy: 156, z: 1.1 }],
   ['看到从未见过的景象', 'cosmos', 6, { zo: -0.45, ox: 140, oy: 158, fy: 52, kneel: 0, join: 1, calm: 1 }],
   ['我想看你像从前一样', 'form', 7, { z: 1.12 }],
-  ['火先合上了', 'form', 8, { four: 0, home: 1, z: 1.3, cy: 140 }],
+  ['火先合上了', 'form', 8, { four: 1, home: 1, z: 1.12 }],
+  ['光里站着一个人，戴着宝冠', 'form2', 7, { four: 1, z: 1.36, cy: 136 }],
+  ['举着的那两只手放下去', 'form2', 6, { four: 0, z: 1.6, cy: 146 }],
   ['全胜松了一口气', 'court', 6, { cx: 200, cy: 152, z: 1.15, see: 0.25 }],
   ['阿周那先听见旗子的响声', 'field', 6, { cx: 176, cy: 124, z: 1.35, turn: 1, nod: 0.4, lean: 0.6, join: 1 }],
   ['一根孔雀羽毛', 'field', 6, { cx: 254, cy: 148, z: 2.9, join: 0, lean: 0.12, nod: -0.05 }],
-  ['阿周那长长地出了一口气', 'field', 6, { cx: 196, cy: 158, z: 1.9 }],
+  ['看到你这温和的人形', 'field', 6, { cx: 196, cy: 158, z: 1.9 }],
   ['这个形相，是极难见到的', 'field', 6, { cx: 226, cy: 146, z: 1.3, tell: 1 }],
   ['有人把经书背得一字不差', 'seek', 10, { cx: 520, cy: 150, z: 1.2 }],
   ['只有靠专一的虔爱', 'field', 7, { cx: 178, cy: 160, z: 2.4, turn: 1, spark: 1, join: 1, nod: 0.1 }],
   ['阿周那望着对面', 'field', 8, { cx: 320, cy: 156, z: 1.05, turn: 1, souls: 1, spark: 0, join: 0 }],
   ['天上只有一个太阳', 'field', 6, { cx: 290, cy: 118, z: 1.3, near: 1, souls: 0 }],
-  ['他还想问一件事', 'field', 7, { cx: 212, cy: 158, z: 1.75, near: 0, palm: 1, nod: 0.3, lean: 0.16 }],
+  ['阿周那还想问一件事', 'field', 7, { cx: 212, cy: 158, z: 1.75, near: 0, nod: 0.12, lean: 0.16 }],
 ]);
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K), { poly, limb, box, oval, glow, fade, put, wash, lens, person, bow, blaze, tree, banner, cam, stars, ridge, flat, armies, chariot } = S;
+  const { g } = K, S = gitaStage(K, {}, 0.6), { poly, limb, box, oval, glow, fade, put, wash, lens, person, bow, blaze, tree, banner, cam, stars, ridge, flat, armies, chariot } = S;
   const mod = (x, m) => ((x % m) + m) % m, frac = (x) => mod(x, 1), hash = (n) => RN[mod(Math.round(n), 600)];
   const mix = (a, b, k) => `rgb(${[1, 3, 5].map((i) => Math.round(lerp(parseInt(a.slice(i, i + 2), 16), parseInt(b.slice(i, i + 2), 16), cl(k)))).join(',')})`;
 
@@ -137,7 +138,7 @@ const sets = (K) => {
       box(248, 196, 30, 18, '#6a2f35', 2); limb([[248, 196], [278, 196]], '#f4cf7d', 2); limb([[266, 195], [284, 207], [306, 196], [368, 176]], '#c2413c', 1.6); // 驾车的位子空着，缰绳松着
       bow(221, 210, 76);
       const b = p.kneel, up = p.join * (1 - b), sy = lerp(-49, -82, p.stand), kn = b > 0.02;
-      const h1 = [lerp(lerp(27, 17, up), 54, b) + jit * 1.6, lerp(lerp(-34 - 24 * p.stand, sy + 10, up), -7, b) + jit], h2 = [lerp(lerp(22, 16, up), 50, b) + jit, lerp(lerp(-30 - 22 * p.stand, sy + 12, up), -5, b) - jit];
+      const h1 = [lerp(lerp(27, 17, up), 54, b) + jit * 1.6, lerp(lerp(-34 - 24 * p.stand, sy + 10, up), -7, b) + jit], h2 = [lerp(lerp(22, 16, up), 50, b) + jit, lerp(lerp(-30 - 22 * p.stand, sy + 12, up), -5, b) - jit]; if (p.stand > 0.05 && !kn) { const q = cl(p.stand / 0.3); h2[0] = lerp(h2[0], -44, q); h2[1] = lerp(h2[1], -56, q) + jit * 0.3; } // 跪起半身，一只手抓着旗杆
       person('arjuna', (kn ? lerp(170, 158, b) : 172 + p.stand * 10) + jit * 0.5, 214, { k: 0.95, sit: kn ? lerp(1, 0.75, b) : sit, seat: lerp(13, 15, b), lean: lerp(lerp(0.12, -0.08, p.stand), 1.42, b) + jit * 0.01, nod: lerp(up * 0.35, 1.25, b), breath: Math.sin(now * (1.4 + p.shake * 2.4)) * 0.8, h1, h2, rim: 0.7, rimC: p.red > 0.5 ? '255,170,90' : '255,232,170' });
     });
   });
@@ -213,7 +214,7 @@ const sets = (K) => {
     /** 阿周那的近景，光从右边来。on 看见了没有，rub 揉眼睛，cover 抬手挡，back 往后缩，things 光里的宝冠、大棒、飞轮 */
     gaze({ s, now, p }) {
       const v = cam(p, now), on = p.on, red = p.red;
-      wash(['#2c2350', '#6b3f73', '#d9785a', '#f7c27a']); lens(v, 0.2, () => { glow(330, 150, 170, 0.6 * (1 - on), '255,220,150'); oval(330, 150, 24, 24, '#ffe9b4'); }); lens(v, 0.4, () => { ridge(214, 24, '#8d4c68', 0.011, 1); flat(212, '#a8684f'); });
+      wash(['#2c2350', '#6b3f73', '#d9785a', '#f7c27a']); lens(v, 0.2, () => { glow(S.sun.x + 60, S.sun.y, 170, 0.6 * (1 - on), S.sun.light); oval(S.sun.x + 60, S.sun.y, 24, 24, '#ffe9b4'); }); lens(v, 0.4, () => { ridge(214, 24, '#8d4c68', 0.011, 1); flat(212, '#a8684f'); });
       const sx = 356, sy = 112;
       if (on > 0.01) { blazeSky(sx, sy, lerp(60, 620, on), red, cl(on * 1.5)); rays(sx, sy, now, red, 1.7 * on, 30); }
       lens(v, 0.6, () => { if (p.things > 0.02) fade(p.things, () => { const c = '#fffbe6', d = '#e08a2e', b = Math.sin(now * 0.8) * 3;
@@ -224,7 +225,7 @@ const sets = (K) => {
         const jit = red * Math.sin(now * 27) * 0.012, k = 4.5, X = 138 - p.back * 16, Y = 560;
         if (on > 0.05) glow(210, 150, 190, 0.5 * on, red > 0.5 ? '255,150,70' : '255,240,190');
         const hand = Math.max(p.rub, p.cover), w = Math.sin(now * 5) * 1.2 * p.rub;
-        person('arjuna', X, Y, { k, lean: 0.04 - 0.2 * p.back + jit, nod: 0.16 * p.rub - 0.05 * on - 0.1 * p.back, breath: Math.sin(now * (1.3 + 2 * red)) * 0.4, h1: hand > 0.02 ? [lerp(9, p.cover > p.rub ? 27 - p.back * 9 : 13 + w, hand), lerp(-40, p.cover > p.rub ? -96 : -95 + w, hand)] : [8, -37.6], h2: p.rub > 0.02 ? [lerp(-5, 12 - w, p.rub), lerp(-40, -93, p.rub)] : undefined });
+        person('arjuna', X, Y, { k, lean: 0.04 - 0.2 * p.back + jit, nod: 0.16 * p.rub - 0.05 * on - 0.1 * p.back, breath: Math.sin(now * (1.3 + 2 * red)) * 0.4, h1: hand > 0.02 ? [lerp(9, p.cover > p.rub ? 27 - p.back * 9 : 12.5 + w, hand), lerp(-40, p.cover > p.rub ? -96 : -97 + w, hand)] : [8, -37.6], h2: p.rub > 0.02 ? [lerp(-5, 8 - w, p.rub), lerp(-40, -95, p.rub)] : undefined });
         // 手张开挡在脸前
         if (p.cover > 0.3) fade(ramp(p.cover, 0.3, 0.9), () => { const hx = X + (27 - p.back * 9 + 1) * k, hy = Y - 97 * k; put(hx, hy, 1, () => { for (let n = 0; n < 4; n++) limb([[-6 + n * 8, -4], [-13 + n * 12, -42 + Math.abs(n - 1.5) * 5]], n % 2 ? '#b67a50' : '#c0845a', 8.4); limb([[-10, 8], [-28, -8]], '#b67a50', 9); oval(4, 6, 18, 17, '#b67a50'); }, 0.12); });
       });
@@ -338,8 +339,9 @@ const sets = (K) => {
       });
     },
     /** 光收回来，变成一个人。four 1 时看得见戴冠、四臂、拿着大棒和飞轮的样子；home 1 时只剩朋友 */
+    form2(o) { this.form(o); }, // 光收完以后：先是四只手的样子，再变回两只手
     form({ s, now, p, B }) {
-      const v = cam(p, now), h = p.home, inn = B.p.home ? s : 0, X = 226, Y = 250, k = lerp(1.78, 1.36, h), C = [X, 150];
+      const v = cam(p, now), h = p.home, inn = B.set === 'form2' ? 99 : B.p.home ? s : 0, X = 226, Y = 250, k = lerp(1.78, 1.36, h), C = [X, 150];
       wash(['#2c2350', '#6b3f73', '#d9785a', '#f7c27a']); lens(v, 0.62, () => { flat(206, '#a8684f'); flat(222, '#935847'); }); const lit = 1 - ramp(inn, 3.4, 7); blazeSky(C[0], C[1], lerp(300, 620, lit), 0, lit); rays(C[0], C[1], now, 0, 1.4 * lit);
       lens(v, 1, () => {
         // 先是火，再是河，再是星和太阳，绕着他收进去

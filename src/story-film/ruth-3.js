@@ -13,19 +13,19 @@ const FLOOR = { cx: 60, cy: 150, z: 0.9, night: 1, dawn: 0, fire: 1, work: 1, li
 const START = {
   field: { cx: 190, cy: 150, z: 1, cut: -60, bare: 0, drop: 0, rx: 150 },
   // 同一个地方分几个名字，只为了换回来时不从头演：起始样子不同，画法是同一个
-  home: HOME, homeS: { ...HOME, ns: 1, rs: 1, rx: 222, nx: 134 }, homeT: { ...HOME, nx: 122, rx: 250, rf: 1, sun: 1, cx: 250 }, homeN: { ...HOME, night: 0.8, lamp: 1, rx: 312, load: 1, nx: 138 }, homeP: { ...HOME, night: 0.5, lamp: 1, pile: 1, ns: 1, nx: 146, rx: 292, z: 1.9 },
+  home: HOME, homeS: { ...HOME, ns: 1, rs: 1, rx: 222, nx: 134 }, homeT: { ...HOME, nx: 122, rx: 250, rf: 1, sun: 1, cx: 250 }, homeN: { ...HOME, night: 0.4, sun: 1, lamp: 1, rx: 312, load: 1, nx: 138 }, homeP: { ...HOME, night: 0.3, sun: 1, lamp: 1, pile: 1, ns: 1, nx: 146, rx: 292, z: 1.9 },
   floor: FLOOR, floorD: { ...FLOOR, night: 0, cx: 40, rx: 900 }, floorF: { ...FLOOR, fire: 0.8, work: 0, lie: 1, rx: 392, cx: 20, cy: 160, z: 1.05 }, floorE: { ...FLOOR, night: 0.75, fire: 0.4, work: 0, lie: 1, rx: 900, cx: 160, z: 1.1 }, floorL: { ...FLOOR, fire: 0.05, work: 0, lie: 1, rx: 322, cx: 262, cy: 170, z: 1.35 }, floorT: { ...FLOOR, fire: 0.04, work: 0, lie: 1, up: 1, rk: 1, rx: 276, hold: 0.4, cx: 226, cy: 168, z: 1.5 },
   slope: { cx: 120, cy: 130, z: 1, x: 90, dawn: 0, load: 0 },
   steps: { go: 0, cx: 200, cy: 150, z: 1 },
   slopeup: { cx: 330, cy: 160, z: 1.1, x: 380, dawn: 0.6, load: 1 },
-  other: { cx: 260, cy: 150, z: 1, boaz: 0, near: 0 },
+  other: { cx: 260, cy: 150, z: 1, near: 0 },
   back: { cx: 200, cy: 150, z: 1.1 },
   gate: { cx: 200, cy: 130, z: 0.8, sit: 0 },
 };
 export const BEATS = chain(START, [
   ['路得把捡麦穗的篮子挂回墙上', 'home', 6, { rx: 206, nx: 116, cx: 176, cy: 142, z: 1.45 }],
-  ['她是从摩押来的外族人', 'field', 7, { cx: 170, cy: 156, z: 1.25, rx: 175, cut: 60 }],
-  ['现在田里空了', 'field', 6, { cx: 230, cy: 140, z: 0.75, cut: 900, bare: 1, rx: 215 }],
+  ['两个寡妇，一整季', 'field', 7, { cx: 170, cy: 156, z: 1.25, rx: 175, cut: 60 }],
+  ['田里只剩麦茬', 'field', 6, { cx: 230, cy: 140, z: 0.75, cut: 900, bare: 1, rx: 215 }],
   ['我不是该给你找个安稳的归宿', 'home', 6, { cx: 180, cy: 152, z: 1.55, ns: 1, rs: 1, rx: 222, nx: 134, talk: 1 }],
   ['路得等着她往下说', 'home', 5, { cx: 222, cy: 172, z: 2.3, talk: 0.4 }],
   ['故意掉几把麦穗给她捡', 'field', 7, { cx: 250, cy: 152, z: 1.3, drop: 1, cut: 330, rx: 222 }],
@@ -33,6 +33,8 @@ export const BEATS = chain(START, [
   ['拿俄米搬来一罐水', 'homeS', 6, { cx: 170, cy: 168, z: 1.7, water: 1, rx: 222, rs: 1, nx: 128, ns: 0, talk: 0.6 }],
   ['要等他吃完，喝完，躺下', 'floorE', 8, { cx: 190, cy: 176, z: 1.5, night: 0.75, fire: 0.2, work: 0, lie: 1, rx: 900 }],
   ['路得看着门外', 'homeT', 6, { cx: 300, cy: 150, z: 1.45, rf: 1, rx: 262, nx: 120, sun: 1, nod: 0.05 }],
+  ['也许是白天到处都是人', 'homeT', 7, { cx: 268, cy: 140, z: 2.4, nod: 0.18 }],
+  ['可是一个外族女人', 'homeT', 6, { cx: 236, cy: 146, z: 1.1, nod: 0.02 }],
   ['拿俄米替她把披肩拉好', 'homeT', 6, { cx: 196, cy: 142, z: 2.1, rx: 220, rf: -1, nx: 172, fix: 1, cloak: 1, sun: 1 }],
   ['天黑了，她一个人走下坡去', 'slope', 8, { x: 330, cx: 260, cy: 150, z: 0.95 }],
   ['打谷场上还亮着火', 'floor', 7, { cx: -40, cy: 140, z: 0.95 }],
@@ -54,8 +56,8 @@ export const BEATS = chain(START, [
   ['你说的一切，我都会为你做', 'floorT', 6, { cx: 232, cy: 184, z: 2.05, rk: 1, up: 1, rx: 276, lie: 1, work: 0, fire: 0.04, hold: 1 }],
   ['你是个能干又有品格的女人', 'floorT', 6, { cx: 262, cy: 172, z: 2.1, hold: 0.4, bow: -0.12 }],
   ['路得的手刚松开', 'other', 7, { cx: 280, cy: 156, z: 1.25 }],
-  ['谁就排在最前面', 'other', 7, { cx: 226, cy: 150, z: 1.05, boaz: 1 }],
-  ['到了早上，要先去问他', 'other', 6, { cx: 296, cy: 152, z: 1.9, boaz: 1, near: 1 }],
+  ['谁就排在最前面', 'floorT', 7, { cx: 188, cy: 170, z: 2.2, hold: 0, swear: 0.45, bow: 0.2, fire: 0.04 }],
+  ['到了早上，要先去问他', 'other', 6, { cx: 296, cy: 152, z: 1.9, near: 1 }],
   ['我指着活着的耶和华发誓', 'floorT', 7, { cx: 212, cy: 158, z: 1.5, rk: 1, up: 1, rx: 276, lie: 1, work: 0, fire: 0.03, hold: 0, swear: 1 }],
   ['她往后的日子，就看那一句话', 'floorT', 6, { cx: 272, cy: 170, z: 2.4, bow: 0.35, swear: 0 }],
   ['她又在他脚边躺下', 'floorT', 7, { cx: 210, cy: 110, z: 0.8, rl: 1, rk: 0, up: 0, bow: 0, dawn: 0.12 }],
@@ -63,13 +65,13 @@ export const BEATS = chain(START, [
   ['把你身上披的披肩拿来', 'floorT', 6, { cx: 262, cy: 164, z: 1.55, cloak: 0, open: 1, dawn: 0.55, rx: 300 }],
   ['路得张开披肩，抓紧两个角', 'floorT', 8, { cx: 268, cy: 188, z: 2.5, pour: 1, load: 0.5, dawn: 0.62 }],
   ['一共六份，披肩沉得往下坠', 'floorT', 6, { cx: 274, cy: 184, z: 1.9, pour: 0, load: 1, dawn: 0.7 }],
-  ['他把大麦放到她身上', 'slopeup', 7, { x: 170, cx: 150, cy: 134, z: 1.1, dawn: 0.8, load: 1, dir: -1 }],
-  ['拿俄米屋里的灯还亮着', 'homeN', 6, { night: 0.8, lamp: 1, nx: 140, nf: 1, rx: 292, load: 1, cx: 200, cy: 146, z: 1.25 }],
+  ['他把大麦放到她身上', 'slopeup', 7, { x: 170, cx: 150, cy: 134, z: 1.1, dawn: 0.62, load: 1, dir: -1 }],
+  ['拿俄米屋里的灯还亮着', 'homeN', 6, { night: 0.4, lamp: 1, nx: 140, nf: 1, rx: 292, load: 1, cx: 200, cy: 146, z: 1.25 }],
   ['你是谁，我的女儿', 'homeN', 5, { cx: 206, cy: 146, z: 1.9, rx: 236, talk: 1, nx: 164 }],
-  ['大麦哗地倒了一地', 'homeN', 7, { cx: 206, cy: 184, z: 1.6, load: 0, pile: 1, talk: 0, nod: 0.2, night: 0.65, rx: 270 }],
+  ['大麦哗地倒了一地', 'homeN', 7, { cx: 206, cy: 184, z: 1.6, load: 0, pile: 1, talk: 0, nod: 0.2, night: 0.34, rx: 270 }],
   ['说自己就是空着手回来的', 'back', 7, { cx: 205, cy: 142, z: 1.6 }],
-  ['她捧起一把大麦', 'homeP', 7, { cx: 176, cy: 188, z: 2.7, night: 0.5, lamp: 1, pile: 1, ns: 1, rs: 0, nx: 146, rx: 292, scoop: 1, nod: 0.1 }],
-  ['路得坐下来。从摩押走到伯利恒', 'homeP', 7, { cx: 236, cy: 168, z: 1.6, rs: 1, rx: 278, scoop: 0.2, night: 0.25, lamp: 0.6, sun: 1, nod: 0.12 }],
+  ['她捧起一把大麦', 'homeP', 7, { cx: 176, cy: 188, z: 2.7, night: 0.28, lamp: 1, pile: 1, ns: 1, rs: 0, nx: 146, rx: 292, scoop: 1, nod: 0.1 }],
+  ['路得坐下来。从摩押走到伯利恒', 'homeP', 7, { cx: 236, cy: 168, z: 1.6, rs: 1, rx: 278, scoop: 0.2, night: 0.12, lamp: 0.6, sun: 1, nod: 0.12 }],
   ['太阳出来了。城门口', 'gate', 8, { cx: 214, cy: 146, z: 1.15, sit: 1 }],
 ]);
 
@@ -129,7 +131,7 @@ const sets = (K) => {
         if (p.drop < 0.2) { person('servant', p.cut + 62, 234, { face: 1, lean: 0.62, nod: 0.1, h1: [36 + swing * 6, -40], h2: [30, -36] }); limb([[p.cut + 98 + swing * 6, 195], [p.cut + 112 + swing * 6, 200], [p.cut + 118 + swing * 6, 210]], '#cfd6da', 3); }
         else {
           person('servant', 300, 234, { face: 1, step: now * 3, h1: [22, -52], h2: [-22, -40] }); limb([[322, 182], [334, 164]], GRAIN, 7); for (let n = 0; n < 6; n++) { const u = (((now * 0.6 + n / 6) % 1) + 1) % 1; put(276 - u * 5, 196 + u * 40, 1, () => { limb([[-5, 3], [6, -4]], '#c0913a', 1.8); oval(8, -5, 2.2, 4.6, '#f0cf74', 1); }, u * 3 + n); }
-          person('boaz', 372, 232, { face: -1, h1: [30, -58], breath: br }); S.staff(384, 232, 78);
+          person('boaz', 392, 226, { k: 0.5, face: 1, breath: br }); S.staff(400, 226, 40); // 他在田那头，背着她
         }
         person('ruth', p.rx, 238, { face: 1, lean: 0.85 + 0.12 * Math.sin(now * 1.5), nod: 0.1, h1: [40, -10 - 8 * Math.max(0, Math.sin(now * 1.5))], h2: [16, -30] }); for (let n = 0; n < 4; n++) put(p.rx + 34 + n * 8, 240 + (n % 2) * 3, 1, () => { limb([[-6, 0], [6, -2]], '#a87a2c', 2); oval(8, -2.4, 4.4, 2.2, '#f0cf74'); }); basket(p.rx - 26, 240, 0.8, 0.7);
       });
@@ -220,7 +222,6 @@ const sets = (K) => {
         box(228, 74, 180, 156, '#7a6c80'); box(360, 74, 48, 156, '#655970'); box(220, 64, 196, 14, '#655970', 2); for (let n = 0; n < 9; n++) box(238 + RN[n] * 150, 90 + RN[n + 9] * 40, 18, 4, 'rgba(40,30,60,.25)', 1);
         box(284, 126, 60, 104, '#ffcf82', 6); glow(314, 180, 130, 0.55); poly([[284, 230], [344, 230], [380, 292], [230, 292]], 'rgba(255,207,130,.35)');
         person('nobody', 314, 232, { k: 1, face: -1, breath: Math.sin(now) * 0.5, h1: p.near > 0.02 ? [lerp(6, 20, p.near), lerp(-40, -50, p.near)] : null });
-        if (p.boaz > 0.02) fade(p.boaz, () => { person('boaz', 196, 238, { face: 1, breath: Math.sin(now * 1.2) * 0.5 }); person('ruthcloak', 128, 240, { face: 1, nod: 0.12, h1: [12, -52] }); });
       });
     },
     /** 拿俄米从摩押回来的那一天 */

@@ -2,7 +2,7 @@
 // 整章用同一片山谷 land()：几块田、几所房子、一条从山口进来的路，前后的刻都从这里换。
 // 光色照全书：以色列人 蓝白，妇人 淡粉，外族人与寄居的 灰绿，主人（买主）偏金的蓝白，利未人 橙，摩西 金加杖。做奴仆 = 光暗一点，得自由 = 亮起来。不画锁链。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { SILVER } from './exodus-26.js';
 import { GUEST, LEAF, ROSE, landProps } from './leviticus-19.js';
 

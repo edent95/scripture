@@ -27,20 +27,20 @@ export const BEATS = chain(START, [
   ['对面有人在试弓弦', 'foe', 6, { cx: 190, cy: 160, z: 1.6 }],
   ['一支箭飞过来', 'field', 6, { cx: 215, cy: 146, z: 0.75, palm: 0, nod: -0.02, lean: 0 }],
   ['他的声音低了下去', 'field', 6, { cx: 172, cy: 158, z: 2.4, nod: 0.4, lean: 0.26, dusk: 0.7 }],
-  ['黑天没有跳过前面的', 'field', 6, { cx: 246, cy: 150, z: 2, tell: 1, nod: 0.05, lean: 0.12, dusk: 0 }],
+  ['阿周那伸着六根手指', 'field', 6, { cx: 246, cy: 150, z: 2, tell: 1, nod: 0.05, lean: 0.12, dusk: 0 }],
   ['像一场雨落下去', 'sprout', 6, { grow: 0.35, z: 2.1, cy: 200 }],
   ['芽会长高，会开花', 'sprout', 8, { grow: 1, open: 1, fall: 1, z: 1.15, cy: 150 }],
-  ['还剩祭祀之主', 'altar', 7, { cx: 232, cy: 172, z: 1.5 }],
-  ['这身体里。阿周那低下头', 'field', 7, { cx: 166, cy: 172, z: 2.8, tell: 0, nod: 0.6, lean: 0.2, spark: 1 }],
+  ['只剩祭祀之主', 'altar', 7, { cx: 232, cy: 172, z: 1.5 }],
+  ['好像里面坐着一位客人', 'field', 7, { cx: 166, cy: 168, z: 2.6, tell: 0, nod: 0.24, lean: 0.12, spark: 1 }],
   ['第七个，黑天讲得最久', 'field', 5, { cx: 214, cy: 156, z: 1.35, spark: 0, nod: 0, lean: 0.14 }],
-  ['那还不容易', 'field', 5, { cx: 176, cy: 146, z: 2.1, nod: -0.12, lean: -0.06 }],
   ['河边有一间小屋', 'river', 9, { cx: 214, cy: 158, z: 1.35 }],
   ['后来他病了', 'home', 7, { cx: 214, cy: 160, z: 1.25 }],
   ['孙女踮起脚', 'home', 6, { cx: 92, cy: 158, z: 1.9, lamp: 1, up: 1 }],
   ['老人的嘴唇动了动', 'home', 6, { cx: 240, cy: 172, z: 2.2, up: 0, say: 1 }],
+  ['那还不容易', 'field', 5, { cx: 176, cy: 146, z: 2.1, nod: -0.12, lean: -0.06 }],
   ['布在染缸里泡得够久', 'vat', 8, { cx: 190, cy: 150, z: 1.35 }],
-  ['这些年，他泡在什么里面', 'field', 6, { cx: 184, cy: 178, z: 2.8, palm: 1, nod: 0.45, lean: 0.18 }],
-  ['所以，你要时时刻刻忆念我', 'field', 6, { cx: 226, cy: 152, z: 1.6, palm: 0, nod: 0, lean: 0.1, tell: 1 }],
+  ['这些年，阿周那泡在什么里面', 'field', 6, { cx: 174, cy: 154, z: 2.3, nod: 0.16, lean: 0.18, tangle: 0.6 }],
+  ['所以，你要时时刻刻忆念我', 'field', 6, { cx: 226, cy: 152, z: 1.6, nod: 0, lean: 0.1, tell: 1, tangle: 0 }],
   ['他的箭，就是从小', 'shoot', 7, { cx: 188, cy: 156, z: 1.02 }],
   ['比微尘更微细', 'home', 7, { cx: 112, cy: 176, z: 1.8, beam: 1, lamp: 1, shut: 1, day: 0.35 }],
   ['窗一推开，满屋子都亮了', 'home', 7, { cx: 194, cy: 150, z: 1, beam: 0, shut: 0, day: 1 }],
@@ -65,17 +65,17 @@ export const BEATS = chain(START, [
   ['那里车到不了', 'field', 6, { cx: 280, cy: 172, z: 1.5, tell: 1, nod: 0 }],
   ['这一切都由他遍布', 'day', 8, { day: 1, beyond: 1, z: 0.9 }],
   ['阿周那看看旗', 'field', 8, { cx: 214, cy: 128, z: 0.95, souls: 1, tell: 0, nod: -0.1, lean: 0 }],
-  ['他说，有两条路', 'paths', 6, { z: 0.62, cy: 130 }],
+  ['床铺已经叠好了', 'home', 8, { cx: 150, cy: 154, z: 1.25, gone: 1, lamp: 1, day: 0.35, shut: 0, water: 0, wind: 0 }],
+  ['黑天说，有两条路', 'paths', 6, { z: 0.62, cy: 130 }],
   ['认识梵的人走上这一条', 'paths', 8, { cx: 560, cy: 116, z: 1.15, b: 1 }],
   ['另一条是暗的', 'paths', 7, { cx: 40, cy: 150, z: 1.15, b: 1, d: 0.35 }],
   ['走这一条的人也走得很远', 'paths', 9, { cx: -150, cy: 126, z: 1.15, d: 1 }],
-  ['床铺已经叠好了', 'home', 8, { cx: 150, cy: 154, z: 1.25, gone: 1, lamp: 1, day: 0.35, shut: 0, water: 0, wind: 0 }],
-  ['阿周那抬头看太阳', 'field', 7, { cx: 268, cy: 120, z: 1.3, near: 1, souls: 0, nod: -0.3, lean: -0.1 }],
+  ['要是今天倒下的是他', 'field', 7, { cx: 268, cy: 120, z: 1.3, near: 1, souls: 0, nod: -0.3, lean: -0.1 }],
   ['没有一个会迷惑', 'field', 6, { cx: 222, cy: 156, z: 1.75, near: 0, tell: 1, nod: 0, lean: 0.12 }],
   ['那就是现在也算', 'field', 5, { cx: 204, cy: 178, z: 2.2, tell: 0, nod: 0.25 }],
   ['学着河边那个老人', 'field', 7, { cx: 170, cy: 158, z: 2.5, join: 1, nod: 0.35, lean: 0.12, spark: 0.7 }],
   ['对面又有人在试弓弦', 'foe', 5, { cx: 300, cy: 150, z: 0.95 }],
-  ['黑天朝他靠近了一点', 'field', 7, { cx: 212, cy: 154, z: 1.9, join: 0, spark: 0, tell: 1, nod: -0.05, lean: 0.2, aura: 0.5 }],
+  ['旗还在，马还在，他也还在', 'field', 7, { cx: 206, cy: 142, z: 0.95, join: 0, spark: 0, nod: 0, lean: 0.06 }],
 ]);
 
 const LOOKS = {
@@ -88,7 +88,7 @@ const LOOKS = {
 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, LOOKS), { poly, limb, box, oval, glow, fade, put, wash, lens, person, heldBow, blaze, oil, tree, hut, soldier, banner, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, LOOKS, 0.45), { poly, limb, box, oval, glow, fade, put, wash, lens, person, heldBow, blaze, oil, tree, hut, soldier, banner, cam, stars, ridge, flat } = S;
   const mod = (x, m = 1) => ((x % m) + m) % m, mix = (a, b, k) => `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], cl(k)))).join(',')})`;
   /** 一粒灯火，会被风吹歪；底在 (x, y) */
   const wick = (x, y, h, now, lean = 0, a = 1) => { if (a <= 0.02) return; const w = lean * h * (0.7 + 0.35 * Math.sin(now * 9)), H = h * (1 - 0.25 * lean) * (0.96 + 0.04 * Math.sin(now * 5)); glow(x, y - h * 0.4, h * (5 - lean * 1.4 + 0.5 * lean * Math.sin(now * 11)), 0.8 * a); for (const [k, c] of [[1, '#f59a3a'], [0.72, '#ffd27a'], [0.4, '#fff3cf']]) fade(a, () => { g.beginPath(); g.moveTo(x - h * 0.2 * k, y); g.quadraticCurveTo(x - h * 0.3 * k + w * 0.2, y - H * 0.5 * k, x + w * k, y - H * k); g.quadraticCurveTo(x + h * 0.3 * k + w * 0.3, y - H * 0.4 * k, x + h * 0.2 * k, y); g.closePath(); g.fillStyle = c; g.fill(); }); };
@@ -180,7 +180,7 @@ const sets = (K) => {
         if (D > 0.6) { fade((D - 0.6) * 1.1, () => { poly([[34, 90], [106, 90], [250, 300], [110, 300]], 'rgba(255,240,190,.5)'); poly([[138, 90], [190, 90], [330, 300], [240, 300]], 'rgba(255,240,190,.4)'); }); }
         // 床：头在右边
         box(188, 212, 128, 14, '#7d4f3a', 3); for (const x of [194, 302]) box(x, 224, 8, 12, '#5d3a30'); poly([[306, 226], [306, 164], [316, 160], [318, 226]], '#7d4f3a'); box(190, 204, 118, 10, '#e4d6b8', 4);
-        const G = p.gone;
+        const G = B.at === '床铺已经叠好了' ? 1 : p.gone;
         if (G < 0.5) {
           put(294, 190, 1, () => box(-9, -20, 20, 34, '#f0e6cf', 8), 0.25);
           person('gramps', 278, 206, { face: -1, sit: 1, seat: 7, k: 0.92, lean: -0.26, nod: 0.24 + 0.03 * p.say * Math.sin(now * 2), breath: Math.sin(now * 0.9) * 0.9, h1: [15, -14], h2: [19, -12] });
@@ -319,7 +319,7 @@ const sets = (K) => {
         for (let n = 0; n < 11; n++) { const u = mod(now * 0.1 + n / 11); oval(96 + Math.sin(u * 6 + n) * (4 + u * 16), 232 - u * 150, 4 + u * 17, 4 + u * 14, `rgba(150,140,176,${0.42 * (1 - u)})`); } for (const u of [-10, 0, 10]) limb([[96 + u, 236], [96 - u * 0.6, 228]], '#4a3540', 5);
         [0.95, 0.75, 0.5, 0.28, 0.1].forEach((ph, i) => moon(56 - i * 46, 62 + i * 3, 14, ph, -1)); glow(-318, 92, 150, 0.7, '206,216,255'); oval(-318, 92, 46, 46, '#eee8d6'); for (const [x, y, r] of [[-334, 82, 8], [-306, 104, 11], [-300, 76, 5]]) oval(x, y, r, r, '#d8d0c0');
         const mvB = B.at.startsWith('认识梵'), ret = B.at.startsWith('走这一条'), go = B.at.startsWith('另一条');
-        const tb = mvB ? ramp(s, 0.2, 7.4) * 0.97 : p.b * 0.97, [bx, by] = on(RB, 0.05 + tb * 0.95); person('elder', bx + (tb < 0.02 ? 14 : 0), by + 4, { k: lerp(0.86, 0.6, tb), face: 1, step: mvB ? now * 6 : null }); glow(bx + 4, by - 34, 90, 0.95 * ramp(tb, 0.55, 0.95), '255,252,232'); 
+        const tb = mvB ? ramp(s, 0.2, 7.4) * 0.97 : p.b * 0.97, [bx, by] = on(RB, 0.05 + tb * 0.95); person('monk', bx + (tb < 0.02 ? 14 : 0), by + 4, { k: lerp(0.86, 0.6, tb), face: 1, step: mvB ? now * 6 : null }); glow(bx + 4, by - 34, 90, 0.95 * ramp(tb, 0.55, 0.95), '255,252,232'); 
         const td = ret ? (s < 4.2 ? lerp(0.35, 0.93, ramp(s, 0, 3.6)) : lerp(0.93, 0.42, ramp(s, 4.8, 9))) : go ? 0.35 * ramp(s, 0.6, 6.4) : p.d >= 0.99 ? 0.42 : p.d, [dx, dy] = on(RDk, 0.05 + td * 0.95); person('man', dx - (td < 0.02 ? 14 : 0), dy + 4, { k: 0.8, face: ret && s > 4.5 ? 1 : -1, step: (go && s < 6.4) || (ret && (s < 3.6 || s > 4.8)) ? now * 6 : null });
         if (ret) glow(dx, dy - 40, 60, 0.4 * ramp(s, 1.6, 3.4), '206,216,255');
       });

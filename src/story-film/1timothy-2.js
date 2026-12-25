@@ -1,7 +1,7 @@
 // 《提摩太前书》第 2 章的画面：为所有的人祷告、一位中间人、赎价、男人和女人怎样来、亚当和夏娃。
 // 光色照第 1 章：保罗 橙，提摩太 淡绿，众人 蓝白，耶稣与上帝给的 金光，君王 紫加窄金带，女人 淡粉。亚当、夏娃和园子照创世记第 2 章（eden）。
 import { CLAY, FAIR, IRON, RED, TITUS, WARM, pastor, rnd, step } from './1timothy-1.js';
-import { eden } from './genesis-2.js';
+import { eden } from './legacy/genesis-2.js';
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 
 export const PINK = '244,178,200', PURPLE = '176,140,236';

@@ -611,7 +611,20 @@ test('故事版：只在有故事版的章节页出现（中英各看各的）�
   const html = readFileSync(join(OUT, 'mark/1/index.html'), 'utf8');
   assert.match(html, /<button type="button" class="retell-toggle" data-retell aria-pressed="false">故事版<\/button>/);
   assert.match(html, /<article class="retell" id="retell" aria-label="故事版" hidden>/);
-  assert.match(html, /故事版是改写，不是译文/);
+  // 说明有两种：「讲成故事」的章（told）写明动作、场面、旁人是改编加的；其余的章写「是改写，不是译文」。每一章只能有自己的那一种
+  const NOTE = { '': [/故事版是改写，不是译文/, /动作、场面、没说出口的心思，还有没名字的旁人，是改编时加的/], en: [/not a translation/, /unnamed bystanders were added in the telling/] };
+  const seen = [0, 0];
+  for (const b of loadBooks()) for (const lang of ['', 'en']) {
+    const p = new URL(`../translations/story/${lang ? 'en/' : ''}${b.slug}.json`, import.meta.url);
+    if (!existsSync(p)) continue;
+    for (const c of JSON.parse(readFileSync(p, 'utf8')).chapters) {
+      const i = b.chapters.findIndex((_, k) => chNo(b, k) === c.no), k = JSON.parse(readFileSync(new URL(`../translations/story/${b.slug}.json`, import.meta.url), 'utf8')).chapters.find((x) => x.no === c.no)?.told ? 1 : 0;
+      const page = readFileSync(join(OUT, lang, chapterPath(b, i), 'index.html'), 'utf8'), at = `${lang}/${chapterPath(b, i)}`;
+      assert.match(page, NOTE[lang][k], at); assert.doesNotMatch(page, NOTE[lang][1 - k], at);
+      seen[k]++;
+    }
+  }
+  assert.ok(seen[1] > 0);
   assert.equal(html.split('class="retell-scene"').length - 1, scenes.length);
   assert.equal(html.split('data-col="zh"').length - 1, mark.chapters[0].verses.length, '白话原样保留');
   // 每本书各挑第一章没有故事版的来看；不写死章名，夜里补到哪一章都不用改这里

@@ -8,7 +8,7 @@
 //   Q.arkPack(V, now) Q.tablePack Q.lampPack Q.incensePack Q.altarPack  包好的约柜（外面蓝布）、桌子、灯台（在抬架上）、香坛、祭坛（外面都是皮罩）
 //   Q.cloths(x, y, k, n)  叠好的幔子和皮；Q.timber(x, y, k, n)  一捆木板横闩；Q.sockets(x, y, k, n)  一堆底座
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { BLUE, BRONZE, LINEN, PURPLE, SCARLET, SILVER } from './exodus-26.js';
 import { LEVI } from './numbers-1.js';
 import { camp12 } from './numbers-2.js';

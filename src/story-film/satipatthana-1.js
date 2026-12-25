@@ -3,7 +3,7 @@
 // 四念处 = 四个陶盆：身体 水波，感受 莲花，心 水里的月影，法 一直在漂的花瓣（和《安般念经》的池子同一套）。
 // 贪 = 藤和果子，嗔 = 红的火，痴、昏沉 = 黑雾，忧愁 = 乌云和雨，痛 = 荆棘。直通的路 = 一条笔直的土路。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 export const BEATS = [
   { at: '在一个叫剑磨瑟昙', set: 'town', dur: 6.5, p: { on: 1 } },

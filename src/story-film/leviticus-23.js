@@ -6,7 +6,7 @@
 //   N.horn(x, y, k)  公羊角，约 120 宽，喇叭口在右上（同《出埃及记》第 19 章那一只）；N.blast(x, y, now, a, far)  从 (x, y) 散开的角声
 //   N.booth(x, y, k, now, { lit, q })  树枝搭的棚，底边中间在 (x, y)，约 100 宽 80 高；q 顶上的枝子铺了几成；N.frond(x, y, k, rot)  一根棕树枝；N.willow(x, y, k, now)  溪边的柳树
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, RED, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { GUEST, LEAF, ROSE, landProps } from './leviticus-19.js';
 
 const RND = (() => { const r = seeded(2323); return Array.from({ length: 1300 }, () => r()); })();

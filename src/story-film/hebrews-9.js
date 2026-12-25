@@ -3,8 +3,8 @@
 // 第 10 章也用的：skyVeil(H, now, part, k) 天上的幔子往两边分开；goldRoom(H, y, lit) 包金板墙的头一间。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { yardWall } from './hebrews-1.js';
-import { CORE, SAND } from './exodus-1.js';
-import { covenantProps } from './exodus-24.js';
+import { CORE, SAND } from './legacy/exodus-1.js';
+import { covenantProps } from './legacy/exodus-24.js';
 import { rollEnd } from './1corinthians-1.js';
 import { BLOOD, RND, WARM, WRITER, hebKit, scatter } from './hebrews-8.js';
 

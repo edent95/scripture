@@ -9,8 +9,8 @@
 //   N.spark(x, y, r, c, a)  便宜的小光点（没有光晕，几百点也不慢）；N.levite(x, y, r)  利未人；N.pebble(x, y, r, c)  计数的小石子；N.lowTent(x, y, k, lit, a)  远处的低矮长帐篷，约 44 宽
 //   N.mountain(…)  第 19 章的西奈山 sinaiProps(K).sinai；N.moonAt(x, y, r, lit, a)  月亮，lit 1 满月、0.07 一线月牙；N.people(…) 散开的一片人
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
-import { sinaiProps } from './exodus-19.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { sinaiProps } from './legacy/exodus-19.js';
 import { riteProps } from './exodus-29.js';
 
 export const LEVI = '206,172,246';

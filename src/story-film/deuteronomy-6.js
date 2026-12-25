@@ -3,8 +3,8 @@
 // 这一组的最高处是「门框」：近看一扇门，两边门框上的字一行行亮起来；字只是刻痕，不是真的文字。
 // 「系在手上、戴在额头上」只画一条写了字的皮条，自己卷好、系上，不画手和头。布景从 deuteronomy-1.js 的 moab(K) 来。
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, MUD, SAND, STRAW, WOOD, moab } from './deuteronomy-1.js';
-import { lawProps } from './exodus-20.js';
+import { CORE, MUD, SAND, STRAW, WOOD, moab } from './legacy/deuteronomy-1.js';
+import { lawProps } from './legacy/exodus-20.js';
 
 const RND = (() => { const r = seeded(5606); return Array.from({ length: 1200 }, () => r()); })();
 const RED = '226,92,84', WARM = '255,226,158';

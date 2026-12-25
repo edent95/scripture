@@ -8,9 +8,9 @@
 //   F.scales(x, y, k, tilt, L, R, { frame })  挂着的天平，横梁中间在 (x, y)；tilt > 0 右边低；L(x, y)、R(x, y) 画盘里的东西；F.weight(x, y, r) 磨圆的石头砝码
 //   F.stick(x, y, h, tilt)  手杖；F.stone(x, y, r, n)  一块粗石头；F.cairn(x, y, w, q, now)  一堆石头，q 堆了几成；F.cloak(x, y, k, open)  外衣；F.hut(x, y, k, lit)  泥砖平顶的房子
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, RED, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { SILVER } from './exodus-26.js';
-import { priestly } from './leviticus-10.js';
+import { priestly } from './legacy/leviticus-10.js';
 
 export const GUEST = '156,206,170', ROSE = '250,190,206', OLD = '236,240,252', LEAF = '156,190,140', GRAPE = '168,112,196', FRUIT = '232,140,96';
 const RND = (() => { const r = seeded(1919); return Array.from({ length: 1600 }, () => r()); })();

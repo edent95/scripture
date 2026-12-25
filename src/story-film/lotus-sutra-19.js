@@ -2,8 +2,8 @@
 // 受持这部经的人 = 暖白光，身边一叠贝叶经（和《法师品》一样）。声音 = 一段段短弧；气味 = 贴着地飘的一缕烟带；阿修罗 = 红紫光加盾和矛；天神 = 云上的白金光。
 // more 是第 19–21 品共用的零件：镜头、贝叶经、受持经的人、声音、气味、云、多宝塔。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BLUE, BODHI, FIRE, JADE, KING, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
-import { props } from './lotus-sutra-5.js';
+import { BLUE, BODHI, FIRE, JADE, KING, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
+import { props } from './legacy/lotus-sutra-5.js';
 
 export const ASURA = '206,96,132', SKIN = '#1a2c38';
 export const BEATS = [

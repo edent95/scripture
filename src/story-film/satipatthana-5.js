@@ -3,7 +3,7 @@
 // 七觉支 = 岸上一排七盏灯，讲到第几个亮到第几盏。四圣谛 = 一条路上的四站：苦 着火，起源 添进去的柴，止息 火灭了、一汪清水，路 直通的土路。
 // 渴爱 = 一条到处扎根的藤；六十处 = 十排、每排六只小钵。八支道 = 过河的八块踏脚石。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BLUE, BODHI, FIRE, JADE, OCHRE, PINK, RED, RND } from './lotus-sutra-2.js';
+import { BLUE, BODHI, FIRE, JADE, OCHRE, PINK, RED, RND } from './legacy/lotus-sutra-2.js';
 import { satiProps } from './satipatthana-1.js';
 
 export const BEATS = [

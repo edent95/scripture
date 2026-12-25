@@ -19,10 +19,10 @@ const START = {
   house: { cx: 200, cy: -490, z: 0.85, born: 0, calm: 0 },
 };
 export const BEATS = chain(START, [
-  ['阿周那坐在战车的车板上', 'field', 6, { z: 0.78, cx: 200, cy: 146, lean: 0.3, nod: 0.45 }],
-  ['他只想让心静下来', 'field', 6, { cx: 170, cy: 164, z: 2.3, tangle: 0.7, lean: 0.2, nod: 0.35 }],
-  ['替他驾车的朋友黑天说', 'field', 7, { cx: 224, cy: 156, z: 1.6, tangle: 0, tell: 1, nod: 0.05, lean: 0.12 }],
-  ['阿周那看了看脚边的弓', 'field', 5, { cx: 198, cy: 194, z: 2.6, tell: 0, nod: 0.5, lean: 0.24 }],
+  ['阿周那只想让心静下来', 'field', 6, { z: 0.78, cx: 200, cy: 146, lean: 0.3, nod: 0.45 }],
+  ['他以为这不难', 'field', 6, { cx: 170, cy: 164, z: 2.3, tangle: 0.7, lean: 0.2, nod: 0.35 }],
+  ['黑天说，那不算', 'field', 7, { cx: 224, cy: 156, z: 1.6, tangle: 0, tell: 1, nod: 0.05, lean: 0.12 }],
+  ['他连弓都放下了', 'field', 5, { cx: 198, cy: 178, z: 2, tell: 0, nod: 0.05, lean: 0.24 }],
   ['黑天说得像在讲登山', 'climb', 8, { cx: 180, cy: 120, z: 0.72, u: 0.62 }],
   ['他在山脚下', 'climb', 6, { cx: -84, cy: 186, z: 1.7, me: 1 }],
   ['对面的军队动了一下', 'field', 6, { cx: 330, cy: 160, z: 1.25, nod: -0.05, lean: 0.05 }],
@@ -35,8 +35,9 @@ export const BEATS = chain(START, [
   ['他连看都不敢多看', 'field', 6, { cx: 172, cy: 158, z: 2.2, tell: 0, nod: 0.5, lean: 0.25 }],
   ['先铺一层草，再铺一张鹿皮', 'grove', 8, { lay: 3, z: 1.6, cx: 186, cy: 188 }],
   ['看着自己的鼻尖，「不东张西望」', 'grove', 6, { sit: 1, z: 1.95, cx: 204, cy: 172 }],
-  ['守住清净的誓', 'grove', 6, { z: 0.8, cx: 200, cy: 140 }],
+  ['守住不近情欲的誓', 'grove', 6, { z: 0.8, cx: 200, cy: 140 }],
   ['烧着人的那些烦恼都灭了', 'grove', 7, { z: 1.7, cx: 238, cy: 186, fire: 0 }],
+  ['盘了两次都没盘好', 'field', 6, { cx: 178, cy: 170, z: 2.2, lean: -0.06, nod: 0.3, palm: 0.4 }],
   ['饿得只剩一把骨头', 'meals', 6, { cx: 474, cy: 184, z: 2.1 }],
   ['一口不吃的人也修不成', 'meals', 8, { cx: 190, cy: 160, z: 0.92 }],
   ['弦太松，箭飞不出去', 'range', 8, { cx: 140, cy: 180, z: 1.9 }],
@@ -44,8 +45,8 @@ export const BEATS = chain(START, [
   ['外面刮着大风', 'lamp', 7, { cx: 200, cy: 142, z: 0.92 }],
   ['火苗直直地立着', 'lamp', 6, { cx: 214, cy: 172, z: 1.9 }],
   ['他不用再到外面去找什么了', 'lamp', 7, { cx: 190, cy: 178, z: 1.65, man: 1 }],
-  ['痛苦。阿周那抬起了头', 'field', 6, { cx: 170, cy: 158, z: 2.5, chest: 1, tangle: 0.8, nod: -0.05, lean: 0.14 }],
-  ['黑天说，要用「坚定的决心', 'field', 6, { cx: 220, cy: 152, z: 1.45, chest: 0, tangle: 0, tell: 1 }],
+  ['一刻也没有松过', 'field', 6, { cx: 170, cy: 158, z: 2.5, chest: 1, tangle: 0.8, nod: 0.12, lean: 0.14 }],
+  ['要用「坚定的决心', 'field', 6, { cx: 220, cy: 152, z: 1.45, chest: 0, tangle: 0, tell: 1 }],
   ['阿周那决定试一试', 'field', 6, { cx: 172, cy: 150, z: 2, tell: 0, lean: 0, nod: 0.2 }],
   ['一口气。两口气。', 'field', 5, { cx: 170, cy: 160, z: 3, spark: 0.55 }],
   ['然后他看见了老师的手', 'range', 7, { cx: 118, cy: 180, z: 1.75, pull: 1, teach: 1, mind: 1 }],
@@ -88,7 +89,7 @@ const LOOK = {
 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, LOOK), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, LOOK, 0.28), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, cam, stars, ridge, flat } = S;
   const curve = (a, b, c, col, w) => { g.beginPath(); g.moveTo(...a); g.quadraticCurveTo(...b, ...c); g.strokeStyle = col; g.lineWidth = w; g.lineCap = 'round'; g.stroke(); };
   /** 他的心：一点金光，后面连着一根线。从 a 出去到 b */
   const mind = (a, b, u, now) => {
@@ -307,7 +308,7 @@ const sets = (K) => {
         for (const [x, y, k] of [[-40, -190, 1.3], [430, -150, 1.5], [60, -60, 1], [340, -20, 1.1]]) puff(x, y, k, '#f8efdc', '#e6d6bc');
         // 院子
         ridgeNear(); flat(230, '#a9a56a');
-        box(20, 112, 170, 120, '#e2b98a'); box(8, 100, 194, 14, '#b8653f'); poly([[8, 100], [32, 70], [178, 70], [202, 100]], '#c9774a'); for (let n = 0; n < 10; n++) limb([[14 + n * 20, 100], [36 + n * 15.4, 72]], '#a85a38', 2); box(130, 156, 40, 76, '#5a352e', 3); box(134, 160, 32, 72, '#3a242a', 2); box(46, 140, 46, 40, '#5a352e', 3); box(50, 144, 38, 32, '#ffcf7e', 2); limb([[69, 144], [69, 176]], '#5a352e', 3); limb([[20, 206], [130, 206]], '#c99a68', 3); for (const x of [212, 236]) { oval(x, 222, 11, 12, '#b8653f'); box(x - 6, 206, 12, 6, '#8f4a30', 2); }
+        box(20, 112, 170, 120, '#e2b98a'); box(8, 100, 194, 14, '#b8653f'); poly([[8, 100], [32, 70], [178, 70], [202, 100]], '#c9774a'); for (let n = 0; n < 10; n++) limb([[14 + n * 20, 100], [36 + n * 15.4, 72]], '#a85a38', 2); box(130, 156, 40, 76, '#5a352e', 3); box(134, 160, 32, 72, '#3a242a', 2); box(46, 140, 46, 40, '#5a352e', 3); box(50, 144, 38, 32, '#ffcf7e', 2); limb([[69, 144], [69, 176]], '#5a352e', 3); limb([[20, 206], [130, 206]], '#c99a68', 3); for (const x of [32, 56]) { oval(x, 222, 11, 12, '#b8653f'); box(x - 6, 206, 12, 6, '#8f4a30', 2); }
         const kids = B.at.startsWith('院子') || B.at.startsWith('他走到'), calm = B.p.calm;
         tree(396, 236, 2.05, '#4f9460', '#3f7c50');
         if (!kids) { const u = ramp(s, 0.6, 4.6), y = lerp(-420, 160, u), x = lerp(204, 69, ramp(u, 0.5, 1)); if (p.born > 0.02) { limb([[x + (1 - u) * 6, y - 70 * (1 - u)], [x, y]], 'rgba(255,240,190,.6)', 4); glow(x, y, 46, 0.95); oval(x, y, 6, 6, '#fffbe6'); } glow(69, 160, 60, 0.8 * ramp(s, 4.4, 5.6)); } else {

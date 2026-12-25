@@ -1,18 +1,22 @@
 // 《薄伽梵歌》第 16 章，「讲成故事」的写法：阿周那怕自己是「另一种人」。黑天讲一个只有一盏灯的女人，和她隔壁一个填不满的有钱人的一天一夜；
-// 最后他从那三道门前转过身来，剩下的问题是「拿什么来量」。人是平涂的（people.js），镜头连着走：p 里的 cx、cy、z 是镜头。
+// 他在三道门前认出自己：怒他有，贪他也有。剩下的是两根对不上的线。人是平涂的（people.js），镜头连着走：p 里的 cx、cy、z 是镜头。
 import { L, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
 import { FIELD, gitaStage } from './gita-stage.js';
 import { RN, chain } from './people.js';
 
 // 本章的配角
 const WHO = {
+  lad: { skin: '#b67a50', hair: '#1d1722', top: null, edge: '#f4cf7d', cloth: '#f3ead9', shade: '#d9c9ac', sash: '#b8433a', bun: 1 },
+  young: { skin: '#a86f48', hair: '#1a151c', top: null, edge: '#e8d3a0', cloth: '#9c8a6c', shade: '#7f7056', sash: '#17766a' },
+  pal: { skin: '#94603d', hair: '#1f1820', top: null, edge: '#e8d3a0', cloth: '#8a7a6a', shade: '#6e6054', sash: '#8d3f3a' },
+  bro: { skin: '#a2653d', hair: '#1a151c', top: '#6d5a4a', edge: '#c9b48a', cloth: '#8a7a62', shade: '#6f624e', sash: '#4a3a34' },
   rich: { skin: '#a86f48', hair: '#1a151c', top: '#6b2a63', edge: '#ffd86a', cloth: '#e0ab3c', shade: '#b27f28', sash: '#17766a', turban: '#1c8576' },
   steward: { skin: '#94603d', hair: '#241b20', top: '#55665c', edge: '#d9cba6', cloth: '#93a08c', shade: '#75826f', sash: '#3d4a42', turban: '#cdbd90' },
   mother: { skin: '#a06a45', hair: '#1f1820', top: '#c2683a', edge: '#e8d3a0', cloth: '#d58a4c', shade: '#ad6a36', sash: '#8d5a34', veil: '#f3dfb6', bun: 1 },
   kid: { skin: '#a87048', hair: '#1f1820', top: '#7fae8c', edge: '#e8d3a0', cloth: '#7fae8c', shade: '#64917a', sash: '#c2683a' },
   walker: { skin: '#94603d', hair: '#d9d2c6', top: '#6d7a8a', edge: '#cfc6b0', cloth: '#8a95a3', shade: '#6d7888', sash: '#4c5665', beard: '#d9d2c6', bun: 1 },
   guest1: { skin: '#9a633f', hair: '#1f1820', top: '#3a5f8f', edge: '#f4cf7d', cloth: '#5f86b5', shade: '#476a94', sash: '#f0b451', turban: '#e0d2ae' },
-  guest2: { skin: '#8a563a', hair: '#1f1820', top: '#cfa24e', edge: '#f4cf7d', cloth: '#7d8f52', shade: '#647441', sash: '#8d3f3a', turban: '#d9713f' },
+  guest2: { skin: '#a56b45', hair: '#1f1820', top: '#cfa24e', edge: '#f4cf7d', cloth: '#7d8f52', shade: '#647441', sash: '#8d3f3a', turban: '#d9713f' },
   mason: { skin: '#94603d', hair: '#241b20', top: null, edge: '#e8d3a0', cloth: '#7f9aa6', shade: '#657e8a', sash: '#c25b3a' },
   mason2: { skin: '#a26a44', hair: '#d9d2c6', top: null, edge: '#e8d3a0', cloth: '#e7d6ae', shade: '#c4b083', sash: '#5f8f7a', turban: '#5f8f7a' },
 };
@@ -29,13 +33,17 @@ const START = {
   rite: { cx: 200, cy: 150, z: 0.8, souls: 0, out: 0, look: 0 },
   births: { go: 0 },
   gates: { cx: 200, cy: 150, z: 0.75, ax: 130, away: 0, touch: 0 },
+  share: { cx: 200, cy: 160, z: 1.2 },
+  own: { cx: 300, cy: 140, z: 1.6 },
+  count: { cx: 200, cy: 160, z: 1, want: 0 },
+  // boy 小时候，老师在旁边；pull 两根线往两边扯开
+  lines: { cx: 200, cy: 140, z: 1.1, boy: 0, pull: 0 },
   wall: { cx: 90, cy: 160, z: 1.3, high: 0, fall: 0, done: 0 },
 };
 export const BEATS = chain(START, [
-  ['两支军队之间停着一辆战车', 'field', 6, { z: 0.72, cx: 200, cy: 146, nod: 0.35 }],
-  ['替他驾车的黑天', 'field', 7, { cx: 212, cy: 148, z: 1.75, two: 1, tell: 1, nod: -0.1 }],
+  ['黑天说，人生下来就带着一份家当', 'field', 7, { cx: 212, cy: 148, z: 1.75, two: 1, tell: 1, nod: -0.1 }],
   ['二十六样，谁记得住', 'home', 7, { cx: 180, cy: 146, z: 0.9 }],
-  ['半夜有人敲门', 'home', 6, { cx: 285, cy: 168, z: 1.55, door: 1, gx: 350, wx: 262, carry: 1 }],
+  ['天黑了，门口有人', 'home', 6, { cx: 285, cy: 168, z: 1.55, door: 1, gx: 350, wx: 262, carry: 1 }],
   ['是个赶路的老人', 'home', 6, { cx: 262, cy: 172, z: 2.3, gx: 296, wx: 226, give: 1, carry: 0 }],
   ['孩子抢着去给客人倒水', 'home', 6, { cx: 124, cy: 192, z: 2, wx: 158, crouch: 1, brk: 1, give: 2 }],
   ['第二天在井边', 'well', 7, { cx: 215, cy: 160, z: 1.15, go: 1 }],
@@ -43,31 +51,25 @@ export const BEATS = chain(START, [
   ['虚伪、傲慢、过分骄傲', 'field', 6, { cx: 186, cy: 160, z: 1.8, two: 2, nod: 0.6, lean: 0.34 }],
   ['愤怒。这一样他认得', 'field', 6, { cx: 166, cy: 170, z: 2.8, two: 0, chest: 1, tell: 0, tangle: 0.7, dusk: 0.6 }],
   ['那我带着的是哪一份', 'field', 6, { cx: 260, cy: 142, z: 0.95, chest: 0.4, dusk: 0, tangle: 0.3 }],
-  ['他松了一口气，又没有全松', 'field', 6, { cx: 200, cy: 156, z: 1.7, chest: 0, tangle: 0, nod: -0.12, lean: 0.05, tell: 0.3 }],
-  ['那间小屋的隔壁是一道高墙', 'manor', 7, { cx: 270, cy: 132, z: 0.78 }],
-  ['一个种田的跪在他门口', 'manor', 6, { cx: 240, cy: 192, z: 1.8 }],
-  ['有钱人看了看那袋粮食', 'manor', 6, { cx: 262, cy: 180, z: 1.45, take: 1 }],
-  ['墙外有人对着太阳合掌', 'manor', 7, { cx: 288, cy: 132, z: 1.12, laugh: 1, take: 1 }],
+  ['他松了一口气', 'field', 6, { cx: 200, cy: 156, z: 1.7, chest: 0, tangle: 0, nod: -0.12, lean: 0.05, tell: 0.3 }],
+  ['那间小屋隔壁的一道高墙', 'manor', 7, { cx: 270, cy: 132, z: 0.78 }],
+  ['一个种田的跪在他门口', 'manor', 8, { cx: 246, cy: 184, z: 1.55, take: 1 }],
+  ['在他们嘴里', 'manor', 7, { cx: 330, cy: 124, z: 1.3, laugh: 1, take: 1 }],
   ['他想在园子里看莲花', 'pool', 6, { cx: 70, cy: 178, z: 1.15, fill: 1 }],
   ['池子满了。墙外面', 'pool', 6, { cx: 362, cy: 172, z: 1.15, fill: 1 }],
   ['阿周那一直以为，毁灭世界的人', 'pool', 6, { cx: 158, cy: 146, z: 2.5 }],
-  ['中午，有钱人到库房', 'store', 6, { cx: 214, cy: 156, z: 1.25, pour: 1 }],
+  ['有钱人的箱子也满了', 'store', 6, { cx: 84, cy: 176, z: 1.9, pour: 0, lock: 1 }],
   ['永远填不满的欲望', 'store', 6, { cx: 252, cy: 330, z: 1.1, pour: 1 }],
-  ['箱子倒是满了', 'store', 6, { cx: 84, cy: 176, z: 1.9, pour: 0, lock: 1 }],
-  ['他走到楼上往外看', 'manor', 7, { cx: 268, cy: 130, z: 0.76, noon: 1, want: 0.35, take: 1 }],
-  ['每想要一样，就多一条绳子', 'manor', 7, { cx: 392, cy: 88, z: 2.2, noon: 1, want: 1 }],
-  ['下午有人来卖粮', 'store', 6, { cx: 364, cy: 170, z: 1.85, scale: 1, pour: 0 }],
   ['晚上，他摆了酒席', 'feast', 6, { cx: 200, cy: 146, z: 0.78 }],
   ['今天我得到了这个', 'feast', 6, { cx: 296, cy: 176, z: 1.8, tap: 1 }],
   ['他的手往窗外一指', 'feast', 6, { cx: 236, cy: 120, z: 2.2, tap: 0, point: 1 }],
   ['桌边有一个座位空着', 'feast', 5, { cx: 118, cy: 196, z: 2.5, point: 0 }],
-  ['战车上，阿周那动了一下', 'field', 6, { cx: 190, cy: 184, z: 2.3, nod: 0.5, lean: 0.3 }],
-  ['那个人已经走上了最高的台阶', 'feast', 6, { cx: 372, cy: 112, z: 1.6, up: 1 }],
-  ['没有人回答。一屋子的人', 'feast', 6, { cx: 150, cy: 168, z: 1.35, up: 1, hush: 1 }],
-  ['他抓起一把金币撒下去', 'feast', 7, { cx: 232, cy: 150, z: 0.92, up: 1, toss: 1 }],
-  ['客人走了，厅里的灯', 'bed', 5, { cx: 196, cy: 166, z: 1.35 }],
-  ['箱子锁好了没有', 'bed', 7, { cx: 200, cy: 142, z: 1.05, net: 1 }],
-  ['他躺的是全城最软的一张床', 'bed', 6, { cx: 200, cy: 216, z: 1, net: 1, sink: 1 }],
+  ['坐在那里的人跟他分过一张饼', 'share', 8, { cx: 200, cy: 172, z: 1.6 }],
+  ['他把酒喝干，声音更大了', 'feast', 6, { cx: 214, cy: 176, z: 1.5 }],
+  ['他站到最高的台阶上', 'feast', 6, { cx: 372, cy: 112, z: 1.6, up: 1 }],
+  ['战车上，阿周那的背凉了一下', 'field', 6, { cx: 172, cy: 152, z: 2.5, nod: -0.05, lean: -0.02, dusk: 0.5 }],
+  ['他自己打赢了以后', 'own', 9, { cx: 214, cy: 150, z: 0.95 }],
+  ['客人走了，有钱人躺下来', 'bed', 7, { cx: 200, cy: 142, z: 1.05, net: 1 }],
   ['他坐了起来', 'rite', 6, { cx: 190, cy: 142, z: 0.75 }],
   ['他背对着火', 'rite', 6, { cx: 226, cy: 158, z: 1.6 }],
   ['孩子趴在她肩上', 'rite', 5, { cx: 88, cy: 164, z: 2.5 }],
@@ -77,22 +79,25 @@ export const BEATS = chain(START, [
   ['一世又一世都达不到我', 'births', 7, { go: 1 }],
   ['阿周那等着他往下说', 'field', 6, { cx: 250, cy: 148, z: 1.5, tell: 0, nod: -0.05, dusk: 0.5, wind: 0.2 }],
   ['像是看见了那三道门', 'gates', 6, { cx: 200, cy: 142, z: 0.72 }],
-  ['第一道门口挂着花', 'gates', 5, { cx: 48, cy: 168, z: 1.8 }],
-  ['第三道门口撒着几枚金币', 'gates', 5, { cx: 352, cy: 178, z: 1.8 }],
-  ['中间那一道，门框是烫的', 'gates', 6, { cx: 172, cy: 162, z: 2.2, touch: 1 }],
-  ['他把手从门框上拿开', 'gates', 5, { cx: 128, cy: 156, z: 1.4, touch: 0, away: 0.25 }],
+  ['中间那一道，门框是烫的', 'gates', 6, { cx: 172, cy: 162, z: 2, touch: 1 }],
+  ['第三道门口撒着几枚金币', 'gates', 6, { cx: 330, cy: 172, z: 1.6, touch: 0, ax: 262 }],
+  ['里面是一片林子', 'count', 7, { cx: 200, cy: 160, z: 1.05 }],
+  ['别人都睡了，他就在火边数', 'count', 9, { cx: 176, cy: 176, z: 2.2 }],
+  ['那些年里他想要它', 'count', 7, { cx: 200, cy: 120, z: 0.8, want: 1 }],
+  ['他把手从门框上拿开', 'gates', 6, { cx: 236, cy: 156, z: 1.5, touch: 0, ax: 262, away: 0.2 }],
+  ['黑天没有叫他不要担忧', 'field', 7, { cx: 236, cy: 150, z: 1.9, tell: 0.7, nod: 0, lean: 0.1 }],
   ['人摆脱了这三道黑暗之门', 'gates', 7, { cx: -150, cy: 140, z: 0.85, away: 1 }],
-  ['两支军队还站在那里', 'field', 6, { cx: 200, cy: 142, z: 0.7, dusk: 0, wind: 1, nod: 0.1 }],
-  ['一个嫌麻烦，把吊线扔了', 'wall', 6, { cx: 84, cy: 170, z: 1.6 }],
-  ['墙越高越歪', 'wall', 6, { cx: 84, cy: 146, z: 1.05, high: 1, fall: 1 }],
+  ['该打，还是不该打', 'field', 6, { cx: 200, cy: 142, z: 0.7, dusk: 0, wind: 1, nod: 0.1 }],
+  ['两个人在砌墙', 'wall', 8, { cx: 200, cy: 150, z: 0.95, high: 1, fall: 1 }],
   ['另一个人每放一块砖', 'wall', 7, { cx: 330, cy: 158, z: 1.6, high: 1, fall: 1, done: 0.6 }],
-  ['量好了，还得动手', 'wall', 6, { cx: 262, cy: 146, z: 0.9, done: 1 }],
-  ['阿周那点了点头', 'home', 7, { cx: 186, cy: 178, z: 1.75, pray: 1, wx: 158, kx: 92 }],
-  ['他抬起头来，要问', 'field', 7, { cx: 208, cy: 154, z: 1.8, nod: -0.25, lean: 0.2, palm: 0.7, tell: 0 }],
+  ['在判定什么该做', 'field', 6, { cx: 252, cy: 150, z: 2, tell: 1, nod: 0.05 }],
+  ['阿周那手里有线，而且有两根', 'lines', 7, { cx: 200, cy: 140, z: 1.25 }],
+  ['两根都是老师教他的', 'lines', 7, { cx: 200, cy: 158, z: 1.05, boy: 1 }],
+  ['今天，老师站在对面', 'lines', 11, { cx: 200, cy: 146, z: 0.88, boy: 0, pull: 1 }],
 ]);
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, WHO), { poly, limb, box, oval, glow, fade, put, wash, lens, person, oil, tree, hut, blaze, tusker, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, WHO, 0.88), { poly, limb, box, oval, glow, fade, put, wash, lens, person, heldBow, oil, tree, hut, blaze, tusker, cam, stars, ridge, flat } = S;
   const GOLDEN = '#ffd36a', mix = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k)];
   /** 有钱人：头巾上一颗红宝石一根白羽，胸前几圈金链 */
   const rich = (x, y, o = {}) => {
@@ -163,7 +168,7 @@ const sets = (K) => {
           const right = q.crouch ? -1 : 1, hand = lampIn > 0.3 ? [28, -60] : p.give > 0.3 && p.give < 1.4 ? [31, -56] : c > 0.3 ? [28, -30] : [12, -44];
           person('mother', W, 230, { face: right, sit: c * 0.95, seat: 12, lean: c * 0.42 + (p.give < 1.4 ? p.give * 0.08 : 0), nod: 0.12 + c * 0.1, step: q.carry ? walk : null, h1: hand, h2: p.give > 0.3 && p.give < 1.4 ? [14, -50] : c > 0.3 ? [26, -24] : null });
           if (lampIn > 0.3) oil(W + 29, 168, 1.15, now);
-          if (p.give > 0.3 && p.give < 1.4) { bread(W + 32, 173, 9, 1); bread(W + 12, 178, 6, -1); }
+          if (p.give > 0.3 && p.give < 1.4) { const w = ramp(s, 3, 3.8); bread(W + lerp(12, 32, w), lerp(178, 173, w), 9, 1); bread(W + lerp(32, 12, w), lerp(173, 178, w), 6, -1); }
         }
       });
     },
@@ -246,13 +251,9 @@ const sets = (K) => {
         if (p.pour > 0.05) for (let n = 0; n < 34; n++) { const u = (now * 0.42 + n / 34 + RN[n] * 0.02) % 1, y = 118 + u * u * 470; fade(p.pour * (1 - ramp(y, 330, 500)) * (y > 122 && y < 148 ? 0 : 1), () => coin(253 + (RN[n + 40] - 0.5) * (y < 124 ? 10 : 26), y, 4.4, now * 5 + n)); }
         // 箱子
         chest(66, 232, 78, 0); chest(-14, 232, 60, 1, '#6a3a4a'); chest(-86, 232, 64, 1); for (const [x, k] of [[46, 1.15], [66, 1.3], [87, 1.15]]) padlock(x, 201, k);
-        const lk = B.p.lock ? 1 : 0, sc = B.p.scale ? 1 : 0;
+        const lk = B.p.lock ? 1 : 0;
         if (lk) { const lx = 87 - 21 * ramp(s, 1.6, 2.3) - 20 * ramp(s, 3, 3.7) + 20 * ramp(s, 4.6, 5.3), w = 1 - ramp(s, 0.1, 1.2); rich(lx + 48 + 54 * w, 233, { k: 1.06, face: -1, lean: 0.8 * (1 - w), nod: 0.1, step: w > 0.02 && w < 0.98 ? now * 6 : null, h1: [45, -31 + Math.sin(now * 3)], h2: [34, -36] }); oil(196, 230, 1.3, now); }
-        else if (!sc) { const h = Math.sin(now * 1.4) * 3; rich(196, 233, { k: 1.06, lean: 0.2, nod: 0.42, h1: [40, -88 + h * 0.4], h2: [14, -50] }); pile(120, 233, 20, 14); }
-        // 秤
-        limb([[372, 233], [372, 140]], '#8a5a34', 5); box(352, 228, 40, 6, '#8a5a34', 2); { const t = 0.16 * p.scale * ramp(s, 1.2, 2.4), Y = (x) => 144 + (x - 372) * Math.tan(t); limb([[330, Y(330)], [414, Y(414)]], '#e0b04a', 4); oval(372, 142, 4, 4, '#f4cf7d'); for (const x of [332, 412]) { const y = Y(x); limb([[x, y], [x - 13, y + 38]], '#e8d3a0', 1.4); limb([[x, y], [x + 13, y + 38]], '#e8d3a0', 1.4); g.beginPath(); g.ellipse(x, y + 38, 17, 7, 0, 0, Math.PI); g.fillStyle = '#e0b04a'; g.fill(); }
-          sack(332, Y(332) + 39, 0.55); box(404, Y(412) + 24, 16, 14, '#6f7686', 2); limb([[408, Y(412) + 23], [416, Y(412) + 23]], '#8d95a6', 3);
-          const hx = 446; person('steward', hx, 233, { k: 1.02, face: -1, lean: 0.12, nod: 0.18, h1: [sc ? 22 : 10, sc ? (Y(412) + 34 - 233) / 1.02 : -44], h2: [6, -44] }); if (sc) { rich(300 - 14, 233, { k: 1.06, lean: 0.06, nod: 0.05, h1: [12, -46], h2: [-6, -46] }); } }
+        else { const h = Math.sin(now * 1.4) * 3; rich(196, 233, { k: 1.06, lean: 0.2, nod: 0.42, h1: [40, -88 + h * 0.4], h2: [14, -50] }); pile(120, 233, 20, 14); }
       });
     },
 
@@ -341,6 +342,55 @@ const sets = (K) => {
       });
     },
 
+    /** 很多年前：两个穷人蹲在墙根，一张饼掰成两半 */
+    share({ s, now, p }) {
+      const v = cam(p, now); wash(['#b9795a', '#e0a878', '#f8dca8']); lens(v, 0.4, () => ridge(204, 24, '#c08a6a', 0.012, 2));
+      lens(v, 1, () => {
+        flat(230, '#a87a58'); box(-300, 120, 700, 112, '#c99a72'); for (let n = 0; n < 16; n++) limb([[-280 + n * 44, 138 + (n % 3) * 26], [-262 + n * 44, 138 + (n % 3) * 26]], '#b58560', 2); box(-300, 112, 700, 10, '#a8764f');
+        blaze(200, 236, 18, 18, now); const u = ramp(s, 1.6, 3);
+        person('young', 146, 236, { sit: 1, seat: 12, lean: 0.24, nod: 0.12, h1: [lerp(20, 31, u), lerp(-30, -40, u)], h2: [22, -32] }); person('pal', 254, 236, { face: -1, sit: 1, seat: 12, lean: 0.22, nod: 0.1, h1: [31, lerp(-42, -40, u)], h2: [18, -30] });
+        bread(lerp(212, 218, 1 - u), 192, 9, -1); bread(lerp(208, 178, u), 192, 9, 1);
+      });
+      const q = g.createRadialGradient(200, 150, 110, 200, 150, 300); q.addColorStop(0, 'rgba(255,236,200,0)'); q.addColorStop(1, 'rgba(255,232,196,.7)'); g.fillStyle = q; g.fillRect(-1600, -900, 3600, 2200);
+    },
+    /** 阿周那早上想过的那座大殿：他坐在最高的座位上，下面一长排都空着 */
+    own({ now, p }) {
+      const v = cam(p, now); wash(['#1a1230', '#3a2348', '#5a3454']);
+      lens(v, 0.5, () => { for (let n = -9; n < 14; n++) { const x = n * 84; box(x, -200, 24, 440, '#44294f'); box(x - 6, -52, 36, 9, '#6a4260'); box(x - 7, 206, 38, 14, '#6a4260'); poly([[x + 24, -200], [x + 84, -200], [x + 84, -44], [x + 54, -82], [x + 24, -44]], '#2c1b3c'); } });
+      lens(v, 1, () => {
+        flat(230, '#4a2c42'); poly([[-900, 234], [300, 234], [320, 262], [-920, 262]], '#8f3b38'); limb([[-900, 234], [300, 234]], '#e0a040', 2);
+        box(292, 216, 110, 16, '#6e4860'); box(304, 202, 88, 15, '#8a5a70'); poly([[382, 202], [382, 100], [360, 76], [338, 100], [338, 202]], '#c98a3c'); poly([[376, 198], [376, 104], [360, 87], [344, 104], [344, 198]], '#8f2f3a'); glow(356, 140, 110, 0.35);
+        person('arjuna', 352, 202, { face: -1, sit: 1, seat: 22, nod: 0.36, lean: 0.12, breath: Math.sin(now * 1.1) * 0.5 });
+        for (let i = 0; i < 8; i++) { const x = 246 - i * 58; poly([[x - 21, 214], [x - 21, 166], [x - 2, 152], [x + 17, 166], [x + 17, 214]], '#7a4a34'); limb([[x - 21, 166], [x - 2, 152], [x + 17, 166]], '#c98a3c', 2.6); box(x - 24, 208, 46, 8, '#c98a3c', 3); box(x - 21, 201, 40, 8, '#b8433a', 4); limb([[x - 19, 216], [x - 19, 232]], '#7a4a34', 4); limb([[x + 17, 216], [x + 17, 232]], '#7a4a34', 4); box(x + 24, 221, 11, 11, '#7a4a34', 2); poly([[x + 25, 221], [x + 28, 213], [x + 31, 213], [x + 34, 221]], '#c9a45c'); }
+        for (const x of [300, 404, -40]) { limb([[x, 232], [x, 172]], '#c98a3c', 3); oil(x - 1, 172, 1.1, now, 0.7); }
+      });
+      g.fillStyle = 'rgba(12,8,28,.28)'; g.fillRect(-1600, -900, 3600, 2200);
+    },
+    /** 流亡的林子：别人都睡了，他在火边扳着手指数；want 火光里浮出丢掉的那座城 */
+    count({ now, p }) {
+      const v = cam(p, now), W = p.want; night(now, ['#0b1026', '#16284a', '#24405a']); lens(v, 0.15, () => { stars(0.8, now); glow(300, 20, 70, 0.6, '230,236,255'); oval(300, 20, 13, 13, '#fbf4d6'); });
+      lens(v, 0.6, () => { for (let n = -8; n < 14; n++) tree(n * 58 + RN[n + 20] * 24, 214, 1.5 + RN[n + 40] * 0.7, '#1a3a48', '#15303e'); });
+      if (W > 0.01) lens(v, 0.5, () => fade(W * (0.7 + 0.1 * Math.sin(now * 1.4)), () => { glow(200, 60, 240, 0.55, '255,190,110'); for (const [x, w, h] of [[96, 38, 50], [140, 34, 74], [180, 46, 100], [232, 36, 78], [274, 42, 54]]) { box(x, 122 - h, w, h, '#d98a4a'); oval(x + w / 2, 122 - h, w / 2, w * 0.42, '#f0b451'); limb([[x + w / 2, 122 - h - w * 0.4], [x + w / 2, 122 - h - w * 0.4 - 13]], '#ffe08a', 2); box(x + w / 2 - 4, 122 - h + 14, 8, 13, '#7a3a30', 4); } box(76, 110, 260, 14, '#b8683a'); }));
+      lens(v, 1, () => {
+        flat(228, '#1f3036'); for (const [x, k] of [[-60, 2.4], [410, 2.6]]) tree(x, 240, k, '#234a4e', '#1b3c42');
+        glow(214, 222, 150, 0.7, '255,160,80'); for (const r of [-0.3, 0.3]) put(214, 236, 1, () => box(-18, -4, 36, 7, '#5a3326', 3), r); blaze(214, 234, 26, 32, now);
+        // 睡着的兄弟
+        for (const x of [352, 462]) { put(x, 240, 0.9, () => person('bro', 0, 0, { nod: 0.05, breath: Math.sin(now * 0.8 + x), h1: [8, -46], h2: [4, -44] }), -Math.PI / 2); const b = Math.sin(now * 0.8 + x) * 0.8; g.beginPath(); g.moveTo(x - 64, 247); g.quadraticCurveTo(x - 60, 226 + b, x - 34, 228 + b); g.lineTo(x - 4, 233); g.quadraticCurveTo(x + 4, 236, x + 4, 247); g.closePath(); g.fillStyle = '#5a5a78'; g.fill(); }
+        const c = Math.floor(now * 1.3) % 4; person('arjuna', 150, 240, { sit: 1, seat: 11, lean: 0.22, nod: 0.36, h1: [31, -34], h2: [27, -30 - (c % 2) * 1.5] }); for (let n = 0; n <= c; n++) limb([[150 + 31 + n * 2.2, 240 - 36], [150 + 32 + n * 3.2, 240 - 43 + Math.abs(n - 1.5)]], '#b67a50', 2.2);
+      });
+    },
+    /** 两根吊线：从小垂在一起，今天往两边扯 */
+    lines({ s, now, p }) {
+      const v = cam(p, now), k = p.pull, b = p.boy; wash(['#3a3560', '#a8687a', '#f4be8c']); lens(v, 0.2, () => glow(200, 150, 220, 0.7, '255,226,180')); lens(v, 0.4, () => ridge(206, 22, '#8d5a74', 0.012, 2));
+      lens(v, 1, () => {
+        flat(232, '#7a4e52');
+        const sw = Math.sin(now * 1.3) * 1.6 * (1 - k), tug = k * Math.sin(now * 8) * 0.8;
+        for (const d of [-1, 1]) { const x = 200 + d * lerp(4, 118, k) + sw + tug * d, y = lerp(212, 176, k); limb([[200 + d * 3, -400], [200 + d * 3, 20], [x, y]], d < 0 ? '#fff6dc' : '#ffe0a8', 2.2); poly([[x - 6, y - 2], [x + 6, y - 2], [x, y + 15]], '#4d5468'); limb([[x - 6, y - 2], [x + 6, y - 2]], '#8d95a6', 2); }
+        if (b > 0.02) fade(b, () => { person('drona', 128, 238, { lean: 0.16, nod: 0.1, h1: [40, -66], h2: [10, -46] }); person('lad', 254, 238, { k: 0.68, face: -1, nod: -0.16, h1: [34, -84] }); });
+        fade(1 - b, () => person('arjuna', 200 - 38 * (1 - k), 240, { k: 1.02, nod: -0.05 - 0.1 * k, lean: 0.02, h1: k > 0.4 ? [22, -98] : [38, -76], h2: k > 0.4 ? [-22, -98] : [-5, -40] }));
+        if (k > 0.02) fade(ramp(k, 0.4, 1), () => { person('drona', 372, 240, { k: 1.06, face: -1, h1: [28, -56], breath: Math.sin(now) * 0.4 }); heldBow(341, 180, 98, 1); });
+      });
+    },
     /** 三道没有上锁的门：花和酒、发烫的门框、撒在地上的金币 */
     gates({ s, now, p, B }) {
       const v = cam(p, now), aw = p.away; wash(['#120e2a', '#2a1c42', '#4a2c4a']);
@@ -357,14 +407,14 @@ const sets = (K) => {
         { const f = 0.75 + 0.25 * Math.sin(now * 5); glow(200, 150, 100, 0.5 * f, '255,110,50'); g.beginPath(); g.moveTo(168, 230); g.lineTo(168, 142); g.quadraticCurveTo(200, 100, 232, 142); g.lineTo(232, 230); g.strokeStyle = `rgba(255,${Math.round(150 + 60 * f)},90,.95)`; g.lineWidth = 3.4; g.stroke(); for (let n = 0; n < 7; n++) { const u = (now * 0.5 + n / 7) % 1; oval(168 + (n % 2) * 64 + Math.sin(now * 2 + n) * 4, 190 - u * 110, 1.8, 1.8, `rgba(255,180,90,${1 - u})`); } }
         glow(352, 214, 60, 0.35, '255,206,110'); for (const [x, y] of [[300, 252], [318, 246], [330, 254], [338, 242], [350, 247], [346, 236], [356, 234], [366, 250]]) coin(x, y, 5, 0.75); 
         // 阿周那
-        const go = ramp(aw, 0.25, 1), ax = lerp(130, -190, go), walk = B.p.away === 1 && s < 3.1 ? now * 7 : null, f = B.p.away ? -1 : 1;
+        const go = ramp(aw, 0.25, 1), ax = lerp(p.ax, -190, go), walk = B.p.away === 1 && s < 3.1 ? now * 7 : null, f = B.p.away ? -1 : 1;
         person('arjuna', ax, lerp(243, 236, go), { k: 1.02, face: f, step: walk, nod: f > 0 ? 0.12 : -0.05, lean: 0.03, h1: p.touch > 0.05 ? [lerp(8, 37, p.touch), lerp(-42, -68, p.touch)] : null, rim: aw, rimC: '200,220,255' });
       });
     },
 
     /** 两个砌墙的人：一个把吊线扔了，一个每块砖都比一比 */
     wall({ s, now, p, B }) {
-      const v = cam(p, now), hi = p.high, last = B.at.startsWith('墙越高'), fall = p.fall * (last ? ramp(s, 2.6, 3.9) : 1);
+      const v = cam(p, now), hi = p.high, last = B.at.startsWith('两个人在砌墙'), fall = p.fall * (last ? ramp(s, 2.6, 3.9) : 1);
       wash(['#5f8fb8', '#aac8c0', '#f7dca4']); lens(v, 0.3, () => { glow(480, 90, 170, 0.7, '255,240,190'); ridge(192, 26, '#8aa89c', 0.012, 4); });
       const brick = (x, y, n, r = 0) => put(x, y, 1, () => { box(-14, -11, 28, 11, n % 3 === 0 ? '#c46f4a' : n % 3 === 1 ? '#b5623f' : '#cf7d55', 1.5); limb([[-13, -10], [13, -10]], '#e29a72', 1.4); }, r);
       lens(v, 1, () => {

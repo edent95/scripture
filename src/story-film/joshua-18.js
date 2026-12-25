@@ -2,8 +2,8 @@
 // 光的颜色照 joshua-1.js；七个支派各用自己的颜色（SEVEN）。整片地、示罗、陶罐都从 joshua-17.js 的 landProps(K) 拿。
 // trails(K)：边界和路用的 line(P, t) 贴地的金线、poly(pts) 折线。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { STONE, TRIBE } from './joshua-1.js';
-import { VIEWS, landProps } from './joshua-17.js';
+import { STONE, TRIBE } from './legacy/joshua-1.js';
+import { VIEWS, landProps } from './legacy/joshua-17.js';
 
 const RND = (() => { const r = seeded(1818); return Array.from({ length: 900 }, () => r()); })();
 /** 还没有地的七个支派，照抽签的次序 */

@@ -2,8 +2,8 @@
 // 摩西 金加一根杖，以色列人 蓝白，父亲 大一点的蓝白，儿子 小的蓝白，别国的城 暗着。上帝没有样子，只有从上面来的光、云柱和火柱。
 // 衣服叠好平放在席子上，旁边一双平放的皮凉鞋，人的光离得远远的。布景从 deuteronomy-1.js 的 moab(K) 来。
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { MUD, SAND, STRAW, WOOD, moab } from './deuteronomy-1.js';
-import { lawProps } from './exodus-20.js';
+import { MUD, SAND, STRAW, WOOD, moab } from './legacy/deuteronomy-1.js';
+import { lawProps } from './legacy/exodus-20.js';
 
 const RND = (() => { const r = seeded(5808); return Array.from({ length: 1200 }, () => r()); })();
 const WARM = '255,226,158';

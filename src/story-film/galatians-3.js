@@ -2,10 +2,10 @@
 // 光色照第 1 章：保罗 橙，众人 蓝白，基督与上帝给的 金；亚伯拉罕 金加圈（照创世记第 17 章），摩西 金加一根杖，看管人 陶土色 TUTOR，孩子 一点小的蓝白。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { carve } from './1corinthians-1.js';
-import { BRONZE, CLAY, FAIR, PAUL, RED, SAND, WARM, galProps, scatter } from './galatians-1.js';
-import { JEW } from './galatians-2.js';
-import { abraham } from './genesis-17.js';
-import { sinaiProps } from './exodus-19.js';
+import { BRONZE, CLAY, FAIR, PAUL, RED, SAND, WARM, galProps, scatter } from './legacy/galatians-1.js';
+import { JEW } from './legacy/galatians-2.js';
+import { abraham } from './legacy/genesis-17.js';
+import { sinaiProps } from './legacy/exodus-19.js';
 
 export const TUTOR = '214,156,112';
 export const BEATS = [

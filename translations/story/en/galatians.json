@@ -7,37 +7,59 @@
     {
      "from": 1,
      "to": 5,
-     "title": "Not sent by people",
+     "title": "Bad news",
      "paras": [
-      "(Galatia is in the middle of what is now Turkey. Paul had started the churches there. After he left, other people came and taught something different, so he wrote this letter.) It comes from Paul, an apostle, one who is sent out with the good news. No people sent him, and no one appointed him. He was sent by Jesus Christ, and by God the Father, who raised Jesus from the dead.",
-      "He and all the brothers with him, his fellow believers, write to the churches of Galatia, the groups there who believe in Jesus.",
-      "Grace to you, God’s kindness freely given, and peace, from God the Father and our Lord Jesus Christ. Christ gave himself for our sins, to rescue us out of the present evil age, as our God and Father willed. To him be the glory forever and ever. Amen."
+      "Someone came from Galatia with news. When Paul had heard it, he left his food where it was.",
+      "Galatia is in the middle of what is now Turkey. Paul had once walked there and told people about Jesus, and he had left several churches behind. Most of the people in them were not Jews.",
+      "After he left, other men arrived. Believing in Jesus was not enough, they said. The people must be circumcised as well. (Circumcision, the cutting away of the foreskin, was the sign of being a Jew.)",
+      "(The letter does not say what they told people about Paul. Judging by his answer, it was probably that he had picked it all up from other men.)",
+      "Paul sent for paper.",
+      "His first line answered them. He was “an apostle, not from men nor through a man,” he said, “but through Jesus Christ and God the Father, who raised him from the dead.” (An apostle is someone sent out with the message.)",
+      "Even so, he wished them peace. And he spoke of Jesus, “who gave himself for our sins.”"
      ]
     },
     {
      "from": 6,
      "to": 10,
-     "title": "There is no other gospel",
+     "title": "No word of thanks",
      "paras": [
-      "(Paul’s letters usually go on to give thanks. This one does not. After the greeting he starts straight in.) I am amazed at how quickly you are turning away from the one who called you in the grace of Christ, and going after a different gospel, a different good news.",
-      "There is no other gospel. It is only that some people are troubling you, and they want to change the gospel of Christ.",
-      "But suppose we ourselves, or even an angel from heaven, preached to you a gospel that went against the one we already preached: let him be accursed. We said it before, and now I say it again. If anyone preaches to you something other than what you received, let him be accursed.",
-      "Whose approval am I after now, people’s or God’s? Am I trying to please people? If I were still doing that, I would not be a slave of Christ."
+      "In those days, a letter went on from the greeting to some words of thanks. The man writing for him dipped his pen and waited for them.",
+      "“I am amazed,” Paul said, “that you are so quickly turning away from the one who called you in the grace of Christ to a different gospel.” (Gospel means good news. Grace is kindness that God gives for nothing.)",
+      "Paul paced up and down the room. It was a gospel “which is not another; only there are some who are troubling you.”",
+      "“But even if we or an angel from heaven” should preach something else, he said, “let him be accursed.”",
+      "Those were terrible words. The man with the pen thought he would take them back.",
+      "“So now I say again,” said Paul. And he did say it again, every bit as hard.",
+      "He had counted himself in. If he ever changed his message, the curse would fall on his own head.",
+      "“Or am I seeking to please men?”"
      ]
     },
     {
      "from": 11,
-     "to": 17,
-     "title": "From hunter to messenger",
+     "to": 14,
+     "title": "The doors he used to knock on",
      "paras": [
-      "Brothers, I want you to know that the gospel I preach did not come from human ideas. I did not get it from any person, and no one taught it to me. It came because Jesus Christ was revealed to me.",
-      "You have heard how I used to live in Judaism. I persecuted the church of God beyond all measure, and I tried to destroy it.",
-      "I had gone further in Judaism than many of my people who were my own age. I was far more zealous than they were for the traditions of my fathers.",
-      "But there was one, God himself, who had set me apart from my mother’s womb, and who called me through his grace.",
-      "He was pleased to reveal his Son in me, so that I might preach him among the Gentiles, the people who are not Jews.",
-      "I did not run to ask anyone of flesh and blood what to do. Nor did I go up to Jerusalem, to those who were apostles before me.",
-      "I went away into Arabia instead. (Arabia here means the country southeast of Damascus, most of it desert.)",
-      "Later I came back again to Damascus, the great city in Syria."
+      "Then where did his gospel come from? “I did not receive it from a man, nor was I taught it,” he said, “but it came through a revelation of Jesus Christ.” (A revelation is something God himself lets a person see.)",
+      "To explain that, he had to begin with the years that were hardest to talk about.",
+      "“For you have heard of my former way of life in Judaism,” he said, “that I persecuted the church of God beyond measure and tried to destroy it.”",
+      "He was young then, and people called him Saul. He was ahead of many others his age, “being far more zealous for the traditions of my fathers.”",
+      "The book of Acts tells how he went from house to house in Jerusalem, dragged out the people who believed in Jesus and put them in prison. He took the men, and he took the women too.",
+      "When he had gone, the food was still steaming on the table, and a stool lay on its side.",
+      "The man with the pen wrote slowly, because Paul was speaking slowly."
+     ]
+    },
+    {
+     "from": 15,
+     "to": 17,
+     "title": "On the road",
+     "paras": [
+      "Then one day Saul set out for Damascus, to arrest more of them. (Damascus was a great city in Syria.)",
+      "Acts also tells what happened on the way. A light shone round him, a voice called his name, and he fell in the dust and could not see.",
+      "In this letter Paul gives it a single sentence. The one “who set me apart from my mother’s womb and called me through his grace” was pleased “to reveal his Son in me, so that I might preach him among the Gentiles.” (Gentiles are people who are not Jews.)",
+      "The people he had been going to arrest were now his brothers and sisters.",
+      "Anyone else would have hurried to Jerusalem, to find the men who had followed Jesus and ask them everything.",
+      "“I did not immediately consult with flesh and blood,” Paul said.",
+      "He went to Arabia, the region south-east of Damascus. How long he stayed and what he did there, the letter does not say.",
+      "Then he walked back to Damascus, into the very city where he had meant to make his arrests."
      ]
     },
     {
@@ -45,24 +67,32 @@
      "to": 20,
      "title": "Fifteen days",
      "paras": [
-      "Only after three years did I go up to Jerusalem, to visit Cephas. (Cephas is another name for Peter.)",
-      "I stayed with him for fifteen days.",
-      "I did not see any of the other apostles, only James, the Lord’s brother.",
-      "What I am writing to you is no lie. I say so before God."
+      "Three years went by before he went up to Jerusalem, to see Peter. (The letter calls him Cephas. He is the same man, and he had walked many roads with Jesus.)",
+      "The door opened. The two men stood with the doorstep between them. Peter had friends who had been in prison, and this was the man who had put them there.",
+      "Peter let him in. “I stayed with him fifteen days,” Paul wrote.",
+      "Fifteen days is long enough for two men to say a great deal. It is not long enough to train an apostle. That was what Paul wanted the Galatians to see.",
+      "He saw none of the other apostles, “except James the Lord’s brother.”",
+      "Here Paul stopped beside the table. “Look, before God, I am not lying.”"
      ]
     },
     {
      "from": 21,
      "to": 24,
-     "title": "They had never seen his face",
+     "title": "The man they had never seen",
      "paras": [
-      "After that I went into the regions of Syria and Cilicia. (Cilicia is now the southeast of Turkey.)",
-      "The churches of Judea that are in Christ did not know me by sight. (Judea is the country around Jerusalem.)",
-      "They only kept hearing people say, “He who once persecuted us now preaches the faith he once tried to destroy.”",
-      "And because of me they gave glory to God."
+      "After that he went north, into Syria and Cilicia. Cilicia was where he came from.",
+      "He was still, he said, “unknown by face to the churches of Judea.” They had only heard about him. (Judea is the region around Jerusalem.)",
+      "There had been a time when mothers heard the name Saul and called their children indoors.",
+      "Now travellers were bringing different news. “He who once persecuted us now preaches the faith he once tried to destroy.”",
+      "A woman stopped turning her millstone. Her brother was one of those he had taken away. She asked the traveller to say it again.",
+      "He said it again.",
+      "They met that evening, “and they glorified God because of me,” Paul wrote.",
+      "The lamp was nearly dry, and the letter was barely begun. There was one more thing to tell. It had to do with Peter, and it was not pleasant.",
+      "Paul told the man to fill the lamp and get another sheet."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 2,
@@ -70,59 +100,97 @@
     {
      "from": 1,
      "to": 5,
-     "title": "Behind a closed door",
+     "title": "He took Titus with him",
      "paras": [
-      "Fourteen years later I went up to Jerusalem again. Barnabas, who worked alongside me, went too, and I took Titus with us.",
-      "I went because it had been revealed to me that I should. I laid out for them the gospel, the good news I preach among the Gentiles, the people who are not Jews. But I did it in private, with the leaders, so that all my running, then and now, would not be for nothing.",
-      "Titus, who was with me, was a Greek. Yet not even he was made to be circumcised. (Circumcision, the cutting away of the foreskin, was the mark of being a Jew.)",
-      "It came up because of some false brothers who had been brought in secretly. They slipped in to spy on the freedom we have in Christ Jesus, and they wanted to make slaves of us.",
-      "We did not give way to them, not even for an hour. We wanted the truth of the gospel to stay with you."
+      "“Then after fourteen years I went up again to Jerusalem,” Paul went on, and the man with the pen went on writing.",
+      "He had gone, he said, “according to a revelation.” He meant that God had shown him he should go.",
+      "This time he had two people with him. One was Barnabas. Years before, when everyone in Jerusalem was afraid of Paul, it was Barnabas who had brought him in.",
+      "The other was Titus, a Greek. He believed in Jesus, and he had never been circumcised. (Circumcision, the cutting away of the foreskin, was the sign of being a Jew.)",
+      "Did a man like that belong? Paul did not send the question in a letter. He brought Titus.",
+      "He met the leaders in private and laid out for them everything he had been telling the Gentiles. (Gentiles are people who are not Jews.)",
+      "What he feared was that he “should be running or had run in vain.”",
+      "But some others had found their way into the room. Paul called them “false brothers,” men “who slipped in to spy out our freedom that we have in Christ Jesus.” They had their eyes on Titus.",
+      "Titus stood in the middle of the floor. The whole room was discussing his body.",
+      "Paul went and stood beside him. “We did not yield in submission even for an hour.”",
+      "Titus walked out of that house just as he had walked in. Nobody had forced him into anything."
      ]
     },
     {
      "from": 6,
      "to": 10,
-     "title": "The right hand of fellowship",
+     "title": "The right hand",
      "paras": [
-      "As for the ones people looked up to, whatever they once were makes no difference to me. God shows no partiality. Those leaders added nothing to what I had.",
-      "On the contrary, they saw that I had been trusted with the gospel for the uncircumcised, just as Peter had been trusted with it for the circumcised. The one who was at work in Peter was at work in me too, and sent me to the Gentiles.",
-      "James, Cephas (that is, Peter) and John were looked on as pillars. When they recognized the grace given to me, they held out their right hands to me and Barnabas, to show that we were partners. We would go to the Gentiles, and they to the circumcised.",
-      "They asked only one thing, that we remember the poor. And that was the very thing I was eager to do."
+      "There were three men in Jerusalem whom people called the pillars of the church. They were James, Peter and John. (The letter calls Peter “Cephas.” He is the same man.)",
+      "Pillars or not, Paul did not go by that. “Whatever they once were makes no difference to me,” he said. “God shows no partiality.”",
+      "The three listened, and they “added nothing to me,” Paul said. They understood something. Peter had been sent to the Jews and Paul to the Gentiles, and the same one was at work in both.",
+      "They “gave to me and Barnabas the right hand of fellowship.”",
+      "Paul took their hands, one after another. With this same right hand he had once tied up their friends.",
+      "As he left, they asked for only one thing. He was to remember the poor, “the very thing I was also eager to do.”",
+      "It looked as if the matter was settled."
      ]
     },
     {
      "from": 11,
-     "to": 14,
-     "title": "The table at Antioch",
+     "to": 12,
+     "title": "The empty place",
      "paras": [
-      "Then Cephas came to Antioch, a great city in Syria, and he used to eat with the Gentiles. (In those days, Jews who kept the rules strictly did not share a table with them.)",
-      "But when certain men came from James, he drew back and kept himself apart. He was afraid of those who insisted on circumcision.",
-      "The rest of the Jews joined in the pretense, and even Barnabas was carried away by it.",
-      "When I saw that they were not walking straight, in line with the truth of the gospel, I spoke to Cephas in front of them all: “If you, being a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?” I opposed him to his face, because he was plainly in the wrong."
+      "Later Peter came to Antioch. (Antioch was a great city in Syria, and its church had both Jews and Gentiles in it.)",
+      "Many Jews kept to the old custom and would not eat at the same table as Gentiles. But Peter sat down at the long table. The Greek beside him broke his bread and held out half. Peter took it and ate.",
+      "They ate together like that for a good many days.",
+      "Then one day some men stood at the door. They were from Jerusalem. They “came from James.”",
+      "Peter saw them, and put down his bread.",
+      "At the next meal he did not come back to his place. “He drew back and separated himself.”",
+      "There was just a gap on the bench.",
+      "Paul could see that he was “fearing those of the circumcision.” (The Gospels tell of another night, when Peter stood by a fire and said three times that he did not know Jesus. Paul does not mention it in this letter.)"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 14,
+     "title": "In front of them all",
+     "paras": [
+      "When one man leaves, a second will follow. The other Jews picked up their bowls and went over to join him. One table had become two.",
+      "On the Gentile side there was plenty of bread left over. Somebody asked in a low voice whether they had done something wrong.",
+      "Paul looked to his side. Barnabas’s place was empty too.",
+      "“Even Barnabas was carried away by their pretense.”",
+      "The two of them had walked so many roads together. For Titus, too, they had stood side by side.",
+      "As Paul saw it, they “were not walking straight in line with the truth of the gospel.”",
+      "Paul could have waited until evening, shut the door and spoken to Peter alone.",
+      "He did not wait. The thing had been done in front of everybody, and he would speak in front of everybody. He walked in between the two tables and stood facing Peter.",
+      "“If you, being a Jew, live like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?”",
+      "At both tables people had put down their bowls.",
+      "What Peter answered, the letter does not say."
      ]
     },
     {
      "from": 15,
-     "to": 16,
-     "title": "By works, or by faith",
+     "to": 18,
+     "title": "The wall they had taken down",
      "paras": [
-      "We were born Jews, not “sinners from among the Gentiles.” Yet we know that a person is not justified, not counted right by God, by doing what the law says. (The law means the rules God gave through Moses.) It comes through faith, through trusting Jesus Christ.",
-      "So we too have believed in Christ Jesus, to be justified by faith in him and not by works of law. For by works of law no one of flesh and blood will be justified."
+      "What Paul set down next was the one thing he could not give up. He and Peter had been born Jews and raised on the law. (The law is the set of rules God gave through Moses.)",
+      "What makes God count a person as in the right? Even they knew “that a person is not justified by works of law but through faith of Jesus Christ.”",
+      "Then what was still missing in the Greeks at that other table?",
+      "Picture a wall across the middle of a room. The two of them had taken it down with their own hands. Then some visitors came, and Peter was bending to put the bricks back.",
+      "“For if I build up again the things I tore down,” Paul said, “I show myself to be a transgressor.” (If the wall belonged there after all, then the man who took it down had done wrong.)"
      ]
     },
     {
-     "from": 17,
+     "from": 19,
      "to": 21,
-     "title": "No longer I, but Christ",
+     "title": "The one who lives now",
      "paras": [
-      "But suppose that, while we look to be justified in Christ, we ourselves turn out to be sinners too. Does that make Christ a servant of sin? By no means!",
-      "If I build up again the very things I tore down, I only show that I am the one who breaks the law.",
-      "Through the law I died to the law, so that I might live to God. I have been crucified with Christ. (The cross was how the Romans put criminals to death.)",
-      "It is no longer I who live, but Christ lives in me. The life I live now in the flesh I live by faith in the Son of God, who loved me and gave himself for me.",
-      "I do not set aside the grace of God. If being right with God came through the law, then Christ died for nothing."
+      "Here Paul’s voice dropped.",
+      "“I have been crucified with Christ.” (A cross was what the Romans used to put criminals to death. Jesus had died on one.)",
+      "“And it is no longer I who live, but Christ lives in me.”",
+      "And the Saul who used to go from door to door making arrests? The man with the pen looked at the person in front of him and could not fit the two together.",
+      "Christ, he said, was the one “who loved me and gave himself for me.”",
+      "His last line was hard as stone. “If righteousness comes through law, then Christ died for nothing.”",
+      "Outside it was almost light. The letter was not finished yet, and when it was, it would still have a long way to go to Galatia.",
+      "Perhaps there was a long table there too. Perhaps people were already standing beside it with their bowls in their hands, not knowing which side to sit on."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 3,

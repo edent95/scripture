@@ -2,8 +2,8 @@
 // 颜色照《罗婆那王劝请品》（lankavatara-sutra-2.js 开头）：佛 = 莲花座上的金光；大慧 = 白金光坐橙莲；蓝白光坐草垫 = 一个人；白色虚线 = 凭想象加上去的、其实没有的；
 // 深蓝大海 = 最深的心，海底金点 = 种子，风 = 外面的境界，浪 = 种种认识；金色、平静 = 看清了。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BLUE, BODHI, FIRE, JADE, KING, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
-import { DIMW, MAHA, lanka } from './lankavatara-sutra-2.js';
+import { BLUE, BODHI, FIRE, JADE, KING, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
+import { DIMW, MAHA, lanka } from './legacy/lankavatara-sutra-2.js';
 
 export const BEATS = [
   { at: '就像空中的花', set: 'flower', dur: 7 },

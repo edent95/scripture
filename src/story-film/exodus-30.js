@@ -3,7 +3,7 @@
 // 会幕与器物从 exodus-26.js 来；洗濯盆 basin、油角、倒油、烟从 exodus-29.js 的 riteProps(K) 来。
 // 银子是按重量称的碎银，不是钱币；石头砝码是圆顶的小石头，一块大的 = 一百舍客勒。
 import { GOLD, L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { ACACIA, BRONZE, SILVER } from './exodus-26.js';
 import { OIL, riteProps } from './exodus-29.js';
 

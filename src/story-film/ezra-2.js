@@ -1,7 +1,7 @@
 // 《以斯拉记》第 2 章故事版的画面：回来的人，一家一家地数。数目画成一堆堆灯和一队队牲口，不画格子。
 // 光：所罗巴伯 = 橙；耶书亚 = 薄荷绿；祭司、利未人 = 暖白；众人 = 蓝白；省长 = 杏黄。布景从 ezra-1.js 的 persia(K) 拿。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
-import { JESHUA, PRIEST, SHESH, STONE, WARM, WOOD, ZERUB, persia, rnd } from './ezra-1.js';
+import { JESHUA, PRIEST, SHESH, STONE, WARM, WOOD, ZERUB, persia, rnd } from './legacy/ezra-1.js';
 
 export const BEATS = [
   { at: '各回自己的城', set: 'map', dur: 8, p: {} },

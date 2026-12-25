@@ -1,8 +1,8 @@
 // 《罗马书》第 7 章的画面：结松开了；律法像灯，照出贪心；想做的不做；谁能救我。
 // 说「我」的那一个一直是同一点橙光（保罗的颜色）；罪 暗红的烟和蛇，律法 石版，上帝与基督 金光。绳子只绑在石头、柱子、船上，不绑在光上。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { eden } from './genesis-2.js';
-import { fall } from './genesis-3.js';
+import { eden } from './legacy/genesis-2.js';
+import { fall } from './legacy/genesis-3.js';
 import { CLAY, FAIR, IRON, PAUL, RED, SIN, SOFT, roman } from './romans-1.js';
 import { inner } from './romans-2.js';
 import { tide } from './romans-5.js';

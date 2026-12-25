@@ -9,10 +9,10 @@
 //   Y.camels / Y.crops 见第 31、32 章；Y.corn(x0, x1, y0, y1, now, { cut, c, h })  一片麦子，cut 从左割到右几成；Y.sheaf(x, y, k, rot)  躺着的一捆麦子
 //   Y.flask(x, y, k, rot, c)  细口的陶瓶（倒油倒酒）；Y.lit(x, y, r, c, a)  一点光
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { OIL } from './exodus-29.js';
 import { offering } from './leviticus-1.js';
-import { trekProps } from './numbers-10.js';
+import { trekProps } from './legacy/numbers-10.js';
 
 export const WINE = '176,108,206', GRAIN = '236,200,116';
 const RND = (() => { const r = seeded(2811); return Array.from({ length: 1800 }, () => r()); })();

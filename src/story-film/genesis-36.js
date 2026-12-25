@@ -4,9 +4,9 @@
 // 第 37、38 章共用的零件在 kin(K)：红砂岩、山上的小城、弓、一家人走路的队伍、各人的光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { WOODC } from './genesis-kit.js';
-import { CLAY } from './genesis-2.js';
-import { plain } from './genesis-18.js';
-import { josephProps } from './genesis-39.js';
+import { CLAY } from './legacy/genesis-2.js';
+import { plain } from './legacy/genesis-18.js';
+import { josephProps } from './legacy/genesis-39.js';
 
 export const ESAU = '240,96,78', JACOB = '255,176,84', HORI = '140,216,158', ROCKL = '240,166,126';
 const WIVES = ['250,206,150', '160,232,206', '210,180,248'], MIDIAN = '206,160,140';

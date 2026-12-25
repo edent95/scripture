@@ -20,13 +20,23 @@ const LOOKS = {
   yudhishthira: { skin: '#b67a50', hair: '#1d1722', top: '#4a6da0', edge: '#f4cf7d', cloth: '#f3ead9', shade: '#d9c9ac', sash: '#7fa6dc', crown: 1, armour: 1 },
 };
 
-export function gitaStage(K, MORE = {}) {
-  const { g } = K, C = cast(K, { ...LOOKS, ...MORE }), { poly, limb, box, oval, glow, wash, lens, person, steed, bow, heldBow, oil, soldier, banner, tusker } = C;
+/** 天色：破晓的颜色 → 快到中午的颜色。每章从天亮往中午走一点 */
+const DAY = { '#2c2350': '#3d73b4', '#6b3f73': '#74a6cc', '#d9785a': '#bfd0c8', '#f7c27a': '#f4e2b4', '#8d4c68': '#93a3a6', '#6d3b5c': '#728a80', '#a8684f': '#cfa568', '#935847': '#bb8d55', '#74433f': '#a57849', '#875049': '#c0935c', '#643937': '#86603c' };
+const HEX = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+
+/** day：0 天刚亮，1 快到中午 */
+export function gitaStage(K, MORE = {}, day = 0) {
+  const { g } = K, C = cast(K, { ...LOOKS, ...MORE }), { poly, limb, box, oval, glow, lens, person, steed, bow, heldBow, oil, soldier, banner, tusker } = C;
+  const TONE = Object.fromEntries(Object.entries(DAY).map(([a, b]) => { const p = HEX(a), q = HEX(b); return [a, day ? `rgb(${p.map((c, i) => Math.round(lerp(c, q[i], day))).join(',')})` : a]; }));
+  /** 把破晓的颜色换成这一章的天色；别的颜色原样 */
+  const tone = (c) => TONE[c] ?? c;
+  const sun = { x: lerp(300, 262, day), y: lerp(138, 34, day), light: day > 0.5 ? '255,244,214' : '255,220,150' };
+  const wash = (cs, ...a) => C.wash(cs.map(tone), ...a);
   /** 手拿着机器拍的那一点点晃 */
   const cam = (p, now) => ({ cx: p.cx + Math.sin(now * 0.5) * 0.9, cy: p.cy + Math.sin(now * 0.37) * 0.6, z: p.z });
   const stars = (a, now) => { for (let n = 0; n < 70; n++) oval(-260 + RN[n] * 920, -110 + RN[n + 70] * 240, 0.5 + RN[n + 140] * 0.9, 0.5 + RN[n + 140] * 0.9, `rgba(240,232,255,${a * (0.45 + 0.35 * Math.sin(now * 1.4 + n))})`); };
-  const ridge = (y, h, c, f = 0.013, o = 0) => { const p = [[-1500, 900]]; for (let x = -1500; x <= 1900; x += 20) p.push([x, y - h * (0.6 + 0.4 * Math.sin(x * f + o) + 0.22 * Math.sin(x * f * 2.7 + o * 2))]); p.push([1900, 900]); poly(p, c); };
-  const flat = (y, c) => box(-1600, y, 3600, 1200, c);
+  const ridge = (y, h, c, f = 0.013, o = 0) => { const p = [[-1500, 900]]; for (let x = -1500; x <= 1900; x += 20) p.push([x, y - h * (0.6 + 0.4 * Math.sin(x * f + o) + 0.22 * Math.sin(x * f * 2.7 + o * 2))]); p.push([1900, 900]); poly(p, tone(c)); };
+  const flat = (y, c) => box(-1600, y, 3600, 1200, tone(c));
   /** 两边的军队：左边是阿周那这一边（蓝），右边是对面（红） */
   function armies(now, wind, souls) {
     for (const [side, c1, c2, flag] of [[-1, '#35507f', '#2a406a', '#7fa6dc'], [1, '#7d3340', '#652836', '#e07a62']]) {
@@ -38,9 +48,10 @@ export function gitaStage(K, MORE = {}) {
   }
   /** 战车：车板在 y=214，轮子着地在 y=246 */
   function chariot(now, wind, over) {
-    steed(352, 246, 1.02, now, '#e9e1d2', '#cbbfac'); steed(338, 250, 1.08, now + 2);
+    // 四匹白马（1.14），一匹比一匹靠前
+    steed(397, 243, 0.98, now + 1, '#ddd5c8', '#bfb4a4'); steed(377, 245, 1.01, now + 3, '#e3dbce', '#c5baa9'); steed(357, 247.5, 1.04, now, '#ebe4d7', '#cec3b1'); steed(338, 250, 1.08, now + 2);
     limb([[286, 222], [330, 214]], '#8a4b2a', 5);
-    limb([[128, 214], [128, 34]], '#d8a045', 4); { const w = 62, y = 38, q = Math.sin(now * 5) * 5 * wind; g.beginPath(); g.moveTo(130, y); g.bezierCurveTo(130 + w * 0.35 * wind + 3, y - 6 + q, 130 + w * 0.7 * wind + 4, y + 10 - q + (1 - wind) * 22, 130 + w * wind + 8, y + 4 + q + (1 - wind) * 44); g.lineTo(130 + w * 0.8 * wind + 8, y + 18 + q * 0.6 + (1 - wind) * 36); g.bezierCurveTo(130 + w * 0.6 * wind + 3, y + 30 - q + (1 - wind) * 16, 130 + w * 0.3 * wind + 2, y + 24 + q, 130, y + 30); g.closePath(); g.fillStyle = '#d9583b'; g.fill(); limb([[130, y + 26], [130 + w * 0.5 * wind + 3, y + 23 - q * 0.4 + (1 - wind) * 14]], '#f4cf7d', 2); }
+    limb([[128, 214], [128, 34]], '#d8a045', 4); { const w = 62, y = 38, q = Math.sin(now * 5) * 5 * wind; g.beginPath(); g.moveTo(130, y); g.bezierCurveTo(130 + w * 0.35 * wind + 3, y - 6 + q, 130 + w * 0.7 * wind + 4, y + 10 - q + (1 - wind) * 22, 130 + w * wind + 8, y + 4 + q + (1 - wind) * 44); g.lineTo(130 + w * 0.8 * wind + 8, y + 18 + q * 0.6 + (1 - wind) * 36); g.bezierCurveTo(130 + w * 0.6 * wind + 3, y + 30 - q + (1 - wind) * 16, 130 + w * 0.3 * wind + 2, y + 24 + q, 130, y + 30); g.closePath(); g.fillStyle = '#2f62ad'; g.fill(); limb([[130, y + 26], [130 + w * 0.5 * wind + 3, y + 23 - q * 0.4 + (1 - wind) * 14]], '#f4cf7d', 2); }
     poly([[112, 214], [112, 176], [124, 170], [136, 180], [140, 214]], '#8f3b38'); limb([[112, 176], [124, 170], [136, 180]], '#f4cf7d', 3);
     poly([[276, 214], [280, 184], [292, 178], [298, 214]], '#8f3b38'); limb([[280, 184], [292, 178]], '#f4cf7d', 3);
     over();
@@ -51,16 +62,16 @@ export function gitaStage(K, MORE = {}) {
   const knot = (x, y, a, now, cut = 0) => { if (a <= 0.02) return; for (let n = 0; n < 11; n++) { const e = n % 2 ? 1 : -1, d = cut * 34 * e; g.beginPath(); for (let q = 0; q <= 60; q++) { const t = (q / 60) * TAU * 2, r = (7 + RN[n] * 8) * (1 + 0.1 * Math.sin(now * 2 + n + t * 2)); const px = x + d + Math.cos(t + n) * r, py = y + cut * cut * 26 + Math.sin(t * (n % 2 ? 1.5 : 1) + n * 1.7) * r * 0.86; q ? g.lineTo(px, py) : g.moveTo(px, py); } g.strokeStyle = `rgba(${n % 3 ? '92,58,120' : '46,28,66'},${a * (1 - cut)})`; g.lineWidth = 1.7; g.lineJoin = 'round'; g.stroke(); } };
 
   return {
-    ...C, cam, stars, ridge, flat, armies, chariot, knot,
+    ...C, wash, tone, sun, day, cam, stars, ridge, flat, armies, chariot, knot,
     /** 战车。第二个参数：slash 秒数（剑光劈开胸口那团）、under(v) 画在弓旁边、on(v) 画在车前面、far(v) 画在远处两军前面 */
     field({ s, now, p, B }, { slash = 99, on, under, far } = {}) {
       const v = cam(p, now);
       wash(['#2c2350', '#6b3f73', '#d9785a', '#f7c27a']);
-      lens(v, 0.12, () => { glow(300, 138, 190, 0.75, '255,220,150'); oval(300, 138, 25, 25, '#ffe9b4'); if (p.near) { for (let n = 0; n < 16; n++) { const t = (n / 16) * TAU + now * 0.06; limb([[300 + Math.cos(t) * 32, 138 + Math.sin(t) * 32], [300 + Math.cos(t) * (42 + 5 * Math.sin(now + n)), 138 + Math.sin(t) * (42 + 5 * Math.sin(now + n))]], `rgba(255,233,180,${p.near * 0.8})`, 2.4); } } for (const [x, y, w] of [[60, 70, 60], [170, 96, 44], [430, 62, 70], [-60, 104, 50]]) { oval(x + Math.sin(now * 0.05 + x) * 12, y, w, 5, 'rgba(255,190,150,.35)'); oval(x + 20 + Math.sin(now * 0.05 + x) * 12, y + 6, w * 0.6, 3.6, 'rgba(255,214,170,.35)'); } });
+      lens(v, 0.12, () => { glow(sun.x, sun.y, 190, 0.75, sun.light); oval(sun.x, sun.y, 25, 25, '#ffe9b4'); if (p.near) { for (let n = 0; n < 16; n++) { const t = (n / 16) * TAU + now * 0.06; limb([[sun.x + Math.cos(t) * 32, sun.y + Math.sin(t) * 32], [sun.x + Math.cos(t) * (42 + 5 * Math.sin(now + n)), sun.y + Math.sin(t) * (42 + 5 * Math.sin(now + n))]], `rgba(255,233,180,${p.near * 0.8})`, 2.4); } } for (const [x, y, w] of [[60, 70, 60], [170, 96, 44], [430, 62, 70], [-60, 104, 50]]) { oval(x + Math.sin(now * 0.05 + x) * 12, y, w, 5, 'rgba(255,190,150,.35)'); oval(x + 20 + Math.sin(now * 0.05 + x) * 12, y + 6, w * 0.6, 3.6, 'rgba(255,214,170,.35)'); } });
       lens(v, 0.3, () => { ridge(182, 26, '#8d4c68', 0.011, 1); ridge(188, 14, '#6d3b5c', 0.017, 4); });
       lens(v, 0.62, () => { flat(186, '#a8684f'); flat(200, '#935847'); armies(now, p.wind, p.souls); far?.(v); for (let n = 0; n < 7; n++) oval(-160 + ((n * 131 + now * 14 * p.wind) % 760), 226 + (n % 3) * 7, 70, 8, 'rgba(235,180,130,.13)'); });
       lens(v, 1, () => {
-        flat(240, '#74433f'); for (let n = 0; n < 46; n++) limb([[-420 + RN[n] * 1240, 247 + RN[n + 50] * 60], [-420 + RN[n] * 1240 + 9 + RN[n + 20] * 16, 247 + RN[n + 50] * 60]], n % 2 ? '#875049' : '#643937', 2); oval(210, 249, 150, 7, 'rgba(40,18,30,.4)');
+        flat(240, '#74433f'); for (let n = 0; n < 46; n++) limb([[-420 + RN[n] * 1240, 247 + RN[n + 50] * 60], [-420 + RN[n] * 1240 + 9 + RN[n + 20] * 16, 247 + RN[n + 50] * 60]], tone(n % 2 ? '#875049' : '#643937'), 2); oval(210, 249, 150, 7, 'rgba(40,18,30,.4)');
         chariot(now, p.wind, () => {
           // 黑天：turn 0 朝前看马，1 转过来
           const turn = B.p.turn === 0 ? 0 : p.turn, kf = turn > 0.5 ? -1 : 1;

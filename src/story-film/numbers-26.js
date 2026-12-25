@@ -2,12 +2,12 @@
 // 摩西 金加一根杖，以利亚撒 浅橙，亚伦 橙，米利暗 粉，约书亚 蓝，迦勒 浅橙 CALEB，利未人 淡紫，十二支派照第 1 章的颜色；五个女儿 FIVE（第 27 章同用）。
 // 死 = 光灭了只剩一圈。上帝没有样子，只有光。
 import { L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, MIRIAM, SAND, STRAW } from './exodus-1.js';
-import { JOSHUA } from './exodus-17.js';
-import { CALEB } from './judges-1.js';
+import { AARON, CORE, MIRIAM, SAND, STRAW } from './legacy/exodus-1.js';
+import { JOSHUA } from './legacy/exodus-17.js';
+import { CALEB } from './legacy/judges-1.js';
 import { LEVI, TRIBES } from './numbers-1.js';
 import { ELEAZAR } from './numbers-19.js';
-import { roadProps } from './numbers-21.js';
+import { roadProps } from './legacy/numbers-21.js';
 
 /** 西罗非哈的五个女儿：玛拉、挪阿、曷拉、密迦、得撒 */
 export const FIVE = ['255,150,160', '255,214,120', '150,224,170', '140,200,255', '214,164,250'];

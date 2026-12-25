@@ -4,7 +4,7 @@
 import { L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { CLAY, EVIL, GREY, LEAF, RND, STONE, WARM, WOOD, flock, peterKit } from './1peter-1.js';
 import { letterProps } from './philippians-1.js';
-import { KING } from './luke-1.js';
+import { KING } from './legacy/luke-1.js';
 
 export const NEIGH = '178,164,206';
 /** block：一块凿过的石头，左上角 (x, y)，lit 里面的光有多亮；lump：一块黑的（罪、恶） */

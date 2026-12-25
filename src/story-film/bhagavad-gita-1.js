@@ -12,6 +12,7 @@ const START = {
   drums: { cx: 200, cy: 150, z: 1 },
   brothers: { cx: 215, cy: 150, z: 1.2, blow: 0 },
   faces: { cx: 90, cy: 150, z: 1.6, warm: 0 },
+  dice: { cx: 200, cy: 160, z: 1, lose: 0 },
   lap: { climb: 0 }, lesson: { draw: 0 },
   hall: { cx: 330, cy: 130, z: 2, guests: 1 },
   home: { cx: 170, cy: 160, z: 1.35, folk: 1, dark: 0, anc: 0 },
@@ -23,15 +24,18 @@ export const BEATS = chain(START, [
   ['他身边站着全胜', 'court', 6, { cx: 268, cy: 156, z: 1.6, see: 0.35 }],
   ['老国王问，', 'court', 6, { cx: 178, cy: 150, z: 1.25, bend: 1, see: 0.35 }],
   ['全胜往远处看', 'ride', 8, { x0: -330, x1: -330, cx: 478, cy: 142, z: 0.56 }],
-  ['大儿子叫难敌', 'camp', 7, { walk: 1, enter: 1, cx: 268, cy: 154, z: 1.35 }],
+  ['大儿子叫难敌', 'camp', 6, { walk: 1, back: 1, cx: 296, cy: 138, z: 2 }],
+  ['十三年前，他请堂兄弟们来掷骰子', 'dice', 9, { cx: 200, cy: 176, z: 1.12, lose: 1 }],
+  ['期满了，难敌一寸地也不肯给', 'dice', 6, { cx: 300, cy: 184, z: 1.9 }],
+  ['就快步去找德罗纳', 'camp', 7, { walk: 1, enter: 1, cx: 268, cy: 154, z: 1.35 }],
   ['排阵的正是您那位聪明的弟子', 'camp', 6, { enter: 0, point: 1, cx: 170, cy: 146, z: 1.0 }],
   ['他一个一个数对面的英雄', 'brothers', 7, { cx: 205, cy: 146, z: 1.45 }],
-  ['他们个个都是大车士', 'brothers', 7, { cx: 330, cy: 150, z: 0.95 }],
+  ['个个都是大车士', 'brothers', 7, { cx: 330, cy: 150, z: 0.95 }],
   ['然后他转过身，数自己的人', 'camp', 7, { back: 1, point: 1, cx: 440, cy: 148, z: 1.05 }],
-  ['数到最后，他说', 'camp', 6, { back: 0, point: 0, fear: 1, cx: 290, cy: 132, z: 2.2 }],
+  ['数到最后，他反而心虚了', 'camp', 6, { back: 0, point: 0, fear: 1, cx: 290, cy: 132, z: 2.2 }],
   ['德罗纳看着对面', 'camp', 6, { cx: 222, cy: 138, z: 2.1 }],
   ['难敌转身对所有人喊', 'camp', 6, { back: 1, call: 1, fear: 0, cx: 400, cy: 140, z: 0.8 }],
-  ['毗湿摩站在队伍最前面', 'camp', 6, { call: 0, cx: 500, cy: 134, z: 2 }],
+  ['毗湿摩是替难敌带兵的老将', 'camp', 6, { call: 0, cx: 500, cy: 134, z: 2 }],
   ['为了让难敌高兴', 'camp', 6, { blow: 1, cx: 470, cy: 142, z: 1.45 }],
   ['一齐响起，声音震天动地', 'drums', 7, { cx: 215, cy: 146, z: 1.25 }],
   ['声音滚过那块空地', 'ride', 7, { x0: -330, x1: -330, cx: 260, cy: 150, z: 0.95 }],
@@ -91,7 +95,7 @@ const CAST = {
   youth: { skin: '#b67a50', hair: '#1d1722', top: '#5b86c4', edge: '#f4cf7d', cloth: '#f3ead9', shade: '#d9c9ac', sash: '#e0a040', armour: 1 },
   grandpa: { skin: '#a56b45', hair: '#d9d4cb', top: null, edge: '#e6edf6', cloth: '#f5f1e8', shade: '#d3cdbf', sash: '#8fa3bd', beard: '#d9d4cb', crown: 1 },
   boy: { skin: '#b67a50', hair: '#1d1722', top: null, edge: '#f4cf7d', cloth: '#f0c060', shade: '#cf9f45', sash: '#b8433a' },
-  drummer: { skin: '#8a563a', hair: '#1d1722', top: null, edge: '#e8d3a0', cloth: '#b8433a', shade: '#8f322d', sash: '#f0b451', turban: '#e0a040' },
+  drummer: { skin: '#a0653f', hair: '#1d1722', top: null, edge: '#e8d3a0', cloth: '#b8433a', shade: '#8f322d', sash: '#f0b451', turban: '#e0a040' },
 };
 
 const sets = (K) => {
@@ -127,8 +131,8 @@ const sets = (K) => {
   /** 战车，样子和 gita-stage 的一样，只是轮子会转、马会跑 */
   const wagon = (now, X, go, over) => {
     const t = X * 0.085, wind = 1;
-    runner(352, 246, 1.02, t + 0.9, go, '#e9e1d2', '#cbbfac'); runner(338, 250, 1.08, t, go, '#f4efe6', '#d8cfc0'); limb([[286, 222], [330, 214]], '#8a4b2a', 5);
-    limb([[128, 214], [128, 34]], '#d8a045', 4); { const w = lerp(62, -66, go * 0.9 > 0.45 ? ramp(go, 0.45, 0.9) : 0), y = 38, q = Math.sin(now * (5 + go * 4)) * 5 * wind; g.beginPath(); g.moveTo(130, y); g.bezierCurveTo(130 + w * 0.35, y - 6 + q, 130 + w * 0.7, y + 10 - q, 130 + w, y + 4 + q); g.lineTo(130 + w * 0.8, y + 18 + q * 0.6); g.bezierCurveTo(130 + w * 0.6, y + 30 - q, 130 + w * 0.3, y + 24 + q, 130, y + 30); g.closePath(); g.fillStyle = '#d9583b'; g.fill(); limb([[130, y + 26], [130 + w * 0.5, y + 23 - q * 0.4]], '#f4cf7d', 2); }
+    runner(397, 243, 0.98, t + 0.5, go, '#ddd5c8', '#bfb4a4'); runner(377, 245, 1.01, t + 1.4, go, '#e3dbce', '#c5baa9'); runner(357, 247.5, 1.04, t + 0.9, go, '#ebe4d7', '#cec3b1'); runner(338, 250, 1.08, t, go, '#f4efe6', '#d8cfc0'); limb([[286, 222], [330, 214]], '#8a4b2a', 5);
+    limb([[128, 214], [128, 34]], '#d8a045', 4); { const w = lerp(62, -66, go * 0.9 > 0.45 ? ramp(go, 0.45, 0.9) : 0), y = 38, q = Math.sin(now * (5 + go * 4)) * 5 * wind; g.beginPath(); g.moveTo(130, y); g.bezierCurveTo(130 + w * 0.35, y - 6 + q, 130 + w * 0.7, y + 10 - q, 130 + w, y + 4 + q); g.lineTo(130 + w * 0.8, y + 18 + q * 0.6); g.bezierCurveTo(130 + w * 0.6, y + 30 - q, 130 + w * 0.3, y + 24 + q, 130, y + 30); g.closePath(); g.fillStyle = '#2f62ad'; g.fill(); limb([[130, y + 26], [130 + w * 0.5, y + 23 - q * 0.4]], '#f4cf7d', 2); }
     poly([[112, 214], [112, 176], [124, 170], [136, 180], [140, 214]], '#8f3b38'); limb([[112, 176], [124, 170], [136, 180]], '#f4cf7d', 3); poly([[276, 214], [280, 184], [292, 178], [298, 214]], '#8f3b38'); limb([[280, 184], [292, 178]], '#f4cf7d', 3);
     over();
     poly([[106, 213], [302, 213], [292, 229], [116, 229]], '#a5463c'); limb([[106, 213], [302, 213]], '#f4cf7d', 3.4); for (let n = 0; n < 9; n++) oval(126 + n * 19.6, 221, 3.2, 3.2, '#f0b451');
@@ -138,6 +142,22 @@ const sets = (K) => {
   return {
     court: S.court,
     field: (o) => S.field(o, { under: () => arrows(1) }),
+    /** 十三年前那张掷骰子的席子（和第 10 章同一张）：lose 金子和王冠滑到难敌那边，迦尔纳在后面笑 */
+    dice({ now, p }) {
+      const v = cam(p, now), k = p.lose; wash(['#140a1c', '#321a34', '#5a2c38']); lens(v, 0.45, () => { for (let n = -5; n < 9; n++) { const x = n * 92 - 20; box(x, -200, 26, 420, '#2b1830'); box(x - 6, -60, 38, 9, '#43283f'); } });
+      lens(v, 1, () => {
+        flat(222, '#3a2230'); glow(200, 190, 210, 0.45, '255,180,100');
+        // 后面站着的四个兄弟，和对面的人
+        fade(0.8, () => { person('bhima', 22, 226, { k: 0.94, nod: 0.1 + k * 0.2 }); person('arjuna', 58, 224, { k: 0.88, nod: 0.05 + k * 0.4 }); person('nakula', 90, 224, { k: 0.82, nod: k * 0.4 }); person('cousin', 332, 224, { k: 0.88, face: -1 }); person('karna', 370, 224, { k: 0.94, face: -1, lean: -0.16 * k, nod: -0.24 * k + Math.sin(now * 7) * 0.05 * k, h1: [lerp(10, 24, k), lerp(-44, -66, k) + Math.sin(now * 7) * 3 * k] }); });
+        poly([[70, 232], [330, 232], [372, 290], [28, 290]], '#8f3b38'); poly([[84, 236], [316, 236], [350, 283], [50, 283]], '#b8543f'); for (let n = 1; n < 6; n++) limb([[84 + n * 39, 236], [50 + n * 50, 283]], '#d98a5a', 1.4); limb([[72, 252], [328, 252]], '#d98a5a', 1.4); limb([[60, 268], [340, 268]], '#d98a5a', 1.4);
+        person('yudhishthira', 84, 248, { sit: 1, seat: 12, legs: 'cross', nod: 0.08 + k * 0.5, lean: 0.1 + k * 0.16, h1: [lerp(32, 18, k), lerp(-36, -20, k)] }); person('duryodhana', 318, 248, { face: -1, sit: 1, seat: 12, legs: 'cross', lean: 0.2 - k * 0.24, nod: -k * 0.12, h1: [lerp(24, 42, k), -26] });
+        // 一堆金子和王冠
+        const gx = lerp(134, 262, ramp(k, 0.45, 1)); glow(gx, 246, 46, 0.6, '255,214,120'); for (let n = 0; n < 15; n++) oval(gx - 18 + (n % 6) * 7 + Math.floor(n / 6) * 3.4, 256 - Math.floor(n / 6) * 5, 5, 3.2, n % 2 ? '#f0b451' : '#ffd777'); put(gx, 243, 1.35, () => { poly([[-13, 0], [-15, -13], [-7, -6], [0, -17], [7, -6], [15, -13], [13, 0]], '#f4cf7d'); limb([[-13, 0], [13, 0]], '#c98a3c', 3); oval(0, -5, 2.2, 2.2, '#c2413c'); });
+        // 骰子
+        const r = ramp(k, 0, 0.5); for (let n = 0; n < 3; n++) { const x = lerp(286, 176 + n * 25, r), y = 266 - Math.abs(Math.sin(r * Math.PI * 2.5)) * 34 * (1 - r) + n * 3; put(x, y, 1, () => { box(-7, -7, 14, 14, '#f8f0dc', 3); box(-7, 3, 14, 4, '#d8cbb0', 2); for (const [a, b] of [[[0, 0]], [[-3, -3], [3, 3]], [[-3, -3], [0, 0], [3, 3]]][n]) oval(a, b - 0.6, 1.5, 1.5, '#7a2430'); }, (1 - r) * (7 + n * 2)); }
+        for (const x of [2, 398]) { limb([[x, 236], [x, 172]], '#c98a3c', 3.4); oil(x - 1, 172, 1.2, now); }
+      });
+    },
     /** 站在车上的阿周那。车能从自己这边开到两军中间 */
     ride({ s, now, p: q0, B }) {
       const p = B.p.low ? { ...q0, weak: 1, slip: 1, turn: B.p.turn } : q0;

@@ -2,7 +2,7 @@
 // 摩西 金加一根杖，亚伦 橙，利未人 淡紫；每位首领是自己支派颜色的光（TRIBES），前面立着自己支派的旗。上帝没有样子，只有光。
 // 一份礼物 = 一个银盘、一个银碗（都盛细面）、一个金勺（盛香），放在一块支派颜色的垫布上；牲畜只在第一天全画出来，后面不重复。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { SILVER } from './exodus-26.js';
 import { LEVI, TRIBES } from './numbers-1.js';
 import { loadProps } from './numbers-4.js';

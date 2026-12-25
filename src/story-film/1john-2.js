@@ -1,7 +1,7 @@
 // 《约翰一书》第 2 章的画面：替我们说话的那一位、旧命令也是新命令、孩子父老年轻人、世界正在过去、从我们中间出去的人、膏抹。
 // 光色与布景照第 1 章（johnKit）：写信的人 珊瑚杏，众人 蓝白，耶稣 金，上帝 没有边的金光，说谎的 灰里带暗红，那恶者与敌基督 红黑的影子。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
-import { STONE, WOOD } from './luke-1.js';
+import { STONE, WOOD } from './legacy/luke-1.js';
 import { CLAY, EVIL, GREY, LEAF, RND, WARM, WRITER, flock, johnKit } from './1john-1.js';
 
 export const BEATS = [

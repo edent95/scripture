@@ -11,13 +11,13 @@
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { carve, rollEnd } from './1corinthians-1.js';
 import { yardWall } from './hebrews-1.js';
-import { AARON, CORE, FIRE, SAND } from './exodus-1.js';
-import { pillarProps } from './exodus-13.js';
+import { AARON, CORE, FIRE, SAND } from './legacy/exodus-1.js';
+import { pillarProps } from './legacy/exodus-13.js';
 import { riteProps } from './exodus-29.js';
-import { calfProps } from './exodus-32.js';
+import { calfProps } from './legacy/exodus-32.js';
 import { colProps } from './colossians-1.js';
 import { scatter } from './philippians-1.js';
-import { lukeProps } from './luke-1.js';
+import { lukeProps } from './legacy/luke-1.js';
 
 export { scatter };
 export const WRITER = '250,250,255', WARM = '255,226,158', PRIEST = AARON, BLOOD = '196,64,62';

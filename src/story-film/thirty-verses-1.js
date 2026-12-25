@@ -3,7 +3,7 @@
 // 第三层（六种识）= 蓝白光，也用来画「有这种心的那个人」；凭想象安上去的东西 = 白色虚线；执取、烦恼 = 红；不再抓取的智慧 = 金光。
 // 佛 = 莲花座上的金光（照《法华经》，不画样子）；最后「叫作法的身」只画遍满的光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 const MANAS = '255,168,96', DUSK = '150,132,176', DEEP = '96,150,214';
 export const BEATS = [

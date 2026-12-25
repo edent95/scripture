@@ -5,9 +5,9 @@
 //   nevel(x, y, k, now, play) 瑟（大一点的弦琴，底下是圆肚）；cymbals(x, y, k, open, now) 一对铜钹；tune(x, y, now, a, c, dir) 音乐：从乐器散开的小光点
 //   jug(x, y, k) 带把的水罐；holyTent(x, y, k, now) 会幕远景；broom 扫把；measure 量器
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
-import { AARON } from './exodus-1.js';
-import { BRONZE, EARTH, LEVI, RND, SOLOMON, WOOD } from './1chronicles-21.js';
-import { CEDAR, build } from './1chronicles-22.js';
+import { AARON } from './legacy/exodus-1.js';
+import { BRONZE, EARTH, LEVI, RND, SOLOMON, WOOD } from './legacy/1chronicles-21.js';
+import { CEDAR, build } from './legacy/1chronicles-22.js';
 
 export { AARON };
 const PINK = '250,196,212';

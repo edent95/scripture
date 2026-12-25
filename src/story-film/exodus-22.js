@@ -2,7 +2,7 @@
 // 长老（断案的人）稍大的蓝白加一圈，偷了、欠了的人 红，别人 蓝白，妇人 淡粉，外来的人 青。死了 = 光灭了只剩一圈；死了的牲畜 = 卧着、灰下去。上帝没有样子，只有从上面来的光。不画血。
 // 布景从 exodus-20.js（树、碎银子、石像）和 exodus-21.js（外衣、牲畜、火把、绳子、棍子）来。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, JETHRO, RED, SAND, STRAW, WOOD } from './exodus-1.js';
+import { CORE, JETHRO, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { ROSE, caseProps } from './exodus-21.js';
 
 const RND = (() => { const r = seeded(2207); return Array.from({ length: 1200 }, () => r()); })();

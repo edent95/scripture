@@ -1,8 +1,8 @@
 // 《希伯来书》第 10 章的画面：年年重来的祭物只是影子；基督一次献上，幔子开了；彼此劝勉；严厉的警告；从前受过的苦；不退缩。
 // 光色与布景照第 8、9 章。基督的死 = 光熄成空圈，活过来 = 灯再亮；十字架只画两根木头，立在远处，上面没有人。审判只画暗红的火光和软烟。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
-import { CORE, SAND } from './exodus-1.js';
-import { covenantProps } from './exodus-24.js';
+import { CORE, SAND } from './legacy/exodus-1.js';
+import { covenantProps } from './legacy/exodus-24.js';
 import { BLOOD, RND, WARM, WRITER, hebKit, scatter } from './hebrews-8.js';
 import { goldRoom, markRoll, marks, skyVeil } from './hebrews-9.js';
 

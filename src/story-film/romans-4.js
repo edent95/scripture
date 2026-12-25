@@ -1,7 +1,7 @@
 // 《罗马书》第 4 章的画面：亚伯拉罕数星星，信就算作他的义；工钱与白白给的；先有信，后有记号；没有指望仍然存着指望。
 // 亚伯拉罕、撒拉、长帐、橡树照《创世记》第 17 章；众人 蓝白，外族人 淡绿，上帝与基督 金光，罪 暗红的烟。十字架上没有人。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { abraham } from './genesis-17.js';
+import { abraham } from './legacy/genesis-17.js';
 import { CLAY, FAIR, KING, RED, SIN, SOFT, TEAL, roman } from './romans-1.js';
 import { NATION, inner } from './romans-2.js';
 

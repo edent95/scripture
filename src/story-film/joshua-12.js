@@ -1,8 +1,8 @@
 // 《约书亚记》第 12 章故事版的画面：被打败的王的名单。一个王 = 一盏小陶灯，数到谁，谁的灯就灭，只剩一缕烟；每一段名单放在它自己的地方（棕树城、山洞前、旱地、湖边、海边的山口），不排成格子。
 // 光照 joshua-1.js。西宏、噩 = 暗红加环（噩大得多，利乏音人身材高大）；摩西 金加杖。方向：东在右、西在左。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { FOE, MUD, STONE, TRIBE } from './joshua-1.js';
-import { northProps } from './joshua-11.js';
+import { FOE, MUD, STONE, TRIBE } from './legacy/joshua-1.js';
+import { northProps } from './legacy/joshua-11.js';
 
 const RND = (() => { const r = seeded(1212); return Array.from({ length: 900 }, () => r()); })();
 

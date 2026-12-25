@@ -3,24 +3,24 @@
 // 旧约那些人的场面直接用各书自己的画面（borrow）：谁是哪种光、方舟和坛长什么样，都和《创世记》《出埃及记》《但以理书》一模一样。
 // 受苦被杀的几节：只画灭了的圈和还亮着的路，刑具一样都不画。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
-import { CORE, SAND } from './exodus-1.js';
+import { CORE, SAND } from './legacy/exodus-1.js';
 import { BLOOD, RND, WARM, borrow, hebKit, scatter, zion } from './hebrews-8.js';
-import { abraham } from './genesis-17.js';
-import { judgesLand } from './judges-1.js';
-import { createFilm as gen4, BEATS as b4 } from './genesis-4.js';
+import { abraham } from './legacy/genesis-17.js';
+import { judgesLand } from './legacy/judges-1.js';
+import { createFilm as gen4, BEATS as b4 } from './legacy/genesis-4.js';
 import { createFilm as gen5, BEATS as b5 } from './genesis-5.js';
-import { createFilm as gen6, BEATS as b6 } from './genesis-6.js';
-import { createFilm as gen7, BEATS as b7 } from './genesis-7.js';
-import { createFilm as gen12, BEATS as b12 } from './genesis-12.js';
-import { createFilm as gen22, BEATS as b22 } from './genesis-22.js';
-import { createFilm as gen27, BEATS as b27 } from './genesis-27.js';
-import { createFilm as gen48, BEATS as b48 } from './genesis-48.js';
-import { createFilm as gen50, BEATS as b50 } from './genesis-50.js';
-import { createFilm as exo2, BEATS as e2 } from './exodus-2.js';
-import { createFilm as exo12, BEATS as e12 } from './exodus-12.js';
-import { createFilm as exo14, BEATS as e14 } from './exodus-14.js';
-import { createFilm as dan3, BEATS as d3 } from './daniel-3.js';
-import { createFilm as dan6, BEATS as d6 } from './daniel-6.js';
+import { createFilm as gen6, BEATS as b6 } from './legacy/genesis-6.js';
+import { createFilm as gen7, BEATS as b7 } from './legacy/genesis-7.js';
+import { createFilm as gen12, BEATS as b12 } from './legacy/genesis-12.js';
+import { createFilm as gen22, BEATS as b22 } from './legacy/genesis-22.js';
+import { createFilm as gen27, BEATS as b27 } from './legacy/genesis-27.js';
+import { createFilm as gen48, BEATS as b48 } from './legacy/genesis-48.js';
+import { createFilm as gen50, BEATS as b50 } from './legacy/genesis-50.js';
+import { createFilm as exo2, BEATS as e2 } from './legacy/exodus-2.js';
+import { createFilm as exo12, BEATS as e12 } from './legacy/exodus-12.js';
+import { createFilm as exo14, BEATS as e14 } from './legacy/exodus-14.js';
+import { createFilm as dan3, BEATS as d3 } from './legacy/daniel-3.js';
+import { createFilm as dan6, BEATS as d6 } from './legacy/daniel-6.js';
 
 export const BEATS = [
   { at: '对看不见的事有确据', set: 'hope', dur: 7.5, p: {} },

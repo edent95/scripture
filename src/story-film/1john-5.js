@@ -1,7 +1,7 @@
 // 《约翰一书》第 5 章的画面：胜了世界的信，水和血和灵的见证，坦然求告，至于死的罪，三件「我们知道」，远离偶像。
 // 光色与布景照第 1 章（johnKit）和第 2 章（things）。水和血、至于死的罪指什么，信里没有说，画面也只照字面画，不替它说。
 import { L, LAMP, PALE, R, cl, lerp, makeFilm, ramp } from './kit.js';
-import { STONE, WOOD } from './luke-1.js';
+import { STONE, WOOD } from './legacy/luke-1.js';
 import { CLAY, EVIL, GREY, LEAF, RND, WARM, WRITER, flock, johnKit } from './1john-1.js';
 import { things } from './1john-2.js';
 

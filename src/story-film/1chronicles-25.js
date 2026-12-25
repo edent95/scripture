@@ -2,7 +2,7 @@
 // 光：大卫 = 金，军队首领 = 稍大的蓝白带矛；亚萨和他的儿子 = 青绿，耶杜顿一家 = 嫩黄绿，希幔一家 = 淡紫（女儿 淡粉）。上帝只有从上面来的金光。
 // 音乐只画从乐器散开的小光点。乐器：琴（小）、瑟（大，圆肚）、一对铜钹。这一章的 singers(K) 第 28 章也用。
 import { GOLD, LAMP, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
-import { RND } from './1chronicles-21.js';
+import { RND } from './legacy/1chronicles-21.js';
 import { lots } from './1chronicles-24.js';
 
 export const ASAPH = '140,226,206', JEDU = '206,232,140', HEMAN = '206,184,255', GIRL = '250,196,212';

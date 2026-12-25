@@ -10,7 +10,7 @@ const START = {
   field: CALM, self: { cx: 176, cy: 166, z: 2, face: 0, fist: 0 },
   road: { cx: 200, cy: 190, z: 1.5, walk: 0 }, ranks: { cx: 60, cy: 160, z: 1.3, kin: 1 },
   banks: { cx: 90, cy: 176, z: 1.25, go: 0.08, shout: 0, eve: 0 }, woods: { cx: 90, cy: 150, z: 1.1, ghost: 0 },
-  pond: { cx: 190, cy: 128, z: 1.05, down: 0, rise: 0 }, orchard: { cx: 60, cy: 150, z: 1.2, night: 0, bind: 0 },
+  pond: { cx: 190, cy: 128, z: 1.05, down: 0, rise: 0 }, orchard: { cx: 60, cy: 150, z: 1.2, night: 0 },
   city: { cx: 200, cy: 190, z: 1.9, shut: 0 }, inner: { cx: -190, cy: 160, z: 1.3, quiet: 0 },
   fog: { cx: 110, cy: 165, z: 1.7, sun: 0, walk: 0 }, five: { cx: 330, cy: 160, z: 1.35, go: 250, bar: 0 },
   feast: { cx: 60, cy: 150, z: 1.25, end: 0 }, flood: { cx: 235, cy: 160, z: 1.2, level: 0, front: -420 },
@@ -19,7 +19,7 @@ const START = {
 export const BEATS = chain(START, [
   ['阿周那把手从弓上收回来', 'open', 6, { touch: 0, lean: 0.2, nod: 0.4, cx: 188, cy: 178, z: 2.2 }],
   ['两支军队都在等他动手', 'open', 6, { cx: 200, cy: 146, z: 0.72, nod: 0.2 }],
-  ['黑天坐在他对面', 'open', 6, { cx: 250, cy: 158, z: 1.9, nod: 0 }],
+  ['黑天刚刚叫他站起来', 'open', 6, { cx: 250, cy: 158, z: 1.9, nod: 0 }],
   ['这两者哪一个更好', 'open', 6, { cx: 184, cy: 158, z: 2.1, palm: 1, nod: -0.02, lean: 0.24 }],
   ['战车后面有一条路', 'road', 8, { cy: 166, z: 1.25, walk: 1 }],
   ['那些脸，是他的堂兄弟', 'ranks', 6, { cx: 205, cy: 156, z: 1.45 }],
@@ -40,29 +40,26 @@ export const BEATS = chain(START, [
   ['把行动托付给梵', 'pond', 7, { cx: 214, cy: 150, z: 2.9, rise: 2 }],
   ['把摘下来的果子分给过路的人', 'orchard', 7, { cx: 130, cy: 164, z: 1.5 }],
   ['另一个人抱着自己的树', 'orchard', 7, { cx: 275, cy: 140, z: 1.02, night: 1 }],
-  ['没有人绑他', 'orchard', 7, { cx: 318, cy: 158, z: 1.9, bind: 1 }],
-  ['他也数了一个早上', 'field', 6, { cx: 170, cy: 168, z: 2.6, nod: 0.55, lean: 0.3, wind: 0.3 }],
-  ['黑天说起一座城', 'city', 8, { cx: 200, cy: 158, z: 0.64 }],
+  ['没有人绑他', 'orchard', 7, { cx: 318, cy: 158, z: 1.9 }],
+  ['他也数了一个早上', 'field', 6, { cx: 170, cy: 160, z: 2.3, nod: 0.2, lean: 0.2, wind: 0.3 }],
+  ['有一座城，开着九个门', 'city', 8, { cx: 200, cy: 158, z: 0.64 }],
   ['从城门进去，穿过吵闹的街', 'inner', 9, { cx: 270, cy: 156, z: 1.2 }],
-  ['他就是真我', 'inner', 7, { cx: 270, cy: 170, z: 2.1 }],
   ['阿周那摸了摸自己的脸', 'self', 6, { cx: 174, cy: 164, z: 2.9, face: 1 }],
+  ['坐在最里面的那一位', 'inner', 7, { cx: 270, cy: 170, z: 2.1 }],
   ['做过的事算谁的', 'field', 7, { cx: 222, cy: 156, z: 1.55, tell: 1, nod: -0.05 }],
-  ['像有雾的早上', 'fog', 8, { cx: 205, cy: 156, z: 1.25 }],
+  ['有雾的早上', 'fog', 8, { cx: 205, cy: 156, z: 1.25 }],
   ['太阳出来，雾散了', 'fog', 8, { cx: 222, cy: 150, z: 1.2, sun: 1 }],
   ['照亮那至高者', 'fog', 7, { cx: 300, cy: 128, z: 0.8, walk: 1 }],
-  ['黑天一口气说了五个', 'five', 9, { cx: 170, cy: 156, z: 1.05, go: 340 }],
+  ['路上走来五个', 'five', 9, { cx: 170, cy: 156, z: 1.05, go: 340 }],
   ['一起走到王宫门口', 'five', 8, { cx: 640, cy: 138, z: 0.92, go: 640, bar: 1 }],
-  ['一个人坐在路边', 'five', 8, { cx: 1085, cy: 166, z: 1.15, go: 1010, bar: 0 }],
+  ['路边坐着一个人', 'five', 8, { cx: 1085, cy: 166, z: 1.15, go: 1010, bar: 0 }],
   ['又望了一眼对面的军队', 'field', 6, { cx: 310, cy: 152, z: 1.2, turn: 1, nod: -0.05, lean: 0.12 }],
   ['有人在系腰带', 'ranks', 9, { cx: 440, cy: 162, z: 1.4, kin: 0 }],
   ['梵是无瑕而平等的', 'field', 6, { cx: 236, cy: 160, z: 2, tell: 1, nod: 0.1 }],
-  ['阿周那想起宫里的宴会', 'feast', 8, { cx: 205, cy: 146, z: 1.05 }],
-  ['天亮的时候，灯一盏一盏地灭了', 'feast', 9, { cx: 232, cy: 198, z: 1.9, end: 1 }],
+  ['宫里的宴会，阿周那没有忘', 'feast', 8, { cx: 205, cy: 146, z: 1.05 }],
+  ['天亮的时候，鼓不响了', 'feast', 9, { cx: 232, cy: 198, z: 1.9, end: 1 }],
   ['还有一种快乐', 'field', 7, { cx: 170, cy: 162, z: 2.3, spark: 1, nod: 0.15 }],
-  ['捏紧了拳头', 'self', 6, { cx: 186, cy: 178, z: 3, fist: 1 }],
-  ['像一个人过河', 'flood', 7, { cx: 150, cy: 150, z: 0.86, level: 1, front: 70 }],
-  ['水冲到他的腰', 'flood', 7, { cx: 198, cy: 166, z: 2, front: 900 }],
-  ['水退了，他还站在那里', 'flood', 7, { cx: 215, cy: 156, z: 1.15, level: 0 }],
+  ['也攥了一整天', 'self', 6, { cx: 186, cy: 178, z: 3, fist: 1 }],
   ['山上有一间小屋', 'hut', 8, { cx: 200, cy: 168, z: 1.3, out: 1 }],
   ['屋里还是亮的', 'hut', 6, { cx: 190, cy: 184, z: 2.2 }],
   ['半夜有人敲门', 'hut', 8, { cx: 272, cy: 176, z: 1.6, open: 1 }],
@@ -73,7 +70,7 @@ export const BEATS = chain(START, [
   ['黑天最后说到了自己', 'field', 7, { cx: 254, cy: 150, z: 2, aura: 1, tell: 1, near: 0.6 }],
   ['黑天是他一个人的朋友', 'field', 6, { cx: 208, cy: 158, z: 1.7, aura: 0.4, tell: 0, nod: -0.05 }],
   ['旗子都在同一阵风里飘', 'field', 8, { cx: 200, cy: 142, z: 0.64, wind: 1, near: 0, aura: 0 }],
-  ['弓还在两个人中间', 'field', 6, { cx: 214, cy: 192, z: 2.6, nod: 0.1 }],
+  ['通到林子的那条路，他不去看了', 'field', 6, { cx: 214, cy: 162, z: 1.6, nod: 0.02 }],
   ['他坐直了，想静下来', 'field', 8, { cx: 168, cy: 166, z: 2.5, lean: 0, nod: 0.16, chest: 1, dusk: 0.45 }],
 ]);
 
@@ -87,14 +84,14 @@ const MORE = {
   garlanded: { skin: '#b67a50', hair: '#1d1722', top: '#c98a3c', edge: '#f4cf7d', cloth: '#f3ead9', shade: '#d9c9ac', sash: '#b8433a', crown: 1, garland: 1 },
   redsol: { skin: '#94603d', hair: '#1d1722', top: '#7d3340', edge: '#d8b777', cloth: '#a5563f', shade: '#7f4030', sash: '#e0a040', turban: '#8f3b38' },
   redsol2: { skin: '#a26a44', hair: '#1d1722', top: '#652836', edge: '#d8b777', cloth: '#8d4a4a', shade: '#6d3838', sash: '#d8b777', beard: '#1d1722', turban: '#b8574a' },
-  mahout: { skin: '#8a563a', hair: '#1d1722', top: null, edge: '#d8b777', cloth: '#c9a26a', shade: '#a5824f', sash: '#8f3b38', turban: '#e0a040' },
+  mahout: { skin: '#a0653f', hair: '#1d1722', top: null, edge: '#d8b777', cloth: '#c9a26a', shade: '#a5824f', sash: '#8f3b38', turban: '#e0a040' },
   lad: { skin: '#b67a50', hair: '#1d1722', top: '#7d3340', edge: '#d8b777', cloth: '#a5563f', shade: '#7f4030', sash: '#e0a040' },
-  cook: { skin: '#7d4f3a', hair: '#1d1722', top: null, edge: '#7d6a58', cloth: '#6d6256', shade: '#544b42', sash: '#4a4038' },
+  cook: { skin: '#a86f48', hair: '#1d1722', top: null, edge: '#7d6a58', cloth: '#6d6256', shade: '#544b42', sash: '#4a4038' },
   guard: { skin: '#94603d', hair: '#1d1722', top: '#2f5a6b', edge: '#f4cf7d', cloth: '#e0b05a', shade: '#bd8d3d', sash: '#8b3b4a', turban: '#2f5a6b', armour: 1 },
 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, MORE), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, bow, soldier, banner, tusker, cam, stars, ridge, flat, armies, chariot } = S;
+  const { g } = K, S = gitaStage(K, MORE, 0.2), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, bow, soldier, banner, tusker, cam, stars, ridge, flat, armies, chariot } = S;
   const SKY = ['#2c2350', '#6b3f73', '#d9785a', '#f7c27a'];
   const cow = (x, y, k, st) => put(x, y, k, () => { const w = Math.sin(st) * 5; for (const [u, c, q] of [[-24, '#cdbba3', w], [20, '#cdbba3', -w], [-17, '#efe3cf', -w], [27, '#efe3cf', w]]) { limb([[u, -30], [u + q * 0.5, -15], [u + q, -2]], c, 7); limb([[u + q, -1], [u + q + 2, -1]], '#5a4038', 5); } limb([[-34, -44], [-42, -30], [-41, -16]], '#cdbba3', 3); oval(-41, -13, 3, 5, '#6a4a3a'); oval(0, -39, 37, 19, '#efe3cf'); oval(14, -53, 11, 9, '#efe3cf'); poly([[22, -52], [40, -68], [48, -58], [32, -32]], '#efe3cf'); oval(47, -62, 12, 8, '#efe3cf', 0.45); oval(55, -57, 5.4, 5, '#d8b8a0', 0.45); limb([[41, -69], [36, -76], [40, -81]], '#7a5a40', 3.4); limb([[47, -70], [50, -76], [51, -81]], '#7a5a40', 3.4); oval(37, -63, 7, 3, '#d9c7ad', 0.6); limb([[27, -55], [35, -36]], '#d9713f', 3); oval(35, -34, 3.4, 3.8, '#f0b451'); });
   const elephant = (x, y, k, st) => put(x, y, k, () => { const w = Math.sin(st) * 6, c = '#7d8496', d = '#666d80'; for (const [u, q, e] of [[-34, d, w], [26, d, -w], [-22, c, -w], [38, c, w]]) { limb([[u, -42], [u + e * 0.6, -20], [u + e, -7]], q, 17); limb([[u + e - 5, -2], [u + e + 6, -2]], '#d8cdbb', 4); } limb([[-52, -72], [-60, -50], [-58, -34]], d, 3.4); oval(0, -66, 54, 33, c); oval(54, -84, 25, 24, c); const t = Math.sin(st * 0.5) * 5; limb([[70, -80], [82, -54], [80 + t, -30], [88 + t, -18]], c, 11); limb([[70, -66], [84, -56], [93, -58]], '#f6eeda', 5); oval(42, -80, 15, 21, d); oval(66, -88, 2, 2, '#2a2a36'); });
@@ -107,7 +104,7 @@ const sets = (K) => {
     /** 战车上的近景：手摸到脸、手捏成拳 */
     self({ now, p }) {
       const v = cam(p, now), sh = p.fist * Math.sin(now * 21) * 0.5;
-      wash(SKY); lens(v, 0.12, () => glow(300, 138, 190, 0.75, '255,220,150')); lens(v, 0.3, () => { ridge(182, 26, '#8d4c68', 0.011, 1); ridge(188, 14, '#6d3b5c', 0.017, 4); }); lens(v, 0.62, () => { flat(186, '#a8684f'); flat(200, '#935847'); armies(now, 0.3, 0); });
+      wash(SKY); lens(v, 0.12, () => glow(S.sun.x, S.sun.y, 190, 0.75, S.sun.light)); lens(v, 0.3, () => { ridge(182, 26, '#8d4c68', 0.011, 1); ridge(188, 14, '#6d3b5c', 0.017, 4); }); lens(v, 0.62, () => { flat(186, '#a8684f'); flat(200, '#935847'); armies(now, 0.3, 0); });
       lens(v, 1, () => { flat(240, '#74433f'); chariot(now, 0.3, () => {
         box(248, 196, 30, 18, '#6a2f35', 2); limb([[248, 196], [278, 196]], '#f4cf7d', 2); person('krishna', 264, 214, { k: 0.84, face: -1, sit: 1, seat: 21, lean: 0.06, nod: 0.06, h1: [17, -33], h2: [14, -30] }); bow(217, 210, 76);
         const quick = Math.sin(now * (p.fist || p.face ? 1.6 : 4.2)), hand = [lerp(lerp(17, 14.5, p.face), 25, p.fist) + sh, lerp(lerp(-25, -57, p.face), -37, p.fist) + sh];
@@ -214,7 +211,6 @@ const sets = (K) => {
         fade(1 - home, () => { person('farmer', 112, 238, { h1: [32, -52], h2: [18, -40], lean: 0.08 }); poly([[104, 222], [136, 222], [131, 240], [109, 240]], '#a5743f'); for (let n = 0; n < 5; n++) oval(109 + n * 5.6, 221 - (n % 2) * 3, 4.4, 4.8, '#f0953a'); const u = Math.sin(now * 1.4) * 0.5 + 0.5; oval(lerp(146, 158, u), 184, 4.8, 5.2, '#f0953a'); person('woman', 188, 238, { face: -1, k: 0.96, h1: [30, -54] }); person('child', 212, 240, { face: -1, k: 0.62, h1: [13, -64], nod: -0.2 }); oval(202, 199, 4, 4.4, '#f0953a'); });
         // 右边：抱着树，仰着头数
         person('man', 322, 238, { lean: 0.14, nod: -0.42 + 0.1 * Math.sin(now * 0.9), h1: [33, -66], h2: [31, -52], breath: Math.sin(now * 2) * 0.5 }); limb([[343, 186], [361, 182]], mix('#6d4a3a', '#3a3038', N), 0.01);
-        if (p.bind > 0.02) { const vine = (pts, u) => { const m = Math.max(2, Math.ceil(pts.length * u)); limb(pts.slice(0, m), '#3f5a34', 5); limb(pts.slice(0, m), '#8fae58', 2.4); }; for (const [x0, dir] of [[354, 1], [322, -1]]) { const q = []; for (let t = 0; t <= 1.001; t += 0.02) { const w = ramp(t, 0.1, 0.35), a = t * 17 * dir + (dir > 0 ? 0 : 2); q.push([lerp(x0, 332 + Math.cos(a) * 27, w), lerp(126, 234, t) + Math.sin(a) * 4 * w]); } vine(q, ramp(p.bind, 0.05, 1)); if (p.bind > 0.9) for (let n = 8; n < q.length; n += 9) oval(q[n][0], q[n][1] - 3, 4.6, 2.6, '#8fae58', n); } }
       });
     },
     /** 九个门的城，从外面看；shut 天黑，门一扇一扇关上 */

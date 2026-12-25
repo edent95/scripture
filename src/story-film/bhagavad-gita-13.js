@@ -16,9 +16,9 @@ const START = {
 // act：田边这一刻有谁；man：看田的人在哪里（hut 草棚里、path 正在下来或在田里、none 这一刻由 act 画）；cut2：同一块田里换一件事，切一下；fx fy fz：换到这块田时镜头从哪里推过来
 export const BEATS = chain(START, [
   ['阿周那的手一直在抖', 'hands', 6, { z: 1.25, shake: 1 }],
-  ['就坐在两支军队中间的战车上', 'field', 6, { cx: 196, cy: 150, z: 0.82, lean: 0.24, nod: 0.45, shake: 1 }],
+  ['他把手按在膝盖上', 'field', 6, { cx: 196, cy: 150, z: 0.82, lean: 0.24, nod: 0.3, shake: 1 }],
   ['他叫它们停，它们也不听', 'hands', 6, { z: 1.45, shake: 1, fist: 1 }],
-  ['替他驾车的黑天转过身来', 'field', 6, { cx: 220, cy: 158, z: 1.75, lean: 0.24, nod: 0.45, shake: 1, turn: 1 }],
+  ['黑天也在看那双手', 'field', 6, { cx: 220, cy: 158, z: 1.75, lean: 0.24, nod: 0.3, shake: 1, turn: 1 }],
   ['这个身体被称为', 'body', 8, { z: 1.02, grow: 0.45 }],
   ['田边搭着一个高高的草棚', 'land', 8, { cx: 262, cy: 150, z: 1.3, fx: 130, fy: 185, fz: 0.85, day: 0.3, man: 'hut', act: '' }],
   ['苗长高了，他知道', 'land', 7, { cx: 340, cy: 130, z: 2.5, day: 1, grow: 0.3 }],
@@ -42,17 +42,18 @@ export const BEATS = chain(START, [
   ['它是无始的最高的梵', 'land', 7, { cx: 190, cy: -20, z: 1 }],
   ['一阵风过来，整块田的苗', 'land', 7, { cx: 130, cy: 212, z: 1.6, gust: 1 }],
   ['月亮出来了', 'cup', 8, { z: 1.3 }],
-  ['一块一块的水田', 'plain', 9, { night: 1, z: 0.9, cy: 142, fz: 2.2, fy: 232 }],
+  ['四周的水田，每一块里', 'plain', 9, { night: 1, z: 0.9, cy: 142, fz: 2.2, fy: 232 }],
   ['它是光中之光', 'body', 8, { z: 1.15, day: 4, grow: 0.4, heart: 1 }],
   ['阿周那把手按在胸口', 'field', 6, { cx: 170, cy: 164, z: 2.6, chest: 1, spark: 0.5, nod: 0.4, lean: 0.2, shake: 0.6 }],
   ['稻子黄了', 'land', 7, { cx: 180, cy: 160, z: 0.95, fx: 90, fy: 222, fz: 2.2, day: 5, grow: 1, gold: 1, gust: 0.3, act: '', man: 'hut' }],
   ['风吹，稻子摇', 'land', 7, { cx: 232, cy: 176, z: 1.35, gust: 0.8 }],
-  ['有一天，他坐不住了', 'land', 9, { cx: 160, cy: 196, z: 1.8, gust: 0.3, pos: 2, man: 'path', act: 'hug' }],
-  ['风吹它，他去挡风', 'land', 7, { cx: 166, cy: 188, z: 1.85, gust: 1, act: 'guard' }],
+  ['这一个坐不住了', 'land', 9, { cx: 160, cy: 196, z: 1.8, gust: 0.3, pos: 2, man: 'path', act: 'hug', cut2: 1 }],
+  ['风吹它，他去挡风', 'land', 7, { cx: 166, cy: 188, z: 1.85, gust: 1, act: 'guard', cut2: 0 }],
   ['他之所以在善的或恶的胎中投生', 'field', 6, { cx: 222, cy: 152, z: 1.5, tell: 1, nod: 0.1 }],
   ['这一块田收完了', 'again', 9, { go: 1 }],
-  ['草棚空了吗', 'land', 8, { cx: 344, cy: 128, z: 2.4, fz: 1.4, fx: 280, fy: 160, day: 6, grow: 1, gold: 1, pos: 2, man: 'path', act: 'hug', lamp: 1 }],
-  ['田里那个人直起腰', 'land', 7, { cx: 252, cy: 168, z: 1.25, act: 'look' }],
+  ['他的草棚空了吗', 'land', 8, { cx: 344, cy: 128, z: 2.4, fz: 1.4, fx: 280, fy: 160, day: 6, grow: 1, gold: 1, pos: 2, man: 'path', act: 'hug', lamp: 1 }],
+  ['阿周那忽然想起来了', 'field', 7, { cx: 176, cy: 150, z: 2.2, spark: 1, nod: -0.04, lean: 0.06 }],
+  ['田里那个人直起腰', 'land', 7, { cx: 252, cy: 168, z: 1.25, day: 6, grow: 1, gold: 1, pos: 2, man: 'path', act: 'look', lamp: 1 }],
   ['有人在树下坐好', 'land', 6, { cx: 2, cy: 158, z: 1.9, act: 'sit', cut2: 1, man: 'none' }],
   ['有人像扬谷子那样', 'land', 7, { cx: 296, cy: 194, z: 1.75, act: 'winnow', cut2: 1 }],
   ['有人还在田里弯着腰', 'land', 6, { cx: 110, cy: 208, z: 1.8, act: 'work', cut2: 1 }],
@@ -63,14 +64,14 @@ export const BEATS = chain(START, [
   ['到了晚上，田里只剩短短的茬', 'land', 7, { cx: 210, cy: 164, z: 0.92, day: 7, lamp: 1, act: '' }],
   ['众生毁灭时它不毁灭', 'land', 6, { cx: 346, cy: 128, z: 2.7 }],
   ['阿周那睁开眼，看对面的军队', 'field', 8, { cx: 250, cy: 152, z: 0.9, souls: 1, nod: 0, lean: 0.02 }],
-  ['今天早上，他是带着弓来的', 'field', 6, { cx: 204, cy: 188, z: 2.5, souls: 0, nod: 0.5, lean: 0.26 }],
-  ['黑天说，谁看到做事的都是原质', 'field', 6, { cx: 248, cy: 150, z: 2, tell: 1, nod: 0.05, lean: 0.1 }],
+  ['那么，这张弓呢', 'field', 6, { cx: 204, cy: 188, z: 2.5, souls: 0, nod: 0.5, lean: 0.26 }],
+  ['谁看到做事的都是原质', 'field', 6, { cx: 248, cy: 150, z: 2, tell: 1, nod: 0.05, lean: 0.1 }],
   ['割剩的田里，掉了几粒谷子', 'land', 8, { cx: 130, cy: 226, z: 1.7, fx: 116, fy: 246, fz: 3, day: 5, grow: 1, gold: 1, cut: 1, shoots: 1, act: '', man: 'hut' }],
   ['天还没亮，有人点火', 'land', 8, { cx: 170, cy: 134, z: 0.95, fy: 220, fz: 1.6, day: 7, grow: 1, gold: 1, cut: 1, burn: 1, smoke: 1, shoots: 0, cut2: 1, lamp: 1, act: 'fire', man: 'hut' }],
   ['后来烟散了', 'land', 8, { cx: 190, cy: 40, z: 0.95, day: 7.55, burn: 0, smoke: 0, cut2: 0, act: '' }],
   ['接着，太阳出来了', 'land', 8, { cx: 215, cy: 156, z: 1.05, day: 8, lamp: 0 }],
   ['就像一个太阳照亮整个世界', 'body', 9, { z: 0.98, day: 8, grow: 0.4, lit: 1 }],
-  ['战车、旗、两支军队', 'field', 7, { cx: 184, cy: 156, z: 1.5, fz: 0.7, nod: 0.5, lean: 0.24, palm: 1, shake: 1 }],
+  ['战车、旗、两支军队', 'field', 7, { cx: 184, cy: 156, z: 1.5, fz: 0.7, nod: 0.4, lean: 0.24, palm: 1, shake: 1 }],
   ['可是这一次，他像坐在田边', 'land', 7, { cx: 262, cy: 158, z: 1.35, fz: 0.95, fx: 230, fy: 170, day: 1, grow: 0.36, gust: 1, act: 'self', man: 'none' }],
   ['风过去了', 'land', 5, { cx: 318, cy: 132, z: 2, gust: 0 }],
   ['他把手翻过来', 'hands', 7, { z: 1.35, shake: 0, flip: 1 }],
@@ -79,6 +80,7 @@ export const BEATS = chain(START, [
 
 const LOOKS = {
   watcher: { skin: '#9c6844', hair: '#241b20', top: null, edge: '#e8d3a0', cloth: '#f1e8d3', shade: '#cfc2a2', sash: '#2a8a90', turban: '#2f98a0', robe: 1 },
+  neighbor: { skin: '#9c6844', hair: '#241b20', top: null, edge: '#e8d3a0', cloth: '#d9b98a', shade: '#b8946a', sash: '#b8433a', turban: '#c9573a', robe: 1 }, // 隔壁田里坐不住的那一个
   guru: { skin: '#a8714a', hair: '#efe9dd', top: null, edge: '#e8d3a0', cloth: '#e9a94c', shade: '#c98a34', sash: '#c98a34', beard: 1, bun: 1, robe: 1 },
   granny: { skin: '#9a633f', hair: '#e6e0d4', top: '#7a5a86', edge: '#f4cf7d', cloth: '#8d6a99', shade: '#6d4f78', sash: '#d9b98a', veil: '#cdb7d6', bun: 1 },
 };
@@ -92,7 +94,7 @@ const tone = (d) => [0, 1, 2].map((k) => day(SKY, d, (a, b, u) => mix(a[k], b[k]
 const dark = (d) => day(DARK, d, lerp);
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, LOOKS), { poly, limb, box, oval, glow, fade, put, wash, lens, person, bow, blaze, oil, tree, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, LOOKS, 0.74), { poly, limb, box, oval, glow, fade, put, wash, lens, person, bow, blaze, oil, tree, cam, stars, ridge, flat } = S;
   /** 从别的布景切过来时，天色、稻子直接是这一刻的样子，只有镜头推过去 */
   const first = (B) => { const n = BEATS.indexOf(B); return BEATS[n - 1]?.set !== B.set || B.p.cut2 === 1; };
   const now0 = (p, B, s) => {
@@ -177,9 +179,9 @@ const sets = (K) => {
       if (u < 1.97) sheaf(HUG - 6, 246, 58);
       if (u > 1) { // 从梯子脚走到田中间
         const x = lerp(306, 172, u - 1), wk = u < 1.97 ? now * 8 : null;
-        if (act === 'hug') { person('watcher', x, 246, { k: 0.95, face: -1, step: wk, lean: u > 1.97 ? 0.2 : 0.1, nod: 0.1, h1: u > 1.9 ? [21, -50] : [28, -52], h2: [18, -38] }); if (u >= 1.97) { sheaf(HUG - 4, 242, 62, -0.06); limb([[HUG + 14, 200], [HUG, 199], [HUG - 11, 203]], '#9c6844', 6); } }
-        if (act === 'guard') { const f = Math.sin(now * 2.4) > 0 ? 1 : -1; sheaf(HUG - 20, 246, 62, 0.16 + Math.sin(now * 3) * 0.05); person('watcher', x + 4 + f * 3, 246, { k: 0.95, face: f, lean: 0.12, h1: [26, -88 + Math.sin(now * 11) * 9], h2: [-24, -74 - Math.sin(now * 11) * 9] }); for (let n = 0; n < 5; n++) { const t = now * 1.1 + n * 1.26; bird(HUG + 8 + Math.cos(t) * (46 + n * 7), 122 + Math.sin(t * 1.4) * 8 + n * 3, 1, Math.sin(now * 16 + n), 1); } }
-        if (act === 'look') { sheaf(HUG - 18, 246, 58); person('watcher', x, 246, { k: 0.95, face: 1, nod: -0.24, lean: -0.06, breath: Math.sin(now * 1.5) * 0.6 }); }
+        if (act === 'hug') { person('neighbor', x, 246, { k: 0.95, face: -1, step: wk, lean: u > 1.97 ? 0.2 : 0.1, nod: 0.1, h1: u > 1.9 ? [21, -50] : [28, -52], h2: [18, -38] }); if (u >= 1.97) { sheaf(HUG - 4, 242, 62, -0.06); limb([[HUG + 14, 200], [HUG, 199], [HUG - 11, 203]], '#9c6844', 6); } }
+        if (act === 'guard') { const f = Math.sin(now * 2.4) > 0 ? 1 : -1; sheaf(HUG - 20, 246, 62, 0.16 + Math.sin(now * 3) * 0.05); person('neighbor', x + 4 + f * 3, 246, { k: 0.95, face: f, lean: 0.12, h1: [26, -88 + Math.sin(now * 11) * 9], h2: [-24, -74 - Math.sin(now * 11) * 9] }); for (let n = 0; n < 5; n++) { const t = now * 1.1 + n * 1.26; bird(HUG + 8 + Math.cos(t) * (46 + n * 7), 122 + Math.sin(t * 1.4) * 8 + n * 3, 1, Math.sin(now * 16 + n), 1); } }
+        if (act === 'look') { sheaf(HUG - 18, 246, 58); person('neighbor', x, 246, { k: 0.95, face: 1, nod: -0.24, lean: -0.06, breath: Math.sin(now * 1.5) * 0.6 }); }
       }
     }
   }
@@ -205,7 +207,7 @@ const sets = (K) => {
       if (man === 'hut') person('watcher', HX + 2, HY - 87, { k: 0.6, face: -1, sit: 1, seat: 9, legs: 'cross', nod: act === 'birds' ? 0.12 - 0.3 * ramp(s, 4.4, 6) : 0.08, breath: Math.sin(now * 1.2) * 0.7 });
       if (act === 'self') person('arjuna', HX + 2, HY - 87, { k: 0.6, face: -1, sit: 1, seat: 9, legs: 'cross', nod: 0.08, breath: Math.sin(now * 1.2) * 0.7 });
       hutFront(HX, HY, 1);
-      if (man === 'path' && p.pos <= 1) { if (p.pos < 0.12) person('watcher', HX - 6, HY - 87, { k: 0.6, a: 1, face: -1, sit: 1 - p.pos * 8, seat: 9, lean: 0.2 }); else { const u = (p.pos - 0.12) / 0.88; person('watcher', lerp(HX - 28, HX - 46, u), lerp(HY - 84, HY + 2, u), { k: lerp(0.62, 0.95, u), face: -1, lean: 0.06, step: now * 7, h1: [12, -66], h2: [14, -54] }); } }
+      if (man === 'path' && p.pos <= 1) { if (p.pos < 0.12) person('neighbor', HX - 6, HY - 87, { k: 0.6, a: 1, face: -1, sit: 1 - p.pos * 8, seat: 9, lean: 0.2 }); else { const u = (p.pos - 0.12) / 0.88; person('neighbor', lerp(HX - 28, HX - 46, u), lerp(HY - 84, HY + 2, u), { k: lerp(0.62, 0.95, u), face: -1, lean: 0.06, step: now * 7, h1: [12, -66], h2: [14, -54] }); } }
       crops(p, now, { between: (a, b) => inField(act, s, now, p, a, b) });
       actors(act, s, now, p);
       if (act === 'fire') { person('farmer', 286, 238, { k: 0.95, face: -1, h1: [32, -40] }); limb([[256, 200], [240, 214]], '#7a563c', 3); }
@@ -313,7 +315,7 @@ const sets = (K) => {
     wash(['#3f2f66', '#b0607a', '#f4b070']); lens(v, 0.15, () => { glow(230, 150, 170, 0.7, '255,214,150'); oval(230, 150, 20, 20, '#ffd9a0'); }); lens(v, 0.4, () => ridge(196, 26, '#7a4a72', 0.012, 2));
     lens(v, 1, () => {
       flat(204, '#8a6a48');
-      ['watcher', 'woman2', 'smith', 'child', 'king2'].forEach((w, i) => {
+      ['neighbor', 'woman2', 'smith', 'child', 'king2'].forEach((w, i) => {
         const x = 60 + i * 210, a = x - 92, b = x + 92, G = [1, 0.8, 1, 0.9, 1][i], here = cl(1 - Math.abs(X - i * 210) / 90), k = w === 'child' ? 0.78 : 1; box(a, 206, 184, 700, ['#7b5238', '#6d5444', '#7d4a34', '#6f5a3c', '#7b5238'][i]); const q = { grow: 0.8, gold: G, cut: 0, gust: 0.25, lodge: 0, tramp: 0, shoots: 0 };
         crops(q, now + i, { rows: [212, 224], xl: () => a + 4, xr: () => b - 4 }); glow(x, 184, 62, 0.75 * here, '255,236,180');
         person(w, x, 240, { k, lean: 0.16, nod: 0.16, breath: Math.sin(now * 1.4 + i) * 0.5, h1: [22, -46], h2: [18, -36] }); sheaf(x + 20 * k, 238, 60 * k, 0.08); limb([[x + 8 * k, 240 - 66 * k], [x + 17 * k, 240 - 52 * k], [x + 27 * k, 240 - 49 * k]], ['#9c6844', '#2e7f86', '#5d463c', '#a87048', '#2f6b6a'][i], 6.4 * k); oval(x + 28 * k, 240 - 49 * k, 4, 4, '#a06a46');

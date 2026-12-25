@@ -19,19 +19,19 @@ const START = {
 };
 export const BEATS = chain(START, [
   ['阿周那的手还是空的', 'field', 6, { cx: 186, cy: 180, z: 2.7, palm: 1, nod: 0.42, lean: 0.16 }],
-  ['他是这一边最好的弓箭手', 'field', 7, { cx: 200, cy: 148, z: 0.76, palm: 0.4, nod: 0.2 }],
+  ['连草都踩平了', 'field', 7, { cx: 200, cy: 148, z: 0.76, palm: 0.4, nod: 0.2 }],
   ['我为了你好', 'field', 5, { cx: 236, cy: 156, z: 1.8, tell: 1, palm: 0, nod: -0.04 }],
   ['无论是成群的天神还是大仙人', 'back', 6, { cx: 130, cy: 150, z: 1.25 }],
-  ['一个一个往回问', 'back', 8, { cx: 640, cy: -40, z: 1.05 }],
+  ['一代一代往回问', 'back', 8, { cx: 640, cy: -40, z: 1.05 }],
   ['因为连他们也是从他来的', 'back', 7, { cx: 960, cy: -168, z: 1.2 }],
-  ['恐惧。阿周那的手指动了一下', 'field', 6, { cx: 188, cy: 184, z: 3, palm: 1, nod: 0.4, lean: 0.2, tangle: 0.35 }],
+  ['恐惧。阿周那听见', 'field', 6, { cx: 172, cy: 156, z: 2.4, palm: 0, nod: 0.24, lean: 0.2, tangle: 0.35 }],
   ['世上的这些众生都是他们的后代', 'back', 8, { cx: 330, cy: 92, z: 0.46, flow: 1 }],
   ['我是一切的起源', 'field', 6, { cx: 250, cy: 146, z: 2, aura: 0.6, tell: 1 }],
   ['几个人围着火坐下', 'night', 8, { cx: 158, cy: 160, z: 1.2 }],
   ['有一个人独自走回家', 'night', 7, { cx: 420, cy: 168, z: 1.35, walk: 420, dark: 1 }],
   ['那盏灯不在手上', 'night', 8, { cx: 600, cy: 166, z: 1.7, walk: 600, dark: 1, lamp: 1 }],
-  ['阿周那按了按自己的胸口', 'field', 6, { cx: 172, cy: 168, z: 2.5, chest: 1, nod: 0.38, lean: 0.14 }],
-  ['他只有一句话可以给', 'field', 6, { cx: 200, cy: 160, z: 1.6, chest: 0, join: 1, nod: 0.05, lean: 0.1 }],
+  ['他心里一点光也没有', 'field', 6, { cx: 174, cy: 158, z: 2.2, nod: 0.3, lean: 0.14, dusk: 0.8 }],
+  ['他只有一句话可以给', 'field', 6, { cx: 200, cy: 160, z: 1.6, join: 1, nod: 0.05, lean: 0.1, dusk: 0 }],
   ['可是，信了以后', 'field', 6, { cx: 170, cy: 150, z: 2.6, join: 0, nod: 0.24, dusk: 0.8 }],
   ['他看见的是一个替他牵马的朋友', 'field', 7, { cx: 268, cy: 152, z: 2.1, turn: 0, dusk: 0.8, nod: 0.24 }],
   ['才能认识你', 'field', 6, { cx: 208, cy: 156, z: 1.7, turn: 1, dusk: 0, palm: 1, nod: -0.06 }],
@@ -39,29 +39,23 @@ export const BEATS = chain(START, [
   ['这一次，他跟着黑天的声音走', 'field', 6, { cx: 168, cy: 146, z: 2.9, palm: 0, nod: 0.12, lean: 0.06, dusk: 0.6 }],
   ['第一个地方，近得他没有想到', 'field', 8, { cx: 215, cy: 150, z: 0.85, dusk: 0.3, spark: 1, souls: 1 }],
   ['然后，声音往上去了', 'sky', 8, { up: 1 }],
-  ['天暗下来', 'forest', 6, { cx: 262, cy: 70, z: 1.55 }],
-  ['月亮，阿周那看过很多个晚上', 'forest', 8, { cx: 190, cy: 142, z: 1.02 }],
-  ['声音落到了水边', 'land', 7, { cx: 60, cy: 142, z: 0.8 }],
-  ['浪涌上来，退回去', 'land', 7, { cx: 214, cy: 178, z: 1.65 }],
+  ['天暗下来', 'forest', 8, { cx: 190, cy: 142, z: 1.02 }],
+  ['声音落到了水边', 'land', 7, { cx: 170, cy: 166, z: 1.25 }],
   ['再往北，地越来越高', 'land', 9, { cx: 1090, cy: 44, z: 0.72 }],
   ['这座山，阿周那爬过', 'land', 8, { cx: 948, cy: 78, z: 1.9 }],
-  ['山下有一棵大树', 'land', 8, { cx: 1760, cy: 120, z: 0.95 }],
-  ['我是毕钵罗树', 'land', 7, { cx: 1836, cy: 122, z: 2.5 }],
+  ['山下有一棵大树', 'land', 8, { cx: 1800, cy: 122, z: 1.4 }],
   ['一匹白马从浪里冲出来', 'churn', 8, { cx: 176, cy: 176, z: 1.45, rise: 1 }],
-  ['他们搅海用的绳子', 'churn', 8, { cx: 352, cy: 134, z: 0.78, rise: 1 }],
-  ['草里站起来一头狮子', 'wild', 7, { cx: 172, cy: 168, z: 1.5, up: 1 }],
-  ['一个大影子从地上滑过去', 'wild', 8, { cx: 640, cy: 122, z: 0.95, up: 1, bird: 640 }],
-  ['这一样看不见', 'wild', 7, { cx: 1080, cy: 168, z: 1.15, bird: 1420, wind: 1 }],
-  ['风吹到一条大河上', 'wild', 8, { cx: 1700, cy: 146, z: 0.95, bird: 2300, wind: 0.5 }],
+  ['狮子，金翅鸟，还有风', 'wild', 8, { cx: 640, cy: 122, z: 0.95, up: 1, bird: 640 }],
+  ['它停在一条大河上', 'wild', 8, { cx: 1700, cy: 146, z: 0.95, bird: 2300, wind: 0.5 }],
   ['恒河女神有一个儿子', 'wild', 6, { cx: 1748, cy: 192, z: 1.75 }],
   ['他又回到了两军中间', 'field', 7, { cx: 420, cy: 168, z: 1.75, nod: -0.02 }],
   ['太阳升起来，落下去', 'ages', 9, { t: 1 }],
   ['我是夺走一切的死亡', 'ages', 7, { cx: 158, cy: 184, z: 2.1, t: 1 }],
-  ['阿周那低下头。太阳', 'field', 6, { cx: 172, cy: 162, z: 2.3, nod: 0.6, lean: 0.3, dusk: 0.6 }],
+  ['这一样，他不愿意', 'field', 6, { cx: 172, cy: 160, z: 2.3, nod: 0.26, lean: 0.24, dusk: 0.6 }],
   ['先是一点绿，后来到处都是花', 'ages', 9, { cx: 222, cy: 152, z: 0.94, t: 1, bloom: 1 }],
-  ['阿周那猛地抬起头', 'field', 5, { cx: 178, cy: 152, z: 2.4, nod: -0.16, lean: -0.08 }],
-  ['十三年前，他的大哥', 'dice', 9, { cx: 200, cy: 180, z: 1.22, lose: 1 }],
-  ['那一晚也算在里面', 'field', 6, { cx: 216, cy: 154, z: 1.6, nod: 0.02, lean: 0.02, dusk: 0.5 }],
+  ['阿周那的背一下子绷直了', 'field', 5, { cx: 178, cy: 152, z: 2.4, nod: -0.02, lean: -0.08 }],
+  ['骰子落下来的声音', 'dice', 9, { cx: 150, cy: 180, z: 1.5, lose: 1 }],
+  ['那一天也算在里面', 'field', 6, { cx: 216, cy: 154, z: 1.6, nod: 0.02, lean: 0.02, dusk: 0.5 }],
   ['胜财，是他自己的另一个名字', 'field', 6, { cx: 172, cy: 152, z: 2.5, nod: -0.05, lean: -0.1, dusk: 0, spark: 0.6 }],
   ['正坐在车板上，两手空空', 'field', 7, { cx: 196, cy: 166, z: 1.3, palm: 1, nod: 0.36, lean: 0.12, spark: 0.3 }],
   ['两个人都没有说话', 'field', 7, { cx: 204, cy: 142, z: 0.7, wind: 0, palm: 0.6, nod: 0.1, spark: 0 }],
@@ -69,14 +63,14 @@ export const BEATS = chain(START, [
   ['数着数着就乱了', 'field', 6, { cx: 182, cy: 158, z: 1.9, palm: 1, nod: -0.2, wind: 0.5 }],
   ['我只用我的一小部分', 'whole', 7, { cx: 200, cy: 142, z: 0.92 }],
   ['全在这一小部分里', 'whole', 9, { cx: 200, cy: -130, z: 0.16 }],
-  ['阿周那合上手', 'field', 6, { cx: 226, cy: 150, z: 1.75, nod: -0.1, lean: 0.08, palm: 0.35, aura: 0.25 }],
+  ['黄衣服，孔雀毛，跟刚才一样', 'field', 6, { cx: 226, cy: 150, z: 1.75, nod: -0.02, lean: 0.08, palm: 0.35, aura: 0.25 }],
   ['那么，全部是什么样子', 'field', 8, { cx: 226, cy: 138, z: 1.15, nod: -0.16, lean: 0.24, palm: 0.35, aura: 1, near: 1 }],
 ]);
 
 const TWIN = { skin: '#b0744c', hair: '#1d1722', top: '#56803f', edge: '#f4cf7d', cloth: '#efe2c8', shade: '#cfbf9c', sash: '#c98a3c', crown: 1, armour: 1 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, { nakula: TWIN, sahadeva: { ...TWIN, top: '#6d5a9a' }, asura: { skin: '#8a78ad', hair: '#231a33', top: '#3c2a52', edge: '#d8a045', cloth: '#54386e', shade: '#412b57', sash: '#a83a4a', turban: '#6b2a4a' } }), { poly, limb, box, oval, glow, fade, put, wash, lens, person, steed, blaze, tree, hut, banner, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, { nakula: TWIN, sahadeva: { ...TWIN, top: '#6d5a9a' }, asura: { skin: '#8a78ad', hair: '#231a33', top: '#3c2a52', edge: '#d8a045', cloth: '#54386e', shade: '#412b57', sash: '#a83a4a', turban: '#6b2a4a' } }, 0.55), { poly, limb, box, oval, glow, fade, put, wash, lens, person, steed, blaze, tree, hut, banner, cam, stars, ridge, flat } = S;
   const mod = (x, m) => ((x % m) + m) % m;
   const cloud = (x, y, k, c) => { for (const [u, v, r] of [[-44, 4, 26], [-14, -8, 34], [24, -4, 30], [56, 6, 22]]) oval(x + u * k, y + v * k, r * k * 1.35, r * k * 0.8, c); };
   /** 毕钵罗叶：一颗心，拖一条细长的尖；叶柄在原点，尖朝下 */
@@ -309,7 +303,7 @@ const sets = (K) => {
         box(60, 174, 280, 130, '#6f9a63'); wave(214, 2.4, 0.06, 1.2, now, '#3b86a6', 50, 350); wave(230, 2.4, 0.05, 1, now + 2, '#2d6d90', 50, 350);
         poly([[178, 172], [183, 172], [188, 184], [172, 194], [186, 204], [214, 222], [150, 222], [158, 204], [156, 192], [178, 182]], '#6db4cf');
         put(112, 202, 0.44, () => tree(0, 0, 1.2, '#468a5b', '#33694a')); for (const [x, y] of [[262, 190], [278, 196], [250, 198]]) put(x, y, 0.2, () => tree(0, 0, 1.2));
-        put(228, 203, 0.2, () => { box(-60, -30, 120, 14, '#a5463c'); for (const x of [-36, 36]) { oval(x, -14, 18, 18, '#c9843f'); oval(x, -14, 10, 10, '#6a382e'); } limb([[-50, -30], [-50, -130]], '#d8a045', 6); poly([[-48, -130], [14, -120], [-48, -100]], '#d9583b'); steed(90, 0, 0.9, now); person('arjuna', -24, -30, { sit: 1 }); person('krishna', 30, -30, { sit: 1, face: -1 }); });
+        put(228, 203, 0.2, () => { box(-60, -30, 120, 14, '#a5463c'); for (const x of [-36, 36]) { oval(x, -14, 18, 18, '#c9843f'); oval(x, -14, 10, 10, '#6a382e'); } limb([[-50, -30], [-50, -130]], '#d8a045', 6); poly([[-48, -130], [14, -120], [-48, -100]], '#2f62ad'); steed(132, -5, 0.84, now + 1, '#ddd5c8', '#bfb4a4'); steed(118, -3, 0.86, now + 3, '#e3dbce', '#c5baa9'); steed(104, -1, 0.88, now + 2, '#ebe4d7', '#cec3b1'); steed(90, 0, 0.9, now); person('arjuna', -24, -30, { sit: 1 }); person('krishna', 30, -30, { sit: 1, face: -1 }); });
         g.restore();
         { const e = g.createRadialGradient(200, 140, 92, 200, 140, 150); e.addColorStop(0, 'rgba(206,230,255,0)'); e.addColorStop(0.72, 'rgba(220,238,255,.92)'); e.addColorStop(1, 'rgba(150,196,255,0)'); g.fillStyle = e; g.fillRect(50, -10, 300, 300); }
       });

@@ -1,7 +1,7 @@
 // 《列王纪上》第 4 章故事版的画面：所罗门的大臣，和按月供粮的十二个官员。
 // 光照第 1 章：所罗门 = 浓金加额带，比拿雅 = 亮蓝；十二个官员 = 青绿。管一个地方就是那块地上的屋子亮起来。
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { BENAIAH, NATHAN, STONE, WOOD, ZADOK, reign } from './1kings-1.js';
+import { BENAIAH, NATHAN, STONE, WOOD, ZADOK, reign } from './legacy/1kings-1.js';
 
 export const OFFICER = '132,226,188';
 const RND = (() => { const r = seeded(4404); return Array.from({ length: 1400 }, () => r()); })();

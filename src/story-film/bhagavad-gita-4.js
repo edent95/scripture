@@ -18,11 +18,11 @@ export const BEATS = chain(START, [
   ['两支军队都在等一个人', 'field', 6, { z: 0.72, cx: 200, cy: 146, turn: 0, lean: 0.35, nod: 0.5 }],
   ['那个人坐在战车的车板上', 'field', 6, { cx: 172, cy: 166, z: 1.55 }],
   ['他说过，他不打了', 'field', 5, { cx: 196, cy: 188, z: 2.5 }],
-  ['替他驾车的人没有催他', 'field', 6, { cx: 236, cy: 160, z: 1.7, turn: 1 }],
+  ['黑天没有催他', 'field', 6, { cx: 236, cy: 160, z: 1.7, turn: 1 }],
   ['传给了太阳神毗婆薮', 'relay', 8, { lamp: 410, cx: 400, cy: 142, z: 1.15 }],
   ['一个传一个，老王传给新王', 'relay', 7, { lamp: 860, cx: 820, z: 0.95, cy: 140 }],
   ['后来，灯灭了', 'relay', 7, { lamp: 1010, cx: 1010, z: 1.7, cy: 178, out: 1 }],
-  ['阿周那抬起头', 'field', 5, { cx: 168, cy: 152, z: 2, turn: 1, nod: 0.02, lean: 0.12 }],
+  ['阿周那不懂。这么大的事', 'field', 5, { cx: 168, cy: 152, z: 2, turn: 1, nod: 0.02, lean: 0.12 }],
   ['今天我把这同一个古老的瑜伽', 'field', 6, { cx: 212, cy: 158, z: 1.6, tell: 1 }],
   ['太阳很久很久以前就在天上了', 'field', 6, { cx: 290, cy: 108, z: 1.15, tell: 0, near: 1 }],
   ['你出生在后，毗婆薮出生在前', 'field', 5, { cx: 185, cy: 154, z: 1.9, palm: 1 }],
@@ -40,7 +40,7 @@ export const BEATS = chain(START, [
   ['像雨落在莲叶上', 'leaf', 7, { on: 1 }],
   ['然后，他把话转回阿周那身上', 'field', 6, { cx: 214, cy: 162, z: 1.6, turn: 1, tell: 1, nod: 0.05, lean: 0.1 }],
   ['阿周那看了一眼脚边的弓', 'field', 6, { cx: 196, cy: 190, z: 2.3, tell: 0, nod: 0.5, lean: 0.22 }],
-  ['一个人坐在树下', 'two', 7, { mind: 1 }],
+  ['一个坐在树下', 'two', 7, { mind: 1 }],
   ['另一个人在田里浇水', 'two', 7, { cx: 345, cy: 156, z: 1.45, mind: 1 }],
   ['哪一个在动', 'two', 6, { cx: 225, cy: 142, z: 0.9 }],
   ['树下那个人像谁', 'two', 6, { cx: 104, cy: 158, z: 1.9, same: 1 }],
@@ -49,11 +49,11 @@ export const BEATS = chain(START, [
   ['有人把钱财送出去', 'fires', 7, { cx: 560, z: 1.2 }],
   ['有人什么也没拿', 'fires', 6, { cx: 800, z: 1.5 }],
   ['每个人放进去的都不一样', 'fires', 7, { cx: 430, cy: 150, z: 0.56 }],
-  ['阿周那摊开手', 'field', 6, { cx: 182, cy: 170, z: 2.2, turn: 1, palm: 1, nod: 0.35, lean: 0.14 }],
+  ['阿周那想了想，自己放进去过什么', 'field', 6, { cx: 176, cy: 162, z: 2.2, turn: 1, nod: 0.24, lean: 0.14 }],
   ['你要通过顶礼、请教和侍奉', 'sage', 7, { bow: 1, z: 1.15, cy: 158 }],
   ['阿周那是王子', 'sage', 6, { bow: 1, z: 1.55, cx: 205, cy: 176 }],
   ['到那时再看对面的人', 'field', 8, { cx: 200, cy: 146, z: 0.8, turn: 1, nod: 0, lean: 0.05, souls: 1 }],
-  ['太远了，看不清一张脸', 'field', 6, { cx: 330, cy: 158, z: 1.2, souls: 0 }],
+  ['他只看见对面有人正把弓弦挂上', 'field', 6, { cx: 330, cy: 158, z: 1.2, souls: 0 }],
   ['你也能只靠知识之船', 'boat', 8, { x: 215 }],
   ['把木柴化为灰烬', 'wood', 8, { burn: 1 }],
   ['这样东西不在很远的地方', 'field', 6, { cx: 172, cy: 160, z: 2.4, turn: 1, nod: 0.2, lean: 0.1, spark: 1 }],
@@ -104,7 +104,7 @@ export const props = (K) => {
 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, banner, cam, stars, ridge, flat } = S;
+  const { g } = K, S = gitaStage(K, {}, 0.12), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, banner, cam, stars, ridge, flat } = S;
   return {
     field: (o) => S.field(o, o.B.at.startsWith('用知识之剑') ? { slash: o.s } : undefined),
     /** 一盏灯一个传一个，传到最后没有人接 */

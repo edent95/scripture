@@ -3,11 +3,11 @@
 //
 // ── 这一卷共用：fleet(K) ──  ship 海船（船底在 (x, y)，dir 朝向，sail 帆张开几成）
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { EGYPTQUEEN, HIRAM, STONE, WOOD, ZADOK } from './1kings-1.js';
-import { steed } from './2chronicles-1.js';
-import { port } from './2chronicles-2.js';
-import { ASAPH, ELDER, HEMAN, JEDU } from './2chronicles-5.js';
-import { vale } from './2chronicles-6.js';
+import { EGYPTQUEEN, HIRAM, STONE, WOOD, ZADOK } from './legacy/1kings-1.js';
+import { steed } from './legacy/2chronicles-1.js';
+import { port } from './legacy/2chronicles-2.js';
+import { ASAPH, ELDER, HEMAN, JEDU } from './legacy/2chronicles-5.js';
+import { vale } from './legacy/2chronicles-6.js';
 
 const RND = (() => { const r = seeded(5803); return Array.from({ length: 2400 }, () => r()); })();
 const SHINE = '255,232,170', FIVE = ['226,150,110', '226,206,140', '150,200,160', '200,160,206', '140,170,206'], FOE = '214,104,100';

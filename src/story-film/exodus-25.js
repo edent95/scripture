@@ -4,8 +4,8 @@
 // 约柜、桌子、灯台的样子以 exodus-26.js 的 tabernacle(K) 为准（全书只有一个样子）：造好的直接用 T.ark / T.table / T.lampstand。
 // 这里的 crafts(K) 只画「怎么造出来」：同一个镜头 T.near、同一套肘数，每一项 0–1，全到 1 时正好就是上面那个样子。别的章不要从这里拿器物。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, SAND, STRAW, WOOD } from './exodus-1.js';
-import { covenantProps } from './exodus-24.js';
+import { CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { covenantProps } from './legacy/exodus-24.js';
 import { tabernacle } from './exodus-26.js';
 import { props as stock } from './genesis-kit.js';
 

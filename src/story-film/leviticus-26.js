@@ -2,7 +2,7 @@
 //   雨和庄稼 ↔ 铁一样的天、铜一样的地；满仓的粮 ↔ 十个女人一个炉子；夜里安睡 ↔ 荒凉的路；五个追一百 ↔ 没有人追也逃；会幕在营中 ↔ 圣所荒凉；轭折断 ↔ 分散。最后地歇着，约还记得。
 // 光色照全书：以色列人 蓝白，妇人 淡粉，祭司 橙，摩西 金加杖，仇敌 红，三位祖先 月白；上帝没有样子，只有光。人吃儿女那一句不画，只画空碗和暗着的家。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, RED, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { props as stock } from './genesis-kit.js';
 import { LEAF, OLD, ROSE, landProps } from './leviticus-19.js';
 

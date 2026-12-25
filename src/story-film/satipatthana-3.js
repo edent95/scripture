@@ -2,7 +2,7 @@
 // 三种感受 = 光脚走过的三片地：乐 开花的软草，苦 荆棘，不苦不乐 平平的沙地。颜色一路用到底：乐 粉，苦 红，不苦不乐 沙白。
 // 「带着世俗诱饵的」原文就是鱼饵（āmisa）：水里一只钓钩挂着饵，鱼绕着它转；不带诱饵 = 钩没有了，鱼在月光里自己游。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, JADE, PINK, RED, RND } from './lotus-sutra-2.js';
+import { BODHI, JADE, PINK, RED, RND } from './legacy/lotus-sutra-2.js';
 import { satiProps } from './satipatthana-1.js';
 
 export const BEATS = [

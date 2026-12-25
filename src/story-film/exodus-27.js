@@ -1,7 +1,7 @@
 // 《出埃及记》第 27 章故事版的画面：包铜的坛、院子、门帘、橛子、灯油。
 // 坛、院子、灯台、帐幕都从 exodus-26.js 的 tabernacle(K) 来，尺寸照经文的肘数。亚伦 橙，他的儿子们 小一点的橙，以色列人 蓝白。
 import { GOLD, L, LAMP, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, SAND, WOOD } from './exodus-1.js';
+import { AARON, SAND, WOOD } from './legacy/exodus-1.js';
 import { ACACIA, BLUE, BRONZE, LINEN, PURPLE, SCARLET, SILVER, tabernacle } from './exodus-26.js';
 
 const RND = (() => { const r = seeded(2711); return Array.from({ length: 400 }, () => r()); })(), OLIVE = '176,196,110';

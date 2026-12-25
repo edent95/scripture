@@ -2,8 +2,8 @@
 // 光照 joshua-1.js：以法莲 = TRIBE.ephraim 橙棕；玛拿西 = TRIBE.manasseh 粉紫；基色的迦南人 = FOE 暗红。
 // 每刻换角度：抽签的营火、抬头看上坡路、从山顶往西看、两族人安顿、顺着山谷看、溪边、夜里的村、平原上的孤城、采石场。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { ELEAZAR, FOE, MUD, STONE, TRIBE, WOOD } from './joshua-1.js';
-import { hillProps } from './joshua-14.js';
+import { ELEAZAR, FOE, MUD, STONE, TRIBE, WOOD } from './legacy/joshua-1.js';
+import { hillProps } from './legacy/joshua-14.js';
 
 const RND = (() => { const r = seeded(1616); return Array.from({ length: 900 }, () => r()); })();
 const EPH = TRIBE.ephraim, MAN = TRIBE.manasseh;

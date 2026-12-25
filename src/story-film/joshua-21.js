@@ -1,9 +1,9 @@
 // 《约书亚记》第 21 章故事版的画面：利未人的四十八座城和牧场；应许的话一句也没有落空。
 // 利未人、祭司 PRIEST 米白；给出城的各支派用自己的颜色；迦勒 CALEB 浅橙。城在哪里只画个大概（按支派撒开），逃城大一点、灯更亮。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CALEB, ELEAZAR, MUD, PRIEST, STONE, TRIBE, WOOD } from './joshua-1.js';
-import { landProps, regionAt } from './joshua-17.js';
-import { speck } from './joshua-20.js';
+import { CALEB, ELEAZAR, MUD, PRIEST, STONE, TRIBE, WOOD } from './legacy/joshua-1.js';
+import { landProps, regionAt } from './legacy/joshua-17.js';
+import { speck } from './legacy/joshua-20.js';
 
 const RND = (() => { const r = seeded(2121); return Array.from({ length: 4000 }, () => r()); })();
 /** 在某个支派的地里撒 n 座城，彼此隔开；first 是第一座（逃城）的位置 */

@@ -21,13 +21,13 @@ const START = {
 };
 export const BEATS = chain(START, [
   ['阿周那看着替他驾车的人', 'field', 6, { cx: 200, cy: 146, z: 0.76, turn: 0, nod: -0.02, lean: 0.1 }],
-  ['那是黑天，他的表亲', 'field', 6, { cx: 256, cy: 158, z: 1.8, turn: 0 }],
+  ['两个人一起吃过饭', 'field', 6, { cx: 256, cy: 158, z: 1.8, turn: 0 }],
   ['他一直以为', 'field', 5, { cx: 172, cy: 156, z: 2.3, turn: 0, nod: 0 }],
-  ['黑天放下缰绳', 'field', 7, { cx: 214, cy: 158, z: 1.65, turn: 1, tell: 1 }],
+  ['黑天看着前面的马', 'field', 7, { cx: 240, cy: 158, z: 1.65, turn: 0 }],
   ['千千万万人中', 'climb', 7, { cx: 200, cy: 214, z: 1.25 }],
   ['山脚下全是人', 'climb', 7, { cx: 214, cy: 96, z: 0.78 }],
   ['就算爬得很高的人里', 'climb', 7, { cx: 204, cy: -84, z: 2 }],
-  ['阿周那不点头了', 'field', 6, { cx: 176, cy: 160, z: 2.1, nod: 0.3, lean: 0.14 }],
+  ['阿周那不点头了', 'field', 6, { cx: 176, cy: 160, z: 2.1, nod: 0.3, lean: 0.14, turn: 1 }],
   ['黑天先从看得见的东西讲起', 'land', 9, { cx: 760, cy: 150, z: 1.25 }],
   ['阿周那摸了摸身下的车板', 'field', 6, { cx: 186, cy: 188, z: 2.7, lean: 0.3, nod: 0.4, touch: 0.35 }],
   ['而这些，还只是', 'land', 6, { cx: 400, cy: 150, z: 0.85 }],
@@ -37,7 +37,7 @@ export const BEATS = chain(START, [
   ['这话太大了', 'field', 7, { cx: 366, cy: 186, z: 2.5 }],
   ['没有任何东西比我更高', 'beads', 7, { cx: 200, cy: 150, z: 1.25, thread: 1 }],
   ['山是一颗，河是一颗', 'beads', 8, { cx: 470, cy: 150, z: 1.55, open: 1 }],
-  ['太阳升高了', 'sip', 7, { cx: 212, cy: 164, z: 1.8, give: 1 }],
+  ['太阳晒到了车上', 'sip', 7, { cx: 212, cy: 164, z: 1.8, give: 1 }],
   ['阿周那喝了一口', 'sip', 6, { cx: 184, cy: 152, z: 2.6, give: 0, sip: 1 }],
   ['我是水中的味道', 'sip', 6, { cx: 220, cy: 156, z: 1.7, sip: 0, low: 1 }],
   ['阿周那端着碗，停住了', 'sip', 6, { cx: 190, cy: 180, z: 3 }],
@@ -45,46 +45,42 @@ export const BEATS = chain(START, [
   ['雨停了，种田的人', 'signs', 7, { cx: 470, cy: 170, z: 1.5 }],
   ['埋在土里的', 'signs', 7, { cx: 760, cy: 206, z: 1.6 }],
   ['一辆牛车陷在泥里', 'cart', 9, { cx: 160, cy: 160, z: 1.08, lift: 1 }],
-  ['人的天性，清明的', 'field', 7, { cx: 246, cy: 146, z: 2, tell: 1, aura: 0.6 }],
-  ['碗底剩下的那点水', 'sip', 6, { cx: 188, cy: 176, z: 2.5, low: 1, tip: 1 }],
-  ['不只是他', 'field', 6, { cx: 200, cy: 150, z: 0.9, dusk: 0.5 }],
+  ['清明的，躁动的，昏沉的', 'field', 7, { cx: 246, cy: 146, z: 2, tell: 1, aura: 0.6 }],
+  ['碗底还剩一点水', 'sip', 6, { cx: 188, cy: 176, z: 2.5, low: 1, tip: 1 }],
   ['天黑了，村口挂起一块布', 'shadow', 8, { cx: 196, cy: 152, z: 1.15 }],
-  ['看戏的人跟着哭', 'shadow', 7, { cx: 30, cy: 184, z: 1.75 }],
+  ['整个世界都认不出', 'field', 6, { cx: 200, cy: 150, z: 0.9, dusk: 0.5 }],
   ['确实很难超越', 'shadow', 7, { cx: 212, cy: 140, z: 1.9 }],
-  ['有人一心作恶', 'shadow', 6, { cx: -112, cy: 184, z: 1.8 }],
-  ['有一个人站了起来', 'shadow', 8, { cx: 320, cy: 164, z: 1.35, up: 1 }],
+  ['有一个站了起来', 'shadow', 8, { cx: 320, cy: 164, z: 1.35, up: 1 }],
   ['阿周那望着对面的军队', 'field', 7, { cx: 300, cy: 156, z: 1.15, nod: -0.05, near: 1 }],
   ['第一个病得站不直', 'four', 7, { cx: 40, cy: 172, z: 1.75 }],
-  ['第二个抱着书来', 'four', 7, { cx: 232, cy: 168, z: 1.5 }],
+  ['第二个背了一肚子经文来', 'four', 7, { cx: 232, cy: 168, z: 1.5 }],
   ['第四个什么也没带', 'four', 7, { cx: 470, cy: 166, z: 1.6 }],
-  ['阿周那数了数自己', 'field', 6, { cx: 184, cy: 172, z: 2.6, palm: 1, nod: 0.4, lean: 0.16 }],
   ['这些人都很高尚', 'four', 8, { cx: 318, cy: 152, z: 0.66, one: 1 }],
   ['要走到那里，得走很久', 'births', 10, { all: 0 }],
   ['有一天他抬起头', 'births', 8, { all: 1 }],
   ['这样的伟大灵魂极其难得', 'climb', 6, { cx: 206, cy: -70, z: 1.15 }],
-  ['那别的人呢', 'shrines', 7, { cx: 230, cy: 150, z: 0.85 }],
-  ['他们「被种种欲望夺去了知识」', 'field', 6, { cx: 226, cy: 154, z: 1.9, nod: 0, lean: 0.02, tell: 0.4 }],
+  ['城里有一条街', 'shrines', 7, { cx: 230, cy: 150, z: 0.85 }],
   ['有个妇人捧着灯', 'shrines', 8, { cx: 150, cy: 178, z: 2, near: 1, steady: 1 }],
-  ['后来，她求的东西也来了', 'shrines', 8, { cx: 316, cy: 112, z: 0.66, gift: 1, src: 1 }],
+  ['她求的东西后来也来了', 'shrines', 7, { cx: 510, cy: 170, z: 1.25, gift: 1 }],
+  ['阿周那看了看黑天', 'field', 6, { cx: 226, cy: 154, z: 1.9, nod: 0, lean: 0.02, tell: 0.4 }],
+  ['其实那些都是我安排的', 'shrines', 8, { cx: 316, cy: 112, z: 0.66, gift: 1, src: 1 }],
   ['可是果子会吃完', 'shrines', 7, { cx: 560, cy: 186, z: 2.1, src: 0, gift: 1, eat: 1 }],
-  ['篮子空了', 'shrines', 7, { cx: 420, cy: 168, z: 1.3, back: 1 }],
   ['祭拜诸神的人去到诸神那里', 'field', 6, { cx: 212, cy: 156, z: 1.45, tell: 1, aura: 0.4 }],
   ['阿周那又看了黑天一眼', 'field', 6, { cx: 256, cy: 140, z: 2.7, turn: 1, tell: 0 }],
   ['无知的人以为我这原本不显现的', 'road', 7, { cx: 200, cy: 186, z: 1.8 }],
   ['我被瑜伽幻力遮蔽着', 'road', 7, { cx: 200, cy: 180, z: 1.4, veil: 1 }],
   ['他就站在路边', 'road', 8, { cx: 200, cy: 172, z: 1, veil: 0.25 }],
   ['他却认得每一个', 'road', 8, { cx: 200, cy: 140, z: 0.7, veil: 0, know: 1 }],
-  ['风把旗吹起来，又放下', 'field', 5, { cx: 172, cy: 92, z: 1.5, wind: 0.1 }],
   ['阿周那低下头，不敢看他', 'field', 7, { cx: 182, cy: 162, z: 2.2, nod: 0.6, lean: 0.36, wind: 0.2 }],
-  ['看不清，不是从今天开始的', 'house', 6, { cx: 140, cy: 150, z: 1.1 }],
+  ['一间屋子里，放着一个摇篮', 'house', 6, { cx: 140, cy: 150, z: 1.1 }],
   ['一个刚会伸手的孩子', 'house', 8, { cx: 140, cy: 172, z: 2, want: 1 }],
   ['阿周那知道那种荡法', 'field', 6, { cx: 206, cy: 176, z: 1.9, nod: 0.5, lean: 0.24, wind: 0.4 }],
   ['也有人停下来了', 'house', 6, { cx: 144, cy: 166, z: 1.6, want: 1, calm: 1 }],
   ['摇篮收起来了', 'house', 7, { cx: 566, cy: 160, z: 1.25, calm: 1 }],
-  ['灯油不多了', 'house', 7, { cx: 566, cy: 168, z: 2 }],
+  ['心却不晃', 'house', 7, { cx: 566, cy: 168, z: 2 }],
   ['黑天说完了', 'field', 7, { cx: 184, cy: 174, z: 2.7, palm: 1, nod: 0.42, lean: 0.2 }],
-  ['还有第七样，他没有数', 'field', 6, { cx: 330, cy: 160, z: 1.3, nod: 0, lean: 0.05 }],
-  ['早上他还以为', 'field', 7, { cx: 212, cy: 154, z: 1.7, nod: -0.12, lean: 0.24, palm: 0.6 }],
+  ['只有一个，不用人讲', 'field', 6, { cx: 330, cy: 160, z: 1.3, nod: 0, lean: 0.05 }],
+  ['原来他以为', 'field', 7, { cx: 212, cy: 154, z: 1.7, nod: -0.12, lean: 0.24, palm: 0.6 }],
 ]);
 
 const DARK = { skin: '#4a2436', hair: '#4a2436', top: '#4a2436', edge: '#4a2436', cloth: '#4a2436', shade: '#4a2436', sash: '#4a2436', far: '#4a2436' };
@@ -94,13 +90,13 @@ const LOOKS = {
   student: { skin: '#a26a44', hair: '#241b20', top: null, edge: '#f2ecdc', cloth: '#f2ecdc', shade: '#d3cbb5', sash: '#4f8f8a', bun: 1, thread: 1 },
   trader: { skin: '#9b6340', hair: '#241b20', top: '#6a4a8a', edge: '#e8c27a', cloth: '#d9a95a', shade: '#b5873f', sash: '#b8433a', turban: '#d8574a' },
   knower: { skin: '#a56c45', hair: '#2a2024', top: null, edge: '#f0e2bd', cloth: '#f4ead2', shade: '#d6c8a6', sash: '#f4ead2', bun: 1, robe: 1 },
-  strong: { skin: '#8a5636', hair: '#1d1722', top: null, edge: '#d8a045', cloth: '#5f8f7a', shade: '#48705f', sash: '#b8433a', beard: '#1d1722' },
+  strong: { skin: '#a0653f', hair: '#1d1722', top: null, edge: '#d8a045', cloth: '#5f8f7a', shade: '#48705f', sash: '#b8433a', beard: '#1d1722' },
   soldier1: { skin: '#a26a44', hair: '#241b20', top: '#35507f', edge: '#d8b777', cloth: '#2a406a', shade: '#22355a', sash: '#d8b777', turban: '#7fa6dc' },
   aged: { skin: '#a8714a', hair: '#e9e4da', top: '#e8dcc2', edge: '#e8d3a0', cloth: '#efe0bf', shade: '#d3bf95', sash: '#8d5a34', beard: 1 },
 };
 
 const sets = (K) => {
-  const { g } = K, S = gitaStage(K, LOOKS), { poly, limb, box, oval, glow, fade, put, wash, lens, person, bow, oil, blaze, tree, hut, cam, stars, ridge, flat, banner } = S;
+  const { g } = K, S = gitaStage(K, LOOKS, 0.38), { poly, limb, box, oval, glow, fade, put, wash, lens, person, bow, oil, blaze, tree, hut, cam, stars, ridge, flat, banner } = S;
   const mod = (x, m = 1) => ((x % m) + m) % m;
   const ox = (x, y, k, now, c = '#efe3cf', d = '#cdbba3', walk = 0) => put(x, y, k, () => { [-18, -11, 13, 20].forEach((u, i) => limb([[u, -20], [u + (walk ? Math.sin(now * 5 + i * 1.7) * 4 : 0), -2]], i % 2 ? c : d, 6)); limb([[-27, -36], [-31, -16 + Math.sin(now * 2) * 2]], d, 2.6); oval(0, -31, 28, 14, c); oval(10, -43, 9, 7, c); oval(31, -40, 10, 8, c); limb([[27, -47], [22, -59]], '#8a6a4a', 2.8); limb([[33, -47], [38, -59]], '#8a6a4a', 2.8); });
   const bird = (x, y, k, now) => { const f = Math.sin(now * 9 + x) * 5; limb([[x - 8 * k, y - f * k], [x, y], [x + 8 * k, y - f * k]], '#f8ecd2', 2 * k); };
@@ -187,10 +183,10 @@ const sets = (K) => {
     },
     /** 车上的一碗水：黑天倒，阿周那喝 */
     sip({ now, p, B }) {
-      const v = cam(p, now); wash(['#54507e', '#a56f86', '#eda671', '#fbd898']);
-      lens(v, 0.12, () => { glow(290, 84, 210, 0.75, '255,232,170'); oval(290, 84, 24, 24, '#fff0c4'); }); lens(v, 0.3, () => { ridge(182, 26, '#9b5c74', 0.011, 1); ridge(188, 14, '#7a4866', 0.017, 4); }); lens(v, 0.62, () => { flat(186, '#b4745a'); flat(200, '#9d6250'); S.armies(now, 1, 0); });
+      const v = cam(p, now); wash(['#2c2350', '#6b3f73', '#d9785a', '#f7c27a']);
+      lens(v, 0.12, () => { glow(S.sun.x, S.sun.y, 210, 0.75, S.sun.light); oval(S.sun.x, S.sun.y, 24, 24, '#ffe9b4'); }); lens(v, 0.3, () => { ridge(182, 26, '#8d4c68', 0.011, 1); ridge(188, 14, '#6d3b5c', 0.017, 4); }); lens(v, 0.62, () => { flat(186, '#a8684f'); flat(200, '#935847'); S.armies(now, 1, 0); });
       lens(v, 1, () => {
-        flat(240, '#7d4b45'); oval(210, 249, 150, 7, 'rgba(40,18,30,.4)');
+        flat(240, '#74433f'); oval(210, 249, 150, 7, 'rgba(40,18,30,.4)');
         S.chariot(now, 1, () => {
           box(248, 196, 30, 18, '#6a2f35', 2); limb([[248, 196], [278, 196]], '#f4cf7d', 2); limb([[272, 197], [306, 190], [368, 176]], '#c2413c', 1.6); bow(217, 210, 76);
           const go = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k)], kh = go([20, -34], [39, -62], p.give);
@@ -239,14 +235,14 @@ const sets = (K) => {
       });
     },
     /** 影子戏：左边坐着看的人，中间一块布，布后面一盏灯 */
-    shadow({ s, now, p }) {
+    shadow({ s, now, p, B }) {
       const v = cam(p, now); wash(['#0f0c2a', '#251a46', '#4a2f58']); lens(v, 0.2, () => stars(0.9, now)); lens(v, 0.45, () => { ridge(204, 26, '#2a1d44', 0.012, 2); for (const x of [-120, 420, 500]) hut(x, 214, 0.8, 0.5); });
       const u = p.up, stand = ramp(u, 0, 0.25), wk = ramp(u, 0.25, 1), wx = lerp(35, 356, wk);
       lens(v, 1, () => {
         flat(224, '#35243c'); glow(424, 150, 150, 1, '190,222,255'); poly([[424, 140], [290, 72], [290, 214]], 'rgba(214,232,255,.16)');
         // 布
         box(118, 62, 6, 166, '#7a5238', 2); box(288, 62, 6, 166, '#7a5238', 2); glow(206, 140, 140, 0.55, '255,226,170'); g.beginPath(); g.moveTo(122, 72); g.quadraticCurveTo(206, 80, 290, 72); g.lineTo(290, 208); g.quadraticCurveTo(206, 214 + Math.sin(now) * 2, 122, 208); g.closePath(); g.fillStyle = '#fbe7bd'; g.fill(); limb([[116, 68], [296, 68]], '#a5703f', 5);
-        const a = mod(now * 0.12), show = (k) => ramp(a, k / 3, k / 3 + 0.03) * (1 - ramp(a, (k + 1) / 3 - 0.03, (k + 1) / 3)), pop = (k, f) => { const o = show(k); if (o < 0.02) return; g.save(); g.translate(0, (1 - o) * 140); f(); g.restore(); }, z = Math.sin(now * 3) * 4;
+        const a = Math.min(0.85, B.at.startsWith('有一个站') ? 1 : s * 0.13), show = (k) => ramp(a, k / 3, k / 3 + 0.03) * (1 - ramp(a, (k + 1) / 3 - 0.03, (k + 1) / 3)), pop = (k, f) => { const o = show(k); if (o < 0.02) return; g.save(); g.translate(0, (1 - o) * 140); f(); g.restore(); }, z = Math.sin(now * 3) * 4;
         g.save(); g.beginPath(); g.rect(124, 74, 164, 132); g.clip();
         pop(0, () => { person('shadeA', 166 + z, 206, { k: 0.98, h1: [30, -62 - z] }); limb([[166 + z + 29, 145 - z], [166 + z + 56, 118 - z]], DARK.skin, 3.4); person('shadeB', 250 - z, 206, { k: 0.98, face: -1, h1: [30, -64 + z] }); limb([[250 - z - 29, 143 + z], [250 - z - 56, 116 + z]], DARK.skin, 3.4); });
         pop(1, () => { person('shadeA', 182, 206, { k: 0.98, lean: 0.16, h1: [27, -56] }); person('shadeB', 232, 206, { k: 0.98, face: -1, lean: 0.16, h1: [27, -56] }); });
@@ -269,8 +265,8 @@ const sets = (K) => {
         box(520, 218, 70, 12, '#6a6488', 4); person('krishna', kx, 218, { k: 1, face: -1, sit: 1, seat: 12, legs: 'cross', h1: [26, -36], rim: 1, breath: Math.sin(now * 1.3) * 0.6 });
         // 病人扶着一堵矮墙
         box(-52, 182, 66, 50, '#6e5f74', 2); box(-56, 176, 74, 9, '#8a7a8c', 2); person('sick', 40, 238, { lean: 0.42, nod: 0.28, step: now * 1.1, h1: [31, -50], h2: [-4, -44] }); limb([[72, 238], [71, 172]], '#b98a54', 3.6);
-        // 求学的：一叠贝叶书
-        person('student', 188, 238, { nod: 0.22, step: now * 1.6, h1: [24, -56], h2: [20, -48] }); for (let n = 0; n < 5; n++) box(196, 190 - n * 4.6, 34, 3.6, n % 2 ? '#e8d3a0' : '#c9a868', 1); limb([[213, 194], [213, 170]], '#b8433a', 1.6); { const y = 116 + Math.sin(now * 1.2) * 2; for (let n = 0; n < 3; n++) { g.beginPath(); for (let i = 0; i <= 40; i++) { const t = (i / 40) * TAU * 2, r = 9 + n * 2; const x = 194 + Math.cos(t + n + now * 0.4) * r * 1.3, yy = y - 4 + Math.sin(t * 1.5 + n * 1.7 - now * 0.3) * r; i ? g.lineTo(x, yy) : g.moveTo(x, yy); } g.strokeStyle = 'rgba(206,190,240,.7)'; g.lineWidth = 1.6; g.stroke(); } }
+        // 求学的：抓着头
+        person('student', 188, 238, { nod: 0.26, step: now * 1.6, h1: [9 + Math.sin(now * 6) * 1.4, -104], h2: [14, -44] });
         // 求财的：钱袋倒过来，什么也没有
         person('trader', 306, 238, { nod: 0.3, h1: [30, -58], h2: [9, -44] }); { const w = Math.sin(now * 3) * 0.12; put(337, 182, 1, () => { limb([[-6, 0], [6, 0]], '#e2b45a', 3); poly([[-6, 0], [6, 0], [13, 15], [9, 25], [-9, 25], [-13, 15]], '#8a5a3c'); oval(0, 25, 9, 3, '#3a2430'); }, w); }
         person('knower', 462, 238, { sit: 1, seat: 11, legs: 'cross', nod: 0.02, rim: p.one * 1.1, rimC: '120,186,255', breath: Math.sin(now * 1.3) * 0.6 });

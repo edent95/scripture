@@ -1,7 +1,7 @@
 // 《犹大书》的画面：传下来的火把、混进来的人、米迦勒、暗礁、没有水的云、连根拔起的树、狂浪、流荡的星、从火里抢出来的人。
 // 光色：犹大 淡青 '134,206,214'；收信的人 蓝白；混进来的人 灰里带暗红；米迦勒 暖白；魔鬼 = 散开的黑烟，没有样子；耶稣与上帝 金。
 import { L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
-import { exodusProps } from './exodus-1.js';
+import { exodusProps } from './legacy/exodus-1.js';
 import { censer } from './2corinthians-2.js';
 import { CLAY, EVIL, GREY, LEAF, RND, STONE, WARM, WOOD, flock, peterKit } from './1peter-1.js';
 import { stoneKit } from './1peter-2.js';

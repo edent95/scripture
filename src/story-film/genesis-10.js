@@ -3,7 +3,7 @@
 // 各说各的语言 = 说话的弧线样子不同（圆的、折线的、点的、波浪的），第 11 章沿用：tongues(K)。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { LEAF, WOODC, arks } from './genesis-kit.js';
-import { HAM, JAPH, RND, SHEM, clan } from './genesis-9.js';
+import { HAM, JAPH, RND, SHEM, clan } from './legacy/genesis-9.js';
 
 export const NIMROD = '238,118,66', BRICK = '232,196,150';
 

@@ -1,7 +1,7 @@
 // 《约翰一书》第 4 章的画面：察验各样的灵、上帝就是爱、从来没有人见过上帝、爱里没有惧怕、看得见的弟兄。
 // 光色与布景照第 1 章（johnKit）和第 2 章（things）。
 import { L, LAMP, PALE, R, cl, lerp, makeFilm, ramp } from './kit.js';
-import { STONE, WOOD } from './luke-1.js';
+import { STONE, WOOD } from './legacy/luke-1.js';
 import { CLAY, EVIL, GREY, LEAF, RND, WARM, WRITER, flock, johnKit } from './1john-1.js';
 import { things } from './1john-2.js';
 
