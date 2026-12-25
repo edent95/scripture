@@ -7,8 +7,8 @@
 //   B.stand(x, y, k, now, { panels, wheels, basin, a })           一个有轮的盆座连铜盆；轮子底在 y（宽 4 肘、高约 6 肘）
 //   B.bull(x, y, k, dir)                                          一头铜牛，侧面
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { EGYPTQUEEN, HURAM, STONE, WOOD } from './1kings-1.js';
-import { BRASS, CEDAR, temple1 } from './1kings-6.js';
+import { EGYPTQUEEN, HURAM, STONE, WOOD } from './legacy/1kings-1.js';
+import { BRASS, CEDAR, temple1 } from './legacy/1kings-6.js';
 import { tabernacle } from './exodus-26.js';
 
 const RND = (() => { const r = seeded(7707); return Array.from({ length: 1200 }, () => r()); })();

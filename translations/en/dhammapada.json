@@ -461,8 +461,8 @@
      "cmp": [
       {
        "w": "puññapāpapahīnassa",
-       "note": "「舍弃了福与恶」：阿罗汉的行为不再造业，所以连福德也「舍」了。白话「超越了善和恶」、英文 left behind both merit and evil 照字面。古译反而写「福能遏恶」，意思相反。",
-       "en": "\"Having abandoned both merit and evil\": an arahant's actions no longer create kamma, so even merit is left behind. The plain Chinese 超越了善和恶 (\"gone beyond good and evil\") and the English follow the letter. The classical Chinese has 福能遏恶 (\"merit can hold back evil\"), almost the opposite."
+       "note": "「舍弃了福与恶」：阿罗汉的行为不再造业，所以连福德也「舍」了。白话「把福和恶都舍下了」、英文 left behind both merit and evil 照字面。古译反而写「福能遏恶」，意思相反。",
+       "en": "\"Having abandoned both merit and evil\": an arahant's actions no longer create kamma, so even merit is left behind. The plain Chinese 把福和恶都舍下了 (\"has let go of both merit and evil\") and the English follow the letter. The classical Chinese has 福能遏恶 (\"merit can hold back evil\"), almost the opposite."
       }
      ]
     },
@@ -1194,7 +1194,7 @@
      "cmp": [
       {
        "w": "makkho",
-       "note": "makkha 是「抹煞别人的好处、贬低别人」。白话「虚伪」不太准确；英文 contempt 较近。",
+       "note": "makkha 是「抹煞别人的好处、贬低别人」。白话写「对别人的贬低」，英文写 contempt。",
        "en": "Makkha means \"belittling others' good qualities, disparagement.\" The plain Chinese 虚伪 (xūwěi, \"hypocrisy\") is not quite accurate; the English \"contempt\" is closer."
       }
      ]
@@ -1249,8 +1249,8 @@
      "cmp": [
       {
        "w": "tiṇṇaṁ aññataraṁ yāmaṁ",
-       "note": "yāma 字面是「夜里的一更」，一夜分三更。注释家解作人生的三个阶段：少年、中年、老年。白话直接写「一生的三个阶段」，英文照字面写 three watches。",
-       "en": "Yāma literally means \"a watch of the night,\" the night being divided into three. The commentators read it as the three stages of life: youth, middle age, old age. The plain Chinese says 一生的三个阶段 (\"the three stages of life\") outright; the English keeps the literal \"three watches.\""
+       "note": "yāma 字面是「夜里的一更」，一夜分三更。注释家解作人生的三个阶段：少年、中年、老年。白话写「一夜分三段」，在括号里带出人生三个阶段的比喻；英文照字面写 three watches。",
+       "en": "Yāma literally means \"a watch of the night,\" the night being divided into three. The commentators read it as the three stages of life: youth, middle age, old age. The plain Chinese says 一夜分三段 (\"a night has three parts\") and mentions the stages of life in brackets; the English keeps the literal \"three watches.\""
       }
      ]
     },
@@ -1381,8 +1381,8 @@
      "cmp": [
       {
        "w": "sotāpatti",
-       "note": "sotāpatti「入流」：第一次见到涅槃，从此进入通往解脱的水流，不会再退。中文「入流果」、英文 stream-entry 都照字面，没有解释是什么流。",
-       "en": "Sotāpatti, \"stream-entry,\" is the first glimpse of nibbāna, after which one has entered the current that leads to liberation and cannot fall back. The Chinese 入流果 (rùliú guǒ, \"fruit of entering the stream\") and the English \"stream-entry\" are both literal and don't explain what the stream is."
+       "note": "sotāpatti「入流」：第一次见到涅槃，从此进入通往解脱的水流，不会再退。中文「入流果」、英文 stream-entry 都照字面；白话在括号里补了一句「刚踏进觉悟之流的成就」。",
+       "en": "Sotāpatti, \"stream-entry,\" is the first glimpse of nibbāna, after which one has entered the current that leads to liberation and cannot fall back. The Chinese 入流果 (rùliú guǒ, \"fruit of entering the stream\") and the English \"stream-entry\" are both literal; the plain Chinese adds in brackets that it is the attainment of having just stepped into the stream of awakening."
       }
      ]
     }
@@ -1840,7 +1840,7 @@
      "cmp": [
       {
        "w": "alīnena",
-       "note": "a-līna「不退缩、不懈怠的」。白话写「不执著」，跟原文不合；英文 not sluggish 较贴原文。",
+       "note": "a-līna「不退缩、不懈怠的」。白话写「不退缩懈怠」，英文写 not sluggish。",
        "en": "A-līna means \"not shrinking, not sluggish.\" The plain Chinese 不执著 (\"not clinging\") doesn't match the Pali; the English \"not sluggish\" is closer."
       }
      ]
@@ -2166,8 +2166,8 @@
      "cmp": [
       {
        "w": "mātaraṁ pitaraṁ hantvā",
-       "note": "这两偈是谜语：母亲是渴爱，父亲是「我慢」，两位国王是常见和断见，国家和官员是六根六境与对它们的贪着，第五个「老虎」是疑盖（或五盖）。这里的「婆罗门」指已断尽烦恼的阿罗汉。白话只在括号里点了「修行完成的人」，英文正文照字面，谜底写在注里。",
-       "en": "These two verses are a riddle: the mother is craving, the father is conceit, the two kings are the views of eternalism and annihilationism, the kingdom with its officials is the senses and their objects with the attachment to them, and the fifth, \"the tiger,\" is the hindrance of doubt (or the five hindrances). The \"brahmin\" here is an arahant. The plain Chinese hints only at \"one who has completed the practice\" in brackets; the English text stays literal and the answer is given in this note."
+       "note": "这两偈是谜语：母亲是渴爱，父亲是「我慢」，两位国王是常见和断见，国家和官员是六根六境与对它们的贪着，第五个「老虎」是疑盖（或五盖）。这里的「婆罗门」指已断尽烦恼的阿罗汉。白话在括号里点出了母亲、父亲和「修行完成的人」，其余没有解；英文正文照字面，谜底写在注里。",
+       "en": "These two verses are a riddle: the mother is craving, the father is conceit, the two kings are the views of eternalism and annihilationism, the kingdom with its officials is the senses and their objects with the attachment to them, and the fifth, \"the tiger,\" is the hindrance of doubt (or the five hindrances). The \"brahmin\" here is an arahant. The plain Chinese explains the mother, the father and the brahmin (\"one who has completed the practice\") in brackets and leaves the rest unexplained; the English text stays literal and the answer is given in this note."
       }
      ]
     },
@@ -2253,8 +2253,8 @@
      "cmp": [
       {
        "w": "apuññalābhaṁ",
-       "note": "a-puñña-lābha「得到非福」，就是造下了恶业。白话写「得到恶报」，把「造业」说成了「受报」；英文 a gain of demerit 照字面。",
-       "en": "A-puñña-lābha, \"a gain of demerit,\" means making bad kamma. The plain Chinese 得到恶报 (\"receiving evil retribution\") turns making kamma into receiving its result; the English \"a gain of demerit\" stays literal."
+       "note": "a-puñña-lābha「得到非福」，就是造下了恶业。白话写「造下恶业（非福）」；英文 a gain of demerit 照字面。",
+       "en": "A-puñña-lābha, \"a gain of demerit,\" means making bad kamma. The plain Chinese writes 造下恶业（非福） (\"making bad kamma, demerit\"); the English \"a gain of demerit\" stays literal."
       }
      ]
     },
@@ -2439,8 +2439,8 @@
      "cmp": [
       {
        "w": "chattiṁsati sotā",
-       "note": "「三十六条水流」，注释家解作十八种渴爱（对六根、六境、六识）乘以内外两种。白话、英文都照字面，没有展开。",
-       "en": "\"Thirty-six streams\": the commentators explain them as eighteen kinds of craving (for the six senses, six objects and six consciousnesses), times two, internal and external. The plain Chinese and the English stay literal without unpacking it."
+       "note": "「三十六条水流」，注释家解作十八种渴爱（对六根、六境、六识）乘以内外两种。白话在括号里点出是「渴爱的三十六种流向」，英文照字面，都没有逐条展开。",
+       "en": "\"Thirty-six streams\": the commentators explain them as eighteen kinds of craving (for the six senses, six objects and six consciousnesses), times two, internal and external. The plain Chinese says in brackets that they are the thirty-six directions of craving; the English stays literal. Neither lists them."
       }
      ]
     },
@@ -2462,7 +2462,7 @@
      "cmp": [
       {
        "w": "ākaṅkhanta",
-       "note": "本站底本这一句没有 bhikkhu「比丘」，白话加了「比丘」；别的版本有作 bhikkhu ākaṅkhī virāgam attano 的。英文照底本写 one who longs。",
+       "note": "本站底本这一句没有 bhikkhu「比丘」；别的版本有作 bhikkhu ākaṅkhī virāgam attano 的。英文照底本写 one who longs。",
        "en": "This edition has no bhikkhu in this line, yet the plain Chinese adds 比丘 (bǐqiū, \"monk\"); some other editions read bhikkhu ākaṅkhī virāgam attano. The English follows this edition with \"one who longs.\""
       }
      ]
@@ -2473,7 +2473,7 @@
      "cmp": [
       {
        "w": "nibbanatho vanādhimutto",
-       "note": "又是 vana「树林／欲望」的双关（见第 283 偈）：离开了欲望的林子，心又倾向欲望，跑回去。这一偈注释家讲的是一位还俗的比丘。白话「心倾向林外的自由」和原文不太合：vanādhimutto 是「倾心于林子」。英文 drawn to the forest 照原文。",
+       "note": "又是 vana「树林／欲望」的双关（见第 283 偈）：离开了欲望的林子，心又倾向欲望，跑回去。这一偈注释家讲的是一位还俗的比丘。vanādhimutto 是「倾心于林子」，白话写「一心向往（修行的）林间」，英文写 drawn to the forest。",
        "en": "Another pun on vana, \"forest / desire\" (see verse 283): having left the forest of desire, the mind leans back toward it and runs back. The commentarial story is about a monk who returned to lay life. The plain Chinese 心倾向林外的自由 (\"the mind inclines to freedom outside the forest\") doesn't quite fit: vanādhimutto means \"drawn to the forest.\" The English \"drawn to the forest\" follows the Pali."
       }
      ]
@@ -2639,8 +2639,8 @@
      "cmp": [
       {
        "w": "pañca",
-       "note": "这一偈是个数字谜：注释家说，要斩断的五样是五下分结，要舍弃的五样是五上分结，要修习的五样是信、精进、念、定、慧五根，五种执著是贪、瞋、痴、慢、见。白话、英文都照字面，答案写在注里。",
-       "en": "This verse is a number puzzle. According to the commentators, the five to cut off are the five lower fetters, the five to give up are the five higher fetters, the five to develop are the five faculties (faith, energy, mindfulness, concentration, wisdom), and the five attachments are greed, hatred, delusion, conceit and views. The plain Chinese and the English stay literal; the answers are given here."
+       "note": "这一偈是个数字谜：注释家说，要斩断的五样是五下分结，要舍弃的五样是五上分结，要修习的五样是信、精进、念、定、慧五根，五种执著是贪、瞋、痴、慢、见。白话在括号里补了前三组，最后的五种执著没有列；英文照字面。",
+       "en": "This verse is a number puzzle. According to the commentators, the five to cut off are the five lower fetters, the five to give up are the five higher fetters, the five to develop are the five faculties (faith, energy, mindfulness, concentration, wisdom), and the five attachments are greed, hatred, delusion, conceit and views. The plain Chinese fills in the first three groups in brackets but does not list the five attachments; the English stays literal."
       }
      ]
     },

@@ -1,8 +1,8 @@
 // 《民数记》第 34 章故事版的画面：迦南地的四界。不画地图：站在每一处的地上看，一条金线贴着山、谷、海岸走过去，走满一圈。
 // 摩西 金加一根杖，以利亚撒 珊瑚橙，约书亚 天蓝，迦勒 浅橙；各支派用 numbers-1 的颜色。上帝只有光。
 import { GOLD, L, LAMP, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, SAND, STRAW, WOOD } from './exodus-1.js';
-import { joshuaProps } from './joshua-1.js';
+import { CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { joshuaProps } from './legacy/joshua-1.js';
 import { TRIBES } from './numbers-1.js';
 import { yearProps } from './numbers-28.js';
 

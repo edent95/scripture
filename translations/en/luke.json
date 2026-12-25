@@ -1168,8 +1168,8 @@
      "cmp": [
       {
        "w": "Anthrōpe",
-       "note": "原文的称呼是「人啊」，白话写「朋友」；马可福音 2:5 这里是「孩子」。和合本没有译出这个称呼，补了「对瘫子」。",
-       "en": "The Greek address is \"Man\"; the plain Chinese writes 朋友 (péngyou, \"friend\"). Mark 2:5 has \"Child\" here. The Union Version leaves the address out and supplies 对瘫子 (duì tānzi, \"to the paralytic\")."
+       "note": "原文的称呼就是「人啊」，白话照着写；马可福音 2:5 这里是「孩子」。和合本没有译出这个称呼，补了「对瘫子」。",
+       "en": "The Greek address is simply \"Man,\" and the plain Chinese keeps it: 人啊 (rén a, \"man\"). Mark 2:5 has \"Child\" here. The Union Version leaves the address out and supplies 对瘫子 (duì tānzi, \"to the paralytic\")."
       }
      ]
     },
@@ -2864,7 +2864,7 @@
     },
     {
      "h": "8bb59a64",
-     "en": "But nothing is covered up that will not be uncovered, and hidden that will not be known."
+     "en": "But nothing is covered up that will not be uncovered, and nothing is hidden that will not be known."
     },
     {
      "h": "ee637703",
@@ -4158,7 +4158,7 @@
     },
     {
      "h": "68a48b42",
-     "en": "And they told him, “Jesus the Nazorean is passing by.”"
+     "en": "And they told him, “Jesus the Nazarene is passing by.”"
     },
     {
      "h": "6589f3fd",
@@ -4212,12 +4212,12 @@
     },
     {
      "h": "8494e783",
-     "en": "And running on ahead, he climbed up into a sycamore tree to see him, for he was about to pass that way.",
+     "en": "And running on ahead, he climbed up into a sycamore-fig tree to see him, for he was about to pass that way.",
      "cmp": [
       {
        "w": "sykomorean",
-       "note": "原文指的是一种枝干低、容易爬的无花果类的树，和第 17 章第 6 节的「桑树」（sykaminos）不是同一个词；和合本两处都译「桑树」，白话跟着写。",
-       "en": "The Greek names a low-branched, easily climbed tree of the fig family; it is not the same word as the \"mulberry tree\" (sykaminos) of 17:6. The Union Version writes 桑树 (sāngshù, \"mulberry tree\") in both places, and the plain Chinese follows it."
+       "note": "原文指的是一种枝干低、容易爬的无花果类的树，和第 17 章第 6 节的「桑树」（sykaminos）不是同一个词；和合本两处都译「桑树」，白话这里写「野无花果树」，把两种树分开。",
+       "en": "The Greek names a low-branched, easily climbed tree of the fig family; it is not the same word as the \"mulberry tree\" (sykaminos) of 17:6. The Union Version writes 桑树 (sāngshù, \"mulberry tree\") in both places; the plain Chinese keeps the two trees apart and writes 野无花果树 (yě wúhuāguǒ shù, \"wild fig tree\") here."
       }
      ]
     },
@@ -4326,7 +4326,7 @@
     },
     {
      "h": "0437b5ae",
-     "en": "And it happened, when he drew near to Bethphage and Bethany, at the mountain called Olivet, that he sent two of the disciples,"
+     "en": "And it happened, when he drew near to Bethphage and Bethany, at the mountain called the Mount of Olives, that he sent two of the disciples,"
     },
     {
      "h": "60baa5ea",
@@ -4808,7 +4808,7 @@
     },
     {
      "h": "b4851415",
-     "en": "And during the days he was teaching in the temple, but at night he went out and lodged on the mount called Olivet."
+     "en": "And during the days he was teaching in the temple, but at night he went out and lodged on the mountain called the Mount of Olives."
     },
     {
      "h": "fc75c1b1",
@@ -5237,7 +5237,7 @@
     },
     {
      "h": "dd723a8f",
-     "en": "I will therefore discipline him and release him.”"
+     "en": "I will therefore have him beaten and release him.”"
     },
     {
      "h": "1b93795b",
@@ -5268,7 +5268,7 @@
     },
     {
      "h": "881ab84b",
-     "en": "And he said to them a third time, “Why, what evil has this man done? I found in him no guilt deserving death; I will therefore discipline him and release him.”"
+     "en": "And he said to them a third time, “Why, what evil has this man done? I found in him no guilt deserving death; I will therefore have him beaten and release him.”"
     },
     {
      "h": "17edc5e3",

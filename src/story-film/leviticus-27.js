@@ -2,7 +2,7 @@
 // 银子一块块数得出来：coins() 一格 = 一舍客勒，五十就是五十块。
 // 光色照全书：祭司 橙，许愿的人 蓝白，妇人 淡粉，老人 月白，摩西 金加杖；归了上帝的东西 = 罩着一圈金光。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, RED, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { OLD, ROSE, landProps } from './leviticus-19.js';
 
 const RND = (() => { const r = seeded(2727); return Array.from({ length: 900 }, () => r()); })();

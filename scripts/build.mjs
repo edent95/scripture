@@ -103,6 +103,7 @@ const T = {
     story: {
       btn: '故事版', stage: '跟着正文演的画面：读到哪一段，就演到哪里', exit: '关掉故事版，回到白话',
       note: '故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。',
+      told: '这一章是把经文讲成故事。引号里的话都是这一章的经文，一字不改；动作、场面、没说出口的心思，还有没名字的旁人，是改编时加的；圆括号里是背景。要看原话，点每一幕下面的「对照」。',
       ref: (a, b) => `对照第 ${a === b ? a : `${a}–${b}`} 节 →`,
       shelf: '看故事', shelfSub: '字往下滑，画面跟着演。',
     },
@@ -166,6 +167,7 @@ const T = {
     story: {
       btn: 'Story', stage: 'A picture that plays along with the text: it acts out whichever passage you are reading', exit: 'Close the story and go back to the translation',
       note: 'The story is a retelling, not a translation. Everything that happens and everything anyone says comes from this chapter; background we added is in parentheses. For the exact words, use the verse link under each scene.',
+      told: 'This chapter is told as a story. Every line in quotation marks is this chapter’s own text, unchanged. The gestures, the scenes, the unspoken thoughts and the unnamed bystanders were added in the telling, and notes in brackets give background. For the text itself, use the link under each scene.',
       ref: (a, b) => `Read ${a === b ? `verse ${a}` : `verses ${a}–${b}`} →`,
       shelf: 'Watch a story', shelfSub: 'Scroll the words and the picture plays along.',
     },
@@ -935,6 +937,9 @@ export function retellOf(b, ch) {
   return scenes;
 }
 
+/** 这一章是「讲成故事」的写法（有动作、场面、心思），页面上的说明不同 */
+const toldOf = (b, ch) => storyCache.get(b.slug)?.chapters.find((c) => c.no === chNo(b, b.chapters.indexOf(ch)))?.told;
+
 /** 英文故事版；没有就返回 null（英文页不出按钮） */
 export function retellEnOf(b, ch) {
   const key = `en/${b.slug}`;
@@ -974,7 +979,7 @@ export function checkScenes(b, ch, scenes) {
     const plain = ch.verses.slice(sc.from - 1, sc.to).map((v) => v.zh.replace(/（[^（）]*）/g, '')).join('').replace(/[「」『』]/g, '');
     for (const p of sc.paras) {
       for (const q of p.match(/「[^」]*」/g) ?? []) {
-        for (const piece of q.replace(/[「」『』]/g, '').split(/[。！？]/).filter((x) => x.length > 1)) {
+        for (const piece of q.replace(/[「」『』]/g, '').split(/[。！？]/).map((x) => x.replace(/^，|，$/g, '')).filter((x) => x.length > 1)) { // 引到半句,引号里收一个逗号可以(英文版同一条)
           if (!plain.includes(piece)) throw new Error(`${b.slug} 第 ${ch.no} 章故事版：「${piece}」不在第 ${sc.from}–${sc.to} 节的白话里（对话不许编）`);
         }
       }
@@ -1016,7 +1021,7 @@ function retellHtml(b, ch, scenes, lang) {
 <article class="retell" id="retell" aria-label="${t.btn}" hidden>${film ? `
   <div class="retell-stage" data-film="${film.id}" role="img" aria-label="${esc(t.stage)}"><canvas aria-hidden="true"></canvas></div>
   <button type="button" class="retell-exit" aria-label="${t.exit}"><span aria-hidden="true">×</span></button>` : ''}
-  <p class="retell-note">${t.note}</p>${scenes
+  <p class="retell-note">${toldOf(b, ch) ? t.told : t.note}</p>${scenes
     .map(
       (sc, i) => `
   <section class="retell-scene">

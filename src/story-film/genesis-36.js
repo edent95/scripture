@@ -4,16 +4,16 @@
 // 第 37、38 章共用的零件在 kin(K)：红砂岩、山上的小城、弓、一家人走路的队伍、各人的光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { WOODC } from './genesis-kit.js';
-import { CLAY } from './genesis-2.js';
-import { plain } from './genesis-18.js';
-import { josephProps } from './genesis-39.js';
+import { CLAY } from './legacy/genesis-2.js';
+import { plain } from './legacy/genesis-18.js';
+import { josephProps } from './legacy/genesis-39.js';
 
 export const ESAU = '240,96,78', JACOB = '255,176,84', HORI = '140,216,158', ROCKL = '240,166,126';
 const WIVES = ['250,206,150', '160,232,206', '210,180,248'], MIDIAN = '206,160,140';
 export const RND = (() => { const q = seeded(3607); return Array.from({ length: 900 }, q); })();
 
-/** 一座红砂岩的样子：几个直壁圆顶挤在一起。[横 -0.5 到 0.5, 高 0 到 1] */
-const growCrag = (seed) => { const q = seeded(seed), D = [[(q() - 0.5) * 0.2, 0.2 + q() * 0.06, 1]]; for (let n = 0; n < 5; n++) { const e = n % 2 ? 1 : -1, r = 0.1 + q() * 0.08; D.push([e * (0.14 + n * 0.055 + q() * 0.05), r, 0.86 - n * 0.12 - q() * 0.1]); } const P = []; for (let n = 0; n <= 56; n++) { const u = n / 56 - 0.5; let v = 0.34 + 0.1 * Math.sin(u * 13 + seed); for (const [c, r, h] of D) { const d = Math.abs((u - c) / r); if (d < 1) v = Math.max(v, h * (1 - d ** 3.2) ** 0.62); } v = Math.min(v, (0.5 - Math.abs(u)) * 4.2); P.push([u, v]); } return { P, cracks: Array.from({ length: 11 }, () => [(q() - 0.5) * 0.8, 0.16 + q() * 0.5, 0.12 + q() * 0.22]) }; };
+/** 一座红砂岩的样子：几块平顶、斜肩、有棱角的石台挤在一起。[横 -0.5 到 0.5, 高 0 到 1] */
+const growCrag = (seed) => { const q = seeded(seed), D = [[(q() - 0.5) * 0.2, 0.2 + q() * 0.06, 1]]; for (let n = 0; n < 5; n++) { const e = n % 2 ? 1 : -1, r = 0.1 + q() * 0.08; D.push([e * (0.14 + n * 0.055 + q() * 0.05), r, 0.86 - n * 0.12 - q() * 0.1]); } const P = []; for (let n = 0; n <= 56; n++) { const u = n / 56 - 0.5; let v = 0.34 + 0.1 * Math.sin(u * 13 + seed); for (const [c, r, h] of D) { const d = Math.abs((u - c) / r); if (d < 1.25) v = Math.max(v, Math.min(h - 0.07 * ((u - c) / r + 1) * (seed % 2 ? 1 : 0.5), h * (1.25 - d) / 0.55)); } v = Math.min(v, (0.5 - Math.abs(u)) * 4.2); P.push([u, v]); } return { P, cracks: Array.from({ length: 11 }, () => [(q() - 0.5) * 0.8, 0.16 + q() * 0.5, 0.12 + q() * 0.22]) }; };
 const CRAGS = [361, 3622, 36333, 4041, 515].map(growCrag);
 
 export function kin(K) {
@@ -66,6 +66,9 @@ const sets = (K) => {
   const A = kin(K), { J, bow, camp, crag, esau, fire, folk, garden, gone, haze, hold, jacob, king, longTent, ox, see, seir, shape, sheep, sun, tent, walk, who } = A;
   const along = (P) => { const D = P.slice(1).map((b, n) => Math.hypot(b[0] - P[n][0], b[1] - P[n][1])), S = D.reduce((a, b) => a + b, 0); return (q) => { let d = cl(q) * S; for (let n = 0; n < D.length; n++) { if (d <= D[n] || n === D.length - 1) { const k = Math.min(1, d / D[n]); return [lerp(P[n][0], P[n + 1][0], k), lerp(P[n][1], P[n + 1][1], k)]; } d -= D[n]; } }; };
   const son = (x, y, now, r = 4.6, a = 1) => { light(x, y, r * (1 + 0.05 * Math.sin(now * 2 + x)), ESAU, a); ring(x, y, r + 3.4, ESAU, 0.55 * a, 0.9); };
+  /** 一段砂岩山崖：平顶或斜顶、有棱角、底宽顶窄（高瘦圆头的岩柱会看成别的） */
+  const scarp = (x, y, w, h, v) => { const P = [[[-0.5, 0], [-0.43, 0.3], [-0.36, 0.34], [-0.31, 0.72], [-0.24, 0.76], [-0.21, 1], [0.13, 0.95], [0.17, 0.78], [0.27, 0.74], [0.33, 0.4], [0.42, 0.34], [0.5, 0]], [[-0.5, 0], [-0.42, 0.42], [-0.33, 0.47], [-0.28, 0.86], [0.04, 1], [0.1, 0.8], [0.24, 0.76], [0.3, 0.44], [0.41, 0.38], [0.5, 0]], [[-0.5, 0], [-0.41, 0.34], [-0.3, 0.4], [-0.25, 0.7], [-0.1, 0.74], [-0.06, 0.96], [0.25, 1], [0.31, 0.62], [0.4, 0.55], [0.5, 0]]][v].map(([a, b]) => [x + a * w, y - b * h]), body = () => { path(P); g.closePath(); }, q = g.createLinearGradient(0, y - h, 0, y); q.addColorStop(0, '#8a483e'); q.addColorStop(1, '#422830'); body(); g.fillStyle = q; g.fill();
+    g.save(); body(); g.clip(); for (let n = 1; n < 8; n++) { const yy = y - h * n * 0.13; path([[x - w / 2, yy + 3], [x - w * 0.2, yy - 1], [x + w * 0.1, yy + 2], [x + w / 2, yy - 2]]); ink('240,160,120', n % 3 ? 0.18 : 0.36, n % 3 ? 0.8 : 1.4); } for (let n = 0; n < 13; n++) { const u = x + (RND[n + v * 20] - 0.5) * w * 0.86, b = y - h * (0.12 + RND[n + 40 + v * 20] * 0.6); path([[u, b], [u + 2, b - h * 0.1], [u - 1, b - h * 0.2]]); ink('30,18,30', 0.6, 1.2); } g.restore(); path(P); ink('240,160,120', 0.9, 1.2); };
   /** 手里的长杖：族长的记号 */
   const rod = (x, y, k, a = 1) => see(a, () => { g.beginPath(); g.moveTo(x + 9 * k, y + 8 * k); g.lineTo(x + 8 * k, y - 11 * k); g.bezierCurveTo(x + 8 * k, y - 17 * k, x + 14 * k, y - 17 * k, x + 13.4 * k, y - 11 * k); ink(WOODC, 1, 1.9 * k); });
   const chief = (x, y, now, a = 1, k = 1, c = ESAU) => { if (a <= 0.01) return; rod(x, y, k, a); light(x, y, 5 * k, c, a); ring(x, y, 9 * k, c, 0.6 * a, 1); };
@@ -118,7 +121,7 @@ const sets = (K) => {
     },
     three({ now, p }) {
       // 夜里，三座高高的红岩。三点红光从母亲的光旁边走开，各到一座山脚下点起火
-      const k = p.on; seir(now, { y: 196, night: 1, h: 40 }); moon(54, 40, 0.9); const T = [[84, 236, 134, 146, 1], [204, 230, 130, 172, 0], [322, 236, 136, 134, 3]]; for (const [x, y, w, h, v] of T) crag(x, y, w, h, v); const M = [[34, 252], [140, 246], [358, 250]]; M.forEach(([mx, my], n) => { const a = ease(cl(k * 1.5 - n * 0.2)), F = along([[200, 262], [lerp(200, mx, 0.35), 254 + n * 3], [lerp(200, mx, 0.7), 262 - n * 4], [mx, my]]); for (let u = 0; u < a; u += 0.045) { const [x, y] = F(u); ell(x, y + 5, 1.6, 1); fill(`rgba(${ESAU},0.85)`); } const t = ramp(a, 0.92, 1); if (t > 0.01) fire(mx + 17, my + 2, 0.72 * t, now); const [x, y] = F(a); son(x, y - 3, now, 5.6); }); who(WIVES[1], 200, 262, now, 1, 6.4, 1);
+      const k = p.on; seir(now, { y: 196, night: 1, h: 40 }); moon(54, 40, 0.9); for (const [x, y, w, h, v] of [[-250, 232, 250, 84, 1], [-86, 234, 230, 104, 2], [500, 234, 250, 100, 1], [690, 232, 240, 82, 0], [204, 230, 236, 128, 0], [66, 236, 216, 100, 1], [336, 236, 220, 92, 2]]) scarp(x, y, w, h, v); const M = [[34, 252], [140, 246], [358, 250]]; M.forEach(([mx, my], n) => { const a = ease(cl(k * 1.5 - n * 0.2)), F = along([[200, 262], [lerp(200, mx, 0.35), 254 + n * 3], [lerp(200, mx, 0.7), 262 - n * 4], [mx, my]]); for (let u = 0; u < a; u += 0.045) { const [x, y] = F(u); ell(x, y + 5, 1.6, 1); fill(`rgba(${ESAU},0.85)`); } const t = ramp(a, 0.92, 1); if (t > 0.01) fire(mx + 17, my + 2, 0.72 * t, now); const [x, y] = F(a); son(x, y - 3, now, 5.6); }); who(WIVES[1], 200, 262, now, 1, 6.4, 1);
     },
     chiefs({ now, p }) {
       // 天亮了。十四个台地，每个台地上立起一点拿杖的红光，脚下聚起自己的一小群人

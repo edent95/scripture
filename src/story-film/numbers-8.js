@@ -2,7 +2,7 @@
 // 摩西 金加一根杖，亚伦与儿子 橙，利未人 淡紫，以色列人 蓝白。上帝没有样子，只有光。
 // 剃身不画；按手 = 一缕光从这一群传到那一群；献上 = 整群光随着亚伦左右摇一摇；宰杀不画，只有坛上的火和烟。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { LEVI } from './numbers-1.js';
 import { camp12 } from './numbers-2.js';
 

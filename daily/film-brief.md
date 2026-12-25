@@ -7,6 +7,7 @@
 1. `docs/story-film.md` 全部（画面的规则都在那里），再读 `AGENTS.md` 的「内容规矩」「故事版」两节。
 2. `src/story-film/kit.js`：画笔、天、海、城、陶罐、放映规矩。
 3. 一份样板的正文和画面：没有情节的章看 `src/story-film/tao-te-ching-11.js` 和 `translations/story/tao-te-ching.json`；有情节的章看 `src/story-film/ruth-4.js` 和 `translations/story/ruth.json`。同一本书已经有画面的，先看那一份，颜色和光的说法要一致。
+   这本书别的章在 `translations/story/<slug>.json` 里带 `"told": 1`（「讲成故事」的写法）、而你这一章也有情节的，改照 `docs/told-story.md` 写，这一章也带 `"told": 1`；和本文件冲突的地方（能不能画人、几刻）以那一份为准。已经写好的章不要重写。
 4. 这一章的白话：`content/<slug>.json`（全部读完再动手），古译与注释帮你弄懂意思。
 
 ## 要交的东西（三样，少一样这一章就不收）

@@ -2,7 +2,7 @@
 // 谁是哪种光：我（发愿的人）= 蓝白光，带一圈柔光，最后得到授记、救度众生时渐渐变成金光；佛 = 莲花座上的金光；阿弥陀佛 = 橙金光，在左边（西方）；
 // 普贤 = 大的白金光坐莲花；文殊 = 白金光坐蓝莲花；众生 = 小金点；指路的朋友 = 青绿；魔 = 红黑的烟与红点。布景照 amitabha-sutra-1.js 的 landProps。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, seeded, makeFilm } from './kit.js';
-import { BLUE, BODHI, FIRE, JADE, KING, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BLUE, BODHI, FIRE, JADE, KING, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 const AMI = '255,206,128', ROSE = '244,150,120';
 // 下面这组布景零件照抄自 amitabha-sutra-1.js（改那边时这里也要看一眼）

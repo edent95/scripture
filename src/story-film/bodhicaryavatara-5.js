@@ -24,7 +24,7 @@ export const BEATS = [
   { at: '漏罐子', set: 'leak', dur: 7.5, p: {} },
   { at: '一伙强盗', set: 'thief', dur: 7.5, p: {} },
   { at: '什么也挡不住', set: 'seen', dur: 7, p: {} },
-  { at: '就算走开也会再回来', set: 'watch', dur: 7.5, p: {} },
+  { at: '也不会再走开', set: 'watch', dur: 7.5, p: {} },
   { at: '稳稳待着', set: 'wood', dur: 7, p: {} },
   { at: '目光要一直朝下', set: 'gaze', dur: 7.5, p: {} },
   { at: '大柱子', set: 'post', dur: 7, p: {} },
@@ -111,7 +111,8 @@ const sets = (K) => {
   const stump = (x, y, w, h) => { g.beginPath(); g.rect(x - w / 2, y - h, w, h); fill('#3b3014'); ink(GOLD, 0.9, 1.2); for (let m = 0; m < 4; m++) { const lx = x - w / 2 + (w * (m + 0.7)) / 4.4; path([[lx, y - h + 7], [lx + (m % 2 ? 1.5 : -1.5), y - h * 0.5], [lx, y - 3]]); ink(GOLD, 0.3, 0.6); } g.beginPath(); g.ellipse(x, y, w / 2, w * 0.17, 0, 0, Math.PI); fill('#3b3014'); ink(GOLD, 0.9, 1.2); ell(x, y - h, w / 2, w * 0.17); fill('#4a3c1a'); ink(GOLD, 0.95, 1.1); ell(x, y - h, w * 0.3, w * 0.1); ink(GOLD, 0.5, 0.6); ell(x, y - h, w * 0.12, w * 0.04); ink(GOLD, 0.5, 0.6); };
   /** 身体：一堆东西。底边中点在原点 */
   const heapPath = () => { g.beginPath(); g.moveTo(-28, 0); g.bezierCurveTo(-30, -9, -24, -17, -12, -19); g.bezierCurveTo(-4, -25, 10, -24, 16, -17); g.bezierCurveTo(26, -14, 30, -7, 28, 0); g.closePath(); };
-  const heap = (x, y, k, a = 1) => at(x, y, 0, () => { g.scale(k, k); heapPath(); fill('#1c2748'); ink(PALE, 0.9 * a, 1.1); for (const [x0, y0, x1, y1] of [[-20, -3, -14, -16], [18, -2, 20, -13]]) { path(curve(x0, y0, (x0 + x1) / 2 - 3, (y0 + y1) / 2, x1, y1, 6)); ink(PALE, 0.35 * a, 0.6); } for (const [x0, y0, x1, y1] of [[-17, -6, -2, -15], [2, -19, 15, -8], [-6, -4, 14, -3], [-22, -14, -34, -24], [20, -12, 33, -21]]) { seg(x0, y0, x1, y1, FOOD, 0.9 * a, 2); for (const [ex, ey] of [[x0, y0], [x1, y1]]) for (const o of [-1.3, 1.3]) { ell(ex + o * (y1 - y0) / 14, ey - o * (x1 - x0) / 14, 1.5, 1.5); fill(`rgba(${FOOD},${0.9 * a})`); } } });
+  /** 地上零散的几根骨头：不画身子的轮廓，也不照身体的样子排 */
+  const heap = (x, y, k, a = 1) => at(x, y, 0, () => { g.scale(k, k); for (const [x0, y0, x1, y1] of [[-30, -3, -14, -1], [-9, -9, 5, -4], [-6, -1, 11, -3], [16, -7, 24, -1], [25, -8, 37, -9]]) { seg(x0, y0, x1, y1, FOOD, 0.9 * a, 2); for (const [ex, ey] of [[x0, y0], [x1, y1]]) for (const o of [-1.3, 1.3]) { ell(ex + o * (y1 - y0) / 14, ey - o * (x1 - x0) / 14, 1.5, 1.5); fill(`rgba(${FOOD},${0.9 * a})`); } } });
   /** 秃鹫：站着，头朝右，脚在 y=0。peck 低头去扯 */
   const vulture = (x, y, k, flip, peck) => at(x, y, 0, () => {
     g.scale(k * flip, k);
@@ -187,7 +188,7 @@ const sets = (K) => {
       seg(L, fy, R, fy, PALE, 0.8, 1.2); seg(L, fy, R, fy, SAFF, 0.9 * heat, 1.6); for (const o of [13, 34]) seg(L, fy + o, R, fy + o, PALE, 0.3, 0.7);
       for (let x = L + 10; x < R; x += 42) { seg(x, fy, x + (x - 200) * 0.3, fy + 60, PALE, 0.3, 0.7); ell(x + 6, fy + 5, 1, 1); fill(`rgba(${PALE},0.6)`); }
       // 没有人的铁砧
-      for (const ax of [62, -270, 656]) { path([[ax - 16, fy - 16], [ax + 20, fy - 16], [ax + 12, fy - 10], [ax + 5, fy - 9], [ax + 8, fy], [ax - 8, fy], [ax - 5, fy - 9], [ax - 22, fy - 12]]); g.closePath(); fill('#17233f'); ink(PALE, 0.9, 1.1); seg(ax - 6, fy - 18, ax + 12, fy - 22, PALE, 0.9, 1.6); g.beginPath(); g.rect(ax + 9, fy - 27, 8, 9); fill('#17233f'); ink(PALE, 0.9, 1); dash([2, 3], () => ring(ax - 20, fy - 34, 7, PALE, 0.7, 0.9)); }
+      for (const ax of [62, -270, 656]) { path([[ax - 13, fy - 16], [ax + 15, fy - 16], [ax + 17, fy], [ax - 15, fy]]); g.closePath(); fill('#17233f'); ink(PALE, 0.9, 1.1); seg(ax - 13, fy - 12, ax + 15, fy - 12, PALE, 0.5, 0.8); seg(ax - 6, fy - 18, ax + 12, fy - 22, PALE, 0.9, 1.6); g.beginPath(); g.rect(ax + 9, fy - 27, 8, 9); fill('#17233f'); ink(PALE, 0.9, 1); dash([2, 3], () => ring(ax - 20, fy - 34, 7, PALE, 0.7, 0.9)); }
       for (let x = L + 30, n = 0; x < R; x += 44, n++) {
         const a = RND[n + 160], d = Math.abs(x - X), h = (48 + a[0] * 26) * ramp(rise * 1.4 - d / 700, 0, 0.4), bx = x + a[1] * 10;
         if (Math.abs(bx - 62) < 34) continue;
@@ -197,7 +198,8 @@ const sets = (K) => {
         flame(bx + 14, fy, 4, 12 * heat, SAFF, heat, now, n);
       }
       for (const [x, n] of [[338, 0], [356, 1]]) { const q = ramp(rise, 0.5, 1); thread(X + 20, Y + 22, x, fy - 14, out, RED, 0.5, 0.8, -10); pt(x, fy - 9, 3, PINK, 0.95 * q, now + n); }
-      orb(X, Y, 30, now); blob(X, Y, 13 + Math.sin(now * 2.2), 1);
+      orb(X, Y, 30, now); g.save(); ell(X, Y, 29, 29); g.clip(); glow(X, Y + 16, 40, 34, RED, 0.8); for (const [dx, w, h, n] of [[-13, 6, 20, 1], [12, 6, 24, 2], [-1, 8, 36, 3]]) flame(X + dx, Y + 24, w, h, n === 3 ? SAFF : RED, 1, now, n); g.restore(); // 心里烧着一团火（以前一圈套一团红，像瞪着的眼睛）
+     
     },
     // 5：一排穷人，面前的碗都空着，他手上只递得出几碗。可是从他的心里，有金线伸到每一个人身上：愿意把一切都舍给所有人
     give({ s, now }) {
@@ -347,14 +349,16 @@ const sets = (K) => {
       seg(X - 3, Y - 4, X, Y - 15, GOLD, 0.95 * bow, 1.4); seg(X + 3, Y - 4, X, Y - 15, GOLD, 0.95 * bow, 1.4);
       me(X, Y, now);
     },
-    // 16：正念回到门口站住，围着的那几团红退远了；正知（青白的光）就来了，进了屋，窗亮了。它出去走了一下，又回来
+    // 16：正念回到门口站住，围着的那几团红退远了；正知（青白的光）就来了，进了屋，窗亮了，来了就不再走开
     watch({ s, now }) {
-      const back = ramp(s, 0.4, 2.2), flee = ramp(s, 1.8, 4.2), come = ramp(s, 2.4, 3.9), inside = ramp(s, 3.8, 4.3), out = ramp(s, 4.8, 5.6) * (1 - ramp(s, 5.8, 6.8)), gy = 220, hx = 214, win = inside * (1 - 0.8 * out);
+      const back = ramp(s, 0.4, 2.2), flee = ramp(s, 1.8, 4.2), come = ramp(s, 2.4, 3.9), inside = ramp(s, 3.8, 4.3), stay = ramp(s, 4.3, 5.6), gy = 220, hx = 214, win = inside;
       sky(1); hills(gy - 2, L, R, 0.45); ground(gy); village(gy, now); palm(322, gy, 40);
       home(hx, gy, 1.5, win); orb(hx, gy - 80, 9, now); glow(hx + 34, gy - 34, 30, 30, AQUA, 0.4 * win); glow(hx, gy - 14, 16, 22, AQUA, 0.3 * win);
       [[hx - 52, gy + 18, -1], [hx + 58, gy + 10, 1], [hx - 86, gy + 30, -1], [hx + 96, gy + 26, 1], [hx + 18, gy + 32, 1]].forEach(([tx, ty, e], n) => { const q = ramp(flee * 1.3 - n * 0.06, 0, 1), x = tx + e * (150 + n * 30) * q + (n === 4 ? 150 * q : 0); dash([2, 3], () => seg(tx, ty, x, ty, RED, 0.3 * q, 0.7)); blob(x, ty, 7.5 * (1 - 0.3 * q), 1 - 0.45 * q); });
       keeper(lerp(-36, hx - 34, back), gy - 6, now); g.beginPath(); g.arc(hx - 34, gy - 6, 13, -1, 1); ink(GOLD, 0.7 * ramp(back, 0.9, 1), 1);
-      { const x = out > 0.01 ? hx + 62 * out : lerp(440, hx, come), y = gy - 9 - Math.sin(Math.PI * (out > 0.01 ? out : come)) * 6, a = Math.max(1 - inside, cl(out * 4)); dash([2, 3], () => seg(hx + 12, gy + 4, hx + 12 + 62 * ramp(s, 4.8, 5.6), gy + 4, AQUA, 0.5 * ramp(s, 4.8, 5.2), 0.8)); pt(x, y, 3.4, AQUA, a, now); ring(x, y, 7, AQUA, 0.6 * a, 0.8); }
+      // 它来的脚印只有进门的，没有出门的；它停在窗里，一直亮着
+      dash([2, 3], () => seg(lerp(440, hx + 12, come), gy + 4, 440, gy + 4, AQUA, 0.6, 0.9));
+      { const x = lerp(lerp(440, hx, come), hx + 34, stay), y = lerp(gy - 9 - Math.sin(Math.PI * come) * 6, gy - 34, stay); glow(x, y, 20 + 50 * stay, 20 + 50 * stay, AQUA, 0.45 * stay); pt(x, y, 3.4 + 1.2 * stay, stay > 0.5 ? '240,252,255' : AQUA, 1, now); ring(x, y, 7, AQUA, 0.6 * (1 - stay), 0.8); }
     },
     // 17：好看的花、吃的、宝石、远处的声音，都在招他；他的五种感官（围着他的五个小点）先伸出线去，又一根根收回来。他像旁边那截木头一样立着不动
     wood({ s, now }) {
@@ -431,14 +435,14 @@ const sets = (K) => {
       const gy = 226, tug = Math.sin(now * 2.2), poke = ramp(s, 1, 2.6), flare = ramp(s, 2.6, 4.6), hx = 104 + tug * 5, bx = 286, ex = lerp(430, 352, poke);
       sky(0.9); hills(gy - 2, L, R, 0.4); ground(gy); palm(-110, gy, 36); palm(520, gy, 36); palm(-300, gy, 32); palm(710, gy, 34);
       for (let n = 0; n < 4; n++) { const t = now * 0.5 + n * 1.7, x = 96 + Math.cos(t) * (44 + n * 9), y = 78 + Math.sin(t) * 13 + n * 5; path([[x - 8, y - 3], [x - 3, y], [x, y + 1.5], [x + 3, y], [x + 8, y - 3]]); ink(PALE, 0.8, 1); }
-      heap(hx, gy + 10, 1.15, 0.7); dash([2, 3], () => ring(hx, gy - 8, 5, PALE, 0.5, 0.8));
+      heap(hx, gy + 10, 1.15, 0.7); dash([2, 3], () => ring(hx + 10, gy - 44, 5, PALE, 0.5, 0.8));
       vulture(hx - 44, gy + 12, 1.2, 1, 0.55 + 0.4 * tug); vulture(hx + 46, gy + 12, 1.1, -1, 0.55 - 0.4 * tug);
       heap(bx, gy + 10, 1.15);
-      dash([2, 3], () => { seg(bx - 9, gy - 44, bx - 26, gy + 4, GOLD, 0.7, 0.9); seg(bx + 9, gy - 44, bx + 26, gy + 4, GOLD, 0.7, 0.9); });
+      const ox = bx - 62, oy = gy - 78; dash([2, 3], () => seg(ox + 11, oy + 14, bx - 20, gy, GOLD, 0.7, 0.9)); // 心在一边，骨头在一边
       spear(ex - 6, gy - 4, Math.PI + 0.1, 8 + 22 * poke, VIO, 0.95); rage(ex, gy - 4, 0.5); ell(ex, gy + 5, 12, 2.8); ink(VIO, 0.5, 0.7); pt(ex, gy - 4, 3.6, VIO, 0.95, now + 1);
       ring(bx + 30, gy - 4, 4 + 10 * mod(now * 0.8, 1), VIO, 0.7 * ramp(poke, 0.9, 1) * (1 - mod(now * 0.8, 1)), 0.9);
-      { const pts = curve(bx + 12, gy - 52, 330, gy - 66, ex - 3, gy - 12, 16); path(part(pts, flare * 1.3)); ink(RED, 0.9, 1.3); flowing(pts, now, RED, flare, 1.6, 3, 0.7); }
-      glow(bx, gy - 56, 28, 28, RED, 0.6 * flare); orb(bx, gy - 56, 14, now); rage(bx, gy - 56, 0.9 * flare); mix(bx, gy - 56, 3.8, GOLD, RED, 0.7 * flare, 1, now);
+      { const pts = curve(ox + 18, oy - 2, 330, gy - 92, ex - 3, gy - 12, 16); path(part(pts, flare * 1.3)); ink(RED, 0.9, 1.3); flowing(pts, now, RED, flare, 1.6, 3, 0.7); }
+      glow(ox, oy, 28, 28, RED, 0.6 * flare); orb(ox, oy, 14, now); rage(ox, oy, 0.9 * flare); mix(ox, oy, 3.8, GOLD, RED, 0.7 * flare, 1, now);
     },
     // 23：把这一堆一层层分开：皮整层揭到左边，一把金色的刀（智慧）把肉剔到右边，骨头一根根拆开排在地上。最中间只剩一个空圈，什么也没有
     peel({ s, now }) {

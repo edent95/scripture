@@ -4,7 +4,7 @@
   {
    "title": "Chapter 1 · Greeting; the Gospel; Humanity without God",
    "no": 1,
-   "intro": "Paul introduces himself, greets the believers in Rome, and says he has long wanted to visit them and proclaim the good news there too. He then states the theme of the letter: the gospel is the power of God to save everyone who believes. After that he argues that people could know God from the things he has made, yet did not worship him and turned to idols, and so God gave them over to every kind of wrongdoing.",
+   "intro": "Paul introduces himself, greets the believers in Rome, and says he has long wanted to visit them and proclaim the gospel there too. He then states the theme of the letter: the gospel is the power of God to save everyone who believes. After that he argues that people could know God from the things he has made, yet did not worship him and turned to idols, and so God gave them over to every kind of wrongdoing.",
    "verses": [
     {
      "h": "6e9f396c",
@@ -31,7 +31,7 @@
     },
     {
      "h": "fc52f4a7",
-     "en": "through whom we received grace and apostleship to bring about the obedience of faith among all the nations for the sake of his name,",
+     "en": "through whom we received grace and apostleship to bring about the obedience of faith among all the Gentiles for the sake of his name,",
      "cmp": [
       {
        "w": "eis hypakoēn pisteōs",
@@ -70,7 +70,7 @@
     },
     {
      "h": "a90b48a6",
-     "en": "And I do not want you to be unaware, brothers, that I often planned to come to you, and was hindered until now, so that I might have some fruit among you also, just as among the rest of the nations."
+     "en": "And I do not want you to be unaware, brothers, that I often planned to come to you, and was hindered until now, so that I might have some fruit among you also, just as among the rest of the Gentiles."
     },
     {
      "h": "c2b58824",
@@ -130,8 +130,8 @@
      "cmp": [
       {
        "w": "paredōken",
-       "note": "字面是「交出去」。这个动词在第 24、26、28 节出现三次，主语都是上帝。和合本译「任凭」，白话也这样写；英文照字面。",
-       "en": "Literally \"handed over.\" The verb occurs three times, in verses 24, 26 and 28, each time with God as subject. The Union Version has 任凭 (rènpíng, \"let them go their way\"), which the Chinese here follows; the English keeps the literal sense."
+       "note": "字面是「交出去」。这个动词在第 24、26、28 节出现三次，主语都是上帝。和合本译「任凭」，说得轻了些；白话和英文都照字面，写「交了出去」「交给」。",
+       "en": "Literally \"handed over.\" The verb occurs three times, in verses 24, 26 and 28, each time with God as subject. The Union Version has 任凭 (rènpíng, \"let them go their way\"), which is milder; the plain Chinese and the English both keep the literal sense."
       }
      ]
     },
@@ -160,7 +160,7 @@
      "cmp": [
       {
        "w": "ouk edokimasan … adokimon",
-       "note": "原文用了同一个词根的两个词：他们「不认可」上帝，上帝就任凭他们存着「不被认可」（经不起检验）的心思。",
+       "note": "原文用了同一个词根的两个词：他们「不认可」上帝，上帝就把他们交给「不被认可」（经不起检验）的心思。",
        "en": "The Greek plays on one root: they \"did not approve\" of God, and God gave them over to an \"unapproved\" mind, one that fails the test."
       }
      ]
@@ -256,7 +256,7 @@
     },
     {
      "h": "41694015",
-     "en": "For when nations who do not have law do by nature the things of the law, these, not having law, are a law to themselves,"
+     "en": "For when Gentiles who do not have law do by nature the things of the law, these, not having law, are a law to themselves,"
     },
     {
      "h": "45f8ff60",
@@ -296,7 +296,7 @@
     },
     {
      "h": "ffde6ecb",
-     "en": "For “the name of God is blasphemed among the nations because of you,” as it is written.",
+     "en": "For “the name of God is blasphemed among the Gentiles because of you,” as it is written.",
      "cmp": [
       {
        "w": "kathōs gegraptai",
@@ -502,7 +502,7 @@
     },
     {
      "h": "3c2eb043",
-     "en": "Or is God the God of Jews only? Is he not also of the nations? Yes, also of the nations,"
+     "en": "Or is God the God of Jews only? Is he not also of the Gentiles? Yes, also of the Gentiles,"
     },
     {
      "h": "973fbe34",
@@ -860,7 +860,7 @@
     },
     {
      "h": "28c0dbdc",
-     "en": "But thanks be to God that you were slaves of sin, but you obeyed from the heart the pattern of teaching to which you were handed over,"
+     "en": "But thanks be to God that, though you were slaves of sin, you obeyed from the heart the pattern of teaching to which you were handed over,"
     },
     {
      "h": "97fdc4a1",
@@ -1581,7 +1581,7 @@
     },
     {
      "h": "e86be77f",
-     "en": "But they have not all obeyed the good news; for Isaiah says, “Lord, who has believed what he heard from us?”",
+     "en": "But they have not all obeyed the gospel; for Isaiah says, “Lord, who has believed what he heard from us?”",
      "cmp": [
       {
        "w": "Kyrie, tis episteusen tēi akoēi hēmōn",
@@ -1802,7 +1802,7 @@
     },
     {
      "h": "c11e9f38",
-     "en": "As regards the good news, they are enemies for your sake; but as regards election, they are beloved for the sake of the fathers."
+     "en": "As regards the gospel, they are enemies for your sake; but as regards election, they are beloved for the sake of the fathers."
     },
     {
      "h": "bbaae78f",
@@ -2157,7 +2157,7 @@
   {
    "title": "Chapter 15 · Welcome One Another; Paul’s Plans and Request",
    "no": 15,
-   "intro": "Continuing from the last chapter, Paul says the strong should bear with the weak and, like Christ, not please themselves, and that they should welcome one another; he quotes four passages of scripture about the Gentiles praising God. Then he speaks of himself: his calling is to bring the good news to the Gentiles, and he plans to take a collection to Jerusalem first and then visit Rome on his way to Spain. He asks them to pray for him.",
+   "intro": "Continuing from the last chapter, Paul says the strong should bear with the weak and, like Christ, not please themselves, and that they should welcome one another; he quotes four passages of scripture about the Gentiles praising God. Then he speaks of himself: his calling is to bring the gospel to the Gentiles, and he plans to take a collection to Jerusalem first and then visit Rome on his way to Spain. He asks them to pray for him.",
    "verses": [
     {
      "h": "42ae6a57",
@@ -2256,7 +2256,7 @@
     },
     {
      "h": "49048671",
-     "en": "to be a minister of Christ Jesus to the Gentiles, serving the good news of God as a priest, so that the offering of the Gentiles may be acceptable, sanctified in the Holy Spirit."
+     "en": "to be a minister of Christ Jesus to the Gentiles, serving the gospel of God as a priest, so that the offering of the Gentiles may be acceptable, sanctified in the Holy Spirit."
     },
     {
      "h": "60fd6183",
@@ -2268,11 +2268,11 @@
     },
     {
      "h": "db1e926b",
-     "en": "in the power of signs and wonders, in the power of the Spirit; so that from Jerusalem and around as far as Illyricum I have fully proclaimed the good news of Christ,"
+     "en": "in the power of signs and wonders, in the power of the Spirit; so that from Jerusalem and around as far as Illyricum I have fully proclaimed the gospel of Christ,"
     },
     {
      "h": "120fa891",
-     "en": "and so making it my ambition to proclaim the good news not where Christ has been named, lest I build on another’s foundation,"
+     "en": "and so making it my ambition to proclaim the gospel not where Christ has been named, lest I build on another’s foundation,"
     },
     {
      "h": "0c9f045e",
@@ -2478,7 +2478,7 @@
       {
        "w": "—",
        "note": "多数抄本在这里有一段三节的颂词，大意是：愿荣耀借着耶稣基督归给上帝，他能照着保罗所传的福音坚固你们，这福音是把长久隐藏的奥秘显明出来，让万民信而顺从。有的抄本把这段颂词放在第 14 章末尾或第 15 章末尾，有的两处都有，也有的没有。本站依据的校勘本没有收；和合本有，就是旁边那一栏第 25–27 节的文字。",
-       "en": "Most manuscripts have a three-verse doxology here, to this effect: glory be to God through Jesus Christ, who is able to strengthen you according to the good news Paul proclaims, the disclosure of a mystery long kept hidden, made known so that all nations may believe and obey. Some manuscripts place this doxology at the end of chapter 14 or of chapter 15, some have it in two places, and some lack it. The critical edition this site follows does not include it; the Union Version does, as verses 25–27 in the column alongside."
+       "en": "Most manuscripts have a three-verse doxology here, to this effect: glory be to God through Jesus Christ, who is able to strengthen you according to the gospel Paul proclaims, the disclosure of a mystery long kept hidden, made known so that all nations may believe and obey. Some manuscripts place this doxology at the end of chapter 14 or of chapter 15, some have it in two places, and some lack it. The critical edition this site follows does not include it; the Union Version does, as verses 25–27 in the column alongside."
       }
      ]
     },

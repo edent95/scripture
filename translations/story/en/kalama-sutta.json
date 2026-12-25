@@ -6,126 +6,123 @@
    "scenes": [
     {
      "from": 1,
-     "to": 1,
-     "title": "The Buddha comes to town",
+     "to": 2,
+     "title": "Another teacher",
      "paras": [
-      "(This is northern India, about two and a half thousand years ago. Many holy men were on the road in those days, each teaching his own ideas.) Once the Blessed One (a title of the Buddha) was traveling through the land of the Kosalans with a large group of bhikkhus (monks). They came to a town called Kesamutta."
+      "At the edge of the town of Kesamutta there was a rice shop. Early one morning the woman who kept it heard people running past.",
+      "Another teacher had come.",
+      "The town belonged to the Kālāmas, who were all one clan. Holy men often came along this road. They arrived, they preached, they moved on. This one had a great crowd of disciples with him. He was the Buddha, and the townspeople called him Gotama, which was his family name.",
+      "“A good report about that Master Gotama has spread,” the runners said. To go and see him “is good.”",
+      "The woman went on with her work. The last one had come with a good report too.",
+      "She was wiping out her measure. There was a thin slip of wood in the bottom of it, so that every measure she sold was a small handful short. Nobody knew this but her."
      ]
     },
     {
-     "from": 2,
+     "from": 3,
      "to": 3,
-     "title": "The townspeople go to see him",
+     "title": "Everyone sat down in his own way",
      "paras": [
-      "The people who lived there were called the Kālāmas. They heard the news and passed it on: Gotama (the Buddha’s family name) has come. People speak well of him. “It is good to see such” a man.",
-      "So they went to him. Some bowed. Some greeted him and chatted politely. Some raised their joined palms. Some gave their name and clan. Some said nothing at all. They all sat down to one side."
+      "All the same, she closed the shop and went along.",
+      "Some bowed before they sat. Some exchanged a good many greetings. Some raised their joined palms, and some announced their name and clan. And there were some who “kept silent and sat down to one side.”",
+      "The rice seller was one of the silent ones. She sat at the very edge, where it would be easy to leave."
      ]
     },
     {
      "from": 4,
      "to": 4,
-     "title": "Who is telling the truth?",
+     "title": "Which of them told the truth",
      "paras": [
-      "They told him that some ascetics (wandering holy men) and brahmins (priests) had come to town. “They explain and make shine only their own doctrine,” and the doctrines of others they revile, despise, look down on and tear apart.",
-      "“Then, venerable sir, some other ascetics and brahmins come to Kesamutta.” They did just the same. Only their own teaching was good, and the others were worth nothing.",
-      "After hearing them all, the Kālāmas did not know what to think. Which of them “spoke the truth, and which spoke falsely?”"
+      "The people brought out what had been bothering them for a long time. The teachers who came “explain and make shine only their own doctrine,” they said, and tear everybody else’s to pieces.",
+      "The first had stood under the big tree and said that he alone was right. Everyone nodded.",
+      "Some time later another came, stood under the same tree, and said that he alone was right and the one before was wrong about everything. Everyone nodded again.",
+      "After that a family would sit down to eat, the father believing one and the son another, and the rice went cold in front of them.",
+      "“Which of these good ascetics and brahmins spoke the truth,” they asked the Buddha, “and which spoke falsely?” (Ascetics are people who have left home for a holy life; brahmins are the priests.)",
+      "The rice seller waited. She could guess what came next."
      ]
     },
     {
      "from": 5,
-     "to": 5,
-     "title": "It is right to doubt",
-     "paras": [
-      "The Blessed One said: “It is fitting for you to doubt, Kālāmas, fitting for you to be uncertain.” This was a matter that anyone could doubt."
-     ]
-    },
-    {
-     "from": 6,
      "to": 6,
-     "title": "Ten things not to go by",
+     "title": "A long list of do nots",
      "paras": [
-      "(Then he listed ten things. The first four are about where a teaching comes from.) “Do not go by oral tradition,” by what is passed from mouth to mouth. Do not go by what has been handed down from teacher to teacher, or by what everybody says, or by the fact that it agrees with the scriptures.",
-      "(The next four are about what goes on in your own head.) Do not go by logic, or by working it out from something else. Do not go by turning the reasons over until they seem fine, or by finding that it fits a view you already hold.",
-      "(The last two are about the speaker.) Do not go by how able a speaker seems. And do not go by the thought “This ascetic is our teacher.” (The traditional explanation is: do not accept a thing on any one of these alone.)",
-      "Then what should they go by? By what they “know for yourselves”: that some things are bad and blameworthy, that wise people speak against them, and that if you keep doing them they “lead to harm and suffering.” Then “you should give them up.”"
+      "“It is fitting for you to doubt, Kālāmas,” the Buddha said, “fitting for you to be uncertain.”",
+      "She had guessed wrong.",
+      "“Do not go by oral tradition, nor by a lineage of teaching, nor by hearsay.” She heard that every day in the shop: a story set out from one end of the street, and by the other end it was a different story.",
+      "Do not settle it because the scriptures say the same. Do not settle it because you have turned it over in your head and it seems to work out.",
+      "Do not go, he said, “by the seeming competence of a speaker.” And last of all, not “because you think: ‘This ascetic is our teacher.’”",
+      "And what about you? she thought. Are you on the list as well?",
+      "What he said was this: “when you know for yourselves” that a thing is bad, that the wise would blame it, that to go on doing it brings harm and suffering, “you should give them up.”",
+      "It came to the rice seller then that her customers never asked her whether the rice was good. They put a few grains in their mouths and bit."
      ]
     },
     {
      "from": 7,
      "to": 9,
-     "title": "Greed, hatred, delusion",
+     "title": "The small handful",
      "paras": [
-      "He asked: “When greed arises within a person, does it arise for his benefit or for his harm?” They answered: “For his harm, venerable sir.”",
-      "He said that a person whose mind is seized by greed kills living beings, takes what was not given, sleeps with another man’s wife and tells lies. He pushes other people to do the same.",
-      "And all of it comes to “his harm and suffering for a long time.” The Kālāmas said: “So it is, venerable sir.”",
-      "Then he asked about hatred, and then about delusion (not seeing things as they are). That made three questions, and each time they gave the same answer: it does harm."
+      "Now the Buddha asked the questions. “When greed arises within a person, does it arise for his benefit or for his harm?”",
+      "“For his harm, venerable sir,” said the whole crowd. Nobody had to be taught that.",
+      "A person whose mind is seized by greed, he said, kills. He “takes what is not given.” He goes to another man’s wife, he lies, “and urges others to do the same.”",
+      "Takes what is not given. She thought of the slip of wood in the bottom of the measure. It was only a small handful each time. There were dozens of times in a day, and more than three hundred days in a year.",
+      "“So it is, venerable sir,” the others said. This time she did not join in.",
+      "He asked the same about hatred, and about delusion, which is not seeing things as they are. In the front row sat two brothers who had not spoken for three years over a ditch. When he came to hatred, they both studied the ground."
      ]
     },
     {
      "from": 10,
-     "to": 11,
-     "title": "They saw it for themselves",
-     "paras": [
-      "He asked again: are these three things “wholesome or unwholesome?” They said: “Unwholesome, venerable sir.” Do wise people speak against them, or praise them? “Censured by the wise, venerable sir.”",
-      "He said this was exactly what he had meant when he told them not to go by those ten things, and to give up what they themselves know is bad."
-     ]
-    },
-    {
-     "from": 12,
      "to": 12,
-     "title": "If you know it is good, do it",
+     "title": "They had answered it themselves",
      "paras": [
-      "He went through the ten things once more, and this time he turned to the other side. When you know for yourselves that some things are good, that wise people praise them, and that if you keep doing them they “lead to benefit and happiness,” then “you should take them up and live by them.”"
+      "“Are these things wholesome or unwholesome?” “Unwholesome, venerable sir.” “Censured by the wise or praised by the wise?” “Censured by the wise, venerable sir.”",
+      "Answer after answer, and every one had come out of their own mouths. That long list of do nots, the Buddha told them: “it was with reference to this that it was said.”",
+      "It worked the other way round as well. When you know for yourselves that things are good, “you should take them up and live by them.”"
      ]
     },
     {
      "from": 13,
      "to": 16,
-     "title": "The same questions, turned around",
+     "title": "That is how it is for us",
      "paras": [
-      "“When non-greed arises within a person, does it arise for his benefit or for his harm?” They answered: “For his benefit, venerable sir.”",
-      "A person whose mind is not seized by greed does not kill living beings, does not take what was not given, does not sleep with another man’s wife and does not tell lies. He does not push others to do these things either.",
-      "He asked the same about being free of hatred and free of delusion. Are these three wholesome or unwholesome? “Wholesome, venerable sir.” If you keep them up, they said, they bring benefit and happiness."
+      "He began again from the beginning. “When non-greed arises within a person, does it arise for his benefit or for his harm?” “For his benefit, venerable sir.”",
+      "Such a person “does not take what is not given” and “does not speak falsehood.” The rice seller gave her answer very quietly. But she gave it.",
+      "He asked about being without hatred, and without delusion. “They lead to benefit and happiness,” the townspeople said. “That is how it is for us in this case.”",
+      "When they first sat down, they had been asking whom to believe."
      ]
     },
     {
      "from": 17,
      "to": 17,
-     "title": "A heart that fills the world",
+     "title": "A heart spread wide",
      "paras": [
-      "(Next he describes the heart of someone like this.) He has no more craving and no ill will, and his mind is clear. His heart is full of loving-kindness (wishing others well), and he lets it spread until it fills one direction.",
-      "Then the second direction, the third and the fourth. Then “above, below, across, everywhere, to all as to himself.” His kindness fills the whole world.",
-      "It is not only loving-kindness. There is compassion too (wishing others free of pain), gladness at other people’s joy, and equanimity (a level heart that plays no favorites). All four spread out in the same way, “measureless, without enmity, without ill will.”"
+      "In someone free of greed and ill will, the Buddha said, there is a wish for others to be well. It fills “one direction with a mind filled with loving-kindness, likewise the second, likewise the third, likewise the fourth.”",
+      "She thought of her shop, and the street outside it, and the fields past the street, and past the fields the villages she had never been to. So it could reach as far as that.",
+      "“To all as to himself.” And the wish that others should not suffer, and gladness at their good fortune, and a level, steady mind: these spread out in the same way."
      ]
     },
     {
      "from": 18,
-     "to": 19,
-     "title": "Another world, or none",
-     "paras": [
-      "A person with a heart this clean wins four assurances in this very life (four reasons to be at ease). The first: “If there is another world,” and good and bad deeds do bear fruit, then after death he will be reborn in a good place, a heavenly world.",
-      "The second: “if there is no other world,” and deeds bear no fruit, then here in this life he still lives “free from enmity, free from ill will, untroubled and happy.”"
-     ]
-    },
-    {
-     "from": 20,
      "to": 22,
-     "title": "Payback, or none",
+     "title": "The one who can sleep",
      "paras": [
-      "The third: suppose that harm does come back on those who do harm. Then he can say: “Since I do no evil deed, how could suffering touch me?”",
-      "The fourth: suppose that harm does not come back on them. “Then I see myself purified in both ways.” (The text does not say which two ways. The traditional explanation is that he does no evil, and that no evil falls on him.)"
+      "There was one more thing, and nobody in the town had asked it aloud. After we die, is there another life or not?",
+      "The Buddha took both sides. “If there is another world,” then a person with a heart like this will go to a good place. “And if there is no other world,” then in this very life he keeps himself “free from enmity, free from ill will, untroubled and happy.”",
+      "Does wrongdoing come back on the one who does it? If so: “Since I do no evil deed, how could suffering touch me?” And if not: “Then I see myself purified in both ways.”",
+      "Two questions, four answers. Whichever turned out to be true, that person would sleep at night."
      ]
     },
     {
      "from": 23,
      "to": 28,
-     "title": "From this day on",
+     "title": "A full measure",
      "paras": [
-      "The Kālāmas said: “So it is, Blessed One!” And they said the four assurances back to him, one by one.",
-      "“Excellent, venerable sir!” they said. They went for refuge to the Blessed One (to follow him and rely on him), to the Dhamma (his teaching) and to the Saṅgha (the community of monks). They would go on living at home, as his lay followers, “from this day forth for as long as we live.”"
+      "“So it is, Blessed One!” And the townspeople went through all four of these assurances again, from first to last, in their own voices.",
+      "“Excellent, venerable sir!” They were not going to become monks. Tomorrow there would be fields and shops and children, as always. They asked him to remember them as people “who have gone for refuge from this day forth for as long as we live.” (To go for refuge is to take the Buddha, his teaching and the community of monks as your shelter.)",
+      "Before dark the rice seller was back in her shop. She turned the measure over, knocked out the slip of wood, and threw it in the stove.",
+      "The next day her first customer took a few grains and bit them. She gave him his measure, and it was full."
      ]
     }
-   ]
+   ],
+   "told": 1
   }
  ]
 }

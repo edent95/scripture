@@ -8,8 +8,8 @@
 //   W.hands(list, now) 几点光 [x, y, 半径, 颜色]；W.patch(x, y, w, h, c) 一块田；W.mesa 平顶的山；W.roast(x, y, k) 一盘切好的肉；W.sheet(x, y, w, h, { done }) 摊开的皮卷；W.knife(x, y, k, rot) 青铜刀；W.silver(x, y, n, k, au) 银子，au = 1 是金子；W.jarPour 歪着往外倒的罐子；W.cairn(x, y, k, n) 一堆石头；W.level(x, y, w) 长老坐的石凳
 // 光色照第 1 章：摩西 金加杖，百姓 蓝白，长老与审判官 大一点的蓝白，外族 暗红；利未人与祭司 米白 PRIEST。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { FOE, MUD, SAND, STRAW, TRIBE, WOOD, moab } from './deuteronomy-1.js';
-import { PRIEST } from './joshua-1.js';
+import { FOE, MUD, SAND, STRAW, TRIBE, WOOD, moab } from './legacy/deuteronomy-1.js';
+import { PRIEST } from './legacy/joshua-1.js';
 import { offering } from './leviticus-1.js';
 import { caseProps } from './exodus-21.js';
 import { fieldProps } from './exodus-23.js';

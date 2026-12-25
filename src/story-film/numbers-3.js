@@ -2,19 +2,19 @@
 // 摩西 金加一根杖，亚伦 橙，他的儿子 小一点的橙，利未人 淡紫，以色列人 蓝白。会幕与营地从 numbers-2.js 的 camp12(K) 来。一点淡紫小光 = 一千个利未人（数点的那几刻）。
 // 拿答和亚比户的死只画两点光熄成空圈；埃及那一夜只画一盏盏灯灭。上帝没有样子，只有光。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, RED, SAND, STRAW } from './exodus-1.js';
+import { AARON, CORE, RED, SAND, STRAW } from './legacy/exodus-1.js';
 import { SILVER } from './exodus-26.js';
 import { LEVI } from './numbers-1.js';
 import { camp12 } from './numbers-2.js';
 
 const RND = (() => { const r = seeded(403); return Array.from({ length: 900 }, () => r()); })();
 export const BEATS = [
-  ['亚伦有四个儿子', 'four', 7], ['献上不合规定的火', 'strange', 8], ['剩下以利亚撒和以他玛', 'two', 7],
+  ['亚伦有四个儿子', 'four', 7], ['献上外来的火', 'strange', 8], ['剩下以利亚撒和以他玛', 'two', 7],
   ['叫利未支派近前来', 'near', 7.5], ['看守会幕的一切器具', 'keep', 7.5], ['祭司的职分只归亚伦', 'door', 7],
   ['利未人要归上帝', 'swap', 8], ['说的是他们离开埃及的那一夜', 'egypt', 8],
   ['这一次连小孩也数', 'month', 7.5], ['利未有三个儿子', 'three', 7.5],
   ['革顺人七千五百人', 'gersh1', 7.5], ['他们看守的是布和皮', 'gersh2', 8], ['哥辖人八千六百人', 'koh1', 7.5], ['他们看守的是最神圣的东西', 'koh2', 8], ['总管他们的是以利亚撒', 'chief', 7],
-  ['米拉利人六千二百人', 'mer1', 7.5], ['他们看守的是木头和铜座', 'mer2', 8], ['在帐幕前面、朝日出的那一边', 'east', 7.5], ['利未人一共二万二千人', 'lsum', 7.5],
+  ['米拉利人六千二百人', 'mer1', 7.5], ['他们看守的是撑起帐幕的架子', 'mer2', 8], ['在帐幕前面、朝日出的那一边', 'east', 7.5], ['利未人一共二万二千人', 'lsum', 7.5],
   ['摩西又去数以色列人头生的儿子', 'first', 8], ['连牲畜也一样', 'cattle', 7], ['一个抵一个', 'extra', 8.5], ['每人交五舍客勒银子', 'five', 7], ['一千三百六十五舍客勒', 'silver', 7.5],
 ].map(([a, set, dur]) => ({ at: a, set, dur, p: { on: 1 } }));
 const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));

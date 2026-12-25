@@ -2,12 +2,12 @@
 // 光色与布景照第 8–11 章。第 11 章点亮的那些灯，这里成了天上围着的一圈云。以扫、西奈山直接用《创世记》《出埃及记》自己的画面（borrow）。
 // 管教不画打人：画的是父亲看着儿子负重、走路、长大。震动的末了留下来的是第 11 章那座有根基的城。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
-import { CORE, SAND } from './exodus-1.js';
-import { covenantProps } from './exodus-24.js';
+import { CORE, SAND } from './legacy/exodus-1.js';
+import { covenantProps } from './legacy/exodus-24.js';
 import { BLOOD, RND, WARM, hebKit, scatter, skinRoll, borrow, zion } from './hebrews-8.js';
-import { createFilm as gen25, BEATS as b25 } from './genesis-25.js';
-import { createFilm as gen27, BEATS as b27 } from './genesis-27.js';
-import { createFilm as exo19, BEATS as e19 } from './exodus-19.js';
+import { createFilm as gen25, BEATS as b25 } from './legacy/genesis-25.js';
+import { createFilm as gen27, BEATS as b27 } from './legacy/genesis-27.js';
+import { createFilm as exo19, BEATS as e19 } from './legacy/exodus-19.js';
 
 export const BEATS = [
   { at: '像云彩一样围着我们', set: 'cloud', dur: 8, p: {} },

@@ -12,7 +12,7 @@ export const BEATS = [
   { at: '照着法生活的人', set: 'sleep', dur: 8, p: {} },
   { at: '要像看水泡那样', set: 'bubble', dur: 7, p: {} },
   { at: '要像看海市蜃楼', set: 'mirage', dur: 7.5, p: {} },
-  { at: '死王就看不见他', set: 'noose', dur: 7.5, p: {} },
+  { at: '死神就看不见他', set: 'noose', dur: 7.5, p: {} },
   { at: '来吧，看看这个世界', set: 'car', dur: 6.5, p: { come: 1 } },
   { at: '愚人陷在里面', set: 'car', dur: 7.5, p: { come: 1, sink: 1 } },
   { at: '后来不再放逸', set: 'moonlit', dur: 7.5, p: {} },
@@ -33,7 +33,7 @@ const sets = (K) => {
   const { g, dawn, moon, sky, spokes } = K, D = dhp2(K);
   const { at, bird, cloud, dim, ell, fill, flame, flares, flower, glow, grass, ground, hills, hut, ink, light, mind, path, pit, rays, ring, rock, seat, seg, shape, smoke, sun, tracks, tree, waves } = D;
   /** 古印度的宝冠：一圈箍，上面几片圆瓣，中间一片最高 */
-  const crown = (x, y, c = VIO) => { for (const [d, h, w] of [[-9.4, 13, 2.3], [9.4, 13, 2.3], [-4.8, 14, 2.3], [4.8, 14, 2.3], [0, 17, 2.7]]) { shape([[x + d - w, y], [x + d - w * 1.2, y - h * 0.6, x + d, y - h], [x + d + w * 1.2, y - h * 0.6, x + d + w, y]]); g.closePath(); fill(`rgb(${c})`); ink(GOLD, 1, 1.1); } g.beginPath(); g.roundRect(x - 14, y - 2, 28, 5, 2.5); fill('#6b4a2d'); ink(GOLD, 1, 1.2); };
+  const crown = (x, y, c = VIO) => { ell(x, y - 2, 13, 4.2); ink('90,60,30', 1, 4.6); ell(x, y - 2, 13, 4.2); ink('255,226,158', 1, 2.6); ell(x, y + 2, 1.8, 1.8); fill(`rgb(${c})`); };
   /** 地上一处烧着的坑 */
   const fire = (x, y, now) => { shape([[x - 40, y], [x - 26, y - 13, x - 4, y - 9], [x + 22, y - 15, x + 40, y - 1], [x + 34, y + 14, x + 6, y + 11], [x - 24, y + 17, x - 40, y]]); g.closePath(); fill('#1c0a12'); glow(x, y, 60, 34, RED, 0.5); for (const [d, h, e] of [[-19, 15, 3], [15, 19, -2], [-5, 31, 5], [7, 22, 9], [25, 11, 4]]) flame(x + d, y + e, h, now, d + 30); };
   const shade = (x, y, w = 16) => { ell(x, y, w, w * 0.24); fill('rgba(4,7,16,0.7)'); };
@@ -130,9 +130,9 @@ const sets = (K) => {
     dam({ s, now }) {
       sky(0.7); const br = ramp(s, 2.8, 6), Y0 = 118, Y1 = 190; hills(96); g.fillStyle = '#27477a'; g.fillRect(L, 100, R - L, 60); for (let n = 0; n < 20; n++) { const x = -150 + mod(RND[n][0] * 700 + now * 9, 700), y = 104 + RND[n][1] * 12; shape([[x, y], [x + 8, y - 3, x + 16, y], [x + 24, y + 3, x + 32, y]]); ink(LAMP, 0.6, 1); } ground(Y1);
       // 一道长长的土堤，先只有一个小洞漏水；洞没人管，缺口越冲越大，整村都淹了
-      const w = lerp(5, 92, br), top = lerp(156, Y0 - 4, ramp(br, 0.1, 0.5)); const bank = (a, b) => { path([[a, Y0 + 2], [b, Y0 + 2], [b, Y1 + 8], [a, Y1 + 8]]); g.closePath(); fill('#5a4636'); }; if (top > Y0) bank(L, R); else { bank(L, 200 - w); bank(200 + w, R); } seg(L, Y0, top > Y0 ? R : 200 - w, Y0, ORA, 1, 2.4); if (top <= Y0) seg(200 + w, Y0, R, Y0, ORA, 1, 2.4); for (let n = 0; n < 60; n++) { const [a, b, c] = RND[n + 170], x = -140 + a * 680, y = Y0 + 12 + b * 58; if (Math.abs(x - 200) > w + 8 || (top > Y0 && y < top - 8)) rock(x, y, 3 + c * 5, n, '#6b5442', ORA); }
-      for (const [x, n] of [[84, 0], [306, 1], [366, 2], [30, 3]]) { at(x, 252 + (n % 2) * 8, 0.35 * br * (n % 2 ? 1 : -1), () => hut(0, 14 * br, 64, 58, 1 - br, now, n)); } const spread = lerp(10, 420, br); path([[200 - w * 0.8, top], [200 + w * 0.8, top], [200 + w, Y1 + 6], [200 + spread, 236 + 8 * br], [200 + spread, 300], [200 - spread, 300], [200 - spread, 236 + 8 * br], [200 - w, Y1 + 6]]); g.closePath(); g.save(); g.globalAlpha = 0.9; fill('#40335c'); g.restore(); ink(RED, 1, 1.8); for (let n = 0; n < 40; n++) { const q = mod(now * 0.7 + RND[n][2], 1), d = RND[n][0] * 2 - 1, y = lerp(top, 290, q), sp = q < 0.4 ? w * 0.8 : lerp(w, spread * 0.9, (q - 0.4) / 0.6); shape([[200 + d * sp, y], [200 + d * sp + 2, y + 6, 200 + d * sp * 1.04, y + 12]]); ink(n % 3 ? LAMP : '255,170,150', 0.8, 1.4); }
-      mind(200, lerp(96, 78, br), 9, now, { red: 0.4 + 0.6 * br }); flares(200, lerp(96, 78, br), 13, 10, br, now);
+      const w = lerp(5, 40, br), top = lerp(156, Y0 - 4, ramp(br, 0.1, 0.5)); const bank = (a, b) => { path([[a, Y0 + 2], [b, Y0 + 2], [b, Y1 + 8], [a, Y1 + 8]]); g.closePath(); fill('#5a4636'); }; if (top > Y0) bank(L, R); else { bank(L, 200 - w); bank(200 + w, R); } seg(L, Y0, top > Y0 ? R : 200 - w, Y0, ORA, 1, 2.4); if (top <= Y0) seg(200 + w, Y0, R, Y0, ORA, 1, 2.4); for (let n = 0; n < 60; n++) { const [a, b, c] = RND[n + 170], x = -140 + a * 680, y = Y0 + 12 + b * 58; if (Math.abs(x - 200) > w + 8 || (top > Y0 && y < top - 8)) rock(x, y, 3 + c * 5, n, '#6b5442', ORA); }
+      for (const [x, n] of [[70, 0], [322, 1], [378, 2], [22, 3]]) { at(x, 252 + (n % 2) * 8, 0.35 * br * (n % 2 ? 1 : -1), () => hut(0, 14 * br, 64, 58, 1 - br, now, n)); } const spread = lerp(10, 104, br); path([[200 - w * 0.8, top], [200 + w * 0.8, top], [200 + w, Y1 + 6], [200 + spread, 236 + 8 * br], [200 + spread, 300], [200 - spread, 300], [200 - spread, 236 + 8 * br], [200 - w, Y1 + 6]]); g.closePath(); g.save(); g.globalAlpha = 0.9; fill('#27508c'); g.restore(); ink(LAMP, 0.9, 1.6); for (let n = 0; n < 40; n++) { const q = mod(now * 0.7 + RND[n][2], 1), d = RND[n][0] * 2 - 1, y = lerp(top, 290, q), sp = q < 0.4 ? w * 0.8 : lerp(w, spread * 0.9, (q - 0.4) / 0.6); shape([[200 + d * sp, y], [200 + d * sp + 2, y + 6, 200 + d * sp * 1.04, y + 12]]); ink(n % 3 ? LAMP : '255,170,150', 0.8, 1.4); }
+      const mx = lerp(200, 268, br); mind(mx, 100, 9, now, { red: 0.4 + 0.6 * br }); flares(mx, 100, 13, 10, br, now); // 站在缺口边上，不管
     },
     give({ s, now, p }) {
       sky(0.9); hills(210); ground(212); const h = p.hoard, o = p.out, up = ramp(o, 0.5, 1); glow(300, 40, 190, 130, GOLD, 0.45 * up); tree(372, 216, 1.15, now, 1); hut(84, 222, 128, 124, 0.15, now);

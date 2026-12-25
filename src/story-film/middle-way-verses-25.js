@@ -18,7 +18,7 @@ export const BEATS = [
   { at: '连极细微的间隙也没有', set: 'seam', dur: 8, p: {} },
   { at: '人总要问', set: 'views', dur: 8, p: {} },
   { at: '什么是同一个，什么是另一个', set: 'hang', dur: 7.5, p: {} },
-  { at: '一切执取都止息', set: 'peace', dur: 8.5, p: {} },
+  { at: '一切认取都止息', set: 'peace', dur: 8.5, p: {} },
   { at: '佛从来没有在任何地方', set: 'taught', dur: 9, p: {} },
 ];
 

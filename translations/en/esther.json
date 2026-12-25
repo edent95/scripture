@@ -35,7 +35,7 @@
     },
     {
      "h": "034ed487",
-     "en": "There were white, green and blue hangings, fastened with cords of fine linen and purple to silver rings on pillars of white stone; couches of gold and silver on a pavement of red stone, white stone, mother-of-pearl and black stone.",
+     "en": "There were hangings of white cotton and blue, fastened with cords of fine linen and purple to silver rings on pillars of white stone; couches of gold and silver on a pavement of red stone, white stone, mother-of-pearl and black stone.",
      "cmp": [
       {
        "w": "bahat, shesh, dar, soheret",
@@ -44,8 +44,8 @@
       },
       {
        "w": "karpas",
-       "note": "「绿色的」原文是「卡尔帕斯」，这个词在旧约里只出现在这里，和合本读成绿色；也有人读成棉布或细麻布。",
-       "en": "This word occurs only here in the Hebrew Bible. The Union Version reads it as a colour, green; some take it to be cotton or fine linen."
+       "note": "「棉布」原文是「卡尔帕斯」，这个词在旧约里只出现在这里。本站译成棉布，也有人读成细麻布；和合本读成绿色。",
+       "en": "This word occurs only here in the Hebrew Bible. This translation takes it to be cotton; others read fine linen, and the Union Version reads it as a colour, green."
       }
      ]
     },
@@ -676,7 +676,7 @@
      "cmp": [
       {
        "w": "ein ha-tsar shoveh",
-       "note": "最后这半句很难解，有两种通行的读法：敌人（哈曼）的所得抵不上王因此受的损失（王会少掉许多纳税的百姓）；或者我不愿为一件小事来打扰王。本站取前一种。",
+       "note": "最后这半句很难解，有两种通行的读法：敌人（哈曼）补不起王因此受的损失（王会少掉许多纳税的百姓）；或者我不愿为一件小事来打扰王。本站取前一种。",
        "en": "This last clause is hard. Two readings are current: the adversary's gain is not worth the king's loss (he would lose many taxpaying subjects), or I would not trouble the king over a small matter. This translation takes the first."
       }
      ]

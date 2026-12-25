@@ -122,8 +122,9 @@ const sets = (K) => {
       rammed(200, H + 4, H - 14, 116, 110); rammed(200, H - 14, H - 32, 92, 86);
       at(222, H - 32, 0.32 * scorn, () => { seg(0, 0, 0, -76, PALE, 1, 2); g.beginPath(); g.moveTo(-46, -64); g.quadraticCurveTo(-24, -90, 0, -92); g.quadraticCurveTo(24, -90, 46, -64); g.closePath(); fill('#2f2850'); ink(KING, 0.95, 1.5); for (let n = -3; n <= 3; n++) { g.beginPath(); g.moveTo(0, -92); g.quadraticCurveTo(n * 9, -84, n * 13, -64); ink(KING, 0.4, 0.8); } seg(-46, -64, 46, -64, KING, 1, 2); });
       spikes(...K0, 15, 62, fear, now);
-      if (scorn > 0.05) for (let n = 0; n < 3; n++) { const t = (now * 0.35 + n / 3) % 1; for (const e of [0, Math.PI]) { g.beginPath(); g.arc(...K0, 14 + t * 42, e - 0.6, e + 0.6); ink(KING, 0.9 * (1 - t) * scorn, 1.5); } }
-      haze(...K0, 50, 0.6 * (1 - 0.7 * scorn), KING); light(...K0, 9.5, KING, 1 - 0.35 * scorn);
+      // 他喊出去的话：一点点紫光，没走多远就掉在台脚边，没有人接
+      if (scorn > 0.05) for (let n = 0; n < 10; n++) { const e = n % 2 ? 1 : -1, t = (now * 0.3 + n * 0.37) % 1, d = 18 + (n * 7) % 30; ell(K0[0] + e * (12 + d * t), K0[1] - Math.sin(Math.PI * Math.min(1, t * 1.6)) * 10 + 44 * t * t, 1.9, 1.9); fill(`rgba(${KING},${0.9 * (1 - t) * scorn})`); }
+      haze(...K0, 50, 0.6 * (1 - 0.8 * scorn), KING); light(...K0, 9.5 - 3 * scorn, KING, 1 - 0.45 * scorn);
       people(false);
     },
     // 四级台阶，从高到低
@@ -137,7 +138,7 @@ const sets = (K) => {
     jars({ s, now, half }) {
       const H = 204, say = ramp(s, 0.4, 3), give = ramp(s, 3.6, 6); sky(1); hills(H, L, R, 0.9); ground(H); tufts(H + 10, 288, half);
       for (const [x, z] of [[-70, 1], [-190, 1.1], [476, 1.1], [600, 1], [-320, 1], [720, 1.1]]) if (Math.abs(x - 200) < half + 45) house(x, H + 1, z);
-      for (let n = 0; n < 4; n++) { const t = (now * 0.3 + n / 4) % 1; g.beginPath(); g.arc(46, 150, 14 + t * 46, -0.5, 0.5); ink(KING, 0.9 * (1 - t) * (1 - 0.6 * give), 1.6); } haze(46, 150, 48, 0.6, KING); light(46, 150, 9.5, KING, 1); g.beginPath(); g.rect(20, 164, 52, 42); fill('#22305a'); ink(PALE, 0.9, 1.2); for (const y of [174, 184, 194]) seg(21, y, 71, y, PALE, 0.25, 0.6);
+      for (let n = 0; n < 9; n++) { const t = (now * 0.16 + n / 9) % 1; ell(lerp(62, 104, t), 146 - Math.sin(t * 1.5) * 30 + Math.sin(t * 9 + n) * 2, 1.9, 1.9); fill(`rgba(222,192,252,${0.95 * Math.sin(Math.PI * t) * ramp(s, 0.2, 1.2)})`); } haze(46, 150, 48, 0.6, KING); light(46, 150, 9.5, KING, 1); g.beginPath(); g.rect(20, 164, 52, 42); fill('#22305a'); ink(PALE, 0.9, 1.2); for (const y of [174, 184, 194]) seg(21, y, 71, y, PALE, 0.25, 0.6);
       [142, 238, 334].forEach((x, n) => {
         // 他说的：半空中一只满满的罐子，只有虚线
         const k = ramp(say, n * 0.2, 0.6 + n * 0.2);
@@ -182,16 +183,17 @@ const sets = (K) => {
     },
     // 一颗话落进池子，岸上的人都收到了
     pond({ s, now, half }) {
-      const H = 96, C = [200, 198], RX = 158, RY = 50; sky(1); hills(H, L, R, 1); ground(H, 0.6); tufts(H + 8, 288, half);
+      const H = 96, C = [200, 198], RX = 158, RY = 50, HIT = [132, 188]; sky(1); // HIT：话落进池子的地方，偏在一边
+      const shore = (d) => { g.beginPath(); for (let n = 0; n <= 48; n++) { const t = (n / 48) * TAU, w = 1 + 0.07 * Math.sin(t * 3 + 0.8) + 0.05 * Math.sin(t * 5 + 2); g.lineTo(C[0] + Math.cos(t) * (RX * w + d), C[1] + Math.sin(t) * (RY * w + d * 0.8)); } g.closePath(); }; hills(H, L, R, 1); ground(H, 0.6); tufts(H + 8, 288, half);
       for (const [x, z, y] of [[-70, 0.95, 176], [470, 1, 178], [-220, 1.05, 200], [620, 1, 200]]) if (Math.abs(x - 200) < half + 60) tree(x, y, z, now);
-      ell(...C, RX + 5, RY + 4); fill('#2b385e'); ink(PALE, 0.8, 1.1); ell(...C, RX, RY); fill(WATER); ink(LAMP, 0.95, 1.5);
-      const drop = cl((s - 2) / 1.5), hit = 3.5, go = cl((s - hit) / 3), a0 = [172, 92], pos = [lerp(a0[0], C[0], ease(drop)), lerp(a0[1], C[1], drop * drop) - Math.sin(Math.PI * drop) * 26];
-      g.save(); ell(...C, RX, RY); g.clip(); for (let n = 0; n < 5; n++) seg(70 + n * 9, 170 + n * 13, 330 - n * 12, 170 + n * 13, LAMP, 0.12, 0.7);
-      if (s > hit) { for (let n = 0; n < 5; n++) { const k = go * 1.15 - n * 0.2; if (k > 0) { ell(...C, RX * k, RY * k); ink(GOLD, 0.95 - n * 0.12, 2); } } for (let n = 0; n < 3 && go >= 1; n++) { const t = (now * 0.2 + n / 3) % 1; ell(...C, RX * t, RY * t); ink(GOLD, 0.4 * (1 - t), 1); } } g.restore();
+      shore(5); fill('#2b385e'); ink(PALE, 0.8, 1.1); shore(0); fill(WATER); ink(LAMP, 0.95, 1.5);
+      const drop = cl((s - 2) / 1.5), hit = 3.5, go = cl((s - hit) / 3), a0 = [172, 92], pos = [lerp(a0[0], HIT[0], ease(drop)), lerp(a0[1], HIT[1], drop * drop) - Math.sin(Math.PI * drop) * 26];
+      g.save(); shore(0); g.clip(); for (let n = 0; n < 5; n++) seg(70 + n * 9, 170 + n * 13, 330 - n * 12, 170 + n * 13, LAMP, 0.12, 0.7);
+      if (s > hit) for (let n = 0; n < 4; n++) { const k = go * 1.5 - n * 0.36; if (k > 0) for (const [p, q] of [[0.25, 1.25], [1.7, 2.5], [3.3, 4.1], [4.6, 5.9]]) { const r = k * 150 + 2 * Math.sin(now * 1.2 + n), e = n * 0.7; ell(...HIT, r, r * 0.33, 0, p + e, q + e); ink(GOLD, 0.95 - n * 0.14, 2); } } g.restore();
       // 他、他的一罐子话
       ell(172, 131, 26, 7); fill('#2b385e'); ink(PALE, 0.9, 1.1); sage(172, 117, 9, now);
       at(240, 138, 0, () => { g.scale(0.95, 0.95); pot(() => { haze(0, -24, 40, 0.8); for (const [x, y] of [[-14, -9], [0, -8], [14, -9], [-22, -22], [-7.5, -21], [7.5, -21], [22, -22], [-15, -34], [0, -34], [15, -34]]) { haze(x, y, 13, 0.7); ell(x, y, 5.2, 5.2); fill('rgba(255,222,150,1)'); ink('255,246,220', 0.9, 0.9); } }); });
-      if (s > 1) { const up = ramp(s, 1, 2); if (drop < 1) { const [x, y] = drop > 0 ? pos : [lerp(240, a0[0], up), lerp(80, a0[1], up) - Math.sin(Math.PI * up) * 16]; haze(x, y, 30, 0.9 * up); ell(x, y, 5.4, 5.4); g.globalAlpha = up; fill('rgba(255,220,140,1)'); g.globalAlpha = 1; } else { haze(...C, 44, 0.8); ell(...C, 6, 3.6); fill('rgba(255,220,140,1)'); } }
+      if (s > 1) { const up = ramp(s, 1, 2); if (drop < 1) { const [x, y] = drop > 0 ? pos : [lerp(240, a0[0], up), lerp(80, a0[1], up) - Math.sin(Math.PI * up) * 16]; haze(x, y, 30, 0.9 * up); ell(x, y, 5.4, 5.4); g.globalAlpha = up; fill('rgba(255,220,140,1)'); g.globalAlpha = 1; } else haze(...HIT, 40, 0.5); }
       for (let n = 0; n < 9; n++) { const t = lerp(-0.1, Math.PI + 0.1, n / 8), x = C[0] + Math.cos(t) * (RX + 17), y = C[1] + Math.sin(t) * (RY + 8), got = ramp(s, 6, 7) * (go > 0.9 ? 1 : 0); haze(x, y, 30, 0.85 * got); folk(x, y, 5.6, 0.6 + 0.4 * got); if (got > 0.05) ring(x, y, 9.5, GOLD, 0.95 * got, 1.5); }
     },
     // 大家自己开的水渠，水到哪里，庄稼长到哪里

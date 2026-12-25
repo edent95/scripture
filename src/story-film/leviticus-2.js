@@ -2,7 +2,7 @@
 // 光色和零件照第 1 章的 offering(K)：祭司 橙，来献祭的人 大一点的蓝白。没有牲畜，也没有血。
 // 第 6 章也用这里的 kitchen(K)：O.oven 陶炉、O.griddle 铁板、O.pan 锅、O.piece 掰碎的饼、O.ear 麦穗、O.quern 石磨盘、O.salt 盐。
 import { L, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { OIL } from './exodus-29.js';
 import { offering } from './leviticus-1.js';
 

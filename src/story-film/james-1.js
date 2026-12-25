@@ -4,9 +4,9 @@
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { props as cor } from './1corinthians-9.js';
 import { tools as words } from './1corinthians-12.js';
-import { lib } from './luke-12.js';
-import { lukeProps } from './luke-1.js';
-import { more } from './luke-13.js';
+import { lib } from './legacy/luke-12.js';
+import { lukeProps } from './legacy/luke-1.js';
+import { more } from './legacy/luke-13.js';
 
 export const JAMES = '255,170,146', RED = '226,84,70', BRONZE = '222,156,96', FAIR = '255,240,212', CLAY = '240,196,140', LEAF = '150,206,150', STONE = '222,204,170', EARTH = '#2a2638', WOODEN = '196,150,104';
 export const RND = (() => { const r = seeded(5903); return Array.from({ length: 400 }, () => [r(), r(), r(), r()]); })();
@@ -249,10 +249,10 @@ const sets = (K0) => {
       haze(330, 170, 60, 0.5 + 0.4 * k); [[318, 190], [334, 194], [344, 188]].forEach(([x, y], n) => { const a = ramp(s, 4.6 + n * 0.3, 5.6 + n * 0.3); man(x, y - 4 - n * 3, 6.4, a, '255,226,158'); }); for (const x of [-90, -210, -300, 460, 610, 700]) man(x, FY - 22, 5.6, 0.7);
     },
     glass({ s, now, p, B }) {
-      const FY = 214, gone = !!B.p.gone, w = gone ? ramp(s, 0.4, 4.4) : 0, x = lerp(286, 372, w), y = gone ? lerp(128, 206, cl(w * 1.6)) : 128, f = gone ? ramp(s, 0.6, 2.6) : 0, look = gone ? 1 : ramp(s, 0.4, 2.2); V.room(now, { FY }); J.lamp(40, 206, 1.1, now); jar(-60, FY + 14, 54, 0.8); jar(460, FY + 14, 56, 0.8);
-      // 他的样子：蓝白的一点光，外面一圈金、一圈桃色。镜子里照出同一个样子；走开以后，镜子空了，他自己那两圈也没了
-      const self = (X, Y, a, z = 1) => { haze(X, Y, 46 * z, 0.5 * a, LAMP); man(X, Y, 10 * z, a); ring(X, Y, 17 * z, GOLD, a, 2.2); ring(X, Y, 24 * z, JAMES, a, 1.8); for (const [dx, dy] of [[0, -31], [-8, -29], [8, -29]]) { ell(X + dx * z, Y + dy * z, 2.2, 2.2); fill(`rgba(${GOLD},${a})`); } };
-      J.mirror(150, 118, 66, FY + 8, () => { haze(150, 118, 62, 0.4 * (1 - f), FAIR); self(150, 124, look * (1 - f), 1.05); }); if (!gone) for (let n = 0; n < 4; n++) { const t = (now * 0.5 + n / 4) % 1; seg(lerp(262, 220, t), 128, lerp(262, 220, t) - 8, 128, FAIR, 0.9 * look * Math.sin(Math.PI * t), 1.6); }
+      const FY = 214, gone = !!B.p.gone, w = gone ? ramp(s, 0.4, 4.4) : 0, x = lerp(286, 372, w), y = gone ? lerp(196, 206, cl(w * 1.6)) : 196, f = gone ? ramp(s, 0.6, 2.6) : 0, look = gone ? 1 : ramp(s, 0.4, 2.2); V.room(now, { FY }); J.lamp(40, 206, 1.1, now); jar(-60, FY + 14, 54, 0.8); jar(460, FY + 14, 56, 0.8);
+      // 他站在镜子前面的地上；镜子里照出一个小一点、暗一点的他。走开以后，镜子空了，他自己也暗了
+      const self = (X, Y, a, z = 1) => { haze(X, Y, 46 * z, 0.5 * a, LAMP); man(X, Y, 10 * z, a); };
+      J.mirror(150, 118, 66, FY + 8, () => { haze(150, 118, 62, 0.4 * (1 - f), FAIR); self(150, 134, 0.62 * look * (1 - f), 0.62); }); if (!gone) for (let n = 0; n < 4; n++) { const t = (now * 0.5 + n / 4) % 1; seg(lerp(266, 212, t), lerp(184, 158, t), lerp(266, 212, t) - 8, lerp(184, 158, t) - 4, FAIR, 0.9 * look * Math.sin(Math.PI * t), 1.6); }
       if (gone) steps(290, FY + 6, x, FY + 6, w); fade(1 - f, () => self(x, y, 1)); fade(f, () => { man(x, y + hop(now, w < 1), 10, 0.55); });
     },
     law({ s, now }) {

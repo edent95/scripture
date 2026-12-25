@@ -1,4 +1,4 @@
-// 《法句经》第 3 章（心品）十一首偈的画面。说法照第 1、2 章：一点光 = 一颗心，未定蓝白，恶、贪、魔的地盘 红，清净 金；佛陀不画，魔只画成一团红黑的影。
+// 《法句经》第 3 章（心品）十一首偈的画面。说法照第 1、2 章：一点光 = 一颗心，未定蓝白，恶、贪、魔的地盘 红，清净 金；佛陀不画，魔只画成一片散开的黑烟。
 // 这一品的比喻：扳直的箭杆、扔上岸的鱼、藏在洞里的心、陶罐、一座城、地上的一截木头。器物用第 2 章的 shelf。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { LAND, LEAF, ORA, PINK, RED, RND, STRAW, curve, mod, part, shelf } from './dhammapada-2.js';
@@ -31,9 +31,17 @@ export const BEATS = [
 const START = Object.fromEntries(BEATS.map((b) => [b.set, {}]));
 Object.assign(START, { cave: { out: 0, free: 0 }, city: { close: 0, war: 0, won: 0 }, kin: { give: 0, right: 0 } });
 
+/** 魔：一片横着飘的黑烟，边上几缕红。不画成圆球、顶上不竖须（那样像长头发的头） */
+export const murk = ({ glow, ink, path }) => (x, y, r, now, a = 1) => {
+  if (a <= 0.01) return;
+  glow(x, y, r * 2.6, r * 1.5, RED, 0.34 * a);
+  for (let n = 0; n < 13; n++) { const [q, w, e] = RND[n + 40], d = Math.sin(now * 0.5 + n * 1.9); glow(x + (q - 0.5) * r * 3 + d * 5, y + (w - 0.5) * r * 1.5 + d * 2, r * (0.45 + 0.4 * e), r * (0.2 + 0.2 * e), '20,4,10', 0.9 * a); }
+  for (let n = 0; n < 8; n++) { const [q, w, e] = RND[n + 60], x0 = x + (q - 0.75) * r * 2.4, y0 = y + (n / 7 - 0.5) * r * 1.5, len = r * (0.7 + e), pts = []; for (let k = 0; k <= 1.001; k += 0.06) pts.push([x0 + k * len, y0 + Math.sin(k * 5 + n * 2.1 - now * 0.9) * r * 0.1 * (0.4 + k) - k * r * 0.12 * (w - 0.3)]); path(pts); ink(n % 2 ? RED : '120,34,38', 0.55 * a, n % 2 ? 1.2 : 2.6); }
+};
+
 const sets = (K) => {
   const { g, at, ell, fill, foam, hills, ink, light, moon, path, ring, seg, sky, water } = K;
-  const S = shelf(K), { arrow, boat, bowl, calm, cloth, cloud, dim, fire, fish, flame, flower, glow, ground, gust, hall, hut, lamp, lotus, mara, mind, night, ox, pad, pond, pot, prints, rope, shape, smoke, stem, tree, tuft, tufts, woods } = S;
+  const S = shelf(K), { arrow, boat, bowl, calm, cloth, cloud, dim, fire, fish, flame, flower, glow, ground, gust, hall, hut, lamp, lotus, mind, night, ox, pad, pond, pot, prints, rope, shape, smoke, stem, tree, tuft, tufts, woods } = S; const mara = murk({ ...K, glow });
   /** 从里面剖开看的砖土墙 */
   const wall = (c = '#1a2442') => { g.fillStyle = c; g.fillRect(L, -400, R - L, 1100); for (let y = -80, m = 0; y < 230; y += 17, m++) { seg(L, y, R, y, PALE, 0.13, 0.7); for (let x = L + (m % 2) * 19; x < R; x += 38) seg(x, y, x, y + 17, PALE, 0.1, 0.7); } };
   const cityWall = (x0, x1, y, h, gate = 0) => { g.beginPath(); g.rect(x0, y - h, x1 - x0, h); fill('#3a2a2c'); ink(ORA, 0.95, 1.4); for (let r = 1; r < h / 8; r++) { seg(x0, y - r * 8, x1, y - r * 8, ORA, 0.28, 0.6); for (let x = x0 + (r % 2) * 8 + 6; x < x1; x += 16) seg(x, y - r * 8, x, y - r * 8 + 8, ORA, 0.24, 0.6); } for (let x = x0 + 3; x < x1; x += 11) seg(x, y - h, x, y - h - 12, STRAW, 0.95, 2); for (const d of [3.5, 7.5, 11.5]) seg(x0, y - h - d, x1, y - h - d, STRAW, 0.85, 1.2); /* 墙头一圈木栏杆 */ };

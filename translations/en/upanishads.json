@@ -295,7 +295,7 @@
      "cmp": [
       {
        "w": "paśyāmi",
-       "note": "paśyāmi 是「我看见」，现在时。白话写成「我要看见」，变成了愿望；英文照原文写 I see it。紧接着的「那边的那个人，我就是他」是在看见之后说的，所以现在时更合原意。",
+       "note": "paśyāmi 是「我看见」，现在时。白话写「我看见了」，英文写 I see it，都照原文。紧接着的「那边的那个人，我就是他」是在看见之后说的，所以现在时更合原意。",
        "en": "Paśyāmi is “I see,” in the present tense. The plain Chinese writes 我要看见 (“I want to see”), turning it into a wish; the English keeps “I see it.” The following “That person over there, I am he” is spoken after the seeing, so the present tense fits the original better."
       },
       {
@@ -586,8 +586,8 @@
      "cmp": [
       {
        "w": "guhā",
-       "note": "guhā 是「洞穴、隐秘处」，在《羯陀》里反复出现，多半指人心深处。白话这里译「隐秘之处」，后面又译「洞穴」；英文一律用 the cave，让读者看出是同一个词。",
-       "en": "Guhā means “cave, hidden place,” and recurs throughout the Katha, usually meaning the depths of the heart. The plain Chinese translates it 隐秘之处 (“hidden place”) here and 洞穴 (“cave”) later; the English always says “the cave,” so readers can see it is the same word."
+       "note": "guhā 是「洞穴、隐秘处」，在《羯陀》里反复出现，多半指人心深处。白话译「洞穴」，这里用括号注明是「隐秘之处」；英文一律用 the cave。",
+       "en": "Guhā means “cave, hidden place,” and recurs throughout the Katha, usually meaning the depths of the heart. The plain Chinese says 洞穴 (“cave”) and explains it here in brackets as 隐秘之处 (“hidden place”); the English always says “the cave.”"
       }
      ]
     },
@@ -826,8 +826,8 @@
      "cmp": [
       {
        "w": "dharma / adharma",
-       "note": "这里 dharma 和 adharma 是「对和错、善和恶」。白话用「法」「非法」，中文读者可能想到法律或佛法；英文 right and wrong 较直白。",
-       "en": "Here dharma and adharma mean “right and wrong, good and evil.” The plain Chinese uses 法 (fǎ) and 非法 (fēifǎ), which Chinese readers may take as law or Buddhist Dharma; the English “right and wrong” is more direct."
+       "note": "这里 dharma 和 adharma 是「对和错、善和恶」。白话写「善（合乎法）」「恶（违背法）」，英文 right and wrong，都照这个意思。",
+       "en": "Here dharma and adharma mean “right and wrong, good and evil.” The plain Chinese says 善 (shàn, “good”) and 恶 (è, “evil”), with “in keeping with dharma” and “against dharma” in brackets; the English says “right” and “wrong.”"
       }
      ]
     },
@@ -908,7 +908,7 @@
     },
     {
      "h": "9b64d08e",
-     "en": "He for whom the priesthood and the warriors are both just rice, and death is the sauce poured over it: who truly knows where he is?”",
+     "en": "He for whom the priesthood and the warriors are both just rice, and death is the sauce poured over it: who truly knows where he is?",
      "cmp": [
       {
        "w": "brahma ca kṣatraṃ ca",
@@ -1038,7 +1038,7 @@
     },
     {
      "h": "41d04a98",
-     "en": "Without sound, without touch, without form, unfading, without taste, constant, without smell, without beginning, without end, beyond the great, fixed: one who discerns that is freed from the mouth of death."
+     "en": "Without sound, without touch, without form, unfading, without taste, constant, without smell, without beginning, without end, beyond the great, fixed: one who discerns that is freed from the mouth of death.”"
     },
     {
      "h": "ba26697d",
@@ -1063,7 +1063,7 @@
    "verses": [
     {
      "h": "50fb9093",
-     "en": "The Self-existent bored the openings of the senses facing outward; so one looks outward, not at the self within. A certain wise man, seeking immortality, turned his eyes back and saw the self within.",
+     "en": "(Death went on:) The Self-existent bored the openings of the senses facing outward; so one looks outward, not at the self within. A certain wise man, seeking immortality, turned his eyes back and saw the self within.",
      "cmp": [
       {
        "w": "vyatṛṇat",
@@ -1108,8 +1108,8 @@
      "cmp": [
       {
        "w": "tapas",
-       "note": "tapas 本义是「热」，后来指苦行产生的那种内在的热力。吠陀神话里，宇宙就是从这种热里生出来的。白话「苦行」只取了引申义，英文 heat 取本义。",
-       "en": "Tapas originally means “heat,” and later the inner heat produced by austerity. In Vedic myth, the universe is born from this heat. The plain Chinese 苦行 (kǔxíng, “austerity”) takes only the extended sense; the English “heat” takes the original one."
+       "note": "tapas 本义是「热」，后来指苦行产生的那种内在的热力。吠陀神话里，宇宙就是从这种热里生出来的。白话「（创世的）热力」、英文 heat 都取本义。",
+       "en": "Tapas originally means “heat,” and later the inner heat produced by austerity. In Vedic myth, the universe is born from this heat. The plain Chinese 热力 (rèlì, “heat,” with “of creation” in brackets) and the English “heat” both take the original sense."
       }
      ]
     },
@@ -1152,7 +1152,7 @@
      "cmp": [
       {
        "w": "nāneva",
-       "note": "nānā iva「好像有差别」：iva「好像」很要紧，意思是差别只是看起来有。英文 as if 保留了；白话「看到差别」把「好像」丢了。",
+       "note": "nānā iva「好像有差别」：iva「好像」很要紧，意思是差别只是看起来有。英文 as if 和白话「好像有种种差别」都保留了。",
        "en": "Nānā iva, “as if there were difference”: the iva, “as if,” matters, because it means the difference only appears to be there. The English “as if” keeps it; the plain Chinese 看到差别 (“sees difference”) drops it."
       }
      ]
@@ -1193,8 +1193,8 @@
      "cmp": [
       {
        "w": "gautama",
-       "note": "这里的乔答摩是死神对那支凯多的称呼（他的族姓），不是佛陀。中文读者看到「乔答摩」很容易想到佛陀。",
-       "en": "Gautama here is Death addressing Nachiketas by his clan name, not the Buddha. Chinese readers seeing 乔答摩 (Qiáodámó, “Gautama”) easily think of the Buddha."
+       "note": "这里的乔答摩是死神对那支凯多的称呼（他的族姓），不是佛陀。中文读者看到「乔答摩」很容易想到佛陀，所以白话用括号注明。",
+       "en": "Gautama here is Death addressing Nachiketas by his clan name, not the Buddha. Chinese readers seeing 乔答摩 (Qiáodámó, “Gautama”) easily think of the Buddha, so the plain Chinese explains it in brackets."
       }
      ]
     },
@@ -1321,7 +1321,7 @@
      "cmp": [
       {
        "w": "indra",
-       "note": "因陀罗是吠陀诸神之王，手持雷电。白话注成「雷神」，只说了他的一面。",
+       "note": "因陀罗是吠陀诸神之王，手持雷电。白话注成「众神之王」。",
        "en": "Indra is the king of the Vedic gods, who wields the thunderbolt. The plain Chinese glosses him as 雷神 (léishén, “thunder god”), which captures only one side of him."
       }
      ]
@@ -1411,7 +1411,7 @@
      "cmp": [
       {
        "w": "prabhidyante",
-       "note": "prabhid 是「劈开、斩断」，比白话「解开」更猛；英文 cut 接近原文。",
+       "note": "prabhid 是「劈开、斩断」，白话「斩断」和英文 cut 都接近原文。",
        "en": "Prabhid means “to split, cut apart,” stronger than the plain Chinese 解开 (jiěkāi, “untie”); the English “cut” is closer to the original."
       }
      ]

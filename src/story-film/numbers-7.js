@@ -2,7 +2,7 @@
 // 摩西 金加一根杖，亚伦 橙，利未人 淡紫；每位首领是自己支派颜色的光（TRIBES），前面立着自己支派的旗。上帝没有样子，只有光。
 // 一份礼物 = 一个银盘、一个银碗（都盛细面）、一个金勺（盛香），放在一块支派颜色的垫布上；牲畜只在第一天全画出来，后面不重复。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { SILVER } from './exodus-26.js';
 import { LEVI, TRIBES } from './numbers-1.js';
 import { loadProps } from './numbers-4.js';
@@ -11,10 +11,10 @@ const RND = (() => { const r = seeded(407); return Array.from({ length: 900 }, (
 /** 献礼的先后：犹大 以萨迦 西布伦 流便 西缅 迦得 以法莲 玛拿西 便雅悯 但 亚设 拿弗他利 */
 const ORDER = [3, 4, 5, 0, 1, 2, 6, 7, 8, 9, 10, 11];
 export const BEATS = [
-  ['帐幕支好的那一天', 'anoint', 7.5], ['六辆有篷的车和十二头牛', 'wagons', 8], ['革顺人抬布', 'gersh', 7.5], ['米拉利人抬木板和铜座', 'merari', 7.5], ['哥辖人一辆也没有', 'kohath', 7.5],
+  ['帐幕支好的那一天', 'anoint', 7.5], ['六辆有篷的车和十二头牛', 'wagons', 8], ['革顺人抬布', 'gersh', 7.5], ['米拉利人抬木板和底座', 'merari', 7.5], ['哥辖人一辆也没有', 'kohath', 7.5],
   ['坛受膏以后', 'line', 7.5], ['头一天来的是犹大支派的拿顺', 'silver', 8], ['还有一个金勺', 'spoon', 7], ['牲畜也牵来了', 'herd', 7.5],
   ['第二天，以萨迦支派的拿坦业', 'd2', 7.5], ['第三天，西布伦', 'd6', 9], ['第七天，以法莲', 'd9', 8.5], ['第十天，但', 'd12', 9], ['十二份礼物一模一样', 'same', 8],
-  ['总数是银盘十二个', 'total', 8], ['牲畜的总数', 'allherd', 7.5], ['摩西进会幕要和上帝说话', 'enter', 7], ['从约柜的盖子上面', 'voice', 8.5],
+  ['总数是银盘十二个', 'total', 8], ['牲畜的总数', 'allherd', 7.5], ['摩西进会幕要和上帝说话', 'enter', 7], ['从约柜的柜盖上面', 'voice', 8.5],
 ].map(([a, set, dur]) => ({ at: a, set, dur, p: { on: 1 } }));
 const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
 

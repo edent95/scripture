@@ -1,7 +1,7 @@
 // 《申命记》第 24 章故事版的画面：休书、新婚的一年、磨石、外衣、当天的工钱、留在田里的麦捆和橄榄。
 // 光色照第 1、23 章：百姓 蓝白，寄居的人 浅陶色，祭司 米白，米利暗 淡粉。孤儿是小一点的光，寡妇是单独一点蓝白。
 import { GOLD, LAMP, PALE, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { MIRIAM } from './exodus-1.js';
+import { MIRIAM } from './legacy/exodus-1.js';
 import { FOE, GUEST, PRIEST, SAND, STRAW, WOOD, late } from './deuteronomy-23.js';
 
 const RND = (() => { const r = seeded(2417); return Array.from({ length: 900 }, () => r()); })();

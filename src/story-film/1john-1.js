@@ -4,7 +4,7 @@
 // 说谎的、恨弟兄的 灰里带暗红；那恶者、敌基督 = 贴着地的红黑影子，没有样子；罪 = 抹在光点上的黑泥。
 // 1–5 章共用的布景 johnKit(K) 也写在这里；房子、山村、祭坛、路从 luke-1.js 的 lukeProps(K) 来。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { STONE, WOOD, lukeProps } from './luke-1.js';
+import { STONE, WOOD, lukeProps } from './legacy/luke-1.js';
 
 export const WRITER = '255,168,134', WARM = '255,226,158', GREY = '150,146,164', EVIL = '196,70,60', BLOOD = '222,96,74', LEAF = '150,206,186', CLAY = '226,182,140';
 export const RND = (() => { const r = seeded(9101); return Array.from({ length: 400 }, () => [r(), r(), r(), r()]); })();

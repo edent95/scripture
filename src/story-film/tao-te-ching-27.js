@@ -221,10 +221,10 @@ const sets = (K) => {
     },
     // 面对面的两个人：金光流过去，蓝白光流回来；背后一圈圈往里变暗
     depth({ s, now }) {
-      sky(0.7); const X = 200, Y = 140, k = ramp(s, 0.2, 3); for (let n = 11; n >= 0; n--) { const r = (26 + n * n * 3.6 + n * 11) * (1 + 0.012 * Math.sin(now * 0.9 + n)), q = cl(k * 13 - n); if (q <= 0) continue; ell(X, Y, r, r); fill(`rgba(${10 + n * 3},${9 + n * 2.6},${26 + n * 6},${0.75 * q})`); ink(DEEP, q * (0.85 - n * 0.04), 1.3); }
-      const a = ramp(s, 1.4, 2.8), b = ramp(s, 3, 4.6), arc = (e, u) => [X - Math.cos(u * Math.PI) * 104, Y + e * Math.sin(u * Math.PI) * 74];
+      sky(0.7); const X = 200, Y = 112, k = ramp(s, 0.2, 3); hills(84, L, R, 0.8); g.fillStyle = '#17163a'; g.fillRect(L, 84, R - L, 600); seg(L, 84, R, 84, PALE, 0.6, 1.2); const lip = (n) => { const u = n / 8; return [X + Math.sin(n * 0.9) * 4 * u, Y + 168 * u ** 0.85, lerp(172, 16, u ** 0.8), lerp(26, 5, u), u]; }; for (let n = 0; n < 9; n++) { const [cx, cy, rx, ry, u] = lip(n), q = cl(k * 10 - n), [bx, by, rb, hb] = lip(Math.min(8, n + 1)); if (q <= 0) continue; g.beginPath(); if (n) g.ellipse(cx, cy, rx, ry, 0, Math.PI, 0, true); else g.ellipse(cx, cy, rx, ry, 0, Math.PI, TAU); g.lineTo(bx + rb, by); g.ellipse(bx, by, rb, hb, 0, 0, Math.PI); g.closePath(); fill(`rgba(${Math.round(lerp(48, 6, u))},${Math.round(lerp(40, 6, u))},${Math.round(lerp(98, 16, u))},${q})`); g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, n ? 0 : 0, n ? Math.PI : TAU); ink(DEEP, q * lerp(0.95, 0.35, u), 1.3); }
+      const a = ramp(s, 1.4, 2.8), b = ramp(s, 3, 4.6), arc = (e, u) => [X - Math.cos(u * Math.PI) * 122, Y - 8 + (e < 0 ? -48 : 34) * Math.sin(u * Math.PI)];
       for (const [e, c, q, d] of [[-1, GOLD, a, 1], [1, LAMP, b, -1]]) { const pts = []; for (let u = 0; u <= q + 0.001; u += 0.04) pts.push(arc(e, d > 0 ? u : 1 - u)); if (pts.length > 1) { path(pts); ink(c, 0.85, 2); } if (q > 0.05) for (let n = 0; n < 7; n++) { const u = (now * 0.13 + n / 7) % 1; if (u < q) light(...arc(e, d > 0 ? u : 1 - u), 4, c, 0.95 * Math.min(1, u * 8, (1 - u) * 8)); } }
-      const good = ramp(s, 2.4, 6); sage(X - 104, Y, 12, now); learner(X + 104, Y, 11, good); haze(X + 104, Y, 30, 0.6 * good);
+      const good = ramp(s, 2.4, 6); sage(X - 122, Y - 8, 12, now); learner(X + 122, Y - 8, 11, good); haze(X + 122, Y - 8, 30, 0.6 * good);
     },
   };
 };

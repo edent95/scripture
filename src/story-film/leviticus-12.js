@@ -6,8 +6,8 @@
 //   D.week(q, n, o)  太阳沿天弧一天留下一个，q 演到几成，n 几天；D.moonAt(x, y, r, ph) 月亮的圆缺，ph 0 新月 0.5 满月
 //   D.pebbles(x, y, n, q, seed)  数日子的小石子堆；D.priest(x, y, now, o) 祭司和他手里的油灯；D.mould(x, y, w, h, now, o) 有斑的布
 import { GOLD, L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, SAND, STRAW, WOOD } from './exodus-1.js';
-import { priestly } from './leviticus-10.js';
+import { AARON, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { priestly } from './legacy/leviticus-10.js';
 
 export const MOTHER = '255,206,222';
 const RND = (() => { const r = seeded(1212); return Array.from({ length: 900 }, () => r()); })();

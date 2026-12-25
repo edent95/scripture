@@ -10,8 +10,8 @@
 //   R.relay(f, n, k, now, o)  一条线上的 n 点光，一个点着下一个；k 0–1；o.c 颜色 o.end 最后一点的颜色 o.r o.r1 大小
 //   R.soil(y, now)            剖开的土：上面草，底下一层层土和小石子
 import { GOLD, L, LAMP, PALE, R as RR, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { kingdom } from './2samuel-1.js';
-import { judgesLand } from './judges-1.js';
+import { kingdom } from './legacy/2samuel-1.js';
+import { judgesLand } from './legacy/judges-1.js';
 import { NIMROD, tongues } from './genesis-10.js';
 import { kin } from './genesis-36.js';
 

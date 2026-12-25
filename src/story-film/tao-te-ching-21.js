@@ -67,7 +67,7 @@ const sets = (K) => {
     SHAPES[kind](); ink(kind === 'tree' ? LEAF : LAMP, 0.95, 1.4); DETAIL[kind]();
   });
   /** 种子，中心在原点，高约 60。open 切开了多少，glow 里面多亮 */
-  const seedAt = (x, y, z, open, glow, now) => at(x, y, 0, () => {
+  const seedAt = (x, y, z, open, glow, now) => at(x, y, 0.5 * open, () => {
     g.scale(z, z); const beat = 0.9 + 0.1 * Math.sin(now * 2);
     const shape = () => { g.beginPath(); g.moveTo(0, -31); g.bezierCurveTo(10, -22, 23, -8, 21, 9); g.bezierCurveTo(19, 25, 8, 30, 0, 30); g.bezierCurveTo(-8, 30, -19, 25, -21, 9); g.bezierCurveTo(-23, -8, -10, -22, 0, -31); g.closePath(); };
     haze(0, 2, 62, 0.6 * glow * beat); shape(); fill('#4d382e');
@@ -77,7 +77,8 @@ const sets = (K) => {
       g.globalAlpha = open; g.save(); g.scale(0.84, 0.86); shape(); fill('#221d2c'); ink(SHELL, 0.7, 0.8); g.restore(); haze(0, 2, 24, 0.75 * beat);
       // 里面已经有的小根和两片小芽叶
       g.beginPath(); g.moveTo(0, 1); g.bezierCurveTo(1, 8, -3, 13, 1, 22); ink(WARM, 1, 1.7); for (const [y, e] of [[10, 1], [14, -1]]) { g.beginPath(); g.moveTo(-0.6, y); g.quadraticCurveTo(e * 4, y + 1, e * 6, y + 5); ink(WARM, 0.9, 0.9); }
-      for (const e of [-1, 1]) { g.beginPath(); g.moveTo(0, 1); g.bezierCurveTo(e * 3, -9, e * 7, -14, e * 11, -12); g.bezierCurveTo(e * 14, -5, e * 9, 1, 0, 1); g.closePath(); fill('#28555a'); ink(LEAF, 1, 1.2); g.beginPath(); g.moveTo(0, 1); g.quadraticCurveTo(e * 5, -3, e * 9, -9); ink(LEAF, 0.7, 0.6); }
+      g.beginPath(); g.moveTo(0, 2); g.bezierCurveTo(-1, -4, 0, -9, 3, -13); ink(LEAF, 1, 1.8); g.beginPath(); g.moveTo(3, -13); g.bezierCurveTo(8, -20, 13, -11, 11, -3); g.bezierCurveTo(10, 1, 6, 0, 7, -4); g.bezierCurveTo(8, -8, 5, -10, 3, -13); g.closePath(); fill('#28555a'); ink(LEAF, 1, 1.1); g.beginPath(); g.moveTo(4, -13); g.quadraticCurveTo(10, -13, 9, -4); ink(LEAF, 0.7, 0.6); // 大的一片还卷着
+      g.beginPath(); g.moveTo(-0.4, -4); g.quadraticCurveTo(-6, -5, -6, -10); g.quadraticCurveTo(-1, -10, -0.4, -4); g.closePath(); fill('#28555a'); ink(LEAF, 1, 1); // 小的一片刚冒头
       g.globalAlpha = 1;
     }
     shape(); ink(SHELL, 1, 1.8);

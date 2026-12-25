@@ -2,9 +2,9 @@
 // 光照 joshua-1.js：犹大 = TRIBE.judah 淡金；迦勒 = CALEB 浅橙；押撒 = ACHSAH 淡粉；俄陀聂 = JUDGE.othniel 青绿；耶布斯人 = JEBUS 暗紫红。
 // 每刻换角度：旷野横着走、从约旦到海的侧面剖开看、坐在岸边看日落、井口旁、橄榄坡、从丘陵望海、梯田、盐海边的石崖。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { ACHSAH, CALEB, JUDGE } from './judges-1.js';
-import { FOE, MUD, STONE, TRIBE, WOOD } from './joshua-1.js';
-import { hillProps } from './joshua-14.js';
+import { ACHSAH, CALEB, JUDGE } from './legacy/judges-1.js';
+import { FOE, MUD, STONE, TRIBE, WOOD } from './legacy/joshua-1.js';
+import { hillProps } from './legacy/joshua-14.js';
 
 const RND = (() => { const r = seeded(1515); return Array.from({ length: 900 }, () => r()); })();
 const JEBUS = '204,96,140', OTH = JUDGE.othniel, JUD = TRIBE.judah;

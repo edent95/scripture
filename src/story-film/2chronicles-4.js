@@ -3,8 +3,8 @@
 //
 // ── 这一卷共用：wares(K) ──  pot 锅，dish 碗，shovel 铲子，fork 肉叉，laver 盆（下面有座），goldTable 摆供饼的金桌
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { HURAM, STONE, WOOD, ZADOK } from './1kings-1.js';
-import { BRASS, CEDAR } from './1kings-6.js';
+import { HURAM, STONE, WOOD, ZADOK } from './legacy/1kings-1.js';
+import { BRASS, CEDAR } from './legacy/1kings-6.js';
 import { bronze1 } from './1kings-7.js';
 import { fane } from './2chronicles-3.js';
 

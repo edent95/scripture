@@ -1,7 +1,7 @@
 // 《利未记》第 20 章故事版的画面：违反了要怎么办。处死的条例只画营外的石堆和灭了只剩一圈的光，语气平实；中间与结尾是「成圣」和「分别出来，归我」。
 // 光色照全书：以色列人 蓝白，妇人 淡粉，长老 稍大的蓝白加一圈，违反的人 红；死了 = 灭了只剩一圈。上帝没有样子，只有会幕里的光。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, RED, SAND, STRAW, WOOD } from './exodus-1.js';
+import { CORE, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { GUEST, LEAF, ROSE, landProps } from './leviticus-19.js';
 import { props as stock } from './genesis-kit.js';
 
@@ -16,7 +16,7 @@ export const BEATS = [
   { at: '奸夫和奸妇都必须处死', set: 'wife', dur: 7.5, p: { on: 1 } },
   { at: '男人同男人睡觉', set: 'two', dur: 7, p: { on: 1 } },
   { at: '要用火把他和她们都烧了', set: 'burn', dur: 7, p: { on: 1 } },
-  { at: '要在本族人眼前被除掉', set: 'cut', dur: 7, p: { on: 1 } },
+  { at: '要在本族人眼前被剪除', set: 'cut', dur: 7, p: { on: 1 } },
   { at: '必没有儿女', set: 'none', dur: 7, p: { on: 1 } },
   { at: '那地把你们吐出来', set: 'spew', dur: 7.5, p: { on: 1 } },
   { at: '流奶与蜜的地', set: 'milk', dur: 8, p: { on: 1 } },

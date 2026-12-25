@@ -41,7 +41,7 @@ const STONE = 0.68; // 河心那块石头在哪
 const part = (v, u) => v + (v < 0 ? -1 : 1) * 0.42 * Math.exp(-(((u - STONE) / 0.085) ** 2)) * (1 - Math.abs(v));
 
 // ── 绕过石头的水线（理想流体绕圆柱），只算一次 ──
-const ROCKS = [[200, 8, 56], [-70, -46, 34], [452, 52, 40], [640, -40, 34], [-280, 40, 44]];
+const ROCKS = [[246, -6, 48], [96, 50, 27], [-70, -46, 34], [452, 52, 40], [640, -40, 34], [-280, 40, 44]];
 const around = (x, y0, r) => { // 流函数 y(1 - r²/(x²+y²)) = y0，求 y
   const sgn = y0 < 0 ? -1 : 1, t = Math.abs(y0); let a = Math.sqrt(Math.max(0, r * r - x * x)), b = t + r + 1;
   for (let n = 0; n < 24; n++) { const m = (a + b) / 2; if (m * (1 - (r * r) / (x * x + m * m)) < t) a = m; else b = m; }
@@ -54,6 +54,8 @@ const sets = (K) => {
   const { cottage, shrub } = taoFolk(K);
   const haze = (x, y, r, a, c = GOLD) => { if (a <= 0.01 || r <= 0.5) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${cl(0.75 * a)})`); q.addColorStop(0.35, `rgba(${c},${cl(0.3 * a)})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); };
   const wideHaze = (x, y, r, a, w, c) => { g.save(); g.translate(x, y); g.scale(w, 1); haze(0, 0, r, a, c); g.restore(); };
+  /** 河心的石头：有棱有角，一边高一边低 */
+  const crag = (x, y, w, h, e = 1) => { const P = [[-1, 0.06], [-0.86, -0.42], [-0.5, -0.62], [-0.24, -1], [0.16, -0.86], [0.44, -0.5], [0.8, -0.38], [1, 0.05], [0.6, 0.27], [-0.05, 0.36], [-0.66, 0.24]].map(([u, v]) => [x + u * w * e, y + v * h]); path(P); g.closePath(); fill('#25335a'); ink(PALE, 0.95, 1.5); path([P[3], [x - w * 0.1 * e, y - h * 0.34], [x - w * 0.3 * e, y + h * 0.28]]); ink(PALE, 0.5, 0.9); path([[x - w * 0.1 * e, y - h * 0.34], P[5], [x + w * 0.52 * e, y + h * 0.2]]); ink(PALE, 0.5, 0.9); for (let n = 0; n < 5; n++) seg(x + w * (0.05 + n * 0.08) * e, y - h * 0.24, x + w * (0.02 + n * 0.09) * e, y + h * 0.12, PALE, 0.3, 0.7); };
   /** 地：h(x) 是地面的高低，下面跟着几道排线 */
   const land = (h, c = LAND, a = 0.8) => { const pts = []; for (let x = L; x <= R; x += 5) pts.push([x, h(x)]); path(pts); g.lineTo(R, 700); g.lineTo(L, 700); g.closePath(); fill(c); for (let n = 0; n < 6; n++) { path(pts.map(([x, y]) => [x, y + n * 5 + n * n])); ink(PALE, n ? 0.24 - n * 0.032 : a, n ? 0.6 : 1.2); } };
   /** 几个点之间平滑过去的高低 */
@@ -78,7 +80,7 @@ const sets = (K) => {
       const q = g.createLinearGradient(0, 110, 0, 280); q.addColorStop(0, '#152444'); q.addColorStop(1, '#22406c'); g.fillStyle = q; g.fillRect(L, 112, R - L, 600); seg(L, 112, R, 112, PALE, 0.8, 1.2);
       // 水从左边来，碰到石头就分开，过去了又合起来
       CURRENT.forEach((pts, n) => { if (pts[0][1] < 117) return; const k = cl(lerp(0.2, 1.06, p.run) - 0.03 * Math.sin(n * 1.9)), m = Math.max(2, Math.floor(pts.length * k)), some = pts.slice(0, m); path(some); ink(LAMP, 0.42, 0.9); drift(some, 1, 0.95, 1.5, n * 1.7, now, LAMP, 10); });
-      for (const [x, y, r] of [...ROCKS].sort((a, b) => a[1] - b[1])) rock(x, 182 + y * 0.56, r * 0.97, r * 0.92);
+      for (const [x, y, r] of [...ROCKS].sort((a, b) => a[1] - b[1])) crag(x, 186 + y * 0.56, r * 0.96, r * 0.8, x > 200 ? 1 : -1);
   };
 
   return {
@@ -194,16 +196,16 @@ const sets = (K) => {
     },
     time({ s, now }) {
       const drop = ramp(s, 2.2, 4.2), hop = cl((s - 4.4) / 3), top = lerp(186, 226, drop), wild = 1 - drop; sky(1); hills(178, L, R, 0.7);
-      const STONES = [[146, 12], [182, 11], [218, 12], [254, 11]];
+      const STONES = [[142, 15, 214], [184, 10, 219], [221, 18, 212], [260, 11, 217]]; // 踏脚石：扁的，大小高低都不一样
       g.fillStyle = '#0d1730'; g.fillRect(90, 180, 220, 200);
-      for (const [x, w] of STONES) { g.beginPath(); g.roundRect(x - w * 0.92, 207, w * 1.84, 70, [6, 7, 0, 0]); fill('#2c3b64'); ink(PALE, 1, 1.4); seg(x - w * 0.6, 212, x + w * 0.5, 212, PALE, 0.5, 0.8); for (let n = 0; n < 4; n++) seg(x + 2 + n * 3, 215, x + n * 3, 226, PALE, 0.35, 0.7); }
+      STONES.forEach(([x, w, t], n) => { const e = n % 2 ? -1 : 1; path([[x - w * e, t + 5], [x - w * 0.66 * e, t + 1], [x + w * 0.3 * e, t], [x + w * 0.95 * e, t + 4], [x + w * 1.24 * e, t + 22], [x + w * 0.9 * e, 262], [x - w * 1.1 * e, 262], [x - w * 1.3 * e, t + 20]]); g.closePath(); fill('#2c3b64'); ink(PALE, 1, 1.4); path([[x - w * e, t + 5], [x + w * 0.1 * e, t + 7], [x + w * 0.95 * e, t + 4]]); ink(PALE, 0.55, 0.9); });
       // 水大的时候等着；水退了，石头露出来，才过去
       const line = (n) => { const o = []; for (let x = 92; x <= 308; x += 4) o.push([x, top + n * 8 - wild * 5 * (Math.sin(x * 0.09 - now * 5 + n) + 0.6 * Math.sin(x * 0.17 - now * 7 + n * 2)) + Math.sin(x * 0.1 + now * 1.4 + n) * 0.6]); return o; };
       path([...line(0), [308, 330], [92, 330]]); g.closePath(); fill('rgba(42,76,126,0.9)'); for (let n = 0; n < 8; n++) { path(line(n)); ink(LAMP, n ? 0.45 - n * 0.045 : 1, n ? 0.8 : 1.5); }
       const pts = []; for (let x = L; x <= R; x += 4) pts.push([x, BANK(x)]); for (const part of [pts.filter(([x]) => x <= 128), pts.filter(([x]) => x >= 272)]) { const a = part[0][0], b = part.at(-1)[0]; path(part); g.lineTo(b, 700); g.lineTo(a, 700); g.closePath(); fill(LAND); path(part); ink(PALE, 0.9, 1.3); }
       for (let n = 1; n < 6; n++) { seg(L, 180 + n * n * 3.4, 100 + n, 180 + n * n * 3.4, PALE, 0.18, 0.6); seg(300 - n, 180 + n * n * 3.4, R, 180 + n * n * 3.4, PALE, 0.18, 0.6); }
       for (const [x, k] of [[22, 1.1], [-60, 0.9], [-170, 1.2], [372, 1.15], [480, 0.9], [600, 1.2]]) at(x, 180, 0, () => { g.scale(k, k); PLANT.tree(now, x); });
-      const P = [[78, 171], ...STONES.map(([x]) => [x, 198]), [324, 171]], n6 = hop * (P.length - 1), spot = (t) => { const i = Math.min(P.length - 2, Math.floor(t)), f = t - i; return [lerp(P[i][0], P[i + 1][0], f), lerp(P[i][1], P[i + 1][1], f) - Math.sin(Math.PI * f) * 22]; };
+      const P = [[78, 171], ...STONES.map(([x, , t]) => [x, t - 9]), [324, 171]], n6 = hop * (P.length - 1), spot = (t) => { const i = Math.min(P.length - 2, Math.floor(t)), f = t - i; return [lerp(P[i][0], P[i + 1][0], f), lerp(P[i][1], P[i + 1][1], f) - Math.sin(Math.PI * f) * 22]; };
       const tr = []; for (let t = 0; t <= n6; t += 0.05) tr.push(spot(t)); if (tr.length > 1) { path(tr); ink(GOLD, 0.95, 1.7); }
       const [x, y] = spot(n6); light(x, y, 7, GOLD, 1);
     },

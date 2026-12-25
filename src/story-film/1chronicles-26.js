@@ -7,8 +7,8 @@
 //   yardPlan(now, { lit })  从上往下斜看的院子，四面有门；GATE.e / n / s / w / store 是各处的位置
 //   store(now)  库房里面：石墙、三层木架；vessel(kind, x, y, k) 架上的东西；key(x, y, k, rot) 古时的大木钥匙
 import { L, R, cl, lerp, makeFilm, ramp } from './kit.js';
-import { JOAB, LEVI, RND, SILVER, STONE, WOOD } from './1chronicles-21.js';
-import { CEDAR, IRON } from './1chronicles-22.js';
+import { JOAB, LEVI, RND, SILVER, STONE, WOOD } from './legacy/1chronicles-21.js';
+import { CEDAR, IRON } from './legacy/1chronicles-22.js';
 import { lots } from './1chronicles-24.js';
 
 export const MESH = '150,214,250', OBED = '255,204,160', HOSAH = '190,230,150', KEEP = '240,226,176';

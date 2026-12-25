@@ -2,8 +2,8 @@
 // 祭司 橙，以色列人 蓝白。月亮从初一的一线，到十五的满月，再一天天缺下去。零件从 numbers-28.js 的 yearProps(K) 来。
 // 每天的公牛用真的数目：13、12、11、10、9、8、7，少掉的那几头朝远处的坛走去。
 import { GOLD, L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, WOOD } from './exodus-1.js';
-import { sinaiProps } from './exodus-19.js';
+import { AARON, CORE, SAND, WOOD } from './legacy/exodus-1.js';
+import { sinaiProps } from './legacy/exodus-19.js';
 import { yearProps } from './numbers-28.js';
 
 const RND = (() => { const r = seeded(2923); return Array.from({ length: 900 }, () => r()); })();

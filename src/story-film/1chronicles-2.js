@@ -1,7 +1,7 @@
 // 《历代志上》第 2 章故事版的画面：犹大这一支。这一章的家谱是一根爬在石墙上的葡萄藤（犹大山地种葡萄），一节一节往前爬。
 // 光：十二个儿子各一种颜色（照约书亚记的 TRIBE）；犹大 橙，他玛 淡粉，大卫 金，他的哥哥 蓝白，两个姐妹 淡粉；比撒列 珊瑚橙（照出埃及记第 35 章）；示珊 蓝白，埃及仆人 青；亚干 灰黄；基述与亚兰 红。
 import { GOLD, L, LAMP, PALE, R as RR, cl, lerp, makeFilm, ramp } from './kit.js';
-import { ACHAN, TRIBE } from './joshua-1.js';
+import { ACHAN, TRIBE } from './legacy/joshua-1.js';
 import { BARK, FOE, LEAF, PINK, RND, roots } from './1chronicles-1.js';
 
 export const JUDAH = '246,132,66', BEZ = '255,164,146', EGY = '112,212,216', TWELVE = ['reuben', 'simeon', null, 'judah', 'issachar', 'zebulun', 'dan', 'ephraim', 'benjamin', 'naphtali', 'gad', 'asher'].map((k) => (k === 'judah' ? JUDAH : k ? TRIBE[k] : '250,238,216'));

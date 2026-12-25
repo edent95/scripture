@@ -1,7 +1,7 @@
 // 《利未记》第 3 章故事版的画面：平安祭。只有脂肪上坛，肉留下来大家吃。光色与零件照第 1 章的 offering(K)。
 // 祭司 橙，献祭的人和他一家 大小不同的蓝白。宰杀不画；血 = 坛边一道暗红的小点。
 import { GOLD, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, SAND, STRAW } from './exodus-1.js';
+import { CORE, SAND, STRAW } from './legacy/exodus-1.js';
 import { FAT, offering } from './leviticus-1.js';
 
 const RND = (() => { const r = seeded(3003); return Array.from({ length: 500 }, () => r()); })();

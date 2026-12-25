@@ -53,7 +53,7 @@ const sets = (K) => {
     },
     // 象背上坐着国王，从两边的人中间安安静静走过去
     crowd({ s, now }) {
-      night(172); town(60, 174, 0.72); town(340, 174, 0.72); town(-220, 174, 0.8); town(600, 174, 0.8); road(196, 62, GOLD, 0.8); const x = lerp(-10, 184, ramp(s, 0, 6.6)), go = s < 6.6 ? now * 2.6 : 0; for (let n = 0; n < 34; n++) folk(L + n * 37 + (n % 2) * 8, 188 + (n % 3) * 3, 5, LAMP); eleph(x, 246, 1.28, now, { step: go, cloth: '#8a5f2b' }); box(x - 44, 246 - 146, 54, 11, '#5a4030', GOLD, 1, 1.4); parasol(x - 32, 100, 0.92); light(x - 14, 86, 8.5, '190,150,226', 1); crown(x - 14, 76); mind(x + 116, 226, 7, now, { gold: 1 }); path(curve(x + 106, 230, x + 84, 220, x + 62, 176)); ink(GOLD, 0.9, 1.5); for (let n = 0; n < 26; n++) { const q = L + n * 49; folk(q, 270 + (n % 2) * 8, 5.6, LAMP); }
+      night(172); town(60, 174, 0.72); town(340, 174, 0.72); town(-220, 174, 0.8); town(600, 174, 0.8); road(196, 62, GOLD, 0.8); const x = lerp(-10, 184, ramp(s, 0, 6.6)), go = s < 6.6 ? now * 2.6 : 0; for (let n = 0; n < 34; n++) folk(L + n * 37 + (n % 2) * 8, 188 + (n % 3) * 3, 5, LAMP); eleph(x, 246, 1.28, now, { step: go, cloth: '#8a5f2b' }); box(x - 44, 246 - 146, 54, 11, '#5a4030', GOLD, 1, 1.4); parasol(x - 32, 100, 0.92); light(x - 14, 86, 8.5, '190,150,226', 1); ell(x - 14, 71, 9, 3); ink('90,60,30', 1, 3.6); ell(x - 14, 71, 9, 3); ink('255,226,158', 1, 2); mind(x + 116, 226, 7, now, { gold: 1 }); path(curve(x + 106, 230, x + 84, 220, x + 62, 176)); ink(GOLD, 0.9, 1.5); for (let n = 0; n < 26; n++) { const q = L + n * 49; folk(q, 270 + (n % 2) * 8, 5.6, LAMP); }
     },
     // 恶言像红浪一样涌过来，到他跟前就平了
     words({ s, now }) {

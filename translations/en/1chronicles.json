@@ -43,8 +43,8 @@
      "cmp": [
       {
        "w": "rodanim",
-       "note": "原文这个词是「罗单」；创世记 10:4 同一处写作「多单」，和合本两处都写「多单」，本站照和合本的写法。",
-       "en": "The Hebrew word here is Rodanim; Genesis 10:4 has Dodanim. The Chinese Union Version writes the Dodanim form in both places, and the plain Chinese here follows its spelling of the name."
+       "note": "原文这个词是「罗单」；创世记 10:4 同一处写作「多单」，和合本两处都写「多单」。本站照这里的原文写「罗单」。",
+       "en": "The Hebrew word here is Rodanim; Genesis 10:4 has Dodanim. The Chinese Union Version writes the Dodanim form in both places; this translation keeps Rodanim, as in the Hebrew here."
       }
      ]
     },
@@ -532,7 +532,7 @@
     },
     {
      "h": "01b2a817",
-     "en": "These were the sons of Caleb: the son of Hur, the firstborn of Ephrathah: Shobal the father of Kiriath-jearim,",
+     "en": "These were the sons of Caleb. The sons of Hur, the firstborn of Ephrathah: Shobal the father of Kiriath-jearim,",
      "cmp": [
       {
        "w": "ben hur bekhor efratah",
@@ -737,7 +737,7 @@
     },
     {
      "h": "70ff5e38",
-     "en": "And these were the father of Etam: Jezreel and Ishma and Idbash; and the name of their sister was Hazzelelponi.",
+     "en": "And these were (the sons of) the father of Etam: Jezreel and Ishma and Idbash; and the name of their sister was Hazzelelponi.",
      "cmp": [
       {
        "w": "elleh avi etam",
@@ -938,7 +938,7 @@
     },
     {
      "h": "181632ee",
-     "en": "And these written by name came in the days of Hezekiah king of Judah and struck their tents and the Meunim who were found there, and devoted them to destruction to this day; and they lived in their place, for there was pasture there for their flocks.",
+     "en": "And these written by name came in the days of Hezekiah king of Judah and attacked their tents and the Meunim who were found there, and devoted them to destruction to this day; and they lived in their place, for there was pasture there for their flocks.",
      "cmp": [
       {
        "w": "meunim",
@@ -1253,7 +1253,7 @@
     },
     {
      "h": "38a7874f",
-     "en": "And the sons of Samuel: the firstborn, and the second, and Abijah.",
+     "en": "And the sons of Samuel: the firstborn (Joel), and the second, Abijah.",
      "cmp": [
       {
        "w": "vashni",
@@ -1961,7 +1961,7 @@
     },
     {
      "h": "96171555",
-     "en": "The first to live again in their possessions, in their cities, were Israel, the priests, the Levites and the temple servants.",
+     "en": "The first to live in their possessions, in their cities, were Israel, the priests, the Levites and the temple servants.",
      "cmp": [
       {
        "w": "hanetinim",
@@ -2682,7 +2682,7 @@
     },
     {
      "h": "39628aaf",
-     "en": "Of Zebulun, fifty thousand seasoned troops, equipped for battle with all the weapons of war, to help David with undivided heart."
+     "en": "Of Zebulun, fifty thousand seasoned troops, equipped for battle with all the weapons of war, to keep their ranks with undivided heart."
     },
     {
      "h": "c1489384",
@@ -2910,8 +2910,8 @@
      "cmp": [
       {
        "w": "bekha'im",
-       "note": "这种树叫什么不能确定。和合本译「桑树」，也有人读成「香膏树」；这个词的音也和「哭」相近。",
-       "en": "The identity of the tree is uncertain. The Union Version has mulberry; others read balsam, and the word also sounds like \"weeping.\""
+       "note": "这种树叫什么不能确定。和合本译「桑树」；本站译「香脂树」，是较通行的一种读法。这个词的音也和「哭」相近。",
+       "en": "The identity of the tree is uncertain. The Union Version has mulberry; this translation follows a common reading, balsam. The word also sounds like \"weeping.\""
       }
      ]
     },
@@ -3734,18 +3734,18 @@
     },
     {
      "h": "c001ee18",
-     "en": "And he brought out the people who were in it and set them to the saws and iron picks and axes. And thus David did to all the cities of the Ammonites. Then David and all the people returned to Jerusalem.",
+     "en": "And he brought out the people who were in it and sawed them with saws and iron picks and axes. And thus David did to all the cities of the Ammonites. Then David and all the people returned to Jerusalem.",
      "cmp": [
       {
        "w": "vayaser",
-       "note": "「放在锯子、铁耙和斧子下面」，这个动词有两种读法：一种是用这些东西处死他们，一种是叫他们用这些东西做苦工。和合本主文取前一种，旁注写了后一种。这里取前一种。《撒母耳记下》第 12 章同一件事写的是叫他们「经过砖窑」。",
+       "note": "「用锯子、铁耙和斧子锯砍他们」，原文的动词是「锯」。这句话有两种读法：一种是用这些东西处死他们，一种是叫他们用这些东西做苦工。和合本主文取前一种，旁注写了后一种。这里取前一种。《撒母耳记下》第 12 章同一件事写的是叫他们「经过砖窑」。",
        "en": "The verb is read two ways: that he put them to death with these tools, or that he set them to labor with them. The Union Version's main text takes the first and its margin the second; this version takes the first. The same event in 2 Samuel 12 speaks of making them pass through the brick kiln."
       }
      ]
     },
     {
      "h": "741278d3",
-     "en": "And after this there was war with the Philistines at Gezer. Then Sibbechai the Hushathite struck down Sippai, one of the descendants of the Rephaim, and the Philistines were subdued.",
+     "en": "And after this there was war with the Philistines at Gezer. Then Sibbecai the Hushathite struck down Sippai, one of the descendants of the Rephaim, and the Philistines were subdued.",
      "cmp": [
       {
        "w": "harefa'im",
@@ -3824,7 +3824,7 @@
     },
     {
      "h": "ecb9271a",
-     "en": "But God was displeased with this thing, and he struck Israel."
+     "en": "But this thing was evil in the sight of God, and he struck Israel."
     },
     {
      "h": "2473d3e0",
@@ -4739,7 +4739,7 @@
     },
     {
      "h": "f80c8957",
-     "en": "And all that Samuel the seer, and Saul the son of Kish, and Abner the son of Ner, and Joab the son of Zeruiah had set apart, everything set apart, was under the care of Shelomith and his brothers."
+     "en": "And all that Samuel the seer, and Saul the son of Kish, and Abner the son of Ner, and Joab the son of Zeruiah had set apart, everything set apart, was under the care of Shelomoth and his brothers."
     },
     {
      "h": "4b1670f5",
@@ -4751,7 +4751,7 @@
     },
     {
      "h": "c171bcb1",
-     "en": "Of the Hebronites, Jerijah was the chief, according to the generations of the Hebronites by fathers' houses. In the fortieth year of the reign of David they were searched out, and mighty men of valor were found among them at Jazer in Gilead."
+     "en": "Of the Hebronites, Jeriah was the chief, according to the generations of the Hebronites by fathers' houses. In the fortieth year of the reign of David they were searched out, and mighty men of valor were found among them at Jazer in Gilead."
     },
     {
      "h": "7bf4fcd1",
@@ -4895,11 +4895,11 @@
     },
     {
      "h": "18d69234",
-     "en": "Over the olive and sycamore trees in the lowland was Baal-hanan the Gederite; and over the stores of oil was Joash.",
+     "en": "Over the olive and sycamore-fig trees in the lowland was Baal-hanan the Gederite; and over the stores of oil was Joash.",
      "cmp": [
       {
        "w": "shikmim",
-       "note": "这种树的名字，通常认为是一种无花果树，叶子像桑叶，所以也常译作「桑树」。",
+       "note": "这种树的名字，通常认为是一种无花果树，叶子像桑叶，所以也常译作「桑树」。白话译成「野无花果树」。",
        "en": "The tree is usually identified as the sycamore fig, a fig tree whose leaves resemble mulberry leaves."
       }
      ]
@@ -5175,7 +5175,7 @@
     },
     {
      "h": "176d7829",
-     "en": "For we are strangers before you and sojourners, as all our fathers were; our days on the earth are like a shadow, and there is no hope.",
+     "en": "For we are sojourners before you and temporary residents, as all our fathers were; our days on the earth are like a shadow, and there is no hope.",
      "cmp": [
       {
        "w": "ein miqveh",

@@ -1,7 +1,7 @@
 // 《约翰一书》第 3 章的画面：被称为上帝的儿女、罪与种子、该隐、舍命、看见弟兄缺乏却关上心、上帝比我们的心大。
 // 光色与布景照第 1 章（johnKit）和第 2 章（things）。该隐只画光和物件：两点光走进田里，后来一点灭了；不画血、不画凶器。
 import { L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
-import { STONE, WOOD } from './luke-1.js';
+import { STONE, WOOD } from './legacy/luke-1.js';
 import { CLAY, EVIL, GREY, LEAF, RND, WARM, WRITER, flock, johnKit } from './1john-1.js';
 import { things } from './1john-2.js';
 
@@ -81,8 +81,9 @@ const sets = (K) => {
     },
     wall({ s, now }) {
       const H = 206; land(H, 0.6); god(98, 170, 240, now, 0.8); jesus(98, 220, now, 1, 11); [[56, 236], [78, 252], [122, 252], [142, 234], [58, 212]].forEach(([x, y], n) => { const k = ramp(s, n * 0.5, 2 + n * 0.5); person(x, y - Math.abs(Math.sin(now * 1.5 + n)) * 2, 7, now + n, k); }); gloom(200, 330, 0.85);
-      shape([[170, 278], [176, 168], [204, 158, 232, 166], [240, 278]]); g.closePath(); fill('#39425f'); ink(STONE, 1, 1.6); for (let c = 0, y = 172; y < 270; c++) { const h = 13 + RND[c][0] * 6; let x = 178 - c * 0.7; for (let n = 0; x < 230; n++) { const w = 13 + RND[c * 7 + n][1] * 15, x2 = Math.min(233 + c, x + w); if (x2 - x > 6) { g.beginPath(); g.roundRect(x + 1, y + 1, x2 - x - 2, h - 2, 4); fill((c + n) % 3 ? '#46506e' : '#3d4765'); ink(PALE, 0.5, 0.9); } x = x2; } y += h; } // 一堵石墙
-      const k = cl(s / 7), P = (q) => [lerp(246, 346, q), 238 + Math.sin(q * 11) * 12], [x, y] = P(k); prints((t) => [P(t * k)[0], P(t * k)[1] + 12], 1, GREY, 1, 0.07); liar(x, y, 9, now, 1); // 墙那边的人从来没有看见过这光
+      { const W = (t) => [lerp(70, 352, t), lerp(338, 208, t)], hh = (t) => lerp(48, 7, t), pt = (t, v) => { const [x, y] = W(t); return [x, y - hh(t) * v]; }; path([pt(0, 1), pt(1, 1), [pt(1, 1)[0] - 3, pt(1, 1)[1] - 1.5], [pt(0, 1)[0] - 18, pt(0, 1)[1] - 8]]); g.closePath(); fill('#56607f'); ink(STONE, 0.9, 1.1); path([pt(0, 0), pt(0, 1), pt(1, 1), pt(1, 0)]); g.closePath(); fill('#39425f'); ink(STONE, 1, 1.5);
+        for (let c = 0; c < 4; c++) for (let n = 0, t = c % 2 ? -0.05 : 0; t < 0.98; n++) { const t2 = t + lerp(0.1, 0.05, cl(t)) * (0.8 + RND[c * 17 + n][1] * 0.5), a = Math.max(0, t), b = Math.min(1, t2); path([pt(a + 0.004, c / 4 + 0.03), pt(a + 0.004, c / 4 + 0.22), pt(b - 0.004, c / 4 + 0.22), pt(b - 0.004, c / 4 + 0.03)]); g.closePath(); fill((c + n) % 3 ? '#46506e' : '#3d4765'); ink(PALE, 0.5, 0.8); t = t2; } } // 一道矮石墙，从近处一直往远处去
+      const k = cl(s / 7), P = (q) => [lerp(286, 350, q), 250 + Math.sin(q * 11) * 8], [x, y] = P(k); prints((t) => [P(t * k)[0], P(t * k)[1] + 12], 1, GREY, 1, 0.07); liar(x, y, 9, now, 1); // 墙那边的人从来没有看见过这光
     },
     right({ s, now }) {
       sky(0.9); far(206, 0.8); const up = (x) => 238 - cl((x - 120) / 260) * 44; path([[L, 238], [120, 238], [380, 194], [R, 194]]); g.lineTo(R, 700); g.lineTo(L, 700); g.closePath(); fill('#1b2443'); ink(STONE, 0.9, 1.3); tufts(244, 40, now, 50); god(380, 60, 200, now, 0.8);

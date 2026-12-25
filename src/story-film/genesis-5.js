@@ -4,8 +4,8 @@
 // 以诺单独处理：他的灯没有灭成空圈，是跟着上面的光走了；取到哪里经文没说，只画路上的脚印到一处就没有了。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { WOODC } from './genesis-kit.js';
-import { CLAY, EVE, crackle, eden } from './genesis-2.js';
-import { fall } from './genesis-3.js';
+import { CLAY, EVE, crackle, eden } from './legacy/genesis-2.js';
+import { fall } from './legacy/genesis-3.js';
 
 export const BEATS = [
   { at: '这是一卷家谱', set: 'scroll', dur: 6.5, p: { on: 1 } },

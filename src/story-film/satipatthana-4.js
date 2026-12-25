@@ -2,7 +2,7 @@
 // 从头到尾，心 = 水里的月影。每一刻先演「有」，再演「没有了」：贪 = 红染料化进水里，嗔 = 火把水烧滚，痴 = 黑雾盖住，
 // 收缩 = 水只剩一小洼，散乱 = 风把月影吹碎，广大 = 水涨到映得下整个天，没解脱 = 拴住的木筏。他只是坐在岸边看着，不去动它。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, RED, RND } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, RED, RND } from './legacy/lotus-sutra-2.js';
 import { satiProps } from './satipatthana-1.js';
 
 export const BEATS = [

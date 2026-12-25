@@ -275,8 +275,8 @@
      "cmp": [
       {
        "w": "天地不仁",
-       "note": "「不仁」通行理解是不偏爱谁、任其自然，不是「残忍」。刍狗是祭祀时用草扎的狗，用时摆上，用完就丢。王弼另把「刍狗」读成「草和狗」：天地不为野兽生草，不为人生狗。",
-       "en": "不仁 (bu ren, 'not humane') is usually read as impartial, not cruel. 刍狗 (chu gou) are straw dogs set out for a sacrifice and thrown away afterwards. Wang Bi himself reads it as 'grass and dogs': heaven does not grow grass for beasts or dogs for people."
+       "note": "「不仁」通行理解是不偏爱谁、任其自然，不是「残忍」。白话照字面译「不讲仁爱」。刍狗是祭祀时用草扎的狗，用时摆上，用完就丢。王弼另把「刍狗」读成「草和狗」：天地不为野兽生草，不为人生狗。",
+       "en": "不仁 (bu ren, 'not humane') is usually read as impartial, not cruel; the plain Chinese 不讲仁爱 keeps the letter. 刍狗 (chu gou) are straw dogs set out for a sacrifice and thrown away afterwards. Wang Bi himself reads it as 'grass and dogs': heaven does not grow grass for beasts or dogs for people."
       }
      ]
     },
@@ -1167,12 +1167,12 @@
     },
     {
      "h": "73bcfc53",
-     "en": "Therefore the established sayings have it: the bright Way seems dark; the advancing Way seems to retreat; the level Way seems rough; superior virtue seems like a valley; the purest white seems soiled; broad virtue seems insufficient; firm virtue seems slack; true substance seems changeable; the great square has no corners; the great vessel is completed late; the great sound is faint of tone; the great image has no form; the Way is hidden and nameless.",
+     "en": "Therefore the established sayings have it: the bright Way seems dark; the advancing Way seems to retreat; the level Way seems rough; superior virtue seems like a valley; the purest white seems soiled; broad virtue seems insufficient; firm virtue seems slack; true substance seems changeable; the great square has no corners; the great vessel is completed late; the great tone cannot be heard; the great image has no form; the Way is hidden and nameless.",
      "cmp": [
       {
        "w": "大器晚成",
        "note": "白话照王弼本「最大的器物最后完成」。马王堆帛书乙本作「大器免成」，意思是最大的器物不用做成，和前后「无隅」「希声」「无形」一样都是否定。",
-       "en": "Translated from Wang Bi's text: \"the great vessel is completed late.\" The Mawangdui silk manuscript B has da qi mian cheng (免成, \"is never completed\"), a negation that matches its neighbors: no corners, faint sound, no form."
+       "en": "Translated from Wang Bi's text: \"the great vessel is completed late.\" The Mawangdui silk manuscript B has da qi mian cheng (免成, \"is never completed\"), a negation that matches its neighbors: no corners, a tone that cannot be heard, no form."
       }
      ]
     },

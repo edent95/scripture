@@ -123,8 +123,8 @@ const sets = (K) => {
       path([[92, gy], [110, 248], [290, 248], [308, gy]]); g.closePath(); fill('#060913');
       path([[92, gy], [110, 248], [290, 248], [308, gy]]); ink(PALE, 0.6, 1);
       for (let n = 1; n < 6; n++) { const y = gy + n * 17, d = n * 3; seg(92 + d, y, 104 + d, y + 2, PALE, 0.3, 0.6); seg(308 - d, y, 296 - d, y + 2, PALE, 0.3, 0.6); }
-      if (f > 0.01) { path([[195, 84], [205, 84], [274, 248], [126, 248]]); g.closePath(); const q = g.createLinearGradient(0, 84, 0, 248); q.addColorStop(0, `rgba(${GOLD},${0.08 * f})`); q.addColorStop(1, `rgba(${GOLD},${0.34 * f})`); g.fillStyle = q; g.fill(); seg(197, 84, 126, 248, GOLD, 0.35 * f, 0.6); seg(203, 84, 274, 248, GOLD, 0.35 * f, 0.6); }
-      for (let n = 0; n < 13; n++) { const x = 122 + n * 12.6 + RND[n + 20][0] * 5, y = 214 + RND[n + 20][1] * 26, a = f * (Math.abs(x - 200) < 62 ? 1 : 0.5); glow(x, y, 9, 9, RED, 0.5 * (1 - a)); pt(x, y, 2.8, LAMP, 0.3 + 0.65 * a, now + n); seg(x, y - 5, x + (200 - x) * 0.06, y - 5 - 8 * a, GOLD, 0.7 * a, 0.8); }
+      if (f > 0.01) { g.save(); path([[92, gy], [110, 248], [290, 248], [308, gy]]); g.closePath(); g.clip(); glow(200, 226, 60 + 90 * f, 40 + 74 * f, GOLD, 0.62 * f); g.restore(); } // 光从坑里亮开，没有边
+      for (let n = 0; n < 13; n++) { const x = 122 + n * 12.6 + RND[n + 20][0] * 5, y = 214 + RND[n + 20][1] * 26, a = f * (Math.abs(x - 200) < 62 ? 1 : 0.5); glow(x, y, 9, 9, RED, 0.5 * (1 - a)); pt(x, y, 2.8, LAMP, 0.3 + 0.65 * a, now + n); seg(x, y - 5, x + (200 - x) * 0.06, y - 5 - 8 * a, GOLD, 0.7 * a, 0.8); glow(x, y, 16, 14, GOLD, 0.5 * a); }
       thread(64, gy - 24, 196, 40, ramp(s, 0.3, 1.6), GOLD, 0.45, 0.8, 30);
       oil(200, 78, 1.5, k, now);
       me(64, gy - 9, now); palms(64, gy - 9);
@@ -133,7 +133,7 @@ const sets = (K) => {
     stay({ s, now }) {
       const lv = ramp(s, 1.7, 4.8), X = 200, Y = 210;
       sky(0.5 + 0.5 * lv);
-      for (let n = -6; n <= 6; n++) { const x = 200 + n * 62, y = 48 + n * n * 1.5 - 30 * (1 - lv); for (const o of [-3, 0, 3]) seg(x + o, y + 9, x + o, y + 9 + 26 * (1 - lv), WHITE, 0.45 * (1 - lv), 0.7); high(x, y, 4.2, 0.28 + 0.72 * lv, now, n); }
+      for (let n = -6; n <= 6; n++) { const x = 200 + n * 62, y = 48 + n * n * 1.5 - 30 * (1 - lv); high(x, y, 4.2, 0.28 + 0.72 * lv, now, n); }
       hills(204, L, R, 0.5); ground(206);
       hut(92, 238, 0.62, ORA, now); hut(312, 242, 0.7, ORA, now + 1); hut(-150, 240, 0.7, ORA, now + 2); hut(540, 238, 0.7, ORA, now + 3); hut(-330, 236, 0.6, ORA, now + 4); hut(720, 240, 0.65, ORA, now + 5);
       palm(134, 236, 34); palm(266, 240, 30); palm(-90, 238, 38); palm(470, 240, 36); palm(-260, 238, 32); palm(640, 238, 34);

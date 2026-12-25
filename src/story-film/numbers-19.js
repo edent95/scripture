@@ -6,7 +6,7 @@
 //   C.hyssop(x, y, k, rot)  一把牛膝草；C.spray(x0, y0, x1, y1, w, q, seed)  甩出去的水点，q 0–1，停住时落在地上；C.line(x0, x1, y, n, now)  两根木桩拉一道绳，晾着 n 件洗过的长布
 //   C.low(x, y, r, now, h)  快落山的太阳，h 地平线；C.logs(x, y, k)  架好的木柴；C.blaze(x, y, k, now, q)  大火堆；C.graves(x, y, k)  石头堆
 import { L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { MUD, SAND, STRAW, WOOD } from './exodus-1.js';
+import { MUD, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { numProps } from './numbers-1.js';
 
 export const ELEAZAR = '255,164,128', GER = '156,220,170';

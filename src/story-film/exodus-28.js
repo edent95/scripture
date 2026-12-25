@@ -1,7 +1,7 @@
 // 《出埃及记》第 28 章故事版的画面：大祭司的圣衣，一件一件做出来，挂在木架上，不画穿的人。
 // 亚伦 橙，他的四个儿子 小一点的橙，摩西 金加一根杖，以色列人和匠人 蓝白。衣服、宝石、铃铛都从 exodus-26.js 的 tabernacle(K) 来。石头和金牌上刻的只画成短刻痕，不写字。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, WOOD } from './legacy/exodus-1.js';
 import { BLUE, GOAT, LINEN, PURPLE, SCARLET, SILVER, tabernacle } from './exodus-26.js';
 
 const RND = (() => { const r = seeded(2811); return Array.from({ length: 500 }, () => r()); })(), GLD = '255,226,150';
@@ -13,7 +13,7 @@ export const BEATS = [
   { at: '用的料子是金子', set: 'yarn', dur: 6.5, p: { on: 1 } },
   { at: '金子和几种颜色的线织在一起', set: 'ephod', dur: 6, p: { cloth: 1, straps: 0, band: 0 } },
   { at: '它有两条肩带', set: 'ephod', dur: 5, p: { cloth: 1, straps: 1, band: 0 } },
-  { at: '束身用的带子也是同样的织法', set: 'ephod', dur: 5, p: { cloth: 1, straps: 1, band: 1 } },
+  { at: '束身用的带子也是同样的织法', set: 'ephod', dur: 5, p: { cloth: 1, straps: 1, band: 1, cu: 1 } },
   { at: '再拿两块红玛瑙', set: 'onyx', dur: 7, p: { on: 1 } },
   { at: '石头镶在金托里，安在两条肩带上', set: 'shoulder', dur: 6, p: { on: 1 } },
   { at: '还要用纯金做两条链子', set: 'twist', dur: 6, p: { on: 1 } },
@@ -22,7 +22,7 @@ export const BEATS = [
   { at: '后两行里有紫晶', set: 'gems', dur: 6, p: { n: 12 } },
   { at: '十二块石头，每块刻一个名字', set: 'tribes', dur: 8, p: { on: 1 } },
   { at: '胸牌上边有两个金环', set: 'hang', dur: 6, p: { up: 1, low: 0 } },
-  { at: '下边也有两个金环', set: 'hang', dur: 5.5, p: { up: 1, low: 1 } },
+  { at: '下边也有两个金环', set: 'hang', dur: 5.5, p: { up: 1, low: 1, cu: 1 } },
   { at: '亚伦进圣所的时候，就把', set: 'heart', dur: 7.5, p: { on: 1 } },
   { at: '叫乌陵和土明', set: 'urim', dur: 6.5, p: { on: 1 } },
   { at: '配以弗得穿的还有一件外袍', set: 'robe', dur: 5.5, p: { on: 1 } },
@@ -85,4 +85,8 @@ const sets = (K) => {
     serve: ({ s, now }) => { sky(1); K.dawn(0.3); T.far(104, 0.6); earth(104, '#2a243a', SAND, 0.5); const V = view({ x: 196, y: 176, k: 7, ox: 23, ax: 0.84 }), q = ramp(s, 0.2, 3.4); shrine(V, now, { screen: 1 }); altar(V, 46, 5, now, { fire: 1, poles: 0 }); const go = [V(33.5, 5), V(37, 7), V(43, -2), V(50, 0), V(39.5, 1)]; go.forEach(([x, y], n) => { one(lerp(20 + n * 14, x, q), lerp(262, y, q), AARON, n ? 4.6 : 8, 1, now); }); for (let n = 0; n < 16; n++) { const k = ramp(s, 3 + n * 0.22, 4 + n * 0.22); if (k > 0) one(320 - n * 25 + (RND[n] - 0.5) * 8, 254 + (RND[n + 30] - 0.5) * 12, AARON, lerp(4.4, 2.4, n / 16), k * lerp(1, 0.55, n / 16), now); } },
   };
 };
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { ephod: [2.4, 200, 150, 110], hang: [1.8, 200, 215, 130] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

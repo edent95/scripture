@@ -2,7 +2,7 @@
 // 不画身体。男人 = 蓝白的光，女人 = 淡粉的光；不洁净的日子光淡一些、坐在一旁，洗过、日子满了又亮起来。
 // 画面只有帐篷、席子、水盆、洗过的衣服、泉水、日子和两只鸟。
 import { GOLD, L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { dwell, MOTHER } from './leviticus-12.js';
 
 const RND = (() => { const r = seeded(1515); return Array.from({ length: 900 }, () => r()); })();

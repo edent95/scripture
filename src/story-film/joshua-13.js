@@ -1,9 +1,9 @@
-// 《约书亚记》第 13 章故事版的画面：约书亚老了；还没占的海边与利巴嫩；河东流便、迦得、玛拿西半支派的地；利未人没有地。
+// 《约书亚记》第 13 章故事版的画面：约书亚老了；还没占的海边与黎巴嫩；河东流便、迦得、玛拿西半支派的地；利未人没有地。
 // 光照 joshua-1.js。每个支派一种颜色（TRIBE）；利未人 = PRIEST；基述、玛迦人 = NEAR 淡紫灰；巴兰 = 暗橙，死时灭成空圈。
 // 每刻换角度：老人看夜里的地、沿海岸一字排开、海边的高山、河两岸、祭坛前、高原、谷里、顺着河往北看、巴珊满山、隔河望西岸、从高处看营。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { FOE, MUD, PRIEST, STONE, TRIBE, WOOD } from './joshua-1.js';
-import { northProps } from './joshua-11.js';
+import { FOE, MUD, PRIEST, STONE, TRIBE, WOOD } from './legacy/joshua-1.js';
+import { northProps } from './legacy/joshua-11.js';
 
 const RND = (() => { const r = seeded(1313); return Array.from({ length: 900 }, () => r()); })();
 const NEAR = '206,176,214';

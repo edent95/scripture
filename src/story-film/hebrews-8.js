@@ -11,13 +11,13 @@
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { carve, rollEnd } from './1corinthians-1.js';
 import { yardWall } from './hebrews-1.js';
-import { AARON, CORE, FIRE, SAND } from './exodus-1.js';
-import { pillarProps } from './exodus-13.js';
+import { AARON, CORE, FIRE, SAND } from './legacy/exodus-1.js';
+import { pillarProps } from './legacy/exodus-13.js';
 import { riteProps } from './exodus-29.js';
-import { calfProps } from './exodus-32.js';
+import { calfProps } from './legacy/exodus-32.js';
 import { colProps } from './colossians-1.js';
 import { scatter } from './philippians-1.js';
-import { lukeProps } from './luke-1.js';
+import { lukeProps } from './legacy/luke-1.js';
 
 export { scatter };
 export const WRITER = '250,250,255', WARM = '255,226,158', PRIEST = AARON, BLOOD = '196,64,62';
@@ -95,6 +95,10 @@ const CROWD = scatter(26, -400, 800, 226, 268, 71, 24), NEAR = scatter(18, 30, 3
 
 const sets = (K) => {
   const { g, at, ell, fill, ink, light, path, ring, seg, sky } = K, H = hebKit(K), { T, C, L1, P, writer, jesus, priest, folk, dusk, heaven, skyTent, sanctum, write, heart, desk } = H, { altar, glow, fade, view, shrine, frontView, moses, quad, near, bowl, prints, sheep, longTent, one } = T, { column } = pillarProps(K);
+  /** 不成字的刻痕：一行行短斜划和短波纹（撇捺、横竖搭起来会看成字母）。q 写了几成，从右往左 */
+  const dashes = (x, y, w, h, rows, q, seed, c, a, lw) => { for (let r = 0; r < rows; r++) { let u = w / 2 - RND[seed + r] * 3; const Y = y + ((r + 0.5) / rows - 0.5) * h, end = -w / 2 + RND[seed + r + 9] * w * 0.18; for (let n = 0; u > end; n++) { if ((r + 0.5 - u / w) / rows > q) return; const v = RND[seed + r * 13 + n + 20], d = v > 0.55 ? 7 : 2.6; if (d === 7) { g.beginPath(); for (let m = 0; m <= 8; m++) g.lineTo(x + u - (m / 8) * d, Y + Math.sin((m / 8) * TAU) * 1.1); ink(c, a, lw); } else seg(x + u, Y - 1.8, x + u - d, Y + 1.8, c, a, lw); u -= d + 3; } } };
+  /** 石版上的刻痕 */
+  const etched = (x, y, k, e, lit) => at(x, y, e * 0.09, () => { g.scale(k, k); dashes(0, 0, 34, 54, 7, 1, e < 0 ? 0 : 60, '70,62,88', 1, 1.2); dashes(0, 0, 34, 54, 7, 1, e < 0 ? 0 : 60, '255,226,150', lit, 1.2); });
   const step = (now, on, n = 0) => (on ? Math.abs(Math.sin(now * 5 + n)) * 2 : 0);
   return {
     point({ s, now }) { desk(now, { write: 0.1 + 0.86 * cl(s / 6.4), pen: 1 }); writer(66, 238, 7, now, 0); },
@@ -132,7 +136,7 @@ const sets = (K) => {
       jesus(200, lerp(-10, 106, k), 12, now); const c = ramp(s, 4.6, 7.2); if (c > 0) [[-26, 0], [18, 0.12], [-6, 0.3], [30, 0.42]].forEach(([d, o], n) => { const t = cl(c - o * 0.6); light(200 + d * lerp(1.5, 1, t), lerp(236, 138 + n * 17, t) - step(now, c < 1, n), 5.4, LAMP, 1); });
     },
     threads({ s, now }) {
-      dusk(150, 0.2); for (const e of [-1, 1]) C.slab(200 + e * 58, 92 + e * 3, 1.5, { tilt: e * 0.09, face: e < 0 ? 0 : 1, lit: 0.8 }); glow(200, 92, 130, 0.4, GOLD); T.rock(200, 178, 250, 34); const Q = NEAR; Q.forEach(([x, y], n) => { const b = ramp(s, 1 + n * 0.26, 1.9 + n * 0.26), X = 200 + (x - 200) * 0.24; if (b <= 0) { g.beginPath(); g.moveTo(X, 142); g.quadraticCurveTo(lerp(X, x, 0.4), 196, x, y - 5); ink(GOLD, 0.9, 1.4); } else { const l = 1 - 0.75 * b; for (const [a, c, d, e] of [[X, 142, 0, 1], [x, y - 5, 1, -1]]) { g.beginPath(); for (let m = 0; m <= 8; m++) { const t = (m / 8) * 0.45 * l; g.lineTo(lerp(X, x, d ? 1 - t : t) + Math.sin(m * 1.4 + now + n) * 3 * b, lerp(142, y - 5, d ? 1 - t : t) + (d ? 6 * b * t * 8 : 10 * b * t)); } ink(d ? PALE : GOLD, 0.75, 1.2); } } light(x + (x - 200) * 0.05 * b, y + 4 * b, 5, LAMP, lerp(1, 0.55, b)); });
+      dusk(150, 0.2); for (const e of [-1, 1]) C.slab(200 + e * 58, 92 + e * 3, 1.5, { tilt: e * 0.09, blank: 1 }), etched(200 + e * 58, 92 + e * 3, 1.5, e, 0.8); glow(200, 92, 130, 0.4, GOLD); T.rock(200, 178, 250, 34); const Q = NEAR; Q.forEach(([x, y], n) => { const b = ramp(s, 1 + n * 0.26, 1.9 + n * 0.26), X = 200 + (x - 200) * 0.24; if (b <= 0) { g.beginPath(); g.moveTo(X, 142); g.quadraticCurveTo(lerp(X, x, 0.4), 196, x, y - 5); ink(GOLD, 0.9, 1.4); } else { const l = 1 - 0.75 * b; for (const [a, c, d, e] of [[X, 142, 0, 1], [x, y - 5, 1, -1]]) { g.beginPath(); for (let m = 0; m <= 8; m++) { const t = (m / 8) * 0.45 * l; g.lineTo(lerp(X, x, d ? 1 - t : t) + Math.sin(m * 1.4 + now + n) * 3 * b, lerp(142, y - 5, d ? 1 - t : t) + (d ? 6 * b * t * 8 : 10 * b * t)); } ink(d ? PALE : GOLD, 0.75, 1.2); } } light(x + (x - 200) * 0.05 * b, y + 4 * b, 5, LAMP, lerp(1, 0.55, b)); });
     },
     dawnday({ s, now }) {
       const d = ramp(s, 0.3, 6), H0 = 176; sky(1 - 0.75 * d); K.dawn(0.95 * d); glow(200, H0, 260, 0.9 * d, GOLD); light(200, lerp(H0 + 24, H0 - 16, d), 15, GOLD, 1); K.hills(H0 + 4, L, R, 0.9); T.earth(H0 + 4, '#2c2a3a', SAND, 0.5); L1.village(56, 218, 0.72, 0.8, now, 0); L1.village(344, 224, 0.72, 0.8, now, 0.4); const k = ramp(s, 3, 6.6), F = (t) => [lerp(74, 326, t), 232 + Math.sin(t * Math.PI) * 7]; if (k > 0.03) { L1.road((t) => F(t * k), 12, 12, 1); for (let m = 0; m < 60 * k; m++) { const [x, y] = F(m / 60); glow(x, y, 15, 0.42, GOLD); } } folk([[60, 236, 1], [36, 244, 2], [84, 246, 3], [340, 242, 1], [318, 250, 2], [366, 250, 3]], now, 1, 5);
@@ -144,7 +148,7 @@ const sets = (K) => {
       dusk(150, 0.14); const k = ramp(s, 0.6, 6), up = ramp(s, 3, 7); column(330, lerp(214, 92, up), 118 * (1 - 0.3 * up), 21 * (1 - 0.25 * up), now, 1, 1 - 0.45 * up); L1.road((t) => [lerp(-440, 330, t), 232 - t * 14], 26, 12, 0.7); for (let n = 0; n < 26; n++) { const t = 0.2 + (n / 26) * 0.72, x0 = lerp(-100, 316, t), y0 = 226 - t * 10 + (n % 3) * 5, a = RND[n + 20] * TAU, r = 30 + RND[n + 60] * 62, x = x0 + Math.cos(a) * r * k, y = Math.max(166, Math.min(268, y0 + Math.sin(a) * r * 0.55 * k)); if (k > 0.1) prints((u) => [lerp(x0, x, u), lerp(y0, y, u) + 6], k, LAMP, 0.8, 0.22); light(x, y, 4.6, LAMP, 1 - 0.45 * up); }
     },
     inscribe({ s, now }) {
-      dusk(196, 0.16); const E = [[96, 176, 27], [170, 204, 30], [256, 184, 28], [330, 212, 26]]; for (const e of [-1, 1]) C.slab(200 + e * 56, 60 + e * 3, 1.2, { tilt: e * 0.09, face: e < 0 ? 0 : 1, lit: 1 - 0.8 * ramp(s, 1, 6) }); E.forEach(([x, y, r], n) => { const q = ramp(s, 1.4 + n * 0.9, 4 + n * 0.9); for (let m = 0; m < 16; m++) { const t = (now * 0.3 + m / 16) % 1; if (q > 0 && q < 1) { const X = lerp(200 + (n - 1.5) * 28, x, t), Y = lerp(96, y - r * 0.6, t) - Math.sin(t * Math.PI) * 10; seg(X - 3, Y - 2, X + 3, Y + 2, WARM, 0.95 * Math.sin(Math.PI * t), 1.8); } } heart(x, y, r, q, now, n * 40); });
+      dusk(196, 0.16); const E = [[96, 176, 27], [170, 204, 30], [256, 184, 28], [330, 212, 26]]; for (const e of [-1, 1]) C.slab(200 + e * 56, 60 + e * 3, 1.2, { tilt: e * 0.09, blank: 1 }), etched(200 + e * 56, 60 + e * 3, 1.2, e, 1 - 0.8 * ramp(s, 1, 6)); E.forEach(([x, y, r], n) => { const q = ramp(s, 1.4 + n * 0.9, 4 + n * 0.9); for (let m = 0; m < 16; m++) { const t = (now * 0.3 + m / 16) % 1; if (q > 0 && q < 1) { const X = lerp(200 + (n - 1.5) * 28, x, t), Y = lerp(96, y - r * 0.6, t) - Math.sin(t * Math.PI) * 10; seg(X - 3, Y - 2, X + 3, Y + 2, WARM, 0.95 * Math.sin(Math.PI * t), 1.8); } } for (const [c, z, b] of [[LAMP, 3.6, 0.6], [GOLD, 3.4, 0.9 * q], ['214,228,255', 1.75, 1 - q], ['255,232,176', 1.75, q], ['214,228,255', 1.45, 1 - q], ['255,232,176', 1.45, q]]) glow(x, y, r * z, b, c); if (q > 0.01) dashes(x, y, r * 1.36, r * 1.2, 4, q, n * 40, '92,48,20', 1, 1.7); });
     },
     among({ s, now }) {
       dusk(136, 0.12); const k = ramp(s, 0.4, 5); glow(200, 190, 60 + 190 * k, 0.95 * k, GOLD); glow(200, 190, 26 + 60 * k, k, CORE); for (let n = 0; n < 13; n++) { const t = (n / 13) * TAU + 0.17, x = 200 + Math.cos(t) * 178, y = 196 + Math.sin(t) * 46; if (y < 208) longTent(x, y - 4, 0.72, 0.4 + 0.6 * k); } for (let n = 0; n < 40; n++) { const t = (n / 40) * TAU, r = 1 + RND[n] * 0.35, x = 200 + Math.cos(t) * 104 * r, y = 206 + Math.sin(t) * 34 * r; light(lerp(x + Math.cos(t) * 60, x, k), lerp(y + Math.sin(t) * 26, y, k), 4.8, k > 0.7 && n % 2 ? WARM : LAMP, 1); }

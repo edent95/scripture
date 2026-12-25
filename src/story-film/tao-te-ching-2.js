@@ -59,7 +59,7 @@ const sets = (K) => {
     beauty({ now, p }) {
       const k = p.pick, H = 214; sky(0.8); hills(H - 6, L, R, 0.6); ground(H);
       // 一开始都一样；光挑中了一只，别的当下就成了难看的
-      if (k > 0.01) { path([[186, -180], [214, -180], [252, H + 10], [148, H + 10]]); g.closePath(); const q = g.createLinearGradient(0, -120, 0, H); q.addColorStop(0, `rgba(${FAIR},0)`); q.addColorStop(1, `rgba(${FAIR},${0.3 * k})`); g.fillStyle = q; g.fill(); wideHaze(200, H + 8, 26, 0.7 * k, 2.3, FAIR); haze(200, H - 40, 92, 0.6 * k * (0.93 + 0.07 * Math.sin(now * 1.5)), FAIR); }
+      if (k > 0.01) { wideHaze(200, H + 8, 26, 0.7 * k, 2.3, FAIR); haze(200, H - 40, 104, 0.9 * k * (0.93 + 0.07 * Math.sin(now * 1.5)), FAIR); }
       JARS.forEach((J, n) => at(200 + (n - 7) * 73, H + 10, 0, () => {
         const fair = n === 7, h = fair ? 92 : 70 + 7 * Math.sin(n * 5);
         ell(0, 1, h * 0.36, 5); fill('rgba(4,8,20,0.6)');
@@ -103,7 +103,7 @@ const sets = (K) => {
       path(face); g.closePath(); fill('#1a2748'); g.save(); path(face); g.closePath(); g.clip(); for (let n = 0; n < 15; n++) seg(tx + 2 + n * 2, ty + n * 11, tx + 22 + n * 15, ty + 26 + n * 11, PALE, 0.42, 0.8); for (let n = 0; n < 11; n++) seg(tx - n * 5, ty + 12 + n * 14, tx - n * 5 + 5, ty + 30 + n * 14, WARM, 0.3 * p.lean, 0.8); g.restore();
       // 山顶往左移一点，左边就陡一点，右边也就缓一点
       path(face.slice(0, 4)); ink(LAMP, 1 - p.lean, 2); path(face.slice(0, 4)); ink(WARM, p.lean, 2.6); path(face.slice(3)); ink(LAMP, 1, 2.2);
-      dash(a, H, 210, ty, GOLD, 0.7 * p.lean, 1.1); dash(210, ty, b, H, GOLD, 0.7 * p.lean, 1.1); if (p.lean > 0.3) { const q = ramp(p.lean, 0.3, 1); seg(206, ty - 14, lerp(206, 142, q), ty - 14, GOLD, q, 1.6); path([[lerp(206, 142, q) + 7, ty - 19], [lerp(206, 142, q), ty - 14], [lerp(206, 142, q) + 7, ty - 9]]); ink(GOLD, q, 1.6); }
+      dash(a, H, 210, ty, GOLD, 0.7 * p.lean, 1.1); dash(210, ty, b, H, GOLD, 0.7 * p.lean, 1.1);
       const on = (P, t) => { const m = t * (P.length - 1), i = Math.min(P.length - 2, Math.floor(m)); return [lerp(P[i][0], P[i + 1][0], m - i), lerp(P[i][1], P[i + 1][1], m - i)]; };
       const easy = ramp(s, 2.4, 6.4) * 0.94, slow = cl((s - 2.4) / 4.4) * 0.4, slip = s < 6.8 ? Math.sin(s * 5) * 0.012 : 0;
       const [x0, y0] = on([face[0], face[1], face[2], face[3]], slow + 0.03 + slip), [x1, y1] = on([face[6], face[5], face[4], face[3]], easy + 0.02);
@@ -115,20 +115,15 @@ const sets = (K) => {
       // 中间那一根从头到尾没变：旁边来了短的，它就是长的；又来了长的，它就成了短的
       const pole = (x, h, c, lit) => { if (h < 1) return; ell(x, H, 16, 4); fill('rgba(4,8,20,0.6)'); haze(x, H - h / 2, 62, 0.45 * lit, FAIR); g.beginPath(); g.roundRect(x - 9, H - h, 18, h, 3); fill('#1f3350'); ink(c, 0.95, 1.7); for (let y = 24; y < h - 5; y += 26) { seg(x - 10, H - y, x + 10, H - y, c, 0.95, 1.7); seg(x - 9, H - y - 3, x + 9, H - y - 3, c, 0.4, 0.7); } seg(x - 4, H - 4, x - 4, H - h + 5, c, 0.3, 0.8); ell(x, H - h, 9, 2.6); fill('#0a1022'); ink(c, 0.95, 1.2); };
       const mid = 122; const lit = a * (1 - b);
-      dash(200 - 118, H - mid, 200 + 118, H - mid, GOLD, 0.85 * Math.max(a, b), 1.2);
       pole(112, 62 * a, PALE, 0); pole(288, 196 * b, LAMP, b); pole(200, mid, lit > 0.5 ? LAMP : PALE, lit);
-      // 差出来的那一段
-      const gap = (x, y0, y1, k) => { if (k <= 0.02) return; g.globalAlpha = k; seg(x, y0, x, y1, GOLD, 1, 1.8); for (const [y, d] of [[y0, 1], [y1, -1]]) { path([[x - 5, y + 6 * d], [x, y], [x + 5, y + 6 * d]]); ink(GOLD, 1, 1.8); } g.globalAlpha = 1; };
-      gap(112, H - mid + 4, H - 62 - 8, ramp(s, 2.3, 3)); gap(256, H - 194, H - mid - 4, ramp(s, 5.6, 6.4));
     },
     dig({ s, now }) {
       const k = ramp(s, 0.3, 5.8), H = 158, A = 66 * k, hump = (d) => (Math.abs(d) < 74 ? 0.5 + 0.5 * Math.cos((d / 74) * Math.PI) : 0) ** 0.8, y = (x) => H + A * hump(x - 116) - A * hump(x - 284); sky(1); hills(H, L, R, 0.7);
       const pts = []; for (let x = L; x <= R; x += 4) pts.push([x, y(x)]); path(pts); g.lineTo(R, 700); g.lineTo(L, 700); g.closePath(); fill(LAND); for (let n = 0; n < 9; n++) { path(pts.map(([x, q]) => [x, H + (q - H) * (1 - n * 0.09) + n * 9 + n * n * 0.8])); ink(PALE, n ? 0.27 - n * 0.022 : 0, 0.7); }
       path(pts); ink(LAMP, 1, 2);
-      dash(20, H, 380, H, GOLD, 0.85, 1.2);
+      dash(20, H, 380, H, PALE, 0.4, 1);
       // 挖出来的土，正好堆成那边的高
       const busy = Math.sin(Math.PI * cl((s - 0.2) / 5.8)); if (s < 6) for (let n = 0; n < 16; n++) { const t = (now * 0.42 + n / 16) % 1, x0 = 116 + Math.sin(n * 4.1) * 26, x1 = 284 + Math.sin(n * 2.7) * 22, x = lerp(x0, x1, t), q = lerp(y(x0), y(x1), t) - Math.sin(Math.PI * t) * (52 + (n % 4) * 9); at(x, q, t * 6 + n, () => { g.beginPath(); g.rect(-3, -2.4, 6, 4.8); fill('#33446f'); ink(LAMP, 0.95 * busy, 1); }); }
-      const done = ramp(s, 5.6, 6.8); for (const [x, e] of [[116, 1], [284, -1]]) { g.globalAlpha = done; seg(x, H + 5 * e, x, H + e * 58, GOLD, 1, 1.8); path([[x - 5, H + e * 51], [x, H + e * 58], [x + 5, H + e * 51]]); ink(GOLD, 1, 1.8); g.globalAlpha = 1; }
     },
     sound({ s, now }) {
       const H = 226, Y = 146; sky(0.9); hills(H - 8, L, R, 0.7); ground(H - 6);
@@ -136,9 +131,12 @@ const sets = (K) => {
       // 左边是钟，一口口挂在架子上；右边是唱的人
       seg(10, 82, 136, 82, PALE, 0.95, 3.4); seg(10, 88, 136, 88, PALE, 0.4, 0.8); for (const x of [14, 132]) { seg(x, 78, x, H, PALE, 0.95, 3); seg(x - 11, H + 2, x + 11, H + 2, PALE, 0.95, 3); }
       for (let n = 0; n < 2; n++) { const x = 94 - n * 51, z = n ? 0.84 : 1.12; at(x, 82, n ? swing * 0.4 : swing, () => { g.scale(z, z); seg(0, 0, 0, 14, PALE, 0.9, 1.6); g.beginPath(); g.moveTo(-13, 14); g.lineTo(13, 14); g.lineTo(23, 66); g.quadraticCurveTo(0, 54, -23, 66); g.closePath(); fill('#22345c'); ink(LAMP, n ? 0.65 : 1, 1.7); for (const q of [24, 34, 44]) { const w = 13 + (q - 14) * 0.17; seg(-w, q, w, q, LAMP, 0.45, 0.8); if (q < 44) for (let m = -2; m <= 2; m++) if (m) { ell(m * 5.6, q + 5, 1.5, 1.5); fill(`rgba(${LAMP},0.8)`); } } }); }
-      // 两边的声音一圈一圈传过去，在中间交到一处
-      const a = 100, b = 338, far = lerp(30, 158, meet); haze(219, Y, 100, 0.35 * ramp(meet, 0.7, 1), FAIR);
-      for (const [x, dir, c] of [[a, 0, LAMP], [b, Math.PI, WARM]]) for (let n = 0; n < 8; n++) { const r = 26 + ((now * 15 + n * 18) % 144), q = cl((far - r) / 22) * cl((r - 26) / 12) * (1 - r / 210); if (q <= 0.01) continue; g.beginPath(); g.arc(x, Y, r, dir - 0.42, dir + 0.42); ink(c, 0.18 * q, 7); g.beginPath(); g.arc(x, Y, r, dir - 0.42, dir + 0.42); ink(c, q, 2.2); }
+      // 两边的声音像几缕丝，一起一伏地飘过去，在中间织到一处
+      const b = 338, go = lerp(0.12, 1, meet); haze(236, Y, 84, 0.4 * ramp(meet, 0.7, 1), FAIR);
+      for (const [x0, x1, c, w] of [[146, 306, LAMP, 1], [328, 168, WARM, -1]]) for (let n = 0; n < 3; n++) {
+        const X = lerp(x0, x1, go), pts = Array.from({ length: 45 }, (_, m) => { const u = m / 44, x = lerp(x0, X, u); return [x, Y + (n - 1) * 15 * (1 - 0.35 * u) + Math.sin(x * 0.075 - w * now * 2.6 + n * 1.3) * (3 + 11 * Math.sin(Math.PI * cl(u * go)))]; }), q = g.createLinearGradient(x0, 0, X, 0);
+        q.addColorStop(0, `rgba(${c},0.15)`); q.addColorStop(0.2, `rgba(${c},${n === 1 ? 1 : 0.75})`); q.addColorStop(0.75, `rgba(${c},${n === 1 ? 0.95 : 0.7})`); q.addColorStop(1, `rgba(${c},0)`); path(pts); ink(c, 0.1, 6); path(pts); g.strokeStyle = q; g.lineWidth = n === 1 ? 2.4 : 1.6; g.stroke();
+      }
       light(b + 8, Y, 7.5, WARM, 1);
     },
     follow({ s, now }) {
@@ -192,8 +190,8 @@ const sets = (K) => {
       // 高台，一级一级
       rammed(200, H + 4, H - 44, 252, 238); rammed(200, H - 44, top + 4, 176, 164);
       path([[228, top + 4], [252, top + 4], [328, H + 4], [292, H + 4]]); g.closePath(); fill('#5d4a48'); ink('226,182,140', 0.9, 1.3); for (let n = 1; n < 12; n++) { const t = n / 12, y = lerp(top + 4, H + 4, t); seg(lerp(228, 292, t), y, lerp(252, 328, t), y, '226,182,140', 0.45, 0.8); } // 下台的土坡
-      // 功劳的光：先照着空了的台顶，然后自己转过去找他，他走到哪跟到哪
-      const fx = lerp(200, x, turn), fy = lerp(top + 4, y + 6, turn), w = lerp(46, 40, turn); path([[193, -190], [207, -190], [fx + w, fy], [fx - w, fy]]); g.closePath(); { const q = g.createLinearGradient(0, -190, 0, fy); q.addColorStop(0, `rgba(${FAIR},0.08)`); q.addColorStop(1, `rgba(${FAIR},0.42)`); g.fillStyle = q; g.fill(); } g.save(); g.translate(fx, fy); g.scale(1, 0.2); ell(0, 0, w, w); g.restore(); fill(`rgba(${FAIR},0.45)`); ink(FAIR, 0.9, 1.2);
+      // 功劳的光：先留在空了的台顶，然后自己落下来找他，他走到哪跟到哪
+      const fx = lerp(200, x, turn), fy = lerp(top - 4, y, turn) - 26 * Math.sin(Math.PI * turn); haze(fx, fy, 64, 0.95, FAIR); for (let n = 0; n < 9; n++) { const t = now * 0.5 + n * 0.7, r = 16 + (n % 3) * 9; ell(fx + Math.cos(t) * r, fy + Math.sin(t) * r * 0.55, 1.5, 1.5); fill(`rgba(${FAIR},0.85)`); }
       if (!stay) { const gone = ramp(down, 0.1, 0.3); g.setLineDash?.([4, 4]); ring(200, top - 9, 10, GOLD, 0.8 * gone, 1.2); g.setLineDash?.([]); }
       for (const [a, b] of CROWD) { const near = stay * turn * cl(1 - Math.hypot(a - x, b - y) / 90); light(a, b, 4.6 + near, LAMP, 0.85 + 0.15 * near); }
       haze(x, y, lerp(46, 84, turn), 0.9); light(x, y, 8.5, GOLD, 1); if (turn > 0.01) for (let n = 0; n < 2; n++) ring(x, y, 17 + n * 10 + Math.sin(now * 1.4 + n), GOLD, turn * (0.7 - n * 0.25), 1.1);

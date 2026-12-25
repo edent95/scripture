@@ -2,7 +2,7 @@
 // 许愿的女人 粉 VOWER，父亲 稍大的暖白 FATHER，丈夫 青 HUSBAND，许愿的男人 蓝白，摩西 金加一根杖，各支派首领用 numbers-1 的颜色。上帝没有样子，只有从上面来的光。
 // 绳子系在两根木桩之间，不系在光上。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { TRIBES } from './numbers-1.js';
 import { yearProps } from './numbers-28.js';
 

@@ -1,4 +1,4 @@
-// 《罗马书》第 1 章的画面：从哥林多写给罗马的信；上帝的大能；受造的万物本来看得见；上帝任凭他们。
+// 《罗马书》第 1 章的画面：从哥林多写给罗马的信；上帝的大能；受造的万物本来看得见；上帝把他们交了出去。
 // 谁是哪种光（第 1 到 8 章一致，照哥林多前书、腓立比书）：保罗 橙，众人 蓝白，上帝与基督 金光（不画样子），罪、死、愤怒 暗红的烟。
 //
 // ── roman(K0)：第 2 到 8 章也用的零件，从这里 import ──
@@ -167,8 +167,15 @@ const sets = (K0) => {
       for (let n = 0; n < 12; n++) { const q = ramp(s, 1.4 + n * 0.22, 3.6 + n * 0.22), x0 = 134 + ((n * 0.618) % 1) * 132, y0 = 236 + (n % 3) * 8, [t] = Q[n % 4], x1 = t + [-20, 4, 24][Math.floor(n / 4)], y1 = 244 + (n % 3) * 5; light(lerp(x0, x1, q), lerp(y0, y1, q), 6.2, LAMP, 1); } far(now, 0.4);
     },
     letgo({ s, now }) {
-      sky(0.9); hills(150, L, R, 0.7); ground(152, 0.4); sun(76, 92, 17, now, 1); haze(76, 150, 160, 0.5); const f = (t) => [lerp(96, 392, t) + Math.sin(t * 6) * 16, lerp(168, 262, ease(t))]; road(f, (t) => lerp(8, 20, t), { n: 22 }); gloom(366, 214, 130, 1, now); // 光还在原地，没有拉住谁；他们一个跟一个往暗处走，自己的光也变红、变暗
-      for (let n = 0; n < 9; n++) { const t = cl(s * 0.13 + 0.42 - n * 0.095), [x, y] = f(Math.min(0.97, t)), q = ramp(t, 0.34, 0.8); if (s * 0.13 + 0.42 - n * 0.095 < 0) { light(62 + n * 5, 176 + (n % 2) * 8, 6, LAMP, 1); continue; } light(x + (n % 2 ? 6 : -6), y - 9 - step(now + n, s < 7.8), 6.6, LAMP, 1 - q); if (q > 0) one(x + (n % 2 ? 6 : -6), y - 9 - step(now + n, s < 7.8), RED, 6.6, q * (1 - 0.45 * ramp(t, 0.7, 1)), 0.4); }
+      // 他们原在光里；光自己伸出去，把他们送到暗的那一边，在那里松开，光收尽，只留一道点痕
+      sky(1); hills(166, L, R); ground(168); sun(76, 124, 13, now); haze(96, 206, 120, 0.4); gloom(326, 206, 104, 1, now); gloom(470, 200, 120, 1, now);
+      const u = ramp(s, 1, 5), off = ramp(s, 5.2, 6.8), C = (q) => [lerp(84, 312, q), 128 + 90 * q * q - Math.sin(q * Math.PI) * 18], end = lerp(0.3, 1, u), beam = 1 - off;
+      const W = (v) => 11 * Math.pow(Math.sin(Math.PI * Math.pow(v, 0.7)), 0.8) + 0.6, up = [], down = [];
+      for (let m = 0; m <= 40; m++) { const v = m / 40, [x, y] = C(v * end), w = W(v) + Math.sin(v * 8 - now * 1.6) * 1.2 * Math.sin(Math.PI * v); if (m % 5 === 0) haze(x, y, 34, 0.4 * beam); up.push([x, y - w]); down.unshift([x, y + w]); }
+      path([...up, ...down]); g.closePath(); fill(`rgba(255,222,140,${0.62 * beam})`); path(Array.from({ length: 41 }, (_, m) => C((m / 40) * end))); ink('255,246,214', 0.9 * beam, 2.6);
+      for (let m = 2; m < 13; m++) { const [x, y] = C(m / 14); g.globalAlpha = 0.8 * off; g.beginPath(); g.arc(x, y, 1.7, 0, 7); g.fillStyle = 'rgb(255,222,140)'; g.fill(); g.globalAlpha = 1; } // 松开以后只留一道点痕：是从光这边交过去的
+      const [X, Y] = C(lerp(0.3, 1, u)), k = ramp(u, 0.45, 0.95);
+      [[-22, 6], [-6, -10], [12, 8], [26, -8], [-10, 24], [34, 18], [8, 32], [50, 2]].forEach(([a, b], n) => { const x = X + a * lerp(0.7, 1.15, u), y = Y + 8 + b * lerp(0.7, 1.15, u) + Math.sin(now * 1.3 + n * 2) * 1.2; one(x, y, LAMP, 5.6, 1 - k); one(x, y, RED, 5.6, 0.9 * k); });
     },
     hush({ s, now }) {
       const H = 236, k = ramp(s, 0.6, 5.6); sky(0.9); hills(H - 4, L, R, 0.5); ground(H); for (const x of [-120, 520]) tileHouse(x, H, 92, 62, 0.2); room(200, H, 300, 150, { now, lit: 0.75 - 0.2 * k }); // 罗马的一间屋里，信一直念下去；听的人都不出声

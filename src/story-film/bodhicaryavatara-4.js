@@ -350,12 +350,12 @@ const sets = (K) => {
     jail({ s, now }) {
       const drop = ramp(s, 0.5, 2.6), gd = ramp(s, 2, 4.8), top = 96, by = 226, X = 200;
       sky(0.8); ground(by);
-      g.fillStyle = WALL; g.fillRect(L, top, R - L, by - top); seg(L, top, R, top, PALE, 0.9, 1.2); for (let x = L + 4; x < R; x += 14) { g.beginPath(); g.rect(x, top - 5, 7, 5); fill(WALL); ink(PALE, 0.6, 0.7); }
+      g.fillStyle = WALL; g.fillRect(L, top, R - L, by - top); seg(L, top, R, top, PALE, 0.9, 1.2); seg(L, top - 5, R, top - 5, PALE, 0.6, 0.9);
       for (let y = top + 9, m = 0; y < by; y += 9, m++) { seg(L, y, R, y, PALE, 0.1, 0.5); for (let x = L + (m % 2) * 11; x < R; x += 22) seg(x, y, x, y + 9, PALE, 0.07, 0.5); }
       for (let n = -10; n <= 10; n++) { if (!n) continue; const x = X + n * 60 + (n > 0 ? 8 : -8); g.beginPath(); g.rect(x - 13, 138, 26, 46); fill('#060a16'); ink(PALE, 0.8, 1); pt(x + (RND[n + 420][0] - 0.5) * 8, 168, 2.8, LAMP, 0.6, now + n); for (let q = -8; q <= 8; q += 5.4) seg(x + q, 138, x + q, 184, PALE, 0.85, 1.1); seg(x - 13, 160, x + 13, 160, PALE, 0.6, 0.9); }
-      g.beginPath(); g.moveTo(X - 36, by); g.lineTo(X - 36, 140); g.arc(X, 140, 36, Math.PI, TAU); g.lineTo(X + 36, by); g.closePath(); fill('#05080f'); ink(GOLD, 0.8, 1.2);
+      g.beginPath(); g.rect(X - 36, 112, 72, by - 112); fill('#05080f'); ink(GOLD, 0.8, 1.2); for (const e of [-1, 1]) { g.beginPath(); g.rect(X + e * 40 - 4, 112, 8, by - 112); fill('#26304e'); ink(GOLD, 0.8, 1.1); } g.beginPath(); g.rect(X - 52, 103, 104, 9); fill('#26304e'); ink(GOLD, 0.8, 1.1);
       ell(X, 211, 15, 3.4); fill('#1a2747'); ink(GOLD, 0.5, 0.8); glow(X, 201, 22, 22, GOLD, 0.25); pt(X, 201, 4.2, GOLD, 0.9, now);
-      { const yb = lerp(108, by, drop); g.save(); g.beginPath(); g.moveTo(X - 36, by); g.lineTo(X - 36, 140); g.arc(X, 140, 36, Math.PI, TAU); g.lineTo(X + 36, by); g.closePath(); g.clip(); for (let q = -30; q <= 30; q += 10) seg(X + q, yb - 130, X + q, yb, RED, 0.9, 1.5); for (const o of [36, 78]) seg(X - 36, yb - o, X + 36, yb - o, RED, 0.8, 1.3); for (let q = -30; q <= 30; q += 10) { path([[X + q - 2.4, yb - 5], [X + q, yb], [X + q + 2.4, yb - 5]]); ink(RED, 0.9, 1); } g.restore(); }
+      { const yb = lerp(116, by, drop); g.save(); g.beginPath(); g.rect(X - 36, 112, 72, by - 112); g.clip(); for (let q = -30; q <= 30; q += 10) seg(X + q, yb - 130, X + q, yb, RED, 0.9, 1.5); for (const o of [36, 78]) seg(X - 36, yb - o, X + 36, yb - o, RED, 0.8, 1.3); for (let q = -30; q <= 30; q += 10) { path([[X + q - 2.4, yb - 5], [X + q, yb], [X + q + 2.4, yb - 5]]); ink(RED, 0.9, 1); } g.restore(); }
       // 看守
       [[-1, 0], [1, 1], [-1, 2], [1, 3]].forEach(([e, n]) => { const x0 = n < 2 ? X + e * 66 : X + e * 250, x = lerp(x0 + e * 190, x0, gd) + Math.sin(now * 0.7 + n * 2) * 9 * gd, y = 216; seg(x + e * 11, y + 10, x + e * 11, y - 20, RED, 0.95, 1.5); blob(x, y, 8, 1); ring(x - e * 9, y + 5, 3, GOLD, 0.95, 1); seg(x - e * 9, y + 8, x - e * 9, y + 14, GOLD, 0.95, 1); seg(x - e * 9, y + 12, x - e * 6.6, y + 12, GOLD, 0.95, 0.9); seg(x - e * 9, y + 14, x - e * 6.6, y + 14, GOLD, 0.95, 0.9); });
     },
@@ -443,7 +443,7 @@ const sets = (K) => {
       sky(1); hills(262, L, R, 0.4); ground(264); mind(X, Y, 90, now);
       SEATS.forEach(([dx, dy]) => cushion(X + dx * 0.9, Y + dy * 0.9, 0.5));
       // 智慧的眼光
-      { g.save(); g.beginPath(); g.arc(X, Y, 89, 0, TAU); g.clip(); const q = g.createLinearGradient(hx, 0, X + 96, 0); q.addColorStop(0, `rgba(${GOLD},${0.55 * look})`); q.addColorStop(1, `rgba(${GOLD},${0.08 * look})`); g.fillStyle = q; g.beginPath(); g.moveTo(hx, hy); g.lineTo(hx + 230 * Math.cos(-0.52 + sw), hy + 230 * Math.sin(-0.52 + sw)); g.lineTo(hx + 230 * Math.cos(0.42 + sw), hy + 230 * Math.sin(0.42 + sw)); g.closePath(); g.fill(); g.restore(); for (const t of [-0.52, 0.42]) seg(hx + 9 * Math.cos(t + sw), hy + 9 * Math.sin(t + sw), hx + 60 * Math.cos(t + sw), hy + 60 * Math.sin(t + sw), GOLD, 0.7 * look, 0.9); }
+      { g.save(); g.beginPath(); g.arc(X, Y, 89, 0, TAU); g.clip(); glow(hx, hy, 30 + 130 * look, 30 + 130 * look, GOLD, 0.7 * look); g.restore(); } // 整个心里慢慢亮起来
       SEATS.forEach(([dx, dy], n) => {
         const q = ramp(push * 1.3 - n * 0.07, 0, 1), fd = ramp(fade * 1.3 - n * 0.07, 0, 1), x1 = 290 + (n % 3) * 34 + (n > 2 ? 14 : 0), y1 = 76 + n * 34, x = lerp(X + dx * 0.9, x1, q), y = lerp(Y + dy * 0.9, y1, q) - Math.sin(Math.PI * q) * 12 + (1 - q) * Math.sin(now * 0.9 + n) * 0.6;
         dash([2, 3], () => { path(part(curve(X + dx * 0.9, Y + dy * 0.9, (X + dx + x1) / 2, (Y + dy + y1) / 2 - 16, x1, y1, 14), q)); ink(RED, 0.35 * (1 - fd), 0.7); });

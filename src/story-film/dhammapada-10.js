@@ -148,8 +148,8 @@ const sets = (K) => {
       dim(k(0), () => { const [x, y] = P[0]; for (let n = 0; n < 9; n++) { const t = (n / 9) * TAU + 0.2, q = 14 + 4 * Math.sin(now * 5 + n); path([[x + Math.cos(t) * q, y + Math.sin(t) * q], [x + Math.cos(t + 0.12) * 38, y + Math.sin(t + 0.12) * 32], [x + Math.cos(t - 0.12) * 38, y + Math.sin(t - 0.12) * 32]]); g.closePath(); fill('rgba(150,40,40,0.85)'); ink(RED, 1, 1.2); } light(x, y, 6.5, LAMP, 1); });
       // 破财：钱袋漏了
       dim(k(1), () => { const [x, y] = P[1]; shape([[x - 7, y - 32], [x - 34, y - 8, x - 18, y + 18], [x, y + 26, x + 18, y + 18], [x + 34, y - 8, x + 7, y - 32]]); g.closePath(); fill('#6b4a2d'); ink(ORA, 1, 1.5); seg(x - 9, y - 29, x + 9, y - 29, GOLD, 1, 2.4); path([[x + 14, y + 2], [x + 20, y + 12], [x + 12, y + 20]]); ink('8,12,26', 1, 5); for (let n = 0; n < 5; n++) { const q = mod(now * 0.5 + n / 5, 1); coin(x + 20 + q * 22, y + 12 + q * q * 18, 4.4, now + n, 1 - q * 0.5); } });
-      // 残伤：折断的树枝，和裂成两半的一点光
-      dim(k(2), () => { const [x, y] = P[2]; seg(x - 38, y - 4, x - 6, y + 6, ORA, 1, 6); seg(x + 6, y + 8, x + 36, y - 12, ORA, 1, 6); path([[x - 8, y + 1], [x - 2, y + 5], [x - 7, y + 10]]); ink('255,220,180', 1, 1.4); path([[x + 8, y + 3], [x + 3, y + 8], [x + 9, y + 13]]); ink('255,220,180', 1, 1.4); for (const e of [-1, 1]) { g.beginPath(); g.arc(x + e * 4, y - 22 + e, 8, e > 0 ? -Math.PI / 2 : Math.PI / 2, e > 0 ? Math.PI / 2 : Math.PI * 1.5); g.closePath(); fill(`rgba(${LAMP},0.9)`); } });
+      // 残伤：一根折断的树枝，旁边的光暗了
+      dim(k(2), () => { const [x, y] = P[2]; seg(x - 40, y - 2, x - 5, y + 6, ORA, 1, 6); seg(x + 3, y + 16, x + 38, y + 21, ORA, 1, 6); path([[x - 7, y + 2], [x, y + 5], [x - 5, y + 9]]); ink('255,220,180', 1, 1.4); path([[x + 5, y + 12], [x - 1, y + 16], [x + 5, y + 20]]); ink('255,220,180', 1, 1.4); light(x + 20, y - 8, 6, LAMP, 0.6); });
       // 重病：躺在绳床上，光快要灭了
       dim(k(3), () => { const [x, y] = P[3]; seg(x - 40, y + 6, x + 40, y + 6, ORA, 1, 3); for (const e of [-1, 1]) seg(x + e * 34, y + 6, x + e * 34, y + 26, ORA, 1, 3); for (let n = -6; n <= 6; n++) seg(x + n * 6 - 3, y + 6, x + n * 6 + 3, y + 11, PALE, 0.6, 1); for (let m = 0; m < 3; m++) { g.beginPath(); g.rect(x + 16, y + 1 - m * 4, 18, 4); fill('#33426b'); ink(LAMP, 0.9, 1); } /* 叠好的盖布放在床尾 */ light(x - 6, y - 9, 5.4, LAMP, 0.45 + 0.2 * Math.sin(now * 1.6)); });
       // 发疯：自己缠着自己转
@@ -180,9 +180,9 @@ const sets = (K) => {
       big(1, (x, y) => { who(P[1]); for (let n = 0; n < 3; n++) { ell(x + 27 + (n - 1) * 1.2, y + 10 - n * 5, 9.4 - n * 2, 4); fill('#4a332c'); ink('218,166,128', 1, 1.4); for (let m = -2; m <= 2; m++) seg(x + 27 + m * 2.6 * (1 - n * 0.25), y + 8 - n * 5, x + 27 + m * 2.6 * (1 - n * 0.25) + 2, y + 12 - n * 5, '218,166,128', 0.6, 0.8); } }); // 盘起来的发髻
       big(2, (x, y) => { who(P[2], 0.7); for (let n = 0; n < 11; n++) { const t = n * 2.4, q = 5 + (n % 4) * 3.6; ell(x + Math.cos(t) * q, y - 3 + Math.sin(t) * q * 0.9, 5, 3.8, t); fill('#5a4432'); ink('190,150,112', 0.9, 0.9); } }); // 满身泥
       big(3, (x, y) => { who(P[3], 0.6); at(x - 30, y + 4, Math.PI, () => bowl(0, 0, 1.2, 0)); }); // 碗倒扣着
-      big(4, (x, y) => { ell(x, y + 14, 46, 8); fill('#0c142a'); ink(PALE, 0.5, 0.9); for (let n = 0; n < 9; n++) rock(x - 38 + n * 9.6, y + 13 + (n % 2) * 4, 3.6, n); at(x, y + 4, 0, () => { shape([[-34, 2], [0, -5, 34, 2]]); ink(LAMP, 0.5, 5); }); light(x - 32, y + 2, 6.4, LAMP, 1); }); // 睡在石头地上
+      big(4, (x, y) => { ell(x, y + 14, 46, 8); fill('#0c142a'); ink(PALE, 0.5, 0.9); for (let n = 0; n < 9; n++) rock(x - 38 + n * 9.6, y + 13 + (n % 2) * 4, 3.6, n); light(x + 12, y - 1, 6.4, LAMP, 1); }); // 睡在石头地上
       big(5, (x, y) => { who(P[5], 0.7); for (let n = 0; n < 34; n++) { const [q, w] = RND[n + 100], t = q * TAU + now * 0.3; ell(x + Math.cos(t) * (8 + w * 24), y - 6 + Math.sin(t) * (6 + w * 16), 1.7, 1.4); fill('rgba(196,178,150,0.9)'); } }); // 一身尘土
-      dim(k(6), () => { const [x, y] = P[6], d = Math.abs(Math.sin(now * 1.1)) * 10; ell(x, y + 14, 34, 6); fill('#0c142a'); ink(PALE, 0.35, 0.8); for (const e of [-1, 1]) { ell(x + e * 7, y + 13, 5.4, 2.8); fill(`rgba(${LAMP},0.8)`); } light(x, y - 1 - d * 0.7, 6.4, LAMP, 1); }); // 一直蹲着，不坐下
+      dim(k(6), () => { const [x, y] = P[6], d = Math.abs(Math.sin(now * 1.1)) * 10; ell(x, y + 14, 34, 6); fill('#0c142a'); ink(PALE, 0.35, 0.8); light(x, y - 1 - d * 0.7, 6.4, LAMP, 1); }); // 一直蹲着，不坐下
     },
     doubt({ s, now }) {
       sky(0.9); hills(226); ground(228); const go = ramp(s, 1, 4), see = ramp(s, 3.4, 5.6), X = 200, Y = 150;

@@ -2,7 +2,7 @@
 // 四种人：大祭司 橙（受膏的），全体百姓 一片蓝白，首领 大的蓝白加一圈，平民 一点蓝白。血带到哪里，就画到哪里：前两种进会幕，后两种只到外面的坛。
 // 会幕里面照《出埃及记》：金板、织着翅膀的幔子、香坛。零件从第 1 章的 offering(K) 来。
 import { GOLD, L, LAMP, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW } from './legacy/exodus-1.js';
 import { offering } from './leviticus-1.js';
 
 const RND = (() => { const r = seeded(3004); return Array.from({ length: 700 }, () => r()); })();

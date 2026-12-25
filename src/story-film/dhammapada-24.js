@@ -234,9 +234,9 @@ const sets = (K0) => {
       const fam = [[258, 210, 6, PINK], [276, 216, 4, ORA], [238, 217, 3.6, ORA]]; for (const [a, b, r, c] of fam) light(a, b, r, c, 1);
       // 一对大耳环和一串珠子，摆在一块布上
       shape([[28, 208], [90, 202, 156, 208], [164, 226, 158, 232], [90, 240, 24, 232], [20, 220, 28, 208]]); g.closePath(); fill('#6b3b4d'); ink('255,200,180', 1, 1.3); shape([[30, 226], [90, 232, 156, 226]]); ink('255,200,180', 0.7, 1);
-      const J = [[60, 180], [108, 180]]; for (const [a, b] of J) { g.beginPath(); g.arc(a, b, 15, -1.2, 4.3); ink('255,214,130', 1, 5.5); for (let n = 0; n < 9; n++) { const t = 0.2 + n * 0.34; ell(a + Math.cos(t) * 21, b + Math.sin(t) * 21, 2.6, 2.6); fill('#f2c46a'); } for (let n = 0; n < 3; n++) seg(a - 6 + n * 6, b + 22, a - 6 + n * 6, b + 28, GOLD, 1, 1.6); } for (let n = 0; n < 8; n++) { ell(120 + n * 3.8, 204 - Math.sin((n / 7) * Math.PI) * 16, 3, 3); fill(n % 2 ? '#f2c46a' : '#e9eefc'); }
+      const J = [[56, 178, 1, 1, 0], [126, 204, 0.8, 0.36, 0.12]]; for (const [a, b, k, v, t0] of J) at(a, b, t0, () => { g.scale(k, k * v); g.beginPath(); g.arc(0, 0, 16, -1.2, 4.3); ink('255,214,130', 1, 5.5); for (let n = 0; n < 9; n++) { const t = 0.2 + n * 0.34; ell(Math.cos(t) * 22, Math.sin(t) * 22, 2.6, 2.6); fill('#f2c46a'); } }); for (let n = 0; n < 11; n++) { ell(66 + n * 4.6, 214 + Math.sin(n * 0.75) * 5, 2.8, 2.8); fill(n % 2 ? '#f2c46a' : '#e9eefc'); } // 一只立着，一只平放，中间隔着珠串
       // 松松垂着的线，看着不紧，却把他拉低
-      for (const [n, [a, b]] of [[64, 166], [104, 166], [258, 204], [276, 212], [238, 213]].entries()) { const sag = 26 + n * 5; if (cut < 0.3) { path(curve(200, y, (200 + a) / 2 + (a < 200 ? 14 : -10), Math.max(y, b) + sag * 0.6, a, b)); ink(RED, 0.95 * p.down + 0.05, 2); } else { path(curve(a, b, a + (a < 200 ? 16 : -14), 238, a + (a < 200 ? 38 : -34), 236)); ink(RED, 0.75, 1.8); } }
+      for (const [n, [a, b]] of [[60, 164], [122, 199], [258, 204], [276, 212], [238, 213]].entries()) { const sag = 26 + n * 5; if (cut < 0.3) { path(curve(200, y, (200 + a) / 2 + (a < 200 ? 14 : -10), Math.max(y, b) + sag * 0.6, a, b)); ink(RED, 0.95 * p.down + 0.05, 2); } else { path(curve(a, b, a + (a < 200 ? 16 : -14), 238, a + (a < 200 ? 38 : -34), 236)); ink(RED, 0.75, 1.8); } }
       for (let n = 0; n < 3; n++) seg(188 + n * 12, y - 46 + n % 2 * 6, 188 + n * 12, y - 26 + n % 2 * 6, LAMP, 0.7 * p.down * (1 - cut), 1.4);
       if (cut > 0.3) { path([[180, 246], [R, 246], [R, 268], [170, 268]]); g.closePath(); fill('rgba(110,92,58,0.5)'); } const ry = cut > 0.35 ? lerp(y, 240, ramp(cut, 0.35, 1)) : y; if (cut > 0.35) steps([[190, 256], [x - 14, 256]], 1, GOLD, 0.9, 15);
       mind(cut > 0.35 ? lerp(200, 350, ramp(cut, 0.35, 1)) : 200, ry, 9.5, now, { red: 0.6 * p.down * (1 - cut), gold: cut });
@@ -267,8 +267,8 @@ const sets = (K0) => {
       shape([[X - 11, 246], [X - 9, 78], [X, 66], [X + 9, 78], [X + 11, 246]]); g.closePath(); fill('#5d422c'); ink('244,204,150', 1, 1.6); for (const d of [-4, 2]) seg(X + d, 84, X + d, 240, '244,204,150', 0.3, 0.9);
       const m = Math.round(lerp(1, 14, p.wind)); for (let n = 0; n < m; n++) { const k = cl(c * 1.7 - n * 0.05), y = 218 - n * 7.4; if (k < 0.95) dim(1 - k, () => { ell(X, y + k * 40, 13 + k * 30, 4.4); ink('60,20,24', 1, 6); ell(X, y + k * 40, 13 + k * 30, 4.4); ink(RED, 1, 4); }); }
       if (c < 0.25) rope(curve(X + 9, 218 - (m - 1) * 7.4, (X + lx) / 2, 190, lx, ly), RED, 4); else { rope(curve(108, 252, 130, 240, 150, 256), RED, 4, 0.9); rope(curve(196, 258, 222, 244, 250, 254), RED, 4, 0.9); rope(curve(76, 236, 90, 230, 104, 238), RED, 4, 0.8); }
-      // 柱头挂的花环：先鲜艳，后来谢了
-      for (let n = 0; n < 9; n++) { const t = (n / 8) * Math.PI; wither(X + Math.cos(t) * 34, 74 + Math.sin(t) * 40, 12, c); } if (c > 0.5) for (let n = 0; n < 7; n++) { ell(X - 40 + n * 14, 250 + (n % 2) * 5, 5, 2); fill('rgba(176,132,96,0.8)'); }
+      // 柱头上垂下来、贴着柱子的花环：先鲜艳，后来谢了
+      for (let n = 0; n < 9; n++) { const t = (n / 8) * Math.PI; if (n % 2 && c > 0.5) continue; wither(X + Math.cos(t) * 13, 82 + Math.sin(t) * 38 + Math.cos(t) * 11, lerp(10, 12, c), c * 0.72); } if (c > 0.5) for (let n = 0; n < 4; n++) wither(X + [-52, -22, 24, 46][n], [234, 250, 248, 232][n] - 40 * (1 - c), 10, c * 0.72); // 落在地上的花
       if (front) mind(lx, ly, 10, now, { red: 0.7 * (1 - c), gold: c }); rays(lx, ly, 17, 31, now, ramp(c, 0.7, 1));
       if (w > 0.3) for (let n = 0; n < 9; n++) { const t = now * 1.6 + n * 0.7; ell(lx + Math.cos(t * (1 + n * 0.05)) * (18 + n), ly - 22 + Math.sin(t * 1.4 + n) * 11, 1.8, 1.8); fill(`rgba(${LAMP},0.85)`); }
     },

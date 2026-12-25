@@ -2,10 +2,10 @@
 // 病好的人 = 一点蓝白的光，一步步从营外走到会幕门口，越来越亮；祭司 橙。抹血、抹油的三处，画成光旁边三个小点，先红后金，不画身体。
 // 血只有瓦器里的一点深红。鸟被宰只画瓦器和一片羽毛，放走的那只画它飞进野地。房子是迦南的石墙平顶房，灰泥底下是石头。
 import { GOLD, L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { BLUE, SCARLET } from './exodus-26.js';
-import { passProps } from './exodus-12.js';
-import { priestly } from './leviticus-10.js';
+import { passProps } from './legacy/exodus-12.js';
+import { priestly } from './legacy/leviticus-10.js';
 import { hairProps } from './leviticus-13.js';
 
 const RND = (() => { const r = seeded(1414); return Array.from({ length: 900 }, () => r()); })();

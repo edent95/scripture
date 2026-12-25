@@ -81,12 +81,12 @@ const sets = (K) => {
 
     robes({ s, now }) {
       const F = 226, on = ramp(s, 4, 6.4), walk = s < 3.9 ? lerp(-10, 200, cl(s / 3.8) + Math.sin(cl(s / 3.8) * TAU * 2) * 0.05) : 200; sky(0.9); room(now, F, 0.2);
-      // 一根长杆，挂着各种身份的衣服：天子的、诸侯的、大臣的、再往下的
+      // 一根长杆从两只袖子里穿过去，挂着各种身份的衣服：天子的、诸侯的、大臣的、再往下的
       for (const x of [30, 370]) seg(x, 84, x, F, WOODLINE, 0.95, 3); seg(24, 86, 376, 86, WOODLINE, 1, 3.4);
       [[62, KING, 4], [131, LORD, 3], [200, MIN, 2], [269, LAMP, 1], [338, PALE, 0]].forEach(([x, c, b], n) => {
-        const mine = n === 2, drop = mine ? on * 12 : 0; if (mine && on > 0.02) { g.setLineDash?.([3, 4]); seg(x, 88, x, 92 + drop, GOLD, 0.8, 1.2); g.setLineDash?.([]); glow(x, 158, 90, 86, GOLD, 0.7 * on); }
-        if (!mine) { seg(x, 86, x, 94, WOODLINE, 0.9, 1.4); path([[x - 28, 97], [x, 92], [x + 28, 97]]); ink(WOODLINE, 0.9, 1.4); }
-        robe(x, 94 + drop, mine ? lerp(0.8, 0.95, on) : 0.76, c, b, mine ? 1 : lerp(0.85, 0.45, on), mine ? '#24452f' : '#202b50');
+        const mine = n === 2, drop = mine ? on * 23 : 0; if (mine && on > 0.02) { g.setLineDash?.([3, 4]); seg(x, 88, x, 92 + drop, GOLD, 0.8, 1.2); g.setLineDash?.([]); glow(x, 158, 90, 86, GOLD, 0.7 * on); }
+        
+        robe(x, 81 + drop, mine ? lerp(0.8, 0.95, on) : 0.76, c, b, mine ? 1 : lerp(0.85, 0.45, on), mine ? '#24452f' : '#202b50');
       });
       // 经过天子、诸侯的衣服都不拿，停在自己那一件下面，穿上
       for (let n = 0; n < 10; n++) { const x = 8 + n * 19; if (x < Math.max(walk - 10, on * 200)) { ell(x, 250, 1.6, 1.2); fill(`rgba(${MIN},0.75)`); } }
@@ -178,7 +178,7 @@ const sets = (K) => {
       const F = 226; sky(0.9); room(now, F, 0.3); lamp(40, F + 6, now); lamp(360, F + 6, now);
       // 一层一层供着祖先的木牌，越往上越远。热饭端上来，热气升上去，一代一代都亮了
       const ROWS = [[172, 3, 48, 5.2], [136, 4, 42, 4.3], [103, 5, 36, 3.5]]; glow(200, 130, 150, 90, ORA, 0.05 + 0.6 * ramp(s, 2, 6));
-      ROWS.forEach(([y, m, gap, r], row) => { const on = ramp(s, 2 + row * 1.3, 3.4 + row * 1.3), w = (m * gap) / 2 + 8 - row * 2; rect(200 - w, y, w * 2, 6, WOOD, WOODLINE, 0.95, 1); for (let n = 0; n < m; n++) { const x = 200 + (n - (m - 1) / 2) * gap; g.beginPath(); g.moveTo(x - r * 1.3, y); g.lineTo(x - r * 1.3, y - r * 2.8); g.quadraticCurveTo(x, y - r * 4.2, x + r * 1.3, y - r * 2.8); g.lineTo(x + r * 1.3, y); g.closePath(); fill('#5a4238'); ink(WOODLINE, 0.95, 1); light(x, y - r * 1.8, r * 0.8, ORA, 0.1 + 0.9 * on); glow(x, y - r * 1.8, 22, 22, ORA, 0.6 * on); if (n && on > 0.02) seg(x - gap + r * 1.6, y - r * 1.8, x - r * 1.6, y - r * 1.8, ORA, 0.55 * on, 1); } });
+      ROWS.forEach(([y, m, gap, r], row) => { const on = ramp(s, 2 + row * 1.3, 3.4 + row * 1.3), w = (m * gap) / 2 + 8 - row * 2; rect(200 - w, y, w * 2, 6, WOOD, WOODLINE, 0.95, 1); for (let n = 0; n < m; n++) { const x = 200 + (n - (m - 1) / 2) * gap; { const h = r * 3.6, w = r * 1.12; rect(x - w, y - h, w * 2, h - r * 0.6, '#5a4238', WOODLINE, 0.95, 1); rect(x - r * 1.6, y - r * 0.7, r * 3.2, r * 0.7, WOOD, WOODLINE, 0.95, 1); glow(x, y - r * 2, r * 4, r * 4, ORA, 0.5 * on); rect(x - r * 0.3, y - h + r * 0.6, r * 0.6, r * 1.9, `rgba(${ORA},${0.15 + 0.85 * on})`, ORA, 0.2 + 0.6 * on, 0.6); } glow(x, y - r * 1.8, 22, 22, ORA, 0.6 * on); if (n && on > 0.02) seg(x - gap + r * 1.6, y - r * 1.8, x - r * 1.6, y - r * 1.8, ORA, 0.55 * on, 1); } });
       rect(122, 208, 156, 6, WOOD, GOLD, 0.95, 1.2); for (const x of [130, 270]) seg(x, 214, x, 234, GOLD, 0.95, 2.6);
       [150, 200, 250].forEach((x, n) => { const t = ramp(s, 0.2 + n * 0.5, 1.2 + n * 0.5), y = 208 + (1 - t) * 26; dim(t, () => { if (n === 1) { for (const e of [-9, 0, 9]) seg(x + e, y - 7, x + e, y, GOLD, 1, 2.4); g.beginPath(); g.moveTo(x - 16, y - 20); g.quadraticCurveTo(x - 15, y - 5, x, y - 5); g.quadraticCurveTo(x + 15, y - 5, x + 16, y - 20); g.closePath(); fill('#3a5148'); ink(GOLD, 1, 1.3); for (const e of [-1, 1]) { g.beginPath(); g.arc(x + e * 13, y - 23, 3.4, 0, TAU); ink(GOLD, 1, 1.4); } } else { g.beginPath(); g.moveTo(x - 13, y - 13); g.quadraticCurveTo(x - 9, y - 4, x, y - 4); g.quadraticCurveTo(x + 9, y - 4, x + 13, y - 13); g.closePath(); fill('#5b4334'); ink(ORA, 1, 1.3); seg(x, y - 4, x, y, ORA, 1, 4); } });
         for (const e of [-1, 1]) { g.beginPath(); for (let q = 0; q < 22; q++) g.lineTo(x + e * 4 + Math.sin(q * 0.7 + now * 2 + e + n) * 2, y - 24 - q * 3.4 * t * ramp(s, 1, 5)); ink(LAMP, 0.6 * t, 1); } });

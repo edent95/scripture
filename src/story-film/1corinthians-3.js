@@ -37,7 +37,7 @@ const INNER = scatter(17, 22, -58, 58, -50, 50, 19, (x, y) => Math.hypot(x, y * 
 const TEMPLE = (() => { const out = []; for (let n = 0; n < 15; n++) out.push([92 + n * 15.4, 226]); for (let n = 0; n < 13; n++) out.push([108 + n * 15.4, 212]); for (const x of [120, 160, 240, 280]) for (let n = 0; n < 7; n++) out.push([x, 198 - n * 15]); for (let n = 0; n < 13; n++) out.push([108 + n * 15.4, 92]); for (let n = 0; n < 12; n++) out.push([115 + n * 15.4, 77]); const q = seeded(3); return out.map(([x, y]) => [x + (q() - 0.5) * 7, y + (q() - 0.5) * 6, L + q() * (R - L), 222 + q() * 30, q()]); })();
 
 const sets = (K) => {
-  const { g, at, ell, fill, hills, ink, jar, light, path, rage, seg, sky } = K;
+  const { g, at, ell, fill, hills, ink, jar, light, path, rage, ring, seg, sky } = K;
   const T = tools(K), { haze, ground, fade, poly, rays, flame, lamp, roll, house, feet } = T;
   const loaf = (x, y, z = 1) => at(x, y, 0, () => { g.scale(z, z); ell(0, -5, 12, 7); fill('#6d4a2c'); ink(CLAY, 0.95, 1.2); for (const d of [-5, 0, 5]) seg(d - 1.5, -9.5, d + 1.5, -4, CLAY, 0.85, 0.9); });
   /** 一株麦子：k 长到多高（0 种子 … 1 抽穗） */
@@ -141,11 +141,12 @@ const sets = (K) => {
     temple({ s, now, p, B }) {
       const h = p.harm, late = !!B.p.harm, k = late ? 1 : ramp(s, 0.2, 4), lit = late ? 1 : ramp(s, 4, 6.4), H = 232; sky(0.9); hills(H - 12, L, R, 0.6); ground(H - 8);
       // 一个个人走到一起，站成了一座殿；里面住着金光
+      if (h > 0.01) { haze(200, 156, 300, h); fade(h, () => rays(200, 150, 128, 176, now, 0.8)); }
       haze(200, 156, 180, 0.9 * lit); fade(lit, () => rays(200, 156, 22, 46, now, 0.9)); light(200, 156, 15, GOLD, lit);
       fade((k - 0.8) * 5, () => { for (const x of [120, 160, 240, 280]) { g.beginPath(); g.rect(x - 10, 100, 20, 106); fill('#25345e'); ink(LAMP, 0.6, 1); for (const d of [-4, 4]) seg(x + d, 102, x + d, 204, LAMP, 0.25, 0.7); } for (const [x, y, w, hh] of [[98, 68, 204, 33], [98, 205, 204, 14], [82, 219, 236, 14]]) { g.beginPath(); g.rect(x, y, w, hh); fill('#25345e'); ink(LAMP, 0.6, 1); } });
       TEMPLE.forEach(([x, y, x0, y0, t]) => { const q = ease(cl(k * 1.5 - t * 0.5)); light(lerp(x0, x, q), lerp(y0, y, q) - Math.sin(Math.PI * q) * 14, 3.2 + t * 1.6, LAMP, 1); });
       // 要毁坏它的，撞上去，自己碎了
-      if (h > 0.02) for (const [e, y, d] of [[-1, 130, 0], [1, 170, 0.8], [-1, 196, 1.5]]) { const t = s - 0.4 - d, a = cl(t / 1.4), b = cl((t - 1.4) / 1.6), hx = 200 + e * 106, x = lerp(200 + e * 230, hx, a * a); if (a > 0 && b <= 0) { light(x, y, 11, RED, h); at(x, y, 0, () => { g.scale(1.4, 1.4); rage(0, 0, h); }); } if (b > 0) for (let n = 0; n < 14; n++) { const u = e > 0 ? -1.3 + n * 0.2 : Math.PI - 1.3 + n * 0.2, r = (18 + (n % 4) * 11) * ease(b); ell(hx + Math.cos(u) * r, y + Math.sin(u) * r + b * b * (232 - y) * 0.6, 2.6, 2); fill(`rgba(${RED},${lerp(1, 0.55, b)})`); } }
+      if (h > 0.02) for (const [e, y, d] of [[-1, 130, 0], [1, 170, 0.8], [-1, 196, 1.5]]) { const t = s - 0.4 - d, a = cl(t / 1.4), b = cl((t - 1.4) / 1.6), hx = 200 + e * 106, x = lerp(200 + e * 230, hx, a * a); if (a > 0 && b <= 0) { light(x, y, 11, RED, h); at(x, y, 0, () => { g.scale(1.4, 1.4); rage(0, 0, h); }); } if (b > 0) { ring(200 + e * (140 + d * 28), 236 + d * 11, 9 * b, RED, b, 2); if (b > 0) for (let n = 0; n < 14; n++) { const u = e > 0 ? -1.3 + n * 0.2 : Math.PI - 1.3 + n * 0.2, r = (18 + (n % 4) * 11) * ease(b); ell(hx + Math.cos(u) * r, y + Math.sin(u) * r + b * b * (232 - y) * 0.6, 3.8, 3); fill(`rgba(${RED},${lerp(1, 0.8, b)})`); } } }
     },
     down({ s, now }) {
       sky(0.8); const H = 224; hills(H - 6, L, R, 0.6); ground(H - 4); const k = ramp(s, 0.8, 4.2), v = ramp(s, 4, 6.4);

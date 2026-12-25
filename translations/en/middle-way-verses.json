@@ -166,8 +166,8 @@
       },
       {
        "w": "anekārtham anānārtham",
-       "note": "字面是「不是同一个东西，也不是各不相同的东西」。英文 not one thing, not many things 取了「一 / 多」，白话也写「不是一，也不是多」；罗什的「不一亦不异」更贴近「同 / 异」的原意。",
-       "en": "Literally “not a single thing, not separate things.” The English “not one thing, not many things” and the plain Chinese 不是一，也不是多 (“not one, not many”) both take it as one versus many; Kumārajīva's 不一亦不异 (bù yī yì bù yì, “not the same, not different”) is closer to the original sense of same versus different."
+       "note": "字面是「不是同一个东西，也不是各不相同的东西」。英文 not one thing, not many things 取了「一 / 多」；白话「不是同一个，也不是各不相同」和罗什的「不一亦不异」取「同 / 异」，更贴近原意。",
+       "en": "Literally “not a single thing, not separate things.” The English “not one thing, not many things” takes it as one versus many; the plain Chinese 不是同一个，也不是各不相同 (“not one and the same, not each different”) and Kumārajīva's 不一亦不异 (bù yī yì bù yì, “not the same, not different”) take it as same versus different, closer to the original."
       }
      ]
     },
@@ -1034,8 +1034,8 @@
       },
       {
        "w": "vyutsargāt",
-       "note": "「因为（事与做事者）被舍弃了」。英文译出 have been let go；罗什没有译这一句，又把「考察」（vibhāvayet）译成语气更强的「破」。",
-       "en": "“Because (deed and doer) are relinquished.” The English has “have been let go”; Kumārajīva omits it, and renders vibhāvayet, “should examine,” with the stronger 破 (pò, “refute, demolish”)."
+       "note": "「因为（事与做事者）被舍弃了」。白话译「已经被排除了」，英文译 have been let go；罗什没有译这一句，又把「考察」（vibhāvayet）译成语气更强的「破」。",
+       "en": "“Because (deed and doer) are relinquished.” The plain Chinese has 已经被排除了 (“have already been ruled out”), the English “have been let go”; Kumārajīva omits it, and renders vibhāvayet, “should examine,” with the stronger 破 (pò, “refute, demolish”)."
       }
      ]
     }
@@ -1400,12 +1400,12 @@
     },
     {
      "h": "63267e69",
-     "en": "[An objector:] If whatever is deceptive in nature is false, what is it that deceives? [Reply:] The Blessed One said this to shed light on emptiness.",
+     "en": "[An objector:] If whatever is deceptive in nature is false, what is it that gets stolen there? [Reply:] The Blessed One said this to shed light on emptiness.",
      "cmp": [
       {
        "w": "muṣyate",
-       "note": "「被骗走、被偷走」，和上一颂「欺骗」同根。英文 deceives 保住了同根关系；罗什改问「取了什么」。",
-       "en": "“Is stolen, is cheated,” from the same root as “deceptive” in the previous verse. The English “deceives” keeps the link; Kumārajīva changes the question to “what is grasped?”"
+       "note": "「被骗走、被偷走」，和上一颂「欺骗」同根。白话「骗走了什么」保住了同根关系，英文 gets stolen 取「偷走」；罗什改问「取了什么」。",
+       "en": "“Is stolen, is cheated,” from the same root as “deceptive” in the previous verse. The plain Chinese 骗走了什么 (“what is cheated away”) keeps the link; the English “gets stolen” takes the other sense; Kumārajīva changes the question to “what is grasped?”"
       }
      ]
     },
@@ -1715,8 +1715,8 @@
      "cmp": [
       {
        "w": "(the opponent's voice)",
-       "note": "这一品前半（大约到第 19 颂）多是佛教其他部派对业果的说法，龙树从第 21 颂起才驳。英文在开头加 [An objector] 提示一次；梵文本身没有标记。",
-       "en": "The first part of this chapter (roughly to verse 19) mostly sets out how other Buddhist schools explain karma and its fruit; Nāgārjuna answers from verse 21. The English marks [An objector] once at the start; the Sanskrit itself has no marker."
+       "note": "这一品前半（大约到第 19 颂）多是佛教其他部派对业果的说法，龙树从第 21 颂起才驳。白话在开头用括号注明「别的学派说」，英文加 [An objector]；梵文本身没有标记。",
+       "en": "The first part of this chapter (roughly to verse 19) mostly sets out how other Buddhist schools explain karma and its fruit; Nāgārjuna answers from verse 21. The plain Chinese marks “another school says” once at the start and the English [An objector]; the Sanskrit itself has no marker."
       },
       {
        "w": "maitraṃ sa dharmaḥ",
@@ -1814,7 +1814,7 @@
     },
     {
      "h": "e13d5370",
-     "en": "If this way of thinking were right, there would be many great faults. So this way of thinking does not work here."
+     "en": "[Another school:] If this way of thinking were right, there would be many great faults. So this way of thinking does not work here."
     },
     {
      "h": "86b7caf5",
@@ -1890,7 +1890,7 @@
     },
     {
      "h": "1bc534fe",
-     "en": "Why does karma not arise? Because it has no own-nature. And because it has not arisen, it does not perish."
+     "en": "[Reply:] Why does karma not arise? Because it has no own-nature. And because it has not arisen, it does not perish."
     },
     {
      "h": "48dfb767",
@@ -2762,7 +2762,7 @@
     },
     {
      "h": "48a7cac9",
-     "en": "You undermine emptiness, the real existence of fruits, non-Dharma and Dharma, and all the everyday conventions of the world."
+     "en": "Speaking of emptiness, you undermine the real existence of fruits, non-Dharma and Dharma, and all the everyday conventions of the world."
     },
     {
      "h": "209e80d1",
@@ -3334,12 +3334,12 @@
     },
     {
      "h": "234704a5",
-     "en": "If you hold that there is no self apart from what is grasped, then the self would be just what is grasped — and yet you say there is no self.",
+     "en": "If you hold that there is no self apart from what is grasped, then the self would be just what is grasped — and then there is no self of yours.",
      "cmp": [
       {
        "w": "(meaning unclear)",
-       "note": "后半句 nāsti cātmeti vaḥ punaḥ「而你们又说没有自我」很简略，意思大致是「这样自我就等于不存在」。英文照字面。",
-       "en": "The last phrase, “and yet you say there is no self,” is terse; the sense is roughly “then the self amounts to nothing.” The English stays literal."
+       "note": "后半句 nāsti cātmeti vaḥ punaḥ很简略，字面也可以读成「而你们又说没有自我」。这里对方是主张有自我的，所以白话、英文都读成推到底的结论：你们说的自我也就没有了。",
+       "en": "The last phrase, is terse and could also be read “and yet you say there is no self.” Since the opponents here hold that there is a self, the plain Chinese and the English both read it as the conclusion forced on them: then there is no self of yours."
       }
      ]
     },

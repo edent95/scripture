@@ -3,8 +3,8 @@
 // 营外、城门外那几刻：烧祭物只画远处一堆火和烟；十字架只有两根木头，立在远处，上面没有人。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { yardFar } from './hebrews-1.js';
-import { CORE, SAND } from './exodus-1.js';
-import { abraham } from './genesis-17.js';
+import { CORE, SAND } from './legacy/exodus-1.js';
+import { abraham } from './legacy/genesis-17.js';
 import { BLOOD, RND, WARM, hebKit, zion } from './hebrews-8.js';
 
 export const BEATS = [

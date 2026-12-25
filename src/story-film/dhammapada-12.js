@@ -6,7 +6,7 @@ import { dhp2 } from './dhammapada-10.js';
 
 export const BEATS = [
   { at: '如果你知道自己是可爱惜的', set: 'guard', dur: 7, p: {} },
-  { at: '一生的三个阶段里', set: 'watch', dur: 8, p: {} },
+  { at: '一夜分三段', set: 'watch', dur: 8, p: {} },
   { at: '先把自己安放在合适的地方', set: 'teach', dur: 7.5, p: {} },
   { at: '你怎么教别人', set: 'ford', dur: 7.5, p: {} },
   { at: '自己调伏好了，才能', set: 'horse', dur: 8, p: {} },

@@ -270,7 +270,7 @@
      "cmp": [
       {
        "w": "ben-chayil",
-       "note": "字面是「有力量的儿子」，指有本事、有出息的人。第 42 节的「有本事的人」原文是「有力量的人」，用的是同一个词「力量」。",
+       "note": "字面是「有力量的儿子」，可以指有本事的人，也可以指品行可靠的人。这里和下一句的「恶行」相对，所以译成「正派可靠的人」。第 42 节的「有本事的人」原文是「有力量的人」，用的是同一个词「力量」。",
        "en": "Literally \"a son of strength,\" a man of ability and worth. The \"man of worth\" in verse 42 is Hebrew \"man of strength,\" the same word for strength."
       }
      ]
@@ -674,7 +674,7 @@
     },
     {
      "h": "f2b87bd2",
-     "en": "Then the king answered, \"Give the living child to the first woman, and by no means put him to death; she is his mother.\""
+     "en": "Then the king answered, \"Give the living child to her (the woman who pleaded for him), and by no means put him to death; she is his mother.\""
     },
     {
      "h": "10a5866b",
@@ -1211,7 +1211,7 @@
      "cmp": [
       {
        "w": "bet ya'ar ha-levanon",
-       "note": "字面是「利巴嫩的林子之屋」，可能因为用了很多黎巴嫩的香柏木，也可能因为柱子密得像一片林子；经文没有说原因。",
+       "note": "字面是「黎巴嫩的林子之屋」，可能因为用了很多黎巴嫩的香柏木，也可能因为柱子密得像一片林子；经文没有说原因。",
        "en": "Literally \"the house of the forest of Lebanon.\" The name may come from the amount of Lebanon cedar used, or from the pillars standing thick as a forest; the text does not say."
       }
      ]
@@ -1872,7 +1872,7 @@
     },
     {
      "h": "ddbf4a59",
-     "en": "and Baalath and Tamar in the wilderness, in the land,"
+     "en": "and Baalath and Tadmor in the wilderness, in the land,"
     },
     {
      "h": "df1a8ad5",
@@ -2076,7 +2076,7 @@
     },
     {
      "h": "4dae1dfc",
-     "en": "And the king made silver as common in Jerusalem as stones, and cedar as plentiful as the sycamore of the Shephelah."
+     "en": "And the king made silver as common in Jerusalem as stones, and cedar as plentiful as the sycamore-fig of the Shephelah."
     },
     {
      "h": "1f403a4f",
@@ -2091,7 +2091,7 @@
     },
     {
      "h": "4b0a784a",
-     "en": "A chariot imported from Egypt cost 600 shekels of silver and a horse 150, and so through them these were exported to all the kings of the Hittites and the kings of Syria."
+     "en": "A chariot imported from Egypt cost 600 shekels of silver and a horse 150, and so through them these were exported to all the kings of the Hittites and the kings of Aram."
     }
    ]
   },
@@ -2772,11 +2772,11 @@
     },
     {
      "h": "85eea062",
-     "en": "therefore behold, I will bring evil upon the house of Jeroboam and will cut off from Jeroboam every male who urinates against a wall, both restrained and abandoned in Israel, and will burn up the house of Jeroboam as one burns up dung until it is all gone.",
+     "en": "therefore behold, I will bring evil upon the house of Jeroboam and will cut off from Jeroboam every male who urinates against a wall, both restrained and abandoned in Israel, and will sweep away the house of Jeroboam as one sweeps away dung until it is all gone.",
      "cmp": [
       {
        "w": "mashtin beqir / atsur we-azuv",
-       "note": "「靠墙撒尿的」是古时指男子的粗话，圣经里还有几处用它，指男丁。「被关着的，被撇下的」意思不确定：有人读成「受约束的和自由的」，有人读成「被看守的和被撇下的」，总之是说无论什么身份的男子。",
+       "note": "「靠墙撒尿的」是古时指男子的粗话，圣经里还有几处用它，指男丁。「被关起来的，还是放出来的」，字面是「被关着的，被撇下的」，意思不确定：有人读成「受约束的和自由的」，有人读成「被看守的和被撇下的」，总之是说无论什么身份的男子。",
        "en": "The \"one who urinates against a wall\" is a blunt old way of saying a male, used a few times in the Bible. The pair \"restrained and abandoned\" is uncertain; some read it \"bound and free,\" others \"guarded and left alone,\" either way meaning males of every standing."
       }
      ]
@@ -3060,7 +3060,7 @@
     },
     {
      "h": "d3a1f84c",
-     "en": "for the sins of Jeroboam that he sinned and that he made Israel to sin, and because of his anger, with which he provoked the LORD, the God of Israel, to anger."
+     "en": "for the sins of Jeroboam that he sinned and that he made Israel to sin, and because of the provocation with which he provoked the LORD, the God of Israel, to anger."
     },
     {
      "h": "ba208732",
@@ -3095,7 +3095,7 @@
     },
     {
      "h": "5737627e",
-     "en": "behold, I will burn up Baasha and his house, and I will make your house like the house of Jeroboam the son of Nebat."
+     "en": "behold, I will sweep away Baasha and his house, and I will make your house like the house of Jeroboam the son of Nebat."
     },
     {
      "h": "4496ac89",
@@ -3149,12 +3149,12 @@
     },
     {
      "h": "c61ba4a2",
-     "en": "for all the sins of Baasha and the sins of Elah his son, which they sinned and which they made Israel to sin, provoking the LORD, the God of Israel, to anger with their vanities.",
+     "en": "for all the sins of Baasha and the sins of Elah his son, which they sinned and which they made Israel to sin, provoking the LORD, the God of Israel, to anger with their empty things.",
      "cmp": [
       {
        "w": "havlehem",
        "note": "「虚空的东西」是圣经里对别的神和偶像的蔑称，字面是「一口气」「没有分量的东西」。",
-       "en": "The word for \"vanities\" is a contemptuous term for other gods and idols; literally \"breaths,\" things of no weight."
+       "en": "The word for \"empty things\" is a contemptuous term for other gods and idols; literally \"breaths,\" things of no weight."
       }
      ]
     },
@@ -3215,7 +3215,7 @@
     },
     {
      "h": "619b1e60",
-     "en": "For he walked in all the way of Jeroboam the son of Nebat, and in his sin which he made Israel to sin, provoking the LORD, the God of Israel, to anger with their vanities."
+     "en": "For he walked in all the way of Jeroboam the son of Nebat, and in his sin which he made Israel to sin, provoking the LORD, the God of Israel, to anger with their empty things."
     },
     {
      "h": "d575f56c",
@@ -3660,7 +3660,7 @@
   {
    "title": "Chapter 19 · Elijah flees to Horeb and hears a thin, quiet sound",
    "no": 19,
-   "intro": "Jezebel threatens Elijah's life after hearing what he did, and he flees into the desert and asks to die. A messenger feeds him, and he walks forty days to Horeb. There the LORD is not in the wind, the earthquake or the fire but in a thin, quiet sound, and sends him to anoint three men.",
+   "intro": "Jezebel threatens Elijah's life after hearing what he did, and he flees into the desert and asks to die. An angel feeds him, and he walks forty days to Horeb. There the LORD is not in the wind, the earthquake or the fire but in a thin, quiet sound, and sends him to anoint three men.",
    "verses": [
     {
      "h": "1782eec4",
@@ -3694,7 +3694,7 @@
     },
     {
      "h": "982718f6",
-     "en": "And he lay down and slept under a broom tree. And behold, a messenger touched him and said to him, \"Arise, eat.\""
+     "en": "And he lay down and slept under a broom tree. And behold, an angel touched him and said to him, \"Arise, eat.\""
     },
     {
      "h": "3c8d9474",
@@ -3702,7 +3702,7 @@
     },
     {
      "h": "f8312984",
-     "en": "And the messenger of the LORD came a second time and touched him and said, \"Arise, eat, for the journey is too great for you.\""
+     "en": "And the angel of the LORD came a second time and touched him and said, \"Arise, eat, for the journey is too great for you.\""
     },
     {
      "h": "11f06c14",
@@ -4126,7 +4126,7 @@
     },
     {
      "h": "7ab860e6",
-     "en": "Behold, I will bring disaster upon you. I will utterly sweep you away, and will cut off from Ahab every male, bound and free, in Israel.",
+     "en": "Behold, I will bring disaster upon you. I will utterly sweep you away, and will cut off from Ahab every male who urinates against a wall, restrained or free, in Israel.",
      "cmp": [
       {
        "w": "mashtin beqir",
@@ -4153,7 +4153,7 @@
     },
     {
      "h": "87eb62f2",
-     "en": "And of Jezebel the LORD also said, \"The dogs shall eat Jezebel within the walls of Jezreel.",
+     "en": "And of Jezebel the LORD also said, \"The dogs shall eat Jezebel by the outer wall of Jezreel.",
      "cmp": [
       {
        "w": "bechel yizre'el",
@@ -4249,7 +4249,7 @@
     },
     {
      "h": "7992550b",
-     "en": "And Zedekiah the son of Chenaanah made for himself horns of iron and said, \"Thus says the LORD: With these you shall push the Arameans until they are destroyed.\""
+     "en": "And Zedekiah the son of Chenaanah made for himself horns of iron and said, \"Thus says the LORD: With these you shall gore the Arameans until they are destroyed.\""
     },
     {
      "h": "b62e6a5f",
@@ -4396,7 +4396,7 @@
     },
     {
      "h": "09d85120",
-     "en": "Now the rest of the acts of Ahab and all that he did, and the ivory house that he built and all the cities that he built, are they not written in the Book of the Chronicles of the Kings of Israel?"
+     "en": "Now the rest of the acts of Ahab and all that he did, and the ivory house that he built and all the cities that he built, are they not written in the Book of the Annals of the Kings of Israel?"
     },
     {
      "h": "57719eb2",
@@ -4431,11 +4431,11 @@
     },
     {
      "h": "a7e2045e",
-     "en": "Now the rest of the acts of Jehoshaphat, and his might that he showed, and how he warred, are they not written in the Book of the Chronicles of the Kings of Judah?"
+     "en": "Now the rest of the acts of Jehoshaphat, and his might that he showed, and how he warred, are they not written in the Book of the Annals of the Kings of Judah?"
     },
     {
      "h": "7f709eec",
-     "en": "And the remnant of the male cult prostitutes who remained in the days of his father Asa he exterminated from the land.",
+     "en": "And the remnant of the male cult prostitutes who remained in the days of his father Asa he removed from the land.",
      "cmp": [
       {
        "w": "haqadesh",
@@ -4543,7 +4543,7 @@
   },
   {
    "q": "Who wrote it, and when",
-   "a": "The book names no author. Jewish tradition says the prophet Jeremiah wrote it; most scholars think it was put together by later editors from court records and other materials, and took its final shape around the 6th century BCE, the time of the exile in Babylon. Many scholars also hold that it belongs with Deuteronomy, Joshua, Judges and Samuel as one series. The book itself mentions \"the Book of the Acts of Solomon,\" \"the Book of the Chronicles of the Kings of Israel,\" and \"the Book of the Chronicles of the Kings of Judah.\" The events run from about 970 to 850 BCE. Both views are simply reported here."
+   "a": "The book names no author. Jewish tradition says the prophet Jeremiah wrote it; most scholars think it was put together by later editors from court records and other materials, and took its final shape around the 6th century BCE, the time of the exile in Babylon. Many scholars also hold that it belongs with Deuteronomy, Joshua, Judges and Samuel as one series. The book itself mentions \"the Book of the Acts of Solomon,\" \"the Book of the Annals of the Kings of Israel,\" and \"the Book of the Annals of the Kings of Judah.\" The events run from about 970 to 850 BCE. Both views are simply reported here."
   },
   {
    "q": "Who is speaking",
@@ -4592,7 +4592,7 @@
   "希伯来文原文用的是列宁格勒抄本（公元 1008 年前后抄成，现存最早的完整希伯来文圣经抄本）的电子版 Unicode/XML Leningrad Codex。页面上显示的是只带元音点的那一档：经文本身没有动，去掉的是吟诵用的重音号、排版用的分段记号和校注记号。底本有些地方写出来的和该读的不一样（抄本旁边注明读法），本站取读法。罗马转写是本站按一套简易规则机械生成的，接近今天的读法，不分元音长短，个别词的读音机械判断不出来。希伯来文从右往左写。",
   "白话是写给完全没接触过圣经的人看的：用平常说话的词，把谁在说话写清楚。原文没有、但不补就看不懂的字，一律放在圆括号（）里；括号里是通行的解释，不是经文本身。英文版贴着字面译，不加括号，两版对着看就知道哪些是补的。白话、英文和所有说明都是 AI 从希伯来文译写的，没有经过圣经学者、教会或犹太教学者审阅。",
   "对照栏是 1919 年出版的官话和合译本（和合本），录文取自维基文库，繁体转成简体，原书的旧式标点照录。维基文库录的是称「神」的版本；本站的白话写「上帝」。",
-  "和合本有几处和原文的意思有出入，本站照原文译，并在那一节下面写明：「邱坛」原文是「高处」，本站统一写「高处」；第 1 章 42 节和 52 节的「忠义的人」，原文是「有本事、有出息的人」，没有说忠不忠；第 5 章 6 节的「马四万」，原文是「马厩四万」；第 6 章 21 节的「门扇」，原文没有这个词。",
+  "和合本有几处和原文的意思有出入，本站照原文译，并在那一节下面写明：「邱坛」原文是「高处」，本站统一写「高处」；第 1 章 42 节和 52 节的「忠义的人」，原文的字面是「有力量的人」「有力量的儿子」，本站译成「有本事的人」和「正派可靠的人」，没有说忠不忠；第 5 章 6 节的「马四万」，原文是「马厩四万」；第 6 章 21 节的「门扇」，原文没有这个词。",
   "这一卷有两处节号和和合本不一样，本站跟底本：第 5 章前 14 节就是和合本的 4:21 到 34，所以本站第 4 章只有 20 节；第 5 章第 15 节起才是和合本的第 5 章。第 4 章第 8 到 13 节有几位官员，原文只写了「某某的儿子」，没有写本人的名字；本站人名照和合本，写成「便户珥」等，并在那一节说明。"
  ],
  "compareEn": [

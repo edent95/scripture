@@ -8,7 +8,7 @@
 //   W.eagle 展翅的鹰；W.beam 从天上落下来的光；W.go(P, list, t) 沿路走的几点光
 // 光色照第 1 章：摩西 金加杖，百姓 蓝白，外族与敌人 暗红，祭司 米白 PRIEST；寄居的人 浅陶色 GUEST。上帝没有样子，只有光。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { FOE, JOSHUA, MUD, SAND, STRAW, TRIBE, WOOD, moab } from './deuteronomy-1.js';
+import { FOE, JOSHUA, MUD, SAND, STRAW, TRIBE, WOOD, moab } from './legacy/deuteronomy-1.js';
 
 export { FOE, JOSHUA, MUD, SAND, STRAW, TRIBE, WOOD, moab };
 export const PRIEST = '250,238,216', GUEST = '232,168,132', LEAF = '150,206,160', CREAM = '250,226,180';
@@ -21,7 +21,7 @@ export function late(K) {
   const bend = (P) => (t) => { const m = cl(t) * (P.length - 1), i = Math.min(P.length - 2, Math.floor(m)), f = m - i, c = (k) => { const [a, b, d, e] = [P[Math.max(0, i - 1)][k], P[i][k], P[i + 1][k], P[Math.min(P.length - 1, i + 2)][k]]; return 0.5 * (2 * b + (d - a) * f + (2 * a - 5 * b + 4 * d - e) * f * f + (3 * b - a - 3 * d + e) * f * f * f); }; return [c(0), c(1)]; };
   const field = (now, { gy = 150, k = 0.5, c = '#2b4438', hill = 1, seed = 3, n = 60 } = {}) => { J.day(k); if (hill) J.ridge(gy, 44, { c: '#2a3c4c', seed }); J.ground(gy, c); J.tufts(gy + 8, 100, now, n, LEAF); };
   const dusk = (now, k = 0.3, gy = 160, c = '#332c3a', seed = 2) => { J.day(k); J.ridge(gy, 46, { seed }); X.earth(gy, c, SAND, 0.5); };
-  const beam = (x, y, now, a = 1, w = 34) => { if (a <= 0.01) return; const was = g.globalAlpha; const q = g.createLinearGradient(0, -120, 0, y); q.addColorStop(0, `rgba(${GOLD},${0.3 * a})`); q.addColorStop(1, `rgba(${GOLD},0)`); g.fillStyle = q; for (let e = 1; e > 0.1; e -= 0.075) { g.globalAlpha = was * 0.2; path([[x - w * 0.55 * e, -400], [x + w * 0.55 * e, -400], [x + w * 1.3 * e, y], [x - w * 1.3 * e, y]]); g.closePath(); g.fill(); g.globalAlpha = was; } for (let n = 0; n < 30; n++) { const t = (now * 0.1 + RND[n]) % 1; ell(x + (RND[n + 40] - 0.5) * w * 2.4, lerp(-60, y, t), 1.6, 1.6); fill(`rgba(255,232,170,${a * Math.sin(Math.PI * t)})`); } };
+  const beam = (x, y, now, a = 1, w = 34) => { if (a <= 0.01) return; glow(x, -40, w * 5, 0.34 * a, GOLD); glow(x, y * 0.45, Math.max(w * 3.4, y * 0.5), 0.26 * a, GOLD); /* 软边的柔光，不画窄竖光柱 */ for (let n = 0; n < 30; n++) { const t = (now * 0.1 + RND[n]) % 1; ell(x + (RND[n + 40] - 0.5) * w * 2.4, lerp(-60, y, t), 1.6, 1.6); fill(`rgba(255,232,170,${a * Math.sin(Math.PI * t)})`); } };
   const go = (P, list, t, now = 0) => { for (const [d, r = 5, c = LAMP, a = 1] of list) { const [x, y] = P(cl(t - d)); one(x, y, c, r, a, now); } };
 
   /** 泥砖屋的正面：底边中间在 (x, y)；门在中间，open 门开几成 */

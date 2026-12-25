@@ -1,8 +1,8 @@
 // 《历代志下》第 27 章故事版的画面：约坦建上门、城和树林里的城楼，胜过亚扪人，日渐强盛。
 // 光照第 23 章的 clergy(K)：约坦 = 暖黄加窄金额带，乌西雅（隔开住着）= 变淡的灰绿，亚扪人 = 赤陶，亚哈斯 = 紫。
 import { L, LAMP, R, cl, lerp, makeFilm, ramp } from './kit.js';
-import { AHAZ, JOTHAM, RND, SILVER, STONE, WOOD } from './2chronicles-21.js';
-import { clergy } from './2chronicles-23.js';
+import { AHAZ, JOTHAM, RND, SILVER, STONE, WOOD } from './legacy/2chronicles-21.js';
+import { clergy } from './legacy/2chronicles-23.js';
 
 const AMMON = '226,138,104';
 

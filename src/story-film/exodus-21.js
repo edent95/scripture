@@ -8,8 +8,8 @@
 //   S.torch(x, y, k, now)        火把；S.rope(a, b, sag, al) 一根绳子；S.stick(x, y, h, tilt) 木棍、拐杖
 //   S.stone(x, y, r, n)          一块粗石头；S.pay(A, B, t, n, k, seed) 一堆银子从 A 送到 B
 import { L, LAMP, GOLD, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, JETHRO, MUD, RED, SAND, STRAW, WOOD } from './exodus-1.js';
-import { lawProps } from './exodus-20.js';
+import { CORE, JETHRO, MUD, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { lawProps } from './legacy/exodus-20.js';
 
 export const ROSE = '250,190,206';
 const RND = (() => { const r = seeded(2111); return Array.from({ length: 1000 }, () => r()); })();
@@ -84,7 +84,7 @@ const sets = (K) => {
     },
     refuge({ s, now }) {
       // 一块石头滚落，一个人的光灭了。不是存心的那个人往右逃，后面的人追；前面有几间亮着灯的房子，他进去了，追的人停在外面
-      const k = ramp(s, 0.6, 5.6), h = ramp(s, 0.6, 4.6); sky(0.9); K.dawn(0.2); land(152); stone(36, 236, 17, 1); gone(66, 240, 7, 1); glow(330, 178, 130, 0.5 + 0.3 * k, GOLD); for (const [x, y, z] of [[290, 184, 0.7], [352, 180, 0.8], [418, 188, 0.75], [390, 212, 0.9]]) home(x, y, z, { lit: 1, stair: 0 }); const X = lerp(92, 322, k); prints((t) => [lerp(84, X - 10, t), 236 - t * 16 * k], 1, LAMP, 1.2, 0.045); one(X, lerp(226, 204, k), LAMP, 9, 1, now); for (let n = 0; n < 5; n++) one(lerp(-30, 214, h) - (n % 3) * 22 - n * 4, 224 + (n % 3) * 13, RED, 7, 1, now);
+      const k = ramp(s, 0.6, 5.6), h = ramp(s, 0.6, 4.6); sky(0.9); K.dawn(0.2); land(152); path([[16, 246], [18, 239], [25, 235], [32, 237], [39, 241], [40, 246]]); g.closePath(); fill('#4c4862'); ink(PALE, 1, 1.1); path([[18, 239], [28, 241], [32, 237]]); ink(PALE, 0.5, 0.9); seg(28, 241, 27, 246, PALE, 0.5, 0.9); gone(66, 240, 7, 1); glow(330, 178, 130, 0.5 + 0.3 * k, GOLD); for (const [x, y, z] of [[290, 184, 0.7], [352, 180, 0.8], [418, 188, 0.75], [390, 212, 0.9]]) home(x, y, z, { lit: 1, stair: 0 }); const X = lerp(92, 322, k); prints((t) => [lerp(84, X - 10, t), 236 - t * 16 * k], 1, LAMP, 1.2, 0.045); one(X, lerp(226, 204, k), LAMP, 9, 1, now); for (let n = 0; n < 5; n++) one(lerp(-30, 214, h) - (n % 3) * 22 - n * 4, 224 + (n % 3) * 13, RED, 7, 1, now);
     },
     altar({ s, now }) {
       // 他紧贴着烧火的坛站着；长老们走来，把他从坛边带走

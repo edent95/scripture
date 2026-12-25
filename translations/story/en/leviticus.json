@@ -182,7 +182,7 @@
      "paras": [
       "First comes “the anointed priest,” the high priest. When he sins, he ends up “bringing guilt on the people.” (Anointed means that oil was poured on his head. Priests bring the people’s offerings to the altar, and the high priest is their head.)",
       "He must offer “a young bull without blemish.” He brings it to the entrance of the tent of meeting, lays his hand on its head, and slaughters it there. (The tent of meeting is the great tent where Israel worshiped God.)",
-      "He carries some of the blood into the tent. He dips his finger in it and sprinkles it “seven times before the LORD, in front of the curtain of the sanctuary.” (The curtain closes off the innermost room.)",
+      "He carries some of the blood into the tent. He dips his finger in it and sprinkles it “seven times before the LORD, in front of the veil of the sanctuary.” (The veil closes off the innermost room.)",
       "Then he puts some of it “on the horns of the altar of fragrant incense.” (This is a small altar inside the tent, for burning sweet spices. Its horns are the raised points at the four corners.)",
       "All the rest is poured out “at the base of the altar of burnt offering.” (That is the large altar outside.)"
      ]
@@ -203,7 +203,7 @@
      "paras": [
       "The second case is when “the whole congregation of Israel errs.” Everyone has done wrong together, and “the matter is hidden from the eyes of the assembly.”",
       "When it becomes known, they too must offer a young bull. The elders stand for everyone. They “shall lay their hands on the head of the bull before the LORD.” (Elders are the heads of the families.)",
-      "The blood is treated just as before. It is carried into the tent, sprinkled seven times in front of the curtain and put on the horns of the incense altar. The rest is poured out at the altar outside. This bull, too, is burned outside the camp.",
+      "The blood is treated just as before. It is carried into the tent, sprinkled seven times in front of the veil and put on the horns of the incense altar. The rest is poured out at the altar outside. This bull, too, is burned outside the camp.",
       "“The priest shall make atonement for them, and they shall be forgiven.” (Atonement means that their wrong is taken away.)"
      ]
     },
@@ -418,22 +418,31 @@
     {
      "from": 1,
      "to": 5,
-     "title": "Everyone comes to see",
+     "title": "Everyone is watching",
      "paras": [
-      "(In Exodus 29 the LORD told Moses how priests were to be appointed. In this chapter Moses does it, step by step. The LORD stands for God’s own name. Moses was the man who led Israel. Priests bring the people’s offerings to the altar.) The new priests are Moses’ brother Aaron and Aaron’s sons. Everything has been brought: the garments, the anointing oil, a bull, two rams and a basket of unleavened bread. (Anointing oil is sweet oil used to set someone apart. Unleavened bread has not been made to rise.)",
-      "The whole people was called together, and “the congregation assembled at the entrance of the tent of meeting.” (This is the great tent where Israel worshiped God.) Moses said, “This is the thing that the LORD has commanded to be done.”"
+      "The tent of meeting was finished. Its curtain hung in the doorway, blue and purple and red. This was the great tent where Israel would worship God in the wilderness. But as yet it had no priests.",
+      "The LORD told Moses to bring a man to it. The man was his own brother Aaron, and Aaron’s four sons with him.",
+      "(The LORD stands for God’s own name. Moses was the man who had led Israel out of Egypt.)",
+      "Everything was set out at the entrance: some folded garments, a flask of oil, “the basket of unleavened bread.” A bull and two rams stood tied nearby.",
+      "All the people came. They filled the court and stood outside it as well, and at the back the children climbed onto their fathers’ shoulders.",
+      "Aaron stood at the front. He was past eighty, and he knew these faces. Less than a year ago they had crowded around him and asked him for a god, and he had taken their gold earrings and cast a calf.",
+      "And he was the one who would be priest today, the man who brings the people’s offerings before God. Was anyone else thinking of that calf? Aaron did not look round.",
+      "Moses said to them all, “This is the thing that the LORD has commanded to be done.”"
      ]
     },
     {
      "from": 6,
      "to": 9,
-     "title": "Washed and dressed",
+     "title": "The younger dresses the elder",
      "paras": [
-      "Moses brought Aaron and his sons forward “and washed them with water.”",
-      "Then he dressed Aaron, one piece after another. First came “the tunic,” with a sash tied around it.",
-      "Next came “the robe,” and over it “the ephod,” fastened with its woven band. (The ephod is a garment of the high priest, something like a vest.)",
-      "Then “the breastpiece,” and in it Moses put the Urim and the Thummim. (The breastpiece is a square pouch worn on the chest, set with twelve stones. The Urim and Thummim were two things used to ask God what to do.)",
-      "Last of all “he set the turban on his head,” and at the front of it “the golden plate, the holy crown.”"
+      "First he brought water. Moses was over eighty himself, and he washed his older brother. The water ran down Aaron’s beard and dripped off the end.",
+      "Then his four nephews, lined up from oldest to youngest: Nadab, Abihu, Eleazar, Ithamar. Ithamar, the youngest, flinched at the cold, and his brothers tried not to laugh.",
+      "When they were dry, Moses picked up the first garment, the tunic. Aaron reached for it. Moses did not hand it over. He shook it out, put it on his brother himself, and tied the sash.",
+      "Over that went a blue robe, and over the robe the ephod, a kind of vest woven with gold thread. Moses pulled its band tight.",
+      "They had not grown up together. The older boy had lived in a slave’s mud house, the younger in a palace. Now the younger one bent down and pulled the hem of his brother’s robe straight.",
+      "Next came the breastpiece, with twelve stones on it, and on each stone the name of a tribe. It lay on Aaron’s chest, heavier than he had expected.",
+      "Inside it Moses placed “the Urim and the Thummim,” two things used for asking God a question. Nobody today knows what they looked like.",
+      "He wound the turban, and on the front of it he fixed a gold plate, “the holy crown.” Then he took a step back, looked, and came forward again to set it straight."
      ]
     },
     {
@@ -441,181 +450,229 @@
      "to": 13,
      "title": "The oil",
      "paras": [
-      "Moses took the oil and “anointed the tabernacle and all that was in it, and consecrated them.” (To consecrate is to set apart for God alone.)",
-      "“He sprinkled some of it on the altar seven times.” He also anointed the basin and its stand. (The altar is where offerings are burned. The basin is where the priests wash.)",
-      "“He poured some of the anointing oil on Aaron’s head and anointed him.”",
-      "Then Aaron’s sons came forward. Moses “clothed them with tunics and tied sashes around them and bound caps on them.”"
+      "Moses took the oil and went into the tent first. He touched it to everything inside “and consecrated them,” which means that from then on they were for God’s use alone.",
+      "Then he went to the altar, the great stand where offerings were burned, and sprinkled oil on it seven times.",
+      "Last of all he walked back, stood in front of his brother, and raised the flask.",
+      "He poured it “on Aaron’s head.” It ran over his forehead, down through his white beard, and as far as the collar of his robe. The people in front could smell it.",
+      "The tent had been touched with this oil, and the altar. Now it was on him.",
+      "His four sons were given tunics too, and sashes and caps. They looked at one another and hardly knew who was who."
      ]
     },
     {
      "from": 14,
-     "to": 17,
-     "title": "The bull",
-     "paras": [
-      "Now the offerings began. On this day Moses did the work at the altar, and Aaron and his sons stood where the giver stands. They “laid their hands on the head of the bull of the sin offering.” (A sin offering takes away wrong.)",
-      "The bull was slaughtered. Moses put the blood “on the horns of the altar all around,” and “he poured out the blood at the base of the altar.” The fat was burned on the altar.",
-      "All the rest, hide, flesh and dung, “he burned with fire outside the camp.” (The camp is where the people lived in their tents.)"
-     ]
-    },
-    {
-     "from": 18,
      "to": 21,
-     "title": "The first ram",
+     "title": "Hands on its head",
      "paras": [
-      "The first ram was a burnt offering. They laid their hands on its head, and “Moses dashed the blood against all sides of the altar.”",
-      "Then “Moses turned the whole ram into smoke on the altar.” (A burnt offering is burned whole. Nothing is kept.)"
+      "The bull was led up. It was the sin offering, given to take sin away. Aaron and his sons “laid their hands on the head of the bull of the sin offering.”",
+      "Its forehead was warm, and its breath blew over Aaron’s hands.",
+      "The bull was killed. Moses dipped his finger in the blood and put it on the four horns of the altar, “to make atonement for it.” Even the altar had to be made clean before it could be used.",
+      "The fat was burned on the altar. The rest, hide and all, Moses took outside the camp and burned there.",
+      "Then came a ram, and all of it was burned. The smoke went up very high, “for a pleasing aroma.”",
+      "So far Moses had done all the work. Aaron and his four sons had done one thing only. They had laid their hands on."
      ]
     },
     {
      "from": 22,
-     "to": 29,
-     "title": "The second ram",
-     "paras": [
-      "The second was “the ram of ordination,” offered only when priests are appointed. Again they laid their hands on its head.",
-      "Moses put some of its blood on Aaron in three places: “on the lobe of Aaron’s right ear and on the thumb of his right hand and on the big toe of his right foot.”",
-      "He did the same for Aaron’s sons, “on the lobes of their right ears and on the thumbs of their right hands and on the big toes of their right feet.”",
-      "Moses took the fat, the right thigh and three kinds of bread. He laid them “on the palms of Aaron and on the palms of his sons, and waved them as a wave offering before the LORD.”",
-      "Then he took them back “and turned them into smoke on the altar, on top of the burnt offering.”",
-      "The breast was waved too. “It was Moses’ portion.”"
-     ]
-    },
-    {
-     "from": 30,
      "to": 30,
-     "title": "Oil and blood",
+     "title": "Ear, thumb, toe",
      "paras": [
-      "Moses took some of the oil and some of the blood from the altar. He sprinkled it on Aaron “and on his garments,” and on Aaron’s sons and their garments. So the men and their clothes were all set apart for God."
+      "One ram was left, “the ram of ordination.” This was the one that would make the five of them priests.",
+      "Moses took a little of the blood and put it on “the lobe of Aaron’s right ear.”",
+      "He put some “on the thumb of his right hand.”",
+      "Then he crouched, and put some “on the big toe of his right foot.”",
+      "One common way of reading it is this: what he hears, what he does and where he walks would all belong to God from now on.",
+      "It was the same for the four sons. Ear, hand, foot.",
+      "Moses piled the offering and the bread on their open palms and waved it all “before the LORD.” Then he took it back, piece by piece, and put it on the fire. Aaron’s hands were empty, and he still held them out.",
+      "At the end Moses sprinkled oil and blood on them, and on their clothes. So many people had worked so long to weave those garments, and on the first day they were already spotted. By this, the text says, the men and their garments were consecrated."
      ]
     },
     {
      "from": 31,
      "to": 36,
-     "title": "Seven days at the door",
+     "title": "Seven days",
      "paras": [
-      "Moses told them, “Boil the flesh at the entrance of the tent of meeting, and eat it there with the bread that is in the basket of ordination.”",
-      "“What is left of the flesh and of the bread you shall burn with fire.”",
-      "“You shall not go out from the entrance of the tent of meeting for seven days.” They must stay there day and night, Moses said, “so that you do not die.”",
-      "Aaron and his sons “did all the things that the LORD commanded through Moses.”"
+      "The sun was getting low, and Moses told them what came next. They were to boil the meat at the entrance of the tent “and eat it there.” Whatever was left they must burn.",
+      "“You shall not go out from the entrance of the tent of meeting for seven days, until the day when the days of your ordination are completed, for it will take seven days to ordain you.” It was all done “to make atonement for you.”",
+      "Ithamar looked out toward the camp. Their own tents were just over there, no distance at all.",
+      "“Stay at the entrance of the tent of meeting day and night,” Moses said, “so that you do not die; for so I have been commanded.”",
+      "The crowd went home. There was only a father in the court now, and his four sons.",
+      "The nights were cold. The five of them sat close together in the doorway and watched the fire on the altar. Aaron took his old cloak and spread it over Ithamar.",
+      "One day passed, and another. Smoke rose from the cooking fires in the camp, and Nadab could tell which thread of it was theirs.",
+      "On the seventh night his sons were all asleep. Aaron lay awake and listened to them breathe. One, two, three, four.",
+      "The threshold was right beside his feet, and he had not once stepped over it. When the sun came up it would be the eighth day."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 9,
    "scenes": [
     {
      "from": 1,
-     "to": 7,
+     "to": 6,
      "title": "The eighth day",
      "paras": [
-      "(In the last chapter Aaron and his sons were made priests, and stayed seven days at the door of the tent of meeting. Aaron is the brother of Moses, who led Israel. Priests bring the people’s offerings to the altar. The tent of meeting is the great tent where Israel worshiped God.) “On the eighth day Moses called Aaron and his sons and the elders of Israel.” (Elders are the heads of the families.)",
-      "Aaron was to make offerings for himself first: “a bull calf for a sin offering and a ram for a burnt offering.” (A sin offering takes away wrong. A burnt offering is burned whole.)",
-      "The people were to bring theirs too: “a male goat for a sin offering,” a calf and a lamb for a burnt offering, “an ox and a ram for peace offerings,” and a grain offering mixed with oil. (In a peace offering only the fat is burned, and people share the meat.)",
-      "Moses said, “Today the LORD will appear to you.” (The LORD stands for God’s own name.) “The whole congregation drew near and stood before the LORD.”",
-      "Moses told Aaron, “Draw near to the altar.” (The altar is the stand where offerings are burned. In the last chapter Moses did the work there. From this day on it is Aaron.)"
+      "On the eighth day, just as it was getting light, there were footsteps outside the curtain. It was Moses.",
+      "(Moses had led Israel out of Egypt, and Aaron was his older brother. The tent of meeting was the great tent where Israel worshiped God. Seven days earlier, at its entrance, Moses had made Aaron and his four sons priests, the men who bring the people’s offerings. The LORD stands for God’s own name.)",
+      "Aaron and his four sons got up and smoothed down their priests’ clothes. They had kept watch in this doorway for seven days.",
+      "Moses had sent for the elders of Israel too, the heads of the families. But he spoke to his brother first.",
+      "“Take for yourself a bull calf for a sin offering.” A sin offering is made so that a wrong may be taken away.",
+      "A calf. Less than a year ago, below this same mountain, Aaron had made one out of gold. Moses said no more about it, and Aaron did not ask.",
+      "The people were to bring things as well, a goat, an ox, sheep, “and a grain offering mixed with oil.”",
+      "“For today the LORD will appear to you.”",
+      "The news ran ahead of the messengers. Women left their dough and herdsmen left their sheep, and they all came pouring toward the tent.",
+      "“This is the thing that the LORD commanded you to do,” Moses told them, “so that the glory of the LORD may appear to you.” The glory is the light that is seen when God comes near."
      ]
     },
     {
-     "from": 8,
+     "from": 7,
      "to": 14,
-     "title": "First for himself",
+     "title": "Draw near",
      "paras": [
-      "Aaron went up to the altar and began with his own sin offering. “Aaron’s sons presented the blood to him.” He put it on the horns of the altar and poured out the rest at its base. (The horns are the raised points at the four corners.)",
-      "He burned the fat, the kidneys and the lobe of the liver on the altar. “The flesh and the hide he burned with fire outside the camp.” (The camp is where the people lived in their tents.)",
-      "Then came the burnt offering. He dashed the blood “against all sides of the altar.” His sons “handed him the burnt offering piece by piece, with the head,” and he laid it all on the altar."
+      "The altar stood in the court, a dozen steps from Aaron. For seven days it had been Moses who made the offerings. Today he put the knife in his brother’s hand.",
+      "Aaron stood there, and his feet did not move.",
+      "“Draw near to the altar,” Moses said, “and offer your sin offering and your burnt offering, and make atonement for yourself and for the people.”",
+      "For himself, first of all.",
+      "Aaron went. There were little gold bells along the hem of his robe, and they rang at every step.",
+      "He killed the calf. That one was for him.",
+      "His sons held out the blood, and he “dipped his finger in the blood” and put it on the four horns of the altar. His hand shook a little, but it went to the right places. Moses had done this for seven days, and for seven days he had watched.",
+      "Next was the burnt offering, the one that is burned whole. His sons handed it to him “piece by piece,” and he laid it on the fire.",
+      "The father and his four sons stood in a row beside the altar. After a while none of them needed to look. The next pair of hands was simply there.",
+      "Aaron’s hand had stopped shaking."
      ]
     },
     {
      "from": 15,
      "to": 21,
-     "title": "Then for the people",
+     "title": "For the people",
      "paras": [
-      "Next “he presented the offering of the people.” The goat was their sin offering, “like the first one.”",
-      "“He presented the burnt offering and offered it according to the rule.” Then came the grain offering. He “took a handful of it and turned it into smoke on the altar.”",
-      "Last was “the sacrifice of peace offerings that was for the people.” The fat of the ox and the ram went on the altar as well.",
-      "“The breasts and the right thigh Aaron waved as a wave offering before the LORD.” (They are lifted and moved to and fro, to show that they are given to God.)"
+      "Now it was the people’s turn. The goat came first. He “offered it as a sin offering, like the first one.”",
+      "There was an ox, and sheep, and “a handful” of fine flour. It all passed through his hands and went up as smoke.",
+      "The sun stood overhead. The robes were thick and heavy, and sweat ran out from under the turban. Nadab, on his way past, put a bowl of water into his father’s hand.",
+      "Aaron took one swallow and went on to the next thing. He did it all by the rule and left nothing out.",
+      "Last came the peace offering. Its fat was burned on the altar, and its meat was shared out to be eaten. He lifted the breasts and the right thigh and waved them “before the LORD.” In time to come this part would be the priests’ food.",
+      "Then it was all done. The smoke rose and thinned out, and the sky was the same sky as before."
      ]
     },
     {
      "from": 22,
-     "to": 23,
-     "title": "The blessing",
-     "paras": [
-      "All the offerings had been made. “Aaron lifted up his hands toward the people and blessed them,” and came down from the altar. (To bless is to ask God to do them good.)",
-      "“Moses and Aaron went into the tent of meeting.” The chapter does not tell what happened inside.",
-      "Then “they came out and blessed the people.”",
-      "And now “the glory of the LORD appeared to all the people.” (Glory is the shining light that shows that God is there.)"
-     ]
-    },
-    {
-     "from": 24,
      "to": 24,
-     "title": "The fire comes out",
+     "title": "Fire",
      "paras": [
-      "“Fire came out from before the LORD and consumed the burnt offering and the fat pieces on the altar.”",
-      "“All the people saw it, and they shouted.”",
-      "They “fell on their faces.”"
+      "Aaron “lifted up his hands toward the people and blessed them,” and then he came down.",
+      "The people looked at him, and then at the sky. Moses had said today.",
+      "The sun was already past its height. Was it because of him? Was it because of that gold calf? Aaron did not dare to finish the thought.",
+      "Moses came over, and together they went into the tent. The curtain fell shut behind them. What the two brothers did in there, the text does not say.",
+      "Outside, the people waited. A child was about to say something, and his mother laid a hand over his mouth.",
+      "Then the curtain was lifted. The brothers came out side by side and blessed the people again.",
+      "“And the glory of the LORD appeared to all the people.”",
+      "“Fire came out from before the LORD,” and it fell on the altar. No one had lit it.",
+      "What had been burning there for half the day was gone in a moment.",
+      "The people saw it, “and they shouted and fell on their faces.” The sound carried to the far end of the camp.",
+      "Aaron stood by the altar with the heat on his face. What his hands had offered had been taken.",
+      "He turned to look for his sons. All four were there, and the fire had made their faces red.",
+      "Nadab and Abihu stood the closest. The fire had already sunk low, and the two of them were still looking at it."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 10,
    "scenes": [
     {
      "from": 1,
-     "to": 3,
-     "title": "Fire he had not commanded",
+     "to": 2,
+     "title": "Two censers",
      "paras": [
-      "(The tent of meeting was the great tent where Israel worshiped God. In the last chapter Aaron and his four sons had just become priests and served at the altar for the first time. Aaron was the brother of Moses.) Two of the sons, Nadab and Abihu, “each took his fire pan and put fire in it.”",
-      "They laid incense on it and brought it before the LORD. It was “strange fire, which he had not commanded them.” (The LORD stands for God’s own name.)",
-      "Then “fire came out from before the LORD and consumed them.” The two men died there, before the LORD.",
-      "Moses told Aaron what the LORD had said: “Among those who are near me I will be shown holy, and before all the people I will be honored.” “And Aaron was silent.”"
+      "That day was not over yet. In the court the people were still shouting for joy.",
+      "(That day Moses’ brother Aaron had made offerings for the people for the first time, in front of the tent of meeting, the great tent where Israel worshiped God. Fire had come from the LORD and burned up what lay on the altar. The LORD stands for God’s own name. Moses was the man who had led Israel out of Egypt. Aaron and his four sons had only just become priests, the men who bring the people’s offerings.)",
+      "Aaron’s oldest son Nadab and his second son Abihu “each took his fire pan,” a bronze dish for hot coals and incense.",
+      "When Moses went up Mount Sinai he had taken Aaron with him, and these two as well. Nearly everyone else had had to stand at the bottom and look.",
+      "They “put fire in it and laid incense on it,” and they went in before the LORD.",
+      "It was “strange fire, which he had not commanded them.” Where they got it, and why they did it, the text does not say.",
+      "“And fire came out from before the LORD and consumed them.”",
+      "“They died before the LORD.”",
+      "Two censers lay on the ground, and the incense in them was still burning."
      ]
     },
     {
-     "from": 4,
-     "to": 7,
-     "title": "Carried outside the camp",
+     "from": 3,
+     "to": 5,
+     "title": "Silent",
      "paras": [
-      "Moses called two men, Mishael and Elzaphan, sons of Aaron’s uncle. They took hold of the dead men’s tunics and carried them from the front of the sanctuary “to outside the camp, as Moses had said.”",
-      "Aaron had two sons left, Eleazar and Ithamar. Moses told the three of them, “Do not let the hair of your heads hang loose, and do not tear your garments,” or they too would die, and the LORD would be angry with the whole people. (This is how families mourned their dead. Priests on duty could not do it.)",
-      "The rest of Israel would do the weeping. “But your brothers, the whole house of Israel, may weep over the burning that the LORD has kindled.”",
-      "The three were not even to go out from the entrance of the tent, “for the anointing oil of the LORD is on you.” (This was the scented oil poured on them when they were made priests.) They did as Moses said."
+      "The shouting stopped, row by row, from the front to the back.",
+      "Moses came and stood before his brother. “This is what the LORD spoke, saying, ‘Among those who are near me I will be shown holy, and before all the people I will be honored.’”",
+      "“And Aaron was silent.”",
+      "A few hours ago he had lifted these hands to bless the people. Now they hung at his sides.",
+      "Moses sent for Mishael and Elzaphan, who were Aaron’s cousins. “Come near, carry your kinsmen away from the front of the sanctuary to outside the camp.”",
+      "They took hold of the tunics the two were wearing, and carried them out. Seven days before, Moses had put those tunics on them with his own hands.",
+      "Aaron watched them cross the court, pass through the gate, and go on toward the edge of the camp."
+     ]
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "title": "The doorway",
+     "paras": [
+      "A man who has lost a son tears his clothes. He lets his hair fall loose and sits in the dirt and weeps. Everyone did so.",
+      "Moses spoke to Aaron, and to the two sons who were left. “Do not let the hair of your heads hang loose, and do not tear your garments, so that you do not die and he is not angry with the whole congregation.”",
+      "All the rest of Israel “may weep over the burning that the LORD has kindled.” These three might not.",
+      "“And do not go out from the entrance of the tent of meeting, or you will die, for the anointing oil of the LORD is on you.”",
+      "Seven days ago this oil had been poured on his head to make him a priest. It was still in his beard and on his collar. He could smell it himself.",
+      "The threshold was just in front of his feet. His sons had been carried away from here, and he could not follow.",
+      "Someone in the camp began to weep. At first it came from one tent, and later from everywhere.",
+      "Ithamar’s mouth was trembling. He looked at his father and did not know what to do.",
+      "Aaron’s hand came up and took hold of his collar. After a while he let go, and smoothed the place flat.",
+      "And they did as Moses had said."
      ]
     },
     {
      "from": 8,
      "to": 11,
-     "title": "No wine before going in",
+     "title": "What was said to Aaron",
      "paras": [
-      "Then the LORD spoke to Aaron. A priest going into the tent must “drink no wine or strong drink,” or he would die.",
-      "A priest has to be able to tell things apart, “between the holy and the common, and between the unclean and the clean.” (Clean and unclean here mean what the law allows a person to eat, and whether he may join in worship.)",
-      "And priests must “teach the children of Israel all the statutes that the LORD has spoken to them.”"
+      "Later the LORD spoke. As a rule such words came to Moses first. This time they came to Aaron.",
+      "“Drink no wine or strong drink, you or your sons with you, when you go into the tent of meeting, so that you do not die.” It was to be kept through all their generations.",
+      "There was more. They were “to distinguish between the holy and the common, and between the unclean and the clean,” and they were to teach Israel the statutes. All this was a priest’s work.",
+      "Aaron heard it to the end. Of his two sons there had been no word."
      ]
     },
     {
      "from": 12,
      "to": 15,
-     "title": "The share that must be eaten",
+     "title": "What was left",
      "paras": [
-      "That day’s offerings were not finished. Moses told Aaron and the two sons to take what was left of the grain offering and “eat it unleavened beside the altar, for it is most holy.” (Most holy means that only priests may eat it.)",
-      "The peace offerings also gave them a share, the breast and the thigh. Sons and daughters could eat this together “in a clean place.” (In a peace offering only the fat is burned, and people share the meat.)",
-      "First these pieces were to be brought with the fat, “to wave as a wave offering before the LORD.”"
+      "Moses came again and spoke to Aaron and “his remaining sons.” In the morning there had been four. Now there were Eleazar and Ithamar.",
+      "He spoke about food. The grain offering that was left they should “eat it unleavened beside the altar.” The breast and the thigh from the peace offerings were for the daughters of the house as well. All of it was the priests’ due.",
+      "The bread lay beside the altar. It had long gone cold. Eleazar pushed it a little nearer to his father."
      ]
     },
     {
      "from": 16,
      "to": 20,
-     "title": "What happened to the goat",
+     "title": "The goat",
      "paras": [
-      "There was also a goat, brought as a sin offering. The priests should have eaten its meat. Moses inquired carefully, “and behold, it had been burned.” (A sin offering is given so that a wrong may be taken away.)",
-      "He was angry with Eleazar and Ithamar. “Why did you not eat the sin offering in the holy place?” Its blood had not been taken inside the sanctuary, so by the rule its meat was to be eaten. By eating it, the priests carried the guilt of the people.",
-      "Then Aaron spoke. The offerings had all been made that day, “and such things as these have happened to me. If I had eaten the sin offering today, would it have been good in the eyes of the LORD?”",
-      "“Moses heard this, and it was good in his eyes.”"
+      "Toward dark Moses was looking for a goat. It was the people’s sin offering, and by the command the priests should have eaten its meat.",
+      "He asked, and asked again. It had been burned. There was only a heap of ash.",
+      "He turned on his two nephews, and he was angry. “Why did you not eat the sin offering in the holy place?”",
+      "“For it is most holy, and he has given it to you to bear the guilt of the congregation, to make atonement for them before the LORD.” Eating it was part of the priests’ work.",
+      "Only when the blood was taken inside the holy place was the meat to be burned instead. That had not been done with this one. “See, its blood was not brought into the inner part of the holy place. You should certainly have eaten it in the holy place, as I commanded.”",
+      "Two men had already died that day for doing what was not commanded. Moses’ voice was shaking.",
+      "Eleazar hung his head. Ithamar moved closer to his father.",
+      "Then Aaron spoke.",
+      "“See, today they offered their sin offering and their burnt offering before the LORD, and such things as these have happened to me.”",
+      "He did not say his sons’ names. Such things as these was as much as he could say.",
+      "“If I had eaten the sin offering today, would it have been good in the eyes of the LORD?”",
+      "(He did not explain further. The usual understanding is that on the day he lost two sons it did not seem right to eat this most holy meat.)",
+      "Moses looked at his brother. His robes were in order, with not a tear in them anywhere. His eyes were dry, and they were red.",
+      "“Moses heard this, and it was good in his eyes.” He did not ask about the goat again.",
+      "That night the father and two sons were still at the entrance of the tent. Aaron listened to them breathe. One, two."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 11,
@@ -896,7 +953,7 @@
      "title": "When he is well again",
      "paras": [
       "When the discharge has stopped, he counts seven days, washes his clothes, and bathes “in living water, and he shall be clean.” (Living water is flowing water from a spring or a stream.)",
-      "On the eighth day he brings “two turtledoves or two young pigeons” to the priest at the entrance of the tent of meeting. One is a sin offering and the other a burnt offering, and the priest makes atonement for him. (This was the great tent where Israel worshiped the LORD, whose name this title stands for. Priests made the people’s offerings. A burnt offering is burned whole. Atonement here means the ceremony that takes uncleanness away.)"
+      "On the eighth day he brings “two turtledoves or two young pigeons” to the priest at the entrance of the tent of meeting. One is a sin offering and the other a burnt offering, and the priest makes atonement for him. (This was the great tent where Israel worshiped the LORD. The LORD stands for God’s own name. Priests made the people’s offerings. A burnt offering is burned whole. Atonement here means the ceremony that takes uncleanness away.)"
      ]
     },
     {
@@ -945,74 +1002,112 @@
     {
      "from": 1,
      "to": 2,
-     "title": "Not at just any time",
+     "title": "The other side of the curtain",
      "paras": [
-      "(This chapter is about the most important day of the year, the Day of Atonement.) Aaron’s two sons had come near before the LORD, and they had died. (See chapter 10. Aaron was the brother of Moses and the first high priest. The LORD stands for God’s own name.)",
-      "After this the LORD told Moses that Aaron must not “come at just any time into the holy place inside the curtain,” or he would die. “I appear in the cloud over the atonement cover.” (A curtain closed off the inmost room of the great tent of worship. There stood the ark, a chest with the stone tablets of the Ten Commandments. The atonement cover was its lid.)"
+      "Aaron had once had four sons. Now only two came to help him at the altar each morning.",
+      "(Aaron was Moses’ brother and Israel’s first high priest, the man who brought the people’s offerings before God. Some months earlier his two oldest sons had carried in their censers with a fire that was never commanded, and they had died before the LORD. The LORD stands for God’s own name.)",
+      "The tent of meeting, the great tent where they worshiped God, had one more room at its far end, closed off by a heavy curtain called the veil. Behind it stood the ark, and in the ark lay two tablets of stone with the Ten Commandments cut into them. A cover of gold lay on top.",
+      "Every day Aaron lit the lamps and burned the incense on this side of the veil. He did not so much as touch its hem.",
+      "One day Moses came with a word from the LORD. “Tell Aaron your brother not to come at just any time into the holy place inside the veil, before the atonement cover that is on the ark, so that he may not die; for I appear in the cloud over the atonement cover.”",
+      "So that he may not die. Aaron had been told much the same on the day his sons were killed.",
+      "But that was not the end of it. Not at just any time meant that there was a time. It was one day in the year, the tenth day of the seventh month, called the Day of Atonement. One man was to go in, and it was he."
      ]
     },
     {
      "from": 3,
-     "to": 10,
-     "title": "Animals, clothes and lots",
+     "to": 4,
+     "title": "No gold today",
      "paras": [
-      "First Aaron gets the animals ready. For himself there is a young bull and a ram. For the people there are “two male goats for a sin offering and one ram for a burnt offering.” (A sin offering takes away sin and uncleanness. A burnt offering is burned whole.)",
-      "On this day he does not wear his robes of gold and precious stones. He bathes, and puts on a plain linen tunic, undergarments, sash and turban. “These are holy garments.”",
-      "The two goats are set at the entrance of the tent. Aaron casts lots over them, “one lot for the LORD and one lot for Azazel.” (Nobody today is sure what Azazel means. Some say a place in the wilderness, some say the goat that goes away, and some say it is a name.)",
-      "The goat for the LORD will be the sin offering. The goat for Azazel “shall be set alive before the LORD.” It waits to be sent into the wilderness."
+      "When the day came, Aaron was in the court before it was light. He had taken nothing since the evening before. On this day all the people were to afflict themselves, which is usually taken to mean going without food and drink, and no one in the camp did any work.",
+      "The high priest’s robes hung on their stand, the blue robe, the vest woven with gold thread, the twelve stones for the chest. On other days people saw those clothes from a long way off and knew who it was.",
+      "He would not wear them today. He washed himself with water and put on “the holy linen tunic.” He tied on a linen sash and wound a linen turban around his head.",
+      "Eleazar tied the sash for him. He had been the third son. Now he was the oldest.",
+      "The blue robe had little gold bells along its hem, and on other days those outside could hear Aaron moving about. Linen makes no sound. Then how will we know you are all right in there? asked Ithamar, the youngest.",
+      "Aaron pressed his turban down a little tighter. Wait for me to come out, he said."
+     ]
+    },
+    {
+     "from": 5,
+     "to": 10,
+     "title": "Two goats",
+     "paras": [
+      "The sun rose and the people came, until they filled the court and the ground outside it. Their lips were dry, every one of them.",
+      "The animals were led up. The young bull was Aaron’s own offering, for himself and his house. The people gave “two male goats for a sin offering,” which is an offering made to take sin away.",
+      "The goats were much the same size and much the same color. They stood side by side at the entrance of the tent. One had its nose down among some bits of straw. The other had its face up and was looking at the crowd.",
+      "They were to go two very different ways. Which goat went which way was not for anyone to choose. Lots would decide, “one lot for the LORD and one lot for Azazel.” (What the word Azazel means, no one today can say for sure.)",
+      "Aaron put his hands into a jar, drew out the two lots, and laid one on the head of each goat.",
+      "The one with its nose in the straw was for the LORD. It would be the sin offering.",
+      "The one looking at the crowd was for Azazel. It “shall be set alive before the LORD,” and later on it would be sent away “into the wilderness.”"
      ]
     },
     {
      "from": 11,
-     "to": 14,
-     "title": "The cloud of incense",
+     "to": 13,
+     "title": "Inside the veil",
      "paras": [
-      "First Aaron offers the bull for himself and his house. Then he takes “a censer full of burning coals from the altar before the LORD, and two handfuls of finely ground fragrant incense,” and goes inside the curtain.",
-      "He puts the incense on the fire, “so that the cloud of the incense covers the atonement cover that is over the testimony, and he may not die.” (The testimony is the stone tablets in the ark.)",
-      "With his finger he sprinkles the blood of the bull on the cover, and then “before the atonement cover” another “seven times.”"
+      "He came first himself. Aaron killed the young bull, to “make atonement for himself and for his house.” There was a time when his house had meant four sons.",
+      "From the altar he took “a censer full of burning coals.” The heat of it beat on the backs of his hands.",
+      "A censer was what Nadab and Abihu had been carrying, too.",
+      "This fire was from the altar. This incense had been ground fine, as commanded, “two handfuls” of it. Aaron went over it all once more from the beginning. Nothing was wrong.",
+      "His two sons stepped back out of the tent. It had been commanded that while he was making atonement no one else should be in the tent, until he came out.",
+      "The door curtain closed behind him. He walked past the gold lampstand and past the table with the bread, and came up to the veil, and there his feet stopped.",
+      "His sons had walked forward like this, with fire in their hands. What would happen if he took one more step?",
+      "Aaron pushed the veil aside with his shoulder and went in.",
+      "It was dark in there, with only the red of the coals he was holding. He put the incense on the fire.",
+      "The smoke came up at once, thick and sweet, “so that the cloud of the incense covers the atonement cover that is over the testimony, and he may not die.” (The testimony means the two tablets in the ark.)",
+      "The cover was gone from sight. There was nothing in front of him but white smoke. Aaron could hear someone breathing hard, and it took him a moment to know that it was himself."
      ]
     },
     {
-     "from": 15,
+     "from": 14,
      "to": 19,
-     "title": "For the holy place and the altar",
+     "title": "Three times",
      "paras": [
-      "Next he kills the people’s goat, brings its blood inside the curtain and does the same with it. “So he shall make atonement for the holy place.” The tent “dwells with them in the midst of their uncleannesses.” (Atonement here means the ceremony that takes away sin and uncleanness.)",
-      "While he is inside, “no one shall be in the tent of meeting” with him “until he comes out.”",
-      "He comes out to the altar in the courtyard. He puts the blood of the bull and of the goat “on the horns of the altar all around,” and sprinkles it seven times to cleanse the altar. (The altar had a horn at each of its four corners.)"
+      "Out in the court Ithamar kept his eyes on the door curtain. The sunlight had crept as far as his feet. There were no bells to listen for. All he could do was wait.",
+      "The curtain lifted, and there was his father, all in white, smelling of incense. Ithamar had hardly let out his breath before Aaron picked up a basin and turned to go in again.",
+      "The second time he took in the blood of the bull. He sprinkled it on the cover with his finger, and then in front of the cover “with his finger seven times.” He counted under his breath and was afraid of losing count.",
+      "The third time was for the people. The goat that was for the LORD had been killed, and he was to “bring its blood inside the veil” and do the same with it.",
+      "The tent itself had to be made clean as well. It stood in the middle of the people’s camp, and it “dwells with them in the midst of their uncleannesses.”",
+      "Last came the altar in the court. Aaron put the blood on its four horns and sprinkled it seven times. Ithamar had been counting for his father all along. Three times in, three times out."
      ]
     },
     {
      "from": 20,
-     "to": 22,
-     "title": "Sent into the wilderness",
+     "to": 21,
+     "title": "On the head of the goat",
      "paras": [
-      "Now the live goat is brought. Aaron lays “both his hands on the head of the live goat” and confesses all the sins of Israel over it. “He shall put them on the head of the goat.”",
-      "A man who is ready leads it out into the wilderness. “The goat shall bear on itself all their iniquities to a land cut off.” (The English word scapegoat comes from here.)",
-      "There “he shall let the goat go in the wilderness.”"
+      "That left the live goat. It had been standing there since morning, and it was still looking at the crowd.",
+      "Aaron went up to it and laid “both his hands on the head of the live goat.” Its ears were warm. One of them twitched against his palm.",
+      "Then he spoke, and he confessed over it “all the iniquities of the people of Israel and all their transgressions.” It must have taken a long time. The text does not record the list.",
+      "The people listened. Here and there a head went down.",
+      "The year before, at the foot of Mount Sinai, they had bowed down to a golden calf. It was Aaron who had cast it, with these hands.",
+      "When it had all been said, he was to “put them on the head of the goat.” As Aaron’s hands came away, the goat shook its head.",
+      "“A man who is ready” came forward and took the rope. The crowd drew back on both sides and left a way open, right through to the edge of the camp.",
+      "The goat went along with him, stepping lightly. It did not know a thing."
      ]
     },
     {
-     "from": 23,
-     "to": 28,
-     "title": "Changing clothes, and the burnt offerings",
-     "paras": [
-      "Aaron goes back into the tent. He shall “take off the linen garments that he put on when he went into the holy place, and leave them there.”",
-      "He bathes and puts on his usual priestly clothes. Then he shall “come out and offer his burnt offering and the burnt offering of the people.” The fat of the sin offering is burned on the altar too.",
-      "What is left of the bull and the goat “shall be carried outside the camp” and burned there. The man who let the goat go, and the man who does the burning, must wash their clothes and bathe before they come back."
-     ]
-    },
-    {
-     "from": 29,
+     "from": 22,
      "to": 34,
-     "title": "Once in the year",
+     "title": "An empty rope",
      "paras": [
-      "The day is in “the seventh month, on the tenth day of the month.” (This falls in September or October.) Everyone is to afflict themselves and do no work, the native and also the stranger who lives among them. (To afflict oneself is usually understood as fasting.)",
-      "“On this day atonement shall be made for you, to cleanse you.” It is “a sabbath of complete rest.” (A sabbath is a day without work.)",
-      "Every high priest who follows his father shall do the same, “because of all their sins once in the year.” And Aaron did as the LORD had commanded."
+      "The man led the goat past the last of the tents, and on, for a long way.",
+      "He went on until he came to “a land cut off.” There was only stone there, and wind.",
+      "He untied the rope. The goat stood where it was and looked back at him.",
+      "After a while it walked on, and it did “bear on itself all their iniquities.” The man waited until it had gone over a rise. Only then did he turn back.",
+      "He could not come into the camp yet. He “shall wash his clothes and bathe his body in water, and afterward he may come into the camp.” It was the same for the man who burned the bull and the other goat outside.",
+      "In the tent Aaron took off the linen garments, to “leave them there.” He washed once more, and put on his own robes again.",
+      "The bells rang. Ithamar heard them and turned his face away, so that no one should see his eyes. His father was coming out, a step and a chime, a step and a chime.",
+      "Two rams were burned on the altar, one for Aaron and one for the people.",
+      "“For on this day atonement shall be made for you, to cleanse you; from all your sins you shall be clean before the LORD.”",
+      "On this day next year it would all be done over again, and every year after that, “once in the year.” When Aaron was gone, the linen would be worn by the priest “ordained to serve as priest in his father’s place.”",
+      "Eleazar heard that and turned his head. Aaron was looking toward the veil.",
+      "The sun went down and the day was over. A man came in at the edge of the camp with his hair still wet and a rope coiled in his hand.",
+      "There was nothing at the other end of it."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 17,
@@ -1022,7 +1117,7 @@
      "to": 7,
      "title": "Bring it to the tent",
      "paras": [
-      "The LORD tells Moses to speak to Aaron, the priests and all the people. Whoever wants to slaughter an ox, a lamb or a goat, inside the camp or outside it, must first bring it “to the entrance of the tent of meeting” as an offering. (The LORD stands for God’s own name. Aaron was the brother of Moses and the first high priest. The tent was where Israel worshiped God. It stood in the middle of the camp in the wilderness.)",
+      "The LORD tells Moses to speak to Aaron, the priests and all the people. Whoever wants to slaughter an ox, a sheep or a goat, inside the camp or outside it, must first bring it “to the entrance of the tent of meeting” as an offering. (The LORD stands for God’s own name. Aaron was the brother of Moses and the first high priest. The tent was where Israel worshiped God. It stood in the middle of the camp in the wilderness.)",
       "If he does not, he is guilty of bloodshed, and “that man shall be cut off from among his people.” (Some take this to mean that he is sent away, others that God takes his life.)",
       "Until now people had made their sacrifices “in the open field.” From now on they are to bring them to the priest as peace offerings. He dashes the blood on the altar and burns the fat. (In a peace offering, the people who bring it eat part of the meat.)",
       "“They shall no longer sacrifice their sacrifices to the goat-demons, after whom they whore.” (To whore here means to worship others behind the LORD’s back. Some people then believed that spirits in the form of goats lived in the wilderness, and they worshiped them.)"
@@ -1031,9 +1126,9 @@
     {
      "from": 8,
      "to": 9,
-     "title": "Strangers too",
+     "title": "Sojourners too",
      "paras": [
-      "The same goes for burnt offerings and every other sacrifice. All must come to the tent. This holds for Israel and for “the strangers who live among them.” Whoever does not bring it will be cut off from his people. (A burnt offering is burned whole.)"
+      "The same goes for burnt offerings and every other sacrifice. All must come to the tent. This holds for Israel and for the sojourners “who live among them.” Whoever does not bring it will be cut off from his people. (A burnt offering is burned whole.)"
      ]
     },
     {
@@ -1041,7 +1136,7 @@
      "to": 12,
      "title": "Why no one may eat blood",
      "paras": [
-      "No one may eat blood, neither an Israelite nor a stranger. If anyone does, the LORD says, “I will set my face against the person who eats the blood and will cut him off from among his people.”",
+      "No one may eat blood, neither an Israelite nor a sojourner. If anyone does, the LORD says, “I will set my face against the person who eats the blood and will cut him off from among his people.”",
       "Why? “For the life of the flesh is in the blood.”",
       "The LORD says, “I have given it to you on the altar to make atonement for your lives.” (Atonement takes away sin and uncleanness.)"
      ]
@@ -1086,7 +1181,7 @@
      "paras": [
       "The general rule comes first: “None of you shall come near to any of his own close kin to uncover nakedness.” (To uncover nakedness means to have sexual relations. Several generations of a family lived close together in those days. The people are now named one by one, and the words are spoken mainly to the men.)",
       "First come the nearest: his mother, his father’s other wives, a sister or half sister on either side, the daughter of his father’s wife, and his granddaughters.",
-      "Then the older generation: his father’s sister, his mother’s sister, and the wife of his father’s brother. “She is your father’s close kin.”",
+      "Then the older generation: his father’s sister, of whom it says, “She is your father’s close kin.” Then his mother’s sister, and the wife of his father’s brother.",
       "Then those who joined the family by marriage: his daughter-in-law and his brother’s wife. A man may not have both a woman and her daughter or granddaughter. “It is depravity.” Nor may he marry his wife’s sister “while she is alive,” which would turn the two sisters into rivals."
      ]
     },
@@ -1106,7 +1201,7 @@
      "title": "The land will vomit them out",
      "paras": [
       "The LORD says that the nations who lived in Canaan before did all these things. Even the land became unclean, “and the land vomited out its inhabitants.”",
-      "If Israel does the same, the land will “vomit you out” too. Whoever does any of these things will be cut off from the people. No one may do them, “neither the native nor the stranger who lives among you.” (Some take this to mean being sent away, others that God takes the person’s life.)",
+      "If Israel does the same, the land will “vomit you out” too. Whoever does any of these things will be cut off from the people. (Some take this to mean being sent away, others that God takes the person’s life.) No one may do them, neither the native nor the sojourner “who lives among you.”",
       "The chapter ends where it began. “You shall keep my charge.” “I am the LORD your God.”"
      ]
     }
@@ -1142,7 +1237,7 @@
      "paras": [
       "At harvest, “you shall not reap your field to its very edge.”",
       "And do not go back for the ears of grain that fall to the ground.",
-      "“You shall not strip your vineyard bare,” and you must not gather the fallen grapes. “You shall leave them for the poor and for the stranger.”"
+      "“You shall not strip your vineyard bare,” and you must not gather the fallen grapes. “You shall leave them for the poor” and for the sojourner. (A sojourner was an outsider living among them.)"
      ]
     },
     {
@@ -1215,11 +1310,11 @@
     {
      "from": 32,
      "to": 34,
-     "title": "The old and the stranger",
+     "title": "The old and the sojourner",
      "paras": [
       "“You shall rise before the gray head and honor the face of the old.”",
-      "When a stranger lives with you in your land, “you shall not wrong him.” Treat him as one born among you.",
-      "“You shall love him as yourself, for you were strangers in the land of Egypt.”"
+      "When a sojourner lives with you in your land, “you shall not wrong him.” Treat him as one born among you.",
+      "“You shall love him as yourself,” for they too were once sojourners, “in the land of Egypt.”"
      ]
     },
     {
@@ -1243,7 +1338,7 @@
      "title": "A child given to Molech",
      "paras": [
       "(This chapter follows the last one and says what is to be done when the laws are broken. The penalties are heavy.) The first case is someone who gives a child to Molech. (Molech was a god worshiped in Canaan at that time.)",
-      "Whether he is an Israelite or a stranger, he must be put to death. “The people of the land shall stone him with stones.” By giving his child to Molech, the LORD says, he has made the sanctuary unclean and profaned his holy name.",
+      "Whether he is an Israelite or a sojourner, he must be put to death. “The people of the land shall stone him with stones.” By giving his child to Molech, the LORD says, he has made the sanctuary unclean and profaned his holy name.",
       "And if everyone looks the other way, the LORD says, “then I myself will set my face against that man and against his clan, and will cut off from among their people him and all who whore after him, whoring after Molech.” (The LORD stands for God’s own name. To whore here means to worship others behind his back.)"
      ]
     },
@@ -1367,7 +1462,7 @@
      "title": "He eats with the rest",
      "paras": [
       "Even so, “he may eat the food of his God, both of the most holy and of the holy things.”",
-      "Only he does not go in to the curtain, and he “shall not come near the altar, because he has a defect, so that he does not profane my sanctuaries.” (The curtain closes off the innermost room of the tent.)",
+      "Only he does not go in to the veil, and he “shall not come near the altar, because he has a defect, so that he does not profane my sanctuaries.” (The veil closes off the innermost room of the tent.)",
       "Moses told all this to Aaron and to his sons, “and to all the people of Israel.”"
      ]
     }
@@ -1381,7 +1476,7 @@
      "to": 3,
      "title": "What the people bring",
      "paras": [
-      "(Part of the meat, bread and grain that people give to God goes to the priests’ families to eat. These are called the holy things.) The LORD tells Aaron and his sons to be careful with them and “not profane my holy name.” (The LORD stands for God’s own name.)",
+      "(Part of the meat, bread and grain that people give to God goes to the priests’ families to eat. These are called the holy things.) The LORD tells Aaron and his sons to keep away from them while they are unclean and “not profane my holy name.” (The LORD stands for God’s own name.)",
       "If a priest comes near the holy things while he is unclean, “that person shall be cut off from before me.” (Unclean here means a state in which the law does not allow a person to touch holy things.)"
      ]
     },
@@ -1401,7 +1496,7 @@
      "to": 13,
      "title": "Who may eat",
      "paras": [
-      "“No outsider shall eat a holy thing,” not even a guest who is staying with the priest or a worker he has hired. (An outsider is anyone who does not belong to a priest’s family.)",
+      "“No outsider shall eat a holy thing,” not even a temporary resident staying with the priest or a worker he has hired. (An outsider is anyone who does not belong to a priest’s family.)",
       "But a person the priest has bought may eat, and so may those born in his house. (There were slaves in those days, and they counted as part of the household.)",
       "If a priest’s daughter marries an outsider, she may no longer eat of it.",
       "But if she is widowed or divorced and has no children, and “returns to her father’s house as in her youth,” she may eat her father’s food again."
@@ -1420,7 +1515,7 @@
      "to": 25,
      "title": "Without defect",
      "paras": [
-      "A burnt offering, which is burned whole, must be “a male without defect, from the cattle, the sheep or the goats.” This holds for Israelites and foreigners alike.",
+      "A burnt offering, which is burned whole, must be “a male without defect, from the cattle, the sheep or the goats.” This holds for Israelites and sojourners alike.",
       "“Blind or broken or maimed,” or with sores or scabs on the skin: none of these may be put on the altar.",
       "An ox or sheep with a limb too long or too short may be given as a freewill offering, “but for a vow it will not be accepted.” (A vow is something a person has promised God.)",
       "A male animal whose testicles have been damaged may not be offered, and “you shall not do this in your land.” It makes no difference if the animal comes from a foreigner."
@@ -1485,7 +1580,7 @@
       "From the day of the sheaf they count seven full weeks, and one day more. “You shall count fifty days.”",
       "On that day, from the places where they live, they are to bring “two loaves of bread as a wave offering.” They are made of fine flour and baked with leaven, the firstfruits of the new grain. (This feast was later called the Feast of Weeks, or Pentecost.)",
       "With the bread come “seven lambs a year old without defect, one young bull and two rams,” and also a male goat, and two more lambs for a peace offering.",
-      "And since this is harvest time, they are told again not to reap to the edge of the field or gather what falls. “You shall leave them for the poor and for the foreigner.”"
+      "And since this is harvest time, they are told again not to reap to the edge of the field or gather what falls. “You shall leave them for the poor” and for the sojourner."
      ]
     },
     {
@@ -1533,51 +1628,66 @@
    "scenes": [
     {
      "from": 1,
-     "to": 4,
-     "title": "The lamp that keeps burning",
-     "paras": [
-      "The LORD tells Moses to have the people of Israel bring “pure oil of beaten olives for the light, to keep a lamp burning regularly.” (The LORD stands for God’s own name.)",
-      "The lampstand stands in the tent of meeting, outside the curtain. “Aaron shall tend it from evening to morning before the LORD regularly.” (The tent of meeting is the great tent where they worship God in the wilderness.)"
-     ]
-    },
-    {
-     "from": 5,
      "to": 9,
-     "title": "Twelve loaves",
+     "title": "The lamps",
      "paras": [
-      "They are also to take fine flour “and bake twelve loaves of it.” (Israel has twelve tribes, so that is one for each.)",
-      "The loaves are set out “in two piles, six in a pile,” on the table of pure gold, with pure frankincense on each pile. (Frankincense is a sweet-smelling resin.)",
-      "Fresh loaves are set out every Sabbath. The bread “shall belong to Aaron and his sons, and they shall eat it in a holy place.”"
+      "Every evening Aaron went into the tent of meeting to see to the lamps. (Aaron was the high priest and Moses’ brother. The tent of meeting was the great tent where Israel worshiped God in the wilderness.)",
+      "The LORD had told Moses how it was to be done. (The LORD stands for God’s own name.) The people were to bring “pure oil of beaten olives,” and the lamps were to burn “from evening to morning.”",
+      "Aaron trimmed the wicks and added a little oil. Outside it was quite dark by now, and in here there was still light.",
+      "Across from the lamps stood a gold table with “twelve loaves” on it, in two piles. Israel was made up of twelve tribes, twelve great families.",
+      "On every Sabbath, the seventh day of the week, when no one works, fresh loaves were set out. The old ones went to Aaron and his sons, to “eat it in a holy place.”"
      ]
     },
     {
      "from": 10,
-     "to": 12,
-     "title": "A fight in the camp",
+     "to": 11,
+     "title": "A fight",
      "paras": [
-      "There was a man whose mother was an Israelite and whose father was an Egyptian. He “and an Israelite man fought in the camp.”",
-      "He “blasphemed the Name and cursed.” The Name means the name of God. His mother was Shelomith, of the tribe of Dan.",
-      "They brought him to Moses and “put him in custody,” until the LORD should make clear what to do."
+      "Outside, the camp ran on as far as anyone could see. In it lived a man whose mother was an Israelite. He was “the son of an Egyptian man.”",
+      "When Israel left Egypt, many people of other nations had come out with them. That was how families like this one came to be living there.",
+      "His mother’s name was Shelomith, and she was of the tribe of Dan. That day she was kneading dough at the door of her tent. Her son walked past her and “went out among the people of Israel.”",
+      "After a while there was shouting. He “and an Israelite man fought in the camp.”",
+      "They had each other by the clothes. A water jar went over. People came running to pull them apart and could not.",
+      "Then Shelomith’s son “blasphemed the Name and cursed.” The Name is the name of the LORD.",
+      "The man he was fighting let go first. Then the others let go too. They had all heard it.",
+      "At Mount Sinai the LORD had spoken the Ten Commandments to the whole people, and one of them was that they must not misuse his name. These men had been standing there that day.",
+      "They took him by the arms, “and they brought him to Moses.”"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 12,
+     "title": "Waiting",
+     "paras": [
+      "Moses heard them out. The commandment said that the LORD would not hold such a man guiltless. It did not say what people were to do with him.",
+      "Moses did not pass judgment then and there. “They put him in custody, until it should be made clear to them by the mouth of the LORD.”",
+      "A tent was cleared out, and two men stood at the door of it. He sat inside. The skin was off his knuckles from the fight.",
+      "One of the men who had tried to stop them went home. What did he actually say? his wife asked. He shook his head and would not repeat it.",
+      "After dark Shelomith came to the tent with some bread. The guards looked at her, and one of them stepped aside.",
+      "In the tent of meeting Aaron added the oil as he always did. The lamps burned until morning."
      ]
     },
     {
      "from": 13,
      "to": 16,
-     "title": "The answer",
+     "title": "What the LORD said",
      "paras": [
-      "The LORD said to take the man outside the camp. “Let all who heard him lay their hands on his head,” and then the whole congregation was to stone him.",
-      "“Anyone who curses his God shall bear his sin.” “The foreigner as well as the native, when he blasphemes the Name, shall be put to death.”"
+      "Then the LORD spoke to Moses.",
+      "“Bring the one who cursed outside the camp, and let all who heard him lay their hands on his head, and let the whole congregation stone him.”",
+      "It was not for this one man only. “Anyone who curses his God shall bear his sin.”",
+      "Nor did it matter whether a man’s father was an Egyptian or an Israelite. “The sojourner as well as the native, when he blasphemes the Name, shall be put to death.” A sojourner is someone from another people who lives among them."
      ]
     },
     {
      "from": 17,
      "to": 22,
-     "title": "A measure for harm",
+     "title": "One rule",
      "paras": [
-      "“If a man strikes down any human being, he shall surely be put to death.”",
+      "The LORD went on, and spoke of what to do when someone is killed or hurt.",
       "“Whoever strikes down an animal shall make it good, life for life.”",
-      "For an injury to a person it is “fracture for fracture, eye for eye, tooth for tooth.” Whatever injury he gave is to be given to him.",
-      "“You shall have one rule; it shall be the same for the foreigner as for the native.”"
+      "“If a man strikes down any human being, he shall surely be put to death.”",
+      "And if he leaves someone maimed, what he did is to be done to him. “Fracture for fracture, eye for eye, tooth for tooth.”",
+      "“You shall have one rule; it shall be the same for the sojourner as for the native; for I am the LORD your God.”"
      ]
     },
     {
@@ -1585,10 +1695,19 @@
      "to": 23,
      "title": "Outside the camp",
      "paras": [
-      "Moses told the people all this, and they brought the man “outside the camp and stoned him with stones.”"
+      "So “Moses spoke to the people of Israel.” The man who had been in the fight stood there and listened with the rest. His face was still bruised.",
+      "They went to the tent, brought out Shelomith’s son, and took him through the camp toward the open ground outside.",
+      "The way led past his mother’s tent.",
+      "When they were outside, those who had heard him came forward and laid their hands on his head, as they had been told to. The man he had fought with laid his hands there too.",
+      "Then they stepped back among the others.",
+      "The whole congregation took up stones, “and stoned him with stones.” He died there.",
+      "The LORD gave the order, Moses passed it on, and the whole congregation carried it out. “And the people of Israel did as the LORD had commanded Moses.”",
+      "The man’s own name was not written down. His mother’s was. Shelomith, the daughter of Dibri, of the tribe of Dan.",
+      "That evening Aaron went into the tent, trimmed the wicks, and added the oil."
      ]
     }
-   ]
+   ],
+   "told": 1
   },
   {
    "no": 25,
@@ -1601,7 +1720,7 @@
       "On Mount Sinai the LORD tells Moses that when they come into the land, the land itself is to rest. “The land shall keep a Sabbath to the LORD.” (The LORD stands for God’s own name.)",
       "“Six years you shall sow your field, and six years you shall prune your vineyard,” and gather in what they yield.",
       "In the seventh year there is no sowing and no pruning. This is the sabbath year, “a year of complete rest for the land.”",
-      "Whatever grows by itself that year is for everyone: the owner, the slaves, the hired workers, the sojourners, the livestock and even the wild animals. “All its produce shall be for food.”"
+      "Whatever grows by itself that year is for everyone: the owner, the slaves, the hired workers, the temporary residents, the livestock and even the wild animals. “All its produce shall be for food.”"
      ]
     },
     {
@@ -1638,7 +1757,7 @@
      "to": 28,
      "title": "The land is mine",
      "paras": [
-      "“The land shall not be sold permanently, for the land is mine; for you are foreigners and sojourners with me.”",
+      "“The land shall not be sold permanently, for the land is mine.” They are only sojourners and temporary residents, the LORD says, living there “with me.”",
       "If a man becomes poor and sells some of his land, his nearest relative is to come “and redeem what his brother has sold.” (To redeem it is to buy it back.)",
       "If he has no one to do it and later finds the money, he may buy it back himself. If he never can, he waits. “In the jubilee it shall be released.”"
      ]
@@ -1677,7 +1796,7 @@
      "to": 55,
      "title": "He can still be bought back",
      "paras": [
-      "If a man sells himself to a foreigner living among them, “he shall have a right of redemption.” A brother, an uncle, a close relative, or the man himself may pay.",
+      "If a man sells himself to a sojourner or temporary resident living among them, “he shall have a right of redemption.” A brother, an uncle, a close relative, or the man himself may pay.",
       "The price is worked out by the years left until the jubilee. And if no one pays, “he shall go out in the year of jubilee, he and his children with him.”",
       "Why? Because the people of Israel “are my servants, whom I brought out of the land of Egypt.”"
      ]

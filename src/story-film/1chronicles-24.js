@@ -4,14 +4,14 @@
 // ── 第 25–27 章共用 ──  lots(K) = levites(K) 的全部，再加：
 //   shard(x, y, k, rot, n, c) 签：一块陶片，上面刻了几道；urn(x, y, k, now) 装签的陶罐，(x, y) 是罐底，罐口在 y - 62k；draw(q, x0, y0, x1, y1) 一块签从罐口出来到落点的路
 import { LAMP, cl, lerp, makeFilm, ramp } from './kit.js';
-import { RND } from './1chronicles-21.js';
+import { RND } from './legacy/1chronicles-21.js';
 import { AARON, levites } from './1chronicles-23.js';
 
 export const ITHAMAR = '255,214,120', ZADOK = '244,244,250', AHIM = '214,166,130', CLAY = '236,176,128';
 
 export function lots(K) {
   const { g, at, ell, fill, ink, seg } = K, S = levites(K), { fade, haze, one, shape } = S;
-  const shard = (x, y, k = 1, rot = 0, n = 0, a = 1) => fade(a, () => at(x, y, rot, () => { g.scale(k, k); const j = RND[n + 900] * 4; shape([[-13, -7 - j * 0.4], [-2, -12, 9, -9], [14 + j * 0.5, -3], [11, 8], [0, 11 - j * 0.4, -10, 8], [-15, 2]]); g.closePath(); fill('#a5623c'); ink(CLAY, 1, 1.4); const P = n % 2 ? [[-7, -4, 5, 0], [-7, 4, 5, 0], [1, -6, -1, 6]] : [[-8, -4, -4, 4], [-4, 4, 0, -4], [0, -4, 4, 4], [4, 4, 8, -3]]; for (const [u, v, w, z] of P) seg(u, v, w, z, '40,22,18', 1, 1.6); }));
+  const shard = (x, y, k = 1, rot = 0, n = 0, a = 1) => fade(a, () => at(x, y, rot, () => { g.scale(k, k); const j = RND[n + 900] * 4; shape([[-13, -7 - j * 0.4], [-2, -12, 9, -9], [14 + j * 0.5, -3], [11, 8], [0, 11 - j * 0.4, -10, 8], [-15, 2]]); g.closePath(); fill('#a5623c'); ink(CLAY, 1, 1.4); const P = n % 2 ? [[-8, 1, -2, -5], [-1, 6, 6, -3], [8, 3, 9, 4]] : [[-10, -1, -5, -5], [-6, 5, 3, -2], [6, 3, 8, -3]]; /* 只是划痕，不能连成字母 */ for (const [u, v, w, z] of P) seg(u, v, w, z, '40,22,18', 1, 1.6); }));
   const urn = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); haze(0, -34, 70, 50, 0.5, CLAY); ell(0, -62, 21, 6); fill('#140d12'); ink(CLAY, 1, 1.4); shape([[-21, -62], [-20, -54, -28, -46], [-42, -28, -18, -2], [0, 3, 18, -2], [42, -28, 28, -46], [20, -54, 21, -62], [0, -52, -21, -62]]); g.closePath(); fill('#7c4630'); ink(CLAY, 1, 1.7); for (const v of [-40, -35]) { shape([[-33, v], [0, v + 9, 33, v]]); ink(CLAY, 0.6, 1.2); } });
   /** 一块签从罐口 (x0, y0) 到 (x1, y1)，走了 q */
   const draw = (q, x0, y0, x1, y1) => [lerp(x0, x1, q), lerp(y0, y1, q) - Math.sin(q * Math.PI) * 38];

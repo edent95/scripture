@@ -2,8 +2,8 @@
 // 摩西 金加一根杖，以色列人 蓝白，听懂了暖成淡金，埃及军队 红，跟着大坍的人 暗橙。上帝没有样子，只有云、火、光和雨。
 // 祝福的山（基利心）画成青的、亮的；咒诅的山（以巴路）画成石头多的、暗的；两座一样高，面对面。
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { MUD, SAND, STRAW, WOOD, moab } from './deuteronomy-1.js';
-import { lawProps } from './exodus-20.js';
+import { MUD, SAND, STRAW, WOOD, moab } from './legacy/deuteronomy-1.js';
+import { lawProps } from './legacy/exodus-20.js';
 
 const RND = (() => { const r = seeded(5911); return Array.from({ length: 1600 }, () => r()); })();
 const RED = '226,92,84', WARM = '255,226,158', SEA = '#24528e';

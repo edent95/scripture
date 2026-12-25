@@ -2,7 +2,7 @@
 // 光上罩着灰影 = 自己还不知道、或还没说出来的错。赔还：一样东西分成五份，再添一份（金色的就是多加的那五分之一）。
 // 零件从第 1 章的 offering(K) 来。倒下的牲畜只画暗下去、侧躺着的样子。
 import { GOLD, LAMP, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, SAND, STRAW } from './exodus-1.js';
+import { CORE, SAND, STRAW } from './legacy/exodus-1.js';
 import { SILVER } from './exodus-26.js';
 import { offering } from './leviticus-1.js';
 

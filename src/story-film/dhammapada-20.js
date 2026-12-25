@@ -11,7 +11,7 @@ export const BEATS = [
   { at: '没有别的路能让见解清净', set: 'mara', dur: 7.5, p: {} },
   { at: '怎样拔掉箭', set: 'dart', dur: 7.5, p: {} },
   { at: '如来只是指路的人', set: 'point', dur: 7.5, p: {} },
-  { at: '从魔王的捆绑里解脱', set: 'snare', dur: 7, p: {} },
+  { at: '从魔的捆绑里解脱', set: 'snare', dur: 7, p: {} },
   { at: '事物都不长久', set: 'clay', dur: 7.5, p: {} },
   { at: '事物都是苦', set: 'load', dur: 7.5, p: {} },
   { at: '不变的自我', set: 'peel', dur: 7.5, p: {} },
@@ -37,7 +37,11 @@ export const way = (k, vx = 262, bend = 46, x0 = 176) => { const q = 1 - (1 - k)
 
 const sets = (K) => {
   const { g, at, bale, ell, fill, hills, ink, light, moon, path, ring, seg, sky } = K;
-  const D = dharma(K), { air, arrow, box, dim, folk, glow, ground, hut, lamp, mind, night, ox, poly, pot, prints, rays, road, murk, say, sh, sun, tree, tufts } = D;
+  const D = dharma(K), { air, arrow, box, dim, folk, glow, ground, hut, lamp, mind, night, ox, poly, pot, prints, rays, road, say, sh, sun, tree, tufts } = D;
+  /** 魔：横着飘的黑烟，边上几缕红；不成一团、没有边线，不会像头 */
+  const drift = (x, y, r, a = 1, c = RED, now = 0) => { if (a <= 0.01 || r < 1) return; const puff = (u, v, w, col, q) => { g.save(); g.translate(u, v); g.scale(1, 0.46); const z = g.createRadialGradient(0, 0, 0, 0, 0, w); z.addColorStop(0, `rgba(${col},${cl(q)})`); z.addColorStop(1, `rgba(${col},0)`); g.fillStyle = z; g.fillRect(-w, -w, w * 2, w * 2); g.restore(); }; puff(x, y, r * 2.4, c, 0.34 * a);
+    for (let n = 0; n < 13; n++) puff(x + (((n * 0.618) % 1) - 0.5) * r * 3 + Math.sin(now * 0.5 + n * 1.9) * 5, y + (((n * 0.37) % 1) - 0.5) * r * 1.1, r * (0.5 + 0.4 * ((n * 0.73) % 1)), '16,4,10', 0.8 * a);
+    for (let n = 0; n < 7; n++) { const x0 = x + (((n * 0.618) % 1) - 0.9) * r * 2, y0 = y + (n / 6 - 0.5) * r * 1.2, len = r * (0.8 + ((n * 0.41) % 1)), pts = []; for (let k = 0; k <= 1.001; k += 0.08) pts.push([x0 + k * len, y0 + Math.sin(k * 5 + n * 2.1 - now * 0.9) * r * 0.1 * (0.4 + k)]); path(pts); ink(c, 0.55 * a, n % 2 ? 1.2 : 2.2); } };
   const trail = (o = {}, { c = GOLD, f = 'rgba(96,78,48,0.6)', a = 0.9 } = {}) => { const l = [], r = []; for (let k = 0; k <= 1.001; k += 0.04) { const [x, y, w] = way(Math.min(1, k), o.vx, o.bend, o.x0); l.push([x - w, y]); r.push([x + w, y]); } path([...l, ...r.slice().reverse()]); g.closePath(); fill(f); path(l); ink(c, a, 1.3); path(r); ink(c, a, 1.3); };
   const flowers = (x, y, k, open, c = '#dfe6fa') => at(x, y, 0, () => { g.scale(k, k); for (const n of [-3, 3, -1, 1]) at(0, 0, n * 0.3 * open, () => { ell(0, -11, 4.6, 12); fill('#aab6dc'); ink(WHITE, 0.9, 1); }); for (const n of [-4, 4, -2, 2, 0]) at(0, 0, n * 0.25 * open, () => { ell(0, -10, 4.6, 11); fill(c); ink('120,136,186', 0.9, 0.9); }); });
   const pads = (now, skip) => { for (let n = 0; n < 34; n++) { const [q, w, e] = RND[n + 30], x = L + ((n + q) / 34) * (R - L), y = 178 + w * 96, z = lerp(0.55, 1.2, w); if (skip?.(x, y)) continue; ell(x, y + Math.sin(now + n) * 0.6, 21 * z, 6.4 * z, 0, 0.3, TAU - 0.1); g.lineTo(x, y); g.closePath(); fill('#1f4a4c'); ink(LEAF, 0.85, 1); if (e > 0.62) flowers(x + 8 * z, y - 4, 0.62 * z, 1); } };
@@ -75,7 +79,7 @@ const sets = (K) => {
     mara({ s, now }) {
       night(196); for (const x of [-200, 400, 560]) tree(x, 200, 0.7, now); road(208, 36, GOLD, 1, 'rgba(110,88,50,0.7)'); const x = lerp(60, 330, ramp(s, 0.4, 7)), X = 176;
       // 魔：一团黑影想追，绕来绕去，拖出的痕迹打成了结
-      const T = (t) => [140 + t * 17 + Math.sin(t * 2.1) * 62, 150 + Math.sin(t * 1.27 + 0.6) * 34], e = 7.2 * ramp(s, 0, 7); glow(X + 20, 150, 130, 70, '120,24,30', 0.55); for (let n = 0; n * 0.13 < e; n++) { const [u, v] = T(n * 0.13), [u2, v2] = T(n * 0.13 + 0.05); ell(u + (n % 2 ? 3 : -3), v + 6, 4.6, 2.2, Math.atan2(v2 - v, u2 - u)); fill(`rgba(${RED},0.9)`); } const [mx, my] = T(e); murk(mx, my - 14, 24, now);
+      const T = (t) => [140 + t * 17 + Math.sin(t * 2.1) * 62, 150 + Math.sin(t * 1.27 + 0.6) * 34], e = 7.2 * ramp(s, 0, 7); glow(X + 20, 150, 130, 70, '120,24,30', 0.55); for (let n = 0; n * 0.13 < e; n++) { const [u, v] = T(n * 0.13), [u2, v2] = T(n * 0.13 + 0.05); ell(u + (n % 2 ? 3 : -3), v + 6, 4.6, 2.2, Math.atan2(v2 - v, u2 - u)); fill(`rgba(${RED},0.9)`); } const [mx, my] = T(e); drift(mx, my - 14, 26, 1, RED, now);
 prints(-420, x - 12, 222, GOLD, 0.95); glow(x, 218, 90, 60, GOLD, 0.55); mind(x, 216, 9, now, { gold: 1 });
     },
     dart({ s, now }) {

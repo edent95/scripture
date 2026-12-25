@@ -1,10 +1,10 @@
 // 《历代志上》第 8 章故事版的画面：便雅悯。这一章的家谱是从同一口井边走开的小路：每条路上一串脚印，走到哪里，哪里住下一家；最长的一条走到扫罗家。
 // 光：便雅悯人 淡青白（照约书亚记的 TRIBE）；扫罗 紫、窄额带；约拿单 青绿；米力巴力 金绿；迦特人、掳人的 红；妻子 淡粉。上帝没有样子。
 import { GOLD, L, LAMP, PALE, R as RR, cl, lerp, makeFilm, ramp } from './kit.js';
-import { TRIBE } from './joshua-1.js';
+import { TRIBE } from './legacy/joshua-1.js';
 import { tongues } from './genesis-10.js';
 import { FOE, KING, PINK, RND } from './1chronicles-1.js';
-import { brooks } from './1chronicles-4.js';
+import { brooks } from './legacy/1chronicles-4.js';
 
 const BEN = TRIBE.benjamin, JON = '122,220,184', MER = '196,222,150', STONE = '222,204,170';
 

@@ -29,14 +29,14 @@ export const BEATS = [
   { at: '放下了重担', set: 'burden', dur: 7, p: {} },
   { at: '懂得什么是道', set: 'fork', dur: 7, p: {} },
   { at: '不恋家，欲求很少', set: 'between', dur: 7, p: {} },
-  { at: '他都放下刀杖', set: 'weapons', dur: 7, p: {} },
-  { at: '在拿刀杖的人当中他很平静', set: 'spears', dur: 7, p: {} },
+  { at: '他都放下棍子', set: 'weapons', dur: 7, p: {} },
+  { at: '在拿棍子的人当中他很平静', set: 'spears', dur: 7, p: {} },
   { at: '像芥子从针尖上掉下去', set: 'four4', dur: 7, p: {} },
   { at: '他说话不粗暴', set: 'gentle', dur: 7, p: {} },
   { at: '只要别人没给，他就不拿', set: 'notgiven', dur: 8, p: {} },
   { at: '对来世都没有渴望', set: 'worlds', dur: 7, p: {} },
   { at: '深入了不死之境', set: 'plunge', dur: 7, p: {} },
-  { at: '越过了善与恶两种执著', set: 'both', dur: 7, p: {} },
+  { at: '越过了福与恶这两种执著', set: 'both', dur: 7, p: {} },
   { at: '他像月亮一样无垢', set: 'clear', dur: 7.5, p: {} },
   { at: '泥泞的、难走的路', set: 'mud', dur: 7.5, p: {} },
   { at: '他舍弃了欲乐，出家游行', set: 'leave', dur: 7.5, p: {} },
@@ -91,8 +91,8 @@ const sets = (K0) => {
     four({ s, now }) {
       const on = [0, 1, 2, 3].map((n) => ramp(s, 0.2 + n * 1.7, 1.4 + n * 1.7)); sky(0.9); { const q = g.createLinearGradient(L, 0, 118, 0); q.addColorStop(0, `rgba(196,146,92,${0.75 * on[0]})`); q.addColorStop(0.75, `rgba(150,120,100,${0.6 * on[0]})`); q.addColorStop(1, 'rgba(60,70,110,0)'); g.fillStyle = q; g.fillRect(L, -400, 118 - L, 900); } hills(206, 0.6); ground(208);
       dim(0.2 + 0.8 * on[0], () => sun(50, 104, 21, now)); dim(0.25 + 0.75 * on[1], () => at(150, 104, 0, () => { g.scale(1.35, 1.35); moon(0, 0, 1); }));
-      // 武士的铠甲：一片片牛皮缀成，旁边一面圆盾
-      dim(0.3 + 0.7 * on[2], () => { glow(250, 130, 60, 80, ORA, 0.5 * on[2]); g.beginPath(); g.rect(228, 172, 44, 38); fill('#5d422c'); ink(WE, 1, 1.5); ell(250, 172, 22, 6); fill('#8a6238'); ink(WE, 1, 1.3); shape([[226, 86], [250, 98, 274, 86], [282, 100, 276, 118], [280, 150, 276, 166], [250, 174, 224, 166], [220, 150, 224, 118], [218, 100, 226, 86]]); g.closePath(); fill('#5d3f2a'); ink('255,226,158', 1, 1.8); g.save(); g.clip(); for (let r = 0; r < 7; r++) for (let c = 0; c < 8; c++) { g.beginPath(); g.arc(220 + c * 9 + (r % 2) * 4.5, 100 + r * 11, 5, 0, Math.PI); ink('255,226,158', 0.9, 1.3); } g.restore(); ell(280, 178, 19, 24); fill('#7a5230'); ink('255,226,158', 1, 2); ell(280, 178, 6, 7.6); fill('#c9973f'); ink('255,240,200', 1, 1.2); for (let n = 0; n < 5; n++) { const t = now * 0.5 + n * 1.3; const q = (0.5 + 0.5 * Math.sin(t * 2)) * on[2]; seg(232 + n * 9, 108 + (n % 2) * 26 - 5 * q, 232 + n * 9, 108 + (n % 2) * 26 + 5 * q, '255,255,255', q, 1.4); } });
+      // 武士的铠甲：一片片牛皮缀成，平搭在横杆上，圆盾分开靠在架脚
+      dim(0.3 + 0.7 * on[2], () => { glow(250, 130, 60, 80, ORA, 0.5 * on[2]); for (const e of [212, 288]) seg(e, 92, e, 210, WE, 1, 3.4); seg(204, 100, 296, 100, WE, 1, 4); path([[222, 100], [278, 100], [278, 158], [264, 164], [250, 159], [236, 164], [222, 158]]); g.closePath(); fill('#5d3f2a'); ink('255,226,158', 1, 1.8); g.save(); g.clip(); for (let r = 0; r < 6; r++) for (let c = 0; c < 8; c++) { g.beginPath(); g.arc(220 + c * 9 + (r % 2) * 4.5, 104 + r * 11, 5, 0, Math.PI); ink('255,226,158', 0.9, 1.3); } g.restore(); ell(222, 190, 17, 21); fill('#7a5230'); ink('255,226,158', 1, 2); ell(222, 190, 5, 6.4); fill('#c9973f'); ink('255,240,200', 1, 1.2); for (let n = 0; n < 5; n++) { const t = now * 0.5 + n * 1.3; const q = (0.5 + 0.5 * Math.sin(t * 2)) * on[2]; seg(232 + n * 9, 108 + (n % 2) * 26 - 5 * q, 232 + n * 9, 108 + (n % 2) * 26 + 5 * q, '255,255,255', q, 1.4); } });
       ell(350, 206, 30, 6); fill('#4a432f'); ink('226,196,130', 1, 1.2); mind(350, 176, 11, now, { gold: on[3] }); rays(350, 176, 19, 42, now, on[3], GOLD, 24);
     },
     daynight({ s, now }) {
@@ -223,13 +223,15 @@ const sets = (K0) => {
     weapons({ s, now }) {
       sky(1); hills(166, 0.7); ground(168); for (const [x, z] of [[-300, 1.7], [-140, 1.4], [44, 1.5], [366, 1.4], [520, 1.7], [690, 1.5]]) tree(x, 178, z, now, 0.9, x & 1); tufts(184, 280, 50); const k = ramp(s, 0.3, 2.4), c = ramp(s, 2.6, 6.2);
       deer(lerp(-50, 108, c), 226, 1.15, c < 0.97 ? now * 5 : 0, c > 0.97 ? 0.6 : 0, 1); deer(lerp(470, 296, c), 220, 1.05, c < 0.97 ? now * 5 : 0, 0, -1); bird(lerp(120, 178, c), lerp(20, 226, c), 1.2, now, c < 0.95 ? 1 : 0, 1);
-      // 一把宽刃的短剑、一根木杖，放到地上
-      at(200, lerp(120, 252, k * k), lerp(-1, 0.1, k), () => { shape([[-6, -6], [40, -13, 74, -7], [92, 0], [74, 7], [40, 13, -6, 6]]); g.closePath(); fill('#93a3c8'); ink('240,246,255', 1, 1.8); seg(0, 0, 82, 0, '60,80,130', 0.9, 1.4); g.beginPath(); g.rect(-12, -13, 7, 26); fill('#c9973f'); ink('255,232,176', 1, 1.2); g.beginPath(); g.rect(-38, -4, 26, 8); fill(W); ink(WE, 1, 1.3); }); at(196, lerp(130, 262, k * k), lerp(0.9, -0.09, k), () => { g.beginPath(); g.roundRect(-90, -4, 180, 8, 4); fill(W); ink(WE, 1, 1.6); });
+      // 三根打人的木棍，一根接一根放到地上
+      const club = (x, y0, y1, r0, r1, h, q) => at(x, lerp(y0, y1, q * q), lerp(r0, r1, q), () => { path([[-h, -3.4], [h * 0.5, -5], [h, -6.4], [h + 4, 0], [h, 6.4], [h * 0.5, 5], [-h, 3.4]]); g.closePath(); fill(W); ink(WE, 1, 1.6); for (const [a, b, v] of [[-0.8, -0.1, -1], [0.05, 0.8, 1.4], [-0.4, 0.3, 1.6]]) seg(h * a, v, h * b, v, WE, 0.45, 0.9); ell(h * 0.42, -1.5, 3.4, 1.9); ink(WE, 0.8, 0.9); });
+      club(204, 112, 244, -1, 0.07, 72, k); club(188, 122, 257, 0.9, -0.1, 84, ramp(s, 0.6, 2.7)); club(224, 104, 268, -0.6, 0.03, 66, ramp(s, 0.9, 3));
       mind(200, 160, 13, now, { gold: 0.4 + 0.6 * k }); rays(200, 160, 22, 42, now, ramp(s, 2.4, 5));
     },
     spears({ s, now }) {
       sky(0.6); hills(200, 0.6); ground(202); const X = 200, Y = 170, k = ramp(s, 0.3, 2.4), q = ramp(s, 2.6, 6.4); glow(X, Y, 60 + 90 * q, 50 + 70 * q, GOLD, 0.6);
-      for (let n = 0; n < 8; n++) { const a = (n / 8) * TAU + 0.39, r = lerp(210, 122, k), x = X + Math.cos(a) * r * 1.15, y = Y + Math.sin(a) * r * 0.62, t = Math.atan2(Y - y, X - x), j = Math.sin(now * 7 + n) * 1.5; at(x + Math.cos(t) * j, y + Math.sin(t) * j - 3, t, () => { seg(-34, 0, 44, 0, WE, 1, 4.4); path([[72, 0], [54, -9], [42, 0], [54, 9]]); g.closePath(); fill('#c9d4ee'); ink('255,255,255', 1, 1.5); seg(44, 0, 68, 0, '70,90,140', 1, 1.2); for (const e of [38, 41]) seg(e, -4, e, 4, RED, 1, 2); }); glow(x, y, 26, 24, RED, 0.7); light(x, y, 9, RED, 1); }
+      // 拿棍杖的人散散地站在四周，木杖竖在各自身边（原文 atta-daṇḍa 只有棍杖，没有刀矛），都不朝中间（以前八支矛指着圆心，像车轮）
+      [[62, 138], [128, 118], [262, 112], [342, 144], [368, 206], [52, 216], [296, 236], [116, 246], [-40, 170], [-120, 222], [450, 160], [540, 226]].forEach(([u, v], n) => { const e = u < X ? -1 : 1, x = u + e * lerp(90, 0, k), h = 54 + (n % 3) * 7, w = e * (0.05 + RND[n][0] * 0.16) + Math.sin(now * 2 + n) * 0.02; glow(x, v, 26, 24, RED, 0.7); light(x, v, 8, RED, 1); at(x + e * 17, v + 14, w, () => { seg(0, 0, 0, -h - (n % 4) * 5, WE, 1, 4.4); for (const q of [0.3, 0.62]) seg(-2, -h * q, 2, -h * q - 1.5, '110,76,50', 1, 1.2); }); });
       mind(X, Y, 14, now, { gold: 1 }); rays(X, Y, 23, 34 + 14 * q, now, 0.4 + 0.6 * q, GOLD, 24); 
     },
     four4({ s, now }) {
@@ -289,7 +291,7 @@ const sets = (K0) => {
     },
     bonds({ s, now }) {
       sky(1); hills(226, 0.6); ground(228); const X = 200, a = ramp(s, 1, 2.2), b = ramp(s, 2.8, 4), free = ramp(s, 4, 6.6), Y = 138; glow(X, Y, 60 + 120 * free, 50 + 100 * free, GOLD, 0.6);
-      for (const [dx, dy, r] of [[-60, 10, 34], [60, 12, 36], [-118, 16, 26], [120, 18, 26], [0, 2, 52]]) { ell(X + dx, 24 + dy, r, r * 0.46); fill('#2c3b68'); ink('246,248,255', 1, 1.5); } for (const x of [X - 84, X + 84]) deva(x, 16, now, 0.7, 1);
+      for (const [dx, dy, r] of [[-60, 10, 34], [60, 12, 36], [-118, 16, 26], [120, 18, 26], [0, 2, 52]]) { ell(X + dx, 24 + dy, r, r * 0.46); fill('#2c3b68'); ink('246,248,255', 1, 1.5); } for (const [x, y, k] of [[X - 104, 22, 0.75], [X - 42, 2, 0.5], [X + 74, 14, 0.62]]) deva(x, y, now, k, 1);
       shape([[X - 14, 250], [X - 10, 220], [X + 10, 220], [X + 14, 250]]); g.closePath(); fill(W); ink(WE, 1, 1.6); hut(60, 234, 76, 80, 1, now); hut(342, 234, 76, 80, 1, now, 1);
       if (a < 0.5) rope(curve(X, 222, X + 8, 190, X, Y + 8, 8), '214,150,110', 6); else { rope(curve(X, 222, X + 16, 206, X + 46, 238, 9), '214,150,110', 6); } if (b < 0.5) rope(curve(X, 46, X - 8, 90, X, Y - 8, 8), '226,234,252', 6); else rope(curve(X, 46, X + 4, 62, X + Math.sin(now * 1.5) * 6, 84, 6), '226,234,252', 6);
       mind(X, Y, 14, now, { gold: 0.3 + 0.7 * free }); rays(X, Y, 23, 58, now, free, GOLD, 28);
@@ -323,7 +325,7 @@ const sets = (K0) => {
     },
     end({ s, now }) {
       sky(1); const k = ramp(s, 3.6, 8); hills(196, 0.7); ground(198); // 上：天界；下：恶道；左边一串：过去的一世一世；到这里为止
-      dim(ramp(s, 1.4, 3), () => { for (const [dx, dy, r] of [[-46, 9, 28], [46, 10, 28], [0, 2, 44]]) { ell(92 + dx, 48 + dy, r, r * 0.42); fill('#2c3b68'); ink('246,248,255', 1, 1.4); } for (const x of [66, 118]) deva(x, 38, now, 0.62, 1); path([[14, 292], [22, 256], [40, 262], [56, 244], [78, 252], [96, 240], [118, 251], [140, 242], [156, 260], [168, 256], [180, 292]]); g.closePath(); fill('#1c0a10'); ink(RED, 1, 1.6); for (let n = 0; n < 8; n++) flame(42 + n * 15, 268, 22 + (n % 3) * 7, now, n); });
+      dim(ramp(s, 1.4, 3), () => { for (const [dx, dy, r] of [[-46, 9, 28], [46, 10, 28], [0, 2, 44]]) { ell(92 + dx, 48 + dy, r, r * 0.42); fill('#2c3b68'); ink('246,248,255', 1, 1.4); } for (const [x, y, k] of [[50, 48, 0.62], [92, 30, 0.44], [128, 46, 0.52]]) deva(x, y, now, k, 1); path([[14, 292], [22, 256], [40, 262], [56, 244], [78, 252], [96, 240], [118, 251], [140, 242], [156, 260], [168, 256], [180, 292]]); g.closePath(); fill('#1c0a10'); ink(RED, 1, 1.6); for (let n = 0; n < 8; n++) flame(42 + n * 15, 268, 22 + (n % 3) * 7, now, n); });
       const P = Array.from({ length: 15 }, (_, n) => [L + 8 + n * 43, 164 + Math.sin(n * 0.9) * 13]); P.forEach(([x, y], n) => { const on = ramp(s, (14 - n) * 0.16, (14 - n) * 0.16 + 0.8); ring(x, y, 9, GOLD, 0.95 * on, 1.8); light(x, y, 3.4, LAMP, 0.5 * on); if (n) { const [a, b] = P[n - 1]; seg(a + 11, b, x - 11, y, GOLD, 0.7 * on, 1.5); } }); seg(P[14][0] + 11, P[14][1], 262, 146, GOLD, 0.8, 1.6);
       const X = 284, Y = 142; glow(X, Y, 90 + 190 * k, 80 + 130 * k, GOLD, 0.4 + 0.4 * k); mind(X, Y, 12 + 5 * k, now, { gold: 1 }); rays(X, Y, 28, 40 + 70 * k, now, 0.4 + 0.6 * k, GOLD, 34);
     },

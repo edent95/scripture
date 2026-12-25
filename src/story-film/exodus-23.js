@@ -3,9 +3,9 @@
 // 律例画案子里的东西；三个节期各画各的：扁饼与七夜的月亮、割大麦、踩葡萄。
 // 田里的东西在 fieldProps(K)：大麦 barley、葡萄 vine、橄榄树 olive、镶燧石的镰刀 sickle、麦捆 sheaf、木犁 plough、立着拜的石头 pillar。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, MUD, RED, REED, SAND, STRAW, WOOD } from './exodus-1.js';
-import { passProps } from './exodus-12.js';
-import { sinaiProps } from './exodus-19.js';
+import { CORE, MUD, RED, REED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
+import { passProps } from './legacy/exodus-12.js';
+import { sinaiProps } from './legacy/exodus-19.js';
 import { props as stock } from './genesis-kit.js';
 
 const RND = (() => { const r = seeded(2311); return Array.from({ length: 1200 }, () => r()); })();
@@ -37,7 +37,7 @@ export const BEATS = [
   { at: '一定要把它牵回去交给他', set: 'ox', dur: 7, p: { on: 1 } },
   { at: '不可走开不管', set: 'donkey', dur: 7, p: { on: 1 } },
   { at: '不可收贿赂', set: 'bribe', dur: 7, p: { on: 1 } },
-  { at: '你们知道外来人的心情', set: 'guest', dur: 7.5, p: { on: 1 } },
+  { at: '你们知道寄居的人的心情', set: 'guest', dur: 7.5, p: { on: 1 } },
   { at: '你要让地歇着', set: 'seven', dur: 8, p: { on: 1 } },
   { at: '他们吃剩的，野兽可以吃', set: 'wild', dur: 7.5, p: { on: 1 } },
   { at: '好让你的牛和驴歇息', set: 'rest', dur: 7, p: { on: 1 } },

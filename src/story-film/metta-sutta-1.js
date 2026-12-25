@@ -16,7 +16,7 @@ export const BEATS = [
   { at: '长的、大的', set: 'sizes', dur: 7.5, p: {} },
   { at: '看不见的', set: 'unseen', dur: 7, p: {} },
   { at: '住在远处的', set: 'far', dur: 7, p: {} },
-  { at: '正要出生的', set: 'eggs', dur: 6, p: {} },
+  { at: '还在寻求出生的', set: 'eggs', dur: 6, p: {} },
   { at: '欺骗别人', set: 'lie', dur: 7, p: {} },
   { at: '看不起任何人', set: 'low', dur: 6, p: { flat: 1 } },
   { at: '因为敌对的念头', set: 'anger', dur: 7, p: {} },
@@ -223,11 +223,11 @@ const sets = (K) => {
       if (p.flat > 0.02) seg(L, 193, R, 193, GOLD, 0.4 * p.flat, 1);
     },
     anger({ s, now }) {
-      const H = 208, A = [96, 188], B = [312, 188], mad = ramp(s, 0.1, 1.2) * (1 - ramp(s, 3.6, 5.2)), stop = ramp(s, 3.2, 5.6); sky(1); hills(H, 0.8); ground(H); grass(H + 8, 262, 40);
+      const H = 208, A = [96, 192], B = [318, 166], mad = ramp(s, 0.1, 1.2) * (1 - ramp(s, 3.6, 5.2)), stop = ramp(s, 3.2, 5.6); sky(1); hills(H, 0.8); ground(H); grass(H + 8, 262, 40);
       haze(A[0], A[1], 90, 70, mad, RED); if (mad > 0.02) for (const [dx, w, h] of [[-15, 9, 30], [14, 9, 36], [-1, 13, 56]]) { const X = A[0] + dx, y = A[1] + 18, H1 = h * mad * (1 + 0.08 * Math.sin(now * 7 + dx)), sway = Math.sin(now * 4 + dx) * 3; g.beginPath(); g.moveTo(X, y); g.bezierCurveTo(X - w * 1.5, y - H1 * 0.2, X - w * 0.7, y - H1 * 0.6, X + sway, y - H1); g.bezierCurveTo(X + w * 0.5, y - H1 * 0.6, X + w * 1.5, y - H1 * 0.25, X, y); g.closePath(); fill(`rgba(${RED},${0.3 * mad})`); ink(RED, mad, 1.6); }
       // 想要对方受苦的念头像箭一样飞出去；念头放下了，箭落在半路上
-      for (let n = 0; n < 7; n++) { const go = ramp(s, 0.7 + n * 0.22, 3.3 + n * 0.1), x = lerp(120, 208 + (n % 4) * 16, go), y0 = 150 + n * 11, fall = stop ** 2, y = lerp(lerp(188, y0, go), H + 8 + (n % 3) * 11, fall), r = lerp((y0 - 184) * 0.003, 0.35 + (n % 3) * 0.24 - (n % 2) * 0.6, fall); if (go > 0.02) at(x - fall * 20 + n * 5 * fall, y, r, () => { const a = lerp(1, 0.55, stop); seg(-17, 0, 14, 0, RED, a, 1.8); path([[21, 0], [11, -4.5], [11, 4.5]]); g.closePath(); fill(`rgba(${RED},${a})`); for (const d of [0, 4]) { seg(-17 + d, 0, -22 + d, -4, RED, a, 1.1); seg(-17 + d, 0, -22 + d, 4, RED, a, 1.1); } }); }
-      light(A[0], A[1], 8, mad > 0.4 ? RED : LAMP, 1); halo(A[0], A[1], now, stop, 1.2); light(B[0], B[1], 8 * lerp(0.7, 1, Math.max(stop, 1 - ramp(s, 0.6, 2))), LAMP, 1); halo(B[0], B[1], now, stop, 1.2);
+      for (let n = 0; n < 7; n++) { const go = ramp(s, 0.7 + n * 0.22, 3.3 + n * 0.1), x = lerp(120, 208 + (n % 4) * 16, go), y0 = 150 + n * 11, fall = stop ** 2, y = lerp(lerp(188, y0, go), H + 8 + (n % 3) * 11, fall), r = lerp((y0 - 184) * 0.003, 0.35 + (n % 3) * 0.24 - (n % 2) * 0.6, fall); if (go > 0.02) at(x - fall * 48 + n * 5 * fall, y, r, () => { const a = lerp(1, 0.55, stop); seg(-17, 0, 14, 0, RED, a, 1.8); path([[21, 0], [11, -4.5], [11, 4.5]]); g.closePath(); fill(`rgba(${RED},${a})`); for (const d of [0, 4]) { seg(-17 + d, 0, -22 + d, -4, RED, a, 1.1); seg(-17 + d, 0, -22 + d, 4, RED, a, 1.1); } }); }
+      light(A[0], A[1], 9.5, mad > 0.4 ? RED : LAMP, 1); light(B[0], B[1], 5.6 * lerp(0.7, 1, Math.max(stop, 1 - ramp(s, 0.6, 2))), LAMP, 1);
     },
     mother({ s, now }) {
       const H = 226, C = [84, 208], M = [218, 186], up = ramp(s, 1, 3.4); sky(1); hills(H - 8, 0.8); ground(H); hut(84, H + 2, 2.5, 0.5, now); for (const x of [-215, -350]) tree(x, H + 2, 0.9, 1, now);
@@ -276,18 +276,18 @@ const sets = (K) => {
       // 守住了，这块地方本身就成了一座光的住处
       if (h > 0.01) { haze(200, 160, 260, 170, 1.1 * h); for (let n = 0; n < 5; n++) { ell(200, 118, (206 - n * 9) * lerp(0.6, 1, h), (96 - n * 8) * h, 0, Math.PI, TAU); ink(n ? GOLD : '255,226,158', h * (1 - n * 0.17), n ? 1 : 2.4); } for (let n = 0; n < 17; n++) { const a = Math.PI * (1 + (n + 0.5) / 17); seg(200 + Math.cos(a) * 172, 118 + Math.sin(a) * 66 * h, 200 + Math.cos(a) * 204, 118 + Math.sin(a) * 94 * h, GOLD, 0.6 * h, 0.9); } seg(-10, 118, 410, 118, GOLD, h, 2.2); seg(-6, 125, 406, 125, GOLD, 0.6 * h, 1); for (const x of [2, 108, 212, 300, 398]) { const y = lerp(H, 125, h); for (const d of [-5, 0, 5]) seg(x + d, H, x + d, y, GOLD, d ? 0.95 : 0.4, d ? 1.4 : 0.8); seg(x - 9, H, x + 9, H, GOLD, h, 2); if (h > 0.9) seg(x - 9, 130, x + 9, 130, GOLD, 1, 2); } light(200, 20, 4, GOLD, h); }
       ground(H); grass(H + 12, 262, 36); if (h > 0.01) for (let n = 0; n < 3; n++) seg(-14 - n * 8, H + 3 + n * 5, 414 + n * 8, H + 3 + n * 5, GOLD, h * (0.9 - n * 0.2), 1.4);
-      const POSE = [[52, 176, 11, 30], [152, 184, 13, 25], [254, 200, 17, 17], [350, 209, 34, 9]], T = [[0.2, 1.2], [1.9, 3.4], [3.9, 5], [5.5, 6.8]];
+      const POSE = [[52, 166, 7.4], [152, 188, 6.8], [222, 206, 6.4], [300, 217, 5.6]], T = [[0.2, 1.2], [1.9, 3.4], [3.9, 5], [5.5, 6.8]];
       // 坐的草席、躺的草席
       for (const [x, w] of [[254, 30], [350, 44]]) { ell(x, H + 7, w, 6); fill('#4a3b28'); ink(GOLD, 0.95, 1.2); for (let n = -3; n <= 3; n++) seg(x + n * w * 0.24 - 3, H + 3, x + n * w * 0.24 + 3, H + 11, GOLD, 0.35, 0.7); }
       { const k = ramp(t, 1.7, 3.6); for (let n = 0; n < 11; n++) if (n / 11 < k) { ell(84 + n * 13, H + 8 + (n % 2) * 4, 3, 1.5); fill(`rgba(${GOLD},0.85)`); } }
-      POSE.forEach(([x, y, rx, ry], n) => { const on = ramp(t, ...T[n]); if (on < 0.01) return; haze(x, y, rx * 3, ry * 2.4, on); for (let q = 0; q < 3; q++) { ell(x + (n === 1 ? Math.sin(now * 2) * 2 * (1 - h) : 0), y, rx + q * 5, ry + q * 5, n === 1 ? 0.16 : 0); ink(GOLD, on * (0.95 - q * 0.27), q ? 1 : 1.7); } light(x + (n === 1 ? Math.sin(now * 2) * 2 * (1 - h) : 0), y, 5.6, GOLD, on); });
+      POSE.forEach(([x, y, r], n) => { const on = ramp(t, ...T[n]); if (on < 0.01) return; haze(x, y, r * 8, r * 7, on); light(x + (n === 1 ? Math.sin(now * 2) * 2 * (1 - h) : 0), y, r, GOLD, on); }); // 站着的高，走着的带脚印，坐着的在圆垫旁，躺着的贴近长席
     },
     clear({ s, now }) {
       const H = 176, k = ramp(s, 0.4, 6.4), x = lerp(74, 306, k), y = 206; sky(1); hills(H, 0.4 + 0.6 * k); lake(300, H + 6, 78, 6, k, now); g.fillStyle = 'rgba(0,0,0,0)'; g.fillStyle = '#101a35'; g.fillRect(L - 300, H + 13, R - L + 600, 600); for (let n = 1; n < 8; n++) seg(L, H + 13 + n * (4 + n), R, H + 13 + n * (4 + n), PALE, 0.15, 0.6);
       // 各种固执的看法 = 一团缠在一起的线；光从里面直直走出来，前面的静水就看清楚了
       const C = [LAMP, '190,150,232', '140,214,196', PALE]; for (let n = 0; n < 15; n++) { const [a, b, c, d] = RND[n + 200]; at(74 + (a - 0.5) * 34, 172 + (b - 0.5) * 26, c * 3, () => { const pts = []; for (let q = 0; q <= 60; q++) { const u = (q / 60) * TAU; pts.push([Math.cos(u * 2 + d * 6) * (56 + a * 26), Math.sin(u * 3 + b * 6) * (34 + c * 26)]); } path(pts); ink(C[n % 4], 0.6, 1); }); }
       // 想抓住他的享受：香果、花、满满的罐子
-      const PULL = [[140, 246, 3.6], [202, 248, 4.7], [264, 246, 5.7]]; for (const [n, [px, py, t]] of PULL.entries()) { const got = ramp(s, t - 1.3, t - 0.4), cut = ramp(s, t, t + 0.9); thread(px, py - 12, Math.min(x, px + 44), y, got, RED, 0.95, 2, 9, cut * 0.55); haze(px, py - 6, 34, 26, 0.9, '226,150,120'); if (n === 1) { flower(px, py - 8, 20, 1, '232,150,190'); flower(px, py - 8, 11, 1, '255,214,230'); } else if (n === 2) jar(px, py + 8, 42, 1); else for (const [a, b] of [[-10, 0], [10, 0], [0, -14]]) { ell(px + a, py + b - 3, 10, 9.5); fill('#a8642e'); ink('255,206,150', 1, 1.1); seg(px + a, py + b - 12, px + a + 3, py + b - 17, LEAF, 1, 1.2); } }
+      const PULL = [[140, 246, 3.6], [202, 248, 4.7], [264, 246, 5.7]]; for (const [n, [px, py, t]] of PULL.entries()) { const got = ramp(s, t - 1.3, t - 0.4), cut = ramp(s, t, t + 0.9); thread(px, py - 12, Math.min(x, px + 44), y, got, RED, 0.95, 2, 9, cut * 0.55); haze(px, py - 6, 34, 26, 0.9, '226,150,120'); if (n === 1) { for (let m = 0; m < 5; m++) { const a = -Math.PI / 2 + (m / 5) * TAU; ell(px + Math.cos(a) * 8.4, py - 8 + Math.sin(a) * 8.4, 7.8, 6.6, a); fill('#b8688c'); ink('255,206,226', 1, 1.1); } ell(px, py - 8, 4.2, 4.2); fill('#e8b85a'); ink('255,236,190', 1, 0.9); } else if (n === 2) jar(px, py + 8, 42, 1); else for (const [a, b] of [[-10, 0], [10, 0], [0, -14]]) { ell(px + a, py + b - 3, 10, 9.5); fill('#a8642e'); ink('255,206,150', 1, 1.1); seg(px + a, py + b - 12, px + a + 3, py + b - 17, LEAF, 1, 1.2); } }
       seg(74, y, x, y, GOLD, 0.95, 2); haze(x, y, 90, 60, 0.4 + 0.6 * k); me(x, y, now, 1, 7.5); halo(x, y, now, k, 1.15);
     },
     coil({ s, now }) {

@@ -3,11 +3,11 @@
 //
 // ── 这一卷共用：fleet(K) ──  ship 海船（船底在 (x, y)，dir 朝向，sail 帆张开几成）
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { EGYPTQUEEN, HIRAM, STONE, WOOD, ZADOK } from './1kings-1.js';
-import { steed } from './2chronicles-1.js';
-import { port } from './2chronicles-2.js';
-import { ASAPH, ELDER, HEMAN, JEDU } from './2chronicles-5.js';
-import { vale } from './2chronicles-6.js';
+import { EGYPTQUEEN, HIRAM, STONE, WOOD, ZADOK } from './legacy/1kings-1.js';
+import { steed } from './legacy/2chronicles-1.js';
+import { port } from './legacy/2chronicles-2.js';
+import { ASAPH, ELDER, HEMAN, JEDU } from './legacy/2chronicles-5.js';
+import { vale } from './legacy/2chronicles-6.js';
 
 const RND = (() => { const r = seeded(5803); return Array.from({ length: 2400 }, () => r()); })();
 const SHINE = '255,232,170', FIVE = ['226,150,110', '226,206,140', '150,200,160', '200,160,206', '140,170,206'], FOE = '214,104,100';
@@ -24,7 +24,7 @@ export const BEATS = [
   { at: '他去攻打哈马琐巴', set: 'zobah', dur: 8, p: {} },
   { at: '他在旷野里建造了达莫', set: 'tadmor', dur: 8.5, p: {} },
   { at: '上伯和仑和下伯和仑', set: 'horon', dur: 8.5, p: {} },
-  { at: '从耶路撒冷到利巴嫩', set: 'realm', dur: 9, p: {} },
+  { at: '从耶路撒冷到黎巴嫩', set: 'realm', dur: 9, p: {} },
   { at: '所罗门征调他们服劳役', set: 'levy', dur: 8.5, p: {} },
   { at: '他们当战士、当军官', set: 'troops', dur: 8.5, p: {} },
   { at: '所罗门把法老的女儿从大卫城接上来', set: 'queen8', dur: 8.5, p: {} },

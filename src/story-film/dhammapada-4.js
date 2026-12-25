@@ -1,7 +1,8 @@
-// 《法句经》第 4 章（花品）十六首偈的画面。说法照前三章：一点光 = 一颗心，未定蓝白，贪 红，清净 金；魔与死神只画成红黑的影；佛陀不画。
+// 《法句经》第 4 章（花品）十六首偈的画面。说法照前三章：一点光 = 一颗心，未定蓝白，贪 红，清净 金；魔与死神只画成散开的黑烟（同第 3 章）；佛陀不画。
 // 整品借花说话：挑花、采花、蜜蜂、没有香气的花、花环、逆着风的香、垃圾堆里的莲花。器物用第 2 章的 shelf。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp } from './kit.js';
 import { LAND, LEAF, ORA, PINK, RED, RND, STRAW, curve, mod, part, shelf, spread } from './dhammapada-2.js';
+import { murk } from './dhammapada-3.js';
 
 export const BEATS = [
   { at: '谁能看透这片大地', set: 'realms', dur: 6.5, p: {} },
@@ -41,7 +42,7 @@ const HEAP = Array.from({ length: 70 }, (_, n) => { const [q, w, e, t] = RND[n +
 
 const sets = (K) => {
   const { g, at, dawn, ell, fill, hills, ink, light, moon, path, ring, seg, sky, water } = K;
-  const S = shelf(K), { arrow, bee, bowl, calm, cloud, dim, flame, flower, glow, ground, gust, hall, hut, lamp, lotus, mara, mind, night, pad, pond, pot, prints, rope, shape, smoke, stem, talk, tree, tuft, tufts, woods } = S;
+  const S = shelf(K), { arrow, bee, bowl, calm, cloud, dim, flame, flower, glow, ground, gust, hall, hut, lamp, lotus, mind, night, pad, pond, pot, prints, rope, shape, smoke, stem, talk, tree, tuft, tufts, woods } = S; const mara = murk({ ...K, glow });
   /** 竹篮，底边中点 (x, y) */
   const basket = (x, y, w, full, seed = 0) => at(x, y, 0, () => { const h = w * 0.52; for (let n = 0; n < Math.round(full * 11); n++) { const r = Math.floor(n / 5); flower((n % 5 - 2 + (r % 2) * 0.5) * w * 0.17, -h - r * w * 0.13, w * 0.13, COLS[(n + seed) % 4], 5, n); } path([[-w * 0.5, -h], [w * 0.5, -h], [w * 0.36, 0], [-w * 0.36, 0]]); g.closePath(); fill('#4b3a22'); ink(STRAW, 1, 1.4); for (let r = 1; r < 4; r++) seg(-w * (0.5 - r * 0.035), -h + (r * h) / 4, w * (0.5 - r * 0.035), -h + (r * h) / 4, STRAW, 0.7, 1); for (let n = -3; n <= 3; n++) seg(n * w * 0.14, -h, n * w * 0.105, 0, STRAW, 0.6, 1); });
   /** 香气：从 (x, y) 飘出去的几缕，朝 (dx, dy)，长 len */
@@ -93,7 +94,7 @@ const sets = (K) => {
       for (let n = 0; n < 5; n++) { const f = cl((s - 0.2 - n * 0.6) / 0.9), py = 184 + n * 9; if (f <= 0) continue; if (f < 1) { const ax = lerp(330, 222, f), ay = lerp(150, py, f); arrow(ax, ay, Math.PI - 0.25, 46, PINK, 1); petal(ax, ay, 10, n); } else { const d = ramp(s - 1.1 - n * 0.6, 0, 0.7), gy = 234 + (n % 3) * 9; at(lerp(222, 232 + n * 22, d), lerp(py, gy, d * d), Math.PI - 0.25 - d * 0.5, () => { seg(0, 0, -20, 0, PINK, 1, 2); petal(0, 0, 9, n); }); at(lerp(246, 262 + n * 22, d), lerp(py - 6, gy + 5, d * d), Math.PI + d * 0.7, () => { seg(0, 0, -20, 0, PINK, 1, 2); for (const e of [-1, 1]) seg(-20, 0, -26, e * 5, LAMP, 0.9, 1.1); }); } }
       // 山脊挡在中间
       { const m = ramp(s, 3.8, 6.2), pts = [[62, 262], [78, 222], [96, 182], [112, 158], [126, 132], [148, 122], [166, 140], [182, 166], [204, 196], [222, 226], [236, 262]]; dim(m, () => { path(pts); g.closePath(); fill('#22304f'); ink(LAMP, 1, 1.5); for (let n = 0; n < 16; n++) { const [q, w] = RND[n], yy = 150 + w * 100, xx = 146 + (q - 0.5) * (yy - 110) * 0.55; seg(xx, yy, xx + 9, yy + 7, PALE, 0.4, 0.9); } }); void cut; }
-      if (go > 0.7) for (let n = 0; n < 3; n++) { const q = mod(now * 0.4 + n / 3, 1), a = Math.PI + Math.sin(now * 0.9) * 0.5; g.beginPath(); g.arc(330, 150, 30 + q * 90, a - 0.3, a + 0.3); ink(RED, 0.8 * (1 - q) * (go - 0.7) * 3, 1.4); }
+
     },
     // 只顾着采花：花藤顺着缠上来，把他缠住了
     gather({ s, now }) {
@@ -186,7 +187,7 @@ const sets = (K) => {
       sky(1); hills(172, L, R, 0.7); ground(174, '#1d2036'); glow(360, 120, 170, 120, GOLD, 0.55); const k = ramp(s, 0.4, 6.2), wipe = lerp(20, 330, ramp(s, 0.2, 5)); for (let n = 0; n < 30; n++) { const [q, w] = RND[n]; const x = L + q * (R - L), y = 184 + w * 80; seg(x, y, x + 20 + w * 14, y, STRAW, 0.25, 0.8); }
       const P = (u) => [lerp(-30, 356, u), lerp(256, 180, ease(u))]; for (let n = 0; n < 26; n++) { const [x, y] = P(n / 26), a = x < 96 ? 0.85 : ramp(x, wipe - 26, wipe + 4) * 0.95; if (a > 0.02) { ell(x, y + (n % 2 ? 4 : -4), 5.4 - n * 0.1, 2.5); fill(`rgba(${GOLD},${a})`); } }
       const [x, y] = [lerp(300, 366, k), lerp(176, 118, k)]; mind(x, y, lerp(9, 6.5, k), now, { gold: 1 }); for (let n = 0; n < 3; n++) { const q = mod(now * 0.14 + n / 3, 1); ring(x, y, 12 + q * 46, GOLD, 0.6 * Math.sin(Math.PI * q), 1.1); }
-      const m = lerp(-60, 110, ramp(s, 0.6, 4.4)) + Math.sin(now * 1.1) * 14 * ramp(s, 4.4, 5); mara(m, 206, 42, now); noose(m + 44, 214 + Math.sin(now * 2) * 4, 15); path(curve(m + 14, 200, m + 30, 190, m + 29, 214)); ink('120,40,44', 1, 3.4); if (s > 4.4) for (const e of [-1, 1]) for (let n = 0; n < 3; n++) { g.beginPath(); g.arc(m, 206, 56 + n * 9, (e > 0 ? 0 : Math.PI) - 0.35 - 0.3, (e > 0 ? 0 : Math.PI) + 0.35 - 0.3); ink(RED, 0.7 - n * 0.2, 1.4); }
+      const m = lerp(-60, 110, ramp(s, 0.6, 4.4)) + Math.sin(now * 1.1) * 14 * ramp(s, 4.4, 5); mara(m, 206, 42, now); noose(m + 44, 214 + Math.sin(now * 2) * 4, 15); path(curve(m + 14, 200, m + 30, 190, m + 29, 214)); ink('120,40,44', 1, 3.4); 
     },
     // 大路边的垃圾堆：破罐、烂布、瓜皮；一朵莲花从里面长出来。再看一群看不见路的人里，有一个大放光明
     heap({ s, now, p }) {

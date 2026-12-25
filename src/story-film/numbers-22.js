@@ -1,167 +1,169 @@
-// 《民数记》第 22 章故事版的画面：巴勒两次派人请巴兰，驴三次看见使者，驴开口说话，巴兰到了摩押的高处。
-// 巴兰 暗橙 BALAAM，巴勒 大一点的青光，金额带另放在地上，摩押人 青，米甸人 沙褐 MIDIAN，以色列人 蓝白。使者 = 一片暖白的亮光，剑在旁边分开摆。上帝没有样子，只有光。
-//
-// ── 第 23–25、27 章也用的零件：import { heightProps }；const M = heightProps(K);  // 连同 numbers-21 的 roadProps(K) 全部 ──
-//   M.ass(x, y, k, { t, step, lie, gape, nod, dir, saddle, back })  母驴，头朝右，蹄在 y；lie 0–1 卧倒，gape 0–1 张口，nod 头低 / 抬；back 竖耳 0 → 往后贴 1
-//   M.angel(x, y, now, a)  使者的光；M.sword(x, y, k, tilt, a)  分开摆的剑，(x, y) 剑柄末端
-//   M.camps(x, y, w, h, rows, { k, lit, seed, a, n })  从高处看的一片营帐；M.balak(x, y, now, a, side)  巴勒和地上的金额带
-//   M.seven(x, y, k, { built, fire, now })  七座没凿过的石头坛，散在山头上；M.ledge(pts)  近处的山头，poly 从左到右
-import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, SAND, STRAW, WOOD } from './exodus-1.js';
-import { warProps } from './exodus-17.js';
-import { MOAB, roadProps } from './numbers-21.js';
+// 《民数记》第 22 章，「讲成故事」的写法：人人说巴兰看得见别人看不见的东西；路上有使者拿着刀，母驴看见了，他没有看见。
+// 上帝只用上面来的光；耶和华的使者只画成站在路上的一道光，和一道刀一样的亮，不画人形。演到巴兰眼里时光不在，演到母驴眼里时光才在（p.light）。
+// 镜头：p 里的 cx、cy、z。人物长相在 bible-stage.js 的 FOLK（balaam、balak），这里只加两位长老、两个仆人和首领。
+import { cl, lerp, ramp, makeFilm } from './kit.js';
+import { FOLK, bibleStage } from './bible-stage.js';
+import { RN, chain } from './people.js';
 
-export const BALAAM = '232,150,92', MIDIAN = '206,160,140', ANGEL = '255,250,236';
-const HIDE = '214,204,206', WET = '150,206,255';
-const RND = (() => { const r = seeded(2222); return Array.from({ length: 1200 }, () => r()); })();
+const MORE = {
+  moabite: { ...FOLK.elder, top: '#b07a5a', cloth: '#b07a5a', shade: '#8c5c42', wrap: '#e8d2ae', band: '#8c5c42', sash: '#5a3a2a' },
+  midianite: { ...FOLK.man2, top: '#4f7a6a', cloth: '#4f7a6a', shade: '#3a5d50', wrap: '#e0d8b8', band: '#3a5d50', sash: '#e0b060' },
+  prince: { ...FOLK.man, top: '#8c3f5a', cloth: '#8c3f5a', shade: '#6b2d44', sash: '#f0b451', turban: '#e6c27a', edge: '#f4cf7d' },
+  prince2: { ...FOLK.brother2, top: '#3f6a8c', cloth: '#3f6a8c', shade: '#2e5070', sash: '#f0b451', turban: '#e8dcc0', edge: '#f4cf7d' },
+  boy1: { ...FOLK.servant, top: '#c9a878', cloth: '#c9a878', shade: '#a58656', sash: '#5f5a8f' }, boy2: { ...FOLK.servant, top: '#8fa07a', cloth: '#8fa07a', shade: '#6e7f5a', sash: '#5a3a2a' },
+};
+const V = { cx: 200, cy: 150, z: 1 };
+const WAY = { ...V, x: 150, light: 0, turn: 0, hit: 0, ears: 0, sway: 0 };
+const LANE = { ...V, x: 120, light: 0, press: 0, hit: 0, sore: 0, ears: 0 };
+const GAP = { ...V, light: 0, lie: 0, hit: 0, off: 0, talk: 0, raise: 0, turn: 0, bow: 0 };
+const START = {
+  mount: { ...V, z: 0.8, count: 0 }, field: { ...V, z: 0.9, eat: 0 }, hall: { ...V, z: 1, back: 0, gold: 0 }, hall2: { ...V, z: 1, back: 1, gold: 0 },
+  camels: { ...V, z: 0.8 }, gate: { ...V, open: 0, no: 0, many: 0, go: 0 }, gateBye: { ...V, open: 1, no: 0.4, many: 0, go: 0 }, gate2: { ...V, open: 0, no: 0, many: 1, go: 0 },
+  room: { ...V, z: 1.1, beam: 0, up: 0 }, room2: { ...V, z: 1.3, beam: 0, up: 0 }, saddle: { ...V, z: 1.2, pull: 0 },
+  way: WAY, lane: LANE, gap: GAP, gapTalk: { ...GAP, lie: 1, off: 1 }, past: { ...V, z: 0.9 }, gapLast: { ...GAP, lie: 1, off: 1, raise: 1 }, gapSee: { ...GAP, lie: 1, off: 1 }, gapBow: { ...GAP, lie: 1, off: 1, light: 1, turn: 1, bow: 1 },
+  lead: { ...V, z: 1 }, border: { ...V, z: 0.9, open: 0 }, feast: { ...V, z: 1 }, height: { ...V, z: 0.8, mist: 1 },
+};
+export const BEATS = chain(START, [
+  ['巴勒站在山上，往下数帐篷', 'mount', 7, { cx: 250, cy: 156, z: 1.5, count: 1 }],
+  ['帐篷从河边一直铺到山脚下', 'mount', 7, { cx: 150, cy: 158, z: 0.9, count: 0.4 }],
+  ['从前打败摩押的，正是亚摩利人', 'mount', 6, { cx: 280, cy: 142, z: 1.9, count: 0 }],
+  ['他们去找邻居米甸的长老', 'field', 7, { cx: 150, cy: 160, z: 1.2 }],
+  ['山坡上就有一头牛', 'field', 7, { cx: 286, cy: 200, z: 1.7, eat: 1 }],
+  ['打，是打不过的', 'hall', 6, { cx: 256, cy: 158, z: 1.5 }],
+  ['那个人叫巴兰，住在很远的大河边', 'gate', 7, { cx: 300, cy: 160, z: 1.25 }],
+  ['由长老们骑着骆驼送过去', 'camels', 7, { cx: 200, cy: 166, z: 1 }],
+  ['替我咒诅这族人，因为他们比我强', 'gate', 7, { cx: 180, cy: 160, z: 1.15 }],
+  ['他们解开布包', 'gate', 7, { cx: 214, cy: 196, z: 2, open: 1 }],
+  ['巴兰看了一眼，没有伸手', 'gate', 8, { cx: 270, cy: 154, z: 1.6, no: 1 }],
+  ['夜里，上帝来了，问他', 'room', 7, { cx: 200, cy: 150, z: 1.05, beam: 1 }],
+  ['巴兰把来的是谁', 'room', 6, { cx: 220, cy: 172, z: 1.7, beam: 0.6, up: 0.6 }],
+  ['你不可跟他们去，不可咒诅那族人', 'room', 7, { cx: 214, cy: 150, z: 1.25, beam: 1, up: 0.2 }],
+  ['后面半句，那族人是蒙福的', 'gateBye', 7, { cx: 200, cy: 160, z: 1.15, no: 1 }],
+  ['长老们回到巴勒那里', 'hall2', 7, { cx: 200, cy: 160, z: 1.15 }],
+  ['不肯来？巴勒又派了一批人去', 'hall2', 7, { cx: 260, cy: 172, z: 1.5, back: 0, gold: 1 }],
+  ['他们替巴勒传话', 'gate2', 7, { cx: 180, cy: 158, z: 0.98, open: 1 }],
+  ['巴兰的回答很硬', 'gate2', 7, { cx: 268, cy: 152, z: 1.6, no: 1 }],
+  ['他没有叫他们走', 'gate2', 6, { cx: 236, cy: 176, z: 1.75, no: 0 }],
+  ['他还想听见什么呢', 'room2', 6, { cx: 226, cy: 176, z: 2 }],
+  ['你就起身跟他们去；但是', 'room2', 7, { cx: 204, cy: 150, z: 1.15, beam: 1, up: 0.5 }],
+  ['天一亮，巴兰就起来了', 'saddle', 8, { cx: 210, cy: 172, z: 1.6, pull: 1 }],
+  ['首领们骑着骆驼走在前头', 'way', 7, { cx: 260, cy: 164, z: 0.85, x: 160 }],
+  ['昨夜准他去，今天却发怒', 'way', 7, { cx: 200, cy: 130, z: 0.95 }],
+  ['就是天使，站在路上', 'way', 7, { cx: 330, cy: 170, z: 1.5, light: 1 }],
+  ['巴兰往前看。路是空的', 'way', 6, { cx: 210, cy: 150, z: 1.35, light: 0, x: 176 }],
+  ['母驴看见了。它的耳朵', 'way', 6, { cx: 244, cy: 182, z: 2.1, light: 1, ears: 1 }],
+  ['它一转头，「离开大路', 'way', 6, { cx: 230, cy: 166, z: 1.25, turn: 1, sway: 1, x: 196, light: 0.7 }],
+  ['首领们都回过头来看', 'way', 7, { cx: 250, cy: 166, z: 1.15, hit: 1, turn: 0, sway: 0, light: 0, ears: 0.2 }],
+  ['再往前是葡萄园', 'lane', 7, { cx: 190, cy: 160, z: 1, x: 130 }],
+  ['使者站在路中间，刀没有收', 'lane', 6, { cx: 270, cy: 164, z: 1.4, light: 1, ears: 1, x: 150 }],
+  ['母驴没有地方可以拐', 'lane', 7, { cx: 214, cy: 184, z: 1.85, press: 1, x: 200 }],
+  ['巴兰疼得叫了一声', 'lane', 6, { cx: 214, cy: 160, z: 1.35, hit: 1, light: 0, press: 0.6 }],
+  ['他看得见自己擦破的脚', 'lane', 7, { cx: 212, cy: 196, z: 2.1, hit: 0, sore: 1, light: 0, ears: 0.8 }],
+  ['第三次，使者站在一个更窄的地方', 'gap', 7, { cx: 216, cy: 150, z: 0.95, light: 1 }],
+  ['母驴停住了。它往前看了看', 'gap', 7, { cx: 180, cy: 180, z: 1.6, lie: 1 }],
+  ['远近闻名的巴兰，骑着', 'gap', 7, { cx: 130, cy: 174, z: 1.4, light: 0 }],
+  ['「巴兰发了怒，用手杖打驴', 'gap', 6, { cx: 160, cy: 180, z: 1.7, hit: 1 }],
+  ['耶和华叫母驴开了口', 'gapTalk', 6, { cx: 190, cy: 196, z: 2.5, talk: 0.4 }],
+  ['我对你做了什么，」它对巴兰说', 'gapTalk', 7, { cx: 206, cy: 180, z: 1.75, talk: 1 }],
+  ['跟驴吵起来了', 'gapTalk', 6, { cx: 226, cy: 164, z: 1.6, talk: 0, raise: 0.6 }],
+  ['因为你耍弄我', 'gapTalk', 6, { cx: 236, cy: 150, z: 1.9, raise: 1 }],
+  ['刀是有的。就在他背后', 'gapTalk', 8, { cx: 256, cy: 160, z: 1.2, light: 1 }],
+  ['我不是你的母驴吗', 'gapTalk', 7, { cx: 200, cy: 192, z: 2.1, light: 0, talk: 1, raise: 0.5 }],
+  ['下雨的夜路，它驮他走过', 'past', 8, { cx: 210, cy: 170, z: 1.25 }],
+  ['我平常这样对待过你吗', 'gapLast', 6, { cx: 190, cy: 196, z: 2.4, talk: 1 }],
+  ['巴兰举着手杖，张了张嘴', 'gapLast', 7, { cx: 224, cy: 160, z: 1.7, talk: 0, raise: 0 }],
+  ['耶和华打开了巴兰的眼睛', 'gapSee', 6, { cx: 250, cy: 156, z: 1.45, light: 0.5, turn: 1 }],
+  ['光就站在路上。它一直', 'gapSee', 8, { cx: 262, cy: 156, z: 1.1, light: 1 }],
+  ['手杖掉在地上。巴兰', 'gapSee', 7, { cx: 236, cy: 180, z: 1.55, bow: 1 }],
+  ['你为什么打你的母驴这三次', 'gapBow', 7, { cx: 250, cy: 150, z: 1.05 }],
+  ['它要是没有躲开我', 'gapBow', 7, { cx: 290, cy: 164, z: 1.7 }],
+  ['他打了它三次，它救了他三次', 'gapBow', 7, { cx: 196, cy: 206, z: 2.3, light: 0.8 }],
+  ['使者没有叫他回去', 'gapBow', 7, { cx: 230, cy: 156, z: 1.25, light: 1, bow: 0.5 }],
+  ['巴兰爬起来，把鞍子扶正', 'lead', 8, { cx: 200, cy: 170, z: 1.35 }],
+  ['巴勒亲自到边界来接他', 'border', 7, { cx: 230, cy: 160, z: 1.1, open: 1 }],
+  ['看，我到你这里来了', 'border', 7, { cx: 156, cy: 156, z: 1.6, open: 0.3 }],
+  ['巴勒好像只听见了前半句', 'feast', 7, { cx: 200, cy: 164, z: 1.2 }],
+  ['他带巴兰上了巴力的高处', 'height', 7, { cx: 230, cy: 150, z: 1.05, mist: 1 }],
+  ['山下有雾。雾散开了一角', 'height', 7, { cx: 130, cy: 176, z: 1.4, mist: 0.35 }],
+  ['巴勒站在他背后，搓着手', 'height', 8, { cx: 266, cy: 150, z: 1.75, mist: 0.35 }],
+]);
 
-export function heightProps(K) {
-  const { g, at, ell, fill, ink, light, path, seg } = K, P = roadProps(K), W = warProps(K), { circlet, fade, glow, longTent, one, shape, tongue } = P;
-  const ass = (x, y, k, { t = 0, step = 0, lie = 0, gape = 0, nod = 0, dir = 1, saddle = 1, back = 0, blink = 0 } = {}) => at(x, y, 0, () => {
-    g.scale(k * dir, k); const D = lie * 23, C = '#5c5058', C2 = '#4a4048';
-    const leg = (hx, hy, ph, front, far) => { const w = Math.sin(t + ph) * 7 * step, lift = Math.max(0, Math.cos(t + ph)) * 4 * step; const kx = lerp(hx + w * 0.4 + (front ? 1 : -2), hx + (front ? 13 : 12), lie), ky = lerp(-14 - lift * 0.5, -4, lie), fx = lerp(hx + w, hx + (front ? -2 : 26), lie), fy = lerp(-lift, -1.6, lie); for (const [c, z] of [[HIDE, 2.6], [far ? '62,54,62' : '92,80,88', 0]]) { seg(hx, hy, kx, ky, c, 1, (front ? 6 : 7.4) + z); seg(kx, ky, fx, fy, c, 1, 4.2 + z); } if (lie < 0.6) { path([[fx - 3.4, fy + 1], [fx - 2, fy - 3], [fx + 2.4, fy - 3], [fx + 4.4, fy + 1]]); g.closePath(); fill('#1c1820'); ink(HIDE, 0.8, 0.8); } };
-    leg(17, -28 + D, 3.3, 1, 1); leg(-17, -28 + D, 2.4, 0, 1);
-    shape([[-28, -46 + D], [-38, -36 + D, -35, -19 + D * 0.8]]); ink(HIDE, 1, 1.8); shape([[-36, -21 + D * 0.8], [-39, -12 + D * 0.8, -35, -8 + D * 0.8], [-31, -13 + D * 0.8, -34, -21 + D * 0.8]]); g.closePath(); fill('#241f28'); ink(HIDE, 0.8, 0.8);
-    at(20, -44 + D, nod, () => { shape([[-10, -5], [2, -12, 10, -28], [20, -30, 25, -20], [18, -8, 9, 16], [-4, 18, -10, -5]]); g.closePath(); fill(C); ink(HIDE, 1, 1.5); for (let n = 0; n < 9; n++) { const u = n / 8, X = lerp(-9, 10, u), Y = lerp(-5, -29, u ** 1.1); seg(X + 1, Y + 1, X - 3, Y - 5, '40,34,44', 1, 2.4); seg(X + 1, Y + 1, X - 3, Y - 5, HIDE, 0.6, 0.7); }
-      at(14, -26, 0.12, () => { const ear = (d, c) => at(1 + d, -4, lerp(0.16 + d * 0.05, -1.05, back), () => { shape([[-3, 0], [-6, -13, -1, -25], [5, -14, 3, 0]]); g.closePath(); fill(c); ink(HIDE, 1, 1.2); shape([[-0.6, -3], [-2, -12, -0.6, -19]]); ink('226,176,168', 0.7, 1.6); }); ear(5, C2);
-        at(8, 9, gape * 0.42, () => { shape([[-2, 0], [10, 4, 23, 6], [26, 9, 22, 11], [8, 12, -3, 5]]); g.closePath(); fill(C2); ink(HIDE, 1, 1.2); if (gape > 0.15) for (let n = 0; n < 3; n++) seg(18 + n * 1.8, 5.4, 18 + n * 1.8, 3.2, '244,238,224', gape, 1.3); });
-        shape([[-5, -3], [2, -9, 11, -5], [22, 1, 32, 8], [36, 13, 31, 16], [24, 17, 16, 15], [4, 15, -4, 8], [-8, 2, -5, -3]]); g.closePath(); fill(C); ink(HIDE, 1, 1.5); shape([[25, 5], [34, 9, 33, 15], [27, 17, 23, 15], [21, 9, 25, 5]]); g.closePath(); fill('#b9aeb0'); ell(30, 10.4, 1.3, 1); fill('#2a222c'); ell(11, 1.2, 2.9, 2.5, 0.3); fill('#b9aeb0'); if (blink) seg(9, 1.6, 13, 2, '30,24,34', 1, 1.2); else { ell(11.4, 1.2, 1.7, 1.8); fill('#14101a'); ell(11.9, 0.6, 0.5, 0.5); fill('#fff'); } ear(0, C);
-        path([[2, -7], [3, 13]]); ink('190,110,80', 1, 1.5); path([[2.6, 6], [22, 14]]); ink('190,110,80', 1, 1.4); path([[21, 2], [20, 15]]); ink('190,110,80', 1, 1.5); }); });
-    shape([[-30, -46 + D], [-22, -54 + D, -8, -50 + D], [8, -47 + D, 20, -51 + D], [32, -48 + D, 31, -36 + D], [28, -23 + D, 12, -20 + D], [-6, -14 + D, -20, -20 + D], [-34, -26 + D, -30, -46 + D]]); g.closePath(); fill(C); ink(HIDE, 1, 1.6); shape([[-16, -20 + D], [-2, -16 + D, 14, -22 + D]]); ink('200,188,190', 0.8, 2.6); seg(18, -49 + D, 21, -34 + D, '40,34,44', 0.9, 2.2);
-    leg(22, -30 + D, 0.2, 1, 0); leg(-22, -30 + D, 0.9, 0, 0);
-    if (saddle > 0) fade(saddle, () => at(0, -(1 - saddle) * 34, 0, () => { shape([[-15, -52 + D], [0, -51 + D, 11, -49 + D], [14, -38 + D, 12, -28 + D], [-2, -25 + D, -16, -29 + D], [-18, -40 + D, -15, -52 + D]]); g.closePath(); fill('#7a3d34'); ink(STRAW, 1, 1.3); for (const v of [-46, -40, -34]) { shape([[-16, v + D], [-2, v + 2 + D, 13, v + 1 + D]]); ink(v === -40 ? '120,170,200' : STRAW, 0.85, 1.4); } for (let n = 0; n < 8; n++) seg(-15 + n * 3.8, -28 + D, -15 + n * 3.8, -23 + D, STRAW, 0.9, 1); shape([[-14, -53 + D], [-2, -57 + D, 9, -51 + D]]); ink('70,44,40', 1, 5); shape([[-14, -53 + D], [-2, -57 + D, 9, -51 + D]]); ink('150,104,76', 1, 3); }));
-  });
-  const angel = (x, y, now, a = 1) => { if (a <= 0) return; glow(x, y, 120, 0.75 * a, ANGEL); glow(x, y, 54, 0.8 * a, ANGEL); for (let n = 0; n < 22; n++) { const t = (now * 0.14 + RND[n]) % 1, z = RND[n + 40] * TAU; ell(x + Math.cos(z) * lerp(12, 60, t), y + Math.sin(z) * lerp(12, 52, t), 1.7, 1.7); fill(`rgba(${ANGEL},${a * Math.sin(Math.PI * t)})`); } light(x, y, 13, ANGEL, a); };
-  const sword = (x, y, k, tilt, a = 1) => fade(a, () => at(x, y, tilt, () => { g.scale(k, k); glow(0, -46, 46, 0.5, ANGEL); shape([[-4, -9], [-3, -26, -7, -42], [-10, -60, 0, -84], [10, -60, 7, -42], [3, -26, 4, -9]]); g.closePath(); fill('#c9a070'); ink('255,250,232', 1, 1.5); shape([[0, -10], [-1, -44, 0, -76]]); ink('255,255,246', 0.95, 1.5); shape([[-4, -9], [-6, 0, -3, 5], [0, 8, 3, 5], [6, 0, 4, -9]]); g.closePath(); fill('#6e4a34'); ink('255,236,196', 1, 1.1); for (const v of [-5, -1.5, 2]) seg(-3.6, v, 3.6, v - 0.8, STRAW, 0.8, 0.9); }));
-  const camps = (x, y, w, h, rows, { k = 0.3, lit = 0.8, seed = 0, a = 1, n = 9, fires = 0, now = 0 } = {}) => { let i = seed; for (let r = 0; r < rows; r++) { const v = rows > 1 ? r / (rows - 1) : 0, z = k * (0.72 + 0.5 * v); for (let m = 0; m < n; m++) { i++; longTent(x + ((m + 0.5 + (r % 2) * 0.4 + (RND[i % 1100] - 0.5) * 0.4) / n - 0.5) * w * (0.86 + 0.14 * v), y + v * h + (RND[(i + 70) % 1100] - 0.5) * h * 0.12, z, lit, a); if (fires && (m + r) % 3 === 0) { const X = x + ((m + 1) / n - 0.5) * w, Y = y + v * h + 5; glow(X, Y, 12, 0.7 * a, '255,190,110'); tongue(X, Y, 7 * z * 3, 5 * z * 3, now * 3 + m, a); } } } };
-  const balak = (x, y, now, a = 1, side = 1) => { one(x, y, MOAB, 11, a, now); circlet(x + 32 * side, y + 20, 1.1, a); };
-  const SPOTS = [[-150, 4, 0.8], [-96, -14, 0.72], [-48, 8, 0.86], [4, -16, 0.76], [54, 6, 0.86], [104, -12, 0.74], [156, 6, 0.82]];
-  const seven = (x, y, k, { built = 1, fire = 0, now = 0 } = {}) => { for (const [n, [u, v, z]] of [...SPOTS.entries()].sort((a, b) => a[1][1] - b[1][1])) { const t = cl(built * 7 - n); if (t <= 0) continue; const X = x + u * k, Y = y + v * k, q = z * k * 0.62; W.altar(X, Y, q, t); const f = cl(fire * 7 - n); if (f > 0) { glow(X, Y - 40 * q, 46 * k, 0.6 * f, '255,180,100'); for (let m = 0; m < 4; m++) tongue(X + (m - 1.5) * 8 * q, Y - 36 * q, (26 - Math.abs(m - 1.5) * 6) * q * f, 9 * q, now * 3 + m * 2 + n, f); for (let m = 0; m < 6; m++) { const e = (now * 0.12 + m / 6 + RND[n]) % 1; ell(X + Math.sin(e * 5 + n) * 7 + e * 10, Y - 56 * q - e * 78 * k, (3 + e * 9) * k, (2 + e * 6) * k); fill(`rgba(190,184,204,${0.24 * f * (1 - e)})`); } } } };
-  const ledge = (pts, c = '#332b46') => { shape(pts); g.lineTo(R, 700); g.lineTo(L, 700); g.closePath(); fill(c); shape(pts); ink(SAND, 1, 1.6); };
-  return { ...P, angel, ass, balak, camps, ledge, seven, sword, stones: W.altar };
-}
-
-export const BEATS = [
-  ['以色列人到了摩押平原', 'plain', 7.5], ['看见这么多人，慌了', 'lick', 8], ['往大河边去请一个人', 'far', 7.5], ['他托使者说', 'bless', 7.5],
-  ['手里带着占卜的酬金', 'fees', 7], ['夜里上帝对巴兰说', 'nogo', 7], ['早晨巴兰打发他们回去', 'home', 7],
-  ['巴勒又派了一批首领', 'more', 7], ['满屋的金银', 'gold', 7], ['就起身跟他们去', 'yes', 7], ['备好鞍', 'saddle', 7.5],
-  ['站在路上拦他', 'angel', 8], ['离开大路', 'field', 7.5], ['使者又站在葡萄园之间', 'wall', 7.5], ['使者再往前', 'lie', 7.5],
-  ['耶和华叫母驴开了口', 'speak', 7.5], ['因为你耍弄我', 'angry', 7], ['你从起初一直骑到今天', 'years', 8],
-  ['耶和华打开了巴兰的眼睛', 'eyes', 7.5], ['驴躲开了这三次', 'three', 8], ['我有罪了', 'sorry', 7], ['使者叫他跟这些人去', 'go', 7.5],
-  ['一座城迎接他', 'meet', 7.5], ['巴勒宰了牛羊', 'feast', 7.5], ['到了早晨，巴勒带他', 'height', 8],
-].map(([a, set, dur]) => ({ at: a, set, dur, p: { on: 1 } }));
-const START = Object.fromEntries(BEATS.map((b) => [b.set, { on: 0 }]));
+const mix = (a, b, t) => { const h = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), q = h(b); return `#${h(a).map((v, i) => Math.round(lerp(v, q[i], cl(t))).toString(16).padStart(2, '0')).join('')}`; };
+const fr = (x) => ((x % 1) + 1) % 1;
 
 const sets = (K) => {
-  const { at, dawn, ell, fill, g, ink, light, path, seg, sky } = K, M = heightProps(K), { angel, ass, balak, camps, circlet, dull, earth, fade, far, fire, folk, glow, home, land, ledge, longTent, mass, moonAt, mount, one, plant, pot, prints, river, rock, shape, sheep, shrub, spark, sword, tongue, town, vineyard, words } = M, ox = M.ox;
-  const crags = (y, n = 5, seed = 0, c = '#26253f') => { for (let m = 0; m < n; m++) mount(L + ((m + 0.5 + (RND[m + seed] - 0.5) * 0.5) / n) * (R - L), y + 2, 90 + RND[m + seed + 9] * 60, 34 + RND[m + seed + 18] * 34, c); };
-  const bal = (x, y, r = 8, now = 0, a = 1) => one(x, y, BALAAM, r, a, now);
-  const rod = (x, y, l, t) => at(x, y, t, () => { seg(0, 4, 0, -l, '50,32,28', 1, 4.6); seg(0, 4, 0, -l, '176,128,84', 1, 2.8); });
-  const road = (y0, y1, c = '#7a604e') => { path([[L, y0], [-120, y0 + 4], [60, y0 - 3], [240, y0 + 3], [440, y0 - 2], [R, y0 + 2], [R, y1], [440, y1 + 3], [240, y1 - 2], [60, y1 + 4], [-120, y1], [L, y1 + 3]]); g.closePath(); fill(c); ink(STRAW, 0.8, 1.3); for (let n = 0; n < 34; n++) { ell(L + RND[n + 200] * (R - L), lerp(y0 + 5, y1 - 4, RND[n + 240]), 3, 1.2); fill('rgba(50,36,36,0.5)'); } };
-  const wall = (x0, x1, y, h) => { for (let r = 0, yy = y; yy > y - h; r++) { const H = 7 + RND[(r * 17 + 5) % 900] * 6; for (let n = 0, x = x0 - RND[r + 60] * 14; x < x1; n++) { const e = (n * 7 + r * 131) % 1000, w = 8 + RND[e] * 17, a = Math.max(x0, x), b = Math.min(x1, x + w), d = RND[e + 100] * 4; if (b > a + 4) { path([[a + 1, yy - d * 0.4], [a + 1 + d * 0.6, yy - H * 0.7], [a + (b - a) * 0.3, yy - H - d * 0.5], [b - 2 - d * 0.5, yy - H + d * 0.6], [b - 0.6, yy - H * 0.35], [b - 2, yy + d * 0.3]]); g.closePath(); fill(['#4c4458', '#5a5062', '#443d52', '#514654'][e % 4]); ink(PALE, 0.62, 0.9); } x += w; } yy -= H; } };
-  const room = (now) => { sky(1); far(120, 0.5); earth(126, '#251f34', SAND, 0.5); K.path([[70, 236], [70, 96], [330, 96], [330, 236]]); g.closePath(); fill('#3a2f3c'); ink(SAND, 1, 1.6); K.path([[60, 96], [60, 86], [340, 86], [340, 96]]); g.closePath(); fill('#54444c'); ink(SAND, 1, 1.4); K.path([[56, 236], [344, 236], [372, 262], [28, 262]]); g.closePath(); fill('#4a3b42'); ink(SAND, 0.9, 1.3); for (let n = 0; n < 7; n++) { ell(84 + n * 38, 91, 4, 4); fill('#7a5a42'); ink(STRAW, 0.9, 1); } };
-  const rider = (x, y, k, now, o = {}) => { ass(x, y, k, o); bal(x - 1 * k * (o.dir || 1), y - (66 - (o.lie || 0) * 23) * k, 7.4 * Math.max(0.8, k), now); };
-  return {
-    plain: ({ s, now }) => {
-      // 从高处看：约旦河边的平原，帐篷一片片铺开；河那边是耶利哥
-      const q = ramp(s, 0, 6.4); sky(0.5); dawn(0.6); crags(92, 6, 12); g.fillStyle = '#3a3a3c'; g.fillRect(L, 92, R - L, 700); town(150, 122, 0.42, { now }); for (const [x, y] of [[96, 124], [110, 128], [196, 126], [210, 122], [82, 122]]) K.palm(x, y, 0.24); river([[L, 148], [-100, 138, 40, 146], [130, 158, 220, 142], [330, 132, 440, 150], [620, 160, R, 142]], 10, now); for (let r = 0; r < 4; r++) camps(206 + (r % 2) * 18, 178 + r * 26, 640, 0, 1, { k: 0.3 + r * 0.09, n: 14 - r * 2, seed: r * 40, a: cl(q * 5 - r), lit: 0.8 }); mass(190, 256, 190, 10, Math.round(60 * q), { r: 2.8, seed: 30 });
-    },
-    lick: ({ s, now }) => {
-      // 一头大牛走过青草地，走过的地方草都舔光了；摩押人在城边看着，缩成一团
-      const q = ramp(s, 0.4, 7.2), X = lerp(-10, 262, q); land(116, 0.5); dawn(0.5); town(330, 150, 0.6, { c: '#2c4a50', l: MOAB, now }); for (let n = 0; n < 34; n++) { const x = 280 + RND[n + 60] * 90, y = 160 + RND[n + 90] * 16; spark(x + Math.sin(now * 9 + n) * 1.2, y, 3.2, MOAB); } balak(372, 190, now); g.fillStyle = '#2e4634'; g.fillRect(L, 196, R - L, 600); seg(L, 196, R, 196, '150,206,150', 0.6, 1.2); path([[L, 200], [X + 40, 200], [X + 66, 236], [X + 48, 300], [L, 300]]); g.closePath(); fill('#4a3a38'); for (let n = 0; n < 230; n++) { const y = 206 + (n % 6) * 14, x = L + ((n * 0.618) % 1) * (R - L); if (x < X + 60) { if (n % 3 === 0) seg(x, y, x + 1, y - 3, '170,180,120', 0.7, 1.1); continue; } const w = Math.sin(now + n) * 1.6; shape([[x - 2, y], [x - 3, y - 7, x - 5 + w, y - 13]]); ink('140,206,130', 1, 1.4); shape([[x + 1, y], [x + 2, y - 8, x + 3 + w, y - 15]]); ink('170,224,150', 1, 1.4); } ox(X, 262, 1.36, now * 2.4 * (q < 1 ? 1 : 0.1));
-    },
-    far: ({ s, now }) => {
-      // 很长的路：从摩押的城走到大河边
-      const q = ramp(s, 0, 7), W = (t) => [lerp(54, 316, t) + Math.sin(t * 9) * 12, lerp(236, 122, t) + Math.sin(t * 7 + 1) * 10]; sky(0.4); far(84, 0.4); g.fillStyle = '#3a303c'; g.fillRect(L, 88, R - L, 700); for (let n = 0; n < 50; n++) { const x = L + RND[n + 300] * (R - L), y = 100 + RND[n + 350] * 180; path([[x, y], [x + 12, y - 5], [x + 30, y + 1]]); ink(SAND, 0.35, 1); } K.path([[L, 92], [160, 88], [300, 86], [R, 88], [R, 156], [470, 142], [372, 128], [300, 98]]); g.closePath(); fill('#2c4a3c'); river([[352, 90], [372, 100, 366, 112], [352, 130, 400, 138], [560, 150, R, 146]], 11, now); for (const [x, y, k] of [[350, 98, 0.34], [398, 106, 0.4], [300, 90, 0.26], [470, 112, 0.4]]) K.palm(x, y, k); home(322, 142, 0.34); home(352, 150, 0.36); town(46, 224, 0.46, { c: '#2c4a50', l: MOAB, now }); path(Array.from({ length: 60 }, (_, n) => W(n / 59))); ink(SAND, 0.5, 2); prints(W, q, MOAB, 1, 0.03); for (let n = 0; n < 4; n++) { const [x, y] = W(cl(q - n * 0.03)); light(x, y - 4 + (n % 2) * 5, 4.6, n % 2 ? MIDIAN : MOAB, 1); } bal(338, 160, 7, now); camps(130, 250, 130, 20, 2, { k: 0.2, n: 5 });
-    },
-    bless: ({ s, now }) => {
-      // 人都这样传说：他祝福谁，那一群就亮；他咒诅谁，那一群就暗
-      const a = ramp(s, 0.8, 5.6); sky(1); dawn(0.12); far(126, 0.5); earth(130, '#251f36', SAND, 0.5); bal(200, 176, 11, now); glow(84, 226, 110, 0.6 * a, '255,226,160'); for (let n = 0; n < 16; n++) { const x = 84 + (RND[n] - 0.5) * 104, y = 226 + (RND[n + 20] - 0.5) * 44; spark(x, y, lerp(3.4, 5, a), PALE, 0.45 + 0.55 * a); const X = 316 + (RND[n + 40] - 0.5) * 104, Y = 226 + (RND[n + 60] - 0.5) * 44, d = ramp(a, RND[n] * 0.5, 0.5 + RND[n] * 0.5); spark(X, Y, 3.8, PALE, 0.6 * (1 - d)); if (d > 0.4) dull(X, Y, 3.4, d, now, '130,120,150'); } plant('wheat', 40, 266, 1.1, now, a); plant('wheat', 124, 268, 1.1, now, a); for (let n = 0; n < 36; n++) { const t = (now * 0.28 + RND[n + 90]) % 1, e = n % 2 ? 1 : -1; ell(200 + e * lerp(12, 112 + (RND[n + 130] - 0.5) * 70, t), lerp(178, 222 + (RND[n + 170] - 0.5) * 30, t), 2, 2); fill(`rgba(${e < 0 ? '255,226,160' : '150,120,170'},${Math.sin(Math.PI * t)})`); }
-    },
-    fees: ({ s, now }) => {
-      // 长老们傍晚到了巴兰家门口，把一包包酬金放在地上
-      const q = ramp(s, 0, 2.8), b = ramp(s, 2.6, 5.4); sky(0.9); dawn(0.4); far(122, 0.5); earth(128, '#2f2638', SAND, 0.6); K.palm(368, 158, 0.6); home(292, 196, 1.25, { lit: 1, stair: 1 }); bal(250, 214, 8.6, now); for (const [x, y, c] of [[84, 214, MOAB], [116, 232, MIDIAN], [58, 238, MOAB], [92, 250, MIDIAN], [136, 208, MOAB]]) light(lerp(x - 160, x, q), y, 6.6, c, 1); for (const [n, [x, y, z]] of [[176, 244, 1], [206, 252, 0.86], [190, 262, 0.94]].entries()) { const t = ramp(b, n * 0.2, n * 0.2 + 0.5); if (t <= 0) continue; const X = lerp(110, x, t), Y = lerp(224, y, t) - Math.sin(t * Math.PI) * 14; shape([[X - 12 * z, Y], [X - 14 * z, Y - 13 * z, X - 4 * z, Y - 18 * z], [X, Y - 20 * z, X + 4 * z, Y - 18 * z], [X + 15 * z, Y - 12 * z, X + 12 * z, Y], [X, Y + 3, X - 12 * z, Y]]); g.closePath(); fill(['#6a4a3a', '#5a4a5a', '#70523a'][n]); ink(STRAW, 1, 1.3); seg(X - 5 * z, Y - 17 * z, X + 5 * z, Y - 17 * z, '200,90,70', 1, 2.2); path([[X - 4 * z, Y - 19 * z], [X - 7 * z, Y - 25 * z], [X, Y - 22 * z], [X + 6 * z, Y - 26 * z], [X + 4 * z, Y - 19 * z]]); g.closePath(); fill('#6a4a3a'); ink(STRAW, 1, 1); } if (b > 0.8) for (let n = 0; n < 7; n++) { const x = 222 + RND[n] * 22, y = 258 + RND[n + 9] * 9; path([[x - 4, y], [x - 2, y - 4], [x + 3, y - 4], [x + 4, y]]); g.closePath(); fill('#a9b4c8'); ink('240,246,255', cl(b * 5 - 4), 0.9); }
-    },
-    nogo: ({ s, now }) => {
-      // 夜里屋里亮起来；远处平原上那一片营，像罩着暖光
-      const a = ramp(s, 0.4, 4), b = ramp(s, 2.6, 6); sky(1); far(104, 0.5); earth(108, '#231e34', SAND, 0.5); glow(92, 150, 130, 0.7 * b, '255,226,160'); camps(84, 138, 150, 30, 3, { k: 0.22, n: 5, lit: 0.4 + 0.6 * b }); mass(84, 178, 70, 8, 22, { r: 2.6, seed: 60 }); K.path([[196, 238], [196, 128], [372, 128], [372, 238]]); g.closePath(); fill('#392e3c'); ink(SAND, 1, 1.6); K.path([[188, 128], [188, 119], [380, 119], [380, 128]]); g.closePath(); fill('#54444c'); ink(SAND, 1, 1.4); glow(286, 180, 84, 0.85 * a, CORE); g.beginPath(); g.ellipse(296, 226, 56, 9, 0, 0, TAU); fill('#6a4a44'); ink(STRAW, 0.9, 1.2); bal(286, 212, 8.6, now); for (let n = 0; n < 20; n++) { const t = (now * 0.16 + RND[n]) % 1; ell(286 + (RND[n + 30] - 0.5) * 80, lerp(134, 206, t), 1.8, 1.8); fill(`rgba(${CORE},${a * Math.sin(Math.PI * t)})`); } for (const [x, y, c] of [[176, 250, MOAB], [150, 260, MIDIAN], [204, 262, MOAB]]) light(x, y, 4.6, c, 0.4); moonAt(328, 58, 11, 0.4);
-    },
-    home: ({ s, now }) => {
-      // 早晨，长老们带着原封不动的包往回走；巴兰留在门口
-      const q = ramp(s, 0.4, 6.6); sky(0.5); dawn(1); far(124, 0.6); earth(130, '#3a2f3c', SAND, 0.7); K.palm(376, 160, 0.6); home(310, 196, 1.2, { lit: 0.2, stair: 1 }); bal(262, 214, 8.6, now); const W = (t) => [lerp(216, 30, t), lerp(236, 160, t) + Math.sin(t * 5) * 9]; path(Array.from({ length: 30 }, (_, n) => W(n / 29))); ink(SAND, 0.5, 2.4); prints(W, q, MOAB, 1.2, 0.04); for (let n = 0; n < 5; n++) { const [x, y] = W(cl(q - n * 0.05 + 0.04)); light(x, y - 6 + (n % 2) * 8, lerp(6, 4, q), n % 2 ? MIDIAN : MOAB, 1); }
-    },
-    more: ({ s, now }) => {
-      // 更长的一队：更多首领，驮着箱笼
-      const q = ramp(s, 0, 6.2); sky(0.6); dawn(0.5); far(122, 0.6); earth(128, '#382e3c', SAND, 0.6); home(356, 170, 0.8, { lit: 1, stair: 1 }); bal(308, 190, 7.6, now); road(212, 250); const X = lerp(-190, 0, q); for (const [x, k] of [[60, 0.86], [146, 0.9], [232, 0.94]]) { M.donkey(X + x, 240, k, now * 4 * (q < 1 ? 1 : 0), 1); } for (let n = 0; n < 16; n++) one(X + 20 + n * 16.4 + (RND[n] - 0.5) * 6, 204 + RND[n + 40] * 10 + (n % 2) * 50, n % 4 === 3 ? MIDIAN : MOAB, 5 + (n % 3 === 0 ? 2 : 0), 1, now);
-    },
-    gold: ({ s, now }) => {
-      // 满满一屋金银摆在眼前；巴兰的光没有往里去，停在门外那一边
-      const a = ramp(s, 0.2, 3.6), b = ramp(s, 3.8, 6.4); room(now); glow(236, 200, 120, 0.6 * a, GOLD); for (let n = 0; n < 150; n++) { const u = RND[n + 400], h = 62 * (1 - Math.abs(u - 0.5) * 1.5), x = 140 + u * 184, y = 256 - RND[n + 560] * h, t = cl(a * 1.4 - RND[n] * 0.4); if (!t) continue; const sil = n % 3 === 0; fade(t, () => at(x, y - (1 - t) * 20, (RND[n + 700] - 0.5) * 1.4, () => { if (n % 7 === 0) { ell(0, 0, 6, 3); ink(sil ? '226,234,248' : '240,196,100', 1, 2); } else { path([[-6, 3], [-5, -2], [4, -3.4], [6, 2]]); g.closePath(); fill(sil ? '#8f9cb6' : '#b8893a'); ink(sil ? '236,242,255' : '255,226,150', 1, 0.9); } })); } for (const [x, y, h, c] of [[160, 236, 30, '#b8893a'], [300, 240, 36, '#8f9cb6'], [222, 200, 26, '#c8983e']]) fade(a, () => pot(x, y, h, 1, c)); bal(lerp(112, 44, b), lerp(246, 252, b), 9, now); if (b > 0) for (let n = 0; n < 16; n++) { const t = (now * 0.2 + RND[n]) % 1; ell(44 + (RND[n + 20] - 0.5) * 40, lerp(110, 244, t), 1.8, 1.8); fill(`rgba(${CORE},${b * Math.sin(Math.PI * t)})`); }
-    },
-    yes: ({ s, now }) => {
-      // 又一个夜里：光落在巴兰身上，门外的路一段段亮起来，光一路跟着
-      const a = ramp(s, 0.2, 2.6), b = ramp(s, 2.6, 6.4); sky(1); far(112, 0.5); earth(116, '#231e34', SAND, 0.5); moonAt(60, 54, 11, 0.7); home(310, 190, 1.24, { lit: 0.6, stair: 1 }); glow(262, 208, 80, 0.8 * a, CORE); const W = (t) => [lerp(244, 24, t), lerp(224, 148, t) + Math.sin(t * 5) * 14]; path(Array.from({ length: 40 }, (_, n) => W((n / 39) * b))); ink(CORE, 0.8 * b, 5); path(Array.from({ length: 40 }, (_, n) => W((n / 39) * b))); ink('110,84,70', b, 2); for (let n = 0; n < 34; n++) { const t = RND[n]; if (t > b) continue; const [x, y] = W(t), e = (now * 0.3 + RND[n + 40]) % 1; ell(x + (RND[n + 80] - 0.5) * 20, y - e * 30, 1.7, 1.7); fill(`rgba(${CORE},${Math.sin(Math.PI * e)})`); } bal(262, 214, 9, now); for (let n = 0; n < 18; n++) { const t = (now * 0.17 + RND[n]) % 1; ell(262 + (RND[n + 30] - 0.5) * 70, lerp(20, 206, t), 1.8, 1.8); fill(`rgba(${CORE},${a * Math.sin(Math.PI * t)})`); } for (const [x, y, c] of [[170, 250, MOAB], [146, 262, MIDIAN], [200, 262, MOAB], [118, 250, MOAB]]) light(x, y, 4.8, c, 0.5);
-    },
-    saddle: ({ s, now }) => {
-      // 早晨，鞍垫落到母驴背上；巴兰骑上去
-      const a = ramp(s, 0.4, 2.6), b = ramp(s, 3, 5.2); sky(0.4); dawn(1); far(118, 0.6); earth(124, '#3c313c', SAND, 0.7); home(354, 172, 0.9, { lit: 0.1 }); K.palm(40, 160, 0.6); ass(190, 256, 1.9, { saddle: a, nod: Math.sin(now * 0.9) * 0.04 }); bal(lerp(92, 188, b), lerp(220, 132, b) - Math.sin(b * Math.PI) * 20, 11, now); for (const [x, y, c] of [[328, 214, MOAB], [352, 226, MOAB], [372, 210, MIDIAN]]) light(x, y, 6, c, 1);
-    },
-    angel: ({ s, now }) => {
-      // 路上亮起一片光，旁边一把出鞘的剑；驴站住了，竖起耳朵，巴兰没有看见
-      const q = ramp(s, 0, 2.6), a = ramp(s, 1.8, 4.4); sky(0.9); dawn(0.3); far(122, 0.6); earth(128, '#332b3a', SAND, 0.6); road(214, 262); for (const x of [-50, 40, 128, 380, 460]) shrub(x, 200, 1); angel(322, 200, now, a); sword(272, 246, 1.05, 0.06, a); rider(lerp(20, 132, q), 250, 1.42, now, { t: now * 5, step: 1 - q, nod: lerp(0.06, -0.12, a) }); for (const [x, y] of [[-10, 236], [-34, 250]]) light(lerp(x - 60, x + 40, q), y, 5, PALE, 0.9);
-    },
-    field: ({ s, now }) => {
-      // 驴扭头离开大路，走进麦田；手杖打下来
-      const q = ramp(s, 0.4, 4.6), h = Math.max(0, Math.sin(Math.max(0, Math.min(s, 40) - 4.4) * 4)) * (s > 4.4 && s < 6.8 ? 1 : 0); sky(0.8); dawn(0.4); far(108, 0.6); g.fillStyle = '#4a4430'; g.fillRect(L, 112, R - L, 700); seg(L, 112, R, 112, SAND, 0.7, 1.2); road(120, 146); angel(330, 116, now, 0.9); sword(292, 146, 0.62, 0.06, 0.95); const X = lerp(210, 150, q), Y = lerp(146, 246, q), k = lerp(0.72, 1.4, q); for (let r = 0; r < 6; r++) { for (let n = 0; n < 18; n++) { const y = 168 + r * 20, x = L + 30 + n * 74 + (r % 2) * 36; if (Math.abs(x - X) < 58 * k && Math.abs(y - Y) < 24) continue; if (y < Y || r > 4) plant('wheat', x, y, 0.62 + r * 0.13, now); } } rider(X, Y, k, now, { t: now * 5, step: q < 1 ? 1 : 0, dir: -1, back: ramp(s, 4, 4.8) }); for (let r = 0; r < 6; r++) for (let n = 0; n < 18; n++) { const y = 168 + r * 20, x = L + 30 + n * 74 + (r % 2) * 36; if (y >= Y + 4 && r <= 4 && Math.abs(x - X) > 20) plant('wheat', x, y, 0.62 + r * 0.13, now); } if (s > 3.6) rod(X + 34 * k, Y - 58 * k, 46, lerp(0.5, -0.9, h));
-    },
-    wall: ({ s, now }) => {
-      // 两道石墙夹着窄路；驴往墙上挤过去，蹭落了石头
-      const q = ramp(s, 0.6, 3.8), h = s > 4.4 && s < 6.8 ? Math.max(0, Math.sin((s - 4.4) * 4)) : 0; sky(0.8); dawn(0.35); far(96, 0.5); g.fillStyle = '#2f4030'; g.fillRect(L, 100, R - L, 700); vineyard(L, 122, R - L, 2, now); wall(L, R, 190, 42); g.fillStyle = '#6a5446'; g.fillRect(L, 190, R - L, 62); for (let n = 0; n < 40; n++) { ell(L + RND[n + 500] * (R - L), 200 + RND[n + 540] * 46, 3, 1.2); fill('rgba(50,36,36,0.5)'); } angel(334, 176, now, 1); sword(284, 232, 0.96, 0.05, 1); const Y = lerp(246, 208, q); rider(lerp(70, 150, q), Y, 1.24, now, { t: now * 5, step: q < 1 ? 1 : 0, back: q }); if (q > 0.9) for (let n = 0; n < 9; n++) { const t = cl((s - 3.6) * 0.8 - RND[n] * 0.4); if (t > 0) { const x = 120 + RND[n + 7] * 60; path([[x - 4, 166 + t * t * 46], [x, 161 + t * t * 46], [x + 5, 167 + t * t * 46]]); g.closePath(); fill('#6a6076'); ink(PALE, 0.9, 0.8); } } if (s > 3.8) rod(104, 146, 42, lerp(-0.4, 0.9, h)); wall(L, R, 282, 30); vineyard(L + 20, 300, R - L, 1, now);
-    },
-    lie: ({ s, now }) => {
-      // 山岩夹得只剩一条缝；驴腿一屈，卧倒在地
-      const b = ramp(s, 1.6, 4), h = s > 4.4 && s < 7 ? Math.max(0, Math.sin((s - 4.4) * 4)) : 0; sky(1); dawn(0.2); g.fillStyle = '#1d1a2e'; g.fillRect(L, 100, R - L, 700); path([[L, -400], [60, -400], [84, 60], [58, 120], [92, 178], [64, 214], [L, 218]]); g.closePath(); fill('#3e3447'); ink(SAND, 0.9, 1.6); path([[R, -400], [372, -400], [340, 40], [372, 110], [344, 168], [380, 212], [R, 216]]); g.closePath(); fill('#3e3447'); ink(SAND, 0.9, 1.6); for (let n = 0; n < 14; n++) { const x = n % 2 ? 392 + RND[n] * 320 : -340 + RND[n] * 360, y = 10 + RND[n + 30] * 150; path([[x, y], [x + 12, y + 26], [x + 4, y + 50]]); ink(SAND, 0.35, 1); } g.fillStyle = '#5a483f'; path([[L, 214], [64, 212], [200, 206], [380, 210], [R, 214], [R, 700], [L, 700]]); g.closePath(); fill('#5a483f'); ink(SAND, 0.8, 1.3); angel(300, 122, now, 1); sword(252, 190, 0.9, 0.04, 1); rider(164, 262, 1.62, now, { lie: b, back: 0.7 * b, nod: 0.12 * b }); if (s > 3.4) rod(100, lerp(166, 198, b), 50, lerp(-0.5, 0.8, h));
-    },
-    speak: ({ s, now }) => {
-      // 驴抬起头，张开嘴，话从嘴里出来，向着巴兰
-      const a = ramp(s, 0.6, 2.4), m = a * (s < 7 ? 0.55 + 0.45 * Math.sin(Math.min(s, 40) * 6) : 0.75); sky(1); dawn(0.2); far(124, 0.4); earth(130, '#2f2736', SAND, 0.6); glow(238, 150, 120, 0.4 * a, CORE); ass(120, 288, 2.7, { lie: 1, gape: m, nod: -0.14 * a, back: 0 }); bal(340, 226, 12, now); rod(368, 250, 60, 0.1); for (let n = 0; n < 40; n++) { const t = (now * 0.36 + RND[n]) % 1; ell(lerp(262, 334, t) + (RND[n + 40] - 0.5) * 10, lerp(178, 222, t) - Math.sin(Math.PI * t) * 26 + (RND[n + 80] - 0.5) * 26 * t, 2.2, 2.2); fill(`rgba(255,236,196,${a * Math.sin(Math.PI * t)})`); }
-    },
-    angry: ({ s, now }) => {
-      // 巴兰的光冒火；他想要的剑只是个影子，手里没有
-      const a = ramp(s, 0.4, 3), b = ramp(s, 3.8, 6.2); sky(1); dawn(0.16); far(124, 0.4); earth(130, '#30242e', SAND, 0.6); glow(300, 190, 110, 0.55 * a, '255,110,70'); ass(104, 252, 1.7, { lie: 1, back: a }); bal(300, 206, lerp(10, 13, a), now); for (let n = 0; n < 34; n++) { const t = (now * 0.6 + RND[n]) % 1, z = RND[n + 40] * TAU; ell(300 + Math.cos(z) * (14 + t * 44), 206 + Math.sin(z) * (12 + t * 32) - t * 14, 2, 2); fill(`rgba(255,130,80,${a * (1 - t)})`); } g.save(); g.setLineDash([4, 4]); at(356, 236, 0.05, () => { path([[-5.4, -14], [-5, -56], [0, -84], [5, -56], [5.4, -14]]); g.closePath(); ink('255,170,130', 0.9 * a * (1 - 0.75 * b), 1.4); seg(0, -14, 0, 0, '255,170,130', 0.9 * a * (1 - 0.75 * b), 1.4); }); g.restore(); rod(250, 246, 58, -0.12);
-    },
-    years: ({ s, now }) => {
-      // 同一头驴驮着同一个人，日头月亮轮着过去，一路走到今天
-      const q = cl(s / 7.4), T = q * 3, d = 0.5 + 0.5 * Math.cos(T * TAU); sky(1 - 0.6 * d); dawn(0.7 * d); const u = (T % 1), X = lerp(60, 340, (u + 0.5) % 1), Y = 70 - Math.sin(((u + 0.5) % 1) * Math.PI) * 30; if (d > 0.4) { glow(X, Y, 50, 0.7, '255,214,140'); ell(X, Y, 11, 11); fill('#ffe0a0'); } else moonAt(lerp(60, 340, u), 70 - Math.sin(u * Math.PI) * 30, 10, 0.7); at(-((q * 420) % 220), 0, 0, () => { for (let m = -2; m < 7; m++) mount(m * 220, 132, 120, 40, '#26253f'); }); earth(130, '#392f3c', SAND, 0.6); road(206, 262); for (let n = 0; n < 30; n++) { const x = 116 - n * 17 - ((q * 300) % 17); seg(x, 246 + (n % 2) * 8, x + 5, 246 + (n % 2) * 8, '40,28,30', 0.9, 2.4); } rider(200, 250, 1.5, now, { t: s * 5, step: q < 1 ? 1 : 0, nod: Math.sin(Math.min(s, 40) * 2.4) * 0.03 });
-    },
-    eyes: ({ s, now }) => {
-      // 眼前的黑一下子散开，光和剑就站在路上；巴兰的光低下去，贴到地上
-      const a = ramp(s, 0.8, 2.8), b = ramp(s, 3, 5); sky(1); dawn(0.16); far(120, 0.5); earth(126, '#2e2636', SAND, 0.6); road(210, 268); angel(300, 160, now, a); sword(238, 236, 1.25, 0.05, a); ass(66, 258, 1.36, { lie: 1 }); bal(162, lerp(196, 258, b), 9.4, now); if (a < 1) { g.save(); g.globalAlpha = 0.8 * (1 - a); const F = g.createLinearGradient(150, 0, 300, 0); F.addColorStop(0, 'rgba(7,9,20,0)'); F.addColorStop(1, 'rgba(7,9,20,1)'); g.fillStyle = F; g.fillRect(150, -400, R, 1100); g.restore(); }
-    },
-    three: ({ s, now }) => {
-      // 从高处看这条路：三处亮光挡着，驴的脚印三次绕开
-      const q = ramp(s, 0.2, 7); sky(0.2); g.fillStyle = '#3f3638'; g.fillRect(L, -300, R - L, 1000); path([[L, 166], [40, 160], [200, 168], [360, 158], [R, 166], [R, 196], [360, 190], [200, 198], [40, 190], [L, 198]]); g.closePath(); fill('#7a604e'); ink(STRAW, 0.7, 1.2); for (let r = 0; r < 4; r++) for (let n = 0; n < 5; n++) plant('wheat', 30 + n * 22 + (r % 2) * 9, 220 + r * 18, 0.5, now); wall(150, 262, 150, 14); wall(150, 262, 214, 14); for (let n = 0; n < 3; n++) { plant('vine', 168 + n * 38, 134, 0.42, now); plant('vine', 168 + n * 38, 244, 0.42, now); } path([[290, 60], [330, 90], [316, 130], [340, 158], [L + 1200, 158], [L + 1200, 60]]); g.closePath(); fill('#4a3c4c'); ink(SAND, 0.8, 1.2); path([[290, 280], [326, 250], [312, 220], [340, 190], [L + 1200, 190], [L + 1200, 280]]); g.closePath(); fill('#4a3c4c'); ink(SAND, 0.8, 1.2); for (const [n, [x, k]] of [[110, 0], [236, 1], [352, 2]].entries()) { const a = ramp(q, n * 0.3, n * 0.3 + 0.16); glow(x, 178, 56, 0.8 * a, ANGEL); light(x, 176, 7, ANGEL, a); sword(x + 17, 194, 0.36, 0.05, a); } const W = (t) => { const p = [[-30, 180], [40, 178], [64, 206], [96, 218], [130, 190], [170, 178], [204, 158], [250, 156], [276, 174], [312, 178]], m = cl(t) * 9, i = Math.min(8, Math.floor(m)), f = m - i; return [lerp(p[i][0], p[i + 1][0], f), lerp(p[i][1], p[i + 1][1], f)]; }; for (let n = 0; n < 60; n++) { const t = n / 60; if (t > q) break; const [x, y] = W(t); ell(x, y + (n % 2 ? 2.6 : -2.6), 2.4, 1.5); fill('#241a1e'); } const [x, y] = W(q); ass(x, y + 7, 0.6, { t: now * 5, step: q < 1 ? 1 : 0, lie: ramp(q, 0.94, 1) }); bal(x, y - lerp(33, 20, ramp(q, 0.94, 1)), 5.4, now);
-    },
-    sorry: ({ s, now }) => {
-      // 巴兰的光低低地在亮光前；身后回家的路隐隐亮着
-      const a = ramp(s, 1, 5.6); sky(1); dawn(0.2); far(120, 0.5); earth(126, '#2e2636', SAND, 0.6); road(210, 268); const W = (t) => [lerp(132, -60, t), 240 - t * 6]; for (let n = 0; n < 14; n++) { const t = n / 13, k = ramp(a, t * 0.7, t * 0.7 + 0.3), [x, y] = W(t); ell(x, y + (n % 2 ? 6 : -4), 5, 2.4); fill(`rgba(255,220,160,${0.85 * k})`); } angel(310, 164, now, 1); sword(252, 236, 1.2, 0.05, 1); bal(196, 256, 9 - a, now); ass(74, 218, 1.02, { dir: a > 0.5 ? -1 : 1, nod: 0.1 }); for (let n = 0; n < 14; n++) { const t = (now * 0.3 + RND[n]) % 1; ell(lerp(200, 296, t), lerp(250, 176, t) - Math.sin(Math.PI * t) * 10, 1.9, 1.9); fill(`rgba(${BALAAM},${a * Math.sin(Math.PI * t)})`); }
-    },
-    go: ({ s, now }) => {
-      // 亮光让开了路，剑尖垂下；巴兰骑着驴往前走，一小团话的光跟在他上头
-      const a = ramp(s, 0, 2.6), q = ramp(s, 1.8, 7); sky(0.7); dawn(0.5); far(120, 0.6); earth(126, '#362c3a', SAND, 0.6); road(210, 264); const e = 1 - 0.45 * q; angel(lerp(300, 356, a), lerp(170, 92, a), now, e); sword(lerp(246, 316, a), lerp(236, 66, a), 0.95, lerp(0.05, 2.7, a), e); const X = lerp(40, 236, q); for (const [x, y, c] of [[64, 206, MOAB], [92, 222, MOAB], [120, 208, MIDIAN], [80, 250, MOAB]]) light(X + x, y, 5.4, c, 1); rider(X, 254, 1.4, now, { t: now * 5, step: q < 1 ? 1 : 0 }); glow(X - 2, 122, 40, 0.7 * a, CORE); for (let n = 0; n < 12; n++) { const z = (now * 0.25 + RND[n]) % 1; ell(X - 2 + (RND[n + 20] - 0.5) * 34 * (1 - z), lerp(92, 146, z), 1.9, 1.9); fill(`rgba(${CORE},${a * Math.sin(Math.PI * z)})`); }
-    },
-    meet: ({ s, now }) => {
-      // 边界的城，城外是深谷；巴勒出来迎接，巴兰骑驴到了
-      const q = ramp(s, 0, 4), b = ramp(s, 3.6, 6); land(116, 0.5); town(296, 158, 0.86, { c: '#2c4a50', l: MOAB, now }); path([[L, 150], [-60, 146], [16, 156], [40, 190], [26, 230], [60, 320], [L, 320]]); g.closePath(); fill('#171426'); ink(SAND, 1, 1.5); river([[L, 262], [-140, 250, -60, 268], [-20, 290, 0, 330]], 12, now); for (let n = 0; n < 5; n++) { path([[-160 + n * 34, 152], [-150 + n * 36, 200], [-166 + n * 40, 240]]); ink(SAND, 0.3, 1); } balak(lerp(330, 254, q), 216, now); for (const [x, y] of [[36, -14], [58, 8], [74, -16], [92, 6]]) light(lerp(330, 254, q) + x, 212 + y, 5, MOAB, 1); rider(lerp(-10, 120, q), 256, 1.3, now, { t: now * 5, step: q < 1 ? 1 : 0 }); if (b > 0) { glow(120, 150, 46, 0.7 * b, CORE); words(140, 168, 238, 208, now, CORE, b, 18, 14); }
-    },
-    feast: ({ s, now }) => {
-      // 牛羊牵来；火上煮着，一份份分到各人面前
-      const a = ramp(s, 0, 2.4), b = ramp(s, 2.8, 6.4); sky(0.9); dawn(0.4); far(116, 0.5); earth(122, '#32283a', SAND, 0.6); town(330, 146, 0.6, { c: '#2c4a50', l: MOAB, now }); if (b < 1) fade(1 - cl(b * 2.4), () => { ox(lerp(-60, 74, a), 196, 0.86, now * 4 * (1 - a)); sheep(lerp(-100, 26, a), 214, 0.8, now * 5 * (1 - a)); sheep(lerp(-50, 124, a), 212, 0.8, now * 5 * (1 - a)); }); fire(200, 216, 1.2, now, 0.5 + 0.5 * a); for (let n = 0; n < 3; n++) rock(180 + n * 20, 220, 9, 7); pot(200, 208, 34, 1); for (const [n, [x, y, c, r]] of [[96, 246, BALAAM, 9.4], [300, 244, MOAB, 11], [150, 262, MOAB, 6], [206, 268, MIDIAN, 6], [256, 262, MOAB, 6], [348, 258, MOAB, 6]].entries()) { one(x, y - 10, c, r, 1, now); const t = ramp(b, n * 0.12, n * 0.12 + 0.4); if (t > 0) { const X = lerp(200, x + 20, t), Y = lerp(196, y + 8, t) - Math.sin(t * Math.PI) * 22; shape([[X - 11, Y - 5], [X - 8, Y + 3, X, Y + 3], [X + 8, Y + 3, X + 11, Y - 5]]); g.closePath(); fill('#7a4f3c'); ink(STRAW, 1, 1.1); shape([[X - 7, Y - 5], [X - 4, Y - 10, X + 1, Y - 9], [X + 7, Y - 9, X + 7, Y - 5]]); g.closePath(); fill('#9a5a46'); ink('240,190,160', 1, 1); } } circlet(334, 268, 1);
-    },
-    height: ({ s, now }) => {
-      // 清早上了高处，山头立着几根石柱；山下远远露出营地的一边
-      const q = ramp(s, 0, 4), b = ramp(s, 3.4, 7); sky(0.4); dawn(1); far(100, 0.5); g.fillStyle = '#4a4246'; g.fillRect(L, 102, R - L, 700); glow(356, 110, 150, 0.6, '255,206,140'); river([[L, 116], [-100, 110, 60, 118], [220, 126, 420, 114], [600, 108, R, 118]], 5, now); camps(420, 138, 330, 34, 4, { k: 0.2, n: 11, lit: 0.9, a: 0.25 + 0.75 * b }); ledge([[L, 170], [-60, 160, 60, 172], [150, 178, 190, 196], [230, 216, 250, 246], [270, 270, 300, 330]]); for (const [n, [x, y, h, w, t]] of [[-60, 172, 54, 12, -0.05], [34, 180, 66, 13, 0.06], [80, 184, 42, 15, -0.09], [-120, 172, 40, 12, 0.08]].entries()) at(x, y, t, () => { path([[-w, 2], [-w * 1.15, -h * 0.35], [-w * 0.7, -h * 0.62], [-w * 0.8, -h * 0.86], [-w * 0.1, -h * (1 + RND[n] * 0.1)], [w * 0.5, -h * 0.84], [w * 0.62, -h * 0.5], [w * 1.1, -h * 0.28], [w * 0.95, 2]]); g.closePath(); fill('#5a5066'); ink(PALE, 0.9, 1.3); path([[-w * 0.4, -h * 0.8], [0, -h * 0.5], [-w * 0.3, -h * 0.2]]); ink(PALE, 0.45, 0.9); path([[w * 0.2, -h * 0.84], [w * 0.1, -h * 0.55], [w * 0.5, -h * 0.3]]); ink(PALE, 0.35, 0.8); }); balak(lerp(-20, 108, q), 216, now, 1, -1); bal(lerp(20, 168, q), 210, 9, now); for (const [x, y] of [[50, 240], [80, 254], [20, 250]]) light(lerp(x - 90, x, q), y, 5, MOAB, 1);
-    },
-  };
+  const S = bibleStage(K, MORE), { poly, limb, box, oval, glow, fade, put, lens, person, cam, flat, ridge, sky, above, tent, rock, bush, camel, oil, blaze, staff, wash, house, wheat, rain, palm } = S, { g } = K;
+  const grit = (y, c = 'rgba(90,60,40,.2)') => { for (let n = 0; n < 44; n++) { const x = -420 + RN[n] * 1240, t = y + 6 + RN[n + 50] * 80; limb([[x, t], [x + 10 + RN[n + 90] * 12, t]], c, 1.8); } };
+  /** 巴兰的母驴，头朝右，蹄子在 y。ears 耳朵竖起来，head 低头（负的是抬头），lie 趴下，talk 嘴一张一合，saddle 鞍子 */
+  const jenny = (x, y, k, now, { face = 1, go = 0, ears = 0, head = 0, lie = 0, talk = 0, saddle = 1 } = {}) => put(x, y, k, () => {
+    const c = '#a3948c', d = '#7d6f69', m = '#d9cdc2', dr = lie * 20, st = (u, q, col, o) => { const w = go ? Math.sin(now * 5 + o) * 7 : 0; if (lie > 0.5) limb(u < 0 ? [[u, -14], [u - 5, -4], [u + 12, -2.5]] : [[u, -14], [u + 13, -4], [u + 1, -2.5]], col, 5); else { limb([[u, -26 + dr], [u + w * 0.4 + lie * 5, -13 + dr * 0.5], [u + w, -1]], col, 5); limb([[u + w, -2], [u + w + 2.4, -1]], '#4a3f3c', 4.4); } };
+    st(-17, 0, d, 0); st(13, 0, d, Math.PI); limb([[-22, -36 + dr], [-29, -24 + dr + Math.sin(now * 2) * 1.5], [-28, -15 + dr]], d, 2.4); oval(-28, -14 + dr, 2.4, 4, '#4a3f3c'); st(-12, 0, c, Math.PI + 0.7); st(18, 0, c, 0.7);
+    oval(0, -33 + dr, 23, 11.4, c); oval(1, -26 + dr, 17, 4.6, m);
+    const hx = 26 + head * 5, hy = -55 + dr + head * 18; poly([[7, -41 + dr], [hx - 5, hy - 4], [hx + 5, hy + 3], [23, -27 + dr]], c); limb([[8, -43 + dr], [hx - 5, hy - 5]], '#5a4e4a', 3.4);
+    put(hx, hy, 1, () => { limb([[-3, -4], [lerp(-13, -7, ears), lerp(-15, -21, ears)]], d, 4); limb([[1, -4], [lerp(-7, 1, ears), lerp(-18, -22, ears)]], c, 4.4); limb([[1, -4], [lerp(-6, 1, ears), lerp(-15, -18, ears)]], '#d9b8a8', 1.6); const j = talk ? 0.32 * Math.abs(Math.sin(now * 5.2)) * talk : 0; put(2, 3, 1, () => limb([[0, 0], [9, 7]], d, 4.4), j * 1.7 + 0.12); limb([[0, 0], [12, 7]], c, 8.4); oval(12.4, 7, 4.8, 4, m, 0.5); oval(14, 5.6, 0.9, 0.8, '#4a3f3c'); oval(4, -0.4, 1.5, 1.8, '#241c1c'); oval(4.5, -1, 0.5, 0.5, '#fff'); limb([[4, -5.4], [9, 6]], '#8c4f7a', 1.5); }, head * 0.5);
+    if (saddle) { poly([[-13, -44 + dr], [11, -44 + dr], [14, -29 + dr], [-16, -29 + dr]], '#6f5a9a'); limb([[-16, -29 + dr], [14, -29 + dr]], '#e9c27a', 2); limb([[-1, -29 + dr], [0, -22 + dr]], '#5a3a2a', 2.6); }
+  }, 0, face);
+  /** 骑着母驴的巴兰。hit 正在打它；sore 弯腰去摸脚；sway 晃；其余给母驴 */
+  const riding = (x, y, now, { k = 1.3, face = 1, hit = 0, sore = 0, sway = 0, lie = 0, nod = 0, ...o } = {}) => { jenny(x, y, k, now, { face, lie, ...o }); put(x - 3 * face, y - (44 - lie * 20) * k + 36 - (o.go ? Math.abs(Math.sin(now * 5)) * 1.6 : 0), 1, () => { const h = hit ? Math.pow(0.5 + 0.5 * Math.sin(now * 5), 0.8) : 0, hand = [lerp(2, 6, h), lerp(-56, -104, h)], an = lerp(2.5, 4.1, h);
+      if (hit) limb([[hand[0] - Math.cos(an) * 8, hand[1] - Math.sin(an) * 8], [hand[0] + Math.cos(an) * 52, hand[1] + Math.sin(an) * 52]], '#7a4c2c', 3.4);
+      person('balaam', 0, 0, { sit: 1, seat: 36, lean: sore * 0.75 + Math.sin(now * 4) * 0.16 * sway - hit * 0.05, nod: nod + hit * 0.25 + sore * 0.2, h1: hit ? hand : sore ? [24, -16] : [23, -48], h2: [20, -46] }); if (!hit) limb([[23, -48], [30, -50]], '#7a4c2c', 2.4); }, 0, face); };
+  /** 站在路上的使者：只有光，和一道刀一样的亮。不是人的样子。(x, y) 是地上；a 有多亮；dir 刀尖朝哪边 */
+  const presence = (x, y, a, now, dir = -1, len = 1) => { if (a <= 0.01) return; const w = 1 + 0.04 * Math.sin(now * 1.7); glow(x, y - 70, 210, 0.55 * a, '255,236,180'); g.save(); g.translate(x, y - 66); g.scale(0.36 * w, 1.05); glow(0, 0, 118, 0.95 * a, '255,248,222'); glow(0, 0, 70, 0.9 * a, '255,255,246'); g.restore(); g.save(); g.translate(x, y); g.scale(1, 0.2); glow(0, 0, 90, 0.7 * a, '255,240,190'); g.restore();
+    for (let n = 0; n < 14; n++) { const u = fr(RN[n] + now * 0.07); oval(x + (RN[n + 20] - 0.5) * 66, y - u * 150, 1.5, 1.5, `rgba(255,250,224,${0.8 * a * Math.sin(Math.PI * u)})`); }
+    const s = 0.8 + 0.2 * Math.sin(now * 2.6); fade(a, () => put(x + dir * 12 * len, y - 74, len, () => { glow(28, 0, 44, 0.55 * s, '255,255,240'); poly([[-4, -4.6], [62, -3.8], [82, 0], [62, 3.8], [-4, 4.6]], '#c99a4a'); poly([[-4, -3.6], [61, -2.9], [78, 0], [61, 2.9], [-4, 3.6]], '#fffdf2'); limb([[0, 0], [66, 0]], `rgba(190,150,80,${0.6 + 0.3 * s})`, 1.2); limb([[-6, -13], [-6, 13]], '#d99a3e', 5); limb([[-8, 0], [-24, 0]], '#a8713f', 5); oval(-26, 0, 4.4, 4.4, '#e9b44c'); }, dir * -0.12, dir)); };
+  const crags = (pts, c, d) => { poly(pts, c); if (d) poly(d[0], d[1]); };
+  /** 山下平原上的一大片帐篷，越远越小 */
+  const camp = (now, y = 224, x1 = 230, lit = 0) => { for (let r = 0; r < 7; r++) { const k = 0.1 + r * 0.032, step = 160 * k + 6; for (let x = -620 + (r % 2) * step * 0.5, i = 0; x < x1 + r * 6; x += step, i++) tent(x + RN[(r * 31 + i) % 300] * 5, y + r * r * 1.5 + r * 3, k, lit, ['#5b4450', '#6e4a4c', '#4c4058'][(i + r) % 3], '#3d3038'); } };
+  const pinnacle = (c, d, x = 190) => { poly([[x - 60, 440], [x - 14, 320], [x + 10, 262], [x + 30, 244], [x + 200, 238], [1900, 230], [1900, 1100], [x - 120, 1100]], c); poly([[x - 60, 440], [x - 14, 320], [x + 10, 262], [x + 30, 244], [x + 26, 280], [x + 10, 350], [x - 6, 440]], d); };
+
+  const mount = ({ now, p }) => { const v = cam(p, now); sky('dusk', v, now, { sun: [90, 140, 15], hills: ['#8c5068', '#704058'], y: 196 }); lens(v, 0.6, () => { flat(208, '#a8705a'); poly([[-900, 214], [60, 210], [170, 214], [400, 210], [400, 216], [170, 221], [60, 217], [-900, 222]], '#d9a08a'); camp(now, 226, 330); }); lens(v, 1, () => { pinnacle('#7d4a48', '#5c343c'); const c = p.count, w = Math.sin(now * 2.2); person('balak', 268, 242, { face: -1, lean: 0.06, nod: 0.05, h1: [lerp(10, 36 + w * 3, c), lerp(-42, -64 + w * 5, c)], h2: c > 0.5 ? undefined : [12, -46], breath: Math.sin(now * 2) * 0.8 }); person('prince', 344, 240, { face: -1, nod: 0.1 }); }); };
+
+  /** 牛，头朝左，低头舔草 */
+  const ox = (x, y, k, now) => put(x, y, k, () => { const c = '#8a4f34', d = '#6b3a28', t = Math.sin(now * 2.4); for (const u of [-26, 24]) limb([[u + 5, -34], [u + 5, -2]], d, 7); limb([[40, -52], [48, -34], [46, -14 + t * 2]], d, 3); oval(0, -46, 40, 19, c); for (const u of [-26, 24]) limb([[u, -34], [u, -2]], c, 7.6); poly([[-22, -60], [-44, -46], [-56, -22], [-42, -18], [-20, -34]], c); put(-50, -20 + t * 1.5, 1, () => { limb([[2, 0], [-10, 11]], c, 13); oval(-12, 12, 7, 5.6, '#d9b8a0', -0.7); limb([[4, -8], [-2, -18], [6, -24]], '#efe2c4', 3.4); limb([[8, -4], [17, -8]], d, 4.6); oval(-4, -1, 1.5, 1.7, '#1d1518'); limb([[-13, 16], [-17 - t * 3, 20], [-22 - t * 4, 17]], '#d9707a', 3); }); });
+  const field = ({ now, p }) => { const v = cam(p, now); sky('day', v, now, { sun: [80, 40, 14], hills: ['#8fa07a', '#7a8f62'] }); lens(v, 1, () => { flat(218, '#8fa65c'); const bare = p.eat; oval(lerp(300, 270, bare), 258, 60 + bare * 60, 11 + bare * 4, '#c9a878'); for (let n = 0; n < 380; n++) { const x = -330 + (n * 37) % 1070, y = 226 + RN[n] * 66, u = Math.hypot((x - lerp(300, 270, bare)) / (60 + bare * 60), (y - 258) / (12 + bare * 4)); if (u < 1) continue; const w = Math.sin(now * 1.6 + x * 0.05) * 2; limb([[x, y], [x + w, y - 9 - RN[(n + 60) % 500] * 6]], n % 2 ? '#6f8f42' : '#a9be6a', 2); } ox(lerp(330, 300, bare), 256, 1, now); for (const [w, x, f, o] of [['moabite', 70, 1, { h1: [28, -62 + Math.sin(now * 2.4) * 4] }], ['prince', 34, 1, {}], ['midianite', 140, -1, { nod: 0.12 }], ['elder', 178, -1, { h1: [12, -78] }]]) person(w, x, 254, { face: f, ...o }); }); };
+
+  const hall = ({ now, p }) => { const v = cam(p, now); wash(['#5a3a3c', '#8a5a48'], -60, 240); lens(v, 0.8, () => { box(60, 60, 74, 90, '#e8a878'); poly([[60, 150], [60, 126], [90, 118], [134, 130], [134, 150]], '#8c5a5c'); limb([[97, 60], [97, 150]], '#4a2e30', 5); for (const x of [-150, 6, 180, 366, 520]) { box(x, 20, 22, 220, '#7a4a42'); box(x - 5, 20, 32, 9, '#e0b060'); } }); lens(v, 1, () => { flat(236, '#a8765a'); for (let n = 0; n < 14; n++) limb([[-420 + n * 80, 236], [-520 + n * 96, 330]], 'rgba(90,50,44,.3)', 2); poly([[250, 252], [258, 238], [386, 238], [398, 252]], '#8c5444'); box(318, 170, 36, 68, '#6b3440', 4); limb([[318, 172], [354, 172]], '#f0b451', 4); box(300, 212, 40, 28, '#7a3f4a', 3); const gd = p.gold; person('balak', 314, 240, { face: -1, sit: 1, seat: 28, lean: lerp(0.02, 0.12, p.back), nod: gd > 0.5 ? 0 : 0.28, h1: gd > 0.5 ? [36, -72] : [22, -70], h2: [18, -44] });
+      if (p.back > 0.3) { person('moabite', 160, 252, { nod: 0.25, h1: [22, -52] }); person('midianite', 118, 252, { nod: 0.3 }); } else if (gd > 0.02) { for (const [w, x] of [['prince', 150], ['prince2', 112], ['moabite', 74], ['midianite', 36]]) person(w, x, 252, { nod: 0.05 }); }
+      if (gd > 0.02) { const o = cl(gd * 1.3); put(222, 254, 1, () => { glow(0, -28, 74 * o, 0.7 * o); poly([[-28, -24], [28, -24], [28, -24 - 24 * o], [-28, -24 - 24 * o]], '#6b4030'); for (let n = 0; n < 26; n++) oval(-23 + (n * 11) % 47, -23 - RN[n] * 9 * o, 4, 3, n % 3 ? '#f0b84a' : '#e6e6e0'); box(-28, -24, 56, 24, '#8a5538', 2); limb([[-28, -14], [28, -14]], '#e0b060', 3); box(-4, -20, 8, 9, '#e0b060', 1); }); } }); };
+
+  const camels = ({ now, p }) => { const v = cam(p, now); sky('dawn', v, now, { sun: [310, 126, 15], hills: ['#c08a80', '#a87468'] }); lens(v, 1, () => { flat(224, '#d6a878'); for (let n = 0; n < 24; n++) { const x = -500 + fr(RN[n] - now * 0.025) * 1400; limb([[x, 232 + RN[n + 50] * 60], [x + 18, 232 + RN[n + 50] * 60]], 'rgba(120,70,40,.25)', 2); } for (const [x, w] of [[90, 'midianite'], [208, 'moabite'], [326, 'prince']]) { camel(x, 256, 1.05, now + x, { go: 1 }); poly([[x - 24, 188], [x + 18, 188], [x + 22, 212], [x - 28, 212]], x === 208 ? '#4f7a6a' : '#b8433a'); person(w, x - 4, 190 + 8, { sit: 1, seat: 30, h1: [24, -44] }); limb([[x + 20, 154], [x + 60, 170]], '#7a4c2c', 1.4); } S.dust(258, now, 0.14); }); };
+
+  const gate = ({ now, p }) => { const v = cam(p, now), m = p.many; sky(m > 0.5 ? 'dusk' : 'day', v, now, { sun: [70, m > 0.5 ? 140 : 56, 14], hills: m > 0.5 ? ['#8c5068', '#704058'] : ['#9aa88a', '#84946e'] }); lens(v, 0.7, () => { flat(212, m > 0.5 ? '#a8745a' : '#c2b078'); poly([[-900, 216], [900, 214], [900, 230], [-900, 232]], m > 0.5 ? '#d08a78' : '#6fb0c4'); for (let n = 0; n < 9; n++) limb([[-300 + n * 90 + fr(now * 0.05) * 60, 222], [-280 + n * 90 + fr(now * 0.05) * 60, 222]], 'rgba(255,255,255,.4)', 1.6); palm(20, 216, 0.55, now); palm(-60, 216, 0.7, now + 2); }); lens(v, 1, () => { flat(236, m > 0.5 ? '#a87458' : '#d6b07a'); grit(238); box(286, 90, 260, 158, '#d8bd92'); box(278, 82, 276, 12, '#b99b70'); box(292, 146, 44, 102, '#4a352c', 3); box(430, 120, 24, 26, '#4a352c', 2); limb([[372, 248], [372, 200]], '#7a5030', 4); jenny(404, 252, 1.2, now, { face: -1, saddle: 0, head: 0.4 + 0.25 * Math.sin(now * 1.7), ears: 0.3 }); poly([[352, 256], [360, 244], [392, 244], [398, 256]], '#d8b45a');
+      const bye = p.go; if (m > 0.5) for (const [w, x] of [['moabite', -14], ['man2', 20], ['prince2', 54]]) person(w, x, 252, { nod: 0.05 }); const A = m > 0.5 ? ['prince', 'prince2'] : ['moabite', 'midianite']; person(A[1], 100, 252, { nod: 0.1 }); person(A[0], 150, 254, { lean: 0.1 + p.open * 0.16, nod: 0.15, h1: [30, lerp(-56, -36, p.open)], h2: [27, lerp(-54, -34, p.open)] }); void bye;
+      const o = p.open; put(200, 256, 1, () => { if (o > 0.05) { glow(0, -8, 40 * o, 0.7 * o); poly([[-32 * o - 8, 0], [-18 - 8 * o, -5], [18 + 8 * o, -5], [32 * o + 8, 0], [0, 4]], '#a8433f'); for (let n = 0; n < (m > 0.5 ? 26 : 12); n++) oval(-16 + (n * 7) % 33, -5 - RN[n + 4] * (m > 0.5 ? 14 : 6) * o, 4, 3, n % 3 ? '#f0b84a' : '#e6e6e0'); } if (o < 0.95) fade(1 - o, () => { oval(0, -10, 13, 11, '#a8433f'); limb([[-4, -20], [4, -20]], '#e0b060', 3); }); });
+      const no = p.no; person('balaam', 268, 252, { face: -1, nod: lerp(0.2 * o, -0.06, no), h1: [lerp(8, 34, no), lerp(-42, -76, no)], h2: undefined, breath: Math.sin(now * 1.6) * 0.7 }); }); };
+
+  const room = ({ now, p }) => { const v = cam(p, now); wash(['#17162c', '#2c2844'], -60, 240); lens(v, 0.9, () => { box(300, 70, 50, 56, '#2a3a6a'); for (let n = 0; n < 8; n++) oval(304 + RN[n] * 42, 74 + RN[n + 9] * 46, 1, 1, '#f1ecd8'); limb([[325, 70], [325, 126]], '#1d1a30', 3); }); lens(v, 1, () => { flat(236, '#3f3450'); oil(112, 240, 1.3, now, 1 - p.beam * 0.5); box(90, 238, 44, 14, '#5a4048', 2); above(214, 226, p.beam, now); poly([[158, 254], [164, 240], [290, 240], [300, 254]], '#6f5a7a'); limb([[162, 247], [296, 247]], '#c9a878', 2); person('balaam', 214, 250, { face: 1, sit: 1, seat: 14, lean: 0.08, nod: lerp(0.28, -0.3, Math.max(p.beam * 0.9, p.up * 0.6)), h1: [lerp(22, 30, p.up), lerp(-26, -52, p.up)], h2: [18, -22], breath: Math.sin(now * 1.5) * 0.8 }); limb([[330, 252], [352, 150]], '#7a4c2c', 3.4); }); };
+
+  const saddleUp = ({ now, p }) => { const v = cam(p, now); sky('dawn', v, now, { sun: [90, 150, 14], hills: ['#a8788a', '#8c6274'] }); lens(v, 1, () => { flat(222, '#b98a6e'); grit(228); box(310, 90, 260, 158, '#c4a07c'); box(302, 82, 276, 12, '#a38262'); jenny(214, 254, 1.45, now, { ears: 0.25, head: 0.1 + Math.sin(now * 1.2) * 0.06 }); const u = p.pull * (0.5 + 0.5 * Math.sin(now * 2.4)); person('balaam', 178, 262, { lean: 0.26 - u * 0.16, nod: 0.3, h1: [32 - u * 5, -36 - u * 9], h2: [29 - u * 5, -40 - u * 9] }); limb([[210 - u * 5, 226 - u * 9], [214, 222]], '#5a3a2a', 3); person('boy1', 78, 252, { h1: [16, -40] }); }); };
+
+  const way = ({ now, p }) => { const v = cam(p, now); sky('noon', v, now, { sun: [140, 24, 14], hills: ['#b5a07a', '#a08a62'] }); const go = p.light < 0.5 && !p.hit ? 1 : 0, t = p.turn, x = p.x + t * 14, y = lerp(262, 240, t);
+    lens(v, 1, () => { flat(214, '#c9a85a'); wheat(-460, 940, 222, 22, now); wheat(-460, 940, 232, 25, now + 1); if (t < 0.25) wheat(-460, 940, 243, 24, now + 2); poly([[-1500, 248], [1900, 248], [1900, 282], [-1500, 282]], '#e2c490'); limb([[-1500, 248], [1900, 248]], '#c2a26c', 2); for (let n = 0; n < 24; n++) { const q = -420 + RN[n] * 1100; limb([[q, 254 + RN[n + 40] * 24], [q + 14, 254 + RN[n + 40] * 24]], 'rgba(120,80,50,.24)', 1.8); } box(-1500, 282, 3400, 800, '#b8984e');
+      for (const [cx, w] of [[470, 'prince'], [572, 'prince2']]) { const back = p.hit > 0.3 || t > 0.5; camel(cx, 262, 0.95, now + cx, { go: back ? 0 : 1 }); poly([[cx - 22, 200], [cx + 16, 200], [cx + 20, 222], [cx - 25, 222]], '#8c3f5a'); person(w, cx - 4, 208, { face: back ? -1 : 1, sit: 1, seat: 30 }); }
+      person('boy2', x - 104, 264, { step: go ? now * 5 : null, h1: t > 0.5 ? [26, -76] : undefined }); person('boy1', x - 70, 262, { step: go ? now * 5 + 2 : null }); presence(340, 266, p.light, now); riding(x, y, now, { go: go || t > 0.1 ? 1 : 0, ears: p.ears, hit: p.hit > 0.4 ? p.hit : 0, sway: p.sway, head: -0.15 * p.ears });
+      if (t >= 0.25) { wheat(-460, x - 60, 243, 24, now + 2); wheat(x - 60, x + 66, 248, 9, now + 2); wheat(x + 66, 940, 243, 24, now + 2); } wheat(-460, 940, 304, 26, now + 3); }); };
+
+  const vine = (x, y, k, n) => put(x, y, k, () => { limb([[0, 6], [2, -20]], '#6b452c', 3.4); for (const [u, w, r] of [[-14, -18, 11], [12, -20, 12], [0, -30, 12]]) oval(u, w, r, r * 0.8, (n + u) % 2 ? '#5f8a4a' : '#4c743c'); for (let q = 0; q < 5; q++) oval(6 + (q % 3) * 4, -12 + Math.floor(q / 2) * 4, 2.6, 2.6, '#6a3f7a'); });
+  const stones = (x0, x1, y0, rows, h, a = '#b09a80', b = '#9c866e') => { box(x0, y0, x1 - x0, rows * h, '#7d6a58'); for (let r = 0; r < rows; r++) for (let x = x0 + (r % 2) * 12 - 12, i = 0; x < x1; x += 30, i++) box(x + 1, y0 + r * h + 1, 28, h - 2, RN[(i * 7 + r * 13) % 400] > 0.5 ? a : b, 3); };
+  const lane = ({ now, p }) => { const v = cam(p, now); sky('day', v, now, { sun: [330, 40, 14], hills: ['#9aa07a', '#7f8a62'] }); const go = p.light < 0.3 && !p.hit && p.sore < 0.3 ? 1 : 0; lens(v, 1, () => { flat(180, '#8a9a5a'); for (let n = 0; n < 26; n++) vine(-500 + n * 42, 178, 0.9, n); stones(-900, 1300, 176, 4, 17); poly([[-1500, 244], [1900, 244], [1900, 300], [-1500, 300]], '#d9b888'); limb([[-1500, 245], [1900, 245]], 'rgba(70,44,34,.4)', 4); grit(248); presence(340, 268, p.light, now); person('boy1', p.x - 96, 266, { step: go ? now * 5 : null }); const y = lerp(266, 255, p.press); riding(p.x, y, now, { go: go || (p.press > 0.3 && p.press < 1.01 && !p.hit && p.sore < 0.3) ? 1 : 0, ears: p.ears, hit: p.hit > 0.4 ? p.hit : 0, sore: p.sore, head: p.light > 0.4 ? 0.1 : 0.25 * p.sore });
+      if (p.press > 0.3 && p.sore < 0.3 && !p.hit) for (let n = 0; n < 12; n++) { const u = fr(now * 1.2 + n / 12); oval(p.x + 8 - u * 26 + RN[n] * 18, 224 - Math.sin(u * 3) * 12 + u * 14, 2, 1.6, '#efe0c4'); } if (p.sore > 0.3) { glow(p.x + 20, 230, 11, 0.4 * p.sore, '255,150,120'); }
+      stones(-900, 1300, 284, 3, 17, '#a38c72', '#8c7660'); }); };
+
+  const gap = ({ now, p }) => { const v = cam(p, now), L = p.light; wash(['#7ab0c8', '#e8e0c0'], -80, 220); lens(v, 0.6, () => { poly([[-1500, 1100], [-1500, -400], [60, -300], [120, -40], [150, 90], [170, 240], [170, 1100]], '#8a6a5c'); poly([[1900, 1100], [1900, -400], [460, -300], [420, -20], [380, 80], [360, 240], [360, 1100]], '#7a5a50'); poly([[150, 1100], [160, 230], [370, 230], [380, 1100]], '#cdaa80'); }); lens(v, 1, () => { poly([[-1500, 1100], [-1500, -500], [-60, -300], [-10, -60], [14, 60], [4, 150], [28, 236], [-1500, 240]], '#6b4e48'); poly([[-60, -300], [-10, -60], [14, 60], [4, 150], [28, 236], [-30, 238], [-40, 120], [-30, 20], [-80, -120]], '#7f5f56'); poly([[1900, 1100], [1900, -500], [500, -300], [440, -80], [404, 40], [416, 140], [392, 236], [1900, 240]], '#5c423e'); poly([[500, -300], [440, -80], [404, 40], [416, 140], [392, 236], [430, 238], [450, 130], [440, 40], [490, -100]], '#74564c'); flat(236, '#c49e76'); grit(238); rock(24, 250, 1, '#7f5f56', '#6b4e48'); rock(404, 252, 1.2, '#74564c', '#5c423e');
+      presence(326, 262, L, now, -1, 0.55); const off = p.off > 0.5, sad = p.lie > 0.5; person('boy2', 26, 262, { nod: sad ? 0.45 : 0.05 }); person('boy1', 62, 264, { nod: sad ? 0.5 : 0.05, h2: sad ? [10, -52] : undefined });
+      if (!off) riding(150, 264, now, { lie: p.lie, hit: p.hit > 0.4 ? p.hit : 0, ears: L > 0.3 ? 1 : 0.3, head: L > 0.3 ? -0.15 : 0.2, go: 0 }); else { jenny(150, 264, 1.3, now, { lie: p.lie, talk: p.talk, ears: 0.4 + 0.5 * p.talk, head: p.bow > 0.5 ? 0.35 : -0.35 });
+        const b = p.bow, tn = p.turn > 0.5, r = p.raise, w = Math.sin(now * 5) * r; if (b > 0.03) { limb([[196, 280], [262, 276]], '#7a4c2c', 3.4); person('balaam', 238, 266, { face: 1, sit: 1, seat: lerp(24, 11, b), lean: lerp(0.3, 1.22, b), nod: lerp(0.1, 0.25, b), h1: [lerp(26, 46, b), lerp(-34, -4, b)], h2: [lerp(24, 42, b), lerp(-34, -3, b)] }); } else { const hx = lerp(18, 20, r), hy = lerp(-50, -104, r) + w * 3, an = lerp(-1.5, -2.2, r) + w * 0.12, f = tn ? 1 : -1; put(246, 264, 1, () => limb([[hx - Math.cos(an) * 26 * (1 - r * 0.6), hy - Math.sin(an) * 48 * (1 - r * 0.8)], [hx + Math.cos(an) * 46, hy + Math.sin(an) * 46]], '#7a4c2c', 3.4), 0, f); person('balaam', 246, 264, { face: f, lean: r * 0.12 - (tn ? 0.08 : 0), nod: tn ? -0.05 : 0.22, h1: [hx, hy], h2: r > 0.3 ? [32, -58 + w * 4] : undefined }); } } }); };
+
+  const past = ({ now, p }) => { const v = cam(p, now); sky('night', v, now, { hills: ['#2a2f58', '#222648'], y: 190 }); lens(v, 1, () => { poly([[-1500, 200], [1900, 196], [1900, 1100], [-1500, 1100]], '#2f4a70'); for (let n = 0; n < 26; n++) { const x = -400 + fr(RN[n] + now * 0.02) * 1200, y = 206 + RN[n + 30] * 24; limb([[x, y], [x + 26, y]], 'rgba(170,200,226,.3)', 1.8); } riding(200, 268 + Math.sin(now * 1.6) * 1.5, now, { k: 1.4, ears: 0.1, head: -0.25, go: 1, nod: 0.3 }); poly([[-1500, 236], [100, 236], [160, 232 + Math.sin(now * 2) * 2], [240, 233 - Math.sin(now * 2) * 2], [300, 236], [1900, 236], [1900, 1100], [-1500, 1100]], 'rgba(52,84,122,.94)'); for (let n = 0; n < 20; n++) { const x = -300 + fr(RN[n + 7] + now * 0.03) * 1000, y = 246 + RN[n + 50] * 60; limb([[x, y], [x + 34, y]], 'rgba(190,214,236,.32)', 2); } for (const d of [0, 14, 28]) limb([[150 - d, 238 + d * 0.3], [128 - d * 1.6, 243 + d * 0.4]], 'rgba(214,230,244,.55)', 2); }); rain(now, 0.34); };
+
+  const lead = ({ now, p }) => { const v = cam(p, now); sky('dusk', v, now, { sun: [310, 140, 16], hills: ['#8c5068', '#704058'] }); lens(v, 1, () => { flat(222, '#b07a5a'); for (let n = 0; n < 24; n++) { const x = -500 + fr(RN[n] - now * 0.022) * 1400; limb([[x, 230 + RN[n + 50] * 60], [x + 18, 230 + RN[n + 50] * 60]], 'rgba(90,44,40,.28)', 2); } jenny(158, 256, 1.3, now, { go: 1, ears: 0.2, head: 0.1 }); const s = now * 4.6; person('balaam', 256, 256, { step: s, nod: 0.24, h2: [-20, -54] }); g.beginPath(); g.moveTo(236, 202); g.quadraticCurveTo(220, 212, 206, 194); g.strokeStyle = '#8c4f7a'; g.lineWidth = 2; g.stroke(); person('boy1', 78, 256, { step: s + 1 }); person('boy2', 44, 258, { step: s + 2.4 }); }); };
+
+  const border = ({ now, p }) => { const v = cam(p, now); sky('noon', v, now, { sun: [80, 26, 14], hills: ['#b5a07a', '#a08a62'] }); lens(v, 1, () => { flat(224, '#d6b07c'); stones(384, 1200, 60, 11, 17, '#cbb088', '#b99b74'); for (let n = 0; n < 14; n++) box(384 + n * 34, 44, 20, 18, '#b99b74'); box(430, 130, 60, 118, '#4a352c', 3); grit(230); jenny(48, 256, 1.25, now, { ears: 0.2 }); person('balaam', 130, 256, { nod: 0.08, h1: [lerp(24, 14, p.open), lerp(-60, -46, p.open)] }); const w = Math.sin(now * 2.6) * 4 * p.open; person('balak', 246, 256, { face: -1, lean: 0.05, h1: [lerp(16, 36, p.open), -66 + w], h2: [lerp(4, 24, p.open), lerp(-42, -76, p.open) - w] }); for (const [x, wh] of [[310, 'prince'], [346, 'prince2'], [380, 'moabite']]) person(wh, x, 254, { face: -1 }); }); };
+
+  const feast = ({ now, p }) => { const v = cam(p, now); sky('dusk', v, now, { sun: null, hills: ['#6f3f62', '#573252'] }); lens(v, 1, () => { flat(222, '#7d4f4a'); blaze(-20, 236, 50, 60, now); poly([[90, 60], [330, 50], [380, 86], [40, 92]], '#8c3f5a'); limb([[60, 90], [60, 250]], '#7a4c2c', 5); limb([[362, 86], [362, 250]], '#7a4c2c', 5); for (const x of [130, 210, 290]) { limb([[x, 88], [x, 104]], '#5a3a2a', 1.6); oil(x, 116, 0.8, now + x); } person('balak', 286, 250, { face: -1, sit: 1, seat: 14, nod: -0.1, h1: [28, -84 + Math.sin(now * 2) * 4], h2: [20, -40] }); box(252, 156 + Math.sin(now * 2) * 4, 9, 11, '#e0b060', 2); person('balaam', 124, 250, { sit: 1, seat: 14, nod: 0.36, h1: [18, -24], h2: [14, -22] }); poly([[156, 240], [164, 228], [246, 228], [254, 240]], '#8a5a3c'); box(160, 240, 90, 10, '#6b4030', 2); for (const [x, c] of [[176, '#e0b060'], [204, '#c2713f'], [232, '#e0b060']]) { oval(x, 228, 11, 4, c); oval(x, 224, 8, 5, '#8c4a30'); } person('prince', 344, 254, { face: -1, k: 0.96, h1: [18, -66] }); }); };
+
+  const height = ({ now, p }) => { const v = cam(p, now); sky('dawn', v, now, { sun: [60, 130, 14], hills: ['#b08a9a', '#957086'], y: 190 }); lens(v, 0.7, () => { flat(204, '#b99a80'); camp(now, 226, 250); for (let r = 0; r < 3; r++) for (let n = 0; n < 15; n++) { const m = p.mist, x = -420 + n * 62 + Math.sin(now * 0.3 + n) * 8, open = cl((Math.abs(x - 110) - 60 + r * 8) / 60), a = m > 0.95 ? 0.92 : lerp(open * 0.9, 0.92, cl((m - 0.35) / 0.6)); oval(x, 222 + r * 24, 66, 21, `rgba(244,230,224,${a * 0.72})`); } }); lens(v, 1, () => { pinnacle('#8c6458', '#6b4848', 196); put(368, 240, 1, () => { box(-12, -74, 24, 74, '#8f7a6e', 3); box(-17, -80, 34, 10, '#a89286', 2); }); person('balaam', 252, 243, { face: -1, nod: 0.12, h1: [12, -46], breath: Math.sin(now * 1.5) * 0.7 }); const r = Math.sin(now * 5) * 3; person('balak', 308, 242, { face: -1, lean: 0.16, h1: [20 + r, -52], h2: [22 - r, -49] }); }); };
+
+  return { mount, field, hall, hall2: hall, camels, gate, gateBye: gate, gate2: gate, room, room2: room, saddle: saddleUp, way, lane, gap, gapTalk: gap, past, gapLast: gap, gapSee: gap, gapBow: gap, lead, border, feast, height };
 };
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+export const createFilm = (g, opts) => makeFilm(g, { beats: BEATS, start: START, sets }, opts);

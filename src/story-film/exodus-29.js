@@ -11,7 +11,7 @@
 //   P.yard(now, { fire, k, x, y, day })  帐幕门口加坛的一片，返回镜头 V；坛的中间在 V(46, 5)
 //   P.water(x, y, k, now)  盛水的大陶盆；P.priests(list, now, a)  亚伦和四个儿子；P.inside(y)  放衣服的帐篷里面
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { BLUE, BRONZE, LINEN, PURPLE, SCARLET, tabernacle } from './exodus-26.js';
 
 const RND = (() => { const r = seeded(2917); return Array.from({ length: 700 }, () => r()); })();

@@ -3,7 +3,7 @@
 // 狱卒 = 红边的黑影加一支铁矛（世亲说不是真的），地狱只画火和铁。梦 = 睡着的光上面一块没有边的画。
 // 极微 = 圆圆的砂粒，朝六个方向的六个面用六种颜色分开。园子、大象先当外面的东西出现，后来在梦里再出现一次。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, seeded, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 const ASK = '104,218,206', ANS = '255,172,84', IRON = '156,164,188', GHOST = '186,176,140', DIM = '132,152,200', SAND = '214,190,150';
 export const BEATS = [

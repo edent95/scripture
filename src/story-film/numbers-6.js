@@ -3,7 +3,7 @@
 // 头发只画平放在细麻布上的一把长发，不画头。上帝没有样子，只有光。
 // 六章末的祝福是这一组最高的一刻：三句话三步，光从会幕铺到整座营地（布景来自 numbers-2.js 的 camp12）。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { TRIBES } from './numbers-1.js';
 import { camp12 } from './numbers-2.js';
 

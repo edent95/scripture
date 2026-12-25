@@ -2,11 +2,11 @@
 // 条例画成几类看得懂的东西：谁守在哪一圈、哪些归祭司、头生的怎样赎、十堆里拿一堆。宰杀不画，只画站着的牲畜、火、烟、坛边一道红线。
 // 亚伦 橙，他的儿子们 小一点的橙，利未人 淡紫，以色列人 蓝白，外面走近的那个人 灰白。
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW } from './legacy/exodus-1.js';
 import { GIVER, offering } from './leviticus-1.js';
 import { TRIBES } from './numbers-1.js';
-import { mix } from './numbers-11.js';
-import { landProps } from './numbers-13.js';
+import { mix } from './legacy/numbers-11.js';
+import { landProps } from './legacy/numbers-13.js';
 
 const LEVI = '206,172,246', HOT = '240,104,66', KID = '255,226,196', RND = (() => { const r = seeded(418); return Array.from({ length: 1400 }, () => r()); })();
 export const BEATS = [

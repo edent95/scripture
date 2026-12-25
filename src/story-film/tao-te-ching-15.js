@@ -62,12 +62,11 @@ const sets = (K) => {
   /** 一座围着墙的小城，从斜上方看 */
   const town = (x, y, z, c, lit) => at(x, y, 0, () => {
     g.scale(z, z);
-    ell(0, -4, 42, 21); fill('#1a2648'); ink(c, 0.5 + 0.4 * lit, 1.3);
+    path([[-36, -15], [36, -15], [45, 8], [-45, 8]]); g.closePath(); fill('#1a2648'); ink(c, 0.5 + 0.4 * lit, 1.3); // 后面三面墙
     for (const [a, b, k] of [[-20, -3, 0.95], [20, -3, 0.95], [0, -8, 1.35]]) { path([[a - 9 * k, b + 9 * k], [a - 9 * k, b - 4 * k], [a + 9 * k, b - 4 * k], [a + 9 * k, b + 9 * k]]); g.closePath(); fill('#4a3b3d'); ink('226,182,140', 0.6 + 0.4 * lit, 1); path([[a - 13 * k, b - 3 * k], [a, b - 13 * k], [a + 13 * k, b - 3 * k]]); g.closePath(); fill('#5a4a30'); ink('222,190,120', 0.55 + 0.35 * lit, 1.1); for (const m of [-2, -1, 0, 1, 2]) seg(a + m * 1.2 * k, b - 11 * k, a + m * 4.4 * k, b - 3.6 * k, '222,190,120', 0.45, 0.7); g.beginPath(); g.rect(a - 2.4 * k, b, 4.8 * k, 6 * k); fill(`rgba(255,220,146,${0.25 + 0.7 * lit})`); }
-    // 前面一道城墙：垛口、一层层的夯土、城门
-    const top = []; for (let n = 0; n <= 20; n++) { const x = -42 + n * 4.2, y = -4 + 21 * Math.sqrt(Math.max(0, 1 - (x / 42) ** 2)) - 7; top.push([x, y - (n % 2 ? 4 : 0)], [Math.min(42, x + 4.2), y - (n % 2 ? 4 : 0)]); }
-    path(top); g.lineTo(42, 4); g.quadraticCurveTo(38, 27, 0, 28); g.quadraticCurveTo(-38, 27, -42, 4); g.closePath(); fill('#4a3b3d'); ink(c, 0.6 + 0.4 * lit, 1.4);
-    for (const h of [15, 20]) seg(-24, h, 24, h, c, 0.25, 0.7); g.beginPath(); g.moveTo(-6, 28); g.lineTo(-6, 14); g.lineTo(6, 14); g.lineTo(6, 28); g.closePath(); fill('#070c1a'); ink(c, 0.9, 1.1);
+    // 前面一道城墙：平顶的夯土墙，一层层的土线，中间一个方城门
+    path([[-46, 7], [46, 7], [49, 28], [-49, 28]]); g.closePath(); fill('#4a3b3d'); ink(c, 0.6 + 0.4 * lit, 1.4);
+    for (const h of [13, 18, 23]) { seg(-44, h, -10, h, c, 0.25, 0.7); seg(10, h, 44, h, c, 0.25, 0.7); } path([[-6, 28], [-6, 14], [6, 14], [6, 28]]); g.closePath(); fill('#070c1a'); ink(c, 0.9, 1.1); seg(-9, 13, 9, 13, c, 0.9, 1.8);
   });
 
   /** 大罐子的外形，底在 (0, 0)，高 112，口宽 44 */
@@ -129,13 +128,13 @@ const sets = (K) => {
     // 四面都有邻国，一面一面看过去
     near({ s, now }) {
       sky(0.7); hills(44, L, R, 0.8); shade(44, 300, '#16213f', '#0e1730'); g.fillRect(L, 44, R - L, 700); seg(L, 44, R, 44, PALE, 0.5, 1); tufts(56, 290, 620, 0.22);
-      const C = [200, 158], N = [[200, 246], [64, 158], [200, 76], [336, 158]], A = [Math.PI / 2, Math.PI, Math.PI * 1.5, TAU], FAR = [122, 175, 122, 175];
+      const C = [200, 158], N = [[200, 246], [64, 158], [200, 76], [336, 158]], A = [Math.PI / 2, Math.PI, Math.PI * 1.5, TAU];
       // 国界
       for (const [x, y] of [[-420, -190], [820, -190], [-420, 506], [820, 506]]) { const t = Math.atan2(y - C[1], (x - C[0])); dashes([[C[0] + Math.cos(t) * 74, C[1] + Math.sin(t) * 62], [C[0] + Math.cos(t) * 640, C[1] + Math.sin(t) * 640]], 0.4, PALE, 1); }
       const step = cl(s / 1.9, 0, 3.999), i = Math.floor(step), f = ramp(step - i, 0, 0.45), ang = (i ? lerp(A[i - 1], A[i], f) : lerp(0.2, A[0], f)) + Math.sin(now * 1.4) * 0.05;
-      const q = g.createRadialGradient(...C, 10, ...C, FAR[i]); q.addColorStop(0, `rgba(${GOLD},0.75)`); q.addColorStop(1, `rgba(${GOLD},0.03)`); g.save(); g.beginPath(); g.moveTo(...C); g.arc(...C, FAR[i], ang - 0.25, ang + 0.25); g.closePath(); g.fillStyle = q; g.fill(); g.restore();
-      N.forEach(([x, y], n) => { const lit = n < i ? 1 : n === i ? f : 0; town(x, y, 0.88, LAMP, lit);  if (lit > 0.02) { ell(x, y, 45, 30); ink(GOLD, 0.85 * lit, 1.2); } });
-      town(...C, 1.05, GOLD, 1); for (let n = 0; n < 2; n++) { const t = (now * 0.5 + n / 2) % 1; ell(...C, 14 + t * 26, 8 + t * 15); ink(GOLD, 0.8 * (1 - t), 1.1); } sage(C[0], C[1] - 34, 7, now);
+      N.forEach(([x, y], n) => haze(x, y + 4, 74, 0.75 * (n < i ? 0.45 : n === i ? f : 0)));
+      N.forEach(([x, y], n) => { const lit = n < i ? 1 : n === i ? f : 0; town(x, y, 0.88, LAMP, lit);  });
+      town(...C, 1.05, GOLD, 1); { const [tx, ty] = [[200, 228], [104, 146], [200, 102], [296, 146]][i], sx = C[0] + Math.cos(ang) * 34, sy = C[1] - 24 + Math.sin(ang) * 14; for (let n = 1; n < 8; n++) { const u = n / 8, tw = 0.6 + 0.4 * Math.sin(now * 3 - n); ell(lerp(sx, tx, u * f), lerp(sy, ty, u * f), 1.9, 1.9); fill(`rgba(255,226,158,${0.95 * tw * f})`); } sage(sx, sy, 7, now); } // 他挪到城的这一头，朝那边望；一串小光点指着望的方向
     },
     // 到别人家做客：在门口停一停，行礼，坐端正
     guest({ s, now, half }) {

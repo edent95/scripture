@@ -2,8 +2,8 @@
 // 光照第 21–26 章：大卫 = 金加窄金额带，约押 = 暗玫瑰，亚撒黑 = 青蓝；这一章另定：比拿雅 = 亮天蓝，亚希多弗 = 铁灰紫，户筛 = 嫩绿白，叔叔约拿单 = 暖白。
 // 军队 = 一群蓝白的光加几根矛。十二班画成围着耶路撒冷的十二处营火，不画成表。
 import { L, LAMP, R, TAU, cl, lerp, makeFilm, ramp } from './kit.js';
-import { ASAHEL } from './2samuel-1.js';
-import { JOAB, RND } from './1chronicles-21.js';
+import { ASAHEL } from './legacy/2samuel-1.js';
+import { JOAB, RND } from './legacy/1chronicles-21.js';
 import { gates } from './1chronicles-26.js';
 
 const BENAIAH = '160,214,255', AHITH = '176,160,206', HUSHAI = '206,244,206', UNCLE = '255,240,214';
@@ -19,7 +19,7 @@ export const BEATS = [
   { at: '约押开始点数，没有数完', set: 'unfinished', dur: 8.5, p: {} },
   { at: '各座塔楼里都有库房', set: 'stores', dur: 8.5, p: {} },
   { at: '那些在田里耕地的人', set: 'plough', dur: 8, p: {} },
-  { at: '橄榄树和桑树有人管', set: 'olives', dur: 8, p: {} },
+  { at: '橄榄树和野无花果树有人管', set: 'olives', dur: 8, p: {} },
   { at: '牛群有的在沙仑平原', set: 'cattle', dur: 8, p: {} },
   { at: '掌管骆驼的是以实玛利人', set: 'camels', dur: 8, p: {} },
   { at: '是王的朋友', set: 'friends', dur: 7.5, p: {} },

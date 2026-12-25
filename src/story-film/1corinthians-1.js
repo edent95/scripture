@@ -172,7 +172,7 @@ const sets = (K) => {
       P.forEach(([x, y, z], n) => {
         const k = (B.p.grace ? 1 : ramp(s, 0.3 + (n % 5) * 0.55, 1.6 + (n % 5) * 0.55)) * p.call; at(x, y, 0, () => { g.scale(z, z); house(-20, 0, 22, 17, k); house(20, 1, 24, 18, k); house(1, 4, 24, 22, k); palm(37, 3, 26, 0.6); });
         light(x - 4 * z, y + 10 * z, 4.6, LAMP, 0.35 + 0.65 * k); light(x + 9 * z, y + 12 * z, 3.8, LAMP, 0.35 + 0.65 * k);
-        for (let m = 0; m < 3; m++) { const t = (now * 0.3 + m / 3 + n * 0.17) % 1; g.beginPath(); g.arc(x, y - 18 * z - t * 40, 5 + t * 12, Math.PI * 1.2, Math.PI * 1.8); ink(LAMP, 0.85 * k * (1 - t) * (1 - 0.7 * p.grace), 1.2); }
+        for (let m = 0; m < 8; m++) { const t = (now * 0.16 + m / 8 + n * 0.17) % 1; ell(x + Math.sin(m * 2.4 + n) * (5 + t * 12) * z, y - 24 * z - t * 50, 1.6, 1.6); fill(`rgba(${LAMP},${0.95 * k * (1 - t) * (1 - p.grace)})`); }
         const c = p.grace; if (c > 0.01) { haze(x, y - 8, 48 * z, 0.8 * c); for (let m = 0; m < 8; m++) { const t = (now * 0.2 + m / 8 + n * 0.09) % 1; ell(x + Math.sin(m * 2.4 + n) * 20 * z, lerp(y - 110, y, t), 1.7, 1.7); fill(`rgba(255,226,158,${c * Math.sin(Math.PI * t)})`); } }
       });
       if (p.grace > 0.01) { haze(200, 20, 330, 0.5 * p.grace); }
@@ -182,7 +182,7 @@ const sets = (K) => {
       // 保罗在远处的屋顶上，为他们说感谢的话；金光落在海那边的城里
       house(76, H + 18, 86, 58, 0.9); palm(16, H + 12, 60, 0.7); seg(118, H + 18, 134, H - 38, CLAY, 0.8, 1.4); seg(127, H + 18, 143, H - 38, CLAY, 0.8, 1.4); for (let n = 0; n < 7; n++) seg(119.5 + n * 2.2, H + 11 - n * 7.5, 128.5 + n * 2.2, H + 11 - n * 7.5, CLAY, 0.8, 1.2);
       light(76, H - 52, 8, PAUL, 1); const k = ramp(s, 0.4, 2);
-      for (let n = 0; n < 5; n++) { const t = (now * 0.2 + n / 5) % 1; g.beginPath(); g.arc(76, H - 58, 12 + t * 80, Math.PI * 1.28, Math.PI * 1.72); ink(PAUL, 0.8 * k * (1 - t), 1.3); }
+      for (let n = 0; n < 18; n++) { const t = (now * 0.12 + n / 18) % 1; ell(76 + Math.sin(n * 2.4) * (3 + t * 16), H - 64 - t * 104, 1.9, 1.9); fill(`rgba(${PAUL},${k * Math.min(1, 1.7 * (1 - t))})`); }
       at(300, H + 8, 0, () => { g.scale(0.72, 0.72); city(0, 0, ramp(s, 2, 4)); });
       const q = ramp(s, 1.6, 4); haze(300, 60, 130, 0.6 * q); haze(300, H - 10, 100, 0.55 * q);
       for (let n = 0; n < 34; n++) { const t = (now * 0.16 + n * 0.381) % 1; ell(300 + Math.sin(n * 3.7) * (18 + t * 62), lerp(50, H + 4, t), 1.9, 1.9); fill(`rgba(255,226,158,${q * Math.sin(Math.PI * t)})`); }

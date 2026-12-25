@@ -2,8 +2,8 @@
 // 摩西 金加一根杖，以色列人 蓝白，别的民族 橙粉、青绿、草绿、淡紫，犯错的那些光灭掉。上帝没有样子，只有云、火和从上面来的光。
 // 走兽、飞鸟、爬虫、鱼的像都是泥捏的，后来散回一堆泥。布景从 deuteronomy-1.js 的 moab(K) 来，西奈山和《出埃及记》同一座。
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, MUD, SAND, TRIBE, WOOD, moab } from './deuteronomy-1.js';
-import { lawProps } from './exodus-20.js';
+import { CORE, MUD, SAND, TRIBE, WOOD, moab } from './legacy/deuteronomy-1.js';
+import { lawProps } from './legacy/exodus-20.js';
 
 const RND = (() => { const r = seeded(5404); return Array.from({ length: 1200 }, () => r()); })();
 const NATION = ['236,150,116', '120,206,200', '188,204,120', '198,176,240'];

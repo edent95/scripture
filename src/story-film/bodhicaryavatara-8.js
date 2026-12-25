@@ -71,14 +71,15 @@ const sets = (K) => {
   /** 一根骨头：中心、长、角度 */
   const bone = (x, y, len, r, a = 1) => at(x, y, r, () => { seg(-len / 2, 0, len / 2, 0, BONE, 0.95 * a, 2.2); for (const e of [-1, 1]) for (const o of [-1.5, 1.5]) mote(e * len / 2, o, 1.7, BONE, 0.95 * a); });
   /** 一副骨架（没有头）：侧躺着，脊骨一节节、肋骨往上拱、四根长骨。open 各自散开多远 */
+  // 散在地上的骨头：不照身体的次序排，看不出是一个人
   const frame = (x, y, k, open = 0, a = 1) => at(x, y, 0, () => {
-    g.scale(k, k);
-    for (let m = 0; m < 11; m++) { const u = m - 5; ell(u * (5.4 + open * 4.5), -3 + open * (m % 3) * 3, 2.4, 1.9); fill(`rgba(${BONE},${0.85 * a})`); }
-    for (let m = 0; m < 6; m++) { const u = m - 3.4, ox = u * open * 7, oy = -open * (m % 2) * 3; g.beginPath(); g.moveTo(-6 + u * 6 + ox, -4 + oy); g.quadraticCurveTo(-12 + u * 6 + ox, -23 + oy + Math.abs(u) * 1.4, 1 + u * 6 + ox, -21 + oy + Math.abs(u) * 1.6); ink(BONE, 0.95 * a, 1.5); }
-    bone(40 + open * 30, -7 + open * 6, 24, -0.32, a); bone(58 + open * 44, -2 + open * 8, 22, 0.24, a); bone(36 + open * 20, 1 + open * 10, 23, 0.1, a); bone(-40 - open * 34, -4 + open * 7, 20, 0.35, a);
+    g.scale(k, k); const w = 1 + open * 0.45;
+    for (const [u, v, l, r] of [[-44, -2, 21, 0.2], [-13, 3, 23, -0.12], [25, -4, 20, 0.5], [47, 3, 22, -0.3]]) bone(u * w, v + open * 5, l, r, a);
+    for (const [u, v, r] of [[-27, -5, 0.5], [6, -6, 2.7], [13, 5, -0.3], [62, -4, 1.4]]) at(u * w, v + open * 3, r, () => { g.beginPath(); g.moveTo(-8, 3); g.quadraticCurveTo(0, -6, 8, 3); ink(BONE, 0.9 * a, 1.6); });
+    for (const [u, v] of [[-31, 5], [-3, -8], [36, 6], [58, 7]]) { ell(u * w, v + open * 2, 2.3, 1.8); fill(`rgba(${BONE},${0.85 * a})`); }
   });
-  /** 立着走的一副骨架：灯一样的光点下面挂着脊骨和肋骨，没有头、没有手 */
-  const walker = (x, y, k, c, now, t, a = 1) => { const Y = y - Math.abs(Math.sin(t)) * 2; frame(x, y, 0.34 * k, 0.25 + 0.2 * Math.sin(t), a); pt(x, Y - 21 * k, 3 * k, c, 0.95 * a, now); };
+  /** 会走动的骨架：一点光，外面一个淡圈，脚下跟着几根碎骨 */
+  const walker = (x, y, k, c, now, t, a = 1) => { const Y = y - Math.abs(Math.sin(t)) * 2; frame(x, y, 0.26 * k, 0.25 + 0.2 * Math.sin(t), 0.8 * a); ring(x, Y - 21 * k, 7.5 * k, BONE, 0.55 * a, 0.9); pt(x, Y - 21 * k, 3 * k, c, 0.95 * a, now); };
   /** 秃鹫（和第 5 品一样）：站着，头朝右，脚在 y=0。peck 低头去扯 */
   const vulture = (x, y, k, flip, peck) => at(x, y, 0, () => {
     g.scale(k * flip, k);
@@ -241,7 +242,7 @@ const sets = (K) => {
       frame(180, gy + 20, 1.25, open); for (let n = 0; n < 3; n++) { path(curve(96 + n * 9, gy + 4, 90 + n * 9 + 5 * Math.sin(now + n), gy - 9, 97 + n * 9, gy - 24, 8)); ink('150,170,110', 0.45 * (1 - 0.4 * open), 1); }
       jackal(jx, gy + 22, 1.05, back > 0.02 ? -1 : 1, now * 6 * (j < 1 || back > 0.02 ? 1 : 0));
       // 他自己的身体：虚线的同一副
-      dash([3, 3], () => { at(180, gy - 52, 0, () => { g.scale(1.25, 1.25); for (let m = 0; m < 11; m++) { ell((m - 5) * 5.4, -3, 2.4, 1.9); ink(GOLD, 0.95 * same, 1.1); } for (let m = 0; m < 6; m++) { const u = m - 3.4, o = 0; g.beginPath(); g.moveTo(-6 + u * 6 + o, -4); g.quadraticCurveTo(-12 + u * 6 + o, -23 + Math.abs(u) * 1.4, 1 + u * 6 + o, -21 + Math.abs(u) * 1.6); ink(GOLD, 0.95 * same, 1.3); } seg(29, -5, 51, -11, GOLD, 0.95 * same, 1.6); seg(48, -5, 68, 1, GOLD, 0.95 * same, 1.6); }); });
+      dash([3, 3], () => { at(180, gy - 52, 0, () => { g.scale(1.25, 1.25); for (const [u, v, l, t] of [[-44, -2, 21, 0.2], [-13, 3, 23, -0.12], [25, -4, 20, 0.5], [47, 3, 22, -0.3]]) at(u, v, t, () => { seg(-l / 2, 0, l / 2, 0, GOLD, 0.95 * same, 1.8); }); for (const [u, v, t] of [[-27, -5, 0.5], [6, -6, 2.7], [13, 5, -0.3], [62, -4, 1.4]]) at(u, v, t, () => { g.beginPath(); g.moveTo(-8, 3); g.quadraticCurveTo(0, -6, 8, 3); ink(GOLD, 0.95 * same, 1.4); }); }); });
       thread(330, gy - 2, 270, gy - 58, same, GOLD, 0.8, 1.1, 10); for (const e of [-40, 0, 40]) dash([2, 4], () => seg(180 + e, gy - 44, 180 + e, gy - 14, GOLD, 0.55 * same * (1 - open), 0.9)); me(334, gy + 8, now);
     },
     // 9：一条长路，隔一段一间过夜的草屋。他傍晚走进一间，月亮过去，天亮又上路，往下一间去；走过的那间灯灭了

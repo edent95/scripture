@@ -1,8 +1,8 @@
 // 《约书亚记》第 19 章故事版的画面：西缅、西布伦、以萨迦、亚设、拿弗他利、但六个支派依次抽签；约书亚最后得了亭拿西拉。
 // 每个支派画自己那片地的样子：干地、日出的山口、平原、海岸、橡树和湖、西边低地。抽到的签是一颗那个颜色的石子，先落下来，地才亮。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { ELEAZAR, MUD, STONE, TRIBE, WOOD } from './joshua-1.js';
-import { EARTHY, LANDS, landProps } from './joshua-17.js';
+import { ELEAZAR, MUD, STONE, TRIBE, WOOD } from './legacy/joshua-1.js';
+import { EARTHY, LANDS, landProps } from './legacy/joshua-17.js';
 import { SEVEN, trails } from './joshua-18.js';
 
 const RND = (() => { const r = seeded(1919); return Array.from({ length: 900 }, () => r()); })();

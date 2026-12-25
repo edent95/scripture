@@ -1,7 +1,7 @@
 // 《利未记》第 22 章故事版的画面：圣物怎么吃、谁可以吃、吃错了怎么还；献的牲畜要没有残疾；小牛小羊留在母亲身边七天。
 // 光色照全书：祭司 橙，祭司的女儿 淡粉，百姓 蓝白，外族人与客人 灰绿。不洁净 = 光上罩着一片灰影，洗过、等到日落就没有了。牲畜的残疾不画，只画它们留在栏里。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { SILVER } from './exodus-26.js';
 import { props as stock } from './genesis-kit.js';
 import { GUEST, ROSE, landProps } from './leviticus-19.js';

@@ -2,8 +2,8 @@
 // 摩西 金加一根杖，以色列人 蓝白，那地的七族各有一种颜色（SEVEN），七族的王 大的暗红加环。上帝没有样子，只有从上面来的光。
 // 灭尽那地居民的吩咐只画城里的灯一盏盏灭、留下空圈和空城，不画伤害。布景从 deuteronomy-1.js 的 moab(K) 来。
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { CORE, MUD, SAND, STRAW, WOOD, moab } from './deuteronomy-1.js';
-import { lawProps } from './exodus-20.js';
+import { CORE, MUD, SAND, STRAW, WOOD, moab } from './legacy/deuteronomy-1.js';
+import { lawProps } from './legacy/exodus-20.js';
 
 const RND = (() => { const r = seeded(5707); return Array.from({ length: 1200 }, () => r()); })();
 const RED = '226,92,84', WARM = '255,226,158';

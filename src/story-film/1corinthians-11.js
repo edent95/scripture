@@ -23,7 +23,7 @@ export const BEATS = [
   { at: '各人抢先吃自己的饭', set: 'greedy', dur: 7.5, p: {} },
   { at: '叫那些没有的人羞愧', set: 'shamed', dur: 7, p: {} },
   { at: '被交出去的那一夜', set: 'night', dur: 6.5, p: { up: 1 } },
-  { at: '这是我的身体', set: 'night', dur: 7, p: { up: 1, broke: 1 } },
+  { at: '这是我的身体', set: 'night', dur: 7, p: { up: 1, broke: 1, cu: 1 } },
   { at: '用我的血立的新约', set: 'night', dur: 7.5, p: { broke: 1, cup: 1 } },
   { at: '宣告主的死', set: 'until', dur: 7.5, p: {} },
   { at: '不相称地吃', set: 'unworthy', dur: 6.5, p: {} },
@@ -147,7 +147,7 @@ const sets = (K0) => {
     night({ s, now, p, B }) {
       const H = 216, b = p.broke, c = p.cup, up = p.up, y = lerp(203, 118, up), d = 15 * b; room(H, '#171e3a', [-196, 60, 340, 596]); hang(120, 58, 1.1, now); hang(280, 58, 1.1, now); // 那一夜的桌子：先拿起饼，再掰开，再拿起杯
       [80, 112, 144, 256, 288, 320].forEach((x, n) => light(x, 178 + (n % 2) * 3, 6.6, LAMP, 1)); haze(200, 160, 130, 0.85); love(200, 166, 13, now); table(200, 206, 330, 38); if (c > 0.3) { haze(236, 104, 60, 0.9 * c); rays(236, 100, 30, 44, 16, GOLD, 0.8 * c, now); } cup(236, lerp(203, 120, c), 34, '170,40,66');
-      if (up > 0.3) haze(lerp(140, 200, up), y - 7, 60, 0.8 * up); for (const e of [-1, 1]) at(lerp(140, 200, up) + e * d, y - 7, e * 0.22 * b, () => { g.beginPath(); g.moveTo(0, -11); g.bezierCurveTo(e * 26, -13, e * 28, 11, 0, 11); if (b > 0.05) { g.lineTo(e * 4, 5); g.lineTo(-e * 2, 1); g.lineTo(e * 4, -5); } g.closePath(); fill('#8a5c34'); ink(CLAY, 1, 1.6); seg(e * 9, -7, e * 11, 5, CLAY, 0.8, 1.2); });
+      if (up > 0.3) haze(lerp(140, 200, up), y - 7, 60, 0.8 * up); for (const e of [-1, 1]) at(lerp(140, 200, up) + e * d, y - 7 - (e > 0 ? 13 * b * p.cu : 0), e * 0.22 * b, () => { g.beginPath(); g.moveTo(0, -11); g.bezierCurveTo(e * 26, -13, e * 28, 11, 0, 11); if (b > 0.05) { g.lineTo(e * 4, 5); g.lineTo(-e * 2, 1); g.lineTo(e * 4, -5); } g.closePath(); fill('#8a5c34'); ink(CLAY, 1, 1.6); seg(e * 9, -7, e * 11, 5, CLAY, 0.8, 1.2); });
       if (B.p.broke && !B.p.cup) for (let n = 0; n < 7; n++) { const t = cl((s - 1.2 - n * 0.2) / 2); if (t > 0 && t < 1) { ell(200 + (n - 3) * 4, lerp(120, 198, t * t), 1.6, 1.6); fill(`rgba(${CLAY},1)`); } }
       [[60, 236], [104, 248], [152, 252], [248, 252], [296, 248], [340, 236]].forEach(([x, y1], n) => { light(x, y1, 7, LAMP, 1); if (B.p.cup) { const t = (now * 0.25 + n / 6) % 1; ell(lerp(236, x, t), lerp(110, y1, t * t), 2.2, 2.2); fill(`rgba(255,200,150,${Math.sin(Math.PI * t) * c})`); } });
     },
@@ -195,4 +195,8 @@ const sets = (K0) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { night: [2, 200, 165, 125] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

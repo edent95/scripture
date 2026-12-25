@@ -26,7 +26,7 @@ export const BEATS = [
   { at: '凭自性本来没有得到的果', set: 'reach', dur: 7.5, p: {} },
   { at: '佛和觉悟还会各管各的', set: 'apart', dur: 7.5, p: {} },
   { at: '凭自性就不是佛的人', set: 'never', dur: 8, p: {} },
-  { at: '没有法和非法，果报照样存在', set: 'deeds', dur: 7.5, p: {} },
+  { at: '没有善法和非善法，果报照样存在', set: 'deeds', dur: 7.5, p: {} },
   { at: '动作也就开始不了', set: 'idle', dur: 7.5, p: {} },
   { at: '凝固不动', set: 'frozen', dur: 8, p: {} },
   { at: '看见缘起的人', set: 'see', dur: 9, p: {} },

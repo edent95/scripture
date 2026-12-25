@@ -1,7 +1,7 @@
 // 《罗马书》第 5 章的画面：与上帝和好；我们还是罪人的时候；一个人和一个人（亚当的园子照《创世记》第 2 章）；恩典更加满溢。
 // 光色照前几章：众人 蓝白，仇敌与罪 红，上帝与基督 金光；死 = 光熄成一个空圈，死作王 = 没有人坐的黑石座。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { eden } from './genesis-2.js';
+import { eden } from './legacy/genesis-2.js';
 import { CLAY, FAIR, IRON, RED, SIN, SOFT, roman } from './romans-1.js';
 import { NATION, inner } from './romans-2.js';
 

@@ -12,7 +12,7 @@
 //   C.SIDES = { E, S, W, N }  每边三支派的号码，第一个是领头的（犹大、流便、以法莲、但）
 //   C.march(now, n, q, { far })   起行的长队，从近处走到地平线：先后是 东营、南营、利未人抬着圣物、西营、北营。n 走到第几批（0–4），q 这一批走上来几成；far 地平线
 import { GOLD, L, LAMP, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, SAND } from './exodus-1.js';
+import { AARON, SAND } from './legacy/exodus-1.js';
 import { LEVI, TRIBES, numProps } from './numbers-1.js';
 
 const RND = (() => { const r = seeded(402); return Array.from({ length: 1200 }, () => r()); })();

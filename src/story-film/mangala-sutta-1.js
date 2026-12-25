@@ -36,7 +36,7 @@ export const BEATS = [
   { at: '清净的梵行', set: 'pure', dur: 7.5, p: {} },
   { at: '看见圣者的真理', set: 'truths', dur: 7.5, p: {} },
   { at: '亲证涅槃', set: 'cool', dur: 8, p: {} },
-  { at: '毁誉、苦乐触碰时', set: 'touch', dur: 7, p: {} },
+  { at: '被世间的种种事触碰时', set: 'touch', dur: 7, p: {} },
   { at: '心不动摇', set: 'touch', dur: 7, p: { hold: 1 } },
   { at: '哪里都不会被打败', set: 'roads', dur: 8, p: {} },
   { at: '这就是他们最高的吉祥', set: 'morning', dur: 8, p: {} },
@@ -354,25 +354,27 @@ const sets = (K0) => {
       glow(200, 116, 190, 130, GOLD, 0.5 * end); for (let n = 0; n < 4; n++) ring(200, 116, 26 + n * 20 + Math.sin(now * 0.9 + n), GOLD, end * (0.75 - n * 0.16), 1.2); light(200, 116, 7.5, LAMP, 1 - end); light(200, 116, 9.5, GOLD, end); ring(200, 116, 15, end > 0.5 ? GOLD : LAMP, 0.95, 1.5);
     },
 
-    // 三对，从两边碰过来：得 / 失，称赞 / 责骂，乐 / 苦。先被推得晃；后来都从旁边流过去，他不动
+    // 四对，从两边碰过来：得 / 失，有名 / 无名，称赞 / 责骂，乐 / 苦。先被推得晃；后来都从旁边流过去，他不动
     touch({ s, now, p }) {
-      const h = p.hold, w = 1 - h, X = 200 + Math.sin(now * 2.6) * 9 * w, Y = 156 + Math.cos(now * 3.1) * 4 * w; sky(0.95); hills(268, 0.6);
-      const Q = [[72, 'got'], [156, 'praise'], [232, 'joy']]; Q.forEach(([y, kind], n) => { for (const d of [-1, 1]) {
-        const x = 200 + d * 148, a = ramp(s + (h > 0.01 ? 9 : 0), n * 0.6 + (d > 0 ? 0.3 : 0), n * 0.6 + 1.1), c = d < 0 ? GOLD : RED;
-        dim(a, () => {
-          discs(x, y, 33, c, 0.9);
+      const h = p.hold, w = 1 - h, X = 200 + Math.sin(now * 2.6) * 9 * w, Y = 142 + Math.cos(now * 3.1) * 4 * w; sky(0.95); hills(268, 0.6);
+      const Q = [[46, 'got'], [110, 'fame'], [174, 'praise'], [238, 'joy']]; Q.forEach(([y, kind], n) => { for (const d of [-1, 1]) {
+        const x = 200 + d * 148, a = ramp(s + (h > 0.01 ? 9 : 0), n * 0.45 + (d > 0 ? 0.3 : 0), n * 0.45 + 1.1), c = d < 0 ? GOLD : RED;
+        dim(a, () => at(x, y, 0, () => {
+          g.scale(0.86, 0.86); g.translate(-x, -y); discs(x, y, 33, c, 0.9);
           if (kind === 'got') { if (d < 0) { bale(x, y + 20, 26, 18, 1); jar(x - 15, y + 20, 22, 1); jar(x + 16, y + 20, 22, 1); fruit(x, y - 4, 0.75); } else { bowl(x, y + 6, 1.4); dash(() => { ell(x, y - 13, 9, 7); ink(RED, 0.9, 1.1); }, [2, 3]); } }
+          // 有名：许多人围拢过来；无名：一个人待着，旁边空空的
+          if (kind === 'fame') { if (d < 0) { glow(x, y - 9, 22, 22, GOLD, 0.6); light(x, y - 10, 5, GOLD, 1); for (let m = 0; m < 9; m++) light(x + (m < 4 ? m - 1.5 : m - 6) * (m < 4 ? 9 : 10), y + (m < 4 ? 5 : 15) + (m % 2) * 2, 2.5, LAMP, 1); } else { light(x + 8, y + 8, 3.6, RED, 0.95); ell(x + 8, y + 16, 11, 3); ink(RED, 0.7, 1); } }
           if (kind === 'praise') for (let m = 0; m < 3; m++) { const f = m - 1; if (d < 0) { light(x - 10, y + f * 15, 3, LAMP, 1); g.beginPath(); g.arc(x - 10, y + f * 15, 9 + Math.sin(now * 2 + m), -0.8, 0.8); ink(GOLD, 1, 1.4); g.beginPath(); g.arc(x - 10, y + f * 15, 15, -0.7, 0.7); ink(GOLD, 0.7, 1.2); } else { light(x + 10, y + f * 15, 3, RED, 1); path([[x + 3, y + f * 15 - 4], [x - 5, y + f * 15 + 3], [x - 9, y + f * 15 - 4], [x - 19, y + f * 15 + 2]]); ink(RED, 1, 1.6); } }
           if (kind === 'joy') { if (d < 0) { flower(x - 9, y - 5, 12); flower(x + 11, y + 7, 9, GOLD); flower(x + 6, y - 14, 7); } else { for (const m of [-1, 0, 1]) thorns(curve(x + m * 5, y + 24, x + m * 9, y, x + m * 17, y - 22 + Math.abs(m) * 6, 10), RED, 1, 0.9); } }
-        });
+        }));
         // 往他身上推的波：先撞上他，后来从上下绕开
-        for (let m = 0; m < 3; m++) { const pts = [], off = (m - 1) * 7; for (let q = 0; q <= 1.001; q += 0.04) { const px = lerp(x - d * 36, X + d * 18, q), py = lerp(y + off, Y + off * 0.8 + (n - 1) * 8, ease(q)); pts.push([px, py + Math.sin(q * 12 - now * 4 * w + m) * 2.4 * w]); } dim(w * a, () => { path(pts); ink(c, 0.85, 1.4); }); }
-        if (h > 0.02) for (let m = 0; m < 2; m++) { const pts = []; for (let q = 0; q <= 1.001; q += 0.05) { const px = lerp(x - d * 36, 200 + d * 40, q), v = n === 1 ? (d < 0 ? -1 : 1) * 44 : (n - 1) * 34; pts.push([px, lerp(y + m * 8 - 4, 156 + v, ease(q))]); } dim(0.5 * h, () => { path(pts); ink(c, 0.7, 1); }); }
+        for (let m = 0; m < 3; m++) { const pts = [], off = (m - 1) * 7; for (let q = 0; q <= 1.001; q += 0.04) { const px = lerp(x - d * 36, X + d * 18, q), py = lerp(y + off, Y + off * 0.8 + (n - 1.5) * 6, ease(q)); pts.push([px, py + Math.sin(q * 12 - now * 4 * w + m) * 2.4 * w]); } dim(w * a, () => { path(pts); ink(c, 0.85, 1.4); }); }
+        if (h > 0.02) for (let m = 0; m < 2; m++) { const pts = []; for (let q = 0; q <= 1.001; q += 0.05) { const px = lerp(x - d * 36, 200 + d * 40, q), v = [-54, -32, 32, 54][n]; pts.push([px, lerp(y + m * 8 - 4, 142 + v, ease(q))]); } dim(0.5 * h, () => { path(pts); ink(c, 0.7, 1); }); }
       } });
       ring(X, Y, 26 + Math.sin(now * 6) * 2 * w, LAMP, 0.7 * w, 1.2);
       // 沾在身上的尘，落下去
       for (let n = 0; n < 16; n++) { const t = (n / 16) * TAU + RND[n][0], q = 10 + RND[n][1] * 13, f = ramp(h, 0.2 + RND[n][2] * 0.3, 0.7 + RND[n][2] * 0.3); ell(X + Math.cos(t) * q, Y + Math.sin(t) * q + f * f * (120 - Math.sin(t) * q), 1.8, 1.8); fill(`rgba(160,150,150,${0.95 * (1 - f * 0.6)})`); }
-      glow(200, 156, 110 * h + 1, 92 * h + 1, GOLD, 0.45 * h); me(X, Y, now, h, 1.45);
+      glow(200, 142, 110 * h + 1, 92 * h + 1, GOLD, 0.45 * h); me(X, Y, now, h, 1.45);
     },
 
     // 五个人往五个方向走：过山、穿林、过河、走荒地、进城。到哪里，哪里都是安稳的

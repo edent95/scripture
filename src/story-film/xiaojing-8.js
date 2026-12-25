@@ -45,7 +45,7 @@ export const tools = (K) => {
   /** 祭祀用的鼎：圆腹、两只立耳、三条腿 */
   const ding = (x, y, r, a = 1) => at(x, y, 0, () => dim(a, () => { for (const e of [-1, 0, 1]) seg(e * r * 0.62, -r * 0.7, e * r * 0.72, 0, GOLD, 1, r * 0.2); for (const e of [-1, 1]) { path([[e * r * 0.88, -r * 1.7], [e * r * 0.88, -r * 2.2], [e * r * 0.5, -r * 2.2], [e * r * 0.5, -r * 1.7]]); ink(GOLD, 1, 1.4); } g.beginPath(); g.moveTo(-r * 1.1, -r * 1.7); g.lineTo(r * 1.1, -r * 1.7); g.quadraticCurveTo(r * 1.1, -r * 0.5, 0, -r * 0.5); g.quadraticCurveTo(-r * 1.1, -r * 0.5, -r * 1.1, -r * 1.7); g.closePath(); fill('#54603c'); ink(GOLD, 1, 1.4); seg(-r, -r * 1.36, r, -r * 1.36, GOLD, 0.7, 1); for (let n = -2; n <= 2; n++) { ell(n * r * 0.36, -r * 1.1, r * 0.1, r * 0.1); ink(GOLD, 0.8, 0.8); } }));
   /** 祖先的木牌（同第 5 章） */
-  const tablet = (x, y, r, on = 1) => { g.beginPath(); g.moveTo(x - r * 1.3, y); g.lineTo(x - r * 1.3, y - r * 2.8); g.quadraticCurveTo(x, y - r * 4.2, x + r * 1.3, y - r * 2.8); g.lineTo(x + r * 1.3, y); g.closePath(); fill('#5a4238'); ink(WOODLINE, 0.95, 1); light(x, y - r * 1.8, r * 0.8, ORA, 0.12 + 0.88 * on); };
+  const tablet = (x, y, r, on = 1) => { const h = r * 3.6, w = r * 1.12; rect(x - w, y - h, w * 2, h - r * 0.6, '#5a4238', WOODLINE, 0.95, 1); rect(x - r * 1.6, y - r * 0.7, r * 3.2, r * 0.7, WOOD, WOODLINE, 0.95, 1); glow(x, y - r * 2, r * 4, r * 4, ORA, 0.5 * on); rect(x - r * 0.3, y - h + r * 0.6, r * 0.6, r * 1.9, `rgba(${ORA},${0.15 + 0.85 * on})`, ORA, 0.2 + 0.6 * on, 0.6); };
   /** 一捆谷子 */
   const sheaf = (x, y, k) => at(x, y, 0, () => { g.scale(k, k); g.beginPath(); for (let n = -4; n <= 4; n++) { g.moveTo(n * 1.9, 0); g.quadraticCurveTo(n * 0.6, -11, n * 3.1, -25 + Math.abs(n)); } ink(RIPE, 0.95, 1.6); seg(-4, -11, 4, -11, ORA, 1, 2); });
   /** 一只大筐，粮食冒尖 */
@@ -184,7 +184,7 @@ const sets = (K) => {
       // 活着：两位老人安安稳稳坐在席子上，面前是热饭。去世以后：席子上换成木牌，供品的热气升上去，到那两圈光那里
       dim(1 - G, () => { mat(206, F - 6, 44); for (const e of [-1, 1]) { glow(206 + e * 18, F - 20, 46, 36, ORA, 0.55 * k); light(206 + e * 18, F - 20 + Math.sin(now * 0.9) * 0.8, 9.4, ORA, 0.6 + 0.4 * k); } });
       dim(G, () => { table(206, F - 2, 92, 26, GOLD); for (const x of [186, 226]) tablet(x, F - 28, 8, 0.4 + 0.6 * up); });
-      for (const e of [-1, 1]) if (G > 0.02) { gone(206 + e * 26, lerp(F - 60, 122, up), 11, G * (0.3 + 0.7 * up), now); for (let n = 0; n < 9; n++) { const t = (now * 0.16 + n / 9) % 1; ell(206 + e * lerp(18, 26, t) + Math.sin(t * 8 + n) * 4, lerp(F + 4, 134, t), 1.8, 1.8); fill(`rgba(255,226,158,${up * Math.sin(Math.PI * t)})`); } }
+      for (const e of [-1, 1]) if (G > 0.02) { gone(e < 0 ? 186 : 228, lerp(F - 60, e < 0 ? 119 : 140, up), e < 0 ? 10 : 7.6, G * (0.3 + 0.7 * up), now); for (let n = 0; n < 9; n++) { const t = (now * 0.16 + n / 9) % 1; ell(206 + e * lerp(18, 26, t) + Math.sin(t * 8 + n) * 4, lerp(F + 4, 134, t), 1.8, 1.8); fill(`rgba(255,226,158,${up * Math.sin(Math.PI * t)})`); } }
       table(206, F + 22, 84, 14); for (const x of [182, 206, 230]) bowl(x, F + 8, 7.5, now + x, k); care(116, F + 12, 180, F + (G > 0.5 ? 0 : -18), k, now, 30, 3, 1, 1.5); who(112, F + 14, 7.6, now, { gold: k }); mat(112, F + 27, 17);
     },
 

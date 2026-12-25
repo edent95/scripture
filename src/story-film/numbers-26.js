@@ -2,12 +2,12 @@
 // 摩西 金加一根杖，以利亚撒 浅橙，亚伦 橙，米利暗 粉，约书亚 蓝，迦勒 浅橙 CALEB，利未人 淡紫，十二支派照第 1 章的颜色；五个女儿 FIVE（第 27 章同用）。
 // 死 = 光灭了只剩一圈。上帝没有样子，只有光。
 import { L, LAMP, R, TAU, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, MIRIAM, SAND, STRAW } from './exodus-1.js';
-import { JOSHUA } from './exodus-17.js';
-import { CALEB } from './judges-1.js';
+import { AARON, CORE, MIRIAM, SAND, STRAW } from './legacy/exodus-1.js';
+import { JOSHUA } from './legacy/exodus-17.js';
+import { CALEB } from './legacy/judges-1.js';
 import { LEVI, TRIBES } from './numbers-1.js';
 import { ELEAZAR } from './numbers-19.js';
-import { roadProps } from './numbers-21.js';
+import { roadProps } from './legacy/numbers-21.js';
 
 /** 西罗非哈的五个女儿：玛拉、挪阿、曷拉、密迦、得撒 */
 export const FIVE = ['255,150,160', '255,214,120', '150,224,170', '140,200,255', '214,164,250'];
@@ -113,7 +113,7 @@ const sets = (K) => {
     },
     lots: ({ s, now }) => {
       // 陶罐一斜，彩色的小石子一颗颗滚出来，各停在一块地上
-      const a = ramp(s, 0.3, 1.8); plain(100, 0.5, '#352e3a'); const Q = [[70, 238], [128, 214], [118, 262], [184, 238], [196, 196], [248, 256], [262, 214], [306, 240], [330, 196], [356, 258], [250, 176], [366, 224]]; for (const [n, [x, y]] of Q.entries()) { const z = ramp(s, 1.4 + n * 0.4, 2.5 + n * 0.4), J = (m) => (RND[n * 9 + m] - 0.5) * 9; path([[x - 27 + J(0), y - 3 + J(1)], [x - 14 + J(2), y - 14 + J(3) * 0.4], [x + 12 + J(4), y - 13 + J(5) * 0.5], [x + 28 + J(6), y - 1 + J(7)], [x + 16 + J(8), y + 12 + J(1) * 0.5], [x - 12 + J(3), y + 13 + J(2) * 0.4]]); g.closePath(); fill(z >= 1 ? dark(TRIBES[n].c, 0.36) : '#2b2531'); ink(z >= 1 ? TRIBES[n].c : SAND, z >= 1 ? 1 : 0.4, 1.3); const X = lerp(104, x, z), Y = lerp(150, y, z) - Math.sin(Math.PI * z) * 16; if (z > 0) { glow(X, Y, 14, 0.5, TRIBES[n].c); ell(X, Y, 5.6, 4.6); fill(dark(TRIBES[n].c, 0.8)); ink('255,246,226', 0.9, 1.1); } } at(74, 134, 1.2 * a, () => { shape([[-22, -30], [-20, -20, -30, -8], [-38, 14, -14, 30], [14, 30], [38, 14, 30, -8], [20, -20, 22, -30]]); g.closePath(); fill('#7c4c38'); ink('240,190,150', 1, 1.6); for (const y of [-8, 2]) { shape([[-31, y], [0, y + 8, 31, y]]); ink(STRAW, 0.7, 1.4); } for (const e of [-1, 1]) { shape([[e * 21, -24], [e * 40, -22, e * 32, -5]]); ink('240,190,150', 1, 3); } ell(0, -30, 22, 7); fill('#1a1018'); ink('255,216,176', 1, 1.6); for (let n = 0; n < 5; n++) { ell(-12 + n * 6, -29 + (n % 2) * 3, 3.6, 2.8); fill(dark(TRIBES[n * 2].c, 0.8)); } }); glow(84, 130, 60, 0.35 * a, CORE);
+      const a = ramp(s, 0.3, 1.8); plain(100, 0.5, '#352e3a'); const Q = [[70, 238], [128, 214], [118, 262], [184, 238], [196, 196], [248, 256], [262, 214], [306, 240], [330, 196], [356, 258], [250, 176], [366, 224]]; for (const [n, [x, y]] of Q.entries()) { const z = ramp(s, 1.4 + n * 0.4, 2.5 + n * 0.4), J = (m) => (RND[n * 9 + m] - 0.5) * 9; const M = [[x - 20 + J(0), y - 12 + J(1) * 0.4], [x + 21 + J(2), y - 11 + J(3) * 0.4], [x + 25 + J(4), y + 12 + J(5) * 0.4], [x - 26 + J(6), y + 11 + J(7) * 0.4]], W = z >= 1 ? TRIBES[n].c : SAND; path(M); g.closePath(); fill(z >= 1 ? dark(TRIBES[n].c, 0.42) : '#2b2531'); ink(W, z >= 1 ? 1 : 0.4, 1.3); for (let f = 1; f < 5; f++) seg(lerp(M[0][0], M[3][0], f / 5), lerp(M[0][1], M[3][1], f / 5), lerp(M[1][0], M[2][0], f / 5), lerp(M[1][1], M[2][1], f / 5), W, z >= 1 ? 0.55 : 0.2, 0.9); const X = lerp(104, x + 9 - (n % 3) * 8, z), Y = lerp(150, y + 3 - (n % 2) * 5, z) - Math.sin(Math.PI * z) * 16; if (z > 0) { path([[X - 5, Y + 1], [X - 2, Y - 4], [X + 4, Y - 3], [X + 5, Y + 2], [X, Y + 4]]); g.closePath(); fill(`rgba(${TRIBES[n].c},1)`); ink('60,40,50', 0.9, 1); } } at(74, 134, 1.2 * a, () => { shape([[-22, -30], [-20, -20, -30, -8], [-38, 14, -14, 30], [14, 30], [38, 14, 30, -8], [20, -20, 22, -30]]); g.closePath(); fill('#7c4c38'); ink('240,190,150', 1, 1.6); for (const y of [-8, 2]) { shape([[-31, y], [0, y + 8, 31, y]]); ink(STRAW, 0.7, 1.4); } for (const e of [-1, 1]) { shape([[e * 21, -24], [e * 40, -22, e * 32, -5]]); ink('240,190,150', 1, 3); } ell(0, -30, 22, 7); fill('#1a1018'); ink('255,216,176', 1, 1.6); for (let n = 0; n < 5; n++) { ell(-12 + n * 6, -29 + (n % 2) * 3, 3.6, 2.8); fill(dark(TRIBES[n * 2].c, 0.8)); } }); glow(84, 130, 60, 0.35 * a, CORE);
     },
     levites: ({ s, now }) => {
       // 会幕旁边，淡紫的光有大有小，连很小的也数在内

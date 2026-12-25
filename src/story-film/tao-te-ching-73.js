@@ -18,6 +18,8 @@ export const BEATS = [
   { at: '却善于谋划', set: 'seasons', dur: 8.5, p: {} },
   { at: '却什么都不漏掉', set: 'net', dur: 8.5, p: {} },
 ];
+/** 镜头推近：k 0 原样，1 放大 z 倍、对准 (x, y) */
+const push = (g, k, z, x, y) => { const q = lerp(1, z, k); g.translate(200 - lerp(200, x, k) * q, 145 - lerp(145, y, k) * q); g.scale(q, q); };
 const START = START0(BEATS);
 const CRACKS = (() => { const q = seeded(7301); return Array.from({ length: 13 }, (_, n) => { const t = (n / 13) * TAU + q() * 0.3, pts = [[0, 0]]; let r = 0; for (let m = 0; m < 5; m++) { r += 9 + q() * 11; pts.push([Math.cos(t + (q() - 0.5) * 0.5) * r * 1.35, Math.sin(t + (q() - 0.5) * 0.5) * r * 0.5]); } return pts; }); })();
 const FLOES = (() => { const q = seeded(7307), out = []; for (let r = 0; r < 4; r++) for (let n = 0; n < 17; n++) { const x = L + 40 + n * 74 + (r % 2) * 36 + q() * 10, y = 184 + r * 17; out.push([x, y, Array.from({ length: 8 }, (_, m) => { const t = (m / 8) * TAU; return [Math.cos(t) * (33 + q() * 9), Math.sin(t) * (7.5 + q() * 2.6)]; }), q()]); } return out; })();
@@ -41,15 +43,15 @@ const sets = (K0) => {
 
   return {
     // 薄冰的河：橙色的人大步走上去，掉进洞里；next：另一个人先试冰，退回来，绕路走桥
-    ice({ s, now, B, half }) {
+    ice({ s, now, B, half }) { g.save(); push(g, B.p.next ? ramp(s, 4.8, 8) : 0, 1.6, 276, 196);
       const k = B.p.next, a = k ? 99 : s, t = k ? s : 0; sky(); hills(152, L, R, 0.8); ground(152); for (const [x, z] of [[-280, 0.9], [-120, 0.8], [520, 0.9], [680, 0.8]]) house(x, 164, z); house(246, 166, 0.72); haze(246, 156, 34, 0.5); iceTop(170, 238); g.fillStyle = '#131c37'; g.fillRect(L, 238, R - L, 500); seg(L, 238, R, 238, PALE, 0.9, 1.6); seg(L, 170, R, 170, PALE, 0.7, 1.2); tufts(250, 292, half);
       deck(334, 246, 302, 164, 21, 11);
       const go = ramp(a, 0.4, 2.6), sink = ramp(a, 3.2, 4.3), hx = 158, hy = 200, X = lerp(84, hx, go), Y = lerp(262, hy, go); crack(hx, hy, ramp(a, 1.9, 3.4), ramp(a, 2.9, 3.8));
       if (!k) tread(84, 262, hx, hy, go * 0.85); if (sink < 1) fade(1 - sink, () => light(X, Y - Math.abs(Math.sin(now * 8)) * 4 * (go < 1 ? 1 : 0) + sink * 9, 7.5 * (1 - 0.4 * sink), HOT, 1)); if (sink > 0) { if (!k) for (let n = 0; n < 2; n++) { const u = cl(sink * 1.3 - n * 0.3); ell(hx, hy, 10 + u * 34, 4 + u * 11); ink(LAMP, 1 - u, 1.5); } }
-      if (!k) { man(60, 254, 6.4); return; }
+      if (!k) { man(60, 254, 6.4); g.restore(); return; }
       const P = [[60, 254], [96, 244], [74, 262], [200, 270], [326, 262], [334, 244], [302, 166], [262, 166]], T = [0, 1, 3, 4.4, 5.6, 6, 7.2, 7.8]; let x = P[0][0], y = P[0][1];
       for (let n = 1; n < P.length; n++) { const u = ramp(t, n === 2 ? 2.3 : T[n - 1], T[n]); x = lerp(x, P[n][0], u); y = lerp(y, P[n][1], u); if (n > 2) tread(...P[n - 1], ...P[n], u); }
-      const test = ramp(t, 0.9, 1.5) * (1 - ramp(t, 2.1, 2.7)); crack(130, 224, 0.5 * ramp(t, 1.5, 2)); const z = lerp(1, 0.6, ramp(t, 6, 7.2)); seg(x + 5 * z, y - lerp(20, 6, test) * z, x + lerp(8, 36, test) * z, y + lerp(12, -20, test) * z, CLAY, 1, 2.8 * z); man(x, y, 6.4 * z + 1);
+      const test = ramp(t, 0.9, 1.5) * (1 - ramp(t, 2.1, 2.7)); crack(130, 224, 0.5 * ramp(t, 1.5, 2)); const z = lerp(1, 0.6, ramp(t, 6, 7.2)); seg(x + 5 * z, y - lerp(20, 6, test) * z, x + lerp(8, 36, test) * z, y + lerp(12, -20, test) * z, CLAY, 1, 2.8 * z); man(x, y, 6.4 * z + 1); g.restore();
     },
     // 从天上往下看：直的脚印到冰洞为止，弯的脚印过桥到家
     above({ s, now, half }) {

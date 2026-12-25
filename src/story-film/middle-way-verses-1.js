@@ -13,7 +13,7 @@
 // ・布 = M.cloth(x, y, w, h, 拆开多少)：由线织成的；房子 = M.house(x, y, k, [六个门窗各开多少])。
 // ・M.stage(scenes)：每个布景写成 (t, s, B) => 画，t(a, b) 是这一刻从 a 到 b（0–1）走了多少。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 export { BODHI, FIRE, GOLD, JADE, L, LAMP, OCHRE, PALE, PINK, R, RED, RND, TAU, cl, lerp, ramp, makeFilm };
 export const ASK = '116,212,214', ANS = '246,168,92', WATER = '126,184,236', CLAY = '#8a5434', EARTH = '#3a2a24';
@@ -115,7 +115,7 @@ export const mula = (K) => {
 
 export const BEATS = [
   { at: '他从缘起说起', set: 'neither', dur: 7, p: {} },
-  { at: '不是一，也不是多', set: 'coming', dur: 7, p: {} },
+  { at: '不是同一个，也不是各不相同', set: 'coming', dur: 7, p: {} },
   { at: '讲出缘起的是佛', set: 'bow', dur: 7, p: {} },
   { at: '从它自己生出来的东西', set: 'self', dur: 6.5, p: {} },
   { at: '从别的东西生出来的', set: 'other', dur: 7, p: {} },

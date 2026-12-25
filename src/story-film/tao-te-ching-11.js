@@ -37,7 +37,7 @@ const sets = (K) => {
       g.save(); g.rotate(t); g.beginPath(); g.rect(r0, -w, r1 - r0, w * 2); g.globalAlpha = k; fill(WOOD); ink(PALE, have * k, 0.9); g.restore();
     }
     if (rim > 0.01) { g.beginPath(); g.arc(0, 0, 80, 0, TAU); g.arc(0, 0, 68, 0, TAU, true); g.globalAlpha = rim; fill(WOOD); g.globalAlpha = 1; ring(0, 0, 80, PALE, have * rim, 1.8); ring(0, 0, 68, PALE, have * rim, 1.1); ring(0, 0, 74, PALE, 0.3 * have * rim, 0.6); for (let n = 0; n < 6; n++) { const t = (n / 6) * TAU + 0.1; seg(Math.cos(t) * 68, Math.sin(t) * 68, Math.cos(t + 0.05) * 80, Math.sin(t + 0.05) * 80, PALE, 0.7 * have * rim, 0.9); } }
-    ell(0, 0, 21, 21); fill('#2b3a5e'); ring(0, 0, 21, PALE, have, 1.7); ring(0, 0, 17, PALE, have * 0.45, 0.7); for (let n = 0; n < 10; n++) { const t = (n / 10) * TAU; seg(Math.cos(t) * 12, Math.sin(t) * 12, Math.cos(t + 0.12) * 16, Math.sin(t + 0.12) * 16, PALE, have * 0.4, 0.6); }
+    ell(0, 0, 21, 21); fill('#2b3a5e'); ring(0, 0, 21, PALE, have, 1.7); ring(0, 0, 17, PALE, have * 0.45, 0.7); if (sp > 0.3) for (let n = 0; n < 10; n++) { const t = (n / 10) * TAU; seg(Math.cos(t) * 12, Math.sin(t) * 12, Math.cos(t + 0.12) * 16, Math.sin(t + 0.12) * 16, PALE, have * 0.4, 0.6); }
     g.restore();
     ell(0, 0, 9.5, 9.5); fill('#050914'); ring(0, 0, 9.5, GOLD, 0.55 + 0.45 * void_, 1.2);
     if (void_ > 0) { light(0, 0, 7, GOLD, 0.9 * void_); air(0, 0, 9, 9, void_, now); }
@@ -63,7 +63,7 @@ const sets = (K) => {
   };
 
   /** 屋子：底在原点，宽 170。open 门窗凿开了多少 */
-  const holes = (o) => { g.beginPath(); if (o <= 0.01) return; const quad = (cx, pts) => pts.forEach(([x, y], n) => (n ? g.lineTo(cx + x * o, y * o + (cx ? -52 * (1 - o) : 0)) : g.moveTo(cx + x * o, y * o + (cx ? -52 * (1 - o) : 0)))); quad(0, [[-18, 0], [-16.5, -51], [16, -53], [18, 0]]); g.closePath(); quad(-52, [[-13, -42], [-11, -59], [3, -63], [12, -55], [10, -42], [-2, -39]]); g.closePath(); quad(52, [[-8, -44], [-9, -56], [1, -61], [9, -54], [7, -43]]); g.closePath(); }; // 一个低门洞，两个不一样大的小窗洞
+  const holes = (o) => { g.beginPath(); if (o <= 0.01) return; const quad = (cx, pts) => pts.forEach(([x, y], n) => (n ? g.lineTo(cx + x * o, y * o + (cx ? -52 * (1 - o) : 0)) : g.moveTo(cx + x * o, y * o + (cx ? -52 * (1 - o) : 0)))); quad(0, [[20, 0], [21, -51], [54, -53], [56, 0]]); g.closePath(); quad(-52, [[-13, -42], [-11, -59], [3, -63], [12, -55], [10, -42], [-2, -39]]); g.closePath(); quad(-14, [[-8, -26], [-9, -38], [1, -43], [9, -36], [7, -25]]); g.closePath(); }; // 低门洞在右边，左边两个小窗洞一大一小、一高一低
   const house = ({ open = 1, have = 0.8, void_ = 0, now = 0 }) => {
     path([[-84, 0], [-80, -88], [80, -88], [84, 0]]); g.closePath(); fill(WALL); ink(CLAYLINE, have, 1.8);
     for (let y = -80, m = 0; y < 0; y += 9, m++) { const x = Math.sin(m * 2.4) * 40; seg(-80, y, x - 5, y + 0.8, CLAYLINE, 0.34 * have, 0.8); seg(x + 5, y + 0.3, 80, y, CLAYLINE, 0.34 * have, 0.8); }
@@ -71,14 +71,17 @@ const sets = (K) => {
     if (open <= 0.01) return;
     holes(open); fill('#080d1c'); g.save(); holes(open); g.clip(); air(0, -34, 84, 62, void_, now); g.restore(); holes(open); ink(GOLD, 0.6 + 0.4 * void_, 1.5);
     // 光从门里铺到地上
-    if (void_ > 0.01) { path([[-17, 0], [17, 0], [48, 40], [-48, 40]]); g.closePath(); const q = g.createLinearGradient(0, 0, 0, 40); q.addColorStop(0, `rgba(${GOLD},${0.5 * void_})`); q.addColorStop(1, `rgba(${GOLD},0)`); g.fillStyle = q; g.fill(); }
+    if (void_ > 0.01) { path([[21, 0], [55, 0], [86, 40], [-10, 40]]); g.closePath(); const q = g.createLinearGradient(0, 0, 0, 40); q.addColorStop(0, `rgba(${GOLD},${0.5 * void_})`); q.addColorStop(1, `rgba(${GOLD},0)`); g.fillStyle = q; g.fill(); }
   };
 
   return {
     wheel({ now, p }) {
       const a = spin(now, p.roll * 0.55); sky(0.8); hills(226, L, R, 0.6); ground(228);
       for (let n = 0; n < 24; n++) { const x = L + ((((n * 52 - a * 80) % 1240) + 1240) % 1240); if (p.roll > 0.01) seg(x, 236 + (n % 3) * 9, x + 20, 236 + (n % 3) * 9, PALE, 0.5 * p.roll, 1); }
-      at(200, 147, 0, () => { const z = lerp(1.75, 1, ease(p.sp * 1.6)); g.scale(z, z); g.globalAlpha = 1; wheel({ sp: p.sp, a, rim: ease(p.sp * 3 - 2), have: 0.9, void_: p.air, now }); if (p.air > 0.01) for (let n = 0; n < 3; n++) ring(0, 0, 26 + n * 9 + Math.sin(now * 1.4 + n) * 1.5, GOLD, p.air * (0.6 - n * 0.17), 1); });
+      at(lerp(200, 158, 1 - ease(p.sp * 2.2)), lerp(147, 176, 1 - ease(p.sp * 2.2)), 0, () => { const z = lerp(1.75, 1, ease(p.sp * 1.6)); const o = 1 - ease(p.sp * 2.2); g.scale(z * lerp(1, 0.6, o), z); g.globalAlpha = 1;
+        // 还没有辐条的时候，斜着看：是一截圆木，中间打了一个洞
+        if (o > 0.01) { g.globalAlpha = o; const D = 96; g.beginPath(); g.moveTo(0, -21); g.lineTo(D, -21); g.ellipse(D, 0, 21, 21, 0, -Math.PI / 2, Math.PI / 2); g.lineTo(0, 21); g.closePath(); fill('#22304f'); ink(PALE, 0.95, 1.6); for (let n = 0; n < 8; n++) { const y = -17 + n * 4.9, a0 = 23 + (n * 17) % 24; seg(a0, y, a0 + 26 + (n * 11) % 22, y + 0.6, PALE, 0.45, 0.8); } for (const x of [40, 90]) { g.beginPath(); g.ellipse(x, 0, 21, 21, 0, -Math.PI / 2, Math.PI / 2); ink(CLAYLINE, 0.8, 2.6); } g.globalAlpha = 1; }
+        wheel({ sp: p.sp, a, rim: ease(p.sp * 3 - 2), have: 0.9, void_: p.air, now }); if (p.air > 0.01) for (let n = 0; n < 3; n++) ring(0, 0, 26 + n * 9 + Math.sin(now * 1.4 + n) * 1.5, GOLD, p.air * (0.6 - n * 0.17), 1); });
     },
     pot({ s, now, p }) {
       sky(0.7); hills(222, L, R, 0.5); ground(224); const work = 1 - ease((p.up - 0.93) / 0.07);
@@ -92,7 +95,7 @@ const sets = (K) => {
       sky(0.9); hills(218, L, R, 0.9); ground(220);
       at(200, 220, 0, () => { g.scale(1.4, 1.4); house({ open: p.open, have: 0.9, void_: p.air, now });
         // 凿下来的土块
-        const w = Math.sin(Math.PI * cl(p.open)); if (w > 0.03) for (let n = 0; n < 24; n++) { const t = (now * 0.9 + n * 0.137) % 1, x0 = [0, -52, 52][n % 3], e = n % 2 ? 1 : -1; const x = x0 + e * (8 + t * 20), y = (n % 3 ? -50 : -34) + t * t * 48; if (y < 0) { g.beginPath(); g.rect(x, y, 3, 2.4); ink(PALE, w * 0.9, 0.9); } } });
+        const w = Math.sin(Math.PI * cl(p.open)); if (w > 0.03) for (let n = 0; n < 24; n++) { const t = (now * 0.9 + n * 0.137) % 1, x0 = [38, -52, -14][n % 3], e = n % 2 ? 1 : -1; const x = x0 + e * (8 + t * 20), y = (n % 3 ? -50 : -34) + t * t * 48; if (y < 0) { g.beginPath(); g.rect(x, y, 3, 2.4); ink(PALE, w * 0.9, 0.9); } } });
     },
     three({ now, p }) {
       sky(1); ground(212); const have = lerp(0.42, 1, p.have), a = spin(now, 0.35 * p.air);

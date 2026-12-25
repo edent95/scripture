@@ -1,7 +1,7 @@
 // 《利未记》第 21 章故事版的画面：祭司的条件。死人、婚姻、大祭司不出圣所、身上有残疾的后代：不可近坛，却照样吃圣物。
 // 光色照全书：祭司 橙（亚伦、大祭司 大一点），妇人 淡粉，以色列人 蓝白，摩西 金加杖；死了 = 灭了只剩一圈。残疾不画：只画会幕的门和各人站的位置。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, RED, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, RED, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { ROSE, landProps } from './leviticus-19.js';
 
 const RND = (() => { const r = seeded(2121); return Array.from({ length: 700 }, () => r()); })();

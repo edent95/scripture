@@ -2,7 +2,7 @@
 // 三种性质：萨埵 白、罗阇 橙、多磨 灰紫。觉（大）= 金光。人（身心）= 三色的薄衣（往上飘的一丛火苗）裹着里面的白光（coat），薄衣就是细身。
 // 灯、瘸子和瞎子、画和墙、影子和柱子、演员、牛奶、舞女、陶轮、镜子都是颂文自己的比喻；床、烟和火、陶土是古注的例子，正文里放在括号里。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND, tools } from './legacy/lotus-sutra-2.js';
 
 const SEER = '244,249,255', SAT = '226,236,255', RAJ = '242,146,72', TAM = '138,122,176', WATER = '126,184,236';
 const THREE = [SAT, RAJ, TAM];
@@ -172,7 +172,7 @@ const sets = (K) => {
       land(now, { side: 1 }); const a = ramp(s, 0.2, 2.2), b = ramp(s, 2.4, 4.4), c = ramp(s, 4.8, 7); 
       lotus(66, 226, 62, { open: 0.3 + 0.8 * a, line: SAT, deep: ['#4a5478', '#66729a', '#8a96bc'] }); { const y = lerp(196, 82, a); glow(66, y, 96, SAT, 0.7 * a); for (let n = 0; n < 9; n++) { const v = (now * 0.16 + n / 9) % 1; light(66 + Math.sin(n * 2.4 + now * 0.4) * (10 + v * 26), 190 - v * 150, 2, SAT, a * Math.sin(Math.PI * v)); } light(66, y, 9, SAT, a); }
       for (let r = 0; r < 26; r++) { const u = r / 25, w = 8 + u * 40, y = 226 - u * 130, t = now * 3.4 + r * 0.6; ell(200 + Math.sin(now * 0.9 + u * 4) * 7 * u, y, w * b, w * 0.2 * b, 0, t, t + 4.2); ink(RAJ, b * (0.9 - u * 0.45), 2); } if (b > 0.05) for (let n = 0; n < 16; n++) { const u = rr(n + 9), t = now * (3 + rr(n)) + n, w = 12 + u * 50; at(200 + Math.cos(t) * w, 224 - u * 130 + Math.sin(t) * w * 0.2, t, () => { ell(0, 0, 4, 1.8); fill(`rgba(255,196,120,${b})`); }); } // 旋风卷着叶子
-      { const y = lerp(60, 232, c); if (c > 0.01) { rock(336, y, 50, 74, '#3a3454'); glow(336, 234, 90, '6,6,18', 0.9 * ramp(c, 0.8, 1)); rock(336, y, 50, 74, '#3a3454');  for (let n = 0; n < 6; n++) leafy(284 + (n > 2 ? 42 : 0) + n * 12, 238, 16 * (1 - ramp(c, 0.7, 1)), JADE); } }
+      { const y = lerp(60, 232, c); if (c > 0.01) { glow(336, 234, 90, '6,6,18', 0.9 * ramp(c, 0.8, 1)); const P = [[-60, 2], [-54, -20], [-34, -31], [-22, -46], [8, -41], [24, -50], [48, -33], [60, -9], [57, 3], [14, 7]].map(([u, v]) => [336 + u, y + v]); path(P); g.closePath(); fill('#3a3454'); ink(PALE, 0.85, 1.3); path([P[2], [322, y - 24], P[4]]); ink(PALE, 0.4, 1); path([[322, y - 24], [330, y + 4]]); ink(PALE, 0.4, 1); path([P[6], [366, y - 16], P[8]]); ink(PALE, 0.4, 1); for (let n = 0; n < 6; n++) leafy(284 + (n > 2 ? 42 : 0) + n * 12, 238, 16 * (1 - ramp(c, 0.7, 1)), JADE); } }
     },
     wick({ s, now }) {
       T.now = now; flood('#0a0d1a', -400); const f = ramp(s, 4.4, 6), o = ramp(s, 0.6, 2), w = ramp(s, 2.2, 3.8); flood(f > 0.3 ? '#2c2228' : '#141526', 226); seg(L, 226, R, 226, GOLD, 0.3 + 0.5 * f, 1.2); veil(0.12 + 0.88 * f, () => { box(-420, -40, 1240, 266, '#251d2a', GOLD, 0, 0); for (let n = 0; n < 9; n++) seg(L, 10 + n * 25, R, 10 + n * 25, OCHRE, 0.12, 1); pot(52, 240, 66); pot(96, 246, 34, '#7a4a3a'); mat(336, 246, 40); mango(330, 232, 10); mango(348, 236, 9); pot(-60, 240, 60); pot(480, 240, 56); hut(-180, 230, 0.01); });

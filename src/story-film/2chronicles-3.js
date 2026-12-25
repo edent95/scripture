@@ -9,9 +9,9 @@
 //   veil(x, y, w, h, t, now)           幔子：四色横纹，中间织着翅膀；t 织到几成
 //   altar(x, y, k, now, fire)          大铜坛
 import { GOLD, L, LAMP, PALE, R, cl, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { HURAM, STONE, WOOD } from './1kings-1.js';
-import { BRASS, CEDAR, temple1 } from './1kings-6.js';
-import { steed } from './2chronicles-1.js';
+import { HURAM, STONE, WOOD } from './legacy/1kings-1.js';
+import { BRASS, CEDAR, temple1 } from './legacy/1kings-6.js';
+import { steed } from './legacy/2chronicles-1.js';
 
 const RND = (() => { const r = seeded(5303); return Array.from({ length: 2400 }, () => r()); })();
 const SHINE = '255,232,170', EARTH = '214,180,130';

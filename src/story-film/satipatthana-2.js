@@ -3,7 +3,7 @@
 // 身体各部分只用经文自己的比喻（两头开口的粮袋、六种谷子）；屠夫的比喻只画蕉叶包好的四份与土、水、火、风。
 // 坟场不画尸骨：一片野地，地上一点越来越淡的冷光，散开，变成白的尘土，草长起来。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, ramp, makeFilm } from './kit.js';
-import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND } from './lotus-sutra-2.js';
+import { BODHI, FIRE, JADE, OCHRE, PINK, RED, RND } from './legacy/lotus-sutra-2.js';
 import { satiProps } from './satipatthana-1.js';
 
 export const BEATS = [

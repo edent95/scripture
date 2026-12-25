@@ -11,12 +11,12 @@ export const BEATS = [
   { at: '偶像在世上算不得什么', set: 'idol', dur: 7.5, p: {} },
   { at: '许多的神、许多的主', set: 'many', dur: 7, p: {} },
   { at: '只有一位上帝，就是父', set: 'all', dur: 8, p: {} },
-  { at: '也只有一位主', set: 'all', dur: 7, p: { lord: 1 } },
+  { at: '也只有一位主', set: 'all', dur: 7, p: { lord: 1, cu: 1 } },
   { at: '一向拜惯了偶像', set: 'weak', dur: 7.5, p: {} },
   { at: '不吃也不少什么', set: 'equal', dur: 7, p: {} },
   { at: '软弱的人的绊脚石', set: 'stone', dur: 7.5, p: {} },
   { at: '在偶像的庙里坐席', set: 'shrine', dur: 6.5, p: {} },
-  { at: '岂不是要壮起胆来', set: 'shrine', dur: 7.5, p: { enter: 1 } },
+  { at: '岂不是要壮起胆来', set: 'shrine', dur: 7.5, p: { enter: 1, cu: 1 } },
   { at: '因你的知识灭亡了', set: 'lost', dur: 7.5, p: {} },
   { at: '就是得罪基督', set: 'wound', dur: 7, p: {} },
   { at: '我就永远不吃肉', set: 'never', dur: 8, p: {} },
@@ -123,4 +123,8 @@ const sets = (K) => {
   };
 };
 
-export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets }, opt);
+// 推近：哪个布景放大几倍、对准哪一点（x, y）、那一点落在画面多高；一刻里写 cu: 1 就推过去
+const NEAR = { all: [1.2, 200, 130, 130], shrine: [1.9, 206, 180, 130] };
+for (const n of Object.keys(NEAR)) START[n].cu = 0;
+const closeUp = (K) => { const S = sets(K); for (const [n, [z, x, y, v]] of Object.entries(NEAR)) { const draw = S[n]; S[n] = (o) => { const q = o.p.cu; K.g.save(); K.g.translate(lerp(x, 200, q), lerp(y, v, q)); K.g.scale(lerp(1, z, q), lerp(1, z, q)); K.g.translate(-x, -y); draw(o); K.g.restore(); }; } return S; };
+export const createFilm = (g, opt) => makeFilm(g, { beats: BEATS, start: START, sets: closeUp }, opt);

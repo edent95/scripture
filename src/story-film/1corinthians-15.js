@@ -49,13 +49,13 @@ Object.assign(START, { tomb: { shut: 0, up: 0 }, seed: { sow: 0, grow: 0 }, rais
 const FOLK = crowd(47, 26, 170), MANY = crowd(59, 150, 0, 196, 268, -160, 560), FIELD = (() => { const q = seeded(37), out = []; for (let n = 0; n < 330; n++) out.push([L + q() * (R - L), 176 + q() * 96, q(), q() * 9]); return out.sort((a, b) => a[1] - b[1]); })(), GRIT = (() => { const q = seeded(67); return Array.from({ length: 90 }, () => [q(), q(), q()]); })();
 
 const sets = (K) => {
-  const { g, at, ell, fill, hills, ink, jar, light, moon, palm, path, rage, ring, seg, shout, sky, dawn } = K, V = tools(K);
+  const { g, at, ell, fill, hills, ink, jar, light, moon, palm, path, rage, ring, seg, sky, dawn } = K, V = tools(K);
   const { haze, ground, land, fade, one, glow, rays, flame, lamp, loaf, basket, scroll, strand, thread, stone, column, wreath } = V;
   const wide = (a = 0.5) => FOLK.forEach(([x, y]) => one(x, y, 4, LAMP, a));
   /** 睡了的人：只剩一圈；k 复活了多少 */
   const sleeper = (x, y, r, k = 0, c = LAMP) => { ring(x, y, r, PALE, 0.85 * (1 - k), 1.4); haze(x, y, r * 6, 0.4 * k, c); one(x, y, Math.max(0.1, r * k), c, k); };
   /** 土里凿的墓洞：底下一条石台 */
-  const niche = (x, y, z = 1) => at(x, y, 0, () => { g.scale(z, z); path([[-28, 13], [-30, -2], [-22, -13], [-4, -17], [16, -14], [29, -5], [28, 13]]); g.closePath(); fill('#0a0f20'); ink(CLAY, 0.9, 1.4); g.beginPath(); g.rect(-22, 7, 44, 6); fill('#3a3046'); ink(CLAY, 0.8, 1); });
+  const niche = (x, y, z = 1) => at(x, y, 0, () => { g.scale(z, z); path([[-28, 13], [-27, -14], [27, -16], [28, 13]]); g.closePath(); fill('#0a0f20'); ink(CLAY, 0.9, 1.4); g.beginPath(); g.rect(-22, 7, 44, 6); fill('#3a3046'); ink(CLAY, 0.8, 1); });
   const wheat = (x, y, h, gold, sway = 0, a = 1) => { const c = gold > 0.5 ? '238,196,104' : '116,138,124', tx = x + sway + h * 0.08, ty = y - h; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x, y - h * 0.6, tx, ty); ink(c, a, h > 60 ? 2 : 1.2); const z = h / 62; for (let n = 0; n < 5; n++) for (const e of [-1, 1]) { ell(tx + e * 3 * z, ty + n * 4.6 * z, 1.9 * z, 3.7 * z, e * 0.5); fill(`rgba(${c},${a})`); } ell(tx, ty - 4 * z, 1.8 * z, 3.8 * z); fill(`rgba(${c},${a})`); if (h > 40) for (const e of [-1, 0, 1]) seg(tx + e * 2 * z, ty - 4 * z, tx + e * 7 * z, ty - 18 * z, c, a * 0.8, 0.8); };
   /** 凿在石壁里的坟，洞口在 (x, y)；roll 石头滚开多少 */
   const tomb = (x, y, z, roll, lit = 0) => at(x, y, 0, () => { g.scale(z, z); path([[-92, 0], [-84, -48], [-66, -84], [-30, -104], [8, -100], [46, -110], [78, -78], [94, -34], [98, 0]]); g.closePath(); fill('#17223f'); ink(PALE, 0.95, 1.6 / z ** 0.5); for (let n = 0; n < 9; n++) seg(-72 + n * 17, -52 - (n * 13) % 30, -76 + n * 18, -30 - (n * 13) % 26, PALE, 0.35, 0.9); g.beginPath(); g.rect(-25, -56, 50, 56); fill('#04070f'); ink(PALE, 0.9, 1.4); if (lit > 0) { g.beginPath(); g.rect(-25, -56, 50, 56); fill(`rgba(${GOLD},${0.6 * lit})`); haze(0, -28, 100, 0.8 * lit); } seg(-40, 3, 96, 3, PALE, 0.7, 2); at(lerp(0, 62, roll), -29, roll * 2.1, () => { ell(0, 0, 32, 32); fill('#2b3a62'); ink(LAMP, 1, 1.7); ell(0, 0, 25, 25); ink(PALE, 0.4, 0.9); for (let n = 0; n < 7; n++) { const a = n * 0.9; seg(Math.cos(a) * 9, Math.sin(a) * 9, Math.cos(a + 0.3) * 20, Math.sin(a + 0.3) * 20, PALE, 0.45, 1); } }); });
@@ -125,7 +125,7 @@ const sets = (K) => {
       // 地上的人还陷在一片红泥里；地底下睡着的人，那点微光一个个灭了
       g.beginPath(); g.moveTo(-160, Y); g.quadraticCurveTo(-120, 112, -60, 122); for (let x = -40; x <= 440; x += 20) g.lineTo(x, 118 + Math.sin(x * 0.06 + now * 0.7) * 2.4); g.quadraticCurveTo(520, 112, 560, Y); g.closePath(); const mire = () => { fill('rgba(92,34,36,0.92)'); ink(RED, 1, 1.8); };
       const P = [[50, 0], [112, 1], [174, 0], [236, 1], [298, 0], [358, 1], [-30, 0], [430, 1]]; g.save(); P.forEach(([x, o]) => one(x, 113 + o * 3 + Math.sin(now * 0.9 + x) * 1.5, 9, LAMP, 0.8)); g.restore(); g.beginPath(); g.moveTo(-160, Y); g.quadraticCurveTo(-120, 112, -60, 122); for (let x = -40; x <= 440; x += 10) g.lineTo(x, 118 + Math.sin(x * 0.06 + now * 0.7) * 2.4); g.quadraticCurveTo(520, 112, 560, Y); g.closePath(); mire(); for (let n = 0; n < 4; n++) { const q = []; for (let x = -90; x <= 490; x += 10) q.push([x, 125 + n * 6 + Math.sin(x * 0.07 + now * 0.6 + n * 1.3) * 1.6]); path(q); ink(RED, 0.4, 1); }
-      [[40, 210], [104, 232], [168, 208], [232, 232], [296, 208], [360, 230], [-60, 220], [460, 220]].forEach(([x, y], n) => { const q = cl(1 - (k * 1.8 - (n % 6) * 0.16)); niche(x, y); haze(x, y, 34, 0.5 * q); light(x, y, 5, FAIR, 0.85 * q); ring(x, y, 5.4, PALE, 0.9 * (1 - q), 1.3); });
+      [[40, 210], [104, 232], [168, 208], [232, 232], [296, 208], [360, 230], [-60, 220], [460, 220]].forEach(([x, y], n) => { const q = cl(1 - (k * 1.8 - (n % 6) * 0.16)); const u = x + (n % 3 === 1 ? 13 : -13), v = y + 2; niche(x, y); haze(u, v, 34, 0.5 * q); light(u, v, 3.8, FAIR, 0.85 * q); ring(u, v, 4, PALE, 0.9 * (1 - q), 1.3); });
     },
     cliff({ s, now }) {
       sky(0.35); const X = 262; g.beginPath(); g.moveTo(L, 192); g.lineTo(X, 186); g.lineTo(X - 8, 212); g.lineTo(X + 5, 236); g.lineTo(X - 14, 262); g.lineTo(X - 6, 420); g.lineTo(L, 420); g.closePath(); fill('#18233f'); ink(PALE, 1, 1.7); for (let n = 0; n < 9; n++) seg(X - 30 - n * 5, 200 + n * 11, X - 12 - (n % 3) * 4, 206 + n * 11, PALE, 0.35, 0.9); for (let n = 0; n < 16; n++) seg(L + n * 42, 205 + (n % 3) * 9, L + 22 + n * 42, 204 + (n % 3) * 9, PALE, 0.25, 0.9);
@@ -179,7 +179,7 @@ const sets = (K) => {
       const W = 190; sky(0.7); hills(W - 6, L, R, 0.6); ground(W - 4); const k = ramp(s, 0.6, 3), d = ramp(s, 2.8, 5);
       g.beginPath(); g.moveTo(30, W); g.quadraticCurveTo(70, 254, 150, 256); g.quadraticCurveTo(230, 254, 268, W); g.closePath(); fill('#142a50'); ink(LAMP, 0.95, 1.7); for (let n = 0; n < 6; n++) { const pts = [], w = 108 - n * 13; for (let x = -w; x <= w; x += 6) pts.push([150 + x, W + 6 + n * 10 + Math.sin(x * 0.08 + now * 1.4 + n) * 1.5]); path(pts); ink(LAMP, 0.5, 1); }
       one(150, lerp(150, 222, k), 9, LAMP); for (let n = 0; n < 3; n++) { const t = (now * 0.35 + n / 3) % 1; ell(150, W + 8, 14 + t * 70, 3 + t * 9); ink(LAMP, 0.8 * (1 - t) * k, 1.2); }
-      niche(338, W + 44, 1.35); ring(338, W + 44, 9, PALE, 0.95, 1.7); for (let n = 0; n < 14; n++) { const t = n / 14; if (t < d) { const x = lerp(162, 328, t), y = lerp(222, W + 44, t); ell(x, y, 1.9, 1.9); fill(`rgba(${FAIR},0.95)`); } }
+      niche(338, W + 44, 1.35); ring(320, W + 47, 5.6, PALE, 0.95, 1.6); for (let n = 0; n < 14; n++) { const t = n / 14; if (t < d) { const x = lerp(162, 312, t), y = lerp(222, W + 46, t); ell(x, y, 1.9, 1.9); fill(`rgba(${FAIR},0.95)`); } }
     },
     beast({ s, now }) {
       const H = 222; land(H, 0.45); const k = ramp(s, 0.2, 3); beastly(lerp(-10, 92, k), H + 18, 1.25, 1, now * 3); beastly(lerp(410, 308, k), H + 18, 1.25, -1, now * 3 + 2); haze(200, 170, 80, 0.7, PAUL); one(200, 182, 12, PAUL); seg(178, 214, 214, 150, CLAY, 1, 3); // 手里只有一根杖
@@ -197,8 +197,8 @@ const sets = (K) => {
     },
     ask({ s, now }) {
       const Y = 196; sky(0.7); hills(Y, L, R, 0.6); soil(Y); const k = ramp(s, 0.6, 3.6); // 地底下只剩一圈；地面上，空空的一圈虚线，不知道会是什么样子
-      for (let n = 0; n < 3; n++) { const x = 100 + n * 100; niche(x, 234); ring(x, 233, 7.5, PALE, 0.95, 1.6); const r = [26, 34, 24][n]; for (let m = 0; m < 22; m++) { if (m / 22 > k) break; const a = (m / 22) * TAU + now * 0.12 * (n % 2 ? 1 : -1), q = n === 1 ? r : r * (1 + 0.24 * Math.sin(a * (n ? 5 : 3))); seg(x + Math.cos(a) * q, 128 + Math.sin(a) * q, x + Math.cos(a + 0.15) * q, 128 + Math.sin(a + 0.15) * q, FAIR, 0.95, 1.7); } for (let m = 0; m < 5; m++) seg(x, 214 - m * 11, x, 208 - m * 11, PALE, 0.6 * k, 1.2); }
-      for (const [x, y] of [[36, 184], [150, 186], [250, 186], [364, 184]]) { one(x, y, 6.5, LAMP); shout(x, y, 0.5, 26, LAMP); }
+      for (let n = 0; n < 3; n++) { const x = 100 + n * 100; niche(x + 14, 234); ring(x, 236, 4.6, PALE, 0.95, 1.5); const r = [26, 34, 24][n]; for (let m = 0; m < 22; m++) { if (m / 22 > k) break; const a = (m / 22) * TAU + now * 0.12 * (n % 2 ? 1 : -1), q = n === 1 ? r : r * (1 + 0.24 * Math.sin(a * (n ? 5 : 3))); seg(x + Math.cos(a) * q, 128 + Math.sin(a) * q, x + Math.cos(a + 0.15) * q, 128 + Math.sin(a + 0.15) * q, FAIR, 0.95, 1.7); } for (let m = 0; m < 5; m++) seg(x, 214 - m * 11, x, 208 - m * 11, PALE, 0.6 * k, 1.2); }
+      for (const [x, y] of [[36, 184], [150, 186], [250, 186], [364, 184]]) { one(x, y, 6.5, LAMP); haze(x, y, 34, 0.5, LAMP); }
     },
     seed({ s, now, p }) {
       const Y = 184, f = p.grow, w = p.sow; sky(1); hills(Y, L, R, 0.6); soil(Y); const X = [64, 154, 246, 338], C = ['238,196,104', '150,84,92', '206,170,130', '170,212,140'];
@@ -224,8 +224,7 @@ const sets = (K) => {
     },
     raise({ s, now, p, B }) {
       const Y = 196, b = p.big; sky(0.9); hills(Y, L, R, 0.6); soil(Y); const X = [78, 200, 322]; // 土里：裂的、灰的、弱的；上来：完整的、亮的、有力的
-      X.forEach((x, n) => { const k = B.p.big ? 1 : ramp(s, 0.8 + n * 1.3, 3 + n * 1.3), a = n === 1 ? 1 : 1 - b * 0.55, y = lerp(232, n === 1 ? lerp(118, 100, b) : 126, k); niche(x, 236); at(x, 235, 0, () => { ring(0, 0, 7.5, '150,140,140', 0.9, 1.5); path([[-6, -5], [-1, 0], [-4, 3], [3, 7]]); ink('150,140,140', 0.9, 1.2); }); for (let m = 0; m < 8; m++) { const q = lerp(226, y + 18, m / 8); if (q > y + 14) seg(x, q, x, q - 6, GOLD, 0.6 * k * a, 1.5); } fade(a, () => { haze(x, y, lerp(20, n === 1 ? 90 + 90 * b : 80, k), 0.8 * k); light(x, y, lerp(4, n === 1 ? 14 + 7 * b : 13, k), n === 1 && b > 0.5 ? GOLD : FAIR, k); rays(x, y, 22 + (n === 1 ? 10 * b : 0), 40 + (n === 1 ? 34 * b : 0), 0.85 * k, now, n === 1 ? 24 : 16); }); });
-      if (b > 0.05) for (let n = 0; n < 4; n++) { const t = (now * 0.2 + n / 4) % 1; g.beginPath(); g.arc(200, 100, 40 + t * 70, Math.PI * 1.15, Math.PI * 1.85); ink(FAIR, 0.7 * b * Math.sin(Math.PI * t), 1.4); }
+      X.forEach((x, n) => { const k = B.p.big ? 1 : ramp(s, 0.8 + n * 1.3, 3 + n * 1.3), a = n === 1 ? 1 : 1 - b * 0.55, y = lerp(232, n === 1 ? lerp(118, 100, b) : 126, k); niche(x + 14, 236); at(x, 238, 0, () => { g.scale(0.62, 0.62); ring(0, 0, 7.5, '150,140,140', 0.9, 1.9); path([[-6, -5], [-1, 0], [-4, 3], [3, 7]]); ink('150,140,140', 0.9, 1.2); }); for (let m = 0; m < 8; m++) { const q = lerp(226, y + 18, m / 8); if (q > y + 14) seg(x, q, x, q - 6, GOLD, 0.6 * k * a, 1.5); } fade(a, () => { haze(x, y, lerp(20, n === 1 ? 90 + 90 * b : 80, k), 0.8 * k); light(x, y, lerp(4, n === 1 ? 14 + 7 * b : 13, k), n === 1 && b > 0.5 ? GOLD : FAIR, k); rays(x, y, 22 + (n === 1 ? 10 * b : 0), 40 + (n === 1 ? 34 * b : 0), 0.85 * k, now, n === 1 ? 24 : 16); }); });
     },
     dust({ s, now }) {
       const H = 220; land(H, 0.9); const k = ramp(s, 0.4, 3.2), b = ramp(s, 2.6, 3.8), m = ramp(s, 4, 7); // 左：地上的尘土聚成一个人，得了一口气，活了；右：金光把生命分给别人
@@ -238,7 +237,7 @@ const sets = (K) => {
     },
     change({ s, now }) {
       const Y = 188; sky(0.8); const sweep = lerp(-60, 460, ramp(s, 1.8, 5.6)); dawn(0.6 * ramp(s, 3, 6.6)); hills(Y, L, R, 0.7); soil(Y); const on = (x) => cl((sweep - x) / 26);
-      [[42, 0], [92, 1], [142, 0], [192, 0], [242, 1], [292, 0], [342, 1], [384, 0], [-40, 1], [-110, 0], [470, 0], [540, 1]].forEach(([x, up], n) => { const q = on(x); if (up) { one(x, lerp(174, 160, q), lerp(6, 9.5, q), q > 0.5 ? '255,220,150' : LAMP, lerp(0.6, 1, q)); } else { niche(x, 228, 0.82); ring(x, 226, 7, PALE, 0.9 * (1 - q), 1.5); one(x, lerp(226, 160, q), lerp(0.1, 9.5, q), '255,220,150', q); } haze(x, 160, 44, 0.6 * q); }); // 有的还站着，有的睡在土里；光一扫过来，都变了
+      [[42, 0], [92, 1], [142, 0], [192, 0], [242, 1], [292, 0], [342, 1], [384, 0], [-40, 1], [-110, 0], [470, 0], [540, 1]].forEach(([x, up], n) => { const q = on(x); if (up) { one(x, lerp(174, 160, q), lerp(6, 9.5, q), q > 0.5 ? '255,220,150' : LAMP, lerp(0.6, 1, q)); } else { niche(x + 11, 228, 0.82); ring(x, 230, 4, PALE, 0.9 * (1 - q), 1.4); one(x, lerp(226, 160, q), lerp(0.1, 9.5, q), '255,220,150', q); } haze(x, 160, 44, 0.6 * q); }); // 有的还站着，有的睡在土里；光一扫过来，都变了
       if (sweep < 455) { g.fillStyle = `rgba(${FAIR},0.16)`; g.fillRect(sweep - 13, 0, 26, 262); }
     },
     horn({ s, now }) {

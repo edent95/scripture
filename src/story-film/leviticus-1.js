@@ -21,7 +21,7 @@
 //   祭物：O.leg O.brisket O.tail O.suet O.kidney O.loaf O.cake O.wafer O.hide O.tray O.weave（筐）；O.flour(x, y, k, now, { oil, inc, scoop }) 一盆细面；O.grains(x, y, r, n) 乳香；O.silver(x, y, n) 一堆碎银
 //   O.ash(x, y, w, q) 灰堆；O.logpile(x, y, k) 柴；O.mat(x, y, w, h) 草席；O.supper(x, y, w, now, who, food, q) 一圈人围着席子吃，who 'priests' | 'family'
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { AARON, CORE, SAND, STRAW, WOOD } from './exodus-1.js';
+import { AARON, CORE, SAND, STRAW, WOOD } from './legacy/exodus-1.js';
 import { BRONZE, SILVER } from './exodus-26.js';
 import { OIL, riteProps } from './exodus-29.js';
 

@@ -2,8 +2,8 @@
 // 光的颜色照 joshua-1.js；七个支派各用自己的颜色（SEVEN）。整片地、示罗、陶罐都从 joshua-17.js 的 landProps(K) 拿。
 // trails(K)：边界和路用的 line(P, t) 贴地的金线、poly(pts) 折线。
 import { GOLD, L, LAMP, PALE, R, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
-import { STONE, TRIBE } from './joshua-1.js';
-import { VIEWS, landProps } from './joshua-17.js';
+import { STONE, TRIBE } from './legacy/joshua-1.js';
+import { VIEWS, landProps } from './legacy/joshua-17.js';
 
 const RND = (() => { const r = seeded(1818); return Array.from({ length: 900 }, () => r()); })();
 /** 还没有地的七个支派，照抽签的次序 */
@@ -21,7 +21,7 @@ export const BEATS = [
   { at: '犹大支派留在南边', set: 'stay', dur: 7, p: {} },
   { at: '利未人（专管会幕里的事）没有地', set: 'levi', dur: 7, p: {} },
   { at: '已经在约旦河东边得了产业', set: 'eastside', dur: 6.5, p: {} },
-  { at: '他们翻山过谷', set: 'walk', dur: 7.5, p: {} },
+  { at: '他们就去了，走遍那地', set: 'walk', dur: 7.5, p: {} },
   { at: '写在一卷书上', set: 'write', dur: 7, p: {} },
   { at: '回到示罗的营里', set: 'home', dur: 6.5, p: {} },
   { at: '为他们抽签，把地分给各支派', set: 'cast', dur: 7, p: {} },

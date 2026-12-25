@@ -54,7 +54,7 @@ const sets = (K) => {
     if (k > 0.02) { g.beginPath(); g.moveTo(-21, -26); g.quadraticCurveTo(0, -26 - 38 * k, 21, -26); g.closePath(); fill('#8a6a2c'); ink(GOLD, 1, 1.3); for (let n = 0; n < 40; n++) { const px = (RND[n] - 0.5) * 38, top = 19 * k * (1 - (px / 21) ** 2), py = -26 - top * RND[n + 50] * 0.94; ell(px, py, 1.5, 1); fill('rgba(255,226,158,0.9)'); } }
     path([[-24, -27], [24, -27], [18, 0], [-18, 0]]); g.closePath(); fill('#2e2c3c'); ink(WOODLINE, 1, 1.4); for (let r = 0; r < 4; r++) for (let n = 0; n < 7; n++) { const w = 23 - r * 1.6, q = -w + (n * 2 * w) / 7, y0 = -23 + r * 6; seg(q + 1, y0 + (n + r) % 2 * 3, q + (2 * w) / 7 - 1, y0 + (n + r) % 2 * 3, WOODLINE, 0.6, 1.2); } });
   /** 祖先的木牌 */
-  const tablet = (x, y, r, on) => { g.beginPath(); g.moveTo(x - r * 1.3, y); g.lineTo(x - r * 1.3, y - r * 2.8); g.quadraticCurveTo(x, y - r * 4.2, x + r * 1.3, y - r * 2.8); g.lineTo(x + r * 1.3, y); g.closePath(); fill('#5a4238'); ink(WOODLINE, 0.95, 1); light(x, y - r * 1.8, r * 0.8, ORA, 0.12 + 0.88 * on); };
+  const tablet = (x, y, r, on) => { const h = r * 3.6, w = r * 1.12; rect(x - w, y - h, w * 2, h - r * 0.6, '#5a4238', WOODLINE, 0.95, 1); rect(x - r * 1.6, y - r * 0.7, r * 3.2, r * 0.7, WOOD, WOODLINE, 0.95, 1); glow(x, y - r * 2, r * 4, r * 4, ORA, 0.5 * on); rect(x - r * 0.3, y - h + r * 0.6, r * 0.6, r * 1.9, `rgba(${ORA},${0.15 + 0.85 * on})`, ORA, 0.2 + 0.6 * on, 0.6); };
   /** 士的家：剖开的一间木屋，比前几章的宫室矮小 */
   const home = (now, F = 226, warm = 0.3) => {
     sky(0.95); hills(F - 8, L, R, 0.9); ground(F); for (const [x, k] of TREES) tree(x, F + 4, k, now); for (const [x, k] of [[-196, 1.2], [600, 1.2], [-310, 1], [712, 1]]) hut(x, F + 4, k, 0.7);
@@ -189,7 +189,7 @@ loop(0, Math.PI);
       // 生他的父母坐在家门里；他走在外面的路上，橙线从父母那里一直连到他身上
       path([[186, F + 8], [214, F + 8], [262, 320], [138, 320]]); g.closePath(); fill('#26325c'); ink(PALE, 0.6, 1);
       rect(116, 96, 168, F - 96, '#161d36', PALE, 0.4, 0.8); glow(200, 142, 130, 80, GOLD, 0.7 * k); for (const x of [116, 284]) rect(x - 4, 96, 8, F - 96, WOOD, WOODLINE, 0.95, 1.1); rect(104, F - 2, 192, 9, '#26345a', PALE, 0.95, 1.1); roof(200, 96, 112, 38); mat(200, F - 8, 44);
-      const lum = 1 - 0.72 * sh; light(180, 146, 9, ORA, lum); light(221, 147, 8.4, MOM, lum); if (k > 0.02) for (const [x, y] of [[180, 146], [221, 147]]) for (let n = 0; n < 14; n++) { const q = (n / 14) * TAU + now * 0.08; seg(x + Math.cos(q) * 14, y + Math.sin(q) * 14, x + Math.cos(q) * (14 + 6 * k), y + Math.sin(q) * (14 + 6 * k), GOLD, k, 1.4); }
+      const lum = 1 - 0.72 * sh; glow(200, 146, 96, 46, GOLD, 0.85 * k); light(178, 141, 9, ORA, lum); light(221, 152, 8, MOM, lum);
       const Y = 246; for (const [x, e] of [[180, -1], [221, 1]]) for (let n = 0; n < 3; n++) { const C = bez(x, 156, 200 + e * (34 + n * 13), 200, 200 + e * 5, Y - 5, 26); path(C); ink(ORA, 0.85 - n * 0.15, 1.4); if (k > 0.02) { const v = (now * 0.22 + n / 3) % 1, [a, b] = C[Math.floor((1 - v) * 26)]; light(a, b, 2, GOLD, k); } }
       // 丢脸的事像一片灰影，罩到父母身上；他把事做好，影子就散到两边去
       if (sh > 0.01) for (let n = 0; n < 22; n++) { const e = n % 2 ? 1 : -1, x = 200 + e * (RND[n] * 78 + k * 120) + Math.sin(now * 0.5 + n) * 5, y = 116 + RND[n + 40] * 46; glow(x, y, 48, 26, '70,72,88', 0.75 * sh); ell(x, y, 26, 8 + RND[n + 9] * 5, 0, Math.PI, TAU); ink('150,154,176', 0.4 * sh, 1); }

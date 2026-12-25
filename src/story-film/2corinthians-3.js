@@ -11,7 +11,7 @@ export const BEATS = [
   { at: '我们够资格是出于上帝', set: 'fill', dur: 7, p: {} },
   { at: '字句叫人死，灵叫人活', set: 'breath', dur: 8, p: {} },
   { at: '以色列的子孙因为摩西脸上的荣耀', set: 'sinai', dur: 8, p: { fade: 0 } },
-  { at: '是正在消退的', set: 'sinai', dur: 6.5, p: { fade: 1 } },
+  { at: '是正在被废去的', set: 'sinai', dur: 6.5, p: { fade: 1 } },
   { at: '更加满有荣耀了', set: 'spring', dur: 8, p: {} },
   { at: '因为这超越的荣耀', set: 'sunup', dur: 8, p: {} },
   { at: '大大地放胆直说', set: 'bold', dur: 7, p: {} },
@@ -48,7 +48,7 @@ const sets = (K0) => {
     },
     breath({ s, now }) {
       // 石版的影子里草都枯了；一阵金色的风吹过去，枯枝发芽，地上长出绿来
-      const H = 220; scene(H, 0.8, 0.6); const k = ramp(s, 1, 6.4), X = lerp(-60, 420, k); haze(80, H + 26, 90, 1, '4,5,12'); slab(50, H, 66, 112, { seed: 6, c: PALE }); for (let n = 0; n < 11; n++) { const x = -20 + n * 15; at(x, H + 18 + (n % 3) * 9, (n % 2 ? 1 : -1) * (0.35 + (n % 3) * 0.12), () => wheat(0, 0, 26, now, 0.8, '150,140,140')); }
+      const H = 220; scene(H, 0.8, 0.6); const k = ramp(s, 1, 6.4), X = lerp(-60, 420, k); haze(80, H + 26, 90, 1, '4,5,12'); rock(30, H + 14, 62, 62); at(82, H + 13, -0.42, () => slab(0, 0, 46, 74, { seed: 6, c: PALE })); at(116, H + 18, -0.5, () => slab(0, 0, 42, 66, { seed: 9, c: PALE })); for (let n = 0; n < 11; n++) { const x = -20 + n * 15; at(x, H + 18 + (n % 3) * 9, (n % 2 ? 1 : -1) * (0.35 + (n % 3) * 0.12), () => wheat(0, 0, 26, now, 0.8, '150,140,140')); }
       for (let n = 0; n < 26; n++) { const x = 150 + ((n * 0.618) % 1) * 300, y = H + 12 + ((n * 0.381) % 1) * 34, q = cl((X - x + 40) / 60); if (q < 1) at(x, y, 0.9 * (n % 2 ? 1 : -1), () => wheat(0, 0, 22, now, 0.5 * (1 - q), ASH)); if (q > 0) wheat(x, y, 34 * q, now, 1, '170,212,140'); }
       g.beginPath(); g.moveTo(258, H + 4); g.quadraticCurveTo(262, 170, 256, 130); g.moveTo(258, 176); g.quadraticCurveTo(286, 150, 312, 98); g.moveTo(258, 156); g.quadraticCurveTo(230, 138, 214, 92); g.moveTo(256, 134); g.quadraticCurveTo(258, 100, 268, 66); g.moveTo(290, 144); g.lineTo(330, 126); g.moveTo(232, 136); g.lineTo(196, 126); ink('90,66,50', 1, 8); ink(CLAY, 0.9, 3); for (const [n, [x, y]] of [[312, 98], [304, 112], [330, 126], [312, 134], [268, 66], [264, 84], [214, 92], [220, 108], [196, 126], [214, 132], [262, 104], [286, 146], [240, 146], [318, 88], [208, 80]].entries()) { const q = cl((X - x + 10) / 70); if (q > 0) for (const e of [-0.9, 0.2, 1.4]) leaf(x, y, -1.4 + e + Math.sin(now + n) * 0.08, 1.15 * q, LEAF, 1); }
       for (let n = 0; n < 6; n++) { const D = []; for (let m = 0; m <= 26; m++) { const x = X - 190 + m * 9; D.push([x, 84 + n * 24 + Math.sin(x * 0.028 + n * 1.2 + now) * 9]); } path(D); ink(GOLD, 0.75 * Math.sin(Math.PI * cl(s / 7.6)), 2); } haze(270, 130, 150, 0.6 * k); one(350, 246, 6, LAMP, 0.4 + 0.6 * k); one(214, 252, 6, LAMP, 0.4 + 0.6 * k);
@@ -67,8 +67,8 @@ const sets = (K0) => {
       const H = 210, k = ramp(s, 1.4, 6.4), y = lerp(240, 104, k); sky(1 - 0.95 * k); dawn(k); haze(250, y, 260, 0.95 * k); light(250, y, 34, GOLD, ramp(s, 1.2, 2.6)); hills(H - 4, L, R, 1 - 0.3 * k); ground(H - 4, 0.6); town(H + 6, 1 - k); box(82, 196, 60, 50, '#2b3a68', PALE, 1, 1.5); box(74, 189, 76, 9, '#33467a', PALE, 1, 1.3); haze(100, 164, 120, 0.95 * (1 - k), '244,176,96'); lamp(116, 189, 1.5, now, 1 - 0.55 * k); [[180, 244], [214, 236], [252, 248], [290, 238], [326, 246]].forEach(([x, yy]) => { light(x, yy, 6.4, LAMP, 1 - k * 0.7); light(x, yy, 6.6, '255,238,200', k * 0.8); }); me(40, 240, 8.6, now);
     },
     bold({ s, now }) {
-      // 他站在柱廊台阶上，敞开了讲，声音一圈圈传到广场最远处
-      const H = 196, k = ramp(s, 0.6, 3.4); scene(H, 0.9, 0.6); town(H, 0.7); stoa(200, H, 250, 130, 8, 0.95); haze(200, 178, 170, 0.6 * k, PAUL); for (let n = 0; n < 5; n++) { const t = (now * 0.22 + n / 5) % 1; ell(200, 214, 20 + t * 250, 6 + t * 58, 0, 0.12, Math.PI - 0.12); ink('255,206,150', 0.9 * k * (1 - t), 2); } me(200, 200, 11, now); [[60, 226], [96, 244], [136, 230], [170, 252], [214, 246], [250, 232], [288, 250], [324, 228], [356, 244], [24, 246], [390, 230]].forEach(([x, y], n) => { const q = ramp(s, 1 + Math.abs(x - 200) / 70, 2 + Math.abs(x - 200) / 70); one(x, y, 6, LAMP, 0.4 + 0.6 * q); }); far(now);
+      // 他站在柱廊台阶上，敞开了讲，声音散开，一直传到广场最远处
+      const H = 196, k = ramp(s, 0.6, 3.4); scene(H, 0.9, 0.6); town(H, 0.7); stoa(200, H, 250, 130, 8, 0.95); haze(200, 178, 170, 0.6 * k, PAUL); for (let n = 0; n < 66; n++) { const h = (v) => { const e = Math.sin(v * 12.9898) * 43758.5453; return e - Math.floor(e); }, t = (now * 0.16 + h(n + 1)) % 1, d = Math.PI * h(n + 80), u = 18 + t * 215; ell(200 + Math.cos(d) * u, 204 + Math.sin(d) * u * 0.24 - Math.sin(Math.PI * t) * 16, 1.9, 1.9); fill(`rgba(255,206,150,${0.95 * k * Math.sin(Math.PI * Math.min(1, t + 0.12))})`); } me(200, 200, 11, now); [[60, 226], [96, 244], [136, 230], [170, 252], [214, 246], [250, 232], [288, 250], [324, 228], [356, 244], [24, 246], [390, 230]].forEach(([x, y], n) => { const q = ramp(s, 1 + Math.abs(x - 200) / 70, 2 + Math.abs(x - 200) / 70); one(x, y, 6, LAMP, 0.4 + 0.6 * q); }); far(now);
     },
     cloth({ s, now }) {
       // 帐棚里，两根柱子之间拉起一块布，隔在光和众人中间；布后面的光慢慢弱了，外面的人看不见

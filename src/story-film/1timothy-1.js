@@ -7,7 +7,7 @@
 //   东西  tablets(x, y, h, { lit }) 两块石板；spear、shield、sword（放在地上或靠着墙）；staff(x, y, h) 直木杖；smoke(x, y, r, now, a, c) 散开的软烟
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { carve, cursive, rollEnd } from './1corinthians-1.js';
-import { eden } from './genesis-2.js';
+import { eden } from './legacy/genesis-2.js';
 import { BRONZE, CLAY, FAIR, IRON, LEAF, PAUL, RED, TIM, letterProps, scatter } from './philippians-1.js';
 
 export { BRONZE, CLAY, FAIR, IRON, LEAF, PAUL, RED, TIM, scatter };
@@ -128,7 +128,7 @@ const sets = (K0) => {
       haze(236, 200, 120, 0.7 * k); tim(236, 212, 8, now); papyrus(300, 236, 60, 34, { open: ramp(s, 0, 1.6), cols: 2 });
     },
     stay({ s, now }) {
-      sky(1); moon(60, 44, 0.9, 206); hills(202, L, 170, 0.5); water(0, 9, 0.02, 200); ephesus(306, 208, 0.98, { lit: 0.9 }); g.fillStyle = '#1b274a'; g.fillRect(488, 194, R, 120); seg(488, 194, R, 194, LAMP, 0.8, 1.2);
+      sky(1); moon(60, 44, 0.9, 206); hills(202, L, 170, 0.5); water(0, 9, 0.02, 200); ephesus(306, 208, 0.98, { lit: 0.9 }); poly([[484, 208], [484, 194], [560, 192], [660, 196], [R, 193], [R, 238], [740, 230], [660, 224], [590, 214], [530, 211]], '#1b274a', LAMP, 0.8, 1.2); // 码头右边的岸，斜斜地伸进水里
       box(190, 204, 74, 9, '#4a3428', CLAY, 1, 1.2); for (const x of [196, 218, 240, 258]) seg(x, 213, x, 236, CLAY, 0.9, 3); tim(236, 196, 7, now);
       const x = lerp(176, 46, ramp(s, 0.4, 7.4)), z = lerp(0.98, 0.74, ramp(s, 0.4, 7.4)); voyage(x, 228, z, now, 1, -1); me(x + 12, 208, 6, now); water(4, 9, 0.02, 200); 
     },

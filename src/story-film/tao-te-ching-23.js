@@ -191,18 +191,18 @@ const sets = (K) => {
       const X = 62, Y = 118; rammed(X, 236, 200, 98, 92); rammed(X, 200, 164, 74, 68);
       for (const e of [-1, 1]) seg(X + e * 19, 164, X + e * 19, 92, KING, 0.9, 2); seg(X - 27, 95, X + 27, 95, KING, 1, 4); thatch(X - 36, X + 36, X - 22, X + 22, 94, 74);
       const bead = (x, y, r = 9) => { haze(x, y, r * 2.4, 0.7); ell(x, y, r, r); fill('#f0c870'); ink('255,244,210', 1, 1.3); ell(x - r * 0.35, y - r * 0.35, r * 0.22, r * 0.22); fill('rgba(255,252,236,0.95)'); };
-      /** 打开的珠子：两半金壳，里面是黑的 */
-      const husk = (x, y, k, r = 14) => { for (const e of [-1, 1]) at(x + e * r * 0.95 * k, y, e * 0.5 * k, () => { g.beginPath(); g.arc(0, 0, r, e > 0 ? -Math.PI / 2 : Math.PI / 2, e > 0 ? Math.PI / 2 : Math.PI * 1.5); g.closePath(); fill('#c99a48'); ink('255,236,180', 1, 1.4); ell(0, 0, r * 0.44, r * 0.88); fill('#060a16'); ink('255,236,180', 0.9, 1); }); };
+      /** 打开的珠子：像敲破的蛋壳，下半个歪在地上，里面空空的；上半个掉在一边。k 打开多少，v 哪一颗（歪的方向不同） */
+      const husk = (x, y, k, r = 14, v = 0) => { const d = v % 2 ? -1 : 1, zig = [[-1, 0.02], [-0.62, -0.26], [-0.3, 0.1], [0.06, -0.3], [0.4, 0.06], [0.7, -0.22], [1, 0.02]].map(([a, b]) => [a * r, b * r]); at(x - d * r * 0.3 * k, y, d * (0.12 + (v % 3) * 0.13) * k, () => { path([[-r, 0], [-r * 0.5, -r * 0.34], [r * 0.5, -r * 0.34], [r, 0]]); g.closePath(); fill('#3a2c1e'); g.beginPath(); g.arc(0, 0, r, 0, Math.PI); for (const q of zig) g.lineTo(...q); g.closePath(); fill('#c99a48'); ink('255,236,180', 1, 1.4); }); at(x + d * r * 1.25 * k, y + r * 0.62 * k, d * (1.9 - (v % 3) * 0.35) * k, () => { g.beginPath(); g.arc(0, 0, r * 0.94, Math.PI, TAU); for (const q of zig.slice().reverse()) g.lineTo(q[0] * 0.94, q[1]); g.closePath(); fill('#a87c38'); ink('255,236,180', 0.9, 1.3); }); };
       for (let n = 0; n < 4; n++) { const t = (now * 0.35 + n / 4) % 1; g.beginPath(); g.arc(X, Y + 24, 14 + t * 44, -0.6, 0.6); ink(KING, 0.9 * (1 - t), 1.7); }
       haze(X, Y + 24, 44, 0.8, KING); light(X, Y + 24, 10, KING, 1);
       const F = [[156, 236], [222, 258], [282, 232], [348, 256]];
       F.forEach(([x, y], n) => {
         const t0 = 0.4 + n * 0.9, k = me ? 1 : cl((s - t0) / 1.3), op = me ? 1 : ramp(s, t0 + 1.9, t0 + 2.9), by = y - 26, out = me ? ramp(s, 0.5 + n * 0.3, 4.6 + n * 0.3) : 0, [gx, gy] = [[236, 204], [276, 213], [312, 202], [350, 218]][n], fx = lerp(x, gx, out), fy = lerp(y, gy, out);
-        if (k > 0) { if (op < 0.02) bead(lerp(X + 12, x, k), lerp(Y + 24, by, k) - Math.sin(Math.PI * k) * 34); else husk(x, lerp(by, y + 8, me ? ramp(s, 0.2, 1.4) : 0), op); }
+        if (k > 0) { if (op < 0.02) bead(lerp(X + 12, x, k), lerp(Y + 24, by, k) - Math.sin(Math.PI * k) * 34); else husk(x, lerp(by, y + 8, me ? ramp(s, 0.2, 1.4) : 0), op, 12, n); }
         gaze(fx, fy, lerp(-Math.PI / 2, 0, out), 36, 0.9); man(fx, fy, 1, 8);
       });
       for (const [x, y] of [[440, 250], [510, 262], [600, 254], [690, 264], [-60, 250], [-150, 262], [-250, 252], [-350, 262]]) if (near(x, half)) { const e = x < 200 ? Math.PI : 0; gaze(x + (e ? -1 : 1) * 40 * go, y, lerp(e ? 0 : Math.PI, e ? Math.PI : TAU, ramp(go, 0.2, 1)), 32, 0.8); man(x + (e ? -1 : 1) * 40 * go, y, 1, 7); }
-      if (me) [[110, 264], [166, 273], [285, 271], [213, 238]].forEach(([x, y], n) => { const k = cl((s - 0.8 - n * 0.75) / 1.1); if (k <= 0) return; const by = lerp(Y + 24, y, k * k) - Math.sin(Math.PI * k) * 26; if (k < 1) bead(lerp(X + 12, x, k), by, 8); else husk(x, y, ramp(s, 1.9 + n * 0.75, 2.3 + n * 0.75), 11); });
+      if (me) [[110, 264], [166, 273], [285, 271], [213, 238]].forEach(([x, y], n) => { const k = cl((s - 0.8 - n * 0.75) / 1.1); if (k <= 0) return; const by = lerp(Y + 24, y, k * k) - Math.sin(Math.PI * k) * 26; if (k < 1) bead(lerp(X + 12, x, k), by, 8); else husk(x, y, ramp(s, 1.9 + n * 0.75, 2.3 + n * 0.75), 9 + (n % 2) * 2, n + 1); });
     },
   };
 };
