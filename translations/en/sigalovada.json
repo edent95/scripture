@@ -1,0 +1,529 @@
+{
+ "slug": "sigalovada",
+ "title": "Advice to Siṅgālaka",
+ "summary": "A young man, keeping his dying father's wish, bows every morning to the east, south, west, north, below and above. The Buddha tells him the six directions worth honouring are six kinds of people: parents, teachers, wife and children, friends, servants and workers, and those who have left home to practise, and sets out what each side owes the other. Before that he lists four deeds to give up, six ways wealth drains away, four false friends and four true ones, and how to divide one's income in four.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是一部佛经，原文是巴利文，一种古印度语言；斯里兰卡、缅甸、泰国一带的佛教（南传佛教）的经典就是用它记下来的。它收在《长部》（篇幅长的经编成的一部集子）里，是第 31 经。巴利文经名 Siṅgālasutta，「辛伽罗经」，也叫 Sigālovāda Sutta，「对辛伽罗的教导」。中文通行叫《善生经》，名字来自古代的汉译：汉译里那个年轻人叫「善生」。经里讲的是在家过日子的人怎样做人、怎样交朋友、怎样管钱、怎样对待身边的人，没有讲打坐，也没有讲深的道理。南传佛教的注释传统把它叫作「在家人的戒律」。中文古代有四种译本，本站对照的是《长阿含经》里的一种，五世纪初由佛陀耶舍和竺佛念译出。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "开头「我是这样听说的」是转述这部经的人在说话，传统上说是佛的弟子阿难。接下来是佛和一个年轻人辛伽罗的对话：辛伽罗只在开头回答了两句、结尾说了一段，中间全是佛一个人在讲。「家主的儿子」是佛对辛伽罗的称呼，几乎每句都带。佛每讲完一节，会再用几首偈颂（有固定节拍、方便背诵的短诗）说一遍，前面固定有一句「世尊说了这些。说完，这位善逝、这位老师接着又说」。世尊、善逝、老师，说的都是佛。偈颂和前面的话不完全一样，有时多出一些内容。"
+  },
+  {
+   "q": "当时的背景",
+   "a": "辛伽罗清早洗过澡，穿着湿衣服向各个方向礼拜，是当时印度的一种习俗；他这样做是因为父亲临死前这样嘱咐过。佛没有叫他别拜，而是说：该礼拜的六方是你身边的六种人，把他们照应好，才算把六方「遮护」好了。经里说的家是当时一户有产业的人家：家里有奴仆和雇工，儿子接父亲的家业，婚事由父母安排，丈夫在外，妻子管家。这部经是对一个男子讲的，所以只说「做儿子的」「做丈夫的」。当时的社会有奴隶，经文没有评论这件事，只说主人该怎样待他们。"
+  },
+  {
+   "q": "这部经怎么排",
+   "a": "佛先说一句总纲（第 5 段）：离开十四种坏事，把六方遮护好。十四种坏事是三组加起来的：四种让行为变脏的事（杀生、偷盗、邪淫、说假话，第 6–7 段），四种让人做事不公的缘故（喜好、怨恨、愚痴、害怕，第 8–9 段），六个让财产流失的口子（喝酒、夜里在街上游荡、赶热闹、赌博、坏朋友、懒惰，每个各有六种害处，第 10–25 段）。接着讲四种假朋友和四种真朋友（第 26–37 段），顺带讲钱财怎样攒、怎样分成四份（第 38–40 段）。最后才回到六方（第 41–54 段）：父母、老师、妻子儿女、朋友、奴仆和雇工、修行人，每一方都是两边的事：这一边该做五件，那一边也回五件（修行人回六件）。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是重复。同一句话开头说一遍、结尾再说一遍，六方的六段几乎只换几个词。这是口头背诵留下的样子，可以跳着读。二是数目和名目对不上。说「六种害处」，列出来的有时是六个问句、六种人、六个借口；偈颂里说「这六样事」，数出来却不止六样；钱财「分成四份」，说的是一份自己用、两份做事业、一份存起来，为什么这样就「把朋友结住了」，原文没有解释。本站照原文译，不替它改。三是「赢得两个世界」「这一世和下一世」：佛教相信人死后会再投生，这部经说做人做得好，这一世过得顺，死后也投生到好地方（天界）。四是「不该出门的时候」，说的是夜里。五是「照应」和「关怀」：六方的六段，原文从头到尾用的是同一对动词，儿子对父母、主人对奴仆都是「照应」，对方回过来都是「关怀」，所以白话也不换词。六是有些说法带着当时的眼光，比如把「女人」和骰子、酒并排列为败家的事；本站照原文译，不替它改，也不替它辩护。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这些词在经里反复出现，先认一下。",
+   "terms": [
+    [
+     "世尊、善逝",
+     "都是对佛的尊称。"
+    ],
+    [
+     "家主的儿子",
+     "佛对辛伽罗的称呼。家主是有家有产业的户主，古译叫「长者」。"
+    ],
+    [
+     "圣弟子",
+     "跟着圣者（觉悟了的人）学、照着做的人。这部经里说的是在家的弟子。"
+    ],
+    [
+     "让行为变脏的事",
+     "杀生、偷盗、邪淫、说假话四样。旧译「业垢」「结业」。"
+    ],
+    [
+     "让财产流失的口子",
+     "喝酒、夜里在街上游荡、赶热闹、赌博、坏朋友、懒惰六样。"
+    ],
+    [
+     "六方",
+     "东、南、西、北、下、上。佛把它们换成父母、老师、妻子儿女、朋友、奴仆和雇工、修行人。"
+    ],
+    [
+     "遮护",
+     "字面是「盖住」：六个方向都照应到，不留缺口，祸患就不会从那一方来。"
+    ],
+    [
+     "沙门和婆罗门",
+     "沙门是离开家、四处修行的人；婆罗门是古印度主持祭祀的祭司阶层。两个词连用，泛指当时的修行人和宗教师。"
+    ],
+    [
+     "法",
+     "佛教的道理；有时也指正道、公道。"
+    ],
+    [
+     "归依",
+     "把佛、法、僧团当作依靠，从此跟着学。"
+    ]
+   ]
+  },
+  {
+   "q": "这部经和本站别的书",
+   "a": "《吉祥经》也是对在家人讲的，一条条列出什么是好的生活，可以对着读。《卡拉玛经》讲凭什么判断一种说法对不对。中国经典里的《孝经》专讲子女和父母；这部经把父母放在六方的第一方，但六方每一方都说两边各该做什么。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What this text is",
+   "a": "This is a Buddhist discourse in Pali, an ancient Indian language in which the scriptures of the Buddhism of Sri Lanka, Burma and Thailand (Theravada Buddhism) were preserved. It is discourse 31 of the Dīgha Nikāya, the collection of long discourses. Its Pali title is Siṅgālasutta, \"the discourse to Siṅgāla\"; it is also widely known as the Sigālovāda Sutta, \"the advice to Sigāla\". It is about how someone living at home should behave, choose friends, handle money and treat the people around him. It does not teach meditation or difficult doctrine. The Theravada commentarial tradition calls it \"the layperson's code of discipline\". Four ancient Chinese translations survive; the Chinese edition of this site sets one of them, from the early fifth century, beside the Pali."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "\"So I have heard\" is the voice of the person handing the discourse down, traditionally said to be the Buddha's disciple Ānanda. What follows is a conversation between the Buddha and a young man named Siṅgālaka. Siṅgālaka answers twice at the start and speaks once at the end; everything in between is the Buddha. \"Householder's son\" is how the Buddha addresses him, in almost every sentence. After each section the Buddha repeats the point in a few verses, introduced by a fixed line: \"This is what the Blessed One said. Having said this, the Well-Gone One, the Teacher, went on to say.\" The Blessed One, the Well-Gone One and the Teacher are all the Buddha. The verses do not always match the prose exactly and sometimes add material."
+  },
+  {
+   "q": "The setting",
+   "a": "Bathing at dawn and bowing in wet clothes to each direction was a custom in India at that time; Siṅgālaka does it because his father asked him to on his deathbed. The Buddha does not tell him to stop. He says that the six directions worth honouring are the six kinds of people around him, and that looking after them properly is what \"covers\" the six directions. The household the text has in mind is a propertied one of that period: it has slaves and hired workers, the son inherits from the father, parents arrange marriages, and the wife runs the house. The discourse is spoken to a man, so it says \"a son\" and \"a husband\". Slavery existed in that society; the text does not comment on it and speaks only of how a master should treat them."
+  },
+  {
+   "q": "How it is laid out",
+   "a": "The Buddha begins with a summary (paragraph 5): be rid of fourteen evil things and cover the six directions. The fourteen are three groups added together: four defilements of action (killing, stealing, sexual misconduct, lying; paragraphs 6–7), four causes of unfair dealing (desire, hatred, delusion, fear; paragraphs 8–9), and six channels through which wealth is lost (drink, roaming the streets at night, shows, gambling, bad friends, laziness, each with six dangers of its own; paragraphs 10–25). Then come four false friends and four true friends (paragraphs 26–37), with a few verses on how to build up wealth and divide it in four (paragraphs 38–40). Only then does he return to the six directions (paragraphs 41–54): parents, teachers, wife and children, friends, slaves and workers, and religious practitioners. Each is a two-sided relationship: one side does five things, and the other side does five in return (the practitioners do six)."
+  },
+  {
+   "q": "Where a reader may stumble",
+   "a": "First, repetition. A sentence is said at the start of a passage and again at the end, and the six paragraphs on the six directions differ by only a few words. This is how orally recited texts look; it is fine to skim. Second, numbers and labels that do not add up. \"Six dangers\" sometimes turn out to be six questions, six kinds of people or six excuses. One verse says \"these six things\" after listing more than six; wealth is \"divided in four\", meaning one part to live on, two for one's work and one saved; why this \"binds friends\" the text does not explain. The translation leaves these as they are. Third, \"victory in both worlds\" and \"this world and the next\": Buddhists hold that beings are reborn after death, and the text says that a person who lives well does well in this life and is reborn in a good place (a heavenly world) afterwards. Fourth, \"the wrong time\" for being in the streets means night. Fifth, \"minister to\" and \"show compassion to\": the six paragraphs use the same pair of verbs throughout, for a son towards his parents and for a master towards his slaves alike, so the translation does not vary them. Sixth, some statements carry the outlook of their time, such as listing \"women\" alongside dice and drink as things that ruin a man. The translation neither changes them nor defends them."
+  },
+  {
+   "q": "Recurring words",
+   "a": "These words come up again and again.",
+   "terms": [
+    [
+     "Blessed One, Well-Gone One",
+     "Respectful titles for the Buddha."
+    ],
+    [
+     "householder's son",
+     "How the Buddha addresses Siṅgālaka. A householder is the head of a propertied family."
+    ],
+    [
+     "noble disciple",
+     "Someone who learns from the noble one (an awakened person) and lives accordingly. Here it means a disciple living at home."
+    ],
+    [
+     "defilements of action",
+     "Four deeds: killing, stealing, sexual misconduct and lying."
+    ],
+    [
+     "channels for the loss of wealth",
+     "Six habits: drink, roaming the streets at night, shows, gambling, bad friends and laziness."
+    ],
+    [
+     "the six directions",
+     "East, south, west, north, below and above. The Buddha reads them as parents, teachers, wife and children, friends, slaves and workers, and religious practitioners."
+    ],
+    [
+     "covering",
+     "Every direction is attended to and no gap is left, so that no harm comes from that side."
+    ],
+    [
+     "ascetics and brahmins",
+     "Ascetics had left home to wander and practise; brahmins were the priestly class of ancient India. Together the phrase means the religious practitioners and teachers of the time."
+    ],
+    [
+     "Dhamma",
+     "The Buddha's teaching; sometimes also what is right and fair."
+    ],
+    [
+     "going for refuge",
+     "Taking the Buddha, his teaching and the community of his monastics as one's support and guide from then on."
+    ]
+   ]
+  },
+  {
+   "q": "This text and others on this site",
+   "a": "The Mangala Sutta is also addressed to people living at home and lists, item by item, what a good life consists of; the two read well side by side. The Kalama Sutta is about how to judge whether a claim is right. Among the Chinese classics, the Classic of Filial Piety is entirely about children and parents; this discourse puts parents first among the six directions, but for every direction it says what each side owes the other."
+  }
+ ],
+ "compare": [
+  "这部经的词大多是平常话，三种语言差得不多。差别主要在几个成套的说法：kammakilesa 白话写「让行为变脏的事」，英文 defilements of action，古译「结业」「结行」；apāyamukha 白话写「让财产流失的口子」，英文 channels for the loss of wealth，古译「损财业」；paṭicchādī 白话写「遮护」，英文 cover，古译写「礼敬」。佛对辛伽罗的称呼 gahapatiputta，白话照字面写「家主的儿子」，英文 householder's son，古译「长者子」。",
+  "六方的六段里，巴利文从头到尾用同一对动词（paccupaṭṭhātabba、anukampati），白话一律写「照应」「关怀」，英文一律写 minister to、show compassion to；古译每段换一个词，对父母是「敬顺」，对奴仆是「教授」。奴仆一词，巴利文 dāsa 是奴隶，白话写「奴仆」，英文 slaves，古译「僮仆」。",
+  "古译（《长阿含经》第 16 经《善生经》，后秦佛陀耶舍、竺佛念译）和巴利本骨架一样，细目差得不少。地点，巴利本在竹林，古译在耆阇崛山。六个漏财口子的次序不同，各自的六种害处也只有一部分相同。四种假朋友、四种真朋友的名目和次序都不一样，本站按内容相近的对在一起，对不严的地方在各段的注里写明。偈颂差得最多：古译多出几首巴利本没有的，钱财一节巴利本说「分成四份」，古译说「六业」，还多了建塔庙、建僧房；这几首在古译里排在全经最后，本站挪到了巴利本对应的位置。结尾古译多了善生受五戒和「欢喜奉行」。巴利本第 7 段和第 50 段两首偈，古译没有对应，留空。",
+  "白话里有几处括号取自传统注释：假朋友「拿过去的事说客气话」后面的两句例子，「不该出门的时候」后面的「夜里」。巴利本有两处各版本读法不同（第 23 段、第 29 段），照 SuttaCentral 的底本译，另一种读法写在那一段的注里。",
+  "译文与背景说明是 AI 写的，没有经过巴利文学者或僧人审阅。"
+ ],
+ "compareEn": [
+  "Most of the vocabulary here is everyday language, and the three versions stay close. The differences lie in a few set terms. Kammakilesa is \"defilements of action\" in English, 让行为变脏的事 (ràng xíngwéi biàn zāng de shì, \"things that make one's conduct dirty\") in the plain Chinese, and 结业 (jié yè, \"binding deeds\") in the classical Chinese. Apāyamukha is \"channels for the loss of wealth\", 让财产流失的口子 (ràng cáichǎn liúshī de kǒuzi, \"openings through which property drains away\"), and 损财业 (sǔn cái yè, \"deeds that diminish wealth\"). Paṭicchādī is \"one who covers\", 遮护 (zhēhù, \"cover and protect\"), and in the classical Chinese 礼敬 (lǐjìng, \"pay respect\"). The Buddha's form of address, gahapatiputta, is \"householder's son\", 家主的儿子 (jiāzhǔ de érzi), and 长者子 (zhǎngzhě zǐ, \"son of an elder\").",
+  "In the six paragraphs on the six directions the Pali uses one pair of verbs throughout (paccupaṭṭhātabba, anukampati). The English keeps \"minister to\" and \"show compassion to\" throughout, and the plain Chinese keeps 照应 (zhàoyìng, \"look after\") and 关怀 (guānhuái, \"care for\"). The classical Chinese changes the verb each time: 敬顺 (jìngshùn, \"respect and obey\") towards parents, 教授 (jiàoshòu, \"instruct\") towards servants. Dāsa is a slave: \"slaves\" in English, 奴仆 (núpú, \"bondservants\") in the plain Chinese, 僮仆 (tóngpú, \"servants\") in the classical Chinese.",
+  "The classical Chinese version (discourse 16 of the Chinese Dīrgha Āgama, translated by Buddhayaśas and Zhu Fonian) has the same skeleton as the Pali but differs in many details. The Pali sets the scene in the Bamboo Grove, the Chinese on Vulture Peak. The six channels for the loss of wealth come in a different order, and only some of their dangers match. The four false friends and four true friends have different names and a different order; this site pairs them by content and says so in the notes where the match is loose. The verses differ most: the Chinese has several the Pali lacks, and where the Pali divides wealth in four the Chinese lists six tasks, including building shrines and monks' quarters. In the Chinese these verses on wealth come at the very end; here they are moved to the matching place in the Pali. At the end the Chinese adds that the young man takes the five precepts. Two Pali verses (paragraphs 7 and 50) have no counterpart in the Chinese.",
+  "A few bracketed glosses in the plain Chinese come from the traditional commentary: the two examples after \"hospitable with what is past\", and \"at night\" for \"the wrong time\". Two places where editions of the Pali differ (paragraphs 23 and 29) follow the SuttaCentral source text, with the other reading given in the note to that paragraph.",
+  "The translation and background notes were written by AI and have not been reviewed by a Pali scholar or a monastic."
+ ],
+ "chapters": [
+  {
+   "title": "Advice to Siṅgālaka",
+   "verses": [
+    {
+     "h": "cf3fba56",
+     "en": "So I have heard. At one time the Blessed One was staying at Rājagaha, in the Bamboo Grove, the squirrels' feeding ground. Now at that time Siṅgālaka, a householder's son, having risen early and gone out from Rājagaha, with wet clothes and wet hair and with joined palms, was paying homage to the various directions: the eastern direction, the southern direction, the western direction, the northern direction, the direction below, the direction above.",
+     "cmp": [
+      {
+       "w": "gahapatiputto",
+       "note": "gahapati 是有家有产业的户主，putta 是儿子；也可以只是说他出身这样的人家。白话照字面写「家主的儿子」，英文写 householder's son，古译作「长者子」。",
+       "en": "Gahapati is the head of a propertied household and putta is \"son\"; the compound may simply mean a young man of that class. The English keeps it literal, and so does the plain Chinese: 家主的儿子 (jiāzhǔ de érzi, \"son of the head of a household\"). The classical Chinese has 长者子 (zhǎngzhě zǐ, \"son of an elder\")."
+      },
+      {
+       "w": "allavattho allakeso",
+       "note": "原文只说「衣服湿、头发湿」，没有说为什么。白话在括号里补了「刚洗过澡」；古译直接写「初沐浴讫」。",
+       "en": "The Pali says only \"with wet clothes and wet hair\" and gives no reason. The plain Chinese adds 刚洗过澡 (gāng xǐ guò zǎo, \"having just bathed\") in brackets; the classical Chinese says it outright: 初沐浴讫 (chū mùyù qì, \"having just finished bathing\")."
+      }
+     ]
+    },
+    {
+     "h": "9aafeb2f",
+     "en": "Then the Blessed One, having dressed in the morning and taken his bowl and robe, entered Rājagaha for alms. The Blessed One saw Siṅgālaka the householder's son, who had risen early and gone out from Rājagaha, with wet clothes and wet hair and with joined palms, paying homage to the various directions: the eastern direction, the southern direction, the western direction, the northern direction, the direction below, the direction above. Having seen him, he said to Siṅgālaka the householder's son: \"Why, householder's son, having risen early and gone out from Rājagaha, with wet clothes and wet hair and with joined palms, do you pay homage to the various directions: the eastern direction, the southern direction, the western direction, the northern direction, the direction below, the direction above?\""
+    },
+    {
+     "h": "3c2377d3",
+     "en": "\"Bhante, my father, when he was dying, said this to me: 'Dear son, you should pay homage to the directions.' So, bhante, respecting, revering, esteeming and honouring my father's word, I rise early and go out from Rājagaha, and with wet clothes and wet hair and with joined palms I pay homage to the various directions: the eastern direction, the southern direction, the western direction, the northern direction, the direction below, the direction above.\"",
+     "cmp": [
+      {
+       "w": "bhante",
+       "note": "对出家人的敬称。白话写「尊者」，英文留原词 bhante。古译里善生没有用称呼。",
+       "en": "A respectful form of address to a monastic. The English keeps the Pali word; the plain Chinese writes 尊者 (zūnzhě, \"venerable one\"). In the classical Chinese the young man uses no form of address here."
+      }
+     ]
+    },
+    {
+     "h": "6c9d8c04",
+     "en": "\"Householder's son, in the discipline of the noble one the six directions are not to be paid homage to in this way.\" \"But how, bhante, are the six directions to be paid homage to in the discipline of the noble one? It would be good, bhante, if the Blessed One would teach me the Dhamma, showing how the six directions are to be paid homage to in the discipline of the noble one.\" \"Then listen, householder's son, attend well, and I will speak.\" \"Yes, bhante,\" Siṅgālaka the householder's son replied to the Blessed One. The Blessed One said this:"
+    },
+    {
+     "h": "d72f4f9d",
+     "en": "\"Householder's son, when a noble disciple has given up the four defilements of action, does no evil deed on four grounds, and does not resort to the six channels for the loss of wealth, then, being thus rid of fourteen evil things, he is one who covers the six directions. He is practising for victory in both worlds: both this world and the next world are won by him. With the breaking up of the body, after death, he is reborn in a good destination, a heavenly world.",
+     "cmp": [
+      {
+       "w": "kammakilesā",
+       "note": "kamma 是行为，kilesa 是污垢。白话写「让行为变脏的事」，英文 defilements of action，古译「结业」「结行」。",
+       "en": "Kamma is action and kilesa is a stain. English: \"defilements of action\". The plain Chinese says 让行为变脏的事 (ràng xíngwéi biàn zāng de shì, \"things that make one's conduct dirty\"); the classical Chinese has 结业 (jié yè) and 结行 (jié xíng), \"binding deeds\"."
+      },
+      {
+       "w": "apāyamukhāni",
+       "note": "apāya 是流失、败落，mukha 是口、出口。白话写「让财产流失的口子」，英文 channels for the loss of wealth，古译「损财业」。",
+       "en": "Apāya is loss or ruin and mukha is a mouth or outlet. English: \"channels for the loss of wealth\". The plain Chinese says 让财产流失的口子 (ràng cáichǎn liúshī de kǒuzi, \"openings through which property drains away\"); the classical Chinese has 损财业 (sǔn cái yè, \"deeds that diminish wealth\")."
+      },
+      {
+       "w": "chaddisāpaṭicchādī",
+       "note": "paṭicchādī 是「盖住、遮住」的人：六个方向都照应到，不留缺口。白话写「把六方都遮护好」，英文 covers the six directions。古译写「礼敬六方」。",
+       "en": "Paṭicchādī is \"one who covers\": every direction is attended to and no gap is left. English: \"covers the six directions\". The plain Chinese says 把六方都遮护好 (bǎ liù fāng dōu zhēhù hǎo, \"has all six directions covered and protected\"); the classical Chinese has 礼敬六方 (lǐjìng liù fāng, \"pays respect to the six directions\")."
+      }
+     ]
+    },
+    {
+     "h": "a1edf916",
+     "en": "\"What are the four defilements of action that he has given up? Killing living beings, householder's son, is a defilement of action; taking what is not given is a defilement of action; misconduct in sensual pleasures is a defilement of action; false speech is a defilement of action. These are the four defilements of action that he has given up.\" This is what the Blessed One said. Having said this, the Well-Gone One, the Teacher, went on to say:"
+    },
+    {
+     "h": "b3025074",
+     "en": "\"Killing living beings, taking what is not given, and false speech, as it is called, and going to another's wife: these the wise do not praise.\"",
+     "cmp": [
+      {
+       "w": "paradāragamanaṁ",
+       "note": "字面是「去到别人的妻子那里」。白话写「和别人的妻子私通」，英文照字面 going to another's wife。古译没有这一首偈。",
+       "en": "Literally \"going to another's wife\", which the English keeps. The plain Chinese says 和别人的妻子私通 (hé biérén de qīzi sītōng, \"having an affair with another man's wife\"). The classical Chinese has no verse here."
+      }
+     ]
+    },
+    {
+     "h": "bbf1c398",
+     "en": "\"On what four grounds does he do no evil deed? Taking a wrong course through desire, one does an evil deed; taking a wrong course through hatred, one does an evil deed; taking a wrong course through delusion, one does an evil deed; taking a wrong course through fear, one does an evil deed. When, householder's son, a noble disciple takes a wrong course neither through desire, nor through hatred, nor through delusion, nor through fear, then on these four grounds he does no evil deed.\" This is what the Blessed One said. Having said this, the Well-Gone One, the Teacher, went on to say:",
+     "cmp": [
+      {
+       "w": "chandāgatiṁ gacchanto",
+       "note": "agati 是「不该走的路」，chanda 是想要、喜好。原文说「因为喜好走上不该走的路」，白话写成「被喜好带偏了」，英文 taking a wrong course through desire。说的是办事不公：偏向自己喜欢的，亏待自己讨厌的。",
+       "en": "Agati is \"a course one should not take\" and chanda is wanting or liking. English: \"taking a wrong course through desire\". The plain Chinese says 被喜好带偏了 (bèi xǐhào dài piān le, \"led astray by what one likes\"). The point is partiality: favouring those one likes and wronging those one dislikes."
+      }
+     ]
+    },
+    {
+     "h": "d4d71571",
+     "en": "\"Whoever through desire, hatred, fear or delusion oversteps the Dhamma, his good name wanes like the moon in the dark fortnight. Whoever through desire, hatred, fear or delusion does not overstep the Dhamma, his good name grows full like the moon in the bright fortnight.\""
+    },
+    {
+     "h": "95f14608",
+     "en": "\"What are the six channels for the loss of wealth that he does not resort to? Addiction to liquor, wine and intoxicants, which are a basis for heedlessness, householder's son, is a channel for the loss of wealth; addiction to roaming the streets at the wrong time is a channel for the loss of wealth; frequenting shows is a channel for the loss of wealth; addiction to gambling, which is a basis for heedlessness, is a channel for the loss of wealth; addiction to bad friends is a channel for the loss of wealth; addiction to laziness is a channel for the loss of wealth."
+    },
+    {
+     "h": "d9026e2b",
+     "en": "\"There are, householder's son, these six dangers in addiction to liquor, wine and intoxicants, which are a basis for heedlessness: loss of wealth here and now, increase of quarrels, it is a seat of illnesses, it gives rise to ill repute, it exposes one's private parts, and the sixth item is that it weakens wisdom. These, householder's son, are the six dangers in addiction to liquor, wine and intoxicants, which are a basis for heedlessness."
+    },
+    {
+     "h": "9e43bec4",
+     "en": "\"There are, householder's son, these six dangers in addiction to roaming the streets at the wrong time: he himself is unguarded and unprotected; his children and wife are unguarded and unprotected; his property is unguarded and unprotected; he is suspected of evil deeds; untrue reports stick to him; and he is confronted by many painful things. These, householder's son, are the six dangers in addiction to roaming the streets at the wrong time."
+    },
+    {
+     "h": "ed473147",
+     "en": "\"There are, householder's son, these six dangers in frequenting shows: 'Where is the dancing? Where is the singing? Where is the music? Where is the storytelling? Where is the hand-clapping? Where is the drumming?' These, householder's son, are the six dangers in frequenting shows.",
+     "cmp": [
+      {
+       "w": "kva pāṇissaraṁ, kva kumbhathunaṁ",
+       "note": "两种表演，确切是什么不很清楚。pāṇissara 字面是「手的声音」，一般解作打拍子或击钹；kumbhathūna 一般解作一种鼓。白话写「打拍子的」「敲鼓的」。原文这六句只是六个问句，白话在括号里补了「他心里老惦记着」。",
+       "en": "Two kinds of performance whose exact nature is uncertain. Pāṇissara is literally \"hand-sound\", usually taken as clapping or cymbals; kumbhathūna is usually taken as a kind of drum. The Pali gives only the six questions; the plain Chinese adds in brackets 他心里老惦记着 (tā xīnli lǎo diànjì zhe, \"he is always thinking\")."
+      }
+     ]
+    },
+    {
+     "h": "d4d6d84d",
+     "en": "\"There are, householder's son, these six dangers in addiction to gambling, which is a basis for heedlessness: winning, he begets enmity; losing, he grieves over his wealth; there is loss of wealth here and now; his word carries no weight in an assembly; he is despised by friends and companions; and he is not wanted by those arranging marriages, who say: 'This man is a dice-player; he is not able to support a wife.' These, householder's son, are the six dangers in addiction to gambling, which is a basis for heedlessness."
+    },
+    {
+     "h": "ac781921",
+     "en": "\"There are, householder's son, these six dangers in addiction to bad friends: whoever are rogues, whoever are debauchees, whoever are drunkards, whoever are cheats, whoever are swindlers, whoever are men of violence, these are his friends, these are his companions. These, householder's son, are the six dangers in addiction to bad friends.",
+     "cmp": [
+      {
+       "w": "dhuttā … soṇḍā … pipāsā",
+       "note": "传统注释说，dhutta 是赌徒一类的无赖，soṇḍa 是沉迷女色、吃喝的人，pipāsā（字面「口渴的」）是酒鬼。白话写「无赖、浪荡的人、酒鬼」，英文 rogues, debauchees, drunkards。六种害处就是这六种人。",
+       "en": "According to the traditional commentary, dhutta is a rogue such as a gambler, soṇḍa is someone given over to women, food or drink, and pipāsā (literally \"thirsty\") is a drunkard. The plain Chinese has 无赖 (wúlài, \"rogue\"), 浪荡的人 (làngdàng de rén, \"dissolute person\") and 酒鬼 (jiǔguǐ, \"drunkard\"). The six dangers are simply these six kinds of people."
+      }
+     ]
+    },
+    {
+     "h": "cfa75713",
+     "en": "\"There are, householder's son, these six dangers in addiction to laziness: thinking 'It is too cold', he does no work; thinking 'It is too hot', he does no work; thinking 'It is too late', he does no work; thinking 'It is too early', he does no work; thinking 'I am too hungry', he does no work; thinking 'I am too full', he does no work. As he lives like this, with many excuses about what needs doing, wealth that has not arisen does not arise, and wealth that has arisen comes to an end. These, householder's son, are the six dangers in addiction to laziness.\" This is what the Blessed One said. Having said this, the Well-Gone One, the Teacher, went on to say:"
+    },
+    {
+     "h": "22d1ffb6",
+     "en": "\"There is the one called a drinking friend; there is the one who says 'friend, friend'; but the one who is a companion when needs have arisen, he is a friend."
+    },
+    {
+     "h": "7b0781d8",
+     "en": "\"Sleeping after sunrise, consorting with others' wives, begetting enmity, and doing what brings no good, bad friends, and great stinginess: these six things ruin a man."
+    },
+    {
+     "h": "9867c1be",
+     "en": "\"With bad friends, bad companions, bad conduct and bad haunts, a man is ruined in both: in this world and in the next."
+    },
+    {
+     "h": "dd831287",
+     "en": "\"Dice and women, liquor, dance and song, sleeping by day, going about at the wrong time, bad friends, and great stinginess: these six things ruin a man.",
+     "cmp": [
+      {
+       "w": "ete cha ṭhānā",
+       "note": "原文说「这六样」，前面数出来的不止六样（骰子、女人、酒、歌舞、白天睡觉、不该出门时闲逛、坏朋友、吝啬）。白话、英文都照原文，不替它凑数。",
+       "en": "The Pali says \"these six things\", though more than six are listed before it (dice, women, liquor, dance and song, sleeping by day, going about at the wrong time, bad friends, stinginess). Both translations leave it as it stands."
+      }
+     ]
+    },
+    {
+     "h": "650a504d",
+     "en": "\"They play at dice, they drink liquor, they go to women who are as dear as life to others; one who keeps company with the low and not with the mature wanes like the moon in the dark fortnight."
+    },
+    {
+     "h": "97ce8241",
+     "en": "\"The drinker without wealth, owning nothing, thirsty, drinking, gone to the tavern, sinks into debt as into water; he will quickly make himself a man without a family."
+    },
+    {
+     "h": "046a9e30",
+     "en": "\"By one who is in the habit of sleeping by day, who hates to rise at night, who is always drunk and dissolute, a household cannot be kept.",
+     "cmp": [
+      {
+       "w": "rattimuṭṭhānadessinā",
+       "note": "本站的底本读作「厌恶夜里起身的」，就是天没亮不肯起来干活。有的本子读作 rattinuṭṭhānadassinā，意思成了「把夜晚当成起身的时候」，就是夜里才出来活动。白话、英文照底本。",
+       "en": "The source text used here reads \"hating to rise at night\", that is, unwilling to get up before dawn to work. Some editions read rattinuṭṭhānadassinā, \"seeing night as the time to rise\", that is, going out only at night. Both translations follow the source text."
+      }
+     ]
+    },
+    {
+     "h": "2170e9b0",
+     "en": "\"'Too cold, too hot, too late it has become': when they have thus let their work go, benefits pass the young men by."
+    },
+    {
+     "h": "3dea39b0",
+     "en": "\"Whoever here regards cold and heat as no more than grass, doing the duties of a man, does not fall away from happiness.\""
+    },
+    {
+     "h": "978a5a8d",
+     "en": "\"These four, householder's son, should be known as non-friends who look like friends: the one who only takes should be known as a non-friend who looks like a friend; the one who is all talk should be known as a non-friend who looks like a friend; the one who says what pleases should be known as a non-friend who looks like a friend; the companion in ruin should be known as a non-friend who looks like a friend."
+    },
+    {
+     "h": "f344a483",
+     "en": "\"On four grounds, householder's son, the one who only takes should be known as a non-friend who looks like a friend: he only takes; for little he wants much; he does what should be done out of fear; he associates for his own advantage. On these four grounds, householder's son, the one who only takes should be known as a non-friend who looks like a friend."
+    },
+    {
+     "h": "4698b9ec",
+     "en": "\"On four grounds, householder's son, the one who is all talk should be known as a non-friend who looks like a friend: he is hospitable with what is past; he is hospitable with what is to come; he wins favour with what is useless; and when things need doing in the present he points to his own misfortune. On these four grounds, householder's son, the one who is all talk should be known as a non-friend who looks like a friend.",
+     "cmp": [
+      {
+       "w": "atītena paṭisantharati",
+       "note": "paṭisantharati 是殷勤招呼、说客气话。原文只说「拿过去的来招呼，拿将来的来招呼」；白话括号里的两句例子取自传统注释，英文不加。",
+       "en": "Paṭisantharati is to greet warmly, to be hospitable in words. The Pali says only \"hospitable with the past, hospitable with the future\". The two examples in brackets in the plain Chinese, 那时候本来要帮你的 (nà shíhou běnlái yào bāng nǐ de, \"I was going to help you back then\") and 以后一定帮你 (yǐhòu yídìng bāng nǐ, \"I will surely help you later\"), come from the traditional commentary; the English adds nothing."
+      }
+     ]
+    },
+    {
+     "h": "502fb5a2",
+     "en": "\"On four grounds, householder's son, the one who says what pleases should be known as a non-friend who looks like a friend: he consents to the other's evil; he consents to his good as well; he speaks his praise to his face; he speaks his dispraise behind his back. On these four grounds, householder's son, the one who says what pleases should be known as a non-friend who looks like a friend.",
+     "cmp": [
+      {
+       "w": "kalyāṇampissa anujānāti",
+       "note": "底本是「好事他也赞成」，意思是不管好坏一律说好。有的本子作 nānujānāti，「好事他不赞成」。白话、英文照底本。原文的「他的」指被他奉承的那个人，白话写「对方」。",
+       "en": "The source text reads \"he consents to his good as well\", meaning he approves of everything, good or bad. Some editions read nānujānāti, \"he does not consent to his good\". Both translations follow the source text. \"His\" refers to the person being flattered; the plain Chinese writes 对方 (duìfāng, \"the other person\")."
+      }
+     ]
+    },
+    {
+     "h": "388cfab0",
+     "en": "\"On four grounds, householder's son, the companion in ruin should be known as a non-friend who looks like a friend: he is a companion in addiction to liquor, wine and intoxicants, which are a basis for heedlessness; he is a companion in addiction to roaming the streets at the wrong time; he is a companion in frequenting shows; he is a companion in addiction to gambling, which is a basis for heedlessness. On these four grounds, householder's son, the companion in ruin should be known as a non-friend who looks like a friend.\" This is what the Blessed One said. Having said this, the Well-Gone One, the Teacher, went on to say:"
+    },
+    {
+     "h": "989fd365",
+     "en": "\"The friend who only takes, and the friend who is all talk, and the one who says what pleases, and the companion in ruin: these four are non-friends. Knowing this, the wise person should avoid them from afar, like a dangerous road.\""
+    },
+    {
+     "h": "904b2788",
+     "en": "\"These four, householder's son, should be known as friends who are good-hearted: the friend who helps should be known as good-hearted; the friend who is the same in happiness and suffering should be known as good-hearted; the friend who points out what is beneficial should be known as good-hearted; the friend who shows compassion should be known as good-hearted."
+    },
+    {
+     "h": "fdb67cad",
+     "en": "\"On four grounds, householder's son, the friend who helps should be known as good-hearted: he guards the other when he is heedless; he guards the property of the one who is heedless; he is a refuge to him when he is afraid; and when things need to be done he provides twice the wealth required. On these four grounds, householder's son, the friend who helps should be known as good-hearted."
+    },
+    {
+     "h": "ba31095d",
+     "en": "\"On four grounds, householder's son, the friend who is the same in happiness and suffering should be known as good-hearted: he tells the other his secrets; he keeps the other's secrets; he does not abandon him in misfortunes; even his life is given up for his sake. On these four grounds, householder's son, the friend who is the same in happiness and suffering should be known as good-hearted."
+    },
+    {
+     "h": "db2504b5",
+     "en": "\"On four grounds, householder's son, the friend who points out what is beneficial should be known as good-hearted: he restrains the other from evil; he establishes him in good; he lets him hear what he has not heard; he points out the path to heaven. On these four grounds, householder's son, the friend who points out what is beneficial should be known as good-hearted."
+    },
+    {
+     "h": "f1572a8a",
+     "en": "\"On four grounds, householder's son, the friend who shows compassion should be known as good-hearted: he does not rejoice in the other's misfortune; he rejoices in his good fortune; he restrains one who speaks in dispraise of him; he commends one who speaks in praise of him. On these four grounds, householder's son, the friend who shows compassion should be known as good-hearted.\" This is what the Blessed One said. Having said this, the Well-Gone One, the Teacher, went on to say:"
+    },
+    {
+     "h": "b5fa974d",
+     "en": "\"The friend who helps, and the companion in happiness and suffering, the friend who points out what is beneficial, and the friend who shows compassion: these four are friends. Knowing this, the wise person should attend on them with care, as a mother does her own child. The wise person, accomplished in virtue, shines like a blazing fire."
+    },
+    {
+     "h": "a8323181",
+     "en": "\"For one who gathers wealth, moving about like a bee, wealth goes on accumulating, as an anthill is built up."
+    },
+    {
+     "h": "705a14d1",
+     "en": "\"Having thus gathered wealth, the householder who is able to keep a family should divide his wealth in four; in this way he binds friends to himself."
+    },
+    {
+     "h": "6be64720",
+     "en": "\"With one part he should enjoy his wealth, with two he should carry on his work, and the fourth he should put by: it will be there in times of misfortune.\""
+    },
+    {
+     "h": "96fc4fcc",
+     "en": "\"And how, householder's son, does a noble disciple cover the six directions? These six directions, householder's son, should be known: mother and father should be known as the eastern direction; teachers should be known as the southern direction; children and wife should be known as the western direction; friends and companions should be known as the northern direction; slaves and workers should be known as the direction below; ascetics and brahmins should be known as the direction above."
+    },
+    {
+     "h": "45e7d35b",
+     "en": "\"In five ways, householder's son, a son should minister to mother and father as the eastern direction: 'Having been supported by them, I will support them; I will do what needs doing for them; I will keep up the family line; I will take up my inheritance; and then I will give offerings on behalf of the departed, when they have died.' Mother and father, householder's son, ministered to by their son in these five ways as the eastern direction, show compassion to their son in five ways: they restrain him from evil; they establish him in good; they have him trained in a craft; they join him to a suitable wife; in due time they hand over the inheritance. Mother and father, householder's son, ministered to by their son in these five ways as the eastern direction, show compassion to their son in these five ways. In this way that eastern direction is covered by him, safe and free from danger.",
+     "cmp": [
+      {
+       "w": "paccupaṭṭhātabbā … anukampanti",
+       "note": "六段用的是同一对动词：前一个字面是「在旁边照料」，后一个是「怜惜、顾念」。儿子对父母、主人对奴仆，用的是同一个词，所以白话六段一律写「照应」「关怀」，英文一律写 minister to、show compassion to。古译各段分别写「敬顺」「敬奉」「敬待」「亲敬」「教授」「供奉」。",
+       "en": "All six paragraphs use the same pair of verbs: the first is literally \"to attend at someone's side\", the second \"to feel for, to care about\". The same word serves for a son towards his parents and a master towards his slaves, so the English uses \"minister to\" and \"show compassion to\" throughout, and the plain Chinese uses 照应 (zhàoyìng, \"look after\") and 关怀 (guānhuái, \"care for\") throughout. The classical Chinese varies the verb from paragraph to paragraph, from 敬顺 (jìngshùn, \"respect and obey\") for parents to 教授 (jiàoshòu, \"instruct\") for servants."
+      },
+      {
+       "w": "petānaṁ kālaṅkatānaṁ dakkhiṇaṁ anuppadassāmi",
+       "note": "字面是「我要为死去的亡者献上供品」：当时的习俗，替过世的亲人做布施。白话写「等他们过世了，我还要为他们做祭供」。",
+       "en": "Literally \"I will give an offering for the departed who have died\": the custom of giving gifts on behalf of dead relatives. The plain Chinese says 等他们过世了，我还要为他们做祭供 (děng tāmen guòshì le, wǒ hái yào wèi tāmen zuò jìgòng, \"when they have passed away I will go on making offerings for the dead on their behalf\")."
+      }
+     ]
+    },
+    {
+     "h": "be3aef9a",
+     "en": "\"In five ways, householder's son, a pupil should minister to teachers as the southern direction: by rising for them, by waiting on them, by eagerness to listen, by personal service, and by respectfully receiving the craft. Teachers, householder's son, ministered to by their pupil in these five ways as the southern direction, show compassion to their pupil in five ways: they train him so that he is well trained; they make him grasp well what is to be grasped; they tell him the whole of the craft and learning; they recommend him among friends and companions; they provide him with protection in every direction. Teachers, householder's son, ministered to by their pupil in these five ways as the southern direction, show compassion to their pupil in these five ways. In this way that southern direction is covered by him, safe and free from danger."
+    },
+    {
+     "h": "1cb52e04",
+     "en": "\"In five ways, householder's son, a husband should minister to his wife as the western direction: by honouring her, by not disrespecting her, by not being unfaithful, by handing authority over to her, and by providing her with adornments. A wife, householder's son, ministered to by her husband in these five ways as the western direction, shows compassion to her husband in five ways: her work is well organised; she treats those around her kindly; she is not unfaithful; she protects what has been earned; and she is skilful and not lazy in all her duties. A wife, householder's son, ministered to by her husband in these five ways as the western direction, shows compassion to her husband in these five ways. In this way that western direction is covered by him, safe and free from danger.",
+     "cmp": [
+      {
+       "w": "issariyavossaggena",
+       "note": "issariya 是做主的权，vossagga 是交出去。白话写「把家里的事交给她做主」，英文 handing authority over to her，古译「委付家内」。",
+       "en": "Issariya is authority and vossagga is handing over. English: \"handing authority over to her\". The plain Chinese says 把家里的事交给她做主 (bǎ jiālǐ de shì jiāo gěi tā zuòzhǔ, \"leaving the affairs of the household for her to decide\"); the classical Chinese has 委付家内 (wěifù jiā nèi, \"entrusting the household to her\")."
+      }
+     ]
+    },
+    {
+     "h": "eb0adeac",
+     "en": "\"In five ways, householder's son, a son of good family should minister to friends and companions as the northern direction: by giving, by kindly speech, by beneficial conduct, by treating them as himself, and by not deceiving them. Friends and companions, householder's son, ministered to by a son of good family in these five ways as the northern direction, show compassion to him in five ways: they guard him when he is heedless; they guard his property when he is heedless; they are a refuge to him when he is afraid; they do not abandon him in misfortunes; and they honour his descendants. Friends and companions, householder's son, ministered to by a son of good family in these five ways as the northern direction, show compassion to him in these five ways. In this way that northern direction is covered by him, safe and free from danger."
+    },
+    {
+     "h": "586f45f5",
+     "en": "\"In five ways, householder's son, a master should minister to slaves and workers as the direction below: by arranging their work according to their strength, by providing food and wages, by tending them when they are sick, by sharing special delicacies with them, and by releasing them at the proper times. Slaves and workers, householder's son, ministered to by their master in these five ways as the direction below, show compassion to their master in five ways: they rise before him; they go to bed after him; they take only what is given; they do their work well; and they spread his good name and praise. Slaves and workers, householder's son, ministered to by their master in these five ways as the direction below, show compassion to their master in these five ways. In this way that direction below is covered by him, safe and free from danger.",
+     "cmp": [
+      {
+       "w": "dāsakammakarā",
+       "note": "dāsa 是奴隶，kammakara 是受雇干活的人。白话写「奴仆和雇工」，英文 slaves and workers，古译「僮仆」「僮使」。",
+       "en": "Dāsa is a slave and kammakara is a hired worker. English: \"slaves and workers\". The plain Chinese says 奴仆和雇工 (núpú hé gùgōng, \"bondservants and hired hands\"); the classical Chinese has 僮仆 (tóngpú) and 僮使 (tóngshǐ), \"servants\"."
+      }
+     ]
+    },
+    {
+     "h": "bfb30ec1",
+     "en": "\"In five ways, householder's son, a son of good family should minister to ascetics and brahmins as the direction above: by bodily action done with loving-kindness, by verbal action done with loving-kindness, by mental action done with loving-kindness, by not closing his door to them, and by providing them with material needs. Ascetics and brahmins, householder's son, ministered to by a son of good family in these five ways as the direction above, show compassion to him in six ways: they restrain him from evil; they establish him in good; they show compassion to him with a good heart; they let him hear what he has not heard; they make clear what he has heard; they point out the path to heaven. Ascetics and brahmins, householder's son, ministered to by a son of good family in these five ways as the direction above, show compassion to him in these six ways. In this way that direction above is covered by him, safe and free from danger.\" This is what the Blessed One said. Having said this, the Well-Gone One, the Teacher, went on to say:"
+    },
+    {
+     "h": "f032d4ab",
+     "en": "\"Mother and father are the eastern direction, teachers are the southern direction, children and wife are the western direction, and friends and companions the northern. Slaves and workers are below, ascetics and brahmins above: these are the directions a householder who is able to keep a family should pay homage to."
+    },
+    {
+     "h": "c1e97213",
+     "en": "\"Wise, accomplished in virtue, gentle and quick-witted, humble in conduct, not stubborn: such a one gains a good name."
+    },
+    {
+     "h": "9f3fdb59",
+     "en": "\"Energetic, not lazy, he does not tremble in misfortunes; unbroken in his conduct, intelligent: such a one gains a good name.",
+     "cmp": [
+      {
+       "w": "acchinnavutti",
+       "note": "字面是「行事不断」。白话写「做事不间断」，英文 unbroken in his conduct；也有人解作「品行没有缺口」。古译没有对应的一首。",
+       "en": "Literally \"of uninterrupted conduct\"; some take it as \"of flawless behaviour\". English: \"unbroken in his conduct\". The plain Chinese says 做事不间断 (zuòshì bù jiànduàn, \"keeps at his work without a break\"). The classical Chinese has no matching verse."
+      }
+     ]
+    },
+    {
+     "h": "3b75907e",
+     "en": "\"One who draws people together, a maker of friends, open-handed, free from stinginess, a leader, a trainer, a conciliator: such a one gains a good name."
+    },
+    {
+     "h": "9fbd4631",
+     "en": "\"Giving and kindly speech, and beneficial conduct here, and treating others as oneself in all things, in each case as is fitting: these are the bonds in the world, like the linchpin of a moving chariot.",
+     "cmp": [
+      {
+       "w": "saṅgahā … rathassāṇīva yāyato",
+       "note": "saṅgaha 是「拢住、收拢」，传统上叫「四摄」。白话写「把人拢在一起」，英文 bonds。āṇi 是车轴头上不让车轮脱落的销子，白话在括号里补了「不让车轮脱落」。",
+       "en": "Saṅgaha is \"holding together\"; the four are traditionally called the four bases of sympathy. English: \"bonds\". The plain Chinese says 把人拢在一起 (bǎ rén lǒng zài yìqǐ, \"what gathers people together\"). Āṇi is the pin at the end of the axle that keeps the wheel on; the plain Chinese adds 不让车轮脱落 (bú ràng chēlún tuōluò, \"that keeps the wheel from coming off\") in brackets."
+      }
+     ]
+    },
+    {
+     "h": "5588886a",
+     "en": "\"And if these bonds did not exist, a mother would not receive esteem or honour on account of her child, nor would a father on account of his child."
+    },
+    {
+     "h": "a9a8f667",
+     "en": "\"And because the wise rightly regard these bonds, therefore they attain greatness and become worthy of praise.\""
+    },
+    {
+     "h": "9c37e548",
+     "en": "When this was said, Siṅgālaka the householder's son said to the Blessed One: \"Excellent, bhante! Excellent, bhante! Just as, bhante, one might set upright what had been overturned, or uncover what was covered, or point out the way to one who was lost, or hold up an oil lamp in the darkness so that those with eyes might see forms, just so has the Dhamma been made clear by the Blessed One in many ways. I go for refuge, bhante, to the Blessed One, to the Dhamma, and to the Saṅgha of bhikkhus. May the Blessed One remember me as a lay follower who has gone for refuge from this day forth for as long as life lasts.\" The Siṅgāla Sutta, the eighth, is finished.",
+     "cmp": [
+      {
+       "w": "Siṅgālasuttaṁ niṭṭhitaṁ aṭṭhamaṁ",
+       "note": "底本末尾的题记：「辛伽罗经，第八，完」。白话不译，英文照译。",
+       "en": "The closing colophon of the source text. The English translates it; the plain Chinese leaves it out."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

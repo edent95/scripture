@@ -238,6 +238,7 @@ const EN_SEARCH_NAME = {
   'ratana-sutta': 'Ratana Sutta (Jewel Discourse)',
   'rhinoceros-sutta': 'Rhinoceros Sutra',
   'kalama-sutta': 'Kalama Sutta',
+  sigalovada: 'Sigalovada Sutta',
   anapanasati: 'Anapanasati Sutta (Mindfulness of Breathing)',
   satipatthana: 'Mahasatipatthana Sutta',
   dhammacakka: 'Dhammacakkappavattana Sutta',

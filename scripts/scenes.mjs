@@ -1716,6 +1716,25 @@ function kalama(P, A) {
   return { frame: { seeds: false, rays: false }, body: ground + arrows + ring + core + stones };
 }
 
+/** 善生经:中间一点向东、南、西、北、上、下伸出六条线,线头各一盏小灯(六方 = 父母、老师、妻儿、朋友、仆工、修行人),
+ *  一圈虚线把四方连起来;动的时候六盏灯一盏接一盏亮。不画人 */
+function sigalovada(P, A) {
+  const ground = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(4)
+    .map((i) => `<path d="M${f(-150 + i * 22)} ${f(GY + 12 + i * 11)}H${f(150 - i * 22)}" stroke="${P.faint}" stroke-width="${f(0.45 - i * 0.06)}"/>`)
+    .join('')}`;
+  const RX = RADII[4], RY = RADII[2] * 0.8;
+  const ends = [0.35, 1.92, 3.49, 5.06].map((a) => [RX * Math.cos(a), FY + RY * Math.sin(a)]).concat([[0, FY - RADII[3]], [0, FY + RADII[3]]]);
+  const ring = `<ellipse cx="0" cy="${f(FY)}" rx="${f(RX)}" ry="${f(RY)}" stroke="${P.ink}" stroke-width="0.5" stroke-dasharray="3 3"/>`;
+  const arms = ends
+    .map(([x, y], i) => {
+      const anim = A ? `<animate attributeName="opacity" values="0.25;1;1;0.25" keyTimes="0;0.1;0.8;1" dur="9s" begin="${f(i * 1.5)}s" repeatCount="indefinite"/>` : '';
+      return `<g opacity="${A ? 0.25 : 0.9}"><path d="M0 ${f(FY)}L${f(x)} ${f(y)}" stroke="${P.foil}" stroke-width="0.7"/><circle cx="${f(x)}" cy="${f(y)}" r="6.5" fill="${P.paper}" stroke="${P.foil}" stroke-width="0.8"/><circle cx="${f(x)}" cy="${f(y)}" r="2.2" fill="${P.foil}" stroke="none"/>${anim}</g>`;
+    })
+    .join('');
+  const core = `<circle cx="0" cy="${f(FY)}" r="3.4" fill="${P.ink}" stroke="none"/>`;
+  return { frame: { seeds: false, rays: false }, body: ground + ring + arms + core };
+}
+
 /** 安般念经:迦提月的满月挂在焦点(佛讲这部经的那个满月夜),月外一圈细环慢慢胀开又收回,像一吸一呼;
  *  月下半圈十六颗小点分成四组、每组四颗(十六步,身、受、心、法),一颗接一颗亮起;水面上月亮的倒影几道虚线。不画人 */
 function anapanasati(P, A) {
@@ -2525,6 +2544,7 @@ const SUBJECTS = {
   anattalakkhana,
   adittapariyaya,
   'kalama-sutta': kalama,
+  sigalovada,
   anapanasati,
   satipatthana,
   dhammapada,
