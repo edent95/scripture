@@ -979,7 +979,7 @@ export function checkScenes(b, ch, scenes) {
     const plain = ch.verses.slice(sc.from - 1, sc.to).map((v) => v.zh.replace(/（[^（）]*）/g, '')).join('').replace(/[「」『』]/g, '');
     for (const p of sc.paras) {
       for (const q of p.match(/「[^」]*」/g) ?? []) {
-        for (const piece of q.replace(/[「」『』]/g, '').split(/[。！？]/).filter((x) => x.length > 1)) {
+        for (const piece of q.replace(/[「」『』]/g, '').split(/[。！？]/).map((x) => x.replace(/^，|，$/g, '')).filter((x) => x.length > 1)) { // 引到半句,引号里收一个逗号可以(英文版同一条)
           if (!plain.includes(piece)) throw new Error(`${b.slug} 第 ${ch.no} 章故事版：「${piece}」不在第 ${sc.from}–${sc.to} 节的白话里（对话不许编）`);
         }
       }
