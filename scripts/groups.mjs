@@ -21,6 +21,7 @@ export const GROUPS = {
   christianity: [
     { key: 'law', zh: '旧约 · 律法书', en: 'Old Testament: the Law', noteZh: '从创造世界讲到摩西去世', noteEn: 'From the creation to the death of Moses', books: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy'] },
     { key: 'history', zh: '旧约 · 历史书', en: 'Old Testament: History', noteZh: '以色列人进迦南、立王、亡国、回乡', noteEn: 'Israel enters Canaan, crowns kings, falls, and returns', books: ['joshua', 'judges', 'ruth', '1samuel', '2samuel', '1kings', '2kings', '1chronicles', '2chronicles', 'ezra', 'nehemiah', 'esther'] },
+    { key: 'wisdom', zh: '旧约 · 诗歌与智慧书', en: 'Old Testament: Poetry and Wisdom', noteZh: '追问人为什么受苦、该怎么活', noteEn: 'Why people suffer, and how to live', books: ['job'] },
     { key: 'prophets', zh: '旧约 · 先知书', en: 'Old Testament: Prophets', noteZh: '先知的经历和他们传的话', noteEn: 'The prophets, their lives and their messages', books: ['daniel', 'jonah'] },
     { key: 'gospels', zh: '新约 · 福音书与使徒行传', en: 'New Testament: Gospels and Acts', noteZh: '耶稣的一生，和他离开后门徒做的事', noteEn: 'The life of Jesus, and what his followers did next', books: ['mark', 'matthew', 'luke', 'john', 'acts'] },
     { key: 'paul', zh: '新约 · 保罗书信', en: 'New Testament: Letters of Paul', noteZh: '署名保罗，写给各地教会和同工的信', noteEn: 'Letters in Paul’s name to churches and co-workers', books: ['romans', '1corinthians', '2corinthians', 'galatians', 'ephesians', 'philippians', 'colossians', '1thessalonians', '2thessalonians', '1timothy', '2timothy', 'titus', 'philemon'] },

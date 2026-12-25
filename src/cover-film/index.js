@@ -61,6 +61,7 @@ export const COVERS = {
   ezra: { zh: '被掳的人回家，重新打下地基', en: 'The exiles come home and lay the foundation again' },
   nehemiah: { zh: '五十二天，把倒了的城墙修好', en: 'Fifty-two days to raise the broken wall' },
   esther: { zh: '冒死去见王，救下全族的人', en: 'She risks her life before the king and saves her people' },
+  job: { zh: '一天之内失去一切，他要问为什么', en: 'He loses everything in one day, and asks why' },
   daniel: { zh: '在狮子坑里过一夜，没有受伤', en: 'A night in the lions’ den, and not a scratch' },
   jonah: { zh: '他往反方向逃，掉进海里，又被带了回来', en: 'He fled, sank, and was brought back' },
   mark: { zh: '天裂开了，好消息从这里开始', en: 'The heavens tear open, and the good news begins' },
