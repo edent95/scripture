@@ -1,11 +1,12 @@
 // 《薄伽梵歌》第 4 章，「讲成故事」的写法：阿周那坐在车上不肯打，黑天一句一句讲，他一步一步松开，最后手碰到了弓。
-// 人是平涂的（gita-cast.js），镜头连着走：p 里的 cx、cy、z 是镜头对准哪里、放多大，同一个布景里前后两刻会自己推过去。
+// 人是平涂的（people.js），镜头连着走：p 里的 cx、cy、z 是镜头对准哪里、放多大，同一个布景里前后两刻会自己推过去。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, lerp, ramp, makeFilm } from './kit.js';
 import { KRISHNA, RAJAS, RED, RND, SELF, gita } from './bhagavad-gita-kit.js';
-import { RN, cast } from './gita-cast.js';
+import { FIELD, gitaStage } from './gita-stage.js';
+import { RN, chain } from './people.js';
 
 const START = {
-  field: { cx: 205, cy: 156, z: 1.35, sit: 1, lean: 0.35, nod: 0.5, palm: 0, chest: 0, touch: 0, turn: 1, tell: 0, near: 0, aura: 0, wind: 1, dusk: 0, tangle: 0, souls: 0, spark: 0 },
+  field: FIELD,
   relay: { cx: 110, cy: 140, z: 1.25, lamp: 100, out: 0 },
   lives: { go: 0 }, descend: { on: 0 }, village: { come: 0, z: 1.15, cx: 215, cy: 160 },
   roads: { cx: 90, cy: 190, z: 1.7 }, leaf: { on: 0 },
@@ -13,10 +14,8 @@ const START = {
   fires: { cx: 60, cy: 160, z: 1.35, pour: 0 },
   sage: { cx: 200, cy: 150, z: 1, bow: 0 }, boat: { x: 40 }, wood: { burn: 0 },
 };
-/** 接着上一刻写：同一个布景里没提到的，照上一刻的样子 */
-const chain = (rows) => { let set, p; return rows.map(([at, name, dur, q]) => { p = { ...(name === set ? p : START[name]), ...q }; set = name; return { at, set, dur, p }; }); };
-export const BEATS = chain([
-  ['两支军队都在等一个人', 'field', 6, { z: 0.72, cx: 200, cy: 146, turn: 0 }],
+export const BEATS = chain(START, [
+  ['两支军队都在等一个人', 'field', 6, { z: 0.72, cx: 200, cy: 146, turn: 0, lean: 0.35, nod: 0.5 }],
   ['那个人坐在战车的车板上', 'field', 6, { cx: 172, cy: 166, z: 1.55 }],
   ['他说过，他不打了', 'field', 5, { cx: 196, cy: 188, z: 2.5 }],
   ['替他驾车的人没有催他', 'field', 6, { cx: 236, cy: 160, z: 1.7, turn: 1 }],
@@ -105,64 +104,9 @@ export const props = (K) => {
 };
 
 const sets = (K) => {
-  const { g } = K, C = cast(K), { poly, limb, box, oval, glow, fade, put, wash, lens, person, steed, bow, blaze, oil, tree, hut, soldier, banner, tusker } = C;
-  /** 手拿着机器拍的那一点点晃 */
-  const cam = (p, now) => ({ cx: p.cx + Math.sin(now * 0.5) * 0.9, cy: p.cy + Math.sin(now * 0.37) * 0.6, z: p.z });
-  const stars = (a, now) => { for (let n = 0; n < 70; n++) oval(-260 + RN[n] * 920, -110 + RN[n + 70] * 240, 0.5 + RN[n + 140] * 0.9, 0.5 + RN[n + 140] * 0.9, `rgba(240,232,255,${a * (0.45 + 0.35 * Math.sin(now * 1.4 + n))})`); };
-  const ridge = (y, h, c, f = 0.013, o = 0) => { const p = [[-1500, 900]]; for (let x = -1500; x <= 1900; x += 20) p.push([x, y - h * (0.6 + 0.4 * Math.sin(x * f + o) + 0.22 * Math.sin(x * f * 2.7 + o * 2))]); p.push([1900, 900]); poly(p, c); };
-  const flat = (y, c) => box(-1600, y, 3600, 1200, c);
-  /** 两边的军队：左边是阿周那这一边（蓝），右边是对面（红） */
-  function armies(now, wind, souls) {
-    for (const [side, c1, c2, flag] of [[-1, '#35507f', '#2a406a', '#7fa6dc'], [1, '#7d3340', '#652836', '#e07a62']]) {
-      const X = (u) => 200 + side * (96 + u);
-      tusker(X(150), 196, 0.8, side < 0 ? '#4a5674' : '#5f4352', -side); tusker(X(330), 194, 0.74, side < 0 ? '#4a5674' : '#5f4352', -side);
-      for (let r = 0; r < 4; r++) for (let n = 0; n < 24; n++) { const i = r * 24 + n; soldier(X(n * 19 + RN[i] * 9 - r * 5), 194 + r * 9 + RN[i + 100] * 2, 0.86 + r * 0.12, r % 2 ? c1 : c2, side < 0 ? '#c69a74' : '#b98768', cl(souls * 2.2 - RN[i + 200] * 1.1)); }
-      for (let n = 0; n < 6; n++) banner(X(30 + n * 70), 192, 52 + RN[n + 300] * 18, flag, now, wind);
-    }
-  }
-  /** 战车：车板在 y=214，轮子着地在 y=246 */
-  function chariot(now, wind, over) {
-    steed(352, 246, 1.02, now, '#e9e1d2', '#cbbfac'); steed(338, 250, 1.08, now + 2);
-    limb([[286, 222], [330, 214]], '#8a4b2a', 5);
-    limb([[128, 214], [128, 34]], '#d8a045', 4); { const w = 62, y = 38, q = Math.sin(now * 5) * 5 * wind; g.beginPath(); g.moveTo(130, y); g.bezierCurveTo(130 + w * 0.35 * wind + 3, y - 6 + q, 130 + w * 0.7 * wind + 4, y + 10 - q + (1 - wind) * 22, 130 + w * wind + 8, y + 4 + q + (1 - wind) * 44); g.lineTo(130 + w * 0.8 * wind + 8, y + 18 + q * 0.6 + (1 - wind) * 36); g.bezierCurveTo(130 + w * 0.6 * wind + 3, y + 30 - q + (1 - wind) * 16, 130 + w * 0.3 * wind + 2, y + 24 + q, 130, y + 30); g.closePath(); g.fillStyle = '#d9583b'; g.fill(); limb([[130, y + 26], [130 + w * 0.5 * wind + 3, y + 23 - q * 0.4 + (1 - wind) * 14]], '#f4cf7d', 2); }
-    poly([[112, 214], [112, 176], [124, 170], [136, 180], [140, 214]], '#8f3b38'); limb([[112, 176], [124, 170], [136, 180]], '#f4cf7d', 3);
-    poly([[276, 214], [280, 184], [292, 178], [298, 214]], '#8f3b38'); limb([[280, 184], [292, 178]], '#f4cf7d', 3);
-    over();
-    poly([[106, 213], [302, 213], [292, 229], [116, 229]], '#a5463c'); limb([[106, 213], [302, 213]], '#f4cf7d', 3.4); for (let n = 0; n < 9; n++) { oval(126 + n * 19.6, 221, 3.2, 3.2, '#f0b451'); }
-    for (const x of [154, 250]) { oval(x, 225, 25, 25, '#5a2f28'); oval(x, 225, 20, 20, '#c9843f'); oval(x, 225, 16.4, 16.4, '#6a382e'); for (let n = 0; n < 8; n++) { const t = (n / 8) * TAU + 0.2; limb([[x, 225], [x + Math.cos(t) * 18, 225 + Math.sin(t) * 18]], '#d8a045', 2.6); } oval(x, 225, 5, 5, '#f4cf7d'); }
-  }
-  /** 胸口那一团 */
-  const knot = (x, y, a, now, cut = 0) => { if (a <= 0.02) return; for (let n = 0; n < 11; n++) { const e = n % 2 ? 1 : -1, d = cut * 34 * e; g.beginPath(); for (let q = 0; q <= 60; q++) { const t = (q / 60) * TAU * 2, r = (7 + RN[n] * 8) * (1 + 0.1 * Math.sin(now * 2 + n + t * 2)); const px = x + d + Math.cos(t + n) * r, py = y + cut * cut * 26 + Math.sin(t * (n % 2 ? 1.5 : 1) + n * 1.7) * r * 0.86; q ? g.lineTo(px, py) : g.moveTo(px, py); } g.strokeStyle = `rgba(${n % 3 ? '92,58,120' : '46,28,66'},${a * (1 - cut)})`; g.lineWidth = 1.7; g.lineJoin = 'round'; g.stroke(); } };
-
+  const { g } = K, S = gitaStage(K), { poly, limb, box, oval, glow, fade, put, wash, lens, person, blaze, oil, tree, hut, banner, cam, stars, ridge, flat } = S;
   return {
-    field({ s, now, p, B }) {
-      const v = cam(p, now), slash = B.at.startsWith('用知识之剑') ? s : 99;
-      wash(['#2c2350', '#6b3f73', '#d9785a', '#f7c27a']);
-      lens(v, 0.12, () => { glow(300, 138, 190, 0.75, '255,220,150'); oval(300, 138, 25, 25, '#ffe9b4'); if (p.near) { for (let n = 0; n < 16; n++) { const t = (n / 16) * TAU + now * 0.06; limb([[300 + Math.cos(t) * 32, 138 + Math.sin(t) * 32], [300 + Math.cos(t) * (42 + 5 * Math.sin(now + n)), 138 + Math.sin(t) * (42 + 5 * Math.sin(now + n))]], `rgba(255,233,180,${p.near * 0.8})`, 2.4); } } for (const [x, y, w] of [[60, 70, 60], [170, 96, 44], [430, 62, 70], [-60, 104, 50]]) { oval(x + Math.sin(now * 0.05 + x) * 12, y, w, 5, 'rgba(255,190,150,.35)'); oval(x + 20 + Math.sin(now * 0.05 + x) * 12, y + 6, w * 0.6, 3.6, 'rgba(255,214,170,.35)'); } });
-      lens(v, 0.3, () => { ridge(182, 26, '#8d4c68', 0.011, 1); ridge(188, 14, '#6d3b5c', 0.017, 4); });
-      lens(v, 0.62, () => { flat(186, '#a8684f'); flat(200, '#935847'); armies(now, p.wind, p.souls); for (let n = 0; n < 7; n++) oval(-160 + ((n * 131 + now * 14 * p.wind) % 760), 226 + (n % 3) * 7, 70, 8, 'rgba(235,180,130,.13)'); });
-      lens(v, 1, () => {
-        flat(240, '#74433f'); for (let n = 0; n < 46; n++) limb([[-420 + RN[n] * 1240, 247 + RN[n + 50] * 60], [-420 + RN[n] * 1240 + 9 + RN[n + 20] * 16, 247 + RN[n + 50] * 60]], n % 2 ? '#875049' : '#643937', 2); oval(210, 249, 150, 7, 'rgba(40,18,30,.4)');
-        chariot(now, p.wind, () => {
-          // 黑天：turn 0 朝前看马，1 转过来
-          const turn = B.p.turn === 0 ? 0 : B.at.startsWith('替他驾车') ? p.turn : 1, kf = turn > 0.5 ? -1 : 1;
-          box(248, 196, 30, 18, '#6a2f35', 2); limb([[248, 196], [278, 196]], '#f4cf7d', 2);
-          limb([[turn > 0.5 ? 258 : 284, turn > 0.5 ? 196 : 186], [306, 190], [368, 176 + Math.sin(now) * 1.4]], '#c2413c', 1.6);
-          person('krishna', 264, 214, { k: 0.84, face: kf, sit: 1, seat: 21, lean: 0.06 + 0.1 * p.tell, nod: 0.06, breath: Math.sin(now * 1.5) * 0.5, h1: kf < 0 ? [lerp(17, 36, p.tell), lerp(-33, -52 - Math.sin(now * 1.7) * 2, p.tell)] : [22, -36], h2: [14, -30], rim: p.aura });
-          // 弓在两个人中间的车板上
-          bow(217, 210, 76);
-          const palm = p.palm, bodyLean = p.lean, shx = Math.sin(bodyLean) * 35;
-          const hx = [17, -25], one = [lerp(lerp(lerp(hx[0], 29, palm), 10 + shx * 0.6, p.chest), 45, p.touch), lerp(lerp(lerp(hx[1], -31, palm), -37, p.chest), -11, p.touch)];
-          person('arjuna', 166, 214, { k: 0.92, face: 1, sit: p.sit, seat: 13, lean: bodyLean, nod: p.nod, breath: Math.sin(now * (1.3 + p.tangle)) * (0.6 + p.tangle * 0.6), h1: one, h2: [lerp(lerp(12, 25, palm), 16, p.touch), lerp(lerp(-21, -27, palm), -21, p.touch)] });
-          const hx0 = 166 + (Math.sin(bodyLean) * 22) * 0.92, hy0 = 214 - (13 + Math.cos(bodyLean) * 23) * 0.92;
-          if (p.spark > 0.02) { glow(hx0, hy0, 60, p.spark * 0.8); oval(hx0, hy0, 3 * p.spark, 5.4 * p.spark, '#fff0bd'); }
-          if (slash < 50) knot(hx0, hy0, 1, now, ramp(s, 1.9, 4)); else knot(hx0, hy0, p.tangle, now);
-          if (slash < 50) { const c = ramp(s, 1.2, 2.1), o = 1 - ramp(s, 2.6, 4.2); if (c > 0) { glow(hx0, hy0, 90, o * c * 0.7, '255,248,220'); poly([[hx0 - 86, hy0 + 48], [hx0 - 86 + 176 * c, hy0 + 48 - 100 * c - 3], [hx0 - 86 + 182 * c, hy0 + 48 - 103 * c], [hx0 - 86 + 176 * c, hy0 + 48 - 100 * c + 3]], `rgba(255,250,228,${o})`); } }
-        });
-        if (p.wind > 0.05) for (let n = 0; n < 12; n++) { const u = (RN[n] + now * (0.05 + RN[n + 9] * 0.05)) % 1; oval(-40 + u * 520, 120 + RN[n + 30] * 120 + Math.sin(now + n) * 6, 1.3, 1.3, `rgba(255,226,170,${0.6 * p.wind * Math.sin(Math.PI * u)})`); }
-      });
-      if (p.dusk > 0.01) { const q = g.createRadialGradient(200, 140, 60, 200, 140, 330); q.addColorStop(0, `rgba(24,12,44,${0.25 * p.dusk})`); q.addColorStop(1, `rgba(16,8,32,${0.86 * p.dusk})`); g.fillStyle = q; g.fillRect(L - 900, -700, R - L + 1800, 1700); }
-    },
+    field: (o) => S.field(o, o.B.at.startsWith('用知识之剑') ? { slash: o.s } : undefined),
     /** 一盏灯一个传一个，传到最后没有人接 */
     relay({ now, p }) {
       const v = cam(p, now), X = p.lamp, WHO = [['sun', 60], ['elder', 235], ['king', 400], ['king2', 560], ['king', 715], ['king2', 870]];
