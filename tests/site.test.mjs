@@ -646,14 +646,16 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
   const { FILMS } = await import('../src/story-film/index.js');
   const { loadBooks } = await import('../scripts/content.mjs');
   const books = loadBooks();
+  const comics = JSON.parse(readFileSync(new URL('../src/story-comic.json', import.meta.url), 'utf8'));
   for (const [id, beats] of Object.entries(FILMS)) {
     const [, slug, no] = id.match(/^(.+)-(\d+)$/);
     const b = books.find((x) => x.slug === slug);
     const ch = b.chapters.find((c, i) => chNo(b, i) === Number(no));
     assert.equal(filmOf(b, ch, retellOf(b, ch)).marks.size, beats.length);
     const html = readFileSync(join(OUT, chapterPath(b, b.chapters.indexOf(ch)), 'index.html'), 'utf8'); // 单章的书（心经）没有 /1/ 这一层
-    assert.match(html, new RegExp(`class="retell-stage" data-film="${id}"`));
-    assert.match(html, /src="\/story-stage\.js"/);
+    const comic = comics[id]; // 画成漫画的章（src/story-comic.json）换一种版面、一个播放器
+    assert.match(html, new RegExp(`class="${comic ? 'comic' : 'retell-stage'}" data-film="${id}"`));
+    assert.match(html, comic ? /src="\/story-comic\.js"/ : /src="\/story-stage\.js"/);
     assert.equal(html.split(' data-beat="').length - 1, beats.length);
   }
   // 每一刻真的画一遍：章多，分给几个 worker 同时跑，检查写在 film-worker.mjs
@@ -674,6 +676,34 @@ test('故事版的画面：每一刻正好对上一段、先后一致；每一�
     assert.doesNotMatch(readFileSync(join(OUT, chapterPath(b, i), 'index.html'), 'utf8'), /class="retell-stage"|story-stage\.js/, chapterPath(b, i)); // 古兰经「边读边看」借用 retell-stage 这个样式名，不算
   }
   assert.ok(without > 0);
+});
+
+test('漫画写法：中英每一段都在、字一个不少；对白进气泡，音效和动手的提示中英都有', async () => {
+  const { comicParts, comicWho, retellOf, retellEnOf } = await import('../scripts/build.mjs');
+  build();
+  const comics = JSON.parse(readFileSync(new URL('../src/story-comic.json', import.meta.url), 'utf8'));
+  const plain = (x) => x.replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  for (const [id, c] of Object.entries(comics)) {
+    const [, slug, no] = id.match(/^(.+)-(\d+)$/), b = loadBooks().find((x) => x.slug === slug), i = b.chapters.findIndex((_, k) => chNo(b, k) === Number(no));
+    for (const v of [...Object.values(c.sfx ?? {}), ...Object.values(c.hand ?? {}).map((h) => h.tip)]) assert.equal(v.length, 2, id);
+    for (const [lang, of] of [['zh', retellOf], ['en', retellEnOf]]) {
+      const scenes = of(b, b.chapters[i]);
+      if (!scenes) continue;
+      const html = readFileSync(join(OUT, lang === 'zh' ? '' : 'en', chapterPath(b, i), 'index.html'), 'utf8'), all = plain(html.slice(html.indexOf('class="comic"')));
+      let bubbles = 0;
+      const who = comicWho(c, retellOf(b, b.chapters[i]), lang);
+      for (const [p, at] of scenes.flatMap((s, m) => s.paras.map((x, n) => [x, `${m}.${n}`]))) {
+        const q = comicParts(p, lang, who.get(at));
+        if (q.say) bubbles++;
+        const bare = (x) => x.replace(/[「」“”（）()，。,.\s]/g, '');
+        const got = bare(`${q.cap ?? ''}${q.say ?? ''}${q.note}`), want = bare(p);
+        // 除了「谁说」那几个字，一个字都不能少
+        assert.ok(want.length - got.length <= (q.say ? (lang === 'zh' ? 8 : 26) : 0), `${lang} ${p}`);
+        if (lang === 'en') for (const x of [q.cap, q.say, q.note]) if (x) assert.ok(all.includes(x), `${lang} ${x}`);
+      }
+      assert.ok(bubbles > 0, `${lang} ${id} 没有气泡`);
+    }
+  }
 });
 
 test('画面检查的范围：只查改过的画面和用到它们的章；检查本身改了、没给基准或基准读不到就全查', async () => {

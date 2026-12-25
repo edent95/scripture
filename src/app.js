@@ -498,6 +498,11 @@
       history.replaceState(null, '', a.getAttribute('href'));
     });
   }
+  // 漫画右上角的 ×：回到白话，停在正在读的那一幕对应的经文
+  article.querySelector('[data-retell-close]')?.addEventListener('click', () => {
+    const acts = [...article.querySelectorAll('.retell-scene')];
+    (acts.find((x) => x.getBoundingClientRect().bottom > innerHeight * 0.35) ?? acts.at(-1)).querySelector('[data-retell-off]').click();
+  });
   apply();
   if (asked) { toTop(); addEventListener('load', toTop, { once: true }); }
 })();

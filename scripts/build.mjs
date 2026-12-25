@@ -103,6 +103,7 @@ const T = {
     story: {
       btn: '故事版', stage: '跟着正文演的画面：读到哪一段，就演到哪里', exit: '关掉故事版，回到白话',
       note: '故事版是改写，不是译文：情节和对话都出自这一章的经文，圆括号里是补的背景。要看原话，点每一幕下面的「对照」。',
+      comic: '这一章画成了漫画。气泡里的话，和引号里的话，都是这一章的经文，一字不改；动作、场面、没说出口的心思，还有没名字的旁人，是改编时加的；小字是背景。点一格会重演。要看原话，点每一幕下面的「对照」。',
       told: '这一章是把经文讲成故事。引号里的话都是这一章的经文，一字不改；动作、场面、没说出口的心思，还有没名字的旁人，是改编时加的；圆括号里是背景。要看原话，点每一幕下面的「对照」。',
       ref: (a, b) => `对照第 ${a === b ? a : `${a}–${b}`} 节 →`,
       shelf: '看故事', shelfSub: '字往下滑，画面跟着演。',
@@ -167,6 +168,7 @@ const T = {
     story: {
       btn: 'Story', stage: 'A picture that plays along with the text: it acts out whichever passage you are reading', exit: 'Close the story and go back to the translation',
       note: 'The story is a retelling, not a translation. Everything that happens and everything anyone says comes from this chapter; background we added is in parentheses. For the exact words, use the verse link under each scene.',
+      comic: 'This chapter is drawn as a comic. The words in speech bubbles and in quotation marks are this chapter’s own text, unchanged. The gestures, the scenes, the unspoken thoughts and the unnamed bystanders were added in the telling. Small print is background. Tap a panel to play it again. For the exact words, use the “Compare” link under each scene.',
       told: 'This chapter is told as a story. Every line in quotation marks is this chapter’s own text, unchanged. The gestures, the scenes, the unspoken thoughts and the unnamed bystanders were added in the telling, and notes in brackets give background. For the text itself, use the link under each scene.',
       ref: (a, b) => `Read ${a === b ? `verse ${a}` : `verses ${a}–${b}`} →`,
       shelf: 'Watch a story', shelfSub: 'Scroll the words and the picture plays along.',
@@ -1013,11 +1015,84 @@ export function filmOf(b, ch, scenes) {
   return { id, marks };
 }
 
+// 故事版的漫画写法（src/story-comic.json 里登记的章才用）：一段一格。旁白放框里，对白放气泡，（）里的背景用小字；字一个不少。
+// 音效字和要读者动手的格子按中文正文那几个字指定，对不上就报错。
+const COMICS = JSON.parse(readFileSync(join(ROOT, 'src/story-comic.json'), 'utf8'));
+const SAID = { zh: /^[，。\s]*([^，。]{1,8}?)(?:说|问|回答)[，。\s]*$/, en: /^[,.\s]*(?:(?:said|asked|answered) )?((?:the )?[\w’ ]{2,24}?)(?: (?:said|asked|answered))?[,.\s]*$/i };
+const CLAUSE = { zh: /^[，。\s]*[^，。]{0,12}说[，。]\s*/, en: /^[,.\s]*(?:said the [\w ]+|the man said, out of breath|he said)[,.]\s*/i };
+/** 一段 → { cap 旁白, say 对白, who 谁说的, note 背景 }。who 传进来 = 这一段逐句定过是谁说的，引号里的一定进气泡 */
+export function comicParts(p, lang, who) {
+  const zh = lang === 'zh', notes = [], [open, close] = zh ? ['「', '」'] : ['“', '”'];
+  const main = p.replace(zh ? /（([^（）]*)）/g : /\s*\(([^()]*)\)/g, (_, x) => { notes.push(x); return ''; }).trim();
+  const note = notes.join(' ');
+  const said = [...main.matchAll(new RegExp(`${open}([^${close}]*)${close}`, 'g'))].map((m) => m[1]);
+  const rest = main.replace(new RegExp(`${open}[^${close}]*${close}`, 'g'), ' ').trim();
+  if (!said.length) return { cap: main, note };
+  // 一句话被「他说」隔开的，接回去；中间和结尾的逗号照前后改成该有的标点
+  const say = said.reduce((a, x) => (zh ? a + x : `${/^[A-Z]/.test(x) ? a.replace(/,$/, '.') : a} ${x}`)).replace(/[，,]$/, zh ? '。' : '.');
+  if (who) {
+    const cap = rest.replace(CLAUSE[lang], '').replace(/^[，。,.\s]+$/, '');
+    return { ...(cap && { cap, after: main.startsWith(open) }), say, who, note }; // after：旁白接在对白后面，排在气泡下面
+  }
+  const m = rest && SAID[lang].exec(rest);
+  if (!m || (!zh && !/said|asked|answered/.test(rest))) return { cap: main, note };
+  return { say, who: zh ? m[1].replace(/对.*$/, '') : m[1].replace(/^./, (c) => c.toUpperCase()), note };
+}
+/** 这一章逐句定过的「谁说的」：按中文段落里的几个字找，英文同样的位置共用 */
+export function comicWho(conf, zhScenes, lang) {
+  const out = new Map(), left = new Set(Object.keys(conf.who ?? {}));
+  zhScenes.forEach((sc, i) => sc.paras.forEach((p, j) => { for (const [k, v] of Object.entries(conf.who ?? {})) if (p.includes(k)) { out.set(`${i}.${j}`, v[lang === 'zh' ? 0 : 1]); left.delete(k); } }));
+  if (left.size) throw new Error(`漫画里「谁说的」对不上任何一段：${[...left].join('、')}`);
+  return out;
+}
+
+function comicHtml(b, ch, scenes, lang, film, text) {
+  const t = T[lang].story, L = lang === 'zh' ? 0 : 1, conf = COMICS[film.id], beats = FILMS[film.id];
+  const byBeat = (o = {}) => new Map(Object.entries(o).map(([at, v]) => {
+    const n = beats.findIndex((x) => x.at === at);
+    if (n < 0) throw new Error(`${film.id} 漫画里的「${at}」对不上任何一刻`);
+    return [n, v];
+  }));
+  const sfx = byBeat(conf.sfx), hand = byBeat(conf.hand), brief = lang === 'zh' ? 30 : 62, who = comicWho(conf, retellOf(b, ch), lang);
+  const scene = (sc, i) => {
+    // 没有自己那一刻的段落，跟在上一格里，多一个气泡
+    const pans = [];
+    sc.paras.forEach((p, j) => { const n = film.marks.get(`${i}.${j}`); if (n === undefined && pans.length) pans.at(-1).paras.push([p, `${i}.${j}`]); else pans.push({ n: n ?? 0, paras: [[p, `${i}.${j}`]] }); });
+    // 两格都短、都不用动手才并排
+    const small = (x) => x && x.paras.length === 1 && x.paras[0][0].length <= brief && !hand.has(x.n) && !sfx.has(x.n);
+    for (let k = 0; k < pans.length; k++) if (small(pans[k]) && small(pans[k + 1])) { pans[k].half = pans[k + 1].half = true; k += 2; }
+    return `
+  <section class="retell-scene comic-act">
+    <h2 class="comic-title">${esc(sc.title)}</h2>${pans.map((x) => {
+      const parts = x.paras.map(([p, at]) => comicParts(p, lang, who.get(at))), h = hand.get(x.n);
+      const note = (q) => (q.note ? `<small>${text(sc, q.note)}</small>` : '');
+      const box = (q, cls = '') => `<p class="pan-cap${cls}">${text(sc, q.cap)}${note(q)}</p>`;
+      const caps = parts.filter((q) => q.cap && !q.after).map((q) => box(q)).join('');
+      const says = parts.filter((q) => q.say).map((q) => `<p class="pan-say">${q.who ? `<b>${text(sc, q.who)}</b>` : ''}${text(sc, q.say)}${q.cap ? '' : note(q)}</p>${q.after ? box(q, ' after') : ''}`).join('');
+      return `
+    <div class="pan${x.half ? ' half' : ''}" data-beat="${x.n}">${caps}
+      <div class="pan-pic"><canvas aria-hidden="true"></canvas>${sfx.has(x.n) ? `<span class="pan-sfx" aria-hidden="true">${esc(sfx.get(x.n)[L])}</span>` : ''}${h ? `<button type="button" class="pan-tip" data-do="${h.do}"${h.n ? ` data-n="${h.n}"` : ''}${h.after ? ` data-after="${esc(h.after[L])}"` : ''}><span>${esc(h.tip[L])}</span>${h.do === 'none' ? '' : '<i aria-hidden="true"></i>'}</button>` : ''}</div>${says}
+    </div>`;
+    }).join('')}
+    <a class="retell-ref" href="#v${sc.from}" data-retell-off>${t.ref(sc.from, sc.to)}</a>
+  </section>`;
+  };
+  return `
+<article class="retell comic-on" id="retell" aria-label="${t.btn}" hidden>
+  <button type="button" class="comic-exit" data-retell-close aria-label="${t.exit}"><span aria-hidden="true">×</span></button>
+  <p class="retell-note">${t.comic}</p>
+  <div class="comic" data-film="${film.id}">${scenes.map(scene).join('')}
+  </div>
+</article>
+<script type="module" src="/story-comic.js"></script>`;
+}
+
 function retellHtml(b, ch, scenes, lang) {
   const t = T[lang].story;
   const film = filmOf(b, ch, retellOf(b, ch)); // 每一刻按中文段落核对；英文同样的位置，直接共用
   const seen = lang === 'zh' && hasNames(b) ? new Set() : null;
   const text = (sc, p) => (seen ? namesHtml(b, p, ch.verses.slice(sc.from - 1, sc.to).map((v) => v.en?.text ?? '').join(' '), seen, esc) : esc(p));
+  if (film && COMICS[film.id]) return comicHtml(b, ch, scenes, lang, film, text);
   return `
 <article class="retell" id="retell" aria-label="${t.btn}" hidden>${film ? `
   <div class="retell-stage" data-film="${film.id}" role="img" aria-label="${esc(t.stage)}"><canvas aria-hidden="true"></canvas></div>

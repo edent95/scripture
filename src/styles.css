@@ -965,6 +965,62 @@ body[data-lang='zh'].hide-zh .col.sa, body[data-lang='en'].hide-en .col.sa { --o
   .retell-exit { position: sticky; top: 8px; z-index: 3; display: grid; place-items: center; width: 44px; height: 44px; margin: calc(-42svh - 18px) calc(8px - var(--gutter)) calc(42svh - 26px) auto; padding: 0; border: 0; border-radius: 50%; background: rgba(7, 12, 28, 0.55); color: #e8ecf8; font: 400 26px/1 var(--sans); cursor: pointer; }
   .retell-scene p { line-height: 1.9; }
 }
+.comic-exit { display: none; }
+/* 漫画写法（src/story-comic.js）：粗墨线的格子、黄色旁白框、白色气泡。框和气泡深浅色都一样，像印在纸上的 */
+.comic { --k: #1d1a22; --frame: var(--k); --red: #c23a26; --sun: #f5b93a; }
+:root[data-theme='dark'] .comic { --frame: #ece3cf; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .comic { --frame: #ece3cf; } }
+.comic-act { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px 14px; margin-bottom: 56px; }
+.comic-title { grid-column: 1 / -1; justify-self: start; margin: 0; padding: 7px 16px; background: var(--red); color: #fff; font-size: 1.35rem; font-weight: 800; line-height: 1.35; transform: rotate(-1.2deg); box-shadow: 4px 4px 0 var(--frame); }
+.comic-act .retell-ref { grid-column: 1 / -1; }
+.pan { grid-column: 1 / -1; display: flex; flex-direction: column; min-width: 0; transform: rotate(var(--tilt, 0.4deg)); }
+.pan:nth-of-type(3n) { --tilt: -0.5deg; } .pan:nth-of-type(3n + 1) { --tilt: 0deg; }
+.pan.half { grid-column: auto; }
+.pan-pic { position: relative; width: 100%; aspect-ratio: 1.5; border: 3.5px solid var(--frame); overflow: hidden; background: #2a2734; cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: pan-y; }
+.pan:nth-of-type(3n) .pan-pic { aspect-ratio: 1.28; } .pan:nth-of-type(4n) .pan-pic { aspect-ratio: 1.7; }
+.pan.half .pan-pic { aspect-ratio: auto; flex: 1; min-height: 230px; }
+.pan-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pan-pic::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle, rgba(20, 14, 30, 0.32) 1px, transparent 1.5px) 0 0 / 6px 6px; -webkit-mask: linear-gradient(215deg, #000, transparent 42%); mask: linear-gradient(215deg, #000, transparent 42%); }
+.comic p { z-index: 1; margin: 0; color: var(--k); border: 2.5px solid var(--k); }
+.pan-cap { align-self: flex-start; max-width: 94%; background: #ffe9ae; margin: 0 0 -16px 8px !important; padding: 9px 13px; font-size: 1.05rem; line-height: 1.65; }
+.pan-cap.after { margin: 10px 0 0 8px !important; }
+.pan-say { position: relative; align-self: flex-end; max-width: 90%; background: #fff; margin: -22px 8px 0 0 !important; padding: 11px 17px; border-radius: 24px; font-size: 1.08rem; font-weight: 600; line-height: 1.6; }
+:is(.pan-say, .pan-cap.after) + .pan-say { margin-top: 14px !important; align-self: flex-start; margin-left: 8px !important; }
+.pan:nth-of-type(even) .pan-say { align-self: flex-start; margin-left: 8px !important; }
+.pan-say::before { content: ''; position: absolute; top: -16px; left: 34%; width: 20px; height: 17px; background: #fff; clip-path: polygon(0 100%, 100% 100%, 18% 0); }
+:is(.pan-say, .pan-cap.after) + .pan-say::before { display: none; }
+.pan-say b { display: block; font-size: 0.82rem; color: var(--red); }
+.comic small { display: block; margin-top: 6px; font-size: 0.85rem; font-weight: 400; line-height: 1.6; color: #655b49; }
+.comic .nm-tip { color: #655b49; }
+.half .pan-cap, .half .pan-say { font-size: 0.98rem; padding: 7px 11px; }
+.pan-sfx { position: absolute; right: 7%; top: 8%; z-index: 1; font-size: clamp(44px, 12vw, 84px); font-weight: 900; line-height: 1; color: var(--sun); -webkit-text-stroke: 7px var(--k); paint-order: stroke fill; transform: rotate(8deg) scale(0); pointer-events: none; }
+:lang(en) .pan-sfx { font-size: clamp(34px, 9vw, 66px); }
+.pan.in .pan-sfx { animation: pan-pop 0.5s 0.9s cubic-bezier(0.2, 1.9, 0.4, 1) forwards; }
+.pan.ask:not(.done) .pan-sfx { animation: none; }
+@keyframes pan-pop { to { transform: rotate(8deg) scale(1); } }
+.pan-tip { position: absolute; left: 50%; bottom: 12px; z-index: 2; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px; border: 2.5px solid var(--k); border-radius: 999px; background: var(--sun); color: var(--k); font: 700 1rem/1.2 var(--sans); white-space: nowrap; transform: translateX(-50%); cursor: pointer; }
+.pan-tip[hidden] { display: none; }
+.pan-tip i { width: 56px; height: 8px; border-radius: 9px; background: rgba(0, 0, 0, 0.2); overflow: hidden; }
+.pan-tip i::before { content: ''; display: block; height: 100%; width: calc(var(--p, 0) * 100%); background: var(--red); }
+.pan.in:not(.used) .pan-tip { animation: pan-nudge 1.2s infinite; }
+@keyframes pan-nudge { 50% { transform: translate(-50%, -6px); } }
+.pan-spark { position: absolute; width: 46px; height: 46px; margin: -23px; border: 4px solid var(--sun); border-radius: 50%; pointer-events: none; animation: pan-spark 0.5s forwards; }
+@keyframes pan-spark { from { transform: scale(0.3); } to { transform: scale(1.7); opacity: 0; } }
+.comic.no-film .pan-pic { display: none; } .comic.no-film p { margin: 0 0 10px !important; }
+@media (prefers-reduced-motion: no-preference) {
+  .comic.ready .pan:not(.in) { opacity: 0; transform: translateY(24px) scale(0.97); }
+  .comic.ready .pan { transition: opacity 0.3s, transform 0.5s cubic-bezier(0.2, 1.5, 0.4, 1); }
+}
+@media (prefers-reduced-motion: reduce) { .pan .pan-sfx, .pan .pan-tip { animation: none !important; } .pan .pan-sfx { transform: rotate(8deg); } }
+.retell-on .comic-exit { position: sticky; top: calc(var(--header-h, 64px) + 8px); z-index: 4; display: grid; place-items: center; width: 44px; height: 44px; margin: 0 0 -44px auto; border: 0; border-radius: 50%; background: rgba(7, 12, 28, 0.7); color: #e8ecf8; font: 400 26px/1 var(--sans); cursor: pointer; }
+/* 电脑上工具条一直在，不用 ×；格子放扁，一屏看得到一格半 */
+@media (min-width: 761px) and (min-height: 501px) {
+  .retell-on .comic-exit { display: none; }
+  .retell-on:has(.comic) .col-toggle { position: static; }
+  .pan .pan-pic, .pan:nth-of-type(3n) .pan-pic, .pan:nth-of-type(4n) .pan-pic { aspect-ratio: 1.95; }
+  .pan.half .pan-pic { aspect-ratio: auto; min-height: 280px; }
+}
+@media (max-width: 760px), (max-height: 500px) { .comic-on .retell-note { margin-right: 56px; } }
 /* 手机读经页(所有书、中英两版):全屏读。页头跟着滑走,不再占着屏幕顶上;工具条往下读时收起来,往回滑一点就出来(src/app.js 加 bar-away) */
 @media (max-width: 760px), (max-height: 500px) {
   body[data-ch] { --header-h: 0px; }

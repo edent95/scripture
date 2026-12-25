@@ -1,0 +1,30 @@
+{
+  "job-1": {
+    "who": {
+      "也许我的儿女犯了罪": ["约伯", "Job"],
+      "牛正在耕地": ["第一个人，喘着气", "The first man, out of breath"],
+      "只有我一个人逃出来": ["报信的人", "The messenger"],
+      "上帝的火从天上落下来": ["第二个人", "The second man"],
+      "迦勒底人分成三队": ["第三个人", "The third man"],
+      "你的儿女正在大哥家里": ["第四个人", "The fourth man"],
+      "忽然一阵大风": ["第四个人", "The fourth man"],
+      "房子塌下来": ["第四个人", "The fourth man"],
+      "我光着身子": ["约伯", "Job"],
+      "耶和华给的": ["约伯", "Job"],
+      "愿耶和华的名受称颂": ["约伯", "Job"]
+    },
+    "sfx": {
+      "十个人坐在一起吃喝": ["哈哈", "Ha ha"],
+      "约伯在自己家门口坐着": ["嗒嗒嗒", "Tap tap"],
+      "上帝的火从天上落下来": ["轰", "Boom"],
+      "忽然一阵大风从旷野那边刮来": ["呼", "Whoosh"],
+      "约伯抓住自己的外袍，撕开了": ["嘶", "Rip"]
+    },
+    "hand": {
+      "七千只羊往坡上走": {"do": "swipe", "tip": ["左右滑，赶羊", "Swipe to herd the sheep"]},
+      "一份给老大，一份给老二": {"do": "tap", "n": 10, "tip": ["点十下，一人一份", "Tap ten times, one for each"]},
+      "约伯抓住自己的外袍，撕开了": {"do": "swipe", "tip": ["滑一下，撕开外袍", "Swipe to tear the robe"]},
+      "天黑了，没有人去点灯": {"do": "none", "tip": ["点一下灯", "Tap the lamp"], "after": ["灯没有亮", "It stays dark"]}
+    }
+  }
+}
