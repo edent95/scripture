@@ -64,6 +64,8 @@ export function cast(K, MORE = {}) {
       const leg = (f, col, skin, o) => { const h0 = [hip[0] + o, hip[1]]; if (legs === 'cross' && sit > 0.5) return; const p = reach(h0, f, 25, 25, sit > 0.3 ? -1 : -0.6); limb(p, skin, 6.5); limb([p[0], p[1], mid(p, 0.55)], col, 13); limb([f, [f[0] + 6, f[1]]], skin, 5); };
       arm(h2 ?? rest2, -4, far);
       leg(f2, dark, far, -3); leg(f1, c.cloth, c.skin, 3);
+      // 长袍：gown 1 盖到脚踝
+      if (c.gown && !(legs === 'cross' && sit > 0.5)) { if (sit < 0.5) { const lo = Math.min(f1[0], f2[0]) - 5, hi = Math.max(f1[0], f2[0]) + 7, y1 = -6; poly([[hip[0] - 9, hip[1] - 4], [hip[0] + 9, hip[1] - 4], [hi, y1], [lo, y1]], c.cloth); limb([[hip[0] - 7, hip[1]], [lo + 2, y1], [hi - 2, y1], [hip[0] + 7, hip[1]]], c.cloth, 4); poly([[hip[0] - 2, hip[1] + 6], [lo + (hi - lo) * 0.4, y1], [lo, y1], [hip[0] - 9, hip[1]]], c.shade); limb([[lo + 1, y1 + 1], [hi - 1, y1 + 1]], c.edge, 1.8); } else { const kx = lerp(hip[0], f1[0], 0.92), ky = hip[1] - 4; poly([[hip[0] - 9, hip[1] - 5], [kx + 2, ky - 4], [f1[0] + 5, -5], [f2[0] - 7, -5], [hip[0] - 6, hip[1] + 9]], c.cloth); limb([[f2[0] - 6, -4], [f1[0] + 4, -4]], c.edge, 1.8); } }
       if (legs === 'cross' && sit > 0.5) { limb([[hip[0] - 2, hip[1] + 4], [hip[0] + 21, hip[1] + 6], [hip[0] - 4, hip[1] + 9]], dark, 11); limb([[hip[0], hip[1] + 5], [hip[0] - 19, hip[1] + 7], [hip[0] + 10, hip[1] + 10]], c.cloth, 11); }
       // 身体：上宽下窄
       const nx = Math.cos(lean), ny = Math.sin(lean), at = (u, w) => [lerp(hip[0], sh[0], u) + nx * w, lerp(hip[1], sh[1], u) + ny * w];
@@ -80,6 +82,7 @@ export function cast(K, MORE = {}) {
         if (c.veil) { oval(-2.4, 0.4, 11.6, 13, c.veil); poly([[-13, 2], [-2, 10], [-8, 26], [-17, 22]], c.veil); } else { oval(-2, -1.4, 10.6, 11.4, c.hair); if (!c.bun) poly([[-12, -2], [-3, 8], [-6, 15], [-14, 11]], c.hair); }
         oval(2, 0.8, 8.8, 10.2, c.skin); poly([[-9, -3], [-5, -10.6], [4, -12], [11, -5.4], [2, -6.2], [-3, -1], [-4.4, 4]], c.veil && !c.crown ? c.hair : c.hair);
         if (c.beard) poly([[-3, 4], [10.8, 2], [9.4, 13], [4, 22], [-1, 12]], c.beard === 1 ? '#efe9dd' : c.beard);
+        if (c.wrap) { oval(-2.6, -2.4, 11.4, 11.4, c.wrap); poly([[-13.6, -3], [-4, 2], [-5, 20], [-15, 17]], c.wrap); poly([[-9, -4], [-4, -11], [5, -12.4], [11, -6], [3, -6.6], [-3, -1.6]], c.wrap); limb([[-12.4, -5.4], [0, -8.4], [10.6, -7]], c.band ?? c.sash, 2.4); }
         if (c.bun) oval(-3, -13, 5, 5, c.hair);
         if (c.turban) { oval(0, -8, 12, 6.4, c.turban, -0.12); oval(-3, -12, 8, 4.4, c.turban, -0.2); }
         if (c.crown) { poly([[-9.4, -6], [11, -8], [11.4, -12.6], [-9, -10.8]], c.edge); poly([[0, -11.4], [4, -18.6], [7.6, -12]], c.edge); oval(4, -13, 1.6, 1.6, '#c2413c'); }
