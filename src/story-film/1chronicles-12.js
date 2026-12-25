@@ -24,7 +24,7 @@ export const BEATS = [
   { at: '帮他抵挡一队劫掠的人', set: 'raiders', dur: 7.5, p: {} },
   { at: '天天有人来帮助大卫', set: 'grow', dur: 8, p: {} },
   { at: '后来扫罗死了', set: 'map', dur: 8, p: {} },
-  { at: '先到的是南边的犹大', set: 'south', dur: 8, p: {} },
+  { at: '南边来的有犹大', set: 'south', dur: 8, p: {} },
   { at: '便雅悯只来了三千人', set: 'benjamin', dur: 7.5, p: {} },
   { at: '以法莲来了二万零八百', set: 'called', dur: 8, p: {} },
   { at: '他们通晓时势', set: 'times', dur: 8, p: {} },

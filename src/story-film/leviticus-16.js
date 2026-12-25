@@ -14,7 +14,7 @@ export const BEATS = [
   { at: '亚伦的两个儿子挨近', set: 'sons', dur: 7, p: { on: 1 } },
   { at: '不可随时进到', set: 'veil', dur: 8, p: { on: 1 } },
   { at: '两只公山羊作赎罪祭', set: 'herd', dur: 7.5, p: { on: 1 } },
-  { at: '白的细麻布内袍', set: 'linen', dur: 7.5, p: { on: 1 } },
+  { at: '穿上细麻布的内袍', set: 'linen', dur: 7.5, p: { on: 1 } },
   { at: '一支签归耶和华', set: 'lots', dur: 8, p: { on: 1 } },
   { at: '要活着站在', set: 'stand', dur: 7.5, p: { on: 1 } },
   { at: '满满一香炉', set: 'censer', dur: 7.5, p: { on: 1 } },

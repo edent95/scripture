@@ -99,7 +99,7 @@ export function walls(K) {
 }
 
 export const BEATS = [
-  { at: '第二十年，他在书珊城的宫里', set: 'susa', dur: 7, p: {} },
+  { at: '他在书珊城的宫里', set: 'susa', dur: 7, p: {} },
   { at: '他的一个兄弟哈拿尼', set: 'road', dur: 7.5, p: {} },
   { at: '尼希米就向他们打听', set: 'ask', dur: 7, p: {} },
   { at: '他们说，留在那个省里的人', set: 'shame', dur: 7.5, p: {} },

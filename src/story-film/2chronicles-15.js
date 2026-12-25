@@ -6,7 +6,7 @@ import { ASA, MAACAH, PRIEST, RND, SHEMAIAH, STONE, WOOD, judah } from './2chron
 const TRIBES = [LAMP, '250,210,160', '190,230,200', '212,196,250'];
 
 export const BEATS = [
-  { at: '他就出城去迎亚撒', set: 'meet', dur: 7.5, p: {} },
+  { at: '他就出来迎着亚撒', set: 'meet', dur: 7.5, p: {} },
   { at: '你们若寻求他', set: 'seek', dur: 7.5, p: {} },
   { at: '没有教导人的祭司', set: 'without', dur: 8, p: {} },
   { at: '彼此碾碎', set: 'crushed', dur: 7.5, p: {} },

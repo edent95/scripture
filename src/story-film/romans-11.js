@@ -13,7 +13,7 @@ export const BEATS = [
   { at: '麻木的灵', set: 'dull', dur: 7.5, p: {} },
   { at: '他们的筵席变成网罗', set: 'snare', dur: 7, p: {} },
   { at: '他们绊了一下', set: 'spill', dur: 7.5, p: { full: 0 } },
-  { at: '他们的满数更要怎样', set: 'spill', dur: 7, p: { full: 1 } },
+  { at: '那么他们的满数', set: 'spill', dur: 7, p: { full: 1 } },
   { at: '希望能惹我的骨肉同胞', set: 'apostle', dur: 7.5, p: {} },
   { at: '从死人中得生命', set: 'life', dur: 7, p: {} },
   { at: '头一块面团', set: 'dough', dur: 7, p: {} },

@@ -29,7 +29,7 @@ export const BEATS = [
   { at: '铺满花毯', set: 'carpet', dur: 7, p: { on: 1 } },
   { at: '还用音乐来供养', set: 'music', dur: 7, p: { on: 1 } },
   { at: '多摩罗树叶与檀香的香气', set: 'scent', dur: 7, p: { on: 1 } },
-  { at: '常有许多仙人往来', set: 'grove', dur: 7, p: { on: 1 } },
+  { at: '有许多仙人长住在那里', set: 'grove', dur: 7, p: { on: 1 } },
   { at: '日日夜夜', set: 'daynight', dur: 7.5, p: { on: 1 } },
   { at: '自然觉悟的胜者', set: 'five', dur: 7, p: { on: 1 } },
   { at: '听我讲他们的修行', set: 'closer', dur: 6, p: { on: 1 } },

@@ -21,7 +21,7 @@ export const BEATS = [
   { at: '犹大支派留在南边', set: 'stay', dur: 7, p: {} },
   { at: '利未人（专管会幕里的事）没有地', set: 'levi', dur: 7, p: {} },
   { at: '已经在约旦河东边得了产业', set: 'eastside', dur: 6.5, p: {} },
-  { at: '他们翻山过谷', set: 'walk', dur: 7.5, p: {} },
+  { at: '他们就去了，走遍那地', set: 'walk', dur: 7.5, p: {} },
   { at: '写在一卷书上', set: 'write', dur: 7, p: {} },
   { at: '回到示罗的营里', set: 'home', dur: 6.5, p: {} },
   { at: '为他们抽签，把地分给各支派', set: 'cast', dur: 7, p: {} },

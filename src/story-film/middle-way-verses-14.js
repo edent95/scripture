@@ -9,7 +9,7 @@ export const BEATS = [
   { at: '不只是它们', set: 'any', dur: 8, p: {} },
   { at: '是依靠另一个不同的东西', set: 'big', dur: 7.5, p: {} },
   { at: '所以这种独立的', set: 'lone', dur: 7.5, p: {} },
-  { at: '到一模一样的两个东西里去找', set: 'search', dur: 8, p: {} },
+  { at: '到并不是不同的东西里去找', set: 'search', dur: 8, p: {} },
   { at: '不能和它自己结合', set: 'strand', dur: 7.5, p: {} },
   { at: '正在结合的、已经结合了的', set: 'pond', dur: 8, p: {} },
 ];
