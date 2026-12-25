@@ -30,6 +30,7 @@ export const COVERS = {
   anapanasati: { zh: '吸一口，呼一口，心慢慢静下来', en: 'Breathe in, breathe out, and the mind grows still' },
   satipatthana: { zh: '身体、感受、心，一样一样看清楚', en: 'Body, feelings, mind: watch each one clearly' },
   'kalama-sutta': { zh: '别因为谁说了就信，自己试过才算', en: 'Do not believe because someone said so: see for yourself' },
+  sigalovada: { zh: '礼拜六方，就是照应好身边六种人', en: 'To honour the six directions, look after the six kinds of people around you' },
   dhammapada: { zh: '给自己造一座岛，洪水也淹不掉', en: 'Make yourself an island no flood can cover' },
   // hinduism
   'bhagavad-gita': { zh: '尽你的本分去做，不执着结果', en: 'Do what is yours to do, and let go of the result' },
