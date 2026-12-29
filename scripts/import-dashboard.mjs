@@ -189,7 +189,7 @@ const BOOKS = [
       old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
     }],
   // 约伯记（2026-12-25）：先收第 1 章当样板
-  ['he-job', 'job', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里追问苦难的一卷：约伯为人正直，儿女多，家产大；天上有一场他不在场的对话，之后他在一天之内失去了一切。他和朋友一轮轮争论为什么，最后上帝从旋风里开口。全书 42 章，先收第 1 章。',
+  ['he-job', 'job', 'christianity', '希伯来文圣经（犹太教的经书，也是基督教的旧约）里追问苦难的一卷：约伯为人正直，儿女多，家产大；天上有一场他不在场的对话，之后他在一天之内失去了一切。他和朋友一轮轮争论为什么，最后上帝从旋风里开口。共 42 章。',
     {
       orig: { name: 'Unicode/XML Leningrad Codex（UXLC 2.6，列宁格勒抄本电子版，只带元音点）', en: 'Unicode/XML Leningrad Codex (UXLC 2.6, vowel points only)', url: 'https://tanach.us/', license: '底本声明可以不受限制地查看和复制', licenseEn: 'the edition states it may be viewed and copied without restriction' },
       old: { name: '维基文库《聖經 (和合本)》（1919 年官话和合译本，繁转简）', url: 'https://zh.wikisource.org/wiki/聖經_(和合本)', license: '公有领域；录文 CC BY-SA 4.0', label: '旧译' },
