@@ -25,7 +25,7 @@
     { "id": "bodhicarya-6", "status": "done", "doneAt": "2026-12-27", "lang": "sa", "tradition": "buddhism", "title": "入菩萨行论", "slug": "bodhicaryavatara", "part": "第 10 品", "source": "GRETIL", "old": "CBETA T32n1662", "note": "全书做完，更新书的简介。" },
     { "id": "lunyu-3", "status": "done", "doneAt": "2026-12-28", "lang": "lzh", "tradition": "chinese", "title": "论语", "slug": "lunyu", "part": "第 5–6 篇", "source": "维基文库《論語》", "note": "" },
     { "id": "lunyu-4", "status": "done", "doneAt": "2026-12-29", "lang": "lzh", "tradition": "chinese", "title": "论语", "slug": "lunyu", "part": "第 7–8 篇", "source": "维基文库《論語》", "note": "" },
-    { "id": "alagaddupama", "status": "todo", "lang": "pi", "tradition": "theravada", "title": "蛇喻经", "slug": "alagaddupama", "part": "MN 22 全文", "source": "SuttaCentral 巴利原文（CC0）", "old": "CBETA T01n0026 中阿含《阿梨吒经》", "note": "「法像筏子，过了河就要放下」。" },
+    { "id": "alagaddupama", "status": "done", "doneAt": "2026-12-31", "lang": "pi", "tradition": "theravada", "title": "蛇喻经", "slug": "alagaddupama", "part": "MN 22 全文", "source": "SuttaCentral 巴利原文（CC0）", "old": "CBETA T01n0026 中阿含《阿梨吒经》", "note": "「法像筏子，过了河就要放下」。" },
     { "id": "vigraha", "status": "todo", "lang": "sa", "tradition": "buddhism", "title": "回诤论", "slug": "vigrahavyavartani", "part": "全文", "source": "GRETIL（Vigrahavyāvartanī）", "old": "CBETA T32n1631《回诤论》", "note": "龙树回应「说一切皆空，这句话本身也空吗」。" },
     { "id": "lunyu-5", "status": "todo", "lang": "lzh", "tradition": "chinese", "title": "论语", "slug": "lunyu", "part": "第 9–10 篇", "source": "维基文库《論語》", "note": "" },
     { "id": "lunyu-6", "status": "todo", "lang": "lzh", "tradition": "chinese", "title": "论语", "slug": "lunyu", "part": "第 11–12 篇", "source": "维基文库《論語》", "note": "" },

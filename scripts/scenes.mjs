@@ -1735,6 +1735,24 @@ function sigalovada(P, A) {
   return { frame: { seeds: false, rays: false }, body: ground + ring + arms + core };
 }
 
+/** 蛇喻经:一片水,这边的岸低、对面的岸高;一只筏子(五根并排的木头)停在对岸水边,
+ *  一点光已经离开筏子走到坡上(法像筏子,过了河就放下);动的时候水纹轻轻晃,那点光一圈圈亮。不画人 */
+function alagaddupama(P, A) {
+  const water = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(5)
+    .map((i) => `<path d="M${f(-140 + i * 20)} ${f(GY + 14 + i * 11)}H${f(40 - i * 8)}" stroke="${P.faint}" stroke-width="${f(0.5 - i * 0.06)}" stroke-dasharray="14 6">${A ? `<animate attributeName="stroke-dashoffset" values="0;20" dur="${6 + i}s" repeatCount="indefinite"/>` : ''}</path>`)
+    .join('')}`;
+  const near = `<path d="M-170 ${f(GY - 8)}Q-140 ${f(GY - 6)} -122 ${f(GY + 10)}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  const far = `<path d="M52 ${f(GY + 40)}L66 ${f(GY + 4)}Q92 ${f(GY - 40)} 170 ${f(FY - 6)}" stroke="${P.ink}" stroke-width="0.7"/>`;
+  const raft = `<g transform="translate(54 ${f(GY + 14)}) rotate(-24)">${range(5)
+    .map((i) => `<path d="M-22 ${f(i * 3.6 - 7.2)}H22" stroke="${P.foil}" stroke-width="1.6" stroke-linecap="round"/>`)
+    .join('')}<path d="M-12 -10V10M12 -10V10" stroke="${P.ink}" stroke-width="0.6"/></g>`;
+  const steps = [[78, GY - 8], [92, GY - 26], [106, GY - 44]].map(([x, y]) => `<circle cx="${f(x)}" cy="${f(y)}" r="1.1" fill="${P.foil}" stroke="none" opacity="0.7"/>`).join('');
+  const lx = 122, ly = FY - 18;
+  const core = `<circle cx="${lx}" cy="${f(ly)}" r="3.4" fill="${P.foil}" stroke="none"/>` +
+    (A ? ripple(P, lx, ly, 4, RADII[1], 6, 2, 0.5) : `<circle cx="${lx}" cy="${f(ly)}" r="${f(RADII[0])}" stroke="${P.foil}" stroke-width="0.5" opacity="0.7"/>`);
+  return { frame: { seeds: false, rays: false, spiral: false }, body: water + near + far + raft + steps + core };
+}
+
 /** 安般念经:迦提月的满月挂在焦点(佛讲这部经的那个满月夜),月外一圈细环慢慢胀开又收回,像一吸一呼;
  *  月下半圈十六颗小点分成四组、每组四颗(十六步,身、受、心、法),一颗接一颗亮起;水面上月亮的倒影几道虚线。不画人 */
 function anapanasati(P, A) {
@@ -2545,6 +2563,7 @@ const SUBJECTS = {
   adittapariyaya,
   'kalama-sutta': kalama,
   sigalovada,
+  alagaddupama,
   anapanasati,
   satipatthana,
   dhammapada,

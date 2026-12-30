@@ -239,6 +239,7 @@ const EN_SEARCH_NAME = {
   'rhinoceros-sutta': 'Rhinoceros Sutra',
   'kalama-sutta': 'Kalama Sutta',
   sigalovada: 'Sigalovada Sutta',
+  alagaddupama: 'Alagaddupama Sutta (Simile of the Snake and the Raft)',
   anapanasati: 'Anapanasati Sutta (Mindfulness of Breathing)',
   satipatthana: 'Mahasatipatthana Sutta',
   dhammacakka: 'Dhammacakkappavattana Sutta',
