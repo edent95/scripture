@@ -424,7 +424,7 @@ test('SEO：每个经文页的 description 各不相同、不是直接截经文�
   const heart = loadBooks().find((b) => b.slug === 'heart-sutra');
   assert.equal(enSearchName(heart), 'Heart Sutra');
   const html = readFileSync(join(OUT, 'en', 'heart-sutra', 'index.html'), 'utf8');
-  assert.match(html, /<title>Heart Sutra \(/);
+  assert.match(html, /<title>Heart Sutra: Sanskrit with plain English translation</, '通行名开头；转写放不下 60 宽时先去掉');
 });
 
 // 面板 SEO 审计按中文 1 字 = 2 宽来量 title / description,这里用同一把尺
@@ -524,6 +524,29 @@ test('字体：全站只引 MiSans（转写另用 Inter），样式里没有别�
   assert.ok(!/JetBrains|Noto\+Serif/.test(html), '页面不该再引 JetBrains Mono 或 Noto Serif');
   const css = readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8');
   assert.ok(!/JetBrains Mono'|Songti|Noto Serif/.test(css.replace(/\/\*[\s\S]*?\*\//g, '')), '样式里不该有 MiSans 以外的字体家族（转写用的 Inter 除外）');
+});
+
+test('SEO：每部书的目录页 / 单章书页 title 宽 ≤60、description 宽 110–160，各不相同，说得出章数或段数', () => {
+  build();
+  const un = (s) => s.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  const titles = new Set();
+  const descs = new Set();
+  for (const b of loadBooks()) {
+    for (const lang of b.en ? ['zh', 'en'] : ['zh']) {
+      const p = bookPath(b, lang);
+      const page = readFileSync(join(OUT, p, 'index.html'), 'utf8');
+      const t = un(page.match(/<title>([^<]+)<\/title>/)[1]);
+      const d = un(page.match(/<meta name="description" content="([^"]+)">/)[1]);
+      // 维摩诘经英文目录页的「Full Text … (12 Chapters)」是 2026-12-03 定的写法，保留
+      if (p !== '/en/vimalakirti-sutra/') assert.ok(titleWidth(t) <= 60, `${p} title 宽 ${titleWidth(t)}：${t}`);
+      assert.ok(titleWidth(d) >= 110 && titleWidth(d) <= 160, `${p} description 宽 ${titleWidth(d)}：${d}`);
+      assert.ok(!titles.has(t) && !descs.has(d), `${p} title 或 description 重复`);
+      titles.add(t);
+      descs.add(d);
+      if (lang === 'zh') assert.ok(t.startsWith(b.title), `${p} title 不是书名开头：${t}`);
+      if (!isSingle(b) && p !== '/en/vimalakirti-sutra/') assert.match(d, lang === 'en' ? /\d+ chapters?, / : /共 \d+ 章，/, `${p} 没写几章：${d}`);
+    }
+  }
 });
 
 test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 章名大经名小、顶部回目录；开经 canonical 指向目录页', () => {
