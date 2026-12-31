@@ -41,6 +41,9 @@ const BOOKS = [
   // 入菩萨行论（2026-12-12 起，每日上新，分 5 晚做完 10 品）：寂天造；GRETIL 上 Mahoney 录入的梵文本，每品带章号 no；古译对照天息灾《菩提行经》（T1662，题龙树造，缺梵本第 2 品后半和第 3、4 品）。
   ['sa-bodhicarya', 'bodhicaryavatara', 'buddhism', '八世纪印度僧人寂天写给自己的修行诗：怎样生起「菩提心」，也就是为了让一切众生离苦而立志成佛的心愿，又怎样守住它、照着它过日子。全书十品 913 颂都已收：菩提心的好处、供养与忏悔、正式发愿、不松懈、守住自己的心、忍耐、精进、禅定（含「自他交换」）、智慧（讲「空」的一场辩论）、回向（把福德送给一切众生的一长串愿望）。',
     { orig: { name: 'GRETIL（Richard Mahoney 录入）', en: 'GRETIL (input by Richard Mahoney)', url: GRETIL, license: NC }, old: cbeta('T32n1662') }],
+  // 回诤论（2027-01-01，每日上新）：龙树回应对「一切皆空」的反驳；只收偈颂（底本 71 颂），古译对照 T1631 开头单列的偈颂 72 首。
+  ['sa-vigraha', 'vigrahavyavartani', 'buddhism', '有人问龙树：你说一切都空，那你这句话空不空？空的话，它凭什么否定别的；不空的话，你就自相矛盾。龙树用七十来首偈回答：我的话也是空的，但空的话照样能让人知道事情本来的样子，就像说「那里没有水」，并不是把水弄没了。',
+    { orig: { name: 'GRETIL（DSBC 录入，Vaidya 1960 校本的颂本）', en: 'GRETIL (DSBC transcription of the verses in Vaidya’s 1960 edition)', url: GRETIL, license: NC }, old: cbeta('T32n1631') }],
   ['sa-buddhacarita', 'buddhacarita', 'buddhism', '马鸣用宫廷长诗写佛陀的前半生：出生、宫中享乐、出城见老病死、夜里离家、访师苦行，直到菩提树下降魔、开始觉悟。梵文只存到这里。',
     { orig: { name: 'GRETIL（DSBC 录入，Johnston 1935 校本）', en: 'GRETIL (DSBC transcription of Johnston’s 1935 edition)', url: GRETIL, license: NC }, old: cbeta('T04n0192') }],
   ['pi-metta', 'metta-sutta', 'theravada', '十首偈：先说想求寂静的人该是什么样子——正直、知足、不贪恋，再教人像母亲护着独子那样，把善意毫无界限地给一切众生。',

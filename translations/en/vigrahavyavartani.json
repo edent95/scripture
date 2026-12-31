@@ -1,0 +1,604 @@
+{
+ "slug": "vigrahavyavartani",
+ "title": "Dispelling Disputes",
+ "summary": "Someone asks Nāgārjuna: you say everything is empty, so is that statement empty too? If it is, how can it deny anything; if not, you contradict yourself. In some seventy verses he answers: my words are empty as well, yet empty words can still show how things are, just as saying \"there is no water there\" does not make any water vanish.",
+ "primer": [
+  {
+   "q": "这是一本什么书",
+   "a": "这是印度佛教的一篇短论，作者是龙树，一般认为他生活在约公元二到三世纪，《中论颂》也是他写的。梵文书名 Vigrahavyāvartanī，意思是「把争论挡回去」。龙树主张一切事物都是空的，这篇论专门回答别人对这个主张的反驳，本站的底本共 71 颂。它原本配着龙树自己写的散文解说，本站只收偈颂。汉译是东魏兴和三年（公元 541 年）毗目智仙和瞿昙流支在邺城译的，叫《回诤论》。"
+  },
+  {
+   "q": "是谁在说话",
+   "a": "两个人。第 1 到第 20 颂是反对的人在说话，「你」是龙树，「我」是反对的人。从第 21 颂起一直到结尾都是龙树在回答，「我」「我们」是龙树，「你」是那位反对的人。反对的人没有名字；一般认为，他的话合起了当时两类人的看法：一类是讲究辩论规则、讲人靠什么得到可靠认识的印度正理派，一类是认为各种「法」各有自性的佛教论师。最后一颂是龙树向佛敬礼。"
+  },
+  {
+   "q": "他们在争什么",
+   "a": "龙树说：一切事物都没有自性，也就是没有哪样东西是不靠别的、自己本来就那样的；这叫「空」。反对的人抓住一点：你这句话算不算「一切事物」里的一样？算，它就没有自性，没有力量否定别的；不算，你就得解释为什么偏偏它例外。龙树的回答有三层。第一，我的话当然也是空的，可是空的意思是「靠条件才有」，不是「没有、不起作用」；空的话照样办得成事，像一个变出来的假人照样拦得住另一个假人。第二，我的话并不是把一个原来有的自性消灭掉，只是让人知道它本来就没有，就像告诉人「那片水是蜃景」。第三，我并没有一个带着自性的「主张」要立，所以你挑的那些毛病落不到我身上。"
+  },
+  {
+   "q": "这篇论是怎么排的",
+   "a": "前 20 颂是反驳，后面是回答，回答的次序和反驳一样，可以对着读。第 1–4 颂（你的话也空）对第 21–29 颂；第 5–6 颂（你靠什么认识事物）对第 30–52 颂，这是最长的一段，龙树反过来追问「认识手段自己靠什么成立」，中间用了火能不能照亮自己（第 35–40 颂）、父亲和儿子谁生谁（第 50–51 颂）两个比方；第 7–8 颂（善的法有善的自性）对第 53–57 颂；第 9–10 颂（有名称就有东西）对第 58–61 颂；第 11–16 颂（否定的得是存在的东西，以及蜃景的例子）对第 62–68 颂；第 17–19 颂（你没有理由）对第 69 颂；第 20 颂（先、后、同时都讲不通）对第 70 颂。第 71–72 颂是结语。颂号照底本，从 33 直接到 35，中间没有 34。"
+  },
+  {
+   "q": "读的时候会卡住的地方",
+   "a": "一是「没有自性」和「不存在」。反对的人把这两件事当成一件：没有自性的话就等于不存在的话，所以什么也做不了。龙树整篇都在把它们分开：没有自性的东西是靠条件才有的，它在，也起作用。读到「空」的时候记着这一点。二是「我没有主张」（第 29 颂）。这不是说龙树什么都不讲，而是说他不立一个自己站得住、带着自性的命题。三是「成立」这个词反复出现，意思是「被证明站得住」。四是偈颂很省，常常只说半句；括号（）里的话是本站补的，大多来自龙树自己的散文解说。五是有些回答看着像绕圈子，那是龙树故意顺着对方的规矩推下去，让对方自己走到讲不通的地方。"
+  },
+  {
+   "q": "常见的词",
+   "a": "这几个词会反复出现。",
+   "terms": [
+    [
+     "自性",
+     "一样东西不靠别的、自己本来就有的本质。反对的人说万物都有，龙树说找不到。"
+    ],
+    [
+     "空",
+     "没有自性。龙树的定义是「依靠别的东西才有」（第 22 颂），不是什么都没有。"
+    ],
+    [
+     "法",
+     "佛教把身心和世界拆开来讲的一样样现象，分成善的、不善的等等。"
+    ],
+    [
+     "否定",
+     "说某样东西「没有」「不是」。反对的人认为，被否定的得先存在。"
+    ],
+    [
+     "主张",
+     "辩论时先摆出来、要去证明的那句话。"
+    ],
+    [
+     "理由",
+     "用来支持主张的根据。"
+    ],
+    [
+     "认识手段",
+     "得到可靠认识的途径，旧译「量」。这里说四种：直接感知、推理、可靠的传述、类比。"
+    ],
+    [
+     "成立",
+     "被证明站得住。"
+    ],
+    [
+     "蜃景",
+     "热气在远处晃出来的、像水的假象。"
+    ],
+    [
+     "缘起",
+     "事物依靠条件才出现。"
+    ]
+   ]
+  },
+  {
+   "q": "从哪里读起",
+   "a": "先读第 1–4 颂和回答它们的第 21–29 颂，全篇的问题和答案都在这里。再读第 62–65 颂和结尾的第 71–72 颂。第 30–52 颂讲认识手段，推理最密，可以放到最后读。"
+  }
+ ],
+ "primerEn": [
+  {
+   "q": "What this text is",
+   "a": "A short treatise of Indian Buddhism by Nāgārjuna, generally thought to have lived around the second to third century, who also wrote the Verses on the Middle Way. Its Sanskrit title, Vigrahavyāvartanī, means \"turning back disputes\". Nāgārjuna holds that all things are empty, and this work answers the objections raised against that claim; the text used here has 71 verses. It was written with Nāgārjuna's own prose explanation, but only the verses are given on this site. It was translated into Chinese in 541 CE by Vimokṣaprajñā and Gautama Prajñāruci."
+  },
+  {
+   "q": "Who is speaking",
+   "a": "Two people. In verses 1 to 20 the objector speaks: \"you\" is Nāgārjuna and \"I\" is the objector. From verse 21 to the end Nāgārjuna replies: \"I\" and \"we\" are Nāgārjuna and \"you\" is the objector. The objector is not named; it is generally thought that his words combine the views of two groups of the time: the Nyāya school of Indian philosophy, concerned with the rules of debate and with how reliable knowledge is gained, and Buddhist scholars who held that each \"thing\" (dharma) has its own intrinsic nature. In the last verse Nāgārjuna bows to the Buddha."
+  },
+  {
+   "q": "What the dispute is about",
+   "a": "Nāgārjuna says that no thing has intrinsic nature: nothing is the way it is by itself, without depending on anything else. This is what \"empty\" means. The objector seizes on one point: is your statement one of \"all things\" or not? If it is, it has no intrinsic nature and no power to deny anything; if it is not, you must explain why it alone is an exception. Nāgārjuna's answer has three parts. First, my words are of course empty too, but empty means \"existing in dependence on conditions\", not \"non-existent and without effect\"; empty words still do their work, as one conjured person can stop another. Second, my words do not destroy an intrinsic nature that used to be there; they only let people know it was never there, like telling someone \"that water is a mirage\". Third, I have no thesis with an intrinsic nature to defend, so the faults you find do not land on me."
+  },
+  {
+   "q": "How it is laid out",
+   "a": "The first 20 verses are objections and the rest are replies, given in the same order, so the two halves can be read side by side. Verses 1–4 (your statement is empty too) are answered in 21–29. Verses 5–6 (by what do you know things) are answered in 30–52, the longest section, where Nāgārjuna asks in return how the means of knowledge are themselves established, using two comparisons: whether fire lights up itself (35–40) and which of father and son produces the other (50–51). Verses 7–8 (wholesome things have a wholesome nature) are answered in 53–57; verses 9–10 (where there is a name there is a thing) in 58–61; verses 11–16 (only what exists can be negated, and the mirage) in 62–68; verses 17–19 (you have no reason) in 69; verse 20 (before, after and at the same time all fail) in 70. Verses 71–72 conclude. The numbering follows the source text, which goes from 33 straight to 35."
+  },
+  {
+   "q": "Where a reader may stumble",
+   "a": "First, \"without intrinsic nature\" and \"non-existent\". The objector treats these as one: words without intrinsic nature are words that do not exist, so they can do nothing. Nāgārjuna spends the whole work pulling the two apart: what lacks intrinsic nature exists in dependence on conditions; it is there and it has effects. Keep this in mind whenever \"empty\" appears. Second, \"I have no thesis\" (verse 29). This does not mean Nāgārjuna says nothing; it means he sets up no proposition that stands by itself with an intrinsic nature. Third, \"established\" recurs constantly and means \"shown to stand\". Fourth, the verses are terse and often give only half a sentence. Fifth, some replies seem to go in circles: Nāgārjuna is deliberately following the objector's own rules until they lead somewhere untenable."
+  },
+  {
+   "q": "Words you will keep meeting",
+   "a": "These come up again and again.",
+   "terms": [
+    [
+     "Intrinsic nature",
+     "A nature a thing has by itself, depending on nothing else. The objector says everything has one; Nāgārjuna says none can be found."
+    ],
+    [
+     "Emptiness",
+     "Being without intrinsic nature. Nāgārjuna defines it as \"existing in dependence\" (verse 22), not as there being nothing at all."
+    ],
+    [
+     "Things",
+     "Dharmas: the items into which Buddhist thought analyses body, mind and world, sorted as wholesome, unwholesome and so on."
+    ],
+    [
+     "Negation",
+     "Saying of something that it \"is not\". The objector holds that what is negated must first exist."
+    ],
+    [
+     "Thesis",
+     "The statement put forward in a debate, which one then has to prove."
+    ],
+    [
+     "Reason",
+     "The ground given in support of a thesis."
+    ],
+    [
+     "Means of knowledge",
+     "The ways reliable knowledge is gained. Four are named here: perception, inference, testimony and comparison."
+    ],
+    [
+     "Established",
+     "Shown to stand."
+    ],
+    [
+     "Mirage",
+     "The shimmer of heat in the distance that looks like water."
+    ],
+    [
+     "Dependent arising",
+     "Things come about in dependence on conditions."
+    ]
+   ]
+  },
+  {
+   "q": "Where to start",
+   "a": "Read verses 1–4 first, with the replies to them in verses 21–29: the whole question and its answer are there. Then read verses 62–65 and the closing verses 71–72. Verses 30–52, on the means of knowledge, are the densest reasoning and can be left for last."
+  }
+ ],
+ "compare": [
+  "这部论的关键词是 svabhāva，字面「自己的存在」。白话沿用本站《中论颂》的写法「自性」，第一次出现时在括号里说成「自己本来就有、不靠别的东西的本质」；古译作「体」「自体」；英文 intrinsic nature。第二组是 pramāṇa 和 prameya：白话写「认识手段」「被认识的对象」，古译「量」「所量」，英文 means of knowledge、objects known。pratiṣedha 白话写「否定」，古译「遮」；书名里的「回」（vyāvartana，使退回去）是同一类意思。英文贴着梵文的字面，不加说话人以外的补充；白话括号里补的多半取自龙树自己的散文解说。",
+  "梵文用的是 GRETIL 的颂本（Digital Sanskrit Buddhist Canon 录入，依据 Vaidya 1960 年《Madhyamakaśāstra》附录的校本），共 71 颂，颂号照底本，从 33 直接到 35。别的本子在那里有对方的一颂（火照亮自己也照亮别的），古译有它，见第 35 颂。本站只做了三样机械改动：分句的斜线换成竖线；颂号前面的「Vv_」去掉；第 57 颂四处把 ṣ 错录成 ḥ 的编码错误改回 ṣ。底本别的错字（如 tagdṛhītaṃ、tai、cā、syāda、vyaṃ、brūvate、pratisedhayase）照录不改；影响意思的地方（第 2、4、8、14、20、38、49、60、65、72 颂）写在那一颂的三语对照里，核对用的是 GRETIL 另一份录文（Klaus Wille 录入，Yonezawa 2008 年的写本转写）。对照注里说的「通行读法」凭的是对校本的了解，没有拿纸本逐条核对。",
+  "古译对照的是《回诤论》（CBETA T32n1631），东魏兴和三年（541 年）毗目智仙和瞿昙流支译。古译全书是偈颂加散文解说，本站只取开头单列的偈颂部分，共 72 首，每首五言四句。它和梵本不是一首对一颂：第 11、59 颂各对两首；第 28 颂后面多出一首，是解说里引的《中论》第 24 品第 10 颂；第 35 颂前面多出对方讲火的那一首；梵本第 26、32、43 颂在古译的偈颂里找不到对应，那一栏留空。古译有几处和梵本意思不同甚至相反（第 38、44、46、71 颂等），都写在各颂的古译注里，不判断谁对。",
+  "译文与背景说明是 AI 写的，没有经过梵文学者或僧人审阅。"
+ ],
+ "compareEn": [
+  "The key word of this work is svabhāva, literally \"own-being\". The English says \"intrinsic nature\". The plain Chinese follows the site's Verses on the Middle Way and writes 自性 (zìxìng, \"own nature\"), glossed at its first occurrence as \"a nature a thing has by itself, depending on nothing else\"; the old Chinese translation has 体 (tǐ, \"body, substance\") or 自体 (zìtǐ, \"own substance\"). The second pair is pramāṇa and prameya: \"means of knowledge\" and \"objects known\" in English, 认识手段 (rènshi shǒuduàn, \"means of knowing\") and 被认识的对象 (bèi rènshi de duìxiàng, \"object known\") in the plain Chinese, 量 (liàng, \"measure\") and 所量 (suǒ liàng, \"what is measured\") in the old translation. Pratiṣedha is \"negation\", 否定 (fǒudìng) in the plain Chinese and 遮 (zhē, \"to block\") in the old translation. The English stays close to the wording of the Sanskrit and adds nothing beyond marking the speaker; what the plain Chinese supplies in brackets comes mostly from Nāgārjuna's own prose explanation.",
+  "The Sanskrit is GRETIL's verse-only text (input by the Digital Sanskrit Buddhist Canon project, after the edition in the appendix to Vaidya's 1960 Madhyamakaśāstra), 71 verses in all. The numbering is that of the source, which goes from 33 straight to 35. Other texts have a verse of the objector's at that point (fire lights up itself and other things); the old Chinese translation has it, and it is shown at verse 35. The site made only three mechanical changes: the slashes dividing the lines are replaced by bars; the label \"Vv_\" before the verse numbers is dropped; and in verse 57 four places where ṣ had been encoded as ḥ are restored to ṣ. The other errors of the source (such as tagdṛhītaṃ, tai, cā, syāda, vyaṃ, brūvate, pratisedhayase) are reproduced unchanged; where the meaning is affected (verses 2, 4, 8, 14, 20, 38, 49, 60, 65 and 72) this is noted at the verse, checked against GRETIL's other transcription (input by Klaus Wille, from Yonezawa's 2008 manuscript transliteration). Where the notes speak of \"the usual reading\", this rests on knowledge of the editions and has not been checked item by item against the printed books.",
+  "The old Chinese translation shown beside the Chinese edition is the Huizheng lun (CBETA T32n1631), translated in 541 CE by Vimokṣaprajñā and Gautama Prajñāruci. The whole Chinese work consists of verses with prose explanation; the site takes only the verses, which are set out separately at its beginning, 72 stanzas of four five-character lines. They do not match the Sanskrit one for one: verses 11 and 59 each correspond to two stanzas; after verse 28 there is an extra stanza, which is verse 24.10 of the Verses on the Middle Way quoted in the explanation; before verse 35 comes the objector's stanza about fire; and Sanskrit verses 26, 32 and 43 have no counterpart among the Chinese stanzas. In several places the old translation differs from the Sanskrit or even says the opposite (verses 38, 44, 46 and 71, among others); these are recorded in the notes to the Chinese edition without judging which is right.",
+  "The translations and background notes were written by AI and have not been reviewed by a Sanskrit scholar or a Buddhist monastic."
+ ],
+ "chapters": [
+  {
+   "title": "Dispelling Disputes",
+   "verses": [
+    {
+     "h": "0dacc415",
+     "en": "(The objector:) If no intrinsic nature of any thing is found anywhere, then your statement, having no intrinsic nature, is not able to turn back intrinsic nature.",
+     "cmp": [
+      {
+       "w": "svabhāva",
+       "note": "字面是「自己的存在」：不靠别的东西、自己本来就有的本质。白话沿用《中论颂》的写法「自性」，古译作「体」「自体」；英文 intrinsic nature。",
+       "en": "Literally \"own-being\": a nature a thing has by itself, depending on nothing else. The plain Chinese writes 自性 (zìxìng, \"own nature\"), as in the site's Verses on the Middle Way; the old Chinese translation has 体 (tǐ, \"body, substance\") or 自体 (zìtǐ, \"own substance\"). The English uses \"intrinsic nature\"."
+      }
+     ]
+    },
+    {
+     "h": "1541417b",
+     "en": "But if this sentence does have intrinsic nature, your earlier thesis is destroyed. There is an inconsistency in that, and you must state the special reason for it.",
+     "cmp": [
+      {
+       "w": "śrutvā",
+       "note": "底本这里录作 śrutvā（「听了以后」），句子不通。GRETIL 另一份录文（Yonezawa 2008 年的写本转写）作 pūrvā（「先前的」），古译「前所立宗」也是「先前」。白话和英文照「先前的」译。",
+       "en": "The source text reads śrutvā (\"having heard\") here, which gives no sense. GRETIL's other transcription (Yonezawa's 2008 manuscript transliteration) has pūrvā (\"earlier\"), and the old Chinese 前所立宗 (qián suǒ lì zōng, \"the thesis set up before\") agrees. The English and the plain Chinese follow \"earlier\"."
+      }
+     ]
+    },
+    {
+     "h": "9e02007f",
+     "en": "You may think it is like \"Do not make a sound!\" That does not hold either: there a sound that exists prevents a sound that is about to be."
+    },
+    {
+     "h": "59b5b92b",
+     "en": "You may hold that the negation is to be negated in the same way. That is simply wrong. It is your thesis that is flawed in this way, by its own character, not mine.",
+     "cmp": [
+      {
+       "w": "pratiṣedhaḥ pratiṣeddhyo",
+       "note": "底本的字面是「否定也是要被否定的」；另一份录文作 pratipratiṣedhyo，有的校本读成「对否定的否定」。意思相近：反对的人预先堵住对方的回嘴「你否定我的否定，照你自己的道理也不成立」。",
+       "en": "The source text says literally \"the negation too is to be negated\"; the other transcription has pratipratiṣedhyo, and some editions read \"the negation of the negation\". The sense is close: the objector blocks in advance the retort \"by your own reasoning, your negation of my negation fails too\"."
+      }
+     ]
+    },
+    {
+     "h": "eb88715e",
+     "en": "First, if you deny things after having perceived them by direct perception, then that perception by which things are perceived does not exist."
+    },
+    {
+     "h": "a4a32acb",
+     "en": "By (what was said of) perception, inference is answered too, and so are testimony and comparison, together with the objects to be established by inference, by testimony and by example.",
+     "cmp": [
+      {
+       "w": "pratyakṣeṇāgamopamāne",
+       "note": "这里一口气提了四种「量」（pramāṇa，认识的手段）：pratyakṣa 直接感知、anumāna 推理、āgama 传述、upamāna 类比。白话用平常话写，把旧译名「现量」放在上一颂的括号里；古译作「现、比、阿含、譬喻」；英文 perception、inference、testimony、comparison。",
+       "en": "Four pramāṇas (means of knowledge) are named in one breath: pratyakṣa (perception), anumāna (inference), āgama (testimony) and upamāna (comparison). The plain Chinese uses everyday words and keeps the traditional term 现量 (xiànliàng, \"direct measure\", i.e. perception) in brackets in the previous verse; the old Chinese translation writes 现、比、阿含、譬喻 (xiàn, bǐ, āhán, pìyù)."
+      }
+     ]
+    },
+    {
+     "h": "9bc68a3b",
+     "en": "And people who know the states of things hold that wholesome things have a wholesome intrinsic nature. The same assignment applies to the rest."
+    },
+    {
+     "h": "f3f9097b",
+     "en": "Those things that lead out (of the round of birth) have the intrinsic nature of leading out; and so with the others named among the states of things, those that do not lead out and the rest.",
+     "cmp": [
+      {
+       "w": "eva ca nairyāṇikādīnām",
+       "note": "底本字面是「也正是那些能出离的等等」。别的本子读作 evam anairyāṇikādīnām（「不能出离的等等也是这样」），古译「如是不出法，不出法自体」同此。白话和英文照后一种译。",
+       "en": "The source text says literally \"and precisely of those that lead out and so on\". Other texts read evam anairyāṇikādīnām (\"so too of those that do not lead out, and the rest\"), and the old Chinese 如是不出法 (rúshì bù chū fǎ, \"likewise the things that do not lead out\") agrees. The English and the plain Chinese follow the latter."
+      }
+     ]
+    },
+    {
+     "h": "ad3dd4bb",
+     "en": "And if things had no intrinsic nature, then even the name \"without intrinsic nature\" would not exist, for there is no name without something it names."
+    },
+    {
+     "h": "53e454ca",
+     "en": "Or suppose there is an intrinsic nature, but it does not belong to the things. Then it is right that you explain whose it is, this intrinsic nature apart from the things."
+    },
+    {
+     "h": "c223be85",
+     "en": "Negation is only of what exists, as in \"There is no pot in the house.\" Since negation is seen to be like this, this negation of yours is of an intrinsic nature that exists."
+    },
+    {
+     "h": "978df4f0",
+     "en": "But if that intrinsic nature does not exist, what is it that you negate with this statement? The negation of what does not exist is established without any words."
+    },
+    {
+     "h": "8215b54e",
+     "en": "(You may say:) Just as the ignorant wrongly take a mirage for water, so here there is a wrong grasping of something to be negated that does not exist."
+    },
+    {
+     "h": "1fa0a94e",
+     "en": "But if so, then there is the grasping, the thing grasped and the one who grasps it, and the negation, the thing negated and the one who negates: these six.",
+     "cmp": [
+      {
+       "w": "tagdṛhītaṃ",
+       "note": "底本录作 tagdṛhītaṃ，是录入的错字。另一份录文作 tadgrahītā（「认定它的人」），古译「能取」同。白话和英文照此译。",
+       "en": "The source text has tagdṛhītaṃ, a typing error. The other transcription reads tadgrahītā (\"the one who grasps it\"), and the old Chinese 能取 (néng qǔ, \"the one able to grasp\") agrees. The English and the plain Chinese follow that."
+      }
+     ]
+    },
+    {
+     "h": "b86c1a17",
+     "en": "But if there is no grasping, nothing grasped and no one who grasps, then the negation, the thing negated and those who negate do not exist either."
+    },
+    {
+     "h": "a5ad9635",
+     "en": "And if there is no negation, nothing negated and no one who negates, then all things are established, and so is their intrinsic nature."
+    },
+    {
+     "h": "d00e1472",
+     "en": "Nor is your reason established: since there is no intrinsic nature, where would your reason come from? And this point of yours, being without a reason, cannot be established."
+    },
+    {
+     "h": "381e43c7",
+     "en": "If your denial of intrinsic nature is established without a reason, then my claim that intrinsic nature exists is established without a reason too."
+    },
+    {
+     "h": "9013234a",
+     "en": "But if the reason exists, then \"things have no intrinsic nature\" does not hold; for in the world there is no thing whatever that exists without intrinsic nature."
+    },
+    {
+     "h": "bc2bdfbc",
+     "en": "That the negation comes first and the thing negated afterwards does not hold; nor does it hold that it comes afterwards, or at the same time. Therefore intrinsic nature exists.",
+     "cmp": [
+      {
+       "w": "svabhāvo 'san",
+       "note": "底本和另一份录文都作 svabhāvo 'san（「自性不存在」），和反对者的结论相反。通行的校订读 svabhāvaḥ san（「自性存在」），古译「如是知有体」同。白话和英文照「存在」译。",
+       "en": "Both the source text and the other transcription read svabhāvo 'san (\"intrinsic nature does not exist\"), the opposite of what the objector is concluding. The usual emendation is svabhāvaḥ san (\"intrinsic nature exists\"), and the old Chinese 如是知有体 (rúshì zhī yǒu tǐ, \"thus one knows there is substance\") agrees. The English and the plain Chinese translate \"exists\"."
+      }
+     ]
+    },
+    {
+     "h": "ea24b507",
+     "en": "(Nāgārjuna answers:) If my speech is not in the combination of causes and conditions, nor apart from them, then surely the emptiness of things is established, since they have no intrinsic nature."
+    },
+    {
+     "h": "621dc919",
+     "en": "That things exist in dependence is what is called their emptiness; for whatever exists in dependence has no intrinsic nature.",
+     "cmp": [
+      {
+       "w": "śūnyateti",
+       "note": "śūnyatā「空」在这里有明确的定义：pratītya bhāvaḥ，「依靠着（别的）而有」。所以白话在上一颂的括号里写「没有自性」，不写「什么都没有」。英文 emptiness，古译「空」。",
+       "en": "Śūnyatā, \"emptiness\", is given a plain definition here: pratītya bhāvaḥ, \"existing in dependence\". That is why the plain Chinese glosses 空 (kōng, \"empty\") in the previous verse as \"without intrinsic nature\", not as \"nothing at all\". The old Chinese translation also writes 空."
+      }
+     ]
+    },
+    {
+     "h": "c746d46d",
+     "en": "As a conjured person might stop another conjured person, or a magic man stop one produced by his own magic, so it is with this negation."
+    },
+    {
+     "h": "1baf0954",
+     "en": "This sentence is not something with intrinsic nature, so my position is not lost. There is no inconsistency, and no special reason needs to be stated."
+    },
+    {
+     "h": "abcde0cb",
+     "en": "\"Do not make a sound!\": this example you have brought up is not (mine). There a sound is stopped by a sound; my speech is not like that."
+    },
+    {
+     "h": "eeeadba5",
+     "en": "For if things without intrinsic nature were stopped by something without intrinsic nature, then, with the absence of intrinsic nature stopped, intrinsic nature would be established."
+    },
+    {
+     "h": "34d8b506",
+     "en": "Or it is like this: someone wrongly takes a conjured woman for a real woman, and a conjured person dispels that wrong notion. So it is here."
+    },
+    {
+     "h": "08b06648",
+     "en": "Or else this reason is in the same case as what it is meant to prove, for sound has no real existence. And we do not speak without accepting everyday usage.",
+     "cmp": [
+      {
+       "w": "saṃvyavahāraṃ",
+       "note": "saṃvyavahāra：人们日常打交道时通行的说法和做法。白话写「日常通行的说法」，英文 everyday usage；古译作「世谛」（世俗的真理），用的是「两种真理」里的术语，比梵文这个词重。",
+       "en": "Saṃvyavahāra is the usage people share in ordinary dealings. The English says \"everyday usage\" and the plain Chinese 日常通行的说法 (rìcháng tōngxíng de shuōfǎ, \"ways of speaking in daily use\"). The old Chinese writes 世谛 (shìdì, \"worldly truth\"), a term from the doctrine of two truths and a weightier word than the Sanskrit."
+      }
+     ]
+    },
+    {
+     "h": "66d4dedc",
+     "en": "If I had any thesis, then this fault would be mine. But I have no thesis, and so I have no fault at all.",
+     "cmp": [
+      {
+       "w": "nāsti ca mama pratijñā",
+       "note": "「我没有主张」，是这部论里最常被引的一句。照龙树自己的散文解说，意思是：一切都空，就不会有一个带着自性的主张可立。白话把这层意思放进前半句的括号；英文照字面，不加。",
+       "en": "\"I have no thesis\" is the most quoted line of this work. Nāgārjuna's own prose explanation says: when all things are empty, there can be no thesis with an intrinsic nature to set up. The plain Chinese puts that sense in brackets in the first half of the verse; the English stays literal and adds nothing."
+      }
+     ]
+    },
+    {
+     "h": "637b9c86",
+     "en": "If I perceived anything by means of perception and the rest, I would affirm or deny it. Since there is no such thing, I am not open to that charge."
+    },
+    {
+     "h": "77c3783f",
+     "en": "And if for you this and that object is established through the means of knowledge, tell me: how are those means of knowledge established in turn?",
+     "cmp": [
+      {
+       "w": "pramāṇa",
+       "note": "pramāṇa 字面是「用来量的」：得到可靠认识的手段；它量的东西叫 prameya。白话写「认识手段」和「被认识的对象」，古译作「量」「所量」；英文 means of knowledge、objects known。",
+       "en": "Pramāṇa is literally \"that by which one measures\": a means of reliable knowledge; what it measures is the prameya. The English says \"means of knowledge\" and \"objects known\"; the plain Chinese 认识手段 (rènshi shǒuduàn, \"means of knowing\") and 被认识的对象 (bèi rènshi de duìxiàng, \"object known\"); the old Chinese 量 (liàng, \"measure\") and 所量 (suǒ liàng, \"what is measured\")."
+      }
+     ]
+    },
+    {
+     "h": "f6b587a9",
+     "en": "If the means of knowledge were established by other means of knowledge, there would be an endless regress. Then the first is not established, nor the middle, nor the last."
+    },
+    {
+     "h": "2c47c6b7",
+     "en": "But if they are established without means of knowledge, your position is abandoned. There is an inconsistency in that, and you must state the special reason for it."
+    },
+    {
+     "h": "47eb1c95",
+     "en": "This is a mismatched example. Fire does not light up itself, for it is never seen to go unperceived, the way a pot in the dark does.",
+     "cmp": [
+      {
+       "w": "|| 35 ||",
+       "note": "底本的颂号从 33 直接跳到 35。别的本子在这中间有对方的一颂：「像火既照亮自己也照亮别的，认识手段也是这样成立自己和别的。」古译有它（见古译栏前四句），底本没有；白话开头括号里补的就是它的意思，英文不补。",
+       "en": "The numbering of the source text jumps from 33 to 35. Other texts have a verse of the objector's in between: \"As fire lights up both itself and other things, so the means of knowledge establish both themselves and other things.\" The old Chinese translation has it; the source text does not. The plain Chinese supplies its sense in the opening brackets; the English does not."
+      }
+     ]
+    },
+    {
+     "h": "6a065fe0",
+     "en": "And if, as you say, fire lights up itself as it does other things, then fire will also burn itself as it burns other things."
+    },
+    {
+     "h": "3214f162",
+     "en": "And if, as you say, fire lights up both itself and other things, then darkness, like fire, will cover both itself and other things."
+    },
+    {
+     "h": "0726beb3",
+     "en": "There is no darkness in the fire, nor in the other place where the fire stands. How then does it give light? For giving light is the destroying of darkness.",
+     "cmp": [
+      {
+       "w": "sadātmani",
+       "note": "底本作 sadātmani，另一份录文作 parātmani（「在别的东西那里」），古译「自他」同。白话和英文照后者译。",
+       "en": "The source text has sadātmani; the other transcription reads parātmani (\"in something other\"), and the old Chinese 自他 (zì tā, \"self and other\") agrees. The English and the plain Chinese follow the latter."
+      }
+     ]
+    },
+    {
+     "h": "3eca1032",
+     "en": "It is wrong to say that fire gives light at the very moment it arises, for at the very moment it arises fire does not reach the darkness."
+    },
+    {
+     "h": "52afd5d8",
+     "en": "Or if fire destroyed darkness without reaching it, then this fire standing here would destroy the darkness in all the worlds."
+    },
+    {
+     "h": "dbb228d9",
+     "en": "And if the means of knowledge are established by themselves, then for you they are established without regard to the objects known; for what is established by itself does not depend on another."
+    },
+    {
+     "h": "b9df7982",
+     "en": "But if your means of knowledge are established without regard to the objects known, then these are means of knowledge of nothing at all."
+    },
+    {
+     "h": "a1bacdb0",
+     "en": "But suppose you think: \"They are established in dependence (on the objects); what is wrong with that?\" It would be establishing what is already established, for what is not established does not depend on anything else."
+    },
+    {
+     "h": "e197c27a",
+     "en": "If the means of knowledge are in every case established in dependence on the objects known, then the objects are established without depending on the means of knowledge."
+    },
+    {
+     "h": "0c77bfe9",
+     "en": "And if the objects are established without depending on the means of knowledge, what do you gain by establishing the means of knowledge? What they are for is already established."
+    },
+    {
+     "h": "deb464ec",
+     "en": "But if for you the means of knowledge are established only in dependence on the objects, then your means of knowledge and objects known certainly change places."
+    },
+    {
+     "h": "8c842387",
+     "en": "But if for you the objects are established by the establishing of the means, and the means by the establishing of the objects, then neither of the two is established for you.",
+     "cmp": [
+      {
+       "w": "atha tai",
+       "note": "底本这一颂的前半句没有分行的记号，tai、cā 是录入的错字（另一份录文作 te、ca）。本站照录，意思不受影响。",
+       "en": "In the source text the first half of this verse lacks its line marker, and tai and cā are typing errors (the other transcription has te and ca). The site reproduces the text as it stands; the meaning is not affected."
+      }
+     ]
+    },
+    {
+     "h": "217d3021",
+     "en": "For if the objects are established by the means of knowledge, and those means in turn have to be established by those very objects, how will the means establish them?"
+    },
+    {
+     "h": "be0f90c6",
+     "en": "And if the means of knowledge are established by the objects, and those objects in turn have to be established by those very means, how will the objects establish them?",
+     "cmp": [
+      {
+       "w": "sādhyāni ca prameyaistāni",
+       "note": "底本这半句和上一颂的后半句一字不差（「要靠对象来成立」），照字面这一颂讲不通；按上下文和古译，这里应是「要靠认识手段来成立」（pramāṇais）。白话和英文照意思译。",
+       "en": "In the source text this half-line is word for word the same as in the previous verse (\"to be established by the objects\"), which makes no sense here; the context and the old Chinese translation call for \"to be established by the means of knowledge\" (pramāṇais). The English and the plain Chinese translate by sense."
+      }
+     ]
+    },
+    {
+     "h": "968809f8",
+     "en": "If the son is to be produced by the father, and that father is to be produced by that very son, then tell me: which of them produces which?"
+    },
+    {
+     "h": "581883c6",
+     "en": "And tell me: which is the father here and which the son? Both of them bear the marks of father and of son, so that we are in doubt which is the son."
+    },
+    {
+     "h": "c249aebc",
+     "en": "The means of knowledge are not established by themselves, nor by one another or by other means of knowledge, nor by the objects known, nor without any cause."
+    },
+    {
+     "h": "447da231",
+     "en": "As to what those who know the states of things say, that wholesome things have a wholesome intrinsic nature: that would have to be stated with the distinction drawn (between the two)."
+    },
+    {
+     "h": "f5f39386",
+     "en": "And if that wholesome intrinsic nature of wholesome things arises in dependence, it is a nature that comes from something else. How then is it their own intrinsic nature?"
+    },
+    {
+     "h": "92351bcf",
+     "en": "But if that intrinsic nature of wholesome things arises without depending on anything, then there would be no living of the religious life.",
+     "cmp": [
+      {
+       "w": "syāda vāso",
+       "note": "底本录作 syāda vāso，是 syād vāso 的错字。「vāso na brahmacaryasya」字面是「梵行就没有住处」：没有过修行生活这回事。",
+       "en": "The source text has syāda vāso, a typing error for syād vāso. \"Vāso na brahmacaryasya\" is literally \"there would be no dwelling of the holy life\": no such thing as living the religious life."
+      }
+     ]
+    },
+    {
+     "h": "7d93b7c9",
+     "en": "There would be neither wrong nor right, and the everyday dealings of the world would not exist. All things would be permanent, since what has no cause is permanent."
+    },
+    {
+     "h": "78968b3d",
+     "en": "The same fault holds for unwholesome things, for neutral things, for those that lead out and the rest. So for you everything conditioned turns out to be unconditioned.",
+     "cmp": [
+      {
+       "w": "cākuśaleṣvavyākṛteṣu",
+       "note": "底本这一颂有四处把 ṣ 录成了 ḥ（cākuśaleḥv…、…kṛteḥu、nairyāṇādiḥu、doḥaḥ），在梵文里拼不出来，是编码错误。本站改回 ṣ，别的字没有动。",
+       "en": "In four places in this verse the source text has ḥ where ṣ is required (cākuśaleḥv…, …kṛteḥu, nairyāṇādiḥu, doḥaḥ), spellings impossible in Sanskrit and plainly an encoding fault. The site restores ṣ and changes nothing else."
+      }
+     ]
+    },
+    {
+     "h": "5ffac54e",
+     "en": "To one who says that the name really exists, you could reply, \"Then there is intrinsic nature.\" But we do not say that the name exists."
+    },
+    {
+     "h": "c77c93fd",
+     "en": "And this name \"non-existent\": does it belong to something existent or to something non-existent? Whether to the existent or to the non-existent, either way your position is lost."
+    },
+    {
+     "h": "4c11d3d5",
+     "en": "The emptiness of all things has already been shown above. So this charge of yours is aimed at something that is not our thesis.",
+     "cmp": [
+      {
+       "w": "bhavatyayaṃ ca pratijñāyāḥ",
+       "note": "底本的字面是「这个责难是对着主张的」；通行读作 cāpratijñāyāḥ（「对着不是主张的东西」），只差连写里的一个长音。白话和英文照后一种译。",
+       "en": "The source text says literally \"this charge is against the thesis\"; the usual reading is cāpratijñāyāḥ (\"against what is not a thesis\"), a difference of one long vowel in the run-together script. The English and the plain Chinese follow the latter."
+      }
+     ]
+    },
+    {
+     "h": "770bdd30",
+     "en": "\"Or suppose there is an intrinsic nature, but it does not belong to the things\": this misgiving that you voiced is no misgiving at all."
+    },
+    {
+     "h": "ba8abc76",
+     "en": "If negation is only of what exists, then surely emptiness is established; for you, sir, negate the absence of intrinsic nature in things."
+    },
+    {
+     "h": "57dc6d63",
+     "en": "Or if you negate emptiness and that emptiness does not exist, then surely your position that negation is of what exists is abandoned."
+    },
+    {
+     "h": "a16633a9",
+     "en": "I do not negate anything, and there is nothing to be negated. So when you say \"you negate\", you are bringing a false charge against me."
+    },
+    {
+     "h": "b37756b8",
+     "en": "As for what you said, that the negation of the non-existent is established even without words: here speech makes it known as non-existent; it does not do away with it.",
+     "cmp": [
+      {
+       "w": "yaccāhaṃ te vacanād",
+       "note": "底本的字面是「我……从你的话」，句子不通；另一份录文也这样。通行的校订读 yac cāha rte vacanād（「你说：不用言语……」），正好是第 12 颂的话。白话和英文照此译。",
+       "en": "The source text says literally \"and what I … from your statement\", which gives no sense; the other transcription has the same. The usual emendation is yac cāha rte vacanād (\"and as to what you say, that without words…\"), which is exactly the wording of verse 12. The English and the plain Chinese follow it."
+      },
+      {
+       "w": "jñāpayate",
+       "note": "jñāpayate「使人知道」对 pratinihanti「打掉、消灭」，是整部论回答「空的话怎么能起作用」的关键一句：话不制造「没有」，只是指出来。",
+       "en": "Jñāpayate, \"makes known\", is set against pratinihanti, \"strikes down\". This is the key line in the work's answer to how empty words can do anything: speech does not produce the absence, it only points it out."
+      }
+     ]
+    },
+    {
+     "h": "82ff27d2",
+     "en": "And as for the long discussion you made over the example of the mirage, hear the decision on that too, how that example fits."
+    },
+    {
+     "h": "3e4b761d",
+     "en": "If that grasping existed by its intrinsic nature, it would not have arisen in dependence. And a grasping that exists in dependence: is that not precisely emptiness?"
+    },
+    {
+     "h": "f80ad667",
+     "en": "And if that grasping existed by its intrinsic nature, who could remove that grasping? The same method applies to the rest. So this is no charge at all."
+    },
+    {
+     "h": "3cd5777e",
+     "en": "By this the (charge of) lacking a reason is answered too; it is the same case as what was said earlier in setting aside the example of the mirage."
+    },
+    {
+     "h": "b691af7c",
+     "en": "The reason from the three times has likewise been answered already, the case being the same. And the counter-reason from the three times is one that suits those who hold to emptiness."
+    },
+    {
+     "h": "a42b3ff3",
+     "en": "For whom this emptiness holds, for him all things hold. For whom emptiness does not hold, for him nothing holds.",
+     "cmp": [
+      {
+       "w": "prabhavati",
+       "note": "prabhavati 字面是「起得来、行得通」。白话写「讲得通」，英文 holds；古译作「信」（相信），把事情能不能成立说成了人信不信。同样的话也见于《中论》第 24 品第 14 颂。",
+       "en": "Prabhavati is literally \"comes forth, is able, works\". The English says \"holds\" and the plain Chinese 讲得通 (jiǎng de tōng, \"makes sense, works\"); the old Chinese has 信 (xìn, \"to believe\"), turning whether things work into whether a person believes. The same thought appears in the Verses on the Middle Way, 24.14."
+      }
+     ]
+    },
+    {
+     "h": "7c88a97b",
+     "en": "I bow to him, the incomparable Buddha, who taught that emptiness, dependent arising and the middle way have one meaning.",
+     "cmp": [
+      {
+       "w": "pratipadamanekārthām",
+       "note": "底本的字面是「有许多意思的（中道）」（anekārthām）。通行的校订读 pratipadaṃ ca ekārthāṃ（「是同一个意思」），古译「三一」也是「三者是一」。白话和英文照后者译。",
+       "en": "The source text says literally \"(the middle way) of many meanings\" (anekārthām). The usual emendation is pratipadaṃ ca ekārthāṃ (\"as having one meaning\"), and the old Chinese 三一 (sān yī, \"the three are one\") agrees. The English and the plain Chinese follow the latter."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
