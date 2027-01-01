@@ -9,7 +9,7 @@ priority: medium
 tags: [sanskrit, static-site, i18n, seo]
 log_format: rag-v1
 links:
-  ui: https://scripture.eden-tan.com/
+  ui: https://amitofa.com/
   repo: https://github.com/edent95/scripture
 milestones:
   - { name: "英译补齐：法华经、楞伽经、维摩诘经、无量寿经", done: false }

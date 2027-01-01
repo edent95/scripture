@@ -99,6 +99,30 @@
   }, { passive: true });
 })();
 
+// 搬家（2027-01-01）：旧域名 scripture.eden-tan.com 的跳转页把那边本机的阅读进度放在网址 #moved= 后面带过来，
+// 这里并进本机再把网址擦干净。规矩和 src/sync-core.js 的 merge 一样：读过的取最远，停在哪取最新，只增不减，重复带来也没事。
+(() => {
+  const m = location.hash.match(/^#moved=(.+)$/);
+  if (!m) return;
+  try {
+    const got = JSON.parse(decodeURIComponent(m[1]));
+    const slug = /^[a-z0-9-]{1,60}$/;
+    const int = (v, min, max) => Number.isInteger(v) && v >= min && v <= max;
+    const haveP = JSON.parse(localStorage.getItem('scripture.progress.v1') || '{}') || {};
+    const haveL = JSON.parse(localStorage.getItem('scripture.last.v1') || '{}') || {};
+    for (const [book, chs] of Object.entries(got.p ?? {})) {
+      if (!slug.test(book)) continue;
+      for (const [ch, n] of Object.entries(chs ?? {})) if (/^\d{1,3}$/.test(ch) && int(n, 1, 9999) && n > (haveP[book]?.[ch] ?? 0)) (haveP[book] ??= {})[ch] = n;
+    }
+    for (const [book, x] of Object.entries(got.l ?? {})) {
+      if (slug.test(book) && x && int(x.ch, 0, 999) && int(x.v, 1, 9999) && int(x.t, 1, 9e12) && x.t > (haveL[book]?.t ?? 0)) haveL[book] = { ch: x.ch, v: x.v, t: x.t };
+    }
+    localStorage.setItem('scripture.progress.v1', JSON.stringify(haveP));
+    localStorage.setItem('scripture.last.v1', JSON.stringify(haveL));
+  } catch {}
+  try { history.replaceState(null, '', location.pathname + location.search); } catch {}
+})();
+
 // 阅读进度，都记在本机、中英两版共用，读不到本机存储就什么都不标：
 // - scripture.progress.v1 { 书: { 章: 读到过的最远一段 } }：一段滚进屏幕上方七成就算读过，用来判断「读完」「读到一半」。
 // - scripture.last.v1 { 书: { ch, v, t } }：这本书上次停在哪一章哪一段（屏幕最上面那一段）和时间，用来「回到上次读的地方」。

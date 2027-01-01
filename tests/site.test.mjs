@@ -130,15 +130,15 @@ test('构建出每一章的页面、sitemap、CNAME，站内链接都指向存�
   for (const p of paths) assert.ok(existsSync(join(OUT, p, 'index.html')), `缺 ${p}`);
   const sitemap = readFileSync(join(OUT, 'sitemap.xml'), 'utf8');
   for (const p of paths) {
-    const self = readFileSync(join(OUT, p, 'index.html'), 'utf8').includes(`<link rel="canonical" href="https://scripture.eden-tan.com${p}">`);
+    const self = readFileSync(join(OUT, p, 'index.html'), 'utf8').includes(`<link rel="canonical" href="https://amitofa.com${p}">`);
     // canonical 指向别页的（开经）不进 sitemap，其余每页都要在
-    assert.equal(sitemap.includes(`https://scripture.eden-tan.com${p}</loc>`), self, `${p} 的 sitemap 收录与 canonical 对不上`);
+    assert.equal(sitemap.includes(`https://amitofa.com${p}</loc>`), self, `${p} 的 sitemap 收录与 canonical 对不上`);
   }
-  assert.equal(readFileSync(join(OUT, 'CNAME'), 'utf8').trim(), 'scripture.eden-tan.com');
+  assert.equal(readFileSync(join(OUT, 'CNAME'), 'utf8').trim(), 'amitofa.com');
 
   for (const p of paths) {
     const html = readFileSync(join(OUT, p, 'index.html'), 'utf8');
-    assert.match(html, /<link rel="canonical" href="https:\/\/scripture\.eden-tan\.com/);
+    assert.match(html, /<link rel="canonical" href="https:\/\/amitofa\.com/);
     for (const [, href] of html.matchAll(/href="(\/[^"#]*)"/g)) {
       const target = href.endsWith('/') ? join(OUT, href, 'index.html') : join(OUT, href);
       assert.ok(existsSync(target), `${p} 的链接 ${href} 断了`);
@@ -446,7 +446,7 @@ test('SEO：每页都有绝对网址的 og:image(文件在产物里、1200×630)
     const html = readFileSync(file, 'utf8');
     const img = html.match(/<meta property="og:image" content="([^"]+)">/)?.[1];
     assert.ok(img, `${p} 缺 og:image`);
-    assert.match(img, /^https:\/\/scripture\.eden-tan\.com\/og-(zh|en)\.jpg$/, `${p} 的 og:image 不是绝对网址`);
+    assert.match(img, /^https:\/\/amitofa\.com\/og-(zh|en)\.jpg$/, `${p} 的 og:image 不是绝对网址`);
     assert.equal(img.endsWith('og-en.jpg'), p.startsWith('/en/'), `${p} 用错了语言的分享图`);
     assert.ok(html.includes('<meta property="og:image:width" content="1200">') && html.includes('<meta property="og:image:height" content="630">'), `${p} 缺 og:image 尺寸`);
     assert.match(html, /<meta property="og:image:alt" content="[^"]+">/, `${p} 缺 og:image:alt`);
@@ -571,7 +571,7 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
         }
         assert.ok(html(p).includes(`<p class="whole-book"><a href="${bookPath(b, lang)}">`), `${p} 缺回目录链接`);
         const canon = isOpening(b, i) ? bookPath(b, lang) : p;
-        assert.ok(html(p).includes(`<link rel="canonical" href="https://scripture.eden-tan.com${canon}">`), `${p} canonical 应指 ${canon}`);
+        assert.ok(html(p).includes(`<link rel="canonical" href="https://amitofa.com${canon}">`), `${p} canonical 应指 ${canon}`);
         if (isOpening(b, i)) assert.doesNotMatch(html(p), /hreflang="x-default"/, `${p} canonical 指别页时不写 hreflang`);
       });
     }
@@ -584,8 +584,8 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
   // 目录页 description 开头就说「这是整部经的入口」，章数与 title 一致（不算开经）
   assert.match(html('/en/vimalakirti-sutra/'), /<meta name="description" content="The complete Vimalakirti Sutra, all 12 chapters in Sanskrit and plain English, passage by passage\. /);
   assert.match(html('/en/vimalakirti-sutra/2/'), /<h1>Chapter 1 · Purifying the Buddha-Field<span>The Vimalakirti Sutra<\/span><\/h1>/);
-  assert.ok(html('/en/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://scripture.eden-tan.com/en/vimalakirti-sutra/">'));
-  assert.ok(html('/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://scripture.eden-tan.com/vimalakirti-sutra/">'));
+  assert.ok(html('/en/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://amitofa.com/en/vimalakirti-sutra/">'));
+  assert.ok(html('/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://amitofa.com/vimalakirti-sutra/">'));
   assert.doesNotMatch(readFileSync(join(OUT, 'sitemap.xml'), 'utf8'), /vimalakirti-sutra\/1\/</);
 });
 

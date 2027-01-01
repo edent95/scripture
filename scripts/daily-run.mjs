@@ -362,7 +362,7 @@ async function runFilms({ night, max }) {
     sh('git', ['-C', wt, 'add', '--', 'logs/entries']);
     sh('git', ['-C', wt, 'commit', '-qm', 'docs(log): 每晚补画面']);
     sh('git', ['-C', wt, 'push', '-q', '-u', 'origin', branch]);
-    const body = `${made.map((m) => `- [${m.title}](https://scripture.eden-tan.com${m.path})：${m.beats} 刻。${m.summary ?? ''}`).join('\n')}\n\n周额度 ${first.used.toFixed(1)}% → ${used.toFixed(1)}%。没有真人看过。\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)`;
+    const body = `${made.map((m) => `- [${m.title}](https://amitofa.com${m.path})：${m.beats} 刻。${m.summary ?? ''}`).join('\n')}\n\n周额度 ${first.used.toFixed(1)}% → ${used.toFixed(1)}%。没有真人看过。\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)`;
     const url = sh('gh', ['pr', 'create', '-R', GH_REPO, '--base', 'main', '--head', branch, '--title', `feat: 每晚补画面 · ${made.length} 章`, '--body', body], { cwd: wt }).split('\n').pop();
     return { ...out, outcome: 'done', url, pr: Number(url.match(/\d+$/)?.[0]) || undefined };
   } catch (e) {
