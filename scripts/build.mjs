@@ -428,6 +428,29 @@ function compareLabel(b, lang, ch) {
   return who ? `${who}译本对照` : `${ORIG[origCode(b)].short}汉对照`;
 }
 
+// 原文全文：经文后面把整篇原文连着排一遍（罗马转写在前，天城体收在下面），每句的编号点回那一段的白话。
+// 只给「有人专门搜原文」的咒（GSC 2026-12：「大悲咒梵文原文」排第 9.2）：来的人要的是一口气看完、能照着念的全文，
+// 而正文里原文是拆在 33 段对照里的。只出中文页；别的书出现同样的搜法再加进来。
+const FULL_ORIG = new Set(['great-compassion-mantra']);
+function fullOrigSection(b, lang) {
+  if (lang !== 'zh' || !isSingle(b) || !FULL_ORIG.has(b.slug)) return '';
+  const vs = b.chapters[0].verses;
+  const o = orig(b, 'zh');
+  const src = b.source?.orig;
+  const list = (cls, attr, key) =>
+    `<ol class="fulltext-list">${vs.map((v, j) => `<li><a class="fulltext-no" href="#v${j + 1}" aria-label="第 ${j + 1} 段的白话">${j + 1}</a><span class="${cls}" lang="${attr}">${esc(v.sa[key])}</span></li>`).join('')}</ol>`;
+  return `
+<section class="compare fulltext" id="fulltext">
+  <p class="kicker">${o}原文 · 全文</p>
+  <h2>${esc(b.title)}${o}原文（全文）</h2>
+  <p>整篇${o} ${vs.length} 句连着排在这里，方便照着念或抄下来；点句子前面的编号，回到那一句的白话和注。${src ? `底本是 ${esc(src.name)}，走样、读不通的字也照底本写，没有改。` : ''}</p>
+  ${list('iast', 'sa-Latn', 'tr')}
+  <details class="fulltext-deva"><summary>天城体</summary>
+  ${list('deva', 'sa', 'text')}
+  </details>
+</section>`;
+}
+
 // 三语对照总结。多章书放在目录页，单章书放在经文后面。
 function compareSection(b, lang) {
   if (!hasEn(b)) return '';
@@ -1212,7 +1235,7 @@ ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wh
 <script type="module" src="/verse-stage.js"></script>` : ''}
 <ol class="verses">${versesHtml}
 </ol>
-</div>${single ? compareSection(b, lang) : ''}${sourceNote(b, lang, ch)}
+</div>${fullOrigSection(b, lang)}${single ? compareSection(b, lang) : ''}${sourceNote(b, lang, ch)}
 <nav class="pager">
   <a class="next-card"${end[3]} href="${end[2]}"><span class="next-kicker">${esc(end[0])}</span><span class="next-title">${esc(end[1])}</span></a>
   ${prev ? `<a class="prev-link" rel="prev" href="${chapterPath(b, i - 1, lang)}">← ${t.prevCh} · ${esc(chTitle(prev, lang))}</a>` : ''}
