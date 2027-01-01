@@ -359,6 +359,14 @@ dialog.guide:target:not([open]) { display: block; position: static; width: auto;
 .compare { max-width: var(--measure); margin-top: 56px; padding: 32px clamp(20px, 3vw, 36px); background: var(--soft); border-radius: var(--radius-md); }
 .compare h2 { margin: 6px 0 16px; }
 .compare p { line-height: 1.9; }
+.fulltext-list { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 10px; }
+.fulltext-list li { display: grid; grid-template-columns: 2.2em 1fr; align-items: baseline; gap: 8px; line-height: 1.7; }
+.fulltext-no { font-size: 0.8em; color: var(--muted); text-decoration: none; font-variant-numeric: tabular-nums; }
+.fulltext-no:hover { text-decoration: underline; }
+.fulltext-list .iast { margin: 0; font-size: 1rem; overflow-wrap: anywhere; }
+.fulltext-list .deva { font-size: 1.05rem; overflow-wrap: anywhere; }
+.fulltext-deva { margin-top: 24px; }
+.fulltext-deva summary { cursor: pointer; color: var(--muted); }
 
 body.hide-zh .col.zh, body.hide-en .col.en, body.hide-old .col.old, body.hide-sa .col.sa { display: none; }
 

@@ -778,3 +778,21 @@ test('英文故事版：和中文一幕对一幕、一段对一段，画面共�
   bad[0].paras[1] = '“Go wherever you like.”';
   assert.throws(() => checkScenesEn(b, b.chapters[0], bad, retellOf(b, b.chapters[0])), /对话不许编/);
 });
+
+test('大悲咒中文页：经文后面有一节连着排的梵文原文全文，33 句一字不差，编号点回各段；别的书和英文页没有', async () => {
+  await build();
+  const html = readFileSync(join(OUT, 'great-compassion-mantra/index.html'), 'utf8');
+  const sec = html.match(/<section class="compare fulltext" id="fulltext">[\s\S]*?<\/section>/)?.[0];
+  assert.ok(sec, '没有全文一节');
+  assert.match(sec, /<h2>大悲咒梵文原文（全文）<\/h2>/);
+  const vs = loadBooks().find((b) => b.slug === 'great-compassion-mantra').chapters[0].verses;
+  const pick = (cls) => [...sec.matchAll(new RegExp(`<a class="fulltext-no" href="#v(\\d+)"[^>]*>\\d+</a><span class="${cls}"[^>]*>([^<]*)</span>`, 'g'))];
+  for (const [cls, key] of [['iast', 'tr'], ['deva', 'text']]) {
+    const got = pick(cls);
+    assert.equal(got.length, vs.length);
+    got.forEach((m, j) => { assert.equal(+m[1], j + 1); assert.equal(m[2], vs[j].sa[key]); });
+  }
+  assert.ok(html.indexOf('id="fulltext"') > html.indexOf('id="v33"'), '全文要排在经文后面');
+  assert.ok(!readFileSync(join(OUT, 'en/great-compassion-mantra/index.html'), 'utf8').includes('id="fulltext"'));
+  assert.ok(!readFileSync(join(OUT, 'heart-sutra/index.html'), 'utf8').includes('id="fulltext"'));
+});
