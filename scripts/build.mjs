@@ -22,7 +22,7 @@ import { NOVEL_CHAPTERS, novelMovedPage } from './novel.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ?? join(ROOT, 'dist');
-const SITE = (process.env.SITE_URL ?? 'https://scripture.eden-tan.com').replace(/\/$/, '');
+const SITE = (process.env.SITE_URL ?? 'https://amitofa.com').replace(/\/$/, '');
 const HOST = new URL(SITE).host;
 const MAIN_SITE = 'https://eden-tan.com';
 const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
@@ -61,7 +61,7 @@ const T = {
     siteSub: '',
     home: '首页',
     sitemap: '网站地图',
-    footer: '梵文、巴利文、文言原文与古代汉译（玄奘、鸠摩罗什、真谛、维祇难等）都是公有领域；古兰经的阿拉伯文原文取自 Tanzil 项目（tanzil.net，CC BY 3.0），逐字照录、没有改动；圣经的希腊文原文取自 SBL Greek New Testament（sblgnt.com，CC BY 4.0），只去掉校勘符号，对照的和合本（1919 年）是公有领域；白话直译、英译、古译今译与注释是本站整理，以 CC BY 4.0 授权：注明出处（Eden Tan · scripture.eden-tan.com）即可自由使用、转载、改编。',
+    footer: '梵文、巴利文、文言原文与古代汉译（玄奘、鸠摩罗什、真谛、维祇难等）都是公有领域；古兰经的阿拉伯文原文取自 Tanzil 项目（tanzil.net，CC BY 3.0），逐字照录、没有改动；圣经的希腊文原文取自 SBL Greek New Testament（sblgnt.com，CC BY 4.0），只去掉校勘符号，对照的和合本（1919 年）是公有领域；白话直译、英译、古译今译与注释是本站整理，以 CC BY 4.0 授权：注明出处（Eden Tan · amitofa.com）即可自由使用、转载、改编。',
     notFound: '找不到这一页',
     backHome: '回到首页',
     cols: '显示哪几栏',
@@ -126,7 +126,7 @@ const T = {
     siteSub: '',
     home: 'Home',
     sitemap: 'Sitemap',
-    footer: 'The Sanskrit, Pali and Classical Chinese texts and the classical Chinese translations (Xuanzang, Kumarajiva, Paramartha, Zhi Qian and others) are in the public domain. The Arabic text of the Quran is the Tanzil Project’s (tanzil.net, CC BY 3.0), reproduced verbatim. The Greek text of the Bible is the SBL Greek New Testament (sblgnt.com, CC BY 4.0) with its text-critical sigla removed. The English and plain-Chinese translations and all notes are this site’s own work, licensed under CC BY 4.0: free to use, share and adapt with credit to Eden Tan · scripture.eden-tan.com.',
+    footer: 'The Sanskrit, Pali and Classical Chinese texts and the classical Chinese translations (Xuanzang, Kumarajiva, Paramartha, Zhi Qian and others) are in the public domain. The Arabic text of the Quran is the Tanzil Project’s (tanzil.net, CC BY 3.0), reproduced verbatim. The Greek text of the Bible is the SBL Greek New Testament (sblgnt.com, CC BY 4.0) with its text-critical sigla removed. The English and plain-Chinese translations and all notes are this site’s own work, licensed under CC BY 4.0: free to use, share and adapt with credit to Eden Tan · amitofa.com.',
     notFound: 'Page not found',
     backHome: 'Back to home',
     cols: 'Columns to show',

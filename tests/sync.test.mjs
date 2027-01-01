@@ -28,13 +28,13 @@ test('只送本机比云端新的；坏数据不送；时钟快的按现在算',
 test('连接码：20 位，抄写时的大小写、横线、o 和 l 都认得，整条链接也认得，别的不收', () => {
   const code = newCode();
   assert.equal(parseCode(formatCode(code)), code);
-  assert.equal(parseCode(`https://scripture.eden-tan.com/en/#link=${code}`), code);
+  assert.equal(parseCode(`https://amitofa.com/en/#link=${code}`), code);
   assert.equal(parseCode('OOOOO-lllll-IIIII-abcde'), '000001111111111abcde');
   for (const bad of ['', '123', 'u'.repeat(20), '../../x']) assert.equal(parseCode(bad), null);
 });
 
 test('二维码放得下中英两版的连接链接', () => {
-  const url = `https://scripture.eden-tan.com/en/#link=${'z'.repeat(20)}`;
+  const url = `https://amitofa.com/en/#link=${'z'.repeat(20)}`;
   assert.ok(url.length <= MAX_BYTES);
   const m = qrMatrix(url);
   assert.ok(m.length === 33 && m.every((r) => r.length === 33 && r.every((v) => typeof v === 'boolean')));

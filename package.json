@@ -2,7 +2,7 @@
   "name": "scripture",
   "private": true,
   "type": "module",
-  "description": "scripture.eden-tan.com — 经书逐句对照：原文 · 白话 · 英文",
+  "description": "amitofa.com — 经书逐句对照：原文 · 白话 · 英文",
   "engines": {
     "node": ">=22"
   },

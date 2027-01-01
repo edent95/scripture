@@ -2,12 +2,12 @@
 // 部署上线后,把这次真的改过的页交给 IndexNow(Bing 等搜索引擎几分钟内来抓)。
 //   node scripts/indexnow.mjs <changed.json> [--dry-run]
 // changed.json 由 build.mjs 写(环境变量 CHANGED_PAGES),是路径数组。密钥本来就是公开的:
-// IndexNow 靠抓 https://scripture.eden-tan.com/<key>.txt(在 src/ 里)确认站是我们的。
+// IndexNow 靠抓 https://amitofa.com/<key>.txt(在 src/ 里)确认站是我们的。
 import { readFileSync } from 'node:fs';
 
 export const INDEXNOW_KEY = 'c7562f17ab74db13759771dfc3627214';
-const SITE = 'https://scripture.eden-tan.com';
-const HOST = 'scripture.eden-tan.com';
+const SITE = 'https://amitofa.com';
+const HOST = 'amitofa.com';
 
 export function payload(paths) {
   return { host: HOST, key: INDEXNOW_KEY, keyLocation: `${SITE}/${INDEXNOW_KEY}.txt`, urlList: paths.slice(0, 10_000).map((p) => SITE + p) };
