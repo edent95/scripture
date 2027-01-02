@@ -24,5 +24,5 @@ test('上一版抓不到或坏了都当成没有，不让构建失败', () => {
 
 test('IndexNow 密钥文件和脚本里的一致（不一致会 403）', () => {
   assert.equal(readFileSync(new URL(`../src/${INDEXNOW_KEY}.txt`, import.meta.url), 'utf8').trim(), INDEXNOW_KEY);
-  assert.equal(payload(['/a/']).urlList[0], 'https://scripture.eden-tan.com/a/');
+  assert.equal(payload(['/a/']).urlList[0], 'https://amitofa.com/a/');
 });

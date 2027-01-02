@@ -1735,6 +1735,45 @@ function sigalovada(P, A) {
   return { frame: { seeds: false, rays: false }, body: ground + ring + arms + core };
 }
 
+/** 蛇喻经:一片水,这边的岸低、对面的岸高;一只筏子(五根并排的木头)停在对岸水边,
+ *  一点光已经离开筏子走到坡上(法像筏子,过了河就放下);动的时候水纹轻轻晃,那点光一圈圈亮。不画人 */
+function alagaddupama(P, A) {
+  const water = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(5)
+    .map((i) => `<path d="M${f(-140 + i * 20)} ${f(GY + 14 + i * 11)}H${f(40 - i * 8)}" stroke="${P.faint}" stroke-width="${f(0.5 - i * 0.06)}" stroke-dasharray="14 6">${A ? `<animate attributeName="stroke-dashoffset" values="0;20" dur="${6 + i}s" repeatCount="indefinite"/>` : ''}</path>`)
+    .join('')}`;
+  const near = `<path d="M-170 ${f(GY - 8)}Q-140 ${f(GY - 6)} -122 ${f(GY + 10)}" stroke="${P.ink}" stroke-width="0.6"/>`;
+  const far = `<path d="M52 ${f(GY + 40)}L66 ${f(GY + 4)}Q92 ${f(GY - 40)} 170 ${f(FY - 6)}" stroke="${P.ink}" stroke-width="0.7"/>`;
+  const raft = `<g transform="translate(54 ${f(GY + 14)}) rotate(-24)">${range(5)
+    .map((i) => `<path d="M-22 ${f(i * 3.6 - 7.2)}H22" stroke="${P.foil}" stroke-width="1.6" stroke-linecap="round"/>`)
+    .join('')}<path d="M-12 -10V10M12 -10V10" stroke="${P.ink}" stroke-width="0.6"/></g>`;
+  const steps = [[78, GY - 8], [92, GY - 26], [106, GY - 44]].map(([x, y]) => `<circle cx="${f(x)}" cy="${f(y)}" r="1.1" fill="${P.foil}" stroke="none" opacity="0.7"/>`).join('');
+  const lx = 122, ly = FY - 18;
+  const core = `<circle cx="${lx}" cy="${f(ly)}" r="3.4" fill="${P.foil}" stroke="none"/>` +
+    (A ? ripple(P, lx, ly, 4, RADII[1], 6, 2, 0.5) : `<circle cx="${lx}" cy="${f(ly)}" r="${f(RADII[0])}" stroke="${P.foil}" stroke-width="0.5" opacity="0.7"/>`);
+  return { frame: { seeds: false, rays: false, spiral: false }, body: water + near + far + raft + steps + core };
+}
+
+/** 回诤论:沙地尽头一叠水纹似的虚线(蜃景),底下的沙纹是实线;一条金色的虚线(一句话)从近处走到它跟前,
+ *  停在一点金光上 —— 说「那里没有水」,不是把水弄没,只是让人知道。动的时候虚线水纹轻轻晃。不画人 */
+function vigraha(P, A) {
+  const sand = `<path d="M-170 ${f(GY)}H170" stroke="${P.ink}" stroke-width="0.6"/>${range(5)
+    .map((i) => `<path d="M${f(-150 + i * 10)} ${f(GY + 16 + i * 13)}Q${f(-60)} ${f(GY + 10 + i * 13)} 0 ${f(GY + 16 + i * 13)}T${f(150 - i * 10)} ${f(GY + 16 + i * 13)}" stroke="${P.faint}" stroke-width="${f(0.55 - i * 0.06)}"/>`)
+    .join('')}`;
+  const mx = 44;
+  const mirage = range(6)
+    .map((i) => {
+      const w = 70 - Math.abs(i - 2) * 9, y = FY + 8 + i * 7;
+      return `<path d="M${f(mx - w)} ${f(y)}H${f(mx + w)}" stroke="${P.ink}" stroke-width="0.6" stroke-dasharray="3 6" opacity="${f(0.85 - i * 0.1)}">${A ? `<animate attributeName="stroke-dashoffset" values="0;9;0" dur="${5 + i}s" repeatCount="indefinite"/>` : ''}</path>`;
+    })
+    .join('');
+  const sx = -118, sy = GY + 70, ex = mx - 22, ey = FY + 34;
+  const speech = `<path d="M${sx} ${f(sy)}Q${f((sx + ex) / 2 - 10)} ${f(ey - 6)} ${f(ex)} ${f(ey)}" stroke="${P.foil}" stroke-width="1" stroke-dasharray="7 6" stroke-linecap="round">${A ? `<animate attributeName="stroke-dashoffset" values="26;0" dur="3s" repeatCount="indefinite"/>` : ''}</path>`;
+  const from = `<circle cx="${sx}" cy="${f(sy)}" r="3" fill="${P.foil}" stroke="none"/>`;
+  const core = `<circle cx="${mx}" cy="${f(FY + 22)}" r="3.2" fill="${P.foil}" stroke="none"/>` +
+    (A ? ripple(P, mx, FY + 22, 4, RADII[1], 6, 2, 0.5) : `<circle cx="${mx}" cy="${f(FY + 22)}" r="${f(RADII[0])}" stroke="${P.foil}" stroke-width="0.5" opacity="0.7"/>`);
+  return { frame: { seeds: false, rays: false, spiral: false }, body: sand + mirage + speech + from + core };
+}
+
 /** 安般念经:迦提月的满月挂在焦点(佛讲这部经的那个满月夜),月外一圈细环慢慢胀开又收回,像一吸一呼;
  *  月下半圈十六颗小点分成四组、每组四颗(十六步,身、受、心、法),一颗接一颗亮起;水面上月亮的倒影几道虚线。不画人 */
 function anapanasati(P, A) {
@@ -2535,6 +2574,7 @@ const SUBJECTS = {
   'twenty-verses': twentyVerses,
   'gateway-to-logic': logic,
   bodhicaryavatara: bodhicarya,
+  vigrahavyavartani: vigraha,
   buddhacarita,
   'metta-sutta': metta,
   'mangala-sutta': mangala,
@@ -2545,6 +2585,7 @@ const SUBJECTS = {
   adittapariyaya,
   'kalama-sutta': kalama,
   sigalovada,
+  alagaddupama,
   anapanasati,
   satipatthana,
   dhammapada,

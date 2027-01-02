@@ -61,7 +61,7 @@ const page = (c) => `<!doctype html>
   <h1>${c.title}</h1>
   <p class="names">${c.names}</p>
   <p class="line">${c.line}</p>
-  <div class="foot"><img class="mark" src="file://${SRC}favicon.svg" alt="">scripture.eden-tan.com</div>
+  <div class="foot"><img class="mark" src="file://${SRC}favicon.svg" alt="">amitofa.com</div>
 </div>
 </html>`;
 

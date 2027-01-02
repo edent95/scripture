@@ -26,7 +26,7 @@ jobs:
           node-version: 22
       # 线上那一版的每页指纹:没变的页沿用旧 lastmod,变了的交 IndexNow。抓不到(第一次)就全站当新页。
       - name: Fetch the live page index
-        run: curl -fsS --retry 3 --retry-all-errors "https://scripture.eden-tan.com/page-index.json?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/prev-page-index.json" || echo "no previous page index"
+        run: curl -fsS --retry 3 --retry-all-errors "https://amitofa.com/page-index.json?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/prev-page-index.json" || echo "no previous page index"
       - run: npm ci --ignore-scripts
       # 合并进来的改动在 PR 里查过了；这里画面只查这一次推送动到的
       - run: npm test

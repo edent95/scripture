@@ -29,6 +29,7 @@ export const EMBLEMS = {
   'twenty-verses': ['hypo:10,3,4', 'epi:5,2,1.4', 6],
   'gateway-to-logic': ['rose:3,1', 'hypo:6,1,2', 7],
   bodhicaryavatara: ['epi:10,1,4', 'hypo:6,1,2.4', 6], // 全书十品;六度(布施到智慧)
+  vigrahavyavartani: ['rose:5,2', 'hypo:7,2,3', 7], // 一问一答:二十颂反驳、五十来颂回答
   buddhacarita: ['epi:14,3,6', 'hypo:7,2,3', 6],
   'metta-sutta': ['rose:5,1', 'epi:10,3,3', 6],
   'mangala-sutta': ['rose:9,2', 'hypo:9,2,2', 6],
@@ -39,6 +40,7 @@ export const EMBLEMS = {
   adittapariyaya: ['epi:6,5,4', 'hypo:12,1,3', 7], // 六根在燃烧
   'kalama-sutta': ['epi:10,3,3', 'hypo:4,1,2', 6], // 十条「不要因为」;四种安心
   sigalovada: ['hypo:6,1,3', 'epi:4,1,1.6', 6], // 六方;四种真朋友、四种假朋友
+  alagaddupama: ['epi:5,2,3', 'hypo:6,1,2', 6], // 五蕴「不是我的」;六个见解的立足处
   anapanasati: ['hypo:16,3,4', 'epi:4,1,2', 7], // 十六步;四组(身、受、心、法)
   satipatthana: ['rose:4,1', 'hypo:8,3,3', 7], // 四念处
   dhammapada: ['maurer:13,73', 'hypo:13,6,4', 6],

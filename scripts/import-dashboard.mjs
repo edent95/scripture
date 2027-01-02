@@ -41,6 +41,9 @@ const BOOKS = [
   // 入菩萨行论（2026-12-12 起，每日上新，分 5 晚做完 10 品）：寂天造；GRETIL 上 Mahoney 录入的梵文本，每品带章号 no；古译对照天息灾《菩提行经》（T1662，题龙树造，缺梵本第 2 品后半和第 3、4 品）。
   ['sa-bodhicarya', 'bodhicaryavatara', 'buddhism', '八世纪印度僧人寂天写给自己的修行诗：怎样生起「菩提心」，也就是为了让一切众生离苦而立志成佛的心愿，又怎样守住它、照着它过日子。全书十品 913 颂都已收：菩提心的好处、供养与忏悔、正式发愿、不松懈、守住自己的心、忍耐、精进、禅定（含「自他交换」）、智慧（讲「空」的一场辩论）、回向（把福德送给一切众生的一长串愿望）。',
     { orig: { name: 'GRETIL（Richard Mahoney 录入）', en: 'GRETIL (input by Richard Mahoney)', url: GRETIL, license: NC }, old: cbeta('T32n1662') }],
+  // 回诤论（2027-01-01，每日上新）：龙树回应对「一切皆空」的反驳；只收偈颂（底本 71 颂），古译对照 T1631 开头单列的偈颂 72 首。
+  ['sa-vigraha', 'vigrahavyavartani', 'buddhism', '有人问龙树：你说一切都空，那你这句话空不空？空的话，它凭什么否定别的；不空的话，你就自相矛盾。龙树用七十来首偈回答：我的话也是空的，但空的话照样能让人知道事情本来的样子，就像说「那里没有水」，并不是把水弄没了。',
+    { orig: { name: 'GRETIL（DSBC 录入，Vaidya 1960 校本的颂本）', en: 'GRETIL (DSBC transcription of the verses in Vaidya’s 1960 edition)', url: GRETIL, license: NC }, old: cbeta('T32n1631') }],
   ['sa-buddhacarita', 'buddhacarita', 'buddhism', '马鸣用宫廷长诗写佛陀的前半生：出生、宫中享乐、出城见老病死、夜里离家、访师苦行，直到菩提树下降魔、开始觉悟。梵文只存到这里。',
     { orig: { name: 'GRETIL（DSBC 录入，Johnston 1935 校本）', en: 'GRETIL (DSBC transcription of Johnston’s 1935 edition)', url: GRETIL, license: NC }, old: cbeta('T04n0192') }],
   ['pi-metta', 'metta-sutta', 'theravada', '十首偈：先说想求寂静的人该是什么样子——正直、知足、不贪恋，再教人像母亲护着独子那样，把善意毫无界限地给一切众生。',
@@ -67,6 +70,9 @@ const BOOKS = [
   // 善生经（2026-12-25，每日上新）：DN 31（巴利文经名 Siṅgālasutta）；古译对照《长阿含经》第 16 经《善生经》（SuttaCentral 列的平行经 DA 16）。
   ['pi-sigalovada', 'sigalovada', 'theravada', '一个年轻人照父亲的遗言，每天清早向东、南、西、北、下、上六个方向礼拜。佛告诉他，该礼拜的六方是六种人：父母、老师、妻子儿女、朋友、奴仆和雇工、修行人，并一组一组讲两边各该怎样对待对方。前面先讲四种不该做的事、六个让财产流失的口子、四种假朋友和四种真朋友，以及钱财怎样分成四份。',
     { orig: SC, old: cbeta('T01n0001（第 16 经）') }],
+  // 蛇喻经（2026-12-31，每日上新）：MN 22（巴利文经名 Alagaddūpamasutta）；古译对照《中阿含经》第 200 经《阿梨吒经》（SuttaCentral 列的平行经 MA 200）。
+  ['pi-alagaddupama', 'alagaddupama', 'theravada', '比丘阿梨吒认定佛说会障碍人的事其实不碍事，劝不回来。佛借这件事讲了两个比喻：学法像抓蛇，抓错了地方反被咬；法像筏子，是用来过河的，过了河就该放下，不是扛着走的。后半部讲人怎样把身体、感受、见解当成「我」和「我的」，看清它们不是，才不会焦虑不安；别人骂也好、敬也好，心都不动。',
+    { orig: SC, old: cbeta('T01n0026（第 200 经）') }],
   // 安般念经（2026-12-17，每日上新）：MN 118；古译没有整部对应的，按 SuttaCentral 列的平行经，用《杂阿含经》第 815 经（场景）、第 803 经（十六步）、第 810 经（四念处、七觉支）三部拼起来对照。
   ['pi-anapanasati', 'anapanasati', 'theravada', '佛在舍卫城过完雨季，对聚在一起的比丘们讲怎样留意自己的呼吸：十六步，四步一组，从知道呼吸是长是短，一直到看着一切在变、学会放下；再讲这样修怎样带出四念处、七觉支，最后得到看清真相的智慧和解脱。',
     { orig: SC, old: cbeta('T02n0099（第 815、803、810 经）') }],
@@ -92,7 +98,7 @@ const BOOKS = [
   ['lzh-xiaojing', 'xiaojing', 'chinese', '一千八百字，十八章，孔子给学生曾子讲孝：从爱惜身体、敬爱父母讲起，讲到五等人各自怎样尽孝、君王怎样用孝治理天下、父母不对时要不要劝，最后讲怎样送别父母。用今文本。',
     { orig: { name: '维基文库《今文孝經》', en: 'Chinese Wikisource, Classic of Filial Piety (New Text)', url: 'https://zh.wikisource.org/wiki/今文孝經', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 论语（2026-12-24 起，每日上新，分 10 晚，每晚 2 篇）：每篇带章号 no，一章一段；录文标异文的地方取它显示的字。朱熹等人的注不收。
-  ['lzh-lunyu', 'lunyu', 'chinese', '孔子和学生们说过的话，一段一段都很短：怎么学习，怎么待父母和朋友，说话怎么算数，治理国家的人为什么要先管好自己。全书二十篇，分批做，已收第一到第六篇。',
+  ['lzh-lunyu', 'lunyu', 'chinese', '孔子和学生们说过的话，一段一段都很短：怎么学习，怎么待父母和朋友，说话怎么算数，治理国家的人为什么要先管好自己。全书二十篇，分批做，已收第一到第十篇。',
     { orig: { name: '维基文库《論語》', en: 'Chinese Wikisource, The Analects', url: 'https://zh.wikisource.org/wiki/論語', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 庄子·内篇（2026-12-10 起，每日上新，分 4 晚）：郭象本，维基文库录文；每篇带章号 no（逍遥游 1、齐物论 2……），以后补外篇杂篇网址不变。郭象注、成玄英疏不收。
   ['lzh-zhuangzi', 'zhuangzi', 'chinese', '庄子用寓言讲人怎样活得自在：大鹏和笑它的小鸟、没用的大树、庄周梦蝶、刀用十九年不钝的厨子、对着死亡说笑的朋友；对和错、大和小、有用和没用，换个角度就翻过来。照郭象本，内篇七篇全。',

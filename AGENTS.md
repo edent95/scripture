@@ -1,6 +1,6 @@
-# AGENTS.md — scripture.eden-tan.com
+# AGENTS.md — amitofa.com
 
-经书白话直译站（2026-11-25 起站名不带「梵文」）：每段原文（梵文、巴利文、文言、希腊文、阿拉伯文）直译成白话，对照古代汉译，附原文。Eden（eden-tan.com）的子域，独立仓库、独立部署（GitHub Pages）。默认用中文回复。
+经书白话直译站（2026-11-25 起站名不带「梵文」）：每段原文（梵文、巴利文、文言、希腊文、阿拉伯文）直译成白话，对照古代汉译，附原文。独立域名 amitofa.com（2027-01-01 从 Eden 的子域 scripture.eden-tan.com 搬过来；旧域名由仓库 edent95/scripture-old-domain 放跳转页，每个旧网址 canonical 指到新网址并把本机阅读进度用 `#moved=` 带过来，`src/app.js` 开头那段负责收），独立仓库、独立部署（GitHub Pages）。默认用中文回复。
 
 **目的（用户 2026-11-25 定）：让现代人看得懂以前的经书。** 译文、导读、版面，拿不准怎么做时都问这一句；细则在 `docs/baihua-guideline.md`。
 

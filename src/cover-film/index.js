@@ -18,6 +18,7 @@ export const COVERS = {
   'twenty-verses': { zh: '梦里也有山有水，都是心在显现', en: 'Dreams have mountains too: it is all the mind showing' },
   'gateway-to-logic': { zh: '看见烟，就推得出那里有火', en: 'See smoke, and reason your way to fire' },
   bodhicaryavatara: { zh: '愿我是船，是桥，带大家过河', en: 'May I be a boat, a bridge, for all who would cross' },
+  vigrahavyavartani: { zh: '说「那里没有水」，只是让人知道', en: 'To say “there is no water there” only lets you know' },
   buddhacarita: { zh: '王子半夜出城，走到树下才醒来', en: 'A prince leaves by night, and wakes beneath a tree' },
   // theravada
   'metta-sutta': { zh: '像母亲护着独子那样，善待每个生命', en: 'Care for all beings as a mother guards her only child' },
@@ -31,6 +32,7 @@ export const COVERS = {
   satipatthana: { zh: '身体、感受、心，一样一样看清楚', en: 'Body, feelings, mind: watch each one clearly' },
   'kalama-sutta': { zh: '别因为谁说了就信，自己试过才算', en: 'Do not believe because someone said so: see for yourself' },
   sigalovada: { zh: '礼拜六方，就是照应好身边六种人', en: 'To honour the six directions, look after the six kinds of people around you' },
+  alagaddupama: { zh: '法像筏子，过了河就放下', en: 'The teaching is a raft: cross over, then put it down' },
   dhammapada: { zh: '给自己造一座岛，洪水也淹不掉', en: 'Make yourself an island no flood can cover' },
   // hinduism
   'bhagavad-gita': { zh: '尽你的本分去做，不执着结果', en: 'Do what is yours to do, and let go of the result' },

@@ -22,7 +22,7 @@ import { NOVEL_CHAPTERS, novelMovedPage } from './novel.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ?? join(ROOT, 'dist');
-const SITE = (process.env.SITE_URL ?? 'https://scripture.eden-tan.com').replace(/\/$/, '');
+const SITE = (process.env.SITE_URL ?? 'https://amitofa.com').replace(/\/$/, '');
 const HOST = new URL(SITE).host;
 const MAIN_SITE = 'https://eden-tan.com';
 const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
@@ -61,7 +61,7 @@ const T = {
     siteSub: '',
     home: '首页',
     sitemap: '网站地图',
-    footer: '梵文、巴利文、文言原文与古代汉译（玄奘、鸠摩罗什、真谛、维祇难等）都是公有领域；古兰经的阿拉伯文原文取自 Tanzil 项目（tanzil.net，CC BY 3.0），逐字照录、没有改动；圣经的希腊文原文取自 SBL Greek New Testament（sblgnt.com，CC BY 4.0），只去掉校勘符号，对照的和合本（1919 年）是公有领域；白话直译、英译、古译今译与注释是本站整理，以 CC BY 4.0 授权：注明出处（Eden Tan · scripture.eden-tan.com）即可自由使用、转载、改编。',
+    footer: '梵文、巴利文、文言原文与古代汉译（玄奘、鸠摩罗什、真谛、维祇难等）都是公有领域；古兰经的阿拉伯文原文取自 Tanzil 项目（tanzil.net，CC BY 3.0），逐字照录、没有改动；圣经的希腊文原文取自 SBL Greek New Testament（sblgnt.com，CC BY 4.0），只去掉校勘符号，对照的和合本（1919 年）是公有领域；白话直译、英译、古译今译与注释是本站整理，以 CC BY 4.0 授权：注明出处（Eden Tan · amitofa.com）即可自由使用、转载、改编。',
     notFound: '找不到这一页',
     backHome: '回到首页',
     cols: '显示哪几栏',
@@ -126,7 +126,7 @@ const T = {
     siteSub: '',
     home: 'Home',
     sitemap: 'Sitemap',
-    footer: 'The Sanskrit, Pali and Classical Chinese texts and the classical Chinese translations (Xuanzang, Kumarajiva, Paramartha, Zhi Qian and others) are in the public domain. The Arabic text of the Quran is the Tanzil Project’s (tanzil.net, CC BY 3.0), reproduced verbatim. The Greek text of the Bible is the SBL Greek New Testament (sblgnt.com, CC BY 4.0) with its text-critical sigla removed. The English and plain-Chinese translations and all notes are this site’s own work, licensed under CC BY 4.0: free to use, share and adapt with credit to Eden Tan · scripture.eden-tan.com.',
+    footer: 'The Sanskrit, Pali and Classical Chinese texts and the classical Chinese translations (Xuanzang, Kumarajiva, Paramartha, Zhi Qian and others) are in the public domain. The Arabic text of the Quran is the Tanzil Project’s (tanzil.net, CC BY 3.0), reproduced verbatim. The Greek text of the Bible is the SBL Greek New Testament (sblgnt.com, CC BY 4.0) with its text-critical sigla removed. The English and plain-Chinese translations and all notes are this site’s own work, licensed under CC BY 4.0: free to use, share and adapt with credit to Eden Tan · amitofa.com.',
     notFound: 'Page not found',
     backHome: 'Back to home',
     cols: 'Columns to show',
@@ -239,6 +239,7 @@ const EN_SEARCH_NAME = {
   'rhinoceros-sutta': 'Rhinoceros Sutra',
   'kalama-sutta': 'Kalama Sutta',
   sigalovada: 'Sigalovada Sutta',
+  alagaddupama: 'Alagaddupama Sutta (Simile of the Snake and the Raft)',
   anapanasati: 'Anapanasati Sutta (Mindfulness of Breathing)',
   satipatthana: 'Mahasatipatthana Sutta',
   dhammacakka: 'Dhammacakkappavattana Sutta',
@@ -253,6 +254,7 @@ const EN_SEARCH_NAME = {
   'twenty-verses': 'Vimshatika (Twenty Verses)',
   'gateway-to-logic': 'Nyayapravesha',
   bodhicaryavatara: 'Bodhicaryavatara (The Way of the Bodhisattva)',
+  vigrahavyavartani: 'Vigrahavyavartani (Dispeller of Disputes)',
   upanishads: 'Isha, Mandukya and Katha Upanishads',
   'tao-te-ching': 'Tao Te Ching (Dao De Jing)',
   daxue: 'The Great Learning',
@@ -349,6 +351,70 @@ export function chapterTitle(b, i, lang) {
   if (SEARCH_ORDER_TITLE.has(b.slug)) return `${b.title} ${name.replace(/\s*·\s*/, ' ')} 原文与白话翻译`;
   const head = `${name} · ${b.title}`;
   return fit60([`${head} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang, ch)}`, `${head} ${orig(b, 'zh')}原文 · 白话直译`, head]);
+}
+// 整部书的页（目录页、单章书）的 title：只有超过 60 宽才逐级缩短，先去原文转写，再去括号里的别名，最后才缩「with plain English translation」。
+export function bookTitle(b, lang) {
+  if (lang === 'en') {
+    if (!isSingle(b) && FULL_TEXT_INDEX.has(b.slug)) return `${enSearchName(b)}: Full Text in ${orig(b, 'en')} & Plain English (${realChapters(b)} Chapters)`;
+    const name = enSearchName(b);
+    const short = name.replace(/\s*\([^)]*\)/g, '');
+    const o = orig(b, 'en');
+    return fit60([
+      `${name} (${saName(b, lang)}): ${o} with plain English translation`,
+      `${name}: ${o} with plain English translation`,
+      `${short}: ${o} with plain English translation`,
+      `${short}: ${o} & Plain English`,
+      `${short} in Plain English`,
+      short,
+    ]);
+  }
+  const head = `${b.title} ${orig(b, 'zh')}原文`;
+  const label = compareLabel(b, lang, isSingle(b) ? b.chapters[0] : undefined);
+  return fit60([
+    ...(isSingle(b) ? [] : [`${b.title} ${orig(b, 'zh')}原文 · 白话直译 · ${label} | ${b.sanskrit}`]),
+    `${head} · 白话直译 · ${label}`,
+    `${head} · 白话直译`,
+    head,
+  ]);
+}
+// 截到 room 宽以内（汉字算 2）：能停在句末就停在句末，不然停在分句或词边界加省略号。
+export function clipWidth(s, room) {
+  if (titleWidth(s) <= room) return s;
+  let cut = '';
+  let w = 0;
+  for (const c of s) {
+    w += titleWidth(c);
+    if (w > room - 2) break;
+    cut += c;
+  }
+  const sentence = cut.match(/^[\s\S]*(?:[。！？]|[.!?](?=\s))/)?.[0];
+  if (sentence && titleWidth(sentence) >= room * 0.7) return sentence;
+  const clause = cut.match(/^[\s\S]*(?=[，；：、]|[,;:]\s)/)?.[0];
+  const stop = clause && titleWidth(clause) >= room * 0.75 ? clause : /[A-Za-z]$/.test(cut) ? cut.replace(/\s+\S*$/, '') : cut;
+  const end = stop.replace(/[\s,;:，；：、]+$/, '');
+  return /[.!?。！？]$/.test(end) ? end : `${end}…`;
+}
+// 简介自己已经写了「共 N 章」的去掉，后面会补。
+// 希伯来圣经每一卷的简介都先说「这部圣经是犹太教的经书，也是基督教的旧约」。搜索结果里放不下时先去掉这一句（页面上照旧有），把位置留给这一卷讲什么。
+const shortSummary = (s) =>
+  s
+    .replace(/\s*(?:共 \d+ 章。|\d+ chapters\.)$/, '')
+    .replace(/, which is both the Jewish scriptures and the Christian Old Testament/, '')
+    .replace(/（犹太教的经书，也是基督教的旧约）|，这部圣经是犹太教的经书，也是基督教的旧约/, '');
+// 目录页的 description：先说这部书讲什么，最后一句写几章、什么原文。简介太长只截简介，最后一句永远在。
+export function bookDescription(b, lang) {
+  const n = b.chapters.length;
+  if (lang === 'en') {
+    if (FULL_TEXT_INDEX.has(b.slug)) return clipWidth(`The complete ${enSearchName(b)}, all ${realChapters(b)} chapters in ${orig(b, 'en')} and plain English, passage by passage. ${b.en.summary}`, 160);
+    const full = `${b.en.summary} ${n} chapters, each passage with ${scriptNote(b, 'en')}.`;
+    if (titleWidth(full) <= 160) return full;
+    const tail = ` ${n} ${n === 1 ? 'chapter' : 'chapters'}, ${orig(b, 'en')} and plain English.`;
+    return clipWidth(shortSummary(b.en.summary), 160 - titleWidth(tail)) + tail;
+  }
+  const full = `${b.summary} 共 ${n} 章，每段${scriptNote(b, 'zh')}。`;
+  if (titleWidth(full) <= 160) return full;
+  const tail = `共 ${n} 章，每段附${orig(b, 'zh')}原文。`;
+  return clipWidth(shortSummary(b.summary), 160 - titleWidth(tail)) + tail;
 }
 // 目录页英文 title：整部都收齐了的书写「Full Text … (N Chapters)」，专门接「<经名>」这类泛查询（章数不算开经）。
 // 只收完整的书：古兰经、圣经各卷是分批做的，写 Full Text 不实。以后别的经出现同样的分散再加进来。
@@ -765,18 +831,8 @@ ${bookBanner(b, lang, { heading: title(b, lang), sub: summary(b, lang), meta: `$
     path: bookPath(b, lang),
     alt: bookAlt(b),
     exact: hasEn(b),
-    title:
-      lang === 'en'
-        ? FULL_TEXT_INDEX.has(b.slug)
-          ? `${enSearchName(b)}: Full Text in ${orig(b, 'en')} & Plain English (${realChapters(b)} Chapters)`
-          : `${enSearchName(b)} (${saName(b, lang)}): ${orig(b, 'en')} with plain English translation`
-        : `${b.title} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang)} | ${b.sanskrit}`,
-    description:
-      lang === 'en'
-        ? FULL_TEXT_INDEX.has(b.slug)
-          ? `The complete ${enSearchName(b)}, all ${realChapters(b)} chapters in ${orig(b, 'en')} and plain English, passage by passage. ${b.en.summary}`
-          : `${b.en.summary} ${b.chapters.length} chapters, each passage with ${scriptNote(b, 'en')}.`
-        : `${b.summary} 共 ${b.chapters.length} 章，每段${scriptNote(b, 'zh')}。`,
+    title: bookTitle(b, lang),
+    description: bookDescription(b, lang),
     body,
     jsonLd: {
       '@context': 'https://schema.org',
@@ -883,7 +939,8 @@ export function chapterDescription(b, i, lang) {
   const old = b.oldTranslator ? `，对照${b.oldTranslator}译本` : '';
   const lead = isHan(b) ? `${name}文言原文逐段译成白话，共 ${n} 段。` : `${name}${orig(b, 'zh')}原文逐段直译成白话${old}，共 ${n} 段，附${ownScript(b) ? '' : '天城体与'}罗马转写。`;
   const tail = single ? b.summary : (ch.intro ?? `开头：${ch.verses[0].zh}`);
-  return clip(lead + tail, 140);
+  // 单章书整部就这一页，按显示宽度截；多章书的章节页照旧（道德经正在试标题，这段时间不动它们）
+  return single ? clipWidth(lead + tail, 160) : clip(lead + tail, 140);
 }
 
 // 边读边看（用户 2026-12-22 定，古兰经）：translations/film/<slug>.json = { 章号: [[从第几节开始, 母题], …] }，母题在 src/panel-film/，并排两个写 a+b。
@@ -1170,11 +1227,7 @@ ${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wh
     exact: hasEn(b),
     bodyData: ` data-book="${b.slug}" data-ch="${chNo(b, i) - 1}" data-verses="${ch.verses.length}"`,
     canonical: isOpening(b, i) ? bookPath(b, lang) : undefined,
-    title: single
-      ? lang === 'en'
-        ? `${enSearchName(b)} (${saName(b, lang)}): ${orig(b, 'en')} with plain English translation`
-        : `${heading} ${orig(b, 'zh')}原文 · 白话直译 · ${compareLabel(b, lang, ch)}`
-      : chapterTitle(b, i, lang),
+    title: single ? bookTitle(b, lang) : chapterTitle(b, i, lang),
     description: chapterDescription(b, i, lang),
     body,
     jsonLd: {

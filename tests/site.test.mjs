@@ -23,7 +23,7 @@ const { iastToDeva } = await import('../scripts/iast-to-deva.mjs');
 
 test('梵文、巴利文、文言、希腊文、阿拉伯文书架三十二部全部通过校验', () => {
   const books = loadBooks();
-  assert.equal(books.length, 87);
+  assert.equal(books.length, 89);
 });
 
 test('罗马转写转天城体：复合词连字符不断开、词间保留半音符、句读转成 । ॥', () => {
@@ -130,15 +130,15 @@ test('构建出每一章的页面、sitemap、CNAME，站内链接都指向存�
   for (const p of paths) assert.ok(existsSync(join(OUT, p, 'index.html')), `缺 ${p}`);
   const sitemap = readFileSync(join(OUT, 'sitemap.xml'), 'utf8');
   for (const p of paths) {
-    const self = readFileSync(join(OUT, p, 'index.html'), 'utf8').includes(`<link rel="canonical" href="https://scripture.eden-tan.com${p}">`);
+    const self = readFileSync(join(OUT, p, 'index.html'), 'utf8').includes(`<link rel="canonical" href="https://amitofa.com${p}">`);
     // canonical 指向别页的（开经）不进 sitemap，其余每页都要在
-    assert.equal(sitemap.includes(`https://scripture.eden-tan.com${p}</loc>`), self, `${p} 的 sitemap 收录与 canonical 对不上`);
+    assert.equal(sitemap.includes(`https://amitofa.com${p}</loc>`), self, `${p} 的 sitemap 收录与 canonical 对不上`);
   }
-  assert.equal(readFileSync(join(OUT, 'CNAME'), 'utf8').trim(), 'scripture.eden-tan.com');
+  assert.equal(readFileSync(join(OUT, 'CNAME'), 'utf8').trim(), 'amitofa.com');
 
   for (const p of paths) {
     const html = readFileSync(join(OUT, p, 'index.html'), 'utf8');
-    assert.match(html, /<link rel="canonical" href="https:\/\/scripture\.eden-tan\.com/);
+    assert.match(html, /<link rel="canonical" href="https:\/\/amitofa\.com/);
     for (const [, href] of html.matchAll(/href="(\/[^"#]*)"/g)) {
       const target = href.endsWith('/') ? join(OUT, href, 'index.html') : join(OUT, href);
       assert.ok(existsSync(target), `${p} 的链接 ${href} 断了`);
@@ -424,7 +424,7 @@ test('SEO：每个经文页的 description 各不相同、不是直接截经文�
   const heart = loadBooks().find((b) => b.slug === 'heart-sutra');
   assert.equal(enSearchName(heart), 'Heart Sutra');
   const html = readFileSync(join(OUT, 'en', 'heart-sutra', 'index.html'), 'utf8');
-  assert.match(html, /<title>Heart Sutra \(/);
+  assert.match(html, /<title>Heart Sutra: Sanskrit with plain English translation</, '通行名开头；转写放不下 60 宽时先去掉');
 });
 
 // 面板 SEO 审计按中文 1 字 = 2 宽来量 title / description,这里用同一把尺
@@ -446,7 +446,7 @@ test('SEO：每页都有绝对网址的 og:image(文件在产物里、1200×630)
     const html = readFileSync(file, 'utf8');
     const img = html.match(/<meta property="og:image" content="([^"]+)">/)?.[1];
     assert.ok(img, `${p} 缺 og:image`);
-    assert.match(img, /^https:\/\/scripture\.eden-tan\.com\/og-(zh|en)\.jpg$/, `${p} 的 og:image 不是绝对网址`);
+    assert.match(img, /^https:\/\/amitofa\.com\/og-(zh|en)\.jpg$/, `${p} 的 og:image 不是绝对网址`);
     assert.equal(img.endsWith('og-en.jpg'), p.startsWith('/en/'), `${p} 用错了语言的分享图`);
     assert.ok(html.includes('<meta property="og:image:width" content="1200">') && html.includes('<meta property="og:image:height" content="630">'), `${p} 缺 og:image 尺寸`);
     assert.match(html, /<meta property="og:image:alt" content="[^"]+">/, `${p} 缺 og:image:alt`);
@@ -526,6 +526,29 @@ test('字体：全站只引 MiSans（转写另用 Inter），样式里没有别�
   assert.ok(!/JetBrains Mono'|Songti|Noto Serif/.test(css.replace(/\/\*[\s\S]*?\*\//g, '')), '样式里不该有 MiSans 以外的字体家族（转写用的 Inter 除外）');
 });
 
+test('SEO：每部书的目录页 / 单章书页 title 宽 ≤60、description 宽 110–160，各不相同，说得出章数或段数', () => {
+  build();
+  const un = (s) => s.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+  const titles = new Set();
+  const descs = new Set();
+  for (const b of loadBooks()) {
+    for (const lang of b.en ? ['zh', 'en'] : ['zh']) {
+      const p = bookPath(b, lang);
+      const page = readFileSync(join(OUT, p, 'index.html'), 'utf8');
+      const t = un(page.match(/<title>([^<]+)<\/title>/)[1]);
+      const d = un(page.match(/<meta name="description" content="([^"]+)">/)[1]);
+      // 维摩诘经英文目录页的「Full Text … (12 Chapters)」是 2026-12-03 定的写法，保留
+      if (p !== '/en/vimalakirti-sutra/') assert.ok(titleWidth(t) <= 60, `${p} title 宽 ${titleWidth(t)}：${t}`);
+      assert.ok(titleWidth(d) >= 110 && titleWidth(d) <= 160, `${p} description 宽 ${titleWidth(d)}：${d}`);
+      assert.ok(!titles.has(t) && !descs.has(d), `${p} title 或 description 重复`);
+      titles.add(t);
+      descs.add(d);
+      if (lang === 'zh') assert.ok(t.startsWith(b.title), `${p} title 不是书名开头：${t}`);
+      if (!isSingle(b) && p !== '/en/vimalakirti-sutra/') assert.match(d, lang === 'en' ? /\d+ chapters?, / : /共 \d+ 章，/, `${p} 没写几章：${d}`);
+    }
+  }
+});
+
 test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 章名大经名小、顶部回目录；开经 canonical 指向目录页', () => {
   build();
   const html = (p) => readFileSync(join(OUT, p, 'index.html'), 'utf8');
@@ -548,7 +571,7 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
         }
         assert.ok(html(p).includes(`<p class="whole-book"><a href="${bookPath(b, lang)}">`), `${p} 缺回目录链接`);
         const canon = isOpening(b, i) ? bookPath(b, lang) : p;
-        assert.ok(html(p).includes(`<link rel="canonical" href="https://scripture.eden-tan.com${canon}">`), `${p} canonical 应指 ${canon}`);
+        assert.ok(html(p).includes(`<link rel="canonical" href="https://amitofa.com${canon}">`), `${p} canonical 应指 ${canon}`);
         if (isOpening(b, i)) assert.doesNotMatch(html(p), /hreflang="x-default"/, `${p} canonical 指别页时不写 hreflang`);
       });
     }
@@ -561,8 +584,8 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
   // 目录页 description 开头就说「这是整部经的入口」，章数与 title 一致（不算开经）
   assert.match(html('/en/vimalakirti-sutra/'), /<meta name="description" content="The complete Vimalakirti Sutra, all 12 chapters in Sanskrit and plain English, passage by passage\. /);
   assert.match(html('/en/vimalakirti-sutra/2/'), /<h1>Chapter 1 · Purifying the Buddha-Field<span>The Vimalakirti Sutra<\/span><\/h1>/);
-  assert.ok(html('/en/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://scripture.eden-tan.com/en/vimalakirti-sutra/">'));
-  assert.ok(html('/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://scripture.eden-tan.com/vimalakirti-sutra/">'));
+  assert.ok(html('/en/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://amitofa.com/en/vimalakirti-sutra/">'));
+  assert.ok(html('/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://amitofa.com/vimalakirti-sutra/">'));
   assert.doesNotMatch(readFileSync(join(OUT, 'sitemap.xml'), 'utf8'), /vimalakirti-sutra\/1\/</);
 });
 
