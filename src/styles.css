@@ -1141,3 +1141,11 @@ body[data-lang='zh'].hide-zh .col.sa, body[data-lang='en'].hide-en .col.sa { --o
   .col-toggle .retell-toggle::before { display: none; }
   .book-banner .whole-book { margin-top: 10px; }
 }
+
+/* 古译 / 和合本那一栏的外框（2027-01-02 用户：「和合本的 outline 设计过」）：
+   原来是灰底圆角卡 + 左边一条金色竖线 + 加粗的字，比上面的白话还抢眼。改成一圈金色细线的框，
+   译者名像题签一样压在上边线上（底色挡住那一小段线）；不填底色、不加粗，眼睛先落在白话上。 */
+.book-page .col.old { position: relative; padding: 18px 20px 16px; border: 1px solid color-mix(in srgb, var(--cover-foil) 50%, var(--line)); border-radius: var(--radius-sm); background: none; }
+.book-page .col.old .old-text { font-weight: 500; }
+.book-page .col.old .who { position: absolute; top: 0; left: 14px; translate: 0 -50%; margin: 0; padding: 0 8px; border-radius: 0; background: var(--paper); color: var(--muted); line-height: 1.4; vertical-align: 0; }
+.book-page .col + .col.old { margin-top: 26px; }
