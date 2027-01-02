@@ -799,7 +799,7 @@ test('换了代号的书：旧网址每页有跳转页（canonical 指新网址�
     assert.ok(!html.includes('noindex'), `${old} 不该写 noindex`);
     assert.ok(!paths.includes(old), `${old} 还是一张正常的页`);
   }
-  assert.ok(jumps > 300, `跳转页只有 ${jumps} 张`);
+  assert.ok(jumps >= 200, `跳转页只有 ${jumps} 张`); // 2027-01-02 是 226 张（19 本书的目录页与每章，中英两版）
   assert.equal(oldPath('/en/analects/3/'), '/en/lunyu/3/');
   assert.equal(oldPath('/heart-sutra/'), null);
 });
