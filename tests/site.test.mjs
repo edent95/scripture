@@ -583,7 +583,7 @@ test('章节页与目录页分开意图：章名在前的 title 宽 ≤60、H1 �
   assert.equal(titleOf('/en/vimalakirti-sutra/'), 'Vimalakirti Sutra: Full Text in Sanskrit & Plain English (12 Chapters)');
   // 目录页 description 开头就说「这是整部经的入口」，章数与 title 一致（不算开经）
   assert.match(html('/en/vimalakirti-sutra/'), /<meta name="description" content="The complete Vimalakirti Sutra, all 12 chapters in Sanskrit and plain English, passage by passage\. /);
-  assert.match(html('/en/vimalakirti-sutra/2/'), /<h1>Chapter 1 · Purifying the Buddha-Field<span>The Vimalakirti Sutra<\/span><\/h1>/);
+  assert.match(html('/en/vimalakirti-sutra/2/'), /<h1><small>Chapter 1<i> · <\/i><\/small>Purifying the Buddha-Field<span>The Vimalakirti Sutra<\/span><\/h1>/);
   assert.ok(html('/en/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://amitofa.com/en/vimalakirti-sutra/">'));
   assert.ok(html('/vimalakirti-sutra/1/').includes('<link rel="canonical" href="https://amitofa.com/vimalakirti-sutra/">'));
   assert.doesNotMatch(readFileSync(join(OUT, 'sitemap.xml'), 'utf8'), /vimalakirti-sutra\/1\/</);
