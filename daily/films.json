@@ -8,9 +8,9 @@
   "parallel": 4,
   "skip": ["quran"],
   "first": [
-    "heart-sutra", "tao-te-ching/1", "tao-te-ching/8", "metta-sutta", "adittapariyaya", "kalama-sutta", "genesis/1",
-    "tao-te-ching/2", "1corinthians/13", "zhuangzi/2", "zhuangzi/1", "dhammapada/1", "xiaojing/1", "zhongyong/1", "luke/15",
-    "mangala-sutta", "dhammacakka", "anattalakkhana", "daxue", "exodus/3", "1samuel/17", "daniel/6", "genesis/6", "genesis/7", "genesis/8",
-    "ratana-sutta", "diamond-sutra", "tao-te-ching", "xiaojing"
+    "heart-sutra", "tao-te-ching/1", "tao-te-ching/8", "metta-sutta", "fire-sermon", "kalama-sutta", "genesis/1",
+    "tao-te-ching/2", "1corinthians/13", "zhuangzi/2", "zhuangzi/1", "dhammapada/1", "classic-of-filial-piety/1", "doctrine-of-the-mean/1", "luke/15",
+    "mangala-sutta", "dhammacakkappavattana-sutta", "anattalakkhana-sutta", "great-learning", "exodus/3", "1samuel/17", "daniel/6", "genesis/6", "genesis/7", "genesis/8",
+    "ratana-sutta", "diamond-sutra", "tao-te-ching", "classic-of-filial-piety"
   ]
 }

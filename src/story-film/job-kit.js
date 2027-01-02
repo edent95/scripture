@@ -2,7 +2,7 @@
 // 谁是哪种光（全书一致）：约伯 = 金；以利法 = 橙；比勒达 = 青；琐法 = 淡紫；以利户 = 淡绿、小一点；上帝 = 上面来的暖白光，没有轮廓，不画来源；
 // 别的人 = 蓝白；恶人与害人的 = 红；死人与阴间 = 只剩一圈暗的光。撒旦在这几章不出场，不画。
 import { GOLD, LAMP, PALE, R, L, TAU, cl, lerp, seeded } from './kit.js';
-import { props } from './lunyu-kit.js';
+import { props } from './analects-kit.js';
 
 export const ELIPHAZ = '244,164,96', BILDAD = '112,214,206', ZOPHAR = '196,164,236', ELIHU = '164,226,150', HOLY = '255,246,222', RED = '226,104,80', ASH = '150,150,164';
 export const FRIENDS = [ELIPHAZ, BILDAD, ZOPHAR];

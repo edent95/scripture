@@ -4,7 +4,7 @@
 // ・一句话、一声喊 = 从光那里一道道往外走的弧线。实的弧线 = 实在的声音，虚线的弧 = 没有自性的话。
 // ・依着别的才有 = 一串小金点。灯 = 认识的手段，罐子 = 被认识的对象（第 34 颂起经文自己拿火和罐子作比）。
 // ・变出来的假人 = 虚线的圈，里面只有一点很淡的光。黑暗 = 一团带排线的黑。
-import { ANS, GOLD, L, LAMP, OCHRE, PALE, PINK, R, RED, RND, WATER, cl, lerp, mula, starts, makeFilm } from './middle-way-verses-1.js';
+import { ANS, GOLD, L, LAMP, OCHRE, PALE, PINK, R, RED, RND, WATER, cl, lerp, mula, starts, makeFilm } from './mulamadhyamakakarika-1.js';
 
 export const BEATS = [
   { at: '就没有力量否定自性', set: 'claim', dur: 7, p: {} },

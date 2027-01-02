@@ -12,7 +12,7 @@
 1. 仓库的 `AGENTS.md`：结构、各种原文（`sa` 梵文、`pi` 巴利文、`lzh` 文言）怎么加书、多语言规则、字体、日志。
 2. `docs/baihua-guideline.md`：白话准则。口径是**一个今天的普通人，读一遍，说得出这一段在讲什么**。
 3. `plain-classics` 技能里的 `references/guideline.md`（`~/.claude/skills/plain-classics/`）。
-4. 同一种原文已经收过的一部书，当样板对照着做（文言看 `tao-te-ching`，巴利文看 `metta-sutta` / `satipatthana`，梵文看 `heart-sutra` / `middle-way-verses`）：面板书库 `~/Developer/Project/personal-dashboard/client/public/books/local/` 里的 `<id>.json`、本仓库 `content/` 和 `translations/en/` 里对应的文件。
+4. 同一种原文已经收过的一部书，当样板对照着做（文言看 `tao-te-ching`，巴利文看 `metta-sutta` / `satipatthana-sutta`，梵文看 `heart-sutra` / `mulamadhyamakakarika`）：面板书库 `~/Developer/Project/personal-dashboard/client/public/books/local/` 里的 `<id>.json`、本仓库 `content/` 和 `translations/en/` 里对应的文件。
 5. `grep -rn "<书名或原文语言>" logs/entries/` 看以前踩过的坑。
 
 ## 要交的东西（一份 = 下面「今晚这一份」的 part，不多做也不少做）

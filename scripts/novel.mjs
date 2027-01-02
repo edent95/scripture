@@ -44,7 +44,7 @@ const GITA = {
   book: { zh: '《薄伽梵歌》', en: 'the Bhagavad Gita' },
 };
 const NOT_SELF = {
-  slug: 'anattalakkhana', parts: [0],
+  slug: 'anattalakkhana-sutta', parts: [0],
   verse: { zh: (n) => `无我相经 第 ${n} 节`, en: (n) => `The Characteristic of Not-Self, verse ${n}` },
   book: { zh: '《无我相经》', en: 'The Characteristic of Not-Self' },
 };

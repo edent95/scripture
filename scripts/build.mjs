@@ -19,6 +19,7 @@ import { brandPage } from './brand.mjs';
 import { hasNames, namesHtml } from './names.mjs';
 
 import { NOVEL_CHAPTERS, novelMovedPage } from './novel.mjs';
+import { oldPath, renamedPage } from './renamed.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = process.env.OUT_DIR ?? join(ROOT, 'dist');
@@ -32,22 +33,22 @@ const OG_H = 630;
 
 // 还没有英译的书：英文首页上的书名与一句简介
 const EN_PENDING = {
-  'larger-sukhavati': ['The Larger Sukhavati Sutra', 'How the monk Dharmakara made his great vows, became the Buddha Amitabha, and built the Land of Bliss: the origin story of Pure Land faith.'],
+  'infinite-life-sutra': ['The Larger Sukhavati Sutra', 'How the monk Dharmakara made his great vows, became the Buddha Amitabha, and built the Land of Bliss: the origin story of Pure Land faith.'],
   'lotus-sutra': ['The Lotus Sutra', 'The Buddha says the different paths he taught before were skillful means fitted to each listener; in the end there is only one path, and everyone can become a buddha.'],
   'vimalakirti-sutra': ['The Vimalakirti Sutra', 'The layman Vimalakirti is "ill". None of the Buddha’s great disciples dare visit him, since he has out-argued each of them; Manjushri goes, and the two talk about non-duality.'],
   'lankavatara-sutra': ['The Lankavatara Sutra', 'On Mount Lanka the Buddha teaches the bodhisattva Mahamati that the world we see is the mind showing itself. Early Chan used it to confirm awakening.'],
   'great-compassion-mantra': ['The Great Compassion Mantra', 'The Avalokiteshvara mantra Chinese Buddhists chant most, explained line by line from the Sanskrit: homage to the Three Jewels, a call to the "blue-throated" lord, and a string of blessings.'],
-  'medicine-buddha': ['The Medicine Buddha Sutra', 'The Buddha of the eastern Lapis Lazuli land and his twelve vows: to heal the sick, feed the hungry and clothe the cold.'],
-  bhadracari: ['The Vow of Good Conduct', 'The sixty-two verses that close the Avatamsaka: homage, offering, confession, rejoicing, and the vow to keep the "good conduct" life after life.'],
-  'middle-way-verses': ['Verses on the Middle Way', 'Nagarjuna questions causes, motion, self, time and nirvana one by one and finds nothing with a fixed nature of its own: what arises from conditions is empty, and that is the middle way.'],
-  'thirty-verses': ['Thirty Verses on Consciousness Only', 'Vasubandhu in thirty verses: the "self" and the "world" are what consciousness itself projects, from the store-consciousness to the final turning around.'],
-  'twenty-verses': ['Twenty Verses on Consciousness Only', 'Vasubandhu answers the objections to "only consciousness, no outer objects": dreams, hungry ghosts, hells, atoms, killing and reading other minds.'],
-  'gateway-to-logic': ['A Gateway to Logic', 'A handbook of debate: how to state a thesis, give a reason and an example, which arguments only look valid, and the two ways of knowing, perception and inference.'],
+  'medicine-buddha-sutra': ['The Medicine Buddha Sutra', 'The Buddha of the eastern Lapis Lazuli land and his twelve vows: to heal the sick, feed the hungry and clothe the cold.'],
+  'samantabhadra-vows': ['The Vow of Good Conduct', 'The sixty-two verses that close the Avatamsaka: homage, offering, confession, rejoicing, and the vow to keep the "good conduct" life after life.'],
+  'mulamadhyamakakarika': ['Verses on the Middle Way', 'Nagarjuna questions causes, motion, self, time and nirvana one by one and finds nothing with a fixed nature of its own: what arises from conditions is empty, and that is the middle way.'],
+  'trimsika': ['Thirty Verses on Consciousness Only', 'Vasubandhu in thirty verses: the "self" and the "world" are what consciousness itself projects, from the store-consciousness to the final turning around.'],
+  'vimsatika': ['Twenty Verses on Consciousness Only', 'Vasubandhu answers the objections to "only consciousness, no outer objects": dreams, hungry ghosts, hells, atoms, killing and reading other minds.'],
+  'nyayapravesa': ['A Gateway to Logic', 'A handbook of debate: how to state a thesis, give a reason and an example, which arguments only look valid, and the two ways of knowing, perception and inference.'],
   buddhacarita: ['The Life of the Buddha', 'Ashvaghosha’s court epic of the Buddha’s early life, from his birth to his victory over Mara under the bodhi tree. The Sanskrit survives only this far.'],
   'metta-sutta': ['The Discourse on Loving-kindness', 'Ten verses: what someone seeking peace should be like, and how to give goodwill without limit to every being, as a mother guards her only child.'],
   'mangala-sutta': ['The Discourse on Blessings', 'Asked what the highest blessing is, the Buddha skips omens and rituals and lists ways of living instead, up to a mind that gain and loss cannot shake.'],
-  dhammacakka: ['Setting the Wheel of Dhamma in Motion', 'The Buddha’s first teaching: avoid both indulgence and self-torment, and the four truths about suffering, its origin, its end and the way there.'],
-  satipatthana: ['The Great Discourse on Mindfulness', 'The fullest teaching on mindfulness: keep watching body, feelings, mind and mental phenomena, see them arise and pass, and stop clinging.'],
+  'dhammacakkappavattana-sutta': ['Setting the Wheel of Dhamma in Motion', 'The Buddha’s first teaching: avoid both indulgence and self-torment, and the four truths about suffering, its origin, its end and the way there.'],
+  'satipatthana-sutta': ['The Great Discourse on Mindfulness', 'The fullest teaching on mindfulness: keep watching body, feelings, mind and mental phenomena, see them arise and pass, and stop clinging.'],
   dhammapada: ['The Dhammapada', '423 short verses on how the mind brings pain and joy, on heedfulness, hatred and craving. The most memorized text in Theravada Buddhism.'],
   'samkhya-karika': ['The Samkhya Verses', 'Ishvarakrishna’s seventy-odd verses: the world splits into matter that becomes everything and spirit that only watches; seeing the difference ends suffering.'],
   upanishads: ['Three Upanishads', 'Isha, Mandukya and Katha on the self and brahman: renouncing and enjoying, the four states behind the syllable Om, and a boy who questions Death.'],
@@ -238,29 +239,29 @@ const EN_SEARCH_NAME = {
   'ratana-sutta': 'Ratana Sutta (Jewel Discourse)',
   'rhinoceros-sutta': 'Rhinoceros Sutra',
   'kalama-sutta': 'Kalama Sutta',
-  sigalovada: 'Sigalovada Sutta',
-  alagaddupama: 'Alagaddupama Sutta (Simile of the Snake and the Raft)',
-  anapanasati: 'Anapanasati Sutta (Mindfulness of Breathing)',
-  satipatthana: 'Mahasatipatthana Sutta',
-  dhammacakka: 'Dhammacakkappavattana Sutta',
-  anattalakkhana: 'Anatta-lakkhana Sutta (Not-self)',
-  adittapariyaya: 'Adittapariyaya Sutta (Fire Sermon)',
-  salistamba: 'Salistamba Sutra (Rice Stalk Sutra)',
-  'middle-way-verses': 'Mulamadhyamakakarika',
+  'sigalovada-sutta': 'Sigalovada Sutta',
+  'alagaddupama-sutta': 'Alagaddupama Sutta (Simile of the Snake and the Raft)',
+  'anapanasati-sutta': 'Anapanasati Sutta (Mindfulness of Breathing)',
+  'satipatthana-sutta': 'Mahasatipatthana Sutta',
+  'dhammacakkappavattana-sutta': 'Dhammacakkappavattana Sutta',
+  'anattalakkhana-sutta': 'Anatta-lakkhana Sutta (Not-self)',
+  'fire-sermon': 'Adittapariyaya Sutta (Fire Sermon)',
+  'rice-seedling-sutra': 'Salistamba Sutra (Rice Stalk Sutra)',
+  'mulamadhyamakakarika': 'Mulamadhyamakakarika',
   buddhacarita: 'Buddhacarita',
-  bhadracari: 'King of Prayers (Bhadracari)',
+  'samantabhadra-vows': 'King of Prayers (Bhadracari)',
   'samkhya-karika': 'Samkhya Karika',
-  'thirty-verses': 'Trimshika (Thirty Verses)',
-  'twenty-verses': 'Vimshatika (Twenty Verses)',
-  'gateway-to-logic': 'Nyayapravesha',
+  'trimsika': 'Trimshika (Thirty Verses)',
+  'vimsatika': 'Vimshatika (Twenty Verses)',
+  'nyayapravesa': 'Nyayapravesha',
   bodhicaryavatara: 'Bodhicaryavatara (The Way of the Bodhisattva)',
   vigrahavyavartani: 'Vigrahavyavartani (Dispeller of Disputes)',
   upanishads: 'Isha, Mandukya and Katha Upanishads',
   'tao-te-ching': 'Tao Te Ching (Dao De Jing)',
-  daxue: 'The Great Learning',
-  zhongyong: 'The Doctrine of the Mean (Zhongyong)',
-  xiaojing: 'The Classic of Filial Piety',
-  lunyu: 'The Analects of Confucius (Lunyu)',
+  'great-learning': 'The Great Learning',
+  'doctrine-of-the-mean': 'The Doctrine of the Mean (Zhongyong)',
+  'classic-of-filial-piety': 'The Classic of Filial Piety',
+  analects: 'The Analects of Confucius (Lunyu)',
   zhuangzi: 'Zhuangzi: The Inner Chapters',
   quran: 'Quran',
   genesis: 'Genesis (Book of Genesis)',
@@ -1312,6 +1313,12 @@ export function build() {
     }
   }
   for (const [path, html] of pages) write(join(path, 'index.html'), html);
+
+  // 换了代号的书（2027-01-02）：旧网址每页留一张跳转页，指到新网址的同一页（scripts/renamed.mjs）
+  for (const [path] of pages) {
+    const old = oldPath(path);
+    if (old) write(join(old, 'index.html'), renamedPage(SITE, path, path.startsWith('/en/') ? 'en' : 'zh'));
+  }
 
   // 小说《第八十扇门》2026-12-22 搬到 lalilulaping.com：旧网址每章留一页，自动跳到新站同一章（GitHub Pages 没有 301）
   for (const { no } of NOVEL_CHAPTERS) {

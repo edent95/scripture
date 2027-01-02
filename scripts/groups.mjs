@@ -2,21 +2,21 @@
 // 新书一定要写进某一组（没写构建会报错并说明写在哪）；还没上线的书可以先写着，组里一本都没上线时首页不显示这一组。
 export const GROUPS = {
   buddhism: [
-    { key: 'recited', zh: '常念的经咒', en: 'Most recited', noteZh: '篇幅短，寺院和家里天天有人念', noteEn: 'Short texts chanted daily in temples and homes', books: ['heart-sutra', 'diamond-sutra', 'great-compassion-mantra', 'amitabha-sutra', 'medicine-buddha', 'bhadracari'] },
-    { key: 'mahayana', zh: '其他大乘经', en: 'More Mahāyāna sūtras', noteZh: '多半篇幅较长，有故事，也有辩论', noteEn: 'Mostly longer, with stories and debates', books: ['larger-sukhavati', 'lotus-sutra', 'vimalakirti-sutra', 'lankavatara-sutra', 'salistamba', 'platform-sutra'] },
-    { key: 'treatises', zh: '论书', en: 'Treatises', noteZh: '后来的佛教学者写的，把道理一步步讲清楚', noteEn: 'Written by later Buddhist teachers to argue the ideas step by step', books: ['middle-way-verses', 'thirty-verses', 'twenty-verses', 'gateway-to-logic', 'bodhicaryavatara', 'vigrahavyavartani'] },
+    { key: 'recited', zh: '常念的经咒', en: 'Most recited', noteZh: '篇幅短，寺院和家里天天有人念', noteEn: 'Short texts chanted daily in temples and homes', books: ['heart-sutra', 'diamond-sutra', 'great-compassion-mantra', 'amitabha-sutra', 'medicine-buddha-sutra', 'samantabhadra-vows'] },
+    { key: 'mahayana', zh: '其他大乘经', en: 'More Mahāyāna sūtras', noteZh: '多半篇幅较长，有故事，也有辩论', noteEn: 'Mostly longer, with stories and debates', books: ['infinite-life-sutra', 'lotus-sutra', 'vimalakirti-sutra', 'lankavatara-sutra', 'rice-seedling-sutra', 'platform-sutra'] },
+    { key: 'treatises', zh: '论书', en: 'Treatises', noteZh: '后来的佛教学者写的，把道理一步步讲清楚', noteEn: 'Written by later Buddhist teachers to argue the ideas step by step', books: ['mulamadhyamakakarika', 'trimsika', 'vimsatika', 'nyayapravesa', 'bodhicaryavatara', 'vigrahavyavartani'] },
     { key: 'life', zh: '佛陀的一生', en: 'Life of the Buddha', noteZh: '用长诗写的佛陀传记', noteEn: 'A biography of the Buddha in verse', books: ['buddhacarita'] },
   ],
   theravada: [
     { key: 'chants', zh: '日常念诵', en: 'Everyday chants', noteZh: '祝福、保平安时念的短经', noteEn: 'Short texts chanted for blessing and protection', books: ['metta-sutta', 'mangala-sutta', 'ratana-sutta'] },
-    { key: 'first', zh: '最早的三次说法', en: 'The first three discourses', noteZh: '传统上认为是佛陀成道后最先讲的三部经', noteEn: 'By tradition, the first three talks after the awakening', books: ['dhammacakka', 'anattalakkhana', 'adittapariyaya'] },
-    { key: 'practice', zh: '怎么修行', en: 'Meditation', noteZh: '从看着呼吸开始，一步步怎么做', noteEn: 'How to practise, starting from the breath', books: ['anapanasati', 'satipatthana'] },
-    { key: 'living', zh: '道理与做人', en: 'Living wisely', noteZh: '该信什么、怎么过日子、怎么面对难受的事', noteEn: 'What to trust, how to live, how to meet hardship', books: ['kalama-sutta', 'dhammapada', 'rhinoceros-sutta', 'sigalovada', 'alagaddupama', 'sallatha', 'samannaphala'] },
+    { key: 'first', zh: '最早的三次说法', en: 'The first three discourses', noteZh: '传统上认为是佛陀成道后最先讲的三部经', noteEn: 'By tradition, the first three talks after the awakening', books: ['dhammacakkappavattana-sutta', 'anattalakkhana-sutta', 'fire-sermon'] },
+    { key: 'practice', zh: '怎么修行', en: 'Meditation', noteZh: '从看着呼吸开始，一步步怎么做', noteEn: 'How to practise, starting from the breath', books: ['anapanasati-sutta', 'satipatthana-sutta'] },
+    { key: 'living', zh: '道理与做人', en: 'Living wisely', noteZh: '该信什么、怎么过日子、怎么面对难受的事', noteEn: 'What to trust, how to live, how to meet hardship', books: ['kalama-sutta', 'dhammapada', 'rhinoceros-sutta', 'sigalovada-sutta', 'alagaddupama-sutta', 'sallatha', 'samannaphala'] },
   ],
   hinduism: [{ key: 'all', books: ['bhagavad-gita', 'yoga-sutras', 'samkhya-karika', 'upanishads'] }],
   chinese: [
     { key: 'dao', zh: '道家', en: 'Daoist', noteZh: '顺着自然，少一点勉强', noteEn: 'Going with the grain of things', books: ['tao-te-ching', 'zhuangzi'] },
-    { key: 'ru', zh: '儒家', en: 'Confucian', noteZh: '怎么修养自己、和人相处、治理国家', noteEn: 'Cultivating oneself, living with others, governing well', books: ['daxue', 'zhongyong', 'xiaojing', 'lunyu'] },
+    { key: 'ru', zh: '儒家', en: 'Confucian', noteZh: '怎么修养自己、和人相处、治理国家', noteEn: 'Cultivating oneself, living with others, governing well', books: ['great-learning', 'doctrine-of-the-mean', 'classic-of-filial-piety', 'analects'] },
   ],
   christianity: [
     { key: 'law', zh: '旧约 · 律法书', en: 'Old Testament: the Law', noteZh: '从创造世界讲到摩西去世', noteEn: 'From the creation to the death of Moses', books: ['genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy'] },

@@ -778,3 +778,28 @@ test('英文故事版：和中文一幕对一幕、一段对一段，画面共�
   bad[0].paras[1] = '“Go wherever you like.”';
   assert.throws(() => checkScenesEn(b, b.chapters[0], bad, retellOf(b, b.chapters[0])), /对话不许编/);
 });
+
+test('换了代号的书：旧网址每页有跳转页（canonical 指新网址、不写 noindex、不进 sitemap），站内没有链接还指着旧网址', async () => {
+  const { RENAMED, oldPath } = await import('../scripts/renamed.mjs');
+  const paths = build();
+  const sitemap = readFileSync(join(OUT, 'sitemap.xml'), 'utf8');
+  const slugs = new Set(loadBooks().map((b) => b.slug));
+  for (const [old, to] of Object.entries(RENAMED)) {
+    assert.ok(slugs.has(to) && !slugs.has(old), `${old} → ${to}：新代号要有这本书，旧代号不能还在用`);
+    assert.ok(!sitemap.includes(`/${old}/`), `sitemap 里还有旧网址 /${old}/`);
+  }
+  let jumps = 0;
+  for (const p of paths) {
+    const old = oldPath(p);
+    if (!old) continue;
+    jumps += 1;
+    const html = readFileSync(join(OUT, old, 'index.html'), 'utf8');
+    assert.ok(html.includes(`<link rel="canonical" href="https://amitofa.com${p}">`), `${old} 的 canonical 没指到 ${p}`);
+    assert.ok(html.includes(`location.replace('${p}' + location.search + location.hash)`) && html.includes(`content="0; url=${p}"`), `${old} 不会跳`);
+    assert.ok(!html.includes('noindex'), `${old} 不该写 noindex`);
+    assert.ok(!paths.includes(old), `${old} 还是一张正常的页`);
+  }
+  assert.ok(jumps > 300, `跳转页只有 ${jumps} 张`);
+  assert.equal(oldPath('/en/analects/3/'), '/en/lunyu/3/');
+  assert.equal(oldPath('/heart-sutra/'), null);
+});

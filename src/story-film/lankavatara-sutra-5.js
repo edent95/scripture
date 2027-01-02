@@ -2,7 +2,7 @@
 // 全书说法照《唯识三十颂》：最深的识（阿赖耶）= 底下的深蓝大海，识 = 海面的波浪和蓝白光；凭想象安上去的 = 白虚线；执取 = 红；不再分别 = 海平了、金光。
 // 佛 = 莲花座上的金光（不画样子）；大慧 = 坐小莲花的白金光，稍大；别的菩萨 = 白金光；声闻、独觉 = 坐草垫的蓝白光；外道 = 青光（ASK）；众生 = 小金点；
 // 夜叉、罗刹 = 暗紫光加散开的烟（L.shade），没有脸也没有身子。零件大多来自 mula（《中论颂》第 1 品）和法华经的 tools。
-import { ASK, BODHI, EARTH, FIRE, GOLD, JADE, L, LAMP, OCHRE, PALE, PINK, R, RED, RND, TAU, WATER, cl, lerp, makeFilm, mula, ramp, starts } from './middle-way-verses-1.js';
+import { ASK, BODHI, EARTH, FIRE, GOLD, JADE, L, LAMP, OCHRE, PALE, PINK, R, RED, RND, TAU, WATER, cl, lerp, makeFilm, mula, ramp, starts } from './mulamadhyamakakarika-1.js';
 export { ASK, BODHI, EARTH, FIRE, GOLD, JADE, L, LAMP, OCHRE, PALE, PINK, R, RED, RND, TAU, WATER, cl, lerp, makeFilm, ramp, starts };
 export const DEEP = '96,150,214', DUSK = '150,112,214', WHITE = '244,240,228';
 

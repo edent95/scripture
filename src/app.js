@@ -123,6 +123,48 @@
   try { history.replaceState(null, '', location.pathname + location.search); } catch {}
 })();
 
+// 换代号（2027-01-02）：19 本书网址里的代号改了，本机按旧代号记的进度并到新代号上（读过的取最远，停在哪取最新），旧的删掉。
+// 这张表和 src/sync-core.js 的 RENAMED 一样（测试核对）；要排在上面「搬家」之后、下面读进度之前。
+(() => {
+  const RENAMED = {
+    'lunyu': 'analects',
+    'zhongyong': 'doctrine-of-the-mean',
+    'daxue': 'great-learning',
+    'xiaojing': 'classic-of-filial-piety',
+    'larger-sukhavati': 'infinite-life-sutra',
+    'medicine-buddha': 'medicine-buddha-sutra',
+    'salistamba': 'rice-seedling-sutra',
+    'bhadracari': 'samantabhadra-vows',
+    'middle-way-verses': 'mulamadhyamakakarika',
+    'gateway-to-logic': 'nyayapravesa',
+    'thirty-verses': 'trimsika',
+    'twenty-verses': 'vimsatika',
+    'adittapariyaya': 'fire-sermon',
+    'anattalakkhana': 'anattalakkhana-sutta',
+    'dhammacakka': 'dhammacakkappavattana-sutta',
+    'alagaddupama': 'alagaddupama-sutta',
+    'sigalovada': 'sigalovada-sutta',
+    'anapanasati': 'anapanasati-sutta',
+    'satipatthana': 'satipatthana-sutta',
+  };
+  try {
+    for (const key of ['scripture.progress.v1', 'scripture.last.v1']) {
+      const now = JSON.parse(localStorage.getItem(key) || '{}') || {};
+      let hit = false;
+      for (const [old, to] of Object.entries(RENAMED)) {
+        if (!(old in now)) continue;
+        hit = true;
+        if (key === 'scripture.progress.v1') {
+          const t = (now[to] ??= {});
+          for (const [ch, n] of Object.entries(now[old] || {})) if (n > (t[ch] ?? 0)) t[ch] = n;
+        } else if ((now[old]?.t ?? 0) > (now[to]?.t ?? 0)) now[to] = now[old];
+        delete now[old];
+      }
+      if (hit) localStorage.setItem(key, JSON.stringify(now));
+    }
+  } catch {}
+})();
+
 // 阅读进度，都记在本机、中英两版共用，读不到本机存储就什么都不标：
 // - scripture.progress.v1 { 书: { 章: 读到过的最远一段 } }：一段滚进屏幕上方七成就算读过，用来判断「读完」「读到一半」。
 // - scripture.last.v1 { 书: { ch, v, t } }：这本书上次停在哪一章哪一段（屏幕最上面那一段）和时间，用来「回到上次读的地方」。

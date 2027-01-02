@@ -3,7 +3,7 @@
 // 第 32–37 章（都是以利户在说）共用的画法也写在这里：eli(K)。
 import { GOLD, L, LAMP, PALE, R, TAU, cl, ease, lerp, makeFilm, ramp, seeded } from './kit.js';
 import { ASH, BILDAD, ELIHU, ELIPHAZ, FRIENDS, HOLY, RED, ZOPHAR, jobProps } from './job-kit.js';
-import { props as things } from './lunyu-kit.js';
+import { props as things } from './analects-kit.js';
 import { props as nature } from './genesis-kit.js';
 
 export const EA = (() => { const r = seeded(977); return Array.from({ length: 400 }, () => [r(), r(), r(), r()]); })();

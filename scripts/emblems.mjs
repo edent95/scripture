@@ -14,20 +14,20 @@ export const EMBLEMS = {
   'heart-sutra': ['maurer:6,59', 'hypo:7,2,2', 6], // 一张弦织成的网:空
   'diamond-sutra': ['hypo:12,5,9', 'epi:4,1,1.2', 7],
   'amitabha-sutra': ['rose:7,2', 'hypo:9,4,3', 6],
-  'larger-sukhavati': ['epi:12,5,8', 'hypo:6,1,2', 6],
+  'infinite-life-sutra': ['epi:12,5,8', 'hypo:6,1,2', 6],
   'lotus-sutra': ['rose:8,3', 'epi:7,3,2', 6],
   'vimalakirti-sutra': ['rose:3,4', 'hypo:7,2,2', 6],
   'lankavatara-sutra': ['maurer:5,61', 'hypo:8,3,2', 6],
   'bhagavad-gita': ['epi:9,2,6', 'hypo:7,3,2', 6],
   'yoga-sutras': ['hypo:7,4,5', 'epi:6,1,2', 7],
   'great-compassion-mantra': ['maurer:11,71', 'hypo:11,4,3', 6], // 千手:十一面
-  'medicine-buddha': ['epi:12,1,3', 'hypo:12,5,4', 6], // 十二大愿
-  bhadracari: ['rose:10,3', 'epi:5,2,2', 6],
-  salistamba: ['rose:6,1', 'hypo:12,5,3', 7], // 十二缘起、六界
-  'middle-way-verses': ['maurer:2,39', 'hypo:9,2,3', 7],
-  'thirty-verses': ['hypo:15,4,6', 'epi:5,1,2', 6],
-  'twenty-verses': ['hypo:10,3,4', 'epi:5,2,1.4', 6],
-  'gateway-to-logic': ['rose:3,1', 'hypo:6,1,2', 7],
+  'medicine-buddha-sutra': ['epi:12,1,3', 'hypo:12,5,4', 6], // 十二大愿
+  'samantabhadra-vows': ['rose:10,3', 'epi:5,2,2', 6],
+  'rice-seedling-sutra': ['rose:6,1', 'hypo:12,5,3', 7], // 十二缘起、六界
+  'mulamadhyamakakarika': ['maurer:2,39', 'hypo:9,2,3', 7],
+  'trimsika': ['hypo:15,4,6', 'epi:5,1,2', 6],
+  'vimsatika': ['hypo:10,3,4', 'epi:5,2,1.4', 6],
+  'nyayapravesa': ['rose:3,1', 'hypo:6,1,2', 7],
   bodhicaryavatara: ['epi:10,1,4', 'hypo:6,1,2.4', 6], // 全书十品;六度(布施到智慧)
   vigrahavyavartani: ['rose:5,2', 'hypo:7,2,3', 7], // 一问一答:二十颂反驳、五十来颂回答
   buddhacarita: ['epi:14,3,6', 'hypo:7,2,3', 6],
@@ -35,22 +35,22 @@ export const EMBLEMS = {
   'mangala-sutta': ['rose:9,2', 'hypo:9,2,2', 6],
   'ratana-sutta': ['hypo:3,1,2', 'epi:6,1,2', 6], // 三宝
   'rhinoceros-sutta': ['hypo:4,1,3', 'epi:1,1,2', 6], // 四方都自在;一根角
-  dhammacakka: ['hypo:8,1,4', 'epi:8,3,2', 6], // 法轮八辐
-  anattalakkhana: ['hypo:5,2,4', 'epi:5,1,2', 6], // 五蕴
-  adittapariyaya: ['epi:6,5,4', 'hypo:12,1,3', 7], // 六根在燃烧
+  'dhammacakkappavattana-sutta': ['hypo:8,1,4', 'epi:8,3,2', 6], // 法轮八辐
+  'anattalakkhana-sutta': ['hypo:5,2,4', 'epi:5,1,2', 6], // 五蕴
+  'fire-sermon': ['epi:6,5,4', 'hypo:12,1,3', 7], // 六根在燃烧
   'kalama-sutta': ['epi:10,3,3', 'hypo:4,1,2', 6], // 十条「不要因为」;四种安心
-  sigalovada: ['hypo:6,1,3', 'epi:4,1,1.6', 6], // 六方;四种真朋友、四种假朋友
-  alagaddupama: ['epi:5,2,3', 'hypo:6,1,2', 6], // 五蕴「不是我的」;六个见解的立足处
-  anapanasati: ['hypo:16,3,4', 'epi:4,1,2', 7], // 十六步;四组(身、受、心、法)
-  satipatthana: ['rose:4,1', 'hypo:8,3,3', 7], // 四念处
+  'sigalovada-sutta': ['hypo:6,1,3', 'epi:4,1,1.6', 6], // 六方;四种真朋友、四种假朋友
+  'alagaddupama-sutta': ['epi:5,2,3', 'hypo:6,1,2', 6], // 五蕴「不是我的」;六个见解的立足处
+  'anapanasati-sutta': ['hypo:16,3,4', 'epi:4,1,2', 7], // 十六步;四组(身、受、心、法)
+  'satipatthana-sutta': ['rose:4,1', 'hypo:8,3,3', 7], // 四念处
   dhammapada: ['maurer:13,73', 'hypo:13,6,4', 6],
   'samkhya-karika': ['hypo:5,2,3', 'epi:5,1,1.6', 7],
   upanishads: ['epi:3,1,2', 'hypo:9,4,4', 6], // 唵的三个音
   'tao-te-ching': ['hypo:9,4,5', 'epi:6,1,1.6', 6], // 九九八十一章
-  daxue: ['hypo:8,3,4', 'epi:4,1,2', 6], // 八条目;身、家、国、天下四层
-  zhongyong: ['epi:5,1,1.4', 'hypo:9,2,3', 6], // 五达道;九经
-  xiaojing: ['hypo:5,1,2', 'epi:9,2,2', 6], // 五等人的孝;十八章 = 2 × 9
-  lunyu: ['epi:10,1,3', 'hypo:10,3,4', 6], // 二十篇 = 2 × 10
+  'great-learning': ['hypo:8,3,4', 'epi:4,1,2', 6], // 八条目;身、家、国、天下四层
+  'doctrine-of-the-mean': ['epi:5,1,1.4', 'hypo:9,2,3', 6], // 五达道;九经
+  'classic-of-filial-piety': ['hypo:5,1,2', 'epi:9,2,2', 6], // 五等人的孝;十八章 = 2 × 9
+  analects: ['epi:10,1,3', 'hypo:10,3,4', 6], // 二十篇 = 2 × 10
   zhuangzi: ['epi:7,3,2.2', 'hypo:7,2,4', 6], // 内篇七篇
   quran: ['hypo:8,3,5', 'epi:8,1,2', 6], // 八角星
   genesis: ['epi:7,2,3', 'hypo:6,1,3', 6], // 七天;六天造物
