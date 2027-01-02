@@ -792,7 +792,19 @@ const toneVars = (b) => {
   const tone = bookTone(b, bookN(b));
   return `--cover-bg:${tone.bg};--cover-ink:${tone.ink};--cover-foil:${tone.foil};${nightVars(tone)}`;
 };
-function bookBanner(b, lang, { heading, sub = '', meta, compact = false, small }) {
+// 章节页横幅的大标题（2027-01-02）：「第 1 章 · 一天之内，约伯失去了一切」拆成一行小的章号 + 大的章名。
+// 章名在逗号、顿号后面才换行（每一截是一个不拆开的块，放不下才在截里面折），不再出现「一天之 / 内，」这种断法。
+// 读屏和搜索引擎读到的字不变：中间的「 · 」还在，只是看不见。认不出章号的标题（单章的经、没有「 · 」的）原样输出。
+const CH_HEAD = /^(第\s?[\d一二三四五六七八九十百零〇]+\s?[章品篇卷节分回]|(?:Chapter|Surah|Book|Psalm) \d+)\s·\s(.+)$/;
+function headingHtml(heading) {
+  const m = CH_HEAD.exec(heading);
+  if (!m) return esc(heading);
+  const parts = m[2].split(/(?<=[，、；：])/).filter(Boolean);
+  const name = parts.length > 1 ? parts.map((x) => `<b>${esc(x)}</b>`).join('') : esc(m[2]);
+  return `<small>${esc(m[1])}<i> · </i></small>${name}`;
+}
+
+function bookBanner(b, lang, { heading, sub = '', meta, compact = false, small, extra = '' }) {
   const n = bookN(b);
   const line = `<img class="banner-scene" src="/covers/${b.slug}.svg" alt="" aria-hidden="true" width="380" height="380" decoding="async">`;
   const film = COVERS[b.slug];
@@ -800,9 +812,9 @@ function bookBanner(b, lang, { heading, sub = '', meta, compact = false, small }
   ${film ? `<canvas aria-hidden="true" width="0" height="0"></canvas><noscript>${line}</noscript><script type="module" src="/cover-stage.js"></script>` : line}
   <div class="banner-copy">
     <p class="banner-kicker">${esc(TRADITIONS[b.tradition][lang])}<span aria-hidden="true"> · No.${String(n + 1).padStart(2, '0')}</span></p>
-    <h1>${esc(heading)}${small ? `<span>${esc(small)}</span>` : `<span lang="${origCode(b)}-Latn">${esc(saName(b, lang))}</span>`}</h1>
+    <h1>${compact ? headingHtml(heading) : esc(heading)}${small ? `<span>${esc(small)}</span>` : `<span lang="${origCode(b)}-Latn">${esc(saName(b, lang))}</span>`}</h1>
     ${sub ? `<p class="banner-sub">${esc(sub)}</p>` : ''}
-    <p class="banner-meta">${meta}</p>
+    <p class="banner-meta">${meta}</p>${extra}
   </div>
 </section>`;
 }
@@ -1198,9 +1210,9 @@ function chapterPage(b, i, lang) {
   const body = `
 <div class="book-page" style="${toneVars(b)}">
 <nav class="crumbs" aria-label="breadcrumb"><a href="${homePath(lang)}">${t.home}</a> / ${single ? esc(title(b, lang)) : `<a href="${bookPath(b, lang)}">${esc(title(b, lang))}</a> / ${esc(chTitle(ch, lang))}`}</nav>
-${bookBanner(b, lang, { heading, sub, meta: `${t.verses(ch.verses.length)} · ${esc(compareLabel(b, lang, ch))}`, compact: true, small: single ? undefined : title(b, lang) })}
-${single ? '' : `<p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wholeBook(lang === 'en' ? enSearchName(b) : b.title))}</a></p>
-`}${storyHtml(ch, lang, b.tradition)}${stops ? `<button type="button" class="watch-start" data-watch data-watch-start aria-pressed="false" hidden>${t.watch[1]}</button>
+${bookBanner(b, lang, { heading, sub, meta: `${t.verses(ch.verses.length)} · ${esc(compareLabel(b, lang, ch))}`, compact: true, small: single ? undefined : title(b, lang), extra: single ? '' : `
+    <p class="whole-book"><a href="${bookPath(b, lang)}">${esc(t.wholeBook(lang === 'en' ? enSearchName(b) : b.title))}</a></p>` })}
+${storyHtml(ch, lang, b.tradition)}${stops ? `<button type="button" class="watch-start" data-watch data-watch-start aria-pressed="false" hidden>${t.watch[1]}</button>
 ` : ''}<div class="col-toggle" role="group" aria-label="${t.cols}">
   ${order.map((k) => btn[k]).filter(Boolean).join('\n  ')}${retellBtn}${watchBtn}${namesBtn}${guideBtn}
   <span class="read-count" aria-label="${t.position}" hidden></span>
