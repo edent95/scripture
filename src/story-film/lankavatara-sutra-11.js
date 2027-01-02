@@ -2,7 +2,7 @@
 // 谁是哪种光：佛 = 莲花座上的金光；大慧 = 坐小莲花的白金光；平常人、弟子 = 蓝白光；来问难的人 = 青光；国王 = 紫光；天神 = 云上的白光；母亲 = 淡粉。
 // 心的说法（照《唯识三十颂》）：最深的识（阿赖耶）= 一片深蓝的海，海里的小金点 = 习气、种子；意 = 橙光；眼耳鼻舌身这些识 = 浪上的蓝白光。
 // 虚线 = 想出来、贴上去的，那里其实没有。颂里自己的比喻照画：水光、磁石、玩具鹿、涂墨的鸡、楔子、白布、墙上的画、剑、鸟、金矿、火把转成的圈、宝珠。
-import { ASK, BODHI, FIRE, GOLD, JADE, L, LAMP, OCHRE, PALE, PINK, R, RED, RND, TAU, cl, lerp, makeFilm, mula, starts } from './middle-way-verses-1.js';
+import { ASK, BODHI, FIRE, GOLD, JADE, L, LAMP, OCHRE, PALE, PINK, R, RED, RND, TAU, cl, lerp, makeFilm, mula, starts } from './mulamadhyamakakarika-1.js';
 
 const MANAS = '255,168,96', DEEP = '96,150,214', KING = '176,140,210', INKY = '40,44,64';
 const b = (at, set, dur = 7.5) => ({ at, set, dur, p: {} });

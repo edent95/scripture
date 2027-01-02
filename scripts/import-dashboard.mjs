@@ -19,24 +19,24 @@ const BOOKS = [
   ['sa-nilakantha', 'great-compassion-mantra', 'buddhism', '华人最常念的观音咒，一句一句讲清每个音在梵文里是什么意思：先礼敬三宝和观自在，再呼唤「青颈」观音护佑、唤醒众生，最后是一串「愿某某吉祥」的祝祷。',
     { orig: { ...cbeta('T20n1113B（不空译悉昙本）') }, old: cbeta('T20n1060') }],
   ['sa-amitabha', 'amitabha-sutra', 'buddhism', '没有人发问，佛自己讲起西方极乐世界的样子，劝人一心念阿弥陀佛的名号，往生到那里。'],
-  ['sa-bhaisajya', 'medicine-buddha', 'buddhism', '佛讲东方琉璃世界的药师佛：他从前发了十二个大愿，要治众生的病、让饿的人吃饱、冷的人穿暖；听到他的名字、供养他，能免横死、消灾延寿。',
+  ['sa-bhaisajya', 'medicine-buddha-sutra', 'buddhism', '佛讲东方琉璃世界的药师佛：他从前发了十二个大愿，要治众生的病、让饿的人吃饱、冷的人穿暖；听到他的名字、供养他，能免横死、消灾延寿。',
     { orig: { name: 'GRETIL（DSBC 录入，Vaidya 1961 校本）', en: 'GRETIL (DSBC transcription of Vaidya’s 1961 edition)', url: GRETIL, license: NC }, old: cbeta('T14n0450') }],
-  ['sa-bhadracari', 'bhadracari', 'buddhism', '《华严经》结尾的六十二颂愿文：礼佛、供养、忏悔、随喜、请佛说法、请佛住世、回向，再发愿生生世世修「贤善之行」，临终往生极乐。',
+  ['sa-bhadracari', 'samantabhadra-vows', 'buddhism', '《华严经》结尾的六十二颂愿文：礼佛、供养、忏悔、随喜、请佛说法、请佛住世、回向，再发愿生生世世修「贤善之行」，临终往生极乐。',
     { orig: { name: 'GRETIL（DSBC 录入，Vaidya 1960 校本 Gaṇḍavyūha）', en: 'GRETIL (DSBC transcription of Vaidya’s 1960 Gaṇḍavyūha)', url: GRETIL, license: NC }, old: cbeta('T10n0293') }],
-  ['sa-sukhavati', 'larger-sukhavati', 'buddhism', '法藏比丘发下大愿、修成阿弥陀佛、建成极乐世界的来龙去脉——净土信仰的源头故事。'],
+  ['sa-sukhavati', 'infinite-life-sutra', 'buddhism', '法藏比丘发下大愿、修成阿弥陀佛、建成极乐世界的来龙去脉——净土信仰的源头故事。'],
   ['sa-lotus', 'lotus-sutra', 'buddhism', '佛说：以前讲的几种修行路都是因材施教的方便，最后只有一条路，人人都能成佛。'],
   ['sa-vimala', 'vimalakirti-sutra', 'buddhism', '在家居士维摩诘「病了」，佛的大弟子都不敢去探病，因为都被他问倒过；文殊菩萨去了，两人谈「不二」。'],
   ['sa-lanka', 'lankavatara-sutra', 'buddhism', '佛在楞伽山为大慧菩萨讲：我们看到的世界，都是心自己显现出来的。早期禅宗拿它来印心。'],
   // 稻秆经（2026-12-07，每日上新）：弥勒借稻子长成讲缘起；古译对照不空译《慈氏菩萨所说大乘缘生稻𦼮喻经》（T0710，段落和梵本最对得上）。
-  ['sa-salistamba', 'salistamba', 'buddhism', '佛看着一根稻秆说：「看见缘起，就看见法；看见法，就看见佛。」弥勒菩萨借稻子从种子长到结出稻谷作比喻，讲清什么是缘起：人怎样由十二个环节一生接一生地来，而中间并没有一样东西从这一世搬到下一世。',
+  ['sa-salistamba', 'rice-seedling-sutra', 'buddhism', '佛看着一根稻秆说：「看见缘起，就看见法；看见法，就看见佛。」弥勒菩萨借稻子从种子长到结出稻谷作比喻，讲清什么是缘起：人怎样由十二个环节一生接一生地来，而中间并没有一样东西从这一世搬到下一世。',
     { orig: { name: 'GRETIL（DSBC 录入，Vaidya 1961 校本）', en: 'GRETIL (DSBC transcription of Vaidya’s 1961 edition)', url: GRETIL, license: NC }, old: cbeta('T16n0710') }],
-  ['sa-mmk', 'middle-way-verses', 'buddhism', '龙树用二十七品短偈，一样一样追问因缘、来去、自我、时间、如来、涅槃，指出什么都找不到独立不变的本质：依条件而有，就是空，也就是中道。',
+  ['sa-mmk', 'mulamadhyamakakarika', 'buddhism', '龙树用二十七品短偈，一样一样追问因缘、来去、自我、时间、如来、涅槃，指出什么都找不到独立不变的本质：依条件而有，就是空，也就是中道。',
     { orig: { name: 'GRETIL（Bachman 录入、Mahoney 修订，de Jong 1977 颂本）', en: 'GRETIL (input by Bachman, revised by Mahoney; de Jong 1977 verses)', url: GRETIL, license: NC }, old: cbeta('T30n1564') }],
-  ['sa-trimsika', 'thirty-verses', 'buddhism', '世亲用三十首偈讲一件事：我们说的「我」和「世界」，都是识自己变现出来的；从阿赖耶识一路讲到怎样修到「转依」。',
+  ['sa-trimsika', 'trimsika', 'buddhism', '世亲用三十首偈讲一件事：我们说的「我」和「世界」，都是识自己变现出来的；从阿赖耶识一路讲到怎样修到「转依」。',
     { orig: { name: 'GRETIL（DSBC 录入）', en: 'GRETIL (DSBC transcription)', url: GRETIL, license: NC }, old: cbeta('T31n1586') }],
-  ['sa-vimsatika', 'twenty-verses', 'buddhism', '世亲回应「只有识、没有外境」会招来的反驳：梦、饿鬼、地狱、极微、杀生、他心智，一路论证世界只是心的显现。',
+  ['sa-vimsatika', 'vimsatika', 'buddhism', '世亲回应「只有识、没有外境」会招来的反驳：梦、饿鬼、地狱、极微、杀生、他心智，一路论证世界只是心的显现。',
     { orig: { name: 'GRETIL（Fukita 录入，Lévi 1925 校本）', en: 'GRETIL (input by Fukita; Lévi 1925 edition)', url: GRETIL, license: NC }, old: cbeta('T31n1590') }],
-  ['sa-nyayapravesa', 'gateway-to-logic', 'buddhism', '一本辩论和推理的入门手册：怎样立主张、给理由、举例子，哪些论证看着对其实不对，最后讲「亲见」和「推理」两种认识途径。',
+  ['sa-nyayapravesa', 'nyayapravesa', 'buddhism', '一本辩论和推理的入门手册：怎样立主张、给理由、举例子，哪些论证看着对其实不对，最后讲「亲见」和「推理」两种认识途径。',
     { orig: { name: 'Dhruva 校本（GOS 38，1930），本站据 OCR 校订', en: 'Dhruva edition (GOS 38, 1930), corrected by this site from OCR', url: 'https://jainqq.org/', license: '公有领域', licenseEn: 'public domain' }, old: cbeta('T32n1630') }],
   // 入菩萨行论（2026-12-12 起，每日上新，分 5 晚做完 10 品）：寂天造；GRETIL 上 Mahoney 录入的梵文本，每品带章号 no；古译对照天息灾《菩提行经》（T1662，题龙树造，缺梵本第 2 品后半和第 3、4 品）。
   ['sa-bodhicarya', 'bodhicaryavatara', 'buddhism', '八世纪印度僧人寂天写给自己的修行诗：怎样生起「菩提心」，也就是为了让一切众生离苦而立志成佛的心愿，又怎样守住它、照着它过日子。全书十品 913 颂都已收：菩提心的好处、供养与忏悔、正式发愿、不松懈、守住自己的心、忍耐、精进、禅定（含「自他交换」）、智慧（讲「空」的一场辩论）、回向（把福德送给一切众生的一长串愿望）。',
@@ -56,27 +56,27 @@ const BOOKS = [
   // 犀牛角经（2026-12-22，每日上新）：Snp 1.3；没有整部对应的古代汉译，不放古译栏（第 11、12 段的古译见法句经第 328、329 颂）。
   ['pi-khaggavisana', 'rhinoceros-sutta', 'theravada', '四十一首短偈，几乎每首都用同一句收尾：像犀牛那根独角一样，一个人走下去。说的是出家修行的人为什么要离开热闹：来往密了就有依恋，有依恋就有苦。但它也说，遇到聪明正直的同伴，就高高兴兴一起走；对整个世界，都不要有敌意。',
     { orig: SC }],
-  ['pi-dhammacakka', 'dhammacakka', 'theravada', '佛成道后第一次说法：不走纵欲和苦行两个极端，讲苦、苦的起源、苦的止息、止息之路四个真理，以及他怎样三层地看清它们。',
+  ['pi-dhammacakka', 'dhammacakkappavattana-sutta', 'theravada', '佛成道后第一次说法：不走纵欲和苦行两个极端，讲苦、苦的起源、苦的止息、止息之路四个真理，以及他怎样三层地看清它们。',
     { orig: SC, old: cbeta('T02n0109') }],
   // 无我相经（2026-12-06，每日上新）：SN 22.59，佛对五比丘的第二次说法；古译对照《杂阿含经》第 34 经（SuttaCentral 列的平行经）。
-  ['pi-anattalakkhana', 'anattalakkhana', 'theravada', '佛对五位比丘的第二次说法：身体、感受、认知、意志活动、意识，没有一样由得了自己做主，都会变、靠不住，所以都不该当成「我」。五个人听完，心就解脱了。',
+  ['pi-anattalakkhana', 'anattalakkhana-sutta', 'theravada', '佛对五位比丘的第二次说法：身体、感受、认知、意志活动、意识，没有一样由得了自己做主，都会变、靠不住，所以都不该当成「我」。五个人听完，心就解脱了。',
     { orig: SC, old: cbeta('T02n0099（第 34 经）') }],
   // 燃烧经（2026-12-09，每日上新）：SN 35.28，佛在伽耶山对一千位比丘说「一切都在燃烧」；古译对照《杂阿含经》第 197 经（SuttaCentral 列的平行经）。
-  ['pi-adittapariyaya', 'adittapariyaya', 'theravada', '佛在伽耶山对一千位比丘说：一切都在燃烧——眼耳鼻舌身心、看到听到想到的东西、由此生出的感受，都被贪欲、怨恨、愚痴的火烧着。看清这一点的人不再着迷，于是解脱。一千人听完，心都解脱了。',
+  ['pi-adittapariyaya', 'fire-sermon', 'theravada', '佛在伽耶山对一千位比丘说：一切都在燃烧——眼耳鼻舌身心、看到听到想到的东西、由此生出的感受，都被贪欲、怨恨、愚痴的火烧着。看清这一点的人不再着迷，于是解脱。一千人听完，心都解脱了。',
     { orig: SC, old: cbeta('T02n0099（第 197 经）') }],
   // 卡拉玛经（2026-12-14，每日上新）：AN 3.65（巴利文经名 Kesamuttisutta）；古译对照《中阿含经》第 16 经《伽蓝经》（SuttaCentral 列的平行经，「伽蓝」是卡拉玛的音译）。
   ['pi-kalama', 'kalama-sutta', 'theravada', '卡拉玛人听了各家互相批评的说法，不知道该信谁，来问佛。佛说：不要因为是传说、经典里有、推理讲得通、或者说的人是老师就接受；自己知道一件事照着做会带来害处，就放下，会带来好处，就去做。最后讲四种安心：有没有来世，心里没有敌意的人都不吃亏。',
     { orig: SC, old: cbeta('T01n0026（第 16 经）') }],
   // 善生经（2026-12-25，每日上新）：DN 31（巴利文经名 Siṅgālasutta）；古译对照《长阿含经》第 16 经《善生经》（SuttaCentral 列的平行经 DA 16）。
-  ['pi-sigalovada', 'sigalovada', 'theravada', '一个年轻人照父亲的遗言，每天清早向东、南、西、北、下、上六个方向礼拜。佛告诉他，该礼拜的六方是六种人：父母、老师、妻子儿女、朋友、奴仆和雇工、修行人，并一组一组讲两边各该怎样对待对方。前面先讲四种不该做的事、六个让财产流失的口子、四种假朋友和四种真朋友，以及钱财怎样分成四份。',
+  ['pi-sigalovada', 'sigalovada-sutta', 'theravada', '一个年轻人照父亲的遗言，每天清早向东、南、西、北、下、上六个方向礼拜。佛告诉他，该礼拜的六方是六种人：父母、老师、妻子儿女、朋友、奴仆和雇工、修行人，并一组一组讲两边各该怎样对待对方。前面先讲四种不该做的事、六个让财产流失的口子、四种假朋友和四种真朋友，以及钱财怎样分成四份。',
     { orig: SC, old: cbeta('T01n0001（第 16 经）') }],
   // 蛇喻经（2026-12-31，每日上新）：MN 22（巴利文经名 Alagaddūpamasutta）；古译对照《中阿含经》第 200 经《阿梨吒经》（SuttaCentral 列的平行经 MA 200）。
-  ['pi-alagaddupama', 'alagaddupama', 'theravada', '比丘阿梨吒认定佛说会障碍人的事其实不碍事，劝不回来。佛借这件事讲了两个比喻：学法像抓蛇，抓错了地方反被咬；法像筏子，是用来过河的，过了河就该放下，不是扛着走的。后半部讲人怎样把身体、感受、见解当成「我」和「我的」，看清它们不是，才不会焦虑不安；别人骂也好、敬也好，心都不动。',
+  ['pi-alagaddupama', 'alagaddupama-sutta', 'theravada', '比丘阿梨吒认定佛说会障碍人的事其实不碍事，劝不回来。佛借这件事讲了两个比喻：学法像抓蛇，抓错了地方反被咬；法像筏子，是用来过河的，过了河就该放下，不是扛着走的。后半部讲人怎样把身体、感受、见解当成「我」和「我的」，看清它们不是，才不会焦虑不安；别人骂也好、敬也好，心都不动。',
     { orig: SC, old: cbeta('T01n0026（第 200 经）') }],
   // 安般念经（2026-12-17，每日上新）：MN 118；古译没有整部对应的，按 SuttaCentral 列的平行经，用《杂阿含经》第 815 经（场景）、第 803 经（十六步）、第 810 经（四念处、七觉支）三部拼起来对照。
-  ['pi-anapanasati', 'anapanasati', 'theravada', '佛在舍卫城过完雨季，对聚在一起的比丘们讲怎样留意自己的呼吸：十六步，四步一组，从知道呼吸是长是短，一直到看着一切在变、学会放下；再讲这样修怎样带出四念处、七觉支，最后得到看清真相的智慧和解脱。',
+  ['pi-anapanasati', 'anapanasati-sutta', 'theravada', '佛在舍卫城过完雨季，对聚在一起的比丘们讲怎样留意自己的呼吸：十六步，四步一组，从知道呼吸是长是短，一直到看着一切在变、学会放下；再讲这样修怎样带出四念处、七觉支，最后得到看清真相的智慧和解脱。',
     { orig: SC, old: cbeta('T02n0099（第 815、803、810 经）') }],
-  ['pi-satipatthana', 'satipatthana', 'theravada', '讲正念最完整的一部经：时时看着自己的身体、感受、心和心里的种种现象，看清它们怎样生起、怎样消失，从而不再执取。',
+  ['pi-satipatthana', 'satipatthana-sutta', 'theravada', '讲正念最完整的一部经：时时看着自己的身体、感受、心和心里的种种现象，看清它们怎样生起、怎样消失，从而不再执取。',
     { orig: SC, old: cbeta('T01n0026（第 98 经）') }],
   ['pi-dhammapada', 'dhammapada', 'theravada', '423 首短偈，讲心怎样带出苦和乐、怎样不放逸、怎样对待怨恨和贪爱。一颂一个道理，是南传佛教最常背诵的经。',
     { orig: SC, old: cbeta('T04n0210') }],
@@ -89,16 +89,16 @@ const BOOKS = [
   ['lzh-daodejing', 'tao-te-ching', 'chinese', '老子五千字，八十一章：讲「道」是什么，人怎样顺着它过日子、治理国家：不争、处下、少一点干预。',
     { orig: { name: '维基文库《道德經 (王弼本)》', en: 'Chinese Wikisource, Daodejing (Wang Bi edition)', url: 'https://zh.wikisource.org/wiki/道德經_(王弼本)', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 大学（2026-12-04，每日上新）：照《礼记》古本，不用朱熹《大学章句》的改序和补传。单章书。
-  ['lzh-daxue', 'daxue', 'chinese', '一千七百多字讲一条路：从弄清事物的道理、让念头真诚做起，修养好自己，再推到管好家、治好国、让天下太平。照《礼记》里的古本，不用朱熹改过的次序。',
+  ['lzh-daxue', 'great-learning', 'chinese', '一千七百多字讲一条路：从弄清事物的道理、让念头真诚做起，修养好自己，再推到管好家、治好国、让天下太平。照《礼记》里的古本，不用朱熹改过的次序。',
     { orig: { name: '维基文库《禮記·大學》（古本）', en: 'Chinese Wikisource, Book of Rites: The Great Learning (old text)', url: 'https://zh.wikisource.org/wiki/禮記/大學', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 中庸（2026-12-08，每日上新）：文字照《礼记》本，分章照朱熹《中庸章句》的 33 章（字序两本相同），朱注不收；引号按朱熹的分章调整过，字没改。
-  ['lzh-zhongyong', 'zhongyong', 'chinese', '三千多字讲「中庸」和「诚」：前半讲做人要恰到好处、在平常日子里守住正道，多是孔子的话；后半讲真诚是天的道，人要靠学问思辨行做到真诚，最后能和天地相配。照《礼记》里的原文，按通行的 33 章分章。',
+  ['lzh-zhongyong', 'doctrine-of-the-mean', 'chinese', '三千多字讲「中庸」和「诚」：前半讲做人要恰到好处、在平常日子里守住正道，多是孔子的话；后半讲真诚是天的道，人要靠学问思辨行做到真诚，最后能和天地相配。照《礼记》里的原文，按通行的 33 章分章。',
     { orig: { name: '维基文库《禮記·中庸》', en: 'Chinese Wikisource, Book of Rites: The Doctrine of the Mean', url: 'https://zh.wikisource.org/wiki/禮記/中庸', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 孝经（2026-12-19，每日上新）：今文本十八章；第三到第六章是孔子的话接着讲，录文没有开头的引号，只补引号没改字。
-  ['lzh-xiaojing', 'xiaojing', 'chinese', '一千八百字，十八章，孔子给学生曾子讲孝：从爱惜身体、敬爱父母讲起，讲到五等人各自怎样尽孝、君王怎样用孝治理天下、父母不对时要不要劝，最后讲怎样送别父母。用今文本。',
+  ['lzh-xiaojing', 'classic-of-filial-piety', 'chinese', '一千八百字，十八章，孔子给学生曾子讲孝：从爱惜身体、敬爱父母讲起，讲到五等人各自怎样尽孝、君王怎样用孝治理天下、父母不对时要不要劝，最后讲怎样送别父母。用今文本。',
     { orig: { name: '维基文库《今文孝經》', en: 'Chinese Wikisource, Classic of Filial Piety (New Text)', url: 'https://zh.wikisource.org/wiki/今文孝經', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 论语（2026-12-24 起，每日上新，分 10 晚，每晚 2 篇）：每篇带章号 no，一章一段；录文标异文的地方取它显示的字。朱熹等人的注不收。
-  ['lzh-lunyu', 'lunyu', 'chinese', '孔子和学生们说过的话，一段一段都很短：怎么学习，怎么待父母和朋友，说话怎么算数，治理国家的人为什么要先管好自己。全书二十篇，分批做，已收第一到第十篇。',
+  ['lzh-lunyu', 'analects', 'chinese', '孔子和学生们说过的话，一段一段都很短：怎么学习，怎么待父母和朋友，说话怎么算数，治理国家的人为什么要先管好自己。全书二十篇，分批做，已收第一到第十篇。',
     { orig: { name: '维基文库《論語》', en: 'Chinese Wikisource, The Analects', url: 'https://zh.wikisource.org/wiki/論語', license: '公有领域；录文 CC BY-SA 4.0', licenseEn: 'public domain text; transcription CC BY-SA 4.0' } }],
   // 庄子·内篇（2026-12-10 起，每日上新，分 4 晚）：郭象本，维基文库录文；每篇带章号 no（逍遥游 1、齐物论 2……），以后补外篇杂篇网址不变。郭象注、成玄英疏不收。
   ['lzh-zhuangzi', 'zhuangzi', 'chinese', '庄子用寓言讲人怎样活得自在：大鹏和笑它的小鸟、没用的大树、庄周梦蝶、刀用十九年不钝的厨子、对着死亡说笑的朋友；对和错、大和小、有用和没用，换个角度就翻过来。照郭象本，内篇七篇全。',

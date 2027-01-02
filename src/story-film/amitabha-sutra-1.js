@@ -1,5 +1,5 @@
 // 《佛说阿弥陀经》，「讲成故事」：这部经没有人发问，佛自己对舍利弗讲起西边的一个世界。舍利弗从头到尾没有说一句话；他心里有一个问题（那么远，谁去得了），答案在一位洗衣服的老婆婆念的七个晚上里。园里那个干了一截的水池，最后由他一罐一罐添满。
-// 佛和菩萨只画光；舍利弗、阿难是 lotus-stage.js 里同一个人。西边一律在画面左边；极乐世界画成清晨的金色地、宝棕榈、水边近景，和《大无量寿经》larger-sukhavati-1.js 的青绿宝石地分开；大莲花座同一个画法。
+// 佛和菩萨只画光；舍利弗、阿难是 lotus-stage.js 里同一个人。西边一律在画面左边；极乐世界画成清晨的金色地、宝棕榈、水边近景，和《大无量寿经》infinite-life-sutra-1.js 的青绿宝石地分开；大莲花座同一个画法。
 import { TAU, cl, lerp, ramp, makeFilm } from './kit.js';
 import { lotusStage } from './lotus-stage.js';
 import { RN, chain } from './people.js';

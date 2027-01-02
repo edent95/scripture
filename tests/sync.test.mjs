@@ -58,3 +58,15 @@ test('app.js 写进度前先重读，不会用旧页面的数据盖掉同步进�
   assert.ok(js.includes("new Event('scripture:progress')"));
   assert.ok(!js.includes('JSON.stringify(store)') && !js.includes('JSON.stringify(last)'));
 });
+
+test('换了代号的书：云端按旧代号记的进度并到新代号上；本机那张表（app.js）和同步用的一样', async () => {
+  const { RENAMED } = await import('../src/sync-core.js');
+  const got = fromRemote({
+    p: { lunyu: { c1: 9, c2: 4 }, analects: { c1: 3 }, mark: { c0: 5 } },
+    l: { lunyu: { ch: 2, v: 4, t: 300 }, analects: { ch: 1, v: 3, t: 100 } },
+  });
+  assert.deepEqual(got, { progress: { analects: { 1: 9, 2: 4 }, mark: { 0: 5 } }, last: { analects: { ch: 2, v: 4, t: 300 } } });
+  const inApp = read('src/app.js').match(/const RENAMED = (\{[^}]+\});/)[1];
+  assert.deepEqual(new Function(`return ${inApp}`)(), RENAMED);
+  for (const [old, to] of Object.entries(RENAMED)) assert.ok(!(to in RENAMED), `${old} → ${to} 不能连着改两次`);
+});

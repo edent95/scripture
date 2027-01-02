@@ -3,7 +3,7 @@
 import { TRADITIONS } from './content.mjs';
 import { FOIL, INK, TONES } from '../src/cover-film/tones.js';
 
-const PICK = ['heart-sutra', 'dhammacakka', 'bhagavad-gita', 'tao-te-ching', 'jonah', 'quran'];
+const PICK = ['heart-sutra', 'dhammacakkappavattana-sutta', 'bhagavad-gita', 'tao-te-ching', 'jonah', 'quran'];
 const TEXT = {
   zh: {
     title: '品牌指南', lead: '一句话：让现代人看得懂以前的经书。', sub: '画面、颜色、文字拿不准时，都拿这一句来问。',
