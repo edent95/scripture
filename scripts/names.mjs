@@ -758,7 +758,7 @@ const BIBLE = `
 亚干|Akan/Achan/Achar/Jaakan
 亭哈巴|Dinhabah
 波斯拉|Bozrah
-提幔人|Temanites
+提幔人|Temanites/Temanite
 比达|Bedad
 亚未得|Avith
 玛士利加|Masrekah
@@ -1556,7 +1556,7 @@ const BIBLE = `
 何坦|Hotham
 朔默|Shomer
 雅弗勒|Japhlet
-琐法|Zophah
+琐法|Zophah/Zophar
 沙煞|Shashak
 约哈|Joha
 洗勒太|Zillethai
@@ -2223,6 +2223,20 @@ const BIBLE = `
 比所玳|Besodeiah
 以利斐利户|Eliphelehu
 比拉雅|Beraiah
+// 旧约 · 约伯记(2026-12-29)
+比勒达|Bildad
+书亚人|Shuhite
+拿玛人|Naamathite
+布西人|Buzite
+兰族|Ram
+巴拉迦|Barachel
+利维坦|Leviathan
+贝希摩斯|Behemoth
+拉哈伯|Rahab
+玛撒罗|Mazzaroth
+耶米玛|Jemimah
+基洗亚|Keziah
+基连哈朴|Keren-happuch
 `;
 
 // 古兰经:英文写阿拉伯文读音,第三栏是「对应圣经的谁」
